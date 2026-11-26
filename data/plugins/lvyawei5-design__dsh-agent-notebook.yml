@@ -2,7 +2,7 @@ url: https://github.com/lvyawei5-design/dsh-agent-notebook
 name: lvyawei5-design/dsh-agent-notebook
 category: memory
 description:
-  en: A sidebar notebook that records what the assistant did in plain language, reads checked notes before every task, and lets each note or conversation be toggled, deleted, restored, or edited with undo and redo.
-  zh: 左侧栏记事本：助手做过的事会自动记成大白话，勾选的内容在每次工作前先读；每条记事和每个对话都能开关、删除、恢复，记事还能更改并在改错时撤回或重做。
+  en: A sidebar notebook that keeps only the files, plugins, and locations the assistant produced, reads checked notes before every task, and lets each note or conversation be toggled, deleted, restored, or edited with undo and redo.
+  zh: 左侧栏记事本：只记助手做出来的文件、插件和位置，勾选的内容在每次工作前先读；每条记事和每个对话都能开关、删除、恢复，记事还能更改并在改错时撤回或重做。
 icon: https://raw.githubusercontent.com/lvyawei5-design/dsh-agent-notebook/main/assets/icon-180.png
 tarball: https://github.com/lvyawei5-design/dsh-agent-notebook/releases/latest/download/dsh-agent-notebook.tgz
