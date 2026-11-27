@@ -2,5 +2,5 @@ url: https://github.com/tanson515/dsh-shared-memory
 name: tanson515/dsh-shared-memory
 category: memory
 description:
-  en: 'Shared experience memory for DeepSeek Harness: kb_search / kb_get / kb_upsert tools, a start-of-work prompt hint, and a Settings → Memory status page.'
-  zh: 'DeepSeek Harness 的共享经验记忆插件：kb_search / kb_get / kb_upsert 工具、开工提示，以及 设置 → 记忆 状态页。'
+  en: 'Cross-agent experience library: one shared store for multiple agents on the same machine, or a remote team server over HTTP; kb_search / kb_get / kb_upsert tools for DeepSeek Harness.'
+  zh: '跨 agent 共享经验库：同一台机器的多个 agent 共用一份库，或连接 HTTP 团队服务端让多人共享；通过 kb_search / kb_get / kb_upsert 三个工具读写。'
