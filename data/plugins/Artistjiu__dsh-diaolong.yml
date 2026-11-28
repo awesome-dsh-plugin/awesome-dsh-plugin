@@ -1,0 +1,9 @@
+url: https://github.com/Artistjiu/dsh-diaolong
+name: Artistjiu/dsh-diaolong
+category: skill
+description:
+  en: A DeepSeek Harness plugin with a style atlas, author technique dossiers, a prose-lint tool, and an officialese zone for better AI prose.
+  zh: 提升 AI 文笔的 DeepSeek Harness 插件：技法地图、名家档案、文笔体检与公文官话专区。
+icon: https://raw.githubusercontent.com/Artistjiu/dsh-diaolong/main/assets/icon-180.png
+tarball: https://github.com/Artistjiu/dsh-diaolong/releases/download/v0.3.0/dsh-diaolong-0.3.0.tgz
+
