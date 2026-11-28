@@ -1,5 +1,5 @@
-url: https://github.com/lintaojlu/dsh-inplace-edit
-name: lintaojlu/dsh-inplace-edit
+url: https://github.com/hellonil/dsh-inplace-edit
+name: hellonil/dsh-inplace-edit
 category: session
 description:
   en: Edit an earlier prompt with the pencil under a finished answer and send it again in the same session.
