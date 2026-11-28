@@ -2,7 +2,7 @@ url: https://github.com/Artistjiu/dsh-diaolong
 name: Artistjiu/dsh-diaolong
 category: skill
 description:
-  en: Make AI write like literature, not like an AI: 20 style profiles, 16 prose techniques, author dossiers, a prose linter, and a Chinese officialese zone.
+  en: 'Make AI write like literature, not like an AI: 20 style profiles, 16 prose techniques, author dossiers, a prose linter, and a Chinese officialese zone.'
   zh: 让 AI 写得更像文学、更不像 AI：20 种文风谱系、16 项文笔技法、茅奖名家档案、AI 腔体检与公文官话专区。
 icon: https://raw.githubusercontent.com/Artistjiu/dsh-diaolong/main/assets/icon-180.png
 tarball: https://github.com/Artistjiu/dsh-diaolong/releases/download/v0.3.0/dsh-diaolong-0.3.0.tgz
