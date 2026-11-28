@@ -2,5 +2,5 @@ url: https://github.com/DrizzleGig/dsh-novel-persona
 name: DrizzleGig/dsh-novel-persona
 category: workflow
 description:
-  en: 'Novel persona workspace for DSH: 304 built-in personality tags plus custom tags, character cards with nine roles, book/character/relationship/scene constraints, manuscript import, tag or free-text web search, persona-to-writing patterns, briefs and checks, kit snapshots, and single-page or single-search capture through a user-owned logged-in Edge/Chrome profile.'
-  zh: 'DSH 小说人设工作台：304 个内置性格标签与自定义标签、9 类角色定位的人物卡、全书/角色/关系/场景四级约束、小说导入、按标签或自由词联网检索、人设→写法候选、写前简报与写后检查、kit 快照，并可用使用者自己登录的 Edge/Chrome 配置抓取单页或单次搜索页。'
+  en: "Late in a long novel, the biggest risk is characters drifting and prose losing its voice. Turn character settings into book-level constraints, and build protagonist or supporting-cast cards from the sidebar at any time. Search by personality tags, import local novels and folders, and distill prose patterns that fit the persona, with a local fallback when offline. Switch the panel background freely, keep data in its own store, and hand a one-click snapshot to the main workbench, so every character stays consistent from start to finish."
+  zh: "闀跨瘒鍐欏埌鍚庢湡锛屾渶鎬曡鑹叉€ф牸璧版牱銆佽鏂囧け鐪熴€傛妸浜虹墿璁惧畾鍋氭垚鍏ㄤ功鏈€楂樼害鏉燂紝渚ц竟鏍忛殢鏃跺缓涓昏銆侀厤瑙掍汉鐗╁崱銆傛敮鎸佹€ф牸鏍囩妫€绱€佸鍏ユ湰鍦板皬璇村強鏂囦欢澶癸紝鐩存帴鎻愮偧鈥滆创鍚堜汉璁剧殑琛屾枃鍐欐硶鈥濓紝鏃犵綉涔熻兘鏈湴鍏滃簳銆傜晫闈㈠簳鑹查殢蹇冨垏锛岀嫭绔嬪瓨鐩橈紝闅忔椂渚涗富宸ヤ綔鍙颁竴閿彇鐢ㄥ揩鐓э紝璁╂瘡涓鑹蹭粠澶寸珛鍒板熬銆?
