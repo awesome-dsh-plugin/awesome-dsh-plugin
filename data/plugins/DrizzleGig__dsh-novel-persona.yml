@@ -3,4 +3,4 @@ name: DrizzleGig/dsh-novel-persona
 category: workflow
 description:
   en: "Late in a long novel, the biggest risk is characters drifting and prose losing its voice. Turn character settings into book-level constraints, and build protagonist or supporting-cast cards from the sidebar at any time. Search by personality tags, import local novels and folders, and distill prose patterns that fit the persona, with a local fallback when offline. Switch the panel background freely, keep data in its own store, and hand a one-click snapshot to the main workbench, so every character stays consistent from start to finish."
-  zh: "闀跨瘒鍐欏埌鍚庢湡锛屾渶鎬曡鑹叉€ф牸璧版牱銆佽鏂囧け鐪熴€傛妸浜虹墿璁惧畾鍋氭垚鍏ㄤ功鏈€楂樼害鏉燂紝渚ц竟鏍忛殢鏃跺缓涓昏銆侀厤瑙掍汉鐗╁崱銆傛敮鎸佹€ф牸鏍囩妫€绱€佸鍏ユ湰鍦板皬璇村強鏂囦欢澶癸紝鐩存帴鎻愮偧鈥滆创鍚堜汉璁剧殑琛屾枃鍐欐硶鈥濓紝鏃犵綉涔熻兘鏈湴鍏滃簳銆傜晫闈㈠簳鑹查殢蹇冨垏锛岀嫭绔嬪瓨鐩橈紝闅忔椂渚涗富宸ヤ綔鍙颁竴閿彇鐢ㄥ揩鐓э紝璁╂瘡涓鑹蹭粠澶寸珛鍒板熬銆?
+  zh: "长篇写到后期，最怕角色性格走样、行文失真。把人物设定做成全书最高约束，侧边栏随时建主角、配角人物卡。支持性格标签检索、导入本地小说及文件夹，直接提炼“贴合人设的行文写法”，无网也能本地兜底。界面底色随心切，独立存盘，随时供主工作台一键取用快照，让每个角色从头立到尾。"
