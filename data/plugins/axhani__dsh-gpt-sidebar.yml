@@ -1,0 +1,6 @@
+url: https://github.com/axhani/dsh-gpt-sidebar
+name: axhani/dsh-gpt-sidebar
+category: browser
+description:
+  en: 'Adds a ChatGPT entry to the DeepSeek Harness right sidebar and to the conversation session header, opening https://chatgpt.com/ in the host''s own isolated browser tab. No OpenAI API key and no automatic sync of Harness conversations; login and plan stay with the website.'
+  zh: '在 DeepSeek Harness 右侧栏和会话顶部提供 ChatGPT 入口，用宿主自带的隔离浏览器标签打开 https://chatgpt.com/。不需要 OpenAI API Key，也不会自动同步 Harness 对话；登录与套餐由官网处理。'
