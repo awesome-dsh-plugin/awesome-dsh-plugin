@@ -1,0 +1,6 @@
+url: https://github.com/vegeta555/dsh-precise-search
+name: vegeta555/dsh-precise-search
+category: session
+description:
+  en: Search prompts and replies across sessions, then open the hit message, scroll to the keyword, and highlight it.
+  zh: 跨会话搜索提问与回答正文，点击结果直接打开会话并定位到关键词高亮。
