@@ -1,0 +1,7 @@
+url: https://github.com/lonerJQ/dsh-token-budget-live
+name: lonerJQ/dsh-token-budget-live
+category: usage
+description:
+  en: 'Shows token spend and money cost in a strip under the composer, with account balance, daily and monthly budgets, and per-workspace, per-session and per-model statistics; every request is priced at the peak or off-peak rate that applied when it ran.'
+  zh: 在输入框下方显示实时 token 用量与花费、账户余额、每日和每月预算，并按工作区、会话、模型统计；每条请求按发生时的峰谷价计价。
+icon: https://raw.githubusercontent.com/lonerJQ/dsh-token-budget-live/main/assets/icon.png
