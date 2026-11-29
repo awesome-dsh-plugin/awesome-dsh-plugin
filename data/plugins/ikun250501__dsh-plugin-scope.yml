@@ -1,0 +1,7 @@
+url: https://github.com/ikun250501/dsh-plugin-scope
+name: ikun250501/dsh-plugin-scope
+category: market
+description:
+  en: "Manage third-party DSH plugins per global, workspace and session scope with tri-state inheritance."
+  zh: "按全局 / 工作区 / 会话管理第三方 DSH 插件是否生效，支持三级继承。"
+icon: https://raw.githubusercontent.com/ikun250501/dsh-plugin-scope/main/assets/icon-180.png
