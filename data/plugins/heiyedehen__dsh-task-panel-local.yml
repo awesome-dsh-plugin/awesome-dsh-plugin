@@ -1,0 +1,6 @@
+url: https://github.com/heiyedehen/dsh-task-panel-local
+name: heiyedehen/dsh-task-panel-local
+category: tools
+description:
+  en: 'A read-only panel over Windows scheduled tasks and script folders, showing which task ran last and whether it failed, with buttons that only run one once and open its log, and nothing that enables, disables or deletes.'
+  zh: '一个只读面板，看本机 Windows 计划任务和脚本目录：有哪些任务、哪条刚跑过、有没有失败；按钮只做「立即跑一次」和「看日志」，不启用、不停用、不删除。'
