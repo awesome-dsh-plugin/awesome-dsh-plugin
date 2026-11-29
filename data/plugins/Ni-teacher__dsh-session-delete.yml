@@ -5,4 +5,4 @@ description:
   en: "Adds a delete action to the DSH sidebar session menu, where the stock UI only offers archive. The session directory and its projection cache move into a recoverable $DSH_HOME/session-trash backup, the id is scrubbed from the workspace registry, and the row disappears; nothing is unlinked."
   zh: "在 DSH 侧栏会话菜单里加一个真正的删除动作——官方界面只给归档。会话目录与投影缓存会移入 $DSH_HOME/session-trash 备份（可手工搬回），该 id 同时从 workspace 注册表里抹掉，全程只移不删。"
 icon: https://raw.githubusercontent.com/Ni-teacher/dsh-session-delete/main/assets/icon-180.png
-tarball: https://github.com/Ni-teacher/dsh-session-delete/releases/download/v0.2.0/dsh-session-delete-0.2.0.tgz
+tarball: https://github.com/Ni-teacher/dsh-session-delete/releases/download/v0.2.0/dsh-session-delete-0.3.0.tgz
