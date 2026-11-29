@@ -1,0 +1,7 @@
+url: https://github.com/recued/office-routines/tree/main/integrations/dsh
+name: recued/office-routines#dsh
+category: tools
+description:
+  en: Connects OfficeRoutines, so the agent can read and change Excel, Word, and PowerPoint files, and documents open in Office once its companion is set up.
+  zh: 连接 OfficeRoutines，让智能体读取和修改 Excel、Word 和 PowerPoint 文件；设置好配套程序后，还能修改在 Office 中打开的文档。
+icon: https://raw.githubusercontent.com/recued/office-routines/main/mcpb/icon.png
