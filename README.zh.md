@@ -1525,7 +1525,7 @@ dsh plugin --profile web add dshmarket
 - [lkzc19/dsh-workspace-virtual-groups](https://github.com/lkzc19/dsh-workspace-virtual-groups) — 把 DSH 侧边栏的工作区整理成可重命名的分组，支持拖拽归组与排序。
 - [Lli-WenZe/dsh-model-console](https://github.com/Lli-WenZe/dsh-model-console) — 模型控制台面板：一次性切换所有对话的模型或单独切换某一个，按闲置时间筛选会话，把子代理折叠在所属主对话下面，并批量归档或释放会话。
 - [LLinsanity/dsh-chat-find](https://github.com/LLinsanity/dsh-chat-find) — 当前对话内的 Ctrl+F 查找条：只匹配你的消息与助手回复，用 CSS Highlight API 高亮（不改写 DOM）、逐条跳转，命中较早内容时可按需加载更早的历史。
-- [llyy873/dsh-status-widget](https://github.com/llyy873/dsh-status-widget) — 为 DeepSeek Harness 提供的 Windows 桌面状态悬浮胶囊：把会话实时状态（进行中/卡住/完成/空闲）钉在屏幕角落，支持按工作区展开的会话列表、点击跳转、贴边自动隐藏、提示音与电源模式联动。零依赖版装了就能用。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [llyy873/dsh-status-widget](https://github.com/llyy873/dsh-status-widget) — 为 DeepSeek Harness 提供的 Windows 桌面状态悬浮胶囊：把会话实时状态（进行中/卡住/完成/空闲）钉在屏幕角落，支持按工作区展开的会话列表、点击跳转、贴边自动隐藏、提示音与电源模式联动。零依赖版装了就能用。
 - [LMhuo/dsh-snap-line](https://github.com/LMhuo/dsh-snap-line) — 在 DeepSeek Harness 消息输入框下方挂一条拍立得照片晾衣绳（会话页与新会话首页都会出现）；可换成自己文件夹里的照片，几秒内自动刷新，点击照片打开灯箱预览。
 - [lmmcsb/dsh-quad-layout](https://github.com/lmmcsb/dsh-quad-layout) — 四栏布局：把 DSH 左侧栏拆成 56px 图标轨 + 占满整列高度的工作区列，侧栏折叠时仍保留图标轨。
 - [lmmzss-jk/dsh-plugin-balance](https://github.com/lmmzss-jk/dsh-plugin-balance) — DSH Web 余额与会话用量插件：头部余额按钮（Session log 左侧），下拉展示账户余额、实时 token 明细（缓存未命中/命中、缓存写入、输出）、缓存命中率，以及按官方峰谷价自动切换的费用估算。
@@ -12821,7 +12821,7 @@ dsh plugin --profile web add dshmarket
 - [kipozannaki/DSH-PDR-Plugin](https://github.com/kipozannaki/DSH-PDR-Plugin) — 运行时插件防火墙，仅覆盖经其启动器启动的会话（DSH Desktop 桌面应用注入不进去，不在覆盖范围）：插件发起的文件、网络、子进程调用会归属到发起它的插件，并用该插件自己声明的需求去衡量——本职范围内的行为零打扰，越出声明才被记录。归因是尽力而为，不是保证：覆盖不到的调用退回 host，不会被记到别的插件头上。附带装前体检卡（能力面、红线组合、PASS/WARN/BLOCK）、越界判定、可选的执行前拦截（含 credential-exfil 规则）、更新 diff 与隔离子进程试装、SARIF/CSV 审计导出与多源汇总。数据只存本机，无遥测；webhook 默认关闭。
 - [kk732/local-reverse](https://github.com/kk732/local-reverse) — 静态体检 Android APK：包信息、签名、权限、加固与打包器特征、dex 类与字符串，并能调用 jadx/apktool 导出源码。
 - [kl998/dsh-privacy-guard](https://github.com/kl998/dsh-privacy-guard) — 在模型读取工具结果与用户消息之前，把身份证号、手机号、邮箱、银行卡号、护照号、密钥与中文标签字段替换为占位符。会话一旦读取文档类文件、收到图片或命中规则，就停止上传会话日志并扣留遥测 ledger 记录；重启恢复的会话会重新标记，并在首条消息提示一次。图片内文字与无标签正文不做脱敏，模型请求本身仍携带脱敏后的内容。
-- [kleigsm/dsh-screen-guard](https://github.com/kleigsm/dsh-screen-guard) — 为 DSH 的桌面操作提供屏幕提示、审计日志、高风险脚本/模拟输入检测，以及一键暂停/停止（Windows）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [kleigsm/dsh-screen-guard](https://github.com/kleigsm/dsh-screen-guard) — 为 DSH 的桌面操作提供屏幕提示、审计日志、高风险脚本/模拟输入检测，以及一键暂停/停止（Windows）。
 - [KongFangXun/sofagent#cordis-plugin-sofagent-audit](https://github.com/KongFangXun/sofagent/tree/main/engine/dsh-plugins/cordis-plugin-sofagent-audit) — 面向 AI 编程 agent 的提交时审计 harness——28 条 git diff 规则（密钥泄漏、越界改动、提示注入）、HMAC 签名审计链、快照回滚、完整 MCP 工具面的 MCP server；dsh plugin add 即装。
 - [L-ingqin12/dsh-redaction#dsh-plugin-content-policy](https://github.com/L-ingqin12/dsh-redaction/tree/main/packages/dsh-plugin-content-policy) — 工具结果的预防式内容策略：改写命中文本，并按字段路径整段丢弃或截断，让未经审查的载荷在结果被规范化/渲染/落盘之前就进不去。随包为真空操作，不含任何内置的类别或域名黑名单。
 - [L-ingqin12/dsh-redaction#dsh-plugin-redact](https://github.com/L-ingqin12/dsh-redaction/tree/main/packages/dsh-plugin-redact) — 会话日志的原地脱敏与按行回退：守住「每行 seq 必须等于它的行号」这一不变式（删中间行会让整份日志打不开）。任何写入前先把原文复制成隔离备份，并以读取端自身的语义作为写前闸门。
