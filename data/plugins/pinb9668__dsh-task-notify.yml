@@ -1,0 +1,6 @@
+url: https://github.com/pinb9668/dsh-task-notify
+name: pinb9668/dsh-task-notify
+category: notify
+description:
+  en: Sends a task summary, elapsed time and token usage to Feishu, DingTalk, WeCom or WeChat group bots after each turn, with an embedded settings page.
+  zh: 每个回合结束后把任务概要、耗时与 token 消耗推送到飞书、钉钉、企业微信或微信群机器人，配置页内嵌在 DSH 设置里。

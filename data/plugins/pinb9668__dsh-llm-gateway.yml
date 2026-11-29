@@ -1,0 +1,6 @@
+url: https://github.com/pinb9668/dsh-llm-gateway
+name: pinb9668/dsh-llm-gateway
+category: model
+description:
+  en: Exposes every model already registered in DSH through a local OpenAI-compatible endpoint, so Codex and other clients use the models your DSH knows about.
+  zh: 把 DSH 里已接入的每个模型通过本机 OpenAI 兼容端点暴露出来，Codex 等外部客户端可直接使用 DSH 里的模型。
