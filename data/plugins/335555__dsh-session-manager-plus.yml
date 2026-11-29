@@ -1,0 +1,7 @@
+url: https://github.com/335555/dsh-session-manager-plus
+name: 335555/dsh-session-manager-plus
+category: session
+description:
+  en: Edit a past prompt in place or branch from it, quote selected text into chips, ask aside in a throwaway panel that carries the compacted conversation, and permanently delete archived sessions.
+  zh: 就地编辑历史提问（覆盖或分支）、把划选的文字变成可混排的引用胶囊、在带压缩上下文的一次性面板里旁路追问，并彻底删除已归档会话。
+icon: https://raw.githubusercontent.com/335555/dsh-session-manager-plus/main/assets/icon-180.png
