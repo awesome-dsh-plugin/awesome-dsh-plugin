@@ -2,5 +2,5 @@ url: https://github.com/xian-yu-zhao/dsh-team-janitor
 name: xian-yu-zhao/dsh-team-janitor
 category: tools
 description:
-  en: 'Closes subagents whose work is done — stops their running work, archives the session, and releases the activation slot — with a tree overview that marks closed members and a command that restores them.'
-  zh: '关闭已用完的子代理：停止其工作、归档会话并释放激活槽位，另提供带关闭标记的团队花名册与恢复命令。'
+  en: 'Result-aware team cleanup for DeepSeek Harness: reports how each subagent run ended (done / failed / refused / aborted) with that member''s final words, kept across restarts; closing archives the session instead of deleting anything — reversible with team_restore, scoped to the caller''s own subtree, plus a cleared roster in the Web subagent menu.'
+  zh: 'DSH 子代理树的结果视图：每个成员结束后的结果是完成 / 失败 / 拒答 / 中止，并附收尾原话，结果落盘、重载或重启后仍在；关闭是归档而非删除，可用 team_restore 恢复，只作用于调用者自己的子树，网页端子代理菜单另有已清除名单。'
