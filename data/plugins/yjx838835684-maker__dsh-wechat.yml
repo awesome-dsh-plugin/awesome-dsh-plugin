@@ -1,6 +1,7 @@
 url: https://github.com/yjx838835684-maker/dsh-wechat
 name: yjx838835684-maker/dsh-wechat
 category: identity
+icon: https://raw.githubusercontent.com/yjx838835684-maker/dsh-wechat/main/assets/icon-180.png
 description:
   en: 'Improved WeChat assistant for DeepSeek Harness: full WeChat bot binding with send/receive, burst-message merging, cross-workspace session switching, proactive push via the wechat_send tool, and a one-line usage footer (session cost in CNY, context usage, permission mode, run mode) on every WeChat reply.'
   zh: '改良版 dsh 微信推送助手：微信机器人扫码绑定与收发消息、连续消息自动合并、跨工作区会话切换、wechat_send 主动推送，并在每条微信回复末尾追加一行用量页脚（消耗人民币、上下文占用、权限模式、运行模式）。'
