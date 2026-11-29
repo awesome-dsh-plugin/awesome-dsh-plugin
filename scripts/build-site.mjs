@@ -21,6 +21,7 @@ import { buildMarketIndex } from './lib/market-index.mjs'
 import { firstAddedDate } from './lib/added-dates.mjs'
 import { slugOf, slugHref, termOf } from './lib/terms.mjs'
 import { versionShots } from './lib/screenshot-bust.mjs'
+import { buildReadmesPayload } from './lib/readme-payload.mjs'
 import { releaseMetadataFor } from './lib/release-manifest.mjs'
 import { catalogRepo, HISTORY_CACHE_KEY, publishReleaseHistory } from './lib/release-history.mjs'
 
@@ -1220,29 +1221,9 @@ fs.writeFileSync('docs/plugins.json', JSON.stringify(registry, null, 1) + '\n')
 // compression Pages applies — which is why it is one file a build fetches
 // once rather than 1,300 a build fetches individually.
 {
-  const listed = new Set(ordered.map((e) => e.url))
-  const payload = {
-    name: 'awesome-dsh-plugin',
-    url: ORIGIN,
-    updated: registry.updated,
-    count: 0,
-    // locale code -> the README language it is served for, so a consumer can
-    // reproduce the fallback the site itself does (and mark the mismatch).
-    locales: LOCALES.map((l) => l.code),
-    readmes: {},
-  }
-  for (const [url, entry] of Object.entries(readmes)) {
-    if (!listed.has(url)) continue
-    const langs = {}
-    for (const l of LOCALES) if (entry[l.code]) langs[l.code] = entry[l.code]
-    if (!Object.keys(langs).length) continue
-    // Carry the probe's fetch time alongside the snapshot so a detail page can
-    // label it (#19425 proposal B). Without it a weeks-old README reads as
-    // current documentation. Null only for a legacy row that predates the field.
-    langs.fetchedAt = entry.fetchedAt ?? null
-    payload.readmes[url] = langs
-    payload.count++
-  }
+  const payload = buildReadmesPayload({
+    readmes, ordered, locales: LOCALES, origin: ORIGIN, updated: registry.updated,
+  })
   fs.writeFileSync('docs/readmes.json', JSON.stringify(payload) + '\n')
   console.log(`readmes.json: ${payload.count} entries, ${(fs.statSync('docs/readmes.json').size / 1048576).toFixed(1)} MB`)
 }

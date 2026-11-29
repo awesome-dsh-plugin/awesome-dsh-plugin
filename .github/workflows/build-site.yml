@@ -108,7 +108,7 @@ jobs:
           # (2026-10-19). Fetch from npmjs in CI; local installs keep their own registry.
           npm_config_registry: https://registry.npmjs.org/
           npm_config_replace_registry_host: always
-      - run: node --test scripts/download-window.test.mjs scripts/targeted-probes.test.mjs scripts/probe-versions.test.mjs scripts/audit-catalog.test.mjs
+      - run: node --test scripts/download-window.test.mjs scripts/targeted-probes.test.mjs scripts/probe-versions.test.mjs scripts/audit-catalog.test.mjs scripts/readme-payload.test.mjs
       # Rolling probe cache: unique key so every run saves, restore-keys pulls
       # the most recent.
       #
