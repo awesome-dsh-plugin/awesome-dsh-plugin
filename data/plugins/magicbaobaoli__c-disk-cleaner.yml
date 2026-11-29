@@ -1,7 +1,0 @@
-url: https://github.com/magicbaobaoli/c-disk-cleaner
-name: magicbaobaoli/c-disk-cleaner
-category: tools
-icon: https://raw.githubusercontent.com/magicbaobaoli/c-disk-cleaner/main/assets/icon-180.png
-description:
-  en: 'A draggable trash-can button pinned anywhere in DSH that cleans 13 kinds of rebuildable caches on one click (uv/npm/pnpm/pip, DSH search, thumbnails, Electron render cache, session index, plus opt-in HuggingFace models and stale plugin toolchains) to free C: space. It glows red while cleaning, turns green and blinks five times when done, and finishes in the background even if you close the panel.'
-  zh: '一个可拖到 DSH 任意位置的小垃圾桶按钮，随时一键清理 13 类可安全重建的缓存（uv/npm/pnpm/pip、DSH 搜索索引、缩略图、界面渲染缓存、会话索引，另有可选的 HuggingFace 模型与插件旧版工具链）来释放 C 盘空间。清理时按钮亮红光，完成转绿光并闪 5 下；即使关掉面板，也会在后台清完再弹回来告诉你结果。'
