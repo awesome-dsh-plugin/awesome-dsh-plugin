@@ -1,0 +1,6 @@
+url: https://github.com/heiyedehen/dsh-mailbox-local
+name: heiyedehen/dsh-mailbox-local
+category: session
+description:
+  en: 'A mailbox between DSH sessions on one machine, with tools to list, read, send, take and see which sessions are alive. Letters are Markdown files under ~/.dsh/mailbox, retried on failure and expiring after 24 hours.'
+  zh: '同一台机器上几个 DSH 会话之间互相留信，工具可列收件箱、读信、按会话名发信、收下信件、看现在有哪些会话活着。每封信是 ~/.dsh/mailbox 下的 Markdown 文件，投不出去会重试，24 小时过期。'
