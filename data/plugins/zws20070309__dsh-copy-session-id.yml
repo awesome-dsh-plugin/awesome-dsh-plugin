@@ -1,0 +1,6 @@
+url: https://github.com/zws20070309/dsh-copy-session-id
+name: zws20070309/dsh-copy-session-id
+category: ui
+description:
+  en: 'Adds a button to the session title bar that copies the raw session ID to the clipboard in one click, with a brief check-mark confirmation, so handing a session ID to another session or teammate no longer requires digging through directories.'
+  zh: '在会话标题栏加一个按钮，一键把当前会话 ID 原文复制进剪贴板（带确认动画），跨会话转交上下文不再需要翻目录。'
