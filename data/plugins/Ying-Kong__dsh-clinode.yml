@@ -1,0 +1,6 @@
+url: https://github.com/Ying-Kong/dsh-clinode
+name: Ying-Kong/dsh-clinode
+category: ui
+description:
+  en: 'A vim-style terminal workspace for DeepSeek Harness: chat, tool calls, sessions and files in one process, plus a local token relay for live read-only following from a second process.'
+  zh: '以 Vim 风格在终端中完成对话、工具调用、会话与文件操作的工作区；可通过本地 token relay 让第二个进程只读跟随。'
