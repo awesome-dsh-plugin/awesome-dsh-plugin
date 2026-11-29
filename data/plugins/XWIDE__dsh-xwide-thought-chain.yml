@@ -1,0 +1,6 @@
+url: https://github.com/XWIDE/DSH_X-Wide-Thought-Chain
+name: XWIDE/DSH_X-Wide-Thought-Chain
+category: tools
+description:
+  en: 'A six-step troubleshooting chain for coding agents: an obey-gate checks claimed edits against the files on disk and the user screenshot (says-it-changed-but-didnt turns red on the spot), an engine-config guard refuses malformed writes and auto-restores from backup, and a do-wrong-do-right lesson store promotes a repeated mistake into a hard rule.'
+  zh: '给编码代理用的六步排障思考链：照做闸只认盘上文件与用户截图（说改了、实际没改＝当场判红），引擎配置守卫拒绝手滑写坏配置文件并自动用备份还原，「做错→做对」经验库被纠正当场记一条、二次重犯自动升硬线。'
