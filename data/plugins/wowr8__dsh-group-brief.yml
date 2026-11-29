@@ -1,6 +1,6 @@
 url: https://github.com/wowr8/dsh-group-brief
 name: wowr8/dsh-group-brief
 category: notify
-description.en: Collects local WeChat and QQ group messages into Chinese briefs with PNG long images, HTML, and Markdown output.
-description.zh: 把本机微信 / QQ 群消息整理成中文简报，输出 PNG 长图、HTML 和 Markdown。
+description.en: Unofficial local tool that collects your own WeChat and QQ group messages into Chinese briefs with PNG long images, HTML, and Markdown output.
+description.zh: 非官方本地工具，把你本人账号的微信 / QQ 群消息整理成中文简报，输出 PNG 长图、HTML 和 Markdown。
 icon: https://raw.githubusercontent.com/wowr8/dsh-group-brief/main/assets/icon.png
