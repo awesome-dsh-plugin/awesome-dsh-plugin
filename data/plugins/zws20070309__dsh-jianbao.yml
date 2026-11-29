@@ -1,6 +1,0 @@
-url: https://github.com/zws20070309/dsh-jianbao
-name: zws20070309/dsh-jianbao
-category: docs
-description:
-  en: 'Brief-writing workbench: fill a form, the model drafts the report following structure and phrasing distilled from 63 real briefs, then compiles a pixel-faithful A4 PDF via XeLaTeX, with in-panel preview and a tex-only fallback when LaTeX is absent.'
-  zh: '简报工作台：填表单后模型按 63 篇真实简报蒸馏的结构与用词写稿，XeLaTeX 编译成与参考版式像素级一致的 A4 PDF，面板内嵌预览，无 LaTeX 时明确降级为仅导出 tex。'
