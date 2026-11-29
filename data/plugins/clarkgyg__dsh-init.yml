@@ -1,0 +1,6 @@
+url: https://github.com/clarkgyg/dsh-init
+name: clarkgyg/dsh-init
+category: dev
+description:
+  en: 'Adds the /init command to DSH: it scans the repository (package manifests, Makefiles, CI workflows, test and lint configs, existing AGENTS.md / CLAUDE.md / Cursor / Copilot rule files), reads the entry points and one file per module, then writes a root AGENTS.md with the commands, module map, conventions and traps the next session needs; when AGENTS.md already exists it lists prioritized improvements instead of overwriting it, --apply makes those edits in place and --preview only drafts.'
+  zh: '给 DSH 补上 Claude Code 风格的 /init 命令：扫描仓库的构建清单、Makefile、CI、测试与 lint 配置以及已有的 AGENTS.md / CLAUDE.md / Cursor / Copilot 规则文件，读入口点与各模块代表文件后写出项目根的 AGENTS.md（命令、模块地图、约定与坑）；已有 AGENTS.md 时只列按优先级排序的改进建议而不覆盖，--apply 原地改、--preview 只出草稿。'
