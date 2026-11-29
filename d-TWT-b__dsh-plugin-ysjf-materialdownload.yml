@@ -1,0 +1,6 @@
+url: https://github.com/d-TWT-b/dsh-plugin-ysjf-materialdownload
+name: d-TWT-b/dsh-plugin-ysjf-materialdownload
+category: browser
+description:
+  en: 'Buys a 影视飓风 (ysjf.com) stock-footage collection at a licence the user picks, completes the order, then fetches each material''s Baidu Netdisk share link and transfers it into a Netdisk folder named after the collection. Four tools: read-only collection inspection, cart filling, sign-in, and the purchase-and-transfer pipeline. Runs in batches and records progress per collection, so an interrupted run continues instead of restarting. Stops and hands the window back when Baidu shows a captcha, when real-name verification is required, or when the cart is not empty; it never solves a captcha itself. Requires a signed-in ysjf.com session (single-session site, so signing in here signs the account out elsewhere), a signed-in Baidu Netdisk session, and Edge on the machine.'
+  zh: '按用户选定的授权方式买下影视飓风（ysjf.com）素材合集，完成订单，再取每条素材的百度网盘链接并转存到以合集命名的网盘文件夹。共四个工具：只读的合集查看、购物车批量加入、登录、以及「下单 + 取链接 + 转存」流水线。按批推进并按合集记录进度，中断后可从断点继续而不是重来。遇到百度人机验证、需要实名认证、或购物车非空时停下并把窗口交还用户，不会自己破解验证码。需要影视飓风已登录（站点单会话，在此登录会把账号从其他浏览器踢下线）、百度网盘已登录，且机器上装有 Edge。'
