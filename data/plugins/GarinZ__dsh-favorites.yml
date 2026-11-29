@@ -1,0 +1,6 @@
+url: https://github.com/GarinZ/dsh-favorites
+name: GarinZ/dsh-favorites
+category: session
+description:
+  en: Global favorites for DSH assistant answers and selected passages, with search, filters, and jump-back to the original message. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DSH 收藏夹：全局收藏助手回答与划选片段，可搜索、分组并跳回原会话原消息。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
