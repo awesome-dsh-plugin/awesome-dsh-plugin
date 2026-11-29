@@ -1,0 +1,6 @@
+url: https://github.com/zhongzheng005-ux/dsh-approval-human
+name: zhongzheng005-ux/dsh-approval-human
+category: security
+description:
+  en: "Rewrites the sandbox escalation prompt into plain language — what permission it wants, what approving does, and the worst case — with the raw command folded into a collapsed block. Pure client-side rewrite: no network, no model calls."
+  zh: "把沙箱越权提示改写成大白话：要什么权限、点批准会发生什么、最坏能坏到什么程度，原始命令折叠到底部。纯客户端改写，不联网、不调模型。"
