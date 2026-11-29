@@ -3,4 +3,4 @@ name: Leonlee114514/dsh-local-trim
 category: model
 description:
   en: "A light harness of its own for small local models: it narrows the tool list, the named system-prompt sections and the tool-schema descriptions for local providers only, so a 16K-64K context window can hold a full run. The first start registers llama.cpp, Ollama, vLLM and LM Studio by itself, and a control panel on the plugin page scans .gguf weights, launches a backend that is not running, and reports how many characters the last assembly was trimmed from and to. Cloud providers are left exactly as they are."
-  zh: "为本地小模型裁剪出的一套轻量 harness：只对本地 provider 收窄工具集、提示词段落与工具 schema，让 16K-64K 的上下文窗口装得下。首次运行自动注册 llama.cpp / Ollama / vLLM / LM Studio，附带控制面板用于扫描权重、拉起后端、查看裁剪收益。云端 provider 保持隔离原封不动。"
+  zh: "为本地小模型裁剪出的一套轻量harness：只对本地 provider 收窄工具集、提示词段落与工具 schema，让 16K-64K 的上下文窗口装得下。首次运行自动注册 llama.cpp / Ollama / vLLM / LM Studio，附带控制面板用于扫描权重、拉起后端、查看裁剪收益。云端 provider 保持隔离原封不动。"
