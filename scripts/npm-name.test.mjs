@@ -27,3 +27,9 @@ test('the classic root listing keeps its scoped npm package after main becomes D
 test('the independent Dot MCP subpackage resolves its own unscoped npm identity', () => {
   assert.equal(publishedNpmName('Tests4gptplay/dsh-dots/tree/main/packages/dsh-dot-mcp', 'dsh-dot-mcp'), 'dsh-dot-mcp')
 })
+
+test('LJL454 Computer Use resolves its npm package for the listed root and local name', () => {
+  assert.equal(publishedNpmName('LJL454/dsh-computer-use', '@local/dsh-computer-use'), 'dsh-computer-use-ljl454')
+  assert.equal(publishedNpmName('other/dsh-computer-use', '@local/dsh-computer-use'), '@local/dsh-computer-use')
+  assert.equal(publishedNpmName('LJL454/dsh-computer-use', 'another-package'), 'another-package')
+})
