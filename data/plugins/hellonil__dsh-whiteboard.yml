@@ -1,0 +1,7 @@
+url: https://github.com/hellonil/dsh-whiteboard
+name: hellonil/dsh-whiteboard
+category: ui
+description:
+  en: "Sketch in a sidebar Excalidraw canvas and send a PNG with a prompt to a session."
+  zh: "在侧栏 Excalidraw 画布中绘图，并将 PNG 和提示词一起发送到会话。"
+tarball: https://github.com/hellonil/dsh-whiteboard/releases/download/v0.1.0/dsh-whiteboard-0.1.0.tgz
