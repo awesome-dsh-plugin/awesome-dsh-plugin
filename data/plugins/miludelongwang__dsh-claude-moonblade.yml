@@ -1,4 +1,5 @@
-repository: https://github.com/miludelongwang/dsh-claude-moonblade
+url: https://github.com/miludelongwang/dsh-claude-moonblade
+name: miludelongwang/dsh-claude-moonblade
 category: theme
 description:
   en: Claude desktop startup animation "Moonlit Swordswoman" for DSH Web GUI.
