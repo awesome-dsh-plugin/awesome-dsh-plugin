@@ -1,0 +1,8 @@
+url: https://github.com/rar-zip/mcu-docs-mcp/tree/main/dsh-plugin
+name: rar-zip/mcu-docs-mcp#dsh-plugin
+category: dev
+icon: https://raw.githubusercontent.com/rar-zip/mcu-docs-mcp/main/dsh-plugin/assets/icon-180.png
+tarball: https://github.com/rar-zip/mcu-docs-mcp/releases/download/v0.5.0/dsh-mcu-docs-0.5.0.tgz
+description:
+  en: 'Registers 10 embedded MCU/STM32 tools: PDF manual line-level search, CMSIS-SVD register and Cortex-M HardFault decoding, timing calculators, and CubeMX .ioc / Keil .uvprojx auditing.'
+  zh: '注册 10 个嵌入式 MCU/STM32 硬件工具：原厂中英文 PDF 手册章/页/行级定位、CMSIS-SVD 寄存器与 Cortex-M HardFault 解码、死区/PWM/UART/CAN/FDCAN 时序计算，以及 CubeMX .ioc 与 Keil .uvprojx 审计。'
