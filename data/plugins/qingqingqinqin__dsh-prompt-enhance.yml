@@ -1,0 +1,7 @@
+url: https://github.com/qingqingqinqin/dsh-prompt-enhance
+name: qingqingqinqin/dsh-prompt-enhance
+category: ui
+description:
+  en: Adds a magic-wand button to the DSH composer that rewrites the current draft into a structured prompt in place, with one-click revert to the original.
+  zh: 在 DSH 输入框工具栏上加一个魔杖按钮，点一下把当前草稿改写为结构化提示词并原地回填，可一键撤回原文。
+icon: https://raw.githubusercontent.com/qingqingqinqin/dsh-prompt-enhance/main/assets/icon-180.png
