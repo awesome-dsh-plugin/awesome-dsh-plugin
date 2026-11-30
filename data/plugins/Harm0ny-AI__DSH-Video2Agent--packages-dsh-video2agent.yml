@@ -2,6 +2,6 @@ url: https://github.com/Harm0ny-AI/DSH-Video2Agent/tree/main/packages/dsh-video2
 name: Harm0ny-AI/DSH-Video2Agent#dsh-video2agent
 category: vision
 description:
-  en: 'Want your agent to search and understand videos? Choose Video2Agent! One-click install for Bilibili, Douyin & local videos (Video-MME 87.8%).'
-  zh: '想要Agent获得视频检索和理解能力？欢迎选择Video2Agent！一键安装，让Agent获取顶尖视频理解能力，并获取网络视频作为信息源。读收藏夹、看长视频、多条对比，原片画面有据可查（Video-MME 87.8%）。默认本地优先，云端与B站/抖音登录按需开启。'
+  en: 'Read Bilibili and Douyin favorites, search YouTube and Bilibili, and compare videos with timecoded evidence linked to the original footage.'
+  zh: '读取 B 站和抖音收藏，从 YouTube 和 B 站搜索视频。支持长视频分析和多条对比，凭时间码回到原片核对。'
 icon: https://raw.githubusercontent.com/Harm0ny-AI/DSH-Video2Agent/main/packages/dsh-video2agent/assets/icon-180.png
