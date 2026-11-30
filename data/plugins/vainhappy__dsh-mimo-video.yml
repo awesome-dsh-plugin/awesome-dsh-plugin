@@ -1,0 +1,6 @@
+url: https://github.com/vainhappy/dsh-mimo-video
+name: vainhappy/dsh-mimo-video
+category: vision
+description:
+  en: "Adds a mimo_video tool that sends video, audio, or images to Xiaomi MiMo and returns a text answer, reusing a provider from Settings > Models."
+  zh: "新增 mimo_video 工具，把视频、音频或图片发给小米 MiMo 并返回文字回答，凭据与地址沿用「设置→模型」中已配置的提供商。"
