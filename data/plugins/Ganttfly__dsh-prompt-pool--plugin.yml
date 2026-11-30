@@ -1,0 +1,7 @@
+url: https://github.com/Ganttfly/dsh-prompt-pool/tree/main/plugin
+name: Ganttfly/dsh-prompt-pool#plugin
+category: ui
+icon: https://raw.githubusercontent.com/Ganttfly/dsh-prompt-pool/main/docs/brand/png/queue-mark-256.png
+description:
+  en: 'Prompt pool for DeepSeek Harness: park a draft, queue prompts in order, and annotate a long reply in place.'
+  zh: '提示池：暂存草稿、按顺序排队发送提示词，并在长回复上就地批注。'
