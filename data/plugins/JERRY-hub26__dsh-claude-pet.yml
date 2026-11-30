@@ -1,0 +1,7 @@
+url: https://github.com/JERRY-hub26/dsh-claude-pet
+name: JERRY-hub26/dsh-claude-pet
+category: fun
+description:
+  en: 'Adds a Claude companion to the DSH web UI in three forms — chibi, youth and adult — each with its own blink, magnifier and quill poses. An optional mapping lets the reasoning level pick the form. She stays on the desktop while the window is minimised, and her menu holds only two things: a quiet remark, or a balance check.'
+  zh: '在 DSH 网页界面里放一只 Claude 桌宠，有 Q 版、青年版、成年版三种形象：每一只都会眨眼、会举放大镜思考、会握羽毛笔写字；还可以按推理强度自动切换形象。最小化后她会留在桌面，右键只有两项——听她碎碎念一句，或者查一次余额。'
+icon: https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/main/icon.png

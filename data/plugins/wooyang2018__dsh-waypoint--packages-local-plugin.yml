@@ -1,0 +1,8 @@
+url: https://github.com/wooyang2018/dsh-waypoint/tree/main/packages/local-plugin
+name: wooyang2018/dsh-waypoint#packages/local-plugin
+category: remote
+description:
+  en: 'SSH remote development that behaves like a local session, including on cloud and GPU servers: register a host and the plugin installs the remote DSH runtime, opens one SSH tunnel, mirrors remote workspaces and Sessions into the sidebar and Conversation UI, and serves remote terminals, files and dev servers over that tunnel. Multiple hosts, reconnect, and an optional local-only model key.'
+  zh: '像本地会话一样的 SSH 远程开发，云服务器与 GPU 机器同样适用：登记主机后插件自动装好远端 DSH、开一条 SSH 隧道，把远端工作区与 Session 镜像进侧边栏和对话界面，并经隧道提供远端终端、文件与开发服务器；支持多主机、断线重连，模型密钥可只留本机。'
+icon: https://raw.githubusercontent.com/wooyang2018/dsh-waypoint/main/packages/local-plugin/icon-180.png
+tarball: https://github.com/wooyang2018/dsh-waypoint/releases/latest/download/dsh-waypoint.tgz

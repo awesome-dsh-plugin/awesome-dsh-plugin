@@ -1,0 +1,7 @@
+url: https://github.com/yuluguo57-lang/dsh-asset-migration
+name: yuluguo57-lang/dsh-asset-migration
+category: dev
+tarball: https://github.com/yuluguo57-lang/dsh-asset-migration/releases/download/v0.5.6/dsh-asset-migration-0.5.6.tgz
+description:
+  en: Back up and restore portable DeepSeek Harness assets between devices through an "Asset migration" sidebar panel. Exports skills, sessions, attachments, deliverables, appearance, workspaces, schedules, settings, models and plugin manifests into a local .dshpack archive, with a preflight plan that shows each item's status before import. Imports are protected by credential redaction, digest verification, rollback copies, a serialized operation queue with live progress, and guards that skip device-bound interface/account settings and cross-provider default-model changes. Missing registry plugins are installed automatically; non-portable local plugins must be reinstalled by hand.
+  zh: 通过侧边栏「资产迁移」面板在本机备份并跨设备恢复 DSH 的可移植资产。可导出技能、会话、附件、交付物、外观、工作区、计划任务、设置、模型与插件清单为本地 .dshpack 归档；导入前提供逐项状态的预检方案。导入过程包含凭据脱敏、摘要校验、回滚副本、串行化任务队列与实时进度，并会跳过与本机绑定的接口/账号设置和跨供应商默认模型切换。缺失的注册表插件会自动安装，非可移植的本地插件需手动重装。

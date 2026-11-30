@@ -1,0 +1,6 @@
+url: https://github.com/heavenyu1982yu/dsh-skill-suggest
+name: heavenyu1982yu/dsh-skill-suggest
+category: skill
+description:
+  en: Injects one line of skill-relevance advice per user turn via a fail-open two-hop TypeSafe Jev gate (coarse roster rank, then top-3 check); the final decision to call a skill stays with the main model, and any Jev failure degrades to no suggestion without blocking the session.
+  zh: 每轮用户对话用 fail-open 两跳 TypeSafe Jev 门控（全量技能粗排 + top-3 复核）注入一行技能相关性建议，最终是否调用技能仍由主模型决定；Jev 故障时静默降级为无建议，不阻塞会话，技能名册与前缀缓存均不改动。
