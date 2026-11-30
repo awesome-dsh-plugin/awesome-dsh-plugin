@@ -1,0 +1,7 @@
+url: https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel
+name: Refreshing-CZQ/dsh-plugin-daily-panel
+category: ui
+description:
+  en: 'Sidebar daily plugin-push panel: collects each day''s pushed plugin entries in one card list with category, rating and risk notes, and lights a red dot on the sidebar icon when new pushes arrive.'
+  zh: '侧栏「插件日推」面板：把当天推送的插件条目集中成卡片列表（分类、星级、要点、风险），有新推送时侧栏图标出现小红点。'
+tarball: https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel/releases/download/v1.3.5/dsh-plugin-daily-panel-1.3.5.tgz
