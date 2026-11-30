@@ -1,0 +1,6 @@
+url: https://github.com/liushutong123/dsh-local-plugins/tree/main/packages/preset-feima
+name: liushutong123/dsh-local-plugins#preset-feima
+category: skill
+description:
+  en: Adds the feima-hzero agent preset, carrying the Feima workflow and a HZERO knowledge entry. Its skill directory mounts in an isolated preset-level provider, so the standard preset never sees it.
+  zh: '新增 feima-hzero 预设，承载飞码流程与 HZERO 知识入口。技能目录挂在 preset 层的独立 provider 上，标准模式看不到。'
