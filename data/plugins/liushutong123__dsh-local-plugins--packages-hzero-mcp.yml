@@ -1,0 +1,6 @@
+url: https://github.com/liushutong123/dsh-local-plugins/tree/main/packages/hzero-mcp
+name: liushutong123/dsh-local-plugins#hzero-mcp
+category: tools
+description:
+  en: Registers a HZERO platform MCP server for every agent preset and adds a credential panel with three auth modes, a connectivity probe and host-managed token refresh. The service address has no default, so it never points at someone else's environment.
+  zh: '全局注册 HZERO 平台 MCP server，并提供凭据面板：三种认证方式、连通性测试、Host 侧自动刷新 token。服务地址无默认值，不会把你指向别人的环境。'
