@@ -1,0 +1,7 @@
+url: https://github.com/Aliuyanfeng/dsh-pulse
+name: Aliuyanfeng/dsh-pulse
+category: usage
+icon: https://raw.githubusercontent.com/Aliuyanfeng/dsh-pulse/main/assets/icon-180.png
+description:
+  en: 'Activity overview and heat map on the New Session screen: eight metrics (sessions, messages, tokens, active days, current and longest streak, peak hours, top model) across all-time or 365/30/7-day ranges, a year-long daily grid switchable between session counts and token usage, and a token total expressed as how many books it would fill. Derived locally from session files; no conversation text is parsed.'
+  zh: '会话欢迎页的活动概览与活跃度热力图：八项指标（会话数、消息数、总 Token、活跃天数、当前与最长连续、活跃时段、常用模型），支持全部／365／30／7 天四个范围；下方是最近一年的每日网格，可在会话数与 Token 用量间切换，另把 Token 总量折算成「相当于多少部书」。全部在本地从会话文件推导，不解析对话正文。'
