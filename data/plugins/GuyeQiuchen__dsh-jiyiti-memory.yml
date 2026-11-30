@@ -1,0 +1,6 @@
+url: https://github.com/GuyeQiuchen/dsh-jiyiti-memory
+name: GuyeQiuchen/dsh-jiyiti-memory
+category: memory
+description:
+  en: "Compact long-term memory for DeepSeek Harness with on-demand recall, separately budgeted house rules, and durable on-disk pages."
+  zh: "DSH 的紧凑长期记忆：开机只注入一小段，家规独立预算，细节按需检索并留在硬盘上。"
