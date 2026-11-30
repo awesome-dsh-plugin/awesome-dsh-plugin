@@ -1,0 +1,6 @@
+url: https://github.com/Frey-Good/dsh-readaloud
+name: Frey-Good/dsh-readaloud
+category: voice
+description:
+  en: 'Reads every finished reply aloud from the chat row: a speaker button on the newest answer with a jump arrow to reach it, Edge neural voices by default, plus DeepSeek official TTS, offline sherpa-onnx Kokoro, macOS say, Windows SAPI and any OpenAI-compatible endpoint. Skips code blocks and tables, speaks long replies sentence by sentence, speed 0.5x-2.5x, with a settings panel that can also open a new session to change the plugin. The default engine needs edge-tts installed for Python.'
+  zh: '把每条回答念出来：最新一条回复下面有 🔊 按钮，另有 ⌃ 箭头随时够到；默认 Edge 神经音色，也可选 DeepSeek 官方 TTS、离线 sherpa-onnx Kokoro、macOS say、Windows SAPI 或任意 OpenAI 兼容接口。自动跳过代码块与表格，长回答按句连播，语速 0.5×–2.5×；设置面板里还能直接开一个新会话去改插件。默认引擎需要给 Python 装 edge-tts。'
