@@ -1,0 +1,6 @@
+url: https://github.com/kidding458/dsh-verify
+name: kidding458/dsh-verify
+category: security
+description:
+  en: Post-action verification for DSH agents. Instead of trusting "done", it checks that the action really took effect: file bytes against a SHA-256, anonymous HTTP status and body, and whether a comment is visible to guests.
+  zh: 给 DSH 智能体的「事后验证层」。AI 说「做完了」之后，它站到外面去核：文件字节与 SHA-256 对不对、匿名请求的状态码与正文、评论在游客视角下看不看得见。
