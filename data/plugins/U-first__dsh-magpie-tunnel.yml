@@ -1,0 +1,7 @@
+url: https://github.com/U-first/dsh-magpie-tunnel
+name: U-first/dsh-magpie-tunnel
+category: remote
+description:
+  en: Expose local Magpie or OpenAI-compatible gateways over HTTPS via Cloudflare Tunnel with a 3-step setup wizard, auto-installed cloudflared binary, 4-gate auth preflight, and cross-device endpoint card.
+  zh: 通过 Cloudflare Tunnel 将本地 Magpie 或 OpenAI 兼容网关发布为固定 HTTPS 公网地址，内置三步向导、自动安装 cloudflared、四项鉴权预检与跨设备接入卡片。
+tarball: https://github.com/U-first/dsh-magpie-tunnel/releases/download/v0.3.3/dsh-magpie-tunnel-0.3.3.tgz
