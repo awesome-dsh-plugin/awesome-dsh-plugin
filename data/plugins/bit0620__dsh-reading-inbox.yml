@@ -1,0 +1,6 @@
+url: https://github.com/bit0620/dsh-reading-inbox
+name: bit0620/dsh-reading-inbox
+category: tools
+description:
+  en: A local read-later inbox for DeepSeek Harness with web clipping, Markdown/HTML archives, tags with sources, search grammar/views, highlights/notes, text capture, browser bookmark import, offline images with provenance, optional AI summaries/auto tags, reading progress/resume, agent view reuse, import/export, and reading_* agent tools. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenance、可选 AI 摘要/自动标签、阅读进度与续读、Agent 视图复用和 reading_* 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/Pasumao/dsh-plugin-image-tools
+name: Pasumao/dsh-plugin-image-tools
+category: vision
+description:
+  en: 'Adds three image tools to dsh: picture choice cards, inline reply images, and saving received attachments to the workspace, with local-path, HTTP(S), and base64 sources. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 为 dsh 增加三种图片工具：图片选择卡、回复内嵌图片和把收到的附件保存到工作区，图片来源支持本地路径、HTTP(S) 与 base64。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
