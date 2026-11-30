@@ -1,0 +1,7 @@
+url: https://github.com/tefolium/dsh-music-composer
+name: tefolium/dsh-music-composer
+category: tools
+description:
+  en: Writes MIDI scores, renders them to WAV, FLAC, MP3 or OGG with a bundled FluidSynth engine, and exports per-instrument sheet music.
+  zh: 把乐谱写为 MIDI，用内置 FluidSynth 引擎渲染成 WAV、FLAC、MP3、OGG，并导出分音色五线谱。
+icon: https://raw.githubusercontent.com/tefolium/dsh-music-composer/main/assets/icon-180.png
