@@ -1,0 +1,6 @@
+url: https://github.com/avdice-bird/dsh-edit-resend-branch
+name: avdice-bird/dsh-edit-resend-branch
+category: session
+description:
+  en: Adds copy and edit actions to sent messages; editing branches the Session before that message, restores the files changed after it, and regenerates the reply in the branch.
+  zh: 给已发送的消息加复制与编辑；编辑时在该消息前分叉会话、回退此后改动的文件，并在分支里重新生成回复。
