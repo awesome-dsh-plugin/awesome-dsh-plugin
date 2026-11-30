@@ -1,0 +1,7 @@
+url: https://github.com/Jackliu114514/dsh-tarkov-boot
+name: Jackliu114514/dsh-tarkov-boot
+category: ui
+description:
+  en: 'Replaces the boot frame with Escape from Tarkov''s PvP/PvE switch screen: a vectorised Battlestate mark inside a breathing cyan halo, a thunderstorm whose left and right halves fire independently, and cultist renders that surface in the flash light, plus a mono version stamp in the lower-left corner. Leaves after 7 s, on any key or click, or with ?nosplash.'
+  zh: '把启动画面换成《逃离塔科夫》切换 PvP / PvE 的那一屏：矢量化标志配呼吸光晕、左右独立触发的雷暴、在雷光中浮现的邪教徒，左下角一行版本号。7 秒后自动淡出，按键或点击可跳过，加 ?nosplash 亦可跳过。'
+icon: https://raw.githubusercontent.com/Jackliu114514/dsh-tarkov-boot/main/assets/icon-180.png
