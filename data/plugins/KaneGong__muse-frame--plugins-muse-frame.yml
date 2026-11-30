@@ -2,6 +2,6 @@ url: https://github.com/KaneGong/muse-frame/tree/main/plugins/muse-frame
 name: KaneGong/muse-frame#shot-planner
 category: skill
 description:
-  en: Draft portrait shot lists and prompts for outfit boards, empty-handed pose drawings and empty scenes. Review and generate reference images in Muse Frame.
-  zh: 在 DSH 编排人像镜头，为服装展示板、空手姿态线稿和无人环境图起草提取提示词，再去 Muse Frame 确认生成并入库。
-tarball: https://github.com/KaneGong/muse-frame/releases/download/v0.7.0/muse-frame-shot-planner-0.7.0.tgz
+  en: Open a portrait studio in the DSH sidebar, connect an image provider, extract outfit, pose and environment references, and save results to local galleries.
+  zh: 从 DSH 侧栏打开人像摄影工作台，连接自己的绘图平台，上传照片提取服装、姿态和环境参考图，确认生成后存入对应图库。
+tarball: https://github.com/KaneGong/muse-frame/releases/download/dsh-v0.8.0/muse-frame-shot-planner-0.8.0.tgz
