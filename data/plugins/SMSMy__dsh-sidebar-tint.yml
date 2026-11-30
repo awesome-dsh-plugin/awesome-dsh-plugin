@@ -1,0 +1,7 @@
+url: https://github.com/SMSMy/dsh-sidebar-tint
+name: SMSMy/dsh-sidebar-tint
+category: ui
+description:
+  en: 'Distinguishes workspace rows from session rows in the DSH sidebar: a tinted pill for folders with a circular session-count badge, one left edge per session state, and a hairline guide that ties sessions to their folder.'
+  zh: '在 DSH 侧栏中区分工作区行与会话行：工作区为浅色胶囊并带圆形会话数徽标，每个会话状态用同一条左侧色边表示，另有一条细线把会话连到所属文件夹。'
+icon: https://raw.githubusercontent.com/SMSMy/dsh-sidebar-tint/main/assets/icon-180.png
