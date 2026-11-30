@@ -1,0 +1,6 @@
+url: https://github.com/crocketc/dsh-capability-manager
+name: crocketc/dsh-capability-manager
+category: tools
+description:
+  en: Manage tools and skills per DSH Agent preset and inspect estimated and actual context usage in the first model request.
+  zh: 按 DSH Agent 预设管理工具与技能，并查看首个模型请求中的估算和实际上下文占用。
