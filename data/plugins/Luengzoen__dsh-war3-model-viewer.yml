@@ -1,0 +1,8 @@
+url: https://github.com/Luengzoen/dsh-war3-model-viewer
+name: Luengzoen/dsh-war3-model-viewer
+category: ui
+description:
+  en: 'Opens Warcraft III .mdx models in the right-sidebar document preview: MDX and BLP parsing in the page, WebGL 2 skinned animation, a sequence tree grouped by standard action, and textures read from a local game install without unpacking it.'
+  zh: '在右侧栏文档预览里打开魔兽争霸 III 的 .mdx 模型：页面内解析 MDX 与 BLP，WebGL 2 渲染骨骼蒙皮动画，动作树按标准动作归组，贴图可直接从本机游戏归档读取而不解包。'
+tarball: https://github.com/Luengzoen/dsh-war3-model-viewer/releases/download/v0.0.1/dsh-war3-model-viewer-0.0.1.tgz
+icon: https://raw.githubusercontent.com/Luengzoen/dsh-war3-model-viewer/main/assets/icon-180.png
