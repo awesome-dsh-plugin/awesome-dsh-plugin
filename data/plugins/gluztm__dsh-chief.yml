@@ -2,7 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "A quiet sidekick beside DeepSeek Harness: stays out of the way in plain chats, speaks alerts & takes wake-word commands, sends 6-channel mobile pagers, syncs Theme Studio skins, and guards workspaces before execution."
-  zh: '蹲在 DeepSeek Harness 旁的小助手：普通窗口不打扰，支持音箱告警与唤醒遥控、6 通道手机传呼、主题多端同步、三层档案检索与执行前安全拦截。'
+  en: "A quiet sidekick beside DeepSeek Harness: stays out of the way in plain chats, offers 4 V3 theme layouts with decoupled Community/DIY palettes, Dream Roam 2.0 Wiki synthesis, denoised voice alerts/wake, 6-channel mobile pagers, and pre-execute workspace guardrails."
+  zh: '蹲在 DeepSeek Harness 旁的小助手：普通窗口不打扰，提供 4 套 V3 独立视觉架构与社区/DIY 色调叠加、梦境漫游 2.0 Wiki 综合、降噪语音告警与唤醒、6 通道手机传呼、三层档案检索及执行前安全拦截。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
-tarball: https://github.com/gluztm/dsh-chief/releases/download/v2.0.1/dsh-chief-2.0.1.tgz
