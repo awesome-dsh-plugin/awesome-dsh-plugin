@@ -1,0 +1,7 @@
+url: https://github.com/Luengzoen/dsh-memory-go/tree/main/plugin
+name: Luengzoen/dsh-memory-go#plugin
+category: memory
+tarball: https://github.com/Luengzoen/dsh-memory-go/releases/latest/download/dsh-memory-go.tgz
+description:
+  en: 'Stores project conclusions as discrete claims, each with an evidence pointer: a three-layer tree of category, summary and fact, no third-party dependencies, and a 1200-token cap on the opening digest, with older claims replaced only by an explicit successor.'
+  zh: '把项目结论存成带证据指针的离散断言：分类／摘要／事实三层树，零第三方依赖，开场简报封顶 1200 token，旧结论只被新结论显式取代、留痕可查。'
