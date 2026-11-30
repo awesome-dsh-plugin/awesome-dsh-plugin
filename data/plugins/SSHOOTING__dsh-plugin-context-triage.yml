@@ -1,0 +1,7 @@
+url: https://github.com/SSHOOTING/dsh-plugin-context-triage
+name: SSHOOTING/dsh-plugin-context-triage
+tarball: https://github.com/SSHOOTING/dsh-plugin-context-triage/releases/download/v0.1.0/0.1.0.tgz
+category: dev
+description:
+  en: 'Read-only triage of large tool results, flagging spill/compact candidates with token hints.'
+  zh: '只读分诊大工具结果，标记可落盘/压缩候选并给出 token 线索。'
