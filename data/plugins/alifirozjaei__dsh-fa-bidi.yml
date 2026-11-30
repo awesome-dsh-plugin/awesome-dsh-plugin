@@ -1,0 +1,6 @@
+url: https://github.com/alifirozjaei/dsh-fa-bidi
+name: alifirozjaei/dsh-fa-bidi
+category: ui
+description:
+  en: Resolves right-to-left direction per block for Persian chat text and the Markdown preview, including lists, quotes, tables and code comments.
+icon: https://raw.githubusercontent.com/alifirozjaei/dsh-fa-bidi/main/assets/icon-180.png
