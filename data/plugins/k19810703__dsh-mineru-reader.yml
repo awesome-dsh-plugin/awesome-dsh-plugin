@@ -1,0 +1,7 @@
+url: https://github.com/k19810703/dsh-mineru-reader
+name: k19810703/dsh-mineru-reader
+category: docs
+description:
+  en: Parse local files, session attachments, and remote URLs with the MinerU v4 API (vlm) and read them as Markdown with block-level reading, literal search, and content-addressed caching.
+  zh: 用 MinerU v4 API（vlm）解析本地文件、会话附件与远程 URL，以 Markdown 按块精读、字面检索，内容寻址缓存。
+icon: https://raw.githubusercontent.com/k19810703/dsh-mineru-reader/main/icon-180.png
