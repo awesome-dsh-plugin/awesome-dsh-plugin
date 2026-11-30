@@ -2,7 +2,7 @@ url: https://github.com/Artistjiu/dsh-diaolong
 name: Artistjiu/dsh-diaolong
 category: skill
 description:
-  en: 'Make AI write like literature, not like an AI: 27 style profiles with smart style matching (incl. restrained realist baimiao), a 16-technique style matrix, 28 author dossiers plus a 40+ book study list, close-reading and practice-review workflows, a prose linter, a Chinese officialese zone, and Cuigengji-linked novel critique.'
-  zh: 让 AI 写得更像文学、更不像 AI：27 种文风谱系（智能选型，含现实主义白描）、风格×技法 16 列速查表、28 份名家档案与 40+ 本书单速览、精读拆解与练习批改闭环、AI 腔体检、公文官话专区与催更姬联动审校。
+  en: 'Make AI write like literature, not like an AI: 27 style profiles with smart style matching (incl. restrained realist baimiao), a 16-technique style matrix, 37 author dossiers (Chinese and world-literature branches) plus a 40+ book study list, close-reading and practice-review workflows, a prose linter, a Chinese officialese zone, and Cuigengji-linked novel critique.'
+  zh: 让 AI 写得更像文学、更不像 AI：27 种文风谱系（智能选型，含现实主义白描）、风格×技法 16 列速查表、37 份名家档案（中文 + 世界文学两分区）与 40+ 本书单速览、精读拆解与练习批改闭环、AI 腔体检、公文官话专区与催更姬联动审校。
 icon: https://raw.githubusercontent.com/Artistjiu/dsh-diaolong/main/assets/icon-180.png
-tarball: https://github.com/Artistjiu/dsh-diaolong/releases/download/v0.9.0/dsh-diaolong-0.9.0.tgz
+tarball: https://github.com/Artistjiu/dsh-diaolong/releases/download/v0.10.0/dsh-diaolong-0.10.0.tgz
