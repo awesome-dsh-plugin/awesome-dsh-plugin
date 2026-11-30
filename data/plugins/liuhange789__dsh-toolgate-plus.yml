@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-toolgate-plus
+name: @liuhange/dsh-toolgate-plus
+category: tools
+description:
+  zh: "会话阶段感知的动态工具准入插件 — 判断探索/编辑/调试阶段，并在切换时给出一行建议"
+  en: "会话阶段感知的动态工具准入插件 — 判断探索/编辑/调试阶段，并在切换时给出一行建议."
