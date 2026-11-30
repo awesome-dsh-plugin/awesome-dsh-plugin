@@ -2,6 +2,6 @@ url: https://github.com/jsnancy/dsh-shiliu-cad-preview
 name: jsnancy/dsh-shiliu-cad-preview
 category: tools
 description:
-  en: 'In-app CAD viewer and editor: open DWG/DXF drawings, zoom, pan, pick a segment, delete and export as PNG, with parsing and rendering powered by shiliu-cad-core. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 在 DSH 里直接查看和编辑 CAD 图纸：打开 DWG/DXF、滚轮缩放、拖动平移、单击拾取线段、删除与撤销、导出 PNG，解析与渲染由 shiliu-cad-core 提供。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'In-app CAD viewer and editor: open DWG/DXF drawings, zoom, pan, pick a segment, delete and export as PNG, with parsing and rendering powered by shiliu-cad-core.'
+  zh: 在 DSH 里直接查看和编辑 CAD 图纸：打开 DWG/DXF、滚轮缩放、拖动平移、单击拾取线段、删除与撤销、导出 PNG，解析与渲染由 shiliu-cad-core 提供。
 icon: https://raw.githubusercontent.com/jsnancy/dsh-shiliu-cad-preview/main/icon.png
