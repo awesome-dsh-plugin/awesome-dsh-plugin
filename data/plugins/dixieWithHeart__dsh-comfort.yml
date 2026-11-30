@@ -1,0 +1,6 @@
+url: https://github.com/dixieWithHeart/dsh-comfort
+name: dixieWithHeart/dsh-comfort
+category: ui
+description:
+  en: Right-click a delivered file or change card to open it in the system app, find inside the conversation with Ctrl+F and a role-filtered result list, rewind user messages with attachments restored, and order or pin workspaces by recent activity. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 右键交付卡片或改动卡用系统默认程序打开文件；Ctrl+F 在会话内查找，带角色过滤的结果列表；撤回用户消息并回填附件；工作区按最近互动排序与置顶。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

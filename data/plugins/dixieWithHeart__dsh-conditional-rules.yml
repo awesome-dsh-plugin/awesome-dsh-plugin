@@ -1,0 +1,6 @@
+url: https://github.com/dixieWithHeart/dsh-conditional-rules
+name: dixieWithHeart/dsh-conditional-rules
+category: workflow
+description:
+  en: 'Injects a text block only when its conditions match: context usage, a keyword regex, turn count, or a tool call before or after. Rules combine with all/any, save on edit, and skip re-injection when the text has not changed. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 只在条件命中时注入一段文本：上下文占用、关键词正则、回合数、工具调用前后；规则可按全部或任一组合，改完自动保存，内容没变不重复注入。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

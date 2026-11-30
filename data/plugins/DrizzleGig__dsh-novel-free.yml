@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/dsh-novel-free
+name: DrizzleGig/dsh-novel-free
+category: workflow
+description:
+  en: "Searches public web results for a novel title, author or protagonist, deduplicates links by final platform, and filters dead links and anime, comic, video and encyclopedia noise; it organizes links only and does not fetch book text."
+  zh: "输入书名、作者或主角搜索公开网页链接，按最终平台去重，过滤死链与动漫/漫画/视频/百科噪声；只整理链接，不抓正文。"
