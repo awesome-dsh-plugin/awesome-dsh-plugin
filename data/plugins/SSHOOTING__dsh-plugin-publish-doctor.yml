@@ -1,0 +1,7 @@
+url: https://github.com/SSHOOTING/dsh-plugin-publish-doctor
+name: SSHOOTING/dsh-plugin-publish-doctor
+tarball: https://github.com/SSHOOTING/dsh-plugin-publish-doctor/releases/download/v0.1.0/0.1.0.tgz
+category: dev
+description:
+  en: 'Read-only pre-publish health check: manifest, tests, README and license from session metadata.'
+  zh: '只读发布前体检：从会话元数据核验 manifest、测试、README 与许可证。'
