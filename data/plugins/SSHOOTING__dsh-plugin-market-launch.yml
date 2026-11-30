@@ -1,0 +1,7 @@
+url: https://github.com/SSHOOTING/dsh-plugin-market-launch
+name: SSHOOTING/dsh-plugin-market-launch
+tarball: https://github.com/SSHOOTING/dsh-plugin-market-launch/releases/download/v0.1.0/0.1.0.tgz
+category: dev
+description:
+  en: 'Read-only generator of market-submission material: plugin names, categories and install commands.'
+  zh: '只读生成市场上架素材：插件名、分类与安装命令。'
