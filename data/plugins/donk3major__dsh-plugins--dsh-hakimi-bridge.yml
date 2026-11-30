@@ -1,0 +1,6 @@
+url: https://github.com/donk3major/dsh-plugins/tree/main/dsh-hakimi-bridge
+name: donk3major/dsh-plugins#dsh-hakimi-bridge
+category: browser
+description:
+  en: 'Drives an already signed-in Gemini web page over the Chrome DevTools Protocol: writes into the composer, clicks send, reads the reply back, and can post screenshots through the same page, so a DSH agent can use the web session without an API key.'
+  zh: '通过 Chrome DevTools Protocol 驱动已登录的 Gemini 网页：写入输入框、点发送、读回回答，也能把截图投递进同一个页面，让 DSH 的 agent 不接 API 就能用网页会话。'
