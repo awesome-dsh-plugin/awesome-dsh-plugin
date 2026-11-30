@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-global-intelligence-dsh
+name: leecyno1/newma-global-intelligence-dsh
+category: workflow
+description:
+  en: "Opens U.S. rates and macroeconomic observations from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开美国利率与宏观数据，需要另行取得并运行本机 Newma 全球情报服务。"
+tarball: https://github.com/leecyno1/newma-global-intelligence-dsh/releases/download/v0.1.0-rc.1/newma-global-dsh-0.1.0-rc.1.tgz
