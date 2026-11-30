@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/dsh-silkline
+name: yangdw2024/dsh-silkline
+category: remote
+description:
+  en: 'Mobile PWA and IM remote control for DSH: concurrent desktop/mobile approval and user-question race, AES-256-GCM E2EE v2 transport over Fetch SSE, read-only workspace git diff review, remote session/model/permission switching, and bidirectional IM cards for Bark, Telegram, Feishu, and WeCom.'
+  zh: 面向 DSH 的免装 App 移动端 PWA 与 IM 远程控制插件：支持桌面与手机双端并发审批与提问竞速、基于 Fetch SSE 的 AES-256-GCM 端到端加密传输、工作区只读 Git Diff 审阅、远程会话/模型/权限切换，以及 Bark、Telegram、飞书与企业微信双向交互卡片。
