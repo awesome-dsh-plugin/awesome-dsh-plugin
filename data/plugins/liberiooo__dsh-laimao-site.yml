@@ -1,0 +1,7 @@
+url: https://github.com/liberiooo/dsh-laimao-site
+name: liberiooo/dsh-laimao-site
+category: ui
+description:
+  en: Adds a LiMao TV panel to the sidebar for browsing limaoai.tv works by category, playing them inline, and opening the LiMao AI workspace.
+  zh: 在侧边栏加入 LiMaoTV 面板：按分类浏览 limaoai.tv 作品、就地播放，并可进入狸猫AI 创作工作台。
+icon: https://raw.githubusercontent.com/liberiooo/dsh-laimao-site/main/icon.png
