@@ -1,0 +1,7 @@
+url: https://github.com/miaonatie/sashimi
+name: miaonatie/sashimi
+category: dev
+description:
+  en: 'Injects a delivery contract at both ends of the system prompt and gives it a sidebar page to edit the three contract files and every tool limit.'
+  zh: '把交付契约注入 system prompt 的首尾两端，并在左侧栏提供页面，直接编辑三个契约文件与全部工具限额。'
+icon: https://raw.githubusercontent.com/miaonatie/sashimi/main/assets/icon-180.png
