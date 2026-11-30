@@ -1,0 +1,7 @@
+url: https://github.com/SSHOOTING/dsh-plugin-bilingual-readme
+name: SSHOOTING/dsh-plugin-bilingual-readme
+tarball: https://github.com/SSHOOTING/dsh-plugin-bilingual-readme/releases/download/v0.1.0/0.1.0.tgz
+category: dev
+description:
+  en: 'Read-only check of README translation coverage, flagging missing Chinese variants.'
+  zh: '只读检查 README 翻译覆盖度，标记缺失的中文版。'
