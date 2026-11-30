@@ -1,0 +1,6 @@
+url: https://github.com/donk3major/dsh-plugins/tree/main/dsh-screenshot-tool
+name: donk3major/dsh-plugins#dsh-screenshot-tool
+category: ui
+description:
+  en: 'Adds a QQ-style screenshot button to the conversation composer: freezes the screen or a single window, lets you drag out a region, annotate it with a pen, and copies the result to the clipboard for pasting into the chat.'
+  zh: '在对话输入栏加一颗 QQ 式截图按钮：冻结整屏或单个窗口、拖框选区、用画笔标注，完成后复制进剪贴板直接粘进对话。'
