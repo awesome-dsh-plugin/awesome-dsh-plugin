@@ -1,0 +1,6 @@
+url: https://github.com/liushutong123/dsh-local-plugins/tree/main/packages/feima-ui
+name: liushutong123/dsh-local-plugins#feima-ui
+category: ui
+description:
+  en: Input toolbar that renders only for the Feima preset. A shared HZERO MCP status pill appears in other modes, and four switches mark the draft with SDD, knowledge, MCP and task capability flags; markers are idempotent and theme colours use tokens.
+  zh: '只在飞码预设下出现的输入工具条。其他模式显示共享的 HZERO MCP 状态胶囊，飞码模式下是四个开关，把 SDD、知识、MCP、建任务标记写进草稿；标记幂等，配色走主题令牌。'
