@@ -1,0 +1,6 @@
+url: https://github.com/RayZan-J/dsh-codex-status
+name: RayZan-J/dsh-codex-status
+category: ui
+description:
+  en: Replaces the sidebar session-list status dots with colored status words — amber for a pending approval, green for an unread completion, blue while a turn runs.
+  zh: 把侧边栏会话列表的状态圆点换成彩色文字：待审批为琥珀色、已完成为绿色、运行中为蓝色。
