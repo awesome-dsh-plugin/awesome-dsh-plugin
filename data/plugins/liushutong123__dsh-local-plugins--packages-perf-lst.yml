@@ -1,0 +1,6 @@
+url: https://github.com/liushutong123/dsh-local-plugins/tree/main/packages/perf-lst
+name: liushutong123/dsh-local-plugins#perf-lst
+category: ui
+description:
+  en: Rendering performance for long sessions. Narrows the first-screen history window, enables content-visibility for off-screen rows with an intrinsic size estimate, and pauses infinite animations that cover most of the viewport; session logs and model requests are untouched.
+  zh: '长会话渲染性能优化：收窄首屏历史窗口，屏幕外的行跳过布局与绘制并估算高度，暂停铺满视口的无限动画；不改会话日志与模型请求。'
