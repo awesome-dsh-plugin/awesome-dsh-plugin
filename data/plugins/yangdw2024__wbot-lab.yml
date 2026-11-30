@@ -1,0 +1,7 @@
+url: https://github.com/yangdw2024/wbot-lab
+name: yangdw2024/wbot-lab
+category: tools
+tarball: https://github.com/yangdw2024/wbot-lab/releases/download/v1.0.1/yangdw2024-wbot-lab-1.0.1.tgz
+description:
+  en: 'Local-first chat intelligence workbench, 25-tool stdio MCP server, and wbot-chat-intel skill bundle: supports CSV/JSON/TXT, Telegram/Discord/Slack/GitHub/Markdown exports, Web/RSS feeds, hybrid FTS5 semantic search, calendar reports, visual HTML boards, Bug/TODO kanban, plus opt-in read-only Windows WeChat 4.x snapshot import.'
+  zh: 本地优先聊天情报工作台、25 工具 stdio MCP 服务器与 wbot-chat-intel 技能包：支持 CSV/JSON/TXT、Telegram/Discord/Slack/GitHub/Markdown 导出与 Web/RSS 源，提供 FTS5 混合语义检索、日历报告、可视化 HTML 榜单、Bug/待办看板，以及可选的 Windows 微信 4.x 只读快照导入。
