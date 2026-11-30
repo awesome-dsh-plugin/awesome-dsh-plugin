@@ -1,0 +1,6 @@
+url: https://github.com/GuyeQiuchen/dsh-fish-jiyu
+name: GuyeQiuchen/dsh-fish-jiyu
+category: session
+description:
+  en: "Deterministic zero-model context compaction for DeepSeek Harness; recent turns stay verbatim, older turns become facts or seq pointers and remain recallable."
+  zh: "DSH 的零模型确定性上下文压缩：近段保原文，中段事实行，远段关键词加 seq 指针，折叠内容仍可检索取回。"
