@@ -1,0 +1,6 @@
+url: https://github.com/liushutong123/dsh-local-plugins/tree/main/packages/session-delete
+name: liushutong123/dsh-local-plugins#session-delete
+category: session
+description:
+  en: Adds a Delete session action to the session context menu. The session leaves the running process and the workspace account, and its log moves to trash under the DSH home; a reconcile pass clears stale archive and pin marks so the stray ungrouped bucket disappears.
+  zh: '会话右键菜单增加「删除会话」：会话从运行进程与工作区账目里摘除，日志移入 DSH home 下的 trash；对账会清掉失效的归档与置顶标记，侧栏残留的「未分组」也随之消失。'
