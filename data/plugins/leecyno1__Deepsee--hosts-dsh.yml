@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/Deepsee/tree/main/hosts/dsh
+name: leecyno1/Deepsee#dsh
+category: workflow
+description:
+  en: Open the dashboard, news, public-account feeds, and social feeds of a separately installed local Deepsee service from the DSH sidebar.
+  zh: 从 DSH 侧栏检查本机深瞳服务连接，打开信息总览、新闻舆情、公众号和自媒体工作区。需单独安装深瞳服务。
+tarball: https://github.com/leecyno1/Deepsee/releases/download/dsh-v0.1.0-rc.1/newma-deepsee-dsh-0.1.0-rc.1.tgz
