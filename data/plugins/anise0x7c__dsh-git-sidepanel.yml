@@ -2,6 +2,6 @@ url: https://github.com/anise0x7c/dsh-git-sidepanel
 name: anise0x7c/dsh-git-sidepanel
 category: git
 description:
-  en: 'A VS Code(Code OSS) style Git source-control sidebar for DSH: review working-tree changes with unified diffs, stage, unstage, discard or ignore files, commit, amend, commit and push, check out branches, follow the commit graph, and fetch, pull, push or sync remotes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: VS Code（Code OSS）风格的 DSH Git 源代码管理侧边栏插件：查看工作区改动与 unified diff，暂存、取消暂存、丢弃或忽略文件，提交、修补提交、提交并推送，切换分支，浏览提交图，并对远端执行 fetch、pull、push 与同步。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: "A Git sidebar in the style of VSCode-family editors, with the workflow you already know 😉. Polished UI: a Code OSS Git graph, the Host's file icons, near-native styling, native toasts, and floating panels with frosted-glass backdrops plus enter/leave animations. Restrained on purpose: Git runs on the Host's RPC route: no shell, no saved credentials. Lean by design — it does the necessary parts well."
+  zh: "一个类 VSCode 系编辑器风格的 Git 侧栏，提供你熟悉的工作流 😉。打磨过的 UI: Code OSS 的 Git Graph; 沿用宿主的文件图标和类原生样式， 使用原生 Toast，悬浮面板提供磨砂玻璃背景以及出入动画。保持克制: Git 在 Host 的 RPC 路由执行：不经过 shell，不保存任何凭据。功能轻量化， 只做好必要的部分。"
 icon: https://raw.githubusercontent.com/anise0x7c/dsh-git-sidepanel/main/assets/icon-180.png
