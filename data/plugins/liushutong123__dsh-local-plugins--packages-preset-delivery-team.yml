@@ -1,0 +1,6 @@
+url: https://github.com/liushutong123/dsh-local-plugins/tree/main/packages/preset-delivery-team
+name: liushutong123/dsh-local-plugins#preset-delivery-team
+category: workflow
+description:
+  en: Adds the delivery-team agent preset. Its tool set mirrors the standard preset and differs only in persona; the five team members come from a delivery-team profile configured in dsh-agent-teams at the Host layer.
+  zh: '新增 delivery-team 预设。工具集复刻标准模式，只替换 persona；五位成员来自 Host 层 dsh-agent-teams 里配置的 delivery-team profile。'
