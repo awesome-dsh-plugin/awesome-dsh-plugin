@@ -1,0 +1,6 @@
+url: https://github.com/interrice/dsh-paper-workbench
+name: interrice/dsh-paper-workbench
+category: workflow
+description:
+  en: 'Sidebar paper revision workbench for ecological and agricultural remote-sensing research: multiple projects, a per-project paper library, manuscripts, pre-submission checks, review-response drafting, and Gemini Notebook sync.'
+  zh: 侧边栏论文修改工作台，面向生态与农业遥感科研：多项目管理、项目论文库、稿件、投稿前检查、审稿回复，并可与 Gemini Notebook 联动。
