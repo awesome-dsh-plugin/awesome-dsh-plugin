@@ -1,0 +1,7 @@
+url: https://github.com/SherlockGougou/dsh-harmony/tree/main/packages/dsh-plugin
+name: SherlockGougou/dsh-harmony#dsh-plugin
+category: dev
+tarball: https://github.com/SherlockGougou/dsh-harmony/releases/download/v0.1.0/dsh-harmony.tgz
+description:
+  en: HarmonyOS development for DSH with HDC device discovery, screenshots, UI automation and logs, hvigor/ohpm builds, ArkTS checks, offline documentation search, and a right-sidebar device panel.
+  zh: 为 DSH 提供 HarmonyOS 开发能力：HDC 设备发现、截图、UI 自动化与日志，hvigor/ohpm 构建，ArkTS 检查，离线文档搜索，以及右侧栏设备面板。
