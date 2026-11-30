@@ -1,0 +1,6 @@
+url: https://github.com/16bh/dsh-comm-todo
+name: 16bh/dsh-comm-todo
+category: workflow
+description:
+  en: 'Cross-device todo inbox: a task written as a Markdown file in a folder your machines sync shows up on the other DSH with an unread badge, and one click turns it into a new session that does it.'
+  zh: '跨设备待办收件箱：把事情写成 Markdown 文件放进两台机器都在同步的目录，另一台 DSH 收到后亮红点，点一下就把这条待办变成新会话来执行。'
