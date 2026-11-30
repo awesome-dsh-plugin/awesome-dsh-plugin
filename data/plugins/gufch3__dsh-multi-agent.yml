@@ -1,0 +1,8 @@
+url: https://github.com/gufch3/dsh-multi-agent
+name: gufch3/dsh-multi-agent
+category: workflow
+icon: https://raw.githubusercontent.com/gufch3/dsh-multi-agent/main/assets/icon-180.png
+tarball: https://github.com/gufch3/dsh-multi-agent/releases/download/v0.1.0/dsh-multi-agent-0.1.0.tgz
+description:
+  en: Run Antigravity and Codex inside DSH with SSH workspaces, native approval cards, cross-engine subagents, and read-only /btw threads.
+  zh: 在 DSH 中运行 Antigravity 与 Codex，支持 SSH 远端工作区、原生审批卡、跨引擎子对话与只读 /btw 旁路问答。
