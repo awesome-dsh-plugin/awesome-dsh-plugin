@@ -1,0 +1,7 @@
+url: https://github.com/hellonil/dsh-rollback
+name: hellonil/dsh-rollback
+category: session
+description:
+  en: "Edit and resend an earlier prompt in the same conversation."
+  zh: "编辑并重新发送同一会话中较早的提示词。"
+tarball: https://github.com/hellonil/dsh-rollback/releases/download/v0.1.0/deepseek-ai-dsh-rollback-0.1.0.tgz
