@@ -2,5 +2,6 @@ url: https://github.com/FTShare-Lab/dsh_kline
 name: FTShare-Lab/dsh_kline
 category: tools
 description:
-  en: Interactive K-line analysis for DeepSeek Harness with multi-market quotes, technical indicators, news, and fundamentals.
-  zh: 面向 DeepSeek Harness 的交互式 K 线分析，支持多市场行情、技术指标、新闻和基本面信息。
+  en: "Natural-language stock chart drawing and technical analysis for DeepSeek Harness: K-line and candlestick charts for A-share, Hong Kong and US stocks and indices, manual drawing, ABC waves, trend channels, support/resistance levels, indicators and multi-symbol comparison overlays."
+  zh: "股票 K 线与自然语言绘图工具，支持 A股、港股、美股及指数行情，提供手动画线、ABC 波浪、趋势通道、支撑位与压力位、技术指标、多标的对比与主图叠加。"
+icon: https://raw.githubusercontent.com/FTShare-Lab/dsh_kline/main/assets/ft-kline-market.png
