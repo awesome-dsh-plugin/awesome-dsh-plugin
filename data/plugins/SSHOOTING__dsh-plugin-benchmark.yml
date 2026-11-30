@@ -1,0 +1,7 @@
+url: https://github.com/SSHOOTING/dsh-plugin-benchmark
+name: SSHOOTING/dsh-plugin-benchmark
+tarball: https://github.com/SSHOOTING/dsh-plugin-benchmark/releases/download/v0.1.0/0.1.0.tgz
+category: dev
+description:
+  en: 'Read-only benchmark view comparing runs by tokens, errors and steps to spot regressions.'
+  zh: '只读基准视图，按 token、错误与步骤对比各次运行以发现回归。'
