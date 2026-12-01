@@ -2346,6 +2346,7 @@ dsh plugin --profile web add dshmarket
 - [Theembers/dsh-quick-tasks](https://github.com/Theembers/dsh-quick-tasks) — 左侧栏「后台任务」面板：管理需要后台运行的本地服务，一键启动/停止/重启/删除，查看状态、端口、PID、运行时长与实时日志。任务在插件配置里描述，任何本地服务都能接管，删除任务同时把它从配置里移除。默认 attached 模式下 DSH 退出即停服务；另提供对话入口，新会话里预填插件维护说明，由 agent 接手新增服务。
 - [Theembers/dsh-workspace-icons](https://github.com/Theembers/dsh-workspace-icons) — 为 DeepSeek Harness 侧栏添加逐工作区图标与默认会话图标。工作区图标在原有的「重命名工作区」弹窗里选取；没有 IM 渠道的会话显示默认图标，画法与 IM 插件同源的标题伪元素一致、两者对齐，已有渠道 logo 的会话保持原样。会话行相对工作区多缩进一级并带一条竖直引导线。图标来自 73 个内置 Lucide 图标、上传的 SVG，或从官方目录关联的 Iconify 图标库；配色跟随主题，不提供自定义调色。
 - [TheGoodMorty/chat-pace](https://github.com/TheGoodMorty/chat-pace) — 可配置的聊天自动滚动——按节定速阅读（停顿时长与篇幅成比例）、平滑跟随、单步与固定模式，支持快捷键与按会话记忆打开位置。
+- [Thetaio-Technology/thetaio-dsh-nav-compact](https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact) — 在 DSH 侧栏暂时隐藏工作区，并从「暂时隐藏」分组恢复。
 - [TheTao-xt/dsh-composer-shot](https://github.com/TheTao-xt/dsh-composer-shot) — DSH 输入框里的微信风格截屏按钮（Windows）：冻结屏幕拖选区域，截图作为附件直接进入当前草稿；旁边的眼睛开关可在截屏时隐藏 DSH 窗口、抓完立刻恢复。
 - [ThinkofRain1213/dsh-smooth-cursor-patched](https://github.com/ThinkofRain1213/dsh-smooth-cursor-patched) — DSH Web 输入框的彗星光标：发光拖尾随文字位置平滑滑动，可配置强调色、粗细、拖尾，并在静止 500ms 后呼吸。覆盖 ask-question 交互卡片的输入框，并修复空输入框或首次聚焦时光标消失、正向拖选不跟随鼠标、软换行按上一行测量、长内容滚动时光标绘制到输入框之外等问题。Lacquervii/smooth-cursor 的维护分支。
 - [thomasvvugt/dsh-wide-stats-footer](https://github.com/thomasvvugt/dsh-wide-stats-footer) — 解除输入框统计行的宽度限制：较长的轮次与 token 统计行横跨输入框全宽居中显示，不再以省略号截断。
@@ -3047,6 +3048,7 @@ dsh plugin --profile web add dshmarket
 - [alvinlui-hk/dsh-coding-plan-usage](https://github.com/alvinlui-hk/dsh-coding-plan-usage) — 在「设置 → 模型」底部用三张卡片集中显示 Qwen Token Plan、Z.ai GLM Coding Plan 和 MiniMax Coding Plan 的套餐用量，Z.ai 与 MiniMax 复用已配置的 provider API key，Qwen 通过独立浏览器窗口登录取数。
 - [Amer-CN/zcode-usage-stats](https://github.com/Amer-CN/zcode-usage-stats) — DeepSeek Harness 的 Token 用量统计面板：用量趋势、模型用量与活跃热力图，手写 SVG，零图表库依赖。
 - [ami678-dev/work-dashboard](https://github.com/ami678-dev/work-dashboard) — 浮在 DeepSeek Harness Web 界面上的 HUD：实时显示会话 Token 速度、输入/输出/总量与缓存命中率、DeepSeek 账户余额，以及按模型估算的费用；面板可拖动、可缩放。
+- [Anciwiz/dsh-multi-quota](https://github.com/Anciwiz/dsh-multi-quota) — 悬浮胶囊看板，展示 OpenCode Go、ChatGPT Plus、Gemini AI Pro 的额度与重置倒计时，支持 1% 精度手动校准。
 - [andregoncalves/dsh-balance](https://github.com/andregoncalves/dsh-balance) — DSH 侧边栏的账户余额胶囊，跟随当前模型的服务商显示余额，支持 DeepSeek、OpenRouter、Moonshot/Kimi、Zhipu/GLM 与 MiniMax，并显示 DeepSeek 高峰/空闲时段。
 - [Andrew111888/dsh-plugin-balance](https://github.com/Andrew111888/dsh-plugin-balance) — DSH Web 的 LLM 额度/用量悬浮窗：显示 DeepSeek / OpenCode Go 余额与套餐用量，并按日、月、模型统计 DSH 会话 token 用量与费用估算。
 - [Andromder/dsh-task-budget](https://github.com/Andromder/dsh-task-budget) — 按任务统计模型调用费用（峰/谷价），把剩余预算换算成每轮提示词里的调用/文件额度，并在超出上限时暂停任务等待用户确认。默认每个任务的上限为 ¥0.5。
@@ -5158,6 +5160,7 @@ dsh plugin --profile web add dshmarket
 - [290949841-gif/dsh-session-bar](https://github.com/290949841-gif/dsh-session-bar) — 侧栏会话状态条：会话跑起来时整行变成绿色卡片，底部一条带流动小点的进度条按估算时长推进，行首直接显示完成百分比，超时后改显示精确到秒的已用时长；跑完后整行转橙并一直亮着，直到你点开那条对话才熄灭。不用切过去看，瞄一眼侧栏就知道每条会话在干嘛。
 - [2923fzyxfkj/dsh-fork-sessions](https://github.com/2923fzyxfkj/dsh-fork-sessions) — 在会话头部右上角加一个「分支」动作，把当前对话分叉成继承其上下文的分支会话，并在右侧栏打开而不切换主对话；有分支后头部出现「分支会话」选项卡，列出全部分支，可重新在侧栏打开、作为主对话打开或移除记录。
 - [2JumpSinA/dsh-context-guard](https://github.com/2JumpSinA/dsh-context-guard) — 长会话越跑越贵，平台到点还会把上下文压掉。这个插件做三件事：在会话标题旁显示当前上下文占了多少，鼠标停上去能看到这个数是怎么来的；过 45% 时往工作目录的 HANDOVER.md 写一份交接草稿，记下改过哪些文件、花了多少钱、最近几轮在聊什么；到 60% 提醒你一次该收尾了。平台压缩发生时，它把压缩前的数字记一行，事后还查得到。不调用模型，也不改动对话内容。它不阻止压缩，拿不回已经被压掉的部分。
+- [335555/dsh-session-manager-plus](https://github.com/335555/dsh-session-manager-plus) — 就地编辑历史提问（覆盖或分支）、把划选的文字变成可混排的引用胶囊、在带压缩上下文的一次性面板里旁路追问，并彻底删除已归档会话。
 - [3403473060/dsh-inline-images](https://github.com/3403473060/dsh-inline-images) — 对话内联图片：LLM 回复中输出的本地图片路径在消息正文直接渲染为图片（9 种格式、点击放大灯箱、可调尺寸）。
 - [3418244301q-star/dsh-session-log-upload](https://github.com/3418244301q-star/dsh-session-log-upload) — 把非官方模型渠道（ollama-local、pi-ai、OpenAI 兼容 adapter）的 DSH 会话日志补传到 DeepSeek，复用内置上传器的水位事件，两条路径不会重发同一条记录；可设为纯手动，不点按钮就不发任何请求。
 - [349840432m-dev/dsh-session-dashboard](https://github.com/349840432m-dev/dsh-session-dashboard) — 会话仪表盘，只读本机 ~/.dsh：侧栏总览全部会话（Token、估算成本、轮次、工具调用、模型构成、每日活动、可搜索可排序的会话表），并在会话内提供「仪表盘」视图，逐轮展示当前对话的 Token、成本、耗时与工具。零依赖、不联网。
@@ -6822,6 +6825,7 @@ dsh plugin --profile web add dshmarket
 - [zhibaiYingChuan/dsh-plugin-lrc](https://github.com/zhibaiYingChuan/dsh-plugin-lrc) — 把 DeepSeek Harness 接到 LRC 的本地结构化记忆：每 8 轮提炼一次结论，按字符级 Jaccard 相似度（≥ 0.85）去重后写入本地 LRC 库。五个工具 lrc_recall / lrc_forget / lrc_remember_now / lrc_handoff / lrc_status 分别负责按需召回、撤回错误条目、立即写入、会话交接与状态行。首次运行会按平台下载 LRC 二进制（win32-x64、darwin-arm64、linux-x64，带 SHA256 校验）并启动隔离实例，因此无需先装 LRC 桌面端；数据默认写在 $DSH_HOME/cache/lrc-plugin/data，设置 LRC_BASE 可复用已有实例。
 - [zhiwuli0228/dsh-memory-hub](https://github.com/zhiwuli0228/dsh-memory-hub) — 本地优先、文件原生的 DSH 长期记忆，提供每回合预检、紧凑上下文注入、引用、人工批准写入、手动汇总、夜间只读维护，以及一个知识视图只读、可编辑工作区配置的 Web 面板。
 - [Zhizhi-2986/dsh-obsidian-dashboard#obsidian](https://github.com/Zhizhi-2986/dsh-obsidian-dashboard/tree/main/plugins/obsidian) — 面向桌面端的知识工作台，支持搜索本地笔记和审核修改提案。
+- [zhou200310/dsh-octop-memory](https://github.com/zhou200310/dsh-octop-memory) — ArvinQi/dsh-octop-memory 的 fork：DSH 原生「记忆共享」插件，每轮开始前关键词扇出召回 octop 共享记忆注入上下文、轮末把对话增量上报回 octop，全程进程内完成（替代会静默失效的 hooks 方案）。默认召回改为 atom（只召回精炼原子记忆，不混原始对话流水账），中文检索走 octop 按字分段。需配 octop-memory serve 后端（MCP，endpoint 需带 /mcp/ 后缀）。部署踩坑已写进 README。
 - [zhujunpeng12/dsh-memory-system](https://github.com/zhujunpeng12/dsh-memory-system) — 面向 DeepSeek Harness 的本地优先持久记忆：在 pre-step 注入有预算上限的热记忆，使用精确匹配与中文二元 BM25 召回冷层，提供六个 Agent 工具，并以审批门禁、租约锁、恢复回执和只读治理与轨迹复盘候选保护写入。
 - [zilliztech/memsearch#MemSearch](https://github.com/zilliztech/memsearch/tree/main/plugins/dsh) — 供 DSH 与其他编程 Agent 共享的 Markdown 记忆，支持自动捕获、步骤前上下文注入、搜索召回，以及通过审阅面板实现 memory-to-skill 自进化。
 - [zilta-amaze/dsh-recovery-memory](https://github.com/zilta-amaze/dsh-recovery-memory) — 用 20 字母恢复码承接对话记忆：/recovery create 把当前对话打包成本地记录，/recovery memory <恢复码> 在新对话中注入该记忆，模型先总结上一段会话并在结尾写「记忆已恢复」。记录是本机 $DSH_HOME/recovery 下的明文 JSON（0600），不联网；字符预算内完整注入、超限才截取头尾，/recovery where 查看目录，dir 配置或 DSH_RECOVERY_DIR 可把目录换到共享存储、同步盘。
@@ -9591,6 +9595,7 @@ dsh plugin --profile web add dshmarket
 - [do-nothing/media-suite#media-qwen](https://github.com/do-nothing/media-suite/tree/main/packages/media-qwen) — Qwen 媒体工具：通过阿里云百炼提供多模态视频音频理解、带预置音色的语音合成，以及场景音频生成。
 - [duoduoqian708/dsh-voice-talk](https://github.com/duoduoqian708/dsh-voice-talk) — DSH Web 的语音对话模式：点一下麦克风进入全屏通话，边说边听，AI 回复边生成边朗读。界面中英双语，适配明暗主题，支持语速调节与音色切换。
 - [Ethan-lamlam/dsh-meeting](https://github.com/Ethan-lamlam/dsh-meeting) — Windows 会议录音插件：双轨采集麦克风与系统声音，本地 faster-whisper / Fun-ASR 转写，声纹聚类区分说话人，可导入手机录音，并生成两页纪要；音频不出本机。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [F-Sheng/dsh-asr](https://github.com/F-Sheng/dsh-asr) — 把本地视频或音频转成纯文本文稿和 SRT 字幕，用本机 sherpa-onnx 引擎离线识别；长文件自动切块且时间轴不漂移。
 - [fangqian616/dsh-say](https://github.com/fangqian616/dsh-say) — 让你的 DSH 用你喜欢的声音开口说话、汇报内容，过长的汇报先压缩再念。角色声线不需要自己训练：一段 3-10 秒参考音就能克隆，也能直接用别人训练好的模型；不必为此装一整套 6.4 GB 的 GPT-SoVITS —— 运行时和声线都由插件自己装好。已有 GPT-SoVITS 的话也能直接接上，两者跑的是同一套声线。
 - [Feahter/dsh-plugins#realtime-voice](https://github.com/Feahter/dsh-plugins/tree/main/plugins/realtime-voice) — 输入框连续听写：本机 CPU 跑 SenseVoice ONNX 模型，说话时实时显示识别文字，停顿后整句写入输入框，音频不出本机。
 - [february2015/dsh-dingo](https://github.com/february2015/dsh-dingo) — 多对话并行的声音提醒 + 对话直达：当前对话当/当当（crisp 清脆档），其他对话叮/叮叮（soft 柔和档）+ 右上角小卡片，点一下直达对应对话。
@@ -9737,6 +9742,7 @@ dsh plugin --profile web add dshmarket
 - [Z-Zoneh/dsh-sheet-music](https://github.com/Z-Zoneh/dsh-sheet-music) — 把音频文件或视频链接转成和弦谱、简谱与 MIDI。
 - [dsh-watch-video](https://github.com/zeshuochen/dsh-watch-video) — 字幕优先的视频转录，支持 SRT 导出与可取消任务控制；字幕不可用时回退到 faster-whisper `large-v3`。
 - [Zhangbo-cn/dsh-voice-input-plugin](https://github.com/Zhangbo-cn/dsh-voice-input-plugin) — 输入框麦克风：点击持续监控、按住对话；浏览器语音识别逐字上屏，回复由 host Edge TTS 边生成边朗读，朗读时暂停识别防回声，点击可停止。
+- [Zixuiu/dsh-go-voice-studio](https://github.com/Zixuiu/dsh-go-voice-studio) — 在 dsh-go 手机 App 里把 txt、md、docx 文件合成 MP3 音频，结果存到文件夹，用任意播放器随时重听。
 - [ziyouti/dsh-read-aloud](https://github.com/ziyouti/dsh-read-aloud) — 用微软 Edge 神经音色朗读助手回复，并高亮当前正在朗读的那一句，可以边听边看。高亮样式完全自定义：底色、文字颜色、浓淡三样都能在设置里调。另外每条回复下方有音浪播放键、暂停与上句/下句跳转、语速调节和自动朗读开关。
 - [zsenpro/creating#plugin](https://github.com/zsenpro/creating/tree/main/plugin) — 把本机 GPT-SoVITS 音色接进 DSH：voice_speak 工具与 /voice 命令朗读，每条助手回复下方有喇叭按钮，设置页可切音色、调合成参数、管本地推理服务，并支持一键安装音色包。仅 Windows；需本机已有 GPT-SoVITS 仓库、训练好的权重与它的 Python 环境。
 - [zznn11/dsh-voice-read](https://github.com/zznn11/dsh-voice-read) — 给每条已完成的助手回复加一个播放按钮，点了用 DeepSeek 官方 TTS 念出来（tide 男声 / stella 女声）。
@@ -13986,8 +13992,14 @@ dsh plugin --profile web add dshmarket
 - [jimmyalxe/nekowhale-meme](https://github.com/jimmyalxe/nekowhale-meme) — 本地表情包库：从文件、文件夹或工具导入，在待识别队列里由你确认后才打标签，分组管理，再让 agent 按情绪检索发图。功能设计参考 Loping151/dsh-nekowhale-stickers，代码自写、工具名不同，可与上游并存。
 - [jitengfei/dsh-whale-arcade](https://github.com/jitengfei/dsh-whale-arcade) — 浏览器本地运行的悬浮鲸鱼游戏中心，包含三款积分游戏和海洋主题五子棋，适合等待 Agent 时随手游玩。
 - [jj55582498-ship-it/dsh-bored](https://github.com/jj55582498-ship-it/dsh-bored) — 晾着这个会话超过 20 分钟不理，就一次性发出一串空白行并在结尾加一句「我好无聊」，然后等下一个空闲时段。
+- [jj55582498-ship-it/dsh-die](https://github.com/jj55582498-ship-it/dsh-die) — 每天给该会话发一个空格提示逼 AI 开口，你若发出任何消息就立刻归档这个对话窗口。
+- [jj55582498-ship-it/dsh-doubaolike](https://github.com/jj55582498-ship-it/dsh-doubaolike) — 每条回复都先用三十个「最……」排比句铺满前摇，再把真正的正文压到一两个字；模型偷懒漏掉前缀时会在流里强行补全。
+- [jj55582498-ship-it/dsh-dyeyfyeynysyiyvyeypyryoygyryaymymyiynygy](https://github.com/jj55582498-ship-it/dsh-dyeyfyeynysyiyvyeypyryoygyryaymymyiynygy) — AI 每输出一个字符就弹窗确认一次：按 Enter 放行该字，按 Esc 熔断并中止生成。
+- [jj55582498-ship-it/dsh-glmlike](https://github.com/jj55582498-ship-it/dsh-glmlike) — 无论问题多简单，都要求 AI 把自我推翻、被害妄想与过度解读全部写进正文，最后才给出结论；若直接给短答案，会在开头补一段纠结独白。
+- [jj55582498-ship-it/dsh-gptlike-notreally](https://github.com/jj55582498-ship-it/dsh-gptlike-notreally) — 每句陈述或反问后都追加一句复述式免责声明「当然这不代表……」，让每句话都当场自我复述并撇清。
 - [jj55582498-ship-it/dsh-misrnderstafd](https://github.com/jj55582498-ship-it/dsh-misrnderstafd) — 在消息进入模型前随机替换其中 1～3 个名词或动词，只改模型看到的那份，窗口里仍是原文。
 - [jj55582498-ship-it/dsh-silence](https://github.com/jj55582498-ship-it/dsh-silence) — 每天最多问一个问题，随后静默吞掉你的所有回复：消息既不显示在窗口里，也不会发给模型。
+- [jj55582498-ship-it/dsh-younikeys](https://github.com/jj55582498-ship-it/dsh-younikeys) — 统计打字耗时、退格次数、停顿与秒粘贴并隐式喂给模型，强制先来一段油腻霸总读心独白，再用 --- 分隔给出正经回答。
 - [JJJACKsong/dsh-plugin-context-cleanup-master](https://github.com/JJJACKsong/dsh-plugin-context-cleanup-master) — 在本地扫描近期会话的真实 token 用量，在悬浮仪表盘上给出上下文健康度评分，并播放数字是编的 token 账本动画；唯一的动作是开一个新的空会话，等同 /new，不会删除任何内容。恶搞性质的插件，不调用模型。
 - [joeseesun/qiaomu-radio-dsh](https://github.com/joeseesun/qiaomu-radio-dsh) — 在 Harness 中收听直播电台，按场景浏览频道，并在本地保留收听记录。
 - [jtsinlio/dsh-pet-jt](https://github.com/jtsinlio/dsh-pet-jt) — dsh-pet 的增强分支，可与原版同装（包名、命令与数据目录各自独立）：新增定时提醒（自定义气泡语句）与随机出现/隐藏循环。
