@@ -1,0 +1,6 @@
+url: https://github.com/Wingless325/dsh-card-overlay/tree/main/dsh-pet
+name: Wingless325/dsh-card-overlay#dsh-pet
+category: session
+description:
+  en: Minimized DSH session overlay that collapses into a progress bar and expands into steps plus a message composer.
+  zh: DSH 会话浮窗：最小化时收成进度条，展开可看步骤并直接发消息。
