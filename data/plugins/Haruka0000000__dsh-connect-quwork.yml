@@ -2,5 +2,5 @@ url: https://github.com/Haruka0000000/dsh-connect-quwork
 name: Haruka0000000/dsh-connect-quwork
 category: model
 description:
-  en: Adds the models signed in to a local QuWork client as a DeepSeek Harness provider, with automatic daily check-in and a credit balance readout. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 把本机 QuWork 客户端已登录的模型接入 DeepSeek Harness，并提供每日自动签到与积分余额显示。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Adds the models signed in to a local QuWork client as a DeepSeek Harness provider, with automatic daily check-in and a credit balance readout.
+  zh: 把本机 QuWork 客户端已登录的模型接入 DeepSeek Harness，并提供每日自动签到与积分余额显示。
