@@ -1,0 +1,7 @@
+url: https://github.com/YohannHommet/dsh-scoped-rules
+name: YohannHommet/dsh-scoped-rules
+category: memory
+description:
+  en: Path-scoped Markdown rules for DSH agents, loaded from .agents/rules folders and once a matching file is touched.
+  zh: 为 DSH 智能体从 .agents/rules 目录加载的路径作用域 Markdown 规则，匹配文件被触碰后生效。
+icon: https://raw.githubusercontent.com/YohannHommet/dsh-scoped-rules/main/docs/icon.png
