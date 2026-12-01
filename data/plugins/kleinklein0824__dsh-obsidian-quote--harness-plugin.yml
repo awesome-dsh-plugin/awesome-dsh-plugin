@@ -2,6 +2,6 @@ url: https://github.com/kleinklein0824/dsh-obsidian-quote/tree/main/harness-plug
 name: kleinklein0824/dsh-obsidian-quote#dsh-obsidian-quote
 category: memory
 description:
-  en: 'Adds a knowledge-base sidebar backed by the separately installed local Obsidian Quote service: select registered vaults or folders, retrieve read-only note excerpts and cited context, extract rules, generate project convention briefs, and view shared citation statistics.'
-  zh: '通过需另行安装的本地 Obsidian Quote 服务提供知识库侧栏：选择已登记的知识库或文件夹，只读检索笔记片段与带来源的上下文、提取条款、生成项目规范摘要并查看共享引用统计。'
-tarball: https://github.com/kleinklein0824/dsh-obsidian-quote/releases/download/v0.2.7/dsh-obsidian-quote-panel-0.5.1.tgz
+  en: 'A DeepSeek Harness sidebar and right-side tab for the separately installed local Vault Quote service. Search registered vaults and folders with highlighted, sortable excerpts and source breakdowns; collect citations across queries into a tray (Markdown, prompt, or plain text); open notes as wikilinks or obsidian:// links; save local scope presets and recent queries; and inspect redacted connection diagnostics. Read-only: it does not install Obsidian or read unregistered folders.'
+  zh: '为 DeepSeek Harness 提供引用工作台（左侧栏与右侧标签），连接独立安装的本地 Vault Quote 服务。按已登记知识库或目录检索高亮片段、排序与来源分布；跨查询收集引文，按 Markdown、提示词或纯文本复制；打开双链或 obsidian:// 链接，保存本机范围预设与最近查询，并查看脱敏诊断。只读，不会安装 Obsidian 或读取未登记目录。'
+tarball: https://github.com/kleinklein0824/dsh-obsidian-quote/releases/download/0.2.10/dsh-obsidian-quote-panel-0.6.0.tgz
