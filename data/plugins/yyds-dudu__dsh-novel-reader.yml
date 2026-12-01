@@ -2,5 +2,5 @@ url: https://github.com/yyds-dudu/dsh-novel-reader
 name: yyds-dudu/dsh-novel-reader
 category: fun
 description:
-  en: 'A DSH plugin that embeds a discreet txt novel reader beside the composer input, with chapter detection, click-to-turn pages, customizable styles, reading progress and saved style profiles.'
-  zh: '在输入框旁嵌入隐蔽的 txt 小说阅读器，支持章节识别、点击翻页、样式自定义、阅读进度记忆与多套样式配置。'
+  en: 'A DSH plugin that embeds a discreet novel reader beside the composer input: two built-in public-domain sources (Daizhige, Wikisource), 50 community book sources and user-added Legado-compatible sources. Search needs no source picking - it walks the source list automatically and stops at the first hit, with a source manager and one-click health check. Importing a book auto-fetches every chapter and downloads it as txt, with chapter-by-chapter online reading, a multi-book shelf, chapter detection, click-to-turn pages, customizable styles and reading progress.'
+  zh: '在输入框旁嵌入隐蔽的小说阅读器：内置殆知阁与维基文库（自由授权）两个合规书源，另有 50 个社区书源与可自建的 Legado 兼容书源。找书无需手动选源，按书源列表自动逐个检索、命中即停，并提供书源管理与一键体检；点导入即抓全章并下载 txt，支持按章在线阅读、多本书书架、章节识别、点击翻页、样式自定义、阅读进度记忆与多套样式配置。'
