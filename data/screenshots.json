@@ -572,6 +572,11 @@
   "https://github.com/elves-ai/dsh-web-search-firecrawl": [
     "https://raw.githubusercontent.com/elves-ai/dsh-web-search-firecrawl/master/docs/firecrawl-settings.png"
   ],
+  "https://github.com/forxiucn/secops-reporter": [
+    "https://raw.githubusercontent.com/forxiucn/secops-reporter/main/assets/report-top.jpg",
+    "https://raw.githubusercontent.com/forxiucn/secops-reporter/main/assets/report-mid.jpg",
+    "https://raw.githubusercontent.com/forxiucn/secops-reporter/main/assets/settings-page.jpg"
+  ],
   "https://github.com/franksong2702/dsh-codex-connect": [
     "https://raw.githubusercontent.com/franksong2702/dsh-codex-connect/main/docs/assets/en/plugin-entry.jpg",
     "https://raw.githubusercontent.com/franksong2702/dsh-codex-connect/main/docs/assets/en/oauth-status.jpg",
