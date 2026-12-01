@@ -3,14 +3,4 @@ name: nuscior/dsh-archive-fold
 category: ui
 description:
   en: Keeps each workspace's archived conversations in an Archived fold at the end of that workspace's section, instead of mixing them into the normal session list.
-  zh: 鎶婃瘡涓伐浣滃尯閲岃褰掓。鐨勪細璇濇敹杩涜宸ヤ綔鍖烘湯灏剧殑銆屽凡褰掓。銆嶆姌鍙犺锛屼笉鍐嶆贩杩涙甯镐細璇濆垪琛ㄣ€?'@
-    body = @'
-Adds **dsh-archive-fold** 鈥?a client-only sidebar plugin for DeepSeek Harness.
-
-- Each workspace section keeps a trailing `Archived N` fold row; the archived sessions that used to render inline are collected there, so a conversation appears only once.
-- Expansion state is per workspace and persisted in `localStorage`; rows can unarchive through `uiWorkspace.unarchiveSession`.
-- Client-only bundle: no Node dependencies, no build step, no network access, no credentials.
-
-Repo: https://github.com/nuscior/dsh-archive-fold
-`package.json` declares `dsh.bundle` (patch: `./cordis.patch.yml`) plus `dsh.client`.
-Verified on DSH `0.2.2-rc.5`; `engines.dsh` is `>=0.2.2-rc.1`.
+  zh: 把每个工作区里被归档的会话收进该工作区末尾的「已归档」折叠行，不再混进正常会话列表。
