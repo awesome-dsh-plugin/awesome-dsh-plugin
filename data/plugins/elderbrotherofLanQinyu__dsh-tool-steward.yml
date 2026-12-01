@@ -1,7 +1,7 @@
 url: https://github.com/elderbrotherofLanQinyu/dsh-tool-steward
 name: elderbrotherofLanQinyu/dsh-tool-steward
-category: tools
+category: security
 description:
-  en: Per-workspace tool gate for DeepSeek Harness — hide chosen plugin tools from sessions in the workspaces you do not allow. Subtract-only, it never grants.
-  zh: 按工作区决定哪些插件工具对哪个会话可见：没放行的工作区里，指定的工具会从会话里消失，只做减法。
+  en: Per-workspace tool gate that hides chosen plugin tools from sessions in the workspaces you do not allow, subtract-only, with a per-session self-service limit that can never exceed the owner's rules. Its HTTP routes go through the host's own admission check and reject unauthenticated callers.
+  zh: ???????????????????,????;???????????????,???????????? HTTP ????????????,???????????
 icon: https://raw.githubusercontent.com/elderbrotherofLanQinyu/dsh-tool-steward/main/assets/icon-180.png
