@@ -1,0 +1,7 @@
+url: https://github.com/chillydusk/dsh-diagram-studio
+name: chillydusk/dsh-diagram-studio
+category: ui
+description:
+  en: Edits diagram-draw blueprints, checks structure, and applies reviewable repair plans in a DSH diagram workbench.
+  zh: 在 DSH 画图工作台中编辑 diagram-draw 蓝图、检查结构，并应用可审阅的修复计划。
+icon: https://raw.githubusercontent.com/chillydusk/dsh-diagram-studio/main/assets/icon-180.png
