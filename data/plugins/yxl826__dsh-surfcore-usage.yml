@@ -1,0 +1,6 @@
+url: https://github.com/yxl826/dsh-surfcore-usage
+name: yxl826/dsh-surfcore-usage
+category: usage
+description:
+  en: Query SurfCore's daily token and CNY spend from QQ with a rendered usage card; commands and reply mode are configurable in DSH Settings. Requires SurfCore to be installed; reads its usage data and never modifies it.
+  zh: 在 QQ 里查询 SurfCore 的每日 Token 与人民币消耗并生成用量卡片，命令与回复方式可在 DSH 设置页自定义。需要先安装 SurfCore，本插件只读其数据、不修改它。
