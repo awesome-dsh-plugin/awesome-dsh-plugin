@@ -1,0 +1,7 @@
+url: https://github.com/Refreshing-CZQ/dsh-my-plugins
+name: Refreshing-CZQ/dsh-my-plugins
+category: ui
+description:
+  en: 'Sidebar panel that inventories your self-built DSH plugins and checks each one against three channels - GitHub repo, plugin market, npm - showing per-channel status and the next action to take.'
+  zh: '侧栏「我的插件」面板：盘点本机自建插件，逐条核对 GitHub 仓库、DSH 插件市场与 npm 三条通道的上架状态，并给出下一步动作。'
+tarball: https://github.com/Refreshing-CZQ/dsh-my-plugins/releases/download/v1.1.0/dsh-my-plugins-1.1.0.tgz
