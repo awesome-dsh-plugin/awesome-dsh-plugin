@@ -1,0 +1,6 @@
+url: https://github.com/dcoupe/dsh-weknora-kb
+name: dcoupe/dsh-weknora-kb
+category: tools
+description:
+  en: 'Adds three WeKnora ingest tools, an @ picker for retrieval scope, and a DeepSeek Harness sidebar for browsing folders, uploading documents, and previewing files.'
+  zh: '为 DeepSeek Harness 添加三个 WeKnora 入库工具、用于限定检索范围的 @ 菜单，以及支持浏览目录、上传文档和预览文件的侧栏。'
