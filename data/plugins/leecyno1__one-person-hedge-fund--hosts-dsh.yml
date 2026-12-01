@@ -2,6 +2,6 @@ url: https://github.com/leecyno1/one-person-hedge-fund/tree/main/hosts/dsh
 name: leecyno1/one-person-hedge-fund#dsh
 category: ui
 description:
-  en: Check a locally configured Orchestra investment committee and open its workspace, seat directory, and reports from the DSH sidebar.
-  zh: 从 DSH 侧栏检查本机已配置的 Orchestra 投决会，并打开工作台、席位名册和报告库。
+  en: Check a locally configured Orchestra investment committee and open its workspace, seat directory, and reports from the DSH sidebar. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 从 DSH 侧栏检查本机已配置的 Orchestra 投决会，并打开工作台、席位名册和报告库。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 tarball: https://github.com/leecyno1/one-person-hedge-fund/releases/download/dsh-v0.1.0-rc.2/newma-orchestra-dsh-0.1.0-rc.2.tgz

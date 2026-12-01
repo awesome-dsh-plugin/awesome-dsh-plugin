@@ -2,5 +2,5 @@ url: https://github.com/revive123456/dsh-project-console
 name: revive123456/dsh-project-console
 category: workflow
 description:
-  en: "A multi-task workbench: isolated worktrees, agent sessions, evidence-backed acceptance, integration batches, and human-confirmed pushes to the base branch."
-  zh: "多需求工作台：worktree 隔离、agent 会话、证据验收、集成批次，人工确认后才推进主干。"
+  en: 'A multi-task workbench: isolated worktrees, agent sessions, evidence-backed acceptance, integration batches, and human-confirmed pushes to the base branch. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 多需求工作台：worktree 隔离、agent 会话、证据验收、集成批次，人工确认后才推进主干。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

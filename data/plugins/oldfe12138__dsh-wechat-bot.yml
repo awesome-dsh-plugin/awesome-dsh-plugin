@@ -2,12 +2,7 @@ url: https://github.com/oldfe12138/dsh-wechat-bot
 name: oldfe12138/dsh-wechat-bot
 category: remote
 description:
-  en: >-
-    Remote-control a DeepSeek Harness agent from personal WeChat. Pair by QR
-    from inside DSH without a terminal, chat both ways, switch sessions and
-    workspaces, answer approval prompts and multi-select questions from the
-    phone, queue a second message while a turn runs, and receive the files the
-    agent produced.
-  zh: 用个人微信遥控 DeepSeek Harness 干活：在 DSH 里扫码配对，双向对话，切换会话与工作区，在手机上批准权限与多选问答，把 agent 产出的文件收回来。
+  en: Remote-control a DeepSeek Harness agent from personal WeChat. Pair by QR from inside DSH without a terminal, chat both ways, switch sessions and workspaces, answer approval prompts and multi-select questions from the phone, queue a second message while a turn runs, and receive the files the agent produced. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 用个人微信遥控 DeepSeek Harness 干活：在 DSH 里扫码配对，双向对话，切换会话与工作区，在手机上批准权限与多选问答，把 agent 产出的文件收回来。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/oldfe12138/dsh-wechat-bot/main/assets/icon.png
 tarball: https://github.com/oldfe12138/dsh-wechat-bot/releases/latest/download/dsh-wechat-remote.tgz

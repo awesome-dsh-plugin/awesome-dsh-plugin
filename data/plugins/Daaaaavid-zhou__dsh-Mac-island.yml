@@ -2,6 +2,6 @@ url: https://github.com/Daaaaavid-zhou/dsh-Mac-island
 name: Daaaaavid-zhou/dsh-Mac-island
 category: tools
 description:
-  en: 'A Dynamic Island for the macOS notch: music control with scrolling lyrics, today''s calendar, and drag-and-drop AirDrop, shipped with a bundled native app.'
-  zh: "macOS 灵动岛：刘海处常驻的胶囊，左耳专辑封面、右耳随封面变色的音波；悬停展开为播放控制 + 滚动歌词 + 进度拖拽，点日历图标左列换成月历、右列显示当天日程；把文件拖上去松手就是系统隔空投送。自带原生 SwiftUI 应用（约 1.9 MB，ad-hoc 签名），插件负责装到 ~/Applications 并启动，网易云音乐通过调试端口提供播放状态与歌词。当前版本 0.5.23。"
+  en: 'A Dynamic Island for the macOS notch: music control with scrolling lyrics, today''s calendar, and drag-and-drop AirDrop, shipped with a bundled native app. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: macOS 灵动岛：刘海处常驻的胶囊，左耳专辑封面、右耳随封面变色的音波；悬停展开为播放控制 + 滚动歌词 + 进度拖拽，点日历图标左列换成月历、右列显示当天日程；把文件拖上去松手就是系统隔空投送。自带原生 SwiftUI 应用（约 1.9 MB，ad-hoc 签名），插件负责装到 ~/Applications 并启动，网易云音乐通过调试端口提供播放状态与歌词。当前版本 0.5.23。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/Daaaaavid-zhou/dsh-Mac-island/main/assets/icon-180.png
