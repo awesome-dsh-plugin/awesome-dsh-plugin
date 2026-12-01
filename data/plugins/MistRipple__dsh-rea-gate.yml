@@ -2,5 +2,5 @@ url: https://github.com/MistRipple/dsh-rea-gate
 name: MistRipple/dsh-rea-gate
 category: tools
 description:
-  en: 'Gates REA''s reverse-engineering tools per session: REA stays installed and registered once for the host, but a session only sees its mcp__rea__* tools after you turn them on from the composer switch, and switching off mid-session withdraws them again without restarting DSH. A rea_gate tool exposes the same switch to the agent, and the sidebar panel installs or updates REA and reports engine status.'
-  zh: '按会话门控 REA 的逆向工具：REA 在宿主里只安装、注册一次，新会话默认看不到 mcp__rea__* 工具，在输入框工具条的开关上打开才出现，关掉即撤走且无需重启 DSH；agent 也可通过 rea_gate 工具切换，侧栏面板负责安装/更新 REA 与引擎状态。'
+  en: 'Control REA tool visibility per session from the composer. New sessions start with REA off by default. Open REA in the sidebar to install or update REA, check local engines and dependencies, verify engine paths against the DSH registration, and retry failed syncs.'
+  zh: '在输入框的 REA 下拉中按会话控制工具可见性，新会话默认关闭。打开侧栏「REA」可安装或更新 REA、检查本机引擎和依赖、核对引擎路径与 DSH 注册，并在同步失败时重试。'
