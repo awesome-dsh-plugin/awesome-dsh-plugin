@@ -1,0 +1,6 @@
+url: https://github.com/shawlj/dsh-data-export
+name: shawlj/dsh-data-export
+category: session
+description:
+  en: 'Export sessions and turns as Excel workbooks, Markdown transcripts, JSON documents or zip bundles, filtered by workspace, session dates, conversation dates and full-text search.'
+  zh: 按工作区、会话日期与对话日期筛选会话，将会话及逐轮数据导出为 Excel 工作簿、Markdown 日志、JSON 文档或 zip 会话包，支持全文检索、图表与分表字段配置。
