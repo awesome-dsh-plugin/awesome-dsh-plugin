@@ -1,0 +1,7 @@
+url: https://github.com/Smazinge/dsh-baidu-backup
+name: Smazinge/dsh-baidu-backup
+category: tools
+description:
+  en: 'Incremental backup of the DSH home directory (.dsh) and a chosen workspace folder to your own Baidu Netdisk: manually, as a dry run, or on a schedule, with a settings page. Users bring their own Baidu Open Platform AppKey and authorize their own account; no shared application credentials are bundled. The folder picker is Windows-only.'
+  zh: '把 DSH 主目录（.dsh）和指定的工作区文件夹增量备份到使用者自己的百度网盘：支持手动、预演与定时，带可视化设置页。每位使用者填自己的百度开放平台 AppKey 并授权自己的账号，插件不内置任何共享应用凭证。目录选择器仅支持 Windows。'
+tarball: https://github.com/Smazinge/dsh-baidu-backup/releases/download/v0.4.0/dsh-baidu-backup-0.4.0.tgz
