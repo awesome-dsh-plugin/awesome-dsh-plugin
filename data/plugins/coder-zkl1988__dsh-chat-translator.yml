@@ -1,0 +1,6 @@
+url: https://github.com/coder-zkl1988/dsh-chat-translator
+name: coder-zkl1988/dsh-chat-translator
+category: ui
+description:
+  en: Translates Chinese chat input into English before sending when the selected model matches a configured rule, and translates assistant replies into Chinese in place on demand. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 当前模型符合配置规则时，在发送前将中文输入译成英文，并支持按需在对话中原位将助手回复译成中文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

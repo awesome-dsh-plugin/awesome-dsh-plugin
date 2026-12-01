@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/local-browser-mcp
+name: yangdw2024/local-browser-mcp
+category: browser
+description:
+  en: 'Connects DSH to your existing local Chrome, Edge, or Brave browser over CDP via 19 MCP tools: auto-discovers browsers and user profiles, preserves cookies and institutional sessions, handles Cloudflare/CAPTCHA pauses with human-in-the-loop waiting, extracts links and downloads authenticated files, and adds a Local browser settings panel. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 通过 CDP 将 DSH 连接到本机已安装的 Chrome、Edge 或 Brave 浏览器，提供 19 个 MCP 工具：自动发现浏览器与用户配置、保留登录态与校园/机构会话、支持 Cloudflare/验证码人工接管等待、提取链接并带鉴权下载文件，并附带设置页浏览器切换面板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

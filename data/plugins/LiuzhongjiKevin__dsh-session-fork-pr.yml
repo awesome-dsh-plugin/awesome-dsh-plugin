@@ -1,0 +1,7 @@
+url: https://github.com/LiuzhongjiKevin/dsh-session-fork-pr
+name: LiuzhongjiKevin/dsh-session-fork-pr
+category: session
+description:
+  en: Session fork tree, interactive branch map, and quote-backed conversation PR review workflow for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 提供会话分支树、交互式分支地图与可溯源逐条审阅式对话 PR 工作流。
+tarball: https://github.com/LiuzhongjiKevin/dsh-session-fork-pr/releases/download/v0.5.0/dsh-session-fork-pr-0.5.0.tgz

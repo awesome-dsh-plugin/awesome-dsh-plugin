@@ -1,0 +1,7 @@
+url: https://github.com/joonokon/dsh-shell-dcg
+name: joonokon/dsh-shell-dcg
+category: security
+icon: https://raw.githubusercontent.com/joonokon/dsh-shell-dcg/main/assets/icon-180.png
+description:
+  en: 'Runs Destructive Command Guard (dcg) before every shell command DeepSeek is about to execute and acts on its verdict: allow, hand over to approval, or deny. Includes a settings page with a master switch, policy and rule packs, an audit log, and a one-click dcg installer; the dcg binary itself is installed separately. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在每条 shell 命令执行前调用 Destructive Command Guard（dcg），按判定放行、转交审批或拒绝。附带设置页（总开关、策略与规则包、判定记录）与 dcg 一键安装；dcg 本体需另行安装。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/FanFFF/dsh-qqbot-plus
+name: FanFFF/dsh-qqbot-plus
+category: identity
+description:
+  en: One-install DSH QQ bot bundle that mounts the @zaofan/dsh-qqbot gateway with vision/OCR, Edge TTS and Bilibili tools.
+  zh: 一次安装的 DSH QQ 机器人整合包：挂载 @zaofan/dsh-qqbot 网关，并带识图/OCR、Edge TTS 和 B 站工具。

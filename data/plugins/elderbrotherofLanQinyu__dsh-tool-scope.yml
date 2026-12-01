@@ -1,0 +1,7 @@
+url: https://github.com/elderbrotherofLanQinyu/dsh-tool-scope
+name: elderbrotherofLanQinyu/dsh-tool-scope
+category: security
+description:
+  en: Per-workspace tool gate that hides chosen plugin tools from sessions in the workspaces you do not allow, subtract-only, with a per-session self-service limit that can never exceed the owner's rules. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 按工作区决定哪些插件工具对哪个会话可见，只做减法；会话里可以自己收起用不着的工具，但越不过主人给的上限。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/elderbrotherofLanQinyu/dsh-tool-scope/main/assets/icon-180.png

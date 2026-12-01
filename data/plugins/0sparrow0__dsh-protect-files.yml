@@ -1,0 +1,6 @@
+url: https://github.com/0sparrow0/dsh-protect-files
+name: 0sparrow0/dsh-protect-files
+category: security
+description:
+  en: 'Group-based protection for production configuration paths: calls that name, resolve to, or write one are denied before they run, while parent directories stay searchable with protected entries removed.'
+  zh: '按分组保护生产配置路径：点名、解析到或写入的调用会在执行前被拒绝；父目录仍可列目录、搜索，受保护条目自动从结果里剔除。'
