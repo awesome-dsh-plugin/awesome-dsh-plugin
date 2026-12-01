@@ -1,0 +1,6 @@
+url: https://github.com/stallenlu/dsh-yt-downloader
+name: stallenlu/dsh-yt-downloader
+category: tools
+description:
+  en: "Sidebar video downloader supporting 1000+ sites via yt-dlp, with resume, persistent download history, and local speech-to-text video notes with key screenshots."
+  zh: "侧边栏视频下载器，基于 yt-dlp 支持 1000+ 站点，提供断点续传、持久化下载历史，以及本地语音转写＋关键截图的视频笔记。"
