@@ -2,6 +2,6 @@ url: https://github.com/fanfan-2011/billion-compact
 name: fanfan-2011/billion-compact
 category: session
 description:
-  en: 'Compacts older conversation history into a model-written summary: automatic triggering at a configurable share of the context window (90% by default), a /compact command, a header button, a settings page that can point summarization at another provider/model, and deletion of individual turns. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 把较早的对话历史压缩成模型写的摘要：按上下文窗口的可配置比例自动触发（默认 90%），提供 /compact 命令、标题栏按钮、可指定摘要所用提供方与模型的设置页，并支持按轮删除消息。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Compacts older conversation history into a model-written summary: automatic triggering at a configurable share of the context window (90% by default), a /compact command, a header button, a settings page that can point summarization at another provider/model, and deletion of individual turns.'
+  zh: 把较早的对话历史压缩成模型写的摘要：按上下文窗口的可配置比例自动触发（默认 90%），提供 /compact 命令、标题栏按钮、可指定摘要所用提供方与模型的设置页，并支持按轮删除消息。
 icon: https://raw.githubusercontent.com/fanfan-2011/billion-compact/main/assets/icon-180.png
