@@ -1,0 +1,6 @@
+url: https://github.com/hutaoze177/dsh-gamelib
+name: hutaoze177/dsh-gamelib
+category: tools
+description:
+  en: Browses a local PC game library in a DSH sidebar panel and gives the agent three tools to search, inspect and open game folders, all reading one CSV index whose rebuild after the first full scan is incremental and takes about a second. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 侧栏里浏览本地 PC 游戏库，并给 agent 三个工具去搜索、查看和打开游戏文件夹；三者读同一份 CSV 索引，首次全量扫描之后的增量重建约一秒。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,7 @@
+url: https://github.com/ikun250501/dsh-plugins-scope
+name: ikun250501/dsh-plugins-scope
+category: market
+description:
+  en: Manage third-party DSH plugins per global, workspace and session scope with tri-state inheritance. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 按全局 / 工作区 / 会话管理第三方 DSH 插件是否生效，支持三级继承。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/ikun250501/dsh-plugins-scope/main/assets/icon-180.png

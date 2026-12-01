@@ -1,0 +1,7 @@
+url: https://github.com/AGQXA/dsh-go-whale-widget-gqxported
+name: AGQXA/dsh-go-whale-widget-gqxported
+category: ui
+icon: https://raw.githubusercontent.com/AGQXA/dsh-go-whale-widget-gqxported/main/assets/DSniang1.png
+description:
+  en: A draggable DeepSeek whale-girl widget for the DSH GO chat page — tap the character for a balance card (balance, today's spend, peak/off-peak countdown), tap the bubble for the original random lines, plus per-turn cost with task-end sound, balance alert and daily budget, editable lines and wording, custom art and audio, four-edge snapping and left mirroring. Adapted from MeteorNOX's DeepSeek-Balance-Whale-Widget with the author's permission.
+  zh: DSH GO 聊天页的 DeepSeek 余额小鲸鱼挂件：可拖动，点角色看余额/今日已用/峰谷倒计时，点气泡换原版台词；另有每轮消耗提示与任务结束音、余额预警与今日预算、台词与提醒文案编辑、自定义角色与音效、四边吸附与贴左镜像。（基于 MeteorNOX 原版适配，经作者同意署名使用）
