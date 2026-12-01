@@ -1,0 +1,6 @@
+url: https://github.com/Leafseaquiet/dsh-lazy-tools
+name: Leafseaquiet/dsh-lazy-tools
+category: tools
+description:
+  en: 'On-demand tool loading: keeps a few hot tool groups resident and hides the rest behind a searchable index, cutting the per-turn tool-definition payload from about 130K to 15K characters.'
+  zh: 按需加载工具：常驻几组高频工具，其余藏进可搜索的索引，每轮工具定义从约 13 万字符降到 1.5 万字符。
