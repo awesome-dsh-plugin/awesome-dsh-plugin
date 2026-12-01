@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/circle/tree/main/hosts/dsh
+name: leecyno1/circle#dsh
+category: workflow
+description:
+  en: Checks local Seven Cycle service and web readiness from the DSH sidebar and opens four research views when the user supplies an authorized service, research inputs, and matching web bundle.
+  zh: 提供七周期研究侧栏和就绪诊断，用户自行准备获授权的本机服务、研究输入及配套网页后，可打开四个研究视图。
+tarball: https://github.com/leecyno1/circle/releases/download/seven-cycle-dsh-v0.1.0-rc.3/newma-seven-cycle-dsh-0.1.0-rc.3.tgz
