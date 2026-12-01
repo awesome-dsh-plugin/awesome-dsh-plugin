@@ -2,5 +2,5 @@ url: https://github.com/Sangjin086/dsh-memory-bridge
 name: Sangjin086/dsh-memory-bridge
 category: memory
 description:
-  en: 'Bridges the main session Markdown long-term memory to the dsh-pet desktop pet: recalls topic-relevant memory sections into the pet context and caches pet Q&A locally; an optional batch distillation (off by default) writes extracted notes to a separate pet-memory.md. Recall and caching stay fully local with no network calls. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 主会话 Markdown 长期记忆与 dsh-pet 桌宠之间的本地桥接：按话题召回相关记忆段落到桌宠上下文，桌宠问答落本地缓存；可选攒批提炼（默认关）把要点写入独立的 pet-memory.md。召回与缓存全程本地、不联网。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Bridges the main session Markdown long-term memory to the dsh-pet desktop pet: recalls topic-relevant memory sections into the pet context and caches pet Q&A locally; an optional batch distillation (off by default) writes extracted notes to a separate pet-memory.md. Recall and caching stay fully local with no network calls.'
+  zh: 主会话 Markdown 长期记忆与 dsh-pet 桌宠之间的本地桥接：按话题召回相关记忆段落到桌宠上下文，桌宠问答落本地缓存；可选攒批提炼（默认关）把要点写入独立的 pet-memory.md。召回与缓存全程本地、不联网。
