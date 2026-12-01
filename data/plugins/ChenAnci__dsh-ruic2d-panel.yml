@@ -1,0 +1,6 @@
+url: https://github.com/ChenAnci/dsh-ruic2d-panel
+name: ChenAnci/dsh-ruic2d-panel
+category: ui
+description:
+  en: Adds a RuiC-2D tab to the right sidebar. RuiC-2D is a local-first 2D avatar editor that serves itself on 127.0.0.1:8796, and the panel is an iframe on it, kept mounted across tab switches. RuiC-2D has to be running on the same machine; the plugin ships none of its code, only the tab and the frame, and offers a retry button when the service is down.
+  zh: 在右侧栏加一个 RuiC-2D 标签页。RuiC-2D 是本机运行的 2D 形象编辑器（127.0.0.1:8796），面板就是它的 iframe，切走标签不卸载。需要本机先跑起 RuiC-2D：插件不含它的代码，只负责标签页与 iframe，服务没起时给提示和重试按钮。
