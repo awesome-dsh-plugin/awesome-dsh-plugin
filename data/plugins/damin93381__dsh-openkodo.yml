@@ -1,0 +1,7 @@
+url: https://github.com/damin93381/dsh-openkodo
+name: damin93381/dsh-openkodo
+category: usage
+description:
+  en: Adds the OpenKodo model route and a fixed sidebar usage block showing the running model's 5-hour window next to the plan's credits, 5-hour and 7-day limits.
+  zh: 接入 OpenKodo 模型路由，并在侧边栏账号行上方常驻显示当前模型的 5 小时用量，以及套餐额度、5 小时和 7 天限额。
+icon: https://raw.githubusercontent.com/damin93381/dsh-openkodo/main/assets/icon-180.png
