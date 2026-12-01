@@ -1,0 +1,7 @@
+url: https://github.com/chrischjh/dsh-astryx
+name: chrischjh/dsh-astryx
+category: dev
+description:
+  en: 'Build UI with Astryx out of the box: ships the Astryx skill (the build → template → component workflow and its prop-naming rules) so the agent can develop as an Astryx expert, checks project readiness before the first page (React 19, core, theme, CLI, agent-docs, skill), and watches releases plus CLI/MCP/skill wiring. Read-only.'
+  zh: '装上就用 Astryx 写前端：内置 Astryx 技能（build → template → component 工作流与属性命名约定），让 agent 以 Astryx 专家的方式开发；开工前体检项目就绪度（React 19、core、主题、CLI、AGENTS 指南块、技能），并守望新版本与 CLI/MCP/技能接线。只读。'
+icon: https://raw.githubusercontent.com/chrischjh/dsh-astryx/main/assets/icon-180.png
