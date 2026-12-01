@@ -1,0 +1,6 @@
+url: https://github.com/Bingo-Li/dsh-win-notify
+name: Bingo-Li/dsh-win-notify
+category: notify
+description:
+  en: 'Windows Toast notifications when a DSH task completes or needs approval, with a tree-shaped settings UI and zero external dependencies.'
+  zh: 'DSH 任务完成或需要审批时弹出 Windows Toast 通知，带树形设置界面，零外部依赖。'
