@@ -1,0 +1,6 @@
+url: https://github.com/Fjdksl666/dsh-session-folders
+name: Fjdksl666/dsh-session-folders
+category: session
+description:
+  en: 'Collects unused sessions into collapsible folders at the bottom of the sidebar; sessions inside keep the native row time, status dot and hover actions.'
+  zh: '把不常用的会话收进侧栏底部的可折叠文件夹；夹子里的会话行沿用原生行的时间、状态点与悬停按钮。'
