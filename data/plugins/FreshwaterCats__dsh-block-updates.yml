@@ -1,0 +1,7 @@
+url: https://github.com/FreshwaterCats/dsh-block-updates
+name: FreshwaterCats/dsh-block-updates
+category: tools
+description:
+  en: Blocks DeepSeek Harness desktop auto-updates reversibly from a Settings page and hides the new-version badge, preventing updates from wiping plugin patches and breaking the app. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在设置页可逆地屏蔽 DeepSeek Harness 桌面端自动更新，并隐藏左下角「新版本」提示，避免更新冲掉插件补丁导致插件或客户端失效。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/FreshwaterCats/dsh-block-updates/releases/download/v1.0.0/dsh-block-updates-1.0.0.tgz

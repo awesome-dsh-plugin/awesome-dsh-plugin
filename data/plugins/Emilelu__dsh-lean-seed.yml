@@ -1,0 +1,7 @@
+url: https://github.com/Emilelu/dsh-lean-seed
+name: Emilelu/dsh-lean-seed
+category: session
+tarball: https://github.com/Emilelu/dsh-lean-seed/releases/download/v0.3.3/dsh-lean-seed-0.3.3.tgz
+description:
+  en: "Trims old turns' stream deltas when a session is restored into memory, roughly halving Host heap use for long multi-session work while leaving the on-disk log untouched."
+  zh: "恢复会话时裁掉旧轮次的流增量，多长会话并行时常驻内存约减半，磁盘日志不做任何修改。"

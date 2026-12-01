@@ -1,0 +1,6 @@
+url: https://github.com/ZYL-star-source/dsh-grill-deck
+name: ZYL-star-source/dsh-grill-deck
+category: ui
+description:
+  en: It bundles the `grilling`, `grill-me` and `grill-with-docs` skills behind a selector built on DSH's native option cards. You stop typing answers one by one; you click them. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 内置grilling、grill-me、grill-with-docs等skill，基于DSH原生选项卡的选择器。让你不再需要一个一个答案输入内容；享受点点点的快感。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
