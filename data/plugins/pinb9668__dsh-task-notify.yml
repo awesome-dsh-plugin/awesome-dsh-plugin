@@ -1,0 +1,7 @@
+url: https://github.com/pinb9668/dsh-task-notify
+name: pinb9668/dsh-task-notify
+category: notify
+icon: https://raw.githubusercontent.com/pinb9668/dsh-task-notify/main/icons/task-notify-128.png
+description:
+  en: 'Pushes a summary of every finished DSH turn — what was asked, tool calls, elapsed time and token usage — to a Feishu, DingTalk, WeCom, Telegram, Slack, Discord, QQ, email or WeChat relay group bot, and optionally flashes the whole DSH window with a chime. Skills used are read from the skill call each turn declares; settings are stored outside the plugin so they survive upgrades.'
+  zh: '在每个 DSH 回合结束后，把这一轮做了什么、调用了哪些工具、耗时与 token 消耗推送到飞书、钉钉、企业微信、Telegram、Slack、Discord、QQ、邮件或微信中继群机器人，也可以只让整个 DSH 界面闪动并响一声。技能取自 skill 调用自己声明的名称；配置存放在插件目录之外，升级重装不会丢。'
