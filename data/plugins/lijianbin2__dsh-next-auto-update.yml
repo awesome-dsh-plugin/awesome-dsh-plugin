@@ -1,7 +1,6 @@
 url: https://github.com/lijianbin2/dsh-next-auto-update
 name: lijianbin2/dsh-next-auto-update
 category: dev
-tarball: https://github.com/lijianbin2/dsh-next-auto-update/releases/download/v1.4.2/dsh-next-auto-update-1.4.2.tgz
 icon: https://raw.githubusercontent.com/lijianbin2/dsh-next-auto-update/main/assets/icon-180.png
 description:
   en: "Left-sidebar page for DSH NEXT that keeps a profile current on launch: every registry-installed plugin is updated to its newest compatible version through the profile plugin manager, and DSH NEXT itself is updated through the desktop shell's own updater — the shell checks and downloads the released installer, and on Windows the plugin host half installs it after briefly taking the chrome-bridge native-messaging host out of service, because that host keeps the install folder locked and otherwise fails the install with system error 5; the app is then relaunched. Launch runs happen at most every six hours; four switches cover the two halves, automatic installation and pre-release plugin versions. A version that is already running is never reinstalled, and a failed install is not retried automatically. Bundles the installation ships itself, and packages installed from a local path or a Git commit, are left alone. The automatic app install is Windows-only; plugin updates and the check/download steps work elsewhere."
