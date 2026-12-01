@@ -1,0 +1,6 @@
+url: https://github.com/nishuoyang/dsh-workbench-ecs
+name: nishuoyang/dsh-workbench-ecs
+category: remote
+description:
+  en: 'Drives Alibaba Cloud ECS through the local Workbench CLI: 11 agent tools for cross-region instance search, remote exec with zero-escaping scripts, byte-cursor log reading, file and directory upload with sha256 verification, read-only diagnostics, guarded multi-step deploys, runbook checks and release snapshots, plus a settings panel. Instances need no public IP; destructive commands are rejected unless explicitly approved.'
+  zh: '通过本机 Workbench CLI 控制阿里云 ECS 实例：11 个 Agent 工具覆盖跨地域检索、零转义脚本执行、按字节游标读日志、带 sha256 校验的文件与目录上传、只读体检、受控多步发布、跑书校验与发布快照，并附设置面板。实例无需公网 IP；破坏性命令未获审批一律拒绝。'
