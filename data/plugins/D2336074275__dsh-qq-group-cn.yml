@@ -2,5 +2,5 @@ url: https://github.com/D2336074275/dsh-qq-group-cn
 name: D2336074275/dsh-qq-group-cn
 category: identity
 description:
-  en: 'Fork of SenuMirai/dsh-qq-group 1.27.0 that adds a save-target picker (save settings to this machine, a peer NAS, or both in one click) and a follow-main-account button; it installs under the same dsh-qq-group plugin id, so it cannot be enabled alongside upstream.'
-  zh: 'SenuMirai/dsh-qq-group 1.27.0 的修改版：设置页新增「保存目标」（本机 / NAS / 两者同时保存）和「跟随主账号」按钮；插件标识与上游相同，不能与上游同时启用。'
+  en: Fork of SenuMirai/dsh-qq-group 1.27.0 that adds a save-target picker (save settings to this machine, a peer NAS, or both in one click) and a follow-main-account button; it installs under the same dsh-qq-group plugin id, so it cannot be enabled alongside upstream. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: SenuMirai/dsh-qq-group 1.27.0 的修改版：设置页新增「保存目标」（本机 / NAS / 两者同时保存）和「跟随主账号」按钮；插件标识与上游相同，不能与上游同时启用。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

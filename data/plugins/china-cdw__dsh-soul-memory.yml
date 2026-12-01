@@ -2,5 +2,5 @@ url: https://github.com/china-cdw/dsh-soul-memory
 name: china-cdw/dsh-soul-memory
 category: memory
 description:
-  en: 'Persistent memory for DSH: core memory, archived notes, a knowledge graph, coding rules, and lessons that carry across sessions.'
-  zh: '给 DSH 的跨会话持久记忆：核心记忆、归档笔记、知识图谱、编码规范与踩坑教训。'
+  en: 'Persistent memory for DSH: core memory, archived notes, a knowledge graph, coding rules, and lessons that carry across sessions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DSH 的跨会话持久记忆：核心记忆、归档笔记、知识图谱、编码规范与踩坑教训。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
