@@ -5,4 +5,4 @@ description:
   en: 'Engineering autonomy control plane for DeepSeek Harness with /berry and /ultracode commands, T0-T3 tiers, a 5-state SQLite FSM, pre-write R1-R4 guardrails, diff-guard and native analyzers, 3 on-demand tools (berry_plan, berry_step, berry_recall), 4 bundled skills, and a single-line Web input dock.'
   zh: 'DeepSeek Harness 工程自治控制面插件：提供 /berry 与 /ultracode 命令、T0-T3 四档渐进模式、5 态仓外 SQLite 状态机、R1-R4 写前红线防火墙、Diff-Guard 与原生分析器、3 个按需工具（berry_plan/berry_step/berry_recall）、4 个内置技能及单行 Web 输入栏胶囊。'
 icon: https://raw.githubusercontent.com/miuiadmin/dsh-berrycode/main/assets/icon-180.png
-tarball: https://github.com/miuiadmin/dsh-berrycode/releases/download/v0.1.12/dsh-berrycode-0.1.12.tgz
+tarball: https://github.com/miuiadmin/dsh-berrycode/releases/download/v0.1.13/dsh-berrycode-0.1.13.tgz
