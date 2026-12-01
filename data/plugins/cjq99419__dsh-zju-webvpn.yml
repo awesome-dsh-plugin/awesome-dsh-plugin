@@ -1,0 +1,7 @@
+url: https://github.com/cjq99419/dsh-zju-webvpn
+name: cjq99419/dsh-zju-webvpn
+category: model
+icon: https://raw.githubusercontent.com/cjq99419/dsh-zju-webvpn/main/icon.png
+description:
+  en: 'Signs in to ZJU WebVPN and brings campus-only OpenAI-compatible models into DSH.'
+  zh: '登录 ZJU WebVPN，把只在校园内网可达的 OpenAI 兼容模型接进 DSH。'
