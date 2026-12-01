@@ -1,0 +1,6 @@
+url: https://github.com/lovams/dsh-companion-qqbot
+name: lovams/dsh-companion-qqbot
+category: identity
+description:
+  en: 'Companion-mode agent preset for DeepSeek Harness: up to five editable persona cards, five affection levels with relationship rupture and two-step repair, a daily mood, long-term memory, an automatic review 20 minutes after a conversation starts, optional TTS voice generation, and, when the official QQ Bot plugin is installed, QQ message and voice-file delivery. Single-user only, with no multi-user isolation.'
+  zh: '给 DeepSeek Harness 的「伴侣模式」agent 预设：最多五张可编辑人设卡、五档好感与关系破裂/两步回暖、每日情绪、长期记忆、对话开始 20 分钟后自动复盘、可选语音合成；装了官方 QQ Bot 插件时，消息与语音文件经它收发。目前仅供个人使用，未做多用户隔离。'
