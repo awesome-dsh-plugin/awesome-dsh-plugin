@@ -2,7 +2,7 @@ url: https://github.com/Agelei19/dsh-ai-daily
 name: Agelei19/dsh-ai-daily
 category: ui
 icon: https://raw.githubusercontent.com/Agelei19/dsh-ai-daily/main/docs/icon-180.png
-tarball: https://github.com/Agelei19/dsh-ai-daily/releases/download/v1.2.0/dsh-ai-daily-1.2.0.tgz
+tarball: https://github.com/Agelei19/dsh-ai-daily/releases/download/v1.2.1/dsh-ai-daily-1.2.1.tgz
 description:
   en: 'AI 日报 in the DSH sidebar: a dated news-briefing reader inside the app, with full-text search, an unread-only filter and saved reading progress. An 8-topic focus radar lets you boost or mute subjects, and "For you" re-ranks today from the session titles, prompts and web search terms of your last 14 days, read locally and never uploaded. Ships with six days of neutral bundled sample briefings, so the panel has content before any scan.'
   zh: '把 AI 日报搬进 DSH 侧边栏：按日期浏览正文，支持搜索、只看未读和阅读进度保存。关注雷达覆盖 8 个主题，可置顶或忽略；「为你优先」会结合近 14 天的会话与网络搜索调整当日排序。内置六天通用的示例简报，尚未扫描时面板也有内容。'
