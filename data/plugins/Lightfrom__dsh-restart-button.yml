@@ -1,0 +1,8 @@
+url: https://github.com/Lightfrom/dsh-restart-button
+name: Lightfrom/dsh-restart-button
+category: ui
+description:
+  en: 'Adds a one-click Restart action to the DeepSeek Harness sidebar: it quits the app, relaunches it, and refreshes the page once the new instance answers.'
+  zh: '在 DeepSeek Harness 侧边栏加入一键重启按钮：退出并重新启动应用，新实例就绪后自动刷新页面。'
+icon: https://raw.githubusercontent.com/Lightfrom/dsh-restart-button/main/assets/icon-180.png
+tarball: https://github.com/Lightfrom/dsh-restart-button/releases/latest/download/dsh-restart-button.tgz
