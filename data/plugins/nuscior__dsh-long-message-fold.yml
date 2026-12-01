@@ -1,0 +1,6 @@
+url: https://github.com/nuscior/dsh-long-message-fold
+name: nuscior/dsh-long-message-fold
+category: ui
+description:
+  en: Folds long user messages in chat to a fixed height and adds a small chevron in the bubble's bottom-right corner to expand or collapse them. Display only, the model still receives the full text.
+  zh: 把对话里过长的用户消息折叠成固定高度，气泡右下角的小箭头可展开/收起。只改显示，模型收到的仍是完整原文。
