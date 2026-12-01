@@ -2,6 +2,7 @@ url: https://github.com/lijianbin2/dsh-keynav
 name: lijianbin2/dsh-keynav
 category: ui
 description:
-  en: 'Keyboard navigation inside the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area (the Conversation first), Alt+Up/Down steps through the sessions of the current workspace, and Ctrl+J returns the caret to the message input. All five bindings are editable in Settings → General → Keyboard shortcuts; the plugin runs no Host service and makes no network requests.'
-  zh: 'DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换（会话排第一），Alt+↑/↓ 在当前工作区的会话间切换，Ctrl+J 把光标送回消息输入框。五条键位都能在「设置 → 通用 → 快捷键」里改；插件不占用 Host 服务，也不联网。'
+  en: 'Keyboard navigation for the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area, Alt+Up/Down steps through the current workspace鈥檚 sessions, Ctrl+J returns to the message input, Up/Down in an empty composer recalls sent-message text, and Ctrl+M opens the official model selector. On Windows the Host half also registers a system-wide Ctrl+Alt+D that shows or hides the DSH window; the hotkey is configurable and the helper process exits with the Host.'
+  zh: 'DSH 缃戦〉绔殑閿洏瀵艰埅锛欳trl+鈫?鈫?鍒囨崲宸︿晶鏍忔彃浠跺尯锛孉lt+鈫?鈫?鍦ㄥ綋鍓嶅伐浣滃尯鐨勪細璇濋棿鍒囨崲锛孋trl+J 鍥炲埌杈撳叆妗嗭紝绌鸿緭鍏ユ 鈫?鈫?鍙洖宸插彂閫佹秷鎭枃瀛楋紝Ctrl+M 鎵撳紑瀹樻柟妯″瀷閫夋嫨鍣ㄣ€俉indows 涓?Host 鍗婅竟杩樹細娉ㄥ唽绯荤粺绾?Ctrl+Alt+D 鏄剧ず鎴栭殣钘?DSH 绐楀彛锛涚儹閿彲閰嶇疆锛岃緟鍔╄繘绋嬮殢 Host 閫€鍑恒€?
 icon: https://raw.githubusercontent.com/lijianbin2/dsh-keynav/main/assets/icon-180.png
+tarball: https://github.com/lijianbin2/dsh-keynav/releases/download/v1.1.0/dsh-keynav-1.1.0.tgz
