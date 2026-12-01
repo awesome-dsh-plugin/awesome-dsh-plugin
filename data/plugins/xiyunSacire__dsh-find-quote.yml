@@ -1,5 +1,6 @@
 url: https://github.com/xiyunSacire/dsh-find-quote
 name: xiyunSacire/dsh-find-quote
+icon: https://raw.githubusercontent.com/xiyunSacire/dsh-find-quote/main/assets/icon-180.png
 category: ui
 description:
   en: Ctrl+F find bar for the desktop Electron shell, plus a body-only right-click menu with Find and Quote.
