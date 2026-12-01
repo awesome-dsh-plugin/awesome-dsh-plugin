@@ -1,0 +1,6 @@
+url: https://github.com/double-coding-lab/dsh-connectors
+name: double-coding-lab/dsh-connectors
+category: tools
+description:
+  en: 'Connector panel with a built-in catalog of 27 MCP servers and 6 CLI connectors (DingTalk, Feishu, Tencent Meeting, WeCom, Hugging Face, Agent Mail): browse and install, finish OAuth in the system browser, paste mcpServers JSON, bridge SSE-only servers over stdio, and keep credentials on the host.'
+  zh: '连接器面板：内置 27 个 MCP 服务器与 6 个 CLI 连接器（钉钉、飞书、腾讯会议、企业微信、Hugging Face、Agent Mail），可浏览安装、在系统浏览器完成 OAuth、粘贴 mcpServers JSON、用 stdio 桥接入仅支持 SSE 的服务，凭据只保存在本机宿主。'

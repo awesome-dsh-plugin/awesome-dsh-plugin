@@ -1,0 +1,6 @@
+url: https://github.com/double-coding-lab/dsh-session-import
+name: double-coding-lab/dsh-session-import
+category: session
+description:
+  en: 'Import Qoder, Claude Code, Codex and WorkBuddy sessions into DSH as resumable sessions: read-only source scan, fingerprint-based deduplication on re-import, import from the last compaction point, local file links and images carried over, and a read-back check after writing.'
+  zh: '把 Qoder、Claude Code、Codex、WorkBuddy 的会话导入为可续聊的 DSH 会话：只读扫描源目录，按源文件指纹去重，从最后一次压缩点之后开始导入，本地文件链接与图片一并迁移，写完回读校验。'
