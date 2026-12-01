@@ -1,0 +1,17 @@
+url: https://github.com/nuscior/dsh-token-lock
+name: nuscior/dsh-token-lock
+category: usage
+description:
+  en: Keeps a cash reserve for chat, so task sessions pause automatically once the account balance drops below it while chat keeps working.
+  zh: 缁欒亰澶╅鐣欎竴绗斾綑棰濓紝璐︽埛浣欓鎺夊埌棰勭暀绾夸互涓嬫椂浠诲姟鑷姩鏆傚仠锛岃亰澶╃户缁彲鐢ㄣ€?'@
+    body = @'
+Adds **dsh-token-lock** 鈥?a budget guard for DeepSeek Harness.
+
+- Keeps a cash reserve for chat. Subagent sessions, scheduled runs and any configured agent presets count as tasks; every other session is chat and is never blocked.
+- Before a task's model step it reads the account balance, and once the balance reaches the reserve line it writes a notice, ends that turn and pauses the goal. Balance unknown or stale means fail open, never a stuck run.
+- Balance comes from the DeepSeek balance endpoint via the host `DEEPSEEK_API_KEY` credential, with the `dsh-whale-widget` cache as a fallback.
+- Small host half plus a client chip in the composer dock; no dependencies, no build step.
+
+Repo: https://github.com/nuscior/dsh-token-lock
+`package.json` declares `dsh.bundle` (patch: `./cordis.patch.yml`) plus `dsh.client`.
+Verified on DSH `0.2.2-rc.5`; `engines.dsh` is `>=0.2.2-rc.1`.
