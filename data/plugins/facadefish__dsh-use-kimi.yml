@@ -1,0 +1,8 @@
+url: https://github.com/facadefish/dsh-use-kimi
+name: facadefish/dsh-use-kimi
+category: tools
+description:
+  en: 'Sidebar workbench for the local Kimi Code (KAP) service: stream any session turn by turn, approve or reject tool calls from the panel, send, steer and cancel runs, and read 5-hour and weekly quota. Also registers six kimi_* tools so the agent can hand work to Kimi and collect the answer.'
+  zh: '把本机 Kimi Code（KAP）接进侧栏：逐条看任意会话的实时回合流、在面板里批准或拒绝工具调用、发送/纠偏/取消，并显示 5 小时与 7 天额度。另注册六个 kimi_* 工具，让 agent 能把活派给 Kimi 并收回结果。'
+icon: https://raw.githubusercontent.com/facadefish/dsh-use-kimi/main/assets/icon-180.png
+tarball: https://github.com/facadefish/dsh-use-kimi/releases/download/v0.2.2/dsh-use-kimi-0.2.2.tgz
