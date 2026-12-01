@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/fund-analysis/tree/main/hosts/dsh
+name: leecyno1/fund-analysis#dsh
+category: workflow
+description:
+  en: Checks the connection to a separately installed local fund research service and opens its fund browser, peer shortlist, and comparison pages from the DSH sidebar.
+  zh: 从 DSH 侧栏检查本机基金研究服务的连接，打开找基金、同类候选和基金比较页面，需另行运行基金服务。
+tarball: https://github.com/leecyno1/fund-analysis/releases/download/fund-dsh-v0.1.0-rc.1/newma-fund-research-dsh-0.1.0-rc.1.tgz
