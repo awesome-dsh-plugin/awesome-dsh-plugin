@@ -1,0 +1,6 @@
+url: https://github.com/meltartica/dsh-mistral-vibe
+name: meltartica/dsh-mistral-vibe
+category: model
+description:
+  en: "Mistral Vibe in DeepSeek Harness: the live Vibe model catalogue, per-model thinking levels mapped to reasoning_effort, and a composer meter for the account's monthly allowance."
+  zh: "在 DeepSeek Harness 里接入 Mistral Vibe：实时模型目录、按模型映射到 reasoning_effort 的思考档位，以及显示账户月度额度余量的 composer 胶囊。"
