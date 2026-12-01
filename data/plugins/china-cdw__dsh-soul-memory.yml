@@ -1,0 +1,6 @@
+url: https://github.com/china-cdw/dsh-soul-memory
+name: china-cdw/dsh-soul-memory
+category: memory
+description:
+  en: 'Persistent memory for DSH: core memory, archived notes, a knowledge graph, coding rules, and lessons that carry across sessions.'
+  zh: '给 DSH 的跨会话持久记忆：核心记忆、归档笔记、知识图谱、编码规范与踩坑教训。'
