@@ -1,0 +1,6 @@
+url: https://github.com/skyskyskyl/dsh-question-shield
+name: skyskyskyl/dsh-question-shield
+category: security
+description:
+  en: Keeps exploratory questions read-only and blocks unsolicited file creation without busting Prompt Cache.
+  zh: 让探讨型提问保持只读并拦截未经授权的新建文件，同时不破坏 Prompt Cache。
