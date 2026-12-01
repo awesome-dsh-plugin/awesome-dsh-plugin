@@ -2,6 +2,6 @@ url: https://github.com/zlk555/abies-tmjx
 name: zlk555/abies-tmjx
 category: tools
 description:
-  en: 'DSH question-analysis mode: reads a question sheet (Word, text, or pasted questions), solves every question, and writes a matching Word document with an answer table, per-question explanations, knowledge points, and common mistakes.'
-  zh: 'DSH 题目解析模式：读取一份题目（Word、文本或对话中粘贴），逐题求解，并生成配套 Word 文档，含答案速查表、逐题解析、知识点与易错点。'
+  en: 'DSH question-analysis mode: reads a question sheet (Word, text, pasted questions or scanned images, including equations and figures), solves every question, and writes a matching Word workbook with an answer table, per-question explanations, knowledge points and common mistakes. It also exports a blank question sheet without answers, writes a deep-dive document for any single question, renders formulas as native Word equations, and draws simple figures for a question. Optional OCR fallback for blurry scans.'
+  zh: 'DSH 题目解析模式：读取题目（Word、文本、对话粘贴或扫描图片，支持公式与图片），逐题求解并生成配套 Word 解析册（答案速查表、逐题解析、知识点与易错点）；还能导出不带答案的原题卷、为某一题写单题详解；公式排成 Word 原生公式，并可绘制简单配图；扫描件太糊时可接 OCR 兜底。'
 tarball: https://github.com/zlk555/abies-tmjx/releases/latest/download/dsh-tmjx.tgz
