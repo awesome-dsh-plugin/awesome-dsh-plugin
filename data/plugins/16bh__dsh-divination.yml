@@ -4,3 +4,4 @@ category: fun
 description:
   en: "Draw a divination lot from a shaking tube before you ship — five directions, five grades, one draw a day; asking about a release and drawing the worst lot warns you not to ship today."
   zh: "发布前先摇一签：全屏签筒舞台、五个方向、五级签文，一天只抽一支；问发布抽到下下签，会提示「今日不宜上线」。"
+tarball: https://github.com/16bh/dsh-divination/releases/latest/download/dsh-divination.tgz
