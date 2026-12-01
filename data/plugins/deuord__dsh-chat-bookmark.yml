@@ -1,0 +1,6 @@
+url: https://github.com/deuord/dsh-chat-bookmark
+name: deuord/dsh-chat-bookmark
+category: ui
+description:
+  en: Bookmark several of your own messages inside one DeepSeek Harness session and jump back to any of them from a compact list in the session header, paging older history in when needed.
+  zh: 在同一个会话里给你自己发的消息加书签，从会话顶部的紧凑列表一键跳回任意一条，旧消息会自动翻页加载。
