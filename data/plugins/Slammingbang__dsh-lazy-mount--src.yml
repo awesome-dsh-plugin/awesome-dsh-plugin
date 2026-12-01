@@ -2,5 +2,5 @@ url: https://github.com/Slammingbang/dsh-lazy-mount/tree/main/src
 name: Slammingbang/dsh-lazy-mount#src
 category: dev
 description:
-  en: Defers chosen heavy plugins so they activate about five seconds after startup instead of blocking it, with a settings panel that shows each plugin's real wake-up cost and a whitelist for plugins that must never be deferred. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 把选中的重型插件推迟到启动约五秒后再加载，避免它们拖住启动；设置面板逐包显示真实唤醒耗时，并可维护「不能懒加载」的白名单。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Defers chosen heavy plugins so they activate about five seconds after startup instead of blocking it, with a settings panel that shows each plugin's real wake-up cost and a whitelist for plugins that must never be deferred.
+  zh: 把选中的重型插件推迟到启动约五秒后再加载，避免它们拖住启动；设置面板逐包显示真实唤醒耗时，并可维护「不能懒加载」的白名单。
