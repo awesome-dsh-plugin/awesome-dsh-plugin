@@ -1,0 +1,7 @@
+url: https://github.com/Jjp-520/dsh-temp-branch
+name: Jjp-520/dsh-temp-branch
+category: session
+description:
+  en: Opens a throwaway branch of the current conversation in the right sidebar. It is never listed in the session list, is deleted when closed, and can bring its answer or a summary back into the main chat.
+  zh: 在当前会话的右侧栏开一个用后可丢的旁支：不进会话列表、关闭即删除，还能把回答或总结带回主对话。
+icon: https://raw.githubusercontent.com/Jjp-520/dsh-temp-branch/main/assets/icon-180.png
