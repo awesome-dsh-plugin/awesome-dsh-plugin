@@ -1,0 +1,6 @@
+url: https://github.com/16bh/dsh-session-workspaces
+name: 16bh/dsh-session-workspaces
+category: session
+description:
+  en: "Session workspace panel: a header chip opens a right-sidebar tab listing every repository the session touched, with each checkout's branch, path, remote address, merge requests and a single create-MR link; a master/main checkout is dropped when the same repository also has a dev checkout or the session moved on to another checkout of it."
+  zh: 会话工作区面板：会话标题栏的 chip 打开右侧栏标签页，列出该会话碰过的每个仓库与检出，显示分支、路径、远端地址、MR 与唯一的建 MR 入口；同一仓库已有 dev 检出、或会话已迁到同仓库另一个检出时，不再重复展示 master/main 检出。
