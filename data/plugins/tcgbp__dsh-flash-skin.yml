@@ -1,0 +1,6 @@
+url: https://github.com/tcgbp/dsh-flash-skin
+name: tcgbp/dsh-flash-skin
+category: theme
+description:
+  en: 'An installable client bundle that skins the DSH conversation UI: a fixed background layer shows character portraits that advance with a level slider, the shell flips between the native light theme and the dark theme at the highest levels, and per-group settings plus layout overrides (a left-aligned content column with a 50px timeline gutter) are applied. It runs standalone without the dsh-flash plugin.'
+  zh: '一套可安装的客户端皮肤 bundle，用于美化 DSH 对话界面：固定背景层显示随等级滑竿推进的角色立绘，外壳在最高等级时由原生浅色主题切换为深色主题，并应用分组配置与布局覆盖（内容列左对齐并带 50px 时间线槽）。可独立运行，无需 dsh-flash 插件。'
