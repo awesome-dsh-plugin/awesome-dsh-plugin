@@ -1,0 +1,7 @@
+url: https://github.com/elderbrotherofLanQinyu/dsh-tool-steward
+name: elderbrotherofLanQinyu/dsh-tool-steward
+category: tools
+description:
+  en: Plugin Steward for DeepSeek Harness. A per-workspace gate on tool visibility. In the workspaces you choose, the tools you name are removed from that session's tool table, so the model can neither see nor call them. Subtract-only, it never grants.
+  zh: 插件管家。按工作区决定插件工具对一个会话可见不可见：你指定要关的工作区里，被点名的工具会从会话的工具表里消失，模型看不见、也调不到。只做减法，从不加权限。
+icon: https://raw.githubusercontent.com/elderbrotherofLanQinyu/dsh-tool-steward/main/assets/icon-180.png
