@@ -1,6 +1,6 @@
 url: https://github.com/chenkezhen480/dsh-world
 name: chenkezhen480/dsh-world
-category: memory
+category: agi
 description:
-  en: 'A world that remembers and lives on for a DSH companion character: cross-session memory with diary and recollection tools, an independent room with self-scheduled routines and proactive notifications, one shared memory behind the WeChat and QQ channels, replayable browser and desktop procedures, and a console for persona, schedule and quota. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 给 DSH 里的陪伴角色一个会记得、会生活的世界：跨会话记忆（日记、回忆查找等工具）、独立房间与自主作息和主动通知、微信与 QQ 渠道共用同一份记忆、可保存回放的浏览器与桌面操作，以及管理人设、作息、额度的世界控制台。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Companion-oriented personal agent for DSH: self-waking life line, memory architecture, companion compaction strategy, persona cards, 3D cottage, WeChat and QQ channels, reusable UI procedures with fallback, and multi-world instances, with evaluation reports in docs/test/. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测数据。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'
