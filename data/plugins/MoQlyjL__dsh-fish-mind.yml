@@ -1,0 +1,6 @@
+url: https://github.com/MoQlyjL/dsh-fish-mind
+name: MoQlyjL/dsh-fish-mind
+category: memory
+description:
+  en: 'A memory star-map for the dsh-fish-soul persona plugin: a sidebar panel renders her long-term memory as an interactive graph, and when a session hits the context limit it writes a short hand-over memory back through her own API so the next session still picks up the thread.'
+  zh: '给 dsh-fish-soul（鱼）做的记忆星图：左侧栏把她的长期记忆画成可交互的星图，并在上下文超限时把这段对话写回她的记忆接口，换会话也接得上。'
