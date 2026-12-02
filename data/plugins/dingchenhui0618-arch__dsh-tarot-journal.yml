@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-tarot-journal
+name: dingchenhui0618-arch/dsh-tarot-journal
+category: fun
+description:
+  en: 'A local-first tarot journal for DeepSeek Harness: every draw records the question, the spread, the cards, the one concrete step you decided to take, and a review date. Due readings move to a review queue, the actual outcome is recorded, and the whole journal exports as Markdown. 78 RWS card titles, three spreads, a reproducible seed, a visible agent tool, zero runtime dependencies, and no network calls.'
+  zh: '给 DeepSeek Harness 的塔罗复盘账本：每抽一局，自动记下问题、牌阵、牌面、你当时决定要做的那一步和复查日期；到期后进入「该复查」队列，记录实际结果，并可导出 Markdown 复盘。78 张 RWS 牌名、三种牌阵、可重放的 seed、对 agent 开放的工具、零运行依赖、全程不联网。'
