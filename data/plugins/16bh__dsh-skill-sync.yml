@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-skill-sync
+name: 16bh/dsh-skill-sync
+category: skill
+description:
+  en: 'One real directory per skill, distributed to Codex, Claude Code and DSH as symlinks - a session-header entry and a right-sidebar panel list every difference with a per-item fix button, while writes stay in the terminal behind a one-shot token.'
+  zh: '把 skill 收成一份实体、用软链分发到 Codex、Claude Code 与 DSH：会话头入口与右侧栏按「问题→处理方式」逐条列出差异并自带修复按钮，写操作留在终端里、凭一次性令牌执行。'
+tarball: https://github.com/16bh/dsh-skill-sync/releases/latest/download/dsh-skill-sync.tgz
