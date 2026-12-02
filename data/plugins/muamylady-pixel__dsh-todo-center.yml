@@ -2,5 +2,5 @@ url: https://github.com/muamylady-pixel/dsh-todo-center
 name: muamylady-pixel/dsh-todo-center
 category: ui
 description:
-  en: "DSH sidebar to-do panel: collect discovered issues and long-term goals in one list, pick a solution direction, attach an acceptance checklist, and dispatch each item to a persistent executor session."
-  zh: "DSH 侧边栏「待处理」清单：把巡检发现的问题和长期目标收在一处，可为每条选解决方向、附交接清单（必读文件/验收命令/完成判据），一键投给常驻执行器接着干。"
+  en: 'DSH sidebar to-do panel: collect discovered issues and long-term goals in one list, pick a solution direction, attach an acceptance checklist, and dispatch each item to a persistent executor session. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 侧边栏「待处理」清单：把巡检发现的问题和长期目标收在一处，可为每条选解决方向、附交接清单（必读文件/验收命令/完成判据），一键投给常驻执行器接着干。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -2,5 +2,5 @@ url: https://github.com/dingchenhui0618-arch/dsh-poster-grid
 name: dingchenhui0618-arch/dsh-poster-grid
 category: ui
 description:
-  en: 'Poster grid composer for DeepSeek Harness: turn 3-9 finished images into a numbered, margin-aligned 3-column grid or single-column strip, choose cover or contain, and export 1080/1440/2048 PNGs as single files or one browser-built ZIP. The host receives image dimensions and layout options only; pixels stay in Canvas, the panel is local-only and the runtime has zero dependencies.'
-  zh: '给 DeepSeek Harness 的多图拼版器：把 3–9 张成品图排成带统一边距、格间距与序号的九宫格或单列长图，支持裁边/留白、两种序号样式，一次导出 1080/1440/2048 三档 PNG 或一个浏览器内生成的 ZIP。host 只接收图片宽高与排版参数，像素只在 Canvas 里；面板本地合成，运行时零依赖。'
+  en: 'Poster grid composer for DeepSeek Harness: turn 3-9 finished images into a numbered, margin-aligned 3-column grid or single-column strip, choose cover or contain, and export 1080/1440/2048 PNGs as single files or one browser-built ZIP. The host receives image dimensions and layout options only; pixels stay in Canvas, the panel is local-only and the runtime has zero dependencies. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 的多图拼版器：把 3–9 张成品图排成带统一边距、格间距与序号的九宫格或单列长图，支持裁边/留白、两种序号样式，一次导出 1080/1440/2048 三档 PNG 或一个浏览器内生成的 ZIP。host 只接收图片宽高与排版参数，像素只在 Canvas 里；面板本地合成，运行时零依赖。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

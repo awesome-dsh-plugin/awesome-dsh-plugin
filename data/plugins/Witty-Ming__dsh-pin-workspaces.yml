@@ -2,6 +2,6 @@ url: https://github.com/Witty-Ming/dsh-pin-workspaces
 name: Witty-Ming/dsh-pin-workspaces
 category: ui
 description:
-  en: 'Adds an inline pin button to every sidebar workspace row: pinned workspaces stay at the top in pin order, the rest move up by recent activity, pins persist across restarts, and the settings page shows live pin state.'
-  zh: '在侧栏每个工作区行里加一枚悬停可见的图钉按钮：置顶项按置顶顺序固定在最前，其余按最近交流自动上移，重启后恢复，设置页可查看实时状态并逐条取消置顶。'
+  en: 'Adds an inline pin button to every sidebar workspace row: pinned workspaces stay at the top in pin order, the rest move up by recent activity, pins persist across restarts, and the settings page shows live pin state. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在侧栏每个工作区行里加一枚悬停可见的图钉按钮：置顶项按置顶顺序固定在最前，其余按最近交流自动上移，重启后恢复，设置页可查看实时状态并逐条取消置顶。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/Witty-Ming/dsh-pin-workspaces/main/icon.png

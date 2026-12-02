@@ -2,6 +2,6 @@ url: https://github.com/AleixRocal/dsh-subagent-routing
 name: AleixRocal/dsh-subagent-routing
 category: model
 description:
-  en: One routing table, shared by a skill, a slash command, a tool and a settings page, that gives the model tier, provider/model and reasoning effort for each subagent task kind or role; the tool returns the route with permission reported as unknown, and the page reads the subagent gate and can write it when its gate editor is on.
-  zh: 一张路由表由 skill、斜杠命令、工具和设置页共用，为每种任务类型或角色给出模型层级、provider/model 与推理力度；工具返回该路由并把授权标为 unknown，设置页读取子代理门控，并在开启门控编辑时可写入。
+  en: One routing table, shared by a skill, a slash command, a tool and a settings page, that gives the model tier, provider/model and reasoning effort for each subagent task kind or role; the tool returns the route with permission reported as unknown, and the page reads the subagent gate and can write it when its gate editor is on. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 一张路由表由 skill、斜杠命令、工具和设置页共用，为每种任务类型或角色给出模型层级、provider/model 与推理力度；工具返回该路由并把授权标为 unknown，设置页读取子代理门控，并在开启门控编辑时可写入。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/AleixRocal/dsh-subagent-routing/main/assets/icon.png

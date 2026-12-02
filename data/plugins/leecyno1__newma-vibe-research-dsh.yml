@@ -2,6 +2,6 @@ url: https://github.com/leecyno1/newma-vibe-research-dsh
 name: leecyno1/newma-vibe-research-dsh
 category: workflow
 description:
-  en: "Opens macro observations, industry graphs and financial reports from the DSH sidebar and requires separate access to the local Newma business service."
-  zh: "在 DSH 侧栏打开宏观观察、产业图谱与财报研究，需要另行取得并运行本机 Newma 综合投研服务。"
+  en: Opens macro observations, industry graphs and financial reports from the DSH sidebar and requires separate access to the local Newma business service. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 侧栏打开宏观观察、产业图谱与财报研究，需要另行取得并运行本机 Newma 综合投研服务。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 tarball: https://github.com/leecyno1/newma-vibe-research-dsh/releases/download/v0.1.0-rc.1/newma-vibe-research-dsh-0.1.0-rc.1.tgz

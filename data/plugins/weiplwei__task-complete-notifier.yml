@@ -2,6 +2,6 @@ url: https://github.com/weiplwei/task-complete-notifier
 name: weiplwei/task-complete-notifier
 category: notify
 description:
-  en: Plays recorded voice cues and sends system notifications when a DeepSeek Harness turn completes or waits for a choice or permission, with a floating control for announcement scope.
-  zh: DeepSeek Harness 任务正常完成、等待选择或权限确认时播放录制的语音并发送系统通知，可通过悬浮按钮选择播报范围。
+  en: Plays recorded voice cues and sends system notifications when a DeepSeek Harness turn completes or waits for a choice or permission, with a floating control for announcement scope. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 任务正常完成、等待选择或权限确认时播放录制的语音并发送系统通知，可通过悬浮按钮选择播报范围。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 tarball: https://github.com/weiplwei/task-complete-notifier/releases/download/v2.4.4/local-task-complete-notifier-2.4.4.tgz

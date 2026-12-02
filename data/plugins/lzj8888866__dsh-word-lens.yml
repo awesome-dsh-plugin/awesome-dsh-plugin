@@ -2,5 +2,5 @@ url: https://github.com/lzj8888866/dsh-word-lens
 name: lzj8888866/dsh-word-lens
 category: ui
 description:
-  en: 'A conversation word lens for DSH: select any word in an AI answer to open an explanation panel, keep each word saved locally, and collapse or reopen it without scrolling back.'
-  zh: 'DSH 对话词语透镜：选中 AI 回答里的任意词语即可查看解释，按词语本地保存，可随时展开收起，不必回滚原文。'
+  en: 'A conversation word lens for DSH: select any word in an AI answer to open an explanation panel, keep each word saved locally, and collapse or reopen it without scrolling back. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 对话词语透镜：选中 AI 回答里的任意词语即可查看解释，按词语本地保存，可随时展开收起，不必回滚原文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

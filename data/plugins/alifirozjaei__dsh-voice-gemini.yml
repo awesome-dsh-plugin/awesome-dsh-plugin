@@ -3,4 +3,5 @@ name: alifirozjaei/dsh-voice-gemini
 category: voice
 description:
   en: Dictation in the composer through Google Gemini, with a real-time model that writes the text while you speak and one-shot models that answer the finished recording, keeping the API key on the Host.
+  zh: 在输入栏接入 Google Gemini 语音听写：支持边说边转写的实时模型与录音完成后转写的一次性模型，API Key 仅保存在宿主端。
 icon: https://raw.githubusercontent.com/alifirozjaei/dsh-voice-gemini/main/assets/icon-180.png

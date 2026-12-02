@@ -2,5 +2,5 @@ url: https://github.com/elegant01/dsh-library
 name: elegant01/dsh-library
 category: docs
 description:
-  en: 'Agent output library: agent-generated files are filed automatically, edits to existing library files wait in a pending-confirmation queue, and agents read pinned revisions so later changes do not drift. Includes preview, folder management, a recycle bin, and optional COS/WebDAV cloud sync.'
-  zh: 'Agent 产物库：Agent 新产出的文件自动归位，修改库内已有文件先进待确认队列，Agent 读取固定版本不被后续改动漂移；支持预览、目录管理、回收站与可选的 COS/WebDAV 云同步。'
+  en: 'Agent output library: agent-generated files are filed automatically, edits to existing library files wait in a pending-confirmation queue, and agents read pinned revisions so later changes do not drift. Includes preview, folder management, a recycle bin, and optional COS/WebDAV cloud sync. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: Agent 产物库：Agent 新产出的文件自动归位，修改库内已有文件先进待确认队列，Agent 读取固定版本不被后续改动漂移；支持预览、目录管理、回收站与可选的 COS/WebDAV 云同步。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

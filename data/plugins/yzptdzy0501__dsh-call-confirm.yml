@@ -2,5 +2,5 @@ url: https://github.com/yzptdzy0501/dsh-call-confirm
 name: yzptdzy0501/dsh-call-confirm
 category: security
 description:
-  en: Asks you in a popup before every model call (on send, or before matching tool calls), waits for a click, and can require a correctly solved maths question before it allows the run; it only interrupts during working hours on real workdays.
-  zh: 每次调用模型前弹窗问你一声——按下发送那一刻或工具调用执行之前——点「允许」才继续，还能要求先答对一道数学题；只在真正的上班时段打扰，节假日和调休都认。
+  en: Asks you in a popup before every model call (on send, or before matching tool calls), waits for a click, and can require a correctly solved maths question before it allows the run; it only interrupts during working hours on real workdays. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 每次调用模型前弹窗问你一声——按下发送那一刻或工具调用执行之前——点「允许」才继续，还能要求先答对一道数学题；只在真正的上班时段打扰，节假日和调休都认。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

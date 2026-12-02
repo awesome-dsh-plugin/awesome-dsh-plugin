@@ -2,6 +2,6 @@ url: https://github.com/DGcoin0415/dsh-soul-seed
 name: DGcoin0415/dsh-soul-seed
 category: identity
 description:
-  en: Persona, mood, long-term memory and per-person ledgers for a DSH agent, plus context-saving tools, proactive push, self-check and a life-sim world.
-  zh: 给 DSH 里的 AI 装上人设、心情、长期记忆和按人账本，另附上下文省钱工具、主动推送、自检和鱼世界模拟。
+  en: Persona, mood, long-term memory and per-person ledgers for a DSH agent, plus context-saving tools, proactive push, self-check and a life-sim world. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 给 DSH 里的 AI 装上人设、心情、长期记忆和按人账本，另附上下文省钱工具、主动推送、自检和鱼世界模拟。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/DGcoin0415/dsh-soul-seed/main/icon.png
