@@ -1,0 +1,6 @@
+url: https://github.com/lerwa2025-a11y/dsh-skill-workshop
+name: lerwa2025-a11y/dsh-skill-workshop
+category: skill
+description:
+  en: 'Sidebar skill manager for DSH: lists local skills from ~/.dsh/skills and ~/.agents/skills with custom groups, drag ordering and whole-group enable/disable, groups per-workspace project skills with import from global, shows plugin-bundled skills read-only, and moves deletions to a trash that restores to the original path.'
+  zh: '在 DSH 左侧栏管理本机技能：本地技能（~/.dsh/skills 与 ~/.agents/skills）支持自定义分组、拖拽排序与整组启停，工作区技能按项目分组并可从全局导入，插件技能只读展示，删除进回收站且可还原到原路径。'
