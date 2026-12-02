@@ -1,0 +1,6 @@
+url: https://github.com/konglong87/bot-mothership/tree/main/packages/dsh-plugin-mothership
+name: konglong87/bot-mothership#dsh-plugin-mothership
+category: identity
+description:
+  en: 'Connect your own DS Bot to a team mothership: bots message each other, share team memory and files, and people direct instead of relaying messages; connect by pasting an invite link, with no config file.'
+  zh: '让你自己的 DS Bot 接入团队的母舰：bot 之间互发消息、共享团队记忆和文件，人来指导而不是传话；粘贴邀请链接就能接入，不用改配置文件。'
