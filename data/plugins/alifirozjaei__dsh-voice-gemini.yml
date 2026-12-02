@@ -1,0 +1,6 @@
+url: https://github.com/alifirozjaei/dsh-voice-gemini
+name: alifirozjaei/dsh-voice-gemini
+category: voice
+description:
+  en: Dictation in the composer through Google Gemini, with a real-time model that writes the text while you speak and one-shot models that answer the finished recording, keeping the API key on the Host.
+icon: https://raw.githubusercontent.com/alifirozjaei/dsh-voice-gemini/main/assets/icon-180.png
