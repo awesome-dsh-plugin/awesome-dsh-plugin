@@ -1,0 +1,7 @@
+url: https://github.com/veritaswiki/skill-evolution
+name: veritaswiki/skill-evolution
+category: skill
+description:
+  en: 'Reviews finished turns, distills reusable skills as drafts, runs code-level checks over them, and holds each draft until the user approves or rejects it with a directive; every write is recorded in a SHA-256 ledger that supports rolling back a single entry. Off by default: when enabled it reviews finished turns with the current session model, sending a bounded excerpt (24 messages / 24000 characters), and writes drafts to ~/.dsh/skills/.staging. Its bundle patch no longer changes other skills'' catalog settings, and its optional phone approval server listens on 127.0.0.1:18890 by default, refuses a non-loopback bind without a configured token, and checks that token (SHA-256 + constant-time compare) on every request on that port; the host-mounted route goes through the host Connection trust fence.'
+  zh: '回合结束后复盘会话，把经验蒸馏成技能草稿，经代码级检查后等你批示采纳或驳回；每次落盘都记入 SHA-256 账本，支持按单条回滚。默认关闭：开启后才会用当前会话模型复盘，并发送有上限的会话摘录（24 条 / 24000 字符），草稿写在 ~/.dsh/skills/.staging。随包补丁不再改动其它技能的目录描述上限；可选的手机审批服务默认只监听 127.0.0.1:18890，非回环地址未配置 token 时拒绝启动，该端口上每个请求都做 token 校验（SHA-256 + 常量时间比较）；挂到宿主 WebServer 的路由先过宿主 Connection 信任闸。'
+icon: https://raw.githubusercontent.com/veritaswiki/skill-evolution/main/assets/icon-180.png

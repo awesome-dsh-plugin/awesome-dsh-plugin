@@ -1,0 +1,6 @@
+url: https://github.com/chenxi-xi/dsh-composer-progress
+name: chenxi-xi/dsh-composer-progress
+category: ui
+description:
+  en: Shows background task progress as a bar under the composer, fed by simple HTTP reports. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在输入框下方用进度条显示后台任务进度，靠 HTTP 上报驱动。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

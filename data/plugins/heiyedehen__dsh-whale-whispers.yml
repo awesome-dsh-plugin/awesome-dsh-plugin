@@ -2,5 +2,5 @@ url: https://github.com/heiyedehen/dsh-whale-whispers
 name: heiyedehen/dsh-whale-whispers
 category: ui
 description:
-  en: "A tab in the conversation view bar that keeps the lines your agent wanted to keep, with tools that let it add, list and remove them."
-  zh: "会话视图标签栏里的「鲸语」页：收着 agent 想留下的句子，并带三个工具让它自己增、查、删。"
+  en: "Whale Whispers: a quote book for the lines worth reading twice — what you said, and what the agent said back. Every line lives in a tab above the input box, keeps the moment it came from, and can be searched, picked at random, or exported. Local only."
+  zh: "鲸语：给说过的话留一本句子本——你说过的、它回你的，那句值得再看一遍的话都收进输入框上方的「鲸语」标签里，每句都带着当时的上下文，能搜、能随手翻一句、能导出。只存本地。"

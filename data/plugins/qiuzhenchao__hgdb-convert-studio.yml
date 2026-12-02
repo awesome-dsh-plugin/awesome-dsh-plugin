@@ -1,0 +1,7 @@
+url: https://github.com/qiuzhenchao/hgdb-convert-studio
+name: qiuzhenchao/hgdb-convert-studio
+category: tools
+icon: https://raw.githubusercontent.com/qiuzhenchao/hgdb-convert-studio/main/assets/icon-180.png
+description:
+  en: Converts Oracle and MySQL schema objects into executable HighGo HGDB V9 SQL through local rules, and handles SQL Server through agent-assisted rewriting. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把 Oracle 与 MySQL 的数据库对象按本地规则转换为瀚高 HGDB V9 可执行 SQL，SQL Server 走智能体改写。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

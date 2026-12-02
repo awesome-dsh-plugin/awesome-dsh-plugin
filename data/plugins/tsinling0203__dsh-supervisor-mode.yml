@@ -1,0 +1,6 @@
+url: https://github.com/tsinling0203/dsh-supervisor-mode
+name: tsinling0203/dsh-supervisor-mode
+category: workflow
+description:
+  en: Supervisor preset, Python worker CLI and Workers panel for dispatching independent agent processes, checking results with repeatable commands and resuming tasks with corrections. Requires Python 3.9+ and a configured worker engine.
+  zh: 监督模式预设、Python worker CLI 与 Workers 面板，支持派发独立代理进程、复跑命令验收及追加修正要求续跑。需要 Python 3.9+ 和已配置的执行引擎。

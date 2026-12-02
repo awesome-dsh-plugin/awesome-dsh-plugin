@@ -1,0 +1,7 @@
+url: https://github.com/TwinsEarth/fang-dsh-plugin
+name: TwinsEarth/fang-dsh-plugin
+category: dev
+tarball: https://github.com/TwinsEarth/fang-dsh-plugin/releases/download/v3.11.3/dsh-fang-3.11.3.tgz
+description:
+  en: 'Runs DSH tasks in parallel, each in a disposable forked dsh-Web on stock or accelerated cores under a read-only mother profile, with an orchestrator and sub-plugins for fork lifecycle, hot-reload rollback, crash containment, approval gates, session routing and a hash-chained audit ledger. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '让 DSH 任务并行运行，每个任务都在只读母体下拥有一个可丢弃的 dsh-Web 分身（官方核或加速核）：编排器与子插件负责分身生命周期、热更新回滚、崩溃隔离、审批门禁、会话路由和哈希链审计。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

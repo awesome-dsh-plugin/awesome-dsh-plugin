@@ -1,0 +1,6 @@
+url: https://github.com/yyds-dudu/dsh-novel-reader
+name: yyds-dudu/dsh-novel-reader
+category: fun
+description:
+  en: 'A DSH plugin that embeds a discreet txt novel reader beside the composer input, with chapter detection, click-to-turn pages, customizable styles, reading progress and saved style profiles.'
+  zh: '在输入框旁嵌入隐蔽的 txt 小说阅读器，支持章节识别、点击翻页、样式自定义、阅读进度记忆与多套样式配置。'

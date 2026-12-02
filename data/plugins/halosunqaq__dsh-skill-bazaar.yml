@@ -1,0 +1,7 @@
+url: https://github.com/halosunqaq/dsh-skill-bazaar
+name: halosunqaq/dsh-skill-bazaar
+category: skill
+icon: https://raw.githubusercontent.com/halosunqaq/dsh-skill-bazaar/main/icon-180.png
+description:
+  en: Browse CherryIN and skills.sh as two separate skill sources in a DSH sidebar page, with automatic Chinese titles and summaries and one-click install into .agents or a chosen project folder.
+  zh: 在 DSH 侧边栏分开浏览 CherryIN 与 skills.sh 两个技能源，自动生成中文名称与简介，一键把技能装进 .agents 或所选项目目录。

@@ -1,0 +1,6 @@
+url: https://github.com/pfmiles/dsh-gsd
+name: pfmiles/dsh-gsd
+category: workflow
+description:
+  en: 'GSD for DeepSeek Harness: a spec-driven coding workflow that ships 72 gsd-* skills, the GSD engine, lifecycle guard hooks, and the read_context_budget context budget tool as one plugin bundle.'
+  zh: '把 GSD 规格驱动编码工作流装进 DeepSeek Harness：72 个 gsd-* 技能、GSD 引擎、生命周期守卫钩子与 read_context_budget 上下文预算工具合为一个插件包。'
