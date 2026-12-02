@@ -1,0 +1,7 @@
+url: https://github.com/Limtide/dsh-nighttide-release
+name: Limtide/dsh-nighttide-release
+category: workflow
+description:
+  en: Queues tasks for off-peak hours and runs them in the selected conversation or workspace.
+  zh: 将任务排入谷时队列，在选定对话中接续执行，或在指定项目中新建对话执行。
+tarball: https://github.com/Limtide/dsh-nighttide-release/releases/download/v0.2.0/dsh-nighttide-0.2.0.tgz
