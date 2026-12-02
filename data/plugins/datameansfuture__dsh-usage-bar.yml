@@ -1,0 +1,8 @@
+url: https://github.com/datameansfuture/dsh-usage-bar
+name: datameansfuture/dsh-usage-bar
+category: usage
+description:
+  en: 'Shows the official DeepSeek, MiniMax, GLM and Kimi quota and balance side by side at the end of the composer, with a quota dashboard and a per-vendor settings page.'
+  zh: '在输入框末尾并排显示 DeepSeek、MiniMax、GLM、Kimi 的官方额度与余额，附带额度仪表盘和分厂商设置页。'
+icon: https://raw.githubusercontent.com/datameansfuture/dsh-usage-bar/main/assets/icon-180.png
+tarball: https://github.com/datameansfuture/dsh-usage-bar/releases/download/v0.2.2/dsh-usage-bar-0.2.2.tgz
