@@ -1,0 +1,8 @@
+url: https://github.com/Hits-pano/dsh-html-studio
+name: Hits-pano/dsh-html-studio
+category: tools
+description:
+  en: 'Visual HTML editor in the right sidebar. Click any element on the page to edit its inline styles — font, size, weight, spacing, colour, box model, border and alignment — while the markup stays visible below in a syntax-highlighted pane that jumps to the line you selected. Supports inserting headings, paragraphs, fixed-ratio image placeholders and dividers, breadcrumb navigation through the DOM, drag-to-reorder across parents, whole-document undo, file management with rolling backups, and one-click copy of the result into a WeChat article editor. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '右侧栏里的可视化 HTML 编辑器。点页面上的任意元素就能改它的内联样式——字体、字号、字重、字距、颜色、盒模型、边框和对齐——下方同时显示带语法高亮的源码，选中哪个元素就跳到哪一行。支持插入标题、段落、固定比例的图片占位框和分隔线，用面包屑在 DOM 里上下导航，拖拽跨父级移动元素，整篇撤销重做，文件管理带滚动备份，一键把结果复制进公众号编辑器。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+icon: https://raw.githubusercontent.com/Hits-pano/dsh-html-studio/main/assets/icon-180.png
+tarball: https://github.com/Hits-pano/dsh-html-studio/releases/download/v1.0.0/dsh-html-studio.tgz
