@@ -4,3 +4,4 @@ category: ui
 description:
   en: Draggable glass sticker for the DSH web GUI that shows DeepSeek account balance, today's spend and the peak/off-peak pricing window, with a sun or moon glyph that follows the real lunar phase.
   zh: 贴在 DeepSeek Harness 左下角的可拖动玻璃卡片，显示账户余额、今日消耗与谷峰计费窗口倒计时，右下角还有一枚按真实月相变化的日月图标。
+icon: https://raw.githubusercontent.com/Haixiaz/dsh-balance-sticker/main/assets/icon-180.png
