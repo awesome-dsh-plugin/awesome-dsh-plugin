@@ -1,0 +1,6 @@
+url: https://github.com/8cheh/dsh-medit
+name: 8cheh/dsh-medit
+category: fun
+description:
+  en: Puts the medit music editor (a non-destructive DAW) in the left sidebar, gives the agent all 95 medit MCP tools, and rewires the editor's built-in assistant to the model already configured in DSH so it needs no extra API key.
+  zh: 把 medit 音乐编辑器（非破坏性 DAW）放进左栏，把 95 个 medit MCP 工具交给智能体，并让编辑器自带的助理改用 DSH 已配置的模型，无需另填 API key。
