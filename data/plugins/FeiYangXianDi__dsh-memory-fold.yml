@@ -1,0 +1,6 @@
+url: https://github.com/FeiYangXianDi/dsh-memory-fold
+name: FeiYangXianDi/dsh-memory-fold
+category: memory
+description:
+  en: 'In-place folding of the oldest spent turns on top of six-tier agent memory (L1/L2/L3 plus DL1/DL2/DL3): every folded block gets a unique id, its original text is written to disk and can be decompressed back into the context, message order and the prompt prefix cache are preserved, and folding again distils older blocks into higher tiers so summaries grow sublinearly. Memory is stored per workspace, and the plugin ships a memory star map and a settings page.'
+  zh: '在六层会话记忆（L1/L2/L3 加 DL1/DL2/DL3）之上做原地折叠：最旧的一段已用完对话折成带唯一 id 的块，原文落盘、可解压回上下文，消息顺序与前缀缓存保持不变，再次折叠时把更旧的块逐代蒸馏到更高层，摘要因此亚线性增长。记忆按工作区隔离存放，另带记忆星图与配置页。'
