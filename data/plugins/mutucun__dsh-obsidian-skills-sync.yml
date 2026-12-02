@@ -1,0 +1,7 @@
+url: https://github.com/mutucun/dsh-obsidian-skills-sync
+name: mutucun/dsh-obsidian-skills-sync
+category: skill
+description:
+  en: 'Keeps the official Obsidian Agent Skills synchronized from GitHub into ~/.agents/skills.'
+  zh: '从 GitHub 同步官方 Obsidian Agent Skills 到 ~/.agents/skills。'
+tarball: https://github.com/mutucun/dsh-obsidian-skills-sync/releases/download/v1.0.0/obsidian-skills-sync-1.0.0.tgz
