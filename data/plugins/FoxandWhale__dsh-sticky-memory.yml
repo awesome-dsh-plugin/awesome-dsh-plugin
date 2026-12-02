@@ -1,0 +1,7 @@
+url: https://github.com/FoxandWhale/dsh-sticky-memory
+name: FoxandWhale/dsh-sticky-memory
+category: memory
+description:
+  en: Cross-session memory book for DSH that sorts remembered facts into deep and shallow memory, writes a daily memoir in code, and injects an editable persona into every turn.
+  zh: 跨会话记忆册：把说过的事按深浅分类记住，每天用代码写一篇回忆录，并把可编辑的人设注入每一轮对话。
+icon: https://raw.githubusercontent.com/FoxandWhale/dsh-sticky-memory/main/assets/icon-180.png
