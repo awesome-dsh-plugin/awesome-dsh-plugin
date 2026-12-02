@@ -1,7 +1,8 @@
 url: https://github.com/Aizgeme/dsh-market-ru
 name: Aizgeme/dsh-market-ru
 category: market
-tarball: https://github.com/Aizgeme/dsh-market-ru/releases/download/v0.2.0/dsh-market-ru-0.2.0.tgz
+icon: https://raw.githubusercontent.com/Aizgeme/dsh-market-ru/main/assets/icon-180.png
+tarball: https://github.com/Aizgeme/dsh-market-ru/releases/download/v0.3.0/dsh-market-ru-0.3.0.tgz
 description:
-  en: Serves Russian descriptions for dsh-market plugin cards by wiring the market's catalog and installed routes to DSH's translator with an on-disk cache, then reloading the market in place so a page refresh is enough.
-  zh: 为 dsh-market 的插件卡片提供俄语描述：把市场的目录与已安装路由接到 DSH 的翻译服务并落地磁盘缓存，随后原地重载市场，刷新页面即可生效。
+  en: Serves Russian descriptions, category names and installed-plugin text for dsh-market by wiring the market's routes to DSH's translator with an on-disk cache, then reloading the market in place so a page refresh is enough.
+  zh: 为 dsh-market 提供俄语描述、分类名与已安装插件文本：把市场路由接到 DSH 的翻译服务并落地磁盘缓存，随后原地重载市场，刷新页面即可生效。
