@@ -1,0 +1,6 @@
+url: https://github.com/pordlm/dsh-antigravity-bridge
+name: pordlm/dsh-antigravity-bridge
+category: workflow
+description:
+  en: 'Bridges a local Antigravity (agy) ACP agent into DeepSeek Harness with interactive permission cards, headless one-shot runs and an MCP server, and exposes agy models as a native provider.'
+  zh: '把本机 Antigravity（agy）ACP 代理接入 DSH：带交互式权限卡片、headless 一次性执行与 MCP 服务端，并把 agy 模型作为原生 provider 暴露。'
