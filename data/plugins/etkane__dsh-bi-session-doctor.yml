@@ -1,0 +1,7 @@
+url: https://github.com/etkane/dsh-bi-session-doctor
+name: etkane/dsh-bi-session-doctor
+category: session
+tarball: https://github.com/etkane/dsh-bi-session-doctor/releases/download/v1.1.1/dsh-bi-session-doctor-1.1.1.tgz
+description:
+  en: 'Diagnose and repair DSH sessions that fail to load because of subagent/catalog version mismatches. Offers a sidebar Web UI with a session picker and a paste-base64 repair tab, plus session_doctor / session_doctor_fix tools; inspection is read-only and every write keeps a backup first.'
+  zh: '诊断并修复因 subagent/catalog 版本不匹配而无法加载的 DSH 会话。提供侧边栏网页界面（可选择本机会话或粘贴 base64 修复），以及 session_doctor / session_doctor_fix 工具；只读检查，写盘前先备份。'
