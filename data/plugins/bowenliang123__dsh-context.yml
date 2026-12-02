@@ -2,6 +2,6 @@ url: https://github.com/bowenliang123/dsh-context
 name: bowenliang123/dsh-context
 category: usage
 description:
-  en: 'Officially recommended by DeepSeek Harness: context insight and management for DSH, with a cross-session Insights page (tokens, cost, cache hit, activity heatmap, skill and tool loads), a per-session Context tab (composition, token and timing stats, timeline, browser, events, file activity, command executions), a Fleet tab for the agent family (the current agent, its parents and every subagent), and a /context command.'
-  zh: 'DeepSeek Harness 官方推荐：DSH 上下文洞察与管理，跨会话的「上下文洞察」页（token、费用、缓存命中、活跃热力图、技能与工具加载），会话内的「上下文」页签（构成、token 与耗时统计、时间线、浏览器、事件、文件活动、命令执行），展示当前 Agent、其父级与全部子 Agent 的 Fleet 页签，以及 /context 命令。'
+  en: 'DeepSeek Harness officially recommended - a context insight plugin for context composition, evolution and Multi-Agent collaboration. It provides a cross-session Insights page (tokens, cost, cache hit, activity heatmap, skill and tool loads), a per-session Context tab (composition, token and timing stats, timeline, browser, events, file activity, command executions), a Fleet tab for the agent family (the current agent, its parents and every subagent), and a /context command.'
+  zh: 'DeepSeek Harness 官方推荐的上下文洞察插件，透视上下文组成与演进，以及多 Agent 协作与通讯。提供跨会话的「上下文洞察」页（token、费用、缓存命中、活跃热力图、技能与工具加载）、会话内的「上下文」页签（构成、token 与耗时统计、时间线、浏览器、事件、文件活动、命令执行）、展示当前 Agent、其父级与全部子 Agent 的 Fleet 页签，以及 /context 命令。'
 icon: https://raw.githubusercontent.com/bowenliang123/dsh-context/main/assets/icon-180.png
