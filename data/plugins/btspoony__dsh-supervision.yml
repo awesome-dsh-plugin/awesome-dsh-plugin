@@ -2,5 +2,5 @@ url: https://github.com/btspoony/dsh-supervision
 name: btspoony/dsh-supervision
 category: session
 description:
-  en: 'Bridge a running DSH session into any terminal supervisor: it sees the state and can steer.'
-  zh: '把运行中的 DSH 会话桥接到任意终端 supervisor：它能看见状态，也能操作会话。'
+  en: 'Bridge a running DSH session into any terminal supervisor: it sees the state and can steer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把运行中的 DSH 会话桥接到任意终端 supervisor：它能看见状态，也能操作会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

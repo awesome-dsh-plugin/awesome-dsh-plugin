@@ -2,6 +2,6 @@ url: https://github.com/ChenAnci/dsh-pet-editor
 name: ChenAnci/dsh-pet-editor
 category: fun
 description:
-  en: Sidebar studio that browses spritesheet pet packs and imports them as alpha-WebM animations, with a green-screen keyer for videos.
-  zh: 侧边栏里的桌宠素材工坊：浏览精灵图动作包、逐帧预览、导入为透明 WebM，并能把绿幕视频抠成透明视频。
+  en: Sidebar studio that browses spritesheet pet packs and imports them as alpha-WebM animations, with a green-screen keyer for videos. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 侧边栏里的桌宠素材工坊：浏览精灵图动作包、逐帧预览、导入为透明 WebM，并能把绿幕视频抠成透明视频。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/ChenAnci/dsh-pet-editor/main/assets/icon-180.png
