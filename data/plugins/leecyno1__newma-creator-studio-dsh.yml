@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-creator-studio-dsh
+name: leecyno1/newma-creator-studio-dsh
+category: workflow
+description:
+  en: "Opens the studio, production stages and brand DNA from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开工作台、创作阶段与品牌 DNA，需要另行取得并运行本机 Newma 创作工作室服务。"
+tarball: https://github.com/leecyno1/newma-creator-studio-dsh/releases/download/v0.1.0-rc.1/newma-creator-studio-dsh-0.1.0-rc.1.tgz
