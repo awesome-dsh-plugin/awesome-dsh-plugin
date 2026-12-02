@@ -1,7 +1,6 @@
 url: https://github.com/xingwang0/chemometrics-agent-skill
 name: xingwang0/chemometrics-agent-skill
 category: skill
-tarball: https://github.com/xingwang0/chemometrics-agent-skill/releases/latest/download/dsh-research-ml-modeling.tgz
 description:
   en: 'Chemometrics agent skill for spectra and tabular data: reviewer-grade regression and classification with sample-grouped nested cross-validation (no replicate leakage), Y-randomization tests, four applicability-domain checks, a mandatory PLS baseline with RPD/RPIQ, and publication figures plus a Methods draft. Its gates block conclusions rather than just advise.'
   zh: '化学计量学 Agent Skill（光谱与表格数据的审稿级回归/分类）：按样品分组嵌套 CV 防重复测量泄漏、Y 随机化置换检验、四法适用域、强制 PLS 基线 + RPD/RPIQ，产出论文级图表与 Methods 草稿；会拦结论，不只给建议。'
