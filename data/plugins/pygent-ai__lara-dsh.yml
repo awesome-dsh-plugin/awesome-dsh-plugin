@@ -1,0 +1,6 @@
+url: https://github.com/pygent-ai/lara-dsh
+name: pygent-ai/lara-dsh
+category: session
+description:
+  en: "Attaches Lara to the dsh you already run: lists, creates, prompts, resumes and cancels dsh sessions and follows their events over a loopback JSON-RPC control channel, relays approvals and user questions, reads the official model routing, and can launch the desktop pet alongside this dsh. The npm package ships the pet and sidecar executables, so nothing else needs installing."
+  zh: "把 Lara 接到你已经在跑的 dsh：经回环 JSON-RPC 控制通道列出、创建、发送、恢复与取消会话并跟随会话事件，转发审批与用户提问，读取官方模型路由，并可随该 dsh 启动桌面宠物；npm 包内附宠物与 sidecar 可执行文件，无需另装。"
