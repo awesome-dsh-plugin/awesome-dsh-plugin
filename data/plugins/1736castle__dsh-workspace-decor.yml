@@ -1,0 +1,7 @@
+url: https://github.com/1736castle/dsh-workspace-decor
+name: 1736castle/dsh-workspace-decor
+category: ui
+description:
+  en: Lets you pick an emoji icon and a colour for each workspace in the DSH sidebar; each project's block, the project row and the sessions under it, is tinted with that project's colour, and projects left unconfigured get one automatically.
+  zh: 给 DSH 侧栏的每个工作区挑 emoji 图标和颜色；每个项目行和它下面的会话列表会整体铺一层该项目自己的淡色，当前项目更深并多一圈同色细边，没设置的也开始自动分到颜色。
+icon: https://raw.githubusercontent.com/1736castle/dsh-workspace-decor/main/assets/icon-180.png
