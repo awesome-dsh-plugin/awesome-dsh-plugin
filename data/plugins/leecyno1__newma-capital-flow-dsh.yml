@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-capital-flow-dsh
+name: leecyno1/newma-capital-flow-dsh
+category: workflow
+description:
+  en: "Opens ETF flows and capital research from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开ETF 资金等资金研究页面，需要另行取得并运行本机 Newma 资金研究服务。"
+tarball: https://github.com/leecyno1/newma-capital-flow-dsh/releases/download/v0.1.0-rc.2/newma-capital-dsh-0.1.0-rc.2.tgz
