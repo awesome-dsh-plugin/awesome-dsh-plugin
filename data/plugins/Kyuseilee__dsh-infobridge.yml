@@ -1,0 +1,6 @@
+url: https://github.com/Kyuseilee/dsh-infobridge
+name: Kyuseilee/dsh-infobridge
+category: workflow
+description:
+  en: A domain-aware daily intelligence desk that crawls public RSS feeds and generates cited reports and per-domain summaries in DeepSeek Harness.
+  zh: 分领域每日信息差情报台：抓取公开 RSS，调用 DSH 模型生成带引用的日报与领域摘要。
