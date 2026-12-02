@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-stock-dsh
+name: leecyno1/newma-stock-dsh
+category: workflow
+description:
+  en: "Opens stock screening, company profiles and strategy validation from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开选股、公司档案和策略验证，需要另行取得并运行本机 Newma 股票研究服务。"
+tarball: https://github.com/leecyno1/newma-stock-dsh/releases/download/v0.1.0-rc.1/newma-stock-dsh-0.1.0-rc.1.tgz
