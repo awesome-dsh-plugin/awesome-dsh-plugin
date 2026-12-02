@@ -936,9 +936,8 @@ dsh plugin --profile web add dshmarket
 - [william-jin-cmu/dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) — 用户与 agent 双向表情贴纸互动。
 - [vlln/whale-girl](https://github.com/vlln/whale-girl) — 桌面宠物（QQ 宠物形态）：右下角悬浮、可拖拽/投喂/玩耍。
 
-- [chen731215-dev/dsh-tavern-v2](https://github.com/chen731215-dev/dsh-tavern-v2) — 酒馆角色扮演插件：导入角色卡即可开始角色扮演，支持多角色卡/多世界书/可切换预设/暗色主题/记忆总结/关系网/剧情选项。PolyForm-Noncommercial-Copyleft-1.0.0 协议。
-- [chen731215-dev/dsh-muv-table](https://github.com/chen731215-dev/dsh-muv-table) — 酒馆伴生插件：MUV 变量表格编辑器。将角色卡变量渲染为结构化表格，Agent 直接编辑表格即可生成正确格式的 `<UpdateVariable>` 块，彻底避免 DeepSeek 漏变量格式。需配合 dsh-tavern-v2 使用。
-- [chen731215-dev/dsh-muv-engine](https://github.com/chen731215-dev/dsh-muv-engine) — 酒馆伴生插件：MUV 正则引擎。替代 MagVarUpdate，执行角色卡正则脚本、追踪变量状态、渲染 iframe 状态栏。依赖 dsh-muv-table。- [zoahdev/dsh-pet-evolve](https://github.com/zoahdev/dsh-pet-evolve) — 会随 agent 成长的宠物：真实信号（已验证规则/会话/工具调用/压缩）驱动 5 阶段进化、镜像 agent 状态、一键导出成长分享卡。零依赖、全本地。
+- [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) — 三合一酒馆套件：角色卡、世界书、写作预设、玩家人设、MUV/ERA 变量表、状态栏沙盒与记忆总结，已整合原 dsh-tavern、dsh-muv-engine 与 dsh-muv-table。PolyForm-Noncommercial-Copyleft-1.0.0 协议。
+- [zoahdev/dsh-pet-evolve](https://github.com/zoahdev/dsh-pet-evolve) — 会随 agent 成长的宠物：真实信号（已验证规则/会话/工具调用/压缩）驱动 5 阶段进化、镜像 agent 状态、一键导出成长分享卡。零依赖、全本地。
 - [xiaoshihou514/dsh-desktop-pet](https://github.com/xiaoshihou514/dsh-desktop-pet) — 鲸鱼娘桌宠，桌面端！
 - [Moeblack/deepseek-manners](https://github.com/Moeblack/deepseek-manners) — 给每次消息后注入感谢语，做个有礼貌的人。
 - [HuanLinOTO/dsh-plugin-d399](https://github.com/HuanLinOTO/dsh-plugin-d399) — 模型生成时弹出小游戏菜单（wordle/消消乐，可扩展）。
