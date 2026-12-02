@@ -1,0 +1,7 @@
+url: https://github.com/zty00101/ztyy
+name: zty00101/ztyy
+category: ui
+description:
+  en: Adds a Process view to DeepSeek Harness that visualizes each turn and step, lists variables and technologies, and jumps to the matching chat message or tool call.
+  zh: 为 DeepSeek Harness 新增“流程”视图，实时展示每轮每步的执行图、变量与技术，并可跳转到对应对话消息或工具调用。
+icon: https://raw.githubusercontent.com/zty00101/ztyy/main/assets/icon-180.png
