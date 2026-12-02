@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-split-check
+name: dingchenhui0618-arch/dsh-split-check
+category: tools
+description:
+  en: 'Client-side split-tunnel acceptance sheet for DeepSeek Harness: replay a Clash/Mihomo profile plus a JSON suite of domain expectations and the QR payload a phone would import. Reports each domain''s matched rule, predicted path and verdict; checks whether domestic sites still go DIRECT and foreign sites still reach the selected node; compares the QR node''s protocol, server, port, transport, TLS/SNI and WS path with the router''s selected node, and checks listener ports with allow-lan / bind-address. Rules that need DNS, a GeoIP database, remote rule-sets or process state are marked undecidable offline instead of guessed. Read-only, no network, zero runtime dependencies; ships an agent tool, a conversation-view panel, a CLI with exit codes, and a printable HTML acceptance sheet.'
+  zh: '给「手机连家里 Wi-Fi」做客户端侧验收：读一份 Clash/Mihomo 配置、一份域名用例和手机要导入的二维码，按规则真实顺序推演每个域名命中哪条规则、实际走直连/代理/拦截，并检查国内站点是否仍直连、国外站点是否仍走所选节点；同时把二维码里的协议、服务器、端口、传输、TLS/SNI、WS path 与路由器选中节点逐项对照，检查监听端口、allow-lan 与 bind-address。需要 DNS、GeoIP 数据库、远程规则集或进程信息才能决定的规则明确标为「无法判定」，不猜。只读、不联网、零运行时依赖；带 agent 工具、会话面板、带退出码的 CLI 和可打印 HTML 验收单。'
