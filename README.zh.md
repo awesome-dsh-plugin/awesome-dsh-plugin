@@ -2777,6 +2777,7 @@ dsh plugin --profile web add dshmarket
 - [yangdongzhen590/dsh-knj-menu](https://github.com/yangdongzhen590/dsh-knj-menu) — 第三方菜单管理器：统一收纳第三方插件的新增菜单入口，提供常规折叠与固定菜单项。
 - [yangdongzhen590/dsh-knj-prompts](https://github.com/yangdongzhen590/dsh-knj-prompts) — 提示词场景选择器：下拉选场景即自动开新会话并填充提示词（支持 {变量}），微调即可发送。
 - [yangdw2024/dsh-omni-find](https://github.com/yangdw2024/dsh-omni-find) — 基于 CSS Custom Highlight API 的无损会话内 Ctrl+F / Cmd+F 聚光灯搜索栏：支持拖拽与最近搜索历史、区分大小写/全词/正则模式、会话与全页范围切换、可展开命中上下文列表、流式输出实时同步及右侧迷你进度刻度条。
+- [yangdw2024/dsh-plugin-marginalia](https://github.com/yangdw2024/dsh-plugin-marginalia) — 右侧边栏独立旁注对话插件，实时同步主会话上下文：提供原生级对话面板、划词快捷追问浮条、模型与审批策略继承，且不污染左侧会话栏。
 - [yanghoshino59-crypto/dsh-anatomy](https://github.com/yanghoshino59-crypto/dsh-anatomy) — 添加 Anatomy 技能与可点击的侧栏工作台，用于在 DeepSeek Harness 中绘制精细、可交互的等距 SVG 图解。
 - [yangjh0127/dsh-lumina](https://github.com/yangjh0127/dsh-lumina) — 可自定义的吐字流光效果与平滑滚动，支持手动阅读时暂停自动跟随。
 - [yangjh0127/dsh-stock-quotes-plus](https://github.com/yangjh0127/dsh-stock-quotes-plus) — 通过长桥查看 A 股、港股和美股自选股报价，支持顶部行情条、分时量价图和 stock_quote 对话查价工具。
