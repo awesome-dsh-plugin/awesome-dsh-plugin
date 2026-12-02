@@ -2,6 +2,6 @@ url: https://github.com/1736castle/dsh-workspace-decor
 name: 1736castle/dsh-workspace-decor
 category: ui
 description:
-  en: Sidebar colour coding — one emoji icon and a colour per workspace; the project row, its session block, the workspace picker, the composer chip and the chat badges stay in sync, and unconfigured projects get a colour automatically.
-  zh: 侧栏配色——每个工作区一个 emoji 图标和颜色；项目行、会话区块、工作区选择器、输入框标签和会话标签同步同色，未设置的自动分配颜色。
+  en: Sidebar colour coding — one emoji icon and one colour per workspace; the project row and its session block are tinted in that colour, and the workspace picker, the composer chip and the chat badges stay in sync. Unconfigured projects get a colour automatically.
+  zh: DSH 侧栏配色：每个工作区一个 emoji 图标和颜色；项目行与会话区块整块着色，工作区选择器、输入框标签和会话标签同步同色，未设置的自动分配颜色。
 icon: https://raw.githubusercontent.com/1736castle/dsh-workspace-decor/main/assets/icon-180.png
