@@ -2,5 +2,5 @@ url: https://github.com/BlobfishSteelLiu/dsh-approval-popup
 name: BlobfishSteelLiu/dsh-approval-popup
 category: security
 description:
-  en: 'Windows-only approval and Agent-status popups for DeepSeek Harness: a global in-app modal with light/dark themes, native WinForms dialogs, semantic high-risk detection for PowerShell and Bash, outside-app notifications and question bubbles, and an always-on-top Agent overlay with session status, balance, peak/off-peak pricing and five selectable sound presets.'
-  zh: 'Windows 专用的 DSH 审批与 Agent 状态弹窗：应用内深浅色模态框、原生 WinForms 窗口、PowerShell/Bash 语义级高危检测、应用外通知与提问气泡，以及置顶 Agent 悬浮窗（会话状态、余额、峰谷和五种可选提示音）。'
+  en: 'Windows-only approval UI for DeepSeek Harness: sandbox escalations appear as a global in-app modal, a native WinForms dialog or a system notification bubble; high risk is decided by the real PowerShell/Bash AST with per-category switches and an optional Agent second opinion that can only escalate; a rejection reason is sent back to the Agent as a user interjection; and a floating status overlay can collapse into a screen-edge circle whose ring carries three rotating light bands while an Agent is running.'
+  zh: 'Windows 涓撶敤鐨?DSH 瀹℃壒鐣岄潰锛氭矙绠辨彁鏉冨彲鏄剧ず涓哄簲鐢ㄥ唴鍏ㄥ眬寮圭獥銆佸師鐢?WinForms 绐楀彛鎴栫郴缁熼€氱煡姘旀场锛涢珮鍗卞垽瀹氫娇鐢ㄧ湡瀹?PowerShell/Bash AST锛岄厤鍚堝垎绫诲紑鍏充笌鍙崌涓嶉檷鐨勫彲閫?Agent 澶嶆牳锛涙嫆缁濈悊鐢变互鐢ㄦ埛鎻掕瘽鍙戝洖 Agent锛涙偓娴姸鎬佺獥鍙敹鎴愯创杈瑰渾锛孉gent 宸ヤ綔鏃跺渾鐜笂鏈変笁鏉℃棆杞厜甯︺€?
