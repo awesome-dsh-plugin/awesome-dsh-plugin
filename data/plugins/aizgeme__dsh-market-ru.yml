@@ -1,0 +1,6 @@
+url: https://github.com/Aizgeme/dsh-market-ru
+name: Aizgeme/dsh-market-ru
+category: market
+description:
+  en: Serves Russian descriptions for dsh-market plugin cards by wiring the market's catalog and installed routes to DSH's translator with an on-disk cache, so every card and detail page reads in Russian.
+  zh: 为 dsh-market 的插件卡片提供俄语描述：把市场的目录与已安装路由接到 DSH 的翻译服务并落地磁盘缓存，卡片与详情页均为俄语。
