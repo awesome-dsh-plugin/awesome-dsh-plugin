@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/InkMap/tree/main/packages/harness
+name: zhiyuanvision-lang/InkMap#harness
+category: docs
+description:
+  en: 'Two-way editable Markdown (.md) mind map and visual Mermaid flowchart workspace in the right sidebar: byte-preserving live file sync, inline KaTeX math and GFM tables, clipboard screenshot paste to <doc>.assets/, 9 layouts, presentation mode, and PNG/SVG/HTML export (7-day free trial, paid lifetime license).'
+  zh: '右侧栏本地 Markdown (.md) 双向可编辑思维导图与可视化 Mermaid 流程图工作台：逐字节无损同步写回源文件，支持 KaTeX 公式与表格、剪贴板截图粘贴落盘至 <文档名>.assets/、9 种布局切换、逐节点演示与 PNG/SVG/HTML 导出（7 天免登录免费试用，买断制授权）。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/InkMap/main/assets/logo-400.png
+tarball: https://github.com/zhiyuanvision-lang/InkMap/releases/download/v0.3.22/dsh-inkmap-0.3.22.tgz

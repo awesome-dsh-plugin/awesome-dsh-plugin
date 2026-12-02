@@ -1,0 +1,7 @@
+url: https://github.com/yekz/dsh-pocket-plugin
+name: yekz/dsh-pocket-plugin
+category: remote
+description:
+  en: 'Computer-side companion plugin for dsh-pocket-app. Reverse-proxies the local DSH Web UI to a phone with a QR-code settings page, LAN and self-hosted/Tailcat routes, password and login rate limiting, mobile-layout endpoints, task notifications and streamed compression.'
+  zh: dsh-pocket-app 的电脑端配套插件。把本机 DSH Web 界面反代到手机，提供二维码设置页、局域网与自建中转/Tailcat 三种线路、密码与登录限速、移动端适配端点、任务通知和流式压缩。
+icon: https://raw.githubusercontent.com/yekz/dsh-pocket-plugin/main/docs/assets/app-icon.png
