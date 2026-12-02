@@ -1,7 +1,7 @@
 url: https://github.com/abbaababa/dsh-workplan
 name: abbaababa/dsh-workplan
 category: workflow
-tarball: "https://github.com/abbaababa/dsh-workplan/releases/download/v3.5.3/dsh-workplan-3.5.3.tgz"
+tarball: "https://github.com/abbaababa/dsh-workplan/releases/download/v3.5.4/dsh-workplan-3.5.4.tgz"
 description:
-  en: 'Durable task-decomposition plans for DeepSeek Harness with a self-learning loop: every department subtask runs in three ordered phases (plan, execute, verify) and writes retrospectives into permanent lessons ranked into later dispatches, backed by 14 model tools, a ring/stacked-bar/per-step progress panel, and an ISO/IEC 15408:2026 public security self-assessment with zero runtime dependencies. Latest v3.5.3 upgrades deliver top-quality results with extreme token savings: 3-tier adaptive planning (0-token fast path/low for simple tasks, medium/high for normal work, auto-unlocked Max/XHigh for ultra-hard architecture & deep research), Causal-Order/Triplet topological sorting + <=240-char MACoT reasoning capsules, 90%+ KV prefix-cache hit rate, billing-weighted 3-stage budgets, strict anti-hollow-evidence/target-alignment/empty-file gates, compaction-proof anchors, 1-step grace salvage, instant wake-up, and a mobile/MacBook responsive dashboard with default-collapsed concrete work items and live screenshots.'
-  zh: '为 DeepSeek Harness 提供持久化任务分解计划与自我学习闭环：每个部门子任务按「计划→执行→验证」推进并将复盘写入永久教训记忆库、下次自动排序注入，含 14 个模型工具、环形图/构成条/分步进度面板及 ISO/IEC 15408:2026 公开安全自评估，零运行时依赖。最新 v3.5.3 兼顾超高质量与极限省 Token：三阶智能规划档位（简单小活走 0 Token 快路径或 low 档，常规复杂用 medium/high，超难架构/跨多部门/深度研报自动放行 Max/XHigh）；Causal-Order 三元组因果归位 + ≤240 字 MACoT 思维链胶囊、90%+ 跨会话 KV 缓存、三段实花权重控预算；空洞验收/跑题标的/假产物强拦截、防跑偏锚点、成果自动打捞与即时唤醒，以及适配手机和 MacBook、每步默认折叠并附实机效果图的任务进度面板。'
+  en: 'Splits tasks for department AIs with strict verification, 3-tier planning (auto Max), Causal-Order/MACoT, 90%+ cache savings, weak-model boost, and mobile/Mac UI.'
+  zh: '一句话拆解任务、派各部门AI执行并硬核验收；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT与90%+缓存极省Token；内置弱模型测试时增智（打回才升档/Best-of-2/RAT读验/原地纠偏/实时自适配）、防跑偏与成果打捞；面板适配手机与Mac。'
