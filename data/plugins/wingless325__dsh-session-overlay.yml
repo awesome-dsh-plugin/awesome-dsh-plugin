@@ -2,5 +2,5 @@ url: https://github.com/Wingless325/dsh-session-overlay
 name: Wingless325/dsh-session-overlay
 category: session
 description:
-  en: DSH session overlay that shrinks to a progress chip when minimized, expands to steps/tool calls/approvals with a composer, clicks through and hides in fullscreen.
-  zh: DSH 会话浮窗：最小化收成进度条，展开可看思考/工具调用/授权并直接发消息；默认点击穿透，前台全屏时自动隐藏。
+  en: Floating overlay for DSH sessions: shrinks to a progress chip when minimized, expands to steps, tool calls, questions and approvals, with a composer and inline approve/deny.
+  zh: DSH 会话浮窗：最小化收成进度条，展开可看思考、工具调用、提问与授权，带输入框并可在浮窗内允许/拒绝；支持会话切换与归档、附件、未读提醒，前台全屏时自动隐藏。
