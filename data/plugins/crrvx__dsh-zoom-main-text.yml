@@ -1,0 +1,6 @@
+url: https://github.com/crrvx/dsh-zoom-main-text
+name: crrvx/dsh-zoom-main-text
+category: ui
+description:
+  en: 'Scales only the conversation transcript from a chip in the composer tool row: A− and A+ step it between 80% and 200% in 10% steps, and clicking the percentage resets it to 100%, with the factor stored in the browser for every conversation.'
+  zh: '只缩放会话正文：输入框下方工具行左侧的 A−/百分比/A+ 在 80%–200% 间以 10% 为一档调整，点百分比回到 100%，所选倍率存在浏览器里并应用于所有会话。'
