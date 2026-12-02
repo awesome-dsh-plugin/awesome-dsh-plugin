@@ -1,0 +1,6 @@
+url: https://github.com/btspoony/dsh-keys-manager
+name: btspoony/dsh-keys-manager
+category: model
+description:
+  en: 'A DSH plugin that turns one provider API key into a managed pool, plus more built-in LLM providers.'
+  zh: '把一个提供商 API Key 变成托管密钥池，并额外内置更多 LLM 提供商。'
