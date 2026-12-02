@@ -3,5 +3,5 @@ name: Yestardays/dsh-plugin-chat-rewind
 category: session
 tarball: https://github.com/Yestardays/dsh-plugin-chat-rewind/releases/latest/download/dsh-plugin-chat-rewind.tgz
 description:
-  en: Rewind the main chat and its subagents together in DSH Desktop. Edit your latest text prompt while a reply is running. Reused subagents keep their earlier work.
-  zh: 在 DSH 桌面版中一起回溯主聊天和参与本轮的子助手（subagent）。回答生成时就能修改最近一条纯文本指令，复用的子助手会保留上一轮的工作。
+  en: Rewind the main chat and its subagents together in DSH on macOS and Linux. Edit your latest text prompt while a reply is running. Reused subagents keep their earlier work.
+  zh: 在 macOS 和 Linux 的 DSH 中一起回溯主聊天和参与本轮的子助手（subagent）。回答生成时就能修改最近一条纯文本指令，复用的子助手会保留上一轮的工作。
