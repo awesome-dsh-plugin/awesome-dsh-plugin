@@ -3,5 +3,5 @@ name: mm24trg2gy-star/dsh-proxy-embedded
 category: tools
 icon: https://raw.githubusercontent.com/mm24trg2gy-star/dsh-proxy-embedded/main/docs/icon.png
 description:
-  en: 'Paste a subscription link and go: the plugin ships an embedded mihomo core, starts the proxy and routes DSH outbound traffic (including web_fetch) through it, so no separate Clash client is needed. Supports Clash / V2Ray / Shadowrocket / sing-box / Surge subscriptions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: '粘贴订阅链接即用：插件自带 mihomo 内核，自动起代理并把 DSH 出站（含 web_fetch）接管过去，不用再单独开 Clash。支持 Clash / V2Ray / Shadowrocket / sing-box / Surge 订阅。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+  en: 'Point DSH outbound traffic at a local mihomo core (reuse an existing one, specify your own, or download one), paste a subscription link and go; web_fetch goes through it too. Windows amd64 only; the core is not bundled. Local routes sit behind DSH host admission: unauthenticated requests get 401/403.'
+  zh: '把 DSH 的出站请求接到本机已有的 mihomo 内核（或自行指定 / 下载一份），粘贴订阅即用，web_fetch 也走代理。仅 Windows amd64，内核需自备。本地路由受 DSH 宿主准入保护：未通过鉴权的请求返回 401/403。'
