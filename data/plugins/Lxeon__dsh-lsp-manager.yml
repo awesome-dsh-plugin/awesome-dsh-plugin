@@ -1,0 +1,6 @@
+url: https://github.com/Lxeon/dsh-lsp-manager
+name: Lxeon/dsh-lsp-manager
+category: dev
+description:
+  en: Manages the LSP server registry from Settings — per-server status with executable health checks, enable/disable, add/remove, and the same operations as an agent tool.
+  zh: 在设置里管理 LSP 服务器注册表——逐台显示状态并实测可执行文件、启用/禁用、添加/删除，同一套操作也提供 agent 工具。

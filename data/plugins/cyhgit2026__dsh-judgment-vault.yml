@@ -1,0 +1,6 @@
+url: https://github.com/cyhgit2026/dsh-judgment-vault
+name: cyhgit2026/dsh-judgment-vault
+category: memory
+description:
+  en: 'A cross-session judgment vault for DeepSeek Harness: the agent writes reusable judgments itself at the moment it learns them (quality-gated at entry), retrieves them with Chinese compound-word recall, and reports in the reply whether a hit was used. Use-after feedback (helped/hurt/neutral) is a sparse re-ranking signal, never a substitute for the entry gate. A built-in system-prompt section makes it work on install with no AGENTS.md; /distill force seeds the first entries from history using the current model. Host-only, no network, no extra key.'
+  zh: '给 DeepSeek Harness 的跨会话判断金库：agent 在学到判断的当场主动写入（入库即过质量门槛），检索支持中文连写词，并在回复正文交代命中是否用上。用后反馈（helped/hurt/neutral）只做次级排序，不替代入库判断。内置 system-prompt 引导，装上即用、无需手写 AGENTS.md；/distill force 用当前模型从历史会话补种第一批经验。纯宿主插件，不联网、不需另配 key。'
