@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-industry-research-dsh
+name: leecyno1/newma-industry-research-dsh
+category: workflow
+description:
+  en: "Opens industry activity research from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开行业景气研究页，需要另行取得并运行本机 Newma 行业景气服务。"
+tarball: https://github.com/leecyno1/newma-industry-research-dsh/releases/download/v0.1.0-rc.1/newma-industry-research-dsh-0.1.0-rc.1.tgz
