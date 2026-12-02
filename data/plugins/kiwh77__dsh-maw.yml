@@ -1,0 +1,6 @@
+url: https://github.com/kiwh77/dsh-maw
+name: kiwh77/dsh-maw
+category: workflow
+description:
+  en: 'A multi-agent workspace for DeepSeek Harness: a read-only maw board showing iteration status, dependency topology and per-task detail, plus a MAW agent preset that breaks assigned work into maw tasks and dispatches them to subagents.'
+  zh: '面向 DeepSeek Harness 的多智能体工作台：只读的 maw 看板（迭代状态、依赖拓扑与任务详情），外加一个 MAW 模式 preset，把交待的任务拆成 maw 任务并派发给子智能体。'
