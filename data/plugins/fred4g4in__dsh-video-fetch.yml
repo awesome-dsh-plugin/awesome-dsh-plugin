@@ -1,0 +1,7 @@
+url: https://github.com/fred4g4in/dsh-video-fetch
+name: fred4g4in/dsh-video-fetch
+category: tools
+icon: https://raw.githubusercontent.com/fred4g4in/dsh-video-fetch/main/assets/icon-512.png
+description:
+  en: 'Paste a link in a sidebar page and download the best quality the platform serves: a headless-browser gear picker for watermark-free Douyin streams, yt-dlp everywhere else, and one operation shared with the video_download agent tool.'
+  zh: '侧边栏粘链接即按平台最高档下载：抖音用无头浏览器读出全部码率档位取无水印流，其余平台交给 yt-dlp，与 video_download 工具共用同一操作。'
