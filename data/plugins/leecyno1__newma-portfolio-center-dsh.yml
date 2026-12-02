@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-portfolio-center-dsh
+name: leecyno1/newma-portfolio-center-dsh
+category: workflow
+description:
+  en: "Opens portfolio risk, allocation and scenarios from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开风险总览、配置总览和情景推演，需要另行取得并运行本机 Newma 组合配置与风控服务。"
+tarball: https://github.com/leecyno1/newma-portfolio-center-dsh/releases/download/v0.1.0-rc.1/newma-portfolio-dsh-0.1.0-rc.1.tgz
