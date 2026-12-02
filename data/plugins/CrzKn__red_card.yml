@@ -1,0 +1,7 @@
+url: https://github.com/CrzKn/red_card
+name: CrzKn/red_card
+category: ui
+description:
+  en: 'Render text and articles into 1080x1440 Xiaohongshu image carousels with uploadable templates and a sidebar panel.'
+  zh: '把文本/文章渲染成 1080×1440 小红书图片轮播，支持上传模板和右侧栏面板。'
+icon: https://github.com/CrzKn/red_card/blob/main/assets/icon.png
