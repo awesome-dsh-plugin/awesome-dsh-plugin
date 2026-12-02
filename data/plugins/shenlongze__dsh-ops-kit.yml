@@ -3,5 +3,5 @@ name: shenlongze/dsh-ops-kit
 category: remote
 icon: https://raw.githubusercontent.com/shenlongze/dsh-ops-kit/main/assets/icon-180.png
 description:
-  en: 'Server operations over SSH from a DSH chat: multi-host overview, health score, service monitors, backups and restore, TLS certificates, cron, config rollback, one-click deploy and AI diagnosis.'
-  zh: '通过 SSH 从 DSH 面板做服务器运维：多机概览、健康分、服务监控、备份与恢复、证书管理、计划任务、配置回滚、一键发布与中文 AI 诊断。'
+  en: 'OPC Ops: server operations over SSH from a DSH panel — multi-host status, a simple mode for non-technical users, service monitors with retries, a file manager, log usage with preview/backup/cleanup, backups and restore, certificates, cron, one-click deploy and an audit trail.'
+  zh: 'OPC-运维平台：在 DSH 面板里通过 SSH 运维服务器——多机状态、给非技术同事的简单模式、带重试的服务监控、文件管理、日志占用与清理预览/备份、备份恢复、证书、计划任务、一键发布和操作审计。'
