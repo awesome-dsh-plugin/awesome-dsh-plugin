@@ -1,0 +1,7 @@
+url: https://github.com/AleixRocal/dsh-subagent-routing
+name: AleixRocal/dsh-subagent-routing
+category: model
+description:
+  en: Pick which model each subagent runs with through one routing table shared by a skill, a slash command, a tool and a settings page, with the session gate checked separately.
+  zh: 用一张路由表让 skill、斜杠命令、工具与设置页共用同一套子代理模型选择，并单独检查会话授权。
+icon: https://raw.githubusercontent.com/AleixRocal/dsh-subagent-routing/main/assets/icon.png
