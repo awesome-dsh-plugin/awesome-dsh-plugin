@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-workbench
+name: 16bh/dsh-workbench
+category: workflow
+description:
+  en: 'Workbench panel: one tab per platform in the DSH left sidebar, collecting the TAPD stories you own and bugs assigned to you, your GitLab merge requests and the ones awaiting your review, and your GitHub pull requests, with an overview, search and status filters, plus draft, close and approve actions for GitLab merge requests.'
+  zh: '工作台面板：在 DSH 左侧栏按平台分标签，汇总你负责的 TAPD 需求与分配给你的缺陷、你创建的 GitLab MR 与待你审查的 MR、你创建的 GitHub PR，带概览、搜索与状态筛选，并支持 GitLab MR 的草稿、关闭与批准操作。'
+tarball: https://github.com/16bh/dsh-workbench/releases/latest/download/dsh-workbench.tgz
