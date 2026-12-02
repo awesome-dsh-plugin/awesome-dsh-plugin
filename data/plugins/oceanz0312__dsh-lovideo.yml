@@ -2,5 +2,5 @@ url: https://github.com/oceanz0312/dsh-lovideo
 name: oceanz0312/dsh-lovideo
 category: tools
 description:
-  en: 'Create styled motion videos in DeepSeek Harness with a director preset and 9 tools: platform styles from lovideo.ai, local Chrome and ffmpeg rendering in 16:9/9:16/3:4, offline or cloud TTS and music, style distillation, and MP4/Jianying export.'
-  zh: '在 DeepSeek Harness 内通过「lovideo 导演」预设与 9 个工具制作动态视频：支持 lovideo.ai 平台风格、16:9/9:16/3:4 本机 Chrome 与 ffmpeg 渲染、离线或云端配音与配乐、参考视频风格蒸馏及 MP4/剪映工程导出。'
+  en: 'Create styled motion videos in DeepSeek Harness with a director preset and 9 tools: platform styles from https://lovideo.ai, local Chrome and ffmpeg rendering in 16:9/9:16/3:4, offline or cloud TTS and music, style distillation, and MP4/Jianying export.'
+  zh: '在 DeepSeek Harness 内通过「lovideo 导演」预设与 9 个工具制作动态视频：支持 https://lovideo.ai 平台风格、16:9/9:16/3:4 本机 Chrome 与 ffmpeg 渲染、离线或云端配音与配乐、参考视频风格蒸馏及 MP4/剪映工程导出。'
