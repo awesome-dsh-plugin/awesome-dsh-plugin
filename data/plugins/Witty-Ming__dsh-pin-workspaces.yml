@@ -2,6 +2,6 @@ url: https://github.com/Witty-Ming/dsh-pin-workspaces
 name: Witty-Ming/dsh-pin-workspaces
 category: ui
 description:
-  en: Pins workspaces to the top of the DSH sidebar from the right-click menu and keeps the unpinned ones sorted by recent activity, with pinned rows tinted in the theme accent color and listed in Settings.
-  zh: 在侧栏工作区上右键即可置顶，非置顶工作区按最近交流自动上移；置顶行使用主题强调色，设置页里可查看并逐条取消。
+  en: 'Adds an inline pin button to every sidebar workspace row: pinned workspaces stay at the top in pin order, the rest move up by recent activity, pins persist across restarts, and the settings page shows live pin state.'
+  zh: '在侧栏每个工作区行里加一枚悬停可见的图钉按钮：置顶项按置顶顺序固定在最前，其余按最近交流自动上移，重启后恢复，设置页可查看实时状态并逐条取消置顶。'
 icon: https://raw.githubusercontent.com/Witty-Ming/dsh-pin-workspaces/main/icon.png
