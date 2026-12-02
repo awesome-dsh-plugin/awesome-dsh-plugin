@@ -1,0 +1,6 @@
+url: https://github.com/LukeYzb/dsh-planbox-dyb/tree/main/dsh-planbox-dyb
+name: LukeYzb/dsh-planbox-dyb#dsh-planbox-dyb
+category: workflow
+description:
+  en: 'A review-first task inbox for DSH: collects restart-required and interrupted tasks, anchors them to their session turn, shows the brief, next steps, files and verification, and fills a continuation suggestion into the input without sending.'
+  zh: 'DSH 重启任务收件箱：收集重启/中断任务，按会话和回合定位，展示说明、下一步、文件与验证，把续跑建议填入输入框但不自动发送。'
