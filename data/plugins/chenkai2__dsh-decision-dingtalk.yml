@@ -1,0 +1,6 @@
+url: https://github.com/chenkai2/dsh-decision-dingtalk
+name: chenkai2/dsh-decision-dingtalk
+category: notify
+description:
+  en: 'Forwards whatever a DSH session is waiting on — tool approvals, plan reviews, questions and the ones asked in ordinary prose — to DingTalk, then settles it from a chat reply or from the workstation, whichever answers first.'
+  zh: 把任意 DSH 会话正在等待的决策（工具审批、计划评审、提问，以及写在正文里的「待确认」）推到钉钉，群里回一句即可裁决；工作台与钉钉两边都能答，谁先答算谁。
