@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-vibe-trading-dsh
+name: leecyno1/newma-vibe-trading-dsh
+category: workflow
+description:
+  en: "Opens backtest reports and the factor catalog from the DSH sidebar and requires separate access to the local Newma business service."
+  zh: "在 DSH 侧栏打开回测报告与因子目录，需要另行取得并运行本机 Newma 量化与交易研究服务。"
+tarball: https://github.com/leecyno1/newma-vibe-trading-dsh/releases/download/v0.1.0-rc.2/newma-trading-dsh-0.1.0-rc.2.tgz
