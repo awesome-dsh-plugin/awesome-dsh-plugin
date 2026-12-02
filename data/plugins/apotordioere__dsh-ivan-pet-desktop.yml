@@ -1,7 +1,0 @@
-url: https://github.com/apotordioere/dsh-ivan-pet-desktop
-name: apotordioere/dsh-ivan-pet-desktop
-category: fun
-icon: https://raw.githubusercontent.com/apotordioere/dsh-ivan-pet-desktop/main/assets/icon-180.png
-description:
-  en: Windows desktop companion — 16 pixel sprite frames in their own always-on-top transparent window follow the session state, idle activities are picked by time of day, and a life loop occasionally reports the real weather or a Hacker News story; the same plugin injects Ivan's persona, keeps long-term memory and sends proactive messages.
-  zh: 像素小正太桌宠：独立透明置顶窗口，16 帧动作跟着会话状态换，闲时按时辰自己做点事，还有个生活循环偶尔看了看天气或 Hacker News 再回来跟你说；同一插件里带 Ivan 人设注入、长期记忆与主动消息。
