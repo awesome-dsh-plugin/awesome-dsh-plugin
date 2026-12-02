@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-fish-field-notes
+name: dingchenhui0618-arch/dsh-fish-field-notes
+category: fun
+description:
+  en: 'A DSH plugin that turns a Bilibili-browsing fish into a verifiable field notebook: every entry carries its source URL, fetch time and verbatim excerpts; observed page text and inferred commentary are separate fields; a day with failed fetches says "今天什么都没看到" and generates no inference; export is per-day Markdown plus an index.'
+  zh: '把「会刷 B 站的鱼」升级成可核验的观察笔记：每条记录都带来源 URL、抓取时间和原文摘句，observed（页面实际内容）与 inferred（鱼的评论）是两个显式字段；连续抓取失败时只写「今天什么都没看到」并列出真实失败记录，不生成任何角色口吻内容；导出为按日期分文件的 Markdown 加索引。'

@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-range-drill
+name: dingchenhui0618-arch/dsh-range-drill
+category: fun
+description:
+  en: 'Offline 6-max Texas Hold''em preflop decision trainer for DeepSeek Harness: 42 position/stack/opponent-action spots, open/call/fold graded against built-in ranges, with per-position leak trends. No network, no persistence, zero runtime dependencies.'
+  zh: '给 DeepSeek Harness 的离线 6-max 德州翻前决策训练器：42 个位置/筹码深度/对手动作题目，选开池、跟注或弃牌后按内置 range 表评分，并按位置累计偏差趋势。不联网、不落盘、零运行时依赖。'
