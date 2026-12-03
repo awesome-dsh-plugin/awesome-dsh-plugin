@@ -1,0 +1,7 @@
+url: https://github.com/skillpie/dsh-plugins/tree/main/dsh-vibeboard
+name: skillpie/dsh-plugins#dsh-vibeboard
+category: ui
+description:
+  en: 'Publishes HTML dashboards built in the chat as a sidebar panel, with manual or scheduled refresh, optional read-only query scripts backed by dsh-datasource, light/dark theme sync, real thumbnails, and offline HTML export.'
+  zh: '把对话里生成的 HTML 看板发布成侧栏面板，支持手动或定时刷新、可绑定基于 dsh-datasource 的只读取数脚本、明暗主题同步、真实缩略图与离线 HTML 导出。'
+icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-vibeboard/assets/icon-180.png
