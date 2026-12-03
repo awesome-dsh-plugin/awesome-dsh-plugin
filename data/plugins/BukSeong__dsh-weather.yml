@@ -2,5 +2,5 @@ url: https://github.com/BukSeong/dsh-weather
 name: BukSeong/dsh-weather
 category: tools
 description:
-  en: Sidebar weather panel for batch city forecasts with eight UI languages and UTC-offset selection, plus native weather tools for unattended DSH tasks.
-  zh: 侧边栏批量城市天气面板，支持八种界面语言和 UTC 时区选择，并提供供 DSH 自动化查询天气的原生工具。
+  en: Sidebar weather panel for batch city forecasts with eight UI languages and UTC-offset selection, plus native weather tools for unattended DSH tasks. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 侧边栏批量城市天气面板，支持八种界面语言和 UTC 时区选择，并提供供 DSH 自动化查询天气的原生工具。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

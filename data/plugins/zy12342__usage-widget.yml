@@ -2,6 +2,6 @@ url: https://github.com/zy12342/usage-widget
 name: zy12342/usage-widget
 category: usage
 description:
-  en: 'Sidebar balance and usage widget for DeepSeek Harness: account balance, bonus credit, official peak/off-peak pricing period, and a local recharge / spend tracker with manual start-end sessions; ruby/amber/jade/gold balance tiers and a low-balance warning.'
-  zh: 'DSH 侧边栏余额与用量组件：余额查询、赠送额度、官方高峰 / 空闲计费时段，以及本机充值 / 消费记录（开始 / 结束手动统计）；余额四档质感与低余额提醒。'
+  en: 'Sidebar balance and usage widget for DeepSeek Harness: account balance, bonus credit, official peak/off-peak pricing period, and a local recharge / spend tracker with manual start-end sessions; ruby/amber/jade/gold balance tiers and a low-balance warning. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 侧边栏余额与用量组件：余额查询、赠送额度、官方高峰 / 空闲计费时段，以及本机充值 / 消费记录（开始 / 结束手动统计）；余额四档质感与低余额提醒。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 icon: https://raw.githubusercontent.com/zy12342/usage-widget/main/assets/icon-round-512.png

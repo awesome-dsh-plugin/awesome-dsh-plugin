@@ -2,6 +2,6 @@ url: https://github.com/zy12342/dsh-approval-toast
 name: zy12342/dsh-approval-toast
 category: notify
 description:
-  en: 'Windows desktop notifications for DeepSeek Harness: approve or reject an approval request straight from a toast notification while DSH is in the background; question alerts jump to the asking conversation; turn completion and error notices; subagent sessions stay silent.'
-  zh: 'DSH 的 Windows 桌面通知：审批通知可直接点「允许一次 / 拒绝」，提问提醒可点「去处理」跳到提问所在对话；含任务完成 / 出错通知；子代理会话保持静默。'
+  en: 'Windows desktop notifications for DeepSeek Harness: approve or reject an approval request straight from a toast notification while DSH is in the background; question alerts jump to the asking conversation; turn completion and error notices; subagent sessions stay silent. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 的 Windows 桌面通知：审批通知可直接点「允许一次 / 拒绝」，提问提醒可点「去处理」跳到提问所在对话；含任务完成 / 出错通知；子代理会话保持静默。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 icon: https://raw.githubusercontent.com/zy12342/dsh-approval-toast/main/assets/icon.png
