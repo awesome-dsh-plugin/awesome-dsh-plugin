@@ -3,5 +3,5 @@ name: skillpie/dsh-plugins#dsh-tokenbank
 category: model
 icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-tokenbank/assets/icon-180.png
 description:
-  en: 'Free TokenBank GLM models in one click: register for a free API key with a $5 credit, models go straight into the model list with protocol and capabilities auto-configured; balance, daily check-in, key deposits (temporary quota to permanent balance, upstream probe) and CNY recharge via Alipay. No self-hosted relay needed.'
-  zh: '一键用上 TokenBank 免费模型：注册领免费 API Key 送 $5 体验金，模型直接进模型列表（协议与能力自动配置）；自带余额、每日签到、密钥托管（闲置临时额度转永久余额，带上游探活）与人民币充值（支付宝）。无需自建中转。'
+  en: 'Adds TokenBank free models to the model list with protocol auto-configured and a 60-second refresh, plus an account panel for email or WeChat-pairing login, balance, daily check-in, API-key deposits (temporary quota to permanent balance, with an upstream probe), CNY recharge via Alipay, a referral link, word-coin market quotes with buy/sell and a weekly and all-time trading leaderboard, in-app notifications, and a low-balance prompt.'
+  zh: '把 TokenBank 免费模型加进模型列表（协议自动配置，每 60 秒刷新），附带账户面板：邮箱或微信扫码配对登录、余额、每日签到、密钥托管（闲置临时额度转永久余额，带上游探活）、人民币充值（支付宝）、推广链接、词币行情与买卖及本周和总交易排行榜、站内信、低余额提醒。'
