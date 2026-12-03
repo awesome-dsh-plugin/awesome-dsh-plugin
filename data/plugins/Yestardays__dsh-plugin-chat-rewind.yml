@@ -1,7 +1,7 @@
 url: https://github.com/Yestardays/dsh-plugin-chat-rewind
-name: Yestardays/dsh-plugin-chat-rewind
+name: Chat Rewind · 对话回溯
 category: session
 tarball: https://github.com/Yestardays/dsh-plugin-chat-rewind/releases/latest/download/dsh-plugin-chat-rewind.tgz
 description:
-  en: Edit the latest DSH prompt during a reply and rewind the main chat and its subagents together. Rewind a follow-up on its own when DSH read it in a later step. Supports macOS, Linux and Windows x64 (local NTFS).
-  zh: 回答生成时就能修改最近一条指令，一起回溯主聊天和参与本轮的子助手。如果 DSH 在下一步才读到追问，还可以单独修改追问，保留先前的回答和工具结果。支持 macOS、Linux 和 Windows x64（本地 NTFS）。
+  en: Edit messages while DSH is replying. Resend the latest text prompt to rewind the main chat and its subagents together. Rewind a follow-up on its own if DSH read it in a later step. Supports macOS, Linux and Windows x64 (local NTFS).
+  zh: 对话回溯让你在 DSH 生成回复时也能编辑消息。修改并重发最近一条纯文本指令，主聊天和参与本轮的子助手会一起回溯。若 DSH 在下一步才读到追问，也可单独修改追问，保留先前的回答和工具结果。支持 macOS、Linux 和 Windows x64（本地 NTFS）。
