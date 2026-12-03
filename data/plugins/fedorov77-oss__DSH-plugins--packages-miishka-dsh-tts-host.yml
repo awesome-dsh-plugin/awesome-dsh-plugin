@@ -3,4 +3,3 @@ name: fedorov77-oss/DSH-plugins#miishka-dsh-tts-host
 category: voice
 description:
   en: 'Speaks assistant replies through a local text-to-speech bridge.'
-tarball: https://github.com/fedorov77-oss/DSH-plugins/releases/download/v1.0.0/miishka-dsh-tts-host-1.0.0.tgz
