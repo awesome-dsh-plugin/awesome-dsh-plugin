@@ -3,5 +3,5 @@ name: CilaWaller/opencodego-buddy
 category: model
 description:
   en: 'Keeps an llm-pi-ai route''s model list honest by probing it: one minimal chat request per subscribed model, then writes back the ones that answer, keeping already-listed models through a transient failure. Covers opencode-go and nvidia.'
-  zh: '鐢ㄦ帰娲昏 llm-pi-ai 璺敱鐨勬ā鍨嬫竻鍗曚繚鎸佽瘹瀹烇細缁欐瘡涓闃呮ā鍨嬪彂涓€娆℃渶灏忓璇濊姹傦紝鎶婅兘搴旂瓟鐨勫啓鍥炶矾鐢憋紝宸插湪鐩綍閲岀殑妯″瀷閬囧埌鏆傛椂澶辫触涔熶細淇濈暀銆傝鐩?opencode-go 涓?nvidia銆?
+  zh: '用探活让 llm-pi-ai 路由的模型清单保持诚实：给每个订阅模型发一次最小对话请求，把能应答的写回路由，已在目录里的模型遇到暂时失败也会保留。覆盖 opencode-go 与 nvidia。'
 icon: https://raw.githubusercontent.com/CilaWaller/opencodego-buddy/main/assets/icon-512.png
