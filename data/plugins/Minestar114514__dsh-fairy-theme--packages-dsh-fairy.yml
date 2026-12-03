@@ -2,6 +2,6 @@ url: https://github.com/Minestar114514/dsh-fairy-theme/tree/main/packages/dsh-fa
 name: Minestar114514/dsh-fairy-theme#dsh-fairy
 category: theme
 description:
-  en: 'A complete Fairy theme for DSH with the ZZZ-styled HDD look, an animated eye and hero brand on new conversations, light and dark modes, a low-power mode, a sidebar balance card, and optional voice lines plus read-aloud replies through a local GPT-SoVITS. The voice pack, GPT-SoVITS weights and the start script are a separate 735 MB resource pack (Baidu Netdisk, code rfz3) linked from the README.'
-  zh: '一整套 Fairy 主题：ZZZ 风格的 HDD 界面、新会话页会动的眼睛与字标、明暗与低功耗模式、侧栏余额卡，以及可选的台词语音包和用本机 GPT-SoVITS 朗读回复。语音包、GPT-SoVITS 权重和启动脚本是另外一份 735 MB 的资源包（百度网盘，提取码 rfz3），README 里有链接。'
+  en: 'A Fairy theme for DSH: the ZZZ-styled HDD interface, an animated eye and hero brand on new conversations, light and dark themes with a low-power mode, a sidebar balance card, and read-aloud replies through a local GPT-SoVITS service.'
+  zh: '一整套 Fairy 主题：ZZZ 风格的 HDD 界面、新会话页会动的眼睛与字标、明暗与低功耗主题、侧栏余额卡，以及用本机 GPT-SoVITS 朗读回复。'
 icon: https://raw.githubusercontent.com/Minestar114514/dsh-fairy-theme/main/assets/icon-180.png
