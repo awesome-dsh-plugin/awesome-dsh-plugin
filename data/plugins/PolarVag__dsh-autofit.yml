@@ -5,4 +5,4 @@ description:
   en: Turns an existing repository or a plugin installed for another agent tool into an installable DSH plugin, keeping its behaviour and the original author's signature.
   zh: 把已有仓库或其他 Agent 软件里的插件改造成可安装的 DSH 插件，保留原有行为与原作者签名。
 icon: https://raw.githubusercontent.com/PolarVag/dsh-autofit/main/assets/icon-180.png
-tarball: https://github.com/PolarVag/dsh-autofit/releases/download/v1.0.0/dsh-autofit-1.0.0.tgz
+tarball: https://github.com/PolarVag/dsh-autofit/releases/download/v1.1.0/dsh-autofit-1.1.0.tgz
