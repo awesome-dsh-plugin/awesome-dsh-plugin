@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-replay
+name: lingda-ai/dsh-plugin-replay
+category: session
+description:
+  en: Lays a DSH session out as a step-by-step timeline of what ran, what it cost and whether it succeeded, recording structure instead of message content and staying local by default.
+  zh: 把一次 DSH 会话还原成时间轴上的每一步：做了什么、花了多少、成没成；只记结构不记对话内容，默认全本地。
