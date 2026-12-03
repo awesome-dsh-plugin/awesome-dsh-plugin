@@ -1,5 +1,6 @@
 url: https://github.com/chencoool/dsh-breeze-voice
 name: chencoool/dsh-breeze-voice
+icon: https://raw.githubusercontent.com/chencoool/dsh-breeze-voice/main/assets/icon-180.png
 category: voice
 description:
   en: 'Turns local Breeze TTS 2 into a shared voice-output service for DSH: a settings panel, cloned-voice sync between the desktop and self-managed modes, and a delivery tone picked by keywords or by a model that can read a chat plugin’s recent messages. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
