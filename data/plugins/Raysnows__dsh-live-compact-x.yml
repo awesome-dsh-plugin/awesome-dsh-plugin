@@ -2,5 +2,5 @@ url: https://github.com/Raysnows/dsh-live-compact-x
 name: Raysnows/dsh-live-compact-x
 category: usage
 description:
-  en: "A compaction scheduler for DeepSeek Harness: it trims the tail of a conversation before the official compaction threshold, and every cut must clear a net-gain gate and a payback-turn gate, so the whole-conversation official summary is pushed back to a configurable line. Knives are classified as small, merge, or big, and a per-session panel breaks the savings down by knife kind or by time, with average saving per cut, our share of all cuts, and the busiest stretch.")
+  en: "A compaction scheduler for DeepSeek Harness: it trims the tail of a conversation before the official compaction threshold, and every cut must clear a net-gain gate and a payback-turn gate, so the whole-conversation official summary is pushed back to a configurable line. Knives are classified as small, merge, or big, and a per-session panel breaks the savings down by knife kind or by time, with average saving per cut, our share of all cuts, and the busiest stretch."
   zh: "DeepSeek Harness 的压缩调度：在官方压缩阈值之前先切会话尾巴，每一刀都要过「净收益 + 回本轮数」两道门槛，把官方整段摘要推迟到一条可配置的启用线。刀法分为小刀、中刀、大刀，会话里的面板可以按类型或按时间看压缩构成，并给出平均每刀省了多少、我方占了多少刀、哪一段切得最密。"
