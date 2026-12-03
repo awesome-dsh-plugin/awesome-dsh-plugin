@@ -1,0 +1,6 @@
+url: https://github.com/ai-workspace-lab/dsh-session-superagent
+name: ai-workspace-lab/dsh-session-superagent
+category: session
+description:
+  en: Session watcher monitoring QMD TaskBoard and GitHub repositories for autonomous session wakeups.
+  zh: 监听 QMD 任务看板与 GitHub 仓库并在事件触发时自动唤醒会话的监控插件。
