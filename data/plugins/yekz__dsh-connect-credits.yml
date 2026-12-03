@@ -2,6 +2,6 @@ url: https://github.com/yekz/dsh-connect-credits
 name: yekz/dsh-connect-credits
 category: ui
 description:
-  en: Computer-side companion plugin for dsh-pocket-app. Aggregates credits and balances from already-logged-in connector routes into the DSH sidebar as a per-channel, per-account capsule, and applies a set of mobile and desktop UI refinements. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: dsh-pocket-app 的电脑端配套插件。把已登录连接器路由的余额与积分汇总到 DSH 侧栏，按渠道与账号分组显示，并附带一组手机与桌面端的界面样式收口。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Computer-side companion plugin for dsh-pocket-app. Aggregates credits and balances from already-logged-in connector routes into the DSH sidebar as a per-channel, per-account capsule, and applies a set of mobile and desktop UI refinements. Its Host routes use DSH admission checks and require DSH 0.2.3 or newer.
+  zh: dsh-pocket-app 的电脑端配套插件。把已登录连接器路由的余额与积分汇总到 DSH 侧栏，按渠道与账号分组显示，并附带一组手机与桌面端的界面样式收口。Host 路由走 DSH 宿主准入校验，要求 DSH 0.2.3 及以上。
 icon: https://raw.githubusercontent.com/yekz/dsh-connect-credits/main/docs/assets/app-icon.png

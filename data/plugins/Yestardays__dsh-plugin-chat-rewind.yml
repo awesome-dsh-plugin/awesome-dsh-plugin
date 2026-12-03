@@ -1,7 +1,7 @@
 url: https://github.com/Yestardays/dsh-plugin-chat-rewind
 name: Yestardays/dsh-plugin-chat-rewind
 category: session
-tarball: https://github.com/Yestardays/dsh-plugin-chat-rewind/releases/download/v0.3.0/dsh-plugin-chat-rewind-0.3.0.tgz
+tarball: https://github.com/Yestardays/dsh-plugin-chat-rewind/releases/latest/download/dsh-plugin-chat-rewind.tgz
 description:
-  en: Use chat rewind to undo a mistaken prompt in DSH Desktop for macOS. Edit and resend the last text message in place, with subagent rollback when the two tasks can be separated.
-  zh: 用对话回溯纠正 macOS 版 DSH 中发错的最后一条纯文本消息。在原聊天里编辑消息并重新发送即可撤回消息及原回答，两轮任务分得开时，子助手的记录也会一起回退。
+  en: Edit the latest DSH prompt during a reply and rewind the main chat and its subagents together. Rewind a follow-up on its own when DSH read it in a later step. Supports macOS, Linux and Windows x64 (local NTFS).
+  zh: 回答生成时就能修改最近一条指令，一起回溯主聊天和参与本轮的子助手。如果 DSH 在下一步才读到追问，还可以单独修改追问，保留先前的回答和工具结果。支持 macOS、Linux 和 Windows x64（本地 NTFS）。

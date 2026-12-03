@@ -1,0 +1,6 @@
+url: https://github.com/dawangjiaowolaixunshan-dot/dsh-finder-reveal
+name: dawangjiaowolaixunshan-dot/dsh-finder-reveal
+category: ui
+description:
+  en: Right-click Finder reveal and ZIP export, in-app HTML/SVG/media preview, responsive Markdown tables, auto thread titles, and one-tap compact dock. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 右键在 Finder 打开文件与打包 ZIP、内置 HTML/SVG/音视频预览、响应式无横滑表格、自动提炼线程标题与一键压缩工具条。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
