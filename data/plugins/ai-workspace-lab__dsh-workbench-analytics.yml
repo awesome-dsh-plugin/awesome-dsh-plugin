@@ -1,0 +1,6 @@
+url: https://github.com/ai-workspace-lab/dsh-workbench-analytics
+name: ai-workspace-lab/dsh-workbench-analytics
+category: ui
+description:
+  en: Workbench analytics dashboard with KPI overview, contribution heatmap, workload trend, and todos.
+  zh: 包含 KPI 概览、贡献热力图、负载趋势与待办看板的工作台分析仪表盘插件。
