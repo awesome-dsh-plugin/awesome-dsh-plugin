@@ -1,0 +1,6 @@
+url: https://github.com/h2ohorse/dsh-mimo-plan
+name: h2ohorse/dsh-mimo-plan
+category: usage
+description:
+  en: Adds a sidebar icon that shows MiMo Token Plan quota progress and per-model token usage on hover, using the official MiMo platform APIs.
+  zh: 在侧栏添加图标，悬停显示 MiMo Token Plan 额度进度与分模型用量，数据来自 mimo 平台官方接口。
