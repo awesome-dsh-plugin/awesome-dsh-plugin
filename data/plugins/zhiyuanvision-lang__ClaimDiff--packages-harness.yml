@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/ClaimDiff/tree/main/packages/harness
+name: zhiyuanvision-lang/ClaimDiff#harness
+category: git
+description:
+  en: 'Diff-anchored code review & claim verification workbench in the right sidebar: click any diff hunk to verify AI or PR claims, cite exact file:line ranges, check tests/invariants, and approve or request changes with structured review notes (7-day free trial, paid lifetime license).'
+  zh: '右侧栏面向 AI 代码与 PR 的 Diff 锚定审查与声明核验工作台：逐块核对代码改动与 AI 声明，精准引用文件行号与测试证据，生成结构化审查结论（7 天免登录免费试用，买断制授权）。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/ClaimDiff/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/ClaimDiff/releases/download/v0.1.3/dsh-claimdiff-0.1.3.tgz
