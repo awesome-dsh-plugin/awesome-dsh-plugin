@@ -2,5 +2,6 @@ url: https://github.com/D-Lobster/ts8xxx-dev-plugin
 name: D-Lobster/ts8xxx-dev-plugin
 category: workflow
 description:
-  en: DeepSeek Harness agent preset plus 24 TS8XXX-series firmware workflow skills (build, flash, log, OTA, review) for TS800X BLE development.
-  zh: TS8XXX 系列芯片固件开发插件：DSH 预设 + 构建/烧录/日志/OTA/审查等 24 个技能（当前支持 TS800X）。
+  en: DeepSeek Harness agent preset and 24 TS8XXX firmware workflow skills for TS8001 and TS8100 across SDK 1.x and 2.0.x, including build, J-Link/UART flashing, BLE OTA, logging and review.
+  zh: TS8XXX 系列芯片固件开发插件：DSH 预设 + 24 个开发技能，支持 TS8001/TS8100、SDK 1.x/2.0.x，覆盖构建、J-Link/UART 烧录、BLE OTA、日志与代码审查。
+tarball: https://github.com/D-Lobster/ts8xxx-dev-plugin/releases/download/v2.2.4/ts8xxx-dev-plugin-2.2.4.tgz
