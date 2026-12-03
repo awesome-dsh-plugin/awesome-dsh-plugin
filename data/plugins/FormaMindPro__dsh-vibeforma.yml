@@ -1,0 +1,6 @@
+url: https://github.com/FormaMindPro/dsh-vibeforma
+name: FormaMindPro/dsh-vibeforma
+category: voice
+description:
+  en: Dictation and local speech-to-text for the chat, plus agent tools that transcribe audio and video files and save subtitles beside each source, through the VibeForma app on Windows.
+icon: https://raw.githubusercontent.com/FormaMindPro/dsh-vibeforma/main/assets/icon-180.png
