@@ -1,0 +1,7 @@
+url: https://github.com/mznxbcvsdc/dsh-quick-screenshot
+name: mznxbcvsdc/dsh-quick-screenshot
+category: ui
+description:
+  en: "Adds a screenshot button to the composer and two system-wide hotkeys: box-select the screen (DSH hides itself first) or only the DSH window, and the crop lands in the composer without a temporary file."
+  zh: "输入框加一枚截图按钮，另有两条系统级热键：框选屏幕（先把 DSH 收起）或只截 DSH 窗口，裁剪结果直接落进输入框，不写临时文件。"
+icon: https://raw.githubusercontent.com/mznxbcvsdc/dsh-quick-screenshot/main/icon.png
