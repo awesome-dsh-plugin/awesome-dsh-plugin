@@ -3693,7 +3693,7 @@ dsh plugin --profile web add dshmarket
 - [Vladivostok1017/dsh-context-truth](https://github.com/Vladivostok1017/dsh-context-truth) — 在每轮第一步、每跨 10% 刻度以及临近压缩阈值时，把真实上下文用量（与自动压缩判定同一个 token 数）注入给模型；模型在阈值以下声称上下文耗尽时补一条更正；并注册 /context 命令可随时手动注入读数。
 - [vrvtvy/dsh-cache-hit-precision](https://github.com/vrvtvy/dsh-cache-hit-precision) — 把内置缓存命中率在 composer 统计行与 Token 用量弹窗中原位精化为三位小数。
 - [wai549077/dsh-aliyun-balance](https://github.com/wai549077/dsh-aliyun-balance) — 界面悬浮一行显示「还能花的钱」= 阿里云代金券余额 + 账户余额；悬停看券面值、已用与最早失效时间。只读 BSS 存量，不做消费统计。
-- [Token Diet (dsh-go)](https://github.com/wangtianyi00001-pixel/dsh-go-token-diet) — 看清上下文被谁吃掉：输入框上方显示占用率，面板按工具排行输出字数、缓存命中、超 8K 条目；一键经本机 daemon 直接折叠最旧区间，另带自动折叠（每 90 秒巡检，超 15% 才动手）。本地只读，不改日志。
+- [Token Diet (dsh-go)](https://github.com/wangtianyi00001-pixel/dsh-go-token-diet) — 看清上下文被谁吃掉：输入框上方显示占用率，面板按工具排行输出、读本机 daemon 的实时构成、逐次缓存体检（未缓存 vs 真正新内容）；一键折叠最旧区间，另带自动折叠（每 90 秒巡检，超 15% 才动手）。本地只读，不改日志。
 - [wawo77/dsh-opencode-go-usage](https://github.com/wawo77/dsh-opencode-go-usage) — DSH 网页界面的桌宠用量小窗：悬浮的骨骼动画角色用气泡报出套餐用量，按 DSH 里配置的 provider 自动匹配（OpenCode Go / Command Code / DeepSeek 官方），套餐制显示百分比、按量计费显示余额，取不到官方数字时降级为本地 token 统计；可拖动、滚轮缩放（90–260px），音效现场合成，HTTP 路由只开 loopback。
 - [wbycloud/dsh-composer-tokens](https://github.com/wbycloud/dsh-composer-tokens) — 为 DSH 对话输入框实时估算 token 数，将当前上下文基线与草稿合并计算，并区分精确计数与启发式估算。
 - [weiw0923/dsh-composer-balance](https://github.com/weiw0923/dsh-composer-balance) — 输入框下方一枚芯片：显示账户余额与当前对话花费，花费按每轮发生时刻的峰谷档位逐段计价。点击展开 264px 卡片，沿用宿主自带面板的样式，带刷新与设置两个按钮。
