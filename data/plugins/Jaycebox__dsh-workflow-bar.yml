@@ -1,0 +1,8 @@
+url: https://github.com/Jaycebox/dsh-workflow-bar
+name: Jaycebox/dsh-workflow-bar
+category: workflow
+icon: https://raw.githubusercontent.com/Jaycebox/dsh-workflow-bar/main/assets/icon-256.png
+tarball: https://github.com/Jaycebox/dsh-workflow-bar/releases/download/v1.0.0/dsh-workflow-bar-1.0.0.tgz
+description:
+  en: 'A saved-workflow library: /workflow lists stored scripts and runs one through the agent workflow tool, a left-sidebar page lists, creates and edits them, and each record is a JSON file under the DSH home.'
+  zh: 'workflow 库：用 /workflow 列出并运行已保存的脚本（交给 agent 的 workflow 工具执行），左侧边栏管理页负责列出、新建与编辑，每条记录是 DSH 主目录下的一个 JSON 文件。'
