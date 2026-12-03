@@ -2,5 +2,5 @@ url: https://github.com/shuimu1hao/dsh-termux-shell
 name: shuimu1hao/dsh-termux-shell
 category: tools
 description:
-  en: 'Termux/Android shell tool that registers termux_bash so agents can run commands where the built-in bash has no sandbox backend, with the shell path, working directory, timeouts and output limits editable on the plugin row page.'
-  zh: 'Termux/Android 专用 shell 工具：注册 termux_bash，在内置 bash 没有可用沙箱后端的 Android 上执行命令；shell 路径、工作目录、超时与输出上限可在插件行页面直接修改。'
+  en: 'Termux/Android compatibility plugin: registers termux_bash so agents can run commands where the built-in bash has no sandbox backend, and publishes session logs by atomic rename when Android refuses the hard links DSH uses, with the shell path, working directory, timeouts and output limits editable on the plugin row page.'
+  zh: 'Termux/Android 兼容插件：注册 termux_bash，让 Agent 在内置 bash 没有可用沙箱后端时也能执行命令；Android 拒绝 dsh 使用的硬链接时改用原子 rename 发布会话日志，避免新会话首条消息 EACCES。shell 路径、工作目录、超时与输出上限可在插件行页面直接修改。'
