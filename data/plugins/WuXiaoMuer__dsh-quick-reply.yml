@@ -1,0 +1,7 @@
+url: https://github.com/WuXiaoMuer/dsh-quick-reply
+name: WuXiaoMuer/dsh-quick-reply
+category: ui
+icon: https://raw.githubusercontent.com/WuXiaoMuer/dsh-quick-reply/main/assets/icon-180.png
+description:
+  en: 'Adds a row of quick reply chips above the composer, inserting a chip''s text at the caret, with in-place add, delete and reset kept in localStorage.'
+  zh: '在输入框上方加一排快捷回复 chip，点击把该条文本插到光标处，可就地新增、删除和恢复默认，条目存在 localStorage。'
