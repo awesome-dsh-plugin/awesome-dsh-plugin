@@ -2,5 +2,5 @@ url: https://github.com/HaloSunQAQ/dsh-pet-split
 name: HaloSunQAQ/dsh-pet-split
 category: fun
 description:
-  en: Makes the dsh-pet desktop pet split phantom copies each time it bounces off a screen edge; the copies fade out once they rest. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 撞墙反弹时把 dsh-pet 桌宠分裂出幻影分身，停弹后慢慢散去。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Makes the dsh-pet desktop pet split phantom copies each time it bounces off a screen edge; the copies fade out once they rest.
+  zh: 撞墙反弹时把 dsh-pet 桌宠分裂出幻影分身，停弹后慢慢散去。

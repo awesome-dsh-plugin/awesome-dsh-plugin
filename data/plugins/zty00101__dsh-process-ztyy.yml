@@ -1,0 +1,7 @@
+url: https://github.com/zty00101/dsh-process-ztyy
+name: zty00101/dsh-process-ztyy
+category: ui
+description:
+  en: 'Adds a dsh-process Process view to DeepSeek Harness: a live flowchart of every step, with variables, technologies and click-to-jump navigation.'
+  zh: 为 DeepSeek Harness 新增 dsh-process 流程视图（Process view）：用实时流程图展示每一步，汇总变量与技术，并可点击跳转。
+icon: https://raw.githubusercontent.com/zty00101/dsh-process-ztyy/main/assets/icon-180.png

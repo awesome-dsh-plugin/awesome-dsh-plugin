@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/hpc-web-copilot
+name: yangdw2024/hpc-web-copilot
+category: skill
+description:
+  en: 'Zero-hardcoding skill bundle and Slurm scripts for university Web HPC portals (KKVIEW, Sugon AC Console, Open OnDemand, Donau, LiCO): persistent CDP browser launch and xterm.js bridging guide, read-only cluster probe (probe_cluster.sh), shared-account guardrails, unified submitters for Gaussian 16, ORCA, GROMACS, VASP, CP2K, and LAMMPS, plus Multiwfn/VMD ESP post-processing.'
+  zh: 零硬编码高校 Web 超算门户（KKVIEW、曙光 AC Console、Open OnDemand、Donau、LiCO）技能与 Slurm 脚本套件：持久化 CDP 浏览器启动与 xterm.js 桥接指南、只读集群探针（probe_cluster.sh）、公用账号安全护栏、Gaussian 16 / ORCA / GROMACS / VASP / CP2K / LAMMPS 统一提交脚本与本地 Multiwfn/VMD 后处理。

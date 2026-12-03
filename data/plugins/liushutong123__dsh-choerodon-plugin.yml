@@ -3,5 +3,5 @@ name: liushutong123/dsh-choerodon-plugin
 category: tools
 tarball: https://github.com/liushutong123/dsh-choerodon-plugin/releases/latest/download/dsh-choerodon.tgz
 description:
-  en: Connects a Choerodon account and project to DeepSeek Harness with a sidebar work-item board, 16 agent tools for issues, comments, worklogs and attachments, and the project's models registered in the model picker. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 把猪齿鱼（Choerodon）的账号、项目与工作项接进 DeepSeek Harness：侧栏看板支持筛选、评论、工时、附件与状态流转，16 个模型工具操作工作项，并把项目模型注册进模型选择器。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Connects a Choerodon account and project to DeepSeek Harness with a sidebar work-item board, 16 agent tools for issues, comments, worklogs and attachments, and the project's models registered in the model picker. New sessions open with a work-style prompt covering design-first review and self-made test data, plus optional test-environment and frontend-change sections; a test-environment tab stores gateway, database and Redis connection details locally and checks connectivity. Its HTTP routes pass the host's connection gate, and engines.dsh pins the supported DSH range.
+  zh: 把猪齿鱼（Choerodon）的账号、项目与工作项接进 DeepSeek Harness：侧栏看板支持筛选、评论、工时、附件与状态流转，16 个模型工具操作工作项，并把项目模型注册进模型选择器。新建会话时带上工作方式约定（先出设计文档、测试数据自造），可选拼入测试环境与前端改动两段；「测试环境」页签把网关、数据库与 Redis 连接信息存在本地并做连通性探测。HTTP 路由走宿主的连接准入校验，engines.dsh 声明支持的宿主范围。

@@ -2,5 +2,5 @@ url: https://github.com/guagua159/dsh-sleep-guard
 name: guagua159/dsh-sleep-guard
 category: security
 description:
-  en: Refuses calls that would hold the whole turn — long foreground sleeps, follow-mode log readers, dev servers, polling loops and over-long blocking waits — and points the agent at run_in_background with job_output instead. Thresholds are configurable from the patch layer; detection is pattern-based, so nested forms such as bash -c or command substitution are not caught.
-  zh: 拒绝会把整个回合卡住的调用——长时间的前台 sleep、follow 模式的日志读取、开发服务器、轮询循环和超长阻塞等待——并提示改用 run_in_background 配 job_output。阈值可在补丁层配置；检测基于模式匹配，bash -c、命令替换这类嵌套写法识别不了。
+  en: Refuses calls that would hold the whole turn — foreground waits, polling loops, repeated checks, long blocking waits and interactive commands — and points the agent at run_in_background with job_output instead.
+  zh: 拒绝会把整个回合卡住的调用——前台等待、轮询循环、重复轮询、超长阻塞等待和交互式命令——并提示改用 run_in_background 配 job_output。

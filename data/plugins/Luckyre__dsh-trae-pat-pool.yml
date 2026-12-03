@@ -1,0 +1,7 @@
+url: https://github.com/Luckyre/dsh-trae-pat-pool
+name: Luckyre/dsh-trae-pat-pool
+category: model
+description:
+  en: Connects Trae enterprise models to DeepSeek Harness with a multi-PAT account pool, automatic failover or per-request rotation, per-account status and quota, and an indicator of the account used by each session.
+  zh: 将 Trae 企业模型接入 DeepSeek Harness，提供多 PAT 号池、自动故障转移或逐请求轮转、各账号状态与额度，以及每个会话实际使用账号的标识。
+tarball: https://github.com/Luckyre/dsh-trae-pat-pool/releases/download/v0.15.1/dsh-trae-pat-pool-0.15.1.tgz

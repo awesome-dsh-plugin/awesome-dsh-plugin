@@ -1,0 +1,8 @@
+url: https://github.com/Ni-teacher/dsh-session-delete
+name: Ni-teacher/dsh-session-delete
+category: session
+description:
+  en: Real delete for DSH sessions, where the stock UI only archives. The session is detached through the workspace registry so the sidebar refreshes without a reload, its files move into a recoverable $DSH_HOME/session-trash backup with a manifest, and an undo toast, batch cleanup panel, per-workspace usage stats and log export complete the workflow; nothing is unlinked. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 给 DSH 会话补上真正的删除——官方界面只给归档。会话先经工作区注册表摘下（侧栏推送刷新，不用整页重载），文件连同 manifest 移入 $DSH_HOME/session-trash 备份；另有 9 秒撤销提示条、批量清理面板、按工作区统计占用与导出日志，全程只移不删。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/Ni-teacher/dsh-session-delete/main/assets/icon-180.png
+tarball: https://github.com/Ni-teacher/dsh-session-delete/releases/download/v0.3.0/dsh-session-delete-0.3.0.tgz
