@@ -8,11 +8,14 @@
 #   ① 仓库 package.json 里有 "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
 #   ② 仓库创建满 1 天（未满也能提，CI 会几小时后自动重跑）
 #   ③ 仓库打了 `dsh-plugin` topic
+#
+# 版本号不写在这里：市场按仓库 / npm 的最新版渲染。
+# 如果市场还显示旧版本，是它的索引缓存 —— 见 docs/MARKET.md 的刷新说明。
 
 url: https://github.com/fangqiuci/feiyu-brain
 name: fangqiuci/feiyu-brain
 category: memory
 
 description:
-  en: 'Persona-grounded brain kernel with nine tools (status, wake, observe, tick, feel, app, lint, snapshot, diary): weighted traits that erode into memories, a 30-day recall window, PAD emotions, her own diary, and phone/tablet/desktop bodies.'
-  zh: '以人设为根的大脑内核，提供 9 个工具（status / wake / observe / tick / feel / app / lint / snapshot / diary）：带权重的命题随经历涨落、蜕皮成记忆，30 天回忆窗口，PAD 三维情绪，她自己的日记，手机/平板/电脑三具身体。'
+  en: 'Persona-grounded brain kernel (17 tools): six-layer memory that fades and gets compressed, five-hormone OCC emotions that can explain themselves, personality drift from five sources, grudges and forgiveness with decay, good/bad judgement that hangs when unsure, retort strategy that learns what works, self-directed plans, and a host-agnostic HTTP sidecar.'
+  zh: '以人设为根的大脑内核（17 个工具）：六层会褪色的记忆、能解释自己的五激素情绪、五源人格漂移、带半衰期的记仇与和解、拿不准就挂起的好坏判断、会学哪种有效的还嘴策略、自主计划，以及能离开 DSH 的 HTTP 边车。'
