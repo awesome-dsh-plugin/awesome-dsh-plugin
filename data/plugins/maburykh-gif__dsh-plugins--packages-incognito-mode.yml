@@ -1,0 +1,5 @@
+url: https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/incognito-mode
+name: maburykh-gif/dsh-plugins#incognito-mode
+category: security
+description:
+  en: 'Adds an Incognito toggle to the composer tool row. While it is on, a new conversation keeps its session log and projection checkpoints in process memory instead of writing them under the DSH home, its id never reaches the workspace index, and attachments are refused, so the chat leaves no local trace once DSH exits.'
