@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-mini-program-map
+name: dingchenhui0618-arch/dsh-mini-program-map
+category: tools
+description:
+  en: 'A read-only DSH plugin for WeChat mini programs: reads app.json pages / subPackages / tabBar and static navigation calls (wx.navigateTo, switchTab, redirectTo, reLaunch, <navigator>), matches local screenshots by page title or route, and renders a clickable page-flow map that marks missing pages, dead links, undeclared pages, orphan pages and navigateTo-on-tabBar misuse. Every finding carries a file:line, dynamic urls are reported as unverified instead of guessed, and nothing is written or fetched over the network. The same scanner is also exposed as the mini_program_map agent tool.'
+  zh: '只读扫描微信小程序：读取 app.json 的 pages / subPackages / tabBar 与静态跳转调用（wx.navigateTo、switchTab、redirectTo、reLaunch、<navigator>），按页面标题或路由匹配本地截图，生成可点击的页面流转图，并标出缺失页面、死链、未声明页面、孤立页面与 tabBar 误用。每条发现都带文件:行号证据，动态 url 明确标为未校验而不是猜成死链；不运行小程序、不联网、不修改项目文件。同一套扫描器还注册为 mini_program_map 工具。'
