@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-go-token-diet
+name: Token Diet (dsh-go)
+category: usage
+description:
+  zh: 看清上下文被谁吃掉——输入框上方显示占用率，面板按工具排行输出字数、缓存命中、超 8K 条目，一键把压缩请求填进输入框。本地只读，不联网、不改日志。
+  en: See which tool results eat your context — usage strip above the composer, a panel ranking output by tool with cache-hit rate and over-8192-char results, and one tap to hand a compaction request to the agent. Local-only and read-only.
