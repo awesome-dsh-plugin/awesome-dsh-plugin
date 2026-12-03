@@ -1,0 +1,7 @@
+url: https://github.com/JYXxXYXxX/dsh-connect-doubao-bili
+name: JYXxXYXxX/dsh-connect-doubao-bili
+category: model
+description:
+  en: 'Fork of the MIT-licensed dsh-connect-doubao-plus by Chsw-CC that keeps the Doubao account, the QR sign-in, the menu model discovery, the per-model thinking levels, Seedream image generation, the quota panels and the daily check-in, and routes only the outbound chat request through the local bili proxy so it is attributed to the current DeepSeek Harness session and becomes eligible for context compression; quota, probe, image generation and risk-control browser relay requests stay untouched, the bridge fails open to a direct call, and it registers the separate doubao-bili provider so it can be installed next to the original plugin.'
+  zh: 'Chsw-CC 的 MIT 插件 dsh-connect-doubao-plus 的 fork：保留豆包账号、扫码登录、菜单式模型发现、逐模型思考档位、Seedream 生图、额度看板与每日签到，只把出站的 chat 请求经本机 bili 代理转发，使其归属到当前 DSH 会话并可用上下文压缩；额度、探测、生图与风控浏览器转发保持原样，桥接失败会自动直连，并以独立的 doubao-bili provider 与原插件并存。'
+icon: https://raw.githubusercontent.com/JYXxXYXxX/dsh-connect-doubao-bili/main/icons/dsh-connect-doubao-bili-128.png
