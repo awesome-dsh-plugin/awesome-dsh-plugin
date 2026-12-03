@@ -3,5 +3,5 @@ name: yrsxy/dsh-whale-codex-quota
 category: usage
 icon: https://raw.githubusercontent.com/yrsxy/dsh-whale-codex-quota/main/assets/icon-180.png
 description:
-  en: Adds a small matching bubble at the top-right of the Whale balloon with the Codex subscription 5-hour and weekly remaining quota and reset countdowns. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在鲸鱼气泡右上角加一个同风格的小气泡，显示 Codex 订阅的 5 小时与每周剩余额度及重置倒计时。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Adds a small matching bubble at the top-right of the Whale balloon with the Codex subscription 5-hour and weekly remaining quota and reset countdowns.
+  zh: 在鲸鱼气泡右上角加一个同风格的小气泡，显示 Codex 订阅的 5 小时与每周剩余额度及重置倒计时。

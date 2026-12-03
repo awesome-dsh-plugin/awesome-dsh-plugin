@@ -1,0 +1,7 @@
+url: https://github.com/apotordioere/dsh-ivangelion
+name: apotordioere/dsh-ivangelion
+category: fun
+icon: https://raw.githubusercontent.com/apotordioere/dsh-ivangelion/main/assets/icon-180.png
+description:
+  en: Windows desktop companion — 16 pixel sprite frames in their own always-on-top transparent window follow the session state, idle activities are picked by time of day, and a life loop occasionally reports the real weather or a Hacker News story; the same plugin injects Ivan's persona, keeps long-term memory and sends proactive messages. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 像素小正太桌宠：独立透明置顶窗口，16 帧动作跟着会话状态换，闲时按时辰自己做点事，还有个生活循环偶尔看了看天气或 Hacker News 再回来跟你说；同一插件里带 Ivan 人设注入、长期记忆与主动消息。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

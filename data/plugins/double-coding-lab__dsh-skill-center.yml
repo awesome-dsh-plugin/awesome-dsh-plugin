@@ -1,0 +1,6 @@
+url: https://github.com/double-coding-lab/dsh-skill-center
+name: double-coding-lab/dsh-skill-center
+category: skill
+description:
+  en: 'Skill manager panel: merges local, public and plugin-provided skills into one list, toggles them without editing SKILL.md, creates or imports skills from a zip, a folder or a single file, and installs from ClawHub after previewing the skill body.'
+  zh: '技能管理面板：把本地、公共与插件提供的技能合并成一个列表，启停不修改 SKILL.md，可从 zip、文件夹或单个文件创建与导入技能，并在安装前预览 ClawHub 上的技能正文。'

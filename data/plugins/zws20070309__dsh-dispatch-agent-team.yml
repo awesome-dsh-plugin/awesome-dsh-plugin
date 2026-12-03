@@ -2,5 +2,5 @@ url: https://github.com/zws20070309/dsh-dispatch-agent-team
 name: zws20070309/dsh-dispatch-agent-team
 category: workflow
 description:
-  en: 'Dispatch-mode agent team: a 12-role roster reusing one byte-identical teammate system prompt for cache hits, per-member model/effort/preset overrides, spawn-time task binding with write-scope advice, a workspace canvas built from real session events, and keepalive pings with route-family policies. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 调度模式智能体团队：12 角色编制共用逐字节相同的队员系统提示词以命中缓存，每队员可配模型/思考强度/预设，派单时绑定任务板与写域护栏，工作区画布由真实会话事件生成，另有按线路族策略的保活 ping。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Dispatch-mode agent team: a 12-role roster reusing one byte-identical teammate system prompt for cache hits, per-member model/effort/preset overrides, spawn-time task binding with write-scope advice, a workspace canvas built from real session events, and keepalive pings with route-family policies.'
+  zh: 调度模式智能体团队：12 角色编制共用逐字节相同的队员系统提示词以命中缓存，每队员可配模型/思考强度/预设，派单时绑定任务板与写域护栏，工作区画布由真实会话事件生成，另有按线路族策略的保活 ping。
