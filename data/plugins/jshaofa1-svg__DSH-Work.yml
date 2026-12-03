@@ -1,0 +1,7 @@
+url: https://github.com/jshaofa1-svg/DSH-Work
+name: jshaofa1-svg/DSH-Work
+category: workflow
+description:
+  en: Edit nested workflows and deliver the latest published operating procedures to assigned DSH bots.
+  zh: 在分层画布中编排流程，并将最新发布的岗位操作规程传给负责的 DSH Bot。
+tarball: https://github.com/jshaofa1-svg/DSH-Work/releases/download/v0.1.0/dsh-work-0.1.0.tgz
