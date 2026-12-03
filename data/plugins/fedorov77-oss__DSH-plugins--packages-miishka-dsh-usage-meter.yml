@@ -3,4 +3,3 @@ name: fedorov77-oss/DSH-plugins#miishka-dsh-usage-meter
 category: usage
 description:
   en: 'Adds a «Расход» view with token usage and ruble cost per model, plus npm and GitHub download counts.'
-tarball: https://github.com/fedorov77-oss/DSH-plugins/releases/download/v1.0.0/miishka-dsh-usage-meter-1.0.0.tgz
