@@ -2,5 +2,5 @@ url: https://github.com/julypjyt-creator/dsh-word-translate
 name: julypjyt-creator/dsh-word-translate
 category: ui
 description:
-  en: Select or point at any English word in a DSH conversation and right-click to see its Chinese meaning in a card, without copying it elsewhere. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在 DSH 对话里选中或指向任意英文单词，右键直接弹出「翻译成中文」卡片，中文释义就地显示，不用复制出去查。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+  en: "Select or point at any word in a DSH conversation and right-click: a card translates it into Chinese or English in place, and English words can be played aloud. No API key, no model tokens. Its HTTP routes accept only the DSH desktop shell and same-origin pages; any other origin is refused at the CORS preflight."
+  zh: 在 DSH 对话里选中或指向任意单词，右击弹出卡片：可翻译成中文、翻译成英文，英文单词还能听发音；不需要 API Key，也不消耗模型 token。它的 HTTP 路由只接受 DSH 桌面外壳与同源页面，其他来源在 CORS 预检阶段就会被拒绝。

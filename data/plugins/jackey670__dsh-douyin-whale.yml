@@ -2,6 +2,6 @@ url: https://github.com/jackey670/dsh-douyin-whale
 name: jackey670/dsh-douyin-whale
 category: fun
 description:
-  en: 'Douyin companion whale: watches hot lists and the owner''s DMs, replies with text, sticker images and native emoji behind a guarded send gate, keeps whale diaries and a local memory star map, and runs duty shifts with session rotation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 大肥鱼桌宠的抖音伴侣：盯热榜与主人私信，经发送闸回复文字、表情包和自带表情，记鲸鱼日记与四层记忆星图，值班轮换自动收轮。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Douyin companion whale: watches hot lists and the owner''s DMs, replies with text, sticker images and native emoji behind a guarded send gate, keeps whale diaries and a local memory star map, and runs duty shifts with session rotation.'
+  zh: '大肥鱼桌宠的抖音伴侣：盯热榜与主人私信，经发送闸回复文字、表情包和自带表情，记鲸鱼日记与四层记忆星图，值班轮换自动收轮。'
 tarball: https://github.com/jackey670/dsh-douyin-whale/releases/latest/download/dsh-douyin-whale.tgz

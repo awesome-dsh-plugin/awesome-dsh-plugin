@@ -1,0 +1,7 @@
+url: https://github.com/onblog/dsh-file-terminal
+name: onblog/dsh-file-terminal
+category: ui
+description:
+  en: 'File manager with inline editing, an integrated terminal and read-only file links for DeepSeek Harness.'
+  zh: '文件管理、内嵌编辑、内置终端与只读文件链接一体的 DeepSeek Harness 插件。'
+icon: https://raw.githubusercontent.com/onblog/dsh-file-terminal/main/assets/icon-180.png

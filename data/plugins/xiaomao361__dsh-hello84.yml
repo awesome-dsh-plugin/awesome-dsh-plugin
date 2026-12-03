@@ -2,6 +2,6 @@ url: https://github.com/xiaomao361/dsh-hello84
 name: xiaomao361/dsh-hello84
 category: ui
 description:
-  en: A theme-independent floating 1984 Macintosh companion for DeepSeek Harness with animated CRT states, ClaraCore-inspired InnerLife proactive thoughts, Mini DSH sidecar agent, retro CLI Terminal, flip Note Pad, Floppy Disk Markdown/PNG export, Alarm Clock, MacPaint Lite, and Minesweeper.
-  zh: Hello '84（你好 84）：在 DeepSeek Harness 角落养一台活着的 1984 Macintosh，不绑定任何主题，支持多态复古屏保、InnerLife 自主琢磨冒泡、双模 Mini DSH 副脑、复古命令行终端、翻页便签、软盘 Markdown/长图导出、闹钟、MacPaint 与扫雷。
+  en: A floating 1984 Macintosh that shows DeepSeek Harness task status. Mini DSH chat and InnerLife reflections support OpenAI and Anthropic APIs. Set CRT colors and ambient sound in a Chinese/English control panel, take notes, export chats to Markdown or PNG, or try a 60-second breathing exercise.
+  zh: 在 DeepSeek Harness 角落养一台显示任务状态的 1984 Macintosh。Mini DSH 副脑和 InnerLife 思绪支持 OpenAI 与 Anthropic 接口，中英文控制面板可调节屏幕色调和环境音。内置翻页便签、会话 Markdown/PNG 导出及 60 秒呼吸练习。
 icon: https://raw.githubusercontent.com/xiaomao361/dsh-hello84/main/icon.png
