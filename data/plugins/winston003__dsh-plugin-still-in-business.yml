@@ -1,0 +1,6 @@
+url: https://github.com/winston003/dsh-plugin-still-in-business
+name: winston003/dsh-plugin-still-in-business
+category: fun
+description:
+  en: Business simulation game bundled as a DSH plugin. Guide a garage startup through a 365-day run balancing cash, orders and delivery, with the front end and local engine shipped inside the plugin, saves in localStorage, and six built-in languages — playable standalone right after install with no server, account or configuration.
+  zh: 装上即玩的经营模拟 DSH 插件：车库公司 365 天，在现金、订单与交付之间做取舍；前端与本地引擎随包分发，存档在浏览器，内置六种语言，无需服务端、账号与配置。
