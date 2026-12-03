@@ -2,5 +2,5 @@ url: https://github.com/aishenkiki/dsh-go-exam-helper
 name: aishenkiki/dsh-go-exam-helper
 category: tools
 description:
-  en: 'Works in both DSH Go (native phone app) and the DSH Web UI: watches the quiz screen and pushes each answer as a heads-up notification, using an optional local answer bank. In the Web UI you can import a bank by picking a local file (phone files on mobile, local files on desktop).'
-  zh: '同一个包同时支持 DSH Go 手机 App（原生界面）和 DSH 网页端：盯住答题页面，把每道题的答案弹成顶部通知，可导入本地题库优先命中。网页端可直接选本地文件导入题库——手机上选手机里的文件，电脑上选电脑里的文件。'
+  en: 'Exam helper: the plugin watches the question page automatically and pops each answer as a heads-up notification — local bank first (import CSV, XLSX, JSON or TSV), model fallback. Works with the DSH Go native UI and the web UI; automatic recognition requires an Android phone with phone control enabled and the screen kept on. iOS and PC are not supported. Plugin author: JLTT. DSH Go official site: https://go.dshtui.com'
+  zh: '答题助手：插件自动盯住答题页面，把答案弹成顶部通知——本地题库优先（可导入 csv/xlsx/json/tsv），没有就调模型。适配 DSH Go 的原生界面与网页端；自动识别需安卓手机 + 手机操控开启并保持亮屏，iOS、PC 端不支持。插件作者：JLTT。DSH Go 官网：https://go.dshtui.com'
