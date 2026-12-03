@@ -3,4 +3,3 @@ name: fedorov77-oss/DSH-plugins#miishka-dsh-voice
 category: voice
 description:
   en: 'Adds a «Советник» button that records speech, transcribes it through a local bridge and switches the assistant into voice mode.'
-tarball: https://github.com/fedorov77-oss/DSH-plugins/releases/download/v1.0.0/miishka-dsh-voice-1.0.0.tgz
