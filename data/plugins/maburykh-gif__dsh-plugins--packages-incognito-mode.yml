@@ -2,4 +2,5 @@ url: https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/incognito-mo
 name: maburykh-gif/dsh-plugins#incognito-mode
 category: security
 description:
-  en: 'Adds an Incognito toggle to the composer tool row. While it is on, a new conversation keeps its session log and projection checkpoints in process memory instead of writing them under the DSH home, its id never reaches the workspace index, and attachments are refused, so the chat leaves no local trace once DSH exits.'
+  en: Adds an Incognito toggle to the composer tool row. While it is on, a new conversation keeps its session log and projection checkpoints in process memory instead of writing them under the DSH home, its id never reaches the workspace index, and attachments are refused, so the chat leaves no local trace once DSH exits.
+  zh: 在输入框工具栏加入「无痕模式」开关。开启后，新会话的日志与投影检查点仅保存在进程内存中，不写入 DSH 主目录，会话 ID 不会进入工作区索引，同时拒绝附件，退出 DSH 后不留本地痕迹。
