@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-publish-redact
+name: dingchenhui0618-arch/dsh-publish-redact
+category: security
+description:
+  en: 'Publish gate for DeepSeek Harness: scans drafts and pages for prices, stock, credentials, customer names and unconfirmed fields, turns every hit into a per-item release checklist, and blocks export or publish tool calls while any item is unapproved. Secret previews are masked; scan failures and truncated scans fail closed.'
+  zh: '给 DeepSeek Harness 的发布前放行闸门：扫描稿件与页面里的价格、库存、密钥/凭据、客户名和未确认字段，把每一项列成放行清单；清单里还有未放行项时，导出或发布类工具调用会在执行前被拒绝。密钥摘要只显示掩码；扫描异常或被截断时按失败关闭处理。'
