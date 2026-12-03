@@ -1,6 +1,6 @@
 url: https://github.com/zlink-cloudtech/dsh-settings-sync
 name: zlink-cloudtech/dsh-settings-sync
-category: git
+category: dev
 description:
-  en: 'Syncs one profile''s configuration through a git remote: uploads, downloads and applies the four files package.json, cordis.patch.yml, pnpm-lock.yaml and pnpm-workspace.yaml from a Settings page, with a check that lists what would change, debounced automatic upload, a startup check, a verified backup before every apply, five rollback points, confirmation before overwriting local edits, and a credential scan before a push. Patch rows merge by id and package manifests merge structurally; a download mirrors the snapshot by removing synced files it does not carry. git must be on PATH with working credentials; an apply that writes package files runs the profile package manager and needs a Host restart.'
-  zh: 通过自建 git 远端同步一个 profile 的配置：在设置页里上传、下载并应用 package.json、cordis.patch.yml、pnpm-lock.yaml、pnpm-workspace.yaml 四个文件，另有列出变更的检查、去抖自动上传、启动时检查、应用前备份、五个回滚点、覆盖本机改动前的确认，以及推送前的凭据扫描。patch 行按 id 合并、package 清单按结构合并；下载按快照对齐，快照里没有的同步文件会被删除。需要 PATH 里有 git 且凭据已可用；写入 package 文件后的应用会调用 profile 的包管理器，并需要重启 Host。
+  en: 'For people who use DSH on more than one machine: keeps the same profile everywhere — installed plugins, model providers, plugin settings and the plugin data you choose — in a git repository you own, so a second or replacement machine is set up from the Settings page instead of rebuilt by hand. Uploads can run automatically, every download is backed up and can be rolled back, earlier versions can be restored, anything that would overwrite local edits asks first, a compatibility check warns when the saved plugins will not run on this DSH, and a credential scan keeps secrets out of the repository.'
+  zh: 适合在多台设备上使用 DSH 的人：把同一个 profile 保存在自己的 git 仓库里——已装插件、模型提供方、插件设置，以及你挑选的插件数据——换一台或重装设备时在设置页里还原，不必从头重配。可开启自动上传；每次下载前都会备份，可随时回滚；还能恢复更早的版本；覆盖本机改动前会先征得确认；保存的插件在当前 DSH 上跑不起来时会提前提示；上传前还会扫描凭据，避免密钥进入仓库。
