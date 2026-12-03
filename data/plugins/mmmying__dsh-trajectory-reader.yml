@@ -1,0 +1,6 @@
+url: https://github.com/mmmying/dsh-trajectory-reader
+name: mmmying/dsh-trajectory-reader
+category: ui
+description:
+  en: Adds an Explain conversation view beside Chat and Trajectory that restates each step in plain Chinese, with per-step rows, a closable details pane and Bing machine translation for English prose while code and commands keep their original form.
+  zh: 在「对话」「轨迹」旁增加「轨迹解读」视图，把每一步写成中文记录，支持逐条详情与 Bing 翻译，代码和命令保持原样。
