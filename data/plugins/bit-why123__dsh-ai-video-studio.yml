@@ -1,6 +1,6 @@
 url: https://github.com/bit-why123/dsh-ai-video-studio
 name: bit-why123/dsh-ai-video-studio
-category: creative
+category: tools
 description:
   en: 'Script in, finished video out. One sentence of story becomes a shot list, shot images, shot videos, background music, subtitles and a final MP4 — every stage resumable, every artifact kept, and a checklist of what still needs a human. Images and video come from the AI apps the user is already signed in to (Doubao, Qwen, WorkBuddy, Jimeng) instead of a paid API key, so the free daily quota is enough to finish a short piece; local FFmpeg does the editing.'
   zh: '一句话剧本进，成品视频出。一句剧情自动拆成分镜表、逐镜生图、逐镜生视频，再叠背景音乐、烧字幕、拼接成片——每一步可断点续跑，产物统一归档，并给出待人工处理清单。生图和生视频走的是用户已经登录的豆包、千问、WorkBuddy、即梦，不额外买 API Key，先用各家每日免费额度就能跑完整片；剪辑拼接、混音、字幕全部由本机 FFmpeg 完成。'
