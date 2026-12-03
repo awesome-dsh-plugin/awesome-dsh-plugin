@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/ClaimDiff/tree/main/packages/harness
+name: zhiyuanvision-lang/ClaimDiff#harness
+category: git
+description:
+  en: 'Right-sidebar AI code review and git diff workspace: groups working-tree, staged, or branch diffs into a clickable feature-by-feature review guide, checks agent claims against actual code changes to flag missing or silent edits, and opens file hunks in place.'
+  zh: '右侧栏 AI 代码审查与 Git Diff 导读工作台：将工作区、暂存区或分支改动聚合成可点击的按功能导读，逐项核对 AI 声称完成的内容与真实代码改动以标记漏改与暗改，并支持就地展开代码块审阅。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/ClaimDiff/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/ClaimDiff/releases/download/v0.1.3/dsh-claimdiff-0.1.3.tgz

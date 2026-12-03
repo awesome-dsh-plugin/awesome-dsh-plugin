@@ -1,0 +1,7 @@
+url: https://github.com/FatFishNet/dsh-fatfishdream-memory/tree/master/dsh-fatfishdream-memory
+name: FatFishNet/dsh-fatfishdream-memory#dsh-fatfishdream-memory
+category: memory
+description:
+  en: 'Long-term memory plugin for personal coding projects: lightweight per-turn injection, HTTP logging, full-text archive and GUI management. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 面向个人开发项目的长期记忆插件：每轮轻量注入、HTTP 写流水、原文全文归档，并提供 GUI 管理。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/FatFishNet/dsh-fatfishdream-memory/master/icon-180.png

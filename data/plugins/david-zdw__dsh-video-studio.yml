@@ -1,0 +1,7 @@
+url: https://github.com/david-zdw/dsh-video-studio
+name: david-zdw/dsh-video-studio
+category: tools
+tarball: https://github.com/david-zdw/dsh-video-studio/releases/latest/download/dsh-video-studio-workbench.tgz
+description:
+  en: 'Sidebar video workbench for Seedance 2.5 / 2.0, MiniMax H3, Grok and MAGI-2: text-to-video, first/last-frame and omni-reference modes, case-based style/color/composition/rhythm/lighting presets, camera control and async task history.'
+  zh: 'DSH 侧边栏视频工作台：支持 Seedance 2.5 / 2.0、MiniMax H3、Grok 和 MAGI-2 的文生视频、首尾帧、图生视频和全能参考，内置风格 / 配色 / 构图 / 节奏 / 光效案例预设、相机控制与异步任务历史。'

@@ -1,0 +1,6 @@
+url: https://github.com/Genesi599/dsh-plugins/tree/main/plugins/hub-suite
+name: Genesi599/dsh-plugins#hub-suite
+category: workflow
+description:
+  en: 'One-command installer for the whole AI-Agent-Hub set: project rooms, a compact desktop shell, inline callouts, a quota panel, reminders, tool policy, a curator, and session branches. Registers every bundle in the target profile and restarts into the full suite.'
+  zh: '一条命令装齐整套路：项目房、紧凑桌面外壳、行内提示、额度面板、提醒、工具策略、策展与会话分支。自动在目标 profile 登记全部 bundle，重启后整套生效。'

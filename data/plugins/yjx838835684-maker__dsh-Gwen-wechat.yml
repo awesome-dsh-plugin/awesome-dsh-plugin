@@ -1,0 +1,8 @@
+url: https://github.com/yjx838835684-maker/dsh-Gwen-wechat
+name: yjx838835684-maker/dsh-Gwen-wechat
+category: identity
+icon: https://raw.githubusercontent.com/yjx838835684-maker/dsh-Gwen-wechat/main/assets/icon-180.png
+tarball: https://github.com/yjx838835684-maker/dsh-Gwen-wechat/releases/download/v1.1.2/dsh-gwen-wechat-1.1.2.tgz
+description:
+  en: 'WeChat assistant for DeepSeek Harness: scan-to-bind WeChat bot with text, image and file messaging on one shared session, burst-message merging, cross-workspace session switching, a reminder command that pushes on time, proactive push and a one-command restart as agent tools, and a one-line usage footer (session cost in CNY, context usage, permission mode, run mode) on every WeChat reply. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 微信助手：扫码绑定微信机器人，文本/图片/文件与电脑端共用同一会话，连续消息合并、跨工作区会话切换、到点主动推送的提醒命令、wechat_send 主动推送与 dsh_restart 一句话重启两个工具，并在每条微信回复末尾追加一行用量页脚（消耗人民币、上下文占用、权限模式、运行模式）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
