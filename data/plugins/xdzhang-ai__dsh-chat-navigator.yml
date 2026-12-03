@@ -1,6 +1,7 @@
 url: https://github.com/xdzhang-ai/dsh-chat-navigator
 name: xdzhang-ai/dsh-chat-navigator
 category: ui
+icon: https://raw.githubusercontent.com/xdzhang-ai/dsh-chat-navigator/main/assets/icon-180.png
 description:
   en: In-conversation find bar (Cmd/Ctrl+F) that wraps to the conversation start by loading earlier turns, plus a hover turn-history panel that jumps to any user turn, including turns that are not loaded yet.
   zh: 对话内查找（⌘F）在翻到末尾后会自动加载更早历史、回卷到首轮；悬停右侧横条弹出轮次浮层，可跳到任意用户提问（含尚未加载的轮次）。
