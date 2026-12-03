@@ -2,5 +2,5 @@ url: https://github.com/HudsonHuang/dsh-moss-live
 name: HudsonHuang/dsh-moss-live
 category: voice
 description:
-  en: 'Full-duplex voice for the harness: a phone button opens an in-app call panel, MOSS-Live handles listening, speech and interruptions, requests are handed to the current session agent (which may delegate to subagents), and answers are spoken back. Also records each call and exposes a transcript list.'
-  zh: 给 DeepSeek Harness 接上 MOSS-Live 全双工语音：点输入框旁的电话按钮打开通话面板，听、说与打断由 MOSS-Live 负责，需求交给当前会话的 agent（必要时再分给子代理），结果用语音说回来；每通电话都会留下可回看的文字记录。
+  en: 'Full-duplex voice for the harness: a phone button opens an in-app call panel, MOSS-Live handles listening, speech and interruptions, requests are handed to the current session agent (which may delegate to subagents), and answers are spoken back. Also records each call and exposes a transcript list. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 接上 MOSS-Live 全双工语音：点输入框旁的电话按钮打开通话面板，听、说与打断由 MOSS-Live 负责，需求交给当前会话的 agent（必要时再分给子代理），结果用语音说回来；每通电话都会留下可回看的文字记录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

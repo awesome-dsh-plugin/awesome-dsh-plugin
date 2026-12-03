@@ -2,5 +2,5 @@ url: https://github.com/danielwf8726/dsh-bili-vix
 name: danielwf8726/dsh-bili-vix
 category: tools
 description:
-  en: Turns the daily videos of finance Bilibili creators into a personal fear-and-greed index, with a draggable floating panel, local SQLite storage, a trading-day curve and fully local scoring.
-  zh: 把 B 站财经 UP 的每日视频合成一条属于自己的恐贪指数，带可拖动悬浮面板、本地 SQLite 存储、按交易日的曲线与全本地打分。
+  en: Turns the daily videos of finance Bilibili creators into a personal fear-and-greed index, with a draggable floating panel, local SQLite storage, a trading-day curve and fully local scoring. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把 B 站财经 UP 的每日视频合成一条属于自己的恐贪指数，带可拖动悬浮面板、本地 SQLite 存储、按交易日的曲线与全本地打分。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

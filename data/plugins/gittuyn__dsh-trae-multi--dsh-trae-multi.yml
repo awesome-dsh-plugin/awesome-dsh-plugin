@@ -3,3 +3,4 @@ name: gittuyn/dsh-trae-multi#dsh-trae-multi
 category: model
 description:
   en: Manage multiple Trae accounts and model access in DeepSeek Harness.
+  zh: 在 DeepSeek Harness 中管理多个 Trae 账号与模型访问。

@@ -2,4 +2,5 @@ url: https://github.com/superluckyduck/dsh-sales-copilot
 name: superluckyduck/dsh-sales-copilot
 category: voice
 description:
-  en: Bilingual sales assistant with FAQ lookup, live call captions, customer role-play, call summaries, and customer profiles.
+  en: Bilingual sales assistant with FAQ lookup, live call captions, customer role-play, call summaries, and customer profiles. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 双语销售助手：提供 FAQ 检索、实时通话字幕、客户角色扮演、通话摘要与客户画像。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

@@ -3,3 +3,4 @@ name: koopmannleon19977-cmyk/dsh-unthrottle
 category: model
 description:
   en: Adds model provider routes to DSH from your API keys or existing subscription plans, plus a pool route that fails over to the next model when one is rate limited or out of quota.
+  zh: 使用你的 API Key 或已有订阅方案为 DSH 添加模型来源，并提供池化路由，在某个模型限流或额度耗尽时自动故障转移到下一个模型。

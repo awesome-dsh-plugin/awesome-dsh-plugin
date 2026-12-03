@@ -1,19 +1,7 @@
-# Catalog entry for https://github.com/oWo1025/dsh-wechat-tool
-#
-# Rules this entry follows (see the catalog's contributing.md):
-#   - `url` matches the repository exactly.
-#   - `category` is `docs`: it typesets documents for WeChat articles (same bucket as the other
-#     WeChat typesetting workbenches), rather than a generic UI widget.
-#   - `description` states what the plugin does, feature by feature, without superlatives.
-#   - `icon` points at a GitHub-hosted raster image in the repo.
-#   - No value contains ": ", so no quoting is needed.
-
 url: https://github.com/oWo1025/dsh-wechat-tool
 name: oWo1025/dsh-wechat-tool
 category: docs
 description:
-  en: >-
-    WeChat Official Account typesetting workbench for DeepSeek Harness: turns Markdown into fully inline-styled rich text that can be pasted straight into the WeChat editor and survive the platform's sanitizer. It ships 44 insertable elements (headings, quotes, cards, numbered badges, tables), 18 built-in SVG decorations plus custom SVG upload, five whole-article templates, 14-17px body sizing and custom colour palettes, multi-draft management with a scheduling calendar, a writing-voice profile built from the author's own past articles that emits a rewrite instruction, ten deterministic AI-cliche checks with jump-to-source, and a live size budget for the 10 MB body limit. Imports Markdown, HTML, plain text or clipboard content and can pull any assistant reply into the draft. Animated SVG (SMIL) import is supported through a separate code channel. Pure browser-side, zero runtime dependencies.
-  zh: >-
-    公众号排版工作台：把 Markdown 变成可直接粘贴进微信编辑器的内联样式富文本。44 个可插入元素（标题、引用、卡片、序号、表格）、18 个 SVG 装饰与自定义 SVG 上传、5 套整篇文章模板、字号 14–17px 与自定义配色、多文稿管理加排期日历、文风指纹（导入旧稿统计句长与人称，生成改写指令）、去 AI 味 10 条确定性规则并定位到原文、以及针对公众号 10 MB 正文上限的实时体积体检。支持导入 Markdown / HTML / TXT、读剪贴板、从对话一键取用 AI 回复；还能导入带 SMIL 动画的 SVG，走独立动效代码通道投递。纯浏览器端、零运行时依赖。
+  en: 'WeChat Official Account typesetting workbench for DeepSeek Harness: turns Markdown into fully inline-styled rich text that can be pasted straight into the WeChat editor and survive the platform''s sanitizer. It ships 44 insertable elements (headings, quotes, cards, numbered badges, tables), 18 built-in SVG decorations plus custom SVG upload, five whole-article templates, 14-17px body sizing and custom colour palettes, multi-draft management with a scheduling calendar, a writing-voice profile built from the author''s own past articles that emits a rewrite instruction, ten deterministic AI-cliche checks with jump-to-source, and a live size budget for the 10 MB body limit. Imports Markdown, HTML, plain text or clipboard content and can pull any assistant reply into the draft. Animated SVG (SMIL) import is supported through a separate code channel. Pure browser-side, zero runtime dependencies. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 公众号排版工作台：把 Markdown 变成可直接粘贴进微信编辑器的内联样式富文本。44 个可插入元素（标题、引用、卡片、序号、表格）、18 个 SVG 装饰与自定义 SVG 上传、5 套整篇文章模板、字号 14–17px 与自定义配色、多文稿管理加排期日历、文风指纹（导入旧稿统计句长与人称，生成改写指令）、去 AI 味 10 条确定性规则并定位到原文、以及针对公众号 10 MB 正文上限的实时体积体检。支持导入 Markdown / HTML / TXT、读剪贴板、从对话一键取用 AI 回复；还能导入带 SMIL 动画的 SVG，走独立动效代码通道投递。纯浏览器端、零运行时依赖。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 icon: https://raw.githubusercontent.com/oWo1025/dsh-wechat-tool/main/assets/icon-180.png

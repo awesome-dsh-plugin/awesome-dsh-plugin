@@ -2,5 +2,5 @@ url: https://github.com/rothu-ye/dsh-ssh-pane
 name: rothu-ye/dsh-ssh-pane
 category: ui
 description:
-  en: Opens a remote SSH terminal with a live file tree, upload and download, and right-click file operations as a right-sidebar tab, one tab per host.
-  zh: 把远程 SSH 终端连同实时文件树、上传下载和右键文件操作开成右侧栏标签页，每台主机一个标签。
+  en: Opens a remote SSH terminal with a live file tree, upload and download, and right-click file operations as a right-sidebar tab, one tab per host. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把远程 SSH 终端连同实时文件树、上传下载和右键文件操作开成右侧栏标签页，每台主机一个标签。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

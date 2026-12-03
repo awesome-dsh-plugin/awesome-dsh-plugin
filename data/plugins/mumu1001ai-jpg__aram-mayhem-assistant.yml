@@ -2,6 +2,6 @@ url: https://github.com/mumu1001ai-jpg/aram-mayhem-assistant
 name: mumu1001ai-jpg/aram-mayhem-assistant
 category: tools
 description:
-  en: "ARAM: Mayhem companion for DSH: champion, augment and build overlay, LCU detection, and 3/4-card OCR."
-  zh: "《英雄联盟》海克斯大乱斗 DSH 助手：英雄/海克斯/出装、LCU 识别与 3/4 卡 OCR 标题识别。"
+  en: 'ARAM: Mayhem companion for DSH: champion, augment and build overlay, LCU detection, and 3/4-card OCR. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 《英雄联盟》海克斯大乱斗 DSH 助手：英雄/海克斯/出装、LCU 识别与 3/4 卡 OCR 标题识别。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 icon: https://raw.githubusercontent.com/mumu1001ai-jpg/aram-mayhem-assistant/main/assets/icon-180.png
