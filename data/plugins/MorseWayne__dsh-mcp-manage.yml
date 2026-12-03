@@ -1,0 +1,7 @@
+url: https://github.com/MorseWayne/dsh-mcp-manage
+name: MorseWayne/dsh-mcp-manage
+category: tools
+description:
+  en: 'DSH Web MCP and connector manager with unified mcp_search on-demand tool loading, browser OAuth with remote manual callback, Codex plugin/skill import, and in-place cache updates (disable the official Connectors bundle first).'
+  zh: 'DSH Web 的 MCP 与连接器管理插件，提供统一的 mcp_search 按需工具搜索与加载、浏览器 OAuth 与远程手动回调、Codex 插件与 Skill 导入及缓存就地更新（需先停用官方连接器）。'
+icon: https://raw.githubusercontent.com/MorseWayne/dsh-mcp-manage/main/assets/icon-180.png
