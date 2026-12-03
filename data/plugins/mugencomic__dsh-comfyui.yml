@@ -1,0 +1,8 @@
+url: https://github.com/mugencomic/dsh-comfyui
+name: mugencomic/dsh-comfyui
+category: tools
+description:
+  en: 'Registers local ComfyUI workflows as DSH tools for image generation, editing, outpainting, video and voice, with an asset gallery, per-workflow prompt skills and multi-image input.'
+  zh: '把本机 ComfyUI 工作流注册成 DSH 工具，用来生图、图像编辑、扩图、视频与语音，并带资产画廊、按工作流挂的提示词技能和多图输入。'
+icon: https://raw.githubusercontent.com/mugencomic/dsh-comfyui/main/assets/icon.png
+tarball: https://github.com/mugencomic/dsh-comfyui/releases/download/v0.8.6/mugencomic-dsh-comfyui-0.8.6.tgz
