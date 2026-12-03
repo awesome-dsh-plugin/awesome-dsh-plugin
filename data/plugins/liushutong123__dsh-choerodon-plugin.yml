@@ -1,7 +1,6 @@
 url: https://github.com/liushutong123/dsh-choerodon-plugin
 name: liushutong123/dsh-choerodon-plugin
-category: tools
-tarball: https://github.com/liushutong123/dsh-choerodon-plugin/releases/latest/download/dsh-choerodon.tgz
+category: workflow
 description:
-  en: Connects a Choerodon account and project to DeepSeek Harness with a sidebar work-item board, 16 agent tools for issues, comments, worklogs and attachments, and the project's models registered in the model picker. Its HTTP routes pass the host's connection gate, and engines.dsh pins the supported DSH range.
-  zh: 把猪齿鱼（Choerodon）的账号、项目与工作项接进 DeepSeek Harness：侧栏看板支持筛选、评论、工时、附件与状态流转，16 个模型工具操作工作项，并把项目模型注册进模型选择器。HTTP 路由走宿主的连接准入校验，engines.dsh 声明支持的宿主范围。
+  en: Signs in to Choerodon, exposes the project's models to the DSH model picker, and drives work items from a board with status lanes, assignee and epic filters, comment, worklog, attachment, sub-issue and transition actions, plus a branch or worktree session that starts with the work item's context and an AI companion tab that queries and edits the project.
+  zh: 登录猪齿鱼后把项目模型接进 DSH 模型选择器，并按状态泳道看工作项：可筛选史诗与经办人，卡片详情能改经办人、写评论、登工时、传附件、建子任务与切状态，也能按任务建分支或 worktree 并让会话带着工作项上下文开局；另有 AI 伙伴页签可直接查改项目。

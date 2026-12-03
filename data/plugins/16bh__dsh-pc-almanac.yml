@@ -4,3 +4,4 @@ category: fun
 description:
   en: 'Programmer almanac: a session-header entry opens the day''s fortune with a star rating, lucky seat direction, lucky drink, and 宜/忌 lists with reasons for any date; also registers a pc_almanac tool. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
   zh: 程序员老黄历：会话标题栏点开当天的运势卡片，含星级、座位朝向、今日宜饮和带理由的宜忌两栏，可翻任意日期；另注册 pc_almanac 工具供对话直接查询。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/16bh/dsh-pc-almanac/releases/latest/download/dsh-pc-almanac.tgz

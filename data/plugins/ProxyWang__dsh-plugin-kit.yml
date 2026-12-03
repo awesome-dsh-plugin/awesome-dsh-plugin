@@ -1,0 +1,8 @@
+url: https://github.com/ProxyWang/dsh-plugin-kit
+name: ProxyWang/dsh-plugin-kit
+category: dev
+icon: https://raw.githubusercontent.com/ProxyWang/dsh-plugin-kit/main/assets/icon-180.png
+tarball: https://github.com/ProxyWang/dsh-plugin-kit/releases/download/v2.5.0/dsh-plugin-kit-2.5.0.tgz
+description:
+  en: Right-sidebar developer workbench with a multi-tab code editor, LSP completion, rename, quick fixes and inlay hints for Go, Rust, TypeScript and Python, semantic highlighting, a Go/Rust task runner, git review and an API client.
+  zh: 右侧栏开发工作台：多标签代码编辑器，支持 Go、Rust、TypeScript 与 Python 的 LSP 补全、重命名、快速修复与内联提示，并提供语义着色、Go/Rust 任务运行、Git 审阅与接口调试。

@@ -2,5 +2,5 @@ url: https://github.com/LaoYueHanNi/dsh-token-usage
 name: LaoYueHanNi/dsh-token-usage
 category: usage
 description:
-  en: 'Detailed model usage and cost analysis, with per-session usage stats and usage queries for GLM, MiniMax, OpenCode Go, DeepSeek and more.'
-  zh: 详细的模型用量、费用分析，支持会话级用量统计，支持GLM、MiniMax、OpenCode Go、DS等用量查询。
+  en: Model token usage, speed metrics, and cost analysis with Beijing-time DeepSeek weekday peak/off-peak and public-holiday billing, live peak countdown, per-session usage & request pool, context checkup, and quota queries for GLM, Kimi, MiniMax, OpenCode Go, Command Code, DeepSeek, OpenRouter, and Magpie. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 模型 Token 用量、性能测速与费用分析，支持 DeepSeek 北京时间峰谷及法定节假日/周末全天闲时精准计费与实时峰谷倒计时，含会话级用量与实时请求池、上下文体检，以及 GLM、Kimi、MiniMax、OpenCode Go、Command Code、DeepSeek、OpenRouter、Magpie 等配额查询。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
