@@ -1,0 +1,7 @@
+url: https://github.com/nzlov/dsh-acp
+name: nzlov/dsh-acp
+category: model
+description:
+  en: Connects ACP agents to DeepSeek Harness as model providers.
+  zh: 通过ACP接入 DeepSeek Harness 作为模型提供方
+icon: https://raw.githubusercontent.com/nzlov/dsh-acp/main/assets/icon-180.png
