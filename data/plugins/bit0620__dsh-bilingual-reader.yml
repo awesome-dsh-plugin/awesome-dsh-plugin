@@ -2,5 +2,5 @@ url: https://github.com/bit0620/dsh-bilingual-reader
 name: bit0620/dsh-bilingual-reader
 category: docs
 description:
-  en: Bilingual reader for public web articles in DeepSeek Harness: Readability extraction, paragraph-aligned inline or side-by-side translation that keeps code, formulas and links intact, a glossary, a content-hash cache, bilingual Markdown export, and bilingual_* agent tools.
-  zh: DeepSeek Harness 的网页文章双语阅读器：抓取公开文章正文，按段落生成上下或左右对照译文，代码、公式与链接保持原样；支持术语表、内容哈希缓存、双语 Markdown 导出和 bilingual_* Agent 工具。
+  en: 'Bilingual reader for public web articles in DeepSeek Harness: Readability extraction, paragraph-aligned inline or side-by-side translation that keeps code, formulas and links intact, a glossary, a content-hash cache, bilingual Markdown export, and bilingual_* agent tools.'
+  zh: 'DeepSeek Harness 的网页文章双语阅读器：抓取公开文章正文，按段落生成上下或左右对照译文，代码、公式与链接保持原样；支持术语表、内容哈希缓存、双语 Markdown 导出和 bilingual_* Agent 工具。'
