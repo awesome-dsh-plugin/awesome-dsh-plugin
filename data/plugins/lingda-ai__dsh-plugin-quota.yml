@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-quota
+name: lingda-ai/dsh-plugin-quota
+category: usage
+description:
+  en: Sets daily, weekly and monthly budgets for DSH agents and shows live spend with a projected overrun, downgrading the model at the line instead of ending the session.
+  zh: 给 DSH agent 按日/周/月设预算，实时显示花费与按当前速度的越线预测，到线时自动降级模型而不是掐断会话。

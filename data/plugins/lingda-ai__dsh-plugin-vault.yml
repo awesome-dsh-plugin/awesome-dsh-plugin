@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-vault
+name: lingda-ai/dsh-plugin-vault
+category: dev
+description:
+  en: Snapshots the ~/.dsh configuration that a bad plugin change breaks at boot (profiles, cordis patch, plugin list) and writes it back on request, without touching credentials.
+  zh: 给 ~/.dsh 里"改坏了就开不了机"的配置拍快照（profiles、cordis patch、插件清单），需要时原样写回，不碰密钥。

@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-hublink
+name: lingda-ai/dsh-plugin-hublink
+category: usage
+description:
+  en: Reports local DeepSeek Harness usage to a LingPort hub as machine-key authenticated batches, with an append-only outbox, an allowlisted metadata projection, and policy pulls by ETag.
+  zh: 把本机 DeepSeek Harness 用量以机器密钥认证的批次上报到灵港 hub：append-only outbox 断电不丢，只投影白名单字段，策略拉取走 ETag。
