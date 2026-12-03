@@ -3,4 +3,3 @@ name: fedorov77-oss/DSH-plugins#miishka-dsh-knowledge
 category: docs
 description:
   en: 'Searches every project's documents through a local SQLite full-text index and returns cited fragments.'
-tarball: https://github.com/fedorov77-oss/DSH-plugins/releases/download/v1.0.0/miishka-dsh-knowledge-1.0.0.tgz
