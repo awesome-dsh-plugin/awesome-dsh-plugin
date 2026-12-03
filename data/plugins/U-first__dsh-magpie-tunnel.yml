@@ -4,4 +4,4 @@ category: remote
 description:
   en: Zero-binary dual-engine Cloudflare Tunnel plugin for local Magpie or OpenAI-compatible gateways, with 1-click Edge Worker deployment, classic cloudflared fallback, 4-gate auth preflight, and QR endpoint card.
   zh: 零二进制双引擎 Cloudflare Tunnel 插件，内置一键部署免费边缘 Worker 与经典 cloudflared 双引擎、四项防裸奔预检及扫码接入卡片，将本地 Magpie / OpenAI 网关安全转发至跨网设备。
-tarball: https://github.com/U-first/dsh-magpie-tunnel/releases/download/v1.0.1/dsh-magpie-tunnel-1.0.1.tgz
+tarball: https://github.com/U-first/dsh-magpie-tunnel/releases/download/v1.0.2/dsh-magpie-tunnel-1.0.2.tgz
