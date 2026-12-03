@@ -1,5 +1,5 @@
 name: kamisangk/dsh-sync
-repo: https://github.com/kamisangk/dsh-sync
+url: https://github.com/kamisangk/dsh-sync
 category: workflow
 description:
   en: Sync and back up DeepSeek Harness plugins, settings, models, MCP, and skills via WebDAV or Git.
