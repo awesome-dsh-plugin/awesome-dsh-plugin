@@ -2,5 +2,5 @@ url: https://github.com/LittleChenLiya/dsh-superagent
 name: LittleChenLiya/dsh-superagent
 category: workflow
 description:
-  en: 'Runs one goal as parallel subtasks and merges the reports into one answer; the run survives a host restart, spending is capped, and the cost is printed. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: '把一个目标拆成并行子任务并合成一份报告，运行状态落盘、宿主重启后可继续；每个 run 有调用数与 token 硬上限，并打印成本。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+  en: 'Turns one goal into parallel task lines across sessions, keeps each line''s progress, added requirements, and artifacts in one conversation, then merges them into one report. Runs resume after a host restart, spending is capped and printed, and any action outside the workspace waits for your approval. The local console binds to 127.0.0.1 and needs a bearer token minted at every start.'
+  zh: '把一个目标拆成多条可并行的任务线，进度、补充要求和产物都留在同一条对话里，跑完合成一份报告。宿主重启后继续，花销有上限并打印成本，越界动作先经你同意。本地控制台只监听 127.0.0.1，每次启动换一个访问令牌。'
