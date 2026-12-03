@@ -1,0 +1,6 @@
+- url: https://github.com/mjc69213/dsh-ttsr
+  name: mjc69213/dsh-ttsr
+  category: security
+  description:
+    en: Configure tool-call safety rules with a settings interface.
+    zh: 在设置中配置工具调用安全规则。
