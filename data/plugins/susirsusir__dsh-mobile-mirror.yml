@@ -3,6 +3,6 @@ name: susirsusir/dsh-mobile-mirror
 category: remote
 tarball: https://github.com/susirsusir/dsh-mobile-mirror/releases/latest/download/dsh-mobile-mirror.tgz
 description:
-  en: 'Mirror and drive an Android phone from DSH: a live H.264 window (floating in chat or as a draggable native macOS window), 17 agent tools to read the UI tree, tap by visible text, swipe, type and wait, plus a human/agent input lease with one-click takeover.'
-  zh: '把 Android 手机接进 DSH：H.264 实时画面（聊天浮窗或可拖拽的原生 macOS 窗口），17 个 agent 工具读控件树、按文本点击、滑动、输入和等待，并带人/agent 输入租约与一键接管。'
+  en: 'Mirror and drive Android phones from DSH: live H.264 window, 17 agent tools, and a human/agent input lease. Experimental iPhone support on iOS 27+ via an external CoreDevice sidecar.'
+  zh: '把 Android 手机接进 DSH：H.264 实时画面、17 个 agent 工具，以及人/agent 输入租约。另支持实验性 iPhone 投屏，需 iOS 27+ 和外部 CoreDevice sidecar。'
 icon: https://raw.githubusercontent.com/susirsusir/dsh-mobile-mirror/main/assets/icon-180.png
