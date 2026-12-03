@@ -1,0 +1,7 @@
+url: https://github.com/JYXxXYXxX/dsh-workbuddy-bili-bridge
+name: JYXxXYXxX/dsh-workbuddy-bili-bridge
+category: model
+description:
+  en: 'Fork of dsh-connect-workbuddy that tunnels WorkBuddy chat requests through the local bili proxy so they are attributed to the current DeepSeek Harness session and qualify for context compression; keeps the original WorkBuddy sign-in and adds a separate workbuddy-bili provider that coexists with the original provider.'
+  zh: 'dsh-connect-workbuddy 的分支，把 WorkBuddy 聊天请求经本地 bili 代理转发并归属到当前 DSH 会话，从而可用上下文压缩；沿用原有 WorkBuddy 登录态，并以独立的 workbuddy-bili provider 与原 provider 共存。'
+icon: https://raw.githubusercontent.com/JYXxXYXxX/dsh-workbuddy-bili-bridge/main/icons/dsh-connect-workbuddy-128.png
