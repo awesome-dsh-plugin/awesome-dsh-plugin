@@ -2,5 +2,5 @@ url: https://github.com/Tong-yu-ha/dsh-phone-host
 name: Tong-yu-ha/dsh-phone-host
 category: remote
 description:
-  en: Turn your desktop DeepSeek Harness into a phone app: an Android WebView shell plus a reverse-proxy bridge over Tailscale or LAN.
-  zh: 把电脑上的 DeepSeek Harness 装进手机：Android WebView 壳加电脑端反向代理桥接，走 Tailscale 或局域网。
+  en: 'Turn your desktop DeepSeek Harness into a phone app: an Android WebView shell plus a reverse-proxy bridge over Tailscale or LAN.'
+  zh: '把电脑上的 DeepSeek Harness 装进手机：Android WebView 壳加电脑端反向代理桥接，走 Tailscale 或局域网。'
