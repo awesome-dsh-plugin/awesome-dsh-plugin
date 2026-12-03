@@ -1,0 +1,6 @@
+url: https://github.com/Mulholland-Drive/dsh-archive-purge
+name: Mulholland-Drive/dsh-archive-purge
+category: session
+description:
+  en: 'Permanently deletes archived sessions, which DSH otherwise keeps on disk forever because it ships no delete API. A right-click action on an archived session, or an archive_purge tool with a dry-run preview, removes the conversation log, the projection cache row, and the workspace archive entry.'
+  zh: 永久删除已归档的会话——DSH 没有删除 API，归档只隐藏会话、日志永远留在磁盘上；插件从已归档会话的右键菜单，或用带预览的 archive_purge 工具，清除对话日志、投影缓存记录与工作区归档条目。

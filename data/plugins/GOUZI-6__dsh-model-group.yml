@@ -1,0 +1,6 @@
+url: https://github.com/GOUZI-6/dsh-model-group
+name: GOUZI-6/dsh-model-group
+category: model
+description:
+  en: Browse switchable models grouped by access source from the shipped model menu and switch the current session on pick.
+  zh: 在官方模型选择菜单中按接入来源分组浏览可切换的模型，选中即切换当前会话。

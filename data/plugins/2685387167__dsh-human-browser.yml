@@ -10,6 +10,6 @@ url: https://github.com/2685387167/dsh-human-browser
 name: 2685387167/dsh-human-browser
 category: browser
 description:
-  en: "Drives the Chrome you are already using over native messaging and chrome.debugger: 15 browser tools that dispatch real CDP Input events, enable no CDP domains at all, and shape pointer motion and typing like a person. Windows only; on first use the MV3 extension is downloaded and unpacked from this repo's GitHub Releases, then loaded once by hand in chrome://extensions."
-  zh: "通过 native messaging 与 chrome.debugger 驱动你正在用的 Chrome：15 个浏览器工具，派发真实 CDP 输入事件、不启用任何 CDP 域、指针与打字都带人类化的节奏。仅 Windows，首次使用时扩展由插件从本仓库的 GitHub Releases 下载解压，需在 chrome://extensions 手动加载一次。"
+  en: "Browser automation for your existing Chrome on Windows. Use 15 tools to open pages in regular or incognito windows, click, type, read authorized pages, and take screenshots. On first use, load the Chrome extension manually."
+  zh: "Windows 上的 Chrome 浏览器自动化（browser automation）。支持普通窗口及无痕窗口，可在授权后完成点击、输入、读取和截图等网页自动化操作。首次使用需手动加载 Chrome 扩展。"
 icon: https://raw.githubusercontent.com/2685387167/dsh-human-browser/main/extension/icons/icon128.png
