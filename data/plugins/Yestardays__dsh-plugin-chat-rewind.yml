@@ -1,5 +1,5 @@
 url: https://github.com/Yestardays/dsh-plugin-chat-rewind
-name: Chat Rewind · 对话回溯
+name: dsh-rewind-chat
 category: session
 tarball: https://github.com/Yestardays/dsh-plugin-chat-rewind/releases/latest/download/dsh-plugin-chat-rewind.tgz
 description:
