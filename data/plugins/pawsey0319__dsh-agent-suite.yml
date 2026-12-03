@@ -4,4 +4,4 @@ category: notify
 description:
   en: 'Desktop task radar for DSH: a draggable always-on-top capsule showing running sessions, pending approvals and questions, with inline approve/answer and completion banners. Bundles agent-bridge (Codex / Claude Code / WorkBuddy), a delivery judge and office-artifact scanning. Its HTTP routes are not gated by the DSH host's own authentication (`ctx.connection.requestRejection` is not called, and `engines.dsh` is not pinned to `>=0.2.3`); the plugin instead rejects cross-site requests and non-loopback Host headers itself, so the read-only endpoints remain reachable from a page on the same origin.'
   zh: 'DSH 桌面任务雷达：可拖动的置顶小胶囊，显示运行中的会话、待批准与提问，支持就地批准或回答并弹出完成横幅；同时整合 Codex / Claude Code / WorkBuddy 外部任务、交付判别与办公产物扫描。它的 HTTP 路由没有接入 DSH 宿主的访问检查（未调用 `ctx.connection.requestRejection`，也未把 `engines.dsh` 限定到 `>=0.2.3`），而是由插件自己拒绝跨站请求与非本机 Host；因此同源页面仍可访问只读接口。'
-tarball: https://github.com/pawsey0319/dsh-agent-suite/releases/download/v0.9.26/pawsey0319-dsh-agent-suite-0.9.26.tgz
+tarball: https://github.com/pawsey0319/dsh-agent-suite/releases/download/v0.9.27/pawsey0319-dsh-agent-suite-0.9.27.tgz
