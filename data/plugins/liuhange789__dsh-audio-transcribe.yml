@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-audio-transcribe
+name: liuhange789/dsh-audio-transcribe
+category: multimodal
+description:
+  zh: "本地 whisper.cpp 音频转文字：会议录音、访谈、语音备忘录直接变可分析文本，音频不出本机，零第三方 API。"
+  en: "Local-only audio transcription via whisper.cpp for DSH — transcribe meeting recordings, interviews and voice memos into analyzable text, audio never leaves your machine."
