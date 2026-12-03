@@ -1,0 +1,5 @@
+url: https://github.com/koopmannleon19977-cmyk/dsh-unthrottle
+name: koopmannleon19977-cmyk/dsh-unthrottle
+category: model
+description:
+  en: Adds model provider routes to DSH from your API keys or existing subscription plans, plus a pool route that fails over to the next model when one is rate limited or out of quota.
