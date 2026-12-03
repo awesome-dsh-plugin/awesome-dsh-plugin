@@ -7560,6 +7560,7 @@ dsh plugin --profile web add dshmarket
 - [google-q-dot/dsh-mcp-bridge](https://github.com/google-q-dot/dsh-mcp-bridge) — 在运行中的 DeepSeek Harness 桌面应用内提供回环 MCP 端点：26 个工具让 Antigravity、Claude Code、Codex、Cursor 驱动同一批实时会话，从 MCP 侧答复审批与提问，按会话保留交互模式，并提供断线重连、不重复执行的 stdio 代理。
 - [Gorkaseto/dsh-markdownize](https://github.com/Gorkaseto/dsh-markdownize) — 将 PDF、Word、PowerPoint、Excel、HTML、CSV、JSON、ZIP 等文档转换为 Markdown 供模型读取，内置 JavaScript 引擎，也可使用 Microsoft MarkItDown。
 - [Gorkaseto/dsh-plugin-updater](https://github.com/Gorkaseto/dsh-plugin-updater) — 通过简单的可用性 UI 帮助跟踪从 github 添加的插件的更新。
+- [grigri201/nacha-editor#plugin](https://github.com/grigri201/nacha-editor/tree/main/plugin) — Nacha 是 CoC7 跑团模组编辑器，可用故事板编排场景与线索，在 DSH 聊天中修改草稿，并导出 PDF 或 Markdown。
 - [gro83j/boss-job-agent](https://github.com/gro83j/boss-job-agent) — 面向中国求职者的 Boss 直聘全流程 AI Agent（Skill + CLI + 16 个 MCP 工具，零依赖，兼容 Chrome/Edge）：内置中国职场诊断与实时行情统计、简历感知打分与定制开场白、单文件交互式 HTML 报告、每日增量去重，并支持默认预演的可控打招呼投递与带人工接管闸门的 AI 辅助 HR 沟通。
 - [gu70619052/dsh-subtitle-studio](https://github.com/gu70619052/dsh-subtitle-studio) — 字幕工坊：对本地或 SSH 目录里的视频做转写、翻译与字幕压制，可手动运行也可定时执行。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [GUANUI/dsh-campus-net](https://github.com/GUANUI/dsh-campus-net) — 校园网自动登录插件：查看状态、一键登录、本地设置页、连着热点也能自动切回校园网，以及三重保险的开机自启守护。适用于任何“POST JSON + reply_code”门户，不内置任何学校信息。
