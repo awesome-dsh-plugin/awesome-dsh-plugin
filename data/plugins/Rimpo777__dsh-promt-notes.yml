@@ -1,0 +1,5 @@
+url: https://github.com/Rimpo777/dsh-promt-notes
+name: Rimpo777/dsh-promt-notes
+category: ui
+description:
+  en: 'Local prompt notebook for DeepSeek Harness: colored cards and a list view, modal reading and editing, clipboard copy, Markdown/TXT export, and starting a new session with the note as an unsent draft; notes and settings stay in a local JSON file with replace/merge backup import.'
