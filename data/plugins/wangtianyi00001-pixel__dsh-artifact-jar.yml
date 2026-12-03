@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-artifact-jar
+name: File Jar (收集罐)
+category: tools
+description:
+  en: "dsh-go native panel that lists the text files you uploaded and the ones the AI generated, previews them in-panel, quotes them back into the composer and keeps a restorable trash bin."
+  zh: "dsh-go 原生面板：按「我上传的 / AI 生成 / 链接」列出这次对话的文件，点一下在面板里预览内容，可把引用插回输入框；清理走可还原的回收站。只收文本类文件，不登记截图。"
