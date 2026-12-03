@@ -1,0 +1,7 @@
+url: https://github.com/Langdex/dsh-keep-fit
+name: Langdex/dsh-keep-fit
+category: fun
+description:
+  en: 'Sidebar fitness tracker for dsh: plans a day from exercises (reps, sets, rest, feeling), reuses templates, checks workouts in and out, and reports day/week/month or per-exercise volume with Markdown export; all data stays in one local JSON file.'
+  zh: '左侧栏的健身打卡插件：按训练项目编排当天的次数、组数、休息与训练感受，支持模板复用、打卡与撤销打卡，并按日/周/月或按项目统计、导出 Markdown；数据只存在本地一个 JSON 文件里。'
+icon: https://raw.githubusercontent.com/Langdex/dsh-keep-fit/main/assets/icon-180.png
