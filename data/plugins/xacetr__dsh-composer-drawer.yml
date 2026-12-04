@@ -2,5 +2,5 @@ url: https://github.com/xacetr/dsh-composer-drawer
 name: xacetr/dsh-composer-drawer
 category: ui
 description:
-  en: Moves composer plugin chips into a side drawer so the input card stays uncluttered, the card itself turns glassy over the wallpaper, and the model picker keeps its native place.
-  zh: 把输入框里的插件芯片收进侧边抽屉，输入卡变成雾透毛玻璃让壁纸透出来，模型选择器与原生控件保持原位。
+  en: Collapses the composer's plugin chips into one toggle button and, when opened, lays them out as a single horizontally scrolling strip under the input row, while the card turns frosted glass over the wallpaper and every native control keeps its place.
+  zh: 把输入框里的插件芯片收成一个开关按钮，展开后在输入行下方铺成一条横向滚动条；卡片改成雾透毛玻璃让壁纸透出来，模型选择器与原生控件保持原位。
