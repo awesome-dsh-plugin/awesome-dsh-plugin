@@ -1,0 +1,6 @@
+url: https://github.com/ai-workspace-lab/dsh-connectors
+name: ai-workspace-lab/dsh-connectors
+category: remote
+description:
+  en: Remote MCP and cloud connector hub with a Settings UI and DSH Credential Store integration.
+  zh: 带设置界面与 DSH 凭据存储集成的远程 MCP 与云端连接器中心插件。
