@@ -17,5 +17,5 @@ name: fangqiuci/feiyu-brain
 category: memory
 
 description:
-  en: 'Persona-grounded brain kernel (21 tools, 3.0.0): six-layer memory that fades and compresses, five-hormone OCC emotions, five-source personality drift; a thinking layer that learns from draft-to-final corrections, consolidates principles, cold-starts from the card, replays across model upgrades, reaches out proactively, and remembers who she replied to; six LLM adapters plus a host-agnostic HTTP sidecar.'
-  zh: '以人设为身份、思维与模型 1:1 的大脑内核（3.0.0，21 个工具）：会褪色的六层记忆、五激素情绪、五源人格漂移；思维层从草稿→终稿的差分里长经验、攒原则，支持冷启动、换模型回放、主动找人、记得回过谁；六家模型适配 + 可离开 DSH 的 HTTP 边车。'
+  en: 'Persona-grounded brain kernel (21 tools, 3.0.1): six-layer memory that fades and compresses, five-hormone OCC emotions, five-source personality drift; a thinking layer that learns from draft-to-final corrections, consolidates principles, cold-starts from the card, replays across model upgrades, reaches out proactively, and remembers who she replied to; six LLM adapters plus a host-agnostic HTTP sidecar.'
+  zh: '以人设为身份、思维与模型 1:1 的大脑内核（3.0.1，21 个工具）：会褪色的六层记忆、五激素情绪、五源人格漂移；思维层从草稿→终稿的差分里长经验、攒原则，支持冷启动、换模型回放、主动找人、记得回过谁；六家模型适配 + 可离开 DSH 的 HTTP 边车。'
