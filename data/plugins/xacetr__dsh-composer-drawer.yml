@@ -2,7 +2,6 @@ url: https://github.com/xacetr/dsh-composer-drawer
 name: xacetr/dsh-composer-drawer
 category: ui
 icon: https://raw.githubusercontent.com/xacetr/dsh-composer-drawer/main/assets/icon-180.png
-tarball: https://github.com/xacetr/dsh-composer-drawer/releases/download/v1.7.0/dsh-composer-drawer-1.7.0.tgz
 description:
   en: Collapses the composer's plugin chips into one toggle button and, when opened, lays them out as a single horizontally scrolling strip under the input row, while the card turns frosted glass over the wallpaper and every native control keeps its place.
   zh: 把输入框里的插件芯片收成一个开关按钮，展开后在输入行下方铺成一条横向滚动条；卡片改成雾透毛玻璃让壁纸透出来，模型选择器与原生控件保持原位。
