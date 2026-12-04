@@ -2,6 +2,6 @@ url: https://github.com/pscly/dsh-sub2api
 name: pscly/dsh-sub2api
 category: model
 description:
-  en: 'Sign in to a Sub2API gateway with an email and password instead of pasting a key: it creates its own API key, syncs the model catalogue, and keeps balance, usage and recharge in one panel. Carries measured context windows for 24 models, estimates a top-up at the pay centre''s tiered discount, and falls back to a built-in deepseek-flash only while the catalogue is empty. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 在设置页用邮箱和密码登录 Sub2API 中转站，不用手动粘贴密钥：插件自动创建密钥、同步模型目录，并把余额、用量与充值放在同一个面板。内置 24 个模型的实测上下文容量，充值按支付站的阶梯折扣实时估算到账额度，上游目录为空时才兜底一个 deepseek-flash。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: "Sign in to a Sub2API gateway with an email and password instead of pasting a key: it creates its own API key, syncs the model catalogue, and keeps balance, usage and recharge in one panel. Works against the hosted gateway or your own sub2api deployment, on DSH 0.2.2 through 0.2.3. Carries measured context windows for 27 models, estimates a top-up at the pay centre's tiered discount, and falls back to a built-in deepseek-flash only while the catalogue is empty. Its HTTP routes have no DSH access check, so a web page open in your browser could call them."
+  zh: "在设置页用邮箱和密码登录 Sub2API 中转站，不用手动粘贴密钥：插件自动创建密钥、同步模型目录，并把余额、用量与充值放在同一个面板。公共网关和自建 sub2api 都能用，支持 DSH 0.2.2 到 0.2.3。内置 27 个模型的实测上下文容量，充值按支付站的阶梯折扣实时估算到账额度，上游目录为空时才兜底一个 deepseek-flash。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
 icon: https://raw.githubusercontent.com/pscly/dsh-sub2api/main/assets/icon-180.png
