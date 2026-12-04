@@ -4,4 +4,4 @@ category: notify
 description:
   en: 'Adds taskbar flashing, a persistent tray indicator, and four-second category summaries for approvals, questions, and task completion in Windows DSH Desktop.'
   zh: '为 Windows 版 DSH Desktop 的审批、提问和任务结束提供任务栏闪烁、持续托盘提醒和四秒分类摘要。'
-tarball: https://github.com/AlanJava/dsh-windows-taskbar-attention/releases/download/v1.4.1/dsh-windows-taskbar-attention-1.4.1.tgz
+tarball: https://github.com/AlanJava/dsh-windows-taskbar-attention/releases/download/v1.4.1.1/dsh-windows-taskbar-attention-1.4.1.1.tgz
