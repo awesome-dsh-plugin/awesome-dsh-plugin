@@ -3,4 +3,5 @@ name: alertxsto/dsh-memory-relay
 category: memory
 description:
   en: File-backed persistent agent memory with revision-fenced editors, owner approval for corrections and skills, and an opt-in review.
+  zh: 基于文件的持久化 Agent 记忆：支持带版本护栏的编辑器、纠错与技能写入需所有者审批，以及可选的复核流程。
 tarball: https://github.com/alertxsto/dsh-memory-relay/releases/download/v1.0.0/alertxsto-dsh-memory-relay-1.0.0.tgz

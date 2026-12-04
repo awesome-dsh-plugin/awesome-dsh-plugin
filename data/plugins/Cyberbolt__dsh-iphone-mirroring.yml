@@ -2,6 +2,6 @@ url: https://github.com/Cyberbolt/dsh-iphone-mirroring
 name: Cyberbolt/dsh-iphone-mirroring
 category: remote
 description:
-  en: 'Drive a real iPhone from DeepSeek Harness through macOS iPhone Mirroring: 24 iphone_* tools read the screen as text, tap by label, type, swipe, launch apps and replay multi-step flows, with approvals before risky actions, screenshots returned as attachments, and a health panel that walks through the two macOS permissions. Apple Silicon Macs only.'
-  zh: '通过 macOS 的 iPhone 镜像让 DeepSeek Harness 操作真机 iPhone：24 个 iphone_* 工具把屏幕读成文字、按文字点击、输入、滑动、启动应用并回放多步流程；敏感操作先征求批准，截图以附件返回，健康面板引导授予两项 macOS 权限。仅支持 Apple Silicon Mac。'
+  en: 'Drive a real iPhone from DeepSeek Harness through macOS iPhone Mirroring: 24 iphone_* tools read the screen as text, tap by label, type, swipe, launch apps and replay multi-step flows, with approvals before risky actions, screenshots returned as attachments, and a health panel that walks through the two macOS permissions. Apple Silicon Macs only. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 通过 macOS 的 iPhone 镜像让 DeepSeek Harness 操作真机 iPhone：24 个 iphone_* 工具把屏幕读成文字、按文字点击、输入、滑动、启动应用并回放多步流程；敏感操作先征求批准，截图以附件返回，健康面板引导授予两项 macOS 权限。仅支持 Apple Silicon Mac。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 icon: https://raw.githubusercontent.com/Cyberbolt/dsh-iphone-mirroring/main/assets/icon-180.png

@@ -3,5 +3,5 @@ name: OrderG-X/dsh-chrome-bridge#plugin
 category: browser
 tarball: https://github.com/OrderG-X/dsh-chrome-bridge/releases/latest/download/dsh-chrome-bridge.tgz
 description:
-  en: "Control your logged-in Chrome/Edge on macOS, Windows & Linux over native messaging and CDP (no listening port). 15 browser_* tools + cb CLI: real input & on-page cursor, Set-of-Mark screenshots, zero-dep GIF recording, cross-site iframes, network mocks & redacted HAR, multi-profile targeting, handoff & opt-in protected sites."
-  zh: "免开端口直连你已登录的 Chrome / Edge（支持 macOS / Windows / Linux），15 个 browser_* 工具 + cb 命令行：真点击输入与页内光标、编号标注截图、免依赖 GIF 录屏、跨站 iframe 操作、网络 Mock 与脱敏 HAR、多 Profile 路由、登录交接及自选受保护网站。"
+  en: 'Control your logged-in Chrome/Edge on macOS, Windows & Linux over native messaging and CDP (no listening port). 15 browser_* tools + cb CLI: real input & on-page cursor, Set-of-Mark screenshots, zero-dep GIF recording, cross-site iframes, network mocks & redacted HAR, multi-profile targeting, handoff & opt-in protected sites. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 免开端口直连你已登录的 Chrome / Edge（支持 macOS / Windows / Linux），15 个 browser_* 工具 + cb 命令行：真点击输入与页内光标、编号标注截图、免依赖 GIF 录屏、跨站 iframe 操作、网络 Mock 与脱敏 HAR、多 Profile 路由、登录交接及自选受保护网站。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

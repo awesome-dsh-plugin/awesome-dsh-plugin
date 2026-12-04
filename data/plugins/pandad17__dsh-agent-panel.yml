@@ -2,5 +2,5 @@ url: https://github.com/pandad17/dsh-agent-panel
 name: pandad17/dsh-agent-panel
 category: ui
 description:
-  en: A persistent subagent panel for DeepSeek Harness with drag-and-drop ordering, two-level groups, display renaming and per-agent cost reference.
-  zh: DeepSeek Harness 子智能体常驻面板：拖拽排序、两级分组、显示改名与费用参考。
+  en: A persistent subagent panel for DeepSeek Harness with drag-and-drop ordering, two-level groups, display renaming and per-agent cost reference. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 子智能体常驻面板：拖拽排序、两级分组、显示改名与费用参考。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
