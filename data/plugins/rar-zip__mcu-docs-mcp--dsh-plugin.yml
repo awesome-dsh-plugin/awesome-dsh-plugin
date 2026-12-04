@@ -2,7 +2,7 @@ url: https://github.com/rar-zip/mcu-docs-mcp/tree/main/dsh-plugin
 name: rar-zip/mcu-docs-mcp#dsh-plugin
 category: dev
 icon: https://raw.githubusercontent.com/rar-zip/mcu-docs-mcp/main/dsh-plugin/assets/icon-180.png
-tarball: https://github.com/rar-zip/mcu-docs-mcp/releases/download/v0.7.0/dsh-mcu-docs-0.7.0.tgz
+tarball: https://github.com/rar-zip/mcu-docs-mcp/releases/download/v0.7.1/dsh-mcu-docs-0.7.1.tgz
 description:
   en: 'Monochrome MCU Workbench & native right-sidebar PDF highlight viewer (with drag-to-pan and auto-installed Python engine) plus 10 STM32/MCU tools for SVD/HardFault decoding, timing math, and CubeMX/Keil auditing.'
   zh: '黑白极简「MCU 助手」左侧栏工作台与对话右侧栏内嵌 PDF 高亮阅读器（支持放大拖拽平移与自动后台安装 Python 引擎），提供 10 个 STM32/MCU 工具用于手册定位、SVD/HardFault 解码、时序计算与 CubeMX/Keil 审计。'
