@@ -1,0 +1,6 @@
+url: https://github.com/xy230350/dsh-news-tuner
+name: xy230350/dsh-news-tuner
+category: tools
+description:
+  en: Ranks fetched news by five weighted sliders, stores preferences locally, and lets you hide or boost a single story.
+  zh: 按五个滑块的权重给抓到的新闻排序，偏好只存本机，可逐条隐藏或加权。
