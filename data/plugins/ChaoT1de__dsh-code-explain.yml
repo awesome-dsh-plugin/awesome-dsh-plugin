@@ -1,0 +1,6 @@
+url: https://github.com/ChaoT1de/dsh-code-explain
+name: ChaoT1de/dsh-code-explain
+category: ui
+description:
+  en: 'A right-sidebar explainer for anything you select: a line of code, a code block, a symbol, a term or a sentence, answered as what it is, what it means here, and why it is written this way - plus a one-click translation mode with its own rules. A single-line code selection is located in the session workspace so the answer sees the surrounding source. Read-only: nothing is appended to the conversation.'
+  zh: '右侧栏讲解器：选中代码行、代码块、符号、术语或句子，讲清它是什么、在这里指什么、为什么这么写，另有独立规则的翻译模式。单行代码会在会话工作区定位源文件，让回答看得到上下文；全程只读，不向对话追加任何内容。'

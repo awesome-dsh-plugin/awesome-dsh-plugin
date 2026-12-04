@@ -1,0 +1,6 @@
+url: https://github.com/laytop/dsh-planexecverif
+name: laytop/dsh-planexecverif
+category: workflow
+description:
+  en: DeepSeek Harness composite tool that plans with model A, lets the user pick a plan, executes with model B, and checks the result with model C (PASS/FAIL), looping rework items back to B on failure. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 组合工具：用模型 A 规划、用户选方案、模型 B 执行、模型 C 核对（PASS/FAIL），失败时带返工项回到 B 重试。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

@@ -1,0 +1,6 @@
+url: https://github.com/huk-dsh/dsh-proxy-settings
+name: huk-dsh/dsh-proxy-settings
+category: dev
+description:
+  en: Configures a process-wide HTTP proxy for DeepSeek Harness with system, custom and direct modes, plus a status page and a live connectivity probe. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 为 DeepSeek Harness 配置进程级 HTTP 代理，支持跟随系统、手动代理和直连三种模式，并提供状态页与实时连通性探测。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
