@@ -1,0 +1,7 @@
+url: https://github.com/OrstedOshua/dsh-api-cost
+name: OrstedOshua/dsh-api-cost
+category: usage
+icon: https://raw.githubusercontent.com/OrstedOshua/dsh-api-cost/main/assets/icon-180.png
+description:
+  en: Tracks per-chat API token cost in DeepSeek Harness from real usage data, with a 20/60/90-day spend chart, chat names from DSH, configurable prices per 1M tokens, currency + language selectors, and live exchange rates from the Central Bank of Russia.
+  zh: 在 DeepSeek Harness 中基于真实用量统计每个会话的 API 令牌成本，提供 20/60/90 天支出图表、取自 DSH 的会话名称、每百万令牌自定义价格、币种与语言选择，以及来自俄罗斯央行的实时汇率。
