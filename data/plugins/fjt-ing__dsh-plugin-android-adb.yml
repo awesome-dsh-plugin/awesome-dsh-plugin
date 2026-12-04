@@ -1,0 +1,7 @@
+url: https://github.com/fjt-ing/dsh-plugin-android-adb
+name: fjt-ing/dsh-plugin-android-adb
+category: tools
+description:
+  en: Android ADB phone control and an in-DSH workbench, with a companion APK for one-tap wireless pairing. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 通过 ADB 在 DSH 内控制手机，并在 DSH 右侧提供手机工作台；配套 APK 支持一键无线配对。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/fjt-ing/dsh-plugin-android-adb/main/icon.png

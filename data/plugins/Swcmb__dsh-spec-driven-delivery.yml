@@ -1,0 +1,6 @@
+url: https://github.com/Swcmb/dsh-spec-driven-delivery
+name: Swcmb/dsh-spec-driven-delivery
+category: workflow
+description:
+  en: 'Agent preset that drives a requirement through six fixed steps (clarify, repo setup, SPEC.md, review loop, PLAN.md, implement and verify), with bundled skills and a document-reviewer subagent.'
+  zh: '把需求按六个固定步骤推进的 Agent 预设（需求澄清、建仓、写 SPEC.md、评审循环、写 PLAN.md、实现与验证），自带技能与文档评审子代理。'

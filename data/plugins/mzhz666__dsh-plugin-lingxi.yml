@@ -1,0 +1,6 @@
+url: https://github.com/mzhz666/dsh-plugin-lingxi
+name: mzhz666/dsh-plugin-lingxi
+category: model
+description:
+  en: "Connects WPS Lingxi (Kingsoft's AI office assistant) to DeepSeek Harness as a model provider: 14 real models, native tool calls, image input, three channels (HTTP agent, local app-server RPC, free text-only fallback) and daily auto check-in. WARNING: this plugin calls Lingxi's private endpoints with your own WPS cookie. Kingsoft classifies that pattern as proxy/grey-market abuse and has banned real accounts for it (403000001 暂无使用权限), including the author's own, which was suspended 2026-12-01 and restored 2026-12-03. Install on a throwaway account only."
+  zh: "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、三条通道（HTTP agent / 本地 app-server RPC / 免费纯文本兜底）与每日自动签到。⚠️ 风险提示：本插件会用你的 WPS Cookie 调用灵犀私有接口，金山已将这种模式判定为「反代等灰产手段」并封禁过真实账号（403000001 暂无使用权限），包括作者本人的账号——2026-12-01 触发封禁，12-03 恢复。请仅在无关紧要的小号上使用。"
