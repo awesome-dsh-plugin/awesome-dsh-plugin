@@ -1,0 +1,6 @@
+url: https://github.com/DataLakeAI/dsh-cache-monitor
+name: DataLakeAI/dsh-cache-monitor
+category: usage
+description:
+  en: Warns when a conversation has been idle long enough for the prompt cache to likely expire, and offers to compact or start a new conversation.
+  zh: 对话空闲过久、提示缓存可能已过期时在输入框上方提醒，并提供压缩或新开对话的按钮。
