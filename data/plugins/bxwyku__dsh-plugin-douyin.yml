@@ -3,5 +3,5 @@ name: bxwyku/dsh-plugin-douyin
 category: tools
 icon: https://raw.githubusercontent.com/bxwyku/dsh-plugin-douyin/main/assets/icon-180.png
 description:
-  en: 'Bridges the official douyin-open-cli into DSH as ten MCP tools: login status, own profile, favorites, likes, watch history, keyword video search, single-video detail, official ASR transcript, comment reading and share-link resolving, plus a raw CLI passthrough. Reads only your own authorized account.'
-  zh: '把抖音开放平台官方 douyin-open-cli 接进 DSH，共十个 MCP 工具：登录状态、本人资料、收藏、点赞、观看历史、关键词搜视频、单条详情、官方字幕、评论阅读、分享短链解析，另有一个原样透传 CLI 的入口。只读取你本人在开放平台授权的账号。'
+  en: 'Lets your AI read your own Douyin account: favorites, watch history, keyword search, the official transcript of any video, and the comments under it. You log in once by scanning a QR code, and it only reads the account you authorized. Ten tools.'
+  zh: '让 AI 直接读你自己的抖音：收藏、观看历史、关键词搜视频、任何一条视频的官方字幕，以及底下的评论。扫一次码登录，只读你本人授权的账号。一共十个工具。'
