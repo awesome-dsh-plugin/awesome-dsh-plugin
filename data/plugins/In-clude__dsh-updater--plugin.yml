@@ -1,0 +1,6 @@
+url: https://github.com/In-clude/dsh-updater/tree/main/plugin
+name: In-clude/dsh-updater#plugin
+category: dev
+description:
+  en: 'Update management for an npm-installed DeepSeek Harness and the registry plugins of its profiles, from inside DSH. /update compares the installed core and every installed profile plugin against npm; /update apply lets DSH quit so a Windows scheduled task can run the PowerShell engine outside the app process and restarts DSH when the update finishes (--no-quit skips both). Each real update backs up the profile manifests first, so /update rollback can return the plugins to their previous versions. Windows only; the same repository ships PowerShell and bash scripts for running the same update from a terminal.'
+  zh: '在 DSH 里更新 npm 全局安装的 dsh 本体与各 profile 的注册表插件：/update 对照 npm 比对本体与每个已装插件；/update apply 让 DSH 退出，由 Windows 计划任务在进程外运行 PowerShell 引擎，升级完成后重启 DSH（--no-quit 则既不退出也不重启）。每次实际更新前会先备份各 profile 的清单，/update rollback 可把插件恢复到此前的版本。仅支持 Windows；同一仓库另提供 PowerShell 与 bash 脚本，可在终端完成同样的更新。'

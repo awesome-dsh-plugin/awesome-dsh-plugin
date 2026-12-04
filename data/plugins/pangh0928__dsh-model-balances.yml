@@ -1,0 +1,6 @@
+url: https://github.com/pangh0928/dsh-model-balances
+name: pangh0928/dsh-model-balances
+category: usage
+description:
+  en: Shows each configured provider's balance above the sidebar avatar, with the account wallet and the API-key wallet on separate rows and today's spend under each; providers without a balance API show 'unknown' instead of a number. Balances and spend come from the local aggregation routes of the kenz1117/dsh-ui-usage-billing plugin, which must be installed.
+  zh: 在侧边栏头像上方常驻显示各提供商的余额，登录账号钱包与 API Key 钱包分列，每行下方显示该钱包今日花费；没有余额接口的提供商显示「额度未知」而不是数字。余额与花费来自本机 kenz1117/dsh-ui-usage-billing 插件的聚合路由，需先安装该插件。

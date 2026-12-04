@@ -1,0 +1,7 @@
+url: https://github.com/hexusun12/dsh-video-sidebar
+name: hexusun12/dsh-video-sidebar
+category: ui
+description:
+  en: 'Open video files in the right sidebar: clicking an .mp4/.m4v/.mov/.webm/.mkv/.3gp resource opens a player tab streamed over an authenticated HTTP Range route, with seek, ±5s stepping, per-file resume, screenshot and fullscreen.'
+  zh: '在右侧边栏播放视频：点击 .mp4/.m4v/.mov/.webm/.mkv/.3gp 资源会打开一个播放器标签页，经带鉴权的 HTTP Range 路由流式读取，支持拖动进度、±5 秒步进、按文件续播、截图与全屏。'
+icon: https://raw.githubusercontent.com/hexusun12/dsh-video-sidebar/main/assets/icon-512.png

@@ -1,0 +1,7 @@
+url: https://github.com/shkzhang/dsh-together
+name: shkzhang/dsh-together
+category: agi
+icon: https://raw.githubusercontent.com/shkzhang/dsh-together/main/assets/icon.png
+description:
+  en: Switch between 9 native coding agents (DSH, Codex, Claude Code, ZCode, Copilot, OpenCode, Antigravity, Cursor, Grok) in one DeepSeek Harness thread with context handoff, shared notes, AI auto-approval, and cross-harness teams.
+  zh: 在同一个 DeepSeek Harness 对话中切换 9 大原生编程智能体，保留各自原生运行时与订阅，并提供上下文交接、共享笔记、AI 自动审批与跨引擎团队协作。

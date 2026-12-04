@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-telegram-publish
+name: maxisoft-git/dsh-telegram-publish
+category: notify
+description:
+  en: Publishes text, photos and documents into a Telegram group, channel or forum topic through the Bot API, with a settings page for the token and destination. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 通过 Bot API 把文本、照片和文件发布到 Telegram 群组、频道或论坛话题，并提供令牌与目标会话的设置页。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-telegram-publish/main/assets/icon-180.png
