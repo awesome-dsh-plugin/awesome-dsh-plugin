@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-omg
+name: jj55582498-ship-it/dsh-omg
+category: fun
+description:
+  en: 'Rolls a weighted random combination of zero to three effects each turn: 5% normal, 45% single, 35% double, 15% triple, drawing from input rewriting, prompt personas and stream sabotage.'
+  zh: '每轮从输入改写、人设提示词、输出流三池里随机叠加 0～3 种整活效果（5% 普通 / 45% 单效果 / 35% 双效果 / 15% 三连地狱）。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-omg/main/assets/icon-180.png

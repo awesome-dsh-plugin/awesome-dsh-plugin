@@ -1,0 +1,8 @@
+url: https://github.com/susirsusir/dsh-mobile-mirror
+name: susirsusir/dsh-mobile-mirror
+category: remote
+tarball: https://github.com/susirsusir/dsh-mobile-mirror/releases/latest/download/dsh-mobile-mirror.tgz
+description:
+  en: 'Mirror and drive Android phones from DSH: live H.264 window, 17 agent tools, and a human/agent input lease. Experimental iPhone support on iOS 27+ via an external CoreDevice sidecar.'
+  zh: '把 Android 手机接进 DSH：H.264 实时画面、17 个 agent 工具，以及人/agent 输入租约。另支持实验性 iPhone 投屏，需 iOS 27+ 和外部 CoreDevice sidecar。'
+icon: https://raw.githubusercontent.com/susirsusir/dsh-mobile-mirror/main/assets/icon-180.png

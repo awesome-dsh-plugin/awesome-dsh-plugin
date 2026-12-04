@@ -1,6 +1,7 @@
 url: https://github.com/mark-qtech/dsh-inline-link-preview
 name: mark-qtech/dsh-inline-link-preview
 category: ui
+icon: https://raw.githubusercontent.com/mark-qtech/dsh-inline-link-preview/main/assets/icon-180.png
 description:
-  en: 'Adds inline icon and title previews for supported pasted links in the DeepSeek Harness composer, preserving the URL for copy and send.'
-  zh: '在 DeepSeek Harness 聊天输入框为支持的单条链接显示行内图标和标题，复制和发送时保留网址。'
+  en: 'Previews one or multiple pasted links (multi-line or mixed text, up to 30 per paste) as inline icons and titles in the DeepSeek Harness composer while keeping the original URLs on copy and send. Supports Feishu/Lark (docs, wiki, minutes, sheets, base, slides, tasks via lark-cli), WeChat articles, Bilibili, GitHub, Hugging Face, npm, PyPI, crates.io, RubyGems, arXiv, Wikipedia, Stack Exchange, YouTube, Vimeo, Spotify, Reddit, and accessible public web pages, with HTTP/2 connection pooling and optional smart fallback public DNS.'
+  zh: '在 DeepSeek Harness 输入框中粘贴单条或多条链接（支持多行或段落混排，单次最多 30 条），并发获取并就地显示为「图标 + 标题」，复制和发送时仍保留原网址。支持飞书 / Lark 全系资源（文档、知识库、妙记、表格、多维表格、任务等，私有资源需 lark-cli）、微信公众号、B站、GitHub、Hugging Face、npm、PyPI、crates.io、RubyGems、arXiv、Wikipedia、Stack Exchange、YouTube、Vimeo、Spotify、Reddit 及常见公开网页，内置 HTTP/2 连接池与可关闭的智能备用公共 DNS。'

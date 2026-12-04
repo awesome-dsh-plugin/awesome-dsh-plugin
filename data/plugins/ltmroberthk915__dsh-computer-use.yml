@@ -1,8 +1,8 @@
 url: https://github.com/ltmroberthk915/dsh-computer-use
 name: ltmroberthk915/dsh-computer-use
 category: tools
-tarball: https://github.com/ltmroberthk915/dsh-computer-use/releases/download/v2.3.5/dsh-codex-style-computer-use-2.3.5.tgz
+tarball: https://github.com/ltmroberthk915/dsh-computer-use/releases/download/v3.1.3/dsh-codex-style-computer-use-3.1.3.tgz
 icon: https://raw.githubusercontent.com/ltmroberthk915/dsh-computer-use/main/docs/images/icon-180.png
 description:
-  en: 'Windows computer use, desktop automation and UI Automation (UIA) for DeepSeek Harness, in the Codex style: read control trees, click / type / drag by verified numbered marks, then read back to confirm; window screenshots, OCR, batch actions and human handoff. Per-action approval by default; danger-full-access sessions run under that grant and log to policy.jsonl. Windows x64, Node 22+.'
-  zh: 'Windows 电脑操作、电脑控制与桌面自动化插件（Codex 风格）：用 UI Automation（UIA）读控件树，按编号标记精确点击、输入、拖拽并回读验证；内置窗口截图、OCR 找字、批量操作与人工接管。默认逐次审批，完全权限会话按授权执行并记入 policy.jsonl。适用于 Windows x64、Node 22+。'
+  en: 'Windows computer use, desktop automation and UI Automation (UIA) for DeepSeek Harness, in the Codex style: read control trees, click / type / drag by verified numbered marks, then read back to confirm; window screenshots, OCR, batch actions and human handoff. Per-action approval by default; danger-full-access sessions run under that grant and log to policy.jsonl. Windows x64, Node 22+. In DSH, use @ to select an open tab in a paired Chrome or Edge browser and work with its current sign-in.'
+  zh: 'Windows 电脑操作、电脑控制与桌面自动化插件（Codex 风格）：用 UI Automation（UIA）读控件树，按编号标记精确点击、输入、拖拽并回读验证；内置窗口截图、OCR 找字、批量操作与人工接管。默认逐次审批，完全权限会话按授权执行并记入 policy.jsonl。适用于 Windows x64、Node 22+。 在 DSH 中输入 @，可引用已配对的 Chrome 或 Edge 中打开的网页，沿用该页的登录状态。'
