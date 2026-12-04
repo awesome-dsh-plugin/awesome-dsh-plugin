@@ -2,5 +2,5 @@ url: https://github.com/summertig/dsh-quick-restart
 name: summertig/dsh-quick-restart
 category: ui
 description:
-  en: One-click full restart for DeepSeek Harness: a button in the session header gracefully quits the app, relaunches it, and brings the browser back to the new random port; asks for confirmation only while a session task is running. macOS.
-  zh: DeepSeek Harness 一键完全重启：会话头按钮优雅退出后自动重开，并把浏览器带回随机变化的新端口；仅在有会话任务运行时才请求确认。macOS。
+  en: 'One-click full restart for DeepSeek Harness: a button in the session header gracefully quits the app, relaunches it, and brings the browser back to the new random port; asks for confirmation only while a session task is running. macOS.'
+  zh: 'DeepSeek Harness 一键完全重启：会话头按钮优雅退出后自动重开，并把浏览器带回随机变化的新端口；仅在有会话任务运行时才请求确认。macOS。'
