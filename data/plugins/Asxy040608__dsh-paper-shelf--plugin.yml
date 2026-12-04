@@ -1,0 +1,6 @@
+url: https://github.com/Asxy040608/dsh-paper-shelf/tree/main/plugin
+name: Asxy040608/dsh-paper-shelf#plugin
+category: docs
+description:
+  en: "Library manager for paper PDFs on DeepSeek Harness — identify and rename papers automatically, pair supporting information, group by research topic, drop duplicates, plus selection-based translation and quote-to-chat."
+  zh: "DeepSeek Harness 的论文库管理器：自动识别并规范命名论文、配对补充材料、按研究方向分组、清理重复，并附带划词翻译与引用到对话。"
