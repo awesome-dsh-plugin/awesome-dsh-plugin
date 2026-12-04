@@ -4,3 +4,4 @@ category: memory
 description:
   en: 'Token-efficient MEMO navigator for DSH: outline, sections, multi-term search, project cards, quick tables and safe append, without loading the whole file.'
   zh: '按需查 MEMO.md：目录、按节、多词搜索、项目卡、速查表、追加；右上角面板显示每次查询省了多少 token。'
+icon: https://raw.githubusercontent.com/silverwolf2me/dsh-memo/main/assets/icon-180.png
