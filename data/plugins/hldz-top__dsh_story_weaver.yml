@@ -2,5 +2,6 @@ url: https://github.com/hldz-top/dsh_story_weaver
 name: hldz-top/dsh_story_weaver
 category: workflow
 description:
-  en: 'Multi-stage novel-writing workflow with per-stage model and effort settings, versioned outlines and chapters, anti-AI-tone review, and an interactive HTML reading archive.'
-  zh: '多阶段长篇小说写作工作流插件，提供 5 环节独立模型与思考强度设置页、版本化设定大纲与正文审校、去 AI 味评审和互动 HTML 阅读档案。'
+  en: 'Story Weaver: a multi-stage novel-writing engine for DSH. Configure separate models and reasoning efforts across five stages (settings, planning, prose, review, continuity), run anti-AI-tone and continuity checks with resumable persistence, and export an interactive HTML reading archive with a character relationship graph.'
+  zh: 'Story Weaver｜你的 DSH 长篇小说创作引擎。内置设定、大纲、正文、评审与连续性五环节独立模型及思考强度设置页，支持去 AI 味审校、伏笔连贯性校验与断点续跑，并一键生成带人物关系网的互动 HTML 阅读档案。'
+icon: https://raw.githubusercontent.com/hldz-top/dsh_story_weaver/main/assets/icon.png
