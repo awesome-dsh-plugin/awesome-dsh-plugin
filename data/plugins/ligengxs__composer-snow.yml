@@ -1,0 +1,8 @@
+url: https://github.com/ligengxs/composer-snow
+name: ligengxs/composer-snow
+category: ui
+icon: https://raw.githubusercontent.com/ligengxs/composer-snow/main/assets/icon-180.png
+tarball: https://github.com/ligengxs/composer-snow/releases/download/v1.0.0/composer-snow-1.0.0.tgz
+description:
+  en: Adds Antigravity-style snowfall, live top-edge snow accumulation, and corner ice frost to the chat composer with light/dark palettes, three height modes, and optional send-shake and cursor-breeze effects.
+  zh: 为对话输入框添加反重力风格的飘雪、顶边实时积雪与边角冰霜纹理，深浅主题自适应，支持三种飘雪高度模式及可选发送震雪与鼠标微风彩蛋。
