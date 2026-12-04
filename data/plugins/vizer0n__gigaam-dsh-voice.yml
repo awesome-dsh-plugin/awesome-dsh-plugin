@@ -1,0 +1,7 @@
+url: https://github.com/vizer0n/gigaam-dsh-voice
+name: vizer0n/gigaam-dsh-voice
+category: voice
+description:
+  en: Turns Russian speech into text in the DeepSeek Harness composer with a local GigaAM-v4 model, with pause and resume.
+  zh: 使用本地 GigaAM-v4 模型把俄语语音转成文字写入 DeepSeek Harness 输入框，支持暂停与继续。
+icon: https://raw.githubusercontent.com/vizer0n/gigaam-dsh-voice/main/assets/icon-512.png
