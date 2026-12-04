@@ -1,0 +1,7 @@
+url: https://github.com/Wakotu/dsh-docker-workspace
+name: Wakotu/dsh-docker-workspace
+category: remote
+description:
+  en: 'Adds a folder inside a Docker container on any Docker context (local socket or a remote host over SSH) as a workspace whose files the agent can read, write and run commands in, with a container file tree and a preview tab in the Web GUI.'
+  zh: '把任意 Docker context（本机 socket 或经 SSH 的远程主机）上某个容器内的文件夹添加为工作区：Agent 可在容器内读写文件、执行命令，Web 界面提供容器文件树与独立预览标签。'
+icon: https://raw.githubusercontent.com/Wakotu/dsh-docker-workspace/main/assets/icon-180.png
