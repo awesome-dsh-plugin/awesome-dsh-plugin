@@ -4,4 +4,4 @@ category: model
 description:
   en: Connects DSH to OpenKodo chat models available to the current API key, with supported thinking levels, shared subscription usage bars and a model visibility checklist in Settings.
   zh: 在 DSH 中接入当前密钥可用的 OpenKodo 对话模型与思考档位，并在设置页查看共享套餐用量、选择显示的模型。
-tarball: https://github.com/Skylloolo/dsh-openkodo-provider/releases/download/v0.4.6/dsh-openkodo-provider-0.4.6.tgz
+tarball: https://github.com/Skylloolo/dsh-openkodo-provider/releases/download/v0.4.7/dsh-openkodo-provider-0.4.7.tgz
