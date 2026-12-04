@@ -1,0 +1,7 @@
+url: https://github.com/zhuyuhan327/dsh-Seasonal-touches
+name: zhuyuhan327/dsh-Seasonal-touches
+category: ui
+description:
+  en: Draws seasonal canvas weather above the composer and typing-reactive border effects (blooming cherry buds, shaking rain droplets, swaying autumn leaf shadows with golden ribbons, and winter moonlit borders warming into hearth glow) based on the local month, with a hover dismiss button and Settings switch.
+  zh: 按本地月份在输入框上方绘制四季 Canvas 天气，并在输入框本体呈现打字联动边框效果（春枝花苞绽放、夏窗雨珠震落、秋窗叶影流金、冬夜月色点亮暖炉），支持悬停隐藏按钮与常规设置开关。
+tarball: https://github.com/zhuyuhan327/dsh-Seasonal-touches/releases/download/v0.1.0/dsh-weather-0.1.0.tgz
