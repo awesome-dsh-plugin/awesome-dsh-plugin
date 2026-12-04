@@ -1,0 +1,6 @@
+url: https://github.com/wuzeno/dsh-skill-categories
+name: wuzeno/dsh-skill-categories
+category: skill
+description:
+  en: Organize DeepSeek Harness skills with categories and tags, classify skills after import, and reference them in individual chats.
+  zh: 为 DeepSeek Harness 的技能添加分类和标签，支持导入后归类及在单个会话中引用技能。

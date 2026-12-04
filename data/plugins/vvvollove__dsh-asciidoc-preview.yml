@@ -1,0 +1,7 @@
+url: https://github.com/vvvollove/dsh-asciidoc-preview
+name: vvvollove/dsh-asciidoc-preview
+category: docs
+description:
+  en: Renders AsciiDoc files in the DeepSeek Harness right Sidebar document preview with a split live editor, click-to-source, and workspace-confined saving.
+  zh: 在 DeepSeek Harness 右侧边栏的文档预览中渲染 AsciiDoc 文件，提供分栏实时编辑、点击跳转源码和受工作区限制的保存。
+icon: https://raw.githubusercontent.com/vvvollove/dsh-asciidoc-preview/main/assets/icon-180.png

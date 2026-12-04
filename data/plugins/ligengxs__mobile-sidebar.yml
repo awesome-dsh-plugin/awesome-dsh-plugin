@@ -1,0 +1,6 @@
+url: https://github.com/ligengxs/mobile-sidebar
+name: ligengxs/mobile-sidebar
+category: ui
+description:
+  en: Collapses the left sidebar to zero width with a glide matching the right dock, turns it into a full-screen drawer on mobile that closes after navigation, and adds a reopen button to main views without a conversation header.
+  zh: 左侧边栏收起后不占空间、滑动与右侧栏同构，手机端变为整屏滑入抽屉并在导航后自动收起，没有会话头部的主视图也会在相同位置显示重新展开按钮。

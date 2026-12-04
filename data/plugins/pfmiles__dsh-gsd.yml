@@ -2,5 +2,5 @@ url: https://github.com/pfmiles/dsh-gsd
 name: pfmiles/dsh-gsd
 category: workflow
 description:
-  en: 'GSD for DeepSeek Harness: a spec-driven coding workflow that ships 72 gsd-* skills, the GSD engine, and lifecycle guard hooks as one plugin bundle.'
-  zh: '把 GSD 规格驱动编码工作流装进 DeepSeek Harness：72 个 gsd-* 技能、GSD 引擎与生命周期守卫钩子合为一个插件包。'
+  en: 'GSD on DeepSeek Harness: spec-driven AI development in a native plugin — complete gsd-* skills, engine and guard/lifecycle hooks on par with the Claude Code edition, plus the same precise context budget; one-command install, out of the box, uninstall leaves no trace.'
+  zh: '把 GSD 装进 DeepSeek Harness：原生插件形态的规格驱动 AI 编码工作流——gsd-* 技能全家族、引擎与全部守卫/生命周期 hooks 随包完整移植，与 Claude Code 版能力对齐，含同等精确的上下文预算；一条命令安装、开箱即用、卸载零痕迹。'

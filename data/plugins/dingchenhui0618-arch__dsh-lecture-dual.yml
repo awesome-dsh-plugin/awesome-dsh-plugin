@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-lecture-dual
+name: dingchenhui0618-arch/dsh-lecture-dual
+category: docs
+description:
+  en: 'A source-faithful dual-column lecture page for DeepSeek Harness: captured slide frames on the left, per-paragraph notes with mm:ss jump links on the right, empty frame boxes when capture failed (never generated substitutes), and a fixed provenance header separating public transcript, ZJU-login-only slides and the unverified t= jump parameter. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 的双栏对齐讲义页：左栏放真实抓到的幻灯片帧，右栏放同一时段的逐段笔记，每段带 mm:ss 回看链接；抓不到的帧留空框并计数，绝不用生成图或替代图填补；页眉固定标注来源分级（字幕公开抓取、幻灯片需 ZJU 登录、t= 回看参数支持性未核实）。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
