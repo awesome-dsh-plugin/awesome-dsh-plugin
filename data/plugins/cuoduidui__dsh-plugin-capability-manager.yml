@@ -2,5 +2,5 @@ url: https://github.com/cuoduidui/dsh-plugin-capability-manager
 name: cuoduidui/dsh-plugin-capability-manager
 category: tools
 description:
-  en: 'Audit the skills and MCP tools the model can see, score overlapping capabilities, and disable them at the registry layer reversibly.'
-  zh: '审计模型可见的技能与 MCP 工具，给重合能力打分，并在注册表层可逆地禁用。'
+  en: Audit the skills and MCP tools the model can see, score overlapping capabilities, and disable them at the registry layer reversibly. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 审计模型可见的技能与 MCP 工具，给重合能力打分，并在注册表层可逆地禁用。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

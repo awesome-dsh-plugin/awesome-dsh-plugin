@@ -2,5 +2,5 @@ url: https://github.com/lmx494/dsh-memory-domains
 name: lmx494/dsh-memory-domains
 category: memory
 description:
-  en: 'Human-curated agent memory library for DeepSeek Harness, organized as domain-scoped knowledge cards. Session trajectories are distilled by the AI into draft memory cards; a human then reviews and approves each one before it is stored, and the AI never writes to the store on its own. Entry types are mistake, fact, skill and pref; every card keeps its source, reviewer and status, and the memory_search tool serves them back on demand.'
-  zh: '人审策展的 agent 记忆库，按领域分卡片管理。会话轨迹由 AI 起草成记忆卡草稿，人审点头后才入库，AI 绝不自主写入。条目分 mistake / fact / skill / pref 四类，每张卡都带来源、审核人与状态，memory_search 工具按需检索回喂给 agent。'
+  en: Human-curated agent memory library for DeepSeek Harness, organized as domain-scoped knowledge cards. Session trajectories are distilled by the AI into draft memory cards; a human then reviews and approves each one before it is stored, and the AI never writes to the store on its own. Entry types are mistake, fact, skill and pref; every card keeps its source, reviewer and status, and the memory_search tool serves them back on demand. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 人审策展的 agent 记忆库，按领域分卡片管理。会话轨迹由 AI 起草成记忆卡草稿，人审点头后才入库，AI 绝不自主写入。条目分 mistake / fact / skill / pref 四类，每张卡都带来源、审核人与状态，memory_search 工具按需检索回喂给 agent。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

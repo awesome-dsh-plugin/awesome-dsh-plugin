@@ -2,5 +2,5 @@ url: https://github.com/NieLingfeng/Nautilus
 name: NieLingfeng/Nautilus
 category: memory
 description:
-  en: 'Cross-session shared memory for DeepSeek Harness: semantic and episodic tiers with entity-graph recall, a group chat shared by the sessions of one workspace, three-option plans with voting, and a protocol vault whose contents the agent must request and the user approve.'
-  zh: 'DeepSeek Harness 的跨会话共享记忆：语义层与片段层记忆加实体图扩展召回、同工作目录的会话共用一个微聊群、每个会话提交三份方案并互相投票，以及内容需 AI 申请、用户批准的受保护协议库。'
+  en: 'Cross-session shared memory for DeepSeek Harness: semantic and episodic tiers with entity-graph recall, a group chat shared by the sessions of one workspace, three-option plans with voting, and a protocol vault whose contents the agent must request and the user approve. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DeepSeek Harness 的跨会话共享记忆：语义层与片段层记忆加实体图扩展召回、同工作目录的会话共用一个微聊群、每个会话提交三份方案并互相投票，以及内容需 AI 申请、用户批准的受保护协议库。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

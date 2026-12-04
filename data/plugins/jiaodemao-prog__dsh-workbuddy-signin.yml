@@ -4,5 +4,5 @@ category: usage
 icon: https://raw.githubusercontent.com/jiaodemao-prog/dsh-workbuddy-signin/main/assets/icon-512.png
 tarball: https://github.com/jiaodemao-prog/dsh-workbuddy-signin/releases/download/v1.1.0/dsh-workbuddy-signin-1.1.0.tgz
 description:
-  en: One-click WorkBuddy daily check-in capsule in the composer, plus a sidebar page showing the account, remaining points and check-in streak.
-  zh: 输入框上方一个 WorkBuddy 签到胶囊，侧栏页面显示账号、剩余积分与连签天数。
+  en: One-click WorkBuddy daily check-in capsule in the composer, plus a sidebar page showing the account, remaining points and check-in streak. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 输入框上方一个 WorkBuddy 签到胶囊，侧栏页面显示账号、剩余积分与连签天数。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
