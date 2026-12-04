@@ -1,5 +1,6 @@
 url: https://github.com/poyarkoff/dsh-plugins.rightbar-notifications
 name: poyarkoff/dsh-plugins.rightbar-notifications
 category: notify
+icon: https://raw.githubusercontent.com/poyarkoff/dsh-plugins.rightbar-notifications/main/assets/icon-180.png
 description:
   en: Adds a right-Sidebar notifications panel with inline approval decisions and finished-session reminders.
