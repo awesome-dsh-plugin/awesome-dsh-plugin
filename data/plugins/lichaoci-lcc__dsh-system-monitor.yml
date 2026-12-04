@@ -1,0 +1,6 @@
+url: https://github.com/lichaoci-lcc/dsh-system-monitor
+name: lichaoci-lcc/dsh-system-monitor
+category: ui
+description:
+  en: A system monitor for the DSH Web UI on macOS: a header chip and detail panel for CPU, GPU, memory, disk, network and Apple Silicon die temperatures read from the SMC, with English and Chinese labels.
+  zh: macOS 上的 DSH 界面系统监视插件：标题栏状态条与详情面板显示 CPU、GPU、内存、磁盘、网络，并从 SMC 读取 Apple Silicon 芯片温度，界面中英文双语。
