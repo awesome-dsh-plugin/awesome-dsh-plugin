@@ -1,0 +1,8 @@
+url: https://github.com/2426770445/dsh-thinking-translated
+name: 2426770445/dsh-thinking-translated
+category: ui
+description:
+  en: Translates the expanded reasoning text into Chinese or another target language in place, with a toggle back to the original.
+  zh: 把展开的思考正文就地翻译成中文或其他目标语言，并可随时切回原文。
+icon: https://raw.githubusercontent.com/2426770445/dsh-thinking-translated/main/assets/icon-512.png
+tarball: https://github.com/2426770445/dsh-thinking-translated/releases/download/v1.0.0/dsh-thinking-translated-1.0.0.tgz
