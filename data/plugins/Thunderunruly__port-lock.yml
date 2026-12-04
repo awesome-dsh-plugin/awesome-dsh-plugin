@@ -1,0 +1,7 @@
+url: https://github.com/Thunderunruly/port-lock
+name: Thunderunruly/port-lock
+category: dev
+icon: https://raw.githubusercontent.com/Thunderunruly/port-lock/main/icon-180.png
+description:
+  en: "Pin one serial port and one network adapter per DeepSeek Harness session, so an agent uses the board you picked instead of probing the other COM ports on the machine."
+  zh: "为每个 DeepSeek Harness 会话固定一个串口和一个网口：智能体只使用选中的接口，命令里出现其它 COM 口会被工具守卫拒绝，方便一台电脑同时驱动多个同款串口设备。"
