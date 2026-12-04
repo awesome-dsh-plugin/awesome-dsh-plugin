@@ -2,5 +2,5 @@ url: https://github.com/crrvx/dsh-transcript-zoom
 name: crrvx/dsh-transcript-zoom
 category: ui
 description:
-  en: 'Scales only the plain text of the conversation transcript from one chip in the composer tool row: it shows the current factor (click to enlarge, right-click to shrink, swipe up to reset), 0.5–2.5 in 0.1 steps, remembered per browser. Images, code blocks and the app chrome keep their size.'
-  zh: '只缩放会话正文里的纯文本：输入框下方工具行左侧有一个显示当前倍率的小按钮，左击放大、右击缩小、上滑恢复 1，范围 0.5–2.5、以 0.1 为一档，所选倍率存在浏览器里；图片、代码块与界面其余部分保持原大小。'
+  en: 'Scales only the plain text of the conversation transcript from one chip in the composer tool row: it shows the current factor (mouse: left click enlarges, right click shrinks, middle click resets; touch: swipe up or down to step, tap for hints, long press to reset), 0.5–2.5 in 0.1 steps, remembered per browser. Images, code blocks and the app chrome keep their size.'
+  zh: '只缩放会话正文里的纯文本：输入框下方工具行左侧有一个显示当前倍率的小按钮，鼠标左击放大、右击缩小、中击恢复 1，触摸屏上滑放大、下滑缩小、点击显示提示、长按恢复 1，范围 0.5–2.5、以 0.1 为一档，所选倍率存在浏览器里；图片、代码块与界面其余部分保持原大小。'
