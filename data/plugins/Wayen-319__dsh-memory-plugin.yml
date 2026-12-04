@@ -1,0 +1,6 @@
+url: https://github.com/Wayen-319/awesome-dsh-plugin
+name: Wayen-319/dsh-memory-plugin
+category: memory
+description:
+  en: 'Opens a left-sidebar panel that manages one automatic memory per conversation. Files are named number-plus-summary (<workspace>/.dsh/memory/M-001-数据库选型.md); the name is fixed once when the memory is created, and the session title is set to the same string at that moment. Later title changes are not followed, which prevents rename loops. A memory is created when the session completes its first turn; blank sessions and subagent conversations get no file. After every turn the session''s own model distills facts, preferences, decisions, and todos, adds and removes entries, and the result is injected into that session''s context; a session_memory tool, Distill now, and Delete memory are included, and the Name field renames both sides (the session must be running). The panel also edits the personal AGENTS.md.'
+  zh: '在左侧工具栏打开面板，管理每个会话一份的自动记忆。文件按“编号-概述”命名（<工作区>/.dsh/memory/M-001-数据库选型.md），命名在创建时一次写定，同时把会话标题改成同一名称；之后标题变化不再自动跟改，避免重命名回环。记忆在该会话完成第一轮对话时创建，空白会话与子代理会话不建文件。每轮对话结束后由该会话的模型凝练事实、偏好、决定与待办并增删条目，结果注入该会话上下文；提供 session_memory 工具、“立即凝练”“删除记忆”，并可在面板中改名称（会同步会话标题，需会话正在运行）。面板同时可编辑个人记忆 AGENTS.md。'
