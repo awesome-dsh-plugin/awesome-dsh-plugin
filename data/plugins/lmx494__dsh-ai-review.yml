@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/dsh-ai-review
+name: lmx494/dsh-ai-review
+category: dev
+description:
+  en: 'Independent acceptance review for DeepSeek Harness: hand a finished code, doc or plan to a judge model from a different family and get a structured verdict back. The protocol covers rubric scoring, line-numbered evidence, deterministic quote verification and controlled read-only lookup inside a whitelisted directory; supplying a plan makes the review run twice, so declared trade-offs can withdraw findings while unfulfilled self-check promises become new ones.'
+  zh: '给 DeepSeek Harness 的独立验收审查：把写完的代码、文档或方案交给另一个模型家族的裁判模型，拿回结构化结论。协议包含评分量表、带行号的证据、确定性引文核验，以及白名单目录内的受控只读补证；带 plan 提交时审查跑两遍，已声明的取舍可以撤销意见，没兑现的自查承诺会变成新问题。'
