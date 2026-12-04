@@ -4,4 +4,3 @@ category: tools
 description:
   en: "Mriter for DSH: editable arrangement drafts, not finished songs. Eight tools — 33-style library, per-seat sound-source panel, algorithmic lyric roll, style ranking from lyric signals, lyric health check (rhyme, clichés, line-length gaps), and full composition to 6-track MIDI/GP8 with reproducible seeds and scoped re-rolls. Runs locally with zero network requests; lyrics and audio never leave the machine."
   zh: "Mriter for DSH：编曲与词诊断。8 个工具——33 种风格库、席位声源面板、算法歌词、按词给风格排名、歌词体检（韵脚/套话/句长落差）、以及 6 轨编曲输出 MIDI/GP8（同 seed 可复现、支持按段/轨局部重 Roll）。本地运行、零网络请求，词与音频不出本机。给可编辑草稿，不产出成品歌。"
-homepage: https://mriter.com
