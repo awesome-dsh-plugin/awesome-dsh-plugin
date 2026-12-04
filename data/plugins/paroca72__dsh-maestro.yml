@@ -1,0 +1,5 @@
+url: https://github.com/Paroca72/dsh-maestro
+name: Paroca72/dsh-maestro
+category: session
+description:
+  en: 'Per-session extra working directories and a relay between the sessions of one workspace: the person grants directories and designates the hub, the model hands a task to a sibling session and its answer comes back, and the hub relays only on a plan the person approves in the relay panel.'
