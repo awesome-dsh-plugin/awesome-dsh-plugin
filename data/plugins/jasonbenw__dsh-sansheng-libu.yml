@@ -1,0 +1,8 @@
+url: https://github.com/jasonbenw/dsh-sansheng-libu
+name: jasonbenw/dsh-sansheng-libu
+category: workflow
+description:
+  en: 'A multi-agent project-governance workspace for project managers: the Secretariat drafts, the Censor reviews independently, the Department of State Affairs dispatches, and the six ministries execute, following the PMP process groups from initiation to closure. Supports voice input and file attachments in the council chat, deliverable attachments with deletion, persisted conversation history, a 17-entry-file searchable PMI knowledge base, and live health checks plus runtime tuning for local Bionic models. Each ministry can pick its own model, prompt and skills. Dispatch creates real DSH sessions and may consume model usage; data stays in the local DSH data directory.'
+  zh: '面向项目经理的三省六部多智能体工作台。中书省拟制、门下省独立审议、尚书省统筹、六部执行，以 PMP 的启动、规划、执行、监控与收尾过程管理项目。支持临朝议事语音输入与附件上传、任务卡交付物附件管理与删除、完整对话历史留存、17 个知识条目文件的 PMI 知识检索，以及本机 Bionic 离线模型的可用性实测与运行配置优化。各省部可独立选择模型、角色提示词与技能。派单会新建 DSH 会话并产生模型费用或用量；数据仅保存在本机 DSH 数据目录。'
+icon: https://raw.githubusercontent.com/jasonbenw/dsh-sansheng-libu/main/assets/icon-180.png
+tarball: https://github.com/jasonbenw/dsh-sansheng-libu/releases/download/v1.0.0/dsh-sansheng-libu-1.0.0.tgz
