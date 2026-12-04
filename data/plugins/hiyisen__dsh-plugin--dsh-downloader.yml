@@ -1,0 +1,6 @@
+url: https://github.com/hiyisen/dsh-plugin/tree/main/dsh-downloader
+name: hiyisen/dsh-plugin#dsh-downloader
+category: tools
+description:
+  en: 'Sidebar download panel: paste a link and go. Xiaohongshu notes (watermark-free originals), Douyin images/videos (in-page signed bridge), HLS/m3u8, and everything yt-dlp supports. Progress, preview, reveal-in-folder.'
+  zh: '左栏下载面板：粘贴链接即下。小红书图文（无水印原图）、抖音图文/视频（浏览器签名桥接）、HLS/m3u8 流媒体、yt-dlp 全平台兜底。带进度、在线预览、打开所在文件夹。'
