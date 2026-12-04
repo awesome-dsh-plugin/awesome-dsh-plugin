@@ -1,0 +1,6 @@
+url: https://github.com/L1daye/dsh-m3e-mcp
+name: L1daye/dsh-m3e-mcp
+category: tools
+description:
+  en: 'Bridges the official @m3e/mcp catalog server into DeepSeek Harness: six catalog tools behind a two-position switch that unregisters them and stops the child process when off.'
+  zh: 把官方 @m3e/mcp 编目服务器桥进 DeepSeek Harness：六个编目工具，以及一个关掉时把工具和子进程一起收掉的两档开关。
