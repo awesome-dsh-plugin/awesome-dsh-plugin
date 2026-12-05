@@ -1,0 +1,8 @@
+url: https://github.com/cc4846/dsh-hjsj-mcp
+name: cc4846/dsh-hjsj-mcp
+category: ui
+description:
+  en: Renders interactive MCP Apps inline in DeepSeek Harness tool results.
+  zh: 在 DeepSeek Harness 的工具结果中内嵌交互式 MCP 应用。
+icon: https://raw.githubusercontent.com/cc4846/dsh-hjsj-mcp/market-assets/icon-180.png
+tarball: https://github.com/cc4846/dsh-hjsj-mcp/releases/download/v0.3.24/dsh-hjsj-mcp-0.3.24.tgz
