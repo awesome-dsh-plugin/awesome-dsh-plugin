@@ -7721,6 +7721,7 @@ dsh plugin --profile web add dshmarket
 - [hanbingzhiyao/deepseek-everything-plus](https://github.com/hanbingzhiyao/deepseek-everything-plus) — 在本地 Everything 索引上按文件名检索，支持多模式并行查询，并可先计数再取结果。
 - [HanQing404/dsh-liuyao](https://github.com/HanQing404/dsh-liuyao) — 六爻纳甲解卦：铜钱或蓍草起卦，八宫世应、纳甲六亲、六神、伏神、旬空、月建日辰与动变，按用神旺衰断吉凶、定应期，并附《周易》经传原文；含侧栏面板与三个 agent 工具。
 - [hanshengcc/callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — 连接 CallAI SEO MCP 服务，提供 10 个 SEO 数据工具和 1 个 DataForSEO 通用请求工具：Google/Bing 搜索结果（含 AI Overview 引用来源）、关键词搜索量与难度、长尾词、竞品关键词差距、外链和页面审计。附带 callai-seo 技能。需要 CallAI API Key，按量付费。
+- [hanbingzhiyao/dsh-ue-assets](https://github.com/hanbingzhiyao/dsh-ue-assets) - 把 Unreal Engine `.pak` 里的资产变成 7 个工具（ue_projects、ue_doctor、ue_info、ue_ls、ue_search、ue_read、ue_export）：挂载加密包与补丁包，列目录、搜路径、读任意对象的序列化 JSON、把纹理导出成 PNG，全程不用打开 FModel、不用点界面。目标游戏直接从 FModel 自己的配置里读，并内置表驱动的 pak 解密（AES / 非标准 S 盒的 SM4 / MLE），用于按条目加密的项目。
 - [hanwang-ai/cs-source-reliable](https://github.com/hanwang-ai/cs-source-reliable) — 内置 119 条计算机信源（教材、官方文档、标准、预印本），覆盖 17 个 CS2023 知识领域，逐条标注权威等级、证据类型与刷新周期；提供 cs_source_find 与 cs_source_audit 两个工具，用于查源和审计草稿中的引用。
 - [hanwang-ai/quantitativeTrading-source-reliable](https://github.com/hanwang-ai/quantitativeTrading-source-reliable) — 内置 119 条量化与加密交易信源，涵盖监管原始文件、PIT 基本面、宏观序列、交易所 API 与链上数据，逐条标注权威等级、验证状态、PIT 五态、修订风险与数据集标签；提供 qt_source_find 与 qt_source_audit 两个工具，用于查源，以及对引用做审计并脱敏凭据类 URL 参数。
 - [hanyi7867069-create/dsh-content-lab](https://github.com/hanyi7867069-create/dsh-content-lab) — 内容工坊——选题、标题、文案与排期生成工具，直接调用内置 LLM。
