@@ -2,5 +2,5 @@ url: https://github.com/adorable520665/dsh-session-branch
 name: adorable520665/dsh-session-branch
 category: session
 description:
-  en: Branch chat for the sidebar session tree: forks are indented under their parent as 5.1, 5.2, 5.3, and any finished answer can start a branch even while the agent is still answering.
-  zh: 会话树的分支对话：分叉出来的会话缩进挂在父会话下面，显示为 5.1、5.2、5.3 并列；任意一条已完成的回答都能直接分叉，agent 还在输出时也能点。
+  en: 'Branch chat for the sidebar session tree: forks are indented under their parent as 5.1, 5.2, 5.3, and any finished answer can start a branch even while the agent is still answering.'
+  zh: '会话树的分支对话：分叉出来的会话缩进挂在父会话下面，显示为 5.1、5.2、5.3 并列；任意一条已完成的回答都能直接分叉，agent 还在输出时也能点。'
