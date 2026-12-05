@@ -2,6 +2,6 @@ url: https://github.com/No1064/dsh-web-browser
 name: No1064/dsh-web-browser
 category: browser
 description:
-  en: 'Full-page browser panel for DSH: tabs, an address bar, a context menu, start-page shortcuts with bundled wallpapers, browsing history and downloads. Pages render in the plugin's own Chromium (Chrome for Testing) by default, or in a locally installed Chrome / Edge / Chromium. Registers no AI-facing tools.'
+  en: "Full-page browser panel for DSH: tabs, an address bar, a context menu, start-page shortcuts with bundled wallpapers, browsing history and downloads. Pages render in the plugin's own Chromium (Chrome for Testing) by default, or in a locally installed Chrome / Edge / Chromium. Registers no AI-facing tools."
   zh: '整页浏览器面板：在 DSH 主内容区打开网页，提供多标签、地址栏、右键菜单、起始页快捷方式与内置壁纸、浏览历史与下载。页面默认由插件自带的 Chromium（Chrome for Testing）渲染，也可切换为本机已安装的 Chrome / Edge / Chromium；不向 AI 注册任何工具。'
 icon: https://raw.githubusercontent.com/No1064/dsh-web-browser/main/assets/icon-180.png
