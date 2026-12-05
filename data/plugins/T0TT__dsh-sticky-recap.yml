@@ -1,0 +1,8 @@
+url: https://github.com/T0TT/dsh-sticky-recap
+name: T0TT/dsh-sticky-recap
+category: session
+icon: https://raw.githubusercontent.com/T0TT/dsh-sticky-recap/main/icon-180.png
+tarball: https://github.com/T0TT/dsh-sticky-recap/releases/download/v0.10.2/dsh-sticky-recap-0.10.2.tgz
+description:
+  en: 'Adds a one-line sticky-note recap above the composer that says where the task stopped and what the next move is, plus handwritten notes, cross-session search and Markdown export.'
+  zh: '在输入框上方加一张小纸条，每轮用一句话说明上次停在哪儿、下一步做什么，并带手写随手记、跨对话查找和 Markdown 导出。'
