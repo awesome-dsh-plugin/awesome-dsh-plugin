@@ -1,0 +1,6 @@
+url: https://github.com/newreport/dsh-next-session-kit
+name: newreport/dsh-next-session-kit
+category: session
+description:
+  en: 'Permanently deletes an archived session from the DeepSeek Harness web GUI, after confirmation.'
+  zh: '在 DeepSeek Harness 网页界面中，确认后永久删除已归档的会话。'
