@@ -1,0 +1,7 @@
+url: https://github.com/lijianbin2/dsh-keynav
+name: lijianbin2/dsh-keynav
+category: ui
+description:
+  en: 'Keyboard navigation for the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area, Alt+Up/Down steps through the current workspace''s sessions, Alt+Home/End jumps to the first or last session of that list, Ctrl+J returns to the message input, Up/Down in an empty composer recalls sent-message text, and Ctrl+M opens the official model selector. On Windows the Host half also registers a system-wide Ctrl+Alt+D that shows or hides the DSH window; the hotkey is configurable and the helper process exits with the Host.'
+  zh: 'DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 在当前工作区的会话间切换，Alt+Home/End 跳到该列表的第一个/最后一个会话，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。'
+icon: https://raw.githubusercontent.com/lijianbin2/dsh-keynav/main/assets/icon-180.png

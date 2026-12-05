@@ -1,0 +1,7 @@
+url: https://github.com/laraveladmin-cn/dsh-stay-awake
+name: laraveladmin-cn/dsh-stay-awake
+category: notify
+icon: https://raw.githubusercontent.com/laraveladmin-cn/dsh-stay-awake/main/assets/icon-180.png
+description:
+  en: Keeps the machine awake only while DeepSeek Harness has unattended work running, releases automatically when idle, and plays a completion sound when a task finishes.
+  zh: 只在 DeepSeek Harness 有无人值守的工作在跑时保持机器不休眠，空闲后自动释放，任务结束时播放提示音。
