@@ -1,0 +1,7 @@
+url: https://github.com/zhang-1239/dsh-focus-loop
+name: zhang-1239/dsh-focus-loop
+category: tools
+description:
+  en: 'A personal study panel in the DSH sidebar: three tasks a day, spaced-repetition cards that only count after a closed-book retry, mistake attribution to one micro-skill, and timed practice with a per-question red line. Every record is appended to local JSONL files; no account, no telemetry, no background network.'
+  zh: '把每天要做的三件事、到期复习和限时练习收进 DSH 侧边栏：复习闭卷先写再对照、关掉要点重答一次才算过；错题必须归因到某个微技能；练习按模块红线计时。所有记录追加写在本机 JSONL，不上传、无遥测、无后台请求。'
+icon: https://raw.githubusercontent.com/zhang-1239/dsh-focus-loop/main/icon-512.png

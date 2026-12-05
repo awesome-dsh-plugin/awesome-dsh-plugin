@@ -1,0 +1,8 @@
+url: https://github.com/550AW/dsh-pdf-to-image
+name: 550AW/dsh-pdf-to-image
+category: tools
+description:
+  en: Rasterize PDF pages to PNG images with one pdf_to_image tool, supporting page ranges, 24-600 DPI, output directories and optional inline previews.
+  zh: 用一个 pdf_to_image 工具把 PDF 页面渲染成 PNG，支持页码范围、24-600 DPI、输出目录和可选的内联预览。
+icon: https://raw.githubusercontent.com/550AW/dsh-pdf-to-image/main/icon.png
+tarball: https://github.com/550AW/dsh-pdf-to-image/releases/latest/download/pdf-to-image.tgz
