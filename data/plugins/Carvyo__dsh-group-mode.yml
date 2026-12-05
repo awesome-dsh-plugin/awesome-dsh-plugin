@@ -4,4 +4,4 @@ category: workflow
 description:
   en: "Create a shared DSH channel where a lead turns requests into tasks, assigns them to agents, and summarizes the results."
   zh: "在 DSH 里开一个多会话协作频道，让组长把需求拆成任务、分派给成员，再汇总结果。"
-tarball: https://github.com/Carvyo/dsh-group-mode/releases/download/v0.3.3/dsh-group-mode-0.3.3.tgz
+tarball: https://github.com/Carvyo/dsh-group-mode/releases/download/v0.3.4/dsh-group-mode-0.3.4.tgz
