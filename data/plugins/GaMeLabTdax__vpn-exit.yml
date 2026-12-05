@@ -1,0 +1,6 @@
+url: https://github.com/GaMeLabTdax/vpn-exit
+name: GaMeLabTdax/vpn-exit
+category: ui
+description:
+  en: Floating VPN egress badge for the DSH web GUI that shows the current public IP, country, city and ISP, refreshes on demand, and falls back to a host-side probe.
+  zh: DSH Web GUI 的 VPN 出口悬浮徽章：随时显示当前公网 IP、国家/地区、城市与运营商，可点击刷新，并带宿主侧兜底探测。
