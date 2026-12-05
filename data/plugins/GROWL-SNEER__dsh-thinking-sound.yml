@@ -1,0 +1,7 @@
+url: https://github.com/GROWL-SNEER/dsh-thinking-sound
+name: GROWL-SNEER/dsh-thinking-sound
+category: ui
+description:
+  en: Plays an audio clip of your choice while the agent thinks and works, with adjustable volume, fades and a minimum play time, while a draggable video widget that keys out its own background rides above the composer and a spectrum strip beside the conversation reacts to the audio; all of it is set up in one sidebar panel. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 智能体思考与工作时播放你选的音频，可调音量、淡入淡出与最短播放时长；播放时输入框上方浮出可拖动的视频挂件（自动抠底、可调大小速度与不透明度），对话左侧还有一条随音频跳动的频谱，全部集中在侧栏一个设置面板里。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/GROWL-SNEER/dsh-thinking-sound/main/assets/icon-180.webp

@@ -1,0 +1,6 @@
+url: https://github.com/Atreides-Jimmy/dsh-ssh-mount
+name: Atreides-Jimmy/dsh-ssh-mount
+category: ui
+description:
+  en: Mount SSH host directories as DSH workspaces — remote files over SFTP, commands over SSH exec, terminals over PTY. Zero install on the remote side.
+  zh: 把 SSH 服务器上的目录挂载为 DSH 工作区：文件读写走 SFTP，命令走 SSH exec，终端走远端 PTY。远端无需任何额外安装。

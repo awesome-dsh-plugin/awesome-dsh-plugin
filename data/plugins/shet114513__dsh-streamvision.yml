@@ -1,0 +1,6 @@
+url: https://github.com/shet114513/dsh-streamvision
+name: shet114513/dsh-streamvision
+category: vision
+description:
+  en: Samples the screen, converts frames to SVG and writes readable change events, plus a band-split OCR text stream.
+  zh: 持续截屏并把画面转成 SVG、写出可读的变化事件，另有分带 OCR 文字流。

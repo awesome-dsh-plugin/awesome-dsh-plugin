@@ -1,0 +1,7 @@
+url: https://github.com/kamasylvia/dsh-warp-prism
+name: kamasylvia/dsh-warp-prism
+category: workflow
+icon: https://raw.githubusercontent.com/kamasylvia/dsh-warp-prism/main/assets/icon-180.png
+description:
+  en: 'Warp probe dispatcher with tower mode: forward a task as-is to a local CLI probe (omp/pi/codex/kilo/claude) over warp_probe, or split work across probes as tower commander with multi-lane review.'
+  zh: 折跃探机分发，附带塔台模式：整句任务经 warp_probe 原样折跃给本机 CLI 探机（omp/pi/codex/kilo/claude），或升空当塔台指挥官把活拆给多个探机并多路复审。

@@ -1,0 +1,7 @@
+url: https://github.com/TAsteroid/DSH-Email-Automation/tree/main/packages/dsh-mail-plugin
+name: TAsteroid/DSH-Email-Automation#dsh-mail-plugin
+category: tools
+description:
+  en: 'Mail automation for DSH: IMAP IDLE sync, a follow-up queue, agent summaries through DSH sessions (with optional DSH Schedule auto-triage), approval-gated sending, CSP-sandboxed HTML reading, and per-account HTML signatures with inline images. Requires DSH >=0.2.3-alpha.2. Windows only: mailbox passwords are encrypted with Windows DPAPI, and the credential store refuses to operate on other platforms.'
+  zh: 'DSH 邮箱自动化：IMAP 实时同步、待跟进队列、通过 DSH 会话做 Agent 总结（支持基于 DSH Schedule 的可选自动总结）、审批发信、CSP 沙箱 HTML 阅读，以及按账户配置的 HTML 内嵌图片签名。要求 DSH >=0.2.3-alpha.2。仅支持 Windows：邮箱密码用 Windows DPAPI 加密，其他平台无法保存凭据。'
+tarball: https://github.com/TAsteroid/DSH-Email-Automation/releases/download/v0.4.0/dsh-mail-plugin-0.4.0.tgz

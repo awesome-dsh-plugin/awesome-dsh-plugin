@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-eye-care-theme
+name: 16bh/dsh-eye-care-theme
+category: theme
+description:
+  en: 'Two eye-care palettes for the DeepSeek Harness Web GUI - warm paper and soft green, each carrying its own light and dark values, picked in Settings next to Appearance.'
+  zh: '深色与浅色外观之外的两套护眼配色——米黄与豆沙绿，各自带浅色与深色取值，在设置里「外观」下方切换。'
+tarball: https://github.com/16bh/dsh-eye-care-theme/releases/latest/download/dsh-eye-care-theme.tgz

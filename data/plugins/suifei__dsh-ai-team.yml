@@ -1,0 +1,6 @@
+url: https://github.com/suifei/dsh-ai-team
+name: suifei/dsh-ai-team
+category: agi
+description:
+  en: 'Wenyuan Pavilion is a community-built AI team workbench for DeepSeek Harness. Start with a blueprint and a real work sample, then enable PMO automation to confirm draft readiness and expand the team based on trial evidence. Track tasks, independent reviews, and delivery evidence on the project board, and import complete skill packages. Share your workflows and feedback in GitHub Issues, or contribute skills, role presets, team templates, and code through pull requests. See the README for desktop and web installation.'
+  zh: '文渊阁是社区共建的 DeepSeek Harness AI 团队工作台。用蓝图和真实样本启动试跑，开启 PMO 自动后，可按实测证据确认草稿可用并推进扩编。看板集中跟踪任务、独立验收和交付证据，也支持直接导入技能包。欢迎在 Issue 分享使用场景和反馈，通过 PR 贡献技能、人才配置、团队模板或代码。安装请按 README 选择 desktop 或 web。'

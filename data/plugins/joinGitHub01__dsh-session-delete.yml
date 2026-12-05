@@ -1,0 +1,6 @@
+url: https://github.com/joinGitHub01/dsh-session-delete
+name: joinGitHub01/dsh-session-delete
+category: session
+description:
+  en: 'Adds Delete conversation to the sidebar session menu; it removes the stored session log and the conversation''s workspace entry.'
+  zh: '在侧栏会话菜单中加入「删除会话」，删除会话日志，并把这条对话从工作区列表里移除。'
