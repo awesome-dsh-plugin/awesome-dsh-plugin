@@ -1,0 +1,34 @@
+标题：
+
+代码块
+
+
+Add plugin: canik11/dsh-client-violet-grid (theme)
+正文：
+
+markdown
+
+
+## What
+
+Adds one entry: `data/plugins/canik11__dsh-client-violet-grid.yml`.
+
+- **Repo:** https://github.com/canik11/dsh-client-violet-grid
+- **Category:** theme (deep-violet backdrop; a draggable pixel whale desk pet)
+- **Bundle:** `package.json` declares `dsh.bundle.patch: ./cordis.patch.yml`, and the file is in the repo
+  (plus `dsh.client.platform: web` for the browser UI)
+- **Topic:** `dsh-plugin` is set on the repo
+- **Detail page:** `locale/en.json` → `meta.detail: docs/DETAIL.md`, which is the single-line image `docs/preview.svg`
+- **Screenshots:** not declared yet; the repo currently only ships the pixel sprites, real captures will be added later
+- **Age:** the repo was created 2026-12-04T15:12Z, so this PR may need CI to re-run after the 1-day age threshold
+
+## Checklist
+
+- [x] One file added, nothing else touched
+- [x] `url` matches the repository exactly, filename is `<owner>__<repo>.yml`
+- [x] `dsh.bundle.patch` present in the repo
+- [x] Description states only what the code does (sliders for square/glyph ratio and flow speed, faster backdrop while a session runs, draggable whale pet at the composer card's top-right)
+- [x] Category picked from the allowed list
+- [x] `dsh-plugin` topic added
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
