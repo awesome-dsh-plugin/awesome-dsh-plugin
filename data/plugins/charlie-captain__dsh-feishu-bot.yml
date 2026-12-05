@@ -1,6 +1,7 @@
 url: https://github.com/charlie-captain/dsh-feishu-bot
 name: charlie-captain/dsh-feishu-bot
 category: remote
+tarball: https://github.com/charlie-captain/dsh-feishu-bot/releases/download/v0.2.2/chavezayne-dsh-feishu-bot-0.2.2.tgz
 description:
   en: 'Feishu/Lark remote control for DSH with allowlisted users and workspace roots, session selection, status cards, approvals, questions, attachments, model switching, and quiet hours.'
   zh: '通过飞书 / Lark 远程操作 DSH，支持操作者与工作目录白名单、会话选择、状态卡片、审批、提问、附件、模型切换和通知静默时段。'
