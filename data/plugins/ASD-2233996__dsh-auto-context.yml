@@ -1,0 +1,6 @@
+url: https://github.com/ASD-2233996/dsh-auto-context
+name: ASD-2233996/dsh-auto-context
+category: memory
+description:
+  en: Fully automatic AI-driven context management for DeepSeek Harness: prunes context by AI-judged importance, archives older turns, and distills durable facts into a structured knowledge base. No UI, no manual operations.
+  zh: 完全自动、交给 AI 的上下文精简（无界面）：每轮结束自动评估，按 AI 重要度精简、旧轮次自动归档并提炼为结构化信息库。
