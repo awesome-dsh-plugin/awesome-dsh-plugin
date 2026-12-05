@@ -1,0 +1,6 @@
+url: https://github.com/Laniakea5C/dsh-comfyui-canvas-control
+name: Laniakea5C/dsh-comfyui-canvas-control
+category: tools
+description:
+  en: 'Lets an agent operate the ComfyUI canvas you are actually looking at — read and edit workflows, add and wire nodes, set parameters, tidy the layout, open and close workflow tabs, run batches and pull outputs back. 41 host tools for DSH, a 36-tool MCP server usable from Claude, ChatGPT, Kimi, Trae, ZCode, Qwen, Antigravity and MiniMax, and a bundled agent skill.'
+  zh: '让 agent 直接操控你眼前正在运行的 ComfyUI 画布：读写工作流、增删节点与接线、改参数、整理布局、开关工作流标签、批量跑参、取回成品。提供 41 个 DSH 工具、36 个工具的 MCP 服务（Claude / ChatGPT / Kimi / Trae / ZCode / 千问 / Antigravity / MiniMax 均可用），并随包附带 agent 技能。'
