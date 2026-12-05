@@ -2,5 +2,5 @@ url: https://github.com/mikuuuuuue/dsh-minimaxcode
 name: mikuuuuuue/dsh-minimaxcode
 category: ui
 description:
-  en: 'Info tab in the session right sidebar showing the working directory name and Git branch, the changed-file count, running background jobs, todo progress, subagents and deliverables, with a commit graph popover for recent history.'
-  zh: '在会话右侧栏新增「信息」标签页，展示工作目录名与 Git 分支、变更文件数、运行中的后台任务、任务进度、Subagents 与交付物，并可弹层查看最近提交的变更图谱。'
+  en: 'Info tab in the session right sidebar styled after the MiniMax Code info bar: working directory name and Git branch, the changed-file count, running background jobs, todo progress, subagents and deliverables, with a commit graph popover for recent history.'
+  zh: '仿 MiniMax Code 右侧信息条的会话右侧栏「信息」标签页：展示工作目录名与 Git 分支、变更文件数、运行中的后台任务、任务进度、Subagents 与交付物，并可弹层查看最近提交的变更图谱。'
