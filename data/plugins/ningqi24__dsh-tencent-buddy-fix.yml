@@ -1,0 +1,6 @@
+url: https://github.com/ningqi24/dsh-tencent-buddy-fix
+name: ningqi24/dsh-tencent-buddy-fix
+category: model
+description:
+  en: Moves the harness system prompt into the first user message for the buddy and workbuddy providers, so Tencent's channel check stops rejecting requests with HTTP 400 code 11128.
+  zh: 把 harness 系统提示搬进首条用户消息，让 buddy / workbuddy 请求不再被腾讯渠道校验以 HTTP 400（code 11128）拦下。
