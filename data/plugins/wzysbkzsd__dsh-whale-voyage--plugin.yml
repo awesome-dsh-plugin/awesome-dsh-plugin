@@ -1,0 +1,7 @@
+url: https://github.com/wzysbkzsd/dsh-whale-voyage/tree/main/plugin
+name: wzysbkzsd/dsh-whale-voyage#plugin
+category: fun
+description:
+  en: A whale companion for DSH Web that shows agent status and collects postcards from long runs.
+  zh: 在 DSH Web 里用小鲸鱼展示任务状态，并把长任务记成可收集的明信片。
+tarball: https://github.com/wzysbkzsd/dsh-whale-voyage/releases/download/v0.0.1/dsh-whale-voyage-0.0.1.tgz
