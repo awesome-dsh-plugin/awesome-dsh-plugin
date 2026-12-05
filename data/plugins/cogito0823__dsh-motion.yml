@@ -1,6 +1,7 @@
 url: https://github.com/cogito0823/dsh-motion
 name: cogito0823/dsh-motion
 category: tools
+icon: https://raw.githubusercontent.com/cogito0823/dsh-motion/main/assets/brand/icon-app-180.png
 description:
   en: 'DeepSeek Harness plugin for making animated short videos: you describe the video you want, the agent writes the animation as HTML/Canvas code, and dsh-motion generates preview frames, renders the MP4 locally with headless Chrome and FFmpeg, adds optional narration and music, and checks the final video.'
   zh: '用 DeepSeek Harness 制作动画短片：你描述想要的视频，Agent 把动画写成 HTML/Canvas 代码，插件生成预览图、用无头 Chrome 与 FFmpeg 在本地渲染 MP4、按需加入旁白和音乐，并检查成片。'
