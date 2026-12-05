@@ -3,5 +3,5 @@ name: thomasly/dsh-file-annotation
 category: tools
 icon: https://raw.githubusercontent.com/thomasly/dsh-file-annotation/main/assets/icon-180.png
 description:
-  en: 'File preview annotation: select text in Markdown, plain text, code, PDF or Office previews, leave comments at as many places as you want, then append the file path, every quoted passage with its line or page number, and your comments to the composer as one message.'
-  zh: '文件预览批注插件：在 Markdown、纯文本、代码、PDF 与 Office 预览里选中文字写批注，可标多处；一键把文件路径、每处原文（带行号或页码）和你的批注写进输入框，让 Agent 改稿落在准确的位置。'
+  en: 'File preview annotation: select text in Markdown, plain text, code, PDF or Office previews to leave comments at as many places as you want, and for HTML, which previews in a sandboxed iframe, annotate in a source view instead; one click appends the file path, every quoted passage with its line or page number, and your comments to the composer as one message.'
+  zh: '文件预览批注插件：在 Markdown、纯文本、代码、PDF 与 Office 预览里直接选中文字写批注，可标多处；HTML 预览是隔离 iframe，改为在源码视图里批注。一键把文件路径、每处原文（带行号或页码）和你的批注写进输入框，让 Agent 改稿落在准确的位置。'
