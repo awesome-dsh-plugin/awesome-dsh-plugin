@@ -5,4 +5,4 @@ description:
   en: Control and monitor a Xiaomi air purifier over the local miIO protocol, with a right-sidebar panel, fan-level history, and a read-only model probe.
   zh: 通过局域网 miIO 协议读取和控制小米空气净化器，右侧面板展示实时值与曲线，支持档位历史与只读型号探测。
 icon: https://raw.githubusercontent.com/JackRBlack/dsh-xiaomi-air-purifier/main/assets/icon-180.png
-tarball: https://github.com/JackRBlack/dsh-xiaomi-air-purifier/releases/download/v0.3.0/dsh-xiaomi-air-purifier-0.3.0.tgz
+tarball: https://github.com/JackRBlack/dsh-xiaomi-air-purifier/releases/download/v0.3.1/dsh-xiaomi-air-purifier-0.3.1.tgz
