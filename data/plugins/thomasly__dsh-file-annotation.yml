@@ -1,0 +1,7 @@
+url: https://github.com/thomasly/dsh-file-annotation
+name: thomasly/dsh-file-annotation
+category: tools
+icon: https://raw.githubusercontent.com/thomasly/dsh-file-annotation/main/assets/icon-180.png
+description:
+  en: 'File preview annotation: leave comments on selected text in Markdown, plain text, code, PDF and Office previews, and for HTML on a rendered view the plugin draws itself (scripts off) or on the source view; one click appends the file path, every quoted passage with its line or page number, and your comments to the composer as one message.'
+  zh: '文件预览批注插件：在 Markdown、纯文本、代码、PDF 与 Office 预览里选中文字写批注；HTML 预览是隔离 iframe，插件改为自建渲染视图（禁脚本）或源码视图，两个视图都能批注。一键把文件路径、每处原文（带行号或页码）和你的批注写进输入框，让 Agent 改稿落在准确的位置。'
