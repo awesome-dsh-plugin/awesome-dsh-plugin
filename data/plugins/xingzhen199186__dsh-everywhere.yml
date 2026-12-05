@@ -1,0 +1,6 @@
+url: https://github.com/xingzhen199186/dsh-everywhere
+name: xingzhen199186/dsh-everywhere
+category: remote
+description:
+  en: "Use the DSH on your computer from a phone or another computer: QR pairing, sessions, messages, approvals, file uploads and images on the phone, read-aloud and voice input, and LAN, Tailscale, Cloudflare tunnel, self-hosted relay and multi-user relay routes that coexist, with a remote window, A/B collaboration and whole-setup migration; file writes, commands and folder management are off by default."
+  zh: "在手机上或另一台电脑上使用这台电脑上的 DSH：扫码配对，手机可看会话、发消息、审批、传文件、看图，支持朗读与语音输入；内网、Tailscale、Cloudflare 隧道、自建中继与多用户中继多条路并存，另有远程窗口、A/B 端协作与整机迁移；文件写入、命令执行、目录管理默认关闭。"
