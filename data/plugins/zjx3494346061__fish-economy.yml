@@ -1,0 +1,6 @@
+url: https://github.com/zjx3494346061/fish-economy
+name: zjx3494346061/fish-economy
+category: usage
+description:
+    en: 'Whale-coin economy system for DSH: salary, pocket money, buy meals, borrow/repay, one-click treat and item expansions. Core is platform-neutral and manages only the economy - personality stays with the host role; wallet numbers are kept secret. Works on DSH and AstrBot.'
+    zh: 鲸币经济/养成系统：领工资、发零花、买饭、借钱、免债、一键投喂与商品扩展包。核心平台无关、只管钱，性格由宿主角色自己决定；钱包数字对外保密，支持 DSH 与 AstrBot 双适配。
