@@ -2,5 +2,5 @@ url: https://github.com/ciskonc/dsh-skillmcp-gate
 name: ciskonc/dsh-skillmcp-gate
 category: tools
 description:
-  en: Per-session and global exposure gate for skills and MCP tools — checkbox toggles in a sidebar panel and a settings page; denied items are removed from the model's tool/skill catalog on the next message, with batch apply, draft diff preview and per-session persistence. Needs DSH 0.2.0+.
-  zh: 按会话与全局管控 skill 与 MCP 工具的暴露集——在侧栏面板与设置页勾选，停用项在下一条消息从模型目录移除；支持批量应用、草稿差异预览与会话级持久化。需 DSH 0.2.0+。
+  en: Per-session and global exposure gate for skills, MCP tools and built-in tools — checkbox toggles in a sidebar panel and a settings page; changes accumulate as a draft and are applied with a persistent Apply button, denied items leave the model's tool/skill catalog on the next message, and an MCP server whose tools are all disabled also disappears from the system prompt with its resource entry points closed. Settings persist per session and global defaults can be overridden there. Tested on DSH 0.2.2-rc.5. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 按会话与全局管控 skill、MCP 工具与内置工具的暴露集——在侧栏面板与设置页勾选，改动先累积为草稿，点常驻的「应用」按钮后生效，停用项在下一条消息从模型的工具与技能目录移除；工具被整组禁用的 MCP server 也不再出现在系统提示里，资源入口同步关闭。配置按会话保存，全局默认可在会话里覆写。实测 DSH 0.2.2-rc.5。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/fyb0603-bit/dsh-quick-screenshot
+name: fyb0603-bit/dsh-quick-screenshot
+category: vision
+description:
+  en: 'Screenshot control that floats over every DSH page, with a second one in the composer tool row: it captures the DSH window, the active window or the whole desktop through the host capture tooling and puts the PNG into the composer draft as an attachment, or on the clipboard when no composer is mounted. Shift-click opens a box-select crop that slices at native pixels. Windows adds region recording to mp4/gif via ffmpeg gdigrab, OCR on a captured PNG, always-on-top pinning, save and copy; macOS and Linux ship capture backends only.'
+  zh: '悬浮在任意 DSH 页面上的一键截图控件，输入框工具行里另有一个：用宿主侧工具截取 DSH 窗口、当前活动窗口或整个桌面，把 PNG 直接作为附件放进输入框草稿，没有输入框时进系统剪贴板；Shift+点击进入框选裁切，按原始像素切图。Windows 上另有基于 ffmpeg gdigrab 的区域录屏（mp4/gif）、对截图的 OCR 识别、贴图置顶、另存与复制；macOS 和 Linux 只提供截图后端。'

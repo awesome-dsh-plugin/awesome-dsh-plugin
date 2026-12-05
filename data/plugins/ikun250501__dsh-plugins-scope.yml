@@ -1,0 +1,7 @@
+url: https://github.com/ikun250501/dsh-plugins-scope
+name: ikun250501/dsh-plugins-scope
+category: tools
+description:
+  en: Manage third-party DSH plugins per global, workspace and session scope with tri-state inheritance. The Web API is protected by DSH connection admission and same-origin checks.
+  zh: 按全局 / 工作区 / 会话管理第三方 DSH 插件是否生效，支持三级继承；Web API 已接入 DSH 连接准入与同源校验。
+icon: https://raw.githubusercontent.com/ikun250501/dsh-plugins-scope/main/assets/icon-180.png

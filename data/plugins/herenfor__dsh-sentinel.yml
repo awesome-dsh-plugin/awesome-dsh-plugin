@@ -1,0 +1,6 @@
+url: https://github.com/herenfor/dsh-sentinel
+name: herenfor/dsh-sentinel
+category: notify
+description:
+  en: External watchdog for DeepSeek Harness on Windows and WSL2 with browser and Windows turn-completion notifications, a system tray launcher, crash recovery, and optional plugin health checks.
+  zh: 适用于 Windows 与 WSL2 的外部看护插件，提供浏览器与 Windows 完成通知、系统托盘启停、崩溃后打开紧急 DSH 与说明页及可选插件健康检查。
