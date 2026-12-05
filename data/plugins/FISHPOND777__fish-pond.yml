@@ -1,0 +1,7 @@
+url: https://github.com/FISHPOND777/fish-pond
+name: FISHPOND777/fish-pond
+category: agi
+icon: https://raw.githubusercontent.com/FISHPOND777/fish-pond/main/icon.png
+description:
+  en: 'Turn DSH chat windows into a team: one shared task board, per-window identities, meetings with minutes, and a command panel for the lead. Members claim orders and write receipts, and the board auto-archives. Data is plain files under a wall folder with no external network; the panel data bridge is a lightweight in-process local service on the host connection (127.0.0.1), never dialing out.'
+  zh: '把 DSH 聊天窗口变成一支队伍：共享任务板、每窗身份卡、带纪要的会议、队长派单面板。成员认领工单、写回执，任务板自动滚行归档。数据全是墙根文件夹下的纯文件，无外部网络；面板数据桥为挂载在宿主连接里的本地进程内轻量服务（127.0.0.1），不连外网。'
