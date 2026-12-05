@@ -1,6 +1,0 @@
-url: https://github.com/M1ser1es/dsh-recyclebin
-name: M1ser1es/dsh-recyclebin
-category: session
-description:
-  en: Delete DSH sessions into the Windows Recycle Bin, restorable within 7 days.
-  zh: 把 DSH 会话删进 Windows 回收站，7 天内可恢复。
