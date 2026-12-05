@@ -1,0 +1,7 @@
+url: https://github.com/light-cheng/DSH-Strata
+name: light-cheng/DSH-Strata
+category: session
+description:
+  en: "Layered, restorable context management for DeepSeek Harness with deterministic tool cards, model-written folds in up to three tiers and a local archive of every original; tier-by-tier restore (decompress), local search (search_context), cost-aware fold landing, a composer status bar and strata_status."
+  zh: "为 DeepSeek Harness 提供分层、可恢复的上下文管理，包括确定性工具卡片、模型自写的最多三级折叠和所有原文的本地存档，带逐级恢复（decompress）、本地搜索（search_context）、按成本落地的折叠、输入框下方的状态栏和 strata_status。"
+icon: https://raw.githubusercontent.com/light-cheng/DSH-Strata/main/assets/icon.png
