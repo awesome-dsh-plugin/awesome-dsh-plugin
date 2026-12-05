@@ -1,0 +1,7 @@
+url: https://github.com/starpickerr/dsh-email/tree/develop/plugin
+name: starpickerr/dsh-email#plugin
+category: tools
+description:
+  en: "Searches and reads IMAP mail, downloads attachments and sends mail through a configured SMTP account. The catalog download is for Apple silicon Macs; Windows x64 users should choose the Windows asset in Releases."
+  zh: "在 DSH 中检索和阅读 IMAP 邮件、下载附件，并通过已配置的 SMTP 账户发信。市场安装包适用于 Apple 芯片 Mac；Windows x64 请选用发布页的 Windows 安装包。"
+tarball: https://github.com/starpickerr/dsh-email/releases/download/plugin-v0.3.0/alcor-mail-0.3.0-macos.tgz
