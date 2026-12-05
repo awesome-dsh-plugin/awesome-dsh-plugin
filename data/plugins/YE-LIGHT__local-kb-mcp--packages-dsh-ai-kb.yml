@@ -2,7 +2,7 @@ url: https://github.com/YE-LIGHT/local-kb-mcp/tree/main/packages/dsh-ai-kb
 name: YE-LIGHT/local-kb-mcp#dsh-ai-kb
 category: docs
 description:
-  en: 'Local-first document knowledge base for DeepSeek Harness: search, overview, note deposit, sync and remove tools backed by a bundled Python/SQLite engine.'
-  zh: '本地优先的文档知识库：检索、概览、笔记沉淀、同步与删除，内置 Python/SQLite 后端，数据目录可配。'
+  en: 'Local-first document knowledge base for DeepSeek Harness: search, overview, note deposit, web/Word/PDF import, sync and remove, with zero-setup semantic search and a bundled Python/SQLite backend.'
+  zh: '本地优先的文档知识库：检索、概览、笔记沉淀、网页/Word/PDF 导入、同步与删除，语义检索开箱可用，内置 Python/SQLite 后端，数据目录可配。'
 icon: https://raw.githubusercontent.com/YE-LIGHT/local-kb-mcp/main/packages/dsh-ai-kb/icon.png
-tarball: https://github.com/YE-LIGHT/local-kb-mcp/releases/download/plugin-v0.1.0/dsh-ai-kb-0.1.0.tgz
+tarball: https://registry.npmjs.org/dsh-local-kb-host/-/dsh-local-kb-host-0.2.7.tgz
