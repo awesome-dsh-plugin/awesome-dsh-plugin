@@ -4,3 +4,4 @@ category: skill
 description:
   en: 'Browse DSH skills grouped by source tier, then toggle model invocation, create, import, edit or delete them; deletion moves the folder into a recoverable .trash.'
   zh: '按来源分级浏览 DSH 技能，可一键启停模型调用、创建、导入、编辑、删除，删除会把技能目录移入可恢复的 .trash。自带独立试跑 demo，不装 DSH 也能点开看。'
+icon: https://raw.githubusercontent.com/baixiaoyin666/dsh-skill-manager/main/assets/icon-180.png
