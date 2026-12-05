@@ -1,0 +1,6 @@
+url: https://github.com/aploses/dsh-go-codearts
+name: aploses/dsh-go-codearts
+category: remote
+description:
+  en: 'Native dsh-go panel for Huawei Cloud CodeArts: credits, daily check-in, account switching, auto check-in and re-login. Self-contained with a vendored upstream core.'
+  zh: 'dsh-go 手机原生面板：华为云码道积分、每日签到、账号切换、自动签到与重新登录，内置上游核心，无需另装插件。'
