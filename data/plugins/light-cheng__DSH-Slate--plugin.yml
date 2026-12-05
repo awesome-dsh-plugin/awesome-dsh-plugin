@@ -1,5 +1,5 @@
 url: https://github.com/light-cheng/DSH-Slate/tree/main/plugin
-name: light-cheng/DSH-Slate#plugin
+name: light-cheng/DSH-Slate
 category: workflow
 description:
   en: "Session work status for DeepSeek Harness, grouped by project: what needs you, what is running, what just finished, and the project's progress checklist. Zero tokens when nothing is wrong; when a working session hits a problem (such as No tests run; Not retested after changes; Retrying over and over; Same file, several sessions), one short reminder is appended to that session, an unanswered one is handed to you, and Got it stops further reminders about it. Four reminder levels, off with one switch. Works with DSH-Strata and DSH-Mem0."
