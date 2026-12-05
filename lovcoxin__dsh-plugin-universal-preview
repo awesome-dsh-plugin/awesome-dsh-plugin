@@ -1,0 +1,7 @@
+url: https://github.com/lovcoxin/dsh-plugin-universal-preview
+name: lovcoxin/dsh-plugin-universal-preview
+category: dev
+description:
+  en: Provides previews for legacy encodings (GBK/UTF-16), binary files (hex view), and fonts, filling the gaps of built-in preview.
+  zh: 提供老编码（GBK/UTF-16）、二进制文件（十六进制视图）及字体的预览支持，弥补内置预览的短板。
+  icon:
