@@ -2,6 +2,6 @@ url: https://github.com/SAIL-Fang/dsh-side
 name: SAIL-Fang/dsh-side
 category: ui
 description:
-  en: 'dsh-margin: Codex-style sidebar forked chat, inline text selection annotations, latest-message in-place editing, and Cmd+F in-session search.'
+  en: 'Codex-style sidebar forked chat, inline text selection annotations, latest-message in-place editing, and Cmd+F in-session search (dsh-margin).'
   zh: 'dsh-margin：Codex 风格侧边栏分支对话、划词胶囊注释与高亮批注、最近消息原地编辑改写，以及 Cmd+F 会话内搜索。'
 icon: https://raw.githubusercontent.com/SAIL-Fang/dsh-side/main/assets/icon-180.png
