@@ -1,0 +1,7 @@
+url: https://github.com/Tong-yu-ha/dsh-bili-pocket
+name: Tong-yu-ha/dsh-bili-pocket
+category: notify
+icon: https://raw.githubusercontent.com/Tong-yu-ha/dsh-bili-pocket/main/icon.svg
+description:
+  en: 'Turns a Bilibili account into a comment-section companion: reads video metadata, subtitles and thread context, replies to the owner''s @ mentions, and supports private-message control with a full interaction log.'
+  zh: '把 B 站账号变成评论区伙伴：读取视频信息、字幕和楼中楼上下文，优先回复主人的 @，支持私信遥控并保留完整互动记录。'
