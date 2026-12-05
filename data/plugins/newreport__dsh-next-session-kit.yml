@@ -2,5 +2,5 @@ url: https://github.com/newreport/dsh-next-session-kit
 name: newreport/dsh-next-session-kit
 category: session
 description:
-  en: 'Permanently deletes an archived session from the DeepSeek Harness web GUI, after confirmation.'
-  zh: '在 DeepSeek Harness 网页界面中，确认后永久删除已归档的会话。'
+  en: 'Edits sent messages and assistant replies, removes turns from the model context, moves sessions between workspaces, and deletes archived sessions in the DeepSeek Harness web GUI.'
+  zh: '在 DeepSeek Harness 网页界面中编辑已发送的消息和 AI 回复、从模型上下文中移除某一轮、在工作区之间移动会话，并删除已归档的会话。'
