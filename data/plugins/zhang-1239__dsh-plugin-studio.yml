@@ -1,0 +1,7 @@
+url: https://github.com/zhang-1239/dsh-plugin-studio
+name: zhang-1239/dsh-plugin-studio
+category: tools
+description:
+  en: "Plugin inventory plus a release copilot: auto-discovers DSH plugins in your workspaces, common folders and drive roots; groups them into publish / local; tracks npm and GitHub publish status, install counts and daily downloads (market catalog is only pulled when stale); then drives one plugin from requirement check to marketplace listing along ten steps that label who does what (you, the app, or nobody but time). No network by default."
+  zh: "插件清单 + 上架引导：自动发现 DSH 工作区、常用目录和各磁盘一级目录里的插件，分成「要上架 / 本地自用」；npm / GitHub 发布状态、安装量、日增分开刷新（市场目录过期才下载，不再每次 17 MB）；再用一条发布任务，从需求确认一路推到市场上架，十步都标清「你做 / 我做 / 只能等」。默认不联网。"
+icon: https://raw.githubusercontent.com/zhang-1239/dsh-plugin-studio/main/icon-512.png

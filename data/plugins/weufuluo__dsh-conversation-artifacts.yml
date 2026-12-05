@@ -1,0 +1,6 @@
+url: https://github.com/weufuluo/dsh-conversation-artifacts
+name: weufuluo/dsh-conversation-artifacts
+category: session
+description:
+  en: 'Left-sidebar panel that collects every conversation''s artifacts into a folder named after the conversation, browsable with search and backed by the durable session log.'
+  zh: '左侧栏面板，把每个会话的产物收集到以会话标题命名的文件夹里，支持搜索，数据来自持久化会话日志。'
