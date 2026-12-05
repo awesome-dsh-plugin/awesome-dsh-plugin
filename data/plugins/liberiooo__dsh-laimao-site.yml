@@ -2,6 +2,6 @@ url: https://github.com/liberiooo/dsh-laimao-site
 name: liberiooo/dsh-laimao-site
 category: ui
 description:
-  en: 'LiMao AI tools panel for the sidebar: connect your account, open limaoai.tv, and generate images or videos with the built-in limao_generate_image and limao_generate_video tools.'
-  zh: '侧边栏狸猫AI 工具面板：连接账号、打开 limaoai.tv，并通过内置的 limao_generate_image / limao_generate_video 直接生成图片和视频。'
+  en: 'LiMao AI in the sidebar: sign in to generate images and videos with reference images, first/last frames, and common editing tools.'
+  zh: '在侧边栏使用狸猫AI：登录后直接生成图片、视频，支持参考图、首尾帧和常用编辑工具。'
 icon: https://raw.githubusercontent.com/liberiooo/dsh-laimao-site/main/icon.png
