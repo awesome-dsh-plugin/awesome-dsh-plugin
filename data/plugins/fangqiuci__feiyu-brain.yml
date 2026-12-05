@@ -17,5 +17,5 @@ name: fangqiuci/feiyu-brain
 category: memory
 
 description:
-  en: 'Persona-grounded brain kernel (23 tools, 3.1.2): six-layer memory that fades and compresses, five-hormone OCC emotions, five-source personality drift; a thinking layer with a static protocol plus dynamic learned rules, time/festival awareness in the brain, cold-start from the card, model-upgrade replay, proactive reach-out, and who she replied to; DSH/AstrBot/MaiBot adapters plus a host-agnostic HTTP sidecar.'
-  zh: '以人设为身份、思维与模型 1:1 的大脑内核（3.1.2，23 个工具）：会褪色的六层记忆、五激素情绪、五源人格漂移；思维层改成静态协议 + 动态判断，鱼脑内知道时间和节日、意义问用户学；支持冷启动、换模型回放、主动找人、记得回过谁；DSH / AstrBot / MaiBot 适配 + 可离开 DSH 的 HTTP 边车。'
+  en: 'Persona-grounded brain kernel (23 tools, 3.1.3): six-layer memory that fades and compresses, five-hormone OCC emotions, five-source personality drift; a thinking layer with a static protocol plus dynamic learned rules, time/festival awareness in the brain, cold-start from the card, model-upgrade replay, proactive reach-out, and who she replied to; DSH/AstrBot/MaiBot adapters plus a host-agnostic HTTP sidecar.'
+  zh: '以人设为身份、思维与模型 1:1 的大脑内核（3.1.3，23 个工具）：会褪色的六层记忆、五激素情绪、五源人格漂移；思维层改成静态协议 + 动态判断，鱼脑内知道时间和节日、意义问用户学；支持冷启动、换模型回放、主动找人、记得回过谁；DSH / AstrBot / MaiBot 适配 + 可离开 DSH 的 HTTP 边车。'
