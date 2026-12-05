@@ -1,0 +1,7 @@
+url: https://github.com/qiaozy-16/dsh-vhcu
+name: qiaozy-16/dsh-vhcu
+category: vision
+icon: https://raw.githubusercontent.com/qiaozy-16/dsh-vhcu/main/assets/icon.png
+description:
+  en: 'Local-first Windows desktop vision and input for DSH: window capture, ROI events, physical/virtual/UIA injection, click-before-type and user-takeover guards, and resilient macros.'
+  zh: '面向 DSH 的本地 Windows 桌面视觉与输入：窗口抓取、ROI 事件、物理/虚拟/UIA 注入、点击前焦点校验与用户抢占守卫，以及可恢复宏。'
