@@ -1,6 +1,7 @@
 url: https://github.com/Farrowen/dsh-gadget
 name: Farrowen/dsh-gadget
 category: ui
+icon: https://raw.githubusercontent.com/Farrowen/dsh-gadget/main/assets/icon.png
 description:
   en: "DSH plugin adding four tabs beside the composer: per-session tool toggles, a system-prompt inspector, session notes, and draft refinement. Zero runtime dependencies."
   zh: "在输入框旁提供四个页签的 DSH 插件：会话级工具开关、系统提示词透视、摘要手记与构想淬炼；零运行时依赖。"
