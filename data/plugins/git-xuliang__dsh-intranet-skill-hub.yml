@@ -2,5 +2,5 @@ url: https://github.com/git-xuliang/dsh-intranet-skill-hub
 name: git-xuliang/dsh-intranet-skill-hub
 category: skill
 description:
-  en: 'Manages intranet skills from a skill-dist-server: lists, installs, updates, uninstalls and downloads skills, and publishes local skills with a write token. Adds a settings page and a skill_hub agent tool. Local HTTP routes are guarded by DSH connection trust checks.'
-  zh: 配合 skill-dist-server 管理内网技能：查看清单、安装/更新/卸载/下载技能，并可用写令牌发布本地技能。提供设置页与 skill_hub 智能体工具。本地 HTTP 路由已按 DSH 的连接信任规则做访问校验。
+  en: 'Manages intranet skills from a skill-dist-server: lists, installs, updates, uninstalls and downloads skills, and publishes local skills with a write token. Adds a settings page and a skill_hub agent tool.'
+  zh: 配合 skill-dist-server 管理内网技能：查看清单、安装/更新/卸载/下载技能，并可用写令牌发布本地技能。提供设置页与 skill_hub 智能体工具。
