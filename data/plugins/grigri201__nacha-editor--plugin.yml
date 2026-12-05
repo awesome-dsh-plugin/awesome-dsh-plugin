@@ -2,7 +2,7 @@ url: https://github.com/grigri201/nacha-editor/tree/main/plugin
 name: grigri201/nacha-editor#plugin
 category: tools
 description:
-  en: Nacha lets authors storyboard Call of Cthulhu 7e scenarios, edit drafts in DSH chat, and export manuscripts as PDF or Markdown. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: Nacha 是 CoC7 跑团模组编辑器，可用故事板编排场景与线索，在 DSH 聊天中修改草稿，并导出 PDF 或 Markdown。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+  en: Nacha lets authors storyboard Call of Cthulhu 7e scenarios, edit drafts in DSH chat, and export manuscripts as PDF or Markdown.
+  zh: Nacha 是 CoC7 跑团模组编辑器，可用故事板编排场景与线索，在 DSH 聊天中修改草稿，并导出 PDF 或 Markdown。
 icon: https://raw.githubusercontent.com/grigri201/nacha-editor/main/plugin/assets/nacha-icon.png
-tarball: https://github.com/grigri201/nacha-editor/releases/download/v0.1.4/nacha-v0.1.4.tgz
+tarball: https://github.com/grigri201/nacha-editor/releases/download/v0.1.5/nacha-v0.1.5.tgz
