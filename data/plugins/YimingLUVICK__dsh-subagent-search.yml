@@ -1,0 +1,7 @@
+url: https://github.com/YimingLUVICK/dsh-subagent-search
+name: YimingLUVICK/dsh-subagent-search
+category: session
+description:
+  en: Searches direct subagent sessions by name and saved context, and opens matching sessions.
+  zh: 按名称和已保存的上下文搜索直属子智能体，并打开命中的会话。
+tarball: https://github.com/YimingLUVICK/dsh-subagent-search/releases/download/v0.1.0/dsh-subagent-search-0.1.0.tgz
