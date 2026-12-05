@@ -21,6 +21,7 @@ import { buildMarketIndex } from './lib/market-index.mjs'
 import { firstAddedDate } from './lib/added-dates.mjs'
 import { slugOf, slugHref, termOf } from './lib/terms.mjs'
 import { versionShots } from './lib/screenshot-bust.mjs'
+import { buildReadmesPayload } from './lib/readme-payload.mjs'
 import { releaseMetadataFor } from './lib/release-manifest.mjs'
 import { catalogRepo, HISTORY_CACHE_KEY, publishReleaseHistory } from './lib/release-history.mjs'
 
@@ -1033,8 +1034,18 @@ for (const loc of LOCALES) {
     const rmNote = rmMismatch
       ? `\n    <p class="note">${esc(loc.strings.P_README_ONLY.replace('{LANG}', loc.langNames[rmLang] ?? rmLang))}</p>`
       : ''
+    // #19425 proposal B: show when this README snapshot was fetched so a
+    // weeks-old copy is not mistaken for current documentation. probe-readmes
+    // stores a date-only ISO string at the entry top level (next to the locale
+    // keys), not inside the locale object; legacy rows lack it.
+    const fetched = typeof entry?.fetchedAt === 'string' && entry.fetchedAt
+      ? entry.fetchedAt.slice(0, 10)
+      : null
+    const rmFetched = fetched
+      ? `\n    <p class="note">${loc.strings.P_README_FETCHED.replace('{DATE}', esc(fetched))}</p>`
+      : ''
     const readmeSection = readmeHtml ? `<section class="panel readme">
-    <h2>README</h2>${rmNote}
+    <h2>README</h2>${rmNote}${rmFetched}
     <div class="md" lang="${rmLocale?.htmlLang ?? loc.htmlLang}" translate="no">
 ${readmeHtml}
     </div>
@@ -1162,6 +1173,11 @@ const registry = {
       // Current npm `latest` when known. null = github-only (`npm` null) or
       // probed with no latest tag. Not the same signal as `downloads`.
       version: e.version,
+      // When the npm version above was last checked, aligned with the other
+      // *CheckedAt fields (#19425 proposal A). null when the entry is not on
+      // npm or has not been probed yet. probe-npm.mjs writes a date and
+      // probe-versions.mjs a full timestamp; both are ISO-parseable.
+      versionCheckedAt: e.npm ? (npmMap[e.url]?.checkedAt ?? null) : null,
       stars: e.stars,
       starsCheckedAt: starsMap[e.url]?.checkedAt ?? null,
       ...e.releaseMetadata,
@@ -1205,25 +1221,9 @@ fs.writeFileSync('docs/plugins.json', JSON.stringify(registry, null, 1) + '\n')
 // compression Pages applies — which is why it is one file a build fetches
 // once rather than 1,300 a build fetches individually.
 {
-  const listed = new Set(ordered.map((e) => e.url))
-  const payload = {
-    name: 'awesome-dsh-plugin',
-    url: ORIGIN,
-    updated: registry.updated,
-    count: 0,
-    // locale code -> the README language it is served for, so a consumer can
-    // reproduce the fallback the site itself does (and mark the mismatch).
-    locales: LOCALES.map((l) => l.code),
-    readmes: {},
-  }
-  for (const [url, entry] of Object.entries(readmes)) {
-    if (!listed.has(url)) continue
-    const langs = {}
-    for (const l of LOCALES) if (entry[l.code]) langs[l.code] = entry[l.code]
-    if (!Object.keys(langs).length) continue
-    payload.readmes[url] = langs
-    payload.count++
-  }
+  const payload = buildReadmesPayload({
+    readmes, ordered, locales: LOCALES, origin: ORIGIN, updated: registry.updated,
+  })
   fs.writeFileSync('docs/readmes.json', JSON.stringify(payload) + '\n')
   console.log(`readmes.json: ${payload.count} entries, ${(fs.statSync('docs/readmes.json').size / 1048576).toFixed(1)} MB`)
 }
