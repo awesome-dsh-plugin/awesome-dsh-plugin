@@ -1,0 +1,6 @@
+url: https://github.com/dieWehmut/dsh-xhs-digest
+name: dieWehmut/dsh-xhs-digest
+category: workflow
+description:
+  en: 'Selects Xiaohongshu notes through an operator-supplied Spider_XHS adapter and an LLM, tracks delivered notes, and supports opt-in OneBot delivery.'
+  zh: '通过使用者提供的 Spider_XHS 适配器获取小红书笔记，经 LLM 精选并记录已投递内容，支持明确启用 OneBot 投递。'
