@@ -1,0 +1,7 @@
+url: https://github.com/Nianoay/dsh-plugin-residue
+name: Nianoay/dsh-plugin-residue
+category: tools
+icon: https://raw.githubusercontent.com/Nianoay/dsh-plugin-residue/main/assets/icon-180.png
+description:
+  en: Finds and removes what uninstalled DSH plugins leave behind: orphaned data directories, stale market records, dead patch and bundle rows, pnpm-workspace exemptions, leftover dependencies and command shims, and old install logs. Every deletion goes to a trash folder first, so a run can be undone.
+  zh: 清理已卸载的 DSH 插件留下的残留：数据目录、市场记录、失效补丁行与启动配置、pnpm 豁免、孤儿依赖与命令捷径、安装日志。删除先进回收站，可一键撤销。
