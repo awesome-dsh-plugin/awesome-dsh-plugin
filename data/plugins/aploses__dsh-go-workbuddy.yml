@@ -1,0 +1,6 @@
+url: https://github.com/aploses/dsh-go-workbuddy
+name: aploses/dsh-go-workbuddy
+category: remote
+description:
+  en: 'Native dsh-go panel for WorkBuddy: credits, daily check-in, account switching, auto check-in and QR sign-in. Self-contained with a vendored upstream core, so no extra plugin install is needed.'
+  zh: 'dsh-go 手机原生面板：WorkBuddy 积分、每日签到、账号切换、自动签到与扫码登录，内置上游核心，无需另装插件。'
