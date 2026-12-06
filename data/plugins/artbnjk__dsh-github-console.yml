@@ -1,0 +1,6 @@
+url: https://github.com/artbnjk/dsh-github-console
+name: artbnjk/dsh-github-console
+category: git
+description:
+  en: 'GitHub console for DeepSeek Harness: register your own App or sign in by device code, browse repositories and files, review pull requests with inline comments, manage issues and CI logs, and publish plugins to GitHub, npm and market indexes.'
+  zh: 'DeepSeek Harness 的 GitHub 控制台：注册自己的 App 或用设备码登录，浏览仓库与文件、逐行评审 PR、管理 Issue 与 CI 日志，并把插件发布到 GitHub、npm 与市场索引。'
