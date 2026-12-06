@@ -1,0 +1,7 @@
+url: https://github.com/natgurlain/dsh-token-usage
+name: natgurlain/dsh-token-usage
+category: usage
+description:
+  en: 'Counts the tokens of every model call in every session from DSH''s own logs, including subagents, retries and compaction, and shows them by day, model, project and session on a Usage page in settings, with OpenRouter-equivalent costs and commands to query them.'
+  zh: '从 DSH 自己的日志统计每个会话里每次模型调用的 token（含子 Agent、重试和压缩），在设置里的用量页按天、模型、项目和会话展示，附 OpenRouter 等价费用，并提供查询命令。'
+tarball: https://github.com/natgurlain/dsh-token-usage/releases/download/v0.2.2/dsh-token-usage-plugin-v0.2.2.tgz
