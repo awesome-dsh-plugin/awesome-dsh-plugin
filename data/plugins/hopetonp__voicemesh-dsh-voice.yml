@@ -1,0 +1,6 @@
+url: https://github.com/hopetonp/voicemesh-dsh-voice
+name: hopetonp/voicemesh-dsh-voice
+category: voice
+description:
+  en: Adds two-way voice conversations to DeepSeek Harness on Web and Desktop through realtime speech providers or a configurable speech pipeline.
+tarball: https://github.com/hopetonp/voicemesh-dsh-voice/releases/download/v0.1.0-beta.16/voicemesh-dsh-voice-0.1.0-beta.16.tgz
