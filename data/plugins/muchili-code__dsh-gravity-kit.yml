@@ -1,0 +1,7 @@
+url: https://github.com/Muchili-code/dsh-gravity-kit
+name: Muchili-code/dsh-gravity-kit
+category: agi
+description:
+  en: Select models and chat through the official Antigravity CLI in DeepSeek Harness, or delegate tasks from Standard sessions with agy_subagent.
+  zh: 在 DeepSeek Harness 中用官方 Antigravity CLI 选择模型并多轮对话，或在标准会话中通过 agy_subagent 委派任务。
+tarball: https://github.com/Muchili-code/dsh-gravity-kit/releases/download/v0.2.1/local-dsh-gravity-kit-0.2.1.tgz
