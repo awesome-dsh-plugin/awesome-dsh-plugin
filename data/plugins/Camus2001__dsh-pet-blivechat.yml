@@ -2,5 +2,5 @@ url: https://github.com/Camus2001/dsh-pet-blivechat
 name: Camus2001/dsh-pet-blivechat
 category: fun
 description:
-  en: 'Reads danmaku from your own Bilibili live room over blivechat''s public relay (streamer auth code required) and hands filtered batches to dsh-pet, which comments through its speech bubble and voice; read-only, no login, no danmaku sending.'
-  zh: '用主播身份码经 blivechat 公共中继读取自己 B站直播间的弹幕，按触发词与四层回避过滤后攒批交给 dsh-pet 用气泡和语音点评；只读，不登录、不发弹幕。'
+  en: 'Reads danmaku from your own Bilibili live room over blivechat''s public relay (streamer auth code required) and hands filtered batches to dsh-pet, which comments through its speech bubble and voice.'
+  zh: '用主播身份码经 blivechat 公共中继读取自己 B站直播间的弹幕，按触发词与四层回避过滤后攒批交给 dsh-pet 用气泡和语音点评。'
