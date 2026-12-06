@@ -1,5 +1,5 @@
-url: https://github.com/soso-deepseek-harness-plugins/local-display-identity
-name: soso-deepseek-harness-plugins/local-display-identity
+url: https://github.com/sysusicily/local-display-identity
+name: sysusicily/local-display-identity
 category: identity
 description:
   en: 'Local nickname and picture for the signed-in sidebar launcher and the settings account card, published as accountDisplayMask. Contact details, balance, usage, and sign-in stay on the platform profile.'
