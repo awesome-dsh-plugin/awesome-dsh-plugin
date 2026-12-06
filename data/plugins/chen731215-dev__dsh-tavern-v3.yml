@@ -1,0 +1,6 @@
+url: https://github.com/chen731215-dev/dsh-tavern-v3
+name: chen731215-dev/dsh-tavern-v3
+category: fun
+description:
+  en: All-in-one interactive storytelling and roleplay suite for DeepSeek Harness combining character cards, worldbooks, writing presets, per-session isolation, sandboxed HTML status panels, structured variable tracking, memory summaries, and built-in dsh-go mobile support.
+  zh: 三合一互动叙事与角色扮演套件（整合原 dsh-tavern、dsh-muv-engine 与 dsh-muv-table）：支持角色卡、世界书、写作预设、会话级隔离与分支继承、沙盒化 HTML 状态面板、结构化变量追踪、剧情记忆总结，并内置 dsh-go 移动端原生适配。
