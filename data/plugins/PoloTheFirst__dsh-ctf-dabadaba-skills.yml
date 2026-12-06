@@ -1,0 +1,8 @@
+url: https://github.com/PoloTheFirst/dsh-ctf-dabadaba-skills
+name: PoloTheFirst/dsh-ctf-dabadaba-skills
+category: skill
+description:
+  en: Bundles 22 AAIF-compliant CTF security analysis skills covering 400+ tools across crypto, forensics, network/ICS, stego, reverse engineering, mobile, Game Boy/console ROMs, pwn, web, APIs, OSINT, malware, PPC, science, AI/ML, blockchain, hardware, cloud/AD, live A&D, and writeups.
+  zh: 打包 22 项符合 AAIF 规范的 CTF 安全分析技能，覆盖 400+ 工具，涵盖密码、取证、网络与工控、隐写、逆向、移动安全、Game Boy 与主机 ROM、Pwn、Web、API、OSINT、恶意软件、算法、科研、AI/ML、区块链、硬件、云与 AD、攻防运维及 Writeup。
+icon: https://raw.githubusercontent.com/PoloTheFirst/dsh-ctf-dabadaba-skills/main/assets/icon-180.png
+tarball: https://github.com/PoloTheFirst/dsh-ctf-dabadaba-skills/releases/download/v1.2.0/dsh-ctf-dabadaba-skills-1.2.0.tgz
