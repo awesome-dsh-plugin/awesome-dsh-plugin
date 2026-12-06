@@ -3,5 +3,5 @@ name: mm24trg2gy-star/dsh-window-keeper
 category: ui
 icon: https://raw.githubusercontent.com/mm24trg2gy-star/dsh-window-keeper/main/docs/icon.png
 description:
-  en: 'Every DSH restart shrinks the window back to the hardcoded 1280x820? This plugin remembers the window position, size and maximized state and restores it on the next launch. Windows only; the window logic lives in a standalone PowerShell script that does not depend on the plugin API. Its local routes sit behind DSH host admission: unauthenticated requests get 401/403.'
-  zh: '每次重启 DSH，窗口都缩回写死的 1280×820？这个插件记住窗口的位置、大小和最大化状态，下次启动回到你离开时的样子。仅 Windows；窗口逻辑在独立 PowerShell 脚本里，不依赖插件 API。它的本地路由受 DSH 宿主准入保护：未通过鉴权的请求返回 401/403。'
+  en: 'Every DSH restart shrinks the window back to the hardcoded 1280x820? This plugin remembers the window position, size and maximized state and restores it on the next launch. Windows only; the window logic lives in a standalone PowerShell script that does not depend on the plugin API. Its local HTTP routes have no DSH access check, so any local web page can call them.'
+  zh: '每次重启 DSH，窗口都缩回写死的 1280×820？这个插件记住窗口的位置、大小和最大化状态，下次启动回到你离开时的样子。仅 Windows；窗口逻辑在独立 PowerShell 脚本里，不依赖插件 API。它的本地 HTTP 路由没有 DSH 的权限校验，本机任意网页都能调用。'
