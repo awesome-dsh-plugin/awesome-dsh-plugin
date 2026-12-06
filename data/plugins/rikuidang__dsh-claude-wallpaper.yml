@@ -1,0 +1,7 @@
+url: https://github.com/rikuidang/dsh-claude-wallpaper
+name: rikuidang/dsh-claude-wallpaper
+category: theme
+description:
+  en: 'Claude Style theme merged with the Wallpaper Engine background stack into one DSH plugin: a single settings entry, local Wallpaper Engine wallpapers (Scene / Web / Video / Image) behind the whole UI, a wallpaper library and rotation, Steam Workshop download, and liquid glass.'
+  zh: '把 Claude Style 主题与壁纸引擎的背景体系合并为一个 DSH 插件：设置里只有一个入口，本机 Wallpaper Engine 壁纸（Scene / Web / Video / Image）铺在整个界面之后，带壁纸库、轮播、创意工坊下载与液态玻璃。'
+tarball: https://github.com/rikuidang/dsh-claude-wallpaper/releases/download/v0.26.1/dsh-claude-wallpaper-0.26.1.tgz
