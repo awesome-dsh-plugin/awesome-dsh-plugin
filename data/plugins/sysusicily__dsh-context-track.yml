@@ -1,5 +1,5 @@
-url: https://github.com/soso-deepseek-harness-plugins/dsh-context-track
-name: soso-deepseek-harness-plugins/dsh-context-track
+url: https://github.com/sysusicily/dsh-context-track
+name: sysusicily/dsh-context-track
 category: session
 description:
   en: 'Expandable tree of one agent session''s context: rounds, model steps, tool calls, subagents, session naming, compaction and search, with each call''s input, output, token usage, cache hit rate and timing on click.'
