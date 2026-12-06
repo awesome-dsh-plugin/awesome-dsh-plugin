@@ -1,0 +1,8 @@
+url: https://github.com/daniei-chen/dsh-obsidian-prism
+name: daniei-chen/dsh-obsidian-prism
+category: theme
+description:
+  en: 'An independently maintained Obsidian Prism adaptation for DeepSeek Harness with persistent horizon effects, pixel companions and native theme settings.'
+  zh: '为 DeepSeek Harness 独立维护的 Obsidian Prism 适配版，提供持续地平线光效、像素伙伴和原生主题设置。'
+tarball: https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz
+icon: https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/main/assets/icon-192.png
