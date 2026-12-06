@@ -1,6 +1,7 @@
 url: https://github.com/changeyourdestiny/dsh-meet2ai
 name: changeyourdestiny/dsh-meet2ai
 category: model
+icon: https://raw.githubusercontent.com/changeyourdestiny/dsh-meet2ai/main/assets/icon-180.png
 description:
   en: 'meet2ai relay (中转站) plugin for DeepSeek Harness: sign in once and it creates one API key per site group, shows the remaining balance in the session header, and lets you pay by QR code without leaving DSH.'
   zh: '在 DeepSeek Harness 里接入 meet2ai 中转站：登录一次就按站点分组把 API Key 全部建好，会话标题栏直接看剩余额度，额度不足时在 DSH 内扫码充值。'
