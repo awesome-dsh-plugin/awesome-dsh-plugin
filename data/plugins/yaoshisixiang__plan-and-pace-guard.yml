@@ -1,7 +1,7 @@
 url: https://github.com/yaoshisixiang/plan-and-pace-guard
 name: yaoshisixiang/plan-and-pace-guard
 category: workflow
-tarball: https://github.com/yaoshisixiang/plan-and-pace-guard/releases/download/v1.0.1/plan-and-pace-guard-1.0.1.tgz
+tarball: https://github.com/yaoshisixiang/plan-and-pace-guard/releases/download/v1.1.0/plan-and-pace-guard-1.1.0.tgz
 description:
-  en: Enforces upfront planning via submit_plan and stops blind repeated edits with runtime pace nudges.
-  zh: 通过起手 submit_plan 定盘闸门与运行期节奏纠偏，拦截不先规划和同文件连续盲改。
+  en: Enforces upfront planning via submit_plan, blocks blind repeated edits by count, ships a live settings panel, and bundles the rigorous-review skill.
+  zh: 通过起手 submit_plan 定盘闸门、按计数拦截同文件连续盲改、内置插件页实时调参面板与 rigorous-review 审查技能。
