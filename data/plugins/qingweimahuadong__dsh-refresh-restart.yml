@@ -1,0 +1,7 @@
+url: https://github.com/qingweimahuadong/dsh-refresh-restart
+name: qingweimahuadong/dsh-refresh-restart
+category: ui
+tarball: https://github.com/qingweimahuadong/dsh-refresh-restart/releases/download/v0.1.0/dsh-refresh-restart-0.1.0.tgz
+description:
+  en: 'Adds refresh and restart buttons to the DSH Desktop Windows titlebar, with a quick flash and a refreshed toast after refresh and a restarted toast after the client relaunches.'
+  zh: '在 DSH Desktop 的 Windows 标题栏加刷新与重启按钮，刷新时快速闪动并提示已刷新，重启后客户端自动重开并提示已重启。'
