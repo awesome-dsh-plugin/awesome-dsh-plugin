@@ -1,0 +1,6 @@
+url: https://github.com/shuind/dsh-codex-harness
+name: shuind/dsh-codex-harness
+category: model
+description:
+  en: 'Save tokens via deferred tools and hybrid batching, customize tools and prompts per preset (Codex hybrid preset included), and use quick context/Fast/compact controls; pair with Codex Connect to share subscription search, image generation, and subagents across all models; supports API Pro mode with official OpenAI keys.'
+  zh: '省 token（工具延迟加载 + 混合批量读写），含 Codex 混合预设，任意预设可改工具和提示词；支持快捷调上下文 / Fast / 压缩；搭配 Codex Connect 可把订阅搜索、生图和子代理分享给所有模型用；支持官 key 开 Pro mode。'

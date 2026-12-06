@@ -1,0 +1,6 @@
+url: https://github.com/SkylerFee/dsh-llm-opencode-go-live
+name: SkylerFee/dsh-llm-opencode-go-live
+category: model
+description:
+  en: 'An OpenCode Go model source for DSH: reads the opencode-go catalog from Models.dev onto a separate opencode-go-live route, caches it under the DSH home with exponential-backoff retries, groups models by vendor with their Go / Go Plus / Go Teams allowances and configurable ordering, mirrors the chosen tier in the session model selector, and renders subscription usage in a floating panel.'
+  zh: '为 DSH 提供 OpenCode Go 模型来源：从 Models.dev 读取 opencode-go 目录并在独立的 opencode-go-live 路由提供，目录缓存在 DSH home 下、刷新失败按指数退避重试；按厂商分组显示每个模型在 Go / Go Plus / Go Teams 三档的月度额度，支持按名称或额度排序，会话页选择器同步显示所选档位额度，订阅用量在悬浮面板中显示。'

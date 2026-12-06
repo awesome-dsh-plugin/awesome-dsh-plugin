@@ -1,0 +1,7 @@
+url: https://github.com/FukeWang/dsh-xp-pixel-font
+name: FukeWang/dsh-xp-pixel-font
+category: theme
+icon: https://raw.githubusercontent.com/FukeWang/dsh-xp-pixel-font/main/assets/icon-180.png
+description:
+  en: Bundles an open-source 12 px pixel font and applies it only while the XP Luna theme is active, so the XP text look is consistent on Windows, macOS and Linux. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 内置开源 12px 点阵字体，只在 XP Luna 主题启用时套用，让各平台的 XP 点阵文字一致。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

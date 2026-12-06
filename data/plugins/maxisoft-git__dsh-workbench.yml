@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-workbench
+name: maxisoft-git/dsh-workbench
+category: dev
+description:
+  en: 'Project card in the right sidebar, read from .dsh/workbench.json in the workspace: site URL, SSH host, docroot, database, deploy command, accounts and notes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 右侧边栏的项目卡片，数据来自工作区中的 .dsh/workbench.json：站点地址、SSH 主机、根目录、数据库、部署命令、账号与备注。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-workbench/main/assets/icon-180.png

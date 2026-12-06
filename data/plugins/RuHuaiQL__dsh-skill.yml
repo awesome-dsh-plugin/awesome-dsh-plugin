@@ -1,0 +1,6 @@
+url: https://github.com/RuHuaiQL/dsh-skill
+name: RuHuaiQL/dsh-skill
+category: ui
+description:
+  en: 'A sidebar skills and MCP console that lists every installed skill with its source, version, install date and preset layers, plus every MCP connection with its live state. Each row switches one thing: stop the model loading that skill on its own, or unmount that MCP connection.'
+  zh: '侧边栏技能与 MCP 控制台：列出每个已安装技能的来源、版本、安装日期与所在预设层级，以及每个 MCP 连接的实时状态；每行一个开关，可阻止模型自动加载该技能，或卸载该 MCP 连接。'

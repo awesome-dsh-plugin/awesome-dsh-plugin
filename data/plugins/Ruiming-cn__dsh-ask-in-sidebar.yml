@@ -1,0 +1,7 @@
+url: https://github.com/Ruiming-cn/dsh-ask-in-sidebar
+name: Ruiming-cn/dsh-ask-in-sidebar
+category: ui
+description:
+  en: 'Ask a sidebar assistant about selected assistant text: choose how much of the main conversation to reuse, then stop, copy or regenerate the answer. The panel is ephemeral and never touches the main conversation.'
+  zh: 选中助手回答中的文本，在临时侧边栏追问：可选用多少主对话上下文，支持停止、复制与重新生成，不打扰主对话。
+tarball: https://github.com/Ruiming-cn/dsh-ask-in-sidebar/releases/download/v0.3.0/dsh-ask-in-sidebar-0.3.0.tgz

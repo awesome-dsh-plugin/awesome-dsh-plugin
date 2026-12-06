@@ -1,0 +1,6 @@
+url: https://github.com/loveandbeepbrother/dsh-galatea/tree/main/delegate
+name: loveandbeepbrother/dsh-galatea#delegate
+category: workflow
+description:
+  en: 'Hand a clearly specified job (write code, run commands, or a second-opinion review) to another model. It runs on its own, read-only by default or allowed to edit the working directory, and the result comes back to the session that delegated it. Runs on DSH native sub-agents by default, with an optional route through the local Codex CLI. Requires the Galatea framework.'
+  zh: '把一件写清规格的活（写代码、跑命令，或者出一份复核意见）交给另一个模型去做。它单独去跑，默认只读，也可以放开改工作目录，做完把结果交回派活的会话。默认走 DSH 原生子代理，也可以选本机的 Codex CLI。需要先装 Galatea 框架。'

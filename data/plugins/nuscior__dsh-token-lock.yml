@@ -1,0 +1,6 @@
+url: https://github.com/nuscior/dsh-token-lock
+name: nuscior/dsh-token-lock
+category: usage
+description:
+  en: Keeps a cash reserve for chat, so task sessions pause automatically once the account balance drops below it while chat keeps working.
+  zh: 给聊天预留一笔余额，账户余额掉到预留线以下时任务自动暂停，聊天继续可用。

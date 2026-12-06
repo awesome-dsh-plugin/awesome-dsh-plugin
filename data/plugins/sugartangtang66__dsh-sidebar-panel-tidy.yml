@@ -1,0 +1,6 @@
+url: https://github.com/sugartangtang66/dsh-sidebar-panel-tidy
+name: sugartangtang66/dsh-sidebar-panel-tidy
+category: ui
+description:
+  en: Folds the DSH sidebar panel entries into one collapsible checklist with per-entry show and hide, and groups the settings rail into Official and Plugins blocks.
+  zh: 把 DSH 侧栏「更多」菜单里的面板入口收成一组可折叠清单、支持逐项收起，并把设置面板左栏按官方、插件分组。

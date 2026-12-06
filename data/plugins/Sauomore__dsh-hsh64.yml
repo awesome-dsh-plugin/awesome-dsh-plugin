@@ -1,0 +1,6 @@
+url: https://github.com/Sauomore/dsh-hsh64
+name: Sauomore/dsh-hsh64
+category: memory
+description:
+  en: 'Keeps compacted history searchable by meaning: takes over context compaction, indexes the shadowed original as local 64-bit word fingerprints, and exposes three tools that search words, locate character offsets and extract the original sentences — no seq pointers, no extra model calls, and the official summary is preserved.'
+  zh: 让被压缩的历史可以按语义找回来：接管上下文压缩，把被遮蔽的原文编码成本机 64 位词指纹索引，再通过三个工具依次检索候选词、定位字符偏移、截取原句；不依赖 seq 指针、不额外调用模型，官方摘要保持不变。

@@ -1,0 +1,7 @@
+url: https://github.com/FukeWang/dsh-quick-buttons
+name: FukeWang/dsh-quick-buttons
+category: ui
+icon: https://raw.githubusercontent.com/FukeWang/dsh-quick-buttons/main/assets/icon-180.png
+description:
+  en: 'Adds one-click prompt and shell-command buttons that belong to a single conversation.'
+  zh: '在单个对话内提供一键提示词与 shell 命令按钮。'

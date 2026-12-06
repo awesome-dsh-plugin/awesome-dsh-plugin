@@ -1,0 +1,7 @@
+url: https://github.com/jshaofa1-svg/dsh-weixin-media
+name: jshaofa1-svg/dsh-weixin-media
+category: notify
+tarball: https://github.com/jshaofa1-svg/dsh-weixin-media/releases/download/v0.2.0/dsh-weixin-media-0.2.0.tgz
+description:
+  en: Send WeChat iLink images, files, videos, and text with persistent fresh context_token tracking and inbound auto-ack status replies without patching ds-bot.
+  zh: 独立微信 iLink 媒体发送与状态回复插件，支持发图片、文件、视频与文字、收到消息自动回复思考中，并持久追踪新鲜 context_token，升级 ds-bot 不覆盖。

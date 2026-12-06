@@ -1,0 +1,7 @@
+url: https://github.com/wangxy496/dsh-sensitive-guard
+name: wangxy496/dsh-sensitive-guard
+category: security
+description:
+  en: 'Redacts secrets, API keys, tokens and passwords before they reach model context: 221 gitleaks rules, .env/JSON detection, AES-256-GCM vault, click to reveal. HTTP routes are loopback-only by default (opt-in allowCidrs) and check Host literal, same-origin and JSON content-type, so DNS rebinding and cross-site calls are blocked.'
+  zh: '敏感信息脱敏：密钥、令牌、密码、API Key 在进入模型上下文前换成占位符；内置 221 条 gitleaks 规则与 .env/JSON 字段识别，明文 AES-256-GCM 加密存本机保管库，点小锁看真值，可导出给命令用。HTTP 路由默认仅回环（可配 allowCidrs 放行），校验 Host 字面量、同源与 JSON content-type，已堵 DNS rebinding 与跨站调用。'
+icon: https://raw.githubusercontent.com/wangxy496/dsh-sensitive-guard/main/assets/icon-180.png

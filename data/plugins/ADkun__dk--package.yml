@@ -1,0 +1,7 @@
+url: https://github.com/ADkun/dk/tree/main/package
+name: ADkun/dk#package
+category: tools
+description:
+  en: 'A local code index for DSH that lets the agent find the right files through six dk_* tools instead of grepping the whole tree.'
+  zh: '给 DSH 的本地代码索引：把仓库整理成逐文件的卡片，让 agent 用六个 dk_* 工具直接找到该读的文件，不必全文搜索。'
+icon: https://raw.githubusercontent.com/ADkun/dk/main/assets/icon-180.png

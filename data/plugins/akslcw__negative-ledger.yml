@@ -1,0 +1,6 @@
+url: https://github.com/akslcw/negative-ledger
+name: akslcw/negative-ledger
+category: memory
+description:
+  en: 'Evidence-bound negative-knowledge gate for coding agents (DSH, OpenCode, Claude Code, Antigravity, MCP): records disproven paths (command_failed, file_missing, api_unavailable, per-file apply_patch) with outcome and precondition witnesses, and auto-invalidates on evidence change.'
+  zh: 面向编码 Agent 的证据约束负知识门禁（DSH / OpenCode / Claude Code / Antigravity / MCP）：记录已被证伪的路径（command_failed、file_missing、api_unavailable、逐文件 apply_patch）及其结果与前提见证，证据变化后自动解除拦截。
