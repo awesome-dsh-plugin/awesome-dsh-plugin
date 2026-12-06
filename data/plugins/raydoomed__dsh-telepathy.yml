@@ -1,0 +1,8 @@
+url: https://github.com/raydoomed/dsh-telepathy
+icon: https://raw.githubusercontent.com/raydoomed/dsh-telepathy/main/assets/icon.png
+tarball: https://github.com/raydoomed/dsh-telepathy/releases/download/v0.1.1/dsh-telepathy-0.1.1.tgz
+name: raydoomed/dsh-telepathy
+category: ui
+description:
+  en: 'Inline completion for the DSH composer: guesses what you are about to type from the current conversation and your stored memories, and accepts the guess with Tab.'
+  zh: 'DSH 输入框内联预测：结合当前会话与已存记忆猜你下一句想说什么，按 Tab 采纳。'
