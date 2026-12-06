@@ -1,0 +1,7 @@
+url: https://github.com/ZjzMisaka/dsh-meeting
+name: ZjzMisaka/dsh-meeting
+tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/download/v0.1.1/dsh-meeting-0.1.1.tgz
+category: tools
+description:
+  en: Records in-person meetings from the microphone, shows live captions and multi-language translations in a floating window, labels speakers after the meeting, and writes minutes linked to the transcript timestamps. Windows only; speech models run locally and only text reaches the configured model.
+  zh: 用麦克风录制线下会议，在浮窗中显示实时字幕与多语言翻译，会后区分发言人并生成可跳回原文的纪要。仅支持 Windows；语音模型在本机运行，只有文本会发给你配置的模型。
