@@ -1,0 +1,7 @@
+url: https://github.com/MorseWayne/dsh-team-router
+name: MorseWayne/dsh-team-router
+category: model
+icon: https://raw.githubusercontent.com/MorseWayne/dsh-team-router/main/docs/images/icon-180.png
+description:
+  en: Routes native DSH subagent and team delegations across 13 built-in categories (13/7 preset) and up to 8 custom categories (4 templates), combining per-category fixed model bindings with reviewer-gated smart routing from a user-selected candidate pool, plus 3 delegation modes, strict validation, PTC/Auto Review dispatch, dry-run previews, and a model capability atlas.
+  zh: 团队任务路由插件：为 DSH 原生 subagent 与团队委派按任务类别选模，内置 13 类（支持 13/7 类快捷切换）及最多 8 个自定义类（4 套模板），支持固定绑定与基于自选候选池和独立裁判复核的智能路由并存，提供三档委派模式、严格校验、PTC 与自动审查调度、离线试选预览及模型能力库。

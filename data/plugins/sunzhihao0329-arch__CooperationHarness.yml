@@ -1,0 +1,7 @@
+url: https://github.com/sunzhihao0329-arch/CooperationHarness
+name: sunzhihao0329-arch/CooperationHarness
+category: docs
+icon: https://raw.githubusercontent.com/sunzhihao0329-arch/CooperationHarness/main/assets/icon-180.png
+description:
+  en: Team knowledge base for OpenHarmony board enablement — pulls the base into local agent skills, captures what a session learned, scores and uploads it for review, and searches entries on demand.
+  zh: OpenHarmony 板卡使能的团队知识库：把知识同步成本地 agent 技能，采集会话中得到的结论，评分后上传待审，并按需检索条目。

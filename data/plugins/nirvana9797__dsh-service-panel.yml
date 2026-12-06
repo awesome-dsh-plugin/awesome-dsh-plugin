@@ -1,0 +1,6 @@
+url: https://github.com/nirvana9797/dsh-service-panel
+name: nirvana9797/dsh-service-panel
+category: ui
+description:
+  en: Adds a power icon to the DSH Web overlay that restarts or stops the harness service and checks for or installs updates, refusing to interrupt running work by default and restoring the page you were on after a restart.
+  zh: 在 DSH Web 右下角加一个电源图标，可一键重启、关闭服务，并检查或安装 harness 更新；默认拒绝打断正在运行的任务，重启后回到你原来那个页面。
