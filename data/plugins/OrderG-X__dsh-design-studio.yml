@@ -3,5 +3,5 @@ name: OrderG-X/dsh-design-studio
 category: ui
 tarball: https://github.com/OrderG-X/dsh-design-studio/releases/latest/download/dsh-design-studio.tgz
 description:
-  en: 'AI design workbench in the DSH right sidebar: live-preview web, app, mini program, poster, slides, resume, dashboard & diagram screens, with 100 templates, 46 styles and 122 components, click/brush markup, version compare, code handoff and mobile QR preview.'
-  zh: 'DSH 右侧栏 AI 设计工作台：实时预览网页、App、小程序、海报、PPT、简历、大屏与流程图，含 100 套模板、46 套风格和 122 个组件，支持点选标注、版本对比、一键转代码与手机扫码预览。'
+  en: 'AI design workbench in the DSH right sidebar: live-preview web, app, mini program, poster, slides, dashboard & embedded HMI, with 106 templates, 50 styles, 132 components & 1,506 icons, click/brush markup, version compare, code handoff and mobile QR preview.'
+  zh: 'DSH 右侧栏 AI 设计工作台：实时预览网页、App、小程序、海报、大屏与嵌入式 HMI，含 106 模板、50 风格、132 组件与 1,506 图标，支持点选标注、一键转代码与扫码预览。'
