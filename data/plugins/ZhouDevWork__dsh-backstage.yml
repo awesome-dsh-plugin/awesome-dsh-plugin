@@ -1,0 +1,6 @@
+url: https://github.com/ZhouDevWork/dsh-backstage
+name: ZhouDevWork/dsh-backstage
+category: ui
+description:
+  en: 'Right-sidebar backstage panel for a session: plan progress with completed and remaining counts, the step running now and the next one, token usage with cache hit rate and context pressure, and the latest context events. A header button shows the live completed/total count and opens the panel.'
+  zh: '会话的右侧栏后台面板：任务进度的已完成与剩余计数、当前执行与下一步、Token 用量与缓存命中率、上下文窗口压力与最近事件；会话标题旁的仪表盘按钮实时显示已完成/总数，点击即打开面板。'
