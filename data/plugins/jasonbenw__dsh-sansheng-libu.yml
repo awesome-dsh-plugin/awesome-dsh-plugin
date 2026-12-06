@@ -1,0 +1,8 @@
+url: https://github.com/jasonbenw/dsh-sansheng-libu
+name: jasonbenw/dsh-sansheng-libu
+category: workflow
+description:
+  en: 'A dual-engine Three Departments and Six Ministries workspace for DeepSeek Harness. Engine A governs projects through the full PMP lifecycle: charter, WBS, dispatch, acceptance, risks, changes and audit, with a 17-entry-file PMI knowledge base, seven built-in Chinese skills, voice input, attachments, conversation history and on-device Bionic model support. Engine B orchestrates coding work: the Chancellor splits and queues requests with deterministic, token-free routing, the court drafts with one tool, vetoes with another, runs six ministries in parallel, inspects the results and only merges after your seal, with each decree isolated in its own git worktree, cross-tool cost accounting in the Treasury, and cross-task lessons in the Annals. Four regimes (Tang, Roman Senate, one-person company, minimal) cross two languages and two skins.'
+  zh: '面向 DeepSeek Harness 的三省六部双引擎工作台。引擎 A 用 PMP 全流程治理项目：章程、WBS、派单、验收、风险、变更与审计，附 17 个知识条目文件的 PMI 知识库、7 个内置中文技能、语音输入、附件、对话历史与本机 Bionic 模型支持。引擎 B 编排编码工作：丞相府以确定式、不耗 token 的逻辑拆单与排队，朝堂由一家拟旨、另一家封驳，六部并行办差，御史巡查，复核通过后经你批红才合并；每道旨隔离在独立 git worktree，国库核算跨工具成本，史馆沉淀跨任务经验。唐朝、古罗马、一人公司、极简四套朝制，跨两种语言与两种皮肤。'
+icon: https://raw.githubusercontent.com/jasonbenw/dsh-sansheng-libu/main/assets/icon-180.png
+tarball: https://github.com/jasonbenw/dsh-sansheng-libu/releases/download/v2.0.0-alpha/dsh-sansheng-libu-2.0.0-alpha.tgz
