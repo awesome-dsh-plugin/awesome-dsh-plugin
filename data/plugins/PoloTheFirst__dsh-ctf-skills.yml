@@ -1,0 +1,8 @@
+url: https://github.com/PoloTheFirst/dsh-ctf-skills
+name: PoloTheFirst/dsh-ctf-skills
+category: skill
+description:
+  en: Bundles 12 AAIF-compliant CTF security analysis skills across crypto, forensics, reverse engineering, pwn, web, OSINT, malware, misc, AI/ML, blockchain, hardware, and triage with category toggles and zero-dependency Python 3 helpers.
+  zh: 打包 12 项符合 AAIF 规范的 CTF 安全分析技能，覆盖密码、取证、逆向、Pwn、Web、OSINT、恶意软件、杂项、AI/ML、区块链、硬件与分诊，支持按分类开关和零依赖 Python 3 辅助脚本。
+icon: https://raw.githubusercontent.com/PoloTheFirst/dsh-ctf-skills/main/assets/icon-180.png
+tarball: https://github.com/PoloTheFirst/dsh-ctf-skills/releases/download/v1.1.0/dsh-ctf-skills-1.1.0.tgz
