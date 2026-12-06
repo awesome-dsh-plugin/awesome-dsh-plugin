@@ -1,6 +1,6 @@
 url: https://github.com/aploses/dsh-go-codearts
 name: aploses/dsh-go-codearts
-category: productivity
+category: tools
 description:
   en: 'Native dsh-go panel and pills for Huawei Cloud CodeArts credits, daily check-in and account switching, with the dsh-codearts provider bundled.'
   zh: '华为云 CodeArts 积分与每日签到的 dsh-go 原生面板和胶囊，支持多账号切换，自带 dsh-codearts provider。'
