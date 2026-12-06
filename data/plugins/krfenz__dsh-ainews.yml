@@ -2,5 +2,5 @@ url: https://github.com/krfenz/dsh-ainews
 name: krfenz/dsh-ainews
 category: fun
 description:
-  en: "Puts two small chips in the DeepSeek Harness composer dock: this week's AI headlines, where clicking a row copies its keyword, and one AI-basics card a day that reveals its answer on click and swaps on double-click, all fetched and ranked locally at zero token cost."
-  zh: "在 DeepSeek Harness 的输入栏里放两枚小胶囊：本周 AI 新闻（点一行复制关键词）与每日一张 AI 基础知识卡（单击看答案、双击换一张），抓取与排序全部在本地完成，浏览不花 token。"
+  en: "Turns the workspace into a canvas aquarium for this week's AI headlines: a chubby blue fish swims while five ranked stories float as paper boats — click one to copy its keyword — and today's AI-basics card rests on the sand to reveal its answer on click and swap on double-click, all fetched, ranked and painted locally at zero token cost."
+  zh: "把工作区变成一块 canvas 水族箱：蓝色小肥鱼游动，本周 5 条 AI 新闻像纸船漂着（点一条复制关键词），沙上放着今日一学卡片（单击看答案、双击换一张）；抓取、排序与绘制全在本地完成，浏览不花 token。"
