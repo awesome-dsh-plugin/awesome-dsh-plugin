@@ -1,0 +1,7 @@
+url: https://github.com/somethingwrong2007/unreal-agentkit
+name: somethingwrong2007/unreal-agentkit
+category: dev
+description:
+  en: Twenty-one headless tools for agent-driven Unreal Engine C++ work, covering structured builds, symbol navigation, engine API lookup, structural edits, Blueprint and data-asset export, and automation verification, with no editor left open.
+  zh: 让智能体在不开编辑器的情况下读写虚幻工程的 21 个工具：结构化编译诊断、符号导航与引擎 API 查询、结构化 C++ 编辑、蓝图与数据资产导出、无头自动化验证。
+icon: https://raw.githubusercontent.com/somethingwrong2007/unreal-agentkit/main/assets/icon-180.png
