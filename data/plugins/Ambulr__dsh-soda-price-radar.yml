@@ -1,6 +1,0 @@
-url: https://github.com/Ambulr/dsh-soda-price-radar
-name: Ambulr/dsh-soda-price-radar
-category: skill
-description:
-  en: Multi-platform shopping price radar for DeepSeek Harness. Opens the JD, Taobao or Manmanbuy detail page, picks the right spec and reads the real price, checks price history and reviews, and flags possibly-faked good reviews. Official stores only by default.
-  zh: 多平台购物比价：进京东 / 淘宝 / 慢慢买详情页选对规格读真实成交价，查历史最低价与到手价，抓好评差评并标注刷量可疑信号；默认只认自营与官方旗舰店。
