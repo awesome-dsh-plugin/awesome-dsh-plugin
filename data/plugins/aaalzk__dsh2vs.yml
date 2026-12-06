@@ -1,0 +1,6 @@
+url: https://github.com/aaalzk/dsh2vs
+name: aaalzk/dsh2vs
+category: dev
+description:
+  en: 'Unofficial Windows-only bridge for Visual Studio C++ projects: loads a .sln, builds it with MSBuild, and debugs it through cdb with breakpoints, stacks and variables — no VSIX and no running Visual Studio. Needs the separate dsh2vs .NET bridge on 127.0.0.1:8790.'
+  zh: 'Windows 专用的非官方 Visual Studio C++ 工程桥：加载 .sln、用 MSBuild 编译、用 cdb 下断点看调用栈与变量——不装 VSIX，也不用开着 Visual Studio。需要先在 127.0.0.1:8790 起 dsh2vs 的 .NET 桥。'

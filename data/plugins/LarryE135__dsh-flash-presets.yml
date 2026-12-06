@@ -1,0 +1,6 @@
+url: https://github.com/LarryE135/dsh-flash-presets
+name: LarryE135/dsh-flash-presets
+category: workflow
+description:
+  en: Two lean PTC agent presets (flash-lean-ptc-v3 and flash-lean-ptc-v3-balance) for DeepSeek V4.1 Flash with tuned compaction and tool-output truncation, persistent in-memory PTC runtime, read-only glob/grep concurrency, plan-mode UI with phase enforcement, optional delivery gate, and a bundled Windows x64 Bash tool (fl_bash via open-source flash-sh.exe, with fail-closed command approval). Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行时、glob/grep 只读并发、计划模式面板与阶段门控、可选交付门，并在 Windows x64 默认附带无需 Git Bash/WSL 的 Bash 工具 fl_bash（底层开源 Rust 解释器 flash-sh.exe，默认 fail-closed 审批）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

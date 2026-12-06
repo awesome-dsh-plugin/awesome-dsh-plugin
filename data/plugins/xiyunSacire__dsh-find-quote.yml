@@ -1,0 +1,7 @@
+url: https://github.com/xiyunSacire/dsh-find-quote
+name: xiyunSacire/dsh-find-quote
+icon: https://raw.githubusercontent.com/xiyunSacire/dsh-find-quote/main/assets/icon-180.png
+category: ui
+description:
+  en: Ctrl+F find bar for the desktop Electron shell, plus a body-only right-click menu with Find and Quote.
+  zh: 为桌面 Electron 壳补上 Ctrl+F 页内查找，并在正文右键菜单中提供查询与快速引用。

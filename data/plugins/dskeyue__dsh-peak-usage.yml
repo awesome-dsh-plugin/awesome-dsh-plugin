@@ -1,0 +1,6 @@
+url: https://github.com/dskeyue/dsh-peak-usage
+name: dskeyue/dsh-peak-usage
+category: usage
+description:
+  en: Shows DeepSeek peak and off-peak periods, the current session's estimated cost and tokens, and account balance in the DSH Go composer.
+  zh: 在 DSH Go 输入框上方显示 DeepSeek 峰谷时段、本会话估算费用与 tokens，点开可看缓存命中、上下文占用、价格表和按模型拆分。

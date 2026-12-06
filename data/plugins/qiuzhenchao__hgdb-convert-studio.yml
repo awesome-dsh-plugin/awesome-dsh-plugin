@@ -1,0 +1,7 @@
+url: https://github.com/qiuzhenchao/hgdb-convert-studio
+name: qiuzhenchao/hgdb-convert-studio
+category: tools
+icon: https://raw.githubusercontent.com/qiuzhenchao/hgdb-convert-studio/main/assets/icon-180.png
+description:
+  en: 'Database migration tool: converts DDL and PL/SQL (tables, views, stored procedures, functions, triggers and packages) from other databases such as Oracle and MySQL into executable HighGo HGDB V9 or PostgreSQL SQL. Rewrites that can be expressed as rules are handled locally; those needing semantic judgement go to an agent.'
+  zh: '数据库迁移工具：把其他数据库（例如 Oracle、MySQL 等）的建表脚本、DDL、PL/SQL、视图、存储过程、函数、触发器与包转换为瀚高 HGDB V9 或 PostgreSQL 可执行 SQL，可规则化的改写由本地规则完成，需要语义判断的交给智能体。'
