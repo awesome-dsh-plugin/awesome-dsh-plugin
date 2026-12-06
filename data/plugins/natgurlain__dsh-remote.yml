@@ -4,4 +4,4 @@ category: remote
 description:
   en: 'Work on a remote machine over SSH from the DSH desktop app: dsh-remote setup <host> installs DSH and a companion on the host, Add workspace then offers SSH: <host> and its folders, and the agent''s shell, files and tools run on the host.'
   zh: '在 DSH 桌面应用里通过 SSH 使用远程机器：dsh-remote setup <host> 会在主机上安装 DSH 和配套组件，之后“添加工作区”里会出现 SSH: <host> 及其文件夹，Agent 的 shell、文件和工具都在主机上运行。'
-tarball: https://github.com/natgurlain/dsh-remote/releases/download/v0.3.0/dsh-remote-plugin-v0.3.0.tgz
+tarball: https://github.com/natgurlain/dsh-remote/releases/download/v0.3.2/dsh-remote-plugin-v0.3.2.tgz
