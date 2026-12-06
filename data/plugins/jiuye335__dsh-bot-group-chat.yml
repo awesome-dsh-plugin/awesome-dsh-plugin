@@ -1,0 +1,6 @@
+url: https://github.com/jiuye335/dsh-bot-group-chat
+name: jiuye335/dsh-bot-group-chat
+category: workflow
+description:
+  en: Brings your existing dsh-bot bots into a shared chat group in the sidebar, where you pick the members to address, each one runs a real bot task, and the replies and run reports come back into the group.
+  zh: 把已有的 dsh-bot 机器人拉进侧边栏里的一个聊天群：选中成员后派发，每个成员真实执行一次任务，回答和运行报告都回到群里。
