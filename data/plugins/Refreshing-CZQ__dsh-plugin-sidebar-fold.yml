@@ -1,0 +1,7 @@
+url: https://github.com/Refreshing-CZQ/dsh-plugin-sidebar-fold
+name: Refreshing-CZQ/dsh-plugin-sidebar-fold
+category: ui
+description:
+  en: 'One-click fold for DSH sidebar plugin panels: collapse every plugin entry into one row so the session list gets its vertical space back.'
+  zh: '侧边栏插件面板一键收纳：把所有插件入口折叠成一行，把纵向空间还给会话列表。'
+tarball: https://github.com/Refreshing-CZQ/dsh-plugin-sidebar-fold/releases/download/v1.0.0/dsh-plugin-sidebar-fold-1.0.0.tgz
