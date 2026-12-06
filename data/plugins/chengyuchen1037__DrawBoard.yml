@@ -1,0 +1,7 @@
+url: https://github.com/chengyuchen1037/DrawBoard
+name: chengyuchen1037/DrawBoard
+category: ui
+description:
+  en: Interactive in-chat boards for DeepSeek Harness via draw_board with tabbed architecture maps, auto-layout diagrams, live charts, formula calculators, and two-way actions.
+  zh: 面向 DeepSeek Harness 的对话内原生交互看板插件，通过 draw_board 绘制多标签架构图、自动布局流程图、数据图表、实时公式计算器与双向回传面板。
+icon: https://raw.githubusercontent.com/chengyuchen1037/DrawBoard/main/docs/assets/icon-256.png
