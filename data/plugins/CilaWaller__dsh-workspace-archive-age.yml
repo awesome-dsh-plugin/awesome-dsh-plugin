@@ -2,6 +2,6 @@ url: https://github.com/CilaWaller/dsh-workspace-archive-age
 name: CilaWaller/dsh-workspace-archive-age
 category: session
 description:
-  en: 'Settings section that sets one idle-age threshold, then archives or restores a chosen workspace conversations in one click and lists every candidate with its idle age; the host still refuses any conversation that is still running.'
+  en: 'Settings section that sets one idle-age threshold, then archives or restores the conversations of a chosen workspace in one click and lists every candidate with its idle age; the host still refuses any conversation that is still running.'
   zh: '设置页分区，设定一个闲置归档阈值，一键归档或恢复所选工作区的对话，并列出每个候选及其闲置时长；仍在运行的对话由宿主继续拒绝。'
 icon: https://raw.githubusercontent.com/CilaWaller/dsh-workspace-archive-age/main/assets/icon-180.png
