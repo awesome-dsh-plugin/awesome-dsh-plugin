@@ -4,3 +4,4 @@ category: agi
 description:
   en: 'Delegates a task to the official Google Antigravity CLI (agy) as a DSH subagent, picking the account slot, model and reasoning effort per call.'
   zh: '把任务委派给官方 Google Antigravity CLI（agy）作为 DSH 子代理，每次调用可选账号槽位、模型与推理强度。'
+icon: https://raw.githubusercontent.com/xyonium/dsh-subagent-agy-slots/main/assets/icon-180.png
