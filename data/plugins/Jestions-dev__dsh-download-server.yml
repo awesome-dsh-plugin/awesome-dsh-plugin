@@ -4,4 +4,4 @@ category: tools
 description:
   en: A persistent download queue for DSH — jobs outlive the session and survive a restart. Segmented transfers on its own engine; resume checks the source is still the same file.
   zh: DSH 的常驻下载队列——任务活过会话、扛过重启。自研分段引擎；续传前核对源头是否还是同一个文件。
-icon: https://raw.githubusercontent.com/Jestions-dev/dsh-download-server/main/assets/icon.jpg
+icon: https://raw.githubusercontent.com/Jestions-dev/dsh-download-server/main/assets/icon.png
