@@ -1,0 +1,6 @@
+url: https://github.com/sincos45/dsh-tjusai
+name: sincos45/dsh-tjusai
+category: usage
+description:
+  en: 'Companion for the Tianjin University AI School compute platform (tjusai.xzinfra.com): daily check-in on DSH start or at a fixed time, quota-refresh auto-consume, a one-line usage strip above the composer with a details popover, a settings page with sign-out, and a model badge on subagent sessions. Requires your own platform account.'
+  zh: '天津大学人工智能学院算力服务平台（tjusai.xzinfra.com）配套插件：DSH 启动时或按固定时间自动签到、签到后自动开启额度刷新消费、输入框上方一行用量（点开看明细）、带退出登录的设置页，以及子代理会话标题栏的模型徽标。需要自己的平台账号。'
