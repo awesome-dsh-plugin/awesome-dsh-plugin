@@ -1,0 +1,7 @@
+url: https://github.com/LilisTech/dsh-sidebar-quote
+name: LilisTech/dsh-sidebar-quote
+category: ui
+description:
+  en: 'Quote or comment on text selected in the DSH right Sidebar and insert it into the composer as a clickable pill, with the cited passage highlighted in the document.'
+  zh: '在 DSH 右侧栏里划选文字，一键引用或评论，并以可点击的药丸插进输入框；被引用的原文会在文档里留下高亮。'
+icon: https://raw.githubusercontent.com/LilisTech/dsh-sidebar-quote/main/assets/icon-180.png
