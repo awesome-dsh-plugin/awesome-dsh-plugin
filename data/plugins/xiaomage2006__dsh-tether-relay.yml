@@ -1,0 +1,6 @@
+url: https://github.com/xiaomage2006/dsh-tether-relay
+name: xiaomage2006/dsh-tether-relay
+category: remote
+description:
+  en: Tether a phone to DSH desktop sessions over HTTP, reading and writing the real session instead of mirroring it.
+  zh: 把电脑上的 DSH 会话接到手机，直连读写真实会话而非本地镜像。
