@@ -1,8 +1,7 @@
 url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
-category: agi
+category: workflow
 description:
-  en: 'Right-sidebar Chief cockpit with Wishing Box 4-tier agentic executor (4 chief_* tools): pyramid subagent DAG, 3-tier 0-token cold archive vaults with bidirectional diff, smart co-managed compaction, pinned redlines, and handoff.'
-  zh: '许愿式一站式实权参谋舱（含 4 档权限执行器与 4 个 chief_* 工具）：金字塔子代理拓扑、三层 0-Token 冷存储金库与双向差分、✦ 智选静默压缩、图钉全局红线与定住交接。'
+  en: "A quiet sidekick beside DeepSeek Harness: muted defaults with 3-tier head-pat chatter, read-only L0 advisor consult & anti-overblocking guardrails, persistent Cognitive Desktop sizing, 5 polished V3 themes, separate Chief Memory vs Project Archive with Dream Roam 2.0 Wiki, and 6-channel mobile pagers."
+  zh: '蹲在 DeepSeek Harness 旁的小助手：默认静默零打扰与摸头三档说话频率、L0 只读自主顾问会诊与少设限停误拦事前安全防护、常驻认知桌面原地调容、五套精修 V3 主题、参谋记忆与工程档案分家（梦境漫游 2.0 Wiki）及 6 通道手机传呼。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
-tarball: https://github.com/gluztm/dsh-chief/releases/download/v1.2.0/dsh-chief-1.2.0.tgz

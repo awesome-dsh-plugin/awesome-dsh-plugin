@@ -1,0 +1,6 @@
+url: https://github.com/dixieWithHeart/dsh-session-title-rules
+name: dixieWithHeart/dsh-session-title-rules
+category: session
+description:
+  en: Gives the agent a session_title tool to read, validate and change its own conversation title, with a settings page for the tool prompt and title stats.
+  zh: 给 Agent 一个 session_title 工具，让它读取、校验并修改自己的会话标题；设置页可调工具提示词并查看标题统计。

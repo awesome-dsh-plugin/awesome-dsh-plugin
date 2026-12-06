@@ -1,0 +1,6 @@
+url: https://github.com/wind-h/dsh-reload-restart
+name: wind-h/dsh-reload-restart
+category: ui
+description:
+  en: Adds Reload and Restart buttons to the desktop top menu bar. Restart hands off to a detached worker that closes the shell, waits for port release, prunes bloated auth cookies and relaunches the app, with no visible window and no recovery dialog. Windows desktop only. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在桌面版顶部菜单栏加「刷新 / 重启」按钮。重启交给独立后台进程：关闭应用壳、等端口释放、清理膨胀的认证 Cookie、再重新拉起应用，全程无可见窗口、不弹恢复对话框。仅支持 Windows 桌面版。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

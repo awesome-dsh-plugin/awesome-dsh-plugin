@@ -1,0 +1,7 @@
+url: https://github.com/Lex669/LumericalFDTD-skill
+name: Lex669/LumericalFDTD-skill
+category: skill
+icon: https://raw.githubusercontent.com/Lex669/LumericalFDTD-skill/main/asset/download.png
+description:
+  en: 'Ansys Lumerical FDTD skills aimed at optics and photonics researchers: `/lumerical-fdtd` takes one study end to end — building the geometry and materials, configuring sources and monitors, running the simulation with up to five automatic debug retries, then turning the `.npz` results into transmittance, diffraction-efficiency and field-distribution figures with acceptance checks — while `/lumerical-fdtd-modeling`, `/lumerical-fdtd-simulation` and `/lumerical-fdtd-analysis` each cover a single phase. Projects keep a fixed `fsp/`, `data/`, `pic/` layout and every analysis run archives its figures into its own subdirectory, so results stay comparable across runs. Running a simulation needs Lumerical FDTD and a valid license on the machine hosting Harness.'
+  zh: '面向光学与光子学科研人员的 Ansys Lumerical FDTD 仿真技能：`/lumerical-fdtd` 把一个课题从头做到尾——建立几何与材料、配置光源和监视器、运行仿真（最多 5 次自动 debug 重试），再把 `.npz` 结果做成透射率、衍射效率和场分布图并完成验收；`/lumerical-fdtd-modeling`、`/lumerical-fdtd-simulation`、`/lumerical-fdtd-analysis` 分别只负责一个阶段。项目按固定的 `fsp/`、`data/`、`pic/` 目录组织，每次分析把图表归档到独立子目录，便于跨次运行对比。运行仿真需要在 Harness 所在机器安装 Lumerical FDTD 并具备有效许可。'

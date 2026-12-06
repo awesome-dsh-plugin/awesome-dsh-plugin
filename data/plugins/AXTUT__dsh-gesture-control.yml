@@ -1,0 +1,7 @@
+url: https://github.com/AXTUT/dsh-gesture-control
+name: AXTUT/dsh-gesture-control
+category: vision
+tarball: https://github.com/AXTUT/dsh-gesture-control/releases/download/v0.1.9/dsh-gesture-control-0.1.9.tgz
+description:
+  en: 'Control DSH with hand gestures. Answer ordinary questions from other sessions in an automatic pop-up without switching, then use a thumbs-up to close it and refocus the current input when the queue is clear.'
+  zh: '手势控制：用单手手势操作 DSH；无需切换会话，就能在自动弹出的小窗回答其他会话的普通题。待答清空后，用点赞手势收起小窗并回到当前输入框。'

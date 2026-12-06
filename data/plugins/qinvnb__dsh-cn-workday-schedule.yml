@@ -1,0 +1,8 @@
+url: https://github.com/qinvnb/dsh-cn-workday-schedule
+name: qinvnb/dsh-cn-workday-schedule
+category: workflow
+description:
+  en: Host-side Chinese statutory workday and workweek scheduler that auto-advances bound native Automation tasks across State Council holidays and makeup workdays, with Settings UI and the cn_workday_schedule tool. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 宿主机侧中国法定工作日与工作周定时增强插件，按国务院节假日与周末调休自动推进绑定的原生自动化任务，提供设置页与 cn_workday_schedule 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/qinvnb/dsh-cn-workday-schedule/main/assets/icon.png
+tarball: https://github.com/qinvnb/dsh-cn-workday-schedule/releases/download/v0.1.0/dsh-cn-workday-schedule-0.1.0.tgz

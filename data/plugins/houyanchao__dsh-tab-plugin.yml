@@ -1,0 +1,7 @@
+url: https://github.com/houyanchao/dsh-tab-plugin
+name: houyanchao/dsh-tab-plugin
+category: ui
+icon: https://raw.githubusercontent.com/houyanchao/dsh-tab-plugin/main/docs/tab-mark-index.png
+description:
+  en: Switch between conversations in one window, create a separate session with the plus button, and reopen a closed tab from the sidebar.
+  zh: 给 DSH 加上会话标签栏，像浏览器一样，每个会话一个标签，高效切换。

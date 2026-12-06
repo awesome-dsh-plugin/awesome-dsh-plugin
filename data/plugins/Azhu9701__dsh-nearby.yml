@@ -2,6 +2,6 @@ url: https://github.com/Azhu9701/dsh-nearby
 name: Azhu9701/dsh-nearby
 category: tools
 description:
-  en: 'Temporary sharing rooms in DSH: hand files, prompt cards and skill packs to people on the same Wi-Fi through a browser link, with nearby auto-discovery and an optional Cloudflare tunnel for remote hosts. Its HTTP routes have no DSH access check, so a web page open in your browser could call them. Opening a room starts a server on 0.0.0.0 on a random port, reachable from your local network through a link that carries a random token.'
-  zh: '在 DSH 里开一间临时分享房：同一 Wi-Fi 下的人用浏览器就能收发文件、提示词卡片和技能包；支持附近实例自动发现，远程宿主可选 Cloudflare 隧道。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。开启房间会在 0.0.0.0 的随机端口上起一个服务，局域网内持有带随机令牌链接的人都能访问。'
+  en: 'Share files, prompt cards, skills, and plugin packs in temporary DSH rooms with nearby discovery and browser guest links, or send them from your phone to a paired computer''s room or inbox. Room and inbox drafts are kept separately, and the composer shows who can see each share. Host routes use DSH''s access checks. Anyone with the link containing the random token can access the guest page on a random LAN port or through an optional Cloudflare tunnel.'
+  zh: '在 DSH 里开临时房间，发现附近房间，用浏览器收发文件、提示词卡片、技能和插件包，也能从手机发到已配对电脑的房间或收件箱。房间与收件箱各自保留草稿，发送栏会显示可见范围。宿主接口走 DSH 的访问检查。持有带随机令牌链接的访客可通过随机局域网端口或可选的 Cloudflare 隧道访问房间。'
 icon: https://raw.githubusercontent.com/Azhu9701/dsh-nearby/main/assets/icon-180.png
