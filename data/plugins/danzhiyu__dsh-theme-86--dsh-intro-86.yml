@@ -1,0 +1,6 @@
+url: https://github.com/danzhiyu/dsh-theme-86/tree/main/dsh-intro-86
+name: danzhiyu/dsh-theme-86#dsh-intro-86
+category: ui
+description:
+  en: 'Eighty Six style opening animation when DSH starts: ten acts timed to its own soundtrack, the window switches to real full screen for the intro, then fades into the chat UI; Esc or the SKIP button ends it early.'
+  zh: '打开 DSH 时播放的《86》开场动效：十幕卡点、带原声，片头期间窗口真全屏，播完两段式淡出进聊天界面，Esc 或右下角 SKIP 可提前结束。'
