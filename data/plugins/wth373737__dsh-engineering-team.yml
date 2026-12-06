@@ -1,5 +1,5 @@
-url: https://github.com/wth373737/dsh-company
-name: wth373737/dsh-company
+url: https://github.com/wth373737/dsh-engineering-team
+name: wth373737/dsh-engineering-team
 category: workflow
 description:
   en: 'Organizes several harness sessions into an organization rather than a pile of ad-hoc child chats: a position outlives its session, keeps a manual and an append-only log, and talks to other positions through one-way hash-chained relation documents. Adding or removing a department needs the user, adding or removing an executor needs the leader, and an approved position stays silent until it is given work. Tasks carry dependencies and artefacts; version work opens a branch and worktree and merges only after a recorded test verdict and the user approval; rotation requires archiving first.'
