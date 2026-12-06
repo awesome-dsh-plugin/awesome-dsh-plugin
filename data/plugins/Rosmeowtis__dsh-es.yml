@@ -1,0 +1,6 @@
+url: https://github.com/Rosmeowtis/dsh-es
+name: Rosmeowtis/dsh-es
+category: tools
+description:
+  en: 'Whole-disk file search for DeepSeek Harness backed by the Everything index through es.exe: one es_search tool returns a windowed total/count/offset/rows result whose offset pages to the next call, selectable path, directory, size, created, modified and accessed columns, posix, msys and wsl path styles, a diagnosis that rewrites the queries es.exe cannot carry, and a settings page for the es.exe path, window size and call timeout. Windows only.'
+  zh: '基于本机 Everything 索引、经 es.exe 为 DeepSeek Harness 提供全盘文件搜索：一个 es_search 工具返回 total、count、offset、rows 的窗口化结果（用 offset 翻页），可选 path、dir、size、created、modified、accessed 列，posix、msys、wsl 三种路径风格，对 es.exe 无法承载的查询给出改写诊断，设置页可改 es.exe 路径、窗口条数与调用超时。仅支持 Windows。'
