@@ -1,0 +1,7 @@
+url: https://github.com/ziyans2022/undergrad-math-thesis-guide/tree/main/dsh-plugin
+name: ziyans2022/undergrad-math-thesis-guide#dsh-plugin
+category: skill
+description:
+  en: Undergraduate mathematics thesis supervisor skill for DeepSeek Harness, from topic selection through proposal, literature review, proofs, experiments and defense.
+  zh: 面向 DeepSeek Harness 的本科数学毕业论文指导 skill：从选题、开题、文献、证明、实验到答辩全程辅导。
+tarball: https://github.com/ziyans2022/undergrad-math-thesis-guide/releases/download/dsh-plugin-v2.6.1/dsh-undergrad-math-thesis-2.6.1.tgz
