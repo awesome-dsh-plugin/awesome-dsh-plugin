@@ -1,6 +1,6 @@
 url: https://github.com/ZjzMisaka/dsh-meeting
 name: ZjzMisaka/dsh-meeting
-tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/download/v0.1.1/dsh-meeting-0.1.1.tgz
+tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/download/v0.1.2/dsh-meeting-0.1.2.tgz
 category: tools
 description:
   en: Records in-person meetings from the microphone, shows live captions and multi-language translations in a floating window, labels speakers after the meeting, and writes minutes linked to the transcript timestamps. Windows only; speech models run locally and only text reaches the configured model.
