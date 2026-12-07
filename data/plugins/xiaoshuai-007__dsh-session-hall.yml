@@ -1,6 +1,7 @@
 url: https://github.com/xiaoshuai-007/dsh-session-hall
 name: xiaoshuai-007/dsh-session-hall
 category: session
+icon: https://raw.githubusercontent.com/xiaoshuai-007/dsh-session-hall/main/icon-180.png
 description:
   en: 'Cross-session hall for DSH: independent sessions register what they do, claim work from one shared task board, and work in their own directories.'
   zh: 跨会话大厅：让 DSH 的独立会话登记职责、从同一块任务板上认领任务，并在各自的工作目录里干活。
