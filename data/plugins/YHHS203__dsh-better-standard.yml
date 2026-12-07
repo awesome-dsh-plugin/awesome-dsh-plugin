@@ -1,0 +1,7 @@
+url: https://github.com/YHHS203/dsh-better-standard
+name: YHHS203/dsh-better-standard
+category: ui
+icon: https://raw.githubusercontent.com/YHHS203/dsh-better-standard/main/assets/icon-180.png
+description:
+  en: 'An agent preset (better standard) plus its composer UI: pasted images and path-referenced files become inline capsules inside the sentence, a + panel and a sidebar panel search local files and toggle commands, skills and modes, and Mermaid fences and math blocks render with source and copy controls.'
+  zh: '「更好的标准模式」预置及其配套的输入界面：粘贴的图片与按路径引用的文件变成句内胶囊，+ 面板与侧栏面板可搜索本地文件、开关指令 / 技能 / 模式，Mermaid 围栏与公式块带源码与复制按钮。'
