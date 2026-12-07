@@ -1,7 +1,7 @@
 url: https://github.com/ZjzMisaka/dsh-meeting
 name: ZjzMisaka/dsh-meeting
 icon: https://raw.githubusercontent.com/ZjzMisaka/dsh-meeting/main/assets/icon-180.png
-tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/download/v0.1.5/dsh-meeting-0.1.5.tgz
+tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/download/v0.1.8/dsh-meeting-0.1.8.tgz
 category: tools
 description:
   en: 'In-person meeting plugin: real-time transcription and multilingual captions in a floating overlay, voiceprint-based speaker separation with labels, and minutes whose time anchors jump back to the original transcript. Windows only; speech models run locally.'
