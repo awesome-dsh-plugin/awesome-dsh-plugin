@@ -1,6 +1,0 @@
-url: https://github.com/Maris-X/dsh-pearl-shell
-name: Maris-X/dsh-pearl-shell
-category: ui
-description:
-  en: A Windows desktop pet for DeepSeek Harness — a scallop shell that stays closed while the session is idle and opens to show a glowing pearl while it is thinking, working or waiting for approval, with one colour per state, a breathing glow, a progress ring, a sound per state and a settings page that syncs live with the plugin.
-  zh: 桌面上的珍珠贝：DSH 空闲时合壳，思考、干活或等待确认时张开并露出按状态变色的珍珠，带呼吸辉光、进度环、状态提示音，设置页与插件实时同步。
