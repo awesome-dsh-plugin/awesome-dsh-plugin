@@ -4262,7 +4262,7 @@ dsh plugin --profile web add dshmarket
 - [Michael-ZAG/dsh-haloflux](https://github.com/Michael-ZAG/dsh-haloflux) — DSH Web GUI 的全帧动态 HUD 背景：旋转光环随当前会话实时变化，词元抓取与工具光束跟随词元流与工具调用。按 C 打开设置面板（117 项参数、6 套配色、预设、导入导出），按 H 显示或隐藏右侧 HUD。基于 Ke-wood/dsh-haloflux（Ryder191 的 HALOFLUX 的 DSH 移植）的分支，显示、HUD 与控制层均已重写；沿用上游包名与 bundle id，不能与 Ke-wood/dsh-haloflux 同装。
 - [MicroSharpAnt/dsh-theme-presets](https://github.com/MicroSharpAnt/dsh-theme-presets) — 在 DSH Web GUI 的主题选择中加入 Nord、Dracula、Catppuccin、Tokyo Night、One Dark、Gruvbox、Solarized、GitHub、Everforest、Kanagawa、Rosé Pine 十一套配色预设，与内置的浅色/深色/跟随系统正交叠加。
 - [milkly909-code/dsh-plugin-starlight-protocol](https://github.com/milkly909-code/dsh-plugin-starlight-protocol) — DeepSeek Harness 外观套件：深空动态天体背景、赛博朋克 2077 HUD 主题与开机认证序列，并内置侧栏分组（面板精简、工作区折叠、更多菜单拖拽重排）。
-- [MilkySnowWay123/dsh-client-ui-skin-tianlight](https://github.com/MilkySnowWay123/dsh-client-ui-skin-tianlight) — DeepSeek Harness 的「天光」主题皮肤：全屏视频/图片壁纸（默认随包 4K 视频），支持上传、轮播、URL 与 ShaderToy GLSL 代码来源；可选 WebWallGL 场景壁纸；可浏览本机 Wallpaper Engine 库（Steam 创意工坊与本地项目），提取场景预览，并把场景录成最高 4K 的 12 秒片段，录制结果先校验容器结构再使用；液态玻璃；以及可拖拽的薄荷猫桌宠——AI 对话使用 DSH 里配置的模型，严格权限的工具调用、本地对话历史、每个形象的动作包、可选「自主思考」与结合上下文的回复。v2.5.0 起桌宠有用户可见的总开关：壁纸面板「高级」视图里的「桌宠」分区，以及互动菜单最后一项「收起桌宠」（二段确认）；收起会完全卸载桌宠并停止它的思考、主动说话与提醒，位置、心情、对话与权限全部保留。Alt+W 打开壁纸面板，外观默认值随包提供并可在角色中枢一键恢复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [MilkySnowWay123/dsh-client-ui-skin-tianlight](https://github.com/MilkySnowWay123/dsh-client-ui-skin-tianlight) — DeepSeek Harness 的「天光」主题皮肤：全屏视频/图片壁纸（默认随包 4K 视频），支持上传、轮播、URL 与 ShaderToy GLSL 代码来源；可选 WebWallGL 场景壁纸；可浏览本机 Wallpaper Engine 库（Steam 创意工坊与本地项目），提取场景预览，并把场景录成最高 4K 的 12 秒片段，录制结果先校验容器结构再使用；液态玻璃；以及可拖拽的薄荷猫桌宠——AI 对话使用 DSH 里配置的模型，严格权限的工具调用、本地对话历史、每个形象的动作包、可选「自主思考」与结合上下文的回复。v2.5.0 起桌宠有用户可见的总开关：壁纸面板「高级」视图里的「桌宠」分区，以及互动菜单最后一项「收起桌宠」（二段确认）；收起会完全卸载桌宠并停止它的思考、主动说话与提醒，位置、心情、对话与权限全部保留。v2.7.0 起可读性护栏默认关闭：新安装不再自动给侧栏/对话区加深色底，功能仍保留在 壁纸 → 高级 → 可读性，已有显式设置原样保留、没有迁移。v2.7.2 修复「切换浅色/深色时壁纸被旧的分模式壁纸槽位还原」：浅色/深色壁纸槽位改为显式开关（默认关闭、旧槽位数据保留），手动选壁纸会同步当前模式槽位，目录瞬时失败不再删除槽位，另一个窗口的修改会被采纳而不是被旧值覆盖。同一版本还加固了不可信 scene.pkg 解码、Wallpaper Engine 预览/媒体的符号链接边界，以及若干壁纸/桌宠/开机动画边界。v2.7.3 另修复 v2.7.1 写入的 Wallpaper Engine 裸数字槽位 id 的兼容解析（不迁移已存数据）。Alt+W 打开壁纸面板，外观默认值随包提供并可在角色中枢一键恢复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [miludelongwang/dsh-claude-moonblade](https://github.com/miludelongwang/dsh-claude-moonblade) — 为 DSH Web GUI 添加的 Claude 桌面端同人启动动画「月下持剑少女」。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Minestar114514/dsh-fairy-theme#dsh-fairy](https://github.com/Minestar114514/dsh-fairy-theme/tree/main/packages/dsh-fairy) — 一整套 Fairy 主题：ZZZ 风格的 HDD 界面、新会话页会动的眼睛与字标、明暗与低功耗主题、侧栏余额卡，以及用本机 GPT-SoVITS 朗读回复。
 - [Mingtian-Lii/dsh-wechat-skin](https://github.com/Mingtian-Lii/dsh-wechat-skin) — 微信风格主题：微信绿强调色与发送按钮、绿色用户气泡、浅灰聊天画布、绿色鲸鱼图标、当前会话的「当前」徽标，上下文使用率状态点，以及醒目的上下文压缩卡片。
@@ -9209,6 +9209,7 @@ dsh plugin --profile web add dshmarket
 - [xuezuoys/dsh-blender-mcp-bridge](https://github.com/XuezuoYS/dsh-blender-mcp-bridge) — 此项目旨在桥接 Blender MCP Add-on，使 DSH 上的模型可便捷对接接入当前用户工作的 Blender 以辅助创作，且满足基础安全需要。
 - [XuezuoYS/dsh-prompt-inject](https://github.com/XuezuoYS/dsh-prompt-inject) — 此插件提供图形界面下分组、分模型的 System 和上下文提示词接入，分组设计可有效快捷地同时将多个不同效果的提示词组合分配给不同的模型。
 - [xuh-hakana/dsh-code-library](https://github.com/xuh-hakana/dsh-code-library) — 给 DSH agent 用的省 Token 可复用代码库 + 错误库：清单先行，错误按 dsh/通用/第三方/本机归档，错误与代码双向关联。
+- [Xujiayao/dsh-openai-responses-search](https://github.com/Xujiayao/dsh-openai-responses-search) — 为 DeepSeek Harness 的 OpenAI Responses 请求添加原生联网搜索。
 - [XuRui2022/dsh-paper-manager](https://github.com/XuRui2022/dsh-paper-manager) — 面向学生与研究者的论文阅读与引用管理器：左侧栏论文库、原样 PDF 阅读器、六种引用格式、Word 文末参考文献，以及 AI 翻译/概括/思维导图/术语。基于 jypjypjypjyp/dsh-paper-reader（现名 dsh-vibe-reading，MIT）扩展，默认共用 `~/.paper_reading` 工作目录——不要与上游同装。需先安装 dsh-better-sidebar 插件。
 - [xuxue04403/dsh-tool-gate](https://github.com/xuxue04403/dsh-tool-gate) — 按项目控制工具可见性：每一步装配前，会话从工作目录向上最多 32 层查找 `.dsh/tool-gate.json`，据此裁剪交给模型的工具集 —— 支持 allow / deny 名单与 `prefix*` 通配，找不到规则文件时为 off；另有 `tool_gate_status` 工具报告当前模式、规则文件来源与被隐藏的工具。
 - [xwtxbzz/dsh-ccf](https://github.com/xwtxbzz/dsh-ccf) — 用 ccf_deadlines、ccf_venue、ccf_update 三个工具、/ccf 命令和可导出日历的桌面面板查 CCF 会议截稿：日期靠实时同步（CCFDDL 为主、另一个源交叉比对，差 36 小时以上标「来源冲突」），插件本身不内置任何日期，首次使用需先同步一次；未来 30 天的截稿会常驻系统提示。
@@ -10284,6 +10285,8 @@ dsh plugin --profile web add dshmarket
 - [XanthanL/dsh-plugin-uisfx](https://github.com/XanthanL/dsh-plugin-uisfx) — 基于 uisfx 的语义化 UI 音效：任务开始/成功/失败、不同按钮情景 cue，设置页即时试听，12 种音色包，Host 持久化，并提供 `ctx.uisfx` 服务给其他插件。
 - [xcw520/dsh-dania-voice](https://github.com/xcw520/dsh-dania-voice) — 用本地 GPT-SoVITS 把 DeepSeek Harness 的助手回复读出来，带可拖动的挂件开关与一键部署。需预装 Python 3.10–3.12（安装器只负责定位，不负责安装）；建议约 5 GB 磁盘与 GPU。
 - [xiaolai181/dsh_laivox_tts](https://github.com/xiaolai181/dsh_laivox_tts) — 把 TXT / EPUB 小说做成单人朗读或多角色有声书（Edge TTS），朗读对话里的回答，并为 AI 提供建书、导入和排队制作的工具。
+- [xiaomanla2026/dsh-xiaoman-cover](https://github.com/xiaomanla2026/dsh-xiaoman-cover) — 在 DSH 里点歌学翻唱：B 站视频 / 本地音频 / YouTube 自动分离人声、修音准、定调、换成她的声音、混音出成品，全程本机 GPU（AMD ROCm 和 NVIDIA 都能跑）；能用自己的干声训练音色，支持 QQ 群点歌。
+- [xiaomanla2026/dsh-xiaoman-cover-qq](https://github.com/xiaomanla2026/dsh-xiaoman-cover-qq) — 给 dsh-xiaoman-cover 加 QQ 群点歌：群里说「唱一首 XX」，学会后把翻唱发回群里（OneBot v11，支持 SnowLuma / NapCat）。
 - [xiaomanla2026/dsh-xiaoman-sing](https://github.com/xiaomanla2026/dsh-xiaoman-sing) — 在 DSH 里从 B 站或本地音频学歌，用她自己的声音唱出来。
 - [xiaomanla2026/dsh-xiaoman-sing-qq](https://github.com/xiaomanla2026/dsh-xiaoman-sing-qq) — 给 dsh-xiaoman-sing 加 QQ 群点歌：群里说「唱一首」，学会后把翻唱发回群里。
 - [Yamashigure/dsh-listen-together](https://github.com/Yamashigure/dsh-listen-together) — 仅 Windows。读取系统回环音频，按当前浏览器窗口标题认出正在放什么，通过 listen_now、listen_feel、listen_control 三个工具交给会话。另带一个原生置顶悬浮窗管暂停和音量，本地 SenseVoice 听写作为粗略的歌词参考。
@@ -11547,7 +11550,7 @@ dsh plugin --profile web add dshmarket
 - [kagurazakayashi/dsh-startup-command](https://github.com/kagurazakayashi/dsh-startup-command) — 在 dsh web 启动成功后运行用户自定义命令的 DeepSeek Harness Web 插件。
 - [KaibuchiShuuki/DSH-token-queue](https://github.com/KaibuchiShuuki/DSH-token-queue) — 峰价批量待办队列：在设置页按行录入任务，峰价时段只存不发；进入谷时后每条各自派发执行——可开新会话，也可逐条指定已有会话。未派发前可编辑、删除。
 - [Kaiji-Z/dsh-plugin-stardeck](https://github.com/Kaiji-Z/dsh-plugin-stardeck) — RTS 风格编排看板：用命令取代会话——常驻大副 agent 把舰长命令拆成带验收标准的任务书，侦察/工程/医疗/书记四类小队在隔离工作区执行，所有会话按发起命令索引归队。
-- [kamasylvia/dsh-warp-prism](https://github.com/kamasylvia/dsh-warp-prism) — 折跃探机分发，附带塔台模式：整句任务经 warp_probe 原样折跃给本机 CLI 探机（omp/pi/codex/kilo/claude），或升空当塔台指挥官把活拆给多个探机并多路复审。
+- [kamasylvia/dsh-warp-prism](https://github.com/kamasylvia/dsh-warp-prism) — 折跃棱镜：运输/相位双模式。运输把整句任务原样交给本机 CLI 探机（pi/omp/codex/kilo/claude），DSH 只负责开门；相位解锁 DSH 工具，但一切能交给探机的活仍交给探机。探机保留完整上下文与会话，pi 可先出只读方案、经批准后执行。
 - [kamisangk/dsh-sync](https://github.com/kamisangk/dsh-sync) — 通过 WebDAV 或 Git 同步与备份 DeepSeek Harness 的插件、设置、模型、MCP 及 Skill 配置。
 - [kanchengw/dsh-collab](https://github.com/kanchengw/dsh-collab) — DeepSeek Harness 多人协作房间：参与者在各自本地 DSH 中讨论、协调任务、提出并审阅变更。需要 DSH 0.2.0-rc.2 与一个 Git 工作区。
 - [KanoNoUta/dsh-captain](https://github.com/KanoNoUta/dsh-captain) — GPT 规划依赖 DAG，DeepSeek Worker 自适应并行执行任务，可选 GPT Reviewer 审核增量 Git Diff 并驱动返工轮次。
@@ -12136,6 +12139,7 @@ dsh plugin --profile web add dshmarket
 - [AngelosZou/dsh-github-router](https://github.com/AngelosZou/dsh-github-router) — 面向 agent 的只读 GitHub 访问，封装多个工具。在工具内部自动探测与选择本地可用的 GitHub 访问设施，并自动尝试网络代理。减少 Agent 在访问 GitHub 时可能遇到的网络问题或解析问题，减少 Agent 频繁尝试不同方案的开销。
 - [anise0x7c/dsh-git-sidepanel](https://github.com/anise0x7c/dsh-git-sidepanel) — 一个类 VSCode 系编辑器风格的 Git 侧栏，提供你熟悉的工作流 😉。1. 打磨过的 UI：Code OSS 的 Git Graph；原生 DSH 风格样式；简约高效的布局和动画。 2. 流程顺手：AI 辅助 commit message 编写；同步及时，更改不必长时间等待反应。 3. 保持克制：Git 在 Host 的 RPC 路由执行，不经过 shell；不保存任何凭据，敏感数据脱敏。
 - [apcamargo/dsh-review](https://github.com/apcamargo/dsh-review) — 一种代码审查工作流，用于审查未提交的更改、相对于基础分支的更改、单个提交、GitHub Pull Request 或某个文件。
+- [artbnjk/dsh-github-console](https://github.com/artbnjk/dsh-github-console) — DeepSeek Harness 的 GitHub 控制台：注册自己的 App 或用设备码登录，浏览仓库与文件、逐行评审 PR、管理 Issue 与 CI 日志，并把插件发布到 GitHub、npm 与市场索引。
 - [ashllll/dsh-open-code-review](https://github.com/ashllll/dsh-open-code-review) — 用 Open Code Review 评审代码：确定性的范围与规则解析，由你自己的 DSH 模型判断，无需 API Key。
 - [Athosoo/dsh-git-graph-sidebar](https://github.com/Athosoo/dsh-git-graph-sidebar) — DSH 的 Git 图谱插件：better-sidebar 里看多仓库提交图（泳道、合并菱形、短槽、导出），七套内置规范（可自建、可隐藏）注入每个模型步骤并体检最近 20 条提交。与上游同占 /git 前缀，二选一。
 - [Bainianzzz/dsh-fork-worktree](https://github.com/Bainianzzz/dsh-fork-worktree) — 在 Harness 侧边栏的每个工作区行加 fork 与删除按钮，并提供 /fork-worktree 命令：fork 创建 git worktree 并注册为新工作区，删除通过 git worktree remove 移除工作区文件夹（丢弃未提交内容前会再确认一次）并移除工作区登记。
