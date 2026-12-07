@@ -1,0 +1,7 @@
+url: https://github.com/dieWehmut/dsh-shared-memory
+name: dieWehmut/dsh-shared-memory
+category: memory
+tarball: https://github.com/dieWehmut/dsh-shared-memory/releases/download/v0.1.0/dsh-shared-memory-0.1.0.tgz
+description:
+  en: 'Synchronizes explicitly selected summaries between pre-paired DeepSeek Harness hosts over restricted SSH, with dry-run previews and conflict safeguards.'
+  zh: '在预先配对的 DeepSeek Harness 主机间通过受限 SSH 同步明确选定的摘要，支持 dry-run 预览和冲突保护。'
