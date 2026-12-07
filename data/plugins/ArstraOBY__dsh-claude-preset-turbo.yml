@@ -1,7 +1,7 @@
-url: https://github.com/YG/dsh-claude-preset-turbo
-name: YG/dsh-claude-preset-turbo
+url: https://github.com/ArstraOBY/dsh-claude-preset-turbo
+name: ArstraOBY/dsh-claude-preset-turbo
 category: identity
 description:
   en: Overlay for dsh-claude-preset that switches individual refusal-leaning sentences in its prompt, appends a routing section that loads the claude-turbo-rigor skill, and adds a Claude Turbo settings page.
   zh: dsh-claude-preset 的叠加层：逐句开关其提示词中倾向拒答的句子，追加路由段以加载 claude-turbo-rigor 技能，并提供 Claude Turbo 设置页。
-icon: https://raw.githubusercontent.com/YG/dsh-claude-preset-turbo/main/assets/icon-180.png
+icon: https://raw.githubusercontent.com/ArstraOBY/dsh-claude-preset-turbo/main/assets/icon-180.png
