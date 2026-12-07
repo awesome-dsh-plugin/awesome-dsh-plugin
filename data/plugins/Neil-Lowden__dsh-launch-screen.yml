@@ -3,6 +3,6 @@ name: Neil-Lowden/dsh-launch-screen
 icon: https://raw.githubusercontent.com/Neil-Lowden/dsh-launch-screen/main/icon.png
 category: ui
 description:
-  en: Full-screen startup animation for the DSH Web GUI that plays once per launch, with click/Esc skip and a configurable sound default.
-  zh: 开启动画：每次启动播放一次的全屏开场视频，点击或 Esc 即可跳过；默认声音可在 设置 → 通用 调整并预览。
+  en: Full-screen startup animation for the DSH Web GUI that plays once per launch, with click/Esc skip and a configurable sound default. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 开启动画：每次启动播放一次的全屏开场视频，点击或 Esc 即可跳过；默认声音可在 设置 → 通用 调整并预览。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 tarball: https://github.com/Neil-Lowden/dsh-launch-screen/releases/download/v1.0.1/dsh-launch-screen-1.0.1.tgz

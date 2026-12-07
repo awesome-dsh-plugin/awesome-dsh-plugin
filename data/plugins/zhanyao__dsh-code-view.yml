@@ -2,5 +2,5 @@ url: https://github.com/zhanyao/dsh-code-view
 name: zhanyao/dsh-code-view
 category: ui
 description:
-  en: 'IDEA-style Java code viewer in the conversation Code tab: project tree, file tabs, definition/reference/implementation/call-hierarchy navigation, MyBatis Mapper XML, Lombok, in-file and project search, editing with mtime conflict checks, and a Git changes panel.'
-  zh: '会话顶部「代码」标签里的 IDEA 风格 Java 代码查看器：项目树、文件标签页、定义/引用/实现/调用层次跳转、MyBatis Mapper XML、Lombok、文件内与全项目搜索、带 mtime 冲突检测的编辑保存，以及 Git 变更面板。'
+  en: 'IDEA-style Java code viewer in the conversation Code tab: project tree, file tabs, definition/reference/implementation/call-hierarchy navigation, MyBatis Mapper XML, Lombok, in-file and project search, editing with mtime conflict checks, and a Git changes panel. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 会话顶部「代码」标签里的 IDEA 风格 Java 代码查看器：项目树、文件标签页、定义/引用/实现/调用层次跳转、MyBatis Mapper XML、Lombok、文件内与全项目搜索、带 mtime 冲突检测的编辑保存，以及 Git 变更面板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

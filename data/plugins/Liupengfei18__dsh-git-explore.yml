@@ -2,6 +2,6 @@ url: https://github.com/Liupengfei18/dsh-git-explore
 name: Liupengfei18/dsh-git-explore
 category: git
 description:
-  en: Lightweight right-sidebar Explorer and Git Source Control plugin with live Git status, commit graph, and built-in diff viewer.
-  zh: 轻量级右侧边栏资源管理器与 Git 管理插件，支持目录树 Git 状态标识、实时同步、提交历史图表与内置差异对比。
+  en: Lightweight right-sidebar Explorer and Git Source Control plugin with live Git status, commit graph, and built-in diff viewer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 轻量级右侧边栏资源管理器与 Git 管理插件，支持目录树 Git 状态标识、实时同步、提交历史图表与内置差异对比。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 tarball: https://github.com/Liupengfei18/dsh-git-explore/releases/download/0.1.11/dsh-git-explore-0.1.11.tgz

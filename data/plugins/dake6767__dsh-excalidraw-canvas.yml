@@ -2,6 +2,6 @@ url: https://github.com/dake6767/dsh-excalidraw-canvas
 name: dake6767/dsh-excalidraw-canvas
 category: ui
 description:
-  en: 'Excalidraw canvas for DSH: one hand-drawn scene shared by a left-sidebar page and a right-sidebar tab, plus six agent tools that draw, paste Mermaid, edit elements, place images, read the scene back and export PNG or SVG.'
-  zh: 'DSH 里的 Excalidraw 画布：左侧栏页面与右侧栏页签共用同一份手绘场景，另有六个 Agent 工具负责画图、粘贴 Mermaid、改元素、贴图、读回场景与导出 PNG/SVG。'
+  en: 'Excalidraw canvas for DSH: one hand-drawn scene shared by a left-sidebar page and a right-sidebar tab, plus six agent tools that draw, paste Mermaid, edit elements, place images, read the scene back and export PNG or SVG. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 里的 Excalidraw 画布：左侧栏页面与右侧栏页签共用同一份手绘场景，另有六个 Agent 工具负责画图、粘贴 Mermaid、改元素、贴图、读回场景与导出 PNG/SVG。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/dake6767/dsh-excalidraw-canvas/main/assets/icon-180.png

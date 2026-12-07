@@ -2,5 +2,6 @@ url: https://github.com/DrMaks22/dsh-tinyasr
 name: DrMaks22/dsh-tinyasr
 category: voice
 description:
-  en: Offline Russian and English dictation for the DeepSeek Harness composer through the local tinyasr recognizer, with an optional model cleanup pass.
+  en: Offline Russian and English dictation for the DeepSeek Harness composer through the local tinyasr recognizer, with an optional model cleanup pass. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 通过本地 tinyasr 识别器为 DeepSeek Harness 输入框提供离线俄语和英语语音听写，并支持可选的模型文本润色。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/DrMaks22/dsh-tinyasr/main/icon.png

@@ -2,6 +2,6 @@ url: https://github.com/1shenhan/dsh-mmd-pet
 name: 1shenhan/dsh-mmd-pet
 category: fun
 description:
-  en: Docks an MMD (PMX) character in the DSH right sidebar with spring-bone hair, per-model expressions and VMD dances, and edits the model in a built-in PMX studio that saves losslessly.
-  zh: 把 MMD（PMX）人物停进 DSH 右侧栏当陪伴角色：弹簧骨头发裙摆、按模型解析的表情、VMD 舞蹈，并能在内置制作台里无损编辑和保存模型。
+  en: Docks an MMD (PMX) character in the DSH right sidebar with spring-bone hair, per-model expressions and VMD dances, and edits the model in a built-in PMX studio that saves losslessly. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把 MMD（PMX）人物停进 DSH 右侧栏当陪伴角色：弹簧骨头发裙摆、按模型解析的表情、VMD 舞蹈，并能在内置制作台里无损编辑和保存模型。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/1shenhan/dsh-mmd-pet/main/docs/icon-180.png

@@ -3,5 +3,5 @@ name: 1194868144/dsh-learning-coach
 category: tools
 tarball: https://github.com/1194868144/dsh-learning-coach/releases/download/v0.13.3/dsh-learning-coach-0.13.3.tgz
 description:
-  en: "Windows-only learning coach for DSH: per-subject plans, knowledge maps, verifiable progress, and narrated slide lectures. The DSH Host must run on Windows."
-  zh: "仅支持 Windows 的 DSH 学习教练：按科目制定计划，以知识地图和验收证据记录进度，提供可播放的 AI 发声讲义。DSH Host 必须运行于 Windows。"
+  en: 'Windows-only learning coach for DSH: per-subject plans, knowledge maps, verifiable progress, and narrated slide lectures. The DSH Host must run on Windows. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 仅支持 Windows 的 DSH 学习教练：按科目制定计划，以知识地图和验收证据记录进度，提供可播放的 AI 发声讲义。DSH Host 必须运行于 Windows。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -2,5 +2,5 @@ url: https://github.com/MaxDisplayName/dsh-my-projects
 name: MaxDisplayName/dsh-my-projects
 category: workflow
 description:
-  en: Sidebar project hub that scans local repos, links Obsidian notes, plans tasks with AI, and hands them to coding agents.
-  zh: 左侧栏项目面板：扫描本机仓库、关联 Obsidian 笔记、用 AI 拆任务，并把任务交给编程 Agent。
+  en: Sidebar project hub that scans local repos, links Obsidian notes, plans tasks with AI, and hands them to coding agents. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 左侧栏项目面板：扫描本机仓库、关联 Obsidian 笔记、用 AI 拆任务，并把任务交给编程 Agent。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

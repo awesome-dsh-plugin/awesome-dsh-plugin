@@ -4,3 +4,4 @@ category: notify
 icon: https://raw.githubusercontent.com/poyarkoff/dsh-plugins.rightbar-notifications/main/assets/icon-180.png
 description:
   en: Adds a right-Sidebar notifications panel with inline approval decisions and finished-session reminders.
+  zh: 在右侧边栏新增通知面板，支持行内处理工具审批与已完成会话提醒。

@@ -3,5 +3,5 @@ name: qingweimahuadong/dsh-shot-attach
 category: vision
 tarball: https://github.com/qingweimahuadong/dsh-shot-attach/releases/download/v0.1.0/dsh-shot-attach-0.1.0.tgz
 description:
-  en: 'Screenshot a region with a customizable global or in-app hotkey and attach it to the DSH composer, with an optional two-step stash for moving captures between conversations.'
-  zh: '按可自定义的全局或应用内快捷键框选屏幕，把截图作为附件直接放进 DSH 输入框；可选两段式先暂存、再按键插入，方便跨对话搬运。'
+  en: Screenshot a region with a customizable global or in-app hotkey and attach it to the DSH composer, with an optional two-step stash for moving captures between conversations. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 按可自定义的全局或应用内快捷键框选屏幕，把截图作为附件直接放进 DSH 输入框；可选两段式先暂存、再按键插入，方便跨对话搬运。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -3,5 +3,5 @@ name: qingweimahuadong/dsh-approval-brief
 category: security
 tarball: https://github.com/qingweimahuadong/dsh-approval-brief/releases/download/v0.2.0/dsh-approval-brief-0.2.0.tgz
 description:
-  en: 'Adds a model-written brief to the DSH permission approval card and optional risk-based auto-approval for read-only, low, medium and high risk operations, with an audit log, disclaimer confirmation and countdown notices.'
-  zh: '在 DSH 审批卡片里生成授权说明，并可按只读/低/中/高风险开关自动放行，附带审计日志、免责确认和倒计时通知。'
+  en: Adds a model-written brief to the DSH permission approval card and optional risk-based auto-approval for read-only, low, medium and high risk operations, with an audit log, disclaimer confirmation and countdown notices. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 审批卡片里生成授权说明，并可按只读/低/中/高风险开关自动放行，附带审计日志、免责确认和倒计时通知。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

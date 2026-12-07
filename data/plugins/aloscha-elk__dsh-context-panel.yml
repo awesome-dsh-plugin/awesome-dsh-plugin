@@ -4,3 +4,4 @@ category: ui
 icon: https://raw.githubusercontent.com/aloscha-elk/dsh-context-panel/main/docs/icon-180.png
 description:
   en: Replaces the composer context meter with a breakdown of the context window by system prompt, tool definitions, messages and tool work.
+  zh: 将输入框上下文用量指示器替换为按系统提示词、工具定义、消息和工具调用拆分的上下文窗口明细。

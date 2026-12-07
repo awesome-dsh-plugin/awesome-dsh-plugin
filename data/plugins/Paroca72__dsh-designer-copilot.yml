@@ -3,4 +3,5 @@ name: Paroca72/dsh-designer-copilot
 category: workflow
 description:
   en: 'A design assistant for DSH: destination-aware image, speech, and video tools with an approval library, plus a guided website workflow from competitor research to a build brief.'
+  zh: 面向 DeepSeek Harness 的设计助手：提供按目标场景适配的图像、语音与视频工具及素材审批库，并附带从竞品调研到构建简报的引导式网站工作流。
 icon: https://raw.githubusercontent.com/Paroca72/dsh-designer-copilot/main/assets/icon-180.png

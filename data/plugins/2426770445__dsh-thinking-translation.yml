@@ -1,8 +1,8 @@
 url: https://github.com/2426770445/dsh-thinking-translation
-name: 思考翻译 · dsh-thinking-translation
+name: 2426770445/dsh-thinking-translation
 category: ui
 description:
-  en: "翻译 / translate / translation plugin for DeepSeek Harness: translates the expanded reasoning (thinking / chain-of-thought) text into Chinese or any target language in place, with one toggle back to the original. Uses the free Bing or Google endpoint, no API key, no billing, cached per fragment."
-  zh: "翻译插件：把 DeepSeek Harness 展开的思考过程（reasoning / thinking / 思维链）正文就地翻译成中文或其他目标语言，一键切回原文。用免费的 Bing 或 Google 接口，不需要 API Key、不产生计费，按段落缓存译文；支持思维链中英对照阅读。"
+  en: '翻译 / translate / translation plugin for DeepSeek Harness: translates the expanded reasoning (thinking / chain-of-thought) text into Chinese or any target language in place, with one toggle back to the original. Uses the free Bing or Google endpoint, no API key, no billing, cached per fragment. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 翻译插件：把 DeepSeek Harness 展开的思考过程（reasoning / thinking / 思维链）正文就地翻译成中文或其他目标语言，一键切回原文。用免费的 Bing 或 Google 接口，不需要 API Key、不产生计费，按段落缓存译文；支持思维链中英对照阅读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/2426770445/dsh-thinking-translation/main/assets/icon-512.png
 tarball: https://github.com/2426770445/dsh-thinking-translation/releases/download/v1.0.0/dsh-thinking-translation-1.0.0.tgz

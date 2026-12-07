@@ -2,5 +2,5 @@ url: https://github.com/Muninn-and-Zmx/dsh-diction
 name: Muninn-and-Zmx/dsh-diction
 category: identity
 description:
-  en: Learns how you talk from A/B samples, turns the phrasings you dislike into bans, and scans them before every reply.
-  zh: 拿 A/B 对话样本学你怎么说话，把你讨厌的说法记成禁令，每次开口前先扫一遍。
+  en: Learns how you talk from A/B samples, turns the phrasings you dislike into bans, and scans them before every reply. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 拿 A/B 对话样本学你怎么说话，把你讨厌的说法记成禁令，每次开口前先扫一遍。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
