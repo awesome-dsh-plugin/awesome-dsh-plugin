@@ -1,0 +1,6 @@
+url: https://github.com/aploses/dsh-whale-widget-plus
+name: aploses/dsh-whale-widget-plus
+category: ui
+description:
+  en: 'Standalone enhanced DSH balance whale widget with multi-provider credits, a current-provider module and tuned per-turn cost font sizes. Based on dsh-whale-widget 0.4.2; no dependency on the original plugin.'
+  zh: '独立增强版 DSH 余额鲸鱼挂件：多服务商余额、当前运营商模块与每轮消耗字号优化。基于 dsh-whale-widget 0.4.2，不依赖原插件。'
