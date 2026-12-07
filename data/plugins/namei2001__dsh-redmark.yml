@@ -1,0 +1,6 @@
+url: https://github.com/namei2001/dsh-redmark
+name: namei2001/dsh-redmark
+category: session
+description:
+  en: Bookmark conversation turns and selected text passages in long DSH sessions, then jump back to them reliably.
+  zh: 在 DSH 长会话中标记回合与选中的文本片段，并可靠跳回。
