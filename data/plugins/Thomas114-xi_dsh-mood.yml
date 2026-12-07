@@ -2,6 +2,6 @@ url: https://github.com/Thomas114-xi/dsh-mood
 name: Thomas114-xi/dsh-mood
 category: ui
 description:
-  en: 'Her mood, in the open. Nine emotion axes drift with what you say and slowly settle into the atmosphere between you — every reply carries a note of what just moved in her.'
-  zh: '她的心情看得见：九根情绪轴随你说的话涨落，慢慢积成你俩之间的气氛；每条回复下面都写着，这一次她被戳到了哪几根。'
+  en: 'Adds a one-line mood status under each reply: nine emotion axes drift with the conversation and decay over time. A panel shows each judgement and its reason; you can correct it with examples.'
+  zh: '在每条回复下方加一行心情状态：九根情绪轴随对话涨落、按时间回落。模型判断情绪变化，面板里能看到每次判断和依据，觉得判得不对可以用示例教它。'
 icon: https://raw.githubusercontent.com/Thomas114-xi/dsh-mood/main/assets/icon-512.png
