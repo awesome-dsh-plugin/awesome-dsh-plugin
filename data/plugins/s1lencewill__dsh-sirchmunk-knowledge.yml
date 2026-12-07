@@ -1,5 +1,5 @@
-url: https://github.com/s1lencewill/dsh-knowledge-public
-name: s1lencewill/dsh-knowledge-public
+url: https://github.com/s1lencewill/dsh-sirchmunk-knowledge
+name: s1lencewill/dsh-sirchmunk-knowledge
 category: memory
 description:
   en: 'Search PDFs and Markdown with Sirchmunk without building a vector index, and open citations to inspect verbatim excerpts and original PDF pages.'
