@@ -1,0 +1,6 @@
+url: https://github.com/zhouhaoyu180-design/dsh-token-float
+name: zhouhaoyu180-design/dsh-token-float
+category: usage
+description:
+  en: 'Floating usage widget for DeepSeek Harness that derives DeepSeek spend from the host-side balance ledger, keeps per-day peak/off-peak pricing, and labels subscription-based providers as included in the plan.'
+  zh: 'DSH 悬浮用量窗改版：DeepSeek 花费按宿主侧余额差记账，按当天真实峰谷价逐条累加，订阅制站点显示「订阅内」，只统计你在窗里勾选的站点。'
