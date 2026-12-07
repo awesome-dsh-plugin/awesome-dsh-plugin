@@ -2985,7 +2985,7 @@ dsh plugin --profile web add dshmarket
 - [zealot00/dsh-pet](https://github.com/zealot00/dsh-pet) — DSH Web UI 桌面宠物：精灵图动画、agent 状态联动、拖拽、闹钟（每天/一次）与番茄钟，皮肤下拉选择 + 预览。
 - [zeasonvan/Days-Are-Yours](https://github.com/zeasonvan/Days-Are-Yours) — 本地优先的侧边栏生活助手：退休与假期倒计时、年假与拼假、日历、可选天气、愿望清单、时间胶囊，以及一只时光团子。
 - [zebracmz/dsh-task-progress-tab](https://github.com/zebracmz/dsh-task-progress-tab) — 在会话顶部“上下文”标签右侧增加“任务进度”标签页，用进度条显示已完成与未完成的任务，已完成项按完成顺序排列。
-- [zeki520/dsh-boot-nexus](https://github.com/zeki520/dsh-boot-nexus) — 把片头视频、suite 六幕冷启动与屏保合进同一个开机动画：一层画面、一个状态机、一个时钟、一份配置，所有选项都在一张玻璃面板设置卡里。suite 引擎、模板与 178 个原画质片头/屏保素材（720p–4K 原片，259 MB）也随包发布，装完第一次开机就有动画，删掉原插件后仍能播放；启用它时不要再同时启用 dsh-boot-suite 或 dsh-boot-animation。
+- [zeki520/dsh-boot-nexus](https://github.com/zeki520/dsh-boot-nexus) — 将 Animation、Suite、550C/UEG 三套开机引擎、壁纸与屏保统一到一张设置卡，随包提供原画质素材并支持音频配置。最低需要 DSH >=0.2.2-rc.1；启用时替代独立的 boot-animation 与 boot-suite 插件。
 - [Zekilou/dsh-sidebar-session-tabs](https://github.com/Zekilou/dsh-sidebar-session-tabs) — 侧栏会话列表的筛选 Tab（全部、运行中、待我处理、已固定、每个标签一个、每个会话来源一个）与会话标签；插件可注册会话来源，把另一台机器的会话加入列表，或按来源筛选原生会话。
 - [zeme56/dsh-landmarks](https://github.com/zeme56/dsh-landmarks) — 左侧边栏加一个全屏 3D 展厅，看四座程序化建模的地标——埃菲尔铁塔、长城、紫禁城、泰姬陵——另带一个「五间安静的屋子」入口。
 - [zeng-x-ZX/dsh-sidebar-fold](https://github.com/zeng-x-ZX/dsh-sidebar-fold) — 在「新会话」下方加一行折叠开关，收起侧边栏的全局面板列表（插件、插件市场、自动化任务、上下文洞察、HyperFrames、更多），只留新会话与工作区。折叠状态存在 localStorage，刷新、重启与宿主升级后保持；开关文案跟随界面语言。

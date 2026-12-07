@@ -1,8 +1,8 @@
 url: https://github.com/zeki520/dsh-boot-nexus
 name: zeki520/dsh-boot-nexus
 category: ui
-tarball: https://github.com/zeki520/dsh-boot-nexus/releases/download/v0.9.1/dsh-boot-nexus-0.9.1.tgz
+tarball: https://github.com/zeki520/dsh-boot-nexus/releases/download/v0.9.2/dsh-boot-nexus-0.9.2.tgz
 icon: https://raw.githubusercontent.com/zeki520/dsh-boot-nexus/main/assets/icon/icon-256.png
 description:
-  en: 'Combines an intro video, the suite six-act cold start and a screensaver into one boot animation: a single overlay, state machine, clock and config file, with a glass-panel settings card holding every option. The suite engine, its templates and 178 full-quality clips and screensavers (720p–4K originals, 259 MB) ship inside the package, so a fresh install animates immediately and keeps playing after the original plugins are removed; enable it instead of dsh-boot-suite or dsh-boot-animation, not alongside them.'
-  zh: '把片头视频、suite 六幕冷启动与屏保合进同一个开机动画：一层画面、一个状态机、一个时钟、一份配置，所有选项都在一张玻璃面板设置卡里。suite 引擎、模板与 178 个原画质片头/屏保素材（720p–4K 原片，259 MB）也随包发布，装完第一次开机就有动画，删掉原插件后仍能播放；启用它时不要再同时启用 dsh-boot-suite 或 dsh-boot-animation。'
+  en: 'Unified boot animation, wallpaper and screensaver with Animation, Suite and 550C/UEG engines, bundled original-quality media, configurable audio and one settings panel. Requires DSH >=0.2.2-rc.1; use instead of the separate boot-animation and boot-suite plugins.'
+  zh: '将 Animation、Suite、550C/UEG 三套开机引擎、壁纸与屏保统一到一张设置卡，随包提供原画质素材并支持音频配置。最低需要 DSH >=0.2.2-rc.1；启用时替代独立的 boot-animation 与 boot-suite 插件。'
