@@ -1,0 +1,7 @@
+url: https://github.com/Administrator-Y/dsh-workbench-plus
+name: Administrator-Y/dsh-workbench-plus
+category: ui
+description:
+  en: 'Workbench additions for DSH Desktop: a sidebar footer counting waiting, unread and running sessions across folded workspaces, sidebar preview for local file links with the system default application for everything else, shells the New terminal menu omits, and a right sidebar that can dock to the bottom.'
+  zh: 'DSH Desktop 工作台增强：侧栏底部跨折叠工作区汇总待确认、未读与运行中的会话；本地文件链接优先在侧栏预览、其余交给系统默认程序；新建终端菜单补上本机已装的 Shell；右侧栏可停靠到对话区底部。'
+icon: https://raw.githubusercontent.com/Administrator-Y/dsh-workbench-plus/master/assets/icon-180.png
