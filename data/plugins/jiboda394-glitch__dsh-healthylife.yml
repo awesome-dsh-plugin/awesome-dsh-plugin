@@ -1,0 +1,6 @@
+url: https://github.com/jiboda394-glitch/dsh-healthylife
+name: jiboda394-glitch/dsh-healthylife
+category: tools
+description:
+  en: "Windows curfew guardian with per-weekday time windows: reminder popups and a countdown shutdown, a cancellable per-night quota, automatic exemptions, and optional login-time restriction through net user /times (needs administrator rights and the .NET 10 Desktop Runtime)."
+  zh: "Windows 作息宵禁守护：按星期设置时间窗，到点前弹窗提醒并倒计时关机，可取消配额与自动豁免（低电量、会议、备份），还可用 net user /times 限制登录时段（需要管理员权限与 .NET 10 桌面运行时）。"
