@@ -1,7 +1,7 @@
 url: https://github.com/AXTUT/dsh-plugin-dualtransfer-trial/tree/main/packages/dualtransfer
 name: AXTUT/dsh-plugin-dualtransfer-trial#dualtransfer
 category: remote
-tarball: https://github.com/AXTUT/dsh-plugin-dualtransfer-trial/releases/download/v0.2.5/dsh-plugin-dualtransfer-0.2.5.tgz
+tarball: https://github.com/AXTUT/dsh-plugin-dualtransfer-trial/releases/download/v0.2.9/dsh-plugin-dualtransfer-0.2.9.tgz
 description:
-  en: 'Harness messaging between paired computers with per-session delivery receipts, plus commit-specific task handoff and Git collaboration with parallel branches or a shared baseline. In v0.2.5, computers can find each other on the same LAN and pair after both sides approve. After re-pairing, both users can confirm current-session binding again. macOS and Windows x64 share one free evaluation package (UNLICENSED, not for production). Requires Node.js 24+; Git collaboration also requires Git 2.38+.'
-  zh: '为已配对的电脑提供 Harness 消息传递与逐会话投递回执，支持按 commit 交接任务，以及分支并行或共同基线的 Git 协作。v0.2.5 支持同一局域网内查找设备，由两端分别批准后配对；重新配对后，两端用户可以再次确认绑定当前会话。macOS 和 Windows x64 共用同一个免费试用包（UNLICENSED，勿用于生产）。需要 Node.js 24+；Git 协作另需 Git 2.38+。'
+  en: 'DualTransfer provides session messaging between paired Harness computers. Devices can find one another on the same LAN and pair after both sides approve. Each computer can connect directly to up to four paired devices, list sessions and local message history by device, and see a separate delivery result for each broadcast target. Git collaboration supports handing off a specific commit, parallel branches, and a shared baseline. macOS and Windows x64 share one free evaluation package (UNLICENSED, not for production). Requires Node.js 24+; Git collaboration also requires Git 2.38+.'
+  zh: 'DualTransfer 让已配对的电脑在 DSH 中互发会话消息。设备可在同一局域网内互相查找，经双方批准后配对。每台电脑最多直连 4 台已配对设备，可按设备查看会话和本机收发记录，群发结果按目标分别显示。Git 协作支持按指定提交交接任务、分支并行或共用基线。macOS 和 Windows x64 共用同一个免费试用包（UNLICENSED，勿用于生产）。需要 Node.js 24+；Git 协作另需 Git 2.38+。'

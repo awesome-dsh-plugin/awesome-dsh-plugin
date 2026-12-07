@@ -1,0 +1,6 @@
+url: https://github.com/TaplineData/dsh-tapline
+name: TaplineData/dsh-tapline
+category: browser
+description:
+  en: 'A tapline search provider for the built-in web_search tool (Brave Search results through the Tapline API), plus `tapline_*` tools for public data from YouTube, Google Maps, TikTok, Instagram, X and LinkedIn. Needs TAPLINE_API_KEY (environment or credentials file); without it nothing changes.'
+  zh: 为内置 web_search 工具提供 tapline 搜索提供方（通过 Tapline API 返回 Brave Search 结果），并以 `tapline_*` 工具获取 YouTube、Google 地图、TikTok、Instagram、X 与 LinkedIn 的公开数据。需要 TAPLINE_API_KEY（环境变量或凭据文件）；未设置时行为不变。

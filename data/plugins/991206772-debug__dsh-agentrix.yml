@@ -2,7 +2,7 @@ url: https://github.com/991206772-debug/dsh-agentrix
 name: 991206772-debug/dsh-agentrix
 category: workflow
 description:
-  en: 'DSH Agentrix coordinates delegation and checks task evidence. In 1.8.6 the coordinator can continue after acceptance, deliverables are rechecked before sending, and each stage keeps its own delivery. Tested on Windows with PowerShell 7 (pwsh) and Git; other systems are untested. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 'DSH Agentrix 管理委派并按证据验收。1.8.6 在验收后交还主控继续，发送前重新核对产物，同一回合的各阶段交付分别保存。验证覆盖 Windows、PowerShell 7（pwsh）和 Git，其他系统未测。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+  en: 'DSH Agentrix coordinates delegated tasks and checks acceptance evidence. Version 1.8.8 flattens the process-tab decision card, removes duplicated rows, and fixes narrow-width wrapping. Tested on Windows with PowerShell 7 and Git. Its HTTP routes lack a DSH access check. Configuration writes reject cross-origin browser requests.'
+  zh: 'DSH Agentrix 管理委派任务并核对验收证据。1.8.8 扁平化重构过程页签主控判断卡片，消除重复项并修复窄宽换行与留白。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。'
 icon: https://raw.githubusercontent.com/991206772-debug/dsh-agentrix/main/assets/icon.png
-tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.6/dsh-agentrix.tgz
+tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.8/dsh-agentrix.tgz

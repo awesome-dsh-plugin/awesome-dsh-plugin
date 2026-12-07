@@ -3,5 +3,5 @@ name: LibreGML/dsh-hyprland
 category: tools
 icon: https://raw.githubusercontent.com/LibreGML/dsh-hyprland/master/assets/icon-180.png
 description:
-  en: 'Control a Hyprland desktop from DeepSeek Harness: read screen text and element ids, click by identity, drive Firefox pages over WebDriver BiDi, arrange windows and wait on state, with a guard that refuses destructive controls. Linux only.'
-  zh: '在 DeepSeek Harness 里控制 Hyprland 桌面：读屏幕文字与元素 id、按身份点击、经 WebDriver BiDi 驱动 Firefox 页面、排布窗口与工作区、等待状态，并在破坏性控件前拦截。仅限 Linux。'
+  en: 'Drive a Hyprland desktop from DeepSeek Harness with 30 tools: read screen text and element ids, click by identity, inject real pointer and keyboard input, record the screen, switch audio devices, drive Firefox pages over WebDriver BiDi, and read the whole Firefox profile (open tabs, history, bookmarks, cookies), while refusing a destructive control before it is clicked. Linux only.'
+  zh: '在 DeepSeek Harness 里用 30 个工具控制 Hyprland 桌面：读屏幕文字与元素 id、按身份点击、注入真实的指针和键盘输入、录屏、切换音频设备、经 WebDriver BiDi 驱动 Firefox 页面，并读取整个 Firefox profile（当前标签页、历史、书签、Cookie），在破坏性控件被点击前拦截。仅限 Linux。'

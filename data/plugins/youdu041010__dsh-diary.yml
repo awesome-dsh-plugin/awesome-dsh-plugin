@@ -1,0 +1,8 @@
+url: https://github.com/youdu041010/dsh-diary
+name: youdu041010/dsh-diary
+category: memory
+description:
+  en: Prompts the model to write a local Markdown diary when context usage crosses configurable thresholds (33% and 67% by default), so users can search earlier work after context compaction.
+  zh: 当上下文占用率跨过设定阈值（默认 33% 和 67%）时，提醒模型将工作记录写入本地 Markdown 日记，方便在上下文压缩后检索先前的工作。
+icon: https://raw.githubusercontent.com/youdu041010/dsh-diary/main/assets/icon-192.png
+tarball: https://github.com/youdu041010/dsh-diary/releases/download/v0.1.0/dsh-diary-0.1.0.tgz
