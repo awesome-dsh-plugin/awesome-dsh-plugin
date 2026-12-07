@@ -5,4 +5,4 @@ description:
   en: A desktop corgi that reacts to agent state, reminds you to drink water and stand up, tracks task tokens and cost, and shows DeepSeek balance.
   zh: 一只感知 agent 状态的桌面柯基，提醒喝水与起身，统计任务 Token 和费用，并显示 DeepSeek 余额。
 icon: https://raw.githubusercontent.com/papibaba/dsh-corgi-pet/main/assets/icon-180.png
-tarball: https://github.com/papibaba/dsh-corgi-pet/releases/download/v0.2.0/dsh-corgi-pet-0.2.0.tgz
+tarball: https://github.com/papibaba/dsh-corgi-pet/releases/download/v0.2.1/dsh-corgi-pet-0.2.1.tgz
