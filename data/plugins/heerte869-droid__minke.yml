@@ -5,4 +5,4 @@ description:
   en: Operate macOS applications and Chrome pages in DeepSeek Harness, with a visible whale-themed cursor and support for background browser tasks.
   zh: 让 DeepSeek Harness 操作 macOS 应用与 Chrome 网页，显示鲸鱼娘操作光标，并支持浏览器后台任务。
 icon: https://raw.githubusercontent.com/heerte869-droid/minke/main/.github/media/minke.png
-tarball: https://github.com/heerte869-droid/minke/releases/download/v0.4.20/local-dsh-whale-computer-0.4.20.tgz
+tarball: https://github.com/heerte869-droid/minke/releases/download/v0.4.21/local-dsh-whale-computer-0.4.21.tgz
