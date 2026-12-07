@@ -1,0 +1,7 @@
+url: https://github.com/alkalik/dsh-model-adapter
+name: alkalik/dsh-model-adapter
+category: model
+description:
+  en: Probes L1-L4 gateway capabilities, auto-heals 400/422 errors at runtime, and runs a local compatibility proxy.
+  zh: 探测第三方聚合网关的 L1–L4 能力，运行时无感降级 400/422 报错，并提供本地兼容适配代理。
+tarball: https://github.com/alkalik/dsh-model-adapter/releases/download/v0.1.0/dsh-model-adapter-0.1.0.tgz
