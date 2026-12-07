@@ -2,5 +2,5 @@ url: https://github.com/sssdex/dsh-zcode-memory
 name: sssdex/dsh-zcode-memory
 category: memory
 description:
-  en: Reads and writes ZCode/WorkBuddy file-based long-term memory from DSH — injects the MEMORY.md index, opens notes by name, recalls by keyword, and saves, updates or archives facts while keeping the index in sync. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在 DSH 里读写 ZCode/WorkBuddy 的文件式长期记忆：注入 MEMORY.md 索引、按名打开正文、关键词召回，并能保存/更新/归档记忆且同步索引。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Local Markdown long-term memory for any AI harness — one directory of plain .md files and a MEMORY.md index, shared by a DSH plugin and an MCP stdio server so both read and write the same store. Index injection with per-session freezing, name-based reads, keyword recall with IDF ranking, background fact extraction, auto-recall, archive-instead-of-delete writes and reindex self-heal. Zero runtime dependencies, no build step, ZCode not required.
+  zh: 给任意 AI harness 用的本机 Markdown 长期记忆：一个目录、一条记忆一个 .md、MEMORY.md 作索引，DSH 插件与 MCP 服务器共用同一份存储。索引注入按会话冻结、按名打开、IDF 关键词召回、后台事实抽取、自动召回、删除只归档、索引自愈。零依赖、无构建，不需要装 ZCode。
