@@ -3,5 +3,5 @@ name: FreemanHsu/dsh-nook
 category: ui
 icon: https://raw.githubusercontent.com/FreemanHsu/dsh-nook/main/assets/icon-180.png
 description:
-  en: Keeps a quiet kawaii 3D diorama in the conversation's bottom-right corner; click it to fill the panel, and focusing the composer lets it settle back. 32 scenes, randomly picked or chosen by hand. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在对话右下角安放一处安静的 3D 微缩风景，点一下铺满对话区，聚焦输入框就自动缩回；32 个场景，可随机也可指定。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Keeps a quiet kawaii 3D diorama in the conversation's bottom-right corner; click it to fill the panel, and focusing the composer lets it settle back. 32 scenes, randomly picked or chosen by hand.
+  zh: 在对话右下角安放一处安静的 3D 微缩风景，点一下铺满对话区，聚焦输入框就自动缩回；32 个场景，可随机也可指定。
