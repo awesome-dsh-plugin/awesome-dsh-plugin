@@ -2,7 +2,7 @@ url: https://github.com/bxwyku/dsh-plugin-douyin
 name: bxwyku/dsh-plugin-douyin
 category: tools
 icon: https://raw.githubusercontent.com/bxwyku/dsh-plugin-douyin/main/assets/icon-180.png
-tarball: https://github.com/bxwyku/dsh-plugin-douyin/releases/download/v1.0.0/dsh-plugin-douyin-1.0.0.tgz
+tarball: https://github.com/bxwyku/dsh-plugin-douyin/releases/download/v1.0.1/dsh-plugin-douyin-1.0.1.tgz
 description:
   en: 'Let AI do the scrolling for you: the official Douyin CLI wrapped as tools your AI can call. Reads your own favorites, watch history, keyword search results, official video transcripts and comments. Log in once by scanning a QR code; it reads only the account you authorize. Ten tools.'
   zh: '让 AI 帮你刷抖音：把官方 CLI 包成 AI 能直接调用的工具。能读你自己的收藏、观看历史、关键词搜索结果、视频官方字幕和评论。扫一次码登录，只读你本人授权的账号。一共十个工具。'
