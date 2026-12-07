@@ -1,0 +1,7 @@
+url: https://github.com/Junan-X/dsh-kunkun
+name: Junan-X/dsh-kunkun
+category: theme
+description:
+  en: Kunkun mascot skin for DeepSeek Harness, with a slider beside the model picker that sets reasoning effort and the animation's playback speed at once.
+  zh: 坤坤立绘皮肤，模型选择器旁的滑块可同时调整推理等级与动图播放速度。
+icon: https://raw.githubusercontent.com/Junan-X/dsh-kunkun/main/assets/icon-180.png
