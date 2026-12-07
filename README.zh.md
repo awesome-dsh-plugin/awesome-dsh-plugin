@@ -4543,6 +4543,7 @@ dsh plugin --profile web add dshmarket
 - [AshenSeeker/dsh-subagent-switch](https://github.com/AshenSeeker/dsh-subagent-switch) — 未由调用方指定模型时，按任务类型从本机模型目录为每个子代理挑一个模型。免费与额度档合并后按逐模型能力标签排序；只有当便宜档里没有任何模型声明擅长这类工作时，才升到更贵的档。只有余额可读或账号接入的 provider 进候选池，其余仍列出但不参与路由。面板提供盖过自动顺序的逐模型手动优先级，以及放行/收回开关。
 - [Atlantis-LA/dsh-laci-engine](https://github.com/Atlantis-LA/dsh-laci-engine) — 面向 DSH 的本地模型调度插件（仅 Windows 10/11，需 DSH Desktop 0.2.x），内置控制台，支持引擎/模型导入、显存预估、加载关闭和 OpenAI 兼容网关。
 - [atlasmarkz/dsh-effort-pilot](https://github.com/atlasmarkz/dsh-effort-pilot) — 为 DeepSeek Harness 提供逐步思考强度驾驶：简单工具轮保持低档、失败与重活自动升一档，Agent 还能通过 set_effort 工具在不切换模型的情况下调整自身思考深度。
+- [atorber/dsh-china-model-providers](https://github.com/atorber/dsh-china-model-providers) — 在设置页提供 15 家中国大模型服务商（阿里云百炼、火山方舟、百度千帆、腾讯云 TokenHub、智谱、Kimi、DeepSeek、MiniMax、阶跃星辰、硅基流动、共绩算力、七牛云、天翼云、移动云、词元所）及自定义 OpenAI 兼容入口的接入目录，直接写入标准 llm-pi-ai 提供商配置与派生密钥。支持同厂商多账号、套餐与协议预设、在线拉取模型、模型参数编辑及保留配置与密钥引用的停用/启用切换；需要 DSH ^0.2.3-alpha.3。
 - [atorber/dsh-connect-godagent](https://github.com/atorber/dsh-connect-godagent) — 把 God Agent（gptgod）接入 DSH：复用桌面端登录态（macOS Keychain 里的 refresh token，安全轮换不影响 App 登录），按费率分组自动创建 API Key，把各分组的全部聊天模型以 OpenAI 兼容接口接入，模型选择器名称里直接显示折算后的真实费率（官方美元价或积分价 × 分组倍率，便宜分组排前面）。自带设置页（分组开关、模型白名单、API Key），目录定时与配置变更时自动重建，支持推理档位流式输出。
 - [atorber/dsh-ctxirang-token-hub](https://github.com/atorber/dsh-ctxirang-token-hub) — 将天翼云星辰 Token Plan 个人版与企业版经 OpenAI 兼容网关接入 DSH，在 ctxirang-personal 与 ctxirang-enterprise 路由下提供 9 个模型。自带独立设置页，支持只写不回显的 APP Key 配置、无需重启即可即时上下线模型的套餐开关与内置连通性测试。
 - [atorber/dsh-model-smart-switch](https://github.com/atorber/dsh-model-smart-switch) — 当前模型重试后仍失败时，按有序备选列表自动切换到下一个模型并继续生成；支持逐备选配置推理强度、按错误码触发或忽略、备选成功后切回原模型、子代理切换，以及对话页模型菜单内的按对话开关。自带侧栏管理面板，可实时增删排序并查看各模型近 60 秒 TPM 与最近一次生成速度；需要 DSH ^0.2.3-alpha.3。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -9186,7 +9187,7 @@ dsh plugin --profile web add dshmarket
 - [YangYhx/yanghx-dsh-quick-notes](https://github.com/YangYhx/yanghx-dsh-quick-notes) — 随手记：⌘⇧N 速记浮层、按天时间线的本地 Markdown 日记，支持多笔记本。
 - [yangyunsong023/dsh-sxs-news-collector](https://github.com/yangyunsong023/dsh-sxs-news-collector) — 时事热点采集：一次调用聚合百度热搜 / 头条热榜 / 抖音热点 / 微博热搜（微博可选 cookie），返回标题+热度值，供内容创作借势——工具：`sxs_news_hot`。
 - [yanJ26/dsh-disk-browser](https://github.com/yanJ26/dsh-disk-browser) — DeepSeek Harness 侧边栏磁盘文件浏览插件：浏览服务器任意目录（含隐藏文件夹），支持文本预览、流式下载与上传（多选/拖拽、同名确认覆盖），桌面与移动端响应式适配。
-- [yanxijian/dsh-ai-subtitle](https://github.com/yanxijian/dsh-ai-subtitle) — 日语视频转中日双语字幕：自带 ffmpeg、Python、Whisper 运行时，调用已配置的模型翻译（带术语表与背景标签），并导出与视频同名的 SRT。
+- [yanxijian/dsh-ai-subtitle](https://github.com/yanxijian/dsh-ai-subtitle) — 日语视频转中日双语字幕：自带 ffmpeg、Python、Whisper 运行时，按套管理的术语库与识别纠错、质量报告、智能拆分，并支持导出到视频同目录的 SRT。
 - [YanYunCY/dsh-exit-code-lens](https://github.com/YanYunCY/dsh-exit-code-lens) — 为 exit code 1 表示结果而非错误的 bash 输出（grep 无匹配、diff 有差异、test 为假）补充说明，避免 agent 反复排查。
 - [YaphetHayate/codeRDD#dsh-rdd-explore](https://github.com/YaphetHayate/codeRDD/tree/master/dsh/dsh-rdd-explore) — 缓存优先的代码探索：rdd_explore 工具查询项目 .rdd/exploration 索引，未命中时派遣只读 worker 子代理探索并注册产物；rdd_models 提供实时模型目录，用于派遣时选模型。
 - [yasaxiwind/dsh-branch-studio](https://github.com/yasaxiwind/dsh-branch-studio) — 并行分支工作室：从当前会话分出多条独立工作区（git worktree 或目录副本），各自用不同模型与提示运行，对比回答、文件改动、验证结果和 token，把胜出分支提升回工作区并在复验失败时自动回滚；支持单分支取消、运行中工具活动和设置面板。
