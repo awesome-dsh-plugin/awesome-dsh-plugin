@@ -1,0 +1,6 @@
+url: https://github.com/wth373737/dsh-engineering-team
+name: wth373737/dsh-engineering-team
+category: workflow
+description:
+  en: 'Organizes several harness sessions into an organization rather than a pile of ad-hoc child chats: a position outlives its session, keeps a manual and an append-only log, and talks to other positions through one-way hash-chained relation documents. Adding or removing a department needs the user, adding or removing an executor needs the leader, and an approved position stays silent until it is given work. Tasks carry dependencies and artefacts; version work opens a branch and worktree and merges only after a recorded test verdict and the user approval; rotation requires archiving first.'
+  zh: '把多个 DSH 会话组织成有编制、有手册、有审批的组织，而不是一堆随意派生的子对话：职位独立于会话存在，带工作手册与只追加的运行日志，跨职位沟通走单向、带哈希链的关系文档。部门增撤由用户批准、执行者增撤由 leader 批准；批准后职位保持静默，派活才唤醒。任务带依赖与产物引用；版本协作给任务开分支与 worktree，合并要在记录测试结论并经用户批准后由插件执行；轮换前必须先归档。'
