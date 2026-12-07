@@ -1,0 +1,6 @@
+url: https://github.com/xwzx2026/progress-eta
+name: xwzx2026/progress-eta
+category: tools
+description:
+  en: 'Per-task time estimates for DSH. The agent names an expected duration with eta_plan before starting, a live countdown overlay shows how much is left, and when the estimate lapses eta_progress records what is done plus a new ETA instead of overrunning silently. Also supports a fixed reporting interval, pausing the clock at the end of a turn, and a draggable overlay with adjustable opacity and scale.'
+  zh: '给 DSH 的每一步加时间承诺：开工前用 eta_plan 报出预计耗时，浮层实时倒计时；超过预计时间就先汇报已完成的部分并给出新的预计时间，不再闷头超时。支持固定汇报间隔、回合结束时暂停计时，浮层可拖动并调节透明度与缩放。'
