@@ -1,0 +1,7 @@
+
+url: https://github.com/Jon-Gaara/dsh-agent-orchestrator
+name: Jon-Gaara/dsh-agent-orchestrator
+category: workflow
+description:
+  en: Router/Worker super-agent orchestration: a routing session evaluates each request and dispatches it to a dynamically created, isolated worker session that reports back through structured reports. The split is structural - the Router preset ships no file-write tools, and workers are masked off the router tools - so it holds even when the model drifts. Follow-ups go straight to the worker that owns the thread; everything else is routed. Ships a Super Agent panel (follow-up target, open the worker session, view the original request or latest report, stop, remove) and a per-session task badge for work that needs a human. A worker blocked on a tool approval is approved or rejected from the panel, because the shipped approval UI lives in the conversation an idle worker never reaches. Tasks survive restarts, a Watchdog cancels silent workers, and failed report delivery is retried.
+  zh: DSH 的 Router/Worker 超级代理编排：主会话只做评估与路由，把请求派给动态创建、彼此隔离的 Worker 会话执行，Worker 用结构化报告回传。分工是结构性的——Router 预设没有写文件工具，Worker 也被屏蔽路由工具。追问直达负责该任务的 Worker，其余走 Router 判断。内置 Super Agent 面板（设为追问目标、打开 Worker 会话、查看原始请求或最新报告、停止、移除）与会话行任务徽章；Worker 卡在工具审批时可在面板直接批准或拒绝——原生审批界面在对话里，空闲 Worker 到不了。任务重启后仍在，看门狗取消静默 Worker，报告投递失败会重试。
