@@ -4,5 +4,5 @@ icon: https://raw.githubusercontent.com/ZjzMisaka/dsh-meeting/main/assets/icon-1
 tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/download/v0.1.4/dsh-meeting-0.1.4.tgz
 category: tools
 description:
-  en: Records in-person meetings from the microphone, shows live captions and multi-language translations in a floating window, labels speakers after the meeting, and writes minutes linked to the transcript timestamps. Windows only; speech models run locally and only text reaches the configured model.
-  zh: 用麦克风录制线下会议，在浮窗中显示实时字幕与多语言翻译，会后区分发言人并生成可跳回原文的纪要。仅支持 Windows；语音模型在本机运行，只有文本会发给你配置的模型。
+  en: 'In-person meeting plugin: real-time transcription and multilingual captions in a floating overlay, voiceprint-based speaker separation with labels, and minutes whose time anchors jump back to the original transcript. Windows only; speech models run locally.'
+  zh: 线下会议插件：屏幕浮窗实时转写与多语字幕、声纹区分并标注说话人、生成带时间锚点可点回原文的会议纪要。仅支持 Windows；语音模型在本机运行。
