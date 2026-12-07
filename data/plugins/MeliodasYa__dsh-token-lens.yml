@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-token-lens
+name: MeliodasYa/dsh-token-lens
+category: usage
+description:
+  en: 'Live Token microscope and Prefix Cache dashboard: tracks cache hit rate, context window fill, tool-call bloat attribution, and local cost estimates.'
+  zh: 实时 Token 与 Prefix Cache 显微镜仪表盘：追踪缓存命中率、上下文水位、工具膨胀归因及本地费用估算。
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-token-lens/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-token-lens/releases/latest/download/dsh-token-lens-0.1.0.tgz
