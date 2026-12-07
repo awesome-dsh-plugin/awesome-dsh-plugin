@@ -5112,7 +5112,7 @@ dsh plugin --profile web add dshmarket
 - [uio-o/dsh-model-control](https://github.com/uio-o/dsh-model-control) — 接管输入框的模型座位并新增模型管理页：增改删 llm-pi-ai 渠道、挑选端点里的哪些模型进入本软件、按模型声明思考档位与能力。
 - [Unended-night/dsh-model-controls#dsh-model-controls](https://github.com/Unended-night/dsh-model-controls/tree/main/plugins/dsh-model-controls) — 按渠道自定义 User-Agent 请求头与流空闲超时，自由设置重试次数和间隔、查看重试进度，并可在重试耗尽后自动发送有次数上限的继续消息。
 - [upJiang/dsh-ccswitch](https://github.com/upJiang/dsh-ccswitch) — 将 CC Switch 中的 provider 和模型接入 DeepSeek Harness，并支持 provider 筛选和模型名称搜索。
-- [useragent-1/dsh-cnb](https://github.com/useragent-1/dsh-cnb) — CNB（cnb.cool）集成：微信扫码登录、仓库与云原生开发环境管理、组织用量统计，以及 CNB AI 网关接入。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [useragent-1/dsh-cnb](https://github.com/useragent-1/dsh-cnb) — 在 DSH 里管理 CNB（cnb.cool），共八个页签：微信扫码登录与多账户凭证库、仓库与云原生开发环境管理、1600+ 模板市场（一键部署会自动配好数据库、端口与登录凭据）、组织用量统计、NPC 任务派发、CNB AI 网关接入，以及针对平台存活上限的保活规划。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [V1ki/dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions) — 把 ChatGPT（Codex）、Claude、Grok 订阅当作 DeepSeek Harness 的 LLM 提供方：设置页登录、模型目录、用量展示，以及 image_generate、video_generate 与 x_search 工具。
 - [vamyane/dsh-provider-pool](https://github.com/vamyane/dsh-provider-pool) — 模型 Provider 池：在本地跑一个 OpenAI 兼容代理，按优先级依次尝试配置好的模型服务，遇到鉴权、额度、限流或服务端错误时自动切换，并记录各 provider 的调用统计。
 - [vaspike/dsh-antigravity-native](https://github.com/vaspike/dsh-antigravity-native) — 复用已登录的 Antigravity CLI，在 DSH 原生界面中提供模型选择、持久化 ACP 会话和流式对话。
@@ -10137,6 +10137,7 @@ dsh plugin --profile web add dshmarket
 - [haoku123/dsh-voice](https://github.com/haoku123/dsh-voice) — Web UI 全双工语音对话：点按切换或按住说话（发送键或 `Ctrl`）并显示实时字幕，宿主端 SenseVoice（sherpa-onnx）转写，回复按句流式朗读，开口说话即打断播放与正在运行的回合（真 barge-in），无需 API key。
 - [hexiao160705-dev/dsh-read-aloud-edge](https://github.com/hexiao160705-dev/dsh-read-aloud-edge) — 在每条助手回复上加一个喇叭按钮：用本机安装的 edge-tts 合成语音，并在小播放器里以 1 倍到 4 倍速播放；音频按内容哈希缓存在本地，回复正文不经过付费接口。
 - [honwee/dsh-plugin-mynah](https://github.com/honwee/dsh-plugin-mynah) — 给 Agent 一张会说话的脸：七个工具驱动自托管的 Mynah 实时数字人——开口说话（排队或打断）、播放动作片段、打断、查看在线会话与频道、健康检查、往知识库加文本。
+- [hopetonp/voicemesh-dsh-voice](https://github.com/hopetonp/voicemesh-dsh-voice) — Adds two-way voice conversations to DeepSeek Harness on Web and Desktop through realtime speech providers or a configurable speech pipeline.
 - [howie79794-sys/dsh-voice-polish](https://github.com/howie79794-sys/dsh-voice-polish) — 输入框麦克风按钮：本地 SenseVoice 转写，再用已配置的 DeepSeek 把口语整理成通顺文字，插入草稿前可对照原文。
 - [HudsonHuang/dsh-moss-live](https://github.com/HudsonHuang/dsh-moss-live) — 给 DeepSeek Harness 接上 MOSS-Live 全双工语音：点输入框旁的电话按钮打开通话面板，听、说与打断由 MOSS-Live 负责，需求交给当前会话的 agent（必要时再分给子代理），结果用语音说回来；每通电话都会留下可回看的文字记录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [huguangyu666/dsh-plugin-notify](https://github.com/huguangyu666/dsh-plugin-notify) — 通知出口：agent 主动通过桌面通知 / 中文语音 / 音效（炸裂、胜利、警报）联系你，60 秒确认窗口后语音呼叫，音量增强，设置面板。
@@ -12533,7 +12534,7 @@ dsh plugin --profile web add dshmarket
 - [lanbaolu/dsh-wechat-bridge](https://github.com/lanbaolu/dsh-wechat-bridge) — 基于 iLink 协议的 DSH 微信双向桥：扫码绑定个人微信后在聊天框直接与本机 DSH Agent 对话（文字/图片/语音转文字/文件），Web 设置面板管理扫码绑定/启停/状态，支持绑定项目会话跨端续聊，agent 可主动 wechat_notify 推送（内置节流），纯 Node 守护进程，Windows/macOS/Linux 三端通用。
 - [Laplace-bit/dsh-bell-notify](https://github.com/Laplace-bit/dsh-bell-notify) — DeepSeek Harness 生命周期提示音：10 个可配置事件，默认只开启三项低打扰提示，可为每个事件更换自定义声音，内置音效不带音频资源。
 - [LapStdy/dsh-dingtalk-notify](https://github.com/LapStdy/dsh-dingtalk-notify) — 钉钉提醒：AI 需要你选择、审批或干完活时推送到钉钉群；有人正看着 DSH 页面就不发，没人看才提醒。
-- [laraveladmin-cn/dsh-stay-awake](https://github.com/laraveladmin-cn/dsh-stay-awake) — 只在 DeepSeek Harness 有无人值守的工作在跑时保持机器不休眠，空闲后自动释放，任务结束时播放提示音。
+- [laraveladmin-cn/dsh-stay-awake](https://github.com/laraveladmin-cn/dsh-stay-awake) — 只在 DeepSeek Harness 有无人值守的工作在跑时保持机器不休眠；断网恢复后自动重试失败的那一轮；完成、失败、需要你回答时各响不同提示音。
 - [LaynePeng/dsh-email](https://github.com/LaynePeng/dsh-email) — 邮件三件套：SMTP（465/587）或 Microsoft Graph 发信、只读收信（列表、带时间范围的关键词搜索、文件夹、读单封）、账号状态与 Hotmail/Outlook 设备码 OAuth2。Graph 失败自动回落 SMTP，SMTP 入口不可用自动换备用主机，发送前可在对话里预览草稿。零运行时依赖；附件只允许工作区文件。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [lecheng2018/dsh-qq-hub](https://github.com/lecheng2018/dsh-qq-hub) — 把 QQ 接入 DeepSeek Harness：经 OneBot v11（SnowLuma / NapCat）接私聊与群聊，按会话隔离记忆、按会话分流人格，文本模型收图时由辅助模型转述，多平台链接解析（大视频转群文件，图集以图片或合并转发发出），并提供网页管理面板。改自 aureth-labs/dsh-aurabot-qq，不能与上游同装。
 - [lediemquynh/dsh-ai-question-chime](https://github.com/lediemquynh/dsh-ai-question-chime) — 当 AI 询问澄清性问题时（带问号或调用 ask_user_question）播放提示音。Web Audio API 合成，零音频文件，跨 Windows/macOS/Linux。
