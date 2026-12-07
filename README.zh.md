@@ -13427,7 +13427,7 @@ dsh plugin --profile web add dshmarket
 - [zqh260619/dsh-dupguard](https://github.com/zqh260619/dsh-dupguard) — 同一字符串连续重复达到阈值（默认 10 次）时截停本次生成，已生成内容照常提交；截停后弹出通知，显示所属工作区、会话名称与重复的字符串。重复次数可按单元长度用分段表或 JS 模块决定，代码区域（围栏 / 行内 / 缩进）使用放宽的阈值。
 - [zudazhuang/dsh-update-safe](https://github.com/zudazhuang/dsh-update-safe) — DeepSeek Harness 源码安装的更新插件：核对官方 GitHub 发布与 npm 记录，在独立目录构建目标版本并试启动，再由监督进程切换、失败回滚，支持定时检查与每日空闲安装时段。仅支持源码安装（macOS/Linux）；需 Node.js 22.19+、pnpm 与 Git。
 - [zuoyunlai/dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) — DeepSeek Harness 只读体检：按七个加权维度给 0–10 分、列出问题与修法，并核对上次报的问题到底修了没；共 16 个工具 + 原生侧栏面板。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
-- [zws20070309/dsh-overclock-mode](https://github.com/zws20070309/dsh-overclock-mode) — 按会话的系统提示词注入开关：开哪个会话就只给哪个会话追加一段指令，关掉整段消失，不影响其他会话，无构建步骤。
+- [zws20070309/dsh-overclock-mode](https://github.com/zws20070309/dsh-overclock-mode) — 按会话的系统提示词开关：开哪个会话就只给哪个会话追加预算指令，也可以换成你自己写的文本，并预览任意 Agent 预设实际注入的系统提示词。
 - [zxj0306/DSH-javadev-enhance](https://github.com/zxj0306/DSH-javadev-enhance) — DeepSeek Harness 的 Java 高效开发插件，提供 .java 文件的决定性自动修复、节省 token 的模板意图、以及跨平台的 JDK/Gradle/Android SDK/FFmpeg/LWJGL/IDEA 自动发现与持久化缓存。
 - [zxzc114514/dsh-crash-guard](https://github.com/zxzc114514/dsh-crash-guard) — 拦截插件启动崩溃与前端白屏，按指纹静默隔离故障版本并在修复后自动恢复。
 - [ZY-WANG-0304/dsh-bundle-presets](https://github.com/ZY-WANG-0304/dsh-bundle-presets) — 在插件页给 bundle 组合起名：保存当前组合、用开关编辑预设、套用前先看差异，切换由插件管理器执行，并可撤销上一次切换。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
