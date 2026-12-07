@@ -1,0 +1,7 @@
+url: https://github.com/a88le/dsh-keepawake
+name: a88le/dsh-keepawake
+category: usage
+description:
+  en: 'Picks whether Windows may sleep after the lock screen, holds a real OS power request through a resident helper, and reports in the panel whether that request actually took effect.'
+  zh: '选择锁屏后 Windows 是否允许睡眠，由常驻助手真实持有系统电源请求，并在面板上显示该请求是否真的生效。'
+icon: https://raw.githubusercontent.com/a88le/dsh-keepawake/main/icon-180.png
