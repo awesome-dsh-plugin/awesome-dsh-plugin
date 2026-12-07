@@ -2,6 +2,6 @@ url: https://github.com/slyr-eng/dsh-grill-me
 name: slyr-eng/dsh-grill-me
 category: skill
 description:
-  en: Adds a DSH skill that interviews you about a plan or design in batches of 3-6 questions until every branch of the decision tree is settled, then summarizes the decisions. Ships no code and no dependencies - one patch row points the shipped skill-filesystem provider at its SKILL.md, and the bundle declares the DSH versions it supports.
-  zh: 把 grill-me 追问技能打包成 DSH bundle：一次问 3–6 个问题，逐分支问清后输出决策摘要。纯 bundle 不含代码与依赖，只插一行技能 provider，并声明支持的 DSH 版本。
+  en: Adds a DSH skill that interviews you about a plan or design. It shows the decision tree, asks the next 3-4 independent decisions as one batch of multiple-choice questions, looks up what the codebase can answer instead of asking, stops on an explicit condition, and hands back a decision record you can save to a file. It ships no runtime plugin code and no dependencies - one patch row points the shipped skill-filesystem provider at its SKILL.md, and the bundle declares the DSH versions it supports. Trigger it with "grill me" or /grill-me.
+  zh: 把 grill-me 追问技能打包成 DSH bundle。它先亮出决策树，一次问 3–4 个彼此独立的待定事项，能自己查的不问，满足明确的停止条件就收尾，并输出一份可落盘的决策记录。纯 bundle，不含运行时插件代码与依赖，只插一行技能 provider，并声明支持的 DSH 版本。说“grill me”或输入 /grill-me 即可触发。
 icon: https://raw.githubusercontent.com/slyr-eng/dsh-grill-me/main/assets/icon-180.png
