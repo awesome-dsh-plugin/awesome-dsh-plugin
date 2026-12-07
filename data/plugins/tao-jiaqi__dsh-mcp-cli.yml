@@ -1,0 +1,6 @@
+﻿url: https://github.com/tao-jiaqi/dsh-mcp-cli
+name: tao-jiaqi/dsh-mcp-cli
+category: tools
+description:
+  en: 'Runs DSH-configured MCP servers and local plugin tools through one stable mcp_cli tool, keeping the prompt prefix stable for local inference servers.'
+  zh: '把 DSH 配置的 MCP 服务器与本地插件工具收敛为单个稳定的 mcp_cli 工具，保持提示词前缀稳定，利于本地推理 KV cache。'
