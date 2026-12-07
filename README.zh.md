@@ -1267,6 +1267,7 @@ dsh plugin --profile web add dshmarket
 - [iimaguest/dsh-blender-annotate](https://github.com/iimaguest/dsh-blender-annotate) — 用本机无头 Blender 预览 .blend，并把表面标注连同对象、面、边、顶点、UV 以及绑定导出版本的点引用加入对话输入框。
 - [iimaguest/dsh-contradictions-indicator](https://github.com/iimaguest/dsh-contradictions-indicator) — 对当前 DSH 会话做并行矛盾分析，在会话标题栏显示 0–100 连贯性徽章与评注，支持手动触发和按轮数的自动分析（默认开启，可按会话或全局调整）。
 - [ikun1031/dsh-effort-dial-plus](https://github.com/ikun1031/dsh-effort-dial-plus) — 合并 dsh-effort-dial 的卡片结构与 reasoning-slider 的渐变/粒子效果：输入框里的 Codex 风格推理强度卡片，一个控件同时管理模型与档位，档位逐级变色，最高档显示额度提示并切换为蓝紫渐变与流动粒子。它接管输入框模型槽位，不能与 dsh-effort-dial、reasoning-slider 同时启用。
+- [ILIKESEEMOON/dsh-provider-toggle](https://github.com/ILIKESEEMOON/dsh-provider-toggle) — 在「设置 → 模型」的每个供应商行上加一个内联开关，被隐藏的供应商从模型选择器里消失，列表保持精简。
 - [imcaibaicai/dsh-chat-spacing](https://github.com/imcaibaicai/dsh-chat-spacing) — 把对话正文、思考行与工具行的垂直间距，以及展开后正文的缩进、边距、卡片边框与圆角统一到一组 CSS 变量，设置 → 通用 里每个参数都有实时步进器。
 - [imcaibaicai/dsh-history-autoload](https://github.com/imcaibaicai/dsh-history-autoload) — 打开会话时自动把更早的历史全部加载完，而不是只加载最后一页；长会话的回合过程折叠也会随之恢复。设置 → 通用 可关闭。
 - [imcaibaicai/dsh-search-locate](https://github.com/imcaibaicai/dsh-search-locate) — 点击侧栏搜索结果后打开会话、滚动到与搜索片段对应的那一行，并短暂高亮。
@@ -2600,6 +2601,7 @@ dsh plugin --profile web add dshmarket
 - [wanruxi/dsh-selection-followup](https://github.com/wanruxi/dsh-selection-followup) — 在对话里选中文字，选区变成输入框上方的一张引用卡片，输入框里只写问题；发送时引用原文自动跟在消息后面，模型能读到完整内容。包名 dsh-quote-tray。
 - [wanted09527/dsh-progress-caption](https://github.com/wanted09527/dsh-progress-caption) — 在输入框上方加一行小字，告诉你 AI 现在第几步、在做什么、成没成，比如「第 3 步 · 正在执行命令 npm test · 琢磨中」。全部靠本机规则推断，不调模型、不联网、不改 DSH 的任何数据。
 - [WanX609/dsh-codex-model-effort-selector](https://github.com/WanX609/dsh-codex-model-effort-selector) — Codex 桌面端风格的「模型 + 推理强度」选择器：单入口双面板，模型列表与像素级复刻的推理强度滑杆；各 provider 的档位统一投影到官方 Off/Low/High/Max 四档。
+- [waowoo/dsh-edu-workbench](https://github.com/waowoo/dsh-edu-workbench) — 为 DeepSeek Harness 增加教学工作台面板，提供班级库、按班级筛选的今日看板、课堂记录与备课技能。
 - [warmwine/dsh-ui-font](https://github.com/warmwine/dsh-ui-font) — 网页界面字体引擎：系统字体枚举、准星点选的全局与逐组件字号微调、设置页。老花眼友好，自定义字体和页面部件字体和字体大小，支持SPY模式扫UI和其他插件。
 - [waterha/dsh-pintop](https://github.com/waterha/dsh-pintop) — 提供 DSH 软件窗口置顶功能，让其不会乱隐藏，仅 Windows；需 PATH 上有 PowerShell 7（pwsh.exe）。
 - [watershow666/dsh-sidebar-icon-row](https://github.com/watershow666/dsh-sidebar-icon-row) — 把 DSH 侧栏的面板入口与底部入口改成只显示图标的并排方块，悬停显示名称；提供四档图标大小、逐项显隐开关与上下排序，并在底部加一个设置入口。
@@ -3588,6 +3590,7 @@ dsh plugin --profile web add dshmarket
 - [maqimakabaka/dsh-liangwengu](https://github.com/maqimakabaka/dsh-liangwengu) — DSH 谷价调度器：把写好的指令排在 DeepSeek Harness谷价时段自动发送，附带峰谷价格与时段抓取、余额提醒与本机用量记账。
 - [MaudieHakimi/dsh-entry-shaper](https://github.com/MaudieHakimi/dsh-entry-shaper) — 代理 provider：每次出网前按类别跑 op 链重塑 payload 再转交上游，使 prompt 前缀在回合之间保持单调、未变的历史不必按全价重付；op 名只表示传输方式（exec / http / inline），可接入用户自定义算法。
 - [Max-Samson/dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) — 输入框下方的用量/成本/余额仪表盘：实时指标指示器 + 零依赖 SVG 用量图表，按轮次统计用量、估算成本并实时查询 DeepSeek 账户余额。
+- [MaxFantastic/dsh-plugins#dsh-codex-balance-ring](https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-codex-balance-ring) — 极简侧边栏余额进度环，内置北京时间峰谷状态 DeepSeek 鲸鱼指示与原生余额浮层。
 - [maxlee/dsh-token-receipt](https://github.com/maxlee/dsh-token-receipt) — Token 账单：把日、周、月、近 30 天、近 90 天与全部周期的 Token 用量及预估模型费用打印成小票，支持复制图片与保存 PNG。
 - [Maybe-Zero-not-one/dsh-ai-credits](https://github.com/Maybe-Zero-not-one/dsh-ai-credits) — 把能领 AI 免费额度与积分的地方、各家 API 标价、订阅档位、当前接入的模型线路，以及这些线路花了多少钱放在一页：官方价实时核对，金额按峰谷分时价与缓存命中分别计价，fork 会话自动去重，可一键导入官方用量 CSV 对账，点开任一渠道能看按会话分段的 token 时间轴，并统计云端出图/生视频的按张、按 token 花费。数据只存在本地，不上传。
 - [Melatonin-CZ/dsh-balance-strip](https://github.com/Melatonin-CZ/dsh-balance-strip) — 输入框下方状态行里的余额状态条：色带随余额在绿与红之间变化，可关动态、换纹理，并带图形化设置面板。
@@ -4897,6 +4900,7 @@ dsh plugin --profile web add dshmarket
 - [Mars-Sea/dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) — 非官方 Command Code 模型接入插件：注册 `commandcode` 路由，带实时模型目录与推理强度支持。
 - [maryhodges5070-art/dsh-llm-vertex](https://github.com/maryhodges5070-art/dsh-llm-vertex) — 在 DeepSeek Harness 中接入 Google Cloud Vertex AI（Gemini）：支持 ADC 或服务账号凭证、项目与区域配置、工具调用的签名回传、限流，以及带连通性测试的设置页。
 - [masknull/dsh-qoder-connect](https://github.com/masknull/dsh-qoder-connect) — 通过个人访问令牌将 Qoder（国内版与国际版）接入 DSH，两版各自独立的凭证与模型目录，支持多令牌切换、侧栏额度卡、按模型开关、上下文窗口偏好与每日自动签到。
+- [MaxFantastic/dsh-plugins#dsh-dual-mode](https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-dual-mode) — 虚拟 Dual-Mode 模型，支持在设置页分配思考与工人模型，并按 Plan Mode 或自动交接工具分阶段路由。
 - [maxisoft-git/dsh-opencode-ai](https://github.com/maxisoft-git/dsh-opencode-ai) — OpenCode 模型提供商，自带提供商路由、服务与右侧边栏面板，不依赖 dsh-opencode-go。
 - [meltartica/dsh-mistral-vibe](https://github.com/meltartica/dsh-mistral-vibe) — 在 DeepSeek Harness 里接入 Mistral Vibe：实时模型目录、按模型映射到 reasoning_effort 的思考档位，以及显示账户月度额度余量的 composer 胶囊。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [mengge237/dsh-model-priority](https://github.com/mengge237/dsh-model-priority) — 模型顺序：在「设置 → 模型」的提供方卡片里拖动调整；卡片格被别的插件占用时，入口在设置左导航的「模型顺序」分区。顺序通过宿主 settings 服务带版本校验写回，设置页与模型选择器保持同步；设置左导航本身也可拖拽排序。
