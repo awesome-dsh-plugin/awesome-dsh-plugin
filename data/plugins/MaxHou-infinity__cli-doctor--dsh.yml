@@ -1,0 +1,23 @@
+url: https://github.com/MaxHou-infinity/cli-doctor/tree/main/dsh
+name: MaxHou-infinity/cli-doctor#dsh
+category: tools
+description:
+  en: >-
+    Read-only CLI Doctor sidebar panel for DeepSeek Harness: audits the local
+    CLI toolchain (Homebrew, npm global, pip, Rust/Bun/uv and self-updating
+    tools), flags available updates and dependency impact, caches the result and
+    re-checks it when stale (cancellable), and marks ecosystems it could not
+    verify online. It adds a sidebar badge, a completion notice, a searchable
+    toolbar with compact rows, per-command and recommended-only batch copy, a
+    history diff and a non-networking fast check, ships zh/en UI copy and a
+    Plugins-page configuration form, and lets an agent read the same summary
+    through a strictly read-only `cli_doctor_report` tool. It reports only and
+    never runs an upgrade. The plugin is published on npm as `dsh-cli-doctor`.
+  zh: >-
+    DSH 侧栏的只读 CLI 工具链体检面板：按生态列出 Homebrew、npm 全局、pip、
+    Rust/Bun/uv 与自更新类 CLI 的本机版本，标出可用更新与依赖影响；结果缓存在
+    本机、过期时自动复查且可取消，未能联网核对的生态会明确标注。提供侧栏徽标
+    与完成通知、可搜索工具栏与紧凑行、单条与仅建议项的批量命令复制、历史对比
+    与不联网的快速检查，自带中英文界面与 Plugins 页配置表单，并允许 Agent 通过
+    严格只读的 `cli_doctor_report` 工具读取同一份摘要。只报不升，不会改动本机
+    任何工具。插件在 npm 上以 `dsh-cli-doctor` 发布。
