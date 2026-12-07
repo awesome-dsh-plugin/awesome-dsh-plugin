@@ -1,0 +1,8 @@
+url: https://github.com/hell13627/dsh-composer-snow
+name: hell13627/dsh-composer-snow
+category: ui
+description:
+  en: 'Adds Antigravity-inspired seasonal snowdrift, typing snow puffs, and frost to the DSH composer.'
+  zh: '为 DSH 输入框添加受反重力启发的季节雪堤、打字雪雾与结霜特效。'
+icon: https://raw.githubusercontent.com/hell13627/dsh-composer-snow/main/assets/icon-180.png
+tarball: https://github.com/hell13627/dsh-composer-snow/releases/download/v1.0.0/dsh-composer-snow-1.0.0.tgz
