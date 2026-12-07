@@ -3,5 +3,5 @@ name: Liupengfei18/dsh-git-explore
 category: git
 description:
   en: Lightweight right-sidebar Explorer and Git Source Control plugin with live Git status, commit graph, and built-in diff viewer.
-  zh: 杞婚噺绾у彸渚ц竟鏍忚祫婧愮鐞嗗櫒涓?Git 绠＄悊鎻掍欢锛屾敮鎸佺洰褰曟爲 Git 鐘舵€佹爣璇嗐€佸疄鏃跺悓姝ャ€佹彁浜ゅ巻鍙插浘琛ㄤ笌鍐呯疆宸紓瀵规瘮銆?
+  zh: 轻量级右侧边栏资源管理器与 Git 管理插件，支持目录树 Git 状态标识、实时同步、提交历史图表与内置差异对比。
 tarball: https://github.com/Liupengfei18/dsh-git-explore/releases/download/0.1.11/dsh-git-explore-0.1.11.tgz
