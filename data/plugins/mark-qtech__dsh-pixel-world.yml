@@ -1,0 +1,8 @@
+url: https://github.com/mark-qtech/dsh-pixel-world
+name: mark-qtech/dsh-pixel-world
+category: fun
+description:
+  en: '16-bit pixel-art visualizer and live controller for DeepSeek Harness sessions and subagents (1:1 mapping across 8 connected stage rooms), with 13 built-in worlds, 8 bundled community themes, User-DS AI Theme Studio, Recycle Bin, external always-on-top window, live steer/cancel/approval controls, load weather, 8-bit BGM, and GIF replay.'
+  zh: '16-bit 像素风 DeepSeek Harness 会话与子代理实时可视化及控制面板（1:1 映射至 8 间连通场景房），内置 13 套世界与 8 套社区主题，支持直接由用户 DS 零 Key 生成新世界、主题回收站、独立置顶双视图窗口、实时审批与 agent.steer 纠偏、负载天气、8-bit BGM 与 GIF 回放导出。'
+tarball: https://github.com/mark-qtech/dsh-pixel-world/releases/download/v0.3.3/dsh-pixel-world-0.3.3.tgz
+icon: https://raw.githubusercontent.com/mark-qtech/dsh-pixel-world/main/assets/icon.png
