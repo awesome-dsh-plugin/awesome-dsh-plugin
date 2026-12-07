@@ -1,6 +1,6 @@
 url: https://github.com/Arrosam/dsh-fishball/tree/main/dsh-fishball/packages/core
 name: Arrosam/dsh-fishball#core
-category: workflow
+category: agi
 description:
   en: 'Turns a DSH into Fishball, a personal agent for your other DSH sessions: one long-lived manager session reaches each managed DSH only through its dsh-agent-connector MCP endpoint, answers the managed sessions'' questions, plan reviews and permission requests or asks you on ask_user cards, reports to you with message_user on its own Fishball page, and keeps a persona, reminders and private Skills; its patch runs Fishball read-only and switches off DSH''s other agent presets and session-creating rows.'
   zh: '把一个 DSH 变成 Fishball——替你照看其他 DSH 会话的个人助手：一个常驻的管理会话只通过各受管 DSH 的 dsh-agent-connector MCP 端点访问它们，回答受管会话的提问、计划评审与权限请求，或用 ask_user 卡片询问你；在自己的 Fishball 页面用 message_user 向你汇报，并带有人设、提醒与私有技能；其补丁让 Fishball 只读运行，并关闭 DSH 的其他智能体预设与会创建会话的功能行。'

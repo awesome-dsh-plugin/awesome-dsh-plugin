@@ -1,6 +1,6 @@
 url: https://github.com/Arrosam/dsh-fishball/tree/main/dsh-connector/packages/dsh-connector
 name: Arrosam/dsh-fishball#dsh-connector
-category: remote
+category: session
 description:
   en: 'Lets external agents manage this DSH''s sessions over an MCP endpoint (Streamable HTTP, protocol 2026-07-28) with its own OAuth 2.1 authorization server: an agent with a token can start sessions, message and read them, and answer their permission requests, questions and plan reviews; adds a settings page for per-agent tokens and Hand over / Take back controls that pass a session to its managing agent and back.'
   zh: '让外部 agent 通过 MCP 端点（Streamable HTTP，协议版本 2026-07-28）和自带的 OAuth 2.1 授权服务器管理本 DSH 的会话：持有令牌的 agent 可以启动会话、发消息、读取会话，并回答它们的权限请求、提问与计划评审；提供按 agent 管理令牌的设置页，以及把会话交给管理它的 agent、再收回来的「移交 / 收回」控件。'
