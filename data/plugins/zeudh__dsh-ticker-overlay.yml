@@ -2,6 +2,6 @@ url: https://github.com/zeudh/dsh-ticker-overlay
 name: zeudh/dsh-ticker-overlay
 category: ui
 description:
-  en: Pins a translucent always-on-top strip to the top of the screen that mirrors the current DSH session's progress, with scrollable history, an inline reply box and a stop button. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在屏幕最上方贴一条半透明字幕条，实时跟随当前 DSH 会话的进展，可翻历史、内联回话、一键停止。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Pins a translucent always-on-top strip to the top of the screen so a DSH session stays readable and interruptible whatever sits in front of it - a fullscreen game, a shared screen, another window - with scrollable history, an inline reply box and a stop button.
+  zh: 在屏幕最上方贴一条半透明字幕条，DSH 会话被全屏游戏、共享屏幕或别的窗口整个盖住时，照样看得见进度、发得进消息、一键叫停，也能翻历史。
 icon: https://raw.githubusercontent.com/zeudh/dsh-ticker-overlay/main/assets/icon.png
