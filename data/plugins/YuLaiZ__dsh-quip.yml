@@ -1,0 +1,7 @@
+url: https://github.com/YuLaiZ/dsh-quip
+name: YuLaiZ/dsh-quip
+category: fun
+description:
+  en: 'Append a one-line backstage aside after every completed AI reply in DeepSeek Harness via an independent model call without entering the main context, with 5 built-in personas (Whale-chan default), custom prompts, selectable models and languages, default secret redaction, local generation logs, and optional session-log records.'
+  zh: '在 DeepSeek Harness 每轮回复末尾通过独立模型调用生成一句幕后碎碎念，不进入主对话上下文；内置大肥鱼等 5 套风格并支持自定义提示词、模型与语言切换、默认素材脱敏、本机生成记录持久化及可选写入会话日志。'
+icon: https://raw.githubusercontent.com/YuLaiZ/dsh-quip/main/icon.png
