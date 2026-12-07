@@ -1,0 +1,6 @@
+url: https://github.com/sssdex/dsh-zcode-memory
+name: sssdex/dsh-zcode-memory
+category: memory
+description:
+  en: Reads and writes ZCode/WorkBuddy file-based long-term memory from DSH — injects the MEMORY.md index, opens notes by name, recalls by keyword, and saves, updates or archives facts while keeping the index in sync. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 里读写 ZCode/WorkBuddy 的文件式长期记忆：注入 MEMORY.md 索引、按名打开正文、关键词召回，并能保存/更新/归档记忆且同步索引。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

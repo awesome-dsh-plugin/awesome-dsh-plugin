@@ -8,11 +8,14 @@
 #   ① 仓库 package.json 里有 "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
 #   ② 仓库创建满 1 天（未满也能提，CI 会几小时后自动重跑）
 #   ③ 仓库打了 `dsh-plugin` topic
+#
+# 版本号不写在这里：市场按仓库 / npm 的最新版渲染。
+# 如果市场还显示旧版本，是它的索引缓存 —— 见 docs/MARKET.md 的刷新说明。
 
 url: https://github.com/fangqiuci/feiyu-brain
 name: fangqiuci/feiyu-brain
 category: memory
 
 description:
-  en: 'Persona-grounded brain kernel with nine tools (status, wake, observe, tick, feel, app, lint, snapshot, diary): weighted traits that erode into memories, a 30-day recall window, PAD emotions, her own diary, and phone/tablet/desktop bodies.'
-  zh: '以人设为根的大脑内核，提供 9 个工具（status / wake / observe / tick / feel / app / lint / snapshot / diary）：带权重的命题随经历涨落、蜕皮成记忆，30 天回忆窗口，PAD 三维情绪，她自己的日记，手机/平板/电脑三具身体。'
+  en: 'Persona-grounded brain kernel (23 tools, 3.1.8): six-layer memory that fades and compresses, five-hormone OCC emotions, five-source personality drift; a thinking layer with a static protocol plus dynamic learned rules, time/festival awareness in the brain, cold-start from the card, model-upgrade replay, proactive reach-out, and who she replied to; DSH/AstrBot/MaiBot adapters plus a host-agnostic HTTP sidecar and an OpenAI-compatible proxy for Coopanion / pet.'
+  zh: '以人设为身份、思维与模型 1:1 的大脑内核（3.1.8，23 个工具）：会褪色的六层记忆、五激素情绪、五源人格漂移；思维层改成静态协议 + 动态判断，鱼脑内知道时间和节日、意义问用户学；支持冷启动、换模型回放、主动找人、记得回过谁；DSH / AstrBot / MaiBot 适配 + 可离开 DSH 的 HTTP 边车 + Coopanion / pet 的 OpenAI 兼容层。'

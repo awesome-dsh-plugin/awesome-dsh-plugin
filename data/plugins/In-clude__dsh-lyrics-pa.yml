@@ -1,0 +1,6 @@
+url: https://github.com/In-clude/dsh-lyrics-pa
+name: In-clude/dsh-lyrics-pa
+category: voice
+description:
+  en: 'A natural voice companion for DeepSeek Harness: continuous listening with barge-in, short replies read aloud, and multi-step work handed to background subagents, using DeepSeek ASR/TTS, local SenseVoice, or the system voice.'
+  zh: '像和人聊天一样自然的 DSH 语音伙伴：一次开启持续聆听、可插话打断、回答简短并被朗读，多步任务交给后台子代理；默认复用 DeepSeek 官方 ASR/TTS，也可切换本机 SenseVoice 与系统语音。'

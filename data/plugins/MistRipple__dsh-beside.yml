@@ -1,0 +1,7 @@
+url: https://github.com/MistRipple/dsh-beside
+name: MistRipple/dsh-beside
+category: remote
+icon: https://raw.githubusercontent.com/MistRipple/dsh-beside/main/icon.png
+description:
+  en: 'Use this DSH instance from a phone on one stable address: publish LAN and .local endpoints on a fixed port, pair the phone through DSH''s own QR and approval flow, switch between several DSH servers in one tab, and track paired devices.'
+  zh: '以固定端口把本机 DSH 发布到局域网与 .local 地址，手机扫码走 DSH 原生配对与审批，在单一标签页中切换多台 DSH 服务器并查看已配对设备。'

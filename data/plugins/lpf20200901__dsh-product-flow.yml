@@ -1,0 +1,7 @@
+url: https://github.com/lpf20200901/dsh-product-flow
+name: lpf20200901/dsh-product-flow
+category: workflow
+description:
+  en: "Read-only product-progress panel for DeepSeek Harness: reads each project docs/product/flow.json and its metrics history, then shows stage, gate readiness, missing docs, release versions and market numbers in one screen. It never writes, never calls the network, never judges priority; a project without flow.json is shown as not started, and metrics are shown when metrics/<project>/history.jsonl exists. Its HTTP routes have no DSH access check, so a web page open in your browser could call them. Version rows also merge the git tags in the project repository (refs/tags plus packed-refs), so a project with only git tags still shows as released and its tag date."
+  zh: 产品进度：DSH 的只读产品进度面板。读取各项目 docs/product/flow.json 与 metrics 历史，一屏显示阶段、闸门是否齐备、缺哪些文档、发布版本与市场指标。不写文件、不联网、不替人判断优先级；没有 flow.json 的项目显示为未启动，有 metrics/<项目>/history.jsonl 时展示指标。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。版本表还会并入项目自己 .git 里的 tag（含 packed-refs），没装本机工具也能认出已发布版本与发布日。
+tarball: https://github.com/lpf20200901/dsh-product-flow/releases/download/v0.1.1/dsh-product-flow-0.1.1.tgz

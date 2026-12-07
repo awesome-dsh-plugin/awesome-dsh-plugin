@@ -1,0 +1,6 @@
+url: https://github.com/hackgun/dsh-mobile-relay-plugin
+name: hackgun/dsh-mobile-relay-plugin
+category: remote
+description:
+  en: Outbound WebSocket relay so the phone app can reach this DSH from anywhere without opening inbound ports. The PC side is one zero-dependency plugin; you also run a self-hosted relay container behind nginx. Several machines can share one domain, selected by a host id. A Settings section and a /__relay page edit the relay address, shared token, access key and host id, with live reconnect. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 出站 WebSocket 中转：手机 App 无需开放入站端口即可从外网访问本机 DSH。电脑端只有一个零依赖插件，另需自建一台中转容器并由 nginx 反代；多台电脑可共用同一域名，按主机标识分流。内置设置分区与 /__relay 页面，可改中转地址、共享令牌、访问口令与主机标识，保存后即时重连。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

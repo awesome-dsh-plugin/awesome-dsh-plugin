@@ -1,0 +1,7 @@
+url: https://github.com/haoranx98/dsh-agy-bridge
+name: haoranx98/dsh-agy-bridge
+category: session
+tarball: https://github.com/haoranx98/dsh-agy-bridge/releases/download/v0.2.0/dsh-agy-bridge-0.2.0.tgz
+description:
+  en: Bridge local Antigravity (agy acp) and ChatGPT App / Codex (codex app-server) sessions into DSH with /agy and /codex commands, history inspection, and native approval/question forwarding.
+  zh: 将本机 Antigravity（agy acp）与 ChatGPT App / Codex（codex app-server）已有会话接入 DSH，支持 /agy 与 /codex 命令接管、历史查看及原生审批与提问回传。

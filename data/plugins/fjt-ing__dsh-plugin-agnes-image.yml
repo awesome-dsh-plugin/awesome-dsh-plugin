@@ -2,5 +2,5 @@ url: https://github.com/fjt-ing/dsh-plugin-agnes-image
 name: fjt-ing/dsh-plugin-agnes-image
 category: vision
 description:
-  en: Agnes image generation for DeepSeek Harness, including an agnes_image tool, settings console, and multi-image composition. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 为 DeepSeek Harness 提供 Agnes 生图工具、设置页控制台和多图合成能力。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+  en: Agnes image generation for DeepSeek Harness, including an agnes_image tool, settings console, and multi-image composition.
+  zh: 为 DeepSeek Harness 提供 Agnes 生图工具、设置页控制台和多图合成能力。

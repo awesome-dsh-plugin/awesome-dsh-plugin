@@ -1,0 +1,7 @@
+url: https://github.com/palx666/dsh-batch-review
+name: palx666/dsh-batch-review
+category: workflow
+description:
+  en: 'Per-item review cards for DeepSeek Harness: the agent calls batch_review whenever it asks the user for a decision or approval, and a panel above the input box collects a whole batch at once. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DeepSeek Harness 的逐条批阅工具：agent在向用户发起询问/申请批复时调用batch_review工具，在输入框上方弹出面板一次进行多条批复。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/palx666/dsh-batch-review/main/assets/icon-180.png
