@@ -980,6 +980,7 @@ dsh plugin --profile web add dshmarket
 - [framefutura/dsh-mode-seat](https://github.com/framefutura/dsh-mode-seat) — 对话框常驻的 Agent 预设（模式）选择条：新任务直接切换模式，运行中的会话可一键设为新任务默认。
 - [Frank-Fan-1058/dsh-document-view](https://github.com/Frank-Fan-1058/dsh-document-view) — 为 DeepSeek Harness 增加分栏文档视图：文档居中显示，当前会话保留在右侧，支持按会话保存的开关、可调分隔线、布局预设与窄窗口切换。仅调整布局，编辑与预览沿用宿主原生查看器。
 - [Free-corner/dsh-chat-tools](https://github.com/Free-corner/dsh-chat-tools) — 对话列宽度与位置调节、带序号与快捷键跳转的提问历史（支持自动加载更早提问），以及对话区和文件预览区的 Markdown 大纲目录。
+- [FreemanHsu/dsh-nook](https://github.com/FreemanHsu/dsh-nook) — 在对话右下角安放一处安静的 3D 微缩风景，点一下铺满对话区，聚焦输入框就自动缩回；32 个场景，可随机也可指定。
 - [Friedeggrice/dsh-stealth-reader](https://github.com/Friedeggrice/dsh-stealth-reader) — 把 txt / epub 小说藏进侧栏底部面板，一屏只显示几行、看着像随手记的草稿；Ctrl+Alt+J/K 翻页，进度存在本地。需要 dsh-better-sidebar 0.26 以上，阅读器只存在于它的底部面板里。
 - [Frog755/dsh-prompt-vault](https://github.com/Frog755/dsh-prompt-vault) — 输入框上方的提示词库：📚 按钮展开可搜索面板，点条目一键填入草稿（追加不覆盖）；数据以 JSON 文件保存在 Host 侧。
 - [Frog755/dsh-wallpaper](https://github.com/Frog755/dsh-wallpaper) — DSH Web 持久化背景图/视频插件：在 设置 -> 通用 中提供壁纸卡片，可选本地图片或 MP4（最大 300 MB），调节表层透明度与模糊；检测到 ffmpeg/ffprobe 时在本机把视频压缩为 H.264；媒体保存到 ~/.dsh/wallpapers；并将 Web 服务固定到 9191 端口以便重启后恢复壁纸。
@@ -1522,6 +1523,7 @@ dsh plugin --profile web add dshmarket
 - [liberiooo/dsh-laimao-site](https://github.com/liberiooo/dsh-laimao-site) — 侧边栏狸猫AI 工具面板：连接账号、打开 limaoai.tv，并通过内置的 limao_generate_image / limao_generate_video 直接生成图片和视频。
 - [Librorum545/Enter_Newline](https://github.com/Librorum545/Enter_Newline) — Enter 在 DSH 输入框插入换行，Ctrl/Cmd+Enter 与 Shift+Enter 分别插话发送或排队发送；设置页可逐键重新指派，并提供预设与映射的 JSON 导出/导入。
 - [lidongbei/dsh-session-view](https://github.com/lidongbei/dsh-session-view) — DSH 的会话优先左侧栏：置顶、活跃、最近分区，工作区分组，专注模式，搜索与会话回收站。
+- [ligengxs/composer-snow](https://github.com/ligengxs/composer-snow) — 为对话输入框添加反重力风格的飘雪、顶边实时积雪与边角冰霜纹理，深浅主题自适应，支持三种飘雪高度模式及可选发送震雪与鼠标微风彩蛋。
 - [ligengxs/mobile-sidebar](https://github.com/ligengxs/mobile-sidebar) — 左侧边栏收起后不占空间（支持无对话头部兜底展开与品牌区隐藏），手机端将侧边栏转为自动收起的全宽抽屉，并将「设置」弹层重排为带顶部标签栏的单列布局。
 - [liggest/dsh-alt-enter-newline](https://github.com/liggest/dsh-alt-enter-newline) — 给 dsh 的网页输入框加上 Alt+Enter 换行。
 - [LighghtEeloo/dsh-next-actions](https://github.com/LighghtEeloo/dsh-next-actions) — 在回复下方给出至多 3 条可点击的下一步建议；点击只填入输入框，不会自动发送。
@@ -4069,6 +4071,7 @@ dsh plugin --profile web add dshmarket
 - [H2CO3w/dsh-theme-frost](https://github.com/H2CO3w/dsh-theme-frost) — 把文件夹里的图片设为 DSH 网页端全局磨砂壁纸，配色沿用官方原版。
 - [haihaiaicode/dsh-cutesnowgirl-background](https://github.com/haihaiaicode/dsh-cutesnowgirl-background) — 在 Harness 工作区后播放静音循环视频，并在开屏动画结束后将输入区域显示为半透明。
 - [hakudi-a/Eva_dsh_Asuka_Rei](https://github.com/hakudi-a/Eva_dsh_Asuka_Rei) — 新世纪福音战士主题的 DSH 网页界面皮肤，一个包里两套配色：深色模式用石墨黑与红，浅色模式用瓷白与蓝，聊天区边缘有线稿人物。
+- [handy-git/dsh-weather-effects](https://github.com/handy-git/dsh-weather-effects) — 在 DSH 壁纸上叠加实况天气特效：全屏 Canvas 按当前位置的天气渲染雨、雪、雾、雷暴等 12 种预设，风力、闪电与粒子密度跟随实际天气；宿主半代理 UAPI 与 Open-Meteo（定位兜底 ip-api、ipwho.is、ipinfo.io），设置页支持浏览器定位、IP 自动定位与省市区三级联动，默认每 60 分钟刷新。
 - [hanyi7867069-create/dsh-moonrise](https://github.com/hanyi7867069-create/dsh-moonrise) — 月升暗色主题——深蓝夜色打底、琥珀月光点缀。
 - [HaoyueQin/deepseek-harness-background](https://github.com/HaoyueQin/deepseek-harness-background) — DSH Web 自定义背景插件：上传本地图片或粘贴图片链接作为全界面背景，可调不透明度、明暗自适应遮罩、面板透明度、毛玻璃与壁纸模糊，实时预览、设置持久化；另附可选的 DeepSeek 官网风格会话时间线导航轨，支持重点书签与快速跳转。
 - [HarmlessFunny/dsh-background-by-model](https://github.com/HarmlessFunny/dsh-background-by-model) — 按模型切换 DSH Web 界面外观：有序规则列表按当前会话的模型名匹配，每条规则自带壁纸、主题色、布局模式、取景与背景透明度、模糊；另有主背景、左侧栏、右侧栏、卡片面板、输入框与控件、设置面板、对话文本框、轨迹页的分区透明度与毛玻璃模糊。
@@ -7931,6 +7934,7 @@ dsh plugin --profile web add dshmarket
 - [JinSuperOfficial/dsh-proxy-switcher](https://github.com/JinSuperOfficial/dsh-proxy-switcher) — 在 dsh 运行过程中热切换出站代理（直连/系统/自定义），无需重启即可生效
 - [jinweixu1999-ux/dsh-screen-control](https://github.com/jinweixu1999-ux/dsh-screen-control) — Windows 上的截屏与真实鼠标键盘控制。打字必须指定目标窗口，发送前后都校验前台窗口，中途丢焦立即中止；只用系统自带的 Win32 API，不需要驱动、MCP 服务或随包二进制。
 - [jinwendijv/dsh-applauncher](https://github.com/jinwendijv/dsh-applauncher) — 扫描本机已安装的 Windows 应用，在侧边栏设置图标上方提供一键启动。
+- [jinyanjadeword/dsh-prompt-panel](https://github.com/jinyanjadeword/dsh-prompt-panel) — 在右栏逐段查看并编辑本会话的系统提示词：注释栏、折叠、拖动分组、可停用的新增段落与本地预设。
 - [JiuYue-sky/dsh-ww-auto-model-extractor](https://github.com/JiuYue-sky/dsh-ww-auto-model-extractor) — 【非官方】面向 Windows 的《鸣潮》（Wuthering Waves）正式服角色风格化贴图审计、Blender 卡渲动作表情展示与标准化 UE 交接管线，提供 5 个 dsh_ww_* 工具与 1 个内置 Skill：在隔离沙盒中自动装配卡渲材质、物理飘带与面部形态键生成 .blend（不修改宿主 Blender 配置）并输出标准化 UE 交接清单。
 - [JJJACKsong/sleep-not-permitted](https://github.com/JJJACKsong/sleep-not-permitted) — 禁止 Agent 前台等待：sleep / wait / tail -f / watch / ping 等等待型命令、wait_agent 与 job_output(wait) 等阻塞等待工具，用反复 check 代替等待的轮询（同一条命令在窗口内重复出现），以及需要人输入/确认的命令（sudo 不加 -n、ssh 不开 BatchMode、登录流程、交互式编辑器、docker -it）都会被拒绝，并给出改用后台作业或结束本轮等唤醒的可执行指令；等待预算与轮询窗口可配、文案跟随系统语言（中/英）、零运行时依赖。
 - [JKL-3484/dsh-drive-manager](https://github.com/JKL-3484/dsh-drive-manager) — Windows 多盘磁盘分工面板：用绿/黄/红标出可清理、需确认、系统占用，核对下载目录，并给出多盘分工与迁移建议。
@@ -13630,6 +13634,7 @@ dsh plugin --profile web add dshmarket
 - [kl998/dsh-privacy-guard](https://github.com/kl998/dsh-privacy-guard) — 在模型读取工具结果与用户消息之前，把身份证号、手机号、邮箱、银行卡号、护照号、密钥与中文标签字段替换为占位符。会话一旦读取文档类文件、收到图片或命中规则，就停止上传会话日志并扣留遥测 ledger 记录；重启恢复的会话会重新标记，并在首条消息提示一次。图片内文字与无标签正文不做脱敏，模型请求本身仍携带脱敏后的内容。
 - [kleigsm/dsh-screen-guard](https://github.com/kleigsm/dsh-screen-guard) — 为 DSH 的桌面操作提供屏幕提示、审计日志、高风险脚本/模拟输入检测，以及一键暂停/停止（Windows）。
 - [KongFangXun/sofagent#cordis-plugin-sofagent-audit](https://github.com/KongFangXun/sofagent/tree/main/engine/dsh-plugins/cordis-plugin-sofagent-audit) — 面向 AI 编程 agent 的提交时审计 harness——28 条 git diff 规则（密钥泄漏、越界改动、提示注入）、HMAC 签名审计链、快照回滚、完整 MCP 工具面的 MCP server；dsh plugin add 即装。
+- [krfenz/dsh-aegis](https://github.com/krfenz/dsh-aegis) — 给 DeepSeek Harness 的智能体工具调用加治理：高风险动作拦截、循环熔断、每轮 git diff 审计、会话检查点与上下文构成报告，全部在一个输入栏面板里操作。
 - [L-ingqin12/dsh-redaction#dsh-plugin-content-policy](https://github.com/L-ingqin12/dsh-redaction/tree/main/packages/dsh-plugin-content-policy) — 工具结果的预防式内容策略：改写命中文本，并按字段路径整段丢弃或截断，让未经审查的载荷在结果被规范化/渲染/落盘之前就进不去。随包为真空操作，不含任何内置的类别或域名黑名单。
 - [L-ingqin12/dsh-redaction#dsh-plugin-redact](https://github.com/L-ingqin12/dsh-redaction/tree/main/packages/dsh-plugin-redact) — 会话日志的原地脱敏与按行回退：守住「每行 seq 必须等于它的行号」这一不变式（删中间行会让整份日志打不开）。任何写入前先把原文复制成隔离备份，并以读取端自身的语义作为写前闸门。
 - [laoer/dsh-whitelist-auto-approval](https://github.com/laoer/dsh-whitelist-auto-approval) — 按命令生效的 bash 沙箱白名单：一条规则指定一个命令和它可用的可写根，命中的 lark-cli、gh 等在保留工作区的前提下于内核沙箱内直接执行。与「替你回答授权弹窗」或「对所有命令统一放宽可写范围」的做法不同，这里放行的只有命中的那条命令，工作区仍可写，其他命令行为完全不变。匹配依据是命令的「写足迹」而不是命令字符串，因此 `2>&1 | tail -N` 这类不写文件的管道仍能命中；规则可在设置页或插件行里编辑。macOS 用 Seatbelt、Linux 用 bubblewrap / Landlock，Windows 则退回把可写根换成 $HOME 的旧行为。
