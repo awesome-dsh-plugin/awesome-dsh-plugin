@@ -2,7 +2,7 @@ url: https://github.com/MEALSEA/dsh-prompt-enhance
 name: MEALSEA/dsh-prompt-enhance
 category: ui
 description:
-  en: 'Adds an "Improve prompt" chip to the DSH composer: rewrites the draft with your configured model, previews a semantic diff, writes it back only after you confirm, keeps any /command or @file prefix intact, and can optionally read a few workspace files (read-only, listed in the panel).'
-  zh: '在 DSH 输入框工具行加一枚「优化提示词」芯片：用你配置的模型改写草稿，按语义 diff 预览、确认后写回；`/` 命令与 `@文件` 前缀原样保留，可选只读少量工作区文件并在面板列出读了什么。'
+  en: 'Adds an "Improve prompt" chip to the DSH composer: rewrites the draft with your configured model, previews a semantic diff, writes it back only after you confirm, keeps any /command or @file prefix intact, and can optionally read a few workspace files (read-only, listed in the panel). Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在 DSH 输入框工具行加一枚「优化提示词」芯片：用你配置的模型改写草稿，按语义 diff 预览、确认后写回；`/` 命令与 `@文件` 前缀原样保留，可选只读少量工作区文件并在面板列出读了什么。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/MEALSEA/dsh-prompt-enhance/main/docs/images/icon-180.png
 tarball: https://github.com/MEALSEA/dsh-prompt-enhance/releases/download/v1.1.0/mealsea-dsh-prompt-enhance-1.1.0.tgz

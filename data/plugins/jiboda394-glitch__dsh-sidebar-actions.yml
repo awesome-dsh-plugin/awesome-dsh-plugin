@@ -2,5 +2,5 @@ url: https://github.com/jiboda394-glitch/dsh-sidebar-actions
 name: jiboda394-glitch/dsh-sidebar-actions
 category: ui
 description:
-  en: "Reload, gracefully restart, or quit DeepSeek Harness from the sidebar footer, with a forced path for a graceful restart that gets stuck."
-  zh: "在侧栏底部刷新、优雅重启或退出 DeepSeek Harness，优雅重启卡住时可改用强制路径。"
+  en: Reload, gracefully restart, or quit DeepSeek Harness from the sidebar footer, with a forced path for a graceful restart that gets stuck. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧栏底部刷新、优雅重启或退出 DeepSeek Harness，优雅重启卡住时可改用强制路径。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

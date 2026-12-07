@@ -2,6 +2,6 @@ url: https://github.com/qianyu0620/Privacy-Policy-Checker
 name: qianyu0620/Privacy-Policy-Checker
 category: security
 description:
-  en: 'Import a privacy policy for a WeChat service or official account, an Alipay lifestyle account, a mini program, a HarmonyOS service or a mobile app, and get a per-item compliance assessment (97 items for accounts, 182-184 for the others) plus a worklist of the items only manual operation or traffic capture can settle, then export a Word report and an Excel summary in a fixed template.'
-  zh: '导入微信服务号/公众号、支付宝生活号、小程序、鸿蒙元服务或 APP 的隐私政策，逐项给出「符合/不符合/待核实」（号类 97 项，小程序·鸿蒙 182 项，APP 184 项），把只能靠人工操作或抓包定案的项列成待办，并导出格式固定的 Word 检测报告与 Excel 汇总表。'
+  en: Import a privacy policy for a WeChat service or official account, an Alipay lifestyle account, a mini program, a HarmonyOS service or a mobile app, and get a per-item compliance assessment (97 items for accounts, 182-184 for the others) plus a worklist of the items only manual operation or traffic capture can settle, then export a Word report and an Excel summary in a fixed template. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 导入微信服务号/公众号、支付宝生活号、小程序、鸿蒙元服务或 APP 的隐私政策，逐项给出「符合/不符合/待核实」（号类 97 项，小程序·鸿蒙 182 项，APP 184 项），把只能靠人工操作或抓包定案的项列成待办，并导出格式固定的 Word 检测报告与 Excel 汇总表。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/qianyu0620/Privacy-Policy-Checker/main/assets/icon-180.png
