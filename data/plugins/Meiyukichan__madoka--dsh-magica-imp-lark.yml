@@ -1,0 +1,7 @@
+url: https://github.com/Meiyukichan/madoka/tree/main/dsh-magica-imp-lark
+name: Meiyukichan/madoka#dsh-magica-imp-lark
+category: tools
+icon: https://raw.githubusercontent.com/Meiyukichan/madoka/main/dsh-magica-rune/assets/icon-180.png
+description:
+  en: 'Put a DSH assistant inside Feishu: one bot per assistant, working in a direct chat or a group. Text, images, files, rich text, voice and video are all accepted — voice and video are recorded as a duration note alongside the downloaded media and its cover image, so the assistant can hand real work to a child task and report the outcome back in the conversation. Creating an assistant is one QR scan: the plugin provisions the Feishu app, requests its scopes and subscribes to message events. Two assistants can sit in the same group and, with the include_bot scope, see messages from each other. Questions and approvals travel as interactive cards.'
+  zh: '把 DSH 助手放进飞书：一个机器人一个助手，单聊或群里都能直接对话。支持文本、图片、文件、富文本、语音和视频——语音与视频会记成一条时长标注，连同下载好的媒体和封面图一起交给助手，需要动手时它派子任务出去、把结论回传。创建助手只需一次扫码：插件自动建好飞书应用、申请权限、订阅消息事件。两个助手可以同处一群，拿到 include_bot 权限后能看见彼此的消息。提问与审批以交互卡片流转。'
