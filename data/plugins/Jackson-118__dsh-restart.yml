@@ -1,0 +1,6 @@
+url: https://github.com/Jackson-118/dsh-restart
+name: Jackson-118/dsh-restart
+category: ui
+description:
+  en: Adds a Menu button to the session header that restarts the DSH desktop app on Windows.
+  zh: 在会话标题栏加一个「菜单」按钮，点「重启 DSH」可重启整个桌面端，仅支持 Windows。
