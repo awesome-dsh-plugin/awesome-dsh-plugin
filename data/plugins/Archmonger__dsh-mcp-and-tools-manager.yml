@@ -1,0 +1,5 @@
+url: https://github.com/Archmonger/dsh-mcp-and-tools-manager
+name: Archmonger/dsh-mcp-and-tools-manager
+category: tools
+description:
+  en: 'MCP server manager settings page for DeepSeek Harness: list, enable, configure, bind and add MCP servers from the browser, persisted to the profile patch layer.'
