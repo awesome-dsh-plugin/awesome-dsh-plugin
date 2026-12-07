@@ -1,7 +1,7 @@
 url: https://github.com/light-cheng/DSH-Slate/tree/main/plugin
-name: light-cheng/DSH-Slate#plugin
+name: light-cheng/DSH-Slate
 category: workflow
 description:
-  en: "Workspace-isolated project progress panel in the DSH right sidebar: automatic session progress sync via systemPrompt, shell-verified checks separating completion from acceptance, zero-token Git and expandable historical session hints, bounded Quick Init, manual override protection with one-click restore, and native monochrome UI."
-  zh: "DSH 原生右侧栏项目进度面板：工作区状态严格隔离、日常会话主动同步进展、真实命令退出码核对验收、0 token Git 与可展开历史会话线索、一键快速初始化、手动覆盖保护与一键恢复及石墨单色原生界面。"
+  en: "Session work status for DeepSeek Harness, grouped by project: what needs you, what is running, what just finished, and the progress checklist. Zero tokens when nothing is wrong. Slate sends short reminders for problems like missed tests or repeated retries. If a check fails, Slate reminds the model in the same turn and asks you to step in if it stays unresolved. Choose Fix in this session to send a follow-up there, or Got it to clear the issue. Four reminder levels, including off. Works with DSH-Strata and DSH-Mem0."
+  zh: "为 DeepSeek Harness 提供按项目归并的会话工作状态：哪些需要你、哪些在运行、哪些刚完成，以及项目的进度清单。没有问题时 0 Token，遇到没跑测试或反复重试等问题时发一条短提醒。测试未通过时，Slate 会在当轮提醒模型，仍未解决才转给你。点「在原会话修复」可把修复请求发回该会话，点「知道了」可清除这条待处理事项。4 档提醒强度，可关闭。可与 DSH-Strata、DSH-Mem0 联动。"
 icon: https://raw.githubusercontent.com/light-cheng/DSH-Slate/main/plugin/icon.png
