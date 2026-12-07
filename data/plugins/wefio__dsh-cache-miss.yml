@@ -2,6 +2,16 @@ url: https://github.com/wefio/dsh-cache-miss
 name: wefio/dsh-cache-miss
 category: ui
 description:
-  en: Yellow one-line prompt-cache-miss notice under assistant replies that rebuilt the prompt cache.
-  zh: 在重建了提示缓存的 assistant 回复下方显示一条黄色的缓存未命中提示。
-tarball: https://github.com/wefio/dsh-cache-miss/releases/latest/download/dsh-cache-miss-0.1.0.tgz
+  en: >-
+    Yellow per-miss ticket under assistant replies that rebuilt the prompt cache
+    (re-billed tokens, cached hits, TTFT, what broke the prefix). Also a Context
+    Cost Calculator settings page and programmable simulate / review / settle
+    interfaces: bill any session's full log, price compaction strategies before
+    running them, and let the agent fetch the same numbers via the deferred
+    session_economics tool.
+  zh: >-
+    提示缓存未命中时在 assistant 回复下方显示一张黄色罚单（重计费 token、缓存命中、
+    TTFT、前缀变更原因）；设置页内置「上下文费用计算器」与可编程的模拟/复盘/结算
+    接口——对任意会话的完整日志算总账、在动手压缩前先算清这笔策略的账，agent 也
+    可通过按需加载的 session_economics 工具获取同样的数字。
+tarball: https://github.com/wefio/dsh-cache-miss/releases/latest/download/dsh-cache-miss.tgz

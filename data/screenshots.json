@@ -1,4 +1,10 @@
 {
+ "https://github.com/wefio/dsh-cache-miss": [
+  "https://raw.githubusercontent.com/wefio/dsh-cache-miss/master/docs/shots/overview.png",
+  "https://raw.githubusercontent.com/wefio/dsh-cache-miss/master/docs/shots/trace.png",
+  "https://raw.githubusercontent.com/wefio/dsh-cache-miss/master/docs/shots/calculator.png",
+  "https://raw.githubusercontent.com/wefio/dsh-cache-miss/master/docs/shots/metrics.png"
+],
  "https://github.com/030611/qiushi-dsh-evidence-audit": [
   "https://raw.githubusercontent.com/030611/qiushi-dsh-evidence-audit/main/docs/evidence-flow.svg"
  ],
