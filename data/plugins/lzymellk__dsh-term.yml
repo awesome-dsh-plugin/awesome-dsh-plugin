@@ -2,5 +2,5 @@ url: https://github.com/lzymellk/dsh-term
 name: lzymellk/dsh-term
 category: remote
 description:
-  en: 'SSH terminal and server monitor for the DSH sidebar: multi-tab terminals, automatic CPU/memory/network/disk metrics with a responsive 1-3 column server card grid, connection groups, expiry and billing fields, and a switchable theme color.'
-  zh: 'DSH 侧边栏 SSH 终端与服务器监控：多标签终端，自动采集 CPU/内存/网络/磁盘并以 1-3 列卡片展示，支持连接分组、到期与金额记录，以及可切换的主题色。'
+  en: 'SSH terminal and server monitor for the DSH sidebar: multi-tab terminals, automatic CPU/memory/network/disk metrics with a responsive 1-3 column server card grid, connection groups, expiry and billing fields, and a switchable theme color. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 侧边栏 SSH 终端与服务器监控：多标签终端，自动采集 CPU/内存/网络/磁盘并以 1-3 列卡片展示，支持连接分组、到期与金额记录，以及可切换的主题色。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
