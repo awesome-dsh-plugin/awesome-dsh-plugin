@@ -1,0 +1,6 @@
+url: https://github.com/guguthecoder/dsh-tool-clipboard
+name: guguthecoder/dsh-tool-clipboard
+category: ui
+description:
+  en: 'A clipboard shelf in the left sidebar: stash text by pasting it or by reading the clipboard, then copy any entry back with one click; stored in this browser only.'
+  zh: '左侧栏剪贴板暂存：粘贴或读取剪贴板内容暂存下来，一键复制回系统剪贴板，内容只保存在当前浏览器里。'
