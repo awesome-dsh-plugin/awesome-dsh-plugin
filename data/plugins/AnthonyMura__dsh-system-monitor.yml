@@ -1,0 +1,6 @@
+url: https://github.com/AnthonyMura/dsh-system-monitor
+name: AnthonyMura/dsh-system-monitor
+category: ui
+description:
+  en: 'Windows-only system resource monitor: sidebar stats strip, System Monitor tab, composer pill and a system_stats agent tool for RAM, CPU load and per-GPU VRAM, temperature, utilization and power draw via NVIDIA drivers.'
+  zh: '仅限 Windows 的系统资源监控：侧边栏统计条、System Monitor 标签页、输入框状态胶囊，以及 system_stats 代理工具，显示内存、CPU 负载和每块 GPU 的显存、温度、利用率与功耗（基于 NVIDIA 驱动）。'
