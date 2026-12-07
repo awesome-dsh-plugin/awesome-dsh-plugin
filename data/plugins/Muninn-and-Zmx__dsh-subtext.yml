@@ -2,5 +2,5 @@ url: https://github.com/Muninn-and-Zmx/dsh-subtext
 name: Muninn-and-Zmx/dsh-subtext
 category: identity
 description:
-  en: Reads what a message means beneath its literal wording in everyday chat, then steps aside the moment work starts.
-  zh: 日常对话里读字面底下那一层，一进工作就自动让位。
+  en: Reads what a message means beneath its literal wording in everyday chat, then steps aside the moment work starts; a before-you-speak checklist pulls the turn back if it is skipped.
+  zh: 日常对话里读字面底下那一层，一进工作就自动让位；开口前要先跑一遍三层打卡，漏了会被拽回来。
