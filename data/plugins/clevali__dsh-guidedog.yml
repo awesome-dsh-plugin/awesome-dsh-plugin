@@ -1,0 +1,7 @@
+url: https://github.com/clevali/dsh-guidedog
+name: clevali/dsh-guidedog
+category: vision
+description:
+  en: 'Adds guide-dog variants of text-only DSH models: an image-capable model describes each pasted image first, the selected text model answers from those descriptions, and a disclosure line (on by default) names the model that did the seeing; without a vision route it falls back to the built-in placeholders.'
+  zh: '为纯文本 DSH 模型增加「导盲犬」变体：贴图先由看图模型识别，所选文本模型再用识别结果作答，并默认在回答中说明图片由谁识别；没有可用看图路由时回落到内置占位符。'
+icon: https://raw.githubusercontent.com/clevali/dsh-guidedog/main/assets/icon-512.png
