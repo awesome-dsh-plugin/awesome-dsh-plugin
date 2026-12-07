@@ -1,0 +1,7 @@
+url: https://github.com/Tong-yu-ha/dsh-intent-forge
+name: Tong-yu-ha/dsh-intent-forge
+category: tools
+icon: https://raw.githubusercontent.com/Tong-yu-ha/dsh-intent-forge/main/icon.png
+description:
+  en: 'Turns one vague sentence into several ready-to-open interface proposals: an architect agent drafts the brief, a simulated user critiques the drafts, and the plugin iterates until the proposals converge.'
+  zh: '把一句模糊需求变成多个能直接点开的界面方案：自己当架构师写简报、自己扮演用户挑刺，迭代收敛出成品原型。'
