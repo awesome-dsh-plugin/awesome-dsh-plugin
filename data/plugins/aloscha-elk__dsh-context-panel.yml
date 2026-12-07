@@ -1,0 +1,6 @@
+url: https://github.com/aloscha-elk/dsh-context-panel
+name: aloscha-elk/dsh-context-panel
+category: ui
+icon: https://raw.githubusercontent.com/aloscha-elk/dsh-context-panel/main/docs/icon-180.png
+description:
+  en: Replaces the composer context meter with a breakdown of the context window by system prompt, tool definitions, messages and tool work.
