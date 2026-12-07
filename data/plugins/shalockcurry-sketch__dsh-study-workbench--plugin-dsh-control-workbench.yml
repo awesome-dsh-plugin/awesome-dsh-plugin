@@ -1,6 +1,7 @@
 url: https://github.com/shalockcurry-sketch/dsh-study-workbench/tree/main/plugin/dsh-control-workbench
 name: shalockcurry-sketch/dsh-study-workbench#dsh-control-workbench
 category: workflow
+icon: https://raw.githubusercontent.com/shalockcurry-sketch/dsh-study-workbench/main/assets/screenshots/immersive-starry.png
 description:
-  en: A study workbench for control-theory postgraduate exam preparation that adds five right-sidebar panels, 15 feature toggles, local study ledgers and an AI tutor entry to DSH.
-  zh: 面向控制方向考研的 DSH 学习工作台插件，提供五个右侧栏面板、15 个功能开关、本地学习台账与 AI 家教入口。
+  en: 'A DSH study workbench with a major-agnostic core: five right-sidebar panels, 15 feature toggles, local study ledgers, seven study skills and an AI tutor entry; the built-in control-theory pack is a replaceable example.'
+  zh: 面向任意专业的 DSH 学习工作台：通用核心提供五个右侧栏面板、15 个功能开关、本地学习台账、7 个学习技能与 AI 家教入口，内置控制专业包作为可替换示例。
