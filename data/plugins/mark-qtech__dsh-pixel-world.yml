@@ -2,7 +2,7 @@ url: https://github.com/mark-qtech/dsh-pixel-world
 name: mark-qtech/dsh-pixel-world
 category: fun
 description:
-  en: '16-bit pixel-art visualizer and live controller for DeepSeek Harness sessions and subagents (1:1 mapping across 8 connected stage rooms), with 13 built-in worlds, 8 bundled community themes, User-DS AI Theme Studio, Recycle Bin, external always-on-top window, live steer/cancel/approval controls, load weather, 8-bit BGM, and GIF replay.'
-  zh: '16-bit 像素风 DeepSeek Harness 会话与子代理实时可视化及控制面板（1:1 映射至 8 间连通场景房），内置 13 套世界与 8 套社区主题，支持直接由用户 DS 零 Key 生成新世界、主题回收站、独立置顶双视图窗口、实时审批与 agent.steer 纠偏、负载天气、8-bit BGM 与 GIF 回放导出。'
-tarball: https://github.com/mark-qtech/dsh-pixel-world/releases/download/v0.3.3/dsh-pixel-world-0.3.3.tgz
+  en: 'Bilingual (English/Chinese) 16-bit pixel-art visualizer and live controller for DeepSeek Harness sessions and subagents (1:1 mapping across 8 connected stage rooms), featuring 21 worlds (13 built-in + 8 community), AI Theme Studio v2, multi-subagent status tethers/packets/tree, external always-on-top mini controller, smart auto-world switching, daily PNG poster & GIF replay, and unlockable mascot accessories.'
+  zh: '支持中英双语的 16-bit 像素风 DeepSeek Harness 主会话与多子代理实时可视化及控制面板（1:1 映射至 8 间连通场景房），内置 21 套像素世界（13 套重构世界 + 8 套社区精选），支持由用户 DS 零 Key 生成新世界（v2 视差/氛围粒子原语）、多子代理连线飞包与协作树、独立置顶迷你控台、实时审批与 agent.steer 纠偏、智能自动切景、今日像素打工日报 PNG & GIF 回放以及吉祥物像素装扮。'
+tarball: https://github.com/mark-qtech/dsh-pixel-world/releases/download/v0.6.0/dsh-pixel-world-0.6.0.tgz
 icon: https://raw.githubusercontent.com/mark-qtech/dsh-pixel-world/main/assets/icon.png
