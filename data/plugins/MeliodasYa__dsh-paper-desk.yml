@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-paper-desk
+name: MeliodasYa/dsh-paper-desk
+category: docs
+description:
+  en: 'Bilingual academic paper reading workbench: arXiv and local Markdown/HTML import, paragraph-anchored notes, excerpt routing to chat, and BibTeX export.'
+  zh: 双语学术论文精读工作台：支持 arXiv 与本地文档导入、段落级锚点笔记、划段向 DSH 提问及 BibTeX 导出。
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-paper-desk/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-paper-desk/releases/latest/download/dsh-paper-desk-0.1.0.tgz
