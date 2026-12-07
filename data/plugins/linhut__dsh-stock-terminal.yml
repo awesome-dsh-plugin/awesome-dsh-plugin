@@ -1,0 +1,6 @@
+url: https://github.com/linhut/dsh-stock-terminal
+name: linhut/dsh-stock-terminal
+category: ui
+description:
+  en: 'Turns the DSH Web GUI into a trading terminal: a scrolling quote tape, a watchlist with portfolio P&L, an index status bar, and a daily K-line chart opened from the tape. Quotes aggregate Tencent with Sina fallback, Binance, Yahoo and Frankfurter across A-shares, Hong Kong, US, indices, crypto and FX, with per-source circuit breakers; preferences and positions stay on your machine.'
+  zh: '把 DSH Web GUI 换成交易终端：顶部行情跑马灯、带持仓盈亏的自选列表、指数状态栏，点跑马灯弹出个股日 K 图（蜡烛 / 均线 / 成交量）。行情聚合腾讯（新浪兜底）、Binance、Yahoo 与 Frankfurter，覆盖 A 股 / 港股 / 美股 / 指数 / 加密 / 外汇，按数据源熔断；偏好与持仓只存本机。'
