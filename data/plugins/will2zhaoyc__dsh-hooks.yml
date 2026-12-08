@@ -1,0 +1,7 @@
+url: https://github.com/will2zhaoyc/dsh-hooks
+name: will2zhaoyc/dsh-hooks
+category: dev
+description:
+  en: 'Decision hooks for DSH with a Claude Code-shaped config: PreToolUse deny/ask, PostToolUse blocking, Stop steering, and SessionStart context.'
+  zh: '面向 DSH 的决策型 hooks：Claude Code 形状配置，支持 PreToolUse 拒绝/询问、PostToolUse 阻断、Stop 继续与 SessionStart 上下文。'
+icon: https://raw.githubusercontent.com/will2zhaoyc/dsh-hooks/main/assets/icon-180.png
