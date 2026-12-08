@@ -1,0 +1,19 @@
+name: Sync fork via API
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-api.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Merge upstream into fork main
+        run: gh api -X POST repos/Jackson-118/awesome-dsh-plugin/merge-upstream -f branch=main
