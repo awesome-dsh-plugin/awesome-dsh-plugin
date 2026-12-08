@@ -1,0 +1,22 @@
+name: Create purge base ref
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/create-purge-base.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Create ref
+        run: |
+          gh api -X POST repos/Jackson-118/awesome-dsh-plugin/git/refs \
+            -f ref=refs/heads/purge-base \
+            -f sha=1bde1e7959231f8538f3bea69a55fffeca9b94e9
