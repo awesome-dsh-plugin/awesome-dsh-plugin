@@ -1,5 +1,6 @@
 url: https://github.com/CN751/dsh-dafeiyu-pet
 name: CN751/dsh-dafeiyu-pet
+icon: https://raw.githubusercontent.com/CN751/dsh-dafeiyu-pet/main/assets/icon-180.png
 category: fun
 description:
   en: Control a Live2D desktop pet from DeepSeek Harness. Starts and stops the pet process, makes her speak and play expressions, poses, gestures and idle motions, and mirrors session state (thinking, working, waiting, done) into the pet status file. Bring your own runtime - no model, audio or Electron build is bundled.

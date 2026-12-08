@@ -1,5 +1,6 @@
 url: https://github.com/CN751/dsh-dafeiyu-voice
 name: CN751/dsh-dafeiyu-voice
+icon: https://raw.githubusercontent.com/CN751/dsh-dafeiyu-voice/main/assets/icon-180.png
 category: voice
 description:
   en: Local Japanese TTS for DeepSeek Harness. Gives the agent voice_speak, voice_status, voice_voices and voice_server tools that talk to a local 127.0.0.1 service; text is Chinese, audio is Japanese. No models, audio or weights are bundled - bring your own service (GPT-SoVITS for a cloned voice, edge-tts as fallback).
