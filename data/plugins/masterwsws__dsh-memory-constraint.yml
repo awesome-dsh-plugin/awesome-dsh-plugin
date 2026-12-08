@@ -4,5 +4,5 @@ category: memory
 icon: https://raw.githubusercontent.com/masterwsws/dsh-memory-constraint/main/assets/icon-180.png
 tarball: https://github.com/masterwsws/dsh-memory-constraint/releases/download/v0.4.1/dsh-memory-constraint-0.4.1.tgz
 description:
-  en: "Memory constraint panel for DeepSeek Harness: edit global and per-workspace AGENTS.md, keep a reusable memory library, bind memories to conversations, a workspace or global; bound memories are injected into the session, skipped when unchanged via hash dedup and re-injected only when they change, with per-conversation switches and subagent opt-in. Works on Windows, macOS and Linux."
-  zh: "DeepSeek Harness 的记忆约束面板：编辑全局与各工作区的 AGENTS.md，维护可复用的记忆库，把记忆绑定到会话、工作区或全局；已绑定记忆会注入当前会话，内容未变化则哈希去重跳过、变化时才重新注入，支持按会话开关与子代理可选。支持 Windows、macOS 和 Linux。"
+  en: "Memory constraint panel for DeepSeek Harness: precisely bind memory constraints to help quickly set up projects and agents. Edit global and per-workspace AGENTS.md, keep a reusable memory library, bind memories to conversations, a workspace or global; bound memories are injected into the session, skipped when unchanged via hash dedup and re-injected only when they change, with per-conversation switches and subagent opt-in. Works on Windows, macOS and Linux."
+  zh: "DeepSeek Harness 的记忆约束面板：精准绑定记忆约束，辅助项目、智能体快速搭建。编辑全局与各工作区的 AGENTS.md，维护可复用的记忆库，把记忆绑定到会话、工作区或全局；已绑定记忆会注入当前会话，内容未变化则哈希去重跳过、变化时才重新注入，支持按会话开关与子代理可选。支持 Windows、macOS 和 Linux。"
