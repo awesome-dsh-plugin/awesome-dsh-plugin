@@ -1,0 +1,7 @@
+url: https://github.com/happy256/dsh-model-monitor
+name: happy256/dsh-model-monitor
+category: usage
+icon: https://raw.githubusercontent.com/happy256/dsh-model-monitor/main/assets/icon-180.png
+description:
+  en: Dashboard for model calls - live token speeds during calls, day/week/month/year usage and cost with editable per-model price tables, speed and volume rankings, plus GPU/CPU temperature cards.
+  zh: 模型调用监控面板：调用中实时 token 速度、日/周/月/年用量与费用（内置每模型价目表）、速度/调用量排名与 GPU/CPU 温度卡片。
