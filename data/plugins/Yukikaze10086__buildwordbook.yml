@@ -1,0 +1,8 @@
+url: https://github.com/Yukikaze10086/buildwordbook
+name: Yukikaze10086/buildwordbook
+category: tools
+description:
+  en: 'Traceable worldbuilding compendium: plain-text setting entries stay the only source of truth, with 19 wb_* tools, a revision ledger, groups, a knowledge graph and an evolution timeline (graph and timeline are opt-in).'
+  zh: '可溯源的世界观设定书：条目是纯文本、是唯一真相，配 19 个 wb_* 工具、台账、分组、知识图谱与演变时间线（图谱与时间线默认关闭）。'
+icon: https://raw.githubusercontent.com/Yukikaze10086/buildwordbook/main/assets/icon-180.png
+tarball: https://github.com/Yukikaze10086/buildwordbook/releases/download/v2.1.0/dsh-buildwordbook-2.1.0.tgz
