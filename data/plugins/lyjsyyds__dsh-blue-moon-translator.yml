@@ -4,4 +4,4 @@ category: workflow
 description:
   en: 'Blue Moon Translator — Codex-style execution communication for DSH: an opener that restates the task before work starts, a short update at each stage, and a closing note on what changed and what it means, carried by host-side prompt contracts instead of the model remembering to do it.'
   zh: '蓝月翻译——把 Codex 式的执行沟通搬进 DSH：开工先复述任务，每个阶段给一句短更新，收尾交代改了什么、影响如何；由宿主侧提示词契约注入，不靠模型自己记着。'
-tarball: https://github.com/lyjsyyds/dsh-blue-moon-translator/releases/download/v0.9.1/dsh-blue-moon-translator-0.9.1.tgz
+tarball: https://github.com/lyjsyyds/dsh-blue-moon-translator/releases/download/v0.9.2/dsh-blue-moon-translator-0.9.2.tgz
