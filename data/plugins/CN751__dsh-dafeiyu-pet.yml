@@ -1,0 +1,6 @@
+url: https://github.com/CN751/dsh-dafeiyu-pet
+name: CN751/dsh-dafeiyu-pet
+category: fun
+description:
+  en: Control a Live2D desktop pet from DeepSeek Harness. Starts and stops the pet process, makes her speak and play expressions, poses, gestures and idle motions, and mirrors session state (thinking, working, waiting, done) into the pet status file. Bring your own runtime - no model, audio or Electron build is bundled.
+  zh: 把 Live2D 桌宠接进 DSH：拉起和停止桌宠、让她说话、播表情姿势手势与待机动作，并把会话状态（思考、干活、等待、完成）同步给她。不打包模型、音频和 Electron 运行时，自备桌宠 exe 后在插件配置里填 appExe。
