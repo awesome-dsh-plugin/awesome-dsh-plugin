@@ -5,4 +5,3 @@ description:
   en: 'Replaces the composer model chip with a vendor-by-capability matrix, keeping one card per model when a gateway serves it over several channels and choosing reasoning depth and channel in a bubble.'
   zh: '把输入框的模型选择器换成按厂商与能力分层的矩阵；同一模型经多个网关渠道提供时只占一张卡片，推理深度与渠道在气泡里选择。'
 icon: https://raw.githubusercontent.com/yloong0116-png/dsh-constellation-picker/main/assets/icon-180.png
-tarball: https://github.com/yloong0116-png/dsh-constellation-picker/releases/download/v0.5.8/dsh-constellation-picker-0.5.8.tgz
