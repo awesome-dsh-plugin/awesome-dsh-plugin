@@ -2,7 +2,7 @@ url: https://github.com/zhaov2012/dsh-minimax-connect
 name: zhaov2012/dsh-minimax-connect
 category: model
 description:
-  en: Brings the MiniMax Code models into DSH with a live model catalog, a daily check-in that runs on a background timer, and a credit panel that no longer crashes.
-  zh: 将 MiniMax Code 的模型接入 DSH：动态模型目录、由后台定时器自动完成的每日签到，以及不再崩溃的积分面板。
+  en: Brings the MiniMax Code models into DSH with a live model catalog, an unattended daily check-in, a multi-account pool, and a credit panel that no longer crashes.
+  zh: 将 MiniMax Code 的模型接入 DSH：动态模型目录、由后台定时器自动完成的每日签到、多账号池，以及不再崩溃的积分面板。
 icon: https://raw.githubusercontent.com/zhaov2012/dsh-minimax-connect/main/icon.png
-tarball: https://github.com/zhaov2012/dsh-minimax-connect/releases/download/v0.1.0/dsh-minimax-connect-0.1.0.tgz
+tarball: https://github.com/zhaov2012/dsh-minimax-connect/releases/download/v0.2.0/dsh-minimax-connect-0.2.0.tgz
