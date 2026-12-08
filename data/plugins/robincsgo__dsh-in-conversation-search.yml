@@ -1,0 +1,7 @@
+url: https://github.com/robincsgo/dsh-in-conversation-search
+name: robincsgo/dsh-in-conversation-search
+category: ui
+description:
+  en: 'Adds a Ctrl+F find bar to the conversation view: highlights every match, steps between them, supports regex and case-sensitive search, and scrolls up to load older turns when nothing matches yet.'
+  zh: '为对话视图加上 Ctrl+F 查找条：高亮全部匹配、逐条跳转、支持正则与区分大小写，无结果时自动上滚加载更早的消息。'
+icon: https://raw.githubusercontent.com/robincsgo/dsh-in-conversation-search/main/icon.png
