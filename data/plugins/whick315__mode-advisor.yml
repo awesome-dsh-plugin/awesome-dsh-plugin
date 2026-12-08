@@ -1,0 +1,7 @@
+url: https://github.com/whick315/mode-advisor
+name: whick315/mode-advisor
+category: ui
+description:
+  en: "Judge which DeepSeek Harness mode (Standard, PTC, Minimal, Create) fits a task before you send it, with a sidebar panel and a live hint under the composer."
+  zh: "发送前判断任务适合哪种 DSH 模式（标准、PTC、极简、创造），提供左侧栏面板与输入框下方的实时提示。"
+icon: https://raw.githubusercontent.com/whick315/mode-advisor/main/assets/icon-180.png
