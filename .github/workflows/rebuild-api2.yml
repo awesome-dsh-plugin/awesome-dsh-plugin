@@ -1,0 +1,65 @@
+name: Rebuild menu PR via API v2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rebuild-api2.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild branch with GitHub API
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error
+          TOKEN = os.environ['GH_TOKEN']
+          FORK = 'repos/Jackson-118/awesome-dsh-plugin'
+          UP = 'repos/awesome-dsh-plugin/awesome-dsh-plugin'
+          PARENT = 'f788df79d5a7be529a475d4f8c77464f28772f8e'
+          def req(method, path, data=None):
+              url = 'https://api.github.com/' + path
+              body = json.dumps(data).encode() if data is not None else None
+              r = urllib.request.Request(url, data=body, method=method)
+              r.add_header('Authorization', 'Bearer ' + TOKEN)
+              r.add_header('Accept', 'application/vnd.github+json')
+              r.add_header('X-GitHub-Api-Version', '2022-11-28')
+              if body is not None:
+                  r.add_header('Content-Type', 'application/json')
+              try:
+                  with urllib.request.urlopen(r, timeout=30) as resp:
+                      return json.loads(resp.read().decode())
+              except urllib.error.HTTPError as e:
+                  msg = e.read().decode()
+                  print('::error::' + method + ' ' + path + ' -> ' + str(e.code) + ' ' + msg[:500])
+                  raise SystemExit(1)
+          tree = req('GET', UP + '/git/commits/' + PARENT)['tree']['sha']
+          print('tree', tree)
+          menu = req('GET', FORK + '/contents/data/plugins/Jackson-118__dsh-menu.yml?ref=add-dsh-menu')['content']
+          purge = req('GET', FORK + '/contents/data/plugins/Jackson-118__dsh-purge.yml?ref=purge-base')['content']
+          print('content lengths', len(menu), len(purge))
+          menu_sha = req('POST', FORK + '/git/blobs', {'content': menu, 'encoding': 'base64'})['sha']
+          purge_sha = req('POST', FORK + '/git/blobs', {'content': purge, 'encoding': 'base64'})['sha']
+          print('blobs', menu_sha, purge_sha)
+          tree_data = {
+              'base_tree': tree,
+              'tree': [
+                  {'path': 'data/plugins/Jackson-118__dsh-menu.yml', 'mode': '100644', 'type': 'blob', 'sha': menu_sha},
+                  {'path': 'data/plugins/Jackson-118__dsh-purge.yml', 'mode': '100644', 'type': 'blob', 'sha': purge_sha},
+                  {'path': 'data/plugins/Manbaout-08__dsh-purge.yml', 'mode': '100644', 'type': 'blob', 'sha': None},
+              ],
+          }
+          new_tree = req('POST', FORK + '/git/trees', tree_data)['sha']
+          print('new tree', new_tree)
+          commit_data = {'message': 'Add dsh-menu and migrate dsh-purge to Jackson-118', 'tree': new_tree, 'parents': [PARENT]}
+          new_commit = req('POST', FORK + '/git/commits', commit_data)['sha']
+          print('new commit', new_commit)
+          ref = req('PATCH', FORK + '/git/refs/heads/add-dsh-menu', {'sha': new_commit, 'force': True})
+          print('ref', ref['object']['sha'])
+          PY
