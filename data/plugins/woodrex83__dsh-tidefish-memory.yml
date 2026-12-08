@@ -2,5 +2,5 @@ url: https://github.com/woodrex83/dsh-tidefish-memory
 name: woodrex83/dsh-tidefish-memory
 category: memory
 description:
-  en: Workspace-isolated memory for DeepSeek Harness companions: harvests conversations into memory cards and daily diaries, recalls them on a star map, and supports Tidefish JSON export and import.
-  zh: 为 DSH 伙伴提供按工作区隔离的记忆：把对话整理成记忆卡和日记，用星图翻出来，并支持 Tidefish JSON 记忆包导出和导入。
+  en: "Workspace-isolated memory for DeepSeek Harness companions: harvests conversations into memory cards and daily diaries, recalls them on a star map, and supports Tidefish JSON export and import."
+  zh: "为 DSH 伙伴提供按工作区隔离的记忆：把对话整理成记忆卡和日记，用星图翻出来，并支持 Tidefish JSON 记忆包导出和导入。"
