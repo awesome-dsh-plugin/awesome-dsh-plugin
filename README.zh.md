@@ -260,6 +260,7 @@ dsh plugin --profile web add dshmarket
 - [3450892121/dsh-task-monitor#dsh-task-monitor](https://github.com/3450892121/dsh-task-monitor/tree/main/dsh-task-monitor) — DSH 会话右侧独立监控面板：git 状态、后台进程、技能与 MCP、产出与网页查阅，附提交/推送对话框与一键发布到 GitHub。
 - [379385796-sys/dsh-chat-comfort](https://github.com/379385796-sys/dsh-chat-comfort) — 在已核验的 Windows Desktop RC2/RC3/RC5/0.2.2-rc.1/0.2.2-rc.3/0.2.2-rc.5 布局中调整聊天气泡和消息间距，支持舒适或紧凑密度，未知宿主指纹保留原生样式。
 - [3Tiga3/dsh-plugin-namecards](https://github.com/3Tiga3/dsh-plugin-namecards) — 给 DSH 插件换自定义图标、中文显示名和一句话说明；用文件夹与收藏整理，支持拖拽排序、按备注名拼音排序、列表与铺陈两种视图。所有已安装插件自动分配图标（可手动覆盖）；导入导出覆盖图标、备注名、说明、文件夹与排序。只改显示，不修改插件文件与 cordis 配置；启用开关转调官方插件管理器。
+- [439436269-ctrl/dsh-baton](https://github.com/439436269-ctrl/dsh-baton) — 在输入框上方给出三条不同走法的下一步候选，并记住你采纳过的口吻。
 - [439436269-ctrl/dsh-blend-preview](https://github.com/439436269-ctrl/dsh-blend-preview) — 在 DSH 右侧栏文档预览里打开 .blend：Blender headless 导出缓存 GLB 与场景统计，由零依赖 WebGL 视口渲染。需本机装有 Blender 3.6+（或在设置里指定 blenderPath）。
 - [439436269-ctrl/dsh-file-explorer](https://github.com/439436269-ctrl/dsh-file-explorer) — 侧栏文件浏览器与文件预览器：懒加载文件树，面板内预览文本 / Markdown（含表格）/ 图片，可把当前文件送进会话右侧文档预览，或交给系统默认程序打开；只读，路径限定在可浏览根内。
 - [439436269-ctrl/dsh-pinned-sessions](https://github.com/439436269-ctrl/dsh-pinned-sessions) — 侧栏「工作区」上方的一个置顶分组：跨工作区汇总置顶会话，可折叠、可就地搜索；置顶的工作区行点一下就地展开它自己的会话，工作区行右键菜单里也能置顶。
@@ -1714,7 +1715,7 @@ dsh plugin --profile web add dshmarket
 - [lucas07814-hub/dsh-pet-guardian-dragon](https://github.com/lucas07814-hub/dsh-pet-guardian-dragon) — 面向 DSH Web 界面的可拖拽桌宠，支持互动动作与成长状态。
 - [lucky01222/dsh-workbench-shell](https://github.com/lucky01222/dsh-workbench-shell) — 为 DSH Web 提供 56px 紧凑应用导航栏、独立对话列表与侧栏展开/收起控制；并在对话模型菜单和 /model 中筛除向量、重排及生图/视频型号。
 - [luckyou-dot/dsh-sidebar-box](https://github.com/luckyou-dot/dsh-sidebar-box) — 在一个页面管理所有已注册的 DSH 侧栏入口：收纳或显示、排序、置顶、搜索、批量收纳或显示和重命名，设置保存在浏览器本地。
-- [LuckYur/completion-traffic-light](https://github.com/LuckYur/completion-traffic-light) — 输入框下方的红绿灯加桌面置顶小窗，显示 DSH 任务是运行中、等待你处理还是已完成。
+- [LuckYur/completion-traffic-light](https://github.com/LuckYur/completion-traffic-light) — 输入框下方的红绿灯加桌面置顶小窗：运行中亮红、等你处理亮黄、完成亮绿。点一下跳到等待中的会话（没有就跳运行中的）；桌面小窗右键「选择背景图」可换背景，还会记住位置、空闲时收起。
 - [lucyVan/dsh-side-chat-slash](https://github.com/lucyVan/dsh-side-chat-slash) — DSH 网页版的侧聊面板与 /side 命令，基于 @flyer103/dsh-side-chat 0.7.0 的分支，新增宿主侧 /side 命令、开放请求桥接，并将审批固定为 never。不能与上游 @flyer103/dsh-side-chat 同装——两者注册相同的路由与侧聊标签页类型。
 - [Luengzoen/dsh-war3-model-viewer](https://github.com/Luengzoen/dsh-war3-model-viewer) — 在右侧栏文档预览里打开魔兽争霸 III 的 .mdx 模型与 .blp / .tga 贴图：页面内解析 MDX、BLP 与 TGA，WebGL 2 渲染骨骼蒙皮动画，动作树按标准动作归组，贴图查看器支持以指针为锚点的缩放与全部 mip 层级。
 - [LUgABeEEE/dsh-adapt-packs](https://github.com/LUgABeEEE/dsh-adapt-packs) — 第三方 DSH 插件面板的手机适配包：44px 触控地板、宽度回收、外壳命中区与浮动控件让位；由 dsh-mobile 插件从其 extensions 目录加载（须先装 dsh-mobile 才会生效），附设置页一键装/卸与插件兼容清单。
@@ -7344,7 +7345,7 @@ dsh plugin --profile web add dshmarket
 - [27painter/dsh-sw-cad](https://github.com/27painter/dsh-sw-cad) — 注册两个 MCP 服务器，在 Windows 上通过 COM 驱动本机安装的 AutoCAD 与 SolidWorks，另附两个按需技能和一个交付检查。仅 Windows，需要 Python 3.11+；首次加载时自动安装钉死版本的上游服务器，并且只给真正装了的 CAD 应用注册对应的那一行。两个服务器都只广告检索入口而非完整工具表（分别 2 个和 3 个），首次请求前加载的工具定义从 83,732 降到 365 token、从 23,411 降到 474。收尾可用 dsh-sw-cad deliver 读回本次产出的文件——DXF 的尺寸实体、单位、图幅、比例、PDF 文字层、STEP 的 schema 与包围盒——判定不过就返回非零；半交付模式另外要求配合、材料牌号与表面处理取自仓库内置的取值表。
 - [2806577488/fastsh-dsh](https://github.com/2806577488/fastsh-dsh) — 给 DSH 的快速、编码安全的 Windows 命令执行器：cmd.exe 加原生 PowerShell 子集，拥有 PowerShell 级权限，后台任务带环形缓冲。
 - [333YYY-BIT/emotion-state-portrait](https://github.com/333YYY-BIT/emotion-state-portrait) — 给 AI 角色的情绪·状态·人物画像引擎：303 情绪词分两步打分（先定 6 大类再在类内选词），冷门探索奖励 + 同类冷却保证情绪多样性，精神值阶梯 + 彩蛋式状态跃迁（亢奋/压抑/生气），按人画像，file/onebot 双模式。需要自备 OpenAI 兼容的 LLM 地址与 API Key（环境变量 EMOTION_LLM_KEY，或 emotion/config.json 的 llm 配置）。
-- [379385796-sys/dsh-environment-packer](https://github.com/379385796-sys/dsh-environment-packer) — Windows DSH 私人冷备份与受门禁保护的新环境恢复。v0.7.5 收口四组遗留问题：按文档化的介质形态识别存储域（插件缓存不再被误当成 `cost-meter` 域），启动前先验证每个关键介质，没有活跃属主的域由目标自己的存储后端读取并记为 archived-only，不再误报 `STORAGE_OWNER_UNAVAILABLE`；回归清单补登记 6 个既有测试并自检；浅色主按钮对比度达到 4.86:1；两个独立助手修复 Windows PowerShell 5.1 首次读取 `EnvironmentVariables` 的启动崩溃。严格依赖、事务及 verify/commit 门禁保持；真正缺失或损坏的存储仍会阻断。ZIP 完整性不代表私人业务恢复认证。
+- [379385796-sys/dsh-environment-packer](https://github.com/379385796-sys/dsh-environment-packer) — DSH 环境备份工具。通过离线冷备份，将用户资料、历史 Session、工作区关联、Agent 指令、插件及配置保存为 Agent 可直接读取的环境文件夹。v0.7.6 取消独立恢复器与 ZIP 环境归档：恢复由目标 DSH 中的 Agent 依据自然语言完成，路径、版本与数据差异在真实宿主里处理，而不是交给固定的迁移器。旧归档上限（单文件 128 MiB、总载荷 2 GiB、6 万条目）已解除。不保存 API Key 与已识别凭据文件，provider、model、baseURL 与参数保留。成熟机制保留：助手接管、进程检测、任务锁、读租约、中断处理与逐文件 SHA-256 校验。Session 保持原始字节，索引记录磁盘 projectKey、会话头 cwd 与按 cwd 重算的期望键，工作区被移动时可见而不是靠猜。v0.7.6 不兼容旧版 ZIP 环境备份；完整性校验通过不代表私人业务数据已恢复。
 - [3ChatAI-NCT/3chatai-deepseek-harness-plugin](https://github.com/3ChatAI-NCT/3chatai-deepseek-harness-plugin) — 通过 OAuth 将 DeepSeek Harness 接入 3Chat，查询客户与会话、读取沟通上下文、确认后发送消息并跟踪批次进度。
 - [439436269-ctrl/dsh-automations](https://github.com/439436269-ctrl/dsh-automations) — 在 DSH 启动、会话开始/空闲/结束、收到消息、工具执行后，或按每天/固定间隔，自动执行本机命令、发 HTTP 请求或写一条日志；左侧栏面板与五个 agent 工具管理同一批规则。
 - [439436269-ctrl/dsh-search](https://github.com/439436269-ctrl/dsh-search) — 通过 DeepSeek 官方 Search/Fetch 接口做网页搜索、单页抓取与一键调研；需要一个 DeepSeek API key。
@@ -8049,6 +8050,7 @@ dsh plugin --profile web add dshmarket
 - [it-glen/dsh-mcp-manager](https://github.com/it-glen/dsh-mcp-manager) — 面向 DSH 的 MCP 服务器管理器：在面板中增删改、启用或停用 Model Context Protocol 服务器，支持 stdio 与 streamable-HTTP 两种传输、按服务器设置工具调用超时、实时查看连接状态与工具数量，并持久化到项目级或主目录的 mcp.json。@wingsky-1/dsh-mcp-manager 的维护分支。
 - [iTanzhao/dsh-d365-agent](https://github.com/iTanzhao/dsh-d365-agent) — 在助手里直接操作 Dynamics 365 与 Dataverse：查改业务数据、元数据、权限和解决方案，所有改动先给出计划再执行，并留下可查的审计记录。
 - [iTanzhao/dsh-d365-kit](https://github.com/iTanzhao/dsh-d365-kit) — 面向 Dynamics 365 CE / Dataverse 的 DSH 工具箱：15 个工具，支持跨环境查询元数据与解决方案层、快照与差异、字段影响面反查、迁移风险评估、GitLab MR 检查、契约漂移、环境健康，以及需人工确认的元数据写入。
+- [ITC-cloud-soft/biz-ai#tools](https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/tools) — 按 Bridge v1 业务系统发布的 manifest，为 DSH 的 agent 生成业务工具（声明的 GET 接口生成读工具，可选生成提议工具），每次调用都按提问员工本人的委托放行：agent 只读得到这个员工能看的数据，群聊默认拒绝，唯一的写是一条提议，人在业务系统里采纳之前什么都不会变；需要实现 Bridge v1 的业务系统和同一仓库里的 bridge-identity。
 - [ItLeLeYa/dsh-pdl-center](https://github.com/ItLeLeYa/dsh-pdl-center) — PDL 井数据整理加载中台：以批次工作台与六步向导驱动 PDL 引擎，把原始井资料按井归集、汇总成交付表，并导出 GeoEast 可直接导入的加载包，附带运行记录与参考库。
 - [ityyq777/dsh-workbench#calendar](https://github.com/ityyq777/dsh-workbench/tree/main/packages/calendar) — DSH 日历：本地日历、事件、参与人与提醒，工作台 agent 可搜索。
 - [ityyq777/dsh-workbench#connector](https://github.com/ityyq777/dsh-workbench/tree/main/packages/connector) — DSH 连接器：定义 RSS/Webhook 来源并同步条目进工作台，凭据留在本机，按来源查看运行记录。
