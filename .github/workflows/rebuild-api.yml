@@ -1,0 +1,33 @@
+name: Rebuild menu PR via API
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rebuild-api.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild branch with GitHub API
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          API=repos/Jackson-118/awesome-dsh-plugin
+          UP=repos/awesome-dsh-plugin/awesome-dsh-plugin
+          PARENT=f788df79d5a7be529a475d4f8c77464f28772f8e
+          TREE=$(gh api "$UP/git/commits/$PARENT" --jq .tree.sha)
+          MENU_B64=$(gh api "$API/contents/data/plugins/Jackson-118__dsh-menu.yml?ref=add-dsh-menu" --jq .content)
+          PURGE_B64=$(gh api "$API/contents/data/plugins/Jackson-118__dsh-purge.yml?ref=purge-base" --jq .content)
+          MENU_SHA=$(jq -n --arg c "$MENU_B64" '{content:$c,encoding:"base64"}' | gh api --method POST "$API/git/blobs" --input - --jq .sha)
+          PURGE_SHA=$(jq -n --arg c "$PURGE_B64" '{content:$c,encoding:"base64"}' | gh api --method POST "$API/git/blobs" --input - --jq .sha)
+          TREE_JSON=$(jq -n --arg base "$TREE" --arg menu "$MENU_SHA" --arg purge "$PURGE_SHA" '{base_tree:$base, tree:[{path:"data/plugins/Jackson-118__dsh-menu.yml",mode:"100644",type:"blob",sha:$menu},{path:"data/plugins/Jackson-118__dsh-purge.yml",mode:"100644",type:"blob",sha:$purge},{path:"data/plugins/Manbaout-08__dsh-purge.yml",mode:"100644",type:"blob",sha:null}]}')
+          NEW_TREE=$(echo "$TREE_JSON" | gh api --method POST "$API/git/trees" --input - --jq .sha)
+          COMMIT_JSON=$(jq -n --arg msg "Add dsh-menu and migrate dsh-purge to Jackson-118" --arg tree "$NEW_TREE" --arg parent "$PARENT" '{message:$msg, tree:$tree, parents:[$parent]}')
+          NEW_COMMIT=$(echo "$COMMIT_JSON" | gh api --method POST "$API/git/commits" --input - --jq .sha)
+          gh api --method PATCH "$API/git/refs/heads/add-dsh-menu" -f sha="$NEW_COMMIT" -F force=true --jq .object.sha
