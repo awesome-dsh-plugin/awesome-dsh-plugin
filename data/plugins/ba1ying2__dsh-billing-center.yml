@@ -1,0 +1,6 @@
+url: https://github.com/ba1ying2/dsh-billing-center
+name: "ba1ying2/dsh-billing-center"
+category: usage
+description:
+  en: 'Billing center for DSH: shows account balance and the current conversation spend in a title-bar pill, status bar and detail panel, offers one-step top-up via the official QR code, and a peak-hour usage switch.'
+  zh: 'DSH 计费中心：会话标题栏胶囊 + 底部状态条 + 详情面板展示余额与当前会话花费，一步跳转官方二维码充值，并提供峰时使用开关。'
