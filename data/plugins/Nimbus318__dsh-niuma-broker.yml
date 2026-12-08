@@ -1,6 +1,7 @@
 url: https://github.com/Nimbus318/dsh-niuma-broker
 name: Nimbus318/dsh-niuma-broker
 category: workflow
+icon: https://raw.githubusercontent.com/Nimbus318/dsh-niuma-broker/main/assets/icon-180.png
 description:
-  en: 'Niuma Broker is a job search and career planning assistant that tracks company career sites, matches job openings, tailors resumes to job descriptions, and tracks applications, interviews, and offers.'
-  zh: '牛马经纪人是帮你找工作、跳槽和做职业规划的 AI 求职助手，支持官网招聘订阅、社招和校招岗位匹配与 JD 解读，结合招聘需求和工作成果做简历优化，提供简历模板、PDF 导出和面试准备建议，并通过投递记录、面试日程和 Offer 跟进求职进度。'
+  en: 'Niuma Broker is a local-first job search and career planning assistant in the DSH Right Sidebar with @ mentions and chat linkage: tracks company career sites with structured salary extraction (Ashby, Greenhouse, Lever) and JD pay fallback, matches job openings, compares 1-5 roles with grounded comp notes, offers market insights, captures authorized work evidence, tailors resumes to job descriptions with fact-guarded line-by-line diffs, resume templates and A4 PDF export, and tracks applications, interviews, calendar schedules, and offers.'
+  zh: '牛马经纪人是运行在 DSH 右侧栏、帮你找工作、跳槽和做职业规划的本地 AI 求职助手，支持与主对话 @ 联动、官网招聘订阅及 Ashby/Greenhouse/Lever 公开薪资与 JD 薪资提取、社招和校招岗位匹配与 JD 解读、多岗对照与薪资笔记，提供市场洞察，结合招聘需求和授权沉淀的工作成果做简历优化与逐行改稿、简历模板、A4 PDF 导出和面试准备建议，并通过投递记录、面试日程和 Offer 跟进求职进度。'
