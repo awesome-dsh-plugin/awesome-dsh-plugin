@@ -2,5 +2,5 @@ url: https://github.com/Phoeky/dsh-scnet-connect
 name: Phoeky/dsh-scnet-connect
 category: model
 description:
-  en: 'SCNet models for DSH with free SCNet-Max (1M context; fingerprints match DeepSeek-V4.1-Flash-1017, see README). Supports desktop client credential reuse or client-free multi-account SMS login, preferred-account switching with automatic failover to the soonest-expiring free quota, one-click/daily auto-claim for 30M free tokens, and zero-quota prompts.'
-  zh: '把 SCNet 模型接入 DeepSeek Harness，免费使用 SCNet-Max（1M 上下文，指纹比对与 DeepSeek-V4.1-Flash-1017 一致，见 README）。支持桌面客户端零配置读取，也支持免客户端多账号短信登录、首选切换与首选余量用尽后按最快到期免费额度自动切号；内置每日 3000 万免费 Tokens 一键/自动领取与零余量提示。'
+  en: 'Connect SCNet models to DeepSeek Harness with daily token check-in/claim, free SCNet-Max (fingerprints match DeepSeek-Flash-1017), and client-free multi-account SMS login.'
+  zh: '把 SCNet 模型接入 DeepSeek Harness，支持签到领token，免费使用 SCNet-Max（指纹比对与 DeepSeek-Flash-1017 一致），支持免客户端多账号短信登录。'
