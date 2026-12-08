@@ -1,6 +1,0 @@
-url: https://github.com/Jackson-118/dsh-restart
-name: Jackson-118/dsh-restart
-category: ui
-description:
-  en: Adds a Menu button next to Edit in the DSH window title bar. Its single item, Restart DSH, closes and relaunches the desktop app, and Ctrl+R does the same.
-  zh: 在 DSH 窗口标题栏「编辑」右侧加一个同款「菜单」按钮，里面只有「重启 DSH」，点一下就把桌面端关掉再拉回来，按 Ctrl+R 也能触发。仅支持 Windows。
