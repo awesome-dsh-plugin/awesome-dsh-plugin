@@ -1,0 +1,7 @@
+url: https://github.com/bigu23/turn-chime-mac
+name: bigu23/turn-chime-mac
+category: notify
+icon: https://raw.githubusercontent.com/bigu23/turn-chime-mac/main/assets/icon-180.png
+description:
+  en: "Plays a macOS chime when a DeepSeek Harness turn finishes, so you hear the reply land from another window. Chime, volume and minimum gap are editable in the plugin settings; subagent sessions and turns you abort or get blocked stay silent."
+  zh: "DeepSeek Harness 每轮对话结束时在 Mac 上播放一声提示音，切到别的窗口也能知道回复到了。音效、音量与最小间隔都能在插件设置里直接修改；子代理会话、主动中止或输入被拦下的回合不会响。"
