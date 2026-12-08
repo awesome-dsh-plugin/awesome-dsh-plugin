@@ -1,0 +1,7 @@
+url: https://github.com/tHu0620/select-explain/tree/main/packages/dsh-select-explain
+name: tHu0620/select-explain#dsh-select-explain
+category: tools
+description:
+  en: A DeepSeek Harness (DSH) plugin that explains selected text in any Windows app from a hotkey, with a streamed answer window, optional desktop-pet speech, screenshot questions, a terminology notebook and a DSH settings page.
+  zh: DeepSeek Harness（DSH）划词提问插件：在任意 Windows 应用里选中文字按热键，答案窗口流式显示 DeepSeek 的解释，可选桌宠朗读；还支持截图提问、术语本，并可在 DSH 设置页修改配置。
+icon: https://raw.githubusercontent.com/tHu0620/select-explain/main/packages/dsh-select-explain/icon.png
