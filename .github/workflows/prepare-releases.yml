@@ -10,24 +10,24 @@ permissions:
   contents: write
 
 jobs:
-  prepare:
+  purge:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
       - name: Configure git
         run: |
           git config user.name "Jackson-118"
           git config user.email "1917228985@qq.com"
-          git remote add upstream https://github.com/awesome-dsh-plugin/awesome-dsh-plugin.git
-          git fetch upstream main
-
       - name: Create dsh-purge entry fix branch
         run: |
           set -euo pipefail
-          git checkout -B fix-dsh-purge-url upstream/main
+          git remote add upstream https://github.com/awesome-dsh-plugin/awesome-dsh-plugin.git
+          git fetch upstream main
+          git rev-parse FETCH_HEAD
+          git checkout -B fix-dsh-purge-url FETCH_HEAD
+          ls -l data/plugins/Manbaout-08__dsh-purge.yml
           git mv data/plugins/Manbaout-08__dsh-purge.yml data/plugins/Jackson-118__dsh-purge.yml
           sed -i 's#url: https://github.com/Manbaout-08/dsh-purge#url: https://github.com/Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
           sed -i 's#name: Manbaout-08/dsh-purge#name: Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
@@ -35,10 +35,18 @@ jobs:
           git commit -m "Fix dsh-purge entry after repository move"
           git push -f origin fix-dsh-purge-url
 
-      - name: Pin dsh-menu added date and push to PR branch
+  menu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pin dsh-menu added date
         run: |
           set -euo pipefail
-          git checkout add-dsh-menu
+          git config user.name "Jackson-118"
+          git config user.email "1917228985@qq.com"
+          git checkout -B add-dsh-menu origin/add-dsh-menu
           python - <<'PY'
           import pathlib
           p = pathlib.Path('data/added-dates.json')
