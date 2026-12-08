@@ -12,13 +12,15 @@ permissions:
 jobs:
   menu:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
           repository: awesome-dsh-plugin/awesome-dsh-plugin
           ref: main
           fetch-depth: 1
-      - name: Build clean dsh-menu branch
+      - name: Build clean dsh-menu commit
         run: |
           set -euo pipefail
           git config user.name "Jackson-118"
@@ -44,19 +46,24 @@ jobs:
               s = head + '\n  "' + key + '": "2026-12-08"\n}\n'
               p.write_text(s)
           PY
-          git add data/plugins/Jackson-118__dsh-menu.yml data/added-dates.json
-          git commit -m "Add dsh-menu entry"
-          git push -f origin HEAD:refs/heads/add-dsh-menu
+          git add -A
+          tree=$(git write-tree)
+          git remote add fork "https://x-access-token:${GH_TOKEN}@github.com/Jackson-118/awesome-dsh-plugin.git"
+          parent=$(git ls-remote fork refs/heads/add-dsh-menu | cut -f1)
+          commit=$(git commit-tree "$tree" -p "$parent" -m "Add dsh-menu entry")
+          git push fork "$commit:refs/heads/add-dsh-menu"
 
   purge:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
           repository: awesome-dsh-plugin/awesome-dsh-plugin
           ref: main
           fetch-depth: 1
-      - name: Fix dsh-purge entry URL
+      - name: Build clean dsh-purge commit
         run: |
           set -euo pipefail
           git config user.name "Jackson-118"
@@ -64,6 +71,9 @@ jobs:
           git mv data/plugins/Manbaout-08__dsh-purge.yml data/plugins/Jackson-118__dsh-purge.yml
           sed -i 's#url: https://github.com/Manbaout-08/dsh-purge#url: https://github.com/Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
           sed -i 's#name: Manbaout-08/dsh-purge#name: Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
-          git add data/plugins
-          git commit -m "Fix dsh-purge entry after repository move"
-          git push -f origin HEAD:refs/heads/purge-fix2
+          git add -A
+          tree=$(git write-tree)
+          git remote add fork "https://x-access-token:${GH_TOKEN}@github.com/Jackson-118/awesome-dsh-plugin.git"
+          parent=$(git ls-remote fork refs/heads/purge-fix2 | cut -f1)
+          commit=$(git commit-tree "$tree" -p "$parent" -m "Fix dsh-purge entry after repository move")
+          git push fork "$commit:refs/heads/purge-fix2"
