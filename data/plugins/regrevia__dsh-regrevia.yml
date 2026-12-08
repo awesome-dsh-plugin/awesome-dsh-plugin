@@ -1,0 +1,7 @@
+url: https://github.com/regrevia/dsh-regrevia
+name: regrevia/dsh-regrevia
+category: tools
+description:
+  en: 'Four plugins in one install, for an agent that has to read the web and act on it: Envoy reads video and audio transcripts, PDFs, Office files and pages behind a login; Oxrail drives the Chrome you are already signed in to with forty numbered browser tools; unlag hot-reloads plugin code without restarting the session; inner-browser-use keeps the page in one tab instead of a second window. Each one also installs alone.'
+  zh: '一次装四件，给需要读网页也要动手的 agent：Envoy 读视频和音频转写、PDF、Office 文件、登录后的页面；Oxrail 借你已登录的 Chrome，四十个带编号的浏览器工具；unlag 改插件代码不用重启会话；inner-browser-use 把页面收进一个标签页而不是再开一个窗口。四件也能各自单装。'
+icon: https://raw.githubusercontent.com/regrevia/dsh-regrevia/main/icon.png
