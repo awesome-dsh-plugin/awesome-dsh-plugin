@@ -29,10 +29,8 @@ jobs:
           payload = {'message':'Restore the branch added-dates file','content':old,'sha':current['sha'],'branch':'add-dsh-menu'}
           req = urllib.request.Request(API + '/contents/data/added-dates.json', data=json.dumps(payload).encode(), method='PUT', headers={'Authorization':'Bearer '+TOKEN,'Accept':'application/vnd.github+json','Content-Type':'application/json','User-Agent':'dsh-dates'})
           try:
-              with urllib.request.urlopen(req, timeout=30) as resp:
-                  out = json.loads(resp.read().decode())
-                  print('::notice::restored', out['commit']['sha'])
+              with urllib.request.urlopen(req, timeout=30) as resp: print('::notice::restored', json.loads(resp.read().decode())['commit']['sha'])
           except urllib.error.HTTPError as e:
-              print('::error::' + str(e.code) + ' ' + e.read().decode()[:500])
-              raise SystemExit(1)
+              print('::error::' + str(e.code) + ' ' + e.read().decode()[:500]); raise SystemExit(1)
           PY
+# trigger re-run
