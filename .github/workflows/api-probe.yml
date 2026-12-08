@@ -1,0 +1,29 @@
+name: API probe
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/api-probe.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe endpoints
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -u
+          API=https://api.github.com/repos/Jackson-118/awesome-dsh-plugin
+          UP=https://api.github.com/repos/awesome-dsh-plugin/awesome-dsh-plugin
+          echo "::notice::probe start"
+          code=$(curl -sS -o /tmp/tree.json -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$UP/git/commits/f788df79d5a7be529a475d4f8c77464f28772f8e")
+          echo "::notice::tree http=$code sha=$(jq -r '.tree.sha // "none"' /tmp/tree.json)"
+          code=$(curl -sS -o /tmp/menu.json -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$API/contents/data/plugins/Jackson-118__dsh-menu.yml?ref=add-dsh-menu")
+          echo "::notice::menu http=$code len=$(jq -r '.content // "none"' /tmp/menu.json | wc -c)"
+          code=$(curl -sS -o /tmp/purge.json -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$API/contents/data/plugins/Jackson-118__dsh-purge.yml?ref=purge-base")
+          echo "::notice::purge http=$code len=$(jq -r '.content // "none"' /tmp/purge.json | wc -c)"
