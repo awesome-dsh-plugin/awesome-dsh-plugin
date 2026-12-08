@@ -1,0 +1,8 @@
+url: https://github.com/fengchujiang/quickprompt
+name: fengchujiang/quickprompt
+category: tools
+description:
+  en: DSH sidebar panel for managing prompts, categories and text variables, with lightweight recurring tasks and JSON backup.
+  zh: DSH 左侧栏面板，用于管理 Prompt、分类和文本变量，并提供轻量循环待办与 JSON 备份。
+icon: https://raw.githubusercontent.com/fengchujiang/quickprompt/master/icon-180.png
+tarball: https://github.com/fengchujiang/quickprompt/releases/download/v0.2.33/quickprompt-0.2.33.tgz
