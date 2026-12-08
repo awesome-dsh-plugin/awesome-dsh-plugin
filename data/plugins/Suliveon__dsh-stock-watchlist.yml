@@ -1,0 +1,6 @@
+url: https://github.com/Suliveon/dsh-stock-watchlist
+name: Suliveon/dsh-stock-watchlist
+category: ui
+description:
+  en: Adds a Stocks entry to the DSH desktop sidebar that opens a watchlist of A-share quotes with multi-source fallback and automatic refresh.
+  zh: 在 DSH 桌面侧边栏添加股票入口，点击打开自选股行情面板，支持多源降级与自动刷新。
