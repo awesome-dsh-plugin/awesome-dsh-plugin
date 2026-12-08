@@ -1,7 +1,7 @@
 url: https://github.com/dieWehmut/dsh-market-automation
 name: dieWehmut/dsh-market-automation
 category: market
-tarball: https://github.com/dieWehmut/dsh-market-automation/releases/download/v1.1.1/dsh-market-automation-1.1.1.tgz
+tarball: https://github.com/dieWehmut/dsh-market-automation/releases/download/v1.1.2/dsh-market-automation-1.1.2.tgz
 description:
   en: 'Runs dshmarket installs, uninstalls and scheduled compatible plugin updates immediately, without waiting for running agents to drain.'
   zh: '立即执行 dshmarket 的安装、卸载和定时兼容插件更新，无需等待运行中的 agent 结束。'
