@@ -12,8 +12,6 @@ permissions:
 jobs:
   menu:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,15 +46,13 @@ jobs:
           PY
           git add -A
           tree=$(git write-tree)
-          git remote add fork "https://x-access-token:${GH_TOKEN}@github.com/Jackson-118/awesome-dsh-plugin.git"
+          git remote add fork https://github.com/Jackson-118/awesome-dsh-plugin.git
           parent=$(git ls-remote fork refs/heads/add-dsh-menu | cut -f1)
           commit=$(git commit-tree "$tree" -p "$parent" -m "Add dsh-menu entry")
           git push fork "$commit:refs/heads/add-dsh-menu"
 
   purge:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -73,7 +69,7 @@ jobs:
           sed -i 's#name: Manbaout-08/dsh-purge#name: Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
           git add -A
           tree=$(git write-tree)
-          git remote add fork "https://x-access-token:${GH_TOKEN}@github.com/Jackson-118/awesome-dsh-plugin.git"
+          git remote add fork https://github.com/Jackson-118/awesome-dsh-plugin.git
           parent=$(git ls-remote fork refs/heads/purge-fix2 | cut -f1)
           commit=$(git commit-tree "$tree" -p "$parent" -m "Fix dsh-purge entry after repository move")
           git push fork "$commit:refs/heads/purge-fix2"
