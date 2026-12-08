@@ -2,7 +2,7 @@ url: https://github.com/mark-qtech/dsh-pixel-world
 name: mark-qtech/dsh-pixel-world
 category: fun
 description:
-  en: 'Turn active DeepSeek Harness sessions and subagents 1:1 into live 16-bit pixel workers in an always-on-top mini window — never miss tool approvals (1-key approve or mid-run agent.steer), track multi-subagent flying packets & lineage trees, switch across 21 worlds, build new worlds with your own DS (zero extra keys), and export daily PNG posters & GIF replays (EN/Chinese).'
-  zh: '把 DeepSeek Harness 会话与多子代理 1:1 变成桌面置顶 16-bit 像素世界里实时打工的小人（桌角小窗盯盘防漏审批 · Y 键秒放行 · S 键 agent.steer 插话纠偏 · 多子代理飞包与协作树 · 429 炸炉暴雨预警 · 21 套像素世界 · 零 Key 让 DS 一句话造新世界 · 一键出今日像素打工日报海报 & GIF · 中英双语）。'
-tarball: https://github.com/mark-qtech/dsh-pixel-world/releases/download/v0.6.0/dsh-pixel-world-0.6.0.tgz
+  en: '16-bit pixel desktop pet & always-on-top multi-agent controller for DeepSeek Harness: maps active sessions & subagents 1:1 into pixel workers with approval notifications, 1-key approve/steer, context window monitor, 24 theme skins (Imperial Study, Xianxia, Cyber Hotpot & more), zero-key AI Theme Studio, daily PNG poster & GIF replay (bilingual EN/Chinese).'
+  zh: 'DeepSeek Harness 16-bit 像素桌面宠物（桌宠）与多代理实时置顶控台：把会话与子代理 1:1 变成小人打工（桌角小窗审批消息提醒 · Y 键准奏放行 · S 键 agent.steer 插话纠偏 · 上下文水位监控 · 御书房批折子/海底捞甩面/修仙渡劫等 24 套主题皮肤 + 零 Key 让 DS 造新世界 · 今日像素打工日报海报 & GIF · 双语）。'
+tarball: https://github.com/mark-qtech/dsh-pixel-world/releases/download/v0.6.1/dsh-pixel-world-0.6.1.tgz
 icon: https://raw.githubusercontent.com/mark-qtech/dsh-pixel-world/main/assets/icon.png
