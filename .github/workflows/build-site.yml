@@ -166,6 +166,21 @@ jobs:
           path: data/updates.json
           key: updates-v1-${{ github.run_id }}
           restore-keys: updates-v1-
+      # data/capabilities.json gets its own entry for the downloads reasons
+      # above (#2797, #18046). It was in no cache, committed only by hand, and
+      # never uploaded, so every run started from the 2026-09-24 floor: the
+      # nightly's full scan was deployed once and thrown away, a package whose
+      # scan fails structurally (`lib/index.js` missing) republished its
+      # 09-24 record as current, and `previous` compared each release against
+      # that floor instead of the last scan. Restore on every build; save only
+      # after a probed build, like downloads (#14322) — push builds rescan a
+      # handful incrementally, and saving that copy after a nightly would mask
+      # the nightly's full one.
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/capabilities.json
+          key: capabilities-v1-${{ github.run_id }}
+          restore-keys: capabilities-v1-
       - name: Build
         id: build
         env:
@@ -273,6 +288,12 @@ jobs:
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
+      - name: Save capabilities cache
+        if: steps.build.outputs.probed == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: data/capabilities.json
+          key: capabilities-v1-${{ github.run_id }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
