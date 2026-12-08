@@ -1,0 +1,7 @@
+url: https://github.com/super-nono4ka/dsh-skills-panel
+name: super-nono4ka/dsh-skills-panel
+category: skill
+icon: https://raw.githubusercontent.com/super-nono4ka/dsh-skills-panel/main/assets/icon-180.png
+description:
+  en: 'A Skills panel in Settings and the sidebar: lists local, project and embedded skills, disables, deletes and moves them, and installs skills from GitHub or a local folder after a static security scan.'
+  zh: '设置与侧栏中的 Skills 面板：列出本地、项目与内置技能，支持停用、删除、移动，并在静态安全扫描后从 GitHub 或本地文件夹安装技能。'
