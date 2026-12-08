@@ -1,0 +1,7 @@
+url: https://github.com/einherjar9527/dsh-summon
+name: einherjar9527/dsh-summon
+category: ui
+description:
+  en: 'Global-hotkey assistant overlay for DSH: press one key to ask about the app you are in, with an optional screenshot, web search, file access and a hand-off into a new DSH session.'
+  zh: '按一下全局热键在任意应用上方唤出 DSH 助手：可附带截图提问，支持联网搜索、读写文件，并能把对话一键带进新的 DSH 会话。'
+icon: https://raw.githubusercontent.com/einherjar9527/dsh-summon/main/assets/icon-180.png
