@@ -1,0 +1,7 @@
+url: https://github.com/gischina2/dsh-geo-map
+name: gischina2/dsh-geo-map
+category: ui
+description:
+  en: Right-sidebar map panel for DeepSeek Harness that renders 13 spatial data formats and services on the ArcGIS Maps SDK with offline assets and an optional Tianditu basemap.
+  zh: 在 DeepSeek Harness 右侧边栏提供地图面板，基于 ArcGIS Maps SDK 离线渲染 13 类空间数据格式与服务，可选天地图底图。
+icon: https://raw.githubusercontent.com/gischina2/dsh-geo-map/main/assets/icon-180.png
