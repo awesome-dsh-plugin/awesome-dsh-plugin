@@ -1,0 +1,68 @@
+name: Create menu PR via API
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/create-menu-pr.yml'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build branch and open PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error
+          TOKEN = os.environ['GH_TOKEN']
+          FORK = 'repos/Jackson-118/awesome-dsh-plugin'
+          UP = 'repos/awesome-dsh-plugin/awesome-dsh-plugin'
+          PARENT = 'f788df79d5a7be529a475d4f8c77464f28772f8e'
+          def req(method, path, data=None, full=False):
+              url = path if full else 'https://api.github.com/' + path
+              body = json.dumps(data).encode() if data is not None else None
+              r = urllib.request.Request(url, data=body, method=method)
+              r.add_header('Authorization', 'Bearer ' + TOKEN)
+              r.add_header('Accept', 'application/vnd.github+json')
+              r.add_header('X-GitHub-Api-Version', '2022-11-28')
+              if body is not None:
+                  r.add_header('Content-Type', 'application/json')
+              try:
+                  with urllib.request.urlopen(r, timeout=30) as resp:
+                      return json.loads(resp.read().decode())
+              except urllib.error.HTTPError as e:
+                  msg = e.read().decode()
+                  print('::error::' + method + ' ' + path + ' -> ' + str(e.code) + ' ' + msg[:600])
+                  raise SystemExit(1)
+          tree = req('GET', UP + '/git/commits/' + PARENT)['tree']['sha']
+          menu = req('GET', FORK + '/contents/data/plugins/Jackson-118__dsh-menu.yml?ref=add-dsh-menu')['content']
+          purge = req('GET', FORK + '/contents/data/plugins/Jackson-118__dsh-purge.yml?ref=purge-base')['content']
+          menu_sha = req('POST', FORK + '/git/blobs', {'content': menu, 'encoding': 'base64'})['sha']
+          purge_sha = req('POST', FORK + '/git/blobs', {'content': purge, 'encoding': 'base64'})['sha']
+          new_tree = req('POST', FORK + '/git/trees', {'base_tree': tree, 'tree': [
+              {'path': 'data/plugins/Jackson-118__dsh-menu.yml', 'mode': '100644', 'type': 'blob', 'sha': menu_sha},
+              {'path': 'data/plugins/Jackson-118__dsh-purge.yml', 'mode': '100644', 'type': 'blob', 'sha': purge_sha},
+              {'path': 'data/plugins/Manbaout-08__dsh-purge.yml', 'mode': '100644', 'type': 'blob', 'sha': None},
+          ]})['sha']
+          new_commit = req('POST', FORK + '/git/commits', {'message': 'Add dsh-menu and migrate dsh-purge to Jackson-118', 'tree': new_tree, 'parents': [PARENT]})['sha']
+          print('commit', new_commit)
+          branch = 'menu-purge'
+          try:
+              req('POST', FORK + '/git/refs', {'ref': 'refs/heads/' + branch, 'sha': new_commit})
+          except SystemExit:
+              print('::warning::branch may already exist')
+          pr = req('POST', 'repos/awesome-dsh-plugin/awesome-dsh-plugin/pulls', {
+              'title': 'Add dsh-menu and migrate dsh-purge to Jackson-118',
+              'head': 'Jackson-118:' + branch,
+              'base': 'main',
+              'body': 'Adds `Jackson-118/dsh-menu` (v1.5.1, npm published) to the ui category, and migrates the existing `dsh-purge` entry from `Manbaout-08` to `Jackson-118` so its package metadata resolves again.\n\n- dsh-menu: menu button, restart (Ctrl+R), resource panel, native settings, account-row settings gear with 500 ms native tooltip.\n- dsh-purge: only the entry URL/name changes; same plugin, same npm 1.0.3.\n\nScreenshots are in each repo\'s `screenshots.json`.',
+              'maintainer_can_modify': True,
+          }, full=True)
+          print('PR', pr['html_url'])
+          PY
