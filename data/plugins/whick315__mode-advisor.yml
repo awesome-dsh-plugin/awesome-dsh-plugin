@@ -1,7 +1,14 @@
+# Submitted entry: data/plugins/whick315__mode-advisor.yml
+#
+# PR: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21719
+# Kept here so the submitted entry can be re-checked after a release. The
+# repository declares dsh.bundle, carries the `dsh-plugin` topic, and CI accepts
+# it once the repository is at least one day old.
+
 url: https://github.com/whick315/mode-advisor
 name: whick315/mode-advisor
 category: ui
 description:
-  en: "Judge which DeepSeek Harness mode (Standard, PTC, Minimal, Create) fits a task before you send it, with a sidebar panel and a live hint under the composer."
-  zh: "发送前判断任务适合哪种 DSH 模式（标准、PTC、极简、创造），提供左侧栏面板与输入框下方的实时提示。"
+  en: "Stop picking an agent mode by vibe: scores your task against Standard, PTC, Minimal and Create before you send it, then names the one to switch to."
+  zh: "别再凭手感挑模式：发送前把任务对着标准、PTC、极简、创造四种模式打一遍分，再告诉你该切哪个。"
 icon: https://raw.githubusercontent.com/whick315/mode-advisor/main/assets/icon-180.png
