@@ -1,0 +1,8 @@
+url: https://github.com/linjiulinwu-ui/dsh-refract-studio
+name: linjiulinwu-ui/dsh-refract-studio
+category: ui
+tarball: https://github.com/linjiulinwu-ui/dsh-refract-studio/releases/download/v1.2.1/dsh-refract-studio-1.2.1.tgz
+icon: https://raw.githubusercontent.com/linjiulinwu-ui/dsh-refract-studio/master/screenshots/icon-180.png
+description:
+  en: Five deterministic 390×760 phone-UI templates with controlled natural-language layer edits, a self-contained light editor/prototype exporter, and a right-sidebar editor tab, exposed as three DSH tools. No outbound requests.
+  zh: 五套 390×760 手机界面模板的确定性自然语言改稿，导出单文件浅色离线编辑器与可点击原型，并可在 DSH 右栏直接打开编辑器；以三个 DSH 工具调用，无出站请求。
