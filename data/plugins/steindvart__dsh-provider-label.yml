@@ -1,0 +1,6 @@
+url: https://github.com/steindvart/dsh-provider-label
+name: steindvart/dsh-provider-label
+category: ui
+description:
+  en: Shows the provider before the model name on the composer's model button and in the Model row of its menu, dimmed, and shrinks the provider first when the composer is narrow.
+icon: https://raw.githubusercontent.com/steindvart/dsh-provider-label/main/assets/icon-180.png
