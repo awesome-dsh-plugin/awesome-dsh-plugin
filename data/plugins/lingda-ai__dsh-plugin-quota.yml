@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-quota
+name: lingda-ai/dsh-plugin-quota
+category: usage
+description:
+  en: Day, week and month spend caps for a DSH profile with live spend and an end-of-period projection; at the cap it switches to a cheaper model instead of stopping the session, and it records amounts only, not message content.
+  zh: 给 DSH 按日、周、月设花费上限，实时显示已用金额与周期末预测；到线自动切换到更便宜的模型而不中断会话，只记金额与次数，不记对话内容。
