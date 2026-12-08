@@ -1,0 +1,33 @@
+url: https://github.com/iamwuzhanglin/dsh-session-recycler-cross
+name: iamwuzhanglin/dsh-session-recycler-cross
+category: session
+tarball: https://github.com/iamwuzhanglin/dsh-session-recycler-cross/releases/download/v0.5.0/dsh-session-recycler-cross-0.5.0.tgz
+description:
+  en: >-
+    Cross-platform two-stage session deletion for DeepSeek Harness — move a
+    conversation to a restorable recycle bin, or purge it along with its whole
+    subagent tree, sidebar ledger, projection cache, log lines and exclusive
+    attachments. Also scans the files a conversation actually wrote (including
+    paths outside the workspace), highlights them in the system file manager,
+    and copies the list grouped by type so an agent can judge what is safe to
+    delete.
+
+    Based on zhezhi33/dsh-session-recycler v0.3.0, with macOS and Linux support
+    added. The upstream build crashes the entire DSH host on macOS: it hardcodes
+    spawn("explorer.exe"), whose ENOENT arrives as an asynchronous error event
+    that try/catch cannot catch, escaping to the event loop as an uncaught
+    exception. This build routes every external command through a
+    platform-aware adapter (macOS open, Windows explorer.exe, Linux xdg-open),
+    always attaches an error listener, and adds POSIX path recognition so
+    artifact scanning works outside Windows.
+
+    Installs under the package name dsh-session-recycler-cross, so it can be
+    installed alongside zhezhi33/dsh-session-recycler without conflict.
+  zh: >-
+    跨平台会话管理：macOS / Windows / Linux 都能用的两段式删除与产物扫描。
+
+    对话移入可恢复的回收站，或彻底清除——连带整条子代理树、侧栏账本、投影缓存、日志与专属附件。同时能扫出一条对话真正写过的文件（含写到工作区之外的路径），在系统文件管理器中高亮，并按类型复制路径清单，便于交给 Agent 判断哪些可以删。
+
+    基于 zhezhi33/dsh-session-recycler v0.3.0 做跨平台适配，新增 macOS 与 Linux 支持。上游版本在 macOS 上会让整个 DSH 宿主崩溃：它硬编码 spawn("explorer.exe")，而 ENOENT 是异步 error 事件，try/catch 根本接不住，直接冒成 uncaught exception。本版本把外部命令统一收进平台适配层（macOS 用 open、Windows 用 explorer.exe、Linux 用 xdg-open），强制挂 error 监听器，并补上 POSIX 路径识别，让产物扫描在 Windows 之外也能正常工作。
+
+    安装后的包名为 dsh-session-recycler-cross，可与 zhezhi33/dsh-session-recycler 共存，不再互相覆盖。
