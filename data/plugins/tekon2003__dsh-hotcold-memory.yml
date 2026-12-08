@@ -2,7 +2,7 @@ url: https://github.com/tekon2003/dsh-hotcold-memory
 name: tekon2003/dsh-hotcold-memory
 category: memory
 icon: https://raw.githubusercontent.com/tekon2003/dsh-hotcold-memory/main/assets/icon-180.png
-tarball: https://github.com/tekon2003/dsh-hotcold-memory/releases/download/v0.3.2/dsh-hotcold-memory-0.3.2.tgz
+tarball: https://github.com/tekon2003/dsh-hotcold-memory/releases/download/v0.3.3/dsh-hotcold-memory-0.3.3.tgz
 description:
-  en: 'Hot/cold layered companion memory: archives every turn, cools old events into a cold store, injects a budgeted 1600-token snapshot per request, and recalls past events only on explicit user cues.'
-  zh: 「热/冷」分层伙伴记忆：全量归档每轮对话，旧事逐级降温进冷库，每次请求只注入不超过 1600 token 的热快照，且只在用户给出明确线索时才召回冷记忆。
+  en: 'Hot/cold layered companion memory: archives every turn, tags each session by channel, cools old events into a cold store, and injects a budgeted ~1600-token snapshot (fixed facts, recent items, cue-recalled colder memories); QQ groups stay archive-only by default and channel/budget gates keep a busy bot from drowning the main line.'
+  zh: '「热/冷」分层伙伴记忆：全量归档每轮对话并按渠道打标，旧事逐级降温进冷库，每次请求只注入不超过约 1600 token 的热快照（固定事实、最近几件事、线索召回更冷的记忆）；QQ 群默认只归档不注入，渠道与预算开关避免繁忙群聊淹没主线。'
