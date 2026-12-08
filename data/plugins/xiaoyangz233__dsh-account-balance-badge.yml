@@ -4,3 +4,4 @@ category: usage
 description:
   en: Shows the signed-in DeepSeek account balance under the composer, with the balance decrease since the first reading of the day and the current peak or off-peak window.
   zh: 在输入框下方显示已登录账户的余额，点开可看当天自首次读数起的余额减少与当前高峰/低谷时段。
+icon: https://raw.githubusercontent.com/xiaoyangz233/dsh-account-balance-badge/main/docs/icon-180.png
