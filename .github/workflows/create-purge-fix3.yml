@@ -1,0 +1,22 @@
+name: Create purge fix3 ref
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/create-purge-fix3.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Create ref
+        run: |
+          gh api -X POST repos/Jackson-118/awesome-dsh-plugin/git/refs \
+            -f ref=refs/heads/purge-fix3 \
+            -f sha=fa94055bbfacbcbcbc911aa6dba906e54cc17848
