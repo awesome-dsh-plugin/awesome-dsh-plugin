@@ -2,5 +2,5 @@ url: https://github.com/Phoeky/dsh-cot-translation-custom
 name: Phoeky/dsh-cot-translation-custom
 category: ui
 description:
-  en: Translates expanded reasoning paragraphs using any LLM provider and model configured in DeepSeek Harness, with Bing and Google fallbacks, a dedicated Settings page, an enable toggle that disables the official thinking translation bundle, and original/translated view switching.
-  zh: 使用 DeepSeek Harness 中已配置的任意 LLM 供应商与模型按段落翻译展开的思考过程，保留 Bing 与 Google 备选来源，提供独立设置页、开启时自动关闭官方思考过程翻译插件的功能开关，以及原文/译文切换。
+  en: 'Translates expanded reasoning into your chosen language using a model already configured in DeepSeek Harness, Bing, or Google Translate, with original and translated views and intact top-level code blocks.'
+  zh: '使用 DeepSeek Harness 已配置的模型、Bing 或 Google 将展开的思考过程翻译成指定语言，支持切换原文与译文，并原样保留顶层围栏代码块。'
