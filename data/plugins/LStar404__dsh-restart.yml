@@ -2,5 +2,5 @@ url: https://github.com/LStar404/dsh-restart
 name: LStar404/dsh-restart
 category: ui
 description:
-  en: 'Restart button at the left of the conversation composer: restarts the desktop app through a temporary Windows scheduled task and a windowless wscript helper, so the relaunch survives the old process exiting and no console window flashes; the restart route only accepts loopback, same-origin requests that carry an explicit confirm, and dsh web relaunches through a detached node process. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 对话框工具行左端的「重启」按钮：通过临时 Windows 计划任务配合无控制台的 wscript 助手重启桌面版，让重新拉起不被旧进程退出一并带走，也不闪黑框；重启接口只接受本机回环、同源且带显式确认的请求，dsh web 下改用 detached node 进程重新拉起。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Restart button at the left of the conversation composer: restarts the desktop app through a temporary Windows scheduled task and a windowless wscript helper, so the relaunch survives the old process exiting and no console window flashes; every route asks the DSH connection service for admission first, and the restart route only accepts loopback, same-origin requests that carry an explicit confirm, and dsh web relaunches through a detached node process.'
+  zh: '对话框工具行左端的「重启」按钮：通过临时 Windows 计划任务配合无控制台的 wscript 助手重启桌面版，让重新拉起不被旧进程退出一并带走，也不闪黑框；每条路由先过宿主准入（DSH connection 服务），重启接口只接受本机回环、同源且带显式确认的请求，dsh web 下改用 detached node 进程重新拉起。'
