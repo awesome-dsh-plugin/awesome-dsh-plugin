@@ -1,0 +1,7 @@
+url: https://github.com/KimberMIN/dsh-chat-actions
+name: KimberMIN/dsh-chat-actions
+category: ui
+description:
+  en: Three always-visible reply actions - copy as plain text, copy with rich formatting, and branch the session from that turn.
+  zh: 在每轮回复的操作行常驻三个按钮：仅复制文本、带格式复制、从该轮创建任务分支。
+icon: https://raw.githubusercontent.com/KimberMIN/dsh-chat-actions/main/assets/icon-180.png
