@@ -2,6 +2,6 @@ url: https://github.com/JacobYixi/dsh-whale-ball
 name: JacobYixi/dsh-whale-ball
 category: ui
 description:
-  en: A Windows floating ball for DSH that opens the current session in a small panel, with a focus timer, approval answering, screenshot translation and eight woven-texture skins.
-  zh: DSH 的 Windows 桌面悬浮球：点开即当前会话，带番茄钟、球内审批与问答、截图翻译和八套布纹皮肤。
+  en: A Windows floating ball for DSH that opens the current session in a small panel, with a focus timer, approval answering, screenshot translation and eight woven-texture skins. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DSH 的 Windows 桌面悬浮球：点开即当前会话，带番茄钟、球内审批与问答、截图翻译和八套布纹皮肤。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/JacobYixi/dsh-whale-ball/main/icon.png

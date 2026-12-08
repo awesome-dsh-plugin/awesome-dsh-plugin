@@ -3,5 +3,5 @@ name: sankerXD/dsh-plugin-local-proxy
 category: model
 icon: https://raw.githubusercontent.com/sankerXD/dsh-plugin-local-proxy/main/assets/icon-180.png
 description:
-  en: Per-session local LLM orchestrator toggle in the composer that dispatches workspace subtasks to llama-swap or OpenAI-compatible APIs via a sandboxed tool loop.
-  zh: 在输入框新增按会话开关的「代理」按钮，通过工作区沙箱工具循环将重上下文子任务派发给 llama-swap 或任意 OpenAI 兼容本地大模型执行并汇总结果。
+  en: Per-session local LLM orchestrator toggle in the composer that dispatches workspace subtasks to llama-swap or OpenAI-compatible APIs via a sandboxed tool loop. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在输入框新增按会话开关的「代理」按钮，通过工作区沙箱工具循环将重上下文子任务派发给 llama-swap 或任意 OpenAI 兼容本地大模型执行并汇总结果。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

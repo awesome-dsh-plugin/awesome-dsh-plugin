@@ -3,5 +3,5 @@ name: krfenz/dsh-ainews
 category: fun
 icon: https://raw.githubusercontent.com/krfenz/dsh-ainews/main/assets/icon-180.png
 description:
-  en: "Turns the workspace into a canvas aquarium for this week's AI headlines: a chubby blue fish swims while five ranked stories float as paper boats — click one to copy its keyword, or its ZH chip to translate just that headline (one cached model call) — and today's AI-basics card rests on the sand to reveal its answer on click and swap on double-click, all fetched, ranked and painted locally at zero token cost."
-  zh: "把工作区变成一块 canvas 水族箱：蓝色小肥鱼游动，本周 5 条 AI 新闻像纸船漂着（点一条复制关键词，点「译」按需译成中文），沙上放着今日一学卡片（单击看答案、双击换一张）；抓取、排序与绘制全在本地完成，浏览不花 token，翻译一条一次调用、译文缓存。"
+  en: 'Turns the workspace into a canvas aquarium for this week''s AI headlines: a chubby blue fish swims while five ranked stories float as paper boats — click one to copy its keyword, or its ZH chip to translate just that headline (one cached model call) — and today''s AI-basics card rests on the sand to reveal its answer on click and swap on double-click, all fetched, ranked and painted locally at zero token cost. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把工作区变成一块 canvas 水族箱：蓝色小肥鱼游动，本周 5 条 AI 新闻像纸船漂着（点一条复制关键词，点「译」按需译成中文），沙上放着今日一学卡片（单击看答案、双击换一张）；抓取、排序与绘制全在本地完成，浏览不花 token，翻译一条一次调用、译文缓存。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

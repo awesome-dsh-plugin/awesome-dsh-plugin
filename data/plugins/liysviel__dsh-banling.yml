@@ -2,6 +2,6 @@ url: https://github.com/liysviel/dsh-banling
 name: liysviel/dsh-banling
 category: identity
 description:
-  en: A customizable AI companion whose persona, worldview and way of speaking you write, who grows from a blank page, remembers your facts and catchphrases across sessions, and injects herself into every turn as a second brain.
-  zh: 可定制的 AI 伴侣：性格、世界观、说话方式由你写，从零开始一起长，跨会话记住你的事和口头禅，常驻上下文当第二大脑。
+  en: A customizable AI companion whose persona, worldview and way of speaking you write, who grows from a blank page, remembers your facts and catchphrases across sessions, and injects herself into every turn as a second brain. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 可定制的 AI 伴侣：性格、世界观、说话方式由你写，从零开始一起长，跨会话记住你的事和口头禅，常驻上下文当第二大脑。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/liysviel/dsh-banling/main/assets/icon-180.png

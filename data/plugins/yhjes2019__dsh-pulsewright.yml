@@ -2,6 +2,6 @@ url: https://github.com/yhjes2019/dsh-pulsewright
 name: yhjes2019/dsh-pulsewright
 category: ui
 description:
-  en: 'Writing-pulse panel for an Obsidian vault — contribution score, heatmap, strata, moon calendar, weekly review and share cards, computed locally.'
-  zh: 'Obsidian 库的写作脉搏面板：贡献分、热力图、知识地层、月相日历、周报与分享卡，全部本地计算。'
+  en: Writing-pulse panel for an Obsidian vault — contribution score, heatmap, strata, moon calendar, weekly review and share cards, computed locally. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: Obsidian 库的写作脉搏面板：贡献分、热力图、知识地层、月相日历、周报与分享卡，全部本地计算。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/yhjes2019/dsh-pulsewright/main/assets/icon-180.png

@@ -2,5 +2,5 @@ url: https://github.com/LittleChenLiya/teamlead
 name: LittleChenLiya/teamlead
 category: workflow
 description:
-  en: 'Splits one goal into parallel task lines, runs each line in its own session, and merges the results into one report; run state is written to disk, so a host restart resumes only the unfinished lines, and every run has call and token caps with the cost printed. Its local console listens only on 127.0.0.1, issues a new token at every start, requires Authorization: Bearer, and rejects a Host header that is not loopback.'
-  zh: '把一个目标拆成并行任务线，每条在各自的会话里执行，最后合成一份报告；运行状态落盘，宿主重启后只补没跑完的任务线，每个 run 都有调用数与 token 上限并打印成本。它的本地控制台只监听 127.0.0.1，每次启动签发新 token，要求 Authorization: Bearer，并拒绝非本机的 Host 头。'
+  en: 'Splits one goal into parallel task lines, runs each line in its own session, and merges the results into one report; run state is written to disk, so a host restart resumes only the unfinished lines, and every run has call and token caps with the cost printed. Its local console listens only on 127.0.0.1, issues a new token at every start, requires Authorization: Bearer, and rejects a Host header that is not loopback. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '把一个目标拆成并行任务线，每条在各自的会话里执行，最后合成一份报告；运行状态落盘，宿主重启后只补没跑完的任务线，每个 run 都有调用数与 token 上限并打印成本。它的本地控制台只监听 127.0.0.1，每次启动签发新 token，要求 Authorization: Bearer，并拒绝非本机的 Host 头。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

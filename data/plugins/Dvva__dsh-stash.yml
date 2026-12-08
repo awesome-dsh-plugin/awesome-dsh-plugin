@@ -2,5 +2,5 @@ url: https://github.com/Dvva/dsh-stash
 name: Dvva/dsh-stash
 category: ui
 description:
-  en: Stash the composer draft into per-session buckets with one click, then merge and send them later - drafting spends no tokens and never triggers the model.
-  zh: 输入框旁一键把零散文本压进积压篮，按会话分别积攒，之后合并发送；攒的时候不调模型、不花 token。
+  en: Stash the composer draft into per-session buckets with one click, then merge and send them later - drafting spends no tokens and never triggers the model. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 输入框旁一键把零散文本压进积压篮，按会话分别积攒，之后合并发送；攒的时候不调模型、不花 token。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
