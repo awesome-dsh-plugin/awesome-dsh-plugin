@@ -4,3 +4,4 @@ category: memory
 description:
   en: Summarizes per-session AI usage habits into reviewable drafts; approved summaries become long-term memory injected into the system prompt.
   zh: 按会话总结 AI 使用习惯，生成文字稿经本人审核后存为长期记忆，并随每条指令注入系统提示词。
+icon: https://raw.githubusercontent.com/liudawei889977-lang/dsh-habit-memory/main/assets/icon-180.png
