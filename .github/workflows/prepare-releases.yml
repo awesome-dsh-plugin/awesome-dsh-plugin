@@ -16,24 +16,21 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Configure git
-        run: |
-          git config user.name "Jackson-118"
-          git config user.email "1917228985@qq.com"
-      - name: Create dsh-purge entry fix branch
+      - name: Merge upstream and fix dsh-purge entry
         run: |
           set -euo pipefail
+          git config user.name "Jackson-118"
+          git config user.email "1917228985@qq.com"
           git remote add upstream https://github.com/awesome-dsh-plugin/awesome-dsh-plugin.git
           git fetch upstream main
-          git rev-parse FETCH_HEAD
-          git checkout -B fix-dsh-purge-url FETCH_HEAD
-          ls -l data/plugins/Manbaout-08__dsh-purge.yml
+          git checkout purge-fix2
+          git merge --no-edit upstream/main
           git mv data/plugins/Manbaout-08__dsh-purge.yml data/plugins/Jackson-118__dsh-purge.yml
           sed -i 's#url: https://github.com/Manbaout-08/dsh-purge#url: https://github.com/Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
           sed -i 's#name: Manbaout-08/dsh-purge#name: Jackson-118/dsh-purge#' data/plugins/Jackson-118__dsh-purge.yml
           git add data/plugins
           git commit -m "Fix dsh-purge entry after repository move"
-          git push -f origin fix-dsh-purge-url
+          git push origin purge-fix2
 
   menu:
     runs-on: ubuntu-latest
@@ -41,12 +38,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Pin dsh-menu added date
+      - name: Merge upstream and pin dsh-menu date
         run: |
           set -euo pipefail
           git config user.name "Jackson-118"
           git config user.email "1917228985@qq.com"
-          git checkout -B add-dsh-menu origin/add-dsh-menu
+          git remote add upstream https://github.com/awesome-dsh-plugin/awesome-dsh-plugin.git
+          git fetch upstream main
+          git checkout add-dsh-menu
+          git merge --no-edit upstream/main || true
+          for f in $(git diff --name-only --diff-filter=U); do
+            if [ "$f" != "data/added-dates.json" ]; then
+              git checkout --theirs "$f"
+              git add "$f"
+            fi
+          done
+          git checkout upstream/main -- data/added-dates.json
           python - <<'PY'
           import pathlib
           p = pathlib.Path('data/added-dates.json')
@@ -64,5 +71,5 @@ jobs:
               print('already pinned')
           PY
           git add data/added-dates.json
-          git commit -m "chore: pin dsh-menu added date" || true
+          git commit -m "Merge upstream main and pin dsh-menu added date"
           git push origin add-dsh-menu
