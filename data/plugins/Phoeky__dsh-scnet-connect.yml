@@ -2,5 +2,5 @@ url: https://github.com/Phoeky/dsh-scnet-connect
 name: Phoeky/dsh-scnet-connect
 category: model
 description:
-  en: 'Connect SCNet models to DeepSeek Harness with daily token check-in/claim, free SCNet-Max (fingerprints match DeepSeek-Flash-1017), and client-free multi-account SMS login.'
-  zh: '把 SCNet 模型接入 DeepSeek Harness，支持签到领token，免费使用 SCNet-Max（指纹比对与 DeepSeek-Flash-1017 一致），支持免客户端多账号短信登录。'
+  en: Connect SCNet models to DeepSeek Harness with daily token check-in/claim, free SCNet-Max (fingerprints match DeepSeek-Flash-1017), and client-free multi-account SMS login. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把 SCNet 模型接入 DeepSeek Harness，支持签到领token，免费使用 SCNet-Max（指纹比对与 DeepSeek-Flash-1017 一致），支持免客户端多账号短信登录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

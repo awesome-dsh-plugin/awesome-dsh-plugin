@@ -2,5 +2,5 @@ url: https://github.com/fengmingdian-2/dsh-screen-answer
 name: fengmingdian-2/dsh-screen-answer
 category: workflow
 description:
-  en: 'Windows-only always-on-top control that captures a chosen window with PrintWindow and submits the PNG plus an optional prompt into a DSH session through the plugin local HTTP route, without activating the window or stealing focus; screenshot hotkey, boss key, target window/session pickers, appearance and opacity are configurable.'
-  zh: '仅 Windows 的置顶截图控件：用 PrintWindow 截取指定窗口，把 PNG 和可选提示语经插件本地路由投进 DSH 会话，不激活窗口、不抢焦点；支持截图热键、老板键、目标窗口/会话选择、外观与透明度设置。'
+  en: Windows-only always-on-top control that captures a chosen window with PrintWindow and submits the PNG plus an optional prompt into a DSH session through the plugin local HTTP route, without activating the window or stealing focus; screenshot hotkey, boss key, target window/session pickers, appearance and opacity are configurable. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 仅 Windows 的置顶截图控件：用 PrintWindow 截取指定窗口，把 PNG 和可选提示语经插件本地路由投进 DSH 会话，不激活窗口、不抢焦点；支持截图热键、老板键、目标窗口/会话选择、外观与透明度设置。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
