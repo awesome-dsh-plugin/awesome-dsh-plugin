@@ -4,5 +4,5 @@ category: ui
 icon: https://raw.githubusercontent.com/Jellydidy/dsh-task-board/main/assets/icon-180.png
 tarball: https://github.com/Jellydidy/dsh-task-board/releases/latest/download/dsh-task-board.tgz
 description:
-  en: 'Visual Kanban task board in the right sidebar with fullscreen expansion: multi-module drag-and-drop sorting, weekly completion summary and chart, report/todo export, city weather, daily quotes, and local JSON sync.'
-  zh: '右侧边栏可视化工作看板（支持全屏展开）：多模块拖拽排序、本周已完成自动汇总与柱状图、周报与待办复制、城市天气与每日一句，数据纯本地存储并支持 JSON 文件同步。'
+  en: 'Visual Kanban task board in the left sidebar and right sidebar: multi-module drag-and-drop sorting, weekly completion summary and chart, report/todo export, city weather, daily quotes, and local JSON sync.'
+  zh: '左侧导航栏与右侧边栏双入口可视化工作看板：多模块拖拽排序、本周已完成自动汇总与柱状图、周报与待办复制、城市天气与每日一句，数据纯本地存储并支持 JSON 文件同步。'
