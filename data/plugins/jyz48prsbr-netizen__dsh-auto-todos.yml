@@ -1,0 +1,6 @@
+url: https://github.com/jyz48prsbr-netizen/dsh-auto-todos
+name: jyz48prsbr-netizen/dsh-auto-todos
+category: workflow
+description:
+  en: 'Automatically registers every unresolved follow-up in long conversations—items waiting on your confirmation or decisions and unfinished agent work—and injects the live todo list into each turn; a button beside the composer opens the list and prefills explicit tasks into the input box for your approval.'
+  zh: '长对话自动待办：把所有未闭环的后续（等你确认或决定的、以及 Agent 自己没做完的）都登记下来，每轮把真实待办清单注入系统提示；输入框旁的按钮展示待办列表，点「执行完成」把明确任务预填到输入框，由你确认后发送。'
