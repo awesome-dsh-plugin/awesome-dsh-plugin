@@ -1,0 +1,7 @@
+url: https://github.com/Sauomore/dsh-ariadne
+name: Sauomore/dsh-ariadne
+category: dev
+description:
+  en: 'Renders a codebase as five interactive graphs (overview, interaction layer, code logic, flow, data flow) built from a static AST, and lets the agent annotate or rewire the views.'
+  zh: '把代码库画成五张可交互的结构图（总览 / 交互层 / 代码逻辑 / 流程 / 数据流）：骨架来自静态 AST，对话里的 agent 可以直接增删节点与连线。'
+icon: https://raw.githubusercontent.com/Sauomore/dsh-ariadne/main/docs/icon-180.png
