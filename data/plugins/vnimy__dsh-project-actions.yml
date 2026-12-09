@@ -1,0 +1,7 @@
+url: https://github.com/vnimy/dsh-project-actions
+name: vnimy/dsh-project-actions
+category: dev
+description:
+  en: Saves shell commands per workspace and starts, stops or restarts them from a panel with live output, either as a plain subprocess or in DSH's built-in terminal.
+  zh: 按工作区保存 shell 命令，在面板里一键启动、停止、重启并看实时输出；可在普通子进程或 DSH 内置终端里运行。
+tarball: https://github.com/vnimy/dsh-project-actions/releases/download/v1.1.1/dsh-project-actions-1.1.1.tgz
