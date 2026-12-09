@@ -1,0 +1,6 @@
+url: https://github.com/Jackson-118/dsh-setting
+name: Jackson-118/dsh-setting
+category: ui
+description:
+  en: 'Adds a 28px settings gear beside the sidebar account row (avatar + name). Click presses and inertially spins the gear, then opens DSH''s native settings window via the shell''s own openSettings (Ctrl+, still works). Shows the native 500 ms dark rounded tooltip with a Ctrl + , chip and hides when the sidebar collapses to icons. Split out of dsh-menu 1.6.0.'
+  zh: '在左下角账号行（头像+名字）右侧加 28px 设置齿轮：点击下压+惯性旋转后直接打开原生设置（Ctrl+, 仍有效），悬浮 500ms 显示与原生一致的深色圆角提示（带 Ctrl + , 胶囊），侧栏收窄自动隐藏。自 dsh-menu 1.6.0 拆出的独立插件。'
