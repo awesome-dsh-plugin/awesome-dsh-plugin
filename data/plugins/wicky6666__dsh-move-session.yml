@@ -5,3 +5,4 @@ description:
   en: 'Moves a session and its history to another folder from the sidebar row menu: the log, its working directory and its workspace membership move together, with a backup before every rewrite and a rollback when a late step fails.'
   zh: '从会话栏右键把会话连同对话记录搬到另一个目录：日志、工作目录与工作区归属一起迁移，改写前自动备份，后段失败自动回滚。'
 icon: https://raw.githubusercontent.com/wicky6666/dsh-move-session/main/assets/icon-180.png
+tarball: https://github.com/wicky6666/dsh-move-session/releases/download/v0.1.0/dsh-move-session-0.1.0.tgz
