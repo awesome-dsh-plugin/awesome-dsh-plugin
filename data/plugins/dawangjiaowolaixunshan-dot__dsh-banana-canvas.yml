@@ -1,0 +1,6 @@
+url: https://github.com/dawangjiaowolaixunshan-dot/dsh-banana-canvas
+name: dawangjiaowolaixunshan-dot/dsh-banana-canvas
+category: vision
+description:
+  en: Minimalist infinite image canvas that launches automatically when opening images in the right sidebar, featuring numbered region-annotated editing, lineage trees, before-after split comparison, 2K/4K upscaling, and multi-provider routing across GFlow Nano Banana 3, Gemini Web, ChatGPT Web, OpenAI-compatible APIs, and local models.
+  zh: 右侧栏点图即启的极简无限图像画布，支持编号圈选局部改图、血缘演化连线、左右卷帘对比、一键 2K/4K 超分，以及 GFlow Nano Banana 3、Gemini 网页端、ChatGPT 网页端、OpenAI 兼容接口与本地引擎多通道智能接力。
