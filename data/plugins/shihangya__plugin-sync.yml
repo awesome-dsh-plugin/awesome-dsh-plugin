@@ -5,4 +5,4 @@ description:
   en: 'Synchronize installed DeepSeek Harness plugins across machines via a GitHub repository.'
   zh: '通过 GitHub 仓库在多台机器间同步已安装的 DeepSeek Harness 插件。'
 icon: https://raw.githubusercontent.com/shihangya/plugin-sync/main/icon.png
-tarball: https://github.com/shihangya/plugin-sync/releases/latest/download/dsh-plugin-sync-github.tgz
+tarball: https://github.com/shihangya/plugin-sync/releases/download/v1.0.1/dsh-plugin-sync-github.tgz
