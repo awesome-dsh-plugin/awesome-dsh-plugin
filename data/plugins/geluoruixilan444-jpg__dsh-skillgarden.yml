@@ -1,0 +1,6 @@
+url: https://github.com/geluoruixilan444-jpg/dsh-skillgarden
+name: geluoruixilan444-jpg/dsh-skillgarden
+category: skill
+description:
+  en: 'Folds a lesson learned after switching routes into a growing topic SKILL.md instead of writing a new file each time; enforces a template, blocks merges that drop earlier facts, refuses credentials, and caps topics at 30.'
+  zh: 换了路线才跑通的经验并进已有的主题 skill，而不是每次新建文件；强制模板、拦住会丢掉旧事实的合并、拒写凭证，主题数上限 30。
