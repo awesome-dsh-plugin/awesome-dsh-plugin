@@ -1,0 +1,6 @@
+url: https://github.com/admintertar/dsh-qqbot-suite
+name: admintertar/dsh-qqbot-suite
+category: identity
+description:
+  en: Connects QQ private and group chats directly to DSH, with account binding, access controls, interactive approvals, voice and image tools, and scheduled group memory.
+  zh: 将 QQ 私聊和群聊直接接入 DSH，并提供账号绑定、访问控制、交互审批、语音与图像工具及定时群记忆。
