@@ -1,0 +1,6 @@
+url: https://github.com/mrtransition/dsh-poteto-kit
+name: mrtransition/dsh-poteto-kit
+category: ui
+description:
+  en: Adds a 30px icon above the composer that opens 17 searchable prompt cards, each copyable to the clipboard or written into the draft, and registers the same package's poteto-method skill for the agent.
+  zh: 在输入框上方加一个 30px 圆图标，点开是 17 张可搜索的提示词卡，可复制到剪贴板或直接写进草稿；同一个包还会把 poteto-method skill 注册给 agent。
