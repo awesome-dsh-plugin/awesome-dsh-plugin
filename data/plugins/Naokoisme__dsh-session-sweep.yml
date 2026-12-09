@@ -1,0 +1,7 @@
+url: https://github.com/Naokoisme/dsh-session-sweep
+name: Naokoisme/dsh-session-sweep
+category: session
+tarball: https://github.com/Naokoisme/dsh-session-sweep/releases/download/v0.2.4/dsh-session-sweep-0.2.4.tgz
+description:
+  en: 'Non-blocking session deletion and disk-space cleanup for DSH: sidebar single/multi-select delete, workspace and ungrouped age cleanup (3/7/14/30/90d or custom), background silent queue, system Recycle Bin with rollback, subagent cascade, and Settings storage panel.'
+  zh: '无阻塞 DSH 会话删除与磁盘清理插件：支持侧栏单选/多选删除、工作区与未分组右键按时间清理（3/7/14/30/90 天或自定义）、后台静默任务队列、默认移入系统回收站并带回滚、子代理级联清理及设置页空间占用分析面板。'
