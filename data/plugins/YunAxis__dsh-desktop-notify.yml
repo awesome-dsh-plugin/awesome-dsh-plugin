@@ -5,3 +5,4 @@ description:
   en: 'Notifies you about 12 configurable DSH events — turn end, approval and question prompts, denied approvals, background jobs, team tasks, context compaction, subagents, goals, schedules, long-running terminals, and plugin startup — as page-level Web Notifications from the DSH page, falling back to a bundled service worker, Windows toast, or Linux D-Bus; each event has its own switch and silence mode, and clicking a notification returns to that session.'
   zh: '为 12 类可配置的 DSH 事件（任务完成、等待确认、等待回答、操作被自动拒绝、后台任务、团队任务、上下文压缩、子代理、目标、定时任务、持久终端、插件启动）发送桌面通知：优先由 DSH 页面直接发送 Web Notification，失败时回退到自带 Service Worker、Windows Toast 或 Linux D-Bus；每类事件可单独开关与设置静默档，点击通知回到对应会话。'
 icon: https://raw.githubusercontent.com/YunAxis/dsh-desktop-notify/main/assets/deepseek-whale.png
+tarball: https://github.com/YunAxis/dsh-desktop-notify/releases/download/v3.0.0-rc.4/mvyvn-dsh-desktop-notify-3.0.0-rc.4.tgz
