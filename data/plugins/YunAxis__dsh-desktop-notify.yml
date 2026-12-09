@@ -1,0 +1,8 @@
+url: https://github.com/YunAxis/dsh-desktop-notify
+name: YunAxis/dsh-desktop-notify
+category: notify
+description:
+  en: 'Push desktop notifications for various DSH session events.'
+  zh: '为 DSH 的多种会话事件推送桌面通知'
+icon: https://raw.githubusercontent.com/YunAxis/dsh-desktop-notify/main/assets/deepseek-whale.png
+tarball: https://github.com/YunAxis/dsh-desktop-notify/releases/latest/download/dsh-desktop-notify.tgz
