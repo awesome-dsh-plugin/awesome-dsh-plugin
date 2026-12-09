@@ -5,3 +5,4 @@ description:
   en: 'Sorts a photo folder into category subfolders from one chat message: a local VLM classifies each image from a 480px thumbnail, sha256 and dHash separate exact from near duplicates, and every run writes an undo manifest.'
   zh: '一句话把照片目录就地整理进分类子文件夹：本地 VLM 用 480px 缩略图逐张判类，sha256 与 dHash 分开处理重复与近似重复，每次整理都写一份可回滚清单。'
 tarball: https://github.com/XQXZ1028/dsh-photo-organizer/releases/latest/download/dsh-photo-organizer.tgz
+icon: https://raw.githubusercontent.com/XQXZ1028/dsh-photo-organizer/main/assets/icon-180.png
