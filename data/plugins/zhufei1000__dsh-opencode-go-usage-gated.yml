@@ -1,0 +1,7 @@
+url: https://github.com/zhufei1000/dsh-opencode-go-usage-gated
+name: zhufei1000/dsh-opencode-go-usage-gated
+category: usage
+description:
+  en: OpenCode GO quota and DeepSeek balance in the DSH sidebar footer, shown only for the model route the current Session uses.
+  zh: 侧边栏底部的 OpenCode GO 额度与 DeepSeek 余额，只在当前会话对应的模型路由下显示。
+icon: https://raw.githubusercontent.com/zhufei1000/dsh-opencode-go-usage-gated/main/assets/icon-180.png
