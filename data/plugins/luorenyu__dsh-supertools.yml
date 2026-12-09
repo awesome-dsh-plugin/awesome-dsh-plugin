@@ -2,6 +2,6 @@ url: https://github.com/luorenyu/dsh-supertools
 name: luorenyu/dsh-supertools
 category: tools
 description:
-  en: DSH SuperTools (formerly DeepSearch) provides local conversation and project file search, text editing, Git change browsing, search history and native conversation navigation.
-  zh: DSH SuperTools（原 DeepSearch）提供本地会话与项目文件搜索、文本编辑、Git 变更浏览、搜索历史和原生会话定位。
-tarball: https://github.com/luorenyu/dsh-supertools/releases/download/v0.2.0/renyuluo-dsh-supertools-0.2.0.tgz
+  en: DSH SuperTools (formerly DeepSearch) provides local conversation and project search, text editing, Git changes, sidebar enhancements, independent activity beams and native settings.
+  zh: DSH SuperTools（原 DeepSearch）提供本地会话与项目搜索、文本编辑、Git 变更浏览、侧栏增强、独立流光和原生设置。
+tarball: https://github.com/luorenyu/dsh-supertools/releases/download/v0.3.0/renyuluo-dsh-supertools-0.3.0.tgz
