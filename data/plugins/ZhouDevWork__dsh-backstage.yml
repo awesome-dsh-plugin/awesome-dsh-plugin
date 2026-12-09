@@ -3,5 +3,5 @@ name: ZhouDevWork/dsh-backstage
 category: ui
 icon: https://raw.githubusercontent.com/ZhouDevWork/dsh-backstage/main/assets/icon-180.png
 description:
-  en: '会话的右侧栏后台面板：任务进度与已完成/剩余数量、正在执行的步骤与下一步、每次写入的文件及中文作用说明、每次工具调用的具体指令、Token 用量与缓存命中率、最近的上下文事件；会话标题旁的仪表盘按钮实时显示已完成/总数。'
+  en: 'A right-sidebar backstage panel for a session: plan progress with done and remaining counts, the step running now and the next one, every file written with a one-line Chinese purpose, every tool call with its concrete command, token usage with cache hit rate, and the latest context events.'
   zh: '会话的右侧栏后台面板：任务进度与已完成/剩余数量、正在执行的步骤与下一步、每次写入的文件及中文作用说明、每次工具调用的具体指令、Token 用量与缓存命中率、最近的上下文事件；会话标题旁的仪表盘按钮实时显示已完成/总数。'
