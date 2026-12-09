@@ -5,4 +5,4 @@ description:
   en: 'Push desktop notifications for various DSH session events.'
   zh: '为 DSH 的多种会话事件推送桌面通知'
 icon: https://raw.githubusercontent.com/YunAxis/dsh-desktop-notify/main/assets/deepseek-whale.png
-tarball: https://github.com/YunAxis/dsh-desktop-notify/releases/download/v3.0.0-rc.4/mvyvn-dsh-desktop-notify-3.0.0-rc.4.tgz
+tarball: https://github.com/YunAxis/dsh-desktop-notify/releases/download/v3.0.0-rc.5/dsh-desktop-notify-3.0.0-rc.5.tgz
