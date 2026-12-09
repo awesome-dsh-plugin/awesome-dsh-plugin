@@ -1,0 +1,7 @@
+url: https://github.com/jiboda394-glitch/dsh-daily-report
+name: jiboda394-glitch/dsh-daily-report
+category: tools
+description:
+  en: "Daily report, todo, study-course and weekly-summary tracker: a desktop card that steps aside for overlapping windows, native reminder popups, drag-to-reorder lists and Markdown export, with the weekly summary generated automatically from last week's entries every Tuesday. The native reminders and desktop card need the .NET 10 Desktop Runtime."
+  zh: "日报 / 待办 / 学习课程 / 周总结记录器：桌面常驻小卡（与前台窗口重叠时自动让开）、原生提醒弹窗、拖动排序与 Markdown 导出，每周二自动汇总上周日报与待办。原生提醒与桌面卡片需要 .NET 10 桌面运行时。"
+tarball: https://github.com/jiboda394-glitch/dsh-daily-report/releases/latest/download/dsh-daily-report.tgz
