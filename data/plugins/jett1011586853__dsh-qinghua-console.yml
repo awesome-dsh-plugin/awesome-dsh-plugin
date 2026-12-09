@@ -1,0 +1,6 @@
+url: https://github.com/jett1011586853/dsh-qinghua-console
+name: jett1011586853/dsh-qinghua-console
+category: usage
+description:
+  en: 'Console for the qinghuaend.cn API relay: sign in or register, view balance and daily usage charts, manage API keys, add the relay''s models to DSH model routes, and top up.'
+  zh: '情话中转站（qinghuaend.cn）控制台：注册登录、查看余额与每日用量趋势、管理 API 密钥、一键把模型接入 DSH 模型路由、充值。'
