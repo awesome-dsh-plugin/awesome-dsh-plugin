@@ -2,5 +2,5 @@ url: https://github.com/Jackson-118/dsh-menu
 name: Jackson-118/dsh-menu
 category: ui
 description:
-  en: 'Adds a 「菜单」 button beside DSH''s 应用/编辑 menus with restart (Ctrl+R, HARNESS whale boot screen), process resource usage, and DSH''s native settings window (Ctrl+,); also adds a settings gear on the account row that plays a press-and-spin animation, opens the native settings window, and shows the native 500 ms dark tooltip instead of a browser title tip.'
-  zh: '在 DSH「应用」「编辑」右侧加「菜单」按钮，含重启（Ctrl+R，HARNESS+鲸鱼启动页）、进程资源占用、原生设置（Ctrl+,）；账号行再加设置齿轮，点击带下压+惯性旋转并打开原生设置，悬浮 500ms 后显示与原生一致的深色圆角提示，关闭设置后不残留。'
+  en: 'Adds a 「菜单」 button beside DSH''s 应用/编辑 menus with restart (Ctrl+R, HARNESS whale boot screen), process resource usage, and DSH''s native settings window (Ctrl+,). The sidebar settings gear ships separately as Jackson-118/dsh-setting since 1.6.0.'
+  zh: '在 DSH「应用」「编辑」右侧加「菜单」按钮，含重启（Ctrl+R，HARNESS+鲸鱼启动页）、进程资源占用、原生设置（Ctrl+,）。左下角设置齿轮自 1.6.0 起为独立插件 Jackson-118/dsh-setting。'
