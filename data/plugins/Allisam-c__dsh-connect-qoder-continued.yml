@@ -1,0 +1,7 @@
+url: https://github.com/Allisam-c/dsh-connect-qoder-continued
+name: Allisam-c/dsh-connect-qoder-continued
+category: model
+description:
+  en: Community-maintained continuation of dingminhua/dsh-connect-qoder (MIT), kept alive for Qoder paid users after the upstream project stopped being maintained.
+  zh: dingminhua/dsh-connect-qoder（MIT）的社区续维护分支，在上游停更后为 Qoder 付费用户继续维护。
+icon: https://raw.githubusercontent.com/Allisam-c/dsh-connect-qoder-continued/main/icons/dsh-connect-qoder-128.png
