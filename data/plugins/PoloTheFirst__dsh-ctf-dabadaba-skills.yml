@@ -5,4 +5,4 @@ description:
   en: 'CTF analysis skills for capture-the-flag work: 23 category skills (web, pwn, reverse, crypto, forensics, jail, malware, OSINT and more) bundled as one DSH plugin, each carrying reference notes and, where useful, Python helper scripts; skills and categories can be enabled, disabled or overridden individually.'
   zh: '面向 CTF 解题的分析技能：23 个分类技能（web、pwn、逆向、密码、取证、jail、恶意代码、OSINT 等）打包为一个 DSH 插件，每个技能附参考笔记，部分附带 Python 辅助脚本；技能与分类可单独启用、停用或覆写。'
 icon: https://raw.githubusercontent.com/PoloTheFirst/dsh-ctf-dabadaba-skills/main/assets/icon-180.png
-tarball: https://github.com/PoloTheFirst/dsh-ctf-dabadaba-skills/releases/download/v1.3.0/dsh-ctf-dabadaba-skills-1.3.0.tgz
+tarball: https://github.com/PoloTheFirst/dsh-ctf-dabadaba-skills/releases/download/v1.4.0/dsh-ctf-dabadaba-skills-1.4.0.tgz
