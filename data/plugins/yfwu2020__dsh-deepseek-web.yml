@@ -2,5 +2,5 @@ url: https://github.com/yfwu2020/dsh-deepseek-web
 name: yfwu2020/dsh-deepseek-web
 category: ui
 description:
-  en: Desktop only. Embeds DeepSeek web chat (chat.deepseek.com) in DSH as a right-sidebar tab, a main-area panel and a floating window; page links open in the DSH browser, and the web sign-in is refilled after a restart until the saved token expires. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 仅 Desktop。把 DeepSeek 网页版（chat.deepseek.com）内嵌进 DSH：右侧栏标签页、主区面板、独立浮窗三种入口；网页链接开在 DSH 浏览器内，重启后回填网页登录快照（保存的 token 过期时需重新登录）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Desktop only. Embeds DeepSeek web chat (chat.deepseek.com) in DSH as a right-sidebar tab, a main-area panel and a floating window; page links open in the DSH browser, and the web sign-in is refilled after a restart until the saved token expires.
+  zh: 仅 Desktop。把 DeepSeek 网页版（chat.deepseek.com）内嵌进 DSH：右侧栏标签页、主区面板、独立浮窗三种入口；网页链接开在 DSH 浏览器内，重启后回填网页登录快照（保存的 token 过期时需重新登录）。
