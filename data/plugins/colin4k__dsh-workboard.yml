@@ -1,0 +1,6 @@
+url: https://github.com/colin4k/dsh-workboard
+name: colin4k/dsh-workboard
+category: ui
+description:
+  en: Read-only overview panel that folds the last 7 days of DSH sessions, open TODOs, goals, background jobs and scheduled tasks into one board with fixed-height scrollable sections.
+  zh: 只读总览面板：把最近 7 天的会话、未完成任务、目标、后台任务与定时任务折成一块看板，各分区固定高度、内部滚动。
