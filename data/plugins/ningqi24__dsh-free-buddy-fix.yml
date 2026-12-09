@@ -1,0 +1,6 @@
+url: https://github.com/ningqi24/dsh-free-buddy-fix
+name: ningqi24/dsh-free-buddy-fix
+category: model
+description:
+  en: Fixes DSH's Tencent buddy and workbuddy channels, rewriting the domestic prompt fingerprint and injecting the WorkBuddy international channel-identity headers plus a leading system message.
+  zh: 修复 DSH 里腾讯 buddy / workbuddy 免费渠道的 400（code 11128）：国内版改写提示词指纹，国际版补齐渠道身份请求头与首条 system。

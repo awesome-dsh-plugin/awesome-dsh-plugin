@@ -1,0 +1,6 @@
+url: https://github.com/xiaochouxia11/dsh-input-assistant
+name: xiaochouxia11/dsh-input-assistant
+category: ui
+description:
+  en: Adds a native reference entry, per-session input history and completion, and a composer Add menu with model, reasoning, status, panel and session actions for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 输入框提供原生引用入口、按会话的本地历史与补全，以及含模型、推理、状态、面板和会话动作的添加菜单。

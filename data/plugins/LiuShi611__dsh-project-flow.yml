@@ -1,0 +1,6 @@
+url: https://github.com/LiuShi611/dsh-project-flow
+name: LiuShi611/dsh-project-flow
+category: workflow
+description:
+  en: 'Delivery control for AI coding agents. Every requirement carries a runnable check whose exit code decides the verdict — nothing to run means unverified, never a pass. Every file write lands in a patch ledger, so rollback restores exactly what the agent wrote. Each run ends with a snapshot diff and a machine-readable evidence pack. Two paces: quick for small edits, safe for four gated stages that hand over files, not conversation.'
+  zh: '给 AI coding agent 加一层交付控制。每条要求配一条能跑的判据，退出码决定验收——没有可跑的不算通过，只算「判不了」。每次写文件进补丁台账，回滚只还原 agent 真写过的东西。每轮留快照 diff，最后出一份机器可读的证据包。两种节奏：quick 适合小改，safe 走完整四阶、每阶只传文件不传对话。'

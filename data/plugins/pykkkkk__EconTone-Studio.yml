@@ -1,0 +1,6 @@
+url: https://github.com/pykkkkk/EconTone-Studio
+name: pykkkkk/EconTone-Studio
+category: docs
+description:
+  en: A workbench for economics and management papers that scores a draft, rewrites it with an agent, and shows the engine's verdict on each edit. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 面向经管论文的写作工作台：对草稿评分，用 Agent 生成改写，并逐条展示引擎裁决。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

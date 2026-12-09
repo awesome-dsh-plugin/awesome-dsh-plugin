@@ -1,0 +1,7 @@
+url: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete
+name: qingweimahuadong/dsh-conversation-snapshot-restore-delete
+category: session
+tarball: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete/releases/download/v1.0.0/dsh-conversation-snapshot-restore-delete-1.0.0.tgz
+description:
+  en: 'Snapshots every new conversation, rolls it back together with its files, deletes old conversations without residue, and restores full DSH backups.'
+  zh: '每个新对话自动快照，可连对话带文件一起回滚；旧对话能连记录和附件删干净；整份 DSH 还能备份还原。'

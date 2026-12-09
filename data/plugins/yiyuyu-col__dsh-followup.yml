@@ -1,0 +1,6 @@
+url: https://github.com/yiyuyu-col/dsh-followup
+name: yiyuyu-col/dsh-followup
+category: ui
+description:
+  en: Non-blocking selection follow-up with one-turn streaming answers in a floating window and four context scopes (full, last 5 turns, selection only, live web search).
+  zh: 不排队的划词追问：浮动窗口单轮流式作答，四档上下文（全部、近5轮、仅选中、联网查询）由你自选。

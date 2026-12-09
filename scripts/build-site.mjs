@@ -1166,6 +1166,12 @@ const registry = {
       starsCheckedAt: starsMap[e.url]?.checkedAt ?? null,
       ...e.releaseMetadata,
       downloads: e.downloads,
+      ...(Number.isSafeInteger(downloadsMap[e.url]?.npm) && Number.isSafeInteger(downloadsMap[e.url]?.npmmirror)
+        ? {
+            downloadsNpm: downloadsMap[e.url].npm,
+            downloadsNpmmirror: downloadsMap[e.url].npmmirror,
+          }
+        : {}),
       downloadsStart: downloadsMap[e.url]?.start ?? null,
       downloadsEnd: downloadsMap[e.url]?.end ?? null,
       downloadsCheckedAt: downloadsMap[e.url]?.checkedAt ?? null,

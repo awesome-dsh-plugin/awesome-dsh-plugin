@@ -1,6 +1,7 @@
 url: https://github.com/zws20070309/dsh-dispatch-agent-team
 name: zws20070309/dsh-dispatch-agent-team
 category: workflow
+icon: https://raw.githubusercontent.com/zws20070309/dsh-dispatch-agent-team/main/icon-180.png
 description:
-  en: 'Dispatch-mode agent team: a 12-role roster reusing one byte-identical teammate system prompt for cache hits, per-member model/effort/preset overrides, spawn-time task binding with write-scope advice, a workspace canvas built from real session events, and keepalive pings with route-family policies.'
-  zh: 调度模式智能体团队：12 角色编制共用逐字节相同的队员系统提示词以命中缓存，每队员可配模型/思考强度/预设，派单时绑定任务板与写域护栏，工作区画布由真实会话事件生成，另有按线路族策略的保活 ping。
+  en: 'Dispatch-mode agent team: a 12-role roster whose teammates share one byte-identical system prompt so the prefix caches; per-member model, effort and preset overrides; task-board binding at spawn with write-scope advice; peer-to-peer evidence handoff between members; an append-only decision ledger; a workspace canvas drawn from real session events; keepalive pings with per-route-family policies; and auto-wake, which resumes a member that stopped on a retriable one-off error instead of leaving the lead to take the task over.'
+  zh: '调度模式智能体团队：12 角色编制，队员共用一份逐字节相同的系统提示词以命中缓存；每名队员可单独配置模型、思考强度与预设；派单时绑定任务板并给出写域建议；队员之间可直接投递可复算的取证包；另有 append-only 决策台账、按真实会话事件生成的工作区画布、按线路族策略的保活 ping，以及「自动唤醒」——队员因可重试的一次性错误（例如把工具参数写成非法 JSON）停下时，由插件代 Lead 叫醒它续写，而不是让 Lead 接手任务。'
