@@ -1,7 +1,7 @@
 url: https://github.com/wojiao42/dsh-chat-to-memory
 name: wojiao42/dsh-chat-to-memory
 category: memory
-tarball: https://github.com/wojiao42/dsh-chat-to-memory/archive/refs/tags/v1.4.2.tar.gz
+tarball: https://github.com/wojiao42/dsh-chat-to-memory/releases/download/v1.4.2/dsh-chat-to-memory-1.4.2.tgz
 description:
   zh: "把 ChatGPT 与 DeepSeek 官方导出接进本地长期记忆：触发导出、查邮件、下载、解析、按原话哈希去重、调用模型蒸馏、合并进记忆文件，全链路在插件内完成。分来源原话账本（chatgpt / deepseek / dsh）支持回溯老对话后来新增的问答；蒸馏引述强制核对原文，核不实降置信；导出未变化自动跳过下载。提供 import_run / import_scan / import_distill / import_deepseek / trace_origin 等工具，默认每月导入一次。纯本地运行，ZIP 与解压目录按日期保留，可在验证新导出包含旧会话后清理。"
   en: "Brings ChatGPT and DeepSeek official exports into local long-term memory: trigger the export, watch the mailbox, download, parse, dedupe by per-turn hash, distil with an LLM and merge into memory files, all inside the plugin. Per-source turn ledgers (chatgpt / deepseek / dsh) make it possible to trace answers added later to older conversations; every distilled quote is checked against the original text and downgraded when it cannot be verified; unchanged exports skip downloading. Tools include import_run, import_scan, import_distill, import_deepseek and trace_origin, with a default monthly import. Runs locally; ZIPs and extracted folders are kept by date and can be pruned after a newer export is verified to contain the older conversations."
