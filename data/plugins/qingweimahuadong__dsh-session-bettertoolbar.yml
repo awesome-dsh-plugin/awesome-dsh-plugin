@@ -1,0 +1,7 @@
+url: https://github.com/qingweimahuadong/dsh-session-bettertoolbar
+name: qingweimahuadong/dsh-session-bettertoolbar
+category: ui
+tarball: https://github.com/qingweimahuadong/dsh-session-bettertoolbar/releases/download/v0.2.1/dsh-session-bettertoolbar-0.2.1.tgz
+description:
+  en: 'Adds a session toolbar to the DSH Desktop Windows titlebar with refresh, restart, and an in-conversation find bar that highlights every match, jumps between them, and shows the match count.'
+  zh: '在 DSH Desktop 的 Windows 标题栏加一个会话工具栏：刷新、重启，以及在当前对话里查找文字，全部命中高亮、可逐个跳转并显示第几处。'
