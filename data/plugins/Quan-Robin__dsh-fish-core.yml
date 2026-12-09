@@ -1,0 +1,7 @@
+url: https://github.com/Quan-Robin/dsh-fish-core
+name: Quan-Robin/dsh-fish-core
+category: identity
+icon: https://raw.githubusercontent.com/Quan-Robin/dsh-fish-core/main/assets/icon-180.png
+description:
+  en: 'Persistent companion plugin for DeepSeek Harness with SQLite three-tier memory, optional local INT8 ONNX reranker, mood and 10-stage relationship dynamics, behavioral persona cards, whale-girl sticker pack, meme dictionary, and OneBot 11 / Milky / QQ bridge.'
+  zh: '面向 DeepSeek Harness 的持久化伴侣插件：内置 SQLite 三层记忆、可选本地 INT8 ONNX 精排、情绪与十阶段关系动力学、行为人格卡、鲸鱼娘表情包与梗词库，以及 OneBot 11 / Milky / QQ 桥接。'
