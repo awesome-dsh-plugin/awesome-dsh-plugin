@@ -1,0 +1,6 @@
+url: https://github.com/JamesH-04/real-working-memory
+name: JamesH-04/real-working-memory
+category: memory
+description:
+  en: 'Folds the conversation at every user-turn boundary into a working-memory abstract plus a per-session notebook, instead of replaying the full history.'
+  zh: '在每个用户轮次边界把此前的对话折叠成工作记忆摘要与每会话笔记本，而不是把完整历史全部塞进上下文。'
