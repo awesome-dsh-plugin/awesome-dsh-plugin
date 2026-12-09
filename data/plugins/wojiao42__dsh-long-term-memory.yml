@@ -1,7 +1,7 @@
 url: https://github.com/wojiao42/dsh-long-term-memory
 name: wojiao42/dsh-long-term-memory
 category: memory
-tarball: https://github.com/wojiao42/dsh-long-term-memory/archive/refs/tags/v2.3.0.tar.gz
+tarball: https://github.com/wojiao42/dsh-long-term-memory/releases/download/v2.3.0/dsh-long-term-memory-2.3.0.tgz
 description:
   zh: "DSH 的本地长期记忆：明文 Markdown、分层注入、可检索、可溯源。每轮注入偏好与边界，事实与项目细节拆成主题记忆块按需读取；memory_recall 在全部记忆文件里检索并排序，trace_origin 按 provenance 回到原话；用户指出回溯不到位时记入回溯反馈，未关闭的反馈在下一轮注入开头强制出现，直到补查并确认。注入超限时优先精简最旧的非保护条目，偏好与边界永不裁剪，最新条目保留。附带写入审计、待审队列与全量 provenance 校验。零网络依赖。"
   en: "Local long-term memory for DSH: plain Markdown, layered injection, searchable and traceable. Preferences and boundaries are injected every turn while facts and project details are split into topic blocks read on demand; memory_recall searches and ranks all memory files, and trace_origin follows provenance back to the original words. When the user reports an insufficient recall, it is recorded as feedback and shown at the top of the next injection until investigated and acknowledged. When an injection exceeds its budget, the oldest unprotected entries are trimmed first, preference and boundary entries are never removed, and the newest entries are preserved. Includes write auditing, a pending queue and a full provenance check. No network dependency."
