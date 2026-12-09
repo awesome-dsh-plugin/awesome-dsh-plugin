@@ -1,0 +1,6 @@
+url: https://github.com/hanjc24/dsh-thu-learn
+name: hanjc24/dsh-thu-learn
+category: tools
+description:
+  en: 'Links a Tsinghua campus ID once (password plus second factor, kept in the DSH credential store for silent renewal) and gives the agent 11 tools for Web Learning: timetable, exams, notices, homework with approval-gated submission, course files, search, and downloads confined to the session workspace.'
+  zh: '一次性关联清华统一身份认证（密码存入 DSH 凭据库用于静默续期），为 agent 提供 11 个网络学堂工具：课表、考试、公告、作业（提交需审批）、课程文件、搜索，以及限定在会话工作区内的下载。'
