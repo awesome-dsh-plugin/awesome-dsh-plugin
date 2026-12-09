@@ -2,5 +2,5 @@ url: https://github.com/Chsw-CC/dsh-lazy-tools
 name: Chsw-CC/dsh-lazy-tools
 category: tools
 description:
-  en: 'Keeps a small core set of tools native, puts optional feature tools behind one toolbox entry, and keeps UI/context-compression tools eager by classifying them at runtime from each tool name and description. A UI or compression plugin installed later therefore works without waiting for a new dsh-lazy-tools release; the model still lists and fetches optional schemas only when needed.'
-  zh: '保留一小份核心工具原生可见，可选功能工具收进一个 toolbox 入口，UI 与上下文压缩类工具则在运行时按工具名和描述自动识别并常驻放行。后装的 UI/压缩插件无需等待本插件发版即可生效；可选工具的 schema 只在真正用到时才列出和获取。'
+  en: 'Keeps a small core set of tools native, puts optional feature tools behind one toolbox entry, and keeps UI/context-compression tools eager by classifying them at runtime from each tool name and description. A Settings → 插件收录 panel lists the active profile plugins so you can tick the ones whose tools should stay visible without editing YAML; selections are saved to the profile and take effect in the next session. The model still lists and fetches optional schemas only when needed.'
+  zh: '保留一小份核心工具原生可见，可选功能工具收进一个 toolbox 入口，UI 与上下文压缩类工具则在运行时按工具名和描述自动识别并常驻放行。设置页新增「插件收录」面板，列出当前 profile 的运行中插件，勾选即可让对应工具常驻，无需手改 YAML；选择会写入 profile，并在下一次会话生效。可选工具的 schema 仍然只在真正用到时才列出和获取。'
