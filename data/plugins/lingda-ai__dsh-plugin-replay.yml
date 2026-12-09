@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-replay
+name: lingda-ai/dsh-plugin-replay
+category: session
+description:
+  en: Rebuilds a session as a timeline of what ran, what it cost and whether it failed, with cost hotspots by tool and model and a two-session comparison; structure only, no message content.
+  zh: 把一次会话还原成时间轴：做了什么、花了多少、成没成，按工具与模型汇总成本热点，并可对比两个会话；只记结构，不记对话内容。
