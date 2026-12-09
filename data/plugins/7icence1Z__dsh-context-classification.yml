@@ -1,0 +1,7 @@
+url: https://github.com/7icence1Z/dsh-context-classification
+name: 7icence1Z/dsh-context-classification
+category: session
+description:
+  en: Stores context window content by type and supports on-demand context recall.
+  zh: 按内容类型存储上下文窗口中的内容，并支持按需调回上下文。
+icon: https://raw.githubusercontent.com/7icence1Z/dsh-context-classification/main/assets/icon-180.png
