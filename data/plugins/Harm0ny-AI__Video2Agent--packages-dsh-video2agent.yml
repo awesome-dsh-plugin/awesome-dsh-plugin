@@ -1,0 +1,7 @@
+url: https://github.com/Harm0ny-AI/Video2Agent/tree/main/packages/dsh-video2agent
+name: Harm0ny-AI/Video2Agent#dsh-video2agent
+category: vision
+description:
+  en: 'Search and compare YouTube, Bilibili, Douyin, and local videos in DSH. Verify answers with timecodes and original frames.'
+  zh: '在 DSH 中检索与对比 YouTube、B 站、抖音和本地视频，使用时间码和原始画面核对答案。'
+icon: https://raw.githubusercontent.com/Harm0ny-AI/Video2Agent/main/packages/dsh-video2agent/assets/icon-180.png
