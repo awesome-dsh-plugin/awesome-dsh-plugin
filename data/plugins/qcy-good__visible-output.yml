@@ -1,0 +1,7 @@
+url: https://github.com/qcy-good/visible-output
+name: qcy-good/visible-output
+category: usage
+icon: https://raw.githubusercontent.com/qcy-good/visible-output/main/assets/icon-180.png
+description:
+  en: "Makes the agent work out loud: it registers one global system-prompt section asking for a one-line judgement after each tool result, a short note only when the result changes the plan, and no repeated restatements. Pure Host plugin, no browser UI, no tools registered, no outbound requests and no tokens of its own; subagents get no such section."
+  zh: "让 agent 边做边说：注册一节全局系统提示词，要求每次工具结果返回后先写一行判断、结果改变判断时才补一段、不换说法重复；纯 Host 插件，无浏览器界面、不注册工具、不出网、自身不消耗 token；子代理默认不注入。"
