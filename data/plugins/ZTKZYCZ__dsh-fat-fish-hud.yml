@@ -1,0 +1,6 @@
+url: https://github.com/ZTKZYCZ/dsh-fat-fish-hud
+name: ZTKZYCZ/dsh-fat-fish-hud
+category: usage
+description:
+  en: 'An always-on-top Windows widget for DeepSeek Harness: live balance, spend, tokens and API calls, a task list that jumps to any turn, and a 100-tick circular progress ring with a breathing lamp.'
+  zh: '常驻桌面的 DSH 用量悬浮窗：实时余额、消费、Token、API 调用，任务列表一键跳回任意一轮对话，100 刻度圆形进度环与呼吸灯。'
