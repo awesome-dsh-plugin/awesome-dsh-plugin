@@ -4,4 +4,3 @@ category: remote
 description:
   en: 'Exposes a Windows PC as an MCP server for DeepSeek Harness: files, shell, desktop control, browser automation and DSH task delegation behind a bearer token, managed from a panel with connection history, per-tool toggles, a high-risk approval policy and logs. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
   zh: 把一台 Windows 电脑暴露为 DeepSeek Harness 的 MCP 服务：凭令牌访问文件、命令、桌面控制、浏览器自动化并委派 DSH 任务，面板可管理连接、逐个开关工具、高危操作审批并查看日志。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-tarball: https://github.com/a1417091141/dsh-mcp-anywhere/releases/download/market-v1.4.2/dsh-mcp-anywhere-1.4.2-npm.tgz
