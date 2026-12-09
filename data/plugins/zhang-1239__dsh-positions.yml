@@ -2,6 +2,6 @@ url: https://github.com/zhang-1239/dsh-positions
 name: zhang-1239/dsh-positions
 category: tools
 description:
-  en: "Cost-basis workbench for your own positions: log buys/sells, then preview how a trade would change cost, position size and break-even before you place it. Local-only, no quotes, no network."
-  zh: "持仓成本台：记录自己的买卖，并在下单前预览这笔交易会把成本、仓位、保本价变成多少。只在本机读写，不含行情、不联网。"
+  en: "Cost-basis workbench: log buys, sells and dividends, and work out cost, position size and break-even before you trade. Strategy cards & review: turn notes into strategy cards in the theory library, keep backtest records and a trade journal, review by group. AI analysis: pick a stock and timeframe, and analyze with the model configured in DSH — a public quote snapshot is fetched once per request. A personal bookkeeping and review tool: no stock picking, not investment advice; data stays local."
+  zh: "持仓成本台：记录买卖与分红，下单前算清成本、仓位、保本价；策略卡与回测：在理论库里把灵感整理成策略卡，记录回测和交易日志，按分组复盘；AI 分析：选股票和周期，用你在 DSH 里配置的模型做分析，行情只在点击时取一次公开快照。个人记账与复盘工具：不荐股、不构成投资建议，数据存本机。"
 icon: https://raw.githubusercontent.com/zhang-1239/dsh-positions/main/icon-512.png
