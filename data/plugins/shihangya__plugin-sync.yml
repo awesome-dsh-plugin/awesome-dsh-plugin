@@ -2,7 +2,7 @@ url: https://github.com/shihangya/plugin-sync
 name: shihangya/plugin-sync
 category: tools
 description:
-  en: 'Synchronize installed DeepSeek Harness plugins across machines via a GitHub repository.'
-  zh: '通过 GitHub 仓库在多台机器间同步已安装的 DeepSeek Harness 插件。'
+  en: Synchronize installed DeepSeek Harness plugins across machines via a GitHub repository. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 通过 GitHub 仓库在多台机器间同步已安装的 DeepSeek Harness 插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/shihangya/plugin-sync/main/icon.png
 tarball: https://github.com/shihangya/plugin-sync/releases/download/v1.0.1/dsh-plugin-sync-github.tgz

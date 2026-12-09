@@ -2,6 +2,6 @@ url: https://github.com/CuillaUI/dsh-download-progress
 name: CuillaUI/dsh-download-progress
 category: usage
 description:
-  en: 'A frosted-glass overlay that shows real-time progress, speed and percentage for downloads and loading tasks in DeepSeek Harness.'
-  zh: 在 DeepSeek Harness 里为下载与加载任务显示实时进度、速度和百分比的毛玻璃浮层。
+  en: A frosted-glass overlay that shows real-time progress, speed and percentage for downloads and loading tasks in DeepSeek Harness. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DeepSeek Harness 里为下载与加载任务显示实时进度、速度和百分比的毛玻璃浮层。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/CuillaUI/dsh-download-progress/main/icon-256.png

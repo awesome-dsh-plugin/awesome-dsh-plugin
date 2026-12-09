@@ -2,5 +2,5 @@ url: https://github.com/Eason-22/dsh-tool-visibility
 name: Eason-22/dsh-tool-visibility
 category: tools
 description:
-  en: 'After installing dozens of plugins, the model reads through hundreds of tool definitions every turn while the ones you regularly use may only be 10% or 20% of them. This plugin counts how often each tool is actually called, so you can tick the ones you use often (or simply the ones you consider important) as resident and hide the rest — hidden tools are still callable, and they go back to being hidden right after the call, without taking up context again.'
-  zh: '装了几十个插件之后，模型每轮要读几十上百个工具定义，而你常用的可能只有 10% 或者 20%。这个插件可以帮你把工具调用次数统计出来，你勾选常用的或你觉得重要的作为常驻，其余收起来——收起来的照样能调用，用完自动回到收起状态，不占用后续上下文。'
+  en: After installing dozens of plugins, the model reads through hundreds of tool definitions every turn while the ones you regularly use may only be 10% or 20% of them. This plugin counts how often each tool is actually called, so you can tick the ones you use often (or simply the ones you consider important) as resident and hide the rest — hidden tools are still callable, and they go back to being hidden right after the call, without taking up context again. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 装了几十个插件之后，模型每轮要读几十上百个工具定义，而你常用的可能只有 10% 或者 20%。这个插件可以帮你把工具调用次数统计出来，你勾选常用的或你觉得重要的作为常驻，其余收起来——收起来的照样能调用，用完自动回到收起状态，不占用后续上下文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

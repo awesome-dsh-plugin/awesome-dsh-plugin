@@ -2,5 +2,5 @@ url: https://github.com/gittuyn/dsh-trae-multi/tree/main/dsh-trae-multi
 name: gittuyn/dsh-trae-multi#dsh-trae-multi
 category: model
 description:
-  en: 'Runs several trae.cn accounts at once: one model-picker provider per signed-in account plus a trae-multi-cn entry that rotates across accounts per request, each account billing its own quota, with per-account test, token renewal and daily check-in actions.'
-  zh: '让多个 trae.cn 账号同时提供服务：每个已登录账号各有一个模型入口，另有 trae-multi-cn 入口按请求在账号间轮转，各账号消耗自身额度，并带按账号的测试、续期与每日签到操作。'
+  en: 'Runs several trae.cn accounts at once: one model-picker provider per signed-in account plus a trae-multi-cn entry that rotates across accounts per request, each account billing its own quota, with per-account test, token renewal and daily check-in actions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 让多个 trae.cn 账号同时提供服务：每个已登录账号各有一个模型入口，另有 trae-multi-cn 入口按请求在账号间轮转，各账号消耗自身额度，并带按账号的测试、续期与每日签到操作。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

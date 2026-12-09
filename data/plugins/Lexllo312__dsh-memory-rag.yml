@@ -3,5 +3,5 @@ name: Lexllo312/dsh-memory-rag
 category: memory
 icon: https://raw.githubusercontent.com/Lexllo312/dsh-memory-rag/main/assets/icon-180.png
 description:
-  en: Vector-backed long-term memory with hybrid semantic and BM25 recall, reranking, revision chains, five memory tools, a web settings UI, and optional local Python inference.
-  zh: 以向量库为唯一真源的长期记忆插件，支持语义与 BM25 混合召回、Rerank 精排、版本链追踪、5 个记忆管理工具、Web 设置页及可选本地 Python 推理服务。
+  en: Vector-backed long-term memory with hybrid semantic and BM25 recall, reranking, revision chains, five memory tools, a web settings UI, and optional local Python inference. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 以向量库为唯一真源的长期记忆插件，支持语义与 BM25 混合召回、Rerank 精排、版本链追踪、5 个记忆管理工具、Web 设置页及可选本地 Python 推理服务。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

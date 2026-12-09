@@ -2,6 +2,6 @@ url: https://github.com/Dongyeeming/dsh-peak-pause
 name: Dongyeeming/dsh-peak-pause
 category: usage
 description:
-  en: 'Holds the agent''s next step while DeepSeek is on peak-hour pricing and resumes it automatically once off-peak starts, with a clickable peak/off-peak badge above the composer.'
-  zh: '峰时价格期间自动暂停对话的下一步、转入平价时段自动续跑，输入框上方带一个可点击的峰谷状态徽标。'
+  en: Holds the agent's next step while DeepSeek is on peak-hour pricing and resumes it automatically once off-peak starts, with a clickable peak/off-peak badge above the composer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 峰时价格期间自动暂停对话的下一步、转入平价时段自动续跑，输入框上方带一个可点击的峰谷状态徽标。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 tarball: https://github.com/Dongyeeming/dsh-peak-pause/releases/latest/download/dsh-peak-pause.tgz

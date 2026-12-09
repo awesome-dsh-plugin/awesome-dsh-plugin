@@ -2,6 +2,6 @@ url: https://github.com/liushutong123/dsh-volcengine-account
 name: liushutong123/dsh-volcengine-account
 category: usage
 description:
-  en: 'Volcengine and Ark account panel: plan quota, balance, billing, free quota and the model catalog, plus an inline composer quota pill that appears only when the session routes to an Ark model.'
-  zh: '火山引擎 / 火山方舟账号面板：套餐额度、余额、账单、免费额度与模型目录，输入框内嵌额度胶囊且只在会话走方舟模型时出现。'
+  en: 'Volcengine and Ark account panel: plan quota, balance, billing, free quota and the model catalog, plus an inline composer quota pill that appears only when the session routes to an Ark model. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 火山引擎 / 火山方舟账号面板：套餐额度、余额、账单、免费额度与模型目录，输入框内嵌额度胶囊且只在会话走方舟模型时出现。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/liushutong123/dsh-volcengine-account/main/assets/icon-180.png
