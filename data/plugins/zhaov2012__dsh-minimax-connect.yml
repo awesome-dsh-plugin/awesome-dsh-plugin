@@ -5,4 +5,4 @@ description:
   en: Brings the MiniMax Code models into DSH with a live model catalog, an unattended daily check-in, a multi-account pool, and a credit panel that no longer crashes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
   zh: 将 MiniMax Code 的模型接入 DSH：动态模型目录、由后台定时器自动完成的每日签到、多账号池，以及不再崩溃的积分面板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/zhaov2012/dsh-minimax-connect/main/icon.png
-tarball: https://github.com/zhaov2012/dsh-minimax-connect/releases/download/v0.3.0/dsh-minimax-connect-0.3.0.tgz
+tarball: https://github.com/zhaov2012/dsh-minimax-connect/releases/download/v0.4.0/dsh-minimax-connect-0.4.0.tgz
