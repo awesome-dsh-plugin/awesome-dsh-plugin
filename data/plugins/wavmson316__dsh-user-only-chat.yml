@@ -1,0 +1,7 @@
+url: https://github.com/wavmson316/dsh-user-only-chat
+name: wavmson316/dsh-user-only-chat
+category: ui
+description:
+  en: 'A conversation header toggle that folds the chat down to the messages you wrote and restores a turn by double-clicking it.'
+  zh: '会话标题栏开关，把对话折叠成只剩你发的消息，双击任意一句即可展开并回到那一轮。'
+icon: https://raw.githubusercontent.com/wavmson316/dsh-user-only-chat/main/assets/icon-180.png

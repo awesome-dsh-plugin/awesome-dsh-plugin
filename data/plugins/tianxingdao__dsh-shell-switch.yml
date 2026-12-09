@@ -2,5 +2,5 @@ url: https://github.com/tianxingdao/dsh-shell-switch
 name: tianxingdao/dsh-shell-switch
 category: tools
 description:
-  en: Runs the model's bash commands in a local shell chosen in Settings (Niubash, Git Bash, MSYS2, Cygwin, or any bash.exe on PATH) instead of rewriting them for PowerShell, and hides the pwsh tool on Windows.
-  zh: 让 bash 工具在本机设置里选定的 shell（Niubash、Git Bash、MSYS2、Cygwin 或 PATH 上的 bash.exe）中执行命令，不再改写为 PowerShell，并在 Windows 下隐藏 pwsh 工具。
+  en: Runs the bash tool in a local shell chosen in Settings (bundled Niubash, Git Bash, MSYS2, WSL, or any bash.exe), ships a self-contained Niubash with online install, update and rollback of SHA256-verified downloads, and manages detached background jobs in a sidebar panel. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 让 bash 工具在设置里选定的本机 shell（内置 Niubash、Git Bash、MSYS2、WSL 等）中运行，自带一份可在线安装、升级与回滚的 Niubash（下载经 SHA256 校验），并通过侧栏面板管理持久后台任务。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

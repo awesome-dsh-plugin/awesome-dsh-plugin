@@ -1,0 +1,6 @@
+url: https://github.com/shishiyao/dsh-qq-minigame
+name: shishiyao/dsh-qq-minigame
+category: tools
+description:
+  en: 'QQ group minigames for DeepSeek Harness: gacha draws with a card bag, feeding the fish for affection points, daily head-pats, fish coins, a fake stock market with four tickers, and several leaderboards. Connects to OneBot 11 (NapCat / LLOneBot / Lagrange) over its own WebSocket, so it needs no other QQ plugin.'
+  zh: '给 DeepSeek Harness 的 QQ 群小游戏：抽卡与卡包、喂饭加好感度、摸头签到、本鱼币、四只假股票的交易与行情、几种排行榜。自己连 OneBot 11（NapCat / LLOneBot / Lagrange）的 WebSocket，不依赖别的 QQ 插件。'

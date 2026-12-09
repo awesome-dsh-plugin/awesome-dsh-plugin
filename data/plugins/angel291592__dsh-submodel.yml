@@ -1,0 +1,7 @@
+url: https://github.com/angel291592/dsh-submodel
+name: angel291592/dsh-submodel
+category: workflow
+description:
+  en: 'Two-way cross-model delegation for the official subagent: verifiable execution goes to an ordered list of cost-effective models, hard problems escalate to an ordered list of expert models, and a one-line note per model lets the main model pick by strength. Ships a settings page, a first-run setup tool and optional usage reminders; every route is a provider/model pair you configure.'
+  zh: '官方 subagent 的双向跨模型派活：可验证的执行块交给按顺序排列的性价比模型，复杂判断升级给按顺序排列的专家模型；每个模型可写一句用途备注，主脑按特长点名。自带设置页、首次配置向导与可选用量提醒，每条路由用哪个 provider/model 由你配置。'
+icon: https://raw.githubusercontent.com/angel291592/dsh-submodel/main/assets/icon-180.png

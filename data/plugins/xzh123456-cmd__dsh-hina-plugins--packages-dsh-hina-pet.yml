@@ -1,0 +1,8 @@
+url: https://github.com/xzh123456-cmd/dsh-hina-plugins/tree/main/packages/dsh-hina-pet
+name: xzh123456-cmd/dsh-hina-plugins#dsh-hina-pet
+category: fun
+description:
+  en: "Sorasaki Hina desk pet for DeepSeek Harness: CH0230 cafe sprite keyed at runtime, drag to pick her up, click to talk, rest mode, mini-game, affinity bar and a right-click menu with music controls."
+  zh: "空崎日奈桌宠：CH0230 咖啡馆立绘，运行时抠掉黑底；可拖动（抓起来会换成抱抱动作）、单击说话、双击或菜单休息（会打哈欠）、右键菜单含切歌与背景音乐开关；另有小游戏与好感度。"
+icon: https://raw.githubusercontent.com/xzh123456-cmd/dsh-hina-plugins/main/packages/dsh-hina-pet/assets/icon.png
+tarball: https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-pet.tgz

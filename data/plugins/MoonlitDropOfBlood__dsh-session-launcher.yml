@@ -1,0 +1,6 @@
+url: https://github.com/MoonlitDropOfBlood/dsh-session-launcher
+name: MoonlitDropOfBlood/dsh-session-launcher
+category: session
+description:
+  en: 'Starts genuinely independent top-level sessions from inside a conversation and hands them the first task verbatim, plus one-way messaging between sessions: six agent tools (launch, message, directory, transcript, model and preset catalogs), an independence assertion that refuses to hand back a subagent, workspace and permission inheritance from the calling session, and delivery cards that keep agent-sent messages visually distinct from your own.'
+  zh: '在对话内启动真正独立的顶层会话并原样投递首条任务，支持会话间单向传消息：六个 agent 工具（启动、投递、会话目录、对话转录、模型与预设清单），创建后校验独立性、不会把子代理当成独立会话交回来，继承发起会话的工作区与权限预设，并把 agent 投递过来的消息渲染成醒目的会话投递卡片，与自己的消息一眼可分。'

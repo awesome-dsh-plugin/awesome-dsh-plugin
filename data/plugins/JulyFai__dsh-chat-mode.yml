@@ -1,0 +1,7 @@
+url: https://github.com/JulyFai/dsh-chat-mode
+name: JulyFai/dsh-chat-mode
+category: ui
+icon: https://raw.githubusercontent.com/JulyFai/dsh-chat-mode/main/assets/icon-180.png
+description:
+  en: Adds a light chat agent preset with on-demand web search and splits the sidebar's New Session row into new-chat and new-session buttons.
+  zh: 增加一个按需联网的轻量对话预设，并把侧栏的新建行拆成「新对话」和「新会话」两个按钮。

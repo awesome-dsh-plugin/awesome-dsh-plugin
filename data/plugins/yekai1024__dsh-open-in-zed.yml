@@ -1,0 +1,7 @@
+url: https://github.com/yekai1024/dsh-open-in-zed
+name: yekai1024/dsh-open-in-zed
+category: tools
+description:
+  en: 'Adds Zed to the Windows "Open in" submenu of the session menu, so a session workspace opens in Zed like it does in VS Code or File Explorer. The Zed executable is picked through an in-app folder browser and saved automatically.'
+  zh: '在 Windows 的会话菜单「在应用中打开」子菜单里增加 Zed，用 Zed 打开当前工作区，与 VS Code、资源管理器等并列。可在插件页内用文件夹浏览器选择 Zed 可执行文件并自动保存。'
+icon: https://raw.githubusercontent.com/yekai1024/dsh-open-in-zed/main/icon.png

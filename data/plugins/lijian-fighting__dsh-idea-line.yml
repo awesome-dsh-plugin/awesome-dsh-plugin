@@ -1,0 +1,6 @@
+url: https://github.com/lijian-fighting/dsh-idea-line
+name: lijian-fighting/dsh-idea-line
+category: dev
+description:
+  en: Opens a line-numbered DSH chat file reference in IntelliJ IDEA on Windows without registering absolute local paths as workspaces.
+  zh: 在 Windows 上将 DSH 聊天里的带行号文件引用直接打开到 IntelliJ IDEA，本机盘符绝对路径无需注册工作区。

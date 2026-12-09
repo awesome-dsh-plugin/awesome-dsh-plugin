@@ -1,0 +1,6 @@
+url: https://github.com/sanjusss/ssh-persistent
+name: sanjusss/ssh-persistent
+category: remote
+description:
+  en: Bundles the ssh-mux skill and adds a host settings page for direct, jump-host, bastion and per-segment proxy SSH connections.
+  zh: 内置 ssh-mux 技能，并在设置中提供主机管理页，支持直连、跳板机、堡垒机和逐段代理。

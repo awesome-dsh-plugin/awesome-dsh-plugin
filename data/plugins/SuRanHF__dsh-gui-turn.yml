@@ -1,0 +1,6 @@
+url: https://github.com/SuRanHF/dsh-gui-turn
+name: SuRanHF/dsh-gui-turn
+category: dev
+description:
+  en: 'Expose one full DeepSeek Harness desktop agent turn over loopback POST /gui-turn/turn with per-turn systemPrompt, per-turn MCP servers, and a fail-closed tool allow-list.'
+  zh: '通过本机回环接口 POST /gui-turn/turn 驱动一整轮 DeepSeek Harness 桌面端 Agent 对话，支持单轮人设注入、临时 MCP 服务与默认拒绝的工具白名单。'

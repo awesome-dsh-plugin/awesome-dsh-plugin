@@ -1,0 +1,6 @@
+url: https://github.com/Xujiayao/dsh-openai-responses-search
+name: Xujiayao/dsh-openai-responses-search
+category: tools
+description:
+  en: Adds native web search to OpenAI Responses requests in DeepSeek Harness.
+  zh: 为 DeepSeek Harness 的 OpenAI Responses 请求添加原生联网搜索。
