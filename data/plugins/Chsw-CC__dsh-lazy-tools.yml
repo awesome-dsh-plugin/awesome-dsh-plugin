@@ -2,5 +2,5 @@ url: https://github.com/Chsw-CC/dsh-lazy-tools
 name: Chsw-CC/dsh-lazy-tools
 category: tools
 description:
-  en: 'Keeps a small core set of tools native and puts the rest behind one toolbox entry: the model lists loaded tools with their parameter signatures, fetches only the schema it needs, and runs the call through the normal approval and guard pipeline. Large catalogs shorten each signature before collapsing to name prefixes, so a listing stays callable under a token budget.'
-  zh: '保留一小份核心工具原生可见，其余收进一个 toolbox 入口：模型先按参数签名列出已加载的工具，只取真正要用的 schema，再经正常的审批与 guard 管线执行调用。目录超预算时先截短签名、再降成前缀计数，让列表在 token 预算内仍然可调用。'
+  en: 'Keeps a small core set of tools native, puts optional feature tools behind one toolbox entry, and keeps UI/context-compression tools eager by classifying them at runtime from each tool name and description. A UI or compression plugin installed later therefore works without waiting for a new dsh-lazy-tools release; the model still lists and fetches optional schemas only when needed.'
+  zh: '保留一小份核心工具原生可见，可选功能工具收进一个 toolbox 入口，UI 与上下文压缩类工具则在运行时按工具名和描述自动识别并常驻放行。后装的 UI/压缩插件无需等待本插件发版即可生效；可选工具的 schema 只在真正用到时才列出和获取。'
