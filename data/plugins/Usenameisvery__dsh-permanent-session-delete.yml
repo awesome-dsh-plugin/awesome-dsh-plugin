@@ -1,0 +1,6 @@
+url: https://github.com/Usenameisvery/dsh-permanent-session-delete
+name: Usenameisvery/dsh-permanent-session-delete
+category: session
+description:
+  en: Adds a permanent delete action to each session's sidebar menu through the official Session-menu slot, removing the conversation log, archive/pin state and cached projections after one confirmation.
+  zh: 通过官方会话菜单 Slot 在侧栏加入永久删除会话，确认一次后移除对话日志、归档与置顶状态和缓存投影。
