@@ -1,0 +1,6 @@
+url: https://github.com/forwardzz/dsh-clear-command
+name: forwardzz/dsh-clear-command
+category: session
+description:
+  en: "Adds /clear and /clearview commands: /clear clears a session's model context (optionally replacing it with a fresh session), /clearview only hides the transcript."
+  zh: "增加 /clear 与 /clearview 命令：/clear 清空当前会话的模型上下文（可选替换为空白会话），/clearview 只隐藏对话记录。"
