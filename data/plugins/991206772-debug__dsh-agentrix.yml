@@ -1,0 +1,8 @@
+url: https://github.com/991206772-debug/dsh-agentrix
+name: 991206772-debug/dsh-agentrix
+category: workflow
+description:
+  en: 'DSH Agentrix coordinates delegated tasks and checks acceptance evidence. Version 1.8.12 keeps auto-mode registration reminders off read-only discovery tools and omits messageId for single pending messages so delegation_decide calls avoid UUID typos. Tested on Windows with PowerShell 7 and Git. Its HTTP routes lack a DSH access check. Configuration writes reject cross-origin browser requests.'
+  zh: 'DSH Agentrix 管理委派任务并核对验收证据。1.8.12 将 auto 模式登记提醒收窄至写/执行类工具，不再打断只读探查，并在单条待关联消息时省略 messageId 以减少编号手抄错误。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。'
+icon: https://raw.githubusercontent.com/991206772-debug/dsh-agentrix/main/assets/icon.png
+tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.12/dsh-agentrix.tgz

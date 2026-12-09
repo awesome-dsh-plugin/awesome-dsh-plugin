@@ -1,0 +1,7 @@
+url: https://github.com/bytedd/dsh-feishu-prompt-library
+name: bytedd/dsh-feishu-prompt-library
+category: tools
+description:
+  en: Local-first DSH prompt library with exact-text copy and Feishu/Lark Base sync.
+  zh: 本地优先的 DSH 提示词库，支持正文原样复制和飞书/Lark 多维表格同步。
+icon: https://raw.githubusercontent.com/bytedd/dsh-feishu-prompt-library/main/docs/images/icon-512.png

@@ -1,0 +1,7 @@
+url: https://github.com/FTShare-Lab/dsh_kline
+name: FTShare-Lab/dsh_kline
+category: tools
+description:
+  en: "Free market data for supported daily charts. Interactive stock charts and natural-language drawing for DeepSeek Harness: K-line/candlestick charts for A-share, Hong Kong and US stocks and indices, multi-market quotes, technical analysis and indicators, manual drawing, ABC waves, trend channels, support/resistance, multi-symbol comparison overlays, news and fundamentals."
+  zh: "免费行情数据起步：交互式股票 K 线分析与自然语言绘图工具，支持 A股、港股、美股及指数等多市场行情、手动画线、ABC 波浪、趋势通道、支撑位与压力位、技术指标、多标的对比、主图叠加、新闻和基本面信息，适用于 DeepSeek Harness。免费数据覆盖范围依公开源与账号权限而定。"
+icon: https://raw.githubusercontent.com/FTShare-Lab/dsh_kline/a8b478b37fca81db2cf1b2195875822bfea29c32/assets/ftshare-market.png

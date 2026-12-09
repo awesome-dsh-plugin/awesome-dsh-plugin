@@ -1,0 +1,6 @@
+url: https://github.com/furkancak1r/dsh-composer-plus
+name: furkancak1r/dsh-composer-plus
+category: ui
+description:
+  en: 'Composer and sidebar helpers in one plugin, each switchable in Settings: a git Changes panel, Turn rollback, Resume after an AIProxy outage, Project memory (notes per project, off by default), Privacy shield (local PII and ERP masking, off by default), Long paste as file (off by default), Assistant (one lasting chat named Damon with scheduled reminders, read-only chat checks and approvals) with an Assistant status panel (card list, canvas view, Decisions dialog and Get suggestions) and Assistant reply cards, Remote computers (another Mac''s dsh over Tailscale, off by default), 11 extra UI languages and Automatic updates.'
+  zh: '一个插件集成多项输入框与侧边栏增强，均可在设置中单独开关：git 改动面板、回合回退、AIProxy 中断后继续、项目记忆（按项目保存笔记，默认关闭）、隐私护盾（本地脱敏个人与 ERP 数据，默认关闭）、长文本粘贴为文件（默认关闭）、助理（名为 Damon 的长期对话，支持定时提醒、只读查看对话与审批）及助理状态面板（卡片列表、画布视图、“决定”对话框和“获取建议”）和助理回复卡片、远程电脑（通过 Tailscale 打开另一台 Mac 的 dsh，默认关闭）、11 种额外界面语言和自动更新。'

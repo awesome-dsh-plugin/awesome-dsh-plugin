@@ -1,0 +1,7 @@
+url: https://github.com/FeiGenb/dsh-shared-browser
+name: FeiGenb/dsh-shared-browser
+category: browser
+icon: https://raw.githubusercontent.com/FeiGenb/dsh-shared-browser/main/assets/icon-180.png
+description:
+  en: "Drives a shared Browser tab inside DSH Desktop through 29 bb_ tools for navigation, snapshots, clicking, typing, screenshots, element comments, console and network capture, plus an operation log that audits those calls from DSH session logs and an external Edge/Chrome channel over CDP."
+  zh: "在 DSH 桌面版的右侧栏里驱动共享的浏览器页签，提供 29 个 bb_ 工具（导航、快照、点击、输入、截图、元素评论、控制台与网络抓取），只读操作日志按会话与类别展示每次调用，并支持经 CDP 接管本机 Edge/Chrome 的外部通道。"

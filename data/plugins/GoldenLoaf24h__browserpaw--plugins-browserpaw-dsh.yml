@@ -1,0 +1,7 @@
+url: https://github.com/GoldenLoaf24h/browserpaw/tree/main/plugins/browserpaw-dsh
+name: GoldenLoaf24h/browserpaw#browserpaw-dsh
+category: browser
+description:
+  en: 'Local-first Chrome and Microsoft Edge bridge via the BrowserPaw CLI and Agent Skill, with instant pause, site policies, local self-learning, and built-in read-only workflows. Install: dsh plugin --profile web add dsh-browserpaw.'
+  zh: '本地优先的 Chrome 与 Microsoft Edge 浏览器桥接插件，集成 BrowserPaw CLI、Agent Skill、一键暂停、站点权限控制、本地自学习与内置只读工作流。安装方式：dsh plugin --profile web add dsh-browserpaw。'
+icon: https://raw.githubusercontent.com/GoldenLoaf24h/browserpaw/main/plugins/browserpaw-dsh/assets/icon.png

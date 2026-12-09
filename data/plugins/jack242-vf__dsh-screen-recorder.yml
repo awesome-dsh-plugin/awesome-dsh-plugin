@@ -1,0 +1,6 @@
+url: https://github.com/jack242-vf/dsh-screen-recorder
+name: jack242-vf/dsh-screen-recorder
+category: skill
+description:
+  en: 'Hands screen recording to the agent: a runtime skill runs ffmpeg to capture the whole screen, a region, or one window to an MP4 in the session workspace, and a sidebar page explains the flow.'
+  zh: '把屏幕录制交给 agent：插件注册运行时技能，用本机 ffmpeg 把整个屏幕、指定区域或某个窗口录成 MP4 存进当前工作区，左侧栏另有说明页。'

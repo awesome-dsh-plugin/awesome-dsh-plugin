@@ -1,0 +1,6 @@
+url: https://github.com/ayu-node/dsh-plugin-antigravity-acp
+name: ayu-node/dsh-plugin-antigravity-acp
+category: model
+description:
+  en: 'Connects Google Antigravity models to DeepSeek Harness via official agy acp: GUI multi-account management with instant switching and one-click CLI install, native model/thinking-level selector with image input, status bar token/cache metrics and usage pill, warm session reuse with cross-restart session/resume, and 5 built-in agy-fast batch tools.'
+  zh: '通过官方 agy acp 协议将 Google Antigravity 模型原生接入 DeepSeek Harness：提供图形化多账号秒切管理与官方 CLI 一键安装，支持模型/思考强度选择与多模态看图、状态栏原生 Token/缓存统计与底部用量胶囊、热会话复用与重启后 session/resume 恢复，并内置 5 个 agy-fast 批量加速工具。'

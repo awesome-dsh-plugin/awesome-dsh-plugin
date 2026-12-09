@@ -1,0 +1,7 @@
+url: https://github.com/Harm0ny-AI/Video2Agent/tree/main/packages/dsh-video2agent
+name: Harm0ny-AI/Video2Agent#dsh-video2agent
+category: vision
+description:
+  en: 'Give your agent complete video understanding out of the box with zero cloud setup—reading visuals, captions, on-screen text, and optional local speech; batch search and analyze Bilibili, Douyin, YouTube, and local videos, sign in to analyze favorites, or add free-tier cloud ASR for even better accuracy.'
+  zh: '让你的 Agent 拥有视频理解能力，零配置安装即用，不配云端也能完整看懂视频画面、字幕与本地转写；支持批量检索与分析 B 站、抖音、YouTube 及本地视频，也可登录账号分析收藏夹，按需配置免费云端 ASR 还能进一步提升识别体验，喜欢的话请给一个 Star，球球了。'
+icon: https://raw.githubusercontent.com/Harm0ny-AI/Video2Agent/main/packages/dsh-video2agent/assets/icon-180.png

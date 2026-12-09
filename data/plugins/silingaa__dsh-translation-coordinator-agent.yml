@@ -1,0 +1,7 @@
+url: https://github.com/silingaa/dsh-translation-coordinator-agent
+name: silingaa/dsh-translation-coordinator-agent
+category: workflow
+description:
+  en: 'Adds a Lead coordinator mode that acts as a translation layer: it turns a user request into role instructions, then turns the executor result back into Chinese. On creation it asks whether the session is read-only or allowed to execute, then takes a model, a reasoning effort and an optional advisor; a read-only Reader or a write-capable Executor sub-session then does the work under per-role tool isolation. Lead sub-sessions are auto-named lead-a[read-only], lead-b[execute] and onwards, and lead_list recovers their names, roles and session ids after a restart or compaction; the parent window can compact its own history with /compact when idle, never automatically and without gaining any file, command or compaction tool for the model.'
+  zh: '新增协调模式，兼作翻译层（意图转译）：把用户需求转成角色指令，再把执行结果转回中文。创建时先确认只读还是可执行，再选模型、推理强度和可选顾问；随后由只读 Reader 或可写 Executor 子会话在按角色隔离的工具范围内干活。Lead 子会话自动编号为 lead-a[只读]、lead-b[执行] 等，重启或压缩后可用 lead_list 恢复名称、角色和会话 ID；父窗口空闲时可手动输入 /compact 压缩自身历史，不自动压缩，也不会因此给模型增加文件、命令或压缩工具。'
+tarball: https://github.com/silingaa/dsh-translation-coordinator-agent/releases/download/v0.1.5/dsh-lead-coordinator-mode-0.1.5.tgz

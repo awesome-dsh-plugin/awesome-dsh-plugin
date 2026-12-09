@@ -1,0 +1,6 @@
+url: https://github.com/wuzeno/dsh-global-instructions
+name: wuzeno/dsh-global-instructions
+category: ui
+description:
+  en: Save multiple global instruction schemes in DeepSeek Harness, apply one at a time, and pause or resume from Settings.
+  zh: 在 DeepSeek Harness 的设置中保存多套全局指令，每次应用一套，并可暂停或恢复。

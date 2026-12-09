@@ -1,0 +1,7 @@
+url: https://github.com/a86582751/dsh-nexttavern
+name: a86582751/dsh-nexttavern
+category: fun
+description:
+  en: 'Long-form roleplay for DeepSeek Harness 0.2.2-rc.5+ on Web and official Windows Desktop. Import community cards, choose an opening, and use author interfaces, MVU state, Ruby analysis, EJS, Worldbooks, community presets, regex, and side chat.'
+  zh: 'NextTavern 是长篇角色扮演插件。可导入社区卡并选择作者开场，操作卡内界面，使用 MVU 数值状态、Ruby 分析、EJS、结构化世界书、社区预设与正则及侧边聊天。最低 DeepSeek Harness 0.2.2-rc.5，支持 Web 与官方 Windows 桌面版。'
+tarball: https://github.com/a86582751/dsh-nexttavern/releases/download/v0.3.0-rc.1/dsh-nexttavern.tgz

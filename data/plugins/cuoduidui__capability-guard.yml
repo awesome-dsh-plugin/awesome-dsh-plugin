@@ -1,0 +1,6 @@
+url: https://github.com/cuoduidui/capability-guard
+name: cuoduidui/capability-guard
+category: skill
+description:
+  en: 'Audit the skills loaded by Codex, Claude Code, Cursor and DSH, score overlapping capabilities, and disable one by moving it out of every scan root, reversibly.'
+  zh: '跨 harness 清点 Codex、Claude Code、Cursor 与 DSH 装载的技能，给重合能力打分，把技能从所有扫描根可逆地移出，台账一键恢复。'
