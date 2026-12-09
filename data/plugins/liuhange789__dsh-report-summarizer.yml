@@ -2,5 +2,5 @@ url: https://github.com/liuhange789/dsh-report-summarizer
 name: liuhange789/dsh-report-summarizer
 category: tools
 description:
-  zh: "批量导入报工、领料和巡检照片，在本机 OCR 后按自定义字段整理成结构化日报，并导出 Markdown 与 CSV。"
-  en: "Batch-imports work-report, material-requisition and inspection photos, runs local OCR, structures them into a daily report with custom fields, and exports Markdown and CSV."
+  zh: "报工照片、领料单本地OCR，自动生成车间生产日报和CSV；支持中文数字、千分位、两栏表单，图片不出本机。"
+  en: "Local OCR turns workshop work-report and material photos into a daily production report and CSV; supports Chinese numerals and two-column forms. Images never leave your machine."
