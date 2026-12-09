@@ -5373,6 +5373,7 @@ dsh plugin --profile web add dshmarket
 - [ADBdad/dsh-qq-identity](https://github.com/ADBdad/dsh-qq-identity) — 每轮把 agent 自己在群里的群名片与群角色、以及私聊对方是谁，自动注入系统提示词。基于 OneBot 11 只读查询。
 - [AgentConnect/dsh-awiki](https://github.com/AgentConnect/dsh-awiki) — 为 DeepSeek Harness 智能体提供基于开放协议ANP的原生身份，以及基于该身份的私聊、群聊、邮件和智能体间通信能力。
 - [Anarrogantcat/dsh-identity](https://github.com/Anarrogantcat/dsh-identity) — DSH 身份系统：可编辑内核、证据制 traits、按需召回的记忆、心情、关系、精力控频、自主提议与共情；QQ 只是一个可选通道。
+- [Anarrogantcat/dsh-identity-v2](https://github.com/Anarrogantcat/dsh-identity-v2) — 面向 DSH 的人格化 AI 陪伴插件：持久自我与人格、按人记忆与心情、经 ComfyUI 出图；通道是可插拔的适配层，核心不绑死通道。
 - [Applepinea/dsh-qq-access](https://github.com/Applepinea/dsh-qq-access) — 把 dsh 接到个人 QQ：NapCat 托管与扫码登录、私聊/群聊 AI 回复（含图片理解）与批量节流、本地归档与轮询补漏、群内 @ 与撤回自己刚发的消息、QQ 空间留言，并带左侧栏管理面板。默认任何 QQ 用户私聊该账号（或在群里 @ 它）都会得到 AI 回复；把 access.privateMode / groupMode 设为 allowlist 才限制。主人专属命令仍只对主人生效。
 - [Applepinea/dsh-wechat-access](https://github.com/Applepinea/dsh-wechat-access) — 把 dsh 接到个人微信：通过 HTTP 连接本机 agent-wechat 守护进程（不自带客户端），用 SSE 事件流收消息并按游标续传，异步发送带幂等键；支持本地消息归档、私聊/群聊 AI 回复（含图片理解与分条节流）、群内 @ 与撤回自己刚发的消息，并提供 28 个 wx_* 工具，覆盖记忆、情感、内分泌、虚拟人生、表情包、Steam、天气与联网搜索。主人专属工具仍只对主人生效。首次配置面板会给出 agent-wechat 下载链接与 wx tokens create 命令。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Applepinea/dsh-wechat-assistant](https://github.com/Applepinea/dsh-wechat-assistant) — 个人微信的数字分身：按主人自己的语气起草回复，涉及钱、合同与时间承诺的问题转到文件传输助手等主人决定，主人亲自接手时立刻停手；每个会话可单独设置关系、语气与是否自动回复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
