@@ -1,0 +1,7 @@
+url: https://github.com/NoNameLeGo/dsh-stock-pet
+name: NoNameLeGo/dsh-stock-pet
+category: fun
+icon: https://raw.githubusercontent.com/NoNameLeGo/dsh-stock-pet/main/assets/icon.png
+description:
+  en: 'Lets the pet 大肥鱼 paper-trade on a virtual ledger and works alongside dsh-pet. A sidebar ticker for US, A-share and Hong Kong quotes with a hash-chained ledger, three commission and slippage tiers, eight deterministic guardrails before any order, seven zero-token preset strategies, optional LLM decisions, and a backtest runner. No brokerage, no real orders, no real money.'
+  zh: '让大肥鱼用虚拟账本模拟炒股，可以搭配 dsh-pet 使用。三市场（美股 / A股 / 港股）实时行情侧栏，另含哈希链账本、三档佣金与滑点、下单前的 8 条确定性护栏、7 个零 token 预设策略、可选 AI 决策与回测快进。不接券商、不下真实委托、不碰真实资金。'
