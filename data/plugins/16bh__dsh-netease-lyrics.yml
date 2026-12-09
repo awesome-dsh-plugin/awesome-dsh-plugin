@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-netease-lyrics
+name: 16bh/dsh-netease-lyrics
+category: fun
+description:
+  en: 'Synchronized NetEase Music lyrics in the centre of the DSH bottom bar, with previous, play or pause, next and heart buttons next to them: the current line moves on as playback passes it, the bar falls back to the track title when a song has no synced lyrics, and the plugin needs macOS with media-control installed.'
+  zh: '在 DSH 底栏中央显示网易云音乐的同步歌词，播放到下一句时歌词上移，旁边是上一首、播放暂停、下一首与红心按钮；没有同步歌词时显示歌名，仅支持 macOS 并需要安装 media-control。'
+tarball: https://github.com/16bh/dsh-netease-lyrics/releases/latest/download/dsh-netease-lyrics.tgz
