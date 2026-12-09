@@ -2123,7 +2123,7 @@ dsh plugin --profile web add dshmarket
 - [philomelcc/dsh-interaction](https://github.com/philomelcc/dsh-interaction) — 分支式多步提问（可返回上一题）、跨会话消息，以及文件侧边栏的音频与图片预览。
 - [philomelcc/dsh-ui-design](https://github.com/philomelcc/dsh-ui-design) — UI 设计知识库：99 项可筛选设计，带可交互 demo、实现提示词和适用/不适用场景，配套 agent 工具按场景检索并应用。
 - [philomelcc/dsh-workbench#workbench](https://github.com/philomelcc/dsh-workbench/tree/main/packages/workbench) — 工作台外壳：把原生侧栏项镜像成固定的系统栏，给模块加第二行页面标签，并提供一套给整页插件用的模块 API；重启按钮需要外部管理器（DSH_RESTART_CMD 或 DSH_RESTART_TASK 指定的计划任务）。
-- [Phoeky/dsh-cot-translation-custom](https://github.com/Phoeky/dsh-cot-translation-custom) — 使用 DeepSeek Harness 中已配置的任意 LLM 供应商与模型按段落翻译展开的思考过程，保留 Bing 与 Google 备选来源，提供独立设置页、开启时自动关闭官方思考过程翻译插件的功能开关，以及原文/译文切换。
+- [Phoeky/dsh-cot-translation-custom](https://github.com/Phoeky/dsh-cot-translation-custom) — 使用 DeepSeek Harness 中已配置的任意 LLM 供应商与模型按段落翻译展开的思考过程，保留 Bing 与 Google 备选来源，提供独立设置页、开启时自动关闭官方思考过程翻译插件的功能开关，以及原文/译文切换。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Phoeky/dsh-refresh-plugin](https://github.com/Phoeky/dsh-refresh-plugin) — 为 DeepSeek Harness 桌面 Web UI 补上 F5 / Ctrl+R 页面刷新功能（生产版默认没有刷新菜单项与裸 F5 快捷键）。通过客户端捕获阶段按键监听绑定软刷新（F5、Ctrl+R）与防缓存硬刷新（F5 加修饰键、Ctrl+Shift+R，附加 _dsh_refresh 时间戳）。
 - [phoenixyun/dsh-plugin-dlidl](https://github.com/phoenixyun/dsh-plugin-dlidl) — 把大模型的流式输出做成两种可切换的覆盖层：直播模式是右下角聊天时间线（底部对齐、逐条淡出、可调停留时间），弹幕模式是 B 站式全屏飞行弹幕（速度/轨道数可调）；支持内容过滤，并在编辑文件时实时播报「修改文件/新增类名」。
 - [phoenixyun/dsh-plugin-live-diff](https://github.com/phoenixyun/dsh-plugin-live-diff) — DSH 文件编辑的实时流式 diff：悬浮面板与 edit/write 对话卡片在模型还在输出工具调用参数时就开始渲染改动；同一份读数还画在整个应用背后，做成可调的磨砂玻璃背景（含液态玻璃折射、鼠标光效与应用内外观面板）。依赖 DSH 内部客户端接口并替换内置 edit/write 工具卡片；仅在 DSH 0.1.5-rc.1 与桌面端 0.2.1-rc.5（Windows）上验证。
@@ -2376,7 +2376,7 @@ dsh plugin --profile web add dshmarket
 - [shoutingyihui/dsh-client-ui-netease-lyrics-wallpaper](https://github.com/shoutingyihui/dsh-client-ui-netease-lyrics-wallpaper) — 把网易云音乐当前演唱的那句歌词以低透明度水印层铺在 DSH 工作区上，不占用任何面板位置；Alt+L 面板可调颜色、不透明度，并显示合成后的对比度。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [shskyc/dsh-conversation-search](https://github.com/shskyc/dsh-conversation-search) — 在会话中按 Ctrl+F 打开查找面板：列出匹配项及上下文，全部匹配原文高亮，上一处、下一处或点击结果精确跳转到对应位置。
 - [shskyc/dsh-token-unit-zh](https://github.com/shskyc/dsh-token-unit-zh) — 把原生 token 用量读数的单位换成亿或百万，点击弹框与缓存命中率保持不变。
-- [Shuifa0422/dsh-strata-dock](https://github.com/Shuifa0422/dsh-strata-dock) — DSH 输入框下方的状态底栏：主机 CPU/内存/显卡实时读数，以及本地 Strata 引擎的阶段、解码、TTFT、预填与提示词缓存复用指标。
+- [Shuifa0422/dsh-strata-dock](https://github.com/Shuifa0422/dsh-strata-dock) — DSH 输入框下方的状态底栏：主机 CPU/内存/显卡实时读数，以及本地 Strata 引擎的阶段、解码、TTFT、预填与提示词缓存复用指标。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [shushuiu/dsh-bookshelf](https://github.com/shushuiu/dsh-bookshelf) — 按豆瓣「想读」和「在读」书单排出的书架：封面与评分、与本地电子书自动配对，可在面板内阅读 EPUB/PDF/TXT，并支持公版书下载。
 - [shuuul/dsh-bioviewer](https://github.com/shuuul/dsh-bioviewer) — 向 dsh-better-sidebar 注册 Mol* 文件预览器，支持 PDB、mmCIF、MRC 密度图、小分子和 Chimera .cmm 标记（含 .gz），并提供 BioViewer 工作区标签以及 bio_open / bio_add 工具。
 - [shyuan-hub/dsh-compact-button](https://github.com/shyuan-hub/dsh-compact-button) — 在上下文计量面板中添加「压缩上下文」与「新建会话」两个按钮：压缩按钮通过与手敲 /compact 相同的通道提交命令，新建会话按钮在同一 workspace 中开启新会话。
@@ -2827,7 +2827,7 @@ dsh plugin --profile web add dshmarket
 - [xiao-ye433/dsh-defender-kit#approval-translate](https://github.com/xiao-ye433/dsh-defender-kit/tree/main/packages/approval-translate) — 在 DSH 权限申请卡片上加一个「翻译」按钮，用中文说明这次要执行的命令或文件改动，并列出检测到的风险点。
 - [xiaobaga281/dsh-effort-mosaic](https://github.com/xiaobaga281/dsh-effort-mosaic) — 把 DSH 模型菜单的「推理等级」一行换成连续滑轨。两种风格可选：贴近滑块处密实、向左逐渐脱离网格漂散的像素马赛克粒子墙，以及最高档用蓝盖板擦出蓝到紫渐变、带火星与漂移粒子的霓虹胶囊轨道。滑块形状、尺寸、填充、强调色、最高档点亮与光晕动画、粒子越界效果均可在插件设置中调整。
 - [xiaoBai8512/dsh-ai-radar](https://github.com/xiaoBai8512/dsh-ai-radar) — 侧栏行业日报：抓 X 与 Hacker News 的候选帖，按热度、新颖度与讨论度打分，由模型编辑挑出值得点开的条目，并整理公开回复里反复出现的问题。行业、关键词与信源账号可在面板里改。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
-- [xiaochouxia11/dsh-input-assistant](https://github.com/xiaochouxia11/dsh-input-assistant) — 为 DeepSeek Harness 输入框提供原生引用、按会话的本地历史，以及含已安装插件、技能、模型、推理、状态和会话动作的添加菜单。
+- [xiaochouxia11/dsh-input-assistant](https://github.com/xiaochouxia11/dsh-input-assistant) — 为 DeepSeek Harness 输入框提供原生引用、按会话的本地历史，以及含已安装插件、技能、模型、推理、状态和会话动作的添加菜单。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Xiaofei-fei/dsh-prompt-history](https://github.com/Xiaofei-fei/dsh-prompt-history) — 为 DSH Web 输入框提供终端式体验：↑/↓ 历史（前缀搜索、Ctrl+R）、Codex 风格的历史补全与下一句预测（Tab/→ 接受）、选中工具栏（复制/引用/侧聊追问）、右键直接粘贴、可拖动会话目录，以及能在右栏并行跑第二条 agent 线程的侧聊（fork 全上下文、浮动/分屏、双向桥接、并发写提醒）。
 - [xiaokaizhou/dsh-media-preview](https://github.com/xiaokaizhou/dsh-media-preview) — 在 DSH 聊天记录中自动将本地音视频路径渲染为可播放预览：将路径替换为同源 /api/media-preview/* 路由支持的 <audio>/<video> 播放器，并返回明确的错误状态码。
 - [XiaoleC05/dsh-assist-suite](https://github.com/XiaoleC05/dsh-assist-suite) — 侧栏对话助手：工作区长期记忆、语音与提示词输入增强，以及给回复、注释、文档和网页文案分别选的 15 种表达风格。
@@ -3646,7 +3646,7 @@ dsh plugin --profile web add dshmarket
 - [LinHyu-2006/dsh-balance-hud](https://github.com/LinHyu-2006/dsh-balance-hud) — 在右下角浮层显示 DeepSeek 账户余额与本会话花费，支持预算告警、峰时提醒，以及可选开启的官方价格同步。
 - [lion231226/dsh-peak-hours](https://github.com/lion231226/dsh-peak-hours) — 在「全天运行」与「仅空闲时段运行」之间切换，且按会话独立：任务按所属会话判定，改一个会话不再影响其他会话，没有单独设置的会话跟随默认值。选择空闲模式后，任务（含正在运行的）在进入北京高峰时段（周一至周五 09:00-12:00、14:00-18:00，法定节假日除外）时，会在下一个 agent 步进或工具分发边界被扣住，并由一个定时器在边界时刻精确放行；周末与法定节假日全天为空闲。内置 2025、2026 年国务院办公厅公布的逐日放假数据，无数据的年份如实标为未知，而不是默认按工作日处理。
 - [littlefish04/dsh-turn-price](https://github.com/littlefish04/dsh-turn-price) — 在每个已完成回合的下方单独一行显示这一轮的花费金额（人民币），点击展开明细，列出各 token 类别的数量、单价、命中的价格规则与计费时刻；单价可在 DSH 设置页里按模型维护，含四类 token 单价、每周循环的峰谷规则（系数自定）与绝对时间区间的限时优惠价。它还能看账户：读取 14 家 provider 的余额或剩余额度（DeepSeek、OpenRouter、智谱 GLM、月之暗面、MiniMax、Kimi Coding、OpenAI 兼容中转站等），在旁边显示今日 / 本月 / 本会话花费；花费记在本机日账里（原子写、按 API key 分本、保留 1-24 个月、可导出 JSON），另有一张按月日历，任何一天都能手动更正（包括没有余额观测的日子）并可加备注。用量与单价都在本机计算，余额用你自己的密钥直接向 provider 接口查询，不经过第三方。
-- [liudawei889977-lang/dsh-local-emotion-value](https://github.com/liudawei889977-lang/dsh-local-emotion-value) — 按各厂商官方 API 单价为本地 token 消耗计价，让你看见自托管省下了多少钱。按北京日历日与高峰／错峰 时段拆分用量，计费标准可切换：DeepSeek V4.1 Flash、DeepSeek V4 Pro、GLM 5.4 每日自动抓取官方定价页， 另留一个空白槽位供手动填写。
+- [liudawei889977-lang/dsh-local-emotion-value](https://github.com/liudawei889977-lang/dsh-local-emotion-value) — 按各厂商官方 API 单价为本地 token 消耗计价，让你看见自托管省下了多少钱。按北京日历日与高峰／错峰 时段拆分用量，计费标准可切换：DeepSeek V4.1 Flash、DeepSeek V4 Pro、GLM 5.4 每日自动抓取官方定价页， 另留一个空白槽位供手动填写。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [liuhange789/dsh-cost-preflight](https://github.com/liuhange789/dsh-cost-preflight) — 发送前的启发式成本预检：草稿超过 500 字、含循环/遍历/逐个/所有/批量/接着/然后/之后等多步关键词、引用文件路径超过 3 个、含测试/验证/部署各加一档（0–1 低、2 中、3+ 高），宽松/标准/激进三档只移动切线；发送按钮旁显示 500ms 防抖的档位标签，高成本时在输入框上方给一行提示，另有启用开关、设置卡片与 cost_preflight 工具。不做 token 精确计费，不调用模型。
 - [liuhange789/dsh-plugin-profiler](https://github.com/liuhange789/dsh-plugin-profiler) — DSH 插件税体检。`/diet` 输出一张卡片：每次请求的工具定义占多少 token、热路径上工具体之外的宿主耗时、每个插件在热路径上挂了多少监听器、先看哪三个插件，另附逐工具上下文成本。只读运行中的事件总线与工具注册表，不修改其他插件，不写文件，不发网络请求。卡片写明边界：rc.7 没有逐监听器耗时接口，“先拆谁”给的是监听器扇出，不是逐插件毫秒数。
 - [liujianqiao701/dsh-context-radar](https://github.com/liujianqiao701/dsh-context-radar) — 估算上下文里谁在吃 token —— 逐文件、逐 skill、逐条工具结果列出占比，并给出膨胀判定与可执行建议。
@@ -5377,7 +5377,7 @@ dsh plugin --profile web add dshmarket
 - [5923Cx/dsh-persona-self-review](https://github.com/5923Cx/dsh-persona-self-review) — 为 DeepSeek Harness 提供角色卡的创建、编辑、切换与备份。每张卡是一份纯文本，按会话注入；定期的自我审视会话可以在通过校验后小幅修改角色设定，延迟生效并保留每一版存档。可配合其他记忆插件使用，也可以在无记忆插件时单独使用；自我审视只在 GUI 打开时进行。
 - [dsh-affect](https://github.com/7gzgn/dsh-affect) — 把 AI 的情绪搬到模型外面：几条情绪轴各 0-100，按你说的话加减、随时间自己漂移，每轮把「现在处在哪一档 + 可用标签」注入系统提示。数值由插件维护：模型从注入的提示里读到当前值，只能通过插件自带的情绪工具调整，不能凭一句自报心情改数。默认空配置，一个轴都不替你定。
 - [dsh-profile-stylist](https://github.com/7gzgn/dsh-profile-stylist) — 你说想要什么样的人设，它把文案写出来并把资料页填好：昵称/简介/标语/链接由宿主模型生成，头像取本地素材库（或你给的路径），再由站点自己的上传控件完成头像入库。**默认 dry-run**，只写资料字段 —— 不碰密码、邮箱、安全设置。
-- [a8848a1/dsh-affinity](https://github.com/a8848a1/dsh-affinity) — SurfCore QQ 桥接的好感度设置页：查看她对每位私聊好友的好感度、此刻心情（含生气）与每日好感度曲线，并开关 QQ 提示词注入和关系分寸微调；需要先装好 SurfCore。
+- [a8848a1/dsh-affinity](https://github.com/a8848a1/dsh-affinity) — SurfCore QQ 桥接的好感度设置页：查看她对每位私聊好友的好感度、此刻心情（含生气）与每日好感度曲线，并开关 QQ 提示词注入和关系分寸微调；需要先装好 SurfCore。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [aa1355721445-lgtm/dsh-daily-schedule](https://github.com/aa1355721445-lgtm/dsh-daily-schedule) — 每晚用 DSH 已配置的模型，按人设（默认读 AGENT.md）和按权重抽到的日程类型（上班、休息、外出、宅家、加班、摸鱼，也可自定义）生成陪伴角色第二天的全天日程；把日期、时间、此刻在做什么、接下来做什么注入系统提示，并附一段说话方式，避免角色念时间表；提供 schedule_view、schedule_adjust 工具和按会话开关注入的 /life 指令。装了生图工作室（aa1355721445-lgtm/dsh-image-studio）时，每段日程会配上素材库里的穿搭、场景和物品。设置页可查看今天和明天的时间线、编辑日程类型。
 - [AAAAyano206/dsh-neko-persona](https://github.com/AAAAyano206/dsh-neko-persona) — 给所有 DSH 会话注入一段可配置称呼的猫娘人设（全局 system prompt section），默认称呼「好朋友」与「阿喵」，可在设置页修改。
 - [ADBdad/dsh-qq-identity](https://github.com/ADBdad/dsh-qq-identity) — 每轮把 agent 自己在群里的群名片与群角色、以及私聊对方是谁，自动注入系统提示词。基于 OneBot 11 只读查询。
@@ -10986,8 +10986,8 @@ dsh plugin --profile web add dshmarket
 - [G33s3Fr13s/dsh-weread-free-library](https://github.com/G33s3Fr13s/dsh-weread-free-library) — 按书币价格排行微信读书「免费图书馆」书目：官方客户端接口抓取当期 120 本，补评分，输出可排序 HTML/CSV/Markdown。需自己的微信读书登录态。
 - [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) — 面向编码 Agent 的软件工程方法包，提供基线优先规划、系统化调试、提示词卫生、完成前验证，以及修复/退役双轨跟踪技能。
 - [gebi-one/dsh-hermes-recall](https://github.com/gebi-one/dsh-hermes-recall) — 自动识别本机 Hermes 当前使用的记忆工具，把技能与记忆实时接入 DSH，检索始终可用。需要 python3 与本机已装的 Hermes；对 Hermes 只读。
-- [geluoruixilan444-jpg/dsh-skilldex](https://github.com/geluoruixilan444-jpg/dsh-skilldex) — 扫描本机所有 skill（用户级 + 插件自带），解析 frontmatter，体检坏掉的和装重了的，并在设置页里列出、支持搜索、复制唤起口令与路径。
-- [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) — 换了路线才跑通的经验并进已有的主题 skill，而不是每次新建文件；强制模板、拦住会丢掉旧事实的合并、拒写凭证，主题数上限 30。
+- [geluoruixilan444-jpg/dsh-skilldex](https://github.com/geluoruixilan444-jpg/dsh-skilldex) — 扫描本机所有 skill（用户级 + 插件自带），解析 frontmatter，体检坏掉的和装重了的，并在设置页里列出、支持搜索、复制唤起口令与路径。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) — 换了路线才跑通的经验并进已有的主题 skill，而不是每次新建文件；强制模板、拦住会丢掉旧事实的合并、拒写凭证，主题数上限 30。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [gengyabc/baicai-edu#learn](https://github.com/gengyabc/baicai-edu/tree/main/learn) — 学习入口：/learn-start、/learn、/learn-feynman、/learn-profile、/learn-save、/learn-clean、/learn-feedback 七个命令，配合学生数据、错误处理与通用任务教学规则；未安装学科包时也能继续教学。
 - [gengyabc/baicai-edu#math-primary-low](https://github.com/gengyabc/baicai-edu/tree/main/math-primary-low) — 面向 1-3 年级的 CGI 式小学数学教学规则：自适应推进、策略诊断、针对性练习与学生出题；年级只调整语言与表征，不限制学生可以探索的内容。
 - [geyaovip/zhixing-ark-dsh-plugins#product-video-script](https://github.com/geyaovip/zhixing-ark-dsh-plugins/tree/main/packages/product-video-script) — 知行方舟品牌短视频脚本，根据商品卖点生成分镜、口播和字幕，并提供品牌内容工作台入口。

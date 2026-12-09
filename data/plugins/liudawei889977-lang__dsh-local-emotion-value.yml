@@ -3,12 +3,5 @@ name: liudawei889977-lang/dsh-local-emotion-value
 category: usage
 icon: https://raw.githubusercontent.com/liudawei889977-lang/dsh-local-emotion-value/main/assets/icon-180.png
 description:
-  en: >-
-    Prices your local token burn at official vendor API rates so you can see what self-hosting saved
-    you. Splits usage by Beijing calendar day and by peak / off-peak window, with switchable pricing
-    models: DeepSeek V4.1 Flash, DeepSeek V4 Pro and GLM 5.4 refresh daily from their official
-    pricing pages, plus one blank slot you fill in by hand.
-  zh: >-
-    按各厂商官方 API 单价为本地 token 消耗计价，让你看见自托管省下了多少钱。按北京日历日与高峰／错峰
-    时段拆分用量，计费标准可切换：DeepSeek V4.1 Flash、DeepSeek V4 Pro、GLM 5.4 每日自动抓取官方定价页，
-    另留一个空白槽位供手动填写。
+  en: 'Prices your local token burn at official vendor API rates so you can see what self-hosting saved you. Splits usage by Beijing calendar day and by peak / off-peak window, with switchable pricing models: DeepSeek V4.1 Flash, DeepSeek V4 Pro and GLM 5.4 refresh daily from their official pricing pages, plus one blank slot you fill in by hand. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 按各厂商官方 API 单价为本地 token 消耗计价，让你看见自托管省下了多少钱。按北京日历日与高峰／错峰 时段拆分用量，计费标准可切换：DeepSeek V4.1 Flash、DeepSeek V4 Pro、GLM 5.4 每日自动抓取官方定价页， 另留一个空白槽位供手动填写。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

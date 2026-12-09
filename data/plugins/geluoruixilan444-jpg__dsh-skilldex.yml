@@ -2,5 +2,5 @@ url: https://github.com/geluoruixilan444-jpg/dsh-skilldex
 name: geluoruixilan444-jpg/dsh-skilldex
 category: skill
 description:
-  en: 'Indexes every installed skill on the machine (user-level and plugin-bundled), parses frontmatter, reports broken and duplicated skills, and lists them in a settings card with copyable invocation prompts.'
-  zh: 扫描本机所有 skill（用户级 + 插件自带），解析 frontmatter，体检坏掉的和装重了的，并在设置页里列出、支持搜索、复制唤起口令与路径。
+  en: Indexes every installed skill on the machine (user-level and plugin-bundled), parses frontmatter, reports broken and duplicated skills, and lists them in a settings card with copyable invocation prompts. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 扫描本机所有 skill（用户级 + 插件自带），解析 frontmatter，体检坏掉的和装重了的，并在设置页里列出、支持搜索、复制唤起口令与路径。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -2,5 +2,5 @@ url: https://github.com/Shuifa0422/dsh-strata-dock
 name: Shuifa0422/dsh-strata-dock
 category: ui
 description:
-  en: 'Status dock under the DSH input box: live host CPU/RAM/GPU readouts plus local Strata engine stage, decode, TTFT, prefill and prompt-cache reuse metrics.'
-  zh: 'DSH 输入框下方的状态底栏：主机 CPU/内存/显卡实时读数，以及本地 Strata 引擎的阶段、解码、TTFT、预填与提示词缓存复用指标。'
+  en: 'Status dock under the DSH input box: live host CPU/RAM/GPU readouts plus local Strata engine stage, decode, TTFT, prefill and prompt-cache reuse metrics. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 输入框下方的状态底栏：主机 CPU/内存/显卡实时读数，以及本地 Strata 引擎的阶段、解码、TTFT、预填与提示词缓存复用指标。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
