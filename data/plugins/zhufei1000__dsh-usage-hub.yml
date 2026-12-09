@@ -1,7 +1,0 @@
-url: https://github.com/zhufei1000/dsh-usage-hub
-name: zhufei1000/dsh-usage-hub
-category: usage
-description:
-  en: One sidebar seat that shows OpenCode GO quota, Command Code quota, or the DeepSeek balance, following the model route of the current Session.
-  zh: 侧边栏用量中心：按当前会话的模型路由显示 OpenCode GO 额度、Command Code 额度或 DeepSeek 余额。
-icon: https://raw.githubusercontent.com/zhufei1000/dsh-usage-hub/main/assets/icon-180.png
