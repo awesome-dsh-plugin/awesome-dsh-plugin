@@ -2,7 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: 'Let AI manage AI and take the day off. It minds the flow itself, stops a runaway before it costs you, keeps working while you are away, and asks before touching your workspace.'
-  zh: 'AI 管 AI，你当甩手掌柜 —— 它自己盯流程，跑崩了先拦住。不用守着屏幕，越权改工作区会先问你。'
+  en: "A quiet sidekick beside DeepSeek Harness: 0-byte muted defaults, standalone L0 advisor with live progress & vision passthrough, KV prefix-cache-safe digest, cross-chat collab, Cognitive Desktop, 5 V3 themes, 5-color 3D Memory Starfield & Archive Wiki, and audited guardrails."
+  zh: '蹲在 DeepSeek Harness 旁的小助手：0 字节默认静默、独立 L0 顾问把关（双位置进度条/识图/三层开关）、长会话 KV 前缀缓存保护、跨对话协同、常驻认知桌面、五套主题、五色 3D 记忆星空与档案分家及 6 通道传呼和事前安全防护。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
-tarball: https://github.com/gluztm/dsh-chief/releases/download/v1.2.1/dsh-chief-1.2.1.tgz

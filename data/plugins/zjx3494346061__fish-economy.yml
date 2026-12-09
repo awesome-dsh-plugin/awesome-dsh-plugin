@@ -1,0 +1,6 @@
+url: https://github.com/zjx3494346061/fish-economy
+name: zjx3494346061/fish-economy
+category: tools
+description:
+  en: 'A whale-coin economy and companionship system for DSH: the owner gives salary, pocket money and tips, buys food for the fish or takes loans, while the fish spends coins on meals and treats, with a ledger, balance privacy, overdue locks and debt forgiveness, all driven by natural language. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给桌面版 DSH 加一层鲸币经济：主人发工资、零花钱、打赏或一键投喂，小鱼自己买饭、借钱还钱，带账本、余额保密、逾期锁消费和免债，全用自然语言驱动。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

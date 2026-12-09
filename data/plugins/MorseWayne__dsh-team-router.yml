@@ -1,0 +1,7 @@
+url: https://github.com/MorseWayne/dsh-team-router
+name: MorseWayne/dsh-team-router
+category: model
+icon: https://raw.githubusercontent.com/MorseWayne/dsh-team-router/main/docs/images/icon-180.png
+description:
+  en: Task-category model routing and local CLI agent orchestration (Codex / AGY) for DSH — 13 built-in categories (13/7 preset) + up to 8 custom categories (4 templates), fixed bindings alongside evidence-backed smart routing with optional API reviewer, model capability atlas, live CLI discovery, right-sidebar SSE viewer with multi-turn resume, restart persistence, and isolated Git worktree diff/merge.
+  zh: 团队任务路由插件：为 DSH 原生子助手、Agent Teams 与本机 CLI Agent（Codex / AGY）按任务类别选模与协同——内置 13 类（13/7 切换）及最多 8 个自定义类（4 模板），支持固定规则与证据驱动智能选模（可选 API 裁判）、模型能力库，以及本机 Agent 自动探活、右侧栏 SSE 实时会话与多轮追问续聊、重启持久化、自动 Git Worktree 隔离编辑与 Diff/合并闭环。

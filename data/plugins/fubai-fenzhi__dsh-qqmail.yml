@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-qqmail
+name: fubai-fenzhi/dsh-qqmail
+category: tools
+description:
+  en: 'QQ Mail for DSH: check, read, search, archive, dedupe and send mail over IMAP/SMTP.'
+  zh: 'DSH 的 QQ 邮箱：查收 / 阅读 / 搜索 / 归档 / 去重 / 发信'

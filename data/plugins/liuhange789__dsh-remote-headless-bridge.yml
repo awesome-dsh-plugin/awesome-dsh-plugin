@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-remote-headless-bridge
+name: liuhange789/dsh-remote-headless-bridge
+category: tools
+description:
+  zh: "让 DSH 跑在服务器上，通过 HTTP API 触发隔离会话、获取结果。Bearer 鉴权+限流+优雅关闭，不绑定云服务，适合 CI、定时任务与外部系统集成。"
+  en: "Headless/remote session bridge over HTTP for DSH — trigger isolated sessions via a token-guarded HTTP API, built for CI, cron jobs and external system integration."

@@ -1,0 +1,6 @@
+url: https://github.com/ruilens/dsh-dream-notes
+name: ruilens/dsh-dream-notes
+category: memory
+description:
+  en: Evidence-checked memory consolidation with immutable stores, wiki links and a review sidebar; every note must quote its source session verbatim. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 每条笔记都要逐字引用来源会话、写入不可变 store 的记忆巩固插件，带 wiki 链接和审阅侧边栏。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
