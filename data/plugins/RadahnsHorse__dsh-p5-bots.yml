@@ -1,0 +1,7 @@
+url: https://github.com/RadahnsHorse/dsh-p5-bots
+name: RadahnsHorse/dsh-p5-bots
+category: workflow
+description:
+  en: 'Adds a roster for configuring AI agents and supports multi-agent group chats and one-to-one conversations in DeepSeek Harness.'
+  zh: '在 DeepSeek Harness 中提供智能体名册、成员配置、多智能体群聊和一对一会话。'
+tarball: https://github.com/RadahnsHorse/dsh-p5-bots/releases/download/v0.2.17/dsh-p5-bots-0.2.17.tgz
