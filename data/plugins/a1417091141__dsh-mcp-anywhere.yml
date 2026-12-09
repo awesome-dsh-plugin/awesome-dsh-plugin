@@ -1,1 +1,7 @@
-url: https://github.com/a1417091141/dsh-mcp-anywhere name: a1417091141/dsh-mcp-anywhere category: remote description:   en: 'Exposes a Windows PC as an MCP server for DeepSeek Harness: files, shell, desktop control, browser automation and DSH task delegation behind a bearer token, managed from a panel with connection history, per-tool toggles, a high-risk approval policy and logs. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'   zh: 鎶婁竴鍙?Windows 鐢佃剳鏆撮湶涓?DeepSeek Harness 鐨?MCP 鏈嶅姟锛氬嚟浠ょ墝璁块棶鏂囦欢銆佸懡浠ゃ€佹闈㈡帶鍒躲€佹祻瑙堝櫒鑷姩鍖栧苟濮旀淳 DSH 浠诲姟锛岄潰鏉垮彲绠＄悊杩炴帴銆侀€愪釜寮€鍏冲伐鍏枫€侀珮鍗辨搷浣滃鎵瑰苟鏌ョ湅鏃ュ織銆傚叾 HTTP 璺敱鏈仛 DSH 鏉冮檺鏍￠獙锛屾祻瑙堝櫒涓墦寮€鐨勪换鎰忕綉椤甸兘鍙兘鐩存帴璋冪敤銆?tarball: https://github.com/a1417091141/dsh-mcp-anywhere/releases/download/market-v1.4.3/dsh-mcp-anywhere-1.4.3-npm.tgz
+url: https://github.com/a1417091141/dsh-mcp-anywhere
+name: a1417091141/dsh-mcp-anywhere
+category: remote
+description:
+  en: 'Exposes a Windows PC as an MCP server for DeepSeek Harness: files, shell, desktop control, browser automation and DSH task delegation behind a bearer token, managed from a panel with connection history, per-tool toggles, a high-risk approval policy and logs. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把一台 Windows 电脑暴露为 DeepSeek Harness 的 MCP 服务：凭令牌访问文件、命令、桌面控制、浏览器自动化并委派 DSH 任务，面板可管理连接、逐个开关工具、高危操作审批并查看日志。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/a1417091141/dsh-mcp-anywhere/releases/download/market-v1.4.3/dsh-mcp-anywhere-1.4.3-npm.tgz
