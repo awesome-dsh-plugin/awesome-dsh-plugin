@@ -1,0 +1,6 @@
+url: https://github.com/Azhu9701/dsh-stack-compass
+name: Azhu9701/dsh-stack-compass
+category: dev
+description:
+  en: Reads a project's lockfiles, compares installed versions with upstream latest, ranks upgrade risk, and pairs GitHub trending with AI advice.
+  zh: 读取项目锁文件对比上游最新版，按风险排出升级优先级，并结合 GitHub 热门榜给出 AI 升级与选型建议。
