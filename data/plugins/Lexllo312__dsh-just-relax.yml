@@ -1,0 +1,6 @@
+url: https://github.com/Lexllo312/dsh-just-relax
+name: Lexllo312/dsh-just-relax
+category: fun
+description:
+  en: 'Heatmap Easter egg: click the egg on the usage heatmap (overlays dsh-claude-style or renders a standalone heatmap on blank sessions) to play Snake or Breakout.'
+  zh: 热力图彩蛋：点击使用热力图上的小蛋（自动叠层 dsh-claude-style，或在空白会话渲染独立热力图），直接在网格上玩贪吃蛇或打砖块。
