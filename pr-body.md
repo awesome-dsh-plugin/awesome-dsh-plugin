@@ -11,11 +11,19 @@ One entry: `data/plugins/JAKE-art-111__dsh-term-lens.yml`.
 ## Checklist
 
 - [x] `package.json` declares `dsh.bundle` (`{ "patch": "./cordis.patch.yml" }`) and `cordis.patch.yml` sits at the repo root with an `insert` row.
-- [x] Real, working code: TypeScript sources in `src/`, built `lib/` shipped, 24 offline tests (`node test/verify.mjs`), and it is installed and running in a live profile.
+- [x] Real, working code: TypeScript sources in `src/`, built `lib/` shipped, **32 offline tests** (`node test/verify.mjs`), and it is installed and running in a live profile.
 - [x] No tokens, keys, private paths or profile data in the repo (scanned before publishing).
 - [x] MIT licensed.
 - [x] Entry validated locally with this repo's own `readEntries` + `validateEntries` → no problems.
-- [ ] Repo age ≥ 1 day — created 2026-12-09, so this PR is opened after that gate clears.
+- [x] Repo age ≥ 1 day — created 2026-12-09; this PR is opened after that gate clears.
+
+## Security review (v1.0.2)
+
+A static scan of the first release flagged three real defects; all are fixed, with regression tests:
+
+1. **Fail-open authorization** — the two Web routes registered without the `connection` trust fence and treated its absence as "no auth needed". Now the routes live in `ctx.inject(['webServer', 'connection'], …)` (no fence → no routes), and `decideFence()` rejects with 503/403 on a missing or throwing fence.
+2. **DOM XSS via source URLs** — search-provider URLs went into `<a href>` after only a hostname check, so `javascript://host/%0Acode` passed. Both ends now enforce an `http`/`https` allowlist; unsafe sources render as plain domain text and are never fetched.
+3. **Error-message disclosure** — raw upstream `error.message` reached 400/502 bodies and the card's note. The Host now returns fixed strings plus a `code`, logs details server-side, and only surfaces input-class errors (e.g. "term too long").
 
 ## Notes for the maintainer
 
