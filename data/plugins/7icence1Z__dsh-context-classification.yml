@@ -1,0 +1,7 @@
+url: https://github.com/7icence1Z/dsh-context-classification
+name: 7icence1Z/dsh-context-classification
+category: session
+description:
+  en: Replaces oversized tool output with index cards and preserves verbatim originals for on-demand recall.
+  zh: 将超长工具输出替换为索引卡，并保存完整原文供按需读取。
+icon: https://raw.githubusercontent.com/7icence1Z/dsh-context-classification/main/assets/icon-180.png
