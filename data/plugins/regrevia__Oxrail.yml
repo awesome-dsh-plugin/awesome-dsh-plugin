@@ -1,0 +1,7 @@
+url: https://github.com/regrevia/Oxrail
+name: regrevia/Oxrail
+category: browser
+description:
+  en: 'The MCP server on its own, without the DSH plugin wrapper: forty browser tools for the Chrome you are already signed in to, over stdio. Open one tab, read the page under a character budget, click by the number the read printed. Point any MCP client at npx oxrail-mcp; the same repo also publishes the DSH plugin as oxrail-dsh.'
+  zh: '只取 MCP 服务本身，不套 DSH 插件：四十个浏览器工具，跑在 stdio 上，用你已登录的 Chrome。开一个标签页，按字符预算读页面，点就是点读回来的那个编号。任何 MCP 客户端 npx oxrail-mcp 就能接；同一个仓库也发布 DSH 插件 oxrail-dsh。'
+icon: https://raw.githubusercontent.com/regrevia/Oxrail/main/integrations/dsh/oxrail-dsh/icon.png
