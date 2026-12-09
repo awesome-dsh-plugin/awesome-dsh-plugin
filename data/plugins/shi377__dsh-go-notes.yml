@@ -1,0 +1,6 @@
+url: https://github.com/shi377/dsh-go-notes
+name: shi377/dsh-go-notes
+category: tools
+description:
+  en: Notes for the DSH Go app: save the current composer text as a note with one tap, browse every conversation's notes in one list, export them to a txt file and import from the clipboard.
+  zh: 给 DSH Go 的便签插件：把输入框里写好的文字一键存成便签，汇总所有对话的便签，可导出为 txt 并从剪贴板导入。
