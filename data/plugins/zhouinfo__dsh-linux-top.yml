@@ -2,6 +2,7 @@ url: https://github.com/zhouinfo/dsh-linux-top
 name: zhouinfo/dsh-linux-top
 category: ui
 icon: https://raw.githubusercontent.com/zhouinfo/dsh-linux-top/main/assets/icon-180.png
+tarball: https://github.com/zhouinfo/dsh-linux-top/releases/download/v1.1.0/local-dsh-linux-top-1.1.0.tgz
 description:
   en: Read-only Linux system monitor for the DSH Web UI that shows CPU, memory, network, disk and process usage read from /proc and /sys, as a full page or a compact right-sidebar view.
   zh: 面向 DSH Web UI 的只读 Linux 系统监控，展示从 /proc 与 /sys 读取的 CPU、内存、网络、磁盘与进程占用，提供完整页面与右侧栏紧凑视图。
