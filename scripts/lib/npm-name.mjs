@@ -1,4 +1,4 @@
-/** Resolve the Dots classic listing separately from the MCP subpackage in one GitHub repo. */
+/** Resolve catalog entries whose published npm package differs from the source manifest. */
 const classicListing = 'tests4gptplay/dsh-dots'
 
 export function publishedNpmName(entryPath, declaredName) {
@@ -7,6 +7,10 @@ export function publishedNpmName(entryPath, declaredName) {
   if (entryPath.toLowerCase() === classicListing && (declaredName === 'dsh-dots' || declaredName === 'dsh-dot-mcp')) {
     return '@tests4gptplay/dsh-dots'
   }
-  // The new subpackage URL resolves to dsh-dot-mcp@1.0.0 via its own manifest.
+  // dsh-follow's npm build keeps the older source identifier for Git installs.
+  if (entryPath.toLowerCase() === 'zaki-zeyi/dsh-follow' && declaredName === 'dsh-industry-research') {
+    return 'dsh-follow'
+  }
+  // The Dot MCP subpackage and other entries use their own source manifests.
   return declaredName
 }

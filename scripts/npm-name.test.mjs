@@ -27,3 +27,13 @@ test('the classic root listing keeps its scoped npm package after main becomes D
 test('the independent Dot MCP subpackage resolves its own unscoped npm identity', () => {
   assert.equal(publishedNpmName('Tests4gptplay/dsh-dots/tree/main/packages/dsh-dot-mcp', 'dsh-dot-mcp'), 'dsh-dot-mcp')
 })
+
+test('dsh-follow resolves its published npm identity without renaming the source bundle', () => {
+  assert.equal(publishedNpmName('Zaki-Zeyi/dsh-follow', 'dsh-industry-research'), 'dsh-follow')
+})
+
+test('the dsh-follow alias applies only to the listed repository root and its legacy source name', () => {
+  assert.equal(publishedNpmName('other/dsh-follow', 'dsh-industry-research'), 'dsh-industry-research')
+  assert.equal(publishedNpmName('zaki-zeyi/dsh-follow/tree/main/packages/example', 'dsh-industry-research'), 'dsh-industry-research')
+  assert.equal(publishedNpmName('zaki-zeyi/dsh-follow', 'other-name'), 'other-name')
+})
