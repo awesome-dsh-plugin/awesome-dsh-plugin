@@ -170,8 +170,8 @@ jobs:
       # its own entry for the same two reasons as downloads above: joining the
       # shared list would force the #1673 cold start, and without a restore
       # every push build would rebuild docs/ with githubReleaseDownloads and
-      # the tarball-only versions blank again. Restore always, save only after
-      # a build that probed (#14322).
+      # the tarball-only versions blank again. Restore always, save only when
+      # the probe actually changed the file (#14322; see releases_changed).
       - uses: actions/cache/restore@v4
         with:
           path: data/releases.json
@@ -270,11 +270,20 @@ jobs:
             # Release asset downloads and the install-tag manifest (the only
             # version source for tarball-only entries) — #17629. After
             # probe-npm.mjs: it reads data/npm-map.json to skip entries that
-            # have an npm package. Re-queries only entries checked over 24h
-            # ago unless PROBE_ALL is set. Like updates.json, absence is a
-            # normal state downstream, so a failure here must not block the
-            # deploy; the restored file is kept as is.
-            node scripts/probe-releases.mjs || echo "::warning::probe-releases.mjs failed; keeping the restored data/releases.json"
+            # have an npm package. The probe already catches request failures
+            # and keeps prior observations; like updates.json, absence is a
+            # normal state downstream, so a crash is downgraded to a warning
+            # rather than blocking the deploy.
+            #
+            # releases_changed, not probed, gates the save: a cold push build
+            # also lands in this block, and its 24h gate can leave the restored
+            # copy untouched. Re-saving that copy under a newer key would mask
+            # a concurrent nightly's fresher save — the #14322 pattern.
+            releases_before=$(sha256sum data/releases.json 2>/dev/null || true)
+            node scripts/probe-releases.mjs || echo "::warning::probe-releases.mjs exited non-zero; data/releases.json left as restored"
+            if [ -s data/releases.json ] && [ "$(sha256sum data/releases.json)" != "$releases_before" ]; then
+              echo "releases_changed=1" >> "$GITHUB_OUTPUT"
+            fi
             echo "probed=1" >> "$GITHUB_OUTPUT"
           else
             echo "push build with cached probe data — skipping probes"
@@ -314,7 +323,7 @@ jobs:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
       - name: Save releases cache
-        if: steps.build.outputs.probed == '1'
+        if: steps.build.outputs.releases_changed == '1'
         uses: actions/cache/save@v4
         with:
           path: data/releases.json
