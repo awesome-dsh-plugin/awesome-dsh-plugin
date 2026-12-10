@@ -1,0 +1,6 @@
+url: https://github.com/PlasmaPerfuma/dsh-model-hide
+name: PlasmaPerfuma/dsh-model-hide
+category: model
+description:
+  en: Adds an eye button to each model row in Settings - Models and one on the DeepSeek Account card; toggling it hides that model, or every model of that provider, from the model picker without touching the provider configuration.
+  zh: 在「设置 - 模型」的每个模型行右侧加一个眼睛按钮，「DeepSeek 账号」卡片上另有一个整卡按钮；点击后该模型（或该渠道的全部模型）从模型选择器中隐藏，不改动渠道配置。
