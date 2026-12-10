@@ -1,0 +1,7 @@
+url: https://github.com/linjiulinwu-ui/dsh-taste-align
+name: linjiulinwu-ui/dsh-taste-align
+category: ui
+tarball: https://github.com/linjiulinwu-ui/dsh-taste-align/releases/download/v0.8.0/dsh-taste-align-0.8.0.tgz
+description:
+  en: Keeps a user's design taste as evidence-backed rules with pending, accepted and rejected states, 90-day decay and visible conflicts. Six tools read the rules before generation (and refuse to call an unmeasured result aligned), draw a direction from a 20-direction, 58-hero, 185-blueprint, 56-palette, 44-type and 18-motion library, review the result after, and export everything as a single HTML file, Markdown, a prompt block for any model, or JSON. Ships a source linter and a three-viewport browser measurement. No outbound requests.
+  zh: 把用户的审美存成带证据的规则（候选/已确认/已否决、90 天衰减、冲突互标），生成前读规则、生成后记录复核；可从 20 方向、58 构图、185 蓝图、56 配色、44 字体、18 动效的库里按类型发设计方向；一键导出单文件 HTML、Markdown、任何模型可用的 prompt 块与 JSON；自带源码闸门与三档真浏览器测量。无出站请求。
