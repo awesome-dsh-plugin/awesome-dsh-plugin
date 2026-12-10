@@ -1,0 +1,6 @@
+url: https://github.com/schedurly/agents/tree/main/plugins/dsh-schedurly
+name: schedurly/agents#dsh-schedurly
+category: tools
+description:
+  en: The social media scheduler built for AI agents. Your agent writes, schedules and measures posts. Adds DSH tools to list channels and their publishing options, upload media, save drafts, schedule posts after the user approves, cancel posts, and read post status and channel analytics.
+icon: https://raw.githubusercontent.com/schedurly/agents/main/plugins/dsh-schedurly/assets/icon-180.png
