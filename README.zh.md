@@ -5812,7 +5812,7 @@ dsh plugin --profile web add dshmarket
 - [d-mails/dsh-chat-export](https://github.com/d-mails/dsh-chat-export) — 把 DSH 会话导出为 Markdown、HTML 或 PDF，dsh-ui 组件按文档元素排版，PDF 带封面与页码，内嵌图片附件，并默认脱敏敏感信息。
 - [d0ublecl1ck/dsh-session-radar](https://github.com/d0ublecl1ck/dsh-session-radar) — DSH Web 侧边栏的未读、待办与状态读数中枢：铃铛按顺序定位未读会话，快捷键依次走到正在等你输入的会话，⌘⇧, / ⌘⇧. 在访问过的对话之间前后切换；另有总览把未读与待决策会话分两区铺开；底部一行六项会话状态读数，每个图标都能点，点了跳到下一个同类会话；账本落在 host 半边，重启也不丢——未读会话重启后仍然显示行内绿色小标，启动时还会把上次被切断的会话列成清单，一键重发续跑消息。
 - [Da0Mine/dsh-talk-map](https://github.com/Da0Mine/dsh-talk-map) — 会话地图：每个对话都是白板上的一张卡片——工作区是会自动折叠溢出的框，点开是抽屉；卡片位置摆好就不会被打乱；卡片之间的连线承载上下文（拉一条就能带摘要分叉），每张卡还有运行中 / 等你回复 / 待查看 / 已中断的状态灯。
-- [dafeiyu-dev-coder/dsh-auto-archive-cleaner](https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner) — 定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。
+- [dafeiyu-dev-coder/dsh-auto-archive-cleaner](https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner) — 定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [dasuda13/dsh-mode-exchange](https://github.com/dasuda13/dsh-mode-exchange) — 模式交换（也叫模式切换、切换模式）：在已存在的 DSH 会话中就地换掉 Agent 模式，不新建会话，系统提示词与工具集在运行时替换。也可做模式迁移（会话迁移）：按目标模式重建会话并真导入原生事件序列，迁移有幂等台账、可续跑，并生成每次迁移的报告。
 - [dcd887/dsh-record-search](https://github.com/dcd887/dsh-record-search) — 历史会话全文搜索，带侧边栏面板与 record_search 工具。
 - [DDDMUC/dsh-delete-turn](https://github.com/DDDMUC/dsh-delete-turn) — DSH 消息删除插件：按条删除用户消息、按步骤删除思考与工具调用、按整条回复删除助手回答，经官方 surface-replace 契约从模型上下文移除并从可见转录隐藏，原始 append-only 日志不改写。

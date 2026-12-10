@@ -2,5 +2,5 @@ url: https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner
 name: dafeiyu-dev-coder/dsh-auto-archive-cleaner
 category: session
 description:
-  en: 'Deletes archived DSH sessions after a grace period: every 10 minutes it checks the archived set, then removes the session directory, the archive registry entry and the projection cache. dryRun and a 24h undo window keep accidental archives recoverable; never touches active or non-archived sessions.'
-  zh: '定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。'
+  en: 'Deletes archived DSH sessions after a grace period: every 10 minutes it checks the archived set, then removes the session directory, the archive registry entry and the projection cache. dryRun and a 24h undo window keep accidental archives recoverable; never touches active or non-archived sessions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
