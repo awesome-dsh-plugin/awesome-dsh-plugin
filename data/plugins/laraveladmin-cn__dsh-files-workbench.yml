@@ -3,5 +3,5 @@ name: laraveladmin-cn/dsh-files-workbench
 category: ui
 icon: https://raw.githubusercontent.com/laraveladmin-cn/dsh-files-workbench/main/assets/icon-180.png
 description:
-  en: 'Turns the native Workspace Files page into an editor-style pinned tree with native preview tabs: one header icon opens a menu to pin the tree, switch between new-tab and in-place preview, and open about and support. 19 UI languages, read-only.'
-  zh: '把 DSH 原生「工作区文件」页变成编辑器式的固定树与预览标签：标题栏一个图标打开菜单，可固定/取消固定、切换「新标签预览 / 原位预览」、打开关于与支持；点文件交给 DSH 原生预览，默认每个文件一个新标签。含 19 种界面语言，只读安全。'
+  en: 'Makes DSH''s files page work like an IDE: a pinned workspace tree on the left, native code preview on the right, one tab per file (or in place). Adds click-to-jump code navigation, hidden-file toggle, copy path and paste code into chat, symlink preview, and a segmented viewer for oversized files. 19 UI languages, read-only.'
+  zh: '把 DSH 的「文件」页变成 IDE 式工作区：左侧固定目录树、右侧原生代码预览，每个文件一个标签（也可原位替换）；另有点击代码跳转定义、隐藏文件开关、复制路径与把选中代码粘贴到会话、软链接预览、超限文件分段预览，含 19 种界面语言，只读安全。'
