@@ -1,0 +1,28 @@
+<h1>About Awesome DSH Plugin</h1>
+<p class="updated">Updated 2026-12-11. Awesome DSH Plugin is the open, community-maintained directory of plugins for <strong>DeepSeek Harness (dsh)</strong>.</p>
+
+<h2>What this catalog does</h2>
+<p>This site indexes community plugins for DeepSeek Harness across 23 categories — from models, memory, and Git review tools to UI themes, skills, and mobile clients. Every entry publishes verified repository links, install commands (preferring prebuilt npm packages when available), 30-day download counts, GitHub star counts, and rendered project documentation.</p>
+<p>The same machine-readable registry (<code>/plugins.json</code> and <code>/index.json</code>) powers the <a href="https://dshmarket.com/" rel="noopener">dsh-market</a> in-app marketplace as well as DSH's built-in Discover index.</p>
+
+<h2>Listing criteria and automated checks</h2>
+<p>Every listing arrives as a public pull request adding one YAML file under <code>data/plugins/</code> on <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a>. Before and after merge, automated jobs check:</p>
+<ul>
+  <li><strong>Repository and format validity:</strong> valid GitHub URL, category assignment, and bilingual English &amp; Chinese descriptions.</li>
+  <li><strong>npm package verification:</strong> an npm package is linked only when its published <code>repository</code> field points back to the listed GitHub repository.</li>
+  <li><strong>Static capability scanning:</strong> published artifacts are statically scanned for file access, network calls, shell commands, credential usage, and install-time scripts. Static scanning shows where to look first — <em>"nothing detected" never guarantees a plugin is safe</em>. See the <a href="https://dshmarket.com/guides/permission-labels/" rel="noopener">permission labels guide</a>.</li>
+  <li><strong>Broken-asset pruning:</strong> dead release tarballs and 404 screenshots are dropped automatically rather than left broken on plugin pages.</li>
+</ul>
+
+<h2>How this site relates to dshmarket.com</h2>
+<p><strong>awesome-dsh-plugin.com</strong> is the public catalog and per-plugin reference page. Its companion site <a href="https://dshmarket.com/" rel="noopener"><strong>dshmarket.com</strong></a> hosts the in-app plugin market, plain-language troubleshooting guides (<a href="https://dshmarket.com/guides/" rel="noopener">Guides</a>), daily ecosystem statistics (<a href="https://dshmarket.com/report/" rel="noopener">Ecosystem report</a>), and real-host <a href="https://dshmarket.com/tested/" rel="noopener">install tests</a>.</p>
+
+<h2>Editorial independence</h2>
+<p>Rankings and sorting on this site (30-day downloads, GitHub stars, newest additions) are computed strictly from public data. Listing is open to any valid DSH plugin and is not an endorsement; sponsors or advertisers cannot buy placement or suppress capability labels. This project is independent and is not affiliated with DeepSeek.</p>
+
+<h2>Contact</h2>
+<ul>
+  <li><strong>Submit or update a plugin:</strong> <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">github.com/awesome-dsh-plugin/awesome-dsh-plugin</a></li>
+  <li><strong>Report a broken listing, security issue, or abuse:</strong> <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/issues" rel="noopener">open an issue on GitHub</a></li>
+  <li><strong>Direct email:</strong> <a href="mailto:fkysly@gmail.com">fkysly@gmail.com</a></li>
+</ul>

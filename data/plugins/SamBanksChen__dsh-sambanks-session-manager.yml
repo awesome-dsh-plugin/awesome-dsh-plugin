@@ -3,5 +3,5 @@ name: SamBanksChen/dsh-sambanks-session-manager
 category: session
 tarball: https://github.com/SamBanksChen/dsh-sambanks-session-manager/releases/latest/download/dsh-sambanks-session-manager.tgz
 description:
-  en: 'Session management core for DSH: sidebar workspace tree, a session settings page, export/import, snapshot sync, rewind/fork, and 18 session_* agent tools. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: DSH 会话管理内核：侧栏工作区树、设置区会话列表、导出/导入、会话快照同步、回溯/分叉，以及 18 个 session_* 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Session management core for DSH: a sidebar workspace tree with folders, colors and manual order, a session settings page with batch export/import (including DeepSeek official export zips), prefix-based two-way snapshot sync, rewind/fork, ghost-session and dangling-registration cleanup, and 18 session_* agent tools. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 'DSH 会话管理内核：侧栏工作区树（文件夹、颜色、手动排序）、设置区会话列表与批量导出/导入（含官网导出 zip）、按事件前缀判方向的双向快照同步、回溯/分叉、幽灵会话与悬空登记清理，以及 18 个 session_* 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

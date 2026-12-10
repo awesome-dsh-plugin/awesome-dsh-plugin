@@ -2,6 +2,6 @@ url: https://github.com/Arata08/dsh-vibe-study
 name: Arata08/dsh-vibe-study
 category: tools
 description:
-  en: 'Vibe learning for DeepSeek Harness: turn courseware into a self-contained lesson, quiz and review artifact, then study it in a split view with an outline tree, a notes column and click-to-quote into the chat, with FSRS scheduling that brings due reviews back as cards.'
-  zh: 'DSH 的氛围学习：把课件变成自含的讲学、小测与复习工件，再在分栏视图里学——左侧纲目树、右侧笔记栏，选中课件原文即可引用进对话，复习由 FSRS 排期并以到期卡片召回。'
+  en: 'Vibe learning for DeepSeek Harness: the model co-builds a nested outline tree with you, authors every lesson as a self-contained interactive HTML artifact with animations and inline checks, grades each attempt in the chat transcript rather than a hidden panel, and schedules long-term retention through FSRS review plans that come back as cards in the session header. Ships a zoomable outline canvas, drag-and-resize note windows with Markdown rendering and three AI permission levels, per-group quizzes, and click-to-quote from a lesson into a side chat.'
+  zh: 'DSH 的氛围学习：模型与你共建嵌套大纲树，把每一课写成自含的交互式 HTML 课件（动画、演示、即时判定的小题），作答后在对话正文里逐题批改，并用 FSRS 复习计划安排长期记忆，到期时在会话头部亮卡召回。附带可缩放的大纲树画布、可拖动可拉伸且支持 Markdown 渲染与三档 AI 权限的笔记浮窗、按分组出的小测，以及把课件原文一键引用进侧边聊天。'
 icon: https://raw.githubusercontent.com/Arata08/dsh-vibe-study/main/assets/icon-180.png

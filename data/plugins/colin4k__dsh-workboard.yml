@@ -1,0 +1,6 @@
+url: https://github.com/colin4k/dsh-workboard
+name: colin4k/dsh-workboard
+category: ui
+description:
+  en: Read-only overview panel for DSH that folds the last 7 days of session logs plus the schedule store into one board - sessions, open TODOs, goals, background jobs and scheduled tasks - and searches every session's user and assistant messages in full text, reopening the conversation at the exact message a result came from. Never writes session events or configuration. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DSH 工作总览：一页只读面板，把最近 7 天的会话日志与定时任务折成会话、未完成待办、目标、后台任务、定时任务五个分区；内置整库全文搜索（用户与助手消息），点结果直接跳回原会话的具体消息。不写会话事件与配置。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

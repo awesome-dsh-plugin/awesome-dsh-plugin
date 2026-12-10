@@ -1,0 +1,6 @@
+url: https://github.com/AzlmZ-del/Octopus
+name: AzlmZ-del/Octopus
+category: model
+description:
+  en: Aggregates multiple LLM providers into one DSH model list, with failover between upstreams. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把多个 LLM 供应商聚合成一份 DSH 模型列表，并在上游之间自动故障转移。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

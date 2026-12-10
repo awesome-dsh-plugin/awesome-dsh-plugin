@@ -1,0 +1,8 @@
+url: https://github.com/wicky6666/dsh-move-session
+name: wicky6666/dsh-move-session
+category: session
+description:
+  en: 'Right-click a session to move it to any folder you choose, not only the registered workspaces: the log, the stored header cwd and the workspace membership move together, while the projection cache is updated so the title and time survive the move. A full copy of the session directory is taken before every rewrite, a late failure rolls the change back, and a session id found in two project directories is refused instead of guessed.'
+  zh: 右键会话即可把它搬到任意目录（不只是已注册的工作区）：日志、持久化的 header.cwd、工作区归属一起迁移，投影缓存同步更新，标题和时间不会丢。每次改写前先做整份会话目录备份，后段失败自动回滚；同一会话 id 出现在多个项目目录时直接拒绝，不做猜测。
+icon: https://raw.githubusercontent.com/wicky6666/dsh-move-session/main/assets/icon-180.png
+tarball: https://github.com/wicky6666/dsh-move-session/releases/download/v0.1.1/dsh-move-session-0.1.1.tgz

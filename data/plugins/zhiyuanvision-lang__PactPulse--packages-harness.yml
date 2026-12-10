@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/PactPulse/tree/main/packages/harness
+name: zhiyuanvision-lang/PactPulse#harness
+category: dev
+description:
+  en: 'Compares local backend routes, OpenAPI, and frontend calls, marks field mismatches, and starts a mock server on 127.0.0.1.'
+  zh: '本机对比后端路由、OpenAPI 和前端调用，标出字段不一致，并在 127.0.0.1 启动 Mock。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/PactPulse/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/PactPulse/releases/download/v0.1.0/dsh-pactpulse-0.1.0.tgz

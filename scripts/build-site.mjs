@@ -498,13 +498,18 @@ const hreflangs = [
   `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}">`,
 ].join('\n')
 
+// Cap ItemList JSON-LD to the top 50 download-ranked entries while keeping the
+// true total in numberOfItems. Serializing all 15,000+ plugins inline inflated
+// homepage HTML to >2.1 MB and pushed the AdSense <script> tag past Google's
+// verification scan budget.
+const JSONLD_TOP = 50
 const jsonld = (url) => JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Awesome DSH Plugin',
   url,
   numberOfItems: N,
-  itemListElement: ordered.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+  itemListElement: ranked(null).slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
 })
 
 // Thousands separators, en-US in both locales on purpose: the number is a
@@ -715,6 +720,7 @@ for (const loc of LOCALES) {
     .replaceAll('__LOCALE_LINKS__', () => localeLinks(loc))
     .replaceAll('__SEARCH_PH__', () => loc.SEARCH_PH)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
     .replaceAll('__LANG_REDIRECT__', () => langRedirect(loc))
     .replaceAll('__FEED__', () => loc.feed)
@@ -738,14 +744,17 @@ for (const loc of LOCALES) {
 }
 
 // Category pages: /{cat}/ per locale
-const catJsonld = (url, id) => JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'ItemList',
-  name: 'Awesome DSH Plugin',
-  url,
-  numberOfItems: ordered.filter((e) => e.cat === id).length,
-  itemListElement: ordered.filter((e) => e.cat === id).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+const catJsonld = (url, id) => {
+  const list = ranked(id)
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Awesome DSH Plugin',
+    url,
+    numberOfItems: list.length,
+    itemListElement: list.slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+  })
+}
 for (const loc of LOCALES) {
   const catBytes = []
   for (const id of CAT_IDS) {
@@ -777,6 +786,7 @@ for (const loc of LOCALES) {
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}${id}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__SEARCH_PH__', () => loc.SEARCH_PH)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
       .replaceAll('__LANG_REDIRECT__', () => '')
       .replaceAll('__FEED__', () => loc.feed)
@@ -784,6 +794,7 @@ for (const loc of LOCALES) {
       // A category page renders only its own rows, so its counters start from
       // that number, not the site total. See the index block for why these are
       // server-rendered. The search counter starts at the baked slice.
+      .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
       .replaceAll('__CARD_COUNT__', () => String(n))
       .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, n)))
       .replaceAll(AD_HEAD_TOKEN, () => adHead())
@@ -801,36 +812,53 @@ for (const loc of LOCALES) {
   }
 }
 
-// Privacy page: /privacy/ per locale. The body is prose, not UI strings, so it
-// lives in its own per-locale file (site/privacy.<code>.html) rather than in
-// the locale registry — but the registry still declares it, so a new language
-// fails loudly here instead of silently shipping an English privacy notice.
+// Prose pages: /privacy/ and /about/ per locale. The bodies are prose, not UI
+// strings, so each lives in its own per-locale file (site/{privacy,about}.<code>.html)
+// referenced from site/locales.mjs.
 const privacyMaster = fs.readFileSync('site/privacy-template.html', 'utf8')
-for (const loc of LOCALES) {
-  if (!fs.existsSync(loc.privacyBody)) {
-    console.error(`${loc.readme}'s locale declares privacyBody ${loc.privacyBody}, which does not exist`)
+function renderProsePage(loc, { bodyFile, pagePath, title, desc, pathFor }) {
+  if (!fs.existsSync(bodyFile)) {
+    console.error(`${loc.readme}'s locale declares ${bodyFile}, which does not exist`)
     process.exit(1)
   }
-  const url = ORIGIN + loc.privacyPath
+  const url = ORIGIN + pagePath
   const pHreflangs = [
-    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.privacyPath}">`),
-    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}">`,
+    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${pathFor(l)}">`),
+    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${pathFor(LOCALES[0])}">`,
   ].join('\n')
   let page = privacyMaster
     .replaceAll('__LANG__', () => loc.htmlLang)
-    .replaceAll('__TITLE__', () => esc(loc.PRIVACY_TITLE))
-    .replaceAll('__DESC__', () => esc(loc.PRIVACY_DESC))
+    .replaceAll('__TITLE__', () => esc(title))
+    .replaceAll('__DESC__', () => esc(desc))
     .replaceAll('__URL__', () => url)
     .replaceAll('__HREFLANGS__', () => pHreflangs)
     .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
+    .replaceAll('__PRIVACY__', () => loc.privacyPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
-      .map((l) => `<a class="lang-btn" href="${l.privacyPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
-    .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(loc.privacyBody, 'utf8').trimEnd())
+      .map((l) => `<a class="lang-btn" href="${pathFor(l)}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
+    .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(bodyFile, 'utf8').trimEnd())
   for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
-  const outDir = 'docs' + loc.privacyPath.replace(/\/$/, '')
+  const outDir = 'docs' + pagePath.replace(/\/$/, '')
   fs.mkdirSync(outDir, { recursive: true })
   fs.writeFileSync(`${outDir}/index.html`, page)
+}
+for (const loc of LOCALES) {
+  renderProsePage(loc, {
+    bodyFile: loc.privacyBody,
+    pagePath: loc.privacyPath,
+    title: loc.PRIVACY_TITLE,
+    desc: loc.PRIVACY_DESC,
+    pathFor: (l) => l.privacyPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.aboutBody,
+    pagePath: loc.aboutPath,
+    title: loc.ABOUT_TITLE,
+    desc: loc.ABOUT_DESC,
+    pathFor: (l) => l.aboutPath,
+  })
 }
 
 // Plugin detail pages: /p/{owner}/{repo}[--subdir]/ per locale
@@ -905,8 +933,24 @@ function renderReadme(rm) {
     return null
   }
 }
+// Index-quality gate: keep every plugin page live and reachable through direct
+// links and in-site search, but only submit high-signal entries to search
+// engines and ads. Measured against the live catalog (2026-12-11), even 0-star
+// npm packages get a median ~1,100 monthly downloads (p95 ~3,248) from mirror
+// and scanner bots, so a low download floor admits thousands of thin entries.
+// Requiring >= 15 GitHub stars or >= 5,000 30-day downloads keeps ~1,500
+// genuinely active plugins indexable (~90% sitemap reduction) while leaving
+// every other plugin live and browsable with noindex, follow.
+const MARKET_ORIGIN = 'https://dshmarket.com'
+function isIndexablePlugin(e) {
+  return (e.stars ?? 0) >= 15 || (e.downloads ?? 0) >= 5000
+}
+const indexableEntries = ordered.filter(isIndexablePlugin)
+
 for (const loc of LOCALES) {
+  const marketBase = `${MARKET_ORIGIN}${loc.urlPath}`
   for (const e of ordered) {
+    const indexable = isIndexablePlugin(e)
     const url = `${ORIGIN}${loc.urlPath}p/${slugHref(e.slug)}/`
     const catUrl = `${loc.urlPath}${e.cat}/`
     const dHreflangs = [
@@ -960,7 +1004,10 @@ for (const loc of LOCALES) {
     const links = [
       `<a href="${e.url}" rel="noopener">${loc.strings.P_GH}</a>`,
       e.npm ? `<a href="https://www.npmjs.com/package/${e.npm}" rel="noopener">${loc.strings.P_NPM}</a>` : '',
-      `<a href="https://github.com/dsh-market/dsh-market" rel="noopener">${loc.strings.P_MARKET} ↗</a>`,
+      `<a href="${marketBase}" rel="noopener">${loc.strings.P_MARKET} ↗</a>`,
+      `<a href="${marketBase}install/" rel="noopener">${loc.strings.P_INSTALL_GUIDE}</a>`,
+      `<a href="${marketBase}guides/permission-labels/" rel="noopener">${loc.strings.P_PERM_GUIDE}</a>`,
+      `<a href="${marketBase}categories/${e.cat}/" rel="noopener">${loc.strings.P_CAT_STATS}</a>`,
     ].filter(Boolean).join('\n      ')
 
     const related = ordered
@@ -1058,15 +1105,17 @@ ${readmeHtml}
         return esc(render(candidates.find((n) => render(n).length <= 65) ?? candidates[candidates.length - 1]))
       })
       .replaceAll('__DESC__', () => esc(metaDesc))
+      .replaceAll('__ROBOTS__', () => (indexable ? '' : '<meta name="robots" content="noindex, follow">\n'))
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => dHreflangs)
       .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
       .replaceAll('__JSONLD__', () => ldSafe(jsonldDetail))
       .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}p/${slugHref(e.slug)}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__CAT_URL__', () => catUrl)
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
+      .replaceAll(AD_HEAD_TOKEN, () => (indexable ? adHead() : ''))
       .replaceAll('__CAT_NAME__', () => loc.categories[e.cat])
       .replaceAll('__P_SHORT__', () => esc(short))
       .replaceAll('__P_H1__', () => h1)
@@ -1285,6 +1334,11 @@ const PRIVACY_LASTMOD = (() => {
   const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
   return out || new Date().toISOString().slice(0, 10)
 })()
+const ABOUT_LASTMOD = (() => {
+  const sources = ['site/privacy-template.html', ...LOCALES.map((l) => l.aboutBody)]
+  const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
+  return out || new Date().toISOString().slice(0, 10)
+})()
 const alternates = [
   ...LOCALES.map((l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.urlPath}"/>`),
   `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}"/>`,
@@ -1304,12 +1358,18 @@ ${LOCALES.flatMap((l) => CAT_IDS.map((id) => `  <url>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.urlPath}${id}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}${id}/"/>`].join('\n')}
   </url>`)).join('\n')}
 ${LOCALES.map((l) => `  <url>
+    <loc>${ORIGIN}${l.aboutPath}</loc>
+    <lastmod>${ABOUT_LASTMOD}</lastmod>
+    <changefreq>yearly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.aboutPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].aboutPath}"/>`].join('\n')}
+  </url>`).join('\n')}
+${LOCALES.map((l) => `  <url>
     <loc>${ORIGIN}${l.privacyPath}</loc>
     <lastmod>${PRIVACY_LASTMOD}</lastmod>
     <changefreq>yearly</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.privacyPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}"/>`].join('\n')}
   </url>`).join('\n')}
-${LOCALES.flatMap((l) => ordered.map((e) => `  <url>
+${LOCALES.flatMap((l) => indexableEntries.map((e) => `  <url>
     <loc>${ORIGIN}${l.urlPath}p/${slugHref(e.slug)}/</loc>
     <lastmod>${e.added}</lastmod>
     <changefreq>weekly</changefreq>
@@ -1328,4 +1388,4 @@ fs.writeFileSync('docs/count.json', JSON.stringify({
   schemaVersion: 1, label: 'plugins', message: String(N), color: 'c0392b', cacheSeconds: 300,
 }) + '\n')
 
-console.log(`site built: ${N} rows × ${LOCALES.length} locales + sitemap + count badge`)
+console.log(`site built: ${N} rows (${indexableEntries.length} indexable in sitemap) × ${LOCALES.length} locales + sitemap + count badge`)

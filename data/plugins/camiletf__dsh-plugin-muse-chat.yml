@@ -1,0 +1,7 @@
+url: https://github.com/camiletf/dsh-plugin-muse-chat
+name: camiletf/dsh-plugin-muse-chat
+category: agi
+description:
+  en: 'Turns a DSH session into a multi-agent discussion room: 2-5 read-only member agents debate one topic in a dedicated tab, with pause and resume, @mentions, task ledger, memory and versioned Markdown snapshots. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把一个 DSH 会话变成多 Agent 讨论房间：2–5 个只读成员在独立页签里就一个话题讨论，支持暂停/继续、@点名、任务台账、记忆和版本化 Markdown 快照。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/camiletf/dsh-plugin-muse-chat/releases/download/v0.196.1/camiletf-dsh-plugin-muse-chat-0.196.1.tgz

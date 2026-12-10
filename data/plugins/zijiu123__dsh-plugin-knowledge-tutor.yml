@@ -2,5 +2,5 @@ url: https://github.com/zijiu123/dsh-plugin-knowledge-tutor
 name: zijiu123/dsh-plugin-knowledge-tutor
 category: tools
 description:
-  en: Adds a learning-mode agent preset that probes what you already know before teaching, opens each lesson with a roadmap table that states why every step matters, keeps a local archive of concepts you still do not understand, and ships a panel with a 3D knowledge tree and per-topic notes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 新增「学习模式」预设：教学前先摸底，每堂课先摊开一张写明每步为什么要学的路线表，把还没弄懂的概念记进本地档案；另带一个面板，含 3D 知识树和按主题生成的笔记。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Adds a learning-mode agent preset that probes what you already know before teaching, opens each lesson with a roadmap table that states why every step matters, keeps a local archive of concepts you still do not understand, reminds you to review them on a 1/3/7/16/35-day schedule and jumps back to the session where you learned each one, and ships a panel with a 3D knowledge tree, editable per-topic notes and full backup export/import.
+  zh: 新增「学习模式」预设：教学前先摸底，每堂课先摊开一张写明每步为什么要学的路线表，把还没弄懂的概念记进本地档案；按 1/3/7/16/35 天提醒复习，点「去复习」直接跳回当初学它的那轮会话。另带一个面板：3D 知识树、每个主题可编辑的笔记、整包导出与导入。
