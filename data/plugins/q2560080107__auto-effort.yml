@@ -1,0 +1,6 @@
+url: https://github.com/q2560080107/auto-effort
+name: q2560080107/auto-effort
+category: model
+description:
+  en: "Auto-tunes the reasoning effort of DSH subagents: each subagent's task text is scored and mapped to off/minimal/low/medium/high/xhigh/max, with output caps (answer-only keyed to low), task-type caps (research/review keyed to high), fork/resume down-only safety, configurable thresholds, per-decision signal explainability, persisted decisions across reloads, a load-time self-check and a silent health loop. Main sessions are never touched."
+  zh: "自动调节 DSH 子代理的推理强度：按任务书难度打分并映射到 off/minimal/low/medium/high/xhigh/max，含输出约束（只要答案→low）、任务类型封顶（调研/评审→high）、fork/续跑只降不升、可配阈值、逐条信号可解释、热重载不丢状态、加载自检与静默健康巡检；主会话完全不受影响。"
