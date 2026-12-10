@@ -1,0 +1,6 @@
+url: https://github.com/elegant01/dsh-workbuddy-theme/tree/main/dsh-familiars
+name: elegant01/dsh-workbuddy-theme#dsh-familiars
+category: ui
+description:
+  en: 'Adds the WorkBuddy extras to the DSH Web GUI, installable without the theme: a per-turn model label on each reply, in-session search, an overview card of session stats, an enhance-prompt button that rewrites the draft through a daemon lite model, and Familiars desktop pets — a sticker by the composer and a transparent always-on-top window whose activity bubbles stack per session and jump to that session on click. When Codex is installed its nine built-in pet sprites are imported automatically, and a bundled hatch-pet skill generates a custom pet from a reference image.'
+  zh: '给 DSH Web GUI 加上 WorkBuddy 附加功能，不装主题也能用：每轮回复的模型标签、会话内搜索、会话统计概览卡、用 daemon lite 模型改写草稿的增强提示词按钮，以及 Familiars 桌宠——输入框旁的立牌和透明置顶宠物窗，活动气泡按会话堆叠、点击直达对应会话。装了 Codex 的机器自动导入其内置 9 只宠物精灵，并附带 hatch-pet 技能按参考图一键自制宠物。'
