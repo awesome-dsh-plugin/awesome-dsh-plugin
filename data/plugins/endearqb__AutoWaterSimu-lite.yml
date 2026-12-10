@@ -1,0 +1,6 @@
+url: https://github.com/endearqb/AutoWaterSimu-lite
+name: endearqb/AutoWaterSimu-lite
+category: tools
+description:
+  en: AutoWaterSimu Lite lets you draw wastewater treatment flowsheets, edit UDM reaction models and run an open-loop BSM1 simulation locally with NumPy and SciPy.
+  zh: AutoWaterSimu Lite 可绘制污水处理流程图、编辑 UDM 反应模型，并用 NumPy 和 SciPy 在本机运行开环 BSM1 仿真。
