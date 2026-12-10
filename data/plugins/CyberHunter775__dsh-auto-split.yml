@@ -1,0 +1,6 @@
+url: https://github.com/CyberHunter775/dsh-auto-split
+name: CyberHunter775/dsh-auto-split
+category: workflow
+description:
+  en: 'Adds a Split toggle chip to the web composer. When enabled, a system prompt section instructs the agent to split complex tasks across parallel subagents (independent work via subagent, follow-ups that build on the current conversation via subagent_fork, batch jobs via workflow) and keep the main conversation for decomposition and synthesis; simple tasks are still handled inline. The toggle state persists across sessions and stays in sync between open windows.'
+  zh: '在 Web 输入框加一个「拆分」开关 chip。开启后注入 system prompt 指令：复杂任务自动拆给多个并行子 agent（独立子任务用 subagent、基于当前对话进展的后续分析用 subagent_fork、大批量同构任务用 workflow），主对话只保留拆解与汇总，简单任务仍直接处理。开关状态跨会话持久化、多窗口同步。'
