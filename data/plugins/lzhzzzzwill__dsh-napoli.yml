@@ -1,0 +1,6 @@
+url: https://github.com/lzhzzzzwill/dsh-napoli
+name: lzhzzzzwill/dsh-napoli
+category: ui
+description:
+  en: An isometric pixel-art office in the sidebar that shows live DSH agents at their desks, dispatches subagent tasks, and sends messages, interrupts or hands over tickets.
+  zh: 侧边栏里的等距像素办公室：把在岗的 DSH agent 画在工位上，可派发子任务、递话、叫停和移交工单。
