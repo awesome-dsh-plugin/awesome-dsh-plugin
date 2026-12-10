@@ -1,0 +1,7 @@
+url: https://github.com/dantetest/dsh-plugin-sanitized-data
+name: dantetest/dsh-plugin-sanitized-data
+category: security
+description:
+  en: DSH tool cards and a local workbench entry for the Sanitized Data MCP server. Redacts sensitive information on your machine before files go to AI and restores the real values when AI returns them.
+  zh: 数据隐站的 DSH 插件：为本机脱敏 MCP 提供工具卡与工作台入口，在文件交给 AI 前于本机抹掉敏感信息，并在 AI 回件后还原真实信息。
+icon: https://raw.githubusercontent.com/dantetest/dsh-plugin-sanitized-data/main/assets/icon-180.png
