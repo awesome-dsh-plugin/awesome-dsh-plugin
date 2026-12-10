@@ -1,0 +1,6 @@
+url: https://github.com/serein772/dsh-ccode
+name: serein772/dsh-ccode
+category: model
+description:
+  en: 'Wires a CCode (api.ccode.si) plan, free tier included, into DSH as a built-in model provider: an in-process 127.0.0.1 shim replays the official client user-agent so the free tier answers, the API key stays in the host behind a secret-role setting and never reaches the browser or the logs, and the settings card lists the whole catalog with a per-model availability probe. No CCode desktop client and no separate relay script.'
+  zh: '把 CCode（api.ccode.si）的套餐（含免费套餐）接成 DSH 内置模型：插件在进程内起一个 127.0.0.1 转发层，补上官方客户端的 user-agent，免费套餐才会应答；密钥只留在宿主的 secret 字段里，不进浏览器也不进日志；设置页列出全部模型，并逐个探测可用性。不用装 CCode 客户端，也不用自己起转发脚本。'
