@@ -1,0 +1,6 @@
+url: https://github.com/lpc0387/dsh-peer
+name: lpc0387/dsh-peer
+category: ui
+description:
+  en: Links several DeepSeek Harness installs into one network, with a floating status orb, a dedicated cross-device chat session, task-ownership routing, a shared ledger, and SSH delegation.
+  zh: 把多台 DeepSeek Harness 连成一张网：悬浮状态球、跨设备会话对话、任务归属路由、共享台账，以及 SSH 派活。
