@@ -1,0 +1,7 @@
+url: https://github.com/ak471220/dsh-snowbreak-vow
+name: ak471220/dsh-snowbreak-vow
+category: ui
+tarball: https://github.com/ak471220/dsh-snowbreak-vow/releases/latest/download/dsh-snowbreak-vow.tgz
+description:
+  en: A Snowbreak companion overlay for DeepSeek API balance and peak pricing, Codex subscription quota, and per-character artwork.
+  zh: 《尘白禁区》同人窗口伴侣，支持 DeepSeek API 余额与峰谷时段、Codex 订阅额度，以及按角色设置的立绘和额度背景。
