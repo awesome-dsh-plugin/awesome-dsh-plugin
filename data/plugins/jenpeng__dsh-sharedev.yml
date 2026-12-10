@@ -1,0 +1,6 @@
+url: https://github.com/jenpeng/dsh-sharedev
+name: jenpeng/dsh-sharedev
+category: tools
+description:
+  en: Multi-tenant environment manager for ShareDev (纷享销客 CRM). Keeps one shared kit of 82 skills, specs, docs and per-tenant object metadata in a single store and links every tenant project to it, so a refresh reaches all of them at once. Adds /sd commands and 6 tools for profile switching, login via device flow, store sync and health checks; reports when the CLI itself is behind npm. Works on macOS, Linux and Windows.
+  zh: 纷享销客 ShareDev 多租户环境管理器。把 82 个技能、specs、文档与按租户分键的对象元数据集中到一个公共库，各租户项目以软链指向它，刷新一次即全体生效。提供 /sd 命令与 6 个工具做租户切换、设备码登录、公共库同步与健康检查，并会提示 CLI 本体是否落后于 npm。支持 macOS / Linux / Windows。
