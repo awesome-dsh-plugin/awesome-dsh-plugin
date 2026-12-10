@@ -1,0 +1,6 @@
+url: https://github.com/panjingyang7-cmd/jd-agent/tree/main/jd-agent
+name: panjingyang7-cmd/jd-agent#jd-agent
+category: tools
+description:
+  en: Drafts recruiter greetings from a local resume and job description through a standalone page or chat tool, with evidence checks and optional screenshot transcription.
+  zh: 通过独立页面或对话工具，结合本地简历与岗位描述生成求职开场白，支持依据检查及可选的截图转录。
