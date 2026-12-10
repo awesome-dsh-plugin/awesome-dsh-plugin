@@ -2,5 +2,5 @@ url: https://github.com/Wayen-319/DSH-publisher
 name: Wayen-319/DSH-publisher
 category: tools
 description:
-  en: 'The plugin automatically fills in the parts that don't need customization according to the standard format for publishing on dshmarket. Users just need to click the 'Publish to Market' button in the dialog and follow the prompts and instructions to publish step by step, solving the problem of beginners not knowing the plugin publishing format.'
-  zh: '按照发布dshmarket的规范格式自动补全插件中无需自定义的内容，用户仅需点击对话框内的'发布到市场'按钮，根据提示与说明书即可一步步发布到dshmarket，解决了小白不知道插件发布格式规范的困扰。'
+  en: 'A plugin to guide beginners through the standard plugin publishing process for dshmarket.'
+  zh: '一个引导新手按规范格式将插件发布到 dshmarket 的辅助工具。'
