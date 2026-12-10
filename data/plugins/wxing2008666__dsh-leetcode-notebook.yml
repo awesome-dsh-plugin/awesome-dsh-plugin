@@ -3,4 +3,4 @@ name: wxing2008666/dsh-leetcode-notebook
 category: tools
 description:
   en: 'LeetCode notebook: record problem solutions and notes, then review them in a sidebar panel.'
-  zh: LeetCode 笔记：记录题目解法与思路，并在侧边栏里复习。
+  zh: 'LeetCode笔记：实时获取官方全部题库或Hot100，官方判题(可选LeetCode Cookie), 支持所有编程语言；练习、运行、保存为自己的解题笔记；支持AI答疑，让AI辅助我们梳理解题思路和完善笔记。'

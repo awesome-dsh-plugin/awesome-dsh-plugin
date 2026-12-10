@@ -1,0 +1,8 @@
+url: https://github.com/qinvnb/dsh-theme-integration
+name: qinvnb/dsh-theme-integration
+category: theme
+description:
+  en: Theme and UI integration with 6 brand presets, independent accent colors, 11 CJK+Latin font options with 9 offline variable font files, 9 ambient or custom image backgrounds, a customizable command-style model picker, and inline message editing/retract/rerun/delete.
+  zh: 主题与界面增强插件，提供 6 套品牌预设与独立强调色、11 个中英差异化字体选项（内置 9 个离线可变字体文件）、9 套弥散或自定义背景、可定制材质的命令式模型选择器，以及历史消息原地编辑、撤回、重跑与删除。
+icon: https://raw.githubusercontent.com/qinvnb/dsh-theme-integration/main/assets/icon.png
+tarball: https://github.com/qinvnb/dsh-theme-integration/releases/download/v0.6.1/dsh-theme-integration-0.6.1.tgz

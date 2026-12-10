@@ -1,0 +1,7 @@
+url: https://github.com/crg64st5y6-beep/dsh-chajian-ch
+name: crg64st5y6-beep/dsh-chajian-ch
+category: ui
+description:
+  en: 'Adds a study desk to the right Sidebar: reads workspace PDFs, highlights selected text, places draggable text notes, asks questions about region screenshots or photos, and generates an annotated copy of the PDF plus a one-page class summary.'
+  zh: '在右栏加一个学习台：读工作区 PDF、高亮选中文字、贴可拖动的文字笔记、带截图或照片提问，并在下课时生成批注版 PDF 和一页课堂总结。'
+icon: https://raw.githubusercontent.com/crg64st5y6-beep/dsh-chajian-ch/main/assets/icon-180.png

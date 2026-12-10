@@ -1,0 +1,7 @@
+url: https://github.com/cutesillycat122-collab/dsh-marginalia-reader
+name: cutesillycat122-collab/dsh-marginalia-reader
+category: docs
+icon: https://raw.githubusercontent.com/cutesillycat122-collab/dsh-marginalia-reader/main/assets/icon-180.png
+description:
+  en: 'Embeds the Marginalia paper reader in DeepSeek Harness: the plugin ships its own backend and five classic papers, with a sidebar entry, start/stop controls, and a reading panel that loads the local reader.'
+  zh: '把 Marginalia 论文阅读器嵌进 DeepSeek Harness：插件自带后端与 5 篇经典论文，左侧栏入口、启动/停止按钮与阅读面板开箱即用。'

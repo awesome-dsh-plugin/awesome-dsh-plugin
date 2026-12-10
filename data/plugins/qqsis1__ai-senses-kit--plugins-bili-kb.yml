@@ -1,0 +1,6 @@
+url: https://github.com/qqsis1/ai-senses-kit/tree/main/plugins/bili-kb
+name: qqsis1/ai-senses-kit#bili-kb
+category: memory
+description:
+  en: Local notes index for videos, interviews and courses; check notes before re-watching, and write each note back with its source and coverage.
+  zh: 看过的视频/访谈/课程本地笔记库；先查笔记再决定要不要重读原片，读完写回，每条带来源与覆盖程度。

@@ -1,0 +1,7 @@
+url: https://github.com/zic-h/dsh-plugin-session-tint
+name: zic-h/dsh-plugin-session-tint
+category: ui
+description:
+  en: Tints session rows in the left sidebar, with a right-click color picker and a three-step strength switch.
+  zh: 给左侧栏的会话行加上底色，支持右键选色和淡、中、浓三档深浅。
+icon: https://raw.githubusercontent.com/zic-h/dsh-plugin-session-tint/main/assets/icon-180.png

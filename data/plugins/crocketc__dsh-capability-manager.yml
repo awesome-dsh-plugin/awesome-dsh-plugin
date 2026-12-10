@@ -1,0 +1,6 @@
+url: https://github.com/crocketc/dsh-capability-manager
+name: crocketc/dsh-capability-manager
+category: tools
+description:
+  en: Manage per-Agent tool and skill availability and estimate first-request token budgets in DeepSeek Harness.
+  zh: 按 Agent 预设管理工具与技能开关，并估算新会话首个模型请求的 token 注入量。

@@ -1,0 +1,7 @@
+url: https://github.com/Venpor/dsh-memory-metabolism
+name: Venpor/dsh-memory-metabolism
+category: memory
+description:
+  en: 'Local-first Markdown memory for DSH: a full-page workbench, independent chat threads, a restricted memory assistant, project scoping and an organizer.'
+  zh: '面向 DSH 的本地 Markdown 记忆：全页工作台、独立对话线程、受限记忆助手、项目作用域和整理抽屉。'
+icon: https://raw.githubusercontent.com/Venpor/dsh-memory-metabolism/main/assets/icon-180.png

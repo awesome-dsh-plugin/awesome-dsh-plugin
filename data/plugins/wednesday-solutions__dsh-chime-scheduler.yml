@@ -1,0 +1,7 @@
+url: https://github.com/wednesday-solutions/dsh-chime-scheduler
+name: wednesday-solutions/dsh-chime-scheduler
+category: tools
+description:
+  en: 'Free social media scheduler for DeepSeek Harness: write, schedule, publish, edit and delete posts on LinkedIn, X, YouTube, Bluesky, Mastodon and 9 more networks from the agent. Registers the hosted Chime Scheduler MCP server with OAuth (no API key) and adds a Plugins page account. Free forever except X (5 cents a post).'
+  zh: 'DeepSeek Harness 的免费社交媒体排期插件：在对话中撰写、排期、发布、编辑和删除 LinkedIn、X、YouTube、Bluesky、Mastodon 等 14 个平台上的帖子。以 OAuth（无需 API 密钥）注册托管的 Chime Scheduler MCP 服务器，并在插件页显示账号。除 X（每条 5 美分）外永久免费。'
+icon: https://raw.githubusercontent.com/wednesday-solutions/chime-scheduler/main/logo.png

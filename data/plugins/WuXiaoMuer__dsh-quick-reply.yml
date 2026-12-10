@@ -1,0 +1,7 @@
+url: https://github.com/WuXiaoMuer/dsh-quick-reply
+name: WuXiaoMuer/dsh-quick-reply
+category: ui
+icon: https://raw.githubusercontent.com/WuXiaoMuer/dsh-quick-reply/main/assets/icon-180.png
+description:
+  en: 'Keeps your frequent phrases as always-visible chips above the composer: one click inserts a phrase at the caret without sending it, so you can combine several or edit before submitting, and the set is managed in place and kept in localStorage.'
+  zh: '把常用短语做成输入框上方常驻可见的 chip：点一下就把该短语插入光标处而不直接发送，可以连续拼几条、也可以先改了再发；条目可就地新增、删除、恢复默认，存在 localStorage。'

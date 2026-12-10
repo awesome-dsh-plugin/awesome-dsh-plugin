@@ -2,6 +2,6 @@ url: https://github.com/MagicMOl/dsh-org-talent
 name: MagicMOl/dsh-org-talent
 category: ui
 description:
-  en: 'Organization-wide employee matching in the DSH sidebar: a project guide with searchable progress, outcomes, recent projects and synced alerts; a desktop memo per project that can feed feedback; direct feedback from project progress; a requirement pool; a workspace with one DSH conversation per project; a talent pool; an org chart; team matching; capability advice and skill research.'
-  zh: 'DSH 左侧栏的组织人才匹配：项目导览包含可检索的项目进度、项目成果、近期项目与同步预警；每个项目有桌面备忘录并可直接记入反馈；项目进度可直接记录反馈；另有需求池、按项目创建的 DSH 对话工作区、人才库、组织架构、团队匹配与能力培养建议。'
-tarball: https://github.com/MagicMOl/dsh-org-talent/releases/download/v1.10.0/dsh-org-talent-1.10.0.tgz
+  en: 'Organization-wide employee matching in the DSH sidebar: editable project requirements with pool sync; default team configuration and missing-role prompts; compact project-alert matrix with count summaries and drill-down; project progress/outcomes; editable talent profiles and drag-to-team org chart; one best team with a base team; local SVG charts; one-paste feedback, memo, requirement pool, project conversations and capability advice.'
+  zh: 'DSH 左侧栏的组织人才匹配：当前需求可编辑并同步需求池；默认团队配置与缺口角色提示；项目预警矩阵按项目×类型汇总并可下钻；项目进度/成果；人才库编辑与组织架构拖拽；一组最佳团队与基础团队；本地 SVG 数据图；粘贴反馈、备忘录、需求池、项目对话与培养建议。'
+tarball: https://github.com/MagicMOl/dsh-org-talent/releases/download/v1.19.0/dsh-org-talent-1.19.0.tgz

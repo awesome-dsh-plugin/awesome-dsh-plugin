@@ -1,0 +1,6 @@
+url: https://github.com/WWZDGqs/dsh-plugin-export
+name: WWZDGqs/dsh-plugin-export
+category: market
+description:
+  en: 'Adds an export tab and a per-plugin button to the Plugins page that pack any installed profile plugin into a .tgz npm tarball, built in-process with ustar/PAX and gzip, so a plugin set can be installed on another DSH with dsh plugin add; packages that ship with the DSH installation are excluded and archives are capped at 256 MiB.'
+  zh: '在插件页新增「导出」标签页和每个插件的「导出 .tgz」按钮，把 profile 里已安装的插件在进程内用 ustar/PAX + gzip 打成标准 .tgz npm 包，换台 DSH 用 dsh plugin add 即可导入；随 DSH 安装包自带的插件会被排除，单包上限 256 MiB。'

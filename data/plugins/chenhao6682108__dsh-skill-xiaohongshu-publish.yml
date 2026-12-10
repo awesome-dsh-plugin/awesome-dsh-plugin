@@ -1,0 +1,7 @@
+url: https://github.com/chenhao6682108/dsh-skill-xiaohongshu-publish
+name: chenhao6682108/dsh-skill-xiaohongshu-publish
+category: skill
+description:
+  en: 'Publishes Xiaohongshu (RedNote) image-text notes through the local Chrome via the opencli Browser Bridge: generates 3:4 cover cards, fills title, body and topics, saves drafts for confirmation, publishes through the xhs-publish-btn component, handles review and rate-limit appeals, and posts or checks comments. Chrome and the opencli extension v1.0.27+ are required.'
+  zh: '通过本机 Chrome（opencli Browser Bridge）发布小红书图文笔记：生成 3:4 封面卡片、填写标题/正文/话题、草稿确认后发布（xhs-publish-btn 组件）、处理审核与限流申诉、发评论与查评论。需 Chrome 与 opencli 扩展 v1.0.27+。'
+icon: https://raw.githubusercontent.com/chenhao6682108/dsh-skill-xiaohongshu-publish/main/assets/icon-180.png

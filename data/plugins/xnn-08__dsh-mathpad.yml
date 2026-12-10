@@ -1,0 +1,6 @@
+url: https://github.com/xnn-08/dsh-mathpad
+name: xnn-08/dsh-mathpad
+category: ui
+description:
+  en: Math symbol palette for the DeepSeek Harness composer, with tabbed symbol groups, editable drafts, fill-in templates, and LaTeX conversion.
+  zh: DSH 输入框的数学符号面板：分页符号库、可编辑草稿、填空模板与 LaTeX 转换。

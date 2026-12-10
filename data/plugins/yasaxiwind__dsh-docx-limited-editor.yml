@@ -1,0 +1,6 @@
+url: https://github.com/yasaxiwind/dsh-docx-limited-editor
+name: yasaxiwind/dsh-docx-limited-editor
+category: tools
+description:
+  en: 'Restricted DOCX editor in the DSH right sidebar: edit paragraph and table-cell text; structural content is never rewritten; saves are version-guarded and atomic.'
+  zh: '在 DSH 右侧边栏直接修改 .docx 的段落与表格文字，结构内容一律不重写；保存带版本守卫并原子写回。'

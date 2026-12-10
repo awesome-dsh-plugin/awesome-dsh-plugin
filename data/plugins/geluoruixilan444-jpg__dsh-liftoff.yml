@@ -1,0 +1,6 @@
+url: https://github.com/geluoruixilan444-jpg/dsh-liftoff
+name: geluoruixilan444-jpg/dsh-liftoff
+category: theme
+description:
+  en: 'Boot animation overlay for the DeepSeek Harness web app: three presets with adjustable duration and colours, click to skip, removed once the app mounts.'
+  zh: DeepSeek Harness 的启动动画覆盖层：三种预设、可调时长与配色，点击即跳过，应用挂载后整层淡出并被移除。

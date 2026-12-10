@@ -1,0 +1,7 @@
+url: https://github.com/eljcf/docx-lab-plugin
+name: eljcf/docx-lab-plugin
+category: docs
+icon: https://raw.githubusercontent.com/eljcf/docx-lab-plugin/main/assets/icon.png
+description:
+  en: In-place OOXML filler for structured .docx lab reports with 7-point WPS compatibility sanitization, 12-point auditing, 4 stdio MCP tools, and Word-free PDF export via dxpdf (requires Python 3.10+ and uv).
+  zh: 面向结构化 .docx 实验报告的原位 OOXML 填充插件：内置 7 项 WPS 兼容清洗、12 项审计、4 个 stdio MCP 工具及基于 dxpdf 的免 Word PDF 导出（需本机 Python 3.10+ 与 uv）。

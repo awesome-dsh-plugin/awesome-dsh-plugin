@@ -2,7 +2,7 @@ url: https://github.com/susirsusir/dsh-follow-up-prompts
 name: susirsusir/dsh-follow-up-prompts
 category: ui
 description:
-  en: Shows up to three follow-up instructions above the composer after each completed turn; hover shows the full text, click fills the draft, double-click or the send arrow sends it.
-  zh: 每轮完成后在输入框上方最多给出三条后续指令建议；悬停显示全文，点击填入输入框，双击或点发送箭头直接发送。
+  en: Shows up to five follow-up instructions above the composer after each completed turn — three single steps plus up to two chips that merge related steps into one; hover shows the full text, click fills the draft, double-click or the send arrow on a chip sends it. With an empty composer, the keyboard ↑ / ↓ arrows recall text you sent earlier in this session.
+  zh: 每轮完成后在输入框上方最多给出五条后续指令建议——三条单步，外加最多两条把相关步骤合并成一条的卡片；悬停显示全文，点击填入输入框，双击或点卡片上的发送箭头直接发送。另外，输入框为空时按键盘的 ↑ / ↓ 方向键，可以把本会话里之前发过的文本翻回输入框。
 icon: https://raw.githubusercontent.com/susirsusir/dsh-follow-up-prompts/main/assets/icon-180.png
 tarball: https://github.com/susirsusir/dsh-follow-up-prompts/releases/latest/download/dsh-follow-up-prompts.tgz

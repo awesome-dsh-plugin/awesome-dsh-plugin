@@ -1,0 +1,6 @@
+url: https://github.com/TyroneXie/dsh-retry
+name: TyroneXie/dsh-retry
+category: session
+description:
+  en: Retry or edit any earlier user message in place, restoring images and optionally workspace files.
+  zh: 就地重试或编辑任意更早的用户消息，还原图片，并可选还原工作区文件。

@@ -1,0 +1,6 @@
+url: https://github.com/Zaljun/dsh-side-chat
+name: Zaljun/dsh-side-chat
+category: session
+description:
+  en: 'A hidden, saveable side chat beside any DSH session: inherits the full conversation, read-only by default, and hands results back when you confirm.'
+  zh: '在任意 DSH 会话旁开一个隐藏、可保存的侧聊：继承完整对话，默认只读，确认后把结果带回。'

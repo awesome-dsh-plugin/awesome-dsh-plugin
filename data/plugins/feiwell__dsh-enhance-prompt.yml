@@ -1,0 +1,6 @@
+url: https://github.com/feiwell/dsh-enhance-prompt
+name: feiwell/dsh-enhance-prompt
+category: ui
+description:
+  en: Rewrites the composer draft in work, code, or design mode and restores the original on request. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在输入栏按办公、代码或设计模式改写草稿，并支持恢复原文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

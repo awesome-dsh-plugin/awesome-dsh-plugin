@@ -1,0 +1,6 @@
+url: https://github.com/a8848a1/dsh-affinity
+name: a8848a1/dsh-affinity
+category: identity
+description:
+  en: 'Settings page for the SurfCore QQ bridge: per-friend affinity, current mood and anger, a daily affinity chart, and toggles for QQ prompt injection and per-relationship tone. Requires SurfCore. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: SurfCore QQ 桥接的好感度设置页：查看她对每位私聊好友的好感度、此刻心情（含生气）与每日好感度曲线，并开关 QQ 提示词注入和关系分寸微调；需要先装好 SurfCore。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

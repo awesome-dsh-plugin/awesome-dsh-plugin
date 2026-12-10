@@ -1,0 +1,7 @@
+url: https://github.com/54786569358/dsh-screen-sense
+name: 54786569358/dsh-screen-sense
+category: vision
+description:
+  en: 'Lets the agent actually see the screen. screen_capture returns a screenshot (whole screen, an x,y,width,height rectangle, or a saved region) to the model as an image, with optional downscale, JPEG output and a pre-capture delay; screen_regions saves, lists and removes named regions so the same area can be watched across turns. Coordinates are logical pixels and stay stable between captures, single captures take roughly 0.4 s, and the plugin is host-only with zero runtime dependencies.'
+  zh: '让 Agent 真的能看见屏幕。screen_capture 把整屏、x,y,width,height 矩形或已命名区域的截图作为图片交给模型，支持降采样、JPEG 与延迟截取；screen_regions 保存、列出、删除命名区域，让同一块区域可以跨轮次持续观察。坐标为逻辑像素，多次截图之间保持稳定，单次截图约 0.4 秒，纯宿主插件、零运行时依赖。'
+icon: https://raw.githubusercontent.com/54786569358/dsh-screen-sense/main/assets/icon.png
