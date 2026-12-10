@@ -1,0 +1,6 @@
+url: https://github.com/linus-code/dsh-prompt-auto-enhancer
+name: linus-code/dsh-prompt-auto-enhancer
+category: ui
+description:
+  en: 'Adds an Enhance prompt button to the composer toolbar that rewrites the current draft into a clearer, more specific and structured prompt via the harness model, then opens an editable preview with replace, send and Esc-cancel; keeps the original draft intact, reports the model used, treats the draft strictly as data against prompt injection, and offers optional conversation context (off by default).'
+  zh: '在输入框工具栏增加「Enhance prompt」按钮，用当前 harness 模型把草稿改写成更清晰、更具体、结构化的提示词，随后打开可编辑预览，支持替换、直接发送与 Esc 取消；原草稿保持不变并标出所用模型，把草稿严格当数据以防提示词注入，并提供默认关闭的可选会话上下文。'
