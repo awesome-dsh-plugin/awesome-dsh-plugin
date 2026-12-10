@@ -1,0 +1,7 @@
+url: https://github.com/M1zukiqwq/dsh-google-ai-ultra
+name: M1zukiqwq/dsh-google-ai-ultra
+category: model
+description:
+  en: 'Adds a DSH llm route for the Gemini models behind a pi Google AI Ultra login (Gemini 4 Carbon, Hydrogen and Neon plus 3.5 Flash-Lite; 1M context and reasoning), reading and refreshing the credential in ~/.pi/agent/auth.json.'
+  zh: '在 DSH 里新增 google-ai-ultra 模型路由，用 pi 的 Google AI Ultra 登录直接调用 Gemini 4 Carbon、Hydrogen、Neon 与 3.5 Flash-Lite（1M 上下文、支持思考），自动读取并刷新 ~/.pi/agent/auth.json 中的凭证。'
+icon: https://raw.githubusercontent.com/M1zukiqwq/dsh-google-ai-ultra/main/assets/icon-180.png
