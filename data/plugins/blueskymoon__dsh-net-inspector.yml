@@ -1,0 +1,6 @@
+url: https://github.com/blueskymoon/dsh-net-inspector
+name: blueskymoon/dsh-net-inspector
+category: dev
+description:
+  en: 'Network panel for the DSH web GUI that captures Host, page, sidebar and external browser traffic; a companion extension uses chrome.debugger so an ordinary Chrome with no debug port can be captured, with an allow list, pause, HAR export and the net_inspect, net_status, net_har and net_capture tools for the agent.'
+  zh: 'DSH 网页界面的网络面板：抓 Host、页面、右侧栏与外部浏览器的请求；配套扩展用 chrome.debugger，因此不需要调试端口就能抓日常 Chrome，并提供白名单、暂停、HAR 导出，以及给 agent 用的 net_inspect、net_status、net_har、net_capture 四个工具。'
