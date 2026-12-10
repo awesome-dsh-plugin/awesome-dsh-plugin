@@ -1,0 +1,6 @@
+url: https://github.com/HermitKit/dsh-hermitkit-channel-connector
+name: HermitKit/dsh-hermitkit-channel-connector
+category: remote
+description:
+  en: Connects DeepSeek Harness to the HermitChat mini program for QR code pairing and remote session messaging.
+  zh: 将 DeepSeek Harness 接入 HermitChat 小程序，支持扫码绑定和远程收发会话消息。
