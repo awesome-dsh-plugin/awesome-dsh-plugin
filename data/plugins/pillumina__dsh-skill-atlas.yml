@@ -1,0 +1,7 @@
+url: https://github.com/pillumina/dsh-skill-atlas
+name: pillumina/dsh-skill-atlas
+category: skill
+icon: https://raw.githubusercontent.com/pillumina/dsh-skill-atlas/main/assets/icon-192.png
+description:
+  en: 'Adds a category layer to the / menu of DeepSeek Harness: eight categories (Design, Writing, Engineering, Deliver, Research, Organize, Method) sit above the unchanged name list, a row expands a category in place with a way back, and pinned or recently used skills float to the top. A query that matches no skill name or alias is sent to the model, whose candidate replaces a placeholder row while the menu stays open. New skills are filed and given aliases by the model in the background. A sidebar panel edits categories, aliases, pins and hidden skills, and a proposed category is written only after you confirm it. A find_skill tool lets the agent look up skills that are invisible to it and recommend a slash command instead of invoking it.'
+  zh: '给 DeepSeek Harness 的 / 菜单加一层技能类别：设计 / 写作 / 工程 / 交付 / 调研 / 整理 / 方法八个类别排在原样的名称列表之上，展开某类即就地列出该类技能并可退回上层，收藏与最近用过的排在最前。查询与所有技能名、别名都不匹配时交给模型，候选到来前菜单里先显示一行占位，不会空着；新装的 skill 由模型在后台归位并生成别名。侧栏面板可改类别、别名、收藏与隐藏，模型提议的新类别需确认后才写入。find_skill 工具让模型能查到对它不可见的技能，并推荐斜杠命令而不是代为调用。'
