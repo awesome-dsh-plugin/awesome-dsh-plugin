@@ -2,6 +2,6 @@ url: https://github.com/akira5646/dsh-teahouse
 name: akira5646/dsh-teahouse
 category: workflow
 description:
-  en: AI Teahouse — Local multi-model group chats, casual banter, and structured meetings with Magpie one-click auto-assign, DSH read-only web & local file lookup, custom personas, pace slider, right-click quote replies, and decision minutes.
-  zh: AI 茶话会：在 DSH 中拉多个大模型组群闲聊或开会讨论，支持一键接入 Magpie 自动配齐人设、默认只读联网与本地文件检索（绝不改文件）、语速滑条、右键引用回复、官方 agy ACP 直连与拍板纪要。
+  en: AI Teahouse — Local multi-model group chats, casual banter, and structured meetings with Magpie one-click auto-assign, DSH read-only web & local file lookup, custom personas, pace slider, right-click quote replies, and decision minutes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: AI 茶话会：在 DSH 中拉多个大模型组群闲聊或开会讨论，支持一键接入 Magpie 自动配齐人设、默认只读联网与本地文件检索（绝不改文件）、语速滑条、右键引用回复、官方 agy ACP 直连与拍板纪要。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/akira5646/dsh-teahouse/main/assets/icon-180.png

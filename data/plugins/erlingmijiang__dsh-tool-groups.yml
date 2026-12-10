@@ -2,5 +2,5 @@ url: https://github.com/erlingmijiang/dsh-tool-groups
 name: erlingmijiang/dsh-tool-groups
 category: tools
 description:
-  en: 'Groups MCP tools and skills into loadable tool groups: the agent loads a group only when needed and pays its context cost for that turn.'
-  zh: '把 MCP 工具与技能编成按需加载的工具组：Agent 用到时再加载，只在当前回合付上下文开销。'
+  en: 'Groups MCP tools and skills into loadable tool groups: the agent loads a group only when needed and pays its context cost for that turn. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把 MCP 工具与技能编成按需加载的工具组：Agent 用到时再加载，只在当前回合付上下文开销。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

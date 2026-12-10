@@ -2,6 +2,6 @@ url: https://github.com/laishiliuli/dsh-subagent-deck
 name: laishiliuli/dsh-subagent-deck
 category: ui
 description:
-  en: 'Right-sidebar subagent deck for DeepSeek Harness: lists the current session''s subagents with live status, starts spawn or fork subagents inline, continues or interrupts them, and opens their full native conversations without leaving the parent chat.'
-  zh: '右侧栏子代理台：按层级列出当前会话的子代理与运行状态，可在当前会话内启动 spawn 或 fork 子代理、续聊或中断，并直接打开原生完整子对话，无需离开父会话。'
+  en: 'Right-sidebar subagent deck for DeepSeek Harness: lists the current session''s subagents with live status, starts spawn or fork subagents inline, continues or interrupts them, and opens their full native conversations without leaving the parent chat. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 右侧栏子代理台：按层级列出当前会话的子代理与运行状态，可在当前会话内启动 spawn 或 fork 子代理、续聊或中断，并直接打开原生完整子对话，无需离开父会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/laishiliuli/dsh-subagent-deck/main/docs/images/icon-180.png
