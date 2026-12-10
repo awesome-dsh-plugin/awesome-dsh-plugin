@@ -2,5 +2,5 @@ url: https://github.com/MistRipple/dsh-powertools
 name: MistRipple/dsh-powertools
 category: tools
 description:
-  en: 'Explore session usage, recover archived or deleted sessions, diagnose MCP connections, manage skills and schedules, and rewrite drafts using recent conversation history.'
-  zh: '查看会话用量，恢复已归档或已回收的会话，诊断 MCP 连接，管理 Skill 与调度，并结合近期对话改写草稿。'
+  en: 'Open multiple folders in one workspace and search across them. Inspect session usage, recover sessions, manage MCP, skills and schedules, and rewrite drafts.'
+  zh: '在同一工作区打开多个工程目录并跨目录搜索文件，查看会话用量、恢复会话，管理 MCP 连接、Skill、调度和提示词草稿。'
