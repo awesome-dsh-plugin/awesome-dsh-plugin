@@ -1,7 +1,7 @@
 url: https://github.com/qingweimahuadong/dsh-session-bettertoolbar
 name: qingweimahuadong/dsh-session-bettertoolbar
 category: ui
-tarball: https://github.com/qingweimahuadong/dsh-session-bettertoolbar/releases/download/v0.2.3/dsh-session-bettertoolbar-0.2.3.tgz
+tarball: https://github.com/qingweimahuadong/dsh-session-bettertoolbar/releases/download/v0.2.4/dsh-session-bettertoolbar-0.2.4.tgz
 description:
-  en: 'Adds a session toolbar to the DSH Desktop Windows titlebar with refresh, restart, and an in-conversation find bar that finds text in rendered messages and jumps between matches.'
-  zh: '标题栏会话工具栏：刷新、重启，以及在当前对话里查找文字（含屏幕外已渲染的消息），全部命中高亮并可逐个跳转。'
+  en: 'Adds a session toolbar to the DSH Desktop Windows titlebar with refresh, restart, and an in-conversation find bar that finds text in rendered messages, jumps between matches and explains when nothing is found.'
+  zh: '标题栏会话工具栏：刷新、重启，以及在当前对话里查找文字；无结果时会说明只搜索已渲染内容、可先滚到附近再搜。'
