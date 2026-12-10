@@ -1,0 +1,6 @@
+url: https://github.com/siyuan-note/siyuan-dsh-plugin
+name: siyuan-note/siyuan-dsh-plugin
+category: tools
+description:
+  en: Search and read notes from SiYuan in DeepSeek Harness with source links to the original blocks.
+  zh: 在 DeepSeek Harness 中搜索和读取思源笔记，并通过来源链接打开原始区块。
