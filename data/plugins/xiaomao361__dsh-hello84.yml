@@ -2,6 +2,6 @@ url: https://github.com/xiaomao361/dsh-hello84
 name: xiaomao361/dsh-hello84
 category: ui
 description:
-  en: A floating 1984 Macintosh that shows DeepSeek Harness task status. Browse sessions with Mini DSH, save snippets in Scrapbook, or work with virtual files and pipes in Terminal 2.0. The desktop also includes DevKit, Calculator, and InnerLife with optional background model calls.
-  zh: 在 DeepSeek Harness 角落放一台显示任务状态的 1984 Macintosh。用 Mini DSH 浏览会话，在 Scrapbook 收藏片段，在 Terminal 2.0 使用虚拟文件和管道。桌面还内置 DevKit、计算器和可选后台模型调用的 InnerLife。
+  en: A retro Macintosh desktop for DeepSeek Harness with a shared virtual drive for Finder and Terminal, a SoftDisk store for .h84 apps, session browsing in Mini DSH, and a Web Worker WASI runtime.
+  zh: 在 DeepSeek Harness 里展开一台复古 Macintosh。用 Finder 和终端管理同一块虚拟硬盘，从 SoftDisk 安装 .h84 应用，在 Mini DSH 浏览会话，并通过 Web Worker 运行 WASI 程序。
 icon: https://raw.githubusercontent.com/xiaomao361/dsh-hello84/main/icon.png
