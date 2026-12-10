@@ -1,0 +1,6 @@
+url: https://github.com/WilShi/dsh-agent-deck
+name: WilShi/dsh-agent-deck
+category: workflow
+description:
+  en: 'Unified control plane for local coding agents (Claude Code, Codex, Kimi, any ACP agent): per-thread git worktrees, streaming timeline, approval cards, diff review, commit/push/PR, checkpoints and rollback, embedded terminal, branch toolbar, MCP bridge and SSH remote exec.'
+  zh: '本机 coding agent 统一控制台（Claude Code、Codex、Kimi 及任意 ACP agent）：每线程 git worktree、流式时间线、审批卡、diff 审阅、commit/push/PR、检查点回滚、内嵌终端、分支工具栏、MCP 双向桥与 SSH 远程执行。'
