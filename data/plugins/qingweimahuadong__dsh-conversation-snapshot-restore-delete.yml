@@ -1,7 +1,7 @@
 url: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete
 name: qingweimahuadong/dsh-conversation-snapshot-restore-delete
 category: session
-tarball: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete/releases/download/v1.1.0/dsh-conversation-snapshot-restore-delete-1.1.0.tgz
+tarball: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete/releases/download/v1.3.0/dsh-conversation-snapshot-restore-delete-1.3.0.tgz
 description:
-  en: 'Snapshots every new conversation, groups agent-team sub-conversations under their parent, rolls a conversation back together with its files, deletes old conversations without residue, and keeps deleted files and sub-conversations grouped under their conversation in the trash; also backs up and restores the whole DSH.'
-  zh: '每个新对话自动快照；子智能体的对话挂在主对话下面，回滚和删除时一起处理；旧对话连记录和附件删干净；回收站里文件与子对话都归到所属对话下；整份 DSH 可备份还原。'
+  en: 'Snapshots every new conversation and rolls it back by a change ledger that records which conversation wrote which file, so only that conversation files move to trash while shared, unowned and plugin files stay. Includes a rollback preview, a cancellable progress panel and optional line-level rollback.'
+  zh: '每个新对话自动快照；回滚按「变更账本」判断归属，只把本对话产生的文件移入回收站，共享、未归属、插件目录一律保留；带回滚预览、可停止的进度面板和可选的行级回滚。旧版 1.1.0 及更早回滚可能多删他人文件，请升级。'
