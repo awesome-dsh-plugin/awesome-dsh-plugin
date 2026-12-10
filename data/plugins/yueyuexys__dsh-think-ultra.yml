@@ -1,0 +1,8 @@
+url: https://github.com/YUEYUEXYS/dsh-think-ultra
+name: YUEYUEXYS/dsh-think-ultra
+category: model
+description:
+  en: Adds an Ultra reasoning-effort tier with branch verification, execution gates and vision tooling to DeepSeek Harness.
+  zh: 为 DeepSeek Harness 增加 Ultra 推理档位、分支验证、执行闸门与视觉工具链。
+icon: https://raw.githubusercontent.com/YUEYUEXYS/dsh-think-ultra/0.15/assets/icon-180.png
+tarball: https://github.com/YUEYUEXYS/dsh-think-ultra/releases/download/v0.15.0/dsh-think-ultra-0.15.0.tgz
