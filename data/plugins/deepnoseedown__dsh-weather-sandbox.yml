@@ -2,5 +2,5 @@ url: https://github.com/deepnoseedown/dsh-weather-sandbox
 name: deepnoseedown/dsh-weather-sandbox
 category: agi
 description:
-  en: 'Voxel world: AI builds itself; photos become blocks; weather sim; talking pet fish offline TTS; bomberman; knowledge graph; custom DSL; memory; local zero deps.'
-  zh: '方块世界沙盒 Voxel：点一下 AI 出生就自己盖房、修路、种树；拖张照片进来变成真方块（体素像素风、我的世界那种）；天气自己下雨下雪、草跟风倒；宠物大肥鱼会做梦会说话（离线语音不花钱、断网也能说）；还能玩炸弹人。硬核：3D 知识库/知识图谱、自研编程语言 DSL、长期记忆、子代理协作、本地零依赖。'
+  en: 'Voxel world: AI builds itself; photos become blocks; weather sim; talking pet fish offline TTS; bomberman; knowledge graph; custom DSL; memory; local zero deps. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '方块世界沙盒 Voxel：点一下 AI 出生就自己盖房、修路、种树；拖张照片进来变成真方块（体素像素风、我的世界那种）；天气自己下雨下雪、草跟风倒；宠物大肥鱼会做梦会说话（离线语音不花钱、断网也能说）；还能玩炸弹人。硬核：3D 知识库/知识图谱、自研编程语言 DSL、长期记忆、子代理协作、本地零依赖。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'
