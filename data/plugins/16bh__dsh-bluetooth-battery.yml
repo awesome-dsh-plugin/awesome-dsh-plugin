@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-bluetooth-battery
+name: 16bh/dsh-bluetooth-battery
+category: ui
+description:
+  en: 'Shows the battery level of each connected Bluetooth device - mouse, keyboard, headset or remote - in the DeepSeek Harness bottom bar on macOS, with separate left/right earbud and charging-case values when macOS reports them.'
+  zh: '在 DeepSeek Harness 窗口底栏显示 Mac 已连接蓝牙设备的电量，按设备类型给出图标与百分比；macOS 提供左右耳与充电盒分项时分别显示。'
+tarball: https://github.com/16bh/dsh-bluetooth-battery/releases/latest/download/dsh-bluetooth-battery.tgz
