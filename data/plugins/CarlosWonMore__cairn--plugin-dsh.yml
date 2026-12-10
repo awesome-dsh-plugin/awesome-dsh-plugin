@@ -1,0 +1,6 @@
+url: https://github.com/CarlosWonMore/cairn/tree/main/plugin/dsh
+name: CarlosWonMore/cairn#dsh
+category: memory
+description:
+  en: 'Recalls related memories before each model step and injects them into context, re-injects what a session touched after context compaction, and shows every recall in a session panel; the memories live in the Cairn MCP server, so the plugin stores nothing itself.'
+  zh: '模型步骤前按当前问题召回记忆并注入；上下文压缩成功后，把本会话涉及过的记忆重新注入；会话头部面板显示每轮召回情况。记忆由 Cairn MCP server 存储，插件本身不落库。'
