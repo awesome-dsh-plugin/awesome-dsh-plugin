@@ -1,0 +1,6 @@
+url: https://github.com/L-aaaaaaa/dsh-token-cost-usage
+name: L-aaaaaaa/dsh-token-cost-usage
+category: usage
+description:
+  en: Per-call token usage and cost panel for DSH. One bar per model call with stacked context, cache, reasoning and answer tokens; a separate cost chart priced by DeepSeek's peak and off-peak rates; session / today / project scopes, budget alerts, CSV and PNG export, and a hover card with the per-call cost breakdown and tool trace.
+  zh: DSH 的逐次调用用量与费用面板。每次模型调用一根柱，堆叠上下文、缓存命中、思考与回答；费用单独一条图，按 DeepSeek 峰谷价计算；支持本会话 / 今天 / 本项目三种范围、预算提醒、CSV 与 PNG 导出，悬停可看单次费用分项与工具过程。
