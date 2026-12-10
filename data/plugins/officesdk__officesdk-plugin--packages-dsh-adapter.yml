@@ -2,6 +2,6 @@ url: https://github.com/officesdk/officesdk-plugin/tree/main/packages/dsh-adapte
 name: officesdk/officesdk-plugin#dsh-adapter
 category: docs
 description:
-  en: 'The OfficeSDK 1.0.6 plugin adds native Office editors to DeepSeek Harness so you and your AI agent can edit Word documents, Excel workbooks, and PowerPoint slide decks together and review changes in place.'
-  zh: 'OfficeSDK 1.0.6 插件给 DeepSeek Harness 装上原生 Office 编辑器，你可以与 AI 共同编辑 Word 文稿、Excel 表格和 PowerPoint 幻灯片，并在原位置核对修改。'
-tarball: https://github.com/officesdk/officesdk-plugin/releases/download/v1.0.6/officesdk-officesdk-plugin-dsh-1.0.6.tgz
+  en: 'The OfficeSDK 1.0.7 plugin adds native Office editors to DeepSeek Harness so you and your AI agent can edit Word documents, Excel workbooks, and PowerPoint slide decks together and review changes in place.'
+  zh: 'OfficeSDK 1.0.7 插件给 DeepSeek Harness 装上原生 Office 编辑器，你可以与 AI 共同编辑 Word 文稿、Excel 表格和 PowerPoint 幻灯片，并在原位置核对修改。'
+tarball: https://github.com/officesdk/officesdk-plugin/releases/download/v1.0.7/officesdk-officesdk-plugin-dsh-1.0.7.tgz
