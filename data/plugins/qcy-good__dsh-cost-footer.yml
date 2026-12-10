@@ -1,5 +1,5 @@
-url: https://github.com/qcy-good/turn-cost-footer
-name: qcy-good/turn-cost-footer
+url: https://github.com/qcy-good/dsh-cost-footer
+name: qcy-good/dsh-cost-footer
 category: usage
 description:
   en: Shows this turn's cost after the timestamp in DeepSeek Harness's completed-turn footer, plus today's running total. For DeepSeek models the amount is folded from the session log's usage with a local price table; when the session runs through WorkBuddy it shows the credits the upstream charged instead. It makes no outbound network request and never adds tokens to a request. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
