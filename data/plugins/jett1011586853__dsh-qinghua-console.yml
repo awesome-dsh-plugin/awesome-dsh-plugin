@@ -1,6 +1,6 @@
 url: https://github.com/jett1011586853/dsh-qinghua-console
 name: jett1011586853/dsh-qinghua-console
-category: usage
+category: model
 description:
   en: 'Console for the qinghuaend.cn API relay, which serves Claude Opus 5.5 / Sonnet 5.5 / Fable 5, GPT-6.1 and DeepSeek V4.1 from one account: sign in, add every model to DSH model routes in one click (native Anthropic protocol for Claude, 1M context), manage API keys, view balance and per-call usage, and top up.'
   zh: '情话中转站（qinghuaend.cn）控制台，一个账号调用 Claude Opus 5.5 / Sonnet 5.5 / Fable 5、GPT-6.1、DeepSeek V4.1：登录后一键把全部模型接入 DSH 模型路由（Claude 走 Anthropic 原生协议，1M 上下文），管理 API 密钥，逐笔查看余额与用量，在线充值。'
