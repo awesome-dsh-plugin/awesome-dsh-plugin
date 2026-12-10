@@ -1,0 +1,8 @@
+url: https://github.com/psympsym/dsh-notify
+name: psympsym/dsh-notify
+category: notify
+description:
+  en: 'Left-sidebar notification center with per-channel trigger rules, auto-save, focus-aware muting and click-to-jump Windows toast, plus Bark, Feishu, DingTalk, WeCom and custom JSON webhook delivery.'
+  zh: '带左侧栏入口的扩展通知中心：支持全自动保存、点击 Windows 通知跳转会话、前台聚焦静音、每渠道独立触发规则，以及 Windows 弹窗与提示音、Bark、飞书、钉钉、企业微信和自定义 JSON Webhook 推送。'
+icon: https://raw.githubusercontent.com/psympsym/dsh-notify/main/assets/icon-180.png
+tarball: https://github.com/psympsym/dsh-notify/releases/download/v2.1.0/dsh-notify-2.1.0.tgz
