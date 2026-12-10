@@ -1,0 +1,7 @@
+url: https://github.com/s881009/dsh-agent-switch
+name: s881009/dsh-agent-switch
+category: identity
+description:
+  en: 'Per-workspace opening defaults for DeepSeek Harness: model, agent preset, permission and sectioned persona cards, plus a workspace auto-bind switch.'
+  zh: '给每个工作区定开局：默认模型、Agent 预设、权限，以及分段注入的人设卡（身份/丰满/专精 三层树形，每段独立开关）；外加工作区自动认人开关。'
+icon: https://raw.githubusercontent.com/s881009/dsh-agent-switch/main/icon.svg
