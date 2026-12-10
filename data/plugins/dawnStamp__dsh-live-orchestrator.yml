@@ -2,7 +2,7 @@ url: https://github.com/dawnStamp/dsh-live-orchestrator
 name: dawnStamp/dsh-live-orchestrator
 category: workflow
 icon: https://raw.githubusercontent.com/dawnStamp/dsh-live-orchestrator/main/assets/icon-180.png
-tarball: https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.0/dsh-live-orchestrator-1.0.0.tgz
+tarball: https://github.com/dawnStamp/dsh-live-orchestrator/releases/latest/download/dsh-live-orchestrator.tgz
 description:
   en: 'Orchestrate local DeepSeek Harness (DSH) Desktop as a live worker from Antigravity, Codex, or any MCP host.'
   zh: '让 Antigravity、Codex 等外部编排端实时调度本机 DSH 桌面端干活：精准归属工作区、实时可见、随时接管。'
