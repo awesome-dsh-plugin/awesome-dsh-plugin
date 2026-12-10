@@ -170,12 +170,14 @@ jobs:
       # its own entry for the same two reasons as downloads above: joining the
       # shared list would force the #1673 cold start, and without a restore
       # every push build would rebuild docs/ with githubReleaseDownloads and
-      # the tarball-only versions blank again. Restore always, save only when
-      # the probe actually changed the file (#14322; see releases_changed).
+      # the tarball-only versions blank again. Restore always; the save
+      # further down explains when it runs. run_attempt is in the key because
+      # cache keys are immutable: a re-run would otherwise refresh the file and
+      # be unable to save it under its run's existing key.
       - uses: actions/cache/restore@v4
         with:
           path: data/releases.json
-          key: releases-v1-${{ github.run_id }}
+          key: releases-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: releases-v1-
       # data/screenshots-declared.json and data/screenshots-live.json are
       # cache-only (neither committed nor in probe-data-v2-). Without their own
@@ -272,16 +274,14 @@ jobs:
             # probe-npm.mjs: it reads data/npm-map.json to skip entries that
             # have an npm package. The probe already catches request failures
             # and keeps prior observations; like updates.json, absence is a
-            # normal state downstream, so a crash is downgraded to a warning
-            # rather than blocking the deploy.
+            # normal state downstream, so a non-zero exit only warns.
             #
-            # releases_changed, not probed, gates the save: a cold push build
-            # also lands in this block, and its 24h gate can leave the restored
-            # copy untouched. Re-saving that copy under a newer key would mask
-            # a concurrent nightly's fresher save — the #14322 pattern.
+            # releases_changed records whether the probe actually changed the
+            # file; an unchanged copy is never re-saved under a newer key
+            # (#14322). A second hash that fails counts as unchanged.
             releases_before=$(sha256sum data/releases.json 2>/dev/null || true)
-            node scripts/probe-releases.mjs || echo "::warning::probe-releases.mjs exited non-zero; data/releases.json left as restored"
-            if [ -s data/releases.json ] && [ "$(sha256sum data/releases.json)" != "$releases_before" ]; then
+            node scripts/probe-releases.mjs || echo "::warning::probe-releases.mjs exited non-zero"
+            if [ -s data/releases.json ] && releases_after=$(sha256sum data/releases.json 2>/dev/null) && [ "$releases_after" != "$releases_before" ]; then
               echo "releases_changed=1" >> "$GITHUB_OUTPUT"
             fi
             echo "probed=1" >> "$GITHUB_OUTPUT"
@@ -322,12 +322,17 @@ jobs:
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
+      # Only the probe concurrency group (schedule / dispatch) saves. A cold
+      # push build also runs the probe and deploys what it found, but it can
+      # overlap a nightly, and its 24h gate refreshes only some rows — saved
+      # last, that partial snapshot would win the next prefix restore over
+      # the nightly's complete one. Runs in the probe group never overlap.
       - name: Save releases cache
-        if: steps.build.outputs.releases_changed == '1'
+        if: steps.build.outputs.releases_changed == '1' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         uses: actions/cache/save@v4
         with:
           path: data/releases.json
-          key: releases-v1-${{ github.run_id }}
+          key: releases-v1-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Save screenshots cache
         if: steps.build.outputs.screenshots_probed == '1'
         uses: actions/cache/save@v4
