@@ -1,0 +1,6 @@
+url: https://github.com/dustleafwjl/dsh-personal-bot
+name: dustleafwjl/dsh-personal-bot
+category: workflow
+description:
+  en: Adds a Personal Bot coordinator preset that tracks work items, ledger rules and verification records, dispatches tasks to project sessions or subagents, and shows a web workbench with running sessions and pending decisions.
+  zh: 为 DeepSeek Harness 增加 Personal Bot 协调者预设：跟踪事项、账本规则与核对记录，把任务派给项目会话或子 Agent，并提供展示运行中会话与待决策问题的 Web 工作台。
