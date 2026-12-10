@@ -1,0 +1,8 @@
+url: https://github.com/z3377097916-web/relaymux
+name: z3377097916-web/relaymux
+category: tools
+icon: https://raw.githubusercontent.com/z3377097916-web/relaymux/main/docs/assets/icon-180.png
+tarball: https://github.com/z3377097916-web/relaymux/releases/download/v1.0.0/relaymux-1.0.0.tgz
+description:
+  en: 'Zero-dependency multi-AI CLI delegation plugin registering 7 native tools (relay_list_agents, relay_ask, relay_parallel, relay_cross_review, relay_patches, relay_apply_patch, relay_discard_patch) to drive Codex, Gemini CLI, Claude Code, Kimi, Grok, OpenCode, Hermes, and OpenAI-compatible endpoints with read-only or detached Git worktree sandboxes, blind cross-model code review, recursion/cycle guards, and secret redaction.'
+  zh: '零运行时依赖的多 AI CLI 互控插件，注册 7 个原生工具（relay_list_agents、relay_ask、relay_parallel、relay_cross_review、relay_patches、relay_apply_patch、relay_discard_patch），可在 DSH 内委派 Codex、Gemini CLI、Claude Code、Kimi、Grok、OpenCode、Hermes 及 OpenAI 兼容端点，支持只读与独立 Git worktree 沙箱补丁、多模型独立盲审、防套娃递归熔断与密钥脱敏。'
