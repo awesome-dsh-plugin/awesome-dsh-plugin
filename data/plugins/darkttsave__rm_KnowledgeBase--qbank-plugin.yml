@@ -1,0 +1,7 @@
+url: https://github.com/darkttsave/rm_KnowledgeBase/tree/qbank-plugin
+name: darkttsave/rm_KnowledgeBase#qbank-plugin
+category: tools
+description:
+  en: 'RMUC question-bank workbench: paste screenshots, plain text or JSONL, ground each answer in a bundled handbook knowledge base with PDF page numbers, cross-check with up to three models, and export CSV or HTML for team aggregation.'
+  zh: 'RMUC 题库工作台：截图、文字或 JSONL 三种方式录入题目，内置手册知识库检索出依据与 PDF 页码，最多三个模型联合判定，人工核对后导出 CSV 或 HTML 汇总。'
+tarball: https://github.com/darkttsave/rm_KnowledgeBase/releases/download/qbank-v0.2.0/dsh-rmuc-qbank-0.2.0.tgz
