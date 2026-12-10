@@ -1,0 +1,7 @@
+url: https://github.com/metaimagine/dsh-web-inspect
+name: metaimagine/dsh-web-inspect
+category: ui
+description:
+  en: "Element inspector for the DSH right-sidebar HTML preview: hover, click, and send its selector, box and CSS to your agent as a folded chip (like DevTools)."
+  zh: "DSH 侧边栏 HTML 预览的元素检查器：悬停高亮、单击选中，把元素的选择器、盒模型与计算样式以折叠引用块发给 agent。"
+icon: https://raw.githubusercontent.com/metaimagine/dsh-web-inspect/main/assets/howto.png

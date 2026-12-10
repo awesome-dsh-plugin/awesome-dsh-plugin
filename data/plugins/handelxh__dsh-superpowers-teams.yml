@@ -1,0 +1,7 @@
+url: https://github.com/handelxh/dsh-superpowers-teams
+name: handelxh/dsh-superpowers-teams
+category: workflow
+description:
+  en: 'Superpowers-style agent teams for DSH: 16 bundled skills, an 11-role brainstorm→code roster with a configurable model route per role, and a gated requirements→design→plan→implement pipeline with a live progress panel.'
+  zh: 'DSH 的 Superpowers 风格团队：16 个内置技能、11 个可配模型路由的角色、需求→设计→计划→实现的闸门流水线，以及实时进度面板。'
+icon: https://raw.githubusercontent.com/handelxh/dsh-superpowers-teams/main/docs/icon-180.png

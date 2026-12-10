@@ -1,0 +1,6 @@
+url: https://github.com/Testiphi/dsh-stage-prose
+name: Testiphi/dsh-stage-prose
+category: ui
+description:
+  en: 'Codex-style live progress updates every N silent steps for long DeepSeek Harness tasks, with completion auto-folding, native settings UI, hot-reload prompts, and Timeline coordination.'
+  zh: '让 DeepSeek Harness 在长任务中像 Codex 一样“边干边说”：每 N 步静默触发进度提醒，完工自动折叠，内置原生设置页（免刷新切换正文保留）与 Timeline 协同。'

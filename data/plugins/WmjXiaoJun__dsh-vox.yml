@@ -1,0 +1,6 @@
+url: https://github.com/WmjXiaoJun/dsh-vox
+name: WmjXiaoJun/dsh-vox
+category: voice
+description:
+  en: 'Connects an ESP32 voice terminal to DSH as a voice channel — push-to-talk and wake words, replies streamed back sentence by sentence as speech, an on-device menu over workspaces, sessions, jobs and schedules, image push, and Wi-Fi/gateway provisioning from a local dashboard.'
+  zh: '把 ESP32 语音终端接成 DSH 的语音通道：按住说话与唤醒词、回答逐句合成回传、设备端可翻工作区/会话/任务/计划、会话图片下发，还能从本地面板改 Wi-Fi 和网关。'

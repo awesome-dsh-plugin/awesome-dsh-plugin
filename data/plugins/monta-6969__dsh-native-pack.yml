@@ -1,0 +1,7 @@
+url: https://github.com/monta-6969/dsh-native-pack
+name: monta-6969/dsh-native-pack
+category: session
+description:
+  en: Exports a conversation as a Markdown folder with its images and copies the path, compacts context from a panel or at turn end, adds an interject / queue switch beside send (in queue mode /compact waits for an idle turn), continues a conversation into another mode as a new session, and repairs the empty user messages left by failed retries.
+  zh: 把对话导出成 Markdown 目录（含图片）并复制路径，在面板上或轮末压缩上下文，发送按钮旁还有「插话 / 排队」开关（排队时 /compact 等空闲再执行），把对话原样续接到另一个模式成为新会话，并修复失败重试留下的空用户消息。
+tarball: https://github.com/monta-6969/dsh-native-pack/releases/latest/download/dsh-native-pack.tgz

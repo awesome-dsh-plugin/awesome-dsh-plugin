@@ -1,0 +1,7 @@
+url: https://github.com/KyoMio/dsh-zen-remote
+name: KyoMio/dsh-zen-remote
+category: remote
+description:
+  en: 'Mobile-friendly remote control and E2EE multi-machine mesh for DeepSeek Harness (v3.0, docs at https://zen-remote.com/en): connect computers across NATs without public IPs via hosted or self-hosted Docker gateway (LAN direct, dual-UDP STUN hole-punching, X25519 + AES-256-GCM relay, Ed25519 TOFU), control sessions from a phone PWA with timely Web Push alerts, mount up to 8 hosts in desktop sidebars with PTY terminals, Forge panels, Plugin Bridge (dsh-better-sidebar), and a headless CLI wizard.'
+  zh: 'DeepSeek Harness 手机远程控制与多机加密互联插件（v3.0，官网与教程：https://zen-remote.com/）：免公网 IP 通过官方托管网关或 Docker 自建开源网关连接多台电脑与手机 PWA（局域网直连、双 UDP STUN 打洞与 X25519 + AES-256-GCM 盲转发兜底，Ed25519 TOFU 身份校验），提供竖屏触控界面与关键时刻 Web Push 提醒，桌面侧边栏可接管最多 8 台主机（含远端终端、Forge 面板、Plugin Bridge 兼容 dsh-better-sidebar 及无头 CLI 向导）。'
+icon: https://raw.githubusercontent.com/KyoMio/dsh-zen-remote/main/assets/logo/png/dsh-zen-remote-symbol-app-icon-512.png

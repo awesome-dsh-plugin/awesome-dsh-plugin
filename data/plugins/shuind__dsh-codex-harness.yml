@@ -1,0 +1,6 @@
+url: https://github.com/shuind/dsh-codex-harness
+name: shuind/dsh-codex-harness
+category: model
+description:
+  en: 'Save tokens via deferred tools, hybrid batching, and a zero-prompt Freehand preset (minimal single pwsh/bash shell); includes Codex hybrid preset, per-preset tool/prompt customization and runtime-context muting, quick context/Fast/compact controls, official OpenAI API Pro mode, and shared Codex Connect search/image/subagents.'
+  zh: '省 token（工具延迟加载 + 混合批量读写），内置 Codex 混合模式与 Freehand 极简模式（零系统提示词 + 极简单壳 pwsh/bash），任意预设可改工具、全量查看并静音提示词与运行时上下文；支持快捷调上下文 / Fast / 压缩、官 key 开 Pro mode，搭配 Codex Connect 可把订阅搜索、生图和子代理共享给所有模型。'

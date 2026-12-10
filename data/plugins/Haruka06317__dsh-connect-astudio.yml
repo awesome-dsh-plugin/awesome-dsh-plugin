@@ -1,0 +1,6 @@
+url: https://github.com/Haruka06317/dsh-connect-astudio
+name: Haruka06317/dsh-connect-astudio
+category: model
+description:
+  en: Adds the models signed in to a local AStudio desktop client as a DeepSeek Harness provider, with an account pool, per-model overrides and a points balance readout.
+  zh: 把本机 AStudio 桌面客户端已登录的账号接入 DeepSeek Harness，提供账号池、逐模型覆盖与点数余额显示。

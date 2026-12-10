@@ -1,0 +1,9 @@
+url: https://github.com/pengtang1024/dsh-smart-provider
+name: pengtang1024/dsh-smart-provider
+category: model
+description:
+  en: 'A DSH meta-provider that routes requests across configured models and accounts with smart routing, account pooling, cost statistics, and layered health management: exposes a single smart virtual model, while Balanced / Economy / Efficient are ranking.strategy biases rather than models; 6 thinking efforts are selected via defaultEffort, with names localized in 7 languages.'
+  zh: 一个在已配置模型与账号间智能路由的 DSH 元提供商，提供账号池、成本统计与三层健康管理：虚拟目录仅暴露一个 smart 模型，均衡/省钱/效率为 ranking.strategy 偏向而非独立模型；6 档思考强度由 defaultEffort 独立选择，名称支持 7 语本地化。
+tarball: https://github.com/pengtang1024/dsh-smart-provider/releases/download/v3.2.1/dsh-smart-provider-3.2.1.tgz
+# icon 只接受 GitHub 托管的位图直链（png / jpg / jpeg / webp）；本仓库已提供 assets/icon-180.png（由 icon.svg 渲染）。
+icon: https://raw.githubusercontent.com/pengtang1024/dsh-smart-provider/master/assets/icon-180.png
