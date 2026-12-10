@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-translation-plugin
+name: erlingmijiang/dsh-translation-plugin
+category: tools
+description:
+  en: 'Adds a sidebar translation panel with two-way translation across 12 languages, model settings, and a glossary with JSON import and export.'
+  zh: '左侧栏翻译面板：12 种语言双向翻译、模型设置，以及支持 JSON 导入导出的专业名词表。'
