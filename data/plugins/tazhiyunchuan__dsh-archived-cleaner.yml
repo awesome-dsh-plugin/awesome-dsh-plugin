@@ -1,0 +1,7 @@
+url: https://github.com/tazhiyunchuan/dsh-archived-cleaner
+name: tazhiyunchuan/dsh-archived-cleaner
+category: session
+tarball: https://github.com/tazhiyunchuan/dsh-archived-cleaner/releases/latest/download/dsh-archived-cleaner.tgz
+description:
+  en: Adds a red Delete row to every sidebar session menu that archives the session, and a red Delete archived row above Settings that permanently deletes all archived session logs and projection caches after listing their titles and sizes.
+  zh: 在侧边栏每个会话菜单加一行红色“删除”（归档该会话），并在设置按钮上方加红色“删除归档”，列出名称和大小后永久删除所有已归档会话的日志与投影缓存。
