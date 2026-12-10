@@ -1,0 +1,6 @@
+url: https://github.com/gcxqwb/v7-mind
+name: gcxqwb/v7-mind
+category: agi
+description:
+  en: A deterministic session nervous system for DeepSeek Harness: folds tool call failures into one de-duplicated reminder via a river/threshold/pendulum engine, and scans answers for unattributed numbers, with an optional evidence-gated delegate review — zero extra LLM calls.
+  zh: DeepSeek Harness 的确定性会话自律神经：把工具失败收敛成一句去重的提醒（河道/阈值/心摆引擎），扫描回答里无出处的数字，可选的证据门控复核——零额外 LLM 调用。
