@@ -1,6 +1,6 @@
 url: https://github.com/xmyun273-a11y/dsh-relay
 name: xmyun273-a11y/dsh-relay
-category: communication
+category: session
 description:
   en: Deliver messages from any local process into a DeepSeek Harness session. A program writes a JSON task into a watched folder and the target session starts a new turn in about a second; delivered files are renamed .done, failed ones .error. No bot token, no network, no extra runtime. Intended for handing work between local coding agents or build scripts, one task per message.
   zh: 把任意本地进程的消息投递进 DSH 会话。程序往被监听的文件夹写一个 JSON 任务，目标会话约一秒内开始新一轮；投递成功的文件改名 .done，失败改名 .error。不需要 bot token、不联网、不加运行时。适合在本地编码 agent 或构建脚本之间转交任务，一次一条。
