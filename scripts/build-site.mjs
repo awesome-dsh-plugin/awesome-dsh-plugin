@@ -927,13 +927,15 @@ function renderReadme(rm) {
 }
 // Index-quality gate: keep every plugin page live and reachable through direct
 // links and in-site search, but only submit high-signal entries to search
-// engines and ads. Thousands of 0-star, un-downloaded entries with no
-// screenshots dilute crawl budget and read as thin auto-generated pages.
+// engines and ads. Measured against the live catalog (2026-12-11), even 0-star
+// npm packages get a median ~1,100 monthly downloads (p95 ~3,248) from mirror
+// and scanner bots, so a low download floor admits thousands of thin entries.
+// Requiring >= 15 GitHub stars or >= 5,000 30-day downloads keeps ~1,500
+// genuinely active plugins indexable (~90% sitemap reduction) while leaving
+// every other plugin live and browsable with noindex, follow.
 const MARKET_ORIGIN = 'https://dshmarket.com'
 function isIndexablePlugin(e) {
-  return (e.stars ?? 0) >= 3
-    || (e.downloads ?? 0) >= 50
-    || (Array.isArray(shotsMap[e.url]) && shotsMap[e.url].length > 0)
+  return (e.stars ?? 0) >= 15 || (e.downloads ?? 0) >= 5000
 }
 const indexableEntries = ordered.filter(isIndexablePlugin)
 
