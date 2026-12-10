@@ -1,0 +1,7 @@
+url: https://github.com/thomasly/dsh-side-question
+name: thomasly/dsh-side-question
+category: ui
+icon: https://raw.githubusercontent.com/thomasly/dsh-side-question/main/assets/icon-180.png
+description:
+  en: 'Select text in an assistant reply and open a fresh sidebar chat containing only that quote, while the main chat, draft, and history stay untouched.'
+  zh: '在助手回复里选中一段话，在右侧打开只带这段引用的全新会话；主对话、主草稿和历史都不动，引用不会自动发送。'
