@@ -2,5 +2,5 @@ url: https://github.com/xiaomanla2026/dsh-xiaoman-sing
 name: xiaomanla2026/dsh-xiaoman-sing
 category: voice
 description:
-  en: Learn songs inside DSH from Bilibili or local audio and sing them in her own voice.
-  zh: 在 DSH 里从 B 站或本地音频学歌，用她自己的声音唱出来。
+  en: Deprecated — replaced by xiaomanla2026/dsh-xiaoman-cover.
+  zh: 已停止更新，请改用新版 dsh-xiaoman-cover。
