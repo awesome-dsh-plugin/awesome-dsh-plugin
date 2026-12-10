@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/WireDag/tree/main/packages/harness
+name: zhiyuanvision-lang/WireDag#harness
+category: workflow
+description:
+  en: 'Right-sidebar visual workflow and polyglot experiment DAG canvas (SQL, Python, C++, Rust, Go, TypeScript, Shell): Apache Arrow zero-copy dataflow, content-addressed incremental caching with early cutoff, 1-second single-node A/B replay, and 4-layer data-leakage & cross-language overflow auditing.'
+  zh: '右侧栏可视化多语言模块试验流画布（SQL、Python、C++、Rust、Go、TypeScript、Shell）：基于 Arrow 零拷贝与内容寻址缓存实现失败后秒级增量重跑，支持 1 秒级单步 A/B 回放与 4 层数据穿越、极性接反及跨语言溢出体检。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/WireDag/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/zhiyuanvision-lang/WireDag/releases/download/v0.2.1/dsh-wiredag-0.2.1.tgz
