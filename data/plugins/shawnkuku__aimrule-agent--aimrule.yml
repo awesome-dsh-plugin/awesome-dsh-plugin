@@ -1,0 +1,8 @@
+url: https://github.com/shawnkuku/aimrule-agent/tree/main/aimrule
+name: shawnkuku/aimrule-agent#aimrule
+category: workflow
+description:
+  en: 'AimRule turns policy text, chat logs, and source code into an editable nested business-rule canvas in the DSH right Sidebar: nodes link back to source lines, repeated methods share one module, and the canvas exports Mermaid, pseudocode, YAML and tests. Installs from npm as @aimrule/dsh-plugin-flow.'
+  zh: 'AimRule 在 DSH 右侧栏把政策条文、对话记录和源码整理成可编辑的嵌套业务规则画布：节点能指回源码行，重复方法共享同一个模块，并可导出 Mermaid、伪代码、YAML 和测试用例。npm 包名 @aimrule/dsh-plugin-flow。'
+icon: https://raw.githubusercontent.com/shawnkuku/aimrule-agent/main/aimrule/docs/icon-store.png
+tarball: https://github.com/shawnkuku/aimrule-agent/releases/download/v2.1.0/aimrule-dsh-plugin-flow-2.1.0.tgz
