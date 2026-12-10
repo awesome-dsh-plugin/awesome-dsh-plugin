@@ -1,0 +1,7 @@
+url: https://github.com/zhangteng0208/dsh-spacex-theme
+name: zhangteng0208/dsh-spacex-theme
+category: theme
+description:
+  en: 'SpaceX-style black-and-white theme for the DSH web UI: pure-black canvas, hairline dividers, condensed uppercase display type and square corners, with no shadows, blur, glow or gradients.'
+  zh: 'SpaceX 风格的黑白主题：纯黑画布、发丝级分隔线、超窄体大写显示字与全局直角，不用阴影、模糊、发光与渐变。'
+icon: https://raw.githubusercontent.com/zhangteng0208/dsh-spacex-theme/main/assets/icon-180.png
