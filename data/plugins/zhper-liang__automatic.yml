@@ -2,6 +2,6 @@ url: https://github.com/zhper-liang/automatic
 name: zhper-liang/automatic
 category: workflow
 description:
-  en: 'dsh-automatic is a master assistant for DeepSeek Harness that dispatches your requests to the right workspace sessions automatically — just talk to it — and stays stable across very long, multi-round conversations by freezing the system prompt between compactions.'
+  en: 'Master assistant for DeepSeek Harness that dispatches your requests to the right workspace sessions automatically — just talk to it — and stays stable across very long, multi-round conversations by freezing the system prompt between compactions.'
   zh: 'dsh-automatic 是 DeepSeek Harness 的总管助理：只需与它对话即把任务自动派发进所需的工作区会话，并在超长多轮对话中通过压缩间冻结系统提示词保持稳定。'
 icon: https://raw.githubusercontent.com/zhper-liang/automatic/main/docs/assets/automatic-icon.png
