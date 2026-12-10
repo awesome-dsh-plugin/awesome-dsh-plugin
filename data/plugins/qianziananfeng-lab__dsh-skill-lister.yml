@@ -4,3 +4,4 @@ category: skill
 description:
   en: Browses the skills installed on a DeepSeek Harness profile in a sidebar panel with category filters, and starts a new chat with any skill already invoked.
   zh: 在侧边栏查看已安装的全部 skill，按用途分类筛选，并可一键新开会话直接使用该 skill。
+icon: https://raw.githubusercontent.com/qianziananfeng-lab/dsh-skill-lister/main/assets/icon-180.png
