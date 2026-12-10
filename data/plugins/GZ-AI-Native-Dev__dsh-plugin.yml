@@ -1,0 +1,8 @@
+url: https://github.com/GZ-AI-Native-Dev/dsh-plugin
+name: GZ-AI-Native-Dev/dsh-plugin
+category: tools
+description:
+  en: 'Turns a product link or product images into a short sales video in DeepSeek Harness, with talking head, fashion ad, reference-video remake and transition show modes.'
+  zh: '在 DeepSeek Harness 内把商品链接或商品图变成带货短视频，支持口播、时尚广告、参考视频复刻与转场合辑四种模式。'
+tarball: https://github.com/GZ-AI-Native-Dev/dsh-plugin/releases/latest/download/dsh-clipforge-commerce-universal.tgz
+icon: https://raw.githubusercontent.com/GZ-AI-Native-Dev/dsh-plugin/main/docs/icon.png
