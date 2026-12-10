@@ -1,0 +1,6 @@
+url: https://github.com/ricardo-teixeira-9/dsh-subagent-antigravity
+name: ricardo-teixeira-9/dsh-subagent-antigravity
+category: tools
+description:
+  en: "Delegates tasks to Google Antigravity through the official agy CLI in headless mode: a pre-delegation quota gate asks Allow/Reject when any quota bucket reaches a configurable threshold, and a sidebar panel routes each task to a pinned model, effort, mode, and sandbox per use case."
+icon: https://raw.githubusercontent.com/ricardo-teixeira-9/dsh-subagent-antigravity/main/assets/icon-180.png
