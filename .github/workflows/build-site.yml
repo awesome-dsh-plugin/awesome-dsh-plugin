@@ -166,6 +166,17 @@ jobs:
           path: data/updates.json
           key: updates-v1-${{ github.run_id }}
           restore-keys: updates-v1-
+      # data/releases.json (#17629) is gitignored and cache-only, so it gets
+      # its own entry for the same two reasons as downloads above: joining the
+      # shared list would force the #1673 cold start, and without a restore
+      # every push build would rebuild docs/ with githubReleaseDownloads and
+      # the tarball-only versions blank again. Restore always, save only after
+      # a build that probed (#14322).
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/releases.json
+          key: releases-v1-${{ github.run_id }}
+          restore-keys: releases-v1-
       # data/screenshots-declared.json and data/screenshots-live.json are
       # cache-only (neither committed nor in probe-data-v2-). Without their own
       # restore/save cache, a targeted PROBE_TARGET_REPO dispatch that skips
@@ -256,6 +267,14 @@ jobs:
             # which previously stranded the updates cache in a permanent miss
             # and failed every nightly.
             node scripts/probe-updates.mjs
+            # Release asset downloads and the install-tag manifest (the only
+            # version source for tarball-only entries) — #17629. After
+            # probe-npm.mjs: it reads data/npm-map.json to skip entries that
+            # have an npm package. Re-queries only entries checked over 24h
+            # ago unless PROBE_ALL is set. Like updates.json, absence is a
+            # normal state downstream, so a failure here must not block the
+            # deploy; the restored file is kept as is.
+            node scripts/probe-releases.mjs || echo "::warning::probe-releases.mjs failed; keeping the restored data/releases.json"
             echo "probed=1" >> "$GITHUB_OUTPUT"
           else
             echo "push build with cached probe data — skipping probes"
@@ -294,6 +313,12 @@ jobs:
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
+      - name: Save releases cache
+        if: steps.build.outputs.probed == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: data/releases.json
+          key: releases-v1-${{ github.run_id }}
       - name: Save screenshots cache
         if: steps.build.outputs.screenshots_probed == '1'
         uses: actions/cache/save@v4
