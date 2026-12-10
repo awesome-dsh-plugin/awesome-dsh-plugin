@@ -498,13 +498,18 @@ const hreflangs = [
   `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}">`,
 ].join('\n')
 
+// Cap ItemList JSON-LD to the top 50 download-ranked entries while keeping the
+// true total in numberOfItems. Serializing all 15,000+ plugins inline inflated
+// homepage HTML to >2.1 MB and pushed the AdSense <script> tag past Google's
+// verification scan budget.
+const JSONLD_TOP = 50
 const jsonld = (url) => JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Awesome DSH Plugin',
   url,
   numberOfItems: N,
-  itemListElement: ordered.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+  itemListElement: ranked(null).slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
 })
 
 // Thousands separators, en-US in both locales on purpose: the number is a
@@ -739,14 +744,17 @@ for (const loc of LOCALES) {
 }
 
 // Category pages: /{cat}/ per locale
-const catJsonld = (url, id) => JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'ItemList',
-  name: 'Awesome DSH Plugin',
-  url,
-  numberOfItems: ordered.filter((e) => e.cat === id).length,
-  itemListElement: ordered.filter((e) => e.cat === id).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+const catJsonld = (url, id) => {
+  const list = ranked(id)
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Awesome DSH Plugin',
+    url,
+    numberOfItems: list.length,
+    itemListElement: list.slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+  })
+}
 for (const loc of LOCALES) {
   const catBytes = []
   for (const id of CAT_IDS) {
