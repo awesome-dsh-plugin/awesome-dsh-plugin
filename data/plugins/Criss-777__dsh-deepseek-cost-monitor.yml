@@ -5,3 +5,4 @@ description:
   en: Shows the DeepSeek billing period with a live countdown and the per-model token prices for both periods, plus the open-platform account balance, in the composer dock.
   zh: 在输入框下方实时显示 DeepSeek 计费时段与倒计时、两个时段下各模型的 token 价格，以及开放平台账号余额。
 icon: https://raw.githubusercontent.com/Criss-777/dsh-deepseek-cost-monitor/main/assets/icon-180.png
+
