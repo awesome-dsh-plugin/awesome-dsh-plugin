@@ -14068,6 +14068,7 @@ dsh plugin --profile web add dshmarket
 - [jitianjiyan/dsh-auth-cookie-guard](https://github.com/jitianjiyan/dsh-auth-cookie-guard) — 把本地 Host 的 HTTP 头部预算提升到 64 KiB，并在每次响应里清掉过期的 dsh-auth-* 启动 cookie，避免固定 profile 在约 72 次重启后卡在桌面端欢迎握手。
 - [Jiyr0119/dsh-write-gate](https://github.com/Jiyr0119/dsh-write-gate) — 在 write、edit、apply_patch 执行前询问，审批卡片里按文件展示行级 diff，并保留可撤销授权的会话审计记录。
 - [jkt-check/dsh-secret-scrub](https://github.com/jkt-check/dsh-secret-scrub) — 不可逆密钥脱敏守护：在访问密钥、Bearer 令牌、私钥块进入会话日志和模型请求之前，将其改写为 `[REDACTED:<category>]` 占位符。
+- [JoeyTrribbiani/sip-protocol](https://github.com/JoeyTrribbiani/sip-protocol) — 智能体间消息的端到端加密：三重 DH 握手，三种密码套件可选（X25519+ChaCha20-Poly1305、国密 SM2/SM3/SM4-GCM、混合后量子 X25519+ML-KEM-768，FIPS 203），含会话密钥轮换、流式加密文件工件（.sipft）与握手/加密/解密 agent 工具，底层为 Python 库 sip_protocol（565 个测试、两轮对抗式审查）。
 - [JohnXu22786/safety-net](https://github.com/JohnXu22786/safety-net) — dsh 破坏性命令拦截闸门：解析 shell 语义、依据 41 条内置规则判定风险，将 rm -rf、git reset --hard、git push --force 等不可逆命令挡在确认关卡之前。
 - [JohnXu22786/secret-guard](https://github.com/JohnXu22786/secret-guard) — 拦截 agent 对敏感文件（.env、凭据、密钥材料）的读写，对工具结果中泄露的机密形状内容做掩码兜底，记录审计日志，并提供永不输出原始值的 sg_* 安全检查工具。
 - [joonokon/dsh-shell-dcg](https://github.com/joonokon/dsh-shell-dcg) — 在每条 shell 命令执行前调用 Destructive Command Guard（dcg），按判定放行、转交审批或拒绝。附带设置页（总开关、策略与规则包、判定记录）与 dcg 一键安装；dcg 本体需另行安装。
