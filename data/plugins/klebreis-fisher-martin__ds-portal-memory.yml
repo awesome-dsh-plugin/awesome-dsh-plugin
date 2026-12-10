@@ -1,7 +1,0 @@
-url: https://github.com/klebreis-fisher-martin/ds-portal-memory
-name: klebreis-fisher-martin/ds-portal-memory
-category: memory
-description:
-  en: 'A portable, human-readable markdown memory bank for DSH and Coopanion — and for any other agent that can read files or speak HTTP: layered retrieval, graph view, controlled writes.'
-  zh: 一份纯 markdown 的多端记忆库：DSH 插件与 Coopanion 桌宠共用同一批文件，任何能读文件或走本机 HTTP 的 agent 也能直接接入；分层检索、图谱视图、受控写入。
-icon: https://raw.githubusercontent.com/klebreis-fisher-martin/ds-portal-memory/main/docs/images/icon.png
