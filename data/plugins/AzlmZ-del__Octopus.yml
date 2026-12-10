@@ -1,0 +1,6 @@
+url: https://github.com/AzlmZ-del/Octopus
+name: AzlmZ-del/Octopus
+category: model
+description:
+  en: Aggregates multiple LLM providers into one DSH model list, with failover between upstreams.
+  zh: 把多个 LLM 供应商聚合成一份 DSH 模型列表，并在上游之间自动故障转移。
