@@ -5,4 +5,4 @@ description:
   en: 'Customizable hierarchical workspace tree for the DSH sidebar: nested workspaces, color-coded groups with per-group background tones, hue-based icon coloring, and a card-based appearance dialog.'
   zh: '可自定义的 DSH 侧边栏工作区分层树：工作区嵌套与分组配色，分组背景支持色相、明度、纯度与透明度，图标颜色按色相取色，外观弹窗分区卡片化。'
 icon: https://raw.githubusercontent.com/JoelHuang-B/dsh-better-workspace/main/icon.png
-tarball: https://github.com/JoelHuang-B/dsh-better-workspace/releases/download/v0.44.1-custom.73/dsh-better-workspace-custom.tgz
+tarball: https://github.com/JoelHuang-B/dsh-better-workspace/releases/download/v0.44.4/dsh-better-workspace-custom.tgz
