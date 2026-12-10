@@ -1,0 +1,7 @@
+url: https://github.com/RadahnsHorse/dsh-p5-theme
+name: RadahnsHorse/dsh-p5-theme
+category: theme
+description:
+  en: 'Applies a Persona 5-inspired theme to the DeepSeek Harness web UI, with comic-style chat bubbles and animated transitions.'
+  zh: '为 DeepSeek Harness 网页界面提供 P5 风格主题，包含漫画聊天气泡和动态转场。'
+tarball: https://github.com/RadahnsHorse/dsh-p5-theme/releases/download/v1.4.8/dsh-p5-theme-1.4.8.tgz
