@@ -1,7 +1,7 @@
 url: https://github.com/JAKE-art-111/egress-ghost
 name: JAKE-art-111/egress-ghost
 category: security
-icon: https://raw.githubusercontent.com/JAKE-art-111/egress-ghost/main/icon.svg
+icon: https://raw.githubusercontent.com/JAKE-art-111/egress-ghost/main/icon.png
 description:
   en: 'Masks your egress IP and keeps proving it: a loopback gateway every tool in the session can use, mihomo runtime control over the Windows named pipe, exposure probes for XFF / IPv6 bypass / DNS / domestic split leakage, and a counter-recon probe site that attacks your own browser with WebRTC STUN to show which channels still give you away.'
   zh: '出口伪装与暴露面监控：起一个会话内所有工具共用的本地网关，通过 Windows 命名管道控制 mihomo 运行时，逐项探测 XFF、IPv6 旁路、DNS 与国内外分流泄漏，并内置反侦察探针站，用 WebRTC STUN 反向溯源自己，把还会漏出真实 IP 的通道一次性挖出来。'
