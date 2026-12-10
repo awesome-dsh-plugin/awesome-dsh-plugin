@@ -1,0 +1,7 @@
+url: https://github.com/pillumina/dsh-session-tidy
+name: pillumina/dsh-session-tidy
+category: session
+description:
+  en: Sorts every workspace session into suggested, held back, active, and archived with the reason on each row, then archives, pins, or restores them in bulk.
+  zh: 把每个工作区的会话分成建议归档、暂缓、活跃、已归档四段并写明理由，支持批量归档、置顶与恢复。
+icon: https://raw.githubusercontent.com/pillumina/dsh-session-tidy/main/assets/icon-180.png
