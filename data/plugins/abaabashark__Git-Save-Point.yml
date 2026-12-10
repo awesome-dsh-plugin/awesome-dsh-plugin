@@ -2,5 +2,5 @@ url: https://github.com/abaabashark/Git-Save-Point
 name: abaabashark/Git-Save-Point
 category: git
 description:
-  en: Creates Git checkpoints before AI edits and provides a visual interface for restoring files, committing changes, and creating branches.
-  zh: 在 AI 修改文件前自动创建 Git 快照，并提供可视化界面来恢复文件、提交改动和创建分支。
+  en: A beginner-friendly visual Git assistant that replaces the command line with a multi-branch subway-map graph and plain-language Save, Rollback, and Branch-Copy buttons—deeply integrated with AI to auto-backup before every edit with one-click undo, split smart commits, resolve conflicts, and diagnose errors from a single prompt, so you can safely and effortlessly code with AI even without knowing Git.
+  zh: 一款面向新手的可视化 Git 助手，用多分支地铁图和「存档 / 回档 / 开副本」大白话按钮取代命令行，更深度联动 AI——改码前自动备份、改坏一键退回，还能一句话让 AI 智能拆解存档、辅助解冲突与诊断报错，不懂 Git 也能安全顺手地与 AI 协作写代码。
