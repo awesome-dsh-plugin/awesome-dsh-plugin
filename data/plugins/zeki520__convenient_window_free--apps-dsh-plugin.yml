@@ -1,0 +1,8 @@
+url: https://github.com/zeki520/convenient_window_free/tree/main/apps/dsh-plugin
+name: zeki520/convenient_window_free#dsh-convenient-window
+category: tools
+description:
+  en: 'Windows 11 window management from the DeepSeek Harness sidebar, packaged for DeepSeek Harness 0.2.2-rc.1 and 0.2.2-rc.5: edge hiding with hover-to-reveal, hot corners and screen-edge actions, mouse gestures, saved window layouts, window pinning, dragging and resizing, region screenshots, pinned images and OCR, shipped with a prebuilt helper so no Rust build is needed.'
+  zh: '在 DeepSeek Harness 侧栏管理 Windows 11 窗口，适配 DeepSeek Harness 0.2.2-rc.1 与 0.2.2-rc.5：窗口贴边收起与鼠标移近唤回、屏幕边角动作、鼠标手势、窗口布局保存与恢复、窗口置顶、拖拽缩放、区域截图、截图贴图与文字识别；随包附预编译助手，无需本地 Rust 构建。'
+icon: https://raw.githubusercontent.com/zeki520/convenient_window_free/main/docs/images/app-icon.png
+tarball: https://github.com/zeki520/convenient_window_free/releases/download/dsh-v0.2.0-adapt.3/dsh-convenient-window-0.2.0-adapt.3.tgz

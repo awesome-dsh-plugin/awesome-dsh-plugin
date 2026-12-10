@@ -1,0 +1,7 @@
+url: https://github.com/kanxue0201/dsh-element-ref
+name: kanxue0201/dsh-element-ref
+category: browser
+icon: https://raw.githubusercontent.com/kanxue0201/dsh-element-ref/main/assets/icon-180.png
+description:
+  en: Click any element in DSH's right-pane browser and the model gets its exact context - selector, text, styles and a boxed screenshot - then change it by writing one sentence.
+  zh: 在 DSH 右栏浏览器里点一下网页元素，模型就拿到它的选择器、文本、样式和带框截图，写一句话就能改这一块。

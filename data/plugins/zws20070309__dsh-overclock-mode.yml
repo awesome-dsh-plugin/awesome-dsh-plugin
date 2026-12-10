@@ -1,0 +1,6 @@
+url: https://github.com/zws20070309/dsh-overclock-mode
+name: zws20070309/dsh-overclock-mode
+category: dev
+description:
+  en: 'Per-session system-prompt switch for DeepSeek Harness: toggle one session to append a budget instruction, or replace it with your own text, and preview what any agent preset actually injects.'
+  zh: '按会话的系统提示词开关：开哪个会话就只给哪个会话追加预算指令，也可以换成你自己写的文本，并预览任意 Agent 预设实际注入的系统提示词。'

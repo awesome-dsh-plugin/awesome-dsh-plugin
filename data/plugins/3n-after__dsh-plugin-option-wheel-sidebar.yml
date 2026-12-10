@@ -1,0 +1,6 @@
+url: https://github.com/3n-after/dsh-plugin-option-wheel-sidebar
+name: 3n-after/dsh-plugin-option-wheel-sidebar
+category: ui
+description:
+  en: A two-level option wheel sidebar for browsing and managing DSH workspaces and sessions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 用两级选项轮盘浏览和管理 DSH 工作区与会话的侧边栏插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

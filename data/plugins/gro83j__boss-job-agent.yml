@@ -1,0 +1,6 @@
+url: https://github.com/gro83j/boss-job-agent
+name: gro83j/boss-job-agent
+category: tools
+description:
+  en: 'End-to-end Boss Zhipin AI job-hunting agent (Skill + CLI + 16 MCP tools, zero deps, Chrome/Edge): China job-market diagnosis backed by live listings, resume-matched JD scoring & tailored greetings, interactive offline HTML report, daily incremental deduplication, plus opt-in confirmed auto-greeting and AI recruiter chat with daily caps & human-handoff gate.'
+  zh: '面向中国求职者的 Boss 直聘全流程 AI Agent（Skill + CLI + 16 个 MCP 工具，零依赖，兼容 Chrome/Edge）：内置中国职场诊断与实时行情统计、简历感知打分与定制开场白、单文件交互式 HTML 报告、每日增量去重，并支持默认预演的可控打招呼投递与带人工接管闸门的 AI 辅助 HR 沟通。'

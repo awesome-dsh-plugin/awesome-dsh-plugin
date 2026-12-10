@@ -1,0 +1,8 @@
+url: https://github.com/TryToFindHeart/dsh-feishu-mcp
+name: TryToFindHeart/dsh-feishu-mcp
+category: remote
+description:
+  en: 'Feishu (Lark) channel for DeepSeek Harness: a group webhook turns every finished turn into a Card JSON 2.0 alert with inline @all, while a self-built Feishu app bot (QR-code onboarding, WebSocket long connection, no public callback URL) receives DM text, images, files and folders into the bound DSH session and answers approval/question/permission cards from the chat; every notice footer shows the current model with /model to switch it, /id reports session stats, /current (/last) retrieves the last visible DSH reply with thinking filtered out and long text paginated, and each turn lists the files it changed with added/deleted line counts. Sessions are switchable by short codes or forked from recent messages, typing indicator clears on every terminal turn, and the owner is always admitted even if missing from the allowlist while strangers are rejected with a clear message.'
+  zh: DeepSeek Harness 飞书通道：群 Webhook 把每轮任务结束变成一张内嵌 @all 的卡片强提醒；自建飞书应用机器人（扫码创建、WebSocket 长连接、无需公网回调）把私聊的文本、图片、文件和文件夹送进绑定的 DSH 会话，并在聊天里处理审批/提问/权限卡片。每张通知底部显示当前模型（/model 可切换）、/id 查看会话统计；/current（/last）找回上一条可见的 DSH 回复（过滤思考过程、超长自动分页），每轮结束列出本轮变更文件及增删行数。会话支持短码切换与从最近消息分叉，Typing 反应在每轮结束时撤销；owner 即使不在白名单中也始终放行，陌生人会被明确拒绝。
+icon: https://raw.githubusercontent.com/TryToFindHeart/dsh-feishu-mcp/main/assets/icon-180.png
+tarball: https://github.com/TryToFindHeart/dsh-feishu-mcp/releases/latest/download/dsh-feishu-mcp.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/PotatoTed/dsh-login-qr
+name: PotatoTed/dsh-login-qr
+category: ui
+icon: https://raw.githubusercontent.com/PotatoTed/dsh-login-qr/main/assets/icon-180.png
+description:
+  en: 'Login QR code for the DeepSeek Harness Web UI: a button in the composer dock opens a dialog with a large QR for the current login link, so a phone on the same network can sign in without typing the token. The QR encodes a short-lived random ticket (default 10 minutes; TTL and per-code scan limit are configurable) that /plugin/login-qr/scan exchanges for a 302 redirect to the real login URL; remote clients are limited by a configurable CIDR allowlist with loopback always allowed, and unauthenticated requests to the plugin routes answer 401 or 403 with Cache-Control: no-store.'
+  zh: 'DSH Web 登录二维码：输入框区的按钮打开一个浮层，用大尺寸二维码展示当前登录链接，同一网络下的手机扫码即可登录、不必手输 token。二维码里是短时效随机 ticket（默认 10 分钟，有效期与每码扫码次数可配置），由 /plugin/login-qr/scan 兑换后 302 到真正的登录链接；远程客户端受可配置的 CIDR 允许列表限制、本机回环始终放行；未登录请求插件路由返回 401 或 403，并带 Cache-Control: no-store。'

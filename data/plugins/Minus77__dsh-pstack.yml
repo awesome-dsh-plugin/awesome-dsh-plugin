@@ -1,0 +1,6 @@
+url: https://github.com/Minus77/dsh-pstack
+name: Minus77/dsh-pstack
+category: workflow
+description:
+  en: 'Ports pstack 0.15.51 to DeepSeek Harness: 60 skills, 22 playbooks and 24 principles rewritten for DSH tool names, a pstack_agent delegation tool with a coding preset and a read-only comment-review preset, per-role model routing in ~/.agents/pstack-models.md, and a read-only execution-view tab that appears only in sessions that used pstack.'
+  zh: '把 pstack 0.15.51 移植到 DeepSeek Harness：60 个技能、22 个 playbook、24 条原则按 DSH 的工具名重写，pstack_agent 委派工具带编码与只读评论评审两个 preset，~/.agents/pstack-models.md 按角色配模型，另有一个只在用过 pstack 的会话里出现的只读执行视图 tab。'

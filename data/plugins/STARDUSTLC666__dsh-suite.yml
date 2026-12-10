@@ -1,0 +1,7 @@
+url: https://github.com/STARDUSTLC666/dsh-suite
+name: STARDUSTLC666/dsh-suite
+category: workflow
+icon: https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/master/assets/plugin-icon.webp
+description:
+  en: 'Plugin bundle (@stardustlc/dsh-suite) that composes shared Cordis and Minimal-PTC configuration patches across 18 pinned plugins, with 10 native workbenches, 5 switchable workbench themes, lifecycle cleanup and inline bundle update/rollback controls; components remain independently installable, while Review and Computer Use ship separately.'
+  zh: '组合补丁包（@stardustlc/dsh-suite）：统一注入 Cordis 与极简 PTC 默认配置并固定加载 18 个插件，含 10 个原生工作台、5 套工作台主题、生命周期清理及内联整包更新/回滚控件；组件仍可独立安装，Review 与 Computer Use 另行分发。'

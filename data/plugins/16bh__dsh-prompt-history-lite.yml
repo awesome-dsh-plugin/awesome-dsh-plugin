@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-prompt-history-lite
+name: 16bh/dsh-prompt-history-lite
+category: ui
+tarball: https://github.com/16bh/dsh-prompt-history-lite/releases/latest/download/dsh-prompt-history-lite.tgz
+description:
+  en: 'Composer helpers for DeepSeek Harness: Up on an empty input recalls the last message you sent, the sparkle button rewrites the draft into a structured prompt with the session model, and a template panel inserts reusable prompts at the caret without sending.'
+  zh: 'DSH 输入框轻量助手：空输入按 ↑ 召回上一条发送过的消息，✨ 用当前会话模型把草稿改写成结构化提示词，📋 面板按光标插入常用模板——不发送，也不覆盖已写内容。'

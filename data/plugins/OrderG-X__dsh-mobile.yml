@@ -1,0 +1,7 @@
+url: https://github.com/OrderG-X/dsh-mobile
+name: OrderG-X/dsh-mobile
+category: remote
+tarball: https://github.com/OrderG-X/dsh-mobile/releases/latest/download/dsh-mobile.tgz
+description:
+  en: "Use DSH from a phone browser over Wi-Fi or mobile data: scan a one-time QR code to follow live sessions, reply, and approve via a built-in local gateway (DSH 0.2.2 and 0.2.3+), with free Cloudflare quick tunnels, optional Cloudflare fixed domains or custom HTTPS reverse proxies, cross-platform idle keep-awake while tasks run, push notifications (Bark, ntfy, ServerChan, chat bots, Telegram, webhooks) that jump straight to the session, inline device rename, phone-side sign-out, and custom home-screen icons."
+  zh: "在手机浏览器里用电脑上的 DSH：扫一次性二维码即可实时看会话、回消息、点批准，内置本地网关（兼容 DSH 0.2.2 与 0.2.3+）。默认自动起 Cloudflare 免费临时隧道，也支持 Cloudflare 固定域名、自有 HTTPS 反代和仅同一 Wi-Fi；支持跑任务时跨平台防空闲休眠、点手机通知（Bark / ntfy / Server酱 / 群机器人 / Telegram / Webhook）直达对应会话、设备改名、手机端退出登录与自定义主屏图标。"

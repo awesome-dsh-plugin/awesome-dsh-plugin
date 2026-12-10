@@ -1,0 +1,6 @@
+url: https://github.com/FlyingPureGRoach/dsh-html-fence
+name: FlyingPureGRoach/dsh-html-fence
+category: ui
+description:
+  en: Renders html-marked code fences in the conversation as live sandboxed web pages, so a reply can carry an interactive dashboard, chart or slider instead of plain Markdown. Each fence runs in a sandboxed iframe without same-origin access and under a deny-by-default content security policy; frame height follows the content. Zero runtime dependencies.
+  zh: 把对话里标了 html 的代码块渲染成沙箱里的活网页，回复里可以直接放仪表盘、图表、滑块，不用退化成纯文字。每个框跑在无同源权限的沙箱 iframe 里、加默认全禁的内容安全策略，框高跟着内容走。零运行时依赖。

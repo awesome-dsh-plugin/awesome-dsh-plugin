@@ -1,0 +1,8 @@
+url: https://github.com/YE-LIGHT/dsh-branch-aside
+name: YE-LIGHT/dsh-branch-aside
+category: session
+description:
+  en: 'Fork a child session from any reply and open it in the right sidebar while the main chat keeps going.'
+  zh: '从任意一条回答分叉出子会话，在右侧边栏继续追问，主对话不受影响。'
+icon: https://raw.githubusercontent.com/YE-LIGHT/dsh-branch-aside/main/icon.png
+tarball: https://github.com/YE-LIGHT/dsh-branch-aside/releases/download/v0.3.1/dsh-branch-aside-v0.3.1.tgz

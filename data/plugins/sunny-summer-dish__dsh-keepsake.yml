@@ -1,0 +1,7 @@
+url: https://github.com/sunny-summer-dish/dsh-keepsake
+name: sunny-summer-dish/dsh-keepsake
+category: memory
+icon: https://raw.githubusercontent.com/sunny-summer-dish/dsh-keepsake/main/assets/icon-180.png
+description:
+  en: 'Local append-only memory for DSH: remember, find, correct and forget, with page/compaction capture modes and optional offline embeddings.'
+  zh: '本地、只追加的 DSH 记忆：记、找、改口、忘掉；支持翻页/压缩两种采集模式与可选离线向量。'

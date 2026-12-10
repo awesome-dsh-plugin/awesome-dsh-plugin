@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-download-radar
+name: Ambulr/dsh-soda-download-radar
+category: tools
+description:
+  en: 'Download radar for DeepSeek Harness: follows curl / wget / aria2c / git clone in a session and reports percentage, MB/MB and speed; merges concurrent tasks, warns on slow downloads and suggests a mirror per domain. Top progress bar and an optional session reminder, both configurable in DSH settings.'
+  zh: 'DSH 下载雷达：跟着会话里的 curl / wget / aria2c / git clone 报进度（百分比 · MB/MB · 速度），多任务合并，慢速报警并按域名建议换镜像；顶部进度条 + 会话提醒两个开关，设置页可改阈值。'
