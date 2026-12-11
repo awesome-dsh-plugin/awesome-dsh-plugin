@@ -1,0 +1,5 @@
+url: https://github.com/boldandigital/dsh-mailgun
+name: boldandigital/dsh-mailgun
+category: tools
+description:
+  en: 'Send email through the Mailgun HTTP API with per-message open and click tracking, then read the delivery and engagement events, list the sending domains and query the domain counters.'
