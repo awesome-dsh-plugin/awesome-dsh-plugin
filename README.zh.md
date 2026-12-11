@@ -3004,6 +3004,7 @@ dsh plugin --profile web add dshmarket
 - [YearnCy/dsh-question-tree](https://github.com/YearnCy/dsh-question-tree) — 鼠标放到上方「问题树」时出现问题树小卡片，效果与侧边栏完全一致，主要目的是腾出侧边栏的空间并更快捷地查看；卡片里点「列表 / 图」可切换视图。对话里划取文字后点「树形提问」，树上就多一个节点。树有三个入口，共用一份数据：鼠标停到顶部「问题树」标签会浮出小卡片（对话原地不动，最适合边看边点），也可以点开整页视图，或常驻右栏。节点里是引用的原文和你自己的问题；单击别的节点把它设为当前节点，之后再划取就挂在它下面（Alt+点击新开根节点，Ctrl+点击把新段落追加进同一节点）。双击节点跳回原文，若那段历史还没加载会自动向上翻页；节点文字被截断时悬停即可看全文；右上角可在列表与横向分支图之间切换，图会随深度向右延展、滚轮直接横滚；点左侧圆点标记「懂了」，也可以勾上「回答后自动标记为懂了」让收到回答时自动变绿。节点只存在 localStorage，不进提示词。
 - [yefengliu1/dsh-agent-grid](https://github.com/yefengliu1/dsh-agent-grid) — 把 DSH 侧栏换成固定的 2×4 八席看板，每席显示自己的状态、最近一次工具调用、思考与结果；设置里的开关可随时切回原生侧栏。
 - [yehcehn/dsh-side-window](https://github.com/yehcehn/dsh-side-window) — 可以召唤一个从右侧滑出的窗口，内置了网页版dsh，可以同步主dsh的对话，可以随时快捷键唤出，无需打开主dsh页面占据视觉中心。目前只做了Windows的适配。
+- [yekai1024/dsh-plugin-tabs](https://github.com/yekai1024/dsh-plugin-tabs) — 为 DeepSeek Harness 插件管理页增加自定义分组标签，支持拖拽归类、跨组搜索和卡片启停。
 - [yekz/dsh-connect-credits](https://github.com/yekz/dsh-connect-credits) — dsh-pocket-app 的电脑端配套插件。把已登录连接器路由的余额与积分汇总到 DSH 侧栏，按渠道与账号分组显示，并附带一组手机与桌面端的界面样式收口。Host 路由走 DSH 宿主准入校验，要求 DSH 0.2.3 及以上。
 - [Yellster/dsh-regenerate](https://github.com/Yellster/dsh-regenerate) — 在 DSH 回答下方添加重新生成按钮，并支持编辑已发送的用户提问后重新发送。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [YEYEYEYESHIFU/dsh-result-only-view](https://github.com/YEYEYEYESHIFU/dsh-result-only-view) — Web 对话「只看结果」开关：隐藏思考与工具调用过程，运行中仅保留一条实时状态行，reduced-motion 环境下恢复活动光影，中英双语。原生输入框与 dsh-split-screen 分屏面板内均可用；已适配 DSH 0.1.1 与 0.1.5。
@@ -9000,6 +9001,7 @@ dsh plugin --profile web add dshmarket
 - [redkiller79/dsh-disk-space](https://github.com/redkiller79/dsh-disk-space) — 只读扫描 Windows 与 macOS 磁盘占用，生成带三级清理建议的交互式 HTML 报告。需要本机装有 Python 3；包内的扫描脚本以子进程方式离线运行。
 - [redkiller79/dsh-libtv](https://github.com/redkiller79/dsh-libtv) — 把 LibTV 的画布与媒体生成能力接进 DeepSeek Harness，随包附带三个导演技能，首次使用微信扫码授权一次即可。
 - [refkitjs/dsh-plugin](https://github.com/refkitjs/dsh-plugin) — DeepSeek Harness 的参考素材检索插件：refkit_search 在 24 个开放来源中检索图片、视频、音频和文本参考素材，为每条结果标注规范化的许可证和针对用途的可用性判定；refkit_rights 针对另一种用途复核单条许可证。来源 key 与检索参数在设置页配置。24 个来源中 11 个需要 API key；仅在传入用途时返回可用性判定。支持 DSH ^0.1.7-rc.2 || ^0.2.1-rc.2（实测 0.1.7-rc.2 与 0.2.1-rc.2）。
+- [regrevia/dsh-regrevia](https://github.com/regrevia/dsh-regrevia) — 一次装四件，给需要读网页也要动手的 agent：Envoy 读视频和音频转写、PDF、Office 文件、登录后的页面；Oxrail 借你已登录的 Chrome，四十个带编号的浏览器工具；unlag 改插件代码不用重启会话；inner-browser-use 把页面收进一个标签页而不是再开一个窗口。四件也能各自单装。
 - [regrevia/everything2chart#dsh-bundle](https://github.com/regrevia/everything2chart/tree/main/dsh-bundle) — 带一个 piano_score 工具：给一条音频链接，产出一份能弹的谱，含五线谱 PNG、简谱、MusicXML、MIDI。只转录背景音乐、去掉人声；鼓组和非旋律声部并入左手。三档是同一套编配的三种调，只差写成的调，按手上真正按到的黑键数排，所以 easy 最少；回放恢复原调。长音频可以用 seconds 先出一段预览。项目叫 everything2chart，这个目录条目保留 dsh-pianochart 这个名字，它只说明插进哪个宿主。
 - [RegularsYr7/dsh-computer-control](https://github.com/RegularsYr7/dsh-computer-control) — 让 DSH harness 真正操作这台 Mac：截屏、经内置 Swift HID 助手的键鼠模拟、启动 App 与白名单内 shell 命令、读取系统信息；每次调用都返回 self-check 证明实际发生了什么。
 - [residenthiago2011/DSH-Tool-Router](https://github.com/residenthiago2011/DSH-Tool-Router) — 通过决策模型 API 把工具 schema 从模型 prefill 中隐藏，每次按需揭示一个工具。需运行决策模型 API 端点，且 PATH 中有 pnpm。
