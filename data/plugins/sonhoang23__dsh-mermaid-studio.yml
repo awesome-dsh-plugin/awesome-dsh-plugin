@@ -1,0 +1,6 @@
+url: https://github.com/sonhoang23/dsh-mermaid-studio
+name: sonhoang23/dsh-mermaid-studio
+category: docs
+description:
+  en: 'Mermaid diagram studio for DeepSeek Harness with visual and source editing, live preview, import/export, and workspace Mermaid file and Markdown code-block integration through optional Better Sidebar. Currently available as an experimental source installation.'
+  zh: '面向 DeepSeek Harness 的 Mermaid 图表工作室，支持可视化与源码编辑、实时预览、导入导出，并可通过可选的 Better Sidebar 集成工作区 Mermaid 文件及 Markdown 代码块。目前提供实验性源码安装。'
