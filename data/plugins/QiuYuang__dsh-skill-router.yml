@@ -1,0 +1,6 @@
+url: https://github.com/QiuYuang/dsh-skill-router
+name: QiuYuang/dsh-skill-router
+category: skill
+description:
+  en: 'Records which skill a kind of question should route to, learned from your own session logs, and appends one pointer line to the step when a route matches — so a capability that lives as a reference file, or one shadowed by a shallower near-namesake, stops being named by hand on every turn. A Settings card shows the mapping as an editable table next to the questions no route covers yet; it appends rather than narrowing the skill catalog because agent/pre-step only receives the current step''s incremental messages.'
+  zh: '把「这类问题该用哪个技能」从你自己的会话日志里学出来并记成一张可编辑的表，命中时在当前这一轮追加一行指针——于是以文件形式存在的能力、或被同名近义技能盖住的能力，不必每轮再口头指定。设置卡片里同时列出「还没有路由覆盖」的提问；它选择追加而不是收窄技能目录，因为 agent/pre-step 只拿得到当前这一轮的增量消息。'
