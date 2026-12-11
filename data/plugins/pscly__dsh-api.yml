@@ -2,5 +2,5 @@ url: https://github.com/pscly/dsh-api
 name: pscly/dsh-api
 category: model
 description:
-  en: 'New API relay gateway: sign in with the site account to get a working token, import models with prices and context windows, and keep quota, usage, recharge and diagnostics in one panel.'
-  zh: 'New API 中转站接入：用站点账号密码登录即自动建可用令牌、同步模型与价格与上下文窗口，额度、用量、充值、诊断集中在一个面板。'
+  en: 'AI gateway for DSH: one site sign-in turns any OpenAI-compatible relay into a native model source, issuing a working token and importing models with prices and context windows, with quota, usage, recharge and diagnostics in one panel.'
+  zh: 'AI 网关：一次站点登录就把任意 OpenAI 兼容中转站接成 DSH 的原生模型入口——自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。'
