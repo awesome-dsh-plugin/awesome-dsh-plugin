@@ -1,0 +1,6 @@
+url: https://github.com/GitHub-8179/dsh-session-delete
+name: GitHub-8179/dsh-session-delete
+category: session
+description:
+  en: Permanently delete a DSH session from the sidebar context menu, removing the session log, projection cache and workspace registry entries.
+  zh: 在侧栏会话右键菜单中彻底删除会话，并清理会话日志、投影缓存与工作区记账。
