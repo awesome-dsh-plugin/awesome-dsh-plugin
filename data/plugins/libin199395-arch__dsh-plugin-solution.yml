@@ -2,7 +2,7 @@ url: https://github.com/libin199395-arch/dsh-plugin-solution
 name: libin199395-arch/dsh-plugin-solution
 category: docs
 description:
-  en: Local-first workbench for structured proposal authoring, WYSIWYG A4 Word preview, review comment revision loops, and native .docx/.pdf export.
-  zh: 方案工作台：本地优先结构化方案编排、所见即所得 A4 Word 排版预览、批注修订闭环与原生 .docx/.pdf 出稿。
+  en: Local-first workbench for structured proposal authoring, WYSIWYG multi-page Word preview, in-place Excel/SVG editing, 16:9 PPT slides, review comment revision loops, and native .docx/.pptx/.pdf export.
+  zh: 方案工作台：本地优先结构化方案编排、所见即所得多页 Word 预览、在线表格/SVG/PPT 编辑、批注修订闭环与原生 .docx/.pptx/.pdf 出稿。
 icon: https://raw.githubusercontent.com/libin199395-arch/dsh-plugin-solution/main/assets/icon.png
 tarball: https://github.com/libin199395-arch/dsh-plugin-solution/releases/latest/download/dsh-plugin-solution.tgz
