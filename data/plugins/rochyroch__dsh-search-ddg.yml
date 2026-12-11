@@ -1,0 +1,5 @@
+url: https://github.com/rochyroch/dsh-search-ddg
+name: rochyroch/dsh-search-ddg
+category: browser
+description:
+  en: 'Keyless DuckDuckGo web search provider for the ctx.web seam: scrapes html.duckduckgo.com in-process with zero dependencies and zero model tokens, replacing the billed DeepSeek search backend; verified against DSH 0.2.3-alpha.2.'
