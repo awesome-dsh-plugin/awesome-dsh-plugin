@@ -1,0 +1,6 @@
+url: https://github.com/Lean-Duong/dsh-mode-model-link
+name: Lean-Duong/dsh-mode-model-link
+category: model
+description:
+  en: "Switches plan/build mode together with its paired model in one action, so plan mode runs on the deep-reasoning model and build mode on the fast one."
+  zh: "一键同时切换 plan/build 模式与配对模型：plan 模式用深度思考模型，build 模式用快速模型。"
