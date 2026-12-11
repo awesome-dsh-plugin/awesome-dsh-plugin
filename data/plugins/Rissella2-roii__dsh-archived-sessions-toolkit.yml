@@ -1,0 +1,6 @@
+url: https://github.com/Rissella2-roii/dsh-archived-sessions-toolkit
+name: Rissella2-roii/dsh-archived-sessions-toolkit
+category: ui
+description:
+  en: Adds a permanent-delete row to every conversation's "..." menu and an archived-conversation list at the sidebar foot, so a conversation can be restored or removed from disk together with its stored log, archive and pin state, and search index entry.
+  zh: 在对话「...」菜单加入「彻底删除会话」，并在侧栏底部加入已归档对话列表：可恢复已归档对话，或从磁盘彻底删除（连同日志、归档/置顶状态与搜索索引）。
