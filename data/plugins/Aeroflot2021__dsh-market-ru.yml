@@ -2,6 +2,6 @@ url: https://github.com/Aeroflot2021/dsh-market-ru
 name: Aeroflot2021/dsh-market-ru
 category: market
 description:
-  en: Russian localization for the DSH Plugin Market - translates every plugin description and the whole marketplace interface into Russian, with a 15,400-entry offline dictionary and an online fallback for new cards.
-  zh: DSH 插件市场的俄语本地化：把全部插件描述和整个市场界面翻译成俄语，内置 15400 条离线词典，新卡片可在线补译。
+  en: Russian localization for the DSH Plugin Market - translates plugin descriptions and categories into Russian from a 15,400-entry offline dictionary, with an online fallback for cards missing from it.
+  zh: DSH 插件市场的俄语本地化 - 把插件描述与分类翻译成俄语，内置 15400 条离线词典，词典中缺失的卡片可在线补译。
 icon: https://raw.githubusercontent.com/Aeroflot2021/dsh-market-ru/main/assets/icon-180.png
