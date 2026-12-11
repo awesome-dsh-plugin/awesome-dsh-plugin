@@ -1,0 +1,6 @@
+url: https://github.com/JayceHuang/dsh-hxm-bdmx
+name: JayceHuang/dsh-hxm-bdmx
+category: model
+description:
+  en: 'Runs local GGUF models in DSH through llama.cpp: reads the computer''s memory and GPU, marks which catalog models fit and recommends one, downloads it from ModelScope with resume and SHA-256 checks, installs and starts llama-server, and registers it as a DSH model (optionally the default), restoring the previous default on stop. Includes a speed test and an 11-task check-up scored by code. Tested on Apple Silicon macOS; Windows and Linux are untested.'
+  zh: '在 DSH 里通过 llama.cpp 运行本地 GGUF 模型：读取电脑的内存和显卡，标出清单里哪些模型跑得动并推荐一个；从魔搭下载，支持断点续传并核对 SHA-256；自动安装并启动 llama-server，把它注册为 DSH 的模型（可设为默认），停止时还原原来的默认模型。附带测速和由程序判分的 11 题体检。已在苹果芯片 macOS 上实测，Windows 和 Linux 未实测。'
