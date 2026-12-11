@@ -1,0 +1,7 @@
+url: https://github.com/YHD-NB/dsh-ensp-topo
+name: YHD-NB/dsh-ensp-topo
+category: tools
+description:
+  en: 'eNSP topology assistant for DSH: create, inspect, and validate Huawei eNSP .topo files, including port-name to 0-based interface index conversion.'
+  zh: 'eNSP 拓扑助手：按设备和链路描述生成华为 eNSP 拓扑文件，解析现成拓扑，并校验端口重复占用、悬空链路、索引越界等问题。'
+icon: https://raw.githubusercontent.com/YHD-NB/dsh-ensp-topo/main/icon.svg
