@@ -1,0 +1,7 @@
+url: https://github.com/Rolandsensei/dsh-cost-meter
+name: Rolandsensei/dsh-cost-meter
+category: usage
+description:
+  en: 'Adds a live spend line under the message composer: what the next request is likely to cost, what the current turn has spent, and the session total, priced in CNY with the DeepSeek peak/off-peak tariff. Amounts come from provider-reported token usage in the session log, so completed requests are priced exactly and replay identically after resume or fork; the plugin makes no network calls and reads no credentials. Granularity is one model request, and the session figure covers this session only.'
+  zh: '在消息输入框下方加一行实时花费：下一次请求预计要花多少、本轮已经花了多少、本会话累计多少，按人民币与 DeepSeek 峰谷价计价。金额来自会话日志里 provider 上报的 token 用量，所以已完成的请求是精确值，恢复或 fork 后重算结果一致；插件不联网、不读取任何凭证。粒度为一次模型请求，会话金额只含本会话自身的请求。'
+tarball: https://github.com/Rolandsensei/dsh-cost-meter/releases/latest/download/dsh-cost-meter.tgz
