@@ -1,0 +1,7 @@
+url: https://github.com/mudlife/dsh-gdb-debug
+name: mudlife/dsh-gdb-debug
+category: dev
+icon: https://raw.githubusercontent.com/mudlife/dsh-gdb-debug/main/icon-180.png
+description:
+  en: 'Embedded Cortex-M debugging for DeepSeek Harness: self-hosted GDB/MI sessions over pyOCD, OpenOCD or J-Link with breakpoints, watchpoints, disassembly and a FreeRTOS task view.'
+  zh: '在 DeepSeek Harness 里调试 Cortex-M 固件：自建 GDB/MI 会话（pyOCD / OpenOCD / J-Link），支持断点、观察点、反汇编与 FreeRTOS 任务视图。'
