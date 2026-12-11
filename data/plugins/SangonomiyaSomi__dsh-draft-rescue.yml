@@ -2,7 +2,7 @@ url: https://github.com/SangonomiyaSomi/dsh-draft-rescue
 name: SangonomiyaSomi/dsh-draft-rescue
 category: session
 icon: https://raw.githubusercontent.com/SangonomiyaSomi/dsh-draft-rescue/main/assets/icon-180.png
-tarball: https://github.com/SangonomiyaSomi/dsh-draft-rescue/releases/download/v0.1.0/dsh-draft-rescue-0.1.0.tgz
+tarball: https://github.com/SangonomiyaSomi/dsh-draft-rescue/releases/download/v0.1.1/dsh-draft-rescue-0.1.1.tgz
 description:
   en: Finds DSH sessions that still hold unsent composer drafts in the browser (their old sidebar entry may be unopenable), and restores, copies, or downloads those drafts.
   zh: 找出未发送草稿仍留在浏览器里的 DSH 会话（侧边栏里的旧入口可能已经打不开），把草稿恢复、复制或下载下来。
