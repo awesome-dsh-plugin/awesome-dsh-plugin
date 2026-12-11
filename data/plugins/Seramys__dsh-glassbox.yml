@@ -1,0 +1,7 @@
+url: https://github.com/Seramys/dsh-glassbox
+name: Seramys/dsh-glassbox
+category: security
+description:
+  en: "Sensitive-data detection bar above the DSH composer: phone numbers, ID cards, bank cards, API keys, private keys and connection strings are detected locally, listed with masked previews, then replaced per item with placeholders and undo. Zero network, no clipboard reads, masked-only records."
+  zh: "DSH 输入框上方的敏感信息提示条：本机识别手机号、身份证、银行卡、API Key、私钥与连接串，列出掩码预览，由用户逐项勾选后替换为占位符，可撤销。零网络、不读剪贴板，记录只存掩码。"
+icon: https://raw.githubusercontent.com/Seramys/dsh-glassbox/main/icon.png
