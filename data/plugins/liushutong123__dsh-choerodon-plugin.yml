@@ -2,5 +2,22 @@ url: https://github.com/liushutong123/dsh-choerodon-plugin
 name: liushutong123/dsh-choerodon-plugin
 category: workflow
 description:
-  en: Signs in to Choerodon and drives work items from a status board with assignee and epic filters, comment, worklog, attachment, sub-issue and transition actions, plus a branch or worktree session that starts with the work item's context. Its AI companion tab queries and edits the project, fetches the platform's skill packages so it can read the packaged scripts and run them to produce real xlsx test cases, and keeps a local test-environment registry with separate gateway, database and Redis probes.
-  zh: 登录猪齿鱼后按状态泳道看工作项，可筛选史诗与经办人，卡片详情能改经办人、写评论、登工时、传附件、建子任务与切状态，也能按任务建分支或 worktree 并让会话带着工作项上下文开局。AI 伙伴页签可直接查改项目，还会取平台技能包、读包里的脚本并真的执行脚本产出 xlsx 测试用例；另有本地测试环境登记，网关、数据库与 Redis 分别测连通性。
+  en: >-
+    Connects a Choerodon account and project to DeepSeek Harness. A sidebar board filters by status, epic and
+    assignee, and 26 agent tools cover issues, comments, worklogs, attachments, sub-issues and transitions, plus a
+    branch or worktree session that opens with the work item's context. Delivery is verifiable: a completion review
+    refuses "done" without a real check that passed, and write-back runs prepare, commit and reconcile so a timeout
+    can never post the same comment twice. Per-goal task memory survives compaction, development records expose the
+    linked branches, commits and merge requests, and oversized tool output spills to disk for paged read-back. The AI
+    companion tab reads the platform's skill packages and runs their scripts to produce real xlsx test cases, and a
+    local test-environment registry probes gateway, database and Redis separately. Git stays local: pushing an
+    existing repository needs an explicit confirmation, the plugin never adds or commits for you, and the asset repo
+    root is resolved from config or DSH_AGENTS_HOME rather than hard-coded.
+  zh: >-
+    把猪齿鱼（Choerodon）的账号与项目接进 DeepSeek Harness。侧栏看板按状态泳道排列，可按史诗与经办人筛选；
+    26 个模型工具覆盖工作项、评论、工时、附件、子任务与状态流转，也能按任务建分支或 worktree，让会话带着
+    工作项上下文开局。交付可核对：完成复核在缺少真实通过的验证时拒绝「做完了」，写回走 prepare、commit、
+    reconcile 三段，超时不会把同一条评论发两遍。分目标任务记忆跨上下文压缩不丢，开发记录能取到关联分支、
+    提交与合并请求，超大工具结果落盘后按页回读。AI 伙伴页签会取平台技能包、读包里的脚本并真的执行脚本产出
+    xlsx 测试用例；另有本地测试环境登记，网关、数据库与 Redis 分别测连通性。Git 只做本地：推已提交的提交
+    需要明确确认，插件不替你 add 或 commit，资产仓库根目录从配置或 DSH_AGENTS_HOME 解析而非写死。
