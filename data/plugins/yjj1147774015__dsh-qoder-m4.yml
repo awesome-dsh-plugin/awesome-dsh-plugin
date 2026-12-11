@@ -1,0 +1,7 @@
+url: https://github.com/yjj1147774015/dsh-qoder-m4
+name: yjj1147774015/dsh-qoder-m4
+category: model
+description:
+  en: Interactive Qoder subscription & MiniMax-M4 plugin for DeepSeek Harness with composer quick hub, direct dt-/PAT/OAuth auth, live credits, and /m4 commands.
+  zh: DeepSeek Harness 的 Qoder 订阅与 MiniMax-M4 交互式插件，内置输入框快捷面板、直连 dt-/PAT/OAuth 鉴权、实时额度与 /m4 命令。
+icon: https://raw.githubusercontent.com/yjj1147774015/dsh-qoder-m4/main/assets/icon-180.png

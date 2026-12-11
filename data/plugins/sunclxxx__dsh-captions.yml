@@ -1,0 +1,6 @@
+url: https://github.com/sunclxxx/dsh-captions
+name: sunclxxx/dsh-captions
+category: voice
+description:
+  en: 'Windows 11 22H2+ (x64) bilingual desktop live captions and streaming translation plugin for DSH: bridges native LiveCaptions.exe via UI Automation, translates through ctx.llm models with configurable reasoning effort, renders a click-through-lockable overlay, exports transcripts as SRT, Markdown, or TXT, and compiles its C# helper via built-in .NET csc.exe.'
+  zh: '面向 Windows 11 22H2+ (x64) 的 DSH 实时双语桌面字幕与流式翻译插件：通过 UI Automation 桥接系统 LiveCaptions.exe，调用 ctx.llm 模型按可调思考强度流式翻译，提供可锁定鼠标穿透的悬浮窗，支持导出 SRT、Markdown 与 TXT，首次运行通过系统自带 .NET csc.exe 编译 C# 辅助程序。'

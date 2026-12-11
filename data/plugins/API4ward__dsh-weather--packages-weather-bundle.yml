@@ -1,0 +1,7 @@
+url: https://github.com/API4ward/dsh-weather/tree/main/packages/weather-bundle
+name: API4ward/dsh-weather#weather-bundle
+category: tools
+description:
+  en: 'Shows current weather and a 7-day forecast for any city from Open-Meteo, and gives agents a weather_forecast tool to look up the same forecast.'
+  zh: '按城市显示 Open-Meteo 的当前天气和未来 7 天预报，并提供 weather_forecast 工具让 agent 查询同样的预报。'
+tarball: https://github.com/API4ward/dsh-weather/releases/download/v0.1.0/api4ward-dsh-weather-bundle-0.1.0.tgz

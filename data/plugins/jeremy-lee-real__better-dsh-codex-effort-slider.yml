@@ -1,0 +1,6 @@
+url: https://github.com/jeremy-lee-real/better-dsh-codex-effort-slider
+name: jeremy-lee-real/better-dsh-codex-effort-slider
+category: ui
+description:
+  en: 'Replaces the reasoning-effort level stepper in the DeepSeek Harness input toolbar with one continuous draggable slider, so the fill colour and the starfield inside the track follow the knob position; the model seat then opens its own two-level provider and model panel.'
+  zh: '把 DeepSeek Harness 输入框工具行的推理等级档位换成一条连续可拖动的滑条：填充色与轨道内的星场随滑块位置变化，模型席按钮改为自建的两级 provider / 模型面板。'

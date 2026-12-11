@@ -1,0 +1,6 @@
+url: https://github.com/SPLBridge/dsh-token-viz
+name: SPLBridge/dsh-token-viz
+category: usage
+description:
+  en: 'Visualizes per-turn and cumulative token usage with charts in a DSH session view.'
+  zh: '在 DSH 会话视图中以图表展示逐轮和累计 Token 用量。'

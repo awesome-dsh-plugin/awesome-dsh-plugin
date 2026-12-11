@@ -1,0 +1,6 @@
+url: https://github.com/sorbte/dsh-search-relay
+name: sorbte/dsh-search-relay
+category: tools
+description:
+  en: Per-request direct or proxy egress for DeepSeek Harness web_fetch, with a loopback HTTP proxy for model-authored commands.
+  zh: 为 DeepSeek Harness 的 web_fetch 提供按请求直连/代理选路，并为 AI 生成的命令提供 loopback HTTP 代理。

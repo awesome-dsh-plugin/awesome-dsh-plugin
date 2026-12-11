@@ -1,0 +1,6 @@
+url: https://github.com/chen731215-dev/dsh-tavern-v3
+name: chen731215-dev/dsh-tavern-v3
+category: fun
+description:
+  en: 'Roleplay workbench for DeepSeek Harness (desktop/web and dsh-go native panels): import SillyTavern character cards, worldbooks, writing presets (including SPreset tool-channel, ChatSquash/Clewd regex, and multi-role presets) and personas into a shared library, bind them per session with prompt isolation and worldbook scan limits, and render sandboxed HTML status bars, semantic tag cards, variables and memory summaries; unbound sessions are left untouched. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 'DeepSeek Harness 角色扮演工作台（支持桌面/网页与 dsh-go 原生移动端面板）：将 SillyTavern 角色卡、世界书、写作预设（含 SPreset 工具流、ChatSquash/Clewd 正则与多角色预设）及玩家人设导入共享素材库，按会话绑定并支持提示词隔离与世界书防暴增扫描，内置沙盒 HTML 状态栏、语义标签卡片、变量表与记忆总结；未绑定素材的会话不受影响。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

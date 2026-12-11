@@ -1,0 +1,7 @@
+url: https://github.com/dx2020z/dsh-connect-tabbit
+name: dx2020z/dsh-connect-tabbit
+category: model
+description:
+  en: 'Adds Tabbit Browser''s built-in models to DeepSeek Harness as a provider: imports the local sign-in, pools accounts with automatic failover, shows what each reply actually did (search segments and tool calls), and falls back to the free unlimited Default model. Settings HTTP routes are gated by the DSH connection admission layer.'
+  zh: 把 Tabbit 浏览器内置的模型接进 DeepSeek Harness：导入本机登录态、多账号自动故障转移，回复前说明这一轮实际做了什么（分段与工具调用），并以免费不限量的 Default 模型兜底。设置页 HTTP 路由已接入 DSH 连接准入层。
+icon: https://raw.githubusercontent.com/dx2020z/dsh-connect-tabbit/main/icons/icon-128.png

@@ -1,0 +1,7 @@
+url: https://github.com/LuuMoss/dsh-yache-pet
+name: LuuMoss/dsh-yache-pet
+category: voice
+description:
+  en: 'Desktop voice-chain pet for DSH — wake word listening, local SenseVoice transcription, Qwen3-TTS cloned-voice reading, an autonomous behavior engine and a standalone mini window; plus desktop appearance controls: frosted-glass (liquid glass) UI, wallpaper blur and dimming.'
+  zh: DSH 常驻桌面语音链路桌宠——唤醒词开麦、本地 SenseVoice 转写、Qwen3-TTS 克隆音色念正文、行为引擎主动搭话、独立桌面小窗；另含桌面外观设置：毛玻璃（液态玻璃）界面、壁纸虚化与压暗、顶栏统一。
+icon: https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/main/docs/screenshots/cover.png

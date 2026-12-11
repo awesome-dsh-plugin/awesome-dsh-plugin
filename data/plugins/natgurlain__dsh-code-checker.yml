@@ -1,0 +1,7 @@
+url: https://github.com/natgurlain/dsh-code-checker
+name: natgurlain/dsh-code-checker
+category: dev
+description:
+  en: 'Runs the checker your project already has (TypeScript, pyright or mypy) after each edit the agent makes and adds the type errors, undefined names and missing imports that edit introduced to the edit''s result, so the agent fixes them in its next step; errors that were there before are not listed.'
+  zh: '在 Agent 每次编辑后运行项目自带的检查器（TypeScript、pyright 或 mypy），把这次编辑新引入的类型错误、未定义名称和缺失的 import 附在编辑结果里，让 Agent 下一步就修掉；编辑前已有的错误不会列出。'
+tarball: https://github.com/natgurlain/dsh-code-checker/releases/download/v0.1.0/dsh-code-checker-plugin-v0.1.0.tgz

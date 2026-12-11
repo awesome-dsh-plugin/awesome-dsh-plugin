@@ -1,6 +1,0 @@
-url: https://github.com/soso-deepseek-harness-plugins/local-display-identity
-name: soso-deepseek-harness-plugins/local-display-identity
-category: identity
-description:
-  en: 'Local nickname and picture for the signed-in sidebar launcher and the settings account card, published as accountDisplayMask. Contact details, balance, usage, and sign-in stay on the platform profile.'
-  zh: '为已登录账号的侧栏启动器和设置账号卡保存本机昵称和头像，并以 accountDisplayMask 交给宿主。联系方式、余额、用量和登录状态仍是平台资料。'

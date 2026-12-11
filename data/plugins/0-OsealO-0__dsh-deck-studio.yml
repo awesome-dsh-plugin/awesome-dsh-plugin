@@ -1,0 +1,7 @@
+url: https://github.com/0-OsealO-0/dsh-deck-studio
+name: 0-OsealO-0/dsh-deck-studio
+category: docs
+description:
+  en: 'A page-contract deck pipeline: scaffold a page_plan.json into themed SVG slides (10 archetypes, 7 themes), edit the copy in a single-file browser editor that writes back to the plan, then export an editable PPTX with native text boxes and CJK font repair.'
+  zh: '页面契约驱动的演示文稿流水线：把 page_plan.json 按原型与主题 scaffold 成 SVG 页（10 个原型、7 套主题），用单文件浏览器编辑器改字并写回契约，再导出原生文本框、带中文字体修复的可编辑 PPTX。'
+icon: https://raw.githubusercontent.com/0-OsealO-0/dsh-deck-studio/main/icon-180.png

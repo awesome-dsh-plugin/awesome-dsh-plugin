@@ -1,0 +1,7 @@
+url: https://github.com/YimingLUVICK/dsh-provider-concurrency
+name: YimingLUVICK/dsh-provider-concurrency
+category: model
+description:
+  en: Queues model requests per provider and adjusts concurrency based on provider responses.
+  zh: 按模型服务商排队，并根据服务响应动态调整请求并发。
+tarball: https://github.com/YimingLUVICK/dsh-provider-concurrency/releases/download/v0.1.0/dsh-provider-concurrency-0.1.0.tgz
