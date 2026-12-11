@@ -1,0 +1,7 @@
+url: https://github.com/lpf20200901/dsh-upgrade-steward
+name: lpf20200901/dsh-upgrade-steward
+category: dev
+description:
+  en: Upgrade co-pilot for DeepSeek Harness. Before you upgrade, it lists every installed plugin with one of four verdicts — usable, upgradeable, would be disabled by the kernel, or uncovered by upstream cards — each with the peer range that decided it, mirroring the kernel's own evaluatePluginCompatibility. It then upgrades or rolls back plugins through the host package manager (journal first, one lock, batch runs the same executor per item) and handles workbench upgrades from the official feed only — download, verify size and sha512, launch the official installer. It deliberately offers no workbench-level rollback, because the installer only installs forward.
+  zh: DSH 工作台的升级副驾。升级前先把每个已装插件的判定摊开——可用、可升级、会被内核拒载、上游无卡覆盖，每格都带决定它的 peer 范围，判定语义与内核的 evaluatePluginCompatibility 一致。之后可以升级或回退插件（先写日志再动手、同一时刻一把锁、批量逐条走同一个执行器），工作台升级只认官方 feed——下载、校验 size 与 sha512、拉起官方安装器。工作台级别的回退故意不做，因为官方安装器只往前装。
+tarball: https://github.com/lpf20200901/dsh-upgrade-steward/releases/download/v1.0.0/dsh-upgrade-steward-1.0.0.tgz
