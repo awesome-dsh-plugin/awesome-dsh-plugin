@@ -1,0 +1,7 @@
+url: https://github.com/agentearth-ai/agentearth-integrations/tree/main/dsh/agentearth
+name: agentearth-ai/agentearth-integrations#agentearth
+category: tools
+description:
+  en: 'The all-in-one toolkit with 2,800+ tools: AI image and video generation, e-commerce analytics, social media insights, and stock & financial data, all unlocked with one sign-up.'
+  zh: '2800+ 工具一站调用：AI 生图生视频、电商选品分析、社媒内容与舆情、股票金融数据，注册一次全打通。'
+icon: https://raw.githubusercontent.com/agentearth-ai/agentearth-integrations/main/dsh/agentearth/assets/icon.png
