@@ -13603,7 +13603,7 @@ dsh plugin --profile web add dshmarket
 - [LLL-lyh0/dsh-autostart](https://github.com/LLL-lyh0/dsh-autostart) — 写 HKCU\Software\Microsoft\Windows\CurrentVersion\Run 让 DSH 在 Windows 登录时启动，插件被关闭或卸载时精确移除那一条。84 行，没有守护进程、没有后台进程、不装服务；通过 execFileSync 写入，安装路径含空格时仍保留引号，登录时确实能拉起。
 - [lllirunze/dsh-codecraft](https://github.com/lllirunze/dsh-codecraft) — 轻量化 DSH 原生代码编辑器，集成智能编程辅助能力，减少对外部 IDE 的依赖。
 - [LLYlab/DSHEssentialTools](https://github.com/LLYlab/DSHEssentialTools) — DSH 永久插件工作台：LVAL 工程工具的编译/运行、代码查看与程序版本快照回退；会话内对话树（就地编辑 / 重新生成 / 分支）与消息小版本；DET 管理器，以及每条记录各带一档启停权限的全局插件库；跨对话记忆、一次性临时对话与模型合作；五档网络权限、混合模型路由、安全审计，以及经配套浏览器扩展的浏览器控制。
-- [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 给 DeepSeek Harness 的独立验收审查：把写完的代码、文档或方案交给另一个模型家族的裁判模型，拿回结构化结论。协议包含评分量表、带行号的证据、确定性引文核验，以及白名单目录内的受控只读补证；带 plan 提交时审查跑两遍，已声明的取舍可以撤销意见，没兑现的自查承诺会变成新问题。它的 HTTP 路由走宿主自己的准入检查，未登录的浏览器请求和宿主自己的接口一样会被拒绝。
+- [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 给 DeepSeek Harness 的独立验收审查：把写完的代码、文档或方案交给另一个模型家族的裁判模型，拿回结构化结论。协议包含评分量表、带行号的证据、确定性引文核验，以及白名单目录内的受控只读补证；带 plan 提交时审查跑两遍，已声明的取舍可以撤销意见，没兑现的自查承诺会变成新问题。记录面板列出历史审查，条目点两次确认后可删除；/review 命令按网关目录解析裁判模型名，带空格的名字用引号包裹。它的 HTTP 路由走宿主自己的准入检查，未登录的浏览器请求和宿主自己的接口一样会被拒绝。
 - [loeanxi/dsh-cursor-acp](https://github.com/loeanxi/dsh-cursor-acp) — 将独立任务交给同机已登录的 Cursor 命令行，并提供命令行就绪/代理诊断、子模型设置和只读连通性测试。
 - [loeanxi/dsh-injection-guard](https://github.com/loeanxi/dsh-injection-guard) — 面向 DSH 的来源感知提示词注入防护：跟踪 Turn 中的不可信上下文，检测注入信号，评估敏感 Sink，并通过可解释审计日志阻断高风险工具调用。
 - [lolitakawayi/dsh-harness-autostart](https://github.com/lolitakawayi/dsh-harness-autostart) — 在 设置 → 通用 里加一行「开机自启」开关，用于设置 DeepSeek Harness 桌面版的开机自启：写入或删除它的 Windows 登录启动项，并注册 dsh_autostart 工具暴露同一组状态查询、开启与关闭操作。默认只写一条 HKCU Run 值，不需要管理员权限；启动文件夹模式额外支持延迟秒数与启动参数。
