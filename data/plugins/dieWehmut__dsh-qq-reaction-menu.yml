@@ -1,0 +1,7 @@
+url: https://github.com/dieWehmut/dsh-qq-reaction-menu
+name: dieWehmut/dsh-qq-reaction-menu
+category: notify
+tarball: https://github.com/dieWehmut/dsh-qq-reaction-menu/releases/download/v0.1.0/dsh-qq-reaction-menu-0.1.0.tgz
+description:
+  en: 'Posts QQ group emoji-reaction menus over OneBot, pre-sets each option reaction, and reads members choices as structured selection events with deduplication and cancellation.'
+  zh: '通过 OneBot 向 QQ 群发送表情回应菜单，预先替每个选项点上表情，并把群友的选择读成带去除与取消的结构化选择事件。'
