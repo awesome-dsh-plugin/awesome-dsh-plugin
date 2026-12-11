@@ -1,0 +1,6 @@
+url: https://github.com/boldandigital/dsh-free-subagents
+name: boldandigital/dsh-free-subagents
+category: model
+description:
+  en: 'Routes delegated subagents and Agent Teams over a pool of free-tier models you approve, failing over to the next route on quota or rate-limit errors and keeping cooldowns and quota state in a local ledger.'
+  zh: '将委派的子智能体和 Agent Teams 路由到你确认的免费额度模型池，在配额或限流错误时切换到下一个路由，并在本地账本中保存冷却与配额状态。'
