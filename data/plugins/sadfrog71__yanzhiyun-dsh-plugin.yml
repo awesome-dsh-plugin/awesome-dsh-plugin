@@ -1,0 +1,8 @@
+url: https://github.com/sadfrog71/yanzhiyun-dsh-plugin
+name: sadfrog71/yanzhiyun-dsh-plugin
+category: workflow
+icon: https://raw.githubusercontent.com/sadfrog71/yanzhiyun-dsh-plugin/v1.2.24/assets/huayan-water.png
+tarball: https://github.com/sadfrog71/yanzhiyun-dsh-plugin/releases/download/v1.2.24/pxsz-dsh-enterprise-1.2.24.tgz
+description:
+  en: Connects Yanzhi Cloud's water and gas utility AI experts to DSH for production data queries, metric analysis and daily briefs. Requires a Yanzhi Cloud enterprise account with organization permissions.
+  zh: 在 DSH 中使用衍智云水务、燃气 AI 专家查询生产数据、分析运营指标和生成工作简报，须登录衍智云企业账号并获得组织授权。
