@@ -1,0 +1,6 @@
+url: https://github.com/blueziii/dsh-job-progress
+name: blueziii/dsh-job-progress
+category: ui
+description:
+  en: Adds a progress bar with the percentage and estimated time left to the session header for running background tasks, and a matching bar to each running row of the shipped task panel.
+  zh: 在会话页头为运行中的后台任务加一条进度条，显示百分比与预计剩余时间，并在系统任务面板的每个运行中行内加上同样的进度条。
