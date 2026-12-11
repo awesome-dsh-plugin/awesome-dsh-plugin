@@ -1,0 +1,7 @@
+url: https://github.com/Owenmumu/dsh-smart-router
+name: Owenmumu/dsh-smart-router
+category: model
+icon: https://raw.githubusercontent.com/Owenmumu/dsh-smart-router/main/assets/icon-180.png
+description:
+  en: Rule-driven multi-model router that picks an economy or frontier model by task complexity and falls back before the first token.
+  zh: 规则驱动的多模型路由，按任务复杂度选择性价比或强力模型，并在首 token 到达前自动降级。
