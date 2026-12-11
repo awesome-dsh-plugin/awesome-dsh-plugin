@@ -1,0 +1,6 @@
+url: https://github.com/ZHUBAI0528/dsh-im-bubble
+name: ZHUBAI0528/dsh-im-bubble
+category: identity
+description:
+  en: 'Splits one reply into several chat bubbles sent one after another, like a person typing fast: sentence-aware line breaks (never ends on a colon, comma or open bracket), 1500 ms pacing plus jitter, and a content fingerprint so the same text is never sent twice. Routing follows the current session, so it lands in the right group or direct chat, on QQ, WeChat, Feishu, DingTalk, WeCom, Telegram, Discord, WhatsApp, Slack, Matrix and iMessage. A sub-plugin on @xmanrui/dsh-im, which it does not modify; the group message-scope and burst-coalescing features need their companion patches from the same repo.'
+  zh: '把一条回复拆成多条气泡逐条发出，像真人快速打字：按行切分且不切半句话（行尾是冒号、逗号、顿号或开括号时并入下一条），默认 1500ms 节奏加抖动，内容指纹去重保证同一段话不会发两次。路由跟随当前会话，落到正确的群或私聊，覆盖 QQ、微信、飞书、钉钉、企业微信、Telegram、Discord、WhatsApp、Slack、Matrix、iMessage。挂在 @xmanrui/dsh-im 上的子插件，不修改其本体；群消息范围与连发合并两项需同仓库的配套补丁。'
