@@ -1,0 +1,6 @@
+url: https://github.com/OpenNeo-AI/dsh-my-schedule
+name: OpenNeo-AI/dsh-my-schedule
+category: ui
+description:
+  en: "Standalone personal calendar in the left sidebar with day, week, and month views; events carry times, categories, places, and notes, and a my_schedule tool records plans mentioned in conversation and marks their source."
+  zh: "左侧栏独立个人日历，支持日、周、月三种视图；日程可填写时间、分类、地点与备注，并通过 my_schedule 工具记录对话中提到的安排、标记来源。"
