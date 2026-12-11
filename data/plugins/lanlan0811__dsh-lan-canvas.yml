@@ -1,0 +1,7 @@
+url: https://github.com/lanlan0811/dsh-lan-canvas
+name: lanlan0811/dsh-lan-canvas
+category: ui
+description:
+  en: Design workbench on an infinite canvas - generate HTML prototypes, annotate any element in place, audit pages against a locked design style, and export production code.
+  zh: 无限画布设计工作台：生成 HTML 原型，在元素上就地批注返修，按锁定的设计风格审计页面，并导出生产代码。
+icon: https://raw.githubusercontent.com/lanlan0811/dsh-lan-canvas/main/assets/icon-512.png

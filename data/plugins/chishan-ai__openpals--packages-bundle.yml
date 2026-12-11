@@ -1,0 +1,7 @@
+url: https://github.com/chishan-ai/openpals/tree/main/packages/bundle
+name: chishan-ai/openpals#bundle
+category: workflow
+icon: https://raw.githubusercontent.com/chishan-ai/openpals/main/docs/assets/icon-180.png
+description:
+  en: 'Local-first E2EE multiplayer multi-agent rooms for DeepSeek Harness: shared channels, threads, Git worktree isolation, CAS task board, and machine-owner tool approvals over LAN, tunnel, or blind relay.'
+  zh: '面向 DeepSeek Harness 的本地优先端到端加密多人多 Agent 协作房间：支持共享频道、话题、Git Worktree 隔离、CAS 任务板与本机主权审批，可通过局域网、隧道或盲中继跨网直连。'

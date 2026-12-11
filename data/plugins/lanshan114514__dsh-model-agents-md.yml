@@ -1,0 +1,7 @@
+url: https://github.com/lanshan114514/dsh-model-agents-md
+name: lanshan114514/dsh-model-agents-md
+category: model
+description:
+  en: 'Injects model-specific AGENTS.md instruction files into the DSH system prompt based on the active provider and model.'
+  zh: '按当前会话的提供商和模型，动态向 DSH 系统提示词注入专属 AGENTS.md 指令文件。'
+tarball: https://github.com/lanshan114514/dsh-model-agents-md/releases/download/v1.0.0/dsh-model-agents-md.tgz

@@ -2,5 +2,5 @@ url: https://github.com/LiuShi611/dsh-project-flow
 name: LiuShi611/dsh-project-flow
 category: workflow
 description:
-  en: Runs one task through four gated stages — requirement, plan, build and QA — each in its own subagent session that hands over files instead of conversation, with an intent-convergence gate, a watchdog covering repeated errors, silent hangs and spend, snapshot rollback, a machine-readable completion evidence pack, and per-model token cost accounting. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 把一件事拆成需求、规划、实施、质检四段，每段开独立子会话、只传文件不传对话；带意图收敛门控、执行守护器（重复报错、静默挂死、预算三道闸）、快照回滚、机器可读的完成证据包，以及按模型分账的 token 花费统计。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+  en: 'Delivery control for AI coding agents. Every requirement carries a runnable check whose exit code decides the verdict — nothing to run means unverified, never a pass. Every file write lands in a patch ledger, so rollback restores exactly what the agent wrote. Each run ends with a snapshot diff and a machine-readable evidence pack. Two paces: quick for small edits, safe for four gated stages that hand over files, not conversation.'
+  zh: '给 AI coding agent 加一层交付控制。每条要求配一条能跑的判据，退出码决定验收——没有可跑的不算通过，只算「判不了」。每次写文件进补丁台账，回滚只还原 agent 真写过的东西。每轮留快照 diff，最后出一份机器可读的证据包。两种节奏：quick 适合小改，safe 走完整四阶、每阶只传文件不传对话。'

@@ -1,0 +1,7 @@
+url: https://github.com/chengyuchen1037/dsh-to-hyperV
+name: chengyuchen1037/dsh-to-hyperV
+category: security
+description:
+  en: Isolated Windows Hyper-V Gen2 Linux sandbox environment for DeepSeek Harness with AF_HYPERV vsock transport, per-session capability gateway, 9P directory mounts, and post-DNS CIDR egress filtering.
+  zh: 面向 DeepSeek Harness 的 Windows Hyper-V 第二代 Linux 隔离沙箱环境，支持 AF_HYPERV vsock 通信、按会话能力网关、9P 目录挂载与 DNS 解析后私网出网拦截审计。
+icon: https://raw.githubusercontent.com/chengyuchen1037/dsh-to-hyperV/main/docs/assets/icon-256.png

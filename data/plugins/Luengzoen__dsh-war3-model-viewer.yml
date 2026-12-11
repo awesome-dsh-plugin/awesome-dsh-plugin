@@ -4,5 +4,5 @@ category: ui
 description:
   en: 'Previews Warcraft III .mdx models and .blp/.tga textures in the right-sidebar document preview: MDX, BLP and TGA parsing in the page, WebGL 2 skinned animation, a sequence tree grouped by standard action, and a texture viewer with pointer-anchored zoom and every BLP mip level.'
   zh: '在右侧栏文档预览里打开魔兽争霸 III 的 .mdx 模型与 .blp / .tga 贴图：页面内解析 MDX、BLP 与 TGA，WebGL 2 渲染骨骼蒙皮动画，动作树按标准动作归组，贴图查看器支持以指针为锚点的缩放与全部 mip 层级。'
-tarball: https://github.com/Luengzoen/dsh-war3-model-viewer/releases/download/v0.0.3/dsh-war3-model-viewer-0.0.3.tgz
+tarball: https://github.com/Luengzoen/dsh-war3-model-viewer/releases/download/v0.0.4/dsh-war3-model-viewer-0.0.4.tgz
 icon: https://raw.githubusercontent.com/Luengzoen/dsh-war3-model-viewer/main/assets/icon-180.png

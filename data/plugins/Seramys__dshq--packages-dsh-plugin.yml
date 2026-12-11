@@ -1,0 +1,7 @@
+url: https://github.com/Seramys/dshq/tree/main/packages/dsh-plugin
+name: Seramys/dshq#dsh-plugin
+category: dev
+description:
+  en: Quality gate for DSH plugins. Loads and unloads a plugin in a separate process, records effect leaks, lifecycle order and HMR residue, runs a cross-version matrix, and emits a report, a score, a badge and a CI exit code.
+  zh: DSH 插件的质量门禁。在独立进程里真实加载和卸载插件，记录 effect 泄漏、生命周期顺序和 HMR 残留，跑跨版本矩阵，出报告、分数、徽章和 CI 退出码。
+icon: https://raw.githubusercontent.com/Seramys/dshq/main/assets/readme/dshq-mark.png

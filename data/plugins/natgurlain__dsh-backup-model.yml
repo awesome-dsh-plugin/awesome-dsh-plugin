@@ -1,0 +1,7 @@
+url: https://github.com/natgurlain/dsh-backup-model
+name: natgurlain/dsh-backup-model
+category: model
+description:
+  en: 'When a model server you run yourself cannot be reached, sends the request to a backup model you named for that model, says so in the chat, and switches back as soon as your own server answers; off until you name a backup, set per model.'
+  zh: '当你自己运行的模型服务连不上时，把请求转给你为该模型指定的备用模型，在对话里注明，并在你自己的服务恢复后立即切回；按模型分别设置，未指定备用模型前不启用。'
+tarball: https://github.com/natgurlain/dsh-backup-model/releases/download/v0.1.0/dsh-backup-model-plugin-v0.1.0.tgz

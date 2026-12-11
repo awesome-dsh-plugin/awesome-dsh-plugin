@@ -166,6 +166,18 @@ jobs:
           path: data/updates.json
           key: updates-v1-${{ github.run_id }}
           restore-keys: updates-v1-
+      # data/screenshots-declared.json and data/screenshots-live.json are
+      # cache-only (neither committed nor in probe-data-v2-). Without their own
+      # restore/save cache, a targeted PROBE_TARGET_REPO dispatch that skips
+      # probe-screenshots.mjs builds docs/plugins.json with zero author-declared
+      # screenshots and publishes that stripped catalog to npm (#22117).
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/screenshots-declared.json
+            data/screenshots-live.json
+          key: screenshots-v1-${{ github.run_id }}
+          restore-keys: screenshots-v1-
       - name: Build
         id: build
         env:
@@ -212,6 +224,14 @@ jobs:
             node scripts/check-probe-target.mjs --require-cache
             node scripts/probe-npm.mjs
             node scripts/probe-readmes.mjs
+            # Targeted mode relies on the restored screenshots cache so npm
+            # catalog publishing keeps author-declared screenshots (#22117).
+            # If the cache missed, fall back to probing rather than publishing
+            # a screenshot-stripped catalog.
+            if [ ! -s data/screenshots-declared.json ] || [ ! -s data/screenshots-live.json ]; then
+              node scripts/probe-screenshots.mjs
+              echo "screenshots_probed=1" >> "$GITHUB_OUTPUT"
+            fi
           elif [ -n "$full_probe" ] || [ ! -s data/npm-map.json ]; then
             node scripts/probe-npm.mjs
             # After probe-npm.mjs, never before: this reads data/npm-map.json
@@ -256,6 +276,7 @@ jobs:
             # asked. Neither probe blocks the build: a dead URL is dropped from
             # the published data, not turned into a failure.
             node scripts/probe-screenshots.mjs
+            echo "screenshots_probed=1" >> "$GITHUB_OUTPUT"
             # Capability disclosure (#401): what each plugin touches — files,
             # network, shell, credentials — scanned from the artifact a user
             # would install. Runs every time, like the two probes above: it is
@@ -273,6 +294,14 @@ jobs:
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
+      - name: Save screenshots cache
+        if: steps.build.outputs.screenshots_probed == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/screenshots-declared.json
+            data/screenshots-live.json
+          key: screenshots-v1-${{ github.run_id }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs

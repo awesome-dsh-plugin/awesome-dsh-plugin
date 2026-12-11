@@ -1,0 +1,7 @@
+url: https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock
+name: yyywaiwaiwia/dsh-chat-scroll-lock
+category: ui
+description:
+  en: 'Marks process messages with a rice bowl and the final answer with a blue whale, with a jump button to hop back to the answer start.'
+  zh: '过程消息用白米饭碗、最终回答用小蓝鲸角标区分，附带一键跳回回答开头的按钮。'
+icon: https://raw.githubusercontent.com/yyywaiwaiwia/dsh-chat-scroll-lock/main/assets/icon.png

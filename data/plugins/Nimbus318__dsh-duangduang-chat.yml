@@ -1,0 +1,7 @@
+url: https://github.com/Nimbus318/dsh-duangduang-chat
+name: Nimbus318/dsh-duangduang-chat
+category: ui
+icon: https://raw.githubusercontent.com/Nimbus318/dsh-duangduang-chat/main/assets/icon-180.png
+description:
+  en: 'DuangDuang Chat is a spring-physics floating chat overlay when any DSH Right Sidebar plugin enters fullscreen: supports 2D drag with bottom-left/center/right magnetic snap, center-docked resize with spring recentering, expanded/compact/bubble modes, session switching, auto-wake on sidebar draft input, and DSH light/dark theme tokens.'
+  zh: '弹弹悬浮窗（DuangDuang Chat）是 DSH 右侧栏插件进入全屏时的弹簧物理悬浮对话与聊天浮窗：支持 2D 自由拖拽与左下/正中/右下三区磁吸回弹、居中停靠缩放回正、展开/紧凑胶囊/最小化气泡三态切换、会话切换、侧栏送入草稿自动唤醒，并跟随 DSH 亮暗色主题与减弱动态偏好。'

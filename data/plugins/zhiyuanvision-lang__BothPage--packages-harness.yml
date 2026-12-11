@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/BothPage/tree/main/packages/harness
+name: zhiyuanvision-lang/BothPage#harness
+category: memory
+description:
+  en: 'Right-sidebar local Markdown + Git notes and persistent project memory workspace co-maintained by developers, ML researchers, and AI coding agents: offline BM25 + semantic hybrid recall, 30-second concise atomic notes, and 1-click human approval before editing human-authored paragraphs. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 右侧栏本机 Markdown + Git 精炼笔记与记忆库工作台，专为开发者与算法研究员打造、由人与 AI Agent 共同维护：支持离线 BM25 + 语义混合召回、30 秒原子笔记契约与人类手写原文一键审阅保护。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/BothPage/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/zhiyuanvision-lang/BothPage/releases/download/v0.3.1/dsh-bothpage-0.3.1.tgz

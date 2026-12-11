@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/SheetForge/tree/main/packages/harness
+name: zhiyuanvision-lang/SheetForge#harness
+category: tools
+description:
+  en: 'Reads and writes local CSV, JSONL, and formula xlsx files, and writes column stats, join checks, and SVG charts.'
+  zh: '本机读写 CSV、JSONL 和带公式的 xlsx，输出列统计、Join 校验和 SVG 图。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/SheetForge/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/SheetForge/releases/download/v0.1.0/dsh-sheetforge-0.1.0.tgz

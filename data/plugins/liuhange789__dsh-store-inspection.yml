@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-store-inspection
+name: liuhange789/dsh-store-inspection
+category: workflow
+description:
+  zh: "按自定义检查项拍照存档，列出问题并生成带责任人和截止日期的整改任务，输出可打印的巡店报告。"
+  en: "Stores inspection photos against custom checklist items, lists issues, creates rectification tasks with owners and due dates, and exports a printable inspection report."

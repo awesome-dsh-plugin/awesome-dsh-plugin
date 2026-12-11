@@ -1,0 +1,6 @@
+url: https://github.com/pashtet79/dsh-session-relocator
+name: pashtet79/dsh-session-relocator
+category: session
+description:
+  en: Moves a whole chat between workspaces in DeepSeek Harness — a session context-menu entry and drag-and-drop onto a workspace group; the log header is rewritten and the session file relocated with every event frame kept byte-identical, and moving an open session is deferred to the next start.
+  zh: 在 DeepSeek Harness 中把整段对话移动到另一个工作区——会话菜单入口与拖拽到分组；改写日志头并迁移会话文件，事件帧保持字节不变，运行中会话的移动会推迟到下次启动。

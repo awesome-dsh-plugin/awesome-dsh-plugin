@@ -1,0 +1,6 @@
+url: https://github.com/Yuyuano/dsh-auto-review-ask-user-context
+name: Yuyuano/dsh-auto-review-ask-user-context
+category: security
+description:
+  en: "Adds the user's ask_user_question answers to the DeepSeek Harness Auto review reviewer context, so an authorization the user already gave is not denied as missing."
+  zh: "把用户对 ask_user_question 的回答补进 DeepSeek Harness 自动审查评审批次的上下文，避免用户已给出的授权被误判为缺失而拦截操作。"

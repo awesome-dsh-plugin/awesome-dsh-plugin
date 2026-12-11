@@ -2,7 +2,7 @@ url: https://github.com/xuhuawork/dsh-composer-predictions
 name: xuhuawork/dsh-composer-predictions
 category: ui
 icon: https://raw.githubusercontent.com/xuhuawork/dsh-composer-predictions/main/assets/icon-180.png
-tarball: https://github.com/xuhuawork/dsh-composer-predictions/releases/download/v0.2.2/dsh-composer-predictions-0.2.2.tgz
+tarball: https://github.com/xuhuawork/dsh-composer-predictions/releases/download/v0.2.3/dsh-composer-predictions-0.2.3.tgz
 description:
-  en: 'Context-aware next-step prompt chips above the composer with hover full-prompt previews, Option/Alt+1..4 shortcuts, editable-only draft fill, a 5s overwrite guard, fast-model routing, and zero prompt-cache drift.'
-  zh: '输入框上方的上下文意图短标签预测条，支持悬停预览完整提示词、Option/Alt+1..4 快捷键、点击仅填草稿不抢发、5 秒防误覆盖锁、独立轻量模型路由与 0B 主会话缓存损耗。'
+  en: 'Direct 2-line full-prompt prediction cards above the composer with Option/Alt+1..4 and Tab/Arrow/Esc shortcuts, editable-only draft fill, a 5s overwrite guard, fast-model routing, and zero prompt-cache drift.'
+  zh: '输入框上方直出两行完整提示词卡片，支持 Option/Alt+1..4 与 Tab/方向键/Esc 快捷键、点击仅填草稿不抢发、5 秒防误覆盖锁、独立轻量模型路由与 0B 主会话缓存损耗。'

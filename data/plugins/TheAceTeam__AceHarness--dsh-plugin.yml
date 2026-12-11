@@ -1,0 +1,6 @@
+url: https://github.com/TheAceTeam/AceHarness/tree/main/dsh-plugin
+name: TheAceTeam/AceHarness#dsh-plugin
+category: workflow
+description:
+  en: Plan and run role-based multi-agent work in DSH with dependency-aware task lists, state-machine workflows, a LangX/YAML workflow library, and live execution boards.
+  zh: 在 DSH 中按角色协同多智能体，编排带依赖的任务和状态机工作流，使用 LangX/YAML 工作流库，并通过实时看板跟踪执行。

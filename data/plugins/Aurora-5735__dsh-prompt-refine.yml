@@ -1,0 +1,6 @@
+url: https://github.com/Aurora-5735/dsh-prompt-refine
+name: Aurora-5735/dsh-prompt-refine
+category: ui
+description:
+  en: 'Adds a ✨ button to the DeepSeek Harness composer to rewrite unsent drafts into clear, structured prompts.'
+  zh: '给 DeepSeek Harness 输入框加一个 ✨ 按钮，把未发送的草稿改写成清晰、有结构的提示词。'

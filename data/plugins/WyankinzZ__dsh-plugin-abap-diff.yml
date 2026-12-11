@@ -2,7 +2,7 @@ url: https://github.com/WyankinzZ/dsh-plugin-abap-diff
 name: WyankinzZ/dsh-plugin-abap-diff
 category: dev
 icon: https://raw.githubusercontent.com/WyankinzZ/dsh-plugin-abap-diff/main/assets/icon.png
-tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.1.1/dsh-plugin-abap-diff-0.1.1.tgz
+tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.2.1/dsh-plugin-abap-diff-0.2.1.tgz
 description:
-  en: Read-only SAP ABAP change tracker and embedded split/unified diff workbench for abap-adt MCP servers.
-  zh: 面向 abap-adt MCP 的只读 SAP ABAP 代码变更追踪插件，维护本地影子 Git 仓库并提供内置分栏/行内 Diff 面板。
+  en: Read-only SAP ABAP change tracker supporting expert and hyperfocused SAP MCP modes, per-conversation diff isolation, auto-start settings, and an embedded split/unified diff workbench.
+  zh: 面向 abap-adt MCP（兼容 expert 与 hyperfocused 单工具模式）的只读 SAP ABAP 代码变更追踪插件，支持按对话隔离 Diff、自动开启追踪、影子 Git 仓库与内置分栏/行内对比面板。

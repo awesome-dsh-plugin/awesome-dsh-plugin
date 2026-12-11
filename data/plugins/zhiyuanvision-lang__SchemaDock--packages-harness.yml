@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/SchemaDock/tree/main/packages/harness
+name: zhiyuanvision-lang/SchemaDock#harness
+category: dev
+description:
+  en: 'Parses local SQL, Prisma, and Drizzle schemas, draws an ER diagram, scores migration risk, and dry-runs SQL inside a SQLite transaction.'
+  zh: '本机解析 SQL、Prisma 和 Drizzle，画出 ER 图，给迁移打风险分，并在 SQLite 事务里试跑。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/SchemaDock/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/SchemaDock/releases/download/v0.1.0/dsh-schemadock-0.1.0.tgz

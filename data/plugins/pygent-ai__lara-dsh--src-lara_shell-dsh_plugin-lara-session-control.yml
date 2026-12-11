@@ -1,6 +1,7 @@
 url: https://github.com/pygent-ai/lara-dsh/tree/main/src/lara_shell/dsh_plugin/lara-session-control
-name: pygent-ai/lara-dsh#lara-session-control
-category: session
+name: pygent-ai/lara-dsh#dsh-lara
+category: agi
+icon: https://raw.githubusercontent.com/pygent-ai/lara-dsh/main/src/lara_shell/dsh_plugin/lara-session-control/assets/icon.png
 description:
-  en: "Attaches Lara to the dsh you already run: lists, creates, prompts, resumes and cancels dsh sessions and follows their events over a loopback JSON-RPC control channel, relays approvals and user questions, reads the official model routing, and can launch the desktop pet alongside this dsh. The npm package lara-dsh ships the pet and sidecar executables, so nothing else needs installing."
-  zh: "把 Lara 接到你已经在跑的 dsh：经回环 JSON-RPC 控制通道列出、创建、发送、恢复与取消会话并跟随会话事件，转发审批与用户提问，读取官方模型路由，并可随该 dsh 启动桌面宠物；npm 包 lara-dsh 内附宠物与 sidecar 可执行文件，无需另装。"
+  en: "Desktop-pet agent for dsh, built as an AGI architecture exploration: the pet replies instantly, runs tasks in the background and keeps memory building across sessions, while the plugin drives dsh sessions over a loopback JSON-RPC channel. The npm package ships the pet and sidecar executables."
+  zh: "Lara 桌宠：一次 AGI 架构探索的落地——常驻 dsh 的整体 agent 桌宠，插话即时回复、任务后台执行、跨会话自动沉淀记忆，并经回环 JSON-RPC 通道驱动 dsh 会话；npm 包内附宠物与 sidecar 可执行文件。"

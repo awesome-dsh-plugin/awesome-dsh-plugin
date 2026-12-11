@@ -1,0 +1,6 @@
+url: https://github.com/Mr54233/dsh-launch-at-login
+name: Mr54233/dsh-launch-at-login
+category: tools
+description:
+  en: 'Toggle DeepSeek Harness Desktop launch at sign-in for the current Windows user from Settings, backed by an HKCU Run entry with verified writes, automatic migration of legacy entries, and an autostart_manage agent tool.'
+  zh: '在设置里开关 DeepSeek Harness 桌面版（Windows）当前用户的登录自启，基于 HKCU Run 注册表项并校验写入，自动迁移旧版启动项，并提供 autostart_manage 智能体工具。'

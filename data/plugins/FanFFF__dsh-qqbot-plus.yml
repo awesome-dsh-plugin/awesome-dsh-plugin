@@ -2,5 +2,5 @@ url: https://github.com/FanFFF/dsh-qqbot-plus
 name: FanFFF/dsh-qqbot-plus
 category: identity
 description:
-  en: One-install DSH QQ bot bundle that mounts the @zaofan/dsh-qqbot gateway with vision/OCR, Edge TTS and Bilibili tools.
-  zh: 一次安装的 DSH QQ 机器人整合包：挂载 @zaofan/dsh-qqbot 网关，并带识图/OCR、Edge TTS 和 B 站工具。
+  en: 'One-install DSH QQ bot bundle: mounts the @zaofan/dsh-qqbot gateway for group and DM chat with vision/OCR, TTS voice and a sticker library, and adds Bing search, aggregated hot lists, paper search with open-access PDF reading, Bilibili video reading, QQ Music card parsing, a Canvas video pipeline that plans, previews, self-reviews and renders MP4, a proactive group heartbeat, Skland daily check-in, token-usage reporting, cross-session send and group voting tools.'
+  zh: '一次安装的 DSH QQ 机器人整合包：挂载 @zaofan/dsh-qqbot 网关（群/私聊对话、识图 OCR、TTS 语音、表情包库、群管理、定时唤醒、多账号），并额外提供 Bing 搜索、全网热榜、论文检索与开放获取 PDF 摘录、B 站视频解读、QQ 音乐卡片解析、Canvas 代码动画视频（规划→预览→自审→渲染 MP4）、群聊主动心跳、森空岛每日签到、token 用量统计、跨会话投递和群投票工具。'

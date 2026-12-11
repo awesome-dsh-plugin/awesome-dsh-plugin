@@ -1,0 +1,7 @@
+url: https://github.com/gougou1993/dsh-off-duty
+name: gougou1993/dsh-off-duty
+category: tools
+description:
+  en: 'A fun scheduled off-work reminder plugin. Open the left "Off-duty bell" entry, set your time and messages, and a reminder pops up when the clock hits — with a slide-in animation, rotating messages, a chime and a check-in calendar. Pure Client plugin; settings and check-ins live in browser localStorage.'
+  zh: '一个有趣的定时下班提醒插件。打开左侧「下班铃」入口，配置好时间和文案，到点就会弹出提醒，附带从左到右的滑入动画、文案轮播、提示音与打卡日历。纯 Client 插件，配置与打卡记录保存在浏览器 localStorage。'
+icon: https://raw.githubusercontent.com/gougou1993/dsh-off-duty/refs/heads/main/icon.png

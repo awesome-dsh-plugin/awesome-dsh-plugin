@@ -1,0 +1,6 @@
+url: https://github.com/vaspike/dsh-session-switcher
+name: vaspike/dsh-session-switcher
+category: session
+description:
+  en: Keyboard-first current-window session switcher with MRU ordering, local metadata filtering, frosted-glass opacity and blur controls, and a dedicated Settings tab for 1-modifier + 1-key shortcut customization.
+  zh: 键盘优先的当前窗口会话切换器，支持 MRU 最近访问排序、本地元数据过滤高亮、背景不透明度与毛玻璃调节，以及用于自定义 1 修饰键 + 1 触发键快捷键的独立设置页。
