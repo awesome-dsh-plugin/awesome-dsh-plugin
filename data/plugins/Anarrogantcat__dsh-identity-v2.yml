@@ -1,0 +1,6 @@
+url: https://github.com/Anarrogantcat/dsh-identity-v2
+name: Anarrogantcat/dsh-identity-v2
+category: identity
+description:
+  en: 'A persona-driven AI companion for DSH: persistent self and persona, per-person memory and mood, ComfyUI image replies. Channels are plug-able adapters, not part of the core.'
+  zh: 面向 DSH 的人格化 AI 陪伴插件：持久自我与人格、按人记忆与心情、经 ComfyUI 出图；通道是可插拔的适配层，核心不绑死通道。
