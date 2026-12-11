@@ -1,0 +1,8 @@
+url: https://github.com/xindong/dsh-sky-canvas
+name: xindong/dsh-sky-canvas
+category: ui
+description:
+  en: Organize media and notes on an infinite canvas, use selected nodes as context for your DSH agent, and place the agent's results back on the board.
+  zh: 在无限画布上组织素材和便签，把选中节点作为 DSH Agent 的上下文，并将 Agent 的结果放回画布。
+icon: https://raw.githubusercontent.com/xindong/dsh-sky-canvas/main/assets/icon.webp
+tarball: https://github.com/xindong/dsh-sky-canvas/releases/download/v1.0.0/dsh-sky-canvas-1.0.0.tgz
