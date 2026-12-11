@@ -2,6 +2,6 @@ url: https://github.com/camiletf/dsh-plugin-muse-chat
 name: camiletf/dsh-plugin-muse-chat
 category: agi
 description:
-  en: 'Turns a DSH session into a multi-agent discussion room: 2-5 read-only member agents debate one topic in a dedicated tab, with pause and resume, @mentions, task ledger, memory and versioned Markdown snapshots. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 把一个 DSH 会话变成多 Agent 讨论房间：2–5 个只读成员在独立页签里就一个话题讨论，支持暂停/继续、@点名、任务台账、记忆和版本化 Markdown 快照。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-tarball: https://github.com/camiletf/dsh-plugin-muse-chat/releases/download/v0.196.1/camiletf-dsh-plugin-muse-chat-0.196.1.tgz
+  en: 'Turns a DSH session into a multi-agent discussion room, then maintains its memory with a reviewable Dreaming process: 2-5 read-only member agents debate one topic; after discussion, background runs propose merges, supersessions, archives, promotions and new insights. Suggestions are never applied automatically - review, cancel, roll back, or undo single operations. Room, per-member private, and workspace-level shared memory; shared knowledge is retrievable from every room. Includes scheduling, a daily token budget, stale/version guards, and UI previews in the README. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把一个 DSH 会话变成多 Agent 讨论房间，并用可审阅的 Dreaming 记忆整理接住讨论沉淀：2–5 个只读成员在独立页签里讨论一个话题；结束后后台生成合并、替换、归档、提升、新建建议。建议默认不自动应用，可取消、整轮撤销或单条撤销。记忆分房间、成员私有、工作区共享三层，共享经验会被所有房间召回；带定时、每日 token 预算、版本过期保护和 README 界面预览。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/camiletf/dsh-plugin-muse-chat/releases/download/v0.201.0/camiletf-dsh-plugin-muse-chat-0.201.0.tgz
