@@ -1,5 +1,5 @@
-url: https://github.com/darkttsave/rm_KnowledgeBase/tree/qbank-plugin
-name: darkttsave/rm_KnowledgeBase#qbank-plugin
+url: https://github.com/darkttsave/dsh-rmuc-qbank
+name: darkttsave/dsh-rmuc-qbank
 category: tools
 description:
   en: 'RMUC question-bank workbench: paste screenshots, plain text or JSONL, ground each answer in a bundled handbook knowledge base with PDF page numbers, cross-check with up to three models, and export CSV or HTML for team aggregation.'
