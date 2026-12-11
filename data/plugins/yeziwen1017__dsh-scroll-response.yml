@@ -1,0 +1,6 @@
+url: https://github.com/yeziwen1017/dsh-scroll-response
+name: yeziwen1017/dsh-scroll-response
+category: ui
+description:
+  en: 'Two scroll modes — back to the answer start, or Qwen-style pin-and-follow — with adjustable glide, fade and jump durations, a macOS-27-style liquid-glass jump-to-bottom arrow, and a clickable glass turn-rail card showing the turn question and answer headings.'
+  zh: '两种滚动模式（回开头 / 千问式钉住跟随），位移、渐隐、跳转时长可调，回到底部箭头为 macOS 27 风格液态玻璃，另有可点击的玻璃时间线卡片，显示本轮问题与回答分段标题。'
