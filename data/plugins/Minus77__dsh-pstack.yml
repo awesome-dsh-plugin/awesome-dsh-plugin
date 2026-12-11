@@ -2,5 +2,5 @@ url: https://github.com/Minus77/dsh-pstack
 name: Minus77/dsh-pstack
 category: workflow
 description:
-  en: 'Ports pstack 0.15.51 to DeepSeek Harness: 60 skills, 22 playbooks and 24 principles rewritten for DSH tool names, a pstack_agent delegation tool with a coding preset and a read-only comment-review preset, per-role model routing in ~/.agents/pstack-models.md, and a read-only execution-view tab that appears only in sessions that used pstack.'
-  zh: '把 pstack 0.15.51 移植到 DeepSeek Harness：60 个技能、22 个 playbook、24 条原则按 DSH 的工具名重写，pstack_agent 委派工具带编码与只读评论评审两个 preset，~/.agents/pstack-models.md 按角色配模型，另有一个只在用过 pstack 的会话里出现的只读执行视图 tab。'
+  en: 'Unofficial DeepSeek Harness port of poteto''s (Lauren Tan, 土豆姐) pstack AI engineering methodology: 60 skills, 22 playbooks and 24 principles rewritten for DSH tool names; /poteto-mode routes each task to a playbook (reproduce first, fix the root cause, verify on the real artifact); pstack_agent delegation with coding and read-only review presets, per-role model routing, and a read-only execution-view tab that appears only in sessions that used pstack.'
+  zh: '土豆姐 poteto（Lauren Tan）的 pstack AI 工程方法论在 DeepSeek Harness 的非官方移植：60 个技能、22 个 playbook、24 条原则全部按 DSH 工具名重写；/poteto-mode 按任务路由到对应 playbook，先复现、修根因、用真实产物验证，pstack_agent 委派带编码与只读评审两个 preset，模型按角色配置，只读执行视图 tab 只在用过 pstack 的会话里出现。'
