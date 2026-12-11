@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-local-router
+name: Stijnus/dsh-local-router
+category: model
+description:
+  en: 'Local-first provider routing: a request goes to Ollama or an OpenAI-compatible endpoint when its purpose or a keyword in the user message matches a rule, each rule chooses cloud fallback or a fail-closed error, any rule that targets a cloud provider is rejected when the plugin mounts, and routed, fallback and fail-closed counts are reported in /ollama. Rules are edited in Settings → Local router.'
+  zh: '本地优先的供应商路由：请求的用途或用户消息中的关键词命中规则时转给 Ollama 或 OpenAI 兼容端点；每条规则单独选择云端回退或直接失败；挂载时拒绝任何指向云端供应商的规则；在 /ollama 中报告已路由、已回退与直接失败的次数。规则在「设置 → 本地路由」中编辑。'
