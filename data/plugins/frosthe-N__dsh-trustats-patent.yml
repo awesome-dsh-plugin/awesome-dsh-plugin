@@ -1,0 +1,7 @@
+url: https://github.com/frosthe-N/dsh-trustats-patent
+name: frosthe-N/dsh-trustats-patent
+category: tools
+description:
+  en: Bridges DeepSeek Harness to the TruStats patent service for A-share company patents, R&D briefs, technology-topic search and assignment evidence, with sign-in and a 20-call trial in Settings.
+  zh: 把 DeepSeek Harness 接到 TruStats 专利服务：A 股公司专利、研发简报、技术主题检索与受让证据，设置页内含登录与 20 次免费试用。
+icon: https://raw.githubusercontent.com/frosthe-N/dsh-trustats-patent/main/assets/icon-512.png
