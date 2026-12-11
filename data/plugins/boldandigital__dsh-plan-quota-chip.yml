@@ -1,0 +1,8 @@
+# Entry for the community awesome list (awesome-dsh-plugin/awesome-dsh-plugin).
+# The list CI reads this file from the plugin repository and copies it into
+# data/plugins/<owner>__<repo>.yml; the README files of that list are generated.
+url: https://github.com/boldandigital/dsh-plan-quota-chip
+name: boldandigital/dsh-plan-quota-chip
+category: usage
+description:
+  en: 'Adds a chip to the DeepSeek Harness web composer dock that shows the combined remaining plan quota of the MiniMax and OpenDesign providers, with per-provider details and reset countdowns in a click-to-open panel.'
