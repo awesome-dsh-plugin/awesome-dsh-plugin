@@ -2367,7 +2367,7 @@ dsh plugin --profile web add dshmarket
 - [sbVAN/dsh-latex](https://github.com/sbVAN/dsh-latex) — 把对话里的 `latex` / `tex` 代码块渲染成 KaTeX 公式，并向系统提示词注入「用 `$...$` / `$$...$$` 写公式」的规范。
 - [scottzx/feature-blueprint](https://github.com/scottzx/feature-blueprint) — 在 DSH 侧栏提供思维导图和 Excalidraw 自由画布，支持本地思维导图文件编辑、Excalidraw 文件预览与独立 CLI。
 - [sdlhs/dsh-file-shelf](https://github.com/sdlhs/dsh-file-shelf) — 在侧边栏维护一个全应用共享的文件架：点一下用系统默认程序打开，移出只删记录不动原文件，也能从右侧文件树或直接让 agent 把路径钉上去。
-- [月令 Yueling](https://github.com/SDSAEWQ/yueling) — 月令：DSH Web UI 的二十四节气卡片，标题栏下沿一颗圆点，展开今日节气与三候、距下个节气几天几时辰、日柱三行提示和全年交节时刻；卦页可以用铜钱摇一卦并回看七天。内置 jieqi skill。
+- [月令 Yueling](https://github.com/SDSAEWQ/yueling) — 月令：DSH Web UI 的二十四节气卡片。标题栏下沿一颗圆点，悬停展开今日节气、三候（每候一句白话，小寒到谷雨还带花信风）、农历与月相、当月消息卦，以及距下个节气的天时辰；收起时旁边留一行「大雪 · 距冬至 14 天」。卦页用铜钱摇卦，右键删掉某一天的卦要按两次确认；日柱页给三行提示，年表列全年二十四次交节时刻；「存图」把今天导出成图片（左键 3:4，右键 1:1 方图，先进剪贴板）。节气与农历按天文黄经本地计算，内置 jieqi skill。
 - [secyborg/dsh-find-bar](https://github.com/secyborg/dsh-find-bar) — 桌面端浏览器式页内查找条（Cmd/Ctrl+F）：全文高亮、匹配计数，可在对话区与右侧面板间切换搜索范围。
 - [seeingrain/dsh-media-inline-preview](https://github.com/seeingrain/dsh-media-inline-preview) — 全能内联媒体预览插件，支持 mip-img/mip-video/mip-audio 围栏的流式播放、ffmpeg 转码回退、灯箱浏览及信任围栏局域网/移动端访问。
 - [seeingrain/dsh-upload-file](https://github.com/seeingrain/dsh-upload-file) — 允许将任意文件上传给 DSH，按工作区与会话隔离。输入框内置文件库，服务端生成缩略图，右键菜单可打开、复制、重新下载或删除。
@@ -14581,6 +14581,7 @@ dsh plugin --profile web add dshmarket
 - [ijry/DeepSeek-Harness-Desktop-Ultra#dsh-plugin-mobile-bridge](https://github.com/ijry/DeepSeek-Harness-Desktop-Ultra/tree/main/plugins/dsh-plugin-mobile-bridge) — 带令牌鉴权的 REST 与 SSE 接口，扫码配对后可在手机 App 上看会话、发消息、批准工具调用。
 - [Illuminated2020/dsh-lark-claw](https://github.com/Illuminated2020/dsh-lark-claw) — DeepSeek Harness 的飞书/Lark 网关：按话题持久化会话、实时执行卡片、图片与文件输入、聊天内审批和提问、来源白名单，以及用自然语言创建可持久化的一次性或周期 Agent 任务。
 - [Imzl-zl/deepseek-harness-mobile#connector](https://github.com/Imzl-zl/deepseek-harness-mobile/tree/main/connector) — 原生安卓手机 App 的电脑侧：扫码配对后，就能在手机上对话、审批工具调用、回答提问、驱动子智能体、跟进后台任务，通道端到端加密；同一时刻只服务一台设备。
+- [ITC-cloud-soft/biz-ai#assistant](https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/assistant) — 让业务 Web 里已登录的员工在右侧面板里以本人的权限向 DSH 的 AI 员工提问：只由业务 Web 的后端通过只接受回环地址的管理 RPC 调用；员工由业务系统为其 Web 会话签发的 ticket 识别（换成委托令牌，别的应用的 ticket 不被接受）；每个「应用 × 员工 × AI 员工」各自一个 DSH 会话，同一仓库的 bridge-tools 只在该员工从面板发出的回合里放行业务工具调用，可选图片和文档附件，消息只存在内存里（每个会话 200 条，12 小时）；需要实现 Bridge v1、能签发 ticket 的业务系统。
 - [ivanant/dsh-simple-remote](https://github.com/ivanant/dsh-simple-remote) — 只用一个插件就可以手机访问 DSH——需本机与手机都装好并连上 Tailscale，没有额外设置。
 - [januory/deepseek-harness-gateway#dsh-gateway-agent](https://github.com/januory/deepseek-harness-gateway/tree/main/plugins/dsh-gateway-agent) — 客户机接入插件：以单条出站 WebSocket 连接网关，把本机 dsh web 界面经隧道转发给门户，配对接入码 + HMAC 认证；无需入站端口、端口映射或公网 IP。
 - [januory/dsh-remote-workspaces](https://github.com/januory/dsh-remote-workspaces) — 通过 SSH 把远程主机目录作为 Harness 工作区打开：read/write/edit/grep/glob 与 shell 命令经 SFTP、ripgrep、ssh2 exec 直接在远程主机执行，不做本地镜像；多主机注册表加密存储，本地沙箱策略依然生效。
