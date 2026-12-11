@@ -1,0 +1,6 @@
+url: https://github.com/1122438/We-Plugin1/tree/main/dsh-session-vault
+name: 1122438/We-Plugin1#dsh-session-vault
+category: security
+description:
+  en: "Hides a workspace folder or selected conversations from the DSH sidebar, search and counters by moving their session directories out of the sessions tree, then restores them on unlock."
+  zh: "把工作文件夹或选中的对话从 DSH 侧栏、搜索和计数里藏起来：上锁时把会话目录搬出 sessions 树，解锁原样搬回。"
