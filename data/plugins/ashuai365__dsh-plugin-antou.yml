@@ -2,7 +2,7 @@ url: https://github.com/ashuai365/dsh-plugin-antou
 name: ashuai365/dsh-plugin-antou
 category: ui
 description:
-  en: Personal workbench for tasks, notes and long-term tracking, with five switchable skins and local-only data.
-  zh: 个人工作任务工作台：待办、备忘、长期追踪和五套可切换皮肤，数据只存本机。
+  en: Personal workbench for tasks, notes and long-term tracking, with search, JSON backup, five switchable skins and local-only data.
+  zh: 个人工作任务工作台：待办、备忘、长期追踪，带搜索、JSON 备份、五套可切换皮肤，数据只存本机。
 icon: https://raw.githubusercontent.com/ashuai365/dsh-plugin-antou/main/assets/icon-180.png
-tarball: https://github.com/ashuai365/dsh-plugin-antou/releases/download/v0.1.1/dsh-plugin-antou-0.1.1.tgz
+tarball: https://github.com/ashuai365/dsh-plugin-antou/releases/download/v0.2.0/dsh-plugin-antou-0.2.0.tgz
