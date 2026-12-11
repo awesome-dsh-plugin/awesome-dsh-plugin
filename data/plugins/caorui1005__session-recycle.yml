@@ -1,8 +1,5 @@
 url: https://github.com/caorui1005/session-recycle
-name: "@cao/session-recycle"
-title:
-  en: Session Recycle Bin
-  zh: 会话回收站
+name: caorui1005/session-recycle
 category: session
 description:
   en: >-
