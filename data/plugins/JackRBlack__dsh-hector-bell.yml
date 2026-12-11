@@ -1,6 +1,6 @@
 url: https://github.com/JackRBlack/dsh-hector-bell
 name: JackRBlack/dsh-hector-bell
-category: notify
+category: fun
 description:
   en: Ring the Hector bell when you press Enter or click a send, allow, or submit button, and pick or upload the bell audio under Settings → Plugins.
   zh: 按回车或点击发送／允许／提交按钮时播放叮叮叔铃声，可在「设置 → 插件」里选择或上传自己的音频。
