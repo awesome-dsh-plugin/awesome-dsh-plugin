@@ -1,0 +1,7 @@
+url: https://github.com/ming1zhou88/minemap-skills
+name: ming1zhou88/minemap-skills
+category: skill
+icon: https://raw.githubusercontent.com/ming1zhou88/minemap-skills/main/icon.png
+description:
+  en: "MineMap 2D/3D map engine API skills for AI coding assistants, generated from the 4.28.3 source."
+  zh: "基于 MineMap 4.28.3 源码生成的二维/三维地图引擎 API 技能库，供 AI 编码助手直接加载。"
