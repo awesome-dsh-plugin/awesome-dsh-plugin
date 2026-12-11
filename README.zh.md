@@ -12098,7 +12098,7 @@ dsh plugin --profile web add dshmarket
 - [MichengAI/dsh-automation](https://github.com/MichengAI/dsh-automation) — 在独立会话里按计划执行编码任务，可在设置页或对话里管理。
 - [Midnight-1991/dsh-project-supervisor](https://github.com/Midnight-1991/dsh-project-supervisor) — 测试中：DSH 项目主管——常驻规则 + 「主管」面板（三开关、派发模式），把目标拆成并行对话框，做工程底线自检、新项目需求追问与零基础保护。常驻规则由仓库的 kit 安装器另行写入工作区，是独立的可选步骤。
 - [MingoYung/dsh-building-loop](https://github.com/MingoYung/dsh-building-loop) — 为 DSH 添加长任务模式，用户确认开工后按文件授权派发子会话，分两道审核核对成果与出处，并用任务账本接续工作。
-- [Minus77/dsh-pstack](https://github.com/Minus77/dsh-pstack) — 把 pstack 0.15.51 移植到 DeepSeek Harness：60 个技能、22 个 playbook、24 条原则按 DSH 的工具名重写，pstack_agent 委派工具带编码与只读评论评审两个 preset，~/.agents/pstack-models.md 按角色配模型，另有一个只在用过 pstack 的会话里出现的只读执行视图 tab。
+- [Minus77/dsh-pstack](https://github.com/Minus77/dsh-pstack) — 土豆姐 poteto（Lauren Tan）的 pstack AI 工程方法论在 DeepSeek Harness 的非官方移植：60 个技能、22 个 playbook、24 条原则全部按 DSH 工具名重写；/poteto-mode 按任务路由到对应 playbook，先复现、修根因、用真实产物验证，pstack_agent 委派带编码与只读评审两个 preset，模型按角色配置，只读执行视图 tab 只在用过 pstack 的会话里出现。
 - [Missher12/dsh-missher-evolution](https://github.com/Missher12/dsh-missher-evolution) — 根据有界证据记录限定范围的工作流规则与纠错提醒，提供本地设置并支持可选 Brain Hub 集成。
 - [Missher12/dsh-project-ops](https://github.com/Missher12/dsh-project-ops) — 通过 Harness Jobs 发现和执行项目任务，检查运行回执，并使用 Agent 工具诊断项目配置。
 - [mistnest/dsh-cuigengji-plugin](https://github.com/mistnest/dsh-cuigengji-plugin) — 催更姬｜你的小说助手与编辑。AI 帮你：理设定、推剧情、起草正文、润色改稿。共用剧情画布、角色卡与世界书，边讨论边创作。你定方向、文风和内容取舍，AI 协助把故事写下去。
