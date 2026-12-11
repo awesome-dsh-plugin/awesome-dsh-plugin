@@ -1,0 +1,6 @@
+url: https://github.com/gknows/dsh-orchestrator
+name: gknows/dsh-orchestrator
+category: workflow
+description:
+  en: 'Dual-model Orchestrator mode: pairs a top-tier planner model with a faster executor model via live in-chat handoffs or isolated subagent execution, with Settings UI and a model-menu toggle.'
+  zh: '双模型编排模式（Orchestrator）：搭配强推理规划模型与高速执行模型，支持同对话动态切换与独立子 Agent 两种策略，内置设置页与模型菜单按会话开关。'
