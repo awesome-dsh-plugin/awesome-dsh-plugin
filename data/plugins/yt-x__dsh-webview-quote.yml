@@ -1,0 +1,6 @@
+url: https://github.com/yt-x/dsh-webview-quote
+name: yt-x/dsh-webview-quote
+category: browser
+description:
+  en: Embeds DeepSeek, Qwen or Kimi inside the right sidebar through a loopback reverse proxy, and appends the text you select to the current chat draft as a source-tagged quote.
+  zh: 在右侧栏里通过回环反代嵌入 DeepSeek、通义千问或 Kimi 的网页，把选中的文字作为带来源的引用块追加到当前会话草稿。
