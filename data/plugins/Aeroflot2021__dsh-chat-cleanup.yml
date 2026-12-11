@@ -1,0 +1,7 @@
+url: https://github.com/Aeroflot2021/dsh-chat-cleanup
+name: Aeroflot2021/dsh-chat-cleanup
+category: session
+icon: https://raw.githubusercontent.com/Aeroflot2021/dsh-chat-cleanup/main/assets/icon-180.png
+description:
+  en: "Archives conversations with no activity for a configurable number of days, globally or per chat, with a preview and a settings page."
+  zh: "将闲置超过可配置天数的会话自动归档，支持全局与按会话单独设置期限，并带预览和设置页。"
