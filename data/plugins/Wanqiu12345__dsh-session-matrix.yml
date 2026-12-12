@@ -2,6 +2,6 @@ url: https://github.com/Wanqiu12345/dsh-session-matrix
 name: Wanqiu12345/dsh-session-matrix
 category: session
 description:
-  en: Run native DSH sessions side by side, with an agent graph, a peak/off-peak price badge, compaction warnings, and a handoff protocol.
-  zh: 多栏 DSH 原生会话并排运行，带智能体脉络图、顶栏峰谷价提醒、上下文压缩预警和交接协议。
+  en: Run native DSH 0.3.0 sessions side by side, create new sessions inside a pane, with an agent graph, a peak/off-peak price badge, compaction warnings, and a handoff protocol.
+  zh: 并排运行 DSH 0.3.0 原生会话，面板内一键新建会话，带智能体脉络图、顶栏峰谷价提醒、上下文压缩预警和交接协议。
 icon: https://raw.githubusercontent.com/Wanqiu12345/dsh-session-matrix/main/assets/icon-180.png
