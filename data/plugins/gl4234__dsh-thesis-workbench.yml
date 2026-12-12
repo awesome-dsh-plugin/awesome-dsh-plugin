@@ -1,0 +1,8 @@
+name: gl4234/dsh-thesis-workbench
+url: https://github.com/gl4234/dsh-thesis-workbench
+category: docs
+description:
+  en: Chinese thesis writing workbench for university students: outline, literature library, citations, whole-paper health check, Word/PDF export with school template support.
+  zh: 大学生论文写作工作台：大纲、文献库、引用与交叉引用、全文体检、按学校模板导出 Word/PDF。
+compatibility:
+  dsh: ">=0.0.1"
