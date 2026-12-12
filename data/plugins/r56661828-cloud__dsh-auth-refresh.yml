@@ -1,0 +1,6 @@
+url: https://github.com/r56661828-cloud/dsh-auth-refresh
+name: r56661828-cloud/dsh-auth-refresh
+category: security
+description:
+  en: 'Catches expired-login navigations in the DSH Web UI with a Service Worker and reconnects with one click or automatically in the background; the refresh request is only accepted on the loopback address and no token is stored or displayed.'
+  zh: '用 Service Worker 接住 DSH Web UI 的过期登录：一次点击或后台自动续期，续期请求只接受回环地址，不存储也不显示任何令牌。'
