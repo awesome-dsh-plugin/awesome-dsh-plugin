@@ -2591,6 +2591,7 @@ dsh plugin --profile web add dshmarket
 - [Thetaio-Technology/thetaio-dsh-nav-compact](https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact) — 在 DSH 侧栏暂时隐藏工作区，并从「暂时隐藏」分组恢复。
 - [TheTao-xt/dsh-composer-shot](https://github.com/TheTao-xt/dsh-composer-shot) — DSH 输入框里的微信风格截屏按钮（Windows）：冻结屏幕拖选区域，截图作为附件直接进入当前草稿；旁边的眼睛开关可在截屏时隐藏 DSH 窗口、抓完立刻恢复。
 - [ThinkofRain1213/dsh-smooth-cursor-patched](https://github.com/ThinkofRain1213/dsh-smooth-cursor-patched) — DSH Web 输入框的彗星光标：发光拖尾随文字位置平滑滑动，可配置强调色、粗细、拖尾，并在静止 500ms 后呼吸。覆盖 ask-question 交互卡片的输入框，并修复空输入框或首次聚焦时光标消失、正向拖选不跟随鼠标、软换行按上一行测量、长内容滚动时光标绘制到输入框之外等问题。Lacquervii/smooth-cursor 的维护分支。
+- [Thomas114-xi/dsh-moods](https://github.com/Thomas114-xi/dsh-moods) — 在每条回复下方加一行心情状态：九根情绪轴随对话涨落、按时间回落。模型判断情绪变化，面板里能看到每次判断和依据，觉得判得不对可以用示例教它。
 - [thomasly/dsh-image-annotate](https://github.com/thomasly/dsh-image-annotate) — 在侧边栏预览图片时直接涂写、画箭头、加文字，点「加入对话」把标注版图片加入下一轮对话。
 - [thomasly/dsh-side-question](https://github.com/thomasly/dsh-side-question) — 在助手回复里选中一段话，在右侧打开只带这段引用的全新会话；可选择跟随当前对话模型，或使用只影响侧边提问的默认模型与思考强度，主对话、主草稿和历史都不动。
 - [thomasvvugt/dsh-wide-stats-footer](https://github.com/thomasvvugt/dsh-wide-stats-footer) — 解除输入框统计行的宽度限制：较长的轮次与 token 统计行横跨输入框全宽居中显示，不再以省略号截断。
