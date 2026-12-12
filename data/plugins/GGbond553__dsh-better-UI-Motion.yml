@@ -1,0 +1,7 @@
+url: https://github.com/GGbond553/dsh-better-UI-Motion
+name: 'dsh-better-UI&Motion'
+category: ui
+description:
+  en: 'Motion-first UI layer for DeepSeek Harness. New rows grow from zero height on a 660ms calibrated curve; process groups and tool cards open over 340ms and close over 260ms; sending lifts the draft and collapses the composer exactly once; menus, dialogs, the model dropdown and every control share one easing set. The composer is also a translucent glass card, and reduced motion keeps only the static look.'
+  zh: '给 DeepSeek Harness 的动效层：新行从 0 高度沿 660ms 校准曲线长入，过程分组与工具卡 340ms 打开、260ms 收起，发送时草稿上移、输入框只收缩一次，菜单、对话框、模型下拉与所有控件共用一套缓动；输入框顺带是半透明玻璃卡片。开启“减少动态效果”只保留静态外观。'
+tarball: https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.4.0/dsh-better-ui-motion-1.4.0.tgz
