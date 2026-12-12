@@ -1,7 +1,7 @@
 url: https://github.com/Chsw-CC/dsh-lazy-tools
 name: Chsw-CC/dsh-lazy-tools
 category: tools
-tarball: https://github.com/Chsw-CC/dsh-lazy-tools/releases/download/v1.4.0/chsw-dsh-lazy-tools-1.4.0.tgz
+tarball: https://github.com/Chsw-CC/dsh-lazy-tools/releases/latest/download/dsh-lazy-tools.tgz
 description:
   en: 'Keeps core tools directly available and loads optional tools through a single toolbox. Suggests up to three relevant tools per request, lets users manage visibility by plugin, and preserves native DSH skills and action cards.'
   zh: '核心工具可直接调用，可选工具通过统一的 toolbox 按需加载。每次请求最多推荐 3 个相关工具，支持按插件管理工具可见性，保留 DSH 原生技能与操作卡片的调用方式。'
