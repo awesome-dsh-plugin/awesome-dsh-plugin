@@ -1,0 +1,6 @@
+url: https://github.com/CangMing-sudo/dsh-suggestion-notes
+name: CangMing-sudo/dsh-suggestion-notes
+category: ui
+description:
+  en: 'Sticky notes for DeepSeek Harness: save AI-proposed methods as notes from a sidebar panel, send any note to any session as an instruction, and capture selected chat text into a note in one click.'
+  zh: '把 AI 给出的建议、方法存成便签，从侧边栏面板一键把任意便签作为指令发给任意会话；在聊天里选中文字也能一键入库。'
