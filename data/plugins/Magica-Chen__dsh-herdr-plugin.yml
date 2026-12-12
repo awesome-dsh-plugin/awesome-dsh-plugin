@@ -1,0 +1,7 @@
+url: https://github.com/Magica-Chen/dsh-herdr-plugin
+name: Magica-Chen/dsh-herdr-plugin
+category: tools
+description:
+  en: 'Controls Herdr terminal panes and coding agents through herdr_* tools, with a dedicated Herdr session per conversation in the DSH sidebar, a live pane-and-agent Web panel, and a Herdr agent preset. Requires the Herdr CLI on Linux or macOS.'
+  zh: '通过 herdr_* 工具控制 Herdr 终端窗格和编程代理，在 DSH 侧栏为每个对话提供独立的 Herdr 会话，并附带实时窗格与代理 Web 面板及 Herdr 代理预设。需要在 Linux 或 macOS 上安装 Herdr CLI。'
+tarball: https://github.com/Magica-Chen/dsh-herdr-plugin/releases/download/v0.1.0/magica-chen-dsh-plugin-herdr-0.1.0.tgz
