@@ -1,0 +1,6 @@
+url: https://github.com/chenxubin2016/dsh-ffmpeg-skill
+name: chenxubin2016/dsh-ffmpeg-skill
+category: skill
+description:
+  en: Registers the ffmpeg-skill agent skill in DeepSeek Harness, adding 42 local FFmpeg tools for cutting, captions, reframing, loudness and platform exports with a probe-first workflow.
+  zh: 把 ffmpeg-skill 技能接入 DSH：42 个本地 FFmpeg 工具，覆盖剪切、字幕、改画幅、响度归一与平台导出，按 probe 优先的固定工作流执行。
