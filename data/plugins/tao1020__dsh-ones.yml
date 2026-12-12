@@ -1,0 +1,7 @@
+url: https://github.com/tao1020/dsh-ones
+name: tao1020/dsh-ones
+category: tools
+icon: https://raw.githubusercontent.com/tao1020/dsh-ones/master/assets/icon-180.png
+description:
+  en: 'Browse and update ONES work items from a DSH sidebar panel: filter by type, status, owner, module and creation time, read details and comments, copy a source-labelled reference, and change status through the ONES workflow.'
+  zh: '在 DSH 侧栏面板里浏览和更新 ONES 工作项：按类型、状态、负责人、模块和创建时间筛选，查看详情与评论、复制带来源标记的引用，并按 ONES 工作流改状态。'
