@@ -1,0 +1,6 @@
+url: https://github.com/pengGgxp/dsh-image-desk
+name: pengGgxp/dsh-image-desk
+category: vision
+description:
+  en: Fetch OpenAI-compatible image models with your API key, select allowed models and a default, and generate images as chat attachments.
+  zh: 使用自己的密钥拉取模型，勾选允许使用的生图模型并指定默认项，通过 OpenAI 兼容接口生成对话图片附件。
