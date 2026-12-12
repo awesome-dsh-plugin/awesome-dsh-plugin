@@ -1,0 +1,7 @@
+url: https://github.com/JDI235/dsh-relay-usage
+name: JDI235/dsh-relay-usage
+category: usage
+icon: https://raw.githubusercontent.com/JDI235/dsh-relay-usage/main/icon.png
+description:
+  en: 'See what a relay station (API reseller) has left, turn its API key into a working Harness model provider in one click, and feed the station''s real per-token prices into dsh-context.'
+  zh: '看中转站还剩多少额度，一键把中转站 API Key 接成能用的 Harness 模型提供商，并把站内真实单价喂给 dsh-context。'
