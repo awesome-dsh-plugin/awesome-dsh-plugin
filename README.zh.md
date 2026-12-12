@@ -1501,6 +1501,7 @@ dsh plugin --profile web add dshmarket
 - [kid-wang/dsh-market-inline-comments](https://github.com/kid-wang/dsh-market-inline-comments) — 在 DSH 内直接阅读和发表 dsh-market 插件评论，无需跳转到浏览器 GitHub。
 - [kiefeng/dsh-avatar-top](https://github.com/kiefeng/dsh-avatar-top) — 把侧栏底部的账号头像移出，支持四种位置（含零高度的品牌行内嵌）、三档高度（最小仅头像）、可调间距，并在插件页提供设置卡；其他插件的底栏小组件保持原位贴底。
 - [kimaky/dsh-copy-as](https://github.com/kimaky/dsh-copy-as) — 从消息操作栏按钮或聊天右键菜单，把助手消息复制为 Markdown、纯文本、可直接粘到 Word 的富文本、TSV、LaTeX 或 JSON 块树。
+- [KimberMIN/dsh-chat-actions](https://github.com/KimberMIN/dsh-chat-actions) — 在每轮回复的操作行常驻三个按钮：仅复制文本、带格式复制、从该轮创建任务分支。
 - [kingofpowers/dsh-chat-ctxmenu](https://github.com/kingofpowers/dsh-chat-ctxmenu) — 给 DSH 对话区加右键菜单：复制选中内容或整条消息；把消息图片和点击预览后的大图复制为 PNG 到剪贴板或另存为文件；识别绝对路径、相对会话工作区的路径、~/ 以及代码内联路径，一键打开、 在文件管理器中显示、用其他应用打开、复制绝对/相对路径；链接可打开或复制。所有候选路径都会 先由 Host 文件系统校验存在性，再显示打开项。
 - [KINGs74/dsh-pet](https://github.com/KINGs74/dsh-pet) — DSH 的 Windows 桌面浮层——独立的原生置顶宠物窗口（不在网页内），显示实时任务进度和完成提醒，可跨屏拖动并记住位置与大小，就地写单行草稿或语音输入，还能从 Petdex 安装新宠物。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Kingzhoudk/dsh-code-viewer](https://github.com/Kingzhoudk/dsh-code-viewer) — 右侧栏的 VS Code 风格标签页：工作区文件树、带语法高亮且按 mtime 校验冲突的多标签编辑器、全工作区搜索替换、快速打开与命令面板、只读 Git 图谱与单次提交 diff、内嵌命令行，以及把当前文件或选区作为 @文件 引用插入输入框的快捷键。
@@ -2629,6 +2630,7 @@ dsh plugin --profile web add dshmarket
 - [tonyischen/ds_ask_graph](https://github.com/tonyischen/ds_ask_graph) — 把 DSH 会话历史整理成可下钻的专题/问题图谱，支持语义整理，并可导出 HTML、SVG 和 Bluepin vault。
 - [TonyKingWJX/dsh-thinking-bar](https://github.com/TonyKingWJX/dsh-thinking-bar) — 把输入框右下角的模型 / 推理等级选择器换成两级菜单，并提供六种滑杆视觉。
 - [TonyStartCoding/Notefold](https://github.com/TonyStartCoding/Notefold) — 本地备忘录，支持文件夹、标签、富文本编辑和对话选文保存。
+- [topkirito1/dsh-keyword-search](https://github.com/topkirito1/dsh-keyword-search) — 在对话头部提供 Ctrl+F 搜索面板，可按类型筛选并跳转到命中消息，命中折叠内容时自动展开。
 - [Totoro-qaq/dsh-jot](https://github.com/Totoro-qaq/dsh-jot) — 提供可直接编辑的笔记空间，支持文件夹、全文搜索、富文本、核对清单、可调整列宽的表格、附件、导出和可选的 Agent 协作。
 - [toujianjian/dsh-do](https://github.com/toujianjian/dsh-do) — 一个 DeepSeek Harness 插件：提供持久自主循环、侧边栏 GitHub 插件发现、AI 安装和工作区快捷入口。
 - [Toximiner/dsh-tokmeter](https://github.com/Toximiner/dsh-tokmeter) — 在输入栏状态栏中实时显示当前流式响应解码速度（tok/s）的插件。
@@ -9706,6 +9708,7 @@ dsh plugin --profile web add dshmarket
 - [zhongWJCH/dsh-13yi-genius-game](https://github.com/zhongWJCH/dsh-13yi-genius-game) — 国内A股与ETF自选、成本记录、文档策略和DSH模型研究分析，支持浅深色工作台与浮窗。
 - [zhouhb0321/dsh-box](https://github.com/zhouhb0321/dsh-box) — 你的 AI 有了一台云电脑，却未必会用。一段简短引导教它：什么时候值得开带登录态的真实浏览器、怎么操作 GUI 和 Shell 并保存快照、遇到登录或验证码时把控制权交回给你、以及休眠是正常的不用瞎折腾。不新增工具、不碰密钥；需先装官方 box 插件。
 - [zhouhb0321/dsh-modal](https://github.com/zhouhb0321/dsh-modal) — 在 AI 花掉你的算力预算之前，先给它云端算力常识：什么时候该用 GPU、大内存或并行容器，什么时候本地脚本就够了；先读后写、先冒烟再上量、校验产物而不是只看退出码、共享卷只读挂载。一段简短引导，不新增工具、不碰密钥；需本机装好 Modal CLI。
+- [zhounan36/dsh-microsoft-project](https://github.com/zhounan36/dsh-microsoft-project) — 用 MPXJ 解析器读取 Microsoft Project 计划（.mpp 的任务、资源、依赖），再通过 Project COM/Interop 在预演并备份后回写进度、任务、前置关系与资源；导入支持 Markdown 表格、CSV、Excel、YAML 计划文档，共三个工具。
 - [zhounian6688-like/dsh-postman-desktop](https://github.com/zhounian6688-like/dsh-postman-desktop) — 长在 Harness Web GUI 里的 Postman 式 HTTP 调试台：集合与环境变量（{{变量}} 替换）、请求构建器（方法/参数/请求头/正文/认证）、响应查看器、cURL 导入导出，以及 CDN 源站探测——同一个 URL 抓两次，用来区分「文件真没了」和「边缘缓存骗你」，并可指定源站 IP 直连核对。另提供 http_request_desktop agent 工具，与面板共用同一条发送链路，面板里调通的请求 agent 可以直接复现。零运行时依赖，数据落在 $DSH_HOME/postman-desktop/store.json。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 给 DSH 的嘉立创 EDA 专业版（EasyEDA Pro）自动化：12 个工具的 MCP 桥接加一份 agent skill，经本地 easyeda CLI 执行类型化的原理图、PCB、工程与系统动作，先查后改，带保存/重载/检查门禁与原生 DRC。需先安装 easyeda CLI 与 EDA 连接器扩展。
 - [zhp282515-wq/dsh-plugin-agnes-image](https://github.com/zhp282515-wq/dsh-plugin-agnes-image) — 提供 agnes_image 工具，调用 Agnes Image Flash 系列模型（2.5 / 2.1 / 2.0）完成文生图、图生图与多图合成，并带一个设置页控制台管理当前模型、默认档位与画幅、输出目录、API Key 与生成历史。
@@ -15014,6 +15017,7 @@ dsh plugin --profile web add dshmarket
 - [DshMarketPlace/dsh-plugins-store](https://github.com/DshMarketPlace/dsh-plugins-store) — 不离开 harness 就能找插件、装插件：/store 命令、设置页的插件标签页、两个可供 agent 调用的工具和一个随包技能，安装前先确认并列出检测到的风险项。
 - [Dylan37670/dsh-plugin-panel](https://github.com/Dylan37670/dsh-plugin-panel) — DSH 内置插件市场面板：精选与全量目录、关键词与语义搜索、中文翻译、收藏、已安装状态，以及通过官方命令安装、更新和卸载。
 - [Eray114514/dsh-find-plugins](https://github.com/Eray114514/dsh-find-plugins) — 跨多个社区目录并叠加 GitHub 与 npm 实时搜索来找 DSH 插件，按相关度、可信度、新鲜度与有界热度排序，而不是只看 star。
+- [eren513877611-code/dsh-plugin-update-watch](https://github.com/eren513877611-code/dsh-plugin-update-watch) — 每次启动检查已安装插件的新版本（已装版本读 profile、最新版本问 npm，无需插件市场），再通过 dshmarket 安装，并在右下角卡片汇报结果。
 - [Eveneve-night/dsh-plugin-steward](https://github.com/Eveneve-night/dsh-plugin-steward) — 插件管家：在对话输入框上加入插件面板，用来管理本机已装的 DSH 插件——列出全部插件、全局启停、逐个编辑插件设置、把某个插件的工具或 MCP 服务器只在这一个对话里对模型隐藏，还能让模型读插件自身的 README 与包信息生成中文标签。面板可拖动并记住位置。
 - [f-infinite-z/dsh-plugin-ops#dsh-plugin-ops-bundle](https://github.com/f-infinite-z/dsh-plugin-ops/tree/main/packages/bundle) — dsh 插件树的启动前体检与修复——十条跟随启动器运行时解析的静态规则、启动失败后的故障归因、先在隔离实例复验再落地的白名单可逆修复、点名目标版本会跳过哪些插件的升级预演，以及带插件行管理面板与历次故障 RAG 知识库的设置界面。
 - [fengzhiyushui/dsh-plugins-update](https://github.com/fengzhiyushui/dsh-plugins-update) — 第三方 DSH 插件检查与更新增强工具，启动后台探测并在侧边栏与已安装列表展示更新角标（原生弹窗更新完成后自动同步消隐），支持 GitHub 仓库及分支/标签（#ref）、固定 commit 解锁与 monorepo 子路径的 CDN 并发竞速检测与升级，提供 npm/npmmirror/自定义源切换与官方源回退、minimumReleaseAge 观察期绕过、快照与离线回滚对齐，以及默认让位原生与按需开启详情页更新按钮。
