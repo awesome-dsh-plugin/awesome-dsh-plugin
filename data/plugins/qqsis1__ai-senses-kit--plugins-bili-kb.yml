@@ -4,3 +4,4 @@ category: memory
 description:
   en: Local notes index for videos, interviews and courses; check notes before re-watching, and write each note back with its source and coverage.
   zh: 看过的视频/访谈/课程本地笔记库；先查笔记再决定要不要重读原片，读完写回，每条带来源与覆盖程度。
+note: 配套架构与判据见仓库 ARCHITECTURE.md（五层接口：感官/记忆/治理/验收/发布）。
