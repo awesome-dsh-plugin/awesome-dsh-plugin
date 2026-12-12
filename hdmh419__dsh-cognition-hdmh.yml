@@ -1,0 +1,6 @@
+url: https://github.com/hdmh419/dsh-cognition-hdmh
+name: hdmh419/dsh-cognition-hdmh
+category: ui
+description:
+  en: A readable reasoning dashboard for DeepSeek Harness: semantic prompt ribbon, live thinking rail with tool calls and Chinese summaries, and a completion card with time and token usage.
+  zh: 给 DeepSeek Harness 的可读推理仪表盘：输入语义丝带、思考轨道（工具调用 + 中文摘要）、答完的收束卡片（耗时与 token）。
