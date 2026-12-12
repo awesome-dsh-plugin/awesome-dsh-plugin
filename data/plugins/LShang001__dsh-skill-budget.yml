@@ -1,0 +1,7 @@
+url: https://github.com/LShang001/dsh-skill-budget
+name: LShang001/dsh-skill-budget
+category: skill
+description:
+  en: Suggests task-relevant skills on demand, appends new options as a session progresses, and leaves earlier request messages unchanged.
+  zh: 按任务按需推荐技能；会话推进时只追加新候选，不改写此前已发送的请求内容。
+tarball: https://github.com/LShang001/dsh-skill-budget/releases/download/v0.8.0/skill-budget-0.8.0.tgz
