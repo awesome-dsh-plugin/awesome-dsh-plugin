@@ -1,0 +1,6 @@
+url: https://github.com/qcy-good/dsh-compact-once
+name: qcy-good/dsh-compact-once
+category: usage
+description:
+  en: Runs the official tool-result prune and older-history summary in one compaction transaction before the model request, so the following request pays one cache rebuild instead of a separate prune repair and a summary. It keeps the official 16% tail and triggers before the built-in threshold by default; in a production run the context went from 635,892 to 171,318 tokens, and a combined test went from 441,918 to 226,498.
+  zh: 在模型请求前把官方工具结果剪枝与旧历史摘要合成一次压缩事务，使紧随其后的请求只付一次缓存重建，而不是先修剪枝再摘要；默认保留官方 16% 尾部并抢在内置阈值前触发；生产实测上下文 635,892 → 171,318 tokens，组合实测 441,918 → 226,498 tokens。
