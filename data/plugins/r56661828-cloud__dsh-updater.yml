@@ -1,0 +1,6 @@
+url: https://github.com/r56661828-cloud/dsh-updater
+name: r56661828-cloud/dsh-updater
+category: dev
+description:
+  en: 'In-app updater for DSH that checks the latest channel every three hours, runs the install in a detached systemd scope so a restart cannot kill it, walks through backup, install, verify and restart steps, then runs an eight-point self-check (Linux with user systemd only).'
+  zh: '在 DSH 里完成 DSH 自己的升级：每 3 小时检查一次 latest 频道，安装放进独立的 systemd scope，重启杀不掉它；分步走备份、安装、核对、重启，升级后跑八项自检（仅支持 Linux + user systemd）。'
