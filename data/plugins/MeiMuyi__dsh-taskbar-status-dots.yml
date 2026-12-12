@@ -1,0 +1,6 @@
+url: https://github.com/MeiMuyi/dsh-taskbar-status-dots
+name: MeiMuyi/dsh-taskbar-status-dots
+category: ui
+description:
+  en: 'A four-dot status capsule on the left end of the Windows taskbar while Harness runs: blue for working sessions, green for a turn that just completed, amber for waiting on your answer, red for a failed turn. It is click-through and exits with Harness.'
+  zh: 'Harness 运行时在 Windows 任务栏左端常驻四圆点状态胶囊：蓝=有会话运行，绿=刚完成一轮，黄=等你确认，红=出错；鼠标可穿透，随 Harness 启停。'
