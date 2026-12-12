@@ -1,0 +1,6 @@
+url: https://github.com/huerz/dsh-memory-layers
+name: huerz/dsh-memory-layers
+category: memory
+description:
+  en: 'Layered long-term memory for DeepSeek Harness: a global MEMORY.md, a per-workspace MEMORY.md and append-only daily logs, injected into the system prompt, with memory_read, memory_write and memory_search tools.'
+  zh: 为 DeepSeek Harness 提供分层长期记忆：全局 MEMORY.md、按工作区隔离的项目 MEMORY.md 与只追加的日期日志，随系统提示注入，并提供 memory_read、memory_write、memory_search 三个工具。
