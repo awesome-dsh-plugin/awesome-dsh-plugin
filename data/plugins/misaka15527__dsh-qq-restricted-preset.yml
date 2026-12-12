@@ -1,0 +1,7 @@
+url: https://github.com/misaka15527/dsh-qq-restricted-preset
+name: misaka15527/dsh-qq-restricted-preset
+category: security
+description:
+  en: Limits QQbot sessions to workspace text-file operations and web search, with a configuration page in DSH.
+  zh: 将 QQbot 会话的工具限制为工作区内文本文件操作和网页搜索，并提供 DSH 配置页。
+tarball: https://github.com/misaka15527/dsh-qq-restricted-preset/releases/download/v0.1.0/local-dsh-qq-restricted-preset-0.1.0.tgz
