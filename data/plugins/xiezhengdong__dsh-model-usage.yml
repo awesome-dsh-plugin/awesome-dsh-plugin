@@ -1,0 +1,7 @@
+url: https://github.com/xiezhengdong/dsh-model-usage
+name: xiezhengdong/dsh-model-usage
+category: usage
+description:
+  en: 'Tracks every model call DSH streams — including custom model endpoints — recording provider, model, token usage, latency, and outcome, with a live right-sidebar panel and a model_usage tool.'
+  zh: '监控 DSH 流经的每一次模型调用（含自定义模型接入），记录提供方、模型、token 用量、时延与调用结果；右侧栏提供实时用量面板，并注册 model_usage 工具供代理查询。'
+icon: https://raw.githubusercontent.com/xiezhengdong/dsh-model-usage/main/assets/icon-180.png
