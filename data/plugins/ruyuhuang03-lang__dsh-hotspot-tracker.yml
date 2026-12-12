@@ -1,0 +1,6 @@
+url: https://github.com/ruyuhuang03-lang/dsh-hotspot-tracker
+name: ruyuhuang03-lang/dsh-hotspot-tracker
+category: tools
+description:
+  en: Turn a topic into search keywords, crawl Xiaohongshu, Douyin and Bilibili, deduplicate the results into a Feishu Bitable, and explain why each post went viral with free local speech transcription.
+  zh: 输入主题自动生成关键词，抓取小红书/抖音/B站并按互动量排行，去重写入飞书多维表格，并可逐条拆解爆款原因（本地语音识别，离线免费）。
