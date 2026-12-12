@@ -4,4 +4,4 @@ category: model
 description:
   en: 'MIT-licensed DSH adapter for a separately installed official Codex CLI, with DSH tools and image input.'
   zh: '采用 MIT 许可的 DSH 适配器，通过另行安装的官方 Codex CLI 提供对话、DSH 工具及图片输入。'
-tarball: https://github.com/AndrewGPU/dsh-codex-cli-native/releases/download/v0.2.6/dsh-codex-cli-native-0.2.6.tgz
+tarball: https://github.com/AndrewGPU/dsh-codex-cli-native/releases/download/v0.2.7/dsh-codex-cli-native-0.2.7.tgz
