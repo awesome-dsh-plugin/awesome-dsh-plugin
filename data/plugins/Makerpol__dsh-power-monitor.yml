@@ -1,0 +1,7 @@
+url: https://github.com/Makerpol/dsh-power-monitor
+name: Makerpol/dsh-power-monitor
+category: usage
+description:
+  en: 'Sidebar and panel views for people running LLMs locally: local power draw, energy use and electricity-cost estimates, per-session token usage converted at DeepSeek API list prices, and the savings of running locally instead of calling the API; the power figure is a CPU-occupancy-based estimate adjustable to the actual power supply.'
+  zh: '面向本地跑大模型的用户：侧边栏与主面板展示本机功耗、用电量与电费估算，会话 Token 用量按 DeepSeek API 刊例价换算等价费用，并对照得出本地运行相对调用 API 的节省额；功耗为基于 CPU 占用率的经验估算，可按实际电源规格调整。'
+icon: https://raw.githubusercontent.com/Makerpol/dsh-power-monitor/main/assets/icon-180.png
