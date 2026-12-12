@@ -3,5 +3,5 @@ name: KunWu1980/dsh-plugin-radar
 category: market
 icon: https://raw.githubusercontent.com/KunWu1980/dsh-plugin-radar/main/assets/icon-180.png
 description:
-  en: 'Adds one panel with a daily digest of your own plugin''s GitHub stars, issues and market comments, installed plugin updates, and DSH plugin ecosystem trends.'
-  zh: '在侧边栏增加一屏日报面板：自有插件的星标、issue 与市场评论，已安装插件可更新项，以及 DSH 插件生态趋势。'
+  en: 'Puts your own plugin''s GitHub stars, issues and market comments, installed plugin updates, and DSH ecosystem trends into one daily panel.'
+  zh: '把自有插件的星标、issue 与市场评论、已安装插件的可更新项和生态趋势收进一屏日报面板。'
