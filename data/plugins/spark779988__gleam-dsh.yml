@@ -1,0 +1,7 @@
+url: https://github.com/spark779988/gleam-dsh
+name: spark779988/gleam-dsh
+category: workflow
+description:
+  en: Today's goals, a full-day schedule, history, review statistics and journals in one slide-out panel, plus a daily_tasks tool for the agent, with all data kept in local Domain Storage.
+  zh: 会话标题旁的抽屉：今日目标、全天日程、历史、复盘统计与日/周/月/年日志，并给助手一个 daily_tasks 工具；数据只存在本地 Domain Storage。
+icon: https://raw.githubusercontent.com/spark779988/gleam-dsh/main/docs/icon-180.png
