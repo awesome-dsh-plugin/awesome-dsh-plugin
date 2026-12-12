@@ -2,5 +2,5 @@ url: https://github.com/taoziliyouchong/dsh-term-dict
 name: taoziliyouchong/dsh-term-dict
 category: tools
 description:
-  en: Keeps terminology in two-level plain-text glossaries and injects a term's meaning the first time it appears in a session.
-  zh: 把约定俗成的称谓存成两层纯文本字典，某个词第一次出现时自动把它的口径注入上下文；带查／写／体检三条工具与设置面板。
+  en: Keeps terminology in two-level plain-text glossaries and injects the meaning of a term the first time it appears; ships query/write/lint tools plus a settings panel, notices new terms you use in conversation, and exports or imports terms and skills as one portable pack.
+  zh: 把约定俗成的称谓存成两层纯文本字典，某个词第一次出现时自动把它的口径注入上下文；带查／写／体检三条工具与设置面板，能从对话里发现你没录过的新称谓，还能把词条与技能打包导出、在另一处导入。
