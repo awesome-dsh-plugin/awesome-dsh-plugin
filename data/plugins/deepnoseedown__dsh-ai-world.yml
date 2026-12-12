@@ -1,0 +1,6 @@
+url: https://github.com/deepnoseedown/dsh-ai-world
+name: deepnoseedown/dsh-ai-world
+category: agi
+description:
+  en: 'AI World: voxel sandbox; AI builds houses; photos to blocks; weather sim; talking pet fish TTS; bomberman; knowledge graph; custom DSL; memory; local.'
+  zh: 'AI 世界：体素方块沙盒——点一下，AI 出生就自己盖房、修路、种树；拖张照片进来变成真方块（我的世界那种像素风）；天气自己下雨下雪、草跟风倒；宠物大肥鱼会做梦会说话（离线语音不花钱、断网也能说）；还能玩炸弹人。硬核：3D 知识库/知识图谱、自研编程语言 DSL、长期记忆、本地零依赖。'
