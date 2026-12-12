@@ -1,0 +1,6 @@
+url: https://github.com/wenshui330/dsh-memory-lite
+name: wenshui330/dsh-memory-lite
+category: memory
+description:
+  en: 'Layered long-term memory for DeepSeek Harness: recursive categories, three scopes (global, workspace, session) and a per-memory injection level, with expiry, AI categorization and a sidebar manager; the index stays out of the prompt until the model asks for it.'
+  zh: '给 DeepSeek Harness 用的分层长期记忆：递归分类、三档作用域（全局/工作区/会话）与逐条设置的三档注入级别，支持过期、AI 整理和侧边栏管理页；索引默认不进提示词，模型需要时才去查。'
