@@ -1,0 +1,6 @@
+url: https://github.com/xuanbao412/dsh-session-manager
+name: xuanbao412/dsh-session-manager
+category: session
+description:
+  en: "Deletes DeepSeek Harness Sessions from the sidebar: choose recycle bin or permanent, confirm the choice once more, and the log directory, projection cache and Workspace record move to a bin you can restore from or purge. A management page lists every Session on disk for batch cleanup."
+  zh: "在侧栏删除 DeepSeek Harness 会话：先选回收站或永久删除，再二次确认；日志目录、投影缓存与工作区登记随之移入可恢复的回收站，管理面板可列出磁盘上全部会话并批量清理。"

@@ -1,0 +1,7 @@
+url: https://github.com/ashuai365/dsh-plugin-boss-radar
+name: ashuai365/dsh-plugin-boss-radar
+category: workflow
+description:
+  en: Collects BOSS Zhipin job postings for the keywords and cities you track using your local Chrome, groups them by business direction, and shows when each posting was first seen and how active its recruiter is.
+  zh: 用本机 Chrome 采集 BOSS 直聘上你关注的岗位，按业务方向归类，并标出每个岗位的首次发现时间与招聘者活跃度。
+icon: https://raw.githubusercontent.com/ashuai365/dsh-plugin-boss-radar/main/assets/icon-180.png

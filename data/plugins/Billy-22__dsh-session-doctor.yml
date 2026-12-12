@@ -1,0 +1,6 @@
+url: https://github.com/Billy-22/dsh-session-doctor
+name: Billy-22/dsh-session-doctor
+category: session
+description:
+  en: 'Finds DeepSeek Harness conversations that no longer load and rewrites their session logs so the harness accepts them again — a reused retry id across policy chains, a turn left open at the tail, a torn Zstandard tail — backing up each artifact first and validating the result with the harness own strict loader.'
+  zh: '找出已经打不开的 DSH 会话并把日志改回可加载：重试 id 被跨策略链复用、尾部轮次未闭合、Zstandard 尾部损坏；改写前先备份，改写后交给 Harness 自己的严格加载器验收。'

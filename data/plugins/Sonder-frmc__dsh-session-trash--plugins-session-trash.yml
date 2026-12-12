@@ -1,0 +1,7 @@
+url: https://github.com/Sonder-frmc/dsh-session-trash/tree/main/plugins/session-trash
+name: Sonder-frmc/dsh-session-trash#session-trash
+category: session
+description:
+  en: 'Ships a session recycle bin for the DSH sidebar: archive a session so it can be restored later, permanently delete the files of a session after an irreversible-delete acknowledgement, or delete a whole workspace together with its disk directory. A workspace delete first wipes the sessions it still owns (logs and projection cache), refuses paths outside the approved roots, and refuses drive roots, the DSH home, the profile directory and symlinks or junctions. By default the approved roots are the drive roots of the DSH home and of every registered workspace directory; set SESSION_TRASH_WORKSPACE_ROOTS to narrow it to specific directories. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 为 DSH 侧栏提供会话回收站：可把会话移入回收站以便日后恢复；在确认「删除不可恢复」之后彻底删除该会话的日志与投影缓存；也可以连同磁盘目录一起删除整个工作区。删除工作区时会先清掉它名下会话的日志与投影缓存，并拒绝白名单根之外的路径、磁盘根目录、DSH home、profile 目录，以及符号链接或 junction。默认允许删除的根是 DSH home 所在盘根与每个已注册工作区所在盘根；设置环境变量 SESSION_TRASH_WORKSPACE_ROOTS 可收窄到具体目录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/Sonder-frmc/dsh-session-trash/main/assets/icon-180.png

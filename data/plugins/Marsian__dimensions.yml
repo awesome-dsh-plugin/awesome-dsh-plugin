@@ -1,0 +1,7 @@
+url: https://github.com/Marsian/dimensions
+name: Marsian/dimensions
+category: browser
+description:
+  en: A Dimensions-style pixel ruler for the DSH built-in browser; four crosshair arms snap to the nearest element boundary and show the pixel size.
+  zh: DSH 内置浏览器的 Dimensions 式像素标尺：十字准星四臂自动吸附最近元素边界并显示像素尺寸。
+icon: https://raw.githubusercontent.com/Marsian/dimensions/main/images/icon180.png

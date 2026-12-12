@@ -1,0 +1,7 @@
+url: https://github.com/Farrowen/dsh-gadget
+name: Farrowen/dsh-gadget
+category: ui
+icon: https://raw.githubusercontent.com/Farrowen/dsh-gadget/main/assets/icon.png
+description:
+  en: 'DSH plugin adding four tabs beside the composer: per-session tool toggles, a system-prompt inspector, model-user shared notes, and draft refinement. Zero runtime dependencies.'
+  zh: 指令透视——看清本轮拼好的系统提示词、动态上下文、注入消息与工具声明，并和上一轮比字数；摘要手记——你和模型共用的一本笔记，按分区整理，模型用工具回读，平时不占上下文；草稿整备——发出去之前先把草稿润一遍。全部本地存储，运行时零依赖。

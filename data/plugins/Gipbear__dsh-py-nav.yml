@@ -1,0 +1,6 @@
+url: https://github.com/Gipbear/dsh-py-nav
+name: Gipbear/dsh-py-nav
+category: dev
+description:
+  en: Python code navigation via ty, basedpyright, or pyright with Go to Definition, Find References, Hover, and Outline across local, WSL, and SSH/dsh-remote workspaces.
+  zh: 基于 ty/basedpyright/pyright 的 Python 代码导航插件，支持本地、WSL 及 SSH/dsh-remote 工作区的跳定义、查引用、悬停类型与符号大纲。

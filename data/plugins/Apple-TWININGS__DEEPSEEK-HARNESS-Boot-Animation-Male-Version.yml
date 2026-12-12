@@ -1,0 +1,6 @@
+url: https://github.com/Apple-TWININGS/DEEPSEEK-HARNESS-Boot-Animation-Male-Version
+name: Apple-TWININGS/DEEPSEEK-HARNESS-Boot-Animation-Male-Version
+category: ui
+description:
+  en: Plays a skippable 8.6-second boot animation when the Web GUI opens and offers three matching wallpapers as the page background. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 打开 Web 界面时播放可跳过的 8.6 秒开机动画，并提供三张同主题壁纸作为页面背景。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

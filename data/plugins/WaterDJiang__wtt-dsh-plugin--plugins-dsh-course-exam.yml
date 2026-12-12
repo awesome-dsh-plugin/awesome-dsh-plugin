@@ -1,0 +1,7 @@
+url: https://github.com/WaterDJiang/wtt-dsh-plugin/tree/main/plugins/dsh-course-exam
+name: WaterDJiang/wtt-dsh-plugin#dsh-course-exam
+category: workflow
+icon: https://raw.githubusercontent.com/WaterDJiang/wtt-dsh-plugin/4f72e8b1b786b4d7b647c107e1979f9a800c259d/plugins/dsh-course-exam/src/wattter-agent.png
+description:
+  en: "Turn course notes and optional exam samples into a question bank, draw quizzes, and review answers, source passages and weak topics."
+  zh: "把课程讲义和可选样题做成可反复使用的题库，按需抽卷，逐题查看答案、解析和课程原文，再针对错题和薄弱考点练习。"

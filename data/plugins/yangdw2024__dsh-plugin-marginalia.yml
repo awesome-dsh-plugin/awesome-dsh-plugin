@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/dsh-plugin-marginalia
+name: yangdw2024/dsh-plugin-marginalia
+category: ui
+description:
+  en: 'Isolated right-sidebar side-channel conversation synced with the active main session: native DSH chat view, selection quote popup, model and approval inheritance, and no left-sidebar clutter.'
+  zh: 右侧边栏独立旁注对话插件，实时同步主会话上下文：提供原生级对话面板、划词快捷追问浮条、模型与审批策略继承，且不污染左侧会话栏。

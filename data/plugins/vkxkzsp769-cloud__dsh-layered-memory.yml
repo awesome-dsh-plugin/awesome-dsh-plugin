@@ -1,0 +1,6 @@
+url: https://github.com/vkxkzsp769-cloud/dsh-layered-memory
+name: vkxkzsp769-cloud/dsh-layered-memory
+category: memory
+description:
+  en: 'Layered long-term memory for dsh: L0-L3 pyramid with drill-down traceability, self-improvement from tool failures, and portable export/import.'
+  zh: '给 dsh 的分层长期记忆：L0-L3 金字塔、可下钻追溯、从工具失败中自我提升、跨设备导出导入。'

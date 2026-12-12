@@ -1,0 +1,7 @@
+url: https://github.com/Azhu9701/dsh-nearby
+name: Azhu9701/dsh-nearby
+category: tools
+description:
+  en: 'Share files, prompt cards, skills, and plugin packs in temporary DSH rooms with nearby discovery and browser guest links, or send them from your phone to a paired computer''s room or inbox. A private library keeps delivered artifacts with versions and provenance, and auto-archive or one-click collect only saves delivered files. Share selected conversation messages to a confirmed room with a guest preview. Room and inbox drafts are kept separately, and the composer shows who can see each share. Host routes use DSH''s access checks. Anyone with the link containing the random token can access the guest page on a random LAN port or through an optional Cloudflare tunnel.'
+  zh: '在 DSH 里开临时房间，发现附近房间，用浏览器收发文件、提示词卡片、技能和插件包，也能从手机发到已配对电脑的房间或收件箱。私有资料库按时间保存交付成果、历史版本和出处，自动归档与一键收集只处理已交付的文件。在会话顶部勾选消息、预览访客视角后即可发到已确认的房间。房间与收件箱各自保留草稿，发送栏会显示可见范围。宿主接口走 DSH 的访问检查。持有带随机令牌链接的访客可通过随机局域网端口或可选的 Cloudflare 隧道访问房间。'
+icon: https://raw.githubusercontent.com/Azhu9701/dsh-nearby/main/assets/icon-180.png

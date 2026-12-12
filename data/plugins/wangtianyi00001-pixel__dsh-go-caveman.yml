@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-go-caveman
+name: wangtianyi00001-pixel/dsh-go-caveman
+category: usage
+description:
+  en: Makes the agent say less and read less. Adds a short-reply style rule, folds oversized tool output before it reaches the model (head, tail and the error lines in the middle), keeps every original on disk, and exposes a restore tool so the full text can be pulled back on demand. Inspired by caveman.
+  zh: 让 agent 说少、读少：加一段短回答风格规则；工具输出超过阈值时在进上下文前折叠（保开头、保结尾、捞中间的错误行），原文落盘，模型可用恢复工具随时取回全文。灵感来自 caveman。

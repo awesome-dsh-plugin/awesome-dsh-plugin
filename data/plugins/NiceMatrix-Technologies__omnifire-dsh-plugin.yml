@@ -1,0 +1,7 @@
+url: https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin
+name: NiceMatrix-Technologies/omnifire-dsh-plugin
+category: tools
+icon: https://raw.githubusercontent.com/NiceMatrix-Technologies/omnifire-dsh-plugin/main/icon.png
+description:
+  en: "Registers OmniFire's hosted social media MCP server (Streamable HTTP) with the MCP manager, with OAuth sign-in from the Plugins page (needs dsh 0.2.3-alpha.1 or newer). Once connected, the agent can draft, preview, schedule and publish posts to your connected social accounts, reply to comments, messages and reviews, and read post analytics; before publishing, replying, editing or deleting it shows the exact content and accounts and waits for your yes. No API key or client secret is stored."
+  zh: "把 OmniFire 托管的社媒 MCP 服务器（Streamable HTTP）注册到 MCP 管理器，在插件页用 OAuth 登录（需要 dsh 0.2.3-alpha.1 及以上）。连接后，Agent 可以起草、预览、排期并发布帖子到你已连接的社媒账号，回复评论、私信和评价，查看帖子数据；发布、回复、修改或删除前会列出具体内容和账号，等你确认。不保存 API Key 或客户端密钥。"

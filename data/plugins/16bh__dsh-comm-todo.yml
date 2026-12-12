@@ -1,0 +1,6 @@
+url: https://github.com/16bh/dsh-comm-todo
+name: 16bh/dsh-comm-todo
+category: workflow
+description:
+  en: 'Cross-device todo inbox: write a task as a Markdown file in a folder your machines sync (typically a directory inside an Obsidian vault synced by Nutstore, iCloud Drive or Syncthing), and one click on the other DSH turns it into a new session that does it.'
+  zh: '跨设备待办收件箱：把事情写成 Markdown 文件放进两台机器同步的目录（通常是 Obsidian vault 里的一个目录，用坚果云、iCloud 云盘或 Syncthing 同步），另一台 DSH 收到后亮红点，点一下就把这条待办变成新会话来执行。'

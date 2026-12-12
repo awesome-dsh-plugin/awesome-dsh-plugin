@@ -1,0 +1,7 @@
+url: https://github.com/Zolobaby/dsh-model-grid
+name: Zolobaby/dsh-model-grid
+category: ui
+description:
+  en: Adaptive model picker with editable role tags, visual route backgrounds, and optional quota integration.
+  zh: 自适应模型网格，支持可编辑用途标签、视觉通道底色和可选额度联动。
+tarball: https://github.com/Zolobaby/dsh-model-grid/releases/download/v0.2.1/dsh-model-grid-0.2.1.tgz

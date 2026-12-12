@@ -2,6 +2,6 @@ url: https://github.com/taoziliyouchong/dsh-pdf-jump
 name: taoziliyouchong/dsh-pdf-jump
 category: docs
 description:
-  en: Reads local PDFs in the DSH sidebar — jump to any page and page through the whole document.
-  zh: 在 DSH 侧栏里看本地 PDF：跳到任意一页，整本连着看。
+  en: 'Reads local PDFs in the DSH sidebar: jump to any page, browse the whole document, search the full text, quote a selection — and ask about it in a panel that uses the whole document and keeps follow-ups. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/taoziliyouchong/dsh-pdf-jump/main/assets/icon-180.png

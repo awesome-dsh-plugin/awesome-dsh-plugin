@@ -1,0 +1,7 @@
+url: https://github.com/mark-qtech/dsh-inline-link-preview
+name: mark-qtech/dsh-inline-link-preview
+category: ui
+icon: https://raw.githubusercontent.com/mark-qtech/dsh-inline-link-preview/main/assets/icon-180.png
+description:
+  en: 'Turn pasted URLs into inline "icon + title" chips in chat, @-reuse recent links, and send raw URLs only (Feishu via lark-cli, GitHub, WeChat, Bilibili, web).'
+  zh: '粘贴网址原地变成「平台图标 + 标题」芯片：输入框、已发消息与队列同步生效，敲 @ 秒选最近链接，右键直达原生复制菜单；复制与发给模型始终保留原 URL（不塞正文省 Token）。支持飞书（需 lark-cli）、公众号、B站、GitHub、arXiv、YouTube 及公开网页。'

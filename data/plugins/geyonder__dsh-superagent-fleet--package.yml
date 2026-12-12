@@ -1,0 +1,7 @@
+url: https://github.com/geyonder/dsh-superagent-fleet/tree/main/package
+name: geyonder/dsh-superagent-fleet#package
+category: session
+icon: https://raw.githubusercontent.com/geyonder/dsh-superagent-fleet/main/docs/assets/icon-180.png
+description:
+  en: "Inspired by DeepSeek's official Super Agent, turns DSH into a mobile-friendly command center across all your local projects: surfaces sessions waiting on your decision in one view, routes one-line prompts straight into the right workspace (with optional per-session model tiers), recalls other projects or expert @Bots on demand, and shares plain-Markdown .memory/ across Claude Code, Codex, and Cursor."
+  zh: "受 DeepSeek 官方 Super Agent 启发，将 DSH 变成面向个人多项目的统一总控台（移动端友好）：跨仓库集中呈现待拍板与未读会话，一句话语义路由直达目标工作区（支持按任务分档选模型），任意对话按需 @其他项目或专家 Bot 借脑，并通过纯 Markdown .memory/ 与 Claude Code、Codex、Cursor 共用项目记忆。"

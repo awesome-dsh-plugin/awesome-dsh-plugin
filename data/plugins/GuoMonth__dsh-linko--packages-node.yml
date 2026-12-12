@@ -1,0 +1,6 @@
+url: https://github.com/GuoMonth/dsh-linko/tree/main/packages/node
+name: GuoMonth/dsh-linko#node
+category: workflow
+description:
+  en: Local-first collaboration inbox for reviewing messages, drafting replies in DSH, and recording human approvals.
+  zh: 本地优先的协作收件箱，可审阅消息、在 DSH 起草回复，并记录人工审批。

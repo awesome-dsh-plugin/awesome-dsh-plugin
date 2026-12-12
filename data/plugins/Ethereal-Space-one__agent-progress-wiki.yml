@@ -1,0 +1,7 @@
+url: https://github.com/Ethereal-Space-one/agent-progress-wiki
+name: Ethereal-Space-one/agent-progress-wiki
+category: docs
+description:
+  en: Gives agents a project wiki format for organizing documents, artifacts, and evidence for people and future sessions.
+  zh: 为智能体提供项目 Wiki 规范，整理文档、产物和证据，便于人阅读和后续会话接手。
+tarball: https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/download/v0.2.1/agent-progress-wiki-dsh-0.2.1.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-hublink
+name: lingda-ai/dsh-plugin-hublink
+category: usage
+description:
+  en: Relays a DSH profile's usage events to a self-hosted hub, asks that hub for the cost budget and downgrade target before a turn, and refuses the turn when the budget is exhausted.
+  zh: 把本机 DSH 用量事件上报到自建 Hub，轮次开始前向 Hub 取成本预算与降级模型，预算耗尽时直接拒绝该轮调用。

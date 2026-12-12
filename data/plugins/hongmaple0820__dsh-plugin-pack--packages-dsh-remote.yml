@@ -1,0 +1,6 @@
+url: https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-remote
+name: hongmaple0820/dsh-plugin-pack#dsh-remote
+category: remote
+description:
+  en: 'SSH, SFTP, local port forwarding, multi-tab PTY terminal, embedded noVNC desktop, and 13 remote_* agent tools with bilingual zh/en UI.'
+  zh: 集成 SSH、SFTP 在线编辑、本地端口转发、多标签 PTY 终端、内置 noVNC 桌面与 13 个 remote_* 工具的中英双语远程运维插件。

@@ -1,0 +1,7 @@
+url: https://github.com/MrQINbili/dsh-dont-sleep
+name: MrQINbili/dsh-dont-sleep
+category: ui
+icon: https://raw.githubusercontent.com/MrQINbili/dsh-dont-sleep/main/assets/icon-180.png
+description:
+  en: 'Keeps the display and computer awake only while a DSH session is running; provides display-sleep settings, a temporary feature test, diagnostics and error-log export on macOS, Windows and Linux.'
+  zh: '开启后只在会话运行时保持显示器和电脑不休眠；提供屏幕休眠设置、临时功能测试、功能检测和错误日志导出，支持 macOS、Windows 和 Linux。'

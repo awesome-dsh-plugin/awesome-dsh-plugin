@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-workspace-groups
+name: maxisoft-git/dsh-workspace-groups
+category: ui
+description:
+  en: Named groups for workspaces in the sidebar, so sessions can be organized by project; no usage statistics and no extra panels. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧边栏为工作区建立命名分组，按项目整理会话；不含用量统计，也不新增面板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-workspace-groups/main/assets/icon-180.png

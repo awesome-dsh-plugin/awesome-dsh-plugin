@@ -1,0 +1,6 @@
+url: https://github.com/shuijhu/dsh-quota-autoresume
+name: shuijhu/dsh-quota-autoresume
+category: usage
+description:
+  en: 'Parks a session whose turn ended because the plan quota ran out, then resumes it at the next reset boundary: it watches session/event turn ends and agent/error for quota-shaped failures (HTTP 429, rate_limit, insufficient balance), holds the session instead of losing it, and at the next local time slot (00:00, 05:00, 10:00, 15:00 and 20:00 by default, editable to the minute) sends a short continue prompt so the agent picks the task up where it stopped. Parked sessions survive a restart, an overdue reset is resumed at startup, a completed turn clears its entry, and /quota-resume plus a quota_autoresume tool with status, resume_now and forget report on and control the queue.'
+  zh: '把因套餐额度耗尽而中断的会话挂起，到了下一个重置时间点再自动续跑：插件监听 session/event 的轮次结束与 agent/error，识别 429、限流、余额不足这类额度失败后把会话挂起而不是任其丢失；到达本地时间的下一个重置时段（默认 00:00、05:00、10:00、15:00、20:00，可精确到分钟修改）时投递一条简短的「继续」提示词，让智能体从中断处接着做。挂起记录在重启后依然保留，启动时若已错过重置会立即续跑，任务正常完成则自动清除记录；另提供 /quota-resume 命令与 quota_autoresume 工具（status、resume_now、forget）查看和控制续跑队列。'

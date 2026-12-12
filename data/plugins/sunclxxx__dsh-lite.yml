@@ -1,0 +1,6 @@
+url: https://github.com/sunclxxx/dsh-lite
+name: sunclxxx/dsh-lite
+category: ui
+description:
+  en: 'Windows 10/11 (x64) WebView2 tray shell and native Toast notification plugin for DSH: releases the WebView2 frontend on close while keeping background tasks running, supports inline Allow/Reject approvals from system notifications, and compiles its C# helper via built-in .NET csc.exe.'
+  zh: '面向 Windows 10/11 (x64) 的 DSH WebView2 托盘外壳与原生系统通知插件：关窗释放前端进程并保持后台任务运行，支持在系统通知内直接点击允许或拒绝审批，首次运行通过系统自带 .NET csc.exe 编译 C# 辅助程序。'

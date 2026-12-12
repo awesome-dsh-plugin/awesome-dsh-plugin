@@ -1,0 +1,7 @@
+url: https://github.com/CuillaUI/dsh-workspace-change
+name: CuillaUI/dsh-workspace-change
+category: usage
+description:
+  en: 'Sorts DSH workspaces and sessions by activity and adds per-workspace session defaults with a right-click settings shortcut.'
+  zh: 按活跃度排列 DSH 工作区与会话，提供每工作区会话默认设置与右键设置入口。
+icon: https://raw.githubusercontent.com/CuillaUI/dsh-workspace-change/main/icon-256.png

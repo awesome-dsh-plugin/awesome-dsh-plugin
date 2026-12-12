@@ -1,0 +1,6 @@
+url: https://github.com/THao712/dsh-session-cleaner
+name: THao712/dsh-session-cleaner
+category: session
+description:
+  en: 'Delete archived conversations like a web chat: use the sidebar ... menu on a grey archived conversation for a permanent delete, or batch-select in Settings → Session cleanup. Both entry points share one Host engine that removes Harness-internal data — Session logs, projection checkpoints, attachments referenced only by the deleted conversations, spilled tool output, and archive/pin bookkeeping — while explicitly leaving every workspace deliverable untouched, including code, PDFs, documents, and conversation folders. A short single-use confirmation token, running/non-archived guards, shared-attachment checks, a cross-process lock, and restart-safe pending bookkeeping keep deletion predictable. No workspace scanning and no workspace file deletion.'
+  zh: '像删除网页对话一样删除已归档会话：在侧边栏灰色已归档对话的「…」菜单中永久删除，或在设置 → 会话清理中批量选择删除。两个入口共用同一套 Host 引擎，只清除 Harness 内部数据——会话日志、投影检查点、仅被删除会话引用的附件、工具输出溢出目录、归档与置顶记账——并明确保留工作区中的代码、PDF、文档和对话目录等所有产出。短期单次确认 token、运行中与未归档拦截、共享附件检查、跨进程锁与可重启收尾让删除可预测；不扫描、不删除工作区文件。'

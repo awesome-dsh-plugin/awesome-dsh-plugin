@@ -1,0 +1,6 @@
+url: https://github.com/Pasumao/dsh-plugin-windows-guard
+name: Pasumao/dsh-plugin-windows-guard
+category: security
+description:
+  en: 'Adds Windows encoding and system guidance plus active guards to dsh, detecting garbled PowerShell output, blocking unsafe structured-file writes, and providing encoding detection and repair tools.'
+  zh: 为 dsh 增加 Windows 编码与系统防坑守则及主动防护，检测 PowerShell 乱码输出、拦截不安全的结构化文件写入，并提供编码检测与修复工具。

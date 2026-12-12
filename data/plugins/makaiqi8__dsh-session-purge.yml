@@ -1,0 +1,7 @@
+url: https://github.com/makaiqi8/dsh-session-purge
+name: makaiqi8/dsh-session-purge
+category: session
+description:
+  en: Adds a confirmed permanent-delete action to ordinary, archived, pinned and idle-open DSH sessions, with authenticated Host routing, identity and activity rechecks, journal recovery, and Windows/WSL association cleanup that preserves project files.
+  zh: 为普通、归档、置顶和已打开但空闲的 DSH 会话添加需确认的彻底删除入口，使用受鉴权的 Host 路由、身份与活动复核及 journal 恢复，清理 Windows/WSL 会话关联并保留项目文件。
+tarball: https://github.com/makaiqi8/dsh-session-purge/releases/download/v0.1.0/dsh-session-purge-0.1.0.tgz

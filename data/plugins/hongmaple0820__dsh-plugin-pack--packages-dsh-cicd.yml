@@ -1,0 +1,6 @@
+url: https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-cicd
+name: hongmaple0820/dsh-plugin-pack#dsh-cicd
+category: workflow
+description:
+  en: 'Local-first CI/CD plugin with pipe.yml DAG pipelines, local and remote runners, 5 deploy strategies, rollback, RBAC, and 37 cicd_* tools.'
+  zh: 支持 pipe.yml DAG 编排、本地与远端 Runner、5 种发布策略、一键回滚、RBAC 审计与 37 个 cicd_* 工具的轻量 CI/CD 插件。

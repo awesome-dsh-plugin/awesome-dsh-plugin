@@ -1,0 +1,6 @@
+url: https://github.com/interrice/dsh-ecoagri-workbench
+name: interrice/dsh-ecoagri-workbench
+category: workflow
+description:
+  en: 'Project-based workbench for ecological and agricultural remote-sensing research: six module agent presets (experiment design, data collection, processing, results, review, delivery) with independent sessions that can drive each other as subagents.'
+  zh: 面向生态与农业遥感科研的按项目工作台：实验方案设计、数据收集、数据处理、结果提炼、复查检验、最终交付六个模块 agent 预设，各自独立会话，可互相以 subagent 调度协作。

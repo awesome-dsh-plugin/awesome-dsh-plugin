@@ -1,0 +1,7 @@
+url: https://github.com/gluztm/dsh-chief
+name: gluztm/dsh-chief
+category: workflow
+description:
+  en: "A quiet sidekick beside DeepSeek Harness (v2.6.0): 0-byte muted defaults, pre-execute guard walls, L0 advisor, Cold-Resume Compact & subagent archival, Core Extension Bus (dsh-chief.extension/v1), blocker dock, 5 themes, 3D Memory Starfield & DSH 0.2.3+ compat."
+  zh: '蹲在 DeepSeek Harness 旁的小助手（v2.6.0）：0 字节默认静默、事前安全防线、独立 L0 顾问、冷对话防膨胀压缩与子代理归档、Core 扩展总线（dsh-chief.extension/v1）、双端阻塞条、五套主题、3D 记忆星空与 DSH 0.2.3+ 兼容。'
+icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

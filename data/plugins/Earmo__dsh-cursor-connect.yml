@@ -1,0 +1,7 @@
+url: https://github.com/Earmo/dsh-cursor-connect
+name: Earmo/dsh-cursor-connect
+category: model
+description:
+  en: Connects Cursor models to DeepSeek Harness through the official Cursor SDK, with account sign-in or API keys, streaming responses, and tool calls executed through DSH approvals.
+  zh: 通过官方 Cursor SDK 将模型接入 DeepSeek Harness，支持账号登录或 API Key、流式响应，以及交由 DSH 审批和执行的工具调用。
+tarball: https://github.com/Earmo/dsh-cursor-connect/releases/download/v1.1.11/dsh-cursor-connect-1.1.11.tgz

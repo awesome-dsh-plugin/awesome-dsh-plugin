@@ -1,0 +1,6 @@
+url: https://github.com/liuyue-feilengxue/dsh-session-artifact-folders
+name: liuyue-feilengxue/dsh-session-artifact-folders
+category: session
+description:
+  en: Keeps each session's output files in a folder named after the session, so artifacts from different sessions never mix.
+  zh: 让每个会话的产物自动落进以会话标题命名的文件夹，会话之间互不混杂，整理和查找一目了然。

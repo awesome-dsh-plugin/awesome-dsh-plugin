@@ -1,0 +1,6 @@
+url: https://github.com/GV-megumi/dsh-known-issues
+name: GV-megumi/dsh-known-issues
+category: tools
+description:
+  en: 'Workarounds for known DeepSeek Harness tool-argument issues, each with its own switch in Settings: drops sandbox_permissions and justification when the request does not widen the session mode (bash, pwsh, write, edit, apply_patch, run_code), and treats empty provider, model and reasoning_effort on the subagent tools as omitted.'
+  zh: 'DeepSeek Harness 已知工具参数问题的规避修复，每项可在设置页单独开关：会话模式不放宽时丢弃 sandbox_permissions 与 justification（bash、pwsh、write、edit、apply_patch、run_code），并把 subagent 系工具的空 provider、model、reasoning_effort 视为未提供。'

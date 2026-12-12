@@ -1,0 +1,6 @@
+url: https://github.com/chenlihao19950428/dsh-qwen-catalog-sync
+name: chenlihao19950428/dsh-qwen-catalog-sync
+category: model
+description:
+  en: Refreshes a provider's model catalog from its /models endpoint and writes models DSH does not know yet into the profile config without a restart, with a one-click Web panel.
+  zh: 一键刷新模型目录：从 provider 的 /models 拉取清单，把 DSH 还不认识的模型写进 profile 配置并热生效，不用重启。内置 Qwen Token Plan，兼容任何 OpenAI 兼容的 llm-pi-ai provider。

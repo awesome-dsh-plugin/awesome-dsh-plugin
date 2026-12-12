@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-what
+name: jj55582498-ship-it/dsh-what
+category: fun
+description:
+  en: 'Bans every letter, digit and CJK character, so the reply can only be emoji and punctuation, with a filter that scrubs anything else.'
+  zh: '封死汉字、字母和数字，回复只能用 Emoji 和标点比划，混进来的字会被实时过滤掉。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-what/main/assets/icon-180.png

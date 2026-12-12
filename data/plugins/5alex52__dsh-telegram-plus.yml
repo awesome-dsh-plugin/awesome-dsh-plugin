@@ -1,0 +1,7 @@
+url: https://github.com/5alex52/dsh-telegram-plus
+name: 5alex52/dsh-telegram-plus
+category: notify
+description:
+  en: 'Sends Telegram notifications with Telegram-native formatting and answers pending questions and tool approvals from the chat.'
+  zh: '发送 Telegram 原生格式的通知，并可在聊天里回答待处理的问题与工具审批。'
+icon: https://raw.githubusercontent.com/5alex52/dsh-telegram-plus/main/assets/icon-180.png

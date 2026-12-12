@@ -1,0 +1,7 @@
+url: https://github.com/dieWehmut/dsh-zhihu-curator
+name: dieWehmut/dsh-zhihu-curator
+category: workflow
+tarball: https://github.com/dieWehmut/dsh-zhihu-curator/releases/download/v0.1.2/dsh-zhihu-curator-0.1.2.tgz
+description:
+  en: 'Curates public Zhihu users, columns, questions and topics, deduplicates selections, and optionally delivers digests to QQ through OneBot.'
+  zh: '精选知乎公开用户、专栏、问题和话题，按链接去重，并可经 OneBot 投递到 QQ。'

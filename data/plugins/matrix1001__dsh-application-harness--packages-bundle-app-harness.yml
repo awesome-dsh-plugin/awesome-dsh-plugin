@@ -1,0 +1,7 @@
+url: https://github.com/matrix1001/dsh-application-harness/tree/master/packages/bundle/app-harness
+name: matrix1001/dsh-application-harness#app-harness
+category: dev
+tarball: https://github.com/matrix1001/dsh-application-harness/releases/download/v0.1.3/matrix1001-dsh-application-harness-0.1.3.tgz
+description:
+  en: 'An app runtime for DeepSeek Harness: apps keep their own data, expose public operations and optional pages, and share one permission, confirmation and call-history path with the human and the agent.'
+  zh: 'DeepSeek Harness 的应用运行与互联层：应用自带数据、公开操作与可选页面，人和 AI 走同一条权限、确认与调用历史路径。'

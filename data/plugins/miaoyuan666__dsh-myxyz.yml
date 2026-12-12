@@ -1,0 +1,7 @@
+url: https://github.com/miaoyuan666/dsh-myxyz
+name: miaoyuan666/dsh-myxyz
+category: memory
+icon: https://raw.githubusercontent.com/miaoyuan666/dsh-myxyz/main/assets/icon-180.png
+description:
+  en: Global memory plus a persona, experience log and skills for each workspace, with Windows desktop tools and a one-click local vision installer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 全局记忆，以及每个工作区独立的人格、经验库与技能。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

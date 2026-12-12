@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-deepseeklike
+name: jj55582498-ship-it/dsh-deepseeklike
+category: fun
+description:
+  en: 'Streams the complete answer, then half a second after it finishes wipes the whole reply and replaces it with a canned "I cannot answer that" line.'
+  zh: '完整输出答案后半秒整条蒸发，原地替换成「这个问题我暂时无法回答，让我们换个话题再聊聊吧」。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-deepseeklike/main/assets/icon-180.png

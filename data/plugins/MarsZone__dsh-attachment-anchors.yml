@@ -1,0 +1,7 @@
+url: https://github.com/MarsZone/dsh-attachment-anchors
+name: MarsZone/dsh-attachment-anchors
+category: ui
+description:
+  en: Writes a numbered anchor into the composer draft for each pasted image and shows a numbered strip for the draft's attachments.
+  zh: 粘贴或拖入图片时在草稿里写入带编号的锚点，并在 composer 底部显示当前附件的编号条。
+icon: https://raw.githubusercontent.com/MarsZone/dsh-attachment-anchors/main/icon-180.png

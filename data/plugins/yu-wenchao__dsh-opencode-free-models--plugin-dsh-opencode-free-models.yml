@@ -3,4 +3,4 @@ name: yu-wenchao/dsh-opencode-free-models#dsh-opencode-free-models
 category: model
 description:
   en: Free model provider plugin for DSH with 20+ models including Gemini, MiMo, GLM, etc.
-  zh: DSH free model provider plugin with 20+ models including Gemini, MiMo, GLM, etc.
+  zh: 为 DSH 提供免费模型来源的插件，内置 20 多个模型，包括 Gemini、MiMo、GLM 等。

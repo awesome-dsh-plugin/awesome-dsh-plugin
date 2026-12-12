@@ -1,0 +1,6 @@
+url: https://github.com/F-Sheng/dsh-asr
+name: F-Sheng/dsh-asr
+category: voice
+description:
+  en: Transcribes a local video or audio file into a plain-text script and an SRT subtitle file using a local sherpa-onnx engine, chunking long files and keeping the timeline aligned.
+  zh: 把本地视频或音频转成纯文本文稿和 SRT 字幕，用本机 sherpa-onnx 引擎离线识别；长文件自动切块且时间轴不漂移。

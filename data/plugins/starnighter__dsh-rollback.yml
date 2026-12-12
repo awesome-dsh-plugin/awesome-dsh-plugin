@@ -1,0 +1,6 @@
+url: https://github.com/starnighter/dsh-rollback
+name: starnighter/dsh-rollback
+category: session
+description:
+  en: Roll a completed conversation turn back in place, restoring changed files and rewinding the model context.
+  zh: 原地回退某一轮已完成的对话，恢复被修改的文件并回退模型上下文。

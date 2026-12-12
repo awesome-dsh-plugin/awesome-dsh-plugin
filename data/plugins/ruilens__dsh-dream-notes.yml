@@ -1,0 +1,6 @@
+url: https://github.com/ruilens/dsh-dream-notes
+name: ruilens/dsh-dream-notes
+category: memory
+description:
+  en: Evidence-checked memory consolidation with immutable stores, wiki links and a review sidebar; turn-end, idle or daily passes produce notes that must quote their source verbatim, with a panel model picker and connection-authenticated API.
+  zh: 把会话整理成必须逐字引用来源的笔记：不可变 store、wiki 链接、审阅侧边栏，支持轮次结束/空闲/每日定时整理，面板内可选模型，API 走 DSH 连接认证。

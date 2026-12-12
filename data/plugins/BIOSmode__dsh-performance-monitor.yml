@@ -1,0 +1,6 @@
+url: https://github.com/BIOSmode/dsh-performance-monitor
+name: BIOSmode/dsh-performance-monitor
+category: usage
+description:
+  en: 'Adds a composer pill that breaks each turn into first-token, model, tool and other time, lists the slowest tool calls, attributes event-listener time to the plugin or host component that registered it, compares models across turns, and ships a script that writes a local Markdown daily report; it records timing metadata only and makes no network calls.'
+  zh: '在输入框停靠区加一个耗时胶囊：把每轮拆成首字、模型、工具与其它四段，列出最慢的工具调用，把事件监听耗时归到注册它的插件或宿主组件，跨轮对比模型，并附带生成本地 Markdown 每日报告的脚本；只记录耗时元数据，不发任何网络请求。'

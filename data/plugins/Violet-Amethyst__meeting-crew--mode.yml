@@ -1,0 +1,8 @@
+url: https://github.com/Violet-Amethyst/meeting-crew/tree/main/mode
+name: Violet-Amethyst/meeting-crew#mode
+category: voice
+icon: https://raw.githubusercontent.com/Violet-Amethyst/meeting-crew/main/mode/assets/pwa/icon-512.png
+tarball: https://github.com/Violet-Amethyst/meeting-crew/releases/download/v0.8.0/dsh-meeting-mode-0.8.0.tgz
+description:
+  en: Meeting assistant for DeepSeek Harness with live cloud transcription, speaker labels, split-view AI assistance, meeting summaries, and WAV and TXT export.
+  zh: DeepSeek Harness 会议助手，支持实时云端转写、说话人标记、分屏 AI 协助、会议纪要以及 WAV 录音和 TXT 转写导出。

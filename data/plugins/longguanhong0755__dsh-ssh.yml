@@ -1,0 +1,6 @@
+url: https://github.com/longguanhong0755/dsh-ssh
+name: longguanhong0755/dsh-ssh
+category: remote
+description:
+  en: 'Remote workspaces for DeepSeek Harness: deploys and supervises a persistent dsh runtime on an SSH host, a WSL distribution or a local Docker container, projects each remote directory into the native workspace sidebar, and drives chat, terminals, file browsing and port forwarding from the local app while the remote run keeps going after you close it.'
+  zh: '把 SSH 主机、WSL 发行版和本机 Docker 容器上的目录接进 DeepSeek Harness：在远端部署并常驻一个 dsh 运行时，把每个远程目录投影到原生工作区侧栏，在本机聊天、开终端、看文件、做端口转发；关掉本机后远端任务继续跑。'

@@ -1,0 +1,6 @@
+url: https://github.com/Phoeky/dsh-kado-connect
+name: Phoeky/dsh-kado-connect
+category: model
+description:
+  en: Connects the Kado OpenAI-compatible provider to DeepSeek Harness with a dedicated Settings page, stable non-PII safety_identifier injection, automatic identifier rotation with retry on HTTP 429, and proxy fallback. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 将 Kado OpenAI 兼容供应商接入 DeepSeek Harness，提供专属设置页、稳定的非 PII safety_identifier 注入、遇到 HTTP 429 时自动轮换标识符并重试，以及代理回退。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

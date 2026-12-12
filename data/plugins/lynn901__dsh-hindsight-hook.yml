@@ -1,0 +1,7 @@
+url: https://github.com/lynn901/dsh-hindsight-hook
+name: lynn901/dsh-hindsight-hook
+category: memory
+description:
+  en: 'Scopes Hindsight long-term memory per DeepSeek Harness workspace, recalling context on session start and retaining assistant replies.'
+  zh: '按 DSH 工作区接入 Hindsight 长程记忆，会话启动时注入召回上下文、助手回复后沉淀事实。'
+icon: https://raw.githubusercontent.com/lynn901/dsh-hindsight-hook/main/icon.png

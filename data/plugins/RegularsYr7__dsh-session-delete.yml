@@ -1,0 +1,6 @@
+url: https://github.com/RegularsYr7/dsh-session-delete
+name: RegularsYr7/dsh-session-delete
+category: session
+description:
+  en: 'Delete a DSH session for real: its log directory, projection cache, rewind snapshots and workspace-registry references move into one restorable trash bundle, and a matching restore tool puts them back. Dry-run by default.'
+  zh: '真正删除 DSH 会话：日志目录、投影缓存、回滚快照与工作区引用一起移入一个可恢复的回收站包，并配套提供原样恢复工具。默认演练模式。'

@@ -1,0 +1,7 @@
+url: https://github.com/d-mails/dsh-chat-export
+name: d-mails/dsh-chat-export
+category: session
+description:
+  en: Export DSH sessions to Markdown, HTML or PDF with dsh-ui blocks rendered as document elements, print-ready page layout, embedded image attachments and default sensitive-data masking.
+  zh: 把 DSH 会话导出为 Markdown、HTML 或 PDF，dsh-ui 组件按文档元素排版，PDF 带封面与页码，内嵌图片附件，并默认脱敏敏感信息。
+icon: https://raw.githubusercontent.com/d-mails/dsh-chat-export/main/assets/icon-180.png
