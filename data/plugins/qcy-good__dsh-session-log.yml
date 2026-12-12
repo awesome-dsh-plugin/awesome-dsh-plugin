@@ -1,6 +1,6 @@
 url: https://github.com/qcy-good/dsh-session-log
 name: qcy-good/dsh-session-log
-category: development
+category: dev
 description:
   en: Reads or decodes DSH session logs across sessions from a host tool, reporting compaction history and event counts, listing recent sessions, and exporting a decoded JSONL to a temp path when the model decides to inspect a session during an investigation. Its 90-character tool description carries the "prefer this tool, do not write an ad-hoc zstd decoder" nudge, so v0.1.4 registers no extra system-prompt section; the schema is the plugin's own tool definition, about 100-180 tokens; decoded temp files are pruned on load and before each decode (24 h / 10 files / 256 MB, only this plugin's prefix); a measured 1.27 MB zstd log decoded to 4.13 MB JSONL in about 60 ms, and the tool result is only the temp path, not the log content.
   zh: 通过常驻 Host 工具跨会话读取/解码 DSH 会话日志，报告压缩历史与事件计数、列出最近会话，并在模型查问题决定检查会话时只导出临时 JSONL 路径，不把日志正文灌进上下文；工具 description 精简到 90 字，仍保留“优先用本工具、别临时写 zstd 解码脚本”的提示，v0.1.4 起不再注册额外 system prompt section；schema 是插件自创工具定义，约 100–180 tokens；decode 临时文件在加载和每次解码前自动清理（24 小时 / 10 个 / 256MB，只清本插件前缀）；逐帧解析拼接的 zstd；实测 1.27MB zstd → 4.13MB JSONL 约 60ms。
