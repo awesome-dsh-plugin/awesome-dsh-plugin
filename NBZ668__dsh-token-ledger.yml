@@ -1,0 +1,6 @@
+url: https://github.com/NBZ668/dsh-token-ledger
+name: NBZ668/dsh-token-ledger
+category: usage
+description:
+  en: Local token ledger for DSH sessions. Prices each request from the model table, checks Aliyun and DeepSeek balances live, backs up daily, and keeps estimated spend within 2% of the real bill.
+  zh: DSH 的本地 token 账本：按模型价格算每次请求的花费，能现查阿里云与 DeepSeek 余额，每天自动备份；估算与真实账单差 2% 以内。
