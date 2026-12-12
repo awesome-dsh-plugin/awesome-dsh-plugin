@@ -1,0 +1,7 @@
+url: https://github.com/Angry3D/dsh-plugins/tree/main/request-meter
+name: Angry3D/dsh-plugins#request-meter
+category: ui
+description:
+  en: "Shows each model request's first-chunk latency and total time in a pill under the composer, and lists the last ten requests with their output speed when the pill is opened."
+  zh: 在输入框下方用一枚胶囊显示每次模型请求的首字耗时与总用时，点开可看最近十次请求及其输出速度。
+icon: https://raw.githubusercontent.com/Angry3D/dsh-plugins/main/request-meter/assets/icon-180.png
