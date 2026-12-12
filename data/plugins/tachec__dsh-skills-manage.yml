@@ -1,0 +1,6 @@
+url: https://github.com/tachec/dsh-skills-manage
+name: tachec/dsh-skills-manage
+category: skill
+description:
+  en: 'Manage every installed Skill from Settings → Skills: scan the default and custom skill roots, show each skill''s source, path and enabled state, then create, edit, enable, disable, delete, or import a skill directory with its resource files by drag-and-drop or the directory picker. A custom store directory is served to the catalog through a borrowed ctx.skills provider, and an optional left-sidebar shortcut opens the page. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在「设置 → Skills」集中管理本机已安装的 Skills：扫描默认与自定义技能目录，展示每个技能的来源、路径与启停状态，支持新建、编辑、启用、停用、删除，以及通过拖拽或目录选择导入 SKILL.md 和资源文件；自定义存储目录通过借用的 ctx.skills provider 供给技能目录，可选在左侧栏添加快捷入口。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

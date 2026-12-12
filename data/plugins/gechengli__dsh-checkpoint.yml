@@ -1,0 +1,6 @@
+url: https://github.com/gechengli/dsh-checkpoint
+name: gechengli/dsh-checkpoint
+category: git
+description:
+  en: Captures a Git workspace checkpoint before each DeepSeek Harness turn and provides commands to list, inspect, and restore checkpoints.
+  zh: 在 DeepSeek Harness 每轮开始前保存 Git 工作区检查点，并提供查看、比较和恢复命令。

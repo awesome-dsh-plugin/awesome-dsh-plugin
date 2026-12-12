@@ -1,0 +1,7 @@
+url: https://github.com/elderbrotherofLanQinyu/dsh-tool-steward
+name: elderbrotherofLanQinyu/dsh-tool-steward
+category: tools
+description:
+  en: "Plugin Steward for DeepSeek Harness. Decides which plugins a session can see, per workspace: a plugin left out of that workspace's allow-list has its tools removed from the session's tool table, so the model can neither see nor call them. Lets you dedicate specific plugins to chosen workspaces (long-term memory, a QQ bridge, and so on); in mixed office and coding setups it reduces the interference between plugins and the chance of the model picking the wrong tool; and it also works at the feature level - one plugin usually ships several tools, only some of which are good or needed, so the rest can be hidden."
+  zh: "插件和功能管家。按工作区决定哪些插件对一个会话可见：不在这个工作区允许的清单里的插件，它的工具不会出现在那个会话里，模型看不见、也调不到。可实现大肥鱼的插件专用，如长期记忆、QQ 桥等；在多线并行的办公、编程场景里，减少插件之间的干扰，降低选错工具的概率；可以用在插件的功能选取上，一个插件经常带有多种功能，而可能只有部分功能是优质的、需要的，可将不需要的功能进行屏蔽。"
+icon: https://raw.githubusercontent.com/elderbrotherofLanQinyu/dsh-tool-steward/main/assets/icon-180.png

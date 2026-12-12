@@ -1,0 +1,7 @@
+url: https://github.com/wuzeno/dsh-inline-attachments
+name: wuzeno/dsh-inline-attachments
+category: ui
+description:
+  en: Insert files at the cursor in the DeepSeek Harness composer and preview images by hovering over their labels in sent messages.
+  zh: 在 DeepSeek Harness 输入框的光标处插入文件，发送后悬停在图片标签上即可预览。
+tarball: https://github.com/wuzeno/dsh-inline-attachments/releases/download/v0.1.3/dsh-inline-attachments-0.1.3.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/fsyyft-ai/dsh-feishu-bridge
+name: fsyyft-ai/dsh-feishu-bridge
+category: remote
+description:
+  en: Browse DSH workspaces, resume and follow sessions, and answer DSH prompts in interactive cards from Feishu or Lark.
+  zh: 在飞书或 Lark 中浏览 DSH 工作区、继续和关注会话，并通过交互卡片回答 DSH 提问。

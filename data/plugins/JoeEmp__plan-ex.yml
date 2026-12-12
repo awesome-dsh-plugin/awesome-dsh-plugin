@@ -1,0 +1,6 @@
+url: https://github.com/JoeEmp/plan-ex
+name: JoeEmp/plan-ex
+category: ui
+description:
+  en: 'Enhanced plan review for the Harness Web UI: selection comments, structured change requests, round-over-round red diffs, and independently annotatable acceptance cards with missing-field flags in the preview.'
+  zh: '为 Harness Web UI 的计划审阅增强：划词批注、结构化要求修改、按轮次标红差异，验收卡独立批注并在预览中提示缺字段。'

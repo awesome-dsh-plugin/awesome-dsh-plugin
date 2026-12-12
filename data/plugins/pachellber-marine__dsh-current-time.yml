@@ -1,0 +1,6 @@
+url: https://github.com/pachellber-marine/dsh-current-time
+name: pachellber-marine/dsh-current-time
+category: tools
+description:
+  en: Puts the exact current time, weekday and UTC instant into the model's runtime context on every step, with a configurable time zone, so it stops guessing today's date.
+  zh: 每一步都把精确的当前时间、星期与 UTC 时刻注入模型运行时上下文，时区可配置，模型不用再猜今天几号。

@@ -1,0 +1,7 @@
+url: https://github.com/Paroca72/dsh-openrouter-cost-guard
+name: Paroca72/dsh-openrouter-cost-guard
+category: usage
+description:
+  en: Adds a green or red dot before the composer's model name when an OpenRouter call is routed to a provider priced at least twice the cheapest available endpoint for the same model, and a per-session routing selector with Standard, Nitro, Floor, Cap and Auto modes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 当 OpenRouter 调用被路由到价格至少达到同模型最低价节点两倍的供应商时，在输入框模型名前显示红/绿状态点，并提供按会话切换的 Standard、Nitro、Floor、Cap 与 Auto 路由模式选择器。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/Paroca72/dsh-openrouter-cost-guard/main/assets/icon-180.png

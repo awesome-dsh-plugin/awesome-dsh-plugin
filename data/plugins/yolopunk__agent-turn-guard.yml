@@ -1,0 +1,7 @@
+url: https://github.com/yolopunk/agent-turn-guard
+name: yolopunk/agent-turn-guard
+category: session
+description:
+  en: 'Tracks completed turns and model requests with portable threshold rules, then logs reminders or hands the DeepSeek Harness session to a new session in the same workspace.'
+  zh: '使用可移植的阈值规则统计完成轮次与模型请求，记录提醒，或把 DeepSeek Harness 会话交接至同一工作区的新会话。'
+icon: https://raw.githubusercontent.com/yolopunk/agent-turn-guard/main/assets/icon-180.png

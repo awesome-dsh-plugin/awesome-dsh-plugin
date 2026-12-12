@@ -1,0 +1,7 @@
+url: https://github.com/lovelyxiyan/dsh-automation-results
+name: lovelyxiyan/dsh-automation-results
+category: ui
+icon: https://raw.githubusercontent.com/lovelyxiyan/dsh-automation-results/main/icon-180.png
+description:
+  en: "Lists every run of DeepSeek Harness's native automation tasks with the result that run produced, opened from a dedicated left-sidebar entry."
+  zh: "把 DSH 原生自动化任务的每次运行集中成一页，直接显示这次运行得到的结果，入口在左侧栏。"

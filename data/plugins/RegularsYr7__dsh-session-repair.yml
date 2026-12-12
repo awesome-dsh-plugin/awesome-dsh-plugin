@@ -1,0 +1,6 @@
+url: https://github.com/RegularsYr7/dsh-session-repair
+name: RegularsYr7/dsh-session-repair
+category: session
+description:
+  en: 'Diagnose and safely repair a corrupted DSH session log: raw zstd/JSONL validation, tool-call ID repair, a single-slot pre-repair backup with rollback, and an audit trail.'
+  zh: '诊断并安全修复损坏的 DSH 会话日志：raw zstd/JSONL 校验、tool-call ID 修复、单槽 pre-repair 备份与回滚、审计记录。'

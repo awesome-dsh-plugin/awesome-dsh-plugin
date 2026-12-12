@@ -1,0 +1,7 @@
+url: https://github.com/zhang-1239/dsh-yoyo-bubbles
+name: zhang-1239/dsh-yoyo-bubbles
+category: tools
+description:
+  en: 'A full-screen deep-blue bubble garden for a child break: every tap pops a colorful bubble or a swimming fish, play time is 1-15 minutes and the timer starts on the first touch, then a gentle reminder (built-in soft voice, a short chime, or your own recording) plays and the garden closes itself. Client-only: no network, no upload, settings stay in the browser.'
+  zh: '深蓝色全屏泡泡乐园：每次轻触都会冒出彩色泡泡或小鱼，游玩时长 1–15 分钟、第一次触碰才开始计时，到点播放温柔提示音（内置柔和语音、轻铃声，或你自己录的一段），然后自动收尾。纯客户端插件：不联网、不上传，设置只留在浏览器里。'
+icon: https://raw.githubusercontent.com/zhang-1239/dsh-yoyo-bubbles/main/icon-512.png

@@ -1,0 +1,6 @@
+url: https://github.com/lsrami/dsh-audiolens
+name: lsrami/dsh-audiolens
+category: ui
+description:
+  en: Audio viewer for the workspace with waveforms, spectrograms, per-channel tracks, selection export, and 17 UI languages.
+  zh: 工作区音频查看器：波形、频谱、多通道分轨、选区导出与 17 种界面语言。

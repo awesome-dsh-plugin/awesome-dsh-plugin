@@ -1,0 +1,10 @@
+# data/plugins/YINyang-Taiji__dsh-duo-review.yml
+# 提交方式：把它放进 awesome-dsh-plugin 仓库的这个路径，开一个只新增本文件的 PR。
+url: https://github.com/YINyang-Taiji/dsh-duo-review
+name: YINyang-Taiji/dsh-duo-review
+category: workflow
+description:
+  en: 'Duo-agent review loop: DSH writes acceptance criteria and audits evidence, WorkBuddy executes, and a ledger blocks sign-off until every criterion passes.'
+  zh: '双 Agent 复核闭环：DSH 写验收判据并核验证据，WorkBuddy 执行，台账在全部判据通过前拒绝签字。'
+# 可选：把 tarball 放到 GitHub Release 后启用（资产名必须不带版本号，否则下次发版 404）
+# tarball: https://github.com/YINyang-Taiji/dsh-duo-review/releases/latest/download/dsh-duo-review.tgz

@@ -8,8 +8,8 @@ category: skill
 
 description:
   # 含 ": " 的英文描述必须加引号，否则 YAML 会把它当嵌套键
-  en: 'Residency OSCE history-taking trainer for internal medicine. It plays the standardized patient while you interview, then switches to examiner and scores the interview against the official 100-point rubric with itemized deductions; ships 32 internal-medicine case scripts and an append-only training log.'
-  zh: '住培结业考病史采集（内科）陪练：先当 SP 病人等你问诊，说「结束考试」就切考官，按官方 100 分表逐项打分并给可照抄的替换问句；内置 32 例内科病例脚本、4 份规则手册与自动落盘的训练记录。'
+  en: 'Residency OSCE history-taking trainer for internal medicine. It plays the standardized patient while you interview, then switches to examiner and scores the interview against the official 100-point rubric with itemized deductions; ships 32 internal-medicine case scripts, rule manuals, a first-course writing module with its own rubric, and an append-only training log.'
+  zh: '住培结业考病史采集（内科）陪练：先当 SP 病人等你问诊，说「结束考试」就切考官，按官方 100 分表逐项打分并给可照抄的替换问句；内置 32 例内科病例脚本、规则手册与自动落盘的训练记录；v1.6.0 新增 SP 动作示范、首程书写模块与首程评分表。'
 
 # 市场卡片图标：GitHub 托管的位图（正方形 180px 最清楚）
 icon: https://raw.githubusercontent.com/flying-ovaltine/residency-history-taking-internal-medicine/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-session-admin
+name: fubai-fenzhi/dsh-session-admin
+category: tools
+description:
+  en: 'Session admin tools for DSH agents: rename, archive/unarchive, and toggle Agent Teams for the current root session through host services, with JSONL audit and dry-run safety.'
+  zh: '给 DSH agent 的会话管理工具：改标题、归档/撤销归档、开关当前 root 的 Agent Teams，走 Host 服务并写审计。'

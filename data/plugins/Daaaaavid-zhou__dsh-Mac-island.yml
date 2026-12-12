@@ -1,0 +1,7 @@
+url: https://github.com/Daaaaavid-zhou/dsh-Mac-island
+name: Daaaaavid-zhou/dsh-Mac-island
+category: tools
+description:
+  en: 'A Dynamic Island for the macOS notch: media control and scrolling lyrics for NetEase Cloud Music, Apple Music and Spotify, Bilibili pause and progress, calendar and reminders, weather, AirDrop, charging status, VPN and proxy status, and live task status for installed AI clients. Ships with a ~4 MB native SwiftUI app signed with the fixed DynamicIsland Dev certificate; a standalone DMG in GitHub Releases keeps the AI task panel and does not require DSH. Current version 0.5.73. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: "macOS 刘海灵动岛：网易云 / Apple Music / Spotify 播放控制与滚动歌词，哔哩哔哩暂停与进度，日历和提醒、天气、隔空投送、充电状态、VPN / 代理状态，以及本机 AI 客户端的实时任务。自带约 4 MB 原生 SwiftUI 应用，固定自签名证书 DynamicIsland Dev；GitHub Releases 另提供独立 DMG，不装 DSH 也能用，AI 任务面板保留。当前版本 0.5.73。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+icon: https://raw.githubusercontent.com/Daaaaavid-zhou/dsh-Mac-island/main/assets/icon-180.png

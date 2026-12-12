@@ -1,0 +1,7 @@
+url: https://github.com/DreamMoonCai/dsh-driftglass
+name: DreamMoonCai/dsh-driftglass
+category: theme
+description:
+  en: 'Deep-sea glass theme for the DSH web and desktop UI: floating card layout over a fluid or wallpaper backdrop, with adjustable blur and frost on the panes, popups, terminal, code blocks and docks, and a master switch that restores the stock UI. A fork of realhenrylan/DSH-Transparent-UI-Plugin 1.5.0 that carries the DSH 0.2.3 adaptation and the surfaces the original never skinned.'
+  zh: '深海玻璃质感主题：悬浮卡片布局，流体或壁纸背景，模糊与磨砂可调；面板、弹层、终端、代码块、停靠区统一成玻璃材质，一键关闭即还原原生界面。基于 realhenrylan 的 1.5.0 分叉，适配 DSH 0.2.3，并补上原版没有覆盖的表面。'
+tarball: https://github.com/DreamMoonCai/dsh-driftglass/releases/latest/download/dsh-driftglass.tgz

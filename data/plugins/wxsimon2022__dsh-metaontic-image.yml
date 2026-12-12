@@ -1,0 +1,6 @@
+url: https://github.com/wxsimon2022/dsh-metaontic-image
+name: wxsimon2022/dsh-metaontic-image
+category: vision
+description:
+  en: Image generation and editing for DSH with cloud providers, relay channels, multi-model comparison, and local ComfyUI workflows.
+  zh: 给 DSH 增加图片生成、图片编辑、多模型对比和本地 ComfyUI 工作流，支持多家云端提供商与中转通道。

@@ -1,0 +1,8 @@
+url: https://github.com/BaiGang/dsh-bots-team
+name: BaiGang/dsh-bots-team
+category: ui
+description:
+  en: 'Bot roster in the left sidebar: each bot is a DSH session with its own persona, a chief of staff hands work out, and triggers from webhooks or schedules become tickets behind a policy gate. The API route passes the Host access check first — Host/Origin plus browser-session auth — so a page on another site cannot call the roster.'
+  zh: '左侧栏机器人名册：每个 Bot 都是独立人设的 DSH 会话，参谋长按你的要求直接派活，来自 webhook 或定时任务的触发经策略闸门变成工单。接口先过 Host 访问检查（Host/Origin 校验与浏览器会话认证），别的网站上的页面调用不到名册。'
+icon: https://raw.githubusercontent.com/BaiGang/dsh-bots-team/main/assets/icon-180.png
+tarball: https://github.com/BaiGang/dsh-bots-team/releases/latest/download/dsh-bots-team.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/floatinghotpot/dsh-whale-link
+name: floatinghotpot/dsh-whale-link
+category: remote
+icon: https://raw.githubusercontent.com/floatinghotpot/dsh-whale-link/main/media/icon-180.png
+description:
+  en: Reach your DeepSeek Harness agent from a phone or any browser with voice input, spoken replies, and an encrypted outbound tunnel that needs no public IP.
+  zh: 用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。

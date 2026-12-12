@@ -1,0 +1,7 @@
+url: https://github.com/Yocaihua8/dsh-repowiki
+name: Yocaihua8/dsh-repowiki
+category: docs
+description:
+  en: Generates a multi-page, source-backed wiki and knowledge cards for local repositories inside a native DSH panel.
+  zh: 为本地代码仓库生成带源码引用的多页 Wiki 与知识卡片，并在 DSH 原生面板中阅读。
+tarball: https://github.com/Yocaihua8/dsh-repowiki/releases/download/v0.7.21/dsh-repowiki-0.7.21.tgz

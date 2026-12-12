@@ -1,0 +1,7 @@
+url: https://github.com/Venpor/dsh-mail-account
+name: Venpor/dsh-mail-account
+category: tools
+description:
+  en: 'Manage mcp-email-server accounts from DSH Settings: replace a mailbox authorization code and test IMAP/SMTP connectivity in place.'
+  zh: 在 DSH 设置里管理 mcp-email-server 账号：重填邮箱授权码并当场测试 IMAP/SMTP 连通性。
+icon: https://raw.githubusercontent.com/Venpor/dsh-mail-account/main/assets/icon-180.png

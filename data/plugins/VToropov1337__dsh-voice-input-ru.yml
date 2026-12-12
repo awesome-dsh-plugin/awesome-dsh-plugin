@@ -1,0 +1,7 @@
+url: https://github.com/VToropov1337/dsh-voice-input-ru
+name: VToropov1337/dsh-voice-input-ru
+category: voice
+description:
+  en: Microphone button in the DeepSeek Harness composer that dictates speech through the browser's Web Speech API into the message draft, Russian by default and switchable at runtime.
+  zh: 在 DeepSeek Harness 输入栏添加麦克风按钮，借助浏览器 Web Speech API 将语音听写进消息草稿，默认俄语并可在运行时切换语言。
+tarball: https://github.com/VToropov1337/dsh-voice-input-ru/releases/download/v0.1.0/dsh-voice-input-ru-0.1.0.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/aururo/dsh-tokenmonster/tree/main/tokenmonster
+name: aururo/dsh-tokenmonster#tokenmonster
+category: fun
+description:
+  en: A point-cloud creature that swims across dsh's conversation area and eats your tokens — ten species, three ranks, click to pet and feed, a final form while the model streams, and a travelling tide of colour at rank two.
+  zh: 一只游弋在 dsh 对话消息区里的点阵生物，把你的 token 当食物——十物种三档成长，单击抚摸投喂，模型输出时穿终形，第二档有沿身体游走的绯红潮。
+icon: https://raw.githubusercontent.com/aururo/dsh-tokenmonster/main/tokenmonster/assets/icon.png
+tarball: https://github.com/aururo/dsh-tokenmonster/releases/download/v0.1.0/tokenmonster-0.1.0.tgz

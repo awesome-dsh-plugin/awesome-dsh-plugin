@@ -1,0 +1,6 @@
+url: https://github.com/xinming-chenniang/dsh-session-slice
+name: xinming-chenniang/dsh-session-slice
+category: session
+description:
+  en: 'Export a DSH session as a self-contained offline HTML page: choose which turns to share and, inside each turn, which of four parts (user message, reasoning, tool calls, answer) to keep, then download the finished file. The page is redacted before it leaves the machine with 12 deterministic rules (home directories, secret key-values, Bearer, sk-, GitHub, AWS, Slack and Google tokens, JWTs, private-key blocks) and the header shows how many replacements were made. Also ships a session_read tool that returns a session as plain text without writing any file.'
+  zh: '把任意 DSH 会话导出成自包含、离线可看的单文件 HTML：先按轮、再按轮内四类（发言 / 思考 / 工具 / 回答）勾选，再下载成品；出网前按 12 条确定性规则脱敏（家目录、密钥键值、Bearer、sk-、GitHub / AWS / Slack / Google 令牌、JWT、私钥块），页头显示替换了多少处。附带 session_read：把会话读成纯文本，不落盘。'

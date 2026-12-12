@@ -1,0 +1,6 @@
+url: https://github.com/mysterycode-liwen/dsh-cloudflared-tunnel
+name: mysterycode-liwen/dsh-cloudflared-tunnel
+category: tools
+description:
+  en: A DeepSeek Harness plugin for managing Cloudflare Tunnel from the sidebar, with tunnel creation, ingress routing, quick tunnels, and login via API token or the local credential vault.
+  zh: DeepSeek Harness 插件，可在侧边栏管理 Cloudflare Tunnel，支持创建隧道、配置 Ingress 路由和快速隧道，并可通过 API Token 或本地凭据保险箱登录。

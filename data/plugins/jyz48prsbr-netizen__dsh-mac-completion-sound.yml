@@ -1,0 +1,6 @@
+url: https://github.com/jyz48prsbr-netizen/dsh-mac-completion-sound
+name: jyz48prsbr-netizen/dsh-mac-completion-sound
+category: notify
+description:
+  en: 'Plays a macOS system sound when an agent turn finishes, with configurable sound selection, preview, volume and an optional separate error cue in the Web settings panel; audio comes from the system and requires no network.'
+  zh: macOS 任务完成提示音：Agent 一轮任务结束时用系统自带音效播放提示声，可在设置面板选音效、试听、调音量，并可为出错单独开启提示音；音频由系统提供，不联网。

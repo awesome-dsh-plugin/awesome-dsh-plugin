@@ -1,0 +1,6 @@
+url: https://github.com/FeedMCP/feedmcp/tree/main/packages/dsh
+name: FeedMCP/feedmcp#dsh
+category: tools
+description:
+  en: 'Connects FeedMCP''s remote MCP server through DSH''s own MCP client (four tools: find, describe, call, account) and adds a skill for live public social media, creator marketing, ad library, and e-commerce data across 21 global and Chinese platforms (193 endpoints). Finding endpoints and prices needs no key; calls read FEEDMCP_API_KEY from the environment.'
+  zh: '通过 DSH 自带的 MCP 客户端接入 FeedMCP 远程 MCP（四个工具：find、describe、call、account），并附带技能，读取小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号、视频号、微博、知乎、B站、快手及 TikTok、YouTube、Instagram、X、Reddit、LinkedIn、四大广告库等 21 个平台（193 个接口）的公开数据。查接口和价格不需要 Key，真正调用从环境变量 FEEDMCP_API_KEY 读取。'

@@ -1,0 +1,8 @@
+url: https://github.com/A-pei-lun/intelligent-ui/tree/main/packages/dsh
+name: A-pei-lun/intelligent-ui#dsh
+category: ui
+description:
+  en: Declarative interactive views in chat with 18 built-in components, linked local controls, charts, diagrams, IndexedDB state, and confirmed follow-ups.
+  zh: 在对话中用声明式视图呈现 18 种内置交互组件、本地滑块联动、图表与拓扑，支持 IndexedDB 本地状态与确认后发起续问。
+icon: https://raw.githubusercontent.com/A-pei-lun/intelligent-ui/main/packages/dsh/icon.png
+tarball: https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz

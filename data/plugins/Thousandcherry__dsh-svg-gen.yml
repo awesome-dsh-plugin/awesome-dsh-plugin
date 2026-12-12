@@ -1,0 +1,7 @@
+url: https://github.com/Thousandcherry/dsh-svg-gen
+name: Thousandcherry/dsh-svg-gen
+category: dev
+description:
+  en: Generate SVG icons with the current chat model while keeping one icon library visually consistent. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 用当前会话模型生成 SVG 图标，并保证同一图标库风格一致。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+tarball: https://github.com/Thousandcherry/dsh-svg-gen/releases/latest/download/dsh-svg-gen.tgz

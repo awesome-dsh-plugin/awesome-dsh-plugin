@@ -1,0 +1,6 @@
+url: https://github.com/drscrewdriver/dsh-skill-harbor
+name: drscrewdriver/dsh-skill-harbor
+category: skill
+description:
+  en: "A skill hub (skill control center) for DSH. Manage your local DSH skills right in the settings panel - list them, read a skill, and enable, disable or delete it - and view the public agent skills read-only. It answers the questions DSH leaves open: which skill lives in which root, and which one actually wins when two roots define the same name (lower rank wins, ties do not shadow, case-insensitive on Windows). It adds a security audit that normalises the text before matching - stripping zero-width, bidi and other control characters, so hiding a control char inside a token cannot slip past a rule - plus a character-budget check that counts name/description/whenToUse and ignores the skill body. Market sources are pinned to a commit and refuse floating refs, and downloaded archives are never auto-executed. Everything is read-through: anything not editable is reported as skipped, never as ok."
+  zh: "DSH 的技能中枢 / 技能中心。在设置里直接管理本地 DSH 技能——列技能、读某个技能、启用/禁用/删除——并只读查看公共 Agent 技能。它回答 DSH 本身没说清的问题：某个技能在哪个根、两个根重名时到底哪个生效（rank 小者胜、并列不遮蔽、Windows 大小写不敏感）。附带安全审计（匹配前先归一化文本，剥掉零宽、双向等控制字符，往 token 里塞控制字符绕不过规则）与字符预算校验（只数 name/description/whenToUse，正文不计入）。市场来源钉死到 commit、拒绝浮动 ref，下载的归档绝不自动执行。全程只读穿透：不可编辑的条目一律报为 skipped，绝不报成 ok。"

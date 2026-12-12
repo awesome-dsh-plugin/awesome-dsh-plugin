@@ -1,0 +1,7 @@
+url: https://github.com/AXTUT/dsh-study-tools
+name: AXTUT/dsh-study-tools
+category: ui
+tarball: https://github.com/AXTUT/dsh-study-tools/releases/download/v0.2.6/dsh-study-tools-0.2.6.tgz
+description:
+  en: 'Adds a study preset that renders `ds_tools` blocks in agent replies as multiple-choice and fill-in-the-blank exercises, interactive function plots and tables, with a composer code editor for coding exercises.'
+  zh: '学习工作台新增学习模式，把 Agent 回复中的 `ds_tools` 块显示为选择题、填空题、交互函数图和表格，并可在输入区用代码编辑器完成编程练习。'

@@ -1,0 +1,8 @@
+url: https://github.com/culturedupright/litradar/tree/main/dsh-plugin
+name: culturedupright/litradar#dsh-plugin
+category: tools
+description:
+  en: 'LitRadar: a literature radar sidebar that ships its own Windows engine, turning a research direction into an evidence brief and a formatted proposal.'
+  zh: '题眼 LitRadar：侧栏文献雷达，自带 Windows 引擎，从研究方向直接产出证据简报与按四套规范排版的正式开题报告。'
+icon: https://raw.githubusercontent.com/culturedupright/litradar/main/dsh-plugin/assets/icon-180.png
+tarball: https://github.com/culturedupright/litradar/releases/download/v0.15.1/litradar-dsh-plugin-0.15.1.tgz

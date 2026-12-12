@@ -1,0 +1,7 @@
+url: https://github.com/Emma-covus/dsh-tian-tang-zhi-yan
+name: Emma-covus/dsh-tian-tang-zhi-yan
+category: vision
+tarball: https://github.com/Emma-covus/dsh-tian-tang-zhi-yan/releases/latest/download/dsh-tian-tang-zhi-yan.tgz
+description:
+  en: Samples frames from local videos, draws images through OpenAI-compatible, Gemini, ComfyUI or SD WebUI backends, and turns a novel or script into a Japanese black-and-white manga storyboard with lettering, screentone and rendered pages.
+  zh: 从本地视频抽帧、调生图后端出图，并把小说或剧本编成日式黑白漫画：分镜、台词、网点、成页。

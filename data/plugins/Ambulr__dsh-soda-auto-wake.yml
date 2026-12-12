@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-auto-wake
+name: Ambulr/dsh-soda-auto-wake
+category: notify
+description:
+  en: 'Per-session auto-wake for DeepSeek Harness: when an enabled session has been idle long enough it is woken once with agent.followup() and the model decides whether to speak or keep working; per-session toggle in the composer toolbar, dot on the session row, settings page for parameters and the session list; new sessions start off.'
+  zh: '自动唤醒：开着的会话空闲够久时，用 agent.followup() 唤醒一次，由模型自行判断要不要发言或做事；工具行按钮按会话开关、会话栏行尾挂小圆点、设置页管参数与会话列表；新会话默认关闭。'

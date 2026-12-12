@@ -1,0 +1,7 @@
+url: https://github.com/tonyli7762/dsh-remote-keymap
+name: Google TV remote voice input ｜ 谷歌遥控器语音输入
+category: remote
+description:
+  zh: '用谷歌遥控器（Google TV Remote）在 DeepSeek Harness 网页端和桌面端输入：语音说话、发送、换行、删字删词、翻消息，还能用方向键在「左侧会话栏 / 主对话 / 右侧文件面板」三个区域之间移动；设置页带一张 1–14 号按键对照图，编号与「学习」结果一一对应，每个键都能改成自己的习惯（默认值可随时换）。插件本体 Linux / Windows / macOS 都能装，Linux 还可装一个本机服务，救回被输入法吞掉的按键。'
+  en: 'Type with a Google TV remote inside DeepSeek Harness, in the browser UI and the desktop app: dictate, send, insert a newline, delete a character or word, scroll the transcript, and move between the session list, the conversation and the right-hand panel with the D-pad. The settings page ships a numbered key map (1–14) that matches what the "learn" button reports, and every binding is rebindable. The plugin installs on Linux, Windows and macOS; an optional Linux service recovers the keys the input method swallows.'
+icon: https://raw.githubusercontent.com/tonyli7762/dsh-remote-keymap/main/assets/icon-180.png

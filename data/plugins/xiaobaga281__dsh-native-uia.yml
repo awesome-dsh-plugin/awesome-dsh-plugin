@@ -1,0 +1,6 @@
+url: https://github.com/xiaobaga281/dsh-native-uia
+name: xiaobaga281/dsh-native-uia
+category: tools
+description:
+  en: Windows UI Automation computer-use for DeepSeek Harness. It reads native control trees, acts in the background, verifies batches, and replays successful runs as recipes.
+  zh: 给 DeepSeek Harness 的 Windows 原生 UI Automation 电脑操控。读取控件树、后台投递动作、逐步校验，并把成功批次存为可回放配方。

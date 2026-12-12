@@ -1,0 +1,7 @@
+url: https://github.com/number-10/dsh-session-cost-fan
+name: number-10/dsh-session-cost-fan
+category: usage
+icon: https://raw.githubusercontent.com/number-10/dsh-session-cost-fan/main/assets/icon-180.png
+description:
+  en: Prices each Session's provider-reported token usage in CNY and shows the running cost under the composer and beside every Session in the sidebar, with a token breakdown on hover.
+  zh: 按会话累计的 provider 上报 token 用量折算成人民币，在输入框底部和侧边栏每个会话旁显示花费，悬停可看 token 明细。

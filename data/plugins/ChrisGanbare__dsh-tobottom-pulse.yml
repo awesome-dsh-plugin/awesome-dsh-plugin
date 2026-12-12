@@ -1,0 +1,6 @@
+url: https://github.com/ChrisGanbare/dsh-tobottom-pulse
+name: ChrisGanbare/dsh-tobottom-pulse
+category: ui
+description:
+  en: Replaces the chat's scroll-to-bottom button with three waving dots while a session is running, and shows the arrow again on hover.
+  zh: 会话运行中把回到底部按钮换成三点跳动，鼠标悬停时恢复箭头。

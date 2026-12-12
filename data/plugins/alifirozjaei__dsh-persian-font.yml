@@ -1,0 +1,7 @@
+url: https://github.com/alifirozjaei/dsh-persian-font
+name: alifirozjaei/dsh-persian-font
+category: ui
+description:
+  en: Renders Persian and Arabic script with a font chosen in Settings while Latin text keeps the app's own font.
+  zh: 使用设置页中选定的字体渲染波斯语与阿拉伯语文字，同时保持拉丁字符沿用应用默认字体。
+icon: https://raw.githubusercontent.com/alifirozjaei/dsh-persian-font/main/assets/icon-180.png

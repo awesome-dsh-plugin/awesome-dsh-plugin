@@ -1,0 +1,6 @@
+url: https://github.com/IceKiing/dsh-conversation-folder-sync
+name: IceKiing/dsh-conversation-folder-sync
+category: session
+description:
+  en: Sync conversations and installed-plugin lists across devices through a shared folder, and import another device's conversation as a local session.
+  zh: 通过共享文件夹在多台设备间同步对话与已安装插件清单，并把其他设备的对话导入为本机会话。

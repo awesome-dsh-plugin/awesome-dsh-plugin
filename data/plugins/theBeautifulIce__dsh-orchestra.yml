@@ -1,0 +1,7 @@
+url: https://github.com/theBeautifulIce/dsh-orchestra
+name: theBeautifulIce/dsh-orchestra
+category: workflow
+description:
+  en: Orchestrates multi-agent tasks across DSH sessions and tracks workflow progress, approvals, and results.
+  zh: 在 DSH 中编排跨会话的多智能体任务，集中查看执行进度、审批记录和任务成果。
+tarball: https://github.com/theBeautifulIce/dsh-orchestra/releases/download/v0.1.4/dsh-orchestra-0.1.4.tgz

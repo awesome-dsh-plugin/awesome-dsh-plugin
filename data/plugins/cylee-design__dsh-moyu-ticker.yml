@@ -1,0 +1,6 @@
+url: https://github.com/cylee-design/dsh-moyu-ticker
+name: cylee-design/dsh-moyu-ticker
+category: usage
+description:
+  en: A quiet DeepSeek Harness sidebar ticker for Gate USDT-margined perpetual futures, with selectable contracts and 60-second refresh.
+  zh: 在 DeepSeek Harness 侧边栏低调显示 Gate U 本位永续合约行情，可选标的并每 60 秒刷新。

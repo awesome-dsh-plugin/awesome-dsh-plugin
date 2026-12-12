@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-autoloop-agent-gui
+name: 16bh/dsh-autoloop-agent-gui
+category: ui
+tarball: https://github.com/16bh/dsh-autoloop-agent-gui/releases/latest/download/dsh-autoloop-agent-gui.tgz
+description:
+  en: 'Draws the local Agent AutoLoop hub as a clickable pixel office: each agent''s queue, running turn and pending confirmation sit on the floor, with a status list, run history, a per-run event timeline and a stop request.'
+  zh: '把本机 Agent AutoLoop Hub 画成一间能点的像素办公室：每个 Agent 的排队、执行中回合与待确认卡片落在座位上，另有状态列表、执行记录、单轮事件时间线与停止请求。'

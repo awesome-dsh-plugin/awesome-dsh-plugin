@@ -1,0 +1,7 @@
+url: https://github.com/yangt16/dsh-session-lineage
+name: yangt16/dsh-session-lineage
+category: session
+description:
+  en: Indents forked sessions under their parent in the DSH sidebar, with collapsible branches, sibling reordering from the session menu, and hover highlighting of the ancestor chain. Infers lineage from the session history copied by any fork entry point (toolbar fork, Ctrl+Alt+F, dsh-synapse branches). Display-only, never modifies session data or workspace membership.
+  zh: 在 DSH 侧栏把分叉会话缩进到父会话下面：可折叠分支、在会话菜单里同级上移/下移、悬停高亮祖先链。只看会话日志开头的继承前缀推断父子，工具栏分叉、Ctrl+Alt+F、dsh-synapse 分支都能识别。只改显示，不改会话数据与工作区归属。
+icon: https://raw.githubusercontent.com/yangt16/dsh-session-lineage/main/assets/icon-180.png

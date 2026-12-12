@@ -1,0 +1,6 @@
+url: https://github.com/Everglow28/dsh-code-font
+name: Everglow28/dsh-code-font
+category: ui
+description:
+  en: Adds an Aa code font-size control beside the DeepSeek Harness composer that steps the code font between 10px and 16px and shares the built-in code font preference.
+  zh: 在 DeepSeek Harness 输入框工具栏加一个 Aa 代码字号控件,可在 10–16px 间步进调节,并复用内置代码字号偏好。

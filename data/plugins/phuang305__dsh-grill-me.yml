@@ -1,0 +1,7 @@
+url: https://github.com/phuang305/dsh-grill-me
+name: phuang305/dsh-grill-me
+category: workflow
+description:
+  en: 'Adds /grill-me and /grill-plan: the agent inspects the codebase, interviews you one question at a time, and only then starts work or presents a plan for approval.'
+  zh: '新增 /grill-me 与 /grill-plan：代理先读代码，再逐题向你提问，理解一致后才开始动手，或给出待批准的实施计划。'
+tarball: https://github.com/phuang305/dsh-grill-me/releases/latest/download/dsh-grill-me.tgz

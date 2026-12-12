@@ -1,0 +1,7 @@
+url: https://github.com/YaoQC-Ai/dsh-temporal-memory
+name: YaoQC-Ai/dsh-temporal-memory
+category: memory
+description:
+  en: 'Local memory for DSH that separates when something happened from when it was written down: records carry event start and end, record time, precision and basis, corrections supersede without deleting, a daily journal answers fuzzy time references, and recall is injected only when a message refers to time, a known concept or a current state. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 为 DSH 提供区分「何时发生」与「何时记下」的本地记忆：记录带事件起止、记录时间、精度与依据，修正以覆盖而非删除保留历史，日常日志承接「昨天／上周」这类模糊引用，只在消息涉及时点、已知概念或当前状态时才按预算注入召回。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/YaoQC-Ai/dsh-temporal-memory/main/assets/icon-180.png

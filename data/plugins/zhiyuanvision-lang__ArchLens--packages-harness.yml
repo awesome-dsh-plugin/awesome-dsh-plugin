@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/ArchLens/tree/main/packages/harness
+name: zhiyuanvision-lang/ArchLens#harness
+category: dev
+description:
+  en: 'Indexes a local TypeScript, JavaScript, Python, Go, or Rust repo, shows which callers a module change affects, and marks dependency cycles.'
+  zh: '本机索引 TypeScript、JavaScript、Python、Go 和 Rust 依赖，计算改一个模块会影响哪些调用方，并标出循环依赖。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/ArchLens/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/ArchLens/releases/download/v0.1.0/dsh-archlens-0.1.0.tgz

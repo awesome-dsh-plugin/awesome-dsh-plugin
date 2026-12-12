@@ -1,0 +1,7 @@
+url: https://github.com/JasperXXX/dsh-selection-translate-neural
+name: JasperXXX/dsh-selection-translate-neural
+category: ui
+description:
+  en: 'Select English text in the conversation or the sidebar file preview to translate and read aloud in place: single words get a Youdao or Bing dictionary entry with UK/US IPA, senses and audio, while sentences use machine translation with 8 Microsoft Edge neural US/UK voices, 0.75x slow playback and silent audio preloading.'
+  zh: '在对话或侧栏文件预览里选中英文即可就地翻译与点读：单词查有道/必应词典（英/美音标、释义与发音），句子走机器翻译并内置 8 款微软 Edge 神经网络英/美音色、0.75x 慢速跟读与划词静默预加载。'
+icon: https://raw.githubusercontent.com/JasperXXX/dsh-selection-translate-neural/main/assets/icon-180.png

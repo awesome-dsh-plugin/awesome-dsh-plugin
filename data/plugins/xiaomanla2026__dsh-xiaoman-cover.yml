@@ -1,0 +1,6 @@
+url: https://github.com/xiaomanla2026/dsh-xiaoman-cover
+name: xiaomanla2026/dsh-xiaoman-cover
+category: voice
+description:
+  en: "Turn Bilibili videos, local audio or YouTube into a cover sung in her own voice: vocal separation, pitch fix, key shift, DDSP-SVC conversion and mixing, all on your own GPU (AMD ROCm and NVIDIA both work). Train a voice from your own dry recordings; QQ group song requests supported."
+  zh: 在 DSH 里点歌学翻唱：B 站视频 / 本地音频 / YouTube 自动分离人声、修音准、定调、换成她的声音、混音出成品，全程本机 GPU（AMD ROCm 和 NVIDIA 都能跑）；能用自己的干声训练音色，支持 QQ 群点歌。
