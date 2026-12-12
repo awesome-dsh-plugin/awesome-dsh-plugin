@@ -2,5 +2,5 @@ url: https://github.com/yasaxiwind/dsh-data-console
 name: yasaxiwind/dsh-data-console
 category: tools
 description:
-  en: 'Local data console: open CSV/Excel/JSON, profile columns, sort and filter the table, run SQL with joins, draw six chart types and export CSV/XLSX/PNG, with five bounded agent tools.'
-  zh: '本地数据工作台：打开 CSV/Excel/JSON，查看列画像、排序筛选、SQL 多表查询、六种图表与 CSV/XLSX/PNG 导出，并向 agent 提供五个有界工具。'
+  en: 'Local data console: open CSV/Excel/JSON, inspect columns, filter and sort tables, run SQL joins, draw 19 exploratory charts and publication Figure Studio panels, export CSV/XLSX and vector figures, and call seven bounded agent tools.'
+  zh: '本地数据工作台：打开 CSV/Excel/JSON，查看列、筛选和排序表格，执行 SQL 连接，绘制 19 种探索图表和论文级 Figure Studio 多面板，导出 CSV/XLSX 和矢量图，并提供 7 个有界 agent 工具。'
