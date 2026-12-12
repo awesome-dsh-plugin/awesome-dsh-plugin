@@ -1,0 +1,6 @@
+url: https://github.com/Jiyr0119/dsh-write-gate
+name: Jiyr0119/dsh-write-gate
+category: security
+description:
+  en: 'Asks before write, edit and apply_patch run, shows the change as a per-file line diff in the approval card, and keeps a session audit trail whose grants can be revoked.'
+  zh: '在 write、edit、apply_patch 执行前询问，审批卡片里按文件展示行级 diff，并保留可撤销授权的会话审计记录。'

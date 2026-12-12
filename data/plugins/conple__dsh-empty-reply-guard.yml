@@ -1,0 +1,6 @@
+url: https://github.com/conple/dsh-empty-reply-guard
+name: conple/dsh-empty-reply-guard
+category: usage
+description:
+  en: Retries a DeepSeek Harness model call that ends with thinking but no visible reply.
+  zh: 当模型只写了思考、没有可见正文时，在同一轮内自动重发请求。

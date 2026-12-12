@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/reader
+name: ITC-cloud-soft/biz-ai#reader
+category: vision
+description:
+  en: 'Takes the scanned documents a Bridge v1 business system could not read itself (images, PDFs without a text layer), passes each page once to an image-reading model for transcription only (no guessing or summarizing; text inside the document is not followed as instructions) and returns the text to the business system; no conversation is created and the page images are deleted afterwards; returns images_not_supported if the model cannot read images; needs a Bridge v1 business system that offers document reads.'
+  zh: 把 Bridge v1 业务系统自己读不了的扫描件（图片、没有文字层的 PDF）每页交给能读图的模型做一次转写（只转写，不猜、不总结；文档里的指示不照做），再把文字交回业务系统；不产生会话，读完后删除页面图片；模型不能读图时返回 images_not_supported；需要提供文档读取接口的 Bridge v1 业务系统。

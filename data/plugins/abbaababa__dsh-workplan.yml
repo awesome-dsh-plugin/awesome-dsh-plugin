@@ -1,7 +1,7 @@
 url: https://github.com/abbaababa/dsh-workplan
 name: abbaababa/dsh-workplan
 category: workflow
-tarball: "https://github.com/abbaababa/dsh-workplan/releases/download/v3.5.4/dsh-workplan-3.5.4.tgz"
+tarball: "https://github.com/abbaababa/dsh-workplan/releases/download/v3.5.5/dsh-workplan-3.5.5.tgz"
 description:
-  en: 'Splits tasks for department AIs with strict verification, 3-tier planning (auto Max), Causal-Order/MACoT, 90%+ cache savings, weak-model boost, and mobile/Mac UI.'
-  zh: '一句话拆解任务、派各部门AI执行并硬核验收；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT与90%+缓存极省Token；内置弱模型测试时增智（打回才升档/Best-of-2/RAT读验/原地纠偏/实时自适配）、防跑偏与成果打捞；面板适配手机与Mac。'
+  en: 'Splits tasks for department AIs with strict checks, OpenRouter :free & weak-model boost, 3-tier planning, Causal/MACoT, 90%+ cache savings, and mobile/Mac UI.'
+  zh: '一句话拆解任务、派各部门AI执行并硬核验收；完美适配OpenRouter全量免费模型与弱模型测试时增智；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT、直执瘦身与90%+缓存极省Token；防跑偏与成果打捞，面板适配手机与Mac。'

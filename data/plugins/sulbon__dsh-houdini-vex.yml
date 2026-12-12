@@ -1,0 +1,6 @@
+url: https://github.com/sulbon/dsh-houdini-vex
+name: sulbon/dsh-houdini-vex
+category: docs
+description:
+  en: 'Offline Houdini VEX reference in the sidebar: 818 functions with bilingual notes and examples, searchable by name, category and tag.'
+  zh: '侧边栏内的离线 Houdini VEX 函数速查：818 个函数，中英双语说明与示例，可按名称、分类和标签搜索。'

@@ -1,0 +1,6 @@
+url: https://github.com/Gipbear/obsidian-agent-kit
+name: Gipbear/obsidian-agent-kit
+category: docs
+description:
+  en: Obsidian knowledge-base toolkit and visual WorkOS console for DSH with structured note cards, daily work logs, review workbench, writing conventions, nightly session digest, and path-guarded vault access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 面向 DSH 的 Obsidian 知识库工具集与可视化 WorkOS 控制台，提供结构化知识卡片、每日工作日记、审阅工作台、编写规范注入、定时复盘汇总与目录权限护栏。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

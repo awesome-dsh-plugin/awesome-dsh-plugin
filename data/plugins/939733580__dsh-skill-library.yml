@@ -1,0 +1,7 @@
+url: https://github.com/939733580/dsh-skill-library
+name: 939733580/dsh-skill-library
+category: skill
+icon: https://raw.githubusercontent.com/939733580/dsh-skill-library/main/assets/icon.png
+description:
+  en: "Management page in the DSH workbench for the skill library - group and search skills, edit any text file inside a skill, toggle model and user invocation separately, import from files, ZIP, git or a local folder after a dry-run conflict preview, and restore deleted skills from the trash. It also adds a skill group to the @ composer menu."
+  zh: "DSH 工作台里的技能库管理页——分组与搜索技能、编辑技能内的任意文本文件、分别开关模型/用户调用权限、从文件/ZIP/Git/本地目录导入（导入前预览冲突）、回收站恢复已删除技能；同时在输入框 @ 菜单里增加技能分组。"

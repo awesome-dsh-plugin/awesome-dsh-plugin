@@ -2,6 +2,6 @@ url: https://github.com/anise0x7c/dsh-git-sidepanel
 name: anise0x7c/dsh-git-sidepanel
 category: git
 description:
-  en: "A Git sidebar in the style of VSCode-family editors, with the workflow you already know 😉. Polished UI: a Code OSS Git graph, the Host's file icons, near-native styling, native toasts, and floating panels with frosted-glass backdrops plus enter/leave animations. Restrained on purpose: Git runs on the Host's RPC route: no shell, no saved credentials. Lean by design — it does the necessary parts well. On DSH 0.2.2 its HTTP routes have no DSH access check, so a web page open in your browser could call them; on 0.2.3 and newer the Host applies its own owner-Peer admission first."
-  zh: "一个类 VSCode 系编辑器风格的 Git 侧栏，提供你熟悉的工作流 😉。打磨过的 UI: Code OSS 的 Git Graph; 沿用宿主的文件图标和类原生样式， 使用原生 Toast，悬浮面板提供磨砂玻璃背景以及出入动画。保持克制: Git 在 Host 的 RPC 路由执行：不经过 shell，不保存任何凭据。功能轻量化， 只做好必要的部分。在 DSH 0.2.2 上，其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用；0.2.3 及更新版本会先由 Host 完成所有者 Peer 准入。"
+  en: "A Git sidebar in the style of VS Code-family editors, with the workflow you already know 😉. 1. Polished UI: the Code OSS Git Graph; native DSH styling; lean and efficient layout with motion. 2. A workflow that flows: AI-assisted commit messages; sync fast enough that changes never keep you waiting. 3. Restrained by design: Git runs on the Host's RPC routes without touching a shell; no credentials are stored while sensitive data is redacted."
+  zh: "一个类 VSCode 系编辑器风格的 Git 侧栏，提供你熟悉的工作流 😉。1. 打磨过的 UI：Code OSS 的 Git Graph；原生 DSH 风格样式；简约高效的布局和动画。 2. 流程顺手：AI 辅助 commit message 编写；同步及时，更改不必长时间等待反应。 3. 保持克制：Git 在 Host 的 RPC 路由执行，不经过 shell；不保存任何凭据，敏感数据脱敏。"
 icon: https://raw.githubusercontent.com/anise0x7c/dsh-git-sidepanel/main/assets/icon-180.png

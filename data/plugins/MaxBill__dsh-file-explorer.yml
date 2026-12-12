@@ -2,6 +2,6 @@ url: https://github.com/MaxBill/dsh-file-explorer
 name: MaxBill/dsh-file-explorer
 category: ui
 description:
-  en: 'File manager: a file workbench in the main column — browse, preview, edit, open a terminal and hand files to the agent, all in one panel.'
-  zh: '文件管理器：主栏里的文件工作台——浏览、预览、编辑、开终端、把文件交给 agent（AI 助手），一个面板全部搞定。'
+  en: 'File Explorer: the file workbench inside DSH — browse, preview, edit and organise files, open a terminal, and hand files to your agent (the AI assistant). One panel does it all.'
+  zh: '文件管理器：DSH里的文件工作台——文件浏览、预览、编辑、操作、开终端、把文件交给Agent（AI 助手），一个面板全部搞定。'
 icon: https://raw.githubusercontent.com/MaxBill/dsh-file-explorer/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/qianziananfeng-lab/dsh-skill-lister
+name: qianziananfeng-lab/dsh-skill-lister
+category: skill
+description:
+  en: Browses the skills installed on a DeepSeek Harness profile in a sidebar panel with category filters, and starts a new chat with any skill already invoked. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧边栏查看已安装的全部 skill，按用途分类筛选，并可一键新开会话直接使用该 skill。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/qianziananfeng-lab/dsh-skill-lister/main/assets/icon-180.png

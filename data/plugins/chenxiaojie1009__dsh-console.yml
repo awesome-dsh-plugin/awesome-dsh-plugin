@@ -2,6 +2,6 @@ url: https://github.com/chenxiaojie1009/dsh-console
 name: chenxiaojie1009/dsh-console
 category: dev
 description:
-  en: 'Serial and SSH device console: the panel model turns a plain requirement into commands, asks before running them, and shows Chinese annotations plus output explanations. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 串口与 SSH 设备控制台：面板内模型按需求生成命令、执行前确认、中文注释与输出解读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-tarball: https://github.com/chenxiaojie1009/dsh-console/releases/download/v1.5.0/dsh-console-1.5.0.tgz
+  en: 'Serial and SSH device console: the panel model turns a plain requirement into commands, asks before running them, and shows Chinese annotations plus output explanations.'
+  zh: '串口与 SSH 设备控制台：面板内模型按需求生成命令、执行前确认、中文注释与输出解读。'
+tarball: https://github.com/chenxiaojie1009/dsh-console/releases/download/v1.5.17/dsh-console-1.5.17.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/gaoyou6inguge-lang/dsh-composer-tray
+name: gaoyou6inguge-lang/dsh-composer-tray
+category: ui
+description:
+  en: Collects plugin buttons in the composer's left control slot into one collapsible popover tray above the tool row, with an active-state indicator dot when any contained toggle is on.
+  zh: 将输入框左侧工具行中的插件按钮收纳进一个可展开的浮层托盘，并在任意收纳开关开启时于箭头角标亮起状态圆点。

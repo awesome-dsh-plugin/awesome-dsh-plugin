@@ -1,0 +1,6 @@
+url: https://github.com/Meyoo123/dsh-wb-at
+name: Meyoo123/dsh-wb-at
+category: workflow
+description:
+  en: Collects 1688 products into a local workbench and prepares Wildberries listing data inside DSH.
+  zh: 在 DSH 里把 1688 商品采集到本机工作台，并整理成 Wildberries 上架资料。

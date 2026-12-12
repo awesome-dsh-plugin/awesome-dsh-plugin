@@ -1,0 +1,6 @@
+url: https://github.com/shawnkuku/aimcram-agent
+name: shawnkuku/aimcram-agent
+category: tools
+description:
+  en: Turns local documents or a topic into verified, importable study libraries with chapters, questions and knowledge maps, plus CLI tools for verification, bundling and diagnostics.
+  zh: 把本地资料或一个主题生成为可校验、可直接导入的学习库（章节、题目、知识图谱），并提供校验、组包与自检工具。

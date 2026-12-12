@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-ar-chaser
+name: liuhange789/dsh-ar-chaser
+category: workflow
+description:
+  zh: "导入应收明细，按账龄分级生成每日催收清单，并附可直接使用的催收话术。"
+  en: "Imports receivables, grades them by aging, and produces a daily collection list with ready-to-use follow-up scripts."

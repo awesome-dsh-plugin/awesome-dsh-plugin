@@ -1,0 +1,6 @@
+url: https://github.com/chytest1/investment-workbench
+name: chytest1/investment-workbench
+category: ui
+description:
+  en: A-share and Hong Kong investment workbench in the Harness main panel, with index overview, watchlist, broker-report and announcement tracking, and a customisable value screener scored against Buffett, Graham, Schloss and GuiGui rules.
+  zh: Harness 主栏里的 A 股 / 港股投资工作台：市场总览、自选监控、研报追踪、公告追踪与可自定义的价值筛选，个股抽屉按巴菲特 / 格雷厄姆 / 施洛斯 / 龟龟四套规则打分。

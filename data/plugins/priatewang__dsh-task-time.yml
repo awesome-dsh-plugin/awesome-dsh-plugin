@@ -2,5 +2,5 @@ url: https://github.com/priatewang/dsh-task-time
 name: priatewang/dsh-task-time
 category: usage
 description:
-  en: Tracks per-task typing and reading time with idle cutoffs, focus loss and tags, and reports it in a statistics panel with a usage log. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 按任务统计输入与阅读投入：空闲超时、失焦与切换任务自动停表，支持标签分类、统计面板与使用记录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Tracks per-task typing and reading time with idle cutoffs, focus loss and tags, and reports it in a statistics panel with a usage log.
+  zh: 按任务统计输入与阅读投入：空闲超时、失焦与切换任务自动停表，支持标签分类、统计面板与使用记录。

@@ -1,0 +1,7 @@
+url: https://github.com/leiqiankun/dsh-bento
+name: leiqiankun/dsh-bento
+category: ui
+description:
+  en: A single-screen panel with four-quadrant to-dos you can filter by urgency and importance, live token usage and account status cards, a 25-minute pomodoro timer and a scratch note. Every card can be dragged, reordered or removed, and the interface follows the system language in Chinese, English or Japanese.
+  zh: 一屏看完的看板：可按四象限筛选的待办、实时 token 用量与账户状态卡、25 分钟番茄钟与便签。每张卡片都能拖动、重排或移除，界面跟随系统语言，支持中英日。
+icon: https://raw.githubusercontent.com/leiqiankun/dsh-bento/main/assets/icon-180.png

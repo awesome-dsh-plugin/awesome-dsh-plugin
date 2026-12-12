@@ -1,0 +1,7 @@
+url: https://github.com/SmileXie/dsh-rt-translation
+name: SmileXie/dsh-rt-translation
+category: voice
+description:
+  en: 'Realtime system-audio translation subtitles for DeepSeek Harness (Windows): on-device speech recognition, streaming LLM translation, and a draggable always-on-top subtitle window. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DeepSeek Harness 实时系统声音翻译字幕（Windows）：本机语音识别、流式 LLM 翻译、可拖动置顶字幕窗。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/SmileXie/dsh-rt-translation/main/assets/icon-180.jpg

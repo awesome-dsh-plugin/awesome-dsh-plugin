@@ -1,0 +1,6 @@
+url: https://github.com/yekai1024/dsh-plugin-tabs
+name: yekai1024/dsh-plugin-tabs
+category: ui
+description:
+  en: Organize DeepSeek Harness plugins into custom tabs. Drag plugins between groups, search across all groups, and enable or disable plugins from their cards.
+  zh: 为 DeepSeek Harness 插件管理页增加自定义分组标签，支持拖拽归类、跨组搜索和卡片启停。

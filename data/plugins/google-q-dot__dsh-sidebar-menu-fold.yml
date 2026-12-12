@@ -1,0 +1,7 @@
+url: https://github.com/google-q-dot/dsh-sidebar-menu-fold
+name: google-q-dot/dsh-sidebar-menu-fold
+category: ui
+description:
+  en: Collapsible, searchable left-sidebar function menu for DeepSeek Harness without forking the official sidebar.
+  zh: 零 Fork 的 DeepSeek Harness 左侧栏功能入口折叠与实时搜索插件，完整保留官方侧栏特性。
+tarball: https://github.com/google-q-dot/dsh-sidebar-menu-fold/releases/download/v1.0.1/dsh-sidebar-menu-fold-1.0.1.tgz

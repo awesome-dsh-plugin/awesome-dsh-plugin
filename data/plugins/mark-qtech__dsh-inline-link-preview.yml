@@ -3,5 +3,5 @@ name: mark-qtech/dsh-inline-link-preview
 category: ui
 icon: https://raw.githubusercontent.com/mark-qtech/dsh-inline-link-preview/main/assets/icon-180.png
 description:
-  en: 'Previews one or multiple pasted links (multi-line or mixed text, up to 30 per paste) as inline icons and titles in the DeepSeek Harness composer while keeping the original URLs on copy and send. Supports Feishu/Lark (docs, wiki, minutes, sheets, base, slides, tasks via lark-cli), WeChat articles, Bilibili, GitHub, Hugging Face, npm, PyPI, crates.io, RubyGems, arXiv, Wikipedia, Stack Exchange, YouTube, Vimeo, Spotify, Reddit, and accessible public web pages, with HTTP/2 connection pooling and optional smart fallback public DNS.'
-  zh: '在 DeepSeek Harness 输入框中粘贴单条或多条链接（支持多行或段落混排，单次最多 30 条），并发获取并就地显示为「图标 + 标题」，复制和发送时仍保留原网址。支持飞书 / Lark 全系资源（文档、知识库、妙记、表格、多维表格、任务等，私有资源需 lark-cli）、微信公众号、B站、GitHub、Hugging Face、npm、PyPI、crates.io、RubyGems、arXiv、Wikipedia、Stack Exchange、YouTube、Vimeo、Spotify、Reddit 及常见公开网页，内置 HTTP/2 连接池与可关闭的智能备用公共 DNS。'
+  en: 'Turn pasted URLs into inline "icon + title" chips in chat, @-reuse recent links, and send raw URLs only (Feishu via lark-cli, GitHub, WeChat, Bilibili, web).'
+  zh: '粘贴网址原地变成「平台图标 + 标题」芯片：输入框、已发消息与队列同步生效，敲 @ 秒选最近链接，右键直达原生复制菜单；复制与发给模型始终保留原 URL（不塞正文省 Token）。支持飞书（需 lark-cli）、公众号、B站、GitHub、arXiv、YouTube 及公开网页。'

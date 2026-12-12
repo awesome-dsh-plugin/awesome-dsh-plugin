@@ -1,0 +1,7 @@
+url: https://github.com/Evanescia111/dsh-voicestudio-connect
+name: Evanescia111/dsh-voicestudio-connect
+category: voice
+description:
+  en: Registers the VoiceStudio desktop app's built-in MCP server with DSH, exposing speech synthesis, voice cloning, voice design and transcription as tools.
+  zh: 把本机 VoiceStudio 自带的 MCP server 注册进 DSH，语音合成、音色克隆、音色设计与音频转写直接可用。
+icon: https://raw.githubusercontent.com/Evanescia111/dsh-voicestudio-connect/main/docs/icon.png

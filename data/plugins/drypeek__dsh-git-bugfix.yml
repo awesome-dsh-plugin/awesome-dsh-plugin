@@ -1,0 +1,6 @@
+url: https://github.com/drypeek/dsh-git-bugfix
+name: drypeek/dsh-git-bugfix
+category: git
+description:
+  en: Import defect spreadsheets or text and coordinate AI fixes in isolated local Git worktrees.
+  zh: 导入缺陷表格或文字，在隔离的本地 Git 工作区中协调 AI 修复与合并。

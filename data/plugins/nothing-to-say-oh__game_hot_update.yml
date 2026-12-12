@@ -1,0 +1,7 @@
+url: https://github.com/nothing-to-say-oh/game_hot_update
+name: nothing-to-say-oh/game_hot_update
+category: tools
+description:
+  en: 'Windows window automation: per-hwnd screenshots that work while the window is occluded or minimized, SendInput clicks and keys, PostMessage clicks, joystick swipes, and window discovery, in 12 tools.'
+  zh: 'Windows 窗口自动化：按句柄截图（窗口被遮挡或最小化时也可用）、SendInput 点击与按键、PostMessage 点击、摇杆滑动与窗口查找，共 12 个工具。'
+tarball: https://github.com/nothing-to-say-oh/game_hot_update/releases/latest/download/dsh-winbg.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/zth211/dsh-nexus-reader
+name: zth211/dsh-nexus-reader
+category: tools
+icon: https://raw.githubusercontent.com/zth211/dsh-nexus-reader/main/assets/icon-180.png
+description:
+  en: A DSH plugin that reads Nexus Mods mod pages through the official API, with encrypted API key storage and optional preview images. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 一个通过 Nexus Mods 官方 API 读取 mod 信息的 DSH 插件，支持加密保存 API Key 和可选预览图。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

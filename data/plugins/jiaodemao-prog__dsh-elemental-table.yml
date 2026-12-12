@@ -1,0 +1,8 @@
+url: https://github.com/jiaodemao-prog/dsh-elemental-table
+name: jiaodemao-prog/dsh-elemental-table
+category: model
+icon: https://raw.githubusercontent.com/jiaodemao-prog/dsh-elemental-table/main/assets/icon-512.png
+tarball: https://github.com/jiaodemao-prog/dsh-elemental-table/releases/download/v1.2.0/dsh-elemental-table-1.2.0.tgz
+description:
+  en: Replaces the composer model picker with a 118-element periodic table where picking an element's hybrid orbital sets the model and its reasoning effort.
+  zh: 把输入框右下角的模型选择器换成 118 元素周期表，点元素看杂化、点杂化直接切换模型与推理等级。

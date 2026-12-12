@@ -1,0 +1,7 @@
+url: https://github.com/regrevia/lite-memory
+name: regrevia/lite-memory
+category: memory
+description:
+  en: 'Nothing stays in the system prompt: a hit returns titles only, a body loads only when read, and project rules can grow themselves. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 让东坡肉滚出系统提示：记忆不常驻，命中只给标题，正文读了才进上下文，项目规范还能自己长。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/regrevia/lite-memory/main/icon.png

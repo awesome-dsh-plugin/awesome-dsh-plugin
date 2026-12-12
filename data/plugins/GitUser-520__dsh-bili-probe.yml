@@ -1,0 +1,8 @@
+url: https://github.com/GitUser-520/dsh-bili-probe
+name: GitUser-520/dsh-bili-probe
+category: dev
+icon: https://raw.githubusercontent.com/GitUser-520/dsh-bili-probe/main/assets/icon-360.png
+tarball: https://github.com/GitUser-520/dsh-bili-probe/releases/download/v1.0.0/dsh-bili-probe-1.0.0.tgz
+description:
+  en: "Finds out where a slow assistant response actually goes. Four read-only probes report billion-context kernel patch state, log-derived stream truncation rate and local request-rebuild cost, and time a streaming request against the configured gateway with connect, time-to-first-token and total reported separately; two more apply or roll back the kernel hardening, dry-run by default, with timestamped backups and a syntax gate."
+  zh: "查清一次慢响应的时间到底花在哪。四条只读探针报出 billion-context 内核补丁是否在位、日志算出的流截断率与本地请求重建耗时，并对配置的网关做一次流式请求计时，分别给出连接、首字、总耗时；另两条负责应用或回滚内核加固，默认 dry-run，写入前留带时间戳的备份并过语法检查。"

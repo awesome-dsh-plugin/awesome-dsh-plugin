@@ -1,6 +1,7 @@
 url: https://github.com/lhgo-net/dsh-status-map
 name: lhgo-net/dsh-status-map
 category: ui
+icon: https://raw.githubusercontent.com/lhgo-net/dsh-status-map/main/assets/icon.png
 description:
   en: Adds a Conversation tab that renders each question and its AI work as one zoomable node, shows fork branches in parallel lanes, and includes a per-view theme picker.
   zh: 新增对话视图：一次问答一个可缩放节点，分叉分支并列显示，并提供独立的主题切换。

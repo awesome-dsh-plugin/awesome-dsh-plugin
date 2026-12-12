@@ -1,0 +1,6 @@
+url: https://github.com/RedPig-yj/dsh-poor-agent
+name: RedPig-yj/dsh-poor-agent
+category: agi
+description:
+  en: A DSH approval and workflow console that turns a request into tickets run by isolated worker sessions, takes confirm or reject decisions straight on the approval card, and shows file changes as a side-by-side diff.
+  zh: DSH 的审批与工作流控制台插件，把需求拆成工单交给独立 Worker 会话执行，审批卡上直接确认或拒绝，文件改动左右并排查看。

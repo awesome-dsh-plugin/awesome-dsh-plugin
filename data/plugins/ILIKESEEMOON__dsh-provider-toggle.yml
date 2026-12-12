@@ -1,0 +1,7 @@
+url: https://github.com/ILIKESEEMOON/dsh-provider-toggle
+name: ILIKESEEMOON/dsh-provider-toggle
+category: ui
+icon: https://raw.githubusercontent.com/ILIKESEEMOON/dsh-provider-toggle/main/assets/icon-180.png
+description:
+  en: Adds an inline on/off switch to every provider row on the Models settings page, hiding disabled providers from the model picker so the list stays short.
+  zh: 在「设置 → 模型」的每个供应商行上加一个内联开关，被隐藏的供应商从模型选择器里消失，列表保持精简。

@@ -1,0 +1,6 @@
+url: https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-user-data-backup
+name: hongmaple0820/dsh-plugin-pack#dsh-user-data-backup
+category: tools
+description:
+  en: 'Profile backup and restore plugin with secret redaction, SHA-256 verification, WebDAV/S3/GitHub sync, and 2 backup_* tools.'
+  zh: 支持凭据自动脱敏、SHA-256 校验、预览回滚、WebDAV/S3/GitHub 云同步与 2 个 backup_* 工具的数据备份插件。

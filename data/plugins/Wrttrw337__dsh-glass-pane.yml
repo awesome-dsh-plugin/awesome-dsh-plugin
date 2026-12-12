@@ -1,0 +1,6 @@
+url: https://github.com/Wrttrw337/dsh-glass-pane
+name: Wrttrw337/dsh-glass-pane
+category: theme
+description:
+  en: Refracting glass pane for the DSH composer; it repaints the wallpaper behind the pane, magnified about its centre, and bakes the result into a static bitmap so the page runs no filters.
+  zh: 给 DSH 对话输入框加上会折射的背景玻璃：按输入框中心放大重绘背后壁纸，并预生成静态位图，页面运行时不使用任何滤镜。

@@ -1,0 +1,7 @@
+url: https://github.com/No1064/dsh-active-sessions
+name: No1064/dsh-active-sessions
+category: session
+description:
+  en: Sidebar panel that groups sessions into running, waiting on you, completed-unread and recent, each with a status badge.
+  zh: 在侧边栏加入「活动会话」看板，把会话分为进行中、待审核、完成未读和最近会话，并带状态徽标。
+icon: https://raw.githubusercontent.com/No1064/dsh-active-sessions/main/assets/icon-180.png

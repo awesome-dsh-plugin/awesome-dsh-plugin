@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-gate
+name: fubai-fenzhi/dsh-gate
+category: tools
+description:
+  en: 'Deterministic gates for DSH agents: config-driven align/video_publish checks return PASS/FAIL with codes, ship with grill-me and gate skills, and write an audit line per check.'
+  zh: '确定性门禁：gates.json 配置驱动的门（align / video_publish），返回 PASS/FAIL 与失败码，随包带 grill-me 与 gate 两个技能。'

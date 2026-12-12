@@ -105,6 +105,14 @@ Requirements / 要求：
       - id: your-plugin-id
         name: your-package-name
   ```
+### Installing what you just published / 装你刚发的那一版
+
+Two things surprise almost every author on their first release, both measured on DSH 0.2.2-rc.5 (it bundles pnpm 11.28.5) on 2026-12-03, on a profile built with `--from-default-profile web`. / 第一次发版时几乎人人都会撞上这两件事，都在 DSH 0.2.2-rc.5 上量过。
+
+- **`dsh plugin add <pkg>` does not install a version published in the last 24 hours.** pnpm silently resolves to the newest release that is at least 24h old — measured: `dsh-mobile-plugin` resolved to `0.5.153` (published 25.00h earlier) and skipped `0.5.154` (22.14h); `dsh-agent-compare` resolved to `3.4.1` (84.5h) and skipped `3.6.1` (23.23h). To try your own release right away, name the version: `dsh plugin add <pkg>@1.2.3`. / **不会装 24 小时内发布的版本**——pnpm 会静默落到发布满 24 小时的最新版（实测：落到 25.00h 那一版，跳过 22.14h 的）。要马上试自己刚发的版本，写明确版本号。
+
+- **A dependency that needs a build script blocks every install in that profile, not just yours.** `node-pty` and friends make `dsh plugin add` exit 1 with `ERR_PNPM_IGNORED_BUILDS`, and every later `dsh plugin add` in the same profile fails the same way — measured 10 of 10 unrelated packages, all of which install cleanly in a fresh profile. One key unblocks it: `allowBuilds: { node-pty: true }` in the profile's `pnpm-workspace.yaml` (pnpm 11 replaced `onlyBuiltDependencies`; the old key is silently ignored). Users won't find that on their own, so a plugin that needs a native build is a good candidate for the `tarball` field above. / **一个需要构建脚本的依赖会卡住整个 profile 的安装**：`dsh plugin add` 以 `ERR_PNPM_IGNORED_BUILDS` 退出 1，之后同一个 profile 里每一次 add 都同样失败（实测 10 个无关包 10/10 失败，它们在全新 profile 里全部成功）。修法是在 profile 的 `pnpm-workspace.yaml` 里加 `allowBuilds`（pnpm 11 已把 `onlyBuiltDependencies` 换掉，旧键写了等于没写）。用户自己找不到这一行，所以需要原生构建的插件适合走上面的 `tarball`。
+
 - The repo contains real, working code — placeholder, name-squat, or README-only repos don't qualify. / 仓库需有真实可用的代码——占位仓库、纯 README 仓库不收。
 - The repo is at least **1 day old**. (There is no commit-count bar: history length measures development habit, not quality — see #4196.) / 仓库**创建满 1 天**。（没有提交数门槛：历史长短反映的是开发习惯而非质量，见 #4196。）
 

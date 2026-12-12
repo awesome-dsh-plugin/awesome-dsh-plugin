@@ -1,0 +1,6 @@
+url: https://github.com/nobodysniper18/dsh-qmt-workbench
+name: nobodysniper18/dsh-qmt-workbench
+category: tools
+description:
+  en: QMT quantitative strategy workbench for DeepSeek Harness — file-level write whitelist, GBK-encoding safe read/write with SHA-256 verification, encrypted-strategy protection, Git auto-archive with rollback, syntax-highlight preview, and a built-in XunTou API knowledge base. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: QMT 量化策略工作台：文件级可写白名单、GBK/GB18030/Big5 无损编码读写与 SHA-256 校验、QMT 加密策略拦截、Git 每回合自动存档与回滚、Shiki 语法高亮预览，内置迅投 API 知识库与策略编写规范。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
