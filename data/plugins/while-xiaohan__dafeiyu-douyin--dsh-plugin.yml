@@ -1,0 +1,7 @@
+url: https://github.com/while-xiaohan/dafeiyu-douyin/tree/main/dsh-plugin
+name: while-xiaohan/dafeiyu-douyin#dsh-plugin
+category: fun
+description:
+  en: 'Douyin assistant for DeepSeek Harness that opens the recommendation feed in the right sidebar, picks a video and leaves a comment.'
+  zh: '大肥鱼抖音助手：在 DeepSeek Harness 右侧栏打开抖音推荐流，挑一条视频并留下评论。'
+icon: https://raw.githubusercontent.com/while-xiaohan/dafeiyu-douyin/main/dsh-plugin/icon.png
