@@ -1,0 +1,7 @@
+url: https://github.com/eren513877611-code/dsh-plugin-update-watch
+name: eren513877611-code/dsh-plugin-update-watch
+category: market
+description:
+  en: Checks every installed plugin for a newer release on each DSH start — installed versions from the profile, latest versions from npm, no plugin market required — then installs them through dshmarket and reports the result in a corner card.
+  zh: 每次启动检查已安装插件的新版本（已装版本读 profile、最新版本问 npm，无需插件市场），再通过 dshmarket 安装，并在右下角卡片汇报结果。
+icon: https://raw.githubusercontent.com/eren513877611-code/dsh-plugin-update-watch/main/assets/icon-180.png
