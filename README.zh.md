@@ -1370,7 +1370,7 @@ dsh plugin --profile web add dshmarket
 - [Jackson-118/dsh-menu](https://github.com/Jackson-118/dsh-menu) — 在 DSH「应用」「编辑」右侧加「菜单」按钮，含重启（Ctrl+R，HARNESS+鲸鱼启动页）、进程资源占用、原生设置（Ctrl+,）。左下角设置齿轮自 1.6.0 起为独立插件 Jackson-118/dsh-setting。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Jackson-118/dsh-setting](https://github.com/Jackson-118/dsh-setting) — 在左下角账号行（头像+名字）右侧加 28px 设置齿轮：点击下压+惯性旋转后直接打开原生设置（Ctrl+, 仍有效），悬浮 500ms 显示与原生一致的深色圆角提示（带 Ctrl + , 胶囊），侧栏收窄自动隐藏。自 dsh-menu 1.6.0 拆出的独立插件。
 - [JackWoods-code/dsh-bot-toggle](https://github.com/JackWoods-code/dsh-bot-toggle) — 悬浮在 DSH 界面上的 Bot / ADE 切换开关：一键在 ds-bot 的 Bot 界面与经典 DSH Agent 界面之间切换，ds-bot 保持加载、数据不受影响。
-- [JacobYixi/dsh-whale-ball](https://github.com/JacobYixi/dsh-whale-ball) — DSH 的 Windows 桌面悬浮球：点开即当前会话，带番茄钟、球内审批与问答、截图翻译和八套布纹皮肤。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [JacobYixi/dsh-whale-ball](https://github.com/JacobYixi/dsh-whale-ball) — DSH 的 Windows 桌面悬浮球：点开即当前会话，带番茄钟、球内审批与问答、截图翻译和八套布纹皮肤。其 HTTP 路由需要 DSH 本机令牌，浏览器中的网页无法直接调用。
 - [JacobYixi/ladybug-yoyo-pomodoro](https://github.com/JacobYixi/ladybug-yoyo-pomodoro) — 粉丝制作的瓢虫少女悠悠球番茄钟：宿主统一计时的 25 分钟番茄钟，展开为可拖动、可缩放的圆形毛玻璃小组件，支持复制更新指令。非官方出品。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [jaikensai888/dsh-drawio](https://github.com/jaikensai888/dsh-drawio) — 把 draw.io 编辑器接进 DSH 侧边栏的 .drawio 文件预览器：图纸就是工作区里的普通文件（新建默认落在 docs/diagrams/），改动自动保存，文件被编辑器以外的东西改过时会拒绝覆盖并弹出冲突条；编辑器首次使用时从固定上游版本下载并校验 SHA-256，之后完全离线运行。
 - [JAKE-art-111/dsh-term-lens](https://github.com/JAKE-art-111/dsh-term-lens) — 悬浮放大镜：划选或输入名词、或直接粘贴一段看不懂的话，立刻得到通俗定义、相关概念、例子与中英互译；名词可选联网核验并给出带域名的来源。
@@ -12912,6 +12912,7 @@ dsh plugin --profile web add dshmarket
 - [Dawn-zZ/dsh-proactive-chat](https://github.com/Dawn-zZ/dsh-proactive-chat) — 定时唤醒会话并注入带情绪、会追问前文的开场引导，让 AI 主动找你聊天；把每轮回复按语义拆成短消息逐条投递，模拟打字节奏，经宿主出站桥推送到微信。生效范围分全局、工作区与显式登记的会话；每次主动唤醒消耗一次模型额度。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [DeepseekHarnessPlugins/Notification](https://github.com/DeepseekHarnessPlugins/Notification) — 任务完成通知推送：代理转入空闲、出错或阻塞时，经 macOS 通知中心、Windows Toast 及 Bark、ntfy、Server酱、通用 Webhook 发送系统通知。
 - [Delthin/dsh-plugins#feishu-notify](https://github.com/Delthin/dsh-plugins/tree/main/packages/feishu-notify) — 通过飞书自建应用向私聊或群聊发送单向会话提醒，在离席时及时同步关键节点。插件会在出现审批请求、提问和计划确认时即时推送消息；当整体工作持续满 3 分钟进入完成或收尾阶段时，模型可主动调用工具发送完成摘要，并支持按需配置接收对象、免打扰时段与时区。
+- [dieWehmut/dsh-qq-reaction-menu](https://github.com/dieWehmut/dsh-qq-reaction-menu) — 通过 OneBot 向 QQ 群发送表情回应菜单，预先替每个选项点上表情，并把群友的选择读成带去重与取消的结构化选择事件。
 - [dingyi222666/dsh-session-notification](https://github.com/dingyi222666/dsh-session-notification) — 会话完成等四种状态的通知响应，支持浏览器提示。
 - [dixieWithHeart/dsh-notify-chime](https://github.com/dixieWithHeart/dsh-notify-chime) — 回合完成、中断、出错或 Agent 提问时播放可区分的提示音，提问时可弹 Windows 系统通知。
 - [doncc/dsh-beacon](https://github.com/doncc/dsh-beacon) — DeepSeek Harness 的 Linux 系统托盘状态灯：绿=全部空闲，灰=有会话在跑，黄=有会话在等你回答或批准权限；中键点击跳到最早待确认的会话。托盘由 install.sh 安装，随包提供的 DSH 插件负责设置页开关与点击跳转。
