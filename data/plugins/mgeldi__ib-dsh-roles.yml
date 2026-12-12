@@ -1,0 +1,7 @@
+url: https://github.com/mgeldi/ib-dsh-roles
+name: mgeldi/ib-dsh-roles
+category: model
+description:
+  en: Choose an Orchestrator and optional Implementer from Inference Brain models and roles in DeepSeek Harness Web.
+  zh: 在 DeepSeek Harness 网页端从 Inference Brain 的模型和角色中选择主控模型及可选的执行模型。
+tarball: https://github.com/mgeldi/ib-dsh-roles/releases/download/v0.1.0/ib-dsh-roles-0.1.0.tgz
