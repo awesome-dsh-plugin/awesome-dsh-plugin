@@ -4,4 +4,3 @@ category: skill
 description:
   en: Builds a STEM exam review outline from course materials and past papers, then explains derivations and works through example problems and variations before giving students independent practice.
   zh: 根据课件、课堂转写和历年试题梳理理工科期末考点，生成期末复习大纲。先讲清推导，再带学生做例题和变式，最后给出独立练习。
-tarball: https://github.com/Severin189/finals-tutor/releases/download/v0.1.1/finals-tutor-dsh.tgz
