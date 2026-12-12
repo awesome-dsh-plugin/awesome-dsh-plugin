@@ -1,0 +1,7 @@
+url: https://github.com/Leibgo/dsh-dreaming-memory
+name: Leibgo/dsh-dreaming-memory
+category: memory
+tarball: https://github.com/Leibgo/dsh-dreaming-memory/releases/download/v0.1.0/dsh-dreaming-memory-0.1.0.tgz
+description:
+  en: "Offline memory extraction from DSH session logs: a Python pipeline reads the local session store, redacts secrets, extracts long-term memories through an OpenAI-compatible LLM, dedupes and resolves conflicts, and writes a reviewable index.json + memory.md. A sidebar panel configures the LLM, picks the config and memory store paths, and triggers a run; the config.yaml is the single source of truth, editable in Finder. Needs Python >=3.11 and pip install pyyaml zstandard."
+  zh: "从 DSH 会话日志离线抽取长期记忆：Python pipeline 读取本地会话存储，脱敏后经 OpenAI 兼容 LLM 抽取记忆，去重、冲突标记，写入可审可回滚的 index.json + memory.md。侧边栏面板配置 LLM、选择配置文件与记忆存储路径、一键触发整理；config.yaml 是唯一配置源，可在 Finder 中编辑。需 Python >=3.11 及 pip install pyyaml zstandard。"
