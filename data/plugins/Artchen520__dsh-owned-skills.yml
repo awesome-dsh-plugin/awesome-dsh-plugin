@@ -1,0 +1,6 @@
+url: https://github.com/Artchen520/dsh-owned-skills
+name: Artchen520/dsh-owned-skills
+category: skill
+description:
+  en: 'Settings-page manager limited to the two skill roots DeepSeek Harness itself discovers: the user-level $DSH_HOME/skills directory, and the .dsh/skills directory inside each registered workspace. It lists each skill with its level, path, size and whether the model may call it, disables one in place by renaming SKILL.md to SKILL.md.disabled, and moves deletions into a trash directory that stays restorable until the host restarts. Junction and symlink skills are refused for both operations.'
+  zh: '只管 DeepSeek Harness 自己发现的那两类技能根目录：用户级 $DSH_HOME/skills，以及每个已登记工作区里的 .dsh/skills。逐条列出技能的级别、路径、大小与模型可调用性；禁用是把该技能目录里的 SKILL.md 原地改名为 SKILL.md.disabled，删除是移入回收目录、宿主重启前均可恢复。junction 与符号链接型技能的两项操作一律拒绝。'
