@@ -1,0 +1,7 @@
+﻿url: https://github.com/Aeroflot2021/dsh-gigachat-provider
+name: Aeroflot2021/dsh-gigachat-provider
+category: model
+description:
+  en: 'GigaChat (Sber) models inside DeepSeek Harness: a local OpenAI-compatible gateway that refreshes the 30-minute OAuth token automatically, so Russian LLMs show up in the model picker instead of failing on expired tokens.'
+  zh: '面向 DeepSeek Harness 的 GigaChat（Sber）模型接入：本地 OpenAI 兼容网关自动刷新 30 分钟有效期的 OAuth 令牌，让俄罗斯大模型直接出现在模型选择器里，不会因令牌过期而报错。'
+icon: https://raw.githubusercontent.com/Aeroflot2021/dsh-gigachat-provider/main/icon-180.png
