@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { migrationFields } from './lib/npm-migrations.mjs'
 /**
  * Build the site from the per-locale READMEs (the source of truth).
  *
@@ -48,6 +49,7 @@ const tarballVerdicts = fs.existsSync(TARBALLS_FILE) ? JSON.parse(fs.readFileSyn
 // parsed out of the READMEs, which carry no file path; the added-date
 // derivation below needs one to ask git when an entry first appeared.
 const entryFiles = Object.fromEntries(readEntries().map((e) => [e.url, e.file]))
+const previousNpmMap = Object.fromEntries(readEntries().filter(e => e.previousNpm !== undefined).map(e => [e.url, e.previousNpm]))
 const iconMap = Object.fromEntries(
   readEntries()
     .filter((e) => e.icon !== undefined)
@@ -1200,6 +1202,7 @@ const registry = {
       category: e.cat,
       description: Object.fromEntries(LOCALES.map((l) => [l.code, e.descs[l.code]])),
       npm: e.npm,
+      ...migrationFields(previousNpmMap[e.url], e.npm),
       // The author-declared release asset, when there is one. `install` folds
       // it into a display string, but a consumer that only reads `npm` sees
       // null and falls back to `github:owner/repo` — a different artifact from

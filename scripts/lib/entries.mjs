@@ -5,6 +5,7 @@
 // layout produced (every submission appended at the same anchor).
 import fs from 'node:fs'
 import path from 'node:path'
+import { migrationProblems } from './npm-migrations.mjs'
 import { load as yamlLoad, dump as yamlDump } from 'js-yaml'
 
 export const PLUGINS_DIR = 'data/plugins'
@@ -163,14 +164,22 @@ export function tarballProblem(value) {
 // but a reader could not have known that, and neither could the reviewer
 // without going to look. Refusing the key is how the file stays honest about
 // what it does.
-const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'file'])
+const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'previousNpm', 'file'])
 
 /** Validate shape. Returns an array of human-readable problems (empty = ok). */
 export function validateEntries(entries) {
   const problems = []
   const seen = new Map()
+  const migrationOwners = new Map()
   for (const e of entries) {
     const at = e.file ?? e.url ?? '(unknown)'
+    for (const problem of migrationProblems(e.previousNpm)) problems.push(at + ': ' + problem)
+    if (Array.isArray(e.previousNpm)) {
+      for (const old of e.previousNpm) {
+        if (migrationOwners.has(old)) problems.push(at + ': previousNpm ' + old + ' is already claimed by ' + migrationOwners.get(old))
+        else migrationOwners.set(old, at)
+      }
+    }
     const extra = Object.keys(e).filter((k) => !ENTRY_KEYS.has(k))
     if (extra.length) {
       problems.push(
@@ -270,6 +279,7 @@ export function dumpEntry(e) {
   )
   const doc = { url: e.url, name: e.name, category: e.category, description }
   if (e.tarball) doc.tarball = e.tarball
+  if (e.previousNpm !== undefined) doc.previousNpm = e.previousNpm
   return yamlDump(doc, { lineWidth: -1, noRefs: true, quotingType: '"', forceQuotes: false })
 }
 
