@@ -1,0 +1,6 @@
+url: https://github.com/pscly/dsh-api
+name: pscly/dsh-api
+category: model
+description:
+  en: 'AI gateway for DSH: one site sign-in turns any New API (new-api, newapi) relay into a native model source, issuing a working token and importing models with prices and context windows, with quota, usage, recharge and diagnostics in one panel. Also listed as dsh-api, dsh-apis or dshapi.'
+  zh: 'AI 网关：一次站点登录就把任意 New API（new-api / newapi）中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。搜索 dsh-api / dsh-apis / dshapi 都能找到本插件。'
