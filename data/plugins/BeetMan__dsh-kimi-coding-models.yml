@@ -1,0 +1,6 @@
+url: https://github.com/BeetMan/dsh-kimi-coding-models
+name: BeetMan/dsh-kimi-coding-models
+category: model
+description:
+  en: Syncs the kimi-coding route with Kimi Coding's live model catalog (manually, at startup or on an interval), edits per-model context windows and output caps, pins user-added models against removal, and shows 5-hour and 7-day subscription quota with trend sparklines in Settings and beside the chat input.
+  zh: 把 kimi-coding 路由与 Kimi Coding 线上模型目录保持同步（手动、启动时或按间隔），逐模型编辑上下文窗口与输出上限，可锁定自建模型避免被同步移除，并在设置页和聊天输入框旁显示带趋势迷你图的 5 小时与 7 天订阅额度。

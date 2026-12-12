@@ -1,0 +1,6 @@
+url: https://github.com/Wayen-319/DSH-publisher
+name: Wayen-319/DSH-publisher
+category: tools
+description:
+  en: A plugin to guide beginners through the standard plugin publishing process for dshmarket. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 一个引导新手按规范格式将插件发布到 dshmarket 的辅助工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

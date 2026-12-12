@@ -1,0 +1,7 @@
+url: https://github.com/liumin1128/dsh-minimax-usage
+name: liumin1128/dsh-minimax-usage
+category: usage
+description:
+  en: 'Shows MiniMax Token Plan usage as two white concentric rings beside the DSH composer model selector, with hover details and a click-to-pin panel; reuses the subscription key configured in Settings → Models.'
+  zh: '在 DSH 对话框模型选择器右侧用两个白色同心圆环显示 MiniMax Token Plan 用量，悬停查看详情、点击固定面板，并复用「设置 → 模型」中已配置的订阅 Key。'
+icon: https://raw.githubusercontent.com/liumin1128/dsh-minimax-usage/main/assets/icon-180.png

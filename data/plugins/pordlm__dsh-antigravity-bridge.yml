@@ -1,0 +1,6 @@
+url: https://github.com/pordlm/dsh-antigravity-bridge
+name: pordlm/dsh-antigravity-bridge
+category: tools
+description:
+  en: Bridges the local Antigravity CLI (agy) into DSH as dispatchable jobs, with human approval cards, concurrency isolation, headless runs, a read-only MCP server and a native model provider for multi-turn chat with image input.
+  zh: 把本机 Antigravity CLI（agy）接入 DSH：可派遣的持久任务、人工审批卡片、并发隔离、一次性 headless 执行、只读 MCP 服务，以及支持图片输入的多轮对话模型通道。

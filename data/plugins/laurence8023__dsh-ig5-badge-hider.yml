@@ -1,0 +1,7 @@
+url: https://github.com/laurence8023/dsh-ig5-badge-hider
+name: laurence8023/dsh-ig5-badge-hider
+category: ui
+description:
+  en: Hides the Infinite Gen 5 composer badge with one CSS rule, so another dock widget can take that place.
+  zh: 用一条 CSS 规则隐藏 Infinite Gen 5 输入框上方的徽章，让其他 dock 组件占用该位置。
+tarball: https://github.com/laurence8023/dsh-ig5-badge-hider/releases/download/v0.2.0/dsh-ig5-badge-hider-0.2.0.tgz

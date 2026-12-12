@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/dsh-novel-punctuation
+name: DrizzleGig/dsh-novel-punctuation
+category: workflow
+description:
+  en: 'Learn your own punctuation fingerprint from real fiction samples. Get a pre-writing brief, check chapters individually or in batches, compare punctuation profiles, and apply reversible punctuation-only edits without changing any words. Everything runs locally, with no internet connection or model calls, and hard punctuation errors remain enabled regardless of personal preferences.'
+  zh: '从你喜欢的小说和你的作品中，学习独特的标点习惯。写前生成标点简报，写后检查全文，支持按章批量体检、指纹对比和规则调整。无论是分号、破折号、对话提示语，还是省略号、引号和括号，都可以按照你的标点指纹进行调整。只改标点，不改字词，每条修改都能单独撤销。全程本地运行，不联网、不调用模型，语料不保存整本原文。规范硬错误始终保留，不会因为个人偏好而被忽略。'

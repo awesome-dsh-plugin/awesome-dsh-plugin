@@ -1,0 +1,7 @@
+url: https://github.com/miluli-web/dsh-openkodo
+name: miluli-web/dsh-openkodo
+category: usage
+description:
+  en: Connects OpenKodo as a model provider route and shows each account's 5-hour, weekly and monthly quota in the composer pill, a sidebar card and a six-page console, with up to 20 accounts that fail over before a request is sent.
+  zh: 接入 OpenKodo 模型提供方路由，并在输入栏胶囊、侧边栏额度卡与六页控制台中显示各账号的 5 小时、每周与月度额度；最多 20 个账号，可在请求发出前故障切换。
+icon: https://raw.githubusercontent.com/miluli-web/dsh-openkodo/main/assets/icon-180.png

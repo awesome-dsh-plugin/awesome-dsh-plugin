@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-supplier-reconciler
+name: liuhange789/dsh-supplier-reconciler
+category: tools
+description:
+  zh: "将送货单、发票和采购订单按单号或供应商、金额、日期容差匹配，标出漏发票、金额差异等例外。"
+  en: "Matches delivery notes, invoices and purchase orders by document number or by supplier with amount and date tolerances, flagging exceptions such as missing invoices and amount mismatches."

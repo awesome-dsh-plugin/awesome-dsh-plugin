@@ -1,0 +1,6 @@
+url: https://github.com/MarecGents/dsh-tool-ocr
+name: MarecGents/dsh-tool-ocr
+category: docs
+description:
+  en: Recognize the text of PDF, Word, PowerPoint documents and images page by page through the official DeepSeek OCR API.
+  zh: 调用 DeepSeek 官方 OCR 接口，逐页识别 PDF、Word、PowerPoint 文档与图片中的文字。

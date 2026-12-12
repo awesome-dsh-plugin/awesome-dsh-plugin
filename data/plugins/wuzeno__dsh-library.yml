@@ -1,0 +1,6 @@
+url: https://github.com/wuzeno/dsh-library
+name: wuzeno/dsh-library
+category: docs
+description:
+  en: Manage a local file library for each DeepSeek Harness workspace and choose whether each chat can reference its files.
+  zh: 为 DeepSeek Harness 的每个工作区管理本地资料库，并在会话中按需授权参考库内文件。

@@ -1,0 +1,7 @@
+url: https://github.com/jsnancy/dsh-shiliu-cad-preview
+name: jsnancy/dsh-shiliu-cad-preview
+category: tools
+description:
+  en: 'CAD viewer for DSH: open DWG/DXF drawings in a panel, with zoom, pan, segment picking and two-point measuring; drawings are parsed in a worker and drawn on the GPU.'
+  zh: '在 DSH 里查看 CAD 图纸：打开 DWG/DXF，滚轮缩放、拖动平移、单击拾取线段、Alt 两点测距测角；解析在 worker 里完成、渲染走 GPU，图纸只在本机解析。'
+icon: https://raw.githubusercontent.com/jsnancy/dsh-shiliu-cad-preview/main/icon.png

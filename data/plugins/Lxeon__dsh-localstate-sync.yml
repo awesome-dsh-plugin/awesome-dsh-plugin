@@ -1,0 +1,6 @@
+url: https://github.com/Lxeon/dsh-localstate-sync
+name: Lxeon/dsh-localstate-sync
+category: session
+description:
+  en: Persists browser localStorage keys matching a prefix to a JSON file under the DSH home, restores them before the page boots, and exposes its options in a dedicated Settings section.
+  zh: 把匹配前缀的浏览器 localStorage 键持久化到 DSH home 下的 JSON 文件，在页面启动前恢复，配置项位于设置面板的独立分区。

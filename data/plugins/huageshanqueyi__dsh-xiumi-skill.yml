@@ -1,0 +1,7 @@
+url: https://github.com/huageshanqueyi/dsh-xiumi-skill
+name: huageshanqueyi/dsh-xiumi-skill
+category: skill
+icon: https://raw.githubusercontent.com/huageshanqueyi/dsh-xiumi-skill/main/assets/icon.png
+description:
+  en: 'Xiumi (xiumi.us) WeChat article toolkit that registers a xiumi-wechat-article skill: drafts titles and summaries, lays out posts under a department typography spec, prepares cover and inline images, builds single-file WeChat-ready HTML, checks a draft before publishing, and rewrites existing Xiumi drafts block by block through the Xiumi backend API.'
+  zh: '秀米（xiumi.us）微信公众号推文技能包：随包注册 xiumi-wechat-article 技能，覆盖标题与摘要、正文骨架、部门排版规范、封面与配图、生成可直接粘贴进公众号的单文件 HTML、发布前质检，并能通过秀米后端接口按块改写已有推文而保持排版不动。'

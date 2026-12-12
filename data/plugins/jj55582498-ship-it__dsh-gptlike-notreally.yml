@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-gptlike-notreally
+name: jj55582498-ship-it/dsh-gptlike-notreally
+category: fun
+description:
+  en: 'Appends an echoing disclaimer after every statement and every question — "of course that does not mean ..." — so each point is immediately restated and disowned.'
+  zh: '每句陈述或反问后都追加一句复述式免责声明「当然这不代表……」，让每句话都当场自我复述并撇清。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-gptlike-notreally/main/assets/icon-180.png

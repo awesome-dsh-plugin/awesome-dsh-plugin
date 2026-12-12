@@ -1,0 +1,6 @@
+url: https://github.com/YOMXXX/dsh-session-brief
+name: YOMXXX/dsh-session-brief
+category: session
+description:
+  en: 'A zero-LLM session brief for DeepSeek Harness: a Session Pulse dashboard (turn, token, file and failure charts), goal, files, open items, a copyable handoff, and a private journal the next session in the same workspace can resume from. Optional better-sidebar tab.'
+  zh: '给 DSH 的零模型会话简报：Session Pulse 仪表盘（回合、Token、文件、失败图表）、目标、改动文件与待办，一键复制交接稿；私密日志让同一工作区的下一个会话自动接上。可选 better-sidebar 标签页。'

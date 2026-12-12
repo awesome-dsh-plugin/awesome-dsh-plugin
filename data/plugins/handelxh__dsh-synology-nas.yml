@@ -1,0 +1,7 @@
+url: https://github.com/handelxh/dsh-synology-nas
+name: handelxh/dsh-synology-nas
+category: remote
+description:
+  en: 'Read-only Synology DSM connector: nine NAS tools (status, storage, shares, files, downloads, Docker, health, packages, connection test) plus a dashboard pane with anomaly analysis.'
+  zh: '只读的群晖 DSM 连接器：9 个 NAS 工具（状态、存储、共享、文件、下载、Docker、健康检查、套件、连接测试），以及带容量、SMART、温度与容器异常的仪表盘面板。'
+icon: https://raw.githubusercontent.com/handelxh/dsh-synology-nas/main/docs/icon-512.png

@@ -1,0 +1,28 @@
+<h1>关于 Awesome DSH Plugin</h1>
+<p class="updated">更新于 2026-12-11。Awesome DSH Plugin 是面向 <strong>DeepSeek Harness（dsh）</strong> 的公开、社区维护插件目录。</p>
+
+<h2>这个目录做什么</h2>
+<p>本站按 23 个分类整理 DeepSeek Harness 社区插件——涵盖模型接入、记忆、Git 代码评审、主题界面、技能包与移动端远程访问等。每个条目提供可核验的仓库链接、安装命令（有预构建 npm 包时优先展示）、近 30 天下载量、GitHub Star 与项目 README 说明。</p>
+<p>同一份机器可读目录数据（<code>/plugins.json</code> 与 <code>/index.json</code>）同时驱动 <a href="https://dshmarket.com/zh/" rel="noopener">dsh-market</a> 应用内插件市场，以及 DSH 自带的「发现」索引源。</p>
+
+<h2>收录标准与自动校验</h2>
+<p>所有条目都通过 <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> 公开 Pull Request 提交（在 <code>data/plugins/</code> 下新增一个 YAML 文件）。合入前后，自动化任务会持续检查：</p>
+<ul>
+  <li><strong>仓库与格式校验：</strong>有效的 GitHub 地址、明确的分类归属，以及中英文双语简介。</li>
+  <li><strong>npm 包反向验证：</strong>只有当 npm 包的 <code>repository</code> 字段明确指回对应 GitHub 仓库时，才会关联到该条目。</li>
+  <li><strong>静态能力扫描：</strong>对发布产物做静态扫描，识别读写文件、联网、执行命令、密钥读取与安装期脚本。静态扫描用于提示该先检查哪里，<em>「未检出」从不代表安全</em>。详见<a href="https://dshmarket.com/zh/guides/permission-labels/" rel="noopener">权限标签说明</a>。</li>
+  <li><strong>失效资源清理：</strong>确认 404 的预构建包地址与失效截图会被自动剔除，避免展示坏链接或破图。</li>
+</ul>
+
+<h2>与 dshmarket.com 的分工</h2>
+<p><strong>awesome-dsh-plugin.com</strong> 负责公开插件目录与单个插件详情页；同系列站点 <a href="https://dshmarket.com/zh/" rel="noopener"><strong>dshmarket.com</strong></a> 负责应用内插件市场、白话排错与使用指南（<a href="https://dshmarket.com/zh/guides/" rel="noopener">使用指南</a>）、每日生态统计（<a href="https://dshmarket.com/zh/report/" rel="noopener">生态报告</a>）以及真实宿主<a href="https://dshmarket.com/zh/tested/" rel="noopener">安装实测</a>。</p>
+
+<h2>中立性声明</h2>
+<p>本站的排序（近 30 天下载量、GitHub Star、最新收录）全部严格依据公开数据生成。收录面向所有符合条件的 DSH 插件，不构成官方背书；赞助或广告不能购买排序位置，也不能隐藏能力扫描结果。本项目独立维护，与 DeepSeek 无隶属关系。</p>
+
+<h2>联系方式</h2>
+<ul>
+  <li><strong>提交或更新插件收录：</strong><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">github.com/awesome-dsh-plugin/awesome-dsh-plugin</a></li>
+  <li><strong>反馈失效条目、安全问题或滥用：</strong><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/issues" rel="noopener">在 GitHub 提交 issue</a></li>
+  <li><strong>直接联系邮箱：</strong><a href="mailto:fkysly@gmail.com">fkysly@gmail.com</a></li>
+</ul>

@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/ShipShield/tree/main/packages/harness
+name: zhiyuanvision-lang/ShipShield#harness
+category: security
+description:
+  en: 'Scans a local repo for secrets and suspicious dependencies, runs CWE rules, and writes a CycloneDX SBOM.'
+  zh: '本机扫描密钥和可疑依赖，跑 CWE 规则，并生成 CycloneDX SBOM。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/ShipShield/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/ShipShield/releases/download/v0.1.0/dsh-shipshield-0.1.0.tgz

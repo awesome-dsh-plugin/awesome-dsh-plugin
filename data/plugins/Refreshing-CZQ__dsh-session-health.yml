@@ -1,0 +1,7 @@
+url: https://github.com/Refreshing-CZQ/dsh-session-health
+name: Refreshing-CZQ/dsh-session-health
+category: ui
+description:
+  en: 'Session health light: estimates when a conversation is no longer safe to continue, adapting thresholds to the active model''s context window by watching context occupancy, turns per window, per-turn growth and tool failure rate.'
+  zh: '会话健康灯：估算当前对话还能不能安全继续，阈值随所用模型的上下文窗口自适应；综合上下文占用、窗口内轮数、每轮增长、工具失败率四条轴判定。'
+tarball: https://github.com/Refreshing-CZQ/dsh-session-health/releases/download/v1.0.0/dsh-session-health-1.0.0.tgz

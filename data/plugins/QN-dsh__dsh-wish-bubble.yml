@@ -1,0 +1,6 @@
+url: https://github.com/QN-dsh/dsh-wish-bubble
+name: QN-dsh/dsh-wish-bubble
+category: ui
+description:
+  en: Adds a startup greeting bubble with district weather/AQI to the Web UI with solar-term and festival photo backgrounds, time-of-day blessings, a Guanyin fortune draw, an editable identity card, and birthday or meeting reminders the agent can read and write.
+  zh: 在网页界面右下角加一个启动问候气泡：节气/节日专属实景背景、四时段祝福、摇签、可编辑身份卡，以及 AI 可读写的生日与会议提醒。

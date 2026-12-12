@@ -1,0 +1,7 @@
+url: https://github.com/cndoin/dsh-service-check
+name: cndoin/dsh-service-check
+category: dev
+description:
+  en: 'Validates a DSH plugin bundle before install: manifest, patch, locale and icon metadata, and whether the injected Host Services and the methods called on them actually exist.'
+  zh: '安装前校验 DSH 插件包：清单、patch、locale 与图标元数据，并检查注入的 Host Service 和调用的方法是否真实存在。'
+icon: https://raw.githubusercontent.com/cndoin/dsh-service-check/main/icon.png

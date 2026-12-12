@@ -1,0 +1,6 @@
+url: https://github.com/herenfor/dsh-runtime-tuning
+name: herenfor/dsh-runtime-tuning
+category: dev
+description:
+  en: Runtime tuning bundle for approvals, non-blocking waits and questions, credential guards, sidebar preview and pinning, full-history find, and Git worktree management.
+  zh: 运行时调优合集，提供精简审批、防阻塞等待与提问、凭据防护、侧栏预览与置顶、全历史查找及 Git Worktree 管理。

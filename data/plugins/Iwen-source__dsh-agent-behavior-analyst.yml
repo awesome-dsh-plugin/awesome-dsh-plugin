@@ -1,0 +1,6 @@
+url: https://github.com/Iwen-source/dsh-agent-behavior-analyst
+name: Iwen-source/dsh-agent-behavior-analyst
+category: skill
+description:
+  en: Read-only DSH skill plugin that scans AI agent session logs (DSH v4 zstd, Claude Code, Codex, WorkBuddy, Antigravity, and generic JSONL) with 20 diagnostic rules and mandatory secret redaction to output evidence-anchored prompt, workflow, and configuration fixes.
+  zh: 只读 DSH 技能插件，自动解析 DSH v4（zstd）、Claude Code、Codex、WorkBuddy、Antigravity 与通用 JSONL 会话日志，通过 20 条诊断规则与强制脱敏输出带日志锚点的提示词、流程与配置修正建议。

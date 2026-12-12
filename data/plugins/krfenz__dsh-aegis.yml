@@ -1,0 +1,7 @@
+url: https://github.com/krfenz/dsh-aegis
+name: krfenz/dsh-aegis
+category: security
+icon: https://raw.githubusercontent.com/krfenz/dsh-aegis/main/assets/icon-180.png
+description:
+  en: "Governs agent tool calls in DeepSeek Harness with a high-risk action gate, a loop breaker, end-of-turn git diff audits, session checkpoints and a context-composition report, all operated from one composer-dock panel."
+  zh: "给 DeepSeek Harness 的智能体工具调用加治理：高风险动作拦截、循环熔断、每轮 git diff 审计、会话检查点与上下文构成报告，全部在一个输入栏面板里操作。"

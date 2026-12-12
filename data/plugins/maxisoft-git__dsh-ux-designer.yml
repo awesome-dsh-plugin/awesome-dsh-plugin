@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-ux-designer
+name: maxisoft-git/dsh-ux-designer
+category: workflow
+description:
+  en: 'Agent preset ux and the subagent_ux tool that starts it, with a designer persona that presents two or three directions for one screen, builds the chosen one as HTML/CSS from design tokens and verifies it with the Design Studio preview and measure tools.'
+  zh: 'ux 智能体预设与启动它的 subagent_ux 工具：设计师人设先给出一个界面的两三个方向，把选定方向按设计令牌写成 HTML/CSS，再用 Design Studio 的预览与测量工具核对。'
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-ux-designer/main/assets/icon-180.png

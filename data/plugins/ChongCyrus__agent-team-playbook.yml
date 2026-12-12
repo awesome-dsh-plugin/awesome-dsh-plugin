@@ -1,0 +1,7 @@
+url: https://github.com/ChongCyrus/agent-team-playbook
+name: ChongCyrus/agent-team-playbook
+category: workflow
+description:
+  en: 'A feedback-driven multi-agent collaboration protocol: its charter turns every round of work into a self-evolution step — collect feedback (negative, positive, improvement directions and more), remove or weaken the obstacles it names, adjust the approach, and codify what worked — for both the project and the workflow itself. It installs that loop as AGENTS.md plus referenced docs with triage tiers, a six-stage pipeline, audit gates and an experience library, and ships an /atp command plus web and native dsh-go panels that settle file collisions item by item, applied atomically with rollback on failure.'
+  zh: '反馈驱动的多智能体协作规程：总纲把每一轮工作都变成一次自我进化——持续获取反馈（负面、正向、优化方向等），据此消除或减弱障碍、调整做法，并把有效的固化下来；对象同时是「项目本身」与「工作流本身」。它把这条环落成档位分流、六阶段流水线、审计门禁与经验库，以 AGENTS.md 加引用文档装进工作区；配 /atp 命令与 Web / dsh-go 原生面板，逐项处理同名文件，原子安装、失败回滚。'
+icon: https://raw.githubusercontent.com/ChongCyrus/agent-team-playbook/main/assets/icon-180.png

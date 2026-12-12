@@ -1,0 +1,6 @@
+url: https://github.com/hajixian-ha/dsh-kaomoji
+name: hajixian-ha/dsh-kaomoji
+category: ui
+description:
+  en: 'Kaomoji picker for the DSH composer: built-in 481 entries across 29 categories, searchable, inserts at the caret.'
+  zh: 'DSH 输入框的颜文字面板：内置 481 条、29 个分类，支持搜索，点选插入光标处。'

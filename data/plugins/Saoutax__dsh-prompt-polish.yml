@@ -1,0 +1,6 @@
+url: https://github.com/Saoutax/dsh-prompt-polish
+name: Saoutax/dsh-prompt-polish
+category: ui
+description:
+  en: 'Adds a composer-toolbar button that rewrites the current draft with the provider and model you pick, in place and without submitting it: an 8-second undo restores the previous draft, @file and @session chips are re-anchored (any the rewrite dropped are appended instead of lost), and a draft opened by /plan or another claimed command keeps that command while only its prose is rewritten.'
+  zh: '在输入框工具栏加一个润色按钮，用你选的提供方与模型重写当前草稿：结果就地写回输入框、不发送消息；8 秒内可撤销；@文件 与 @会话 引用会重新锚定，重写后没出现的引用追加到末尾；以 /plan 等命令开头的草稿保留命令本身，只重写后面的正文。'

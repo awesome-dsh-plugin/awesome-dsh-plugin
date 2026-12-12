@@ -1,0 +1,8 @@
+url: https://github.com/k39846336-collab/dsh-figextract
+name: k39846336-collab/dsh-figextract
+category: tools
+description:
+  en: 'Extracts plotted values from PNG and JPEG figures by detecting axis ticks, colour series, bars and error-bar caps, then calibrating pixel positions to numbers.'
+  zh: '从 PNG/JPEG 插图里提取数值：自动识别坐标轴刻度、彩色系列、柱体与误差棒帽，再把像素位置标定为数字。'
+icon: https://raw.githubusercontent.com/k39846336-collab/dsh-figextract/main/docs/icon-180.png
+tarball: https://github.com/k39846336-collab/dsh-figextract/releases/download/v0.2.0/dakougui-dsh-figextract-0.2.0.tgz

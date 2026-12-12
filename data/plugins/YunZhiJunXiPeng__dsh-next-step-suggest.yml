@@ -1,0 +1,6 @@
+url: https://github.com/YunZhiJunXiPeng/dsh-next-step-suggest
+name: YunZhiJunXiPeng/dsh-next-step-suggest
+category: ui
+description:
+  en: "Turns the next-step suggestion at the end of every completed answer into a ready-to-send composer message: Enter to send, Esc to dismiss, with optional model polish and per-session settings."
+  zh: "每轮回答结束后提取「下一步」建议并填入输入框，回车即发送、Esc 忽略；可选模型润色与会话级设置。"

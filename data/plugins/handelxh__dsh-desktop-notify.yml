@@ -1,0 +1,7 @@
+url: https://github.com/handelxh/dsh-desktop-notify
+name: handelxh/dsh-desktop-notify
+category: notify
+description:
+  en: 'Zed-style floating desktop card for DeepSeek Harness: a 5-minute topmost card when a turn finishes, a confirmation is waiting, or the assistant asked a question. View focuses the app, Dismiss closes.'
+  zh: 'Zed 风格的桌面浮窗提醒：会话完成 / 需要确认 / 等待回答时，在桌面右下角弹一张置顶卡片（驻留 5 分钟，View 聚焦窗口、Dismiss 关闭）。'
+icon: https://raw.githubusercontent.com/handelxh/dsh-desktop-notify/main/docs/icon-180.png

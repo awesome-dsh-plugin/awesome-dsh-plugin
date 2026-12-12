@@ -1,0 +1,8 @@
+url: https://github.com/zh-lant/dsh-minimax-h3
+name: zh-lant/dsh-minimax-h3
+category: ui
+description:
+  en: MiniMax H3 image and video generation in a right-sidebar DSH workspace.
+  zh: MiniMax H3 图像与视频生成，收在 DSH 右侧栏工作台。
+icon: https://raw.githubusercontent.com/zh-lant/dsh-minimax-h3/main/docs/icon.png
+tarball: https://github.com/zh-lant/dsh-minimax-h3/releases/download/v1.3.3/dsh-minimax-h3-1.3.3.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/fictionking/dsh-running-theme
+name: fictionking/dsh-running-theme
+category: theme
+description:
+  en: Replaces the chat running row with a town street scene where eight NPCs work at their stations, and gives tool-call and reasoning rows matching avatars; themes can be switched, copied or created from the plugin page.
+  zh: 把对话的运行行换成小镇街景与 8 个工位 NPC，并给工具调用行、思考行换上对应头像；主题可在插件详情页切换、复制或新建。
+icon: https://raw.githubusercontent.com/fictionking/dsh-running-theme/master/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/3546514206/dsh-qdrant
+name: 3546514206/dsh-qdrant
+category: memory
+description:
+  en: "Qdrant vector database client in DSH: collections, vector search and a streaming 3D galaxy nebula view."
+  zh: "DSH 里的 Qdrant 向量数据库客户端：集合管理、向量搜索，以及流式渲染的 3D 星系星云视图。"

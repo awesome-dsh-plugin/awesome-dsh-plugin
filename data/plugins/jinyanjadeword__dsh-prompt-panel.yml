@@ -1,0 +1,6 @@
+url: https://github.com/jinyanjadeword/dsh-prompt-panel
+name: jinyanjadeword/dsh-prompt-panel
+category: tools
+description:
+  en: Read and edit this conversation's system prompt section by section in a sidebar panel, with note bars, folding, drag-and-drop groups, added paragraphs and local presets.
+  zh: 在右栏逐段查看并编辑本会话的系统提示词：注释栏、折叠、拖动分组、可停用的新增段落与本地预设。

@@ -1,6 +1,7 @@
 url: https://github.com/lanechenhku/dsh-claude-project-ui
 name: lanechenhku/dsh-claude-project-ui
 category: ui
+icon: https://raw.githubusercontent.com/lanechenhku/dsh-claude-project-ui/main/assets/icon-180.png
 description:
-  en: 'Claude-style project UI for DeepSeek Harness on top of dsh-threads: one board gathering every project with its open threads and tasks, extra folders mounted per project via the native folder chooser, a bilingual zh/en panel with in-app settings, and thread reports rolled into tasks.'
-  zh: 给 DeepSeek Harness 的 Claude 风格项目界面（基于 dsh-threads）：项目看板把每个项目、进行中的讨论串和任务汇总成一屏；每个项目可再挂多个辅助文件夹（走系统原生选择器）；面板中英双语、设置就在面板里；讨论串回报自动汇总成任务。
+  en: 'Claude Projects-style project UI for DeepSeek Harness in one package: the main conversation dispatches work into clickable threads (3 running at once by default, configurable) and their reports become tasks; a project board lists threads, tasks and last activity, with pinned-first recent-activity sorting; four-tab project settings (name/icon and goal; project conventions injected into the main conversation and every thread, plus dsh-auto-memory integration; main and extra folders registered as sandbox roots; per-thread token usage in four buckets); idle threads auto-resolved after a configurable 1-30 days. Bundles dsh-threads (MIT).'
+  zh: '给 DeepSeek Harness 的 Claude Projects 式项目界面，一个包装好。主对话当协调者，遇到能独立完成的事就派进一个可点开的讨论串去做（同时可跑多个，默认 3 个、可调），做完把简报交回主对话并自动汇总成任务；一屏项目看板列出每个项目的讨论串、任务与最近活跃，侧栏按活跃排序、置顶常在最前。项目设置四个页签：通用里改名称图标与目标；记忆里写项目约定（注入主对话与每个讨论串），并接入 dsh-auto-memory（未装可装、装了可启、已启用一键打开记忆面板）；环境里放主文件夹与辅助目录（登记为每个会话的沙箱可写根）；使用情况按讨论串统计未命中输入、输出、缓存读、缓存写四桶与占比。闲置过久的讨论串自动标为已解决，阈值 1–30 天可调。内置 @kyf-eng/dsh-threads（MIT），不用另装。'

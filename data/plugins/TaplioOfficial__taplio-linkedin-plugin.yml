@@ -1,0 +1,7 @@
+url: https://github.com/TaplioOfficial/taplio-linkedin-plugin
+name: TaplioOfficial/taplio-linkedin-plugin
+category: tools
+icon: https://raw.githubusercontent.com/TaplioOfficial/taplio-linkedin-plugin/main/assets/icon.png
+description:
+  en: 'Connects DeepSeek Harness to the Taplio MCP server (https://mcp.taplio.com/, OAuth sign-in from the Plugins page) and adds 27 LinkedIn skills, to find leads, write, schedule and analyze LinkedIn posts, find inspiration, comment, like and send connection requests through your Taplio account. Requires a Taplio account.'
+  zh: '把 DeepSeek Harness 接入 Taplio MCP 服务器（https://mcp.taplio.com/，在插件页面通过 OAuth 登录），并提供 27 个 LinkedIn 技能：通过你的 Taplio 账号寻找潜在客户，撰写、定时发布并分析 LinkedIn 帖子，寻找灵感，评论、点赞和发送联系人邀请。需要 Taplio 账号。'

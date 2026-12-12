@@ -1,0 +1,6 @@
+url: https://github.com/daisydeng17-hash/dsh-quote-plugin
+name: daisydeng17-hash/dsh-quote-plugin
+category: ui
+description:
+  en: Annotate passages of a DSH conversation — select text, write a comment, send several annotations with one message, and read them back as a collapsed card.
+  zh: 在 DSH 对话里划词写注释：选中片段写评论，多条一起随消息发出，发送后折叠成注释卡。
