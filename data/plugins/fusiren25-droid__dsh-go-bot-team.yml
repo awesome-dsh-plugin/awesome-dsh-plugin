@@ -2,5 +2,5 @@ url: https://github.com/fusiren25-droid/dsh-go-bot-team
 name: fusiren25-droid/dsh-go-bot-team
 category: ui
 description:
-  en: 'Native dsh-go panels for AgentTeams (install @nanmicoder/dsh-agent-teams separately): view the team and its tasks, add or remove members, and switch the model of a member on the phone.'
-  zh: 'AgentTeams 的 dsh-go 原生面板（需另装 @nanmicoder/dsh-agent-teams）：在手机上查看团队与任务、加成员、移成员、换模型。'
+  en: 'Native dsh-go panels for AgentTeams (install @nanmicoder/dsh-agent-teams separately): view the team and its tasks, add or remove members, write what each member is responsible for, and switch the model and reasoning effort of a member on the phone.'
+  zh: 'AgentTeams 的 dsh-go 原生面板（需另装 @nanmicoder/dsh-agent-teams）：在手机上查看团队与任务、加成员、移成员、填写成员负责什么、换模型和思考强度。'
