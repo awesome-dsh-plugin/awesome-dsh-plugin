@@ -1,0 +1,7 @@
+url: https://github.com/thomasly/dsh-side-question
+name: thomasly/dsh-side-question
+category: ui
+icon: https://raw.githubusercontent.com/thomasly/dsh-side-question/main/assets/icon-180.png
+description:
+  en: 'Select text in an assistant reply and open a fresh sidebar chat containing only that quote; choose whether it follows the current conversation model or a side-question-only default model and reasoning effort, while the main chat, draft, and history stay untouched.'
+  zh: '在助手回复里选中一段话，在右侧打开只带这段引用的全新会话；可选择跟随当前对话模型，或使用只影响侧边提问的默认模型与思考强度，主对话、主草稿和历史都不动。'
