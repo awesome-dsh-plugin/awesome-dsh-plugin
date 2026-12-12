@@ -2,5 +2,6 @@ url: https://github.com/gittuyn/dsh-trae-multi/tree/main/dsh-trae-multi
 name: gittuyn/dsh-trae-multi#dsh-trae-multi
 category: model
 description:
-  en: 'Runs several trae.cn accounts at once: one model-picker provider per signed-in account plus a trae-multi-cn entry that rotates across accounts per request, each account billing its own quota, with per-account test, token renewal and daily check-in actions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 让多个 trae.cn 账号同时提供服务：每个已登录账号各有一个模型入口，另有 trae-multi-cn 入口按请求在账号间轮转，各账号消耗自身额度，并带按账号的测试、续期与每日签到操作。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Standalone multi-account trae.cn provider: serves mirrored accounts behind one trae-multi-cn model-picker entry (optional per-account entries) with failover, expiry-aware account selection or manual pinning, a composer credits popover, per-model reasoning-effort and context-window selectors, and per-account test, token renewal and daily check-in actions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 独立多账号 trae.cn 供应商插件：将镜像保存的多个账号汇聚到单个 trae-multi-cn 模型入口（可选按账号拆分）并提供故障转移、按到期额度优先的自动选号或手动固定、输入框余额气泡、单模型推理强度与上下文窗口设置，以及按账号的测试、续期与每日签到操作。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/gittuyn/dsh-trae-multi/releases/latest/download/dsh-trae-multi.tgz

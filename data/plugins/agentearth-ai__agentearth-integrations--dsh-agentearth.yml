@@ -1,0 +1,7 @@
+url: https://github.com/agentearth-ai/agentearth-integrations/tree/main/dsh/agentearth
+name: agentearth-ai/agentearth-integrations#agentearth
+category: tools
+description:
+  en: 'The all-in-one toolkit with 2,800+ tools: AI image and video generation, e-commerce analytics, social media insights, and stock & financial data, all unlocked with one sign-up. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 2800+ 工具一站调用：AI 生图生视频、电商选品分析、社媒内容与舆情、股票金融数据，注册一次全打通。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/agentearth-ai/agentearth-integrations/main/dsh/agentearth/assets/icon.png

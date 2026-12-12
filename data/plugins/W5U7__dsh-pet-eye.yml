@@ -1,0 +1,6 @@
+url: https://github.com/W5U7/dsh-pet-eye
+name: W5U7/dsh-pet-eye
+category: vision
+description:
+  en: 'Lets dsh-pet describe changes in a window you select, with an adjustable observation interval and an optional before-and-after comparison.'
+  zh: '在可控的情况下给 dsh-pet 加上窗口观察，通过前后窗口的变化让桌宠知道用户在做什么。项目采用一切自主选择，用户可以自主选择观察的频率，也可以选择要观察的窗口，确保了调用成本和隐私性都在用户自己的掌控下。'

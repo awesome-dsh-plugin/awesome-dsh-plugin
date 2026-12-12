@@ -1,0 +1,6 @@
+url: https://github.com/a1398394385/dsh-active-compression
+name: a1398394385/dsh-active-compression
+category: session
+description:
+  en: 'Model-driven context compaction for DSH: the model decides when to compress and which history blocks to keep verbatim, folds the rest into one summary at a position that keeps the earlier prefix byte-identical, and leaves recent turns untouched.'
+  zh: '模型驱动的 DSH 上下文压缩：由模型决定何时压缩、逐字保留哪些历史块，其余折叠为一份摘要并落在使更早前缀保持逐字节一致的位置，近期轮次保持不动。'

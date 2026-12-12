@@ -2,6 +2,6 @@ url: https://github.com/th-dd/dsh-dhdm
 name: th-dd/dsh-dhdm
 category: dev
 description:
-  en: 'Windows-only corner panel for the DSH desktop app: restarts the host on a countdown, or as a dry run that only plans and reports, reloads the page only after a bundle health check passes, and clears cache or attachments through the Recycle Bin. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: Windows 桌面端的角落面板：带倒计时重启宿主，也能只做 dry-run 计划不执行；bundle 健康检查通过才刷新页面，经回收站清理 cache 或 attachments。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Windows-only corner panel for the DSH desktop app: restarts the host on a countdown, or as a dry run that only plans and reports, reloads the page only after a bundle health check passes, and clears cache or attachments through the Recycle Bin. Its HTTP routes go through the connection access check, so a page that has not been admitted cannot drive them.'
+  zh: Windows 桌面端的角落面板：带倒计时重启宿主，也能只做 dry-run 计划不执行；bundle 健康检查通过才刷新页面，经回收站清理 cache 或 attachments。其 HTTP 路由先过宿主的准入校验，没被放行的页面调不动。
 icon: https://raw.githubusercontent.com/th-dd/dsh-dhdm/main/assets/icon-180.png

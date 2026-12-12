@@ -1,0 +1,10 @@
+url: https://github.com/xindong/dsh-sky-canvas
+name: xindong/dsh-sky-canvas
+category: ui
+description:
+  en: >-
+    An agent-native infinite canvas for DeepSeek Harness. Lay out images, video, audio, 3D models, PDFs, Markdown, code and notes on one boundless board and connect them with lines. Select nodes and send an instruction from the composer, and the agent receives them as context for the current conversation. The agent reads and writes the same board, placing new versions next to the originals for side-by-side comparison instead of overwriting them. Includes reusable playbooks, prompt polishing, multiple boards, a shared local asset library, and PNG or ZIP export.
+  zh: >-
+    DeepSeek Harness 的 Agent 原生无限画布。图片、视频、音频、3D 模型、PDF、Markdown、代码和便签可以在同一块无边界画布上铺开，并用连线理清关系。选中节点后在输入框发出指令，Agent 会把它们作为当前对话的上下文；Agent 读写的是同一块画布，新版本放在原件旁边对照，不覆盖原件。内置可复用的秘籍、提示词润色、多画布、本地共享素材库，以及 PNG 和 ZIP 导出。
+icon: https://raw.githubusercontent.com/xindong/dsh-sky-canvas/main/assets/icon.webp
+tarball: https://github.com/xindong/dsh-sky-canvas/releases/download/v1.0.0/dsh-sky-canvas-1.0.0.tgz

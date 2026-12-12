@@ -2,5 +2,5 @@ url: https://github.com/dafantong01/dsh-memory-palace
 name: dafantong01/dsh-memory-palace
 category: memory
 description:
-  en: 'Local long-term memory for DSH sessions: archives older turns under context pressure, with four tiered hot-memory boards, project documents, trivia notes (short, non-injected), a tag graph with prominence ranks and synonym expansion, memory families with root transfer, summary keyword locator, manual injection, 20K segmented reads, and tag-related retrieval. All data stays in the workspace. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 'DSH 会话的本地长期记忆：上下文压力升高时归档较早轮次，提供四板块分级热记忆、项目档案、不注入的杂事随记、带瞩目等级与同义词扩展的关系图谱、记忆家族与根转移、摘要关键词定位、手动注入、20K 分段读取和 tag 关联检索。数据都保存在工作区。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+  en: 'Local long-term memory for DSH sessions: archives older turns under context pressure; four tiered hot-memory boards; project documents with family transfer and a Markdown viewer; video/file attachments; short trivia with prefilter, source/score/date metadata and tag-only recall; tag graph; memory families with root transfer; summary keyword locator; manual injection; 20K segmented reads. All data stays in the workspace. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 'DSH 会话的本地长期记忆：上下文压力升高时归档较早轮次；四板块分级热记忆；支持家族内转移与 Markdown 查看器的项目档案；视频/文件附件；带前置过滤、来源/评分/日期和只按 tag 召回机制的短杂事；关系图谱；记忆家族与根转移；摘要关键词定位；手动注入；20K 分段读取。数据都保存在工作区。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

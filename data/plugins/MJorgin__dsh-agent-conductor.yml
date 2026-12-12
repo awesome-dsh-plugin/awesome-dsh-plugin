@@ -2,5 +2,5 @@ url: https://github.com/MJorgin/dsh-agent-conductor
 name: MJorgin/dsh-agent-conductor
 category: workflow
 description:
-  en: Dispatches tasks from DSH to 11 external agent CLIs and provides a sidebar panel for CLI availability and dispatch status.
-  zh: 从 DSH 向 11 种外部 Agent CLI 派遣任务，并在侧栏面板显示 CLI 可用性和派遣状态。
+  en: Adds native group chats and Bot direct messages to DeepSeek Harness, with reusable model and CLI Bots, supervisor-led delegation and summaries, and task dispatch to 12 external CLIs. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DeepSeek Harness 内提供原生群聊和 Bot 私聊，支持复用模型 Bot 和 CLI Bot、由主管分派任务并汇总结果，也能向 12 种外部 CLI 派工。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -2,5 +2,5 @@ url: https://github.com/cjb1234567/dsh-desktop-remote
 name: cjb1234567/dsh-desktop-remote
 category: remote
 description:
-  en: 'Open a remote computer’s native DeepSeek Harness UI and workspaces from another Harness installation over a trusted LAN, with connection-URL import, Noise IK encrypted business traffic, scoped file transfers, and Host-controlled terminals.'
-  zh: '通过可信局域网，从另一台已安装 Harness 的电脑进入远程主机的原生 DeepSeek Harness 界面与工作区，支持连接 URL 导入、Noise IK 业务流量加密、受限文件传输与 Host 本地控制的终端。'
+  en: 'Open a remote computer’s native DeepSeek Harness UI, workspaces and sessions over a trusted LAN, including the Host’s CodeX and ACP agent workspaces, with connection-URL import, Noise IK encrypted traffic, scoped file transfers and Host-controlled terminals.'
+  zh: '通过可信局域网，从另一台已安装 Harness 的电脑进入远程主机的原生 DeepSeek Harness 界面、工作区与会话，并可操作主机上的 CodeX 与 ACP Agent 工作区；支持连接 URL 导入、Noise IK 业务流量加密、受限文件传输与 Host 本地控制的终端。'

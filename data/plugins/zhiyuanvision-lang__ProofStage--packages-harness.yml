@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/ProofStage/tree/main/packages/harness
+name: zhiyuanvision-lang/ProofStage#harness
+category: dev
+description:
+  en: 'Diffs local screenshots, turns a journey description into a Playwright test, and keeps failed requests next to the steps.'
+  zh: '本机对比截图的像素差异，把旅程描述编成 Playwright 测试，并把失败请求和步骤放在一起。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/ProofStage/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/ProofStage/releases/download/v0.1.0/dsh-proofstage-0.1.0.tgz

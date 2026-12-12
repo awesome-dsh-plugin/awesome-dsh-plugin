@@ -1,7 +1,7 @@
 url: https://github.com/cc1104666/dsh-plugins/tree/main/packages/dsh-model-pool
 name: cc1104666/dsh-plugins#dsh-model-pool
 category: model
-tarball: https://github.com/cc1104666/dsh-plugins/releases/download/dsh-model-pool-v0.2.0/dsh-model-pool-0.2.0.tgz
+tarball: https://github.com/cc1104666/dsh-plugins/releases/download/dsh-model-pool-v0.3.0/dsh-model-pool-0.3.0.tgz
 description:
-  en: Bundles WorkBuddy, Trae, NoTrack and LightVela account interfaces with configurable model pools, automatic model discovery and ordered cross-platform failover through one local OpenAI-compatible gateway. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 内置 WorkBuddy、Trae、NoTrack、LightVela 账号管理，自动获取模型目录，按用户配置的模型池顺序跨平台切换，通过一个本机 OpenAI 兼容入口调用。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Bundles WorkBuddy, Trae, NoTrack, LightVela and TeleAI account interfaces with configurable model pools, automatic model discovery, TeleAI daily-login reward requests and ordered cross-platform failover through one local OpenAI-compatible gateway. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 内置 WorkBuddy、Trae、NoTrack、LightVela、TeleAI 账号管理，自动获取模型目录并请求 TeleAI 每日登录奖励，按用户配置的模型池顺序跨平台切换，通过一个本机 OpenAI 兼容入口调用。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

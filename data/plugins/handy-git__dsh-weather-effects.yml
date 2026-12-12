@@ -1,6 +1,6 @@
 url: https://github.com/handy-git/dsh-weather-effects
 name: handy-git/dsh-weather-effects
-category: theme
+category: ui
 icon: https://raw.githubusercontent.com/handy-git/dsh-weather-effects/main/assets/icon.png
 description:
   en: 'Live weather effects on the DSH wallpaper: a full-screen Canvas layer renders rain, snow, fog, thunderstorms and eight more presets from the current location''s weather, with wind strength, lightning and particle density following the actual conditions. A host half proxies UAPI and Open-Meteo (falling back to ip-api, ipwho.is and ipinfo.io for location), and the settings page picks a place by browser, IP or a province/city/district picker, refreshing every 60 minutes by default.'
