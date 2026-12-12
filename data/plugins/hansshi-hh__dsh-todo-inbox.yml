@@ -1,0 +1,6 @@
+url: https://github.com/hansshi-hh/dsh-todo-inbox
+name: hansshi-hh/dsh-todo-inbox
+category: tools
+description:
+  en: Local todo and idea inbox for DSH with four status tabs, card timeline, attachments and image recognition; double-click a card to complete it and double-click it again in the archive to reopen.
+  zh: DSH 的本地待办与想法收集箱：四类状态页签、卡片时间轴、文件附件与识图；双击卡片完成（落章 + 撒花），已归档里双击退回进行中。
