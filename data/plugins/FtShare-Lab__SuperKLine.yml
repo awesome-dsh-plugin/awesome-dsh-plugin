@@ -1,0 +1,9 @@
+url: https://github.com/FtShare-Lab/SuperKLine
+name: FtShare-Lab/SuperKLine
+category: tools
+description:
+  en: "Free market data, watchlist groups and batch scans, interactive K-line charts and natural-language drawing with AI agents in DeepSeek Harness. Coverage depends on public sources and account access."
+  zh: "免费行情数据、自选分组与批量巡检，结合交互式 K 线图和 Agent 自然语言画线，适用于 DeepSeek Harness。免费覆盖取决于公开源与账号权限。"
+icon: https://raw.githubusercontent.com/FtShare-Lab/SuperKLine/v0.8.0/assets/superkline-market.png
+previousNpm:
+  - "@ftshare-lab/dsh-kline"
