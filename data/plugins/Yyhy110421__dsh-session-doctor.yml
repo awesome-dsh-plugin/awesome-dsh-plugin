@@ -1,0 +1,6 @@
+url: https://github.com/Yyhy110421/dsh-session-doctor
+name: Yyhy110421/dsh-session-doctor
+category: session
+description:
+  en: "Scans DSH session replay sizes and shrinks historical system-prompt snapshots with backups to reduce oversized requests."
+  zh: "检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。"
