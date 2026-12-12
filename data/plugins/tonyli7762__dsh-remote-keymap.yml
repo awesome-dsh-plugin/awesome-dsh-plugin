@@ -1,5 +1,5 @@
 url: https://github.com/tonyli7762/dsh-remote-keymap
-name: 谷歌遥控器智能体语音输入 (tonyli7762/dsh-remote-keymap)
+name: tonyli7762/dsh-remote-keymap
 category: remote
 description:
   en: 'Google Remote Voice Input for Agents — voice input for DeepSeek Harness in both the browser UI and the desktop app: bind the remote keys to dictate, send, insert a newline, delete a character or a word, and scroll (fifteen actions, every one rebindable); the plugin body installs on Linux, Windows and macOS, and an optional Linux service recovers the keys the input method swallows.'
