@@ -2,5 +2,5 @@ url: https://github.com/Midnight-1991/dsh-project-supervisor
 name: Midnight-1991/dsh-project-supervisor
 category: workflow
 description:
-  en: 'Beta: a project supervisor for DeepSeek Harness — standing rules plus a Web panel (three switches, dispatch modes) that splits a goal into parallel teammate dialogs, checks engineering baselines, interviews new-project requirements and protects beginners. The standing rules come from the repo kit installer, an optional separate step.'
-  zh: '测试中：DSH 项目主管——常驻规则 + 「主管」面板（三开关、派发模式），把目标拆成并行对话框，做工程底线自检、新项目需求追问与零基础保护。常驻规则由仓库的 kit 安装器另行写入工作区，是独立的可选步骤。'
+  en: 'A project supervisor (stable v1.2.0) for DeepSeek Harness — standing rules plus a Web panel (four-zone layout, collapsible zones, current-project bar, five switches, dispatch modes, read-only team card, four quick-action groups (seven copy buttons, kickoff auto-install) and auto-work queue card) that splits a goal into parallel subagent dialogs, checks engineering baselines, interviews new-project requirements, protects beginners, supports opt-in unattended auto work via a queue file (with an optional economical mode limited to DeepSeek off-peak hours), and ships a read-only environment doctor plus one-command verify and a handoff template.'
+  zh: 'DSH 项目主管（正式版 v1.2.0）——常驻规则 + 「主管」面板（四分区布局、分区级折叠、当前项目条、五开关、派发模式、团队与任务只读卡、4 组 / 7 个快捷动作），把目标拆成并行对话框，做工程底线自检、新项目需求追问与零基础保护；可选开启默认关的无人值守自动工作，及其次级开关「更经济的自动化」（只在 DeepSeek 谷价时段推进自动工作）；另带只读环境体检、一键验收与交接单模板。'
