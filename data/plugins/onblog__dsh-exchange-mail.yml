@@ -1,0 +1,7 @@
+url: https://github.com/onblog/dsh-exchange-mail
+name: onblog/dsh-exchange-mail
+category: tools
+description:
+  en: Read, search and send Exchange (EWS) mail from the DSH sidebar with a setup wizard, attachment downloads and an agent CLI.
+  zh: 在 DSH 侧边栏收发和检索 Exchange（EWS）邮件，带初始化向导、附件下载与 Agent CLI。
+icon: https://raw.githubusercontent.com/onblog/dsh-exchange-mail/main/assets/icon-180.png
