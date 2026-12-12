@@ -1,0 +1,7 @@
+url: https://github.com/Aeroflot2021/dsh-ru-tools
+name: Aeroflot2021/dsh-ru-tools
+category: ui
+description:
+  en: 'Russian writing helpers in the DSH composer: fixes en↔ru keyboard-layout typos (ghbdtn → привет), checks Russian spelling and transliterates both ways, all from a panel on one «РУ» button.'
+  zh: 'DSH 输入框中的俄语写作助手：一键修正在俄语与英语键盘布局之间误输的单词（ghbdtn → привет），检查俄语拼写并在两种文字间音译，全部藏在「РУ」按钮后的面板里。'
+icon: https://raw.githubusercontent.com/Aeroflot2021/dsh-ru-tools/main/icon.svg
