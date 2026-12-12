@@ -1,0 +1,7 @@
+url: https://github.com/Yuanhang2024/dsh-localinfer
+name: Yuanhang2024/dsh-localinfer
+category: model
+description:
+  en: Manages local and SSH-hosted models in DeepSeek Harness, with Hugging Face and ModelScope downloads, runtime setup, launch presets, and authenticated OpenAI-compatible HTTPS endpoints.
+  zh: 在 DeepSeek Harness 中管理本机和 SSH 节点上的模型，支持 Hugging Face 和 ModelScope 权重下载、运行时安装、启动预设及带认证的 OpenAI 兼容 HTTPS 接口。
+tarball: https://github.com/Yuanhang2024/dsh-localinfer/releases/download/v0.6.0/dsh-localinfer-0.6.0.tgz
