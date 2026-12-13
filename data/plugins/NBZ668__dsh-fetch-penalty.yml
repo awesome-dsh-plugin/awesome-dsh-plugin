@@ -1,0 +1,6 @@
+url: https://github.com/NBZ668/dsh-fetch-penalty
+name: NBZ668/dsh-fetch-penalty
+category: model
+description:
+  en: Adds frequency_penalty to OpenAI-compatible LLM request bodies by wrapping globalThis.fetch, reducing repetition degeneration in long sessions.
+  zh: 给 OpenAI 兼容的大模型请求体补 frequency_penalty，压长会话里的重复退化；装之前先备份 profile。
