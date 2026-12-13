@@ -1,0 +1,6 @@
+url: https://github.com/nk6tnyvw2z-pixel/dsh-mail-sticky-notes
+name: nk6tnyvw2z-pixel/dsh-mail-sticky-notes
+category: tools
+description:
+  en: 'Turns incoming IMAP mail into a sticky-note wall of actionable to-dos inside DeepSeek Harness, with manual editing, status flow and undoable deletion.'
+  zh: '把收件箱里的待办邮件变成 DSH 里的便签墙，支持手动编辑、状态流转与撤销删除。'
