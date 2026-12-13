@@ -1,0 +1,7 @@
+url: https://github.com/facadefish/dsh-skill-review
+name: facadefish/dsh-skill-review
+category: skill
+description:
+  en: 'Local, read-only facts about DSH skill usage: catalog exposure, loads, failures, version comparison and session drill-down.'
+  zh: '本机只读的 DSH 技能使用事实：目录曝光、加载、失败、版本对照与会话下钻。'
+tarball: https://github.com/facadefish/dsh-skill-review/releases/download/v1.0.0/dsh-skill-review-1.0.0.tgz
