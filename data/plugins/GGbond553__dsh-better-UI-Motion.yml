@@ -4,4 +4,4 @@ category: ui
 description:
   en: 'Motion-first UI layer for DeepSeek Harness. New rows grow from zero height on a 660ms calibrated curve, and while the model writes the viewport keeps following smoothly and the tail row keeps growing until the turn ends instead of stopping at the bottom. Returning to a running conversation adopts its row and continues. Process groups and tool cards open over 340ms and close over 260ms; sending lifts the draft and collapses the composer exactly once; menus, dialogs, the model dropdown and every control share one easing set. The composer is also a translucent glass card, and the settings page follows the DSH language.'
   zh: '给 DeepSeek Harness 的动效层：新行从 0 高度沿 660ms 校准曲线长入；AI 输出期间视口持续平滑跟随、尾部行持续生长到本轮结束，不再因触底停下；切回正在输出的对话会自动认领当前行并接着动。过程分组与工具卡 340ms 打开、260ms 收起；发送时草稿上移、输入框只收缩一次；菜单、对话框、模型下拉与所有控件共用一套缓动。输入框顺带是半透明玻璃卡片，设置页跟随 DSH 语言。'
-tarball: https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.5.0/dsh-better-ui-motion-1.5.0.tgz
+tarball: https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.5.1/dsh-better-ui-motion-1.5.1.tgz
