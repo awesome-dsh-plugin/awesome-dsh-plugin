@@ -1,0 +1,7 @@
+url: https://github.com/Xshi-233/dsh-auto-update
+name: Xshi-233/dsh-auto-update
+category: market
+description:
+  en: 'Sidebar update workbench for installed DSH plugins: checks npm for newer versions on a schedule and upgrades them one by one, switches or uninstalls a plugin at a chosen version after backing up the current copy, and runs a health check that reports duplicate updaters, duplicate patch entries and missing plugin directories.'
+  zh: '已装 DSH 插件的更新工作台：定时检查 npm 新版本并逐个升级，可把任意插件切换或卸载到指定版本（切换前先整份备份），并附带体检，报告多重更新器、补丁条目重复与插件目录缺失。'
+icon: https://raw.githubusercontent.com/Xshi-233/dsh-auto-update/main/assets/icon-180.png
