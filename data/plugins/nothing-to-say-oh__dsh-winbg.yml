@@ -1,0 +1,6 @@
+url: https://github.com/nothing-to-say-oh/dsh-winbg
+name: nothing-to-say-oh/dsh-winbg
+category: tools
+description:
+  en: 'Windows window automation for DSH: per-hwnd screenshots that work on occluded windows, SendInput mouse/keyboard, PostMessage clicks, joystick swipes and window discovery.'
+  zh: 给 DSH 的 Windows 窗口自动化：按窗口截图（被遮挡也能抓）、SendInput 模拟鼠标键盘、PostMessage 点击、摇杆滑动与窗口枚举。
