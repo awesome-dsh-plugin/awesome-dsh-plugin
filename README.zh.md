@@ -4504,6 +4504,7 @@ dsh plugin --profile web add dshmarket
 - [Re50Na/dsh-tokyonight-theme](https://github.com/Re50Na/dsh-tokyonight-theme) — Tokyo Night 主题插件， 包含以 Enkia 的 Tokyo Night 配色方案为参考的三个 UI 及代码着色主题,同时内置一套可开关和配置的玻璃质感皮肤。
 - [readfish/dsh-client-theme-cyber](https://github.com/readfish/dsh-client-theme-cyber) — 深海军蓝半透明面板承载赛博城市夜景背景、全息立方体青色辉光作为点缀的暗色主题。
 - [renge1145141919810/dsh-p3r-theme](https://github.com/renge1145141919810/dsh-p3r-theme) — Persona 3 Reload 风格皮肤：午夜蓝配色、青色细线、斜切蓝色选中板、类游戏式对话框。
+- [Resonanz-3217/dsh-division-ui](https://github.com/Resonanz-3217/dsh-division-ui) — 把 DSH 界面换成《全境封锁》风格：对话背后铺曼哈顿街道图，准星沿图巡游、骷髅标记漂移，启动时播放 SHD 开机序列。
 - [RevolutionLA/dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) — 一键换肤插件：8 套原创主题、背景壁纸（透明度/模糊）、强调色、主题包导入/导出+分享链接、收藏与随机，纯原生 token 系统接入。
 - [RexCue/dsh-wallpaper](https://github.com/RexCue/dsh-wallpaper) — DSH Web 壁纸皮肤：图片背景，可调透明度、压暗遮罩与模糊。
 - [reygreen1/dsh-theme-phantom-blade-zero](https://github.com/reygreen1/dsh-theme-phantom-blade-zero) — 把 DSH Web GUI 换成水墨武侠观感的主题（取材自《影之刃零》）：素笺/墨夜两套配色、主视觉作为画布、飘落的枫叶、细雨，以及输入框上方的配色切换控件。
@@ -10315,7 +10316,7 @@ dsh plugin --profile web add dshmarket
 - [GXX182/dsh-vision-bridge](https://github.com/GXX182/dsh-vision-bridge) — 将会话图片转交可配置视觉服务，并向符合条件的 DeepSeek Harness 模型路由返回纯文本分析。
 - [haiziyao/dsh-vision-mix](https://github.com/haiziyao/dsh-vision-mix) — 把文本、识图和生图 API 组合成一个 Mix 模型并按对话内容自动路由：纯文本走聊天模型，用户图片和 Agent 截图走识图模型，后续可继续追问同一张图；还支持图片生成与编辑及会话级调用记录。
 - [hanhan9999999999999999999/dsh-see-world](https://github.com/hanhan9999999999999999999/dsh-see-world) — 让模型用摄像头看世界：多帧拼版并自动矫正曝光，可拖动面板里 30fps 的实时预览，以及可选定时把带帧的消息投进绑定的会话。
-- [Harm0ny-AI/Video2Agent#dsh-video2agent](https://github.com/Harm0ny-AI/Video2Agent/tree/main/packages/dsh-video2agent) — 让你的 Agent 拥有视频理解能力，零配置安装即用，不配云端也能完整看懂视频画面、字幕与本地转写；支持批量检索与分析 B 站、抖音、YouTube 及本地视频，也可登录账号分析收藏夹，按需配置免费云端 ASR 还能进一步提升识别体验，喜欢的话请给一个 Star，球球了。
+- [Harm0ny-AI/Video2Agent#dsh-video2agent](https://github.com/Harm0ny-AI/Video2Agent/tree/main/packages/dsh-video2agent) — 让你的 Agent 拥有媲美 Astra 的视频理解能力，零配置安装即用，不配云端也能完整看懂视频画面、字幕与本地转写；支持批量检索与分析 B 站、抖音、YouTube 及本地视频，也可登录账号分析收藏夹，按需配置免费云端 ASR 还能进一步提升识别体验，喜欢的话请给一个 Star，球球了。
 - [Harvey-Will/dsh-vision-analysis](https://github.com/Harvey-Will/dsh-vision-analysis) — DeepSeek Harness 图像理解插件：8 种分析模式（描述、OCR、图表取数、UI 评审、目标检测、对比、代码生成、诊断），支持任意 OpenAI/Anthropic 兼容视觉 API，内置免费视觉模型与限流自动切换。
 - [Harzva/dsh-maclens](https://github.com/Harzva/dsh-maclens) — 苹果设备端 Vision 工具：本地 OCR（含中文）、图像分类、人脸检测、文档版面分析与综合描述，100% 离线、无需 API key，支持长截图切片。
 - [hawkhai/wechat-ocr](https://github.com/hawkhai/wechat-ocr) — DSH 的本地微信 OCR 工具：`wechat_ocr_recognize` 针对本地图片路径返回识别文本和引擎的结构化结果。
