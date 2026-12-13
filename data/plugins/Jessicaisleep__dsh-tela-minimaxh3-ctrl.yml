@@ -1,0 +1,7 @@
+url: https://github.com/Jessicaisleep/dsh-tela-minimaxh3-ctrl
+name: Jessicaisleep/dsh-tela-minimaxh3-ctrl
+category: model
+icon: https://raw.githubusercontent.com/Jessicaisleep/dsh-tela-minimaxh3-ctrl/main/assets/icon-180.png
+description:
+  en: 'A workbench for the local sfumato-ai/tela (MiniMax-H3) inference engine, laid out as one page: an environment check with engine and weight installation into a directory you point at, launch-time flags above the start button, the parameters that stay adjustable per request below it, then prompt and reference-media inputs, plus 14 tela_* tools that drive the same start, stop, status, parameter and generation operations.'
+  zh: '本地 sfumato-ai/tela（MiniMax-H3）推理引擎工作台，一页之内按顺序排下来：环境体检与引擎/权重安装（目录可指定）、启动按钮之上的启动前参数、按钮之下随请求可调的参数、提示词与参考素材输入；另有 14 个 tela_* 工具覆盖同一批启动、停止、状态、参数与生成操作。'
