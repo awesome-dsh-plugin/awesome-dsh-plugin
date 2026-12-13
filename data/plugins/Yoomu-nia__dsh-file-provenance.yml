@@ -1,0 +1,6 @@
+url: https://github.com/Yoomu-nia/dsh-file-provenance
+name: Yoomu-nia/dsh-file-provenance
+category: ui
+description:
+  en: 'File provenance for DeepSeek Harness: a sidebar panel that answers which Session created or edited each workspace file, and why. Replays Session logs once for the full history, updates live as files are written, keeps a durable index in the DSH home directory, and lists workspace files that no Session record mentions (shell or script output). Ships a file_provenance agent tool for querying and annotating purposes. Local only, no network access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 文件出处：一个侧边栏面板，回答工作区里每个文件是哪个会话写的、为了什么写的。回溯全部历史会话日志建立索引，之后写入的文件实时进索引；索引存 DSH 主目录、可随时重建；还会列出没有会话记录的文件（命令行或脚本产物等）。附带 file_provenance 工具供 agent 查询与标注用途。全程本地，不联网。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

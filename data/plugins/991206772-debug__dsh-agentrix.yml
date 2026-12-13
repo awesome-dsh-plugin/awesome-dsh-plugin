@@ -2,7 +2,7 @@ url: https://github.com/991206772-debug/dsh-agentrix
 name: 991206772-debug/dsh-agentrix
 category: workflow
 description:
-  en: 'DSH Agentrix supports coordinator-led direct work or delegated tasks using configured execution models, dispatch-time coordinator models for review, progress and request usage tracking, and a read-only acceptance view with deliverables and verification evidence. Verified only on Windows with PowerShell 7 (pwsh) and Git; other systems are untested.'
-  zh: 'DSH Agentrix 由主控决定直接执行或委派，执行者使用配置模型，独立审查沿用分发者模型；展示进度、需求用量及当前需求的只读验收记录、交付物和验证证据。目前仅在 Windows + PowerShell 7（pwsh）+ Git 环境验证，其他系统未验证。'
+  en: 'DSH Agentrix coordinates delegated tasks and checks acceptance evidence. Version 1.8.13 releases stale cross-session write reservations from persisted review and blocked tasks, exposes redacted write-conflict ownership in delegation_status, and returns all independently fixable plan validation issues in one response. Tested on Windows with PowerShell 7 and Git. Its HTTP routes lack a DSH access check. Configuration writes reject cross-origin browser requests.'
+  zh: 'DSH Agentrix 管理委派任务并核对验收证据。1.8.13 修复跨会话历史 review/blocked 任务残留写锁导致新会话等待，在 delegation_status 中补全脱敏写冲突归属查询，并将 delegation_plan 校验改为一次返回全部可修复问题。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。'
 icon: https://raw.githubusercontent.com/991206772-debug/dsh-agentrix/main/assets/icon.png
-tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.1/dsh-agentrix.tgz
+tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.13/dsh-agentrix.tgz

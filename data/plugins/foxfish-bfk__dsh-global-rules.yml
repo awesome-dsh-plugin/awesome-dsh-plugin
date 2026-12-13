@@ -1,0 +1,7 @@
+url: https://github.com/foxfish-bfk/dsh-global-rules
+name: foxfish-bfk/dsh-global-rules
+category: tools
+description:
+  en: Keeps a list of standing rules in a sidebar panel and injects the enabled ones into the system prompt of every session and sub-agent. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧边栏维护一组长期规则，并把已启用的规则注入每个会话和子智能体的系统提示。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/foxfish-bfk/dsh-global-rules/main/assets/icon-180.png

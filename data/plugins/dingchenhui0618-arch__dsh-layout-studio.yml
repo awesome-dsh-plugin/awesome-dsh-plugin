@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-layout-studio
+name: dingchenhui0618-arch/dsh-layout-studio
+category: ui
+description:
+  en: 'Offline vector layout studio inside DeepSeek Harness: millimetre artboards, real typography, layers, guides and snapping, and multiple artboards. Exports PNG/SVG, CMYK PDF and PDF-compatible .ai with crop marks, bleed and trim/bleed boxes; places the first page of an .ai or .pdf as a reference image without a network call. Every human drag and every model edit goes through one command bus, so the model reads coordinates instead of guessing from screenshots, and an always-on exporter keeps working even when the 排版 tab is not open. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 里的离线矢量排版工作台：毫米画板、真实文字排版、图层、标尺/版心/出血/吸附、多画板。导出 PNG/SVG、CMYK PDF 与 PDF 兼容的 .ai（带裁切线、出血、TrimBox/BleedBox）；可把 .ai/.pdf 第一页离线置入当参考图。人和模型共用一条命令总线——模型读到的是坐标而不是靠截图猜；常驻导出器不打开「排版」标签页也能出图。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

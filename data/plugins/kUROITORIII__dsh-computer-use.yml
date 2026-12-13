@@ -1,0 +1,6 @@
+url: https://github.com/kUROITORIII/dsh-computer-use
+name: kUROITORIII/dsh-computer-use
+category: tools
+description:
+  en: 'Drives the real Windows desktop for the agent: window control, screenshots, clicks and typing, with stale-coordinate refusal and pre-press identity checks; Windows only, no telemetry.'
+  zh: '让智能体直接操作真实 Windows 桌面：窗口控制、截图、点击与输入，带坐标时效拦截和按下前的身份核对；仅 Windows，不上报遥测。'

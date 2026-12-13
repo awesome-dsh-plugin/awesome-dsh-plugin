@@ -1,0 +1,7 @@
+url: https://github.com/liuxing7954/dsh-plugin-genui
+name: liuxing7954/dsh-plugin-genui
+category: ui
+icon: https://raw.githubusercontent.com/liuxing7954/dsh-plugin-genui/main/assets/icon.png
+description:
+  en: Inline generative UI for DSH with 88 interactive components (tables, charts, diagrams, maps, plans, forms), Chinese UI, AMap/proxy support, and auto-repair.
+  zh: DSH 交互式生成界面插件：内置 88 种可交互组件（表格、图表、流程图、地图、计划与表单），支持中文界面、国内地图底图、代理转发与报错自动修复。

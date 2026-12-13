@@ -1,0 +1,6 @@
+url: https://github.com/xty13114150041/dsh-agy-bridge
+name: xty13114150041/dsh-agy-bridge
+category: model
+description:
+  en: 'Runs the official Antigravity CLI (agy) as a conversation window in DSH over ACP, with thinking, tool lines and answers shown as separate blocks, model and effort selection, quota display, approval and question cards, and image input. It is a UI bridge, not a reverse proxy: agy gets no DSH tools or system prompt, other plugins'' hooks still apply, and a broken agy session is never recreated without a button click. Needs the agy CLI signed in with your own Google account.'
+  zh: '通过 ACP 把官方 Antigravity CLI（agy）作为 DSH 里的对话窗口：思考、工具行和回答分块显示，可选模型与思考档位，显示额度，支持审批与提问卡片和图片输入。它是界面桥而不是反向代理：不给 agy 任何 DSH 工具或系统提示词，其他插件的 hooks 仍然生效，会话链接损坏时必须点按钮确认才会重建。需要本机 agy CLI 并用你自己的 Google 账号登录。'

@@ -1,0 +1,6 @@
+url: https://github.com/Lng-ux/dsh-nebula-mind
+name: Lng-ux/dsh-nebula-mind
+category: memory
+description:
+  en: 'A cognitive layer for DeepSeek Harness, following the laws of biological memory: memories encode, consolidate over time and decay on a power law; emotion weighs what matters, sleep-like replay preserves it; retrieval runs over literal, semantic and associative routes; all memory forms an explainable graph, scoped to sessions or workspaces.'
+  zh: 'DeepSeek Harness 的外置认知层，机制取自生物记忆的普遍规律：记忆先编码、随时间巩固，也沿幂律自然衰减；情绪参与权衡，睡眠式重放保留紧要的部分；检索沿字面、语义与联想三路并行；全部记忆汇成一份可解释的图谱，仅在指定的会话或工作区内生效。'

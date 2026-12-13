@@ -1,0 +1,6 @@
+url: https://github.com/RegularsYr7/dsh-computer-control
+name: RegularsYr7/dsh-computer-control
+category: tools
+description:
+  en: 'Give a DSH harness real control of a Mac: screenshots, mouse and keyboard through a bundled Swift HID helper, app and whitelisted shell launching, and system info — every call returns a self-check that proves what actually happened.'
+  zh: '让 DSH harness 真正操作这台 Mac：截屏、经内置 Swift HID 助手的键鼠模拟、启动 App 与白名单内 shell 命令、读取系统信息；每次调用都返回 self-check 证明实际发生了什么。'

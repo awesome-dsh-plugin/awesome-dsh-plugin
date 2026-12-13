@@ -1,0 +1,6 @@
+url: https://github.com/3360474914/dsh-net-doctor
+name: 3360474914/dsh-net-doctor
+category: dev
+description:
+  en: Layered network diagnosis inside DSH. One call reports which layer broke (DNS, TCP, TLS, HTTP, or the proxy in between) plus one concrete next step, with an optional per-layer table. Auto-detects a local HTTP proxy from env vars or common local ports and compares the direct path against the proxied one. Ships a /netd command, a net_doctor tool and per-layer output. Read-only outbound probes, no telemetry, no credentials.
+  zh: DSH 里的分层网络诊断。一次调用判断断在哪一层（DNS、TCP、TLS、HTTP，或中间的代理），并给一条可执行建议，可选逐层明细表。自动识别本机 HTTP 代理（环境变量或常见本地端口）并对照直连与代理两条路径。提供 /netd 命令、net_doctor 工具与逐层输出。只做出站探测，无遥测、不需要凭据。

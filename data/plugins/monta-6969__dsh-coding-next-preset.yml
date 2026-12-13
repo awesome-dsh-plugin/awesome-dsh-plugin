@@ -1,0 +1,6 @@
+url: https://github.com/monta-6969/dsh-coding-next-preset
+name: monta-6969/dsh-coding-next-preset
+category: workflow
+description:
+  en: 'An agent preset that turns a session into a code-execution sub-agent: file, search, LSP and terminal calls all go through the single PTC entry `run_code`, and a tool whitelist keeps every other global and MCP tool of the host out of the generated SDK. Adds lazy-start LSP diagnostics, definitions and references with post-edit syntax/type checks, enables `apply_patch`, mounts `tool-pwsh` on Windows and `tool-bash` elsewhere, and ships a settings page for its persona and coding preferences.'
+  zh: '把会话变成代码执行子代理的 agent preset：文件、搜索、LSP 与终端调用都走唯一的 PTC 入口 `run_code`，其余全局工具与 MCP 工具由白名单挡在生成的 SDK 之外。另带懒启动的 LSP 诊断、跳转定义与查找引用，写改后自动做语法/类型快检；启用 `apply_patch`，Windows 挂 `tool-pwsh`、其它平台挂 `tool-bash`，并附一页改 persona 与编码偏好的设置界面。'

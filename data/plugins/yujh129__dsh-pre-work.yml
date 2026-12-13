@@ -1,0 +1,6 @@
+url: https://github.com/yujh129/dsh-pre-work
+name: yujh129/dsh-pre-work
+category: workflow
+description:
+  en: 'Pre-step task shaping for DSH agents: filters follow-up messages for free, clarifies ambiguous requests with clickable questions, and rewrites fuzzy requests into an explicit goal→constraints→completion-criteria brief; ships with /pre-work-model to route the two helper subagents.'
+  zh: 'DSH Agent 的任务前预处理：零成本放行追问与澄清回答，对模糊请求弹出可点击的澄清问题，并把请求改写为目标→约束→完成标准任务书；附带 /pre-work-model 切换两个辅助子 Agent 的模型路由。'

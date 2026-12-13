@@ -1,0 +1,7 @@
+url: https://github.com/GT-610/dsh-surcharge-guard
+name: GT-610/dsh-surcharge-guard
+category: usage
+description:
+  en: Sets per-provider and per-model long-context surcharge thresholds, compacts history as a request approaches the line, and refuses to send a step its estimate puts over the doubled-rate line.
+  zh: 按服务商和模型分别设置长上下文加价阈值，请求接近阈值时压缩历史，并在估算越线时拦下该步请求。
+icon: https://raw.githubusercontent.com/GT-610/dsh-surcharge-guard/main/assets/icon-180.png

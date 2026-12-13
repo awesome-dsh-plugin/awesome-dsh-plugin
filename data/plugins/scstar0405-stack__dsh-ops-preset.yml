@@ -1,0 +1,6 @@
+url: https://github.com/scstar0405-stack/dsh-ops-preset
+name: scstar0405-stack/dsh-ops-preset
+category: skill
+description:
+  en: 'Windows and Linux ops triage skills with L0-L4 change guardrails, four communication depth tiers, and redacted bug-report export.'
+  zh: '面向 Windows 与 Linux 的运维排障技能集，内置 L0–L4 变更护栏、四档沟通深度与脱敏 Bug 反馈导出。'

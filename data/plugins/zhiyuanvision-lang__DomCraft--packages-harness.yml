@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/DomCraft/tree/main/packages/harness
+name: zhiyuanvision-lang/DomCraft#harness
+category: ui
+description:
+  en: 'Checks local UI contrast, points at the matching HTML, JSX, Vue, or CSS line, and writes a patch.'
+  zh: '本机检查界面对比度，标出 HTML、JSX、Vue、CSS 里的对应行，并写出补丁。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/DomCraft/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/DomCraft/releases/download/v0.1.0/dsh-domcraft-0.1.0.tgz

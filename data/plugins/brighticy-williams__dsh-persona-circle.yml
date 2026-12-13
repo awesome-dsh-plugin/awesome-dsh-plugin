@@ -1,0 +1,6 @@
+url: https://github.com/brighticy-williams/dsh-persona-circle
+name: brighticy-williams/dsh-persona-circle
+category: session
+description:
+  en: 'Persona circle for DeepSeek Harness: every session gets a card with its persona, capability tags and mode, peers exchange messages in a casual chat mode or a work mode that requires a superior/subordinate relationship set by the user, keep keyword impressions of each other, find who can do a task, spawn same-persona clones, and show all of it in a panel above the composer.'
+  zh: '人设圈：给 DSH 的每个对话框发一张名片（人设、能力标签、擅长、模式），对话框之间可以闲聊，也可以在有上下级关系（由用户指定）时派活与回执，互相用关键词记印象、按能力检索谁来做、同人设开分身，并在输入框上方提供一个面板。'

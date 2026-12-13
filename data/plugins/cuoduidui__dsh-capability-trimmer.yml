@@ -1,0 +1,6 @@
+url: https://github.com/cuoduidui/dsh-capability-trimmer
+name: cuoduidui/dsh-capability-trimmer
+category: tools
+description:
+  en: 'Audit the skills and MCP tools the model can see, score overlapping capabilities, and disable them at the registry layer reversibly.'
+  zh: '审计模型可见的技能与 MCP 工具，给重合能力打分，并在注册表层可逆地禁用。'

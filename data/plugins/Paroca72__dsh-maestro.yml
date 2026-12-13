@@ -1,0 +1,6 @@
+url: https://github.com/Paroca72/dsh-maestro
+name: Paroca72/dsh-maestro
+category: session
+description:
+  en: 'Per-session extra working directories and a relay between the sessions of one workspace: the person grants directories and designates the hub, the model hands a task to a sibling session and its answer comes back, and the hub relays only on a plan the person approves in the relay panel. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 为单个工作区内的会话提供额外工作目录与跨会话中继：由用户授予目录权限并指定主控会话，模型可将子任务转交给同区其他会话并回收结果，中继仅在用户在面板批准方案后执行。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

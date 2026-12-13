@@ -1,0 +1,6 @@
+url: https://github.com/sunclxxx/dsh-select
+name: sunclxxx/dsh-select
+category: tools
+description:
+  en: 'Windows 10/11 (x64) ephemeral global text-selection plugin for DSH: floating icon bar for translating, explaining, and refining prompts via ctx.llm with model, reasoning-effort, and template controls, without creating sessions or saving history; compiles its C# helper via built-in .NET csc.exe.'
+  zh: '面向 Windows 10/11 (x64) 的 DSH 阅后即焚全局划词插件：悬浮图标条支持调用 ctx.llm 进行翻译、解释与提示词优化，支持模型、思考强度与场景模板切换，不创建会话也不保存历史，首次运行通过系统自带 .NET csc.exe 编译 C# 辅助程序。'

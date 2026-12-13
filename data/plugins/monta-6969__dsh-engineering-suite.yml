@@ -1,0 +1,7 @@
+url: https://github.com/monta-6969/dsh-engineering-suite
+name: monta-6969/dsh-engineering-suite
+category: tools
+description:
+  en: Seven engineering presets in one bundle — composite dispatch with writable and read-only whiteboards, a FreeCAD live draft board, SOLIDWORKS part and assembly automation with 3D preview, and EPLAN electrical drafting — over a shared spec.json workflow ledger and a single dependency tree.
+  zh: 一个包内含七个工程预设——复合子个体调度与可写/只读白板、FreeCAD 实时草稿板、SOLIDWORKS 零件与装配自动化及 3D 预览、EPLAN 电气绘图——共用一份 spec.json 工程账本与单一依赖树。
+tarball: https://github.com/monta-6969/dsh-engineering-suite/releases/latest/download/dsh-engineering-suite.tgz

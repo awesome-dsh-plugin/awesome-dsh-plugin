@@ -1,0 +1,7 @@
+url: https://github.com/AdekSisn215/dsh-openrouter-quota
+name: AdekSisn215/dsh-openrouter-quota
+category: usage
+description:
+  en: Shows the remaining free daily OpenRouter request quota beside the model selector and hides itself for other providers. Its snapshot route has no DSH access check, so a web page open in your browser could call it.
+  zh: 在模型选择器旁显示 OpenRouter 每日免费请求配额的剩余量，切换到其他提供商时自动隐藏。其快照路由未做 DSH 权限校验，浏览器中打开的网页可能直接调用。
+tarball: https://github.com/AdekSisn215/dsh-openrouter-quota/releases/download/v1.0.1/dsh-openrouter-quota-1.0.1.tgz

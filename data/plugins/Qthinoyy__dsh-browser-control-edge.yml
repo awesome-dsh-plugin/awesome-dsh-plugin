@@ -1,0 +1,8 @@
+url: https://github.com/Qthinoyy/dsh-browser-control-edge
+name: Qthinoyy/dsh-browser-control-edge
+category: browser
+description:
+  en: Read, click, fill, upload, screenshot and capture network traffic on your everyday signed-in Edge through a bundled MV3 extension, running in background tabs and requiring full permissions on Windows.
+  zh: 在日常已登录的 Edge 上读取、点击、填写自绘控件、上传文件、截图与抓包，默认在后台标签执行；仅 Windows、需完全权限，并需手动加载随包 Edge 扩展。
+icon: https://raw.githubusercontent.com/Qthinoyy/dsh-browser-control-edge/main/assets/icon-180.png
+tarball: https://github.com/Qthinoyy/dsh-browser-control-edge/releases/download/v3.7.3/ouyangqiusheng-dsh-browser-control-edge-3.7.3.tgz

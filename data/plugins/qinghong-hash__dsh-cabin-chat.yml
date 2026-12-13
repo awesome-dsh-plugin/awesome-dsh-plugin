@@ -1,0 +1,7 @@
+# 重新提交以触发检查（仓库已满 24 小时）
+url: https://github.com/qinghong-hash/dsh-cabin-chat
+name: qinghong-hash/dsh-cabin-chat
+category: fun
+description:
+  en: Bridges the Cabin World game chat to a DSH companion, so in-game messages get replies, stickers and gifts, with mood and emotion shown above her head; re-applies its game patches after an update.
+  zh: 把小屋世界的游戏内聊天接到 DSH 伙伴身上：游戏里的消息她会接话、发表情、收送礼，头顶显示心情与情绪值；游戏更新后自动把改动补回。

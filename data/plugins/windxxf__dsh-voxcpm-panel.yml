@@ -1,0 +1,6 @@
+url: https://github.com/windxxf/dsh-voxcpm-panel
+name: windxxf/dsh-voxcpm-panel
+category: voice
+description:
+  en: 'Sidebar panel for local VoxCPM2 speech synthesis and voice cloning: design a voice, clone from your own reference audio, and play or download the generated speech. Includes a one-click setup wizard that detects/builds the llama.cpp-omni CLI and downloads GGUF models, all running locally with no cloud TTS or model tokens.'
+  zh: '本地 VoxCPM2 语音合成与声音克隆侧边栏面板：可设计音色、用你自己的参考音频克隆声音，并在面板内播放或下载生成的语音。内置一键安装/检测向导，自动检测并编译 llama.cpp-omni CLI、下载 GGUF 模型，全程本地运行，不消耗模型 token、不依赖云端 TTS。'
