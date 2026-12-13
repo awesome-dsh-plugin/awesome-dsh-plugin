@@ -1,0 +1,7 @@
+url: https://github.com/zer0-lyz/connector-suite-dsh
+name: zer0-lyz/connector-suite-dsh
+category: tools
+description:
+  en: Reads and writes the Office and WPS spreadsheets and documents you already have open, with overwrite and table-structure guards. Verified on real macOS and Windows hosts, with CI green on both platforms.
+  zh: 读写你已经打开的 Office 与 WPS 表格和文档，带覆盖保护与表格结构保护。已在 macOS 与 Windows 真机宿主上验证，两端 CI 均通过。
+tarball: https://github.com/zer0-lyz/connector-suite-dsh/releases/download/v0.2.3/local-connector-suite-dsh-0.2.3.tgz
