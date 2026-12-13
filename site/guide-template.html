@@ -110,11 +110,26 @@ main{padding-block:clamp(1.8rem,4vh,2.6rem)}
 .prose code{font-family:var(--mono);background:var(--cinnabar-soft);border:1px solid var(--cinnabar-border);border-radius:5px;padding:.06em .35em;font-size:.85em;color:var(--ink)}
 .prose pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem;overflow-x:auto;margin:1rem 0;line-height:1.65}
 .prose pre code{background:none;border:none;padding:0;font-size:.82rem}
-.prose table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.prose th,.prose td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
-.prose th{color:var(--ink);font-weight:650;background:var(--paper-2)}
+.prose table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.prose th,.prose td{text-align:left;padding:.58rem .72rem;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
+.prose th{color:var(--ink);font-weight:650;background:var(--paper-2);white-space:nowrap}
 .prose tr:last-child td{border-bottom:none}
+.prose .data-table-wrap{overflow-x:auto;margin:1rem 0}
+.prose .data-table-wrap table{margin:0}
+.prose .data-stamp{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin:.4rem 0 1.1rem}
+.prose .stack-cta{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:620;color:var(--on-cinnabar);background:var(--cinnabar);border:1px solid var(--cinnabar);border-radius:8px;padding:.42rem .9rem;text-decoration:none;margin:.35rem .5rem .35rem 0;transition:background .15s ease}
+.prose .stack-cta:hover{background:var(--cinnabar-deep);color:var(--on-cinnabar);text-decoration:none}
 .prose blockquote{border-left:3px solid var(--cinnabar);background:var(--card);padding:.75rem 1rem;border-radius:0 10px 10px 0;margin:1rem 0;color:var(--ink-2)}
+
+.faq-box{margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.faq-box h2{font-family:var(--display);font-size:1.18rem;font-weight:750;margin:0 0 .85rem;padding:0;border:none}
+.faq-list{display:flex;flex-direction:column;gap:.6rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.75rem 1rem}
+.faq-item summary{font-weight:650;font-size:.94rem;color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-family:var(--mono);color:var(--cinnabar);font-size:1.05rem;flex:none}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{margin:.6rem 0 0;font-size:.88rem;color:var(--ink-2);line-height:1.65}
 
 .guide-grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(21rem,1fr));gap:1rem;margin-top:1.2rem}
 .guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;transition:border-color .15s ease,transform .15s ease}
@@ -176,6 +191,7 @@ footer a:hover{color:var(--cinnabar)}
 
 <main class="wrap prose">
 __BODY__
+__FAQ__
 __RELATED__
 </main>
 

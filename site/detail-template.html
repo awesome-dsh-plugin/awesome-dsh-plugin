@@ -184,6 +184,10 @@ ul.rel .desc-link:hover p{color:var(--ink)}
 .audit-note{margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--line);font-size:.79rem;color:var(--ink-3)}
 .audit-note a{color:var(--cinnabar);text-decoration:underline;text-underline-offset:3px}
 .audit-redlines{margin:.35rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.84rem}
+.audit-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line)}
+.audit-actions button,.audit-actions a{display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:580;border:1px solid var(--line-2);border-radius:8px;padding:.4rem .85rem;color:var(--ink-2);background:var(--paper);transition:all .15s ease;white-space:nowrap}
+.audit-actions button{min-width:12.5rem}
+.audit-actions button:hover,.audit-actions button.done,.audit-actions a:hover{color:var(--on-cinnabar);border-color:var(--cinnabar);background:var(--cinnabar)}
 @media (max-width:640px){.audit-dl{grid-template-columns:1fr;gap:.25rem}}
 
 footer{padding-block:1.8rem 2.8rem;border-top:1px solid var(--line);margin-top:clamp(2rem,6vh,3rem);color:var(--ink-3);font-size:.78rem}
@@ -268,12 +272,13 @@ __P_RELATED__
 
 <script>
 document.addEventListener('click', async (e) => {
-  const btn = e.target.closest('.cmd button');
+  const btn = e.target.closest('.cmd button, [data-copy-text]');
   if (!btn) return;
-  try { await navigator.clipboard.writeText(btn.dataset.cmd); } catch {}
+  const payload = btn.dataset.cmd ?? btn.dataset.copyText ?? '';
+  try { await navigator.clipboard.writeText(payload); } catch {}
   btn.classList.add('done');
   const old = btn.textContent;
-  btn.textContent = '✓';
+  btn.textContent = btn.dataset.copyText ? '✓ __T_COPIED__' : '✓';
   setTimeout(() => { btn.classList.remove('done'); btn.textContent = old; }, 1200);
 });
 
