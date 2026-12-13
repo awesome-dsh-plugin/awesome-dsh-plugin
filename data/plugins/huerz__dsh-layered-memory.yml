@@ -1,5 +1,5 @@
-url: https://github.com/huerz/dsh-memory-layers
-name: huerz/dsh-memory-layers
+url: https://github.com/huerz/dsh-layered-memory
+name: huerz/dsh-layered-memory
 category: memory
 description:
   en: 'Layered long-term memory for DeepSeek Harness: a global MEMORY.md, a per-workspace MEMORY.md and append-only daily logs, injected into the system prompt, with memory_read, memory_write and memory_search tools.'
