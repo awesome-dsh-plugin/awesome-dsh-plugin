@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-bili-saver
+name: changjiang91/dsh-plugins#dsh-bili-saver
+category: usage
+description:
+  en: 'Budgeted Bilibili watching for the agent: metadata and a compressed subtitle skeleton first, frames only when needed, cutting a run to a few model turns without Python or vision-model dependencies.'
+  zh: '省钱版替你刷 B 站：先取元数据与字幕骨架、必要时才看画面，把一轮压到几个回合，不依赖 Python 与视觉模型。'
