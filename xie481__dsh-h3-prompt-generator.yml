@@ -1,0 +1,6 @@
+url: https://github.com/xie481/dsh-h3-prompt-generator
+name: xie481/dsh-h3-prompt-generator
+category: ui
+description:
+  en: MiniMax H3 prompt console for DeepSeek Harness — five official generation modes plus an author template, bilingual Chinese/English prompts, completion through the local DSH model or a Zhipu key, a progress indicator, and on-disk prompt history.
+  zh: DeepSeek Harness 里的 MiniMax H3 提示词控制台：五种官方生成模式加作者自用模板，中英双版提示词，可用本机 DSH 模型或智谱 Key 补全，带生成进度和本地提示词历史。
