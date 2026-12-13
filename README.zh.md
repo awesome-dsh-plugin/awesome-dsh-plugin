@@ -3821,7 +3821,7 @@ dsh plugin --profile web add dshmarket
 - [nange1107/dsh-omnicat](https://github.com/nange1107/dsh-omnicat) — 全能猫 AI 侧边栏插件，查看余额、赠送金、今日用量、模型分时价、API Key，并测试连通性。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [NanQing233/dsh-tps-splitter](https://github.com/NanQing233/dsh-tps-splitter) — 将 DeepSeek Harness 原生按会话计算 tok/s 的方式拆分为按模型计算。
 - [natgurlain/dsh-token-usage](https://github.com/natgurlain/dsh-token-usage) — 从 DSH 自己的日志统计每个会话里每次模型调用的 token（含子 Agent、重试和压缩），在设置里的用量页按天、模型、项目和会话展示，附 OpenRouter 等价费用，并提供查询命令。
-- [NBZ668/dsh-token-ledger#plugin](https://github.com/NBZ668/dsh-token-ledger/tree/main/plugin) — DSH 的本地 token 账本：按模型价格算每次请求的花费，能现查阿里云与 DeepSeek 余额，每天自动备份；估算与真实账单差约 3%。
+- [NBZ668/dsh-token-ledger#plugin](https://github.com/NBZ668/dsh-token-ledger/tree/main/plugin) — DSH 的本地 token 账本：按模型价格算每次请求的花费，能现查阿里云与 DeepSeek 余额，每天自动备份，并支持按真实余额校准估算偏差。
 - [NekogamiJam/dsh-context-monitor](https://github.com/NekogamiJam/dsh-context-monitor) — 只读查看上下文水位、提供商缓存读取趋势与原生压缩结构，可选识别 billion-context-dsh 元数据。
 - [NelsonLongXiang/dsh-prompt-templates](https://github.com/NelsonLongXiang/dsh-prompt-templates) — 右侧面板中的全局与会话级提示词模板——插入草稿或立即发送、编辑、会话模板提升为全局，SQLite 持久化走内置的 node:sqlite。
 - [niliemi/dsh-billing](https://github.com/niliemi/dsh-billing) — 按官方模型价目表把 token 折算成费用，在聊天框底部上下文环旁常驻显示本会话与全局的本次已用金额，在左侧边栏显示账户余额，并在本次费用超过你自设的全局上限（超过余额会被夹到余额）或某个会话自己的上限（每个会话各自设、互不共用）时阻断该轮（可一次性或按会话放行）；每个角标右侧可重置计费起点（本次归零、历史只进累计、token 一条不丢），全局与单会话两个起点各自独立、互不牵连。
@@ -13443,7 +13443,7 @@ dsh plugin --profile web add dshmarket
 - [aXYer-SI/dsh-architecture-trace](https://github.com/aXYer-SI/dsh-architecture-trace) — 把一次 DSH 任务的完整过程记录成 Markdown（系统提示、请求头、每次模型调用与流式回答、工具调用、耗时与首字延迟），用来看清一轮任务如何编组，并横向比较模型。
 - [ayahunter/dsh-plugin-clinic](https://github.com/ayahunter/dsh-plugin-clinic) — 已安装 DSH 插件集合的只读体检诊所：加载健康、依赖完整、版本兼容、安装脚本风险、重复与 patch 引用，交付模型工具、设置面板与 JSON 报告。
 - [Aymer1K/dsh-safe-restart](https://github.com/Aymer1K/dsh-safe-restart) — 面向 Windows 桌面端与网页端的标题栏重启按钮与恢复菜单，附带可逆 Electron 托盘补丁（单托盘原生退出无残留图标）、安全模式确认与一键恢复、启动防崩溃隔离及脱机救援 CLI。
-- [Azhu9701/dsh-stack-compass](https://github.com/Azhu9701/dsh-stack-compass) — 阅读 GitHub 热门项目的完整简介，按锁文件核对版本差距，校验并确认依赖、插件和 Skill 的更新。
+- [Azhu9701/dsh-stack-compass](https://github.com/Azhu9701/dsh-stack-compass) — 阅读 GitHub 热门项目的完整简介，按锁文件核对版本差距，校验并确认依赖、插件和 Skill 的更新。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [b1inkie/dsh-rtk-bridge](https://github.com/b1inkie/dsh-rtk-bridge) — 把 pwsh / bash 工具命令经 `rtk rewrite` 改写后执行，让 rtk 的压缩输出进入上下文；rtk 缺失或无等价命令时原样执行，并提供带 SHA256 校验的 `/rtk install` 下载。
 - [badai147/dsh-global-rules](https://github.com/badai147/dsh-global-rules) — 在设置面板中编辑 ~/.dsh/AGENTS.md 全局规则，保存后实时生效。
 - [bafanglaoge/dsh-magpie-autostart](https://github.com/bafanglaoge/dsh-magpie-autostart) — DSH 启动时自动拉起 Magpie 网关：先探测网关端口，没有监听才以托盘模式在后台启动，已经在跑的网关不受影响。
@@ -15171,7 +15171,7 @@ dsh plugin --profile web add dshmarket
 - [wzvx/dsh-market-dog](https://github.com/wzvx/dsh-market-dog) — Market Dog（寻“plugin”猎犬）：根据一句话或关键词描述快速定位目标插件， 中英双语语义匹配，支持相关度、下载量排序及类别/更新时间/Star 筛选。
 - [xiaochen-0416/dsh-skillmart](https://github.com/xiaochen-0416/dsh-skillmart) — 侧栏技能市场——带图标浏览 SkillHub 上的技能，支持搜索与分类筛选，一键装入本机技能目录，也能随时卸载。
 - [xinming-chenniang/dsh-quiet-update](https://github.com/xinming-chenniang/dsh-quiet-update) — DSH 启动后在后台静默更新已装第三方插件，支持精确锁版的依赖；没有可装更新时完全不出声；装了通知插件时，只在开始安装前提醒一次、装完提醒重启。
-- [Xshi-233/dsh-auto-update](https://github.com/Xshi-233/dsh-auto-update) — 已装 DSH 插件的更新工作台：定时检查 npm 新版本并逐个升级，可把任意插件切换或卸载到指定版本（切换前先整份备份），并附带体检，报告多重更新器、补丁条目重复与插件目录缺失。
+- [Xshi-233/dsh-auto-update](https://github.com/Xshi-233/dsh-auto-update) — 已装 DSH 插件的更新工作台：定时检查 npm 新版本并逐个升级，可把任意插件切换或卸载到指定版本（切换前先整份备份），并附带体检，报告多重更新器、补丁条目重复与插件目录缺失。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [yanghongqiang3/dsh-plugin-market-selfhosted](https://github.com/yanghongqiang3/dsh-plugin-market-selfhosted) — 面向团队的 DSH 自托管插件市场：账号、权限组、制品存储与安装统计；服务端用 Docker 运行，DSH 安装此客户端组合包。
 - [yangyizhu8/dsh-expert-market](https://github.com/yangyizhu8/dsh-expert-market) — DeepSeek Harness 专家市场：WorkBuddy 专家/专家团体系原生 agent preset 移植，425 个官方专家目录按需安装，内置能力减法声明、开场白与团队委派工具。
 - [YeeZTech/dsh-dianshu-market](https://github.com/YeeZTech/dsh-dianshu-market) — 典枢数据市场：浏览与检索数据集、下载解密已购数据、调用已购数据 API，以及在本地完成封装加密与上链的数据集发布。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -15258,7 +15258,7 @@ dsh plugin --profile web add dshmarket
 - [Camus2001/dsh-pet-see-live](https://github.com/Camus2001/dsh-pet-see-live) — 让 dsh-pet 实时看屏幕、听同期声音，并通过气泡和语音点评；采集与拼图复用 dsh-see-now。
 - [CELLOPOI/moyuban](https://github.com/CELLOPOI/moyuban) — 在 DSH 工作区读小红书推荐、浏览百度贴吧帖子和楼中楼，也可以在 NGA 引用楼层回帖。
 - [Cerbur/clutch-dsh#clutch-dsh-fireworks](https://github.com/Cerbur/clutch-dsh/tree/main/packages/clutch-dsh-fireworks) — 通过 `happy_fireworks` Agent 工具为 DSH Web UI 增加庆祝礼花覆盖层。
-- [changjiang91/dsh-plugins#dsh-draw-meme](https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-draw-meme) — 一句话画表情包：自动压暗加中文、直接进表情库，本地扩散模型出图，不需要 ComfyUI。
+- [changjiang91/dsh-plugins#dsh-draw-meme](https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-draw-meme) — 一句话画表情包：自动压暗加中文、直接进表情库，本地扩散模型出图，不需要 ComfyUI。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [chen731215-dev/dsh-tavern-v2](https://github.com/chen731215-dev/dsh-tavern-v2) — 酒馆管理面板的 v2 归档线，仅作历史留存：多角色卡、多世界书、多预设与会话级隔离，记忆总结、角色关系网与剧情选项一键发送；状态栏与变量表格当时需搭配 dsh-muv-engine 与 dsh-muv-table，这两个插件现已并入 v3。新装请使用 chen731215-dev/dsh-tavern-v3。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) — DeepSeek Harness 角色扮演工作台（支持桌面/网页与 dsh-go 原生移动端面板）：将 SillyTavern 角色卡、世界书、写作预设（含 SPreset 工具流、ChatSquash/Clewd 正则与多角色预设）及玩家人设导入共享素材库，按会话绑定并支持提示词隔离与世界书防暴增扫描，内置沙盒 HTML 状态栏、语义标签卡片、变量表与记忆总结；未绑定素材的会话不受影响。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [ChenAnci/dsh-pet-editor](https://github.com/ChenAnci/dsh-pet-editor) — 侧边栏里的桌宠素材工坊：浏览精灵图动作包、逐帧预览、导入为透明 WebM，并能把绿幕视频抠成透明视频。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
