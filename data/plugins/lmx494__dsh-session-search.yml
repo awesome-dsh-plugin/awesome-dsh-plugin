@@ -2,6 +2,6 @@ url: https://github.com/lmx494/dsh-session-search
 name: lmx494/dsh-session-search
 category: session
 description:
-  en: 'Cross-session full-text search for DeepSeek Harness: literal substring matching over the body text of every session log, Chinese single characters included, hits grouped by session and one click jumps to the matched line. Indexing and search run in a worker thread, and the plugin only reads local session logs, never writing back or calling home.'
-  zh: 'DSH 的全会话正文搜索：对全部会话日志做字面包含匹配，中文单字也能命中，命中按会话分组，点击即可跳到对应的那一行。索引与搜索都跑在 worker 线程里，只读本地会话日志，不写回、不联网。'
+  en: 'Cross-session full-text search for DeepSeek Harness: literal substring matching over the body text of the session logs the caller is authorized to see, Chinese single characters included, hits grouped by session and one click jumps to the matched line. Indexing and search run in a worker thread, and the plugin only reads local session logs, never writing back or calling home.'
+  zh: 'DSH 的全会话正文搜索：对当前身份有权访问的会话日志做字面包含匹配，中文单字也能命中，命中按会话分组，点击即可跳到对应的那一行。索引与搜索都跑在 worker 线程里，只读本地会话日志，不写回、不联网。'
 icon: https://raw.githubusercontent.com/lmx494/dsh-session-search/main/assets/icon-180.png

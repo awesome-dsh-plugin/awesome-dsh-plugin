@@ -2,7 +2,7 @@ url: https://github.com/idealclover/dsh-session-title-studio
 name: idealclover/dsh-session-title-studio
 category: session
 description:
-  en: Configurable session titles with custom prompts, refresh policies, local topic-drift detection, and single-session or historical title regeneration.
-  zh: 可配置的会话标题生成，支持自定义提示词、刷新策略、本地话题漂移检测，以及单条会话和历史标题重建。
+  en: Retitle historical chats in bulk after reviewing the target list and estimated request count, skip manually named chats by default, and use local topic detection to guide automatic title refreshes.
+  zh: 批量整理历史会话标题，确认前可查看目标清单和预计请求数，默认跳过手动命名的会话。自动刷新时在本地判断话题变化。
 icon: https://raw.githubusercontent.com/idealclover/dsh-session-title-studio/main/docs/images/icon.png
 tarball: https://github.com/idealclover/dsh-session-title-studio/releases/latest/download/dsh-session-title-studio.tgz
