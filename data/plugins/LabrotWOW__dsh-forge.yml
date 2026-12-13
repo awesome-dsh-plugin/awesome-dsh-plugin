@@ -1,0 +1,6 @@
+url: https://github.com/LabrotWOW/dsh-forge
+name: LabrotWOW/dsh-forge
+category: dev
+description:
+  en: 'Creates independent copies of DeepSeek Harness Desktop: every copy keeps its own code, data folder and launcher, can be launched from a library, edited by a built-in AI agent or by hand, backed up and exported as a portable .dshbuild archive. Creating a copy needs a Windows x64 desktop install; the panel, the catalog and the library work on any platform. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 创建 DeepSeek Harness Desktop 的独立副本：每个副本拥有自己的代码、数据目录与启动器，可从库中启动，用内置 AI 代理或手动修改，支持备份并导出为可移植的 .dshbuild 归档。创建副本需要 Windows x64 桌面版；面板、目录与库可在任何平台使用。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
+__ROBOTS____AD_HEAD__
 <link rel="canonical" href="__URL__">
 __HREFLANGS__
 <link rel="alternate" type="application/atom+xml" title="__TITLE__" href="__FEED__">
@@ -259,6 +260,23 @@ li.hidden{display:none}
 .panel code{font-family:var(--mono);font-size:.9em}
 @media (max-width:760px){.panels{grid-template-columns:1fr}}
 
+/* ── editorial band (homepage guides showcase + flagship category guides) ── */
+.editorial{margin-block:0 1.6rem;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.45rem}
+.editorial-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.7rem}
+.editorial h2{font-family:var(--display);font-size:1.12rem;font-weight:750;letter-spacing:-.012em;color:var(--ink)}
+.editorial .all-link{font-size:.84rem;font-weight:600;color:var(--cinnabar)}
+.editorial .all-link:hover{color:var(--cinnabar-deep);text-decoration:underline;text-underline-offset:3px}
+.editorial p{font-size:.9rem;color:var(--ink-2);line-height:1.68;margin:.45rem 0;max-width:58rem}
+.editorial p code{font-family:var(--mono);font-size:.86em;background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:.04em .32em}
+.editorial p strong{color:var(--ink);font-weight:650}
+.editorial-grid{list-style:none;padding:0;margin-top:.95rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:.75rem}
+.editorial-grid li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.85rem .95rem;display:flex;flex-direction:column;gap:.28rem;transition:border-color .15s ease}
+.editorial-grid li:hover{border-color:var(--cinnabar-border)}
+.editorial-grid .etag{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.07em;color:var(--cinnabar)}
+.editorial-grid h3{font-size:.88rem;font-weight:680;line-height:1.32;color:var(--ink)}
+.editorial-grid h3 a:hover{color:var(--cinnabar)}
+.editorial-grid li p{font-size:.79rem;color:var(--ink-2);margin:0;line-height:1.48;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
 /* ── footer / back-to-top ── */
 footer{border-top:1px solid var(--line);padding-block:1.8rem 2.8rem;color:var(--ink-3);font-size:.8rem}
 footer .frow{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem}
@@ -278,7 +296,6 @@ footer .motto{font-family:var(--mono);color:var(--cinnabar)}
   .market .go{margin-left:0}
 }
 </style>
-__AD_HEAD__
 </head>
 <body>
 <a class="skip" href="#dex">__T_SKIP__</a>
@@ -289,7 +306,8 @@ __AD_HEAD__
     awesome-dsh-plugin
   </a>
   <div class="nav-links">
-    <a href="https://github.com/dsh-market/dsh-market" rel="noopener" translate="no">dsh-market</a>
+    <a href="__GUIDES__">__T_NAV_GUIDES__</a>
+    <a href="__ABOUT__">__T_ABOUT__</a>
     <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/contributing.md" rel="noopener">__T_NAV_SUBMIT__ ↗</a>
     <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub ↗</a>
     <a href="__FEED__" title="Atom/RSS">RSS</a>
@@ -342,6 +360,7 @@ __INDEX_LINE__
 </div></div>
 
 <main class="wrap">
+__EDITORIAL_BAND__
   <ol class="dex" id="dex" data-catalog="__CATALOG__" data-only="">
   </ol>
   <noscript><p class="nojs">__T_NOJS__</p></noscript>
@@ -372,7 +391,7 @@ dsh plugin --profile web add github:owner/repo</pre>
 <span id="live" class="sr" aria-live="polite"></span>
 
 <footer><div class="wrap frow">
-  <span>© 2026 awesome-dsh-plugin · <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> · <a href="__PRIVACY__">__T_PRIVACY__</a> · __T_NOTAFF__ · <span class="motto" translate="no">__T_MOTTO__</span></span>
+  <span>© 2026 awesome-dsh-plugin · <a href="__GUIDES__">__T_NAV_GUIDES__</a> · <a href="__ABOUT__">__T_ABOUT__</a> · <a href="__PRIVACY__">__T_PRIVACY__</a> · <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> · __T_NOTAFF__ · <span class="motto" translate="no">__T_MOTTO__</span></span>
   <span>__T_DISCLAIMER__</span>
 </div></footer>
 

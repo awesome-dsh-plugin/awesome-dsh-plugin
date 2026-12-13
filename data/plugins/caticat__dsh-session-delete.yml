@@ -1,0 +1,6 @@
+url: https://github.com/caticat/dsh-session-delete
+name: caticat/dsh-session-delete
+category: ui
+description:
+  en: Permanently delete a local DSH session from its sidebar menu, including logs and projection cache, while preserving shared attachments.
+  zh: 从侧栏右键菜单永久删除本地会话、日志和投影缓存，并保留共享附件。

@@ -2,5 +2,5 @@ url: https://github.com/nonentity303/dsh-drydock
 name: nonentity303/dsh-drydock
 category: market
 description:
-  en: 'Plugin manager with an out-of-engine rescue layer: grouped enable/disable by necessity, three-way source classification (core / official / user), transactional uninstall with rollback, one-click updates from npm, GitHub or custom mirrors, the ADP curated catalog, and integrity-verified downloads. A standalone 3081 page keeps working when the engine will not boot - it self-checks, quarantines broken bundles and restarts the engine.'
-  zh: 插件管理器 + 引擎外救援层：按必要程度分组启停、来源三分区（核心 / 官方 / 用户）、事务化卸载可撤销、npm/GitHub/自定义镜像一键更新、ADP 精选目录、下载完整性校验；引擎起不来时 3081 兜底页照常可用——自检、隔离坏包并把它拉起来。
+  en: 'Plugin manager with an out-of-engine rescue layer: grouped enable/disable (core / builtin / user), transactional uninstall with rollback and one-click undo of the last 20 operations, and updates that rehearse in an isolated environment first - each plugin alone, the batch combined, or the whole plugin set - before touching the real profile. Update sources are decided by an authoritative registry with provenance-checked downloads, and a standalone 3081 page plus 3082 backup daemon keep working when the engine will not boot.'
+  zh: '插件管理器 + 引擎外救援层：按必要性分组启停（核心 / 内置 / 用户）、事务化卸载可回滚并可一键撤销最近 20 次操作；更新前先在隔离环境预演（每个插件独立 / 本批组合 / 全环境整套插件），通过后才动真实环境。更新源以权威 registry 裁决、下载带 provenance 校验；引擎起不来时 3081 兜底页与 3082 备份守护照常可用。'

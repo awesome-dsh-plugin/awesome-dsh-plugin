@@ -2,6 +2,6 @@ url: https://github.com/yanxijian/dsh-ai-subtitle
 name: yanxijian/dsh-ai-subtitle
 category: tools
 description:
-  en: 'Japanese video to bilingual JP/zh subtitles: self-installing ffmpeg, Python and Whisper runtime, model-driven translation with glossary and background hints, and SRT export.'
-  zh: 日语视频转中日双语字幕：自带 ffmpeg、Python、Whisper 运行时，调用已配置的模型翻译（带术语表与背景标签），并导出与视频同名的 SRT。
+  en: 'Japanese video to bilingual JP/zh subtitles: self-installing ffmpeg, Python and Whisper runtime, named glossary sets with ASR corrections, a quality report, smart re-segmentation, and SRT export next to the video.'
+  zh: 日语视频转中日双语字幕：自带 ffmpeg、Python、Whisper 运行时，按套管理的术语库与识别纠错、质量报告、智能拆分，并支持导出到视频同目录的 SRT。
 icon: https://raw.githubusercontent.com/yanxijian/dsh-ai-subtitle/main/assets/icon-180.png

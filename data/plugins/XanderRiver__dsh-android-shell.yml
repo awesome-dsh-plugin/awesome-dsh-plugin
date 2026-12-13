@@ -1,0 +1,7 @@
+url: https://github.com/XanderRiver/dsh-android-shell
+name: XanderRiver/dsh-android-shell
+category: tools
+description:
+  en: Runs DeepSeek Harness shell commands on the rooted Android host (KernelSU or Magisk) through the shared PID namespace, so pm, am, dumpsys and /sdcard work while the container toolchain stays reachable through a second tool.
+  zh: 让 DeepSeek Harness 的 shell 命令通过共享 PID 命名空间直接在 root 过的 Android 主机执行，pm、am、dumpsys 与 /sdcard 可用，容器工具链则通过另一个工具保留。
+icon: https://raw.githubusercontent.com/XanderRiver/dsh-android-shell/master/assets/icon-180.png

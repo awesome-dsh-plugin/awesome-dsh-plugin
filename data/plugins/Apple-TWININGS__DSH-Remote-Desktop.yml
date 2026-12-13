@@ -1,0 +1,7 @@
+url: https://github.com/Apple-TWININGS/DSH-Remote-Desktop
+name: Apple-TWININGS/DSH-Remote-Desktop
+category: remote
+description:
+  en: Streams the Windows desktop of the DeepSeek Harness host into the Web GUI and sends pointer, keyboard and text input back over the same browser session.
+  zh: "把运行 DeepSeek Harness 的这台 Windows 电脑的桌面推流到 Web 界面，并通过同一个浏览器会话回传鼠标、键盘和文字输入。"
+icon: https://raw.githubusercontent.com/Apple-TWININGS/DSH-Remote-Desktop/main/assets/icon-256.png

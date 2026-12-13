@@ -1,0 +1,6 @@
+url: https://github.com/x01Jin/dsh-auto-i18n
+name: x01Jin/dsh-auto-i18n
+category: ui
+description:
+  en: Translates foreign interface text in DeepSeek Harness into English, with an optional Gemini quality pass and a dedicated settings page.
+  zh: 将 DeepSeek Harness 界面中的外文文本自动翻译为英文，支持可选的 Gemini 质量优化处理，并提供专用设置页面。

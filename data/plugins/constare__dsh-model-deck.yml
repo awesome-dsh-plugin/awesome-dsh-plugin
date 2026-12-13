@@ -1,0 +1,7 @@
+url: https://github.com/constare/dsh-model-deck
+name: constare/dsh-model-deck
+category: model
+description:
+  en: Folds the composer model picker into one collapsible row per provider and replaces the reasoning-level control with a draggable rail that has 24 built-in skins; a settings page imports your own CSS skins and can pick a random one at startup.
+  zh: 把模型选择器折叠成每个提供方一行，并把推理等级控件换成一根可拖动的滑轨，内置 24 款皮肤；设置页可导入自定义 CSS 皮肤，并支持启动时随机换肤。
+icon: https://raw.githubusercontent.com/constare/dsh-model-deck/main/assets/icon-180.png

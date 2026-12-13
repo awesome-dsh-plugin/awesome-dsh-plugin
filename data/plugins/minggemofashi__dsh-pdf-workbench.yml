@@ -2,5 +2,6 @@ url: https://github.com/minggemofashi/dsh-pdf-workbench
 name: minggemofashi/dsh-pdf-workbench
 category: docs
 description:
-  en: 'A PDF reading workbench for DSH: book and chapter libraries, a built-in pdf.js reader, ink and shape annotations, bilingual translation overlays, a right-side preview, and ask-as-you-read conversations.'
-  zh: '面向 PDF 阅读的 DSH 工作台：书库与章节、内置 pdf.js 阅读器、手写与形状标注、双语翻译覆盖、右栏预览，以及随读随问的会话。'
+  en: 'Reading a professional book (math, say) and wanting to ask AI one question means writing down the title, the chapter and the page, then taking a screenshot. This plugin shortens that loop: the PDF, the ink, the questions and the artifacts sit in one place, every new conversation carries the book, chapter and page, questions come in four presets (extract / Q&A / exercises / guide), and long or illustrated answers are saved as a PDF in that chapter. Reading and annotation need nothing installed; the environment is one visit to Settings — install the reading toolkit (~63 MB) and Typst (~21 MB) and every feature is available. The pomodoro timer and the heat map are optional separate plugins, downloadable from Settings.'
+  zh: '读专业书籍时（比如数学），想问 AI 一个问题，得先记下书名、章节和页码，再截图发给 AI。这个插件将该流程大大精简以节约时间：把 PDF、批注、提问和产物放在一处，新建会话自动带上书名、章节和页码，提问模板分提取 / 答疑 / 习题 / 导读四类，较长的回答和图片整理成本章 PDF。阅读与批注零依赖；环境只需要在设置页装「阅读工具包」（约 63 MB）和「Typst」（约 21 MB）即可安装完毕，从而使用全部功能。番茄钟与热力图是可选的独立插件，可在设置页下载。'
+tarball: https://github.com/minggemofashi/dsh-pdf-workbench/releases/download/v1.8.0/dsh-pdf-workbench-1.8.0.tgz

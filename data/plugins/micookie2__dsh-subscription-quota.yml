@@ -1,0 +1,8 @@
+url: https://github.com/micookie2/dsh-subscription-quota
+name: micookie2/dsh-subscription-quota
+category: usage
+icon: https://raw.githubusercontent.com/micookie2/dsh-subscription-quota/main/docs/icon-256.png
+tarball: https://github.com/micookie2/dsh-subscription-quota/releases/download/v0.1.15/dsh-subscription-quota-0.1.15.tgz
+description:
+  en: 'Quota dashboard for GLM, MiniMax, Kimi Code, OpenCode Go, and Volcengine Coding Plans in the DSH right sidebar.'
+  zh: '在 DSH 右侧栏统一查看智谱 GLM、MiniMax、Kimi Code、OpenCode Go 与火山方舟订阅额度的面板，支持多账号管理与凭据复用。'
