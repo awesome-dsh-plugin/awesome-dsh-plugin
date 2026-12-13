@@ -2,5 +2,7 @@ url: https://github.com/dsh-market/dsh-market
 name: dsh-market/dsh-market
 category: market
 description:
-  en: Browse, search and install community plugins from inside DeepSeek Harness settings, with category filters, one-click updates, enable/disable, theme switching and configuration backup.
-  zh: 在 DeepSeek Harness 设置页内浏览、搜索并安装社区插件，支持分类筛选、一键更新与停用，以及主题切换与配置备份。
+  en: 'Visual plugin marketplace inside DeepSeek Harness: browse and search plugins, install and update them with one click.'
+  zh: 'DeepSeek Harness 内的可视化插件市场：浏览与搜索插件，一键安装和更新。'
+icon: https://raw.githubusercontent.com/dsh-market/dsh-market/main/assets/logo-512.png
+tarball: https://github.com/dsh-market/dsh-market/releases/download/v1.88.1/dshmarket-1.88.1.tgz
