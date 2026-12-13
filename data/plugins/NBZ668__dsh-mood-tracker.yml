@@ -1,0 +1,6 @@
+url: https://github.com/NBZ668/dsh-mood-tracker
+name: NBZ668/dsh-mood-tracker
+category: identity
+description:
+  en: Gives the agent a computed mood on three axes (social, energy, confidence) with an editable event table, and injects what the numbers actually say instead of a scripted persona.
+  zh: 给 agent 一个算出来的心情：三维坐标（社交/能量/自信）加可编辑判据表，注入按真实数值走，不靠提示词演。
