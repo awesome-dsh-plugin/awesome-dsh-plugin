@@ -1,5 +1,5 @@
-url: https://github.com/xrn1997/dsh-novel
-name: xrn1997/dsh-novel
+url: https://github.com/xrn1997/dsh-novel/tree/main/packages/plugin
+name: xrn1997/dsh-novel#plugin
 category: fun
 description:
   en: 'Read web novels inside DSH: import legado book sources, search across them, keep a bookshelf with reading progress, read in one continuous scroll, listen with text-to-speech, import local TXT and EPUB books, and let agent tools reach the same sources, shelf and text.'
