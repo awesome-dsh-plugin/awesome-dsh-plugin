@@ -4934,6 +4934,7 @@ dsh plugin --profile web add dshmarket
 - [Fushena/dsh-qwen-token-plan-full](https://github.com/Fushena/dsh-qwen-token-plan-full) — 非官方千问 Token Plan 全能路由插件：注册 `qwen-token-plan-full` 路由，从网关拉取模型目录，支持 Responses 与 Chat Completions 双协议、服务端内置工具、图片与视频生成工具，并按权益做预算跟踪，额度耗尽即停用对应权益。
 - [FuSheng-cs/Trae2api-dsh](https://github.com/FuSheng-cs/Trae2api-dsh) — 将 TRAE 账号的模型额度接入 dsh，支持多账号管理、自动签到、账号轮询、用量统计、思考强度选择和模型显示管理。 需要 Python 3.10+，首次使用需联网安装 Python 依赖。
 - [Fuxfantx/dsh-qwen-mode](https://github.com/Fuxfantx/dsh-qwen-mode) — DSH 的 Qwen 模式：管理本机 GenieX 与阿里云百炼 QwenCloud 提供商，归一化思考与采样参数，识别模型能力，并显示每轮首字延迟与解码速度。随包补丁会整体替换权限插件的预设表：新增 reply-only 和 read-only，并照原样重列 workspace-write 与 danger-full-access，已有的自定义预设会被覆盖。
+- [GanAHE/dsh-tianque-backend-bridge](https://github.com/GanAHE/dsh-tianque-backend-bridge) — 把 DSH 会话接到外部 agent 后端（Oh My Pi、OpenCode/ACP），模型、思考档位、计划模式与权限请求都在两侧互通，界面仍是 DSH 原生界面。
 - [GaoHu1997/dsh-model-think-level](https://github.com/GaoHu1997/dsh-model-think-level) — 在官方「模型」页为第三方模型补上思考等级、图片输入与生图；一个供应商可配多把密钥，按模型分流、失败自动换密钥重试，并可配置按路由的请求头、查看余额。
 - [GaoHu1997/dsh-webdav](https://github.com/GaoHu1997/dsh-webdav) — 通过任意 WebDAV 服务在多台电脑之间同步 DSH 的模型供应商与模型：备份离开本机之前先用口令封好，新机器打开就是同一份模型清单。
 - [Garybot126/dsh-subagent-models](https://github.com/Garybot126/dsh-subagent-models) — 在输入框旁的「子代理」胶囊里统一设置委派子代理使用的 provider、模型与思考强度：卡片的「本对话 / 全局默认」两个范围共用同一组控件，胶囊上始终显示当前生效的路由；在每个进程内子代理创建时生效（agent/created + agent.model.select()），不注册设置页、不改 agent preset、不给工具加模型参数。
@@ -6804,7 +6805,7 @@ dsh plugin --profile web add dshmarket
 - [yyjsdsg/dsh-summary](https://github.com/yyjsdsg/dsh-summary) — 把每个会话总结成工作区里的 Markdown 文件，并提供一个浏览、重新生成和删除的页面。
 - [yyliucha/dsh-session-quote](https://github.com/yyliucha/dsh-session-quote) — 在输入框里引用之前会话中的某一条消息（回复操作栏也有引用按钮），以引用条随提问发送，模型据此知道这条回复针对哪条内容。
 - [zaizaizhao/dsh-branchmark#dsh-branchmark](https://github.com/zaizaizhao/dsh-branchmark/tree/main/packages/bundle) — Vibe Coding 时，如果突然想到另一个问题，或者看到一段以后还会用到的回答，可以先保存下来、在 Side Chat 里快速问清楚，或另开一个相关会话继续研究，不打断当前任务的开发思路和注意力。
-- [Zaljun/dsh-side-chat](https://github.com/Zaljun/dsh-side-chat) — 不是开到一半就断掉的侧聊：继承完整上下文，引用、附件随手可用；想留下就保存成正式会话，想推进就只把确认过的结果带回主会话。
+- [Zaljun/dsh-side-chat](https://github.com/Zaljun/dsh-side-chat) — 不是开到一半就断掉的侧聊：继承会话上下文，引用、附件随手可用；想留下就保存成正式会话，想推进就只把确认过的结果带回主会话。
 - [zangxx66/dsh-markdown-session#dsh-markdown-session](https://github.com/zangxx66/dsh-markdown-session/tree/master/plugins/dsh-markdown-session) — DSH Web GUI 会话 Markdown 渲染插件：用户消息 GFM 渲染 + 助手消息白名单内嵌 HTML 后处理 + XSS 强白名单 + 聊天气泡。
 - [zangxx66/dsh-prompt-setting#dsh-prompt-setting](https://github.com/zangxx66/dsh-prompt-setting/tree/main/packages/dsh-prompt-setting) — DeepSeek Harness 默认 System Prompt 管理插件：在 Web GUI「设置」里浏览、检索并覆盖最终装配进每轮会话的系统提示词。
 - [ZCasual/dsh-context-diet](https://github.com/ZCasual/dsh-context-diet) — 在提示缓存转冷后，把陈旧、过大的纯文本工具结果替换为带末尾行与错误行预览的 stub，并在输入框下方显示每请求与累计节省量。
@@ -8048,7 +8049,7 @@ dsh plugin --profile web add dshmarket
 - [fotlim/dsh-plugin-offline-reasoning-translator](https://github.com/fotlim/dsh-plugin-offline-reasoning-translator) — 把 DSH 会话里的英文思考内容在本机翻成中文：本地 Marian NMT（ONNX，约 108 MiB）需在插件面板里点「下载」一次（来自 Hugging Face 或 hf-mirror.com 镜像）；翻译时不需要 API key、也不发任何网络请求；标识符、代码片段与链接会被掩码保护，译文里原样还原。
 - [fourzkw/dsh-drawai](https://github.com/fourzkw/dsh-drawai) — DSH 侧边栏的可编辑画布，加两个模型工具（diagram_read、diagram_apply），直接读写工作区、载体是原生 .drawio 文件：无损写回让画布读不懂的单元逐字节保留，文件指纹 revision 支撑起对并发编辑的乐观锁。
 - [Fouxiuan/dsh-free-xianyu](https://github.com/Fouxiuan/dsh-free-xianyu) — 托管闲鱼二手市场监控后端 ai-goofish-monitor：管理其进程生命周期，提供十三个 goofish_* agent 工具与侧边栏面板，并把商品分析默认接到 dsh-our-free-model 的免费模型网关。
-- [foxfish-bfk/dsh-global-rules](https://github.com/foxfish-bfk/dsh-global-rules) — 在侧边栏维护一组长期规则，并把已启用的规则注入每个会话和子智能体的系统提示。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [foxfish-bfk/dsh-global-rules](https://github.com/foxfish-bfk/dsh-global-rules) — 在侧边栏维护一组长期规则，并把已启用的规则注入每个会话和子智能体的系统提示。其 HTTP 路由声明了 DSH 的 auth 准入要求，请求先由宿主准入、再进入面板路由；对忽略该字段的 DSH 0.2.2，由插件自身的拒绝校验兜底。
 - [fred4g4in/dsh-video-fetch](https://github.com/fred4g4in/dsh-video-fetch) — 侧边栏粘链接即按平台最高档下载：抖音用无头浏览器读出全部码率档位取无水印流，其余平台交给 yt-dlp，与 video_download 工具共用同一操作。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Free-LZJ/free-dsh-plugins#agent-import](https://github.com/Free-LZJ/free-dsh-plugins/tree/main/packages/agent-import) — 把 Codex 与 Claude Code 已声明的 MCP 服务器接入 dsh 的 mcp-client，把 22 个已知 Agent 技能目录的技能以符号链接（不复制文件）导入 ~/.dsh/skills，并提供设置页：列出本次实际挂载的服务器与技能、逐项启停技能、重名时改选来源。
 - [freeman745/dsh-janction-render](https://github.com/freeman745/dsh-janction-render) — 通过 JANCTION Render 的 MCP 服务器（13 个工具）和工作流技能，在云端 GPU 上渲染 Blender 场景和 3D 模型（GLB、FBX、USD、OBJ、STL）；首次加载时自动创建免费 key。
@@ -12251,6 +12252,7 @@ dsh plugin --profile web add dshmarket
 - [Passenger-Qin/dsh-task-splitter](https://github.com/Passenger-Qin/dsh-task-splitter) — 面向小上下文本地模型的宿主侧长任务识别：长产出自动拆成分段骨架（每轮只写一段，最后拼装），多步骤任务自动建立 PLAN.md 台账与 notes/（先立计划、每轮执行一步）。判定在宿主侧用启发式完成，不依赖模型自己判断极限。
 - [patrickb46-hub/dsh-workflows](https://github.com/patrickb46-hub/dsh-workflows) — 按会话切换工作流预设：一次切换决定每个磁盘技能在模型目录里的档位（完整 / 只留首句 / 隐藏）、隐藏哪些全局工具、追加的人格段落、切换时套用的权限预设，并可把该预设的提示词模板填进输入框。右侧小窗负责切换预设与改写草稿提示词，改写结果不会写回预设。
 - [PenglinChina/dsh-footgun-guard](https://github.com/PenglinChina/dsh-footgun-guard) — GuardList 守卫，以 DeepSeek Harness 插件的形式分发：把 80 条已知 footgun（代码写法 + 交付物质量）打包成技能注入会话，编辑代码后自动扫描并把发现回灌给模型，可选在写入前拦截。
+- [PenglinChina/dsh-micromanage](https://github.com/PenglinChina/dsh-micromanage) — 为任务建立需求账本：覆盖维度按任务类型铺开、一次只问一个问题、每个未定点连同来源记成已答 / 已假设 / 不适用；账本关闭前拦截写入与编辑类工具（write / edit / apply_patch 等），默认 strict 政策下还需签核才放行；不拦截 shell 命令。
 - [PensiveFei/deep-read-summarize](https://github.com/PensiveFei/deep-read-summarize) — DSH 精读与摘要：书籍/论文/视频/网页经可插拔解析器转成结构化 Obsidian 笔记，MapReduce 并行精读子代理、JSON Schema 输出与幂等缓存。
 - [PerryLink/dsh-ap-three-way](https://github.com/PerryLink/dsh-ap-three-way) — 应付三单匹配：导入发票、采购订单与收货单，按容差策略匹配并导出异常底稿——4 个 `ap.*` 工具。
 - [PerryLink/dsh-ar-aging](https://github.com/PerryLink/dsh-ar-aging) — 把应收明细 CSV 变成账龄表：分桶、客户汇总、逾期占比、Top 逾期客户，再导出 CSV。
