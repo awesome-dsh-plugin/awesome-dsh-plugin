@@ -1,0 +1,6 @@
+url: https://github.com/liuziddd/dsh-clean-sessions
+name: liuziddd/dsh-clean-sessions
+category: session
+description:
+  en: 'Archive sessions from a settings page and permanently delete them, clearing subagent transcripts, rewind snapshots, attachments and read receipts along the way.'
+  zh: '在设置页归档会话，彻底删除时连带清理该会话的子代理对话、回溯快照、附件与已读记录。'
