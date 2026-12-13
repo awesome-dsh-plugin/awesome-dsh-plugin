@@ -1,0 +1,7 @@
+url: https://github.com/mymofo/dsh-page-reload
+name: mymofo/dsh-page-reload
+category: ui
+description:
+  en: Adds a reload button to the session header that reloads the interface and connection state without restarting the desktop app.
+  zh: 在会话标题栏加一个刷新按钮，重新加载界面与连接状态，不必重启桌面应用。
+icon: https://raw.githubusercontent.com/mymofo/dsh-page-reload/main/assets/icon-180.png
