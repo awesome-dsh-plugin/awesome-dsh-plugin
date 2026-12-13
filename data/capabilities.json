@@ -42867,23 +42867,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/xrn1997/dsh-novel": {
-    "version": "0.3.0",
-    "spec": "npm:@xrn1997/dsh-novel@0.3.0",
-    "capabilities": [
-      "shell",
-      "dynamic-code",
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [
-      "uses plaintext http:// to www.ibm.com"
-    ],
-    "scannedAt": "2026-09-24T17:41:52.360Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/xsoc1/math-research-dsh": {
     "version": "2.0.0",
     "spec": "github:xsoc1/math-research-dsh",
