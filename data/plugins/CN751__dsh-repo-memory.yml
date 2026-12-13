@@ -1,0 +1,6 @@
+url: https://github.com/CN751/dsh-repo-memory
+name: CN751/dsh-repo-memory
+category: dev
+description:
+  en: 'Codebase memory for DeepSeek Harness: outline files and symbols, search names, read function bodies, trace references, review git changes, and export a marker-safe AGENTS.md digest.'
+  zh: 'DeepSeek Harness 的代码库记忆：浏览文件与符号大纲、按名称检索、读取函数体、追踪引用、查看 git 变更，并导出带标记、可安全合并的 AGENTS.md 摘要。'
