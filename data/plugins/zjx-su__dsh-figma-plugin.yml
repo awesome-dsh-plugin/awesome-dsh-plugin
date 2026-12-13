@@ -1,0 +1,7 @@
+url: https://github.com/zjx-su/dsh-figma-plugin
+name: zjx-su/dsh-figma-plugin
+category: tools
+description:
+  en: 'Puts Figma inside DeepSeek Harness: 56 mcp__figma__* tools over Figma''s remote MCP server, plus a right-Sidebar canvas panel and a figma_workbench tool with 19 actions over the REST and Plugin APIs. Writes are proposed first and applied only after approval, with undo.'
+  zh: '鎶?Figma 鎺ヨ繘 DeepSeek Harness锛?6 涓?mcp__figma__* 宸ュ叿璧?Figma 杩滅▼ MCP锛屽彟鏈夊彸渚ф爮鐢诲竷闈㈡澘锛屼互鍙婇€氳繃 REST 涓?Plugin API 鎻愪緵 19 涓姩浣滅殑 figma_workbench 宸ュ叿銆傚啓鍏ュ厛鎻愭銆佺‘璁ゅ悗鎵嶅簲鐢紝骞跺彲鎾ら攢銆?
+icon: https://raw.githubusercontent.com/zjx-su/dsh-figma-plugin/main/assets/icon-512.png
