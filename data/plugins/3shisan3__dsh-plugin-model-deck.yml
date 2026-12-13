@@ -1,0 +1,7 @@
+url: https://github.com/3shisan3/dsh-plugin-model-deck
+name: 3shisan3/dsh-plugin-model-deck
+category: model
+description:
+  en: Manage OpenAI-compatible endpoints and local Codex CLI models in the DSH model picker.
+  zh: 管理 OpenAI 兼容服务商与本机 Codex CLI 模型，按需显示在 DSH 主对话模型列表。
+tarball: https://github.com/3shisan3/dsh-plugin-model-deck/releases/download/v0.2.0/dsh-plugin-model-deck-0.2.0.tgz
