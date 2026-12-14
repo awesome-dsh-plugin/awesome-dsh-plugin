@@ -1,0 +1,7 @@
+url: https://github.com/yyywaiwaiwia/dsh-whale-notifier
+name: yyywaiwaiwia/dsh-whale-notifier
+category: notify
+description:
+  en: 'Shows a cute whale-sticker toast when an agent task finishes, with one click to jump back to that conversation.'
+  zh: '智能体任务完成时弹出可爱鲸娘贴纸提醒，点一下就能跳回对应会话。'
+icon: https://raw.githubusercontent.com/yyywaiwaiwia/dsh-whale-notifier/main/assets/whale-happy.png

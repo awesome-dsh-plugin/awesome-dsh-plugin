@@ -1,0 +1,7 @@
+url: https://github.com/simonsxxs/dsh-aa-bridge-doctor
+name: simonsxxs/dsh-aa-bridge-doctor
+category: remote
+description:
+  en: 'Monitors the Agents Anywhere bridge, reports suspected hangs and DNS failures, and relaunches exited Connectors with safeguards by default; automatic restart of suspected hangs is opt-in. Requires the Agents Anywhere bridge and login; tested on macOS Apple Silicon.'
+  zh: '监测 Agents Anywhere 桥接，分别提示疑似卡死和 DNS 解析失败；默认在护栏内拉起已退出的 Connector，卡死自动重启需手动开启。需安装并登录 Agents Anywhere 桥接，已在 Apple Silicon Mac 验证。'
+tarball: https://github.com/simonsxxs/dsh-aa-bridge-doctor/releases/download/v0.3.6/dsh-aa-bridge-doctor.tgz

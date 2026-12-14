@@ -1,0 +1,7 @@
+url: https://github.com/w-tong2004/dsh-research-wiki
+name: w-tong2004/dsh-research-wiki
+category: memory
+description:
+  en: Searches local papers and notes and displays a chronological citation map with links to the original reference text.
+  zh: 检索本地论文和笔记，按时间展示论文引用关系，并可沿连线定位参考文献原文。
+tarball: https://github.com/w-tong2004/dsh-research-wiki/releases/download/v1.2.1/dsh-research-wiki-1.2.1.tgz

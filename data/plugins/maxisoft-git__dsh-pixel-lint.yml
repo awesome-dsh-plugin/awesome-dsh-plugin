@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-pixel-lint
+name: maxisoft-git/dsh-pixel-lint
+category: vision
+description:
+  en: Compares a design screenshot with the built page, capturing the page in headless Chrome when no screenshot is given, and reports the pixel difference, the failing checks and a pass or fail verdict, using a separately installed pixel-validator. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把设计稿与做出来的页面逐像素比对（没有现成截图时用无头 Chrome 抓取页面），报告差异比例、未通过的检查项与通过或失败的结论；比对由单独安装的 pixel-validator 完成。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-pixel-lint/main/assets/icon-180.png

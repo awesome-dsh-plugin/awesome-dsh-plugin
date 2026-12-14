@@ -1,0 +1,7 @@
+url: https://github.com/EnterXia/gzh-desk
+name: EnterXia/gzh-desk
+category: workflow
+description:
+  en: Helps WeChat Official Account authors find topics, extract writing style from past articles, draft and review posts with AI, and export formatted articles.
+  zh: 帮助公众号作者从热榜选题，从历史文章提炼写作风格，协同 AI 起草、审稿并导出排版后的文章。
+tarball: https://github.com/EnterXia/gzh-desk/releases/download/v0.1.0/dsh-gzh-desk-0.1.0.tgz

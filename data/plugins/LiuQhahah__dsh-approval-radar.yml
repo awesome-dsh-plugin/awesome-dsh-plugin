@@ -1,0 +1,7 @@
+url: https://github.com/LiuQhahah/dsh-approval-radar
+name: LiuQhahah/dsh-approval-radar
+category: notify
+icon: https://raw.githubusercontent.com/LiuQhahah/dsh-approval-radar/main/assets/icon-180.png
+description:
+  en: 'Lists the Sessions waiting for you inside the page: a right-edge pill shows the count, the tab title carries it too, and picking a row jumps there with the keyboard already on the approval card, so Enter approves and Esc rejects. Also flags the Sessions that finished while you were in another tab. No notification permission, and it works while the window is focused.'
+  zh: '在页面里列出正在等你的会话：右侧胶囊显示数量，标签页标题也带着同一个数量，点一条会跳到那个会话并把键盘焦点放到审批卡片上，Enter 通过、Esc 拒绝；你不在时跑完的会话也会被标出来。不需要通知权限，窗口有焦点时也照常工作。'

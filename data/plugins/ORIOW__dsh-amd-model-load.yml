@@ -1,0 +1,6 @@
+url: https://github.com/ORIOW/dsh-amd-model-load
+name: ORIOW/dsh-amd-model-load
+category: usage
+description:
+  en: 'Live load for the AMD Radeon TokenFactory free-model catalog in DSH: every AMD row in the model picker gets a status dot and a utilization chip (the load feed needs no API key), and a card in the installed-plugin page groups the catalog by the five upstream capability classes — VLM, LLM, Decision, TTS and OCR — idle models first, with the last refresh time. The same card shows the daily free-credit balance from the Radeon usage endpoint, reusing the AMD_API_KEY already configured for the radeon cloud provider, and that line is absent when the key is not. Models AMD no longer offers but that are still configured locally are flagged in red instead of showing a stale percentage.'
+  zh: '在 DSH 里显示 AMD Radeon TokenFactory 免费模型目录的实时负载：模型选择列表的每个 AMD 行带一枚「状态点 + 使用率」chip（负载接口不需要 API Key）；已安装插件页的卡片按上游五个能力类 VLM / LLM / Decision / TTS / OCR 分组、组内空闲在前，并标注最后刷新时间。同一张卡片显示每日免费积分余额，取自 Radeon 用量接口，复用「radeon cloud」供应商已配置的 AMD_API_KEY，未配置时这一行完全不出现。AMD 已不提供、但本地仍配置着的模型改为红色提示去检查模型配置，而不是继续显示过时的百分比。'

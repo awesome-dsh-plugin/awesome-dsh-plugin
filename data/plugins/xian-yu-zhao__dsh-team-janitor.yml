@@ -1,0 +1,6 @@
+url: https://github.com/xian-yu-zhao/dsh-team-janitor
+name: xian-yu-zhao/dsh-team-janitor
+category: tools
+description:
+  en: 'Reports how each subagent run ended (done / failed / refused / aborted) with that member''s final words — results survive restarts — and closes a used-up member by archiving its session, reversible with team_restore.'
+  zh: '看得到每个子代理结束后的结果（完成 / 失败 / 拒答 / 中止）与收尾原话，结果重载或重启后仍在；关闭是归档而非删除，可用 team_restore 恢复。'

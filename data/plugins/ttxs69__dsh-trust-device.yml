@@ -1,0 +1,6 @@
+url: https://github.com/ttxs69/dsh-trust-device
+name: ttxs69/dsh-trust-device
+category: remote
+description:
+  en: Remote-access panel for the dsh web UI with a QR code that signs a phone in, sliding cookie renewal, and a login page for iOS home-screen web apps.
+  zh: dsh web 远程访问面板：扫码让手机登录、滑动续期 Cookie，并为 iOS 主屏幕 Web App 提供登录页。

@@ -1,0 +1,6 @@
+url: https://github.com/state-Blomm/DSH-SKILL-FORGE
+name: state-Blomm/DSH-SKILL-FORGE
+category: skill
+description:
+  en: 'Adds a left-sidebar panel to list, view, hide, create, duplicate, export and delete installed skills, a make-skill agent preset, GitHub skill search that installs a whole skill folder, one-click install from the right sidebar and change review, skill pickers in the @ and + menus, and a single-skill ZIP export that imports into WorkBuddy.'
+  zh: '提供左侧栏面板，用于列出、查看、隐藏、新建、复制、导出和删除已安装的 skill，并附带制作 skill 预设、可连同整个技能目录一起安装的 GitHub skill 搜索、右侧栏与变更审查中的一键安装、@ 与 + 菜单中的技能选择器，以及可导入 WorkBuddy 的单技能 ZIP 导出。'

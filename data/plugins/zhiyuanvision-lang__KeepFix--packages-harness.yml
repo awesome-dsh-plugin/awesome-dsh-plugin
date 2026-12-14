@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/KeepFix/tree/main/packages/harness
+name: zhiyuanvision-lang/KeepFix#harness
+category: git
+description:
+  en: 'Guards historical bug fixes against deletion or reordering by coding agents: mines surviving fix commits, warns before edits and flags broken guards. Runs locally.'
+  zh: 'AI 代码重构防回归：从 Git 历史整理仍然存活的 Bug 修复，智能体改代码前提醒，修复被删除或顺序颠倒时在编辑器里标出；本机运行。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/KeepFix/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/zhiyuanvision-lang/KeepFix/releases/download/v0.1.2/dsh-keepfix-0.1.2.tgz

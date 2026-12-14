@@ -1,0 +1,6 @@
+url: https://github.com/KianWu/dsh-oh-my-workflow
+name: KianWu/dsh-oh-my-workflow
+category: workflow
+description:
+  en: 'An out-of-the-box software development workflow preset: each task is sized into quick, standard or deep, with a turn guard that requires real verification evidence before a change is called done. It bundles 22 skills, a standing behavior section and nine-section structured compaction, covering questioning, spec, tickets, implementation, review, verification and handoff, and delegates complex tasks to parallel subagents to keep context under control.'
+  zh: '开箱即用的软件开发工作流预设：每个任务在开始时自动判定档位：快速、标准、深入三档，具体区别详见README；借鉴 Karpathy 的 AI 编程四原则与 Claude Code 的行为系统提示词，融合 Matt Pocock 的工程技能包，内置 22 个技能、常驻行为规范段、九段式结构化压缩与“改完必须真验证”的轮次守卫，覆盖需求追问 → 写规格 → 拆工单 → 实现 → 评审 → 验证 → 交接。复杂/深入任务自动拆分并行委派子代理以控制上下文，让 AI 交付的代码真正可验收。'

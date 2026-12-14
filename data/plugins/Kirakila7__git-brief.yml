@@ -1,0 +1,6 @@
+url: https://github.com/Kirakila7/git-brief
+name: Kirakila7/git-brief
+category: workflow
+description:
+  en: Zero-dependency minimalist workplace engineering studio (local web app + CLI) for daily/weekly/standup/exec/release/perf briefs, opt-in Antigravity/DSH/Claude/Codex session activity rollups, HMAC-signed 6-channel webhooks, CSV/Email/PDF exports, and moderated open-source community feedback triage.
+  zh: 零外部依赖的极简职场办公工作台（本地交互式 Web 应用 + CLI），支持中英切换、6 套办公预设与模板（日报/周报/站会/向上汇报/发布说明/季度绩效）、可选收集 Antigravity/DSH/Claude/Codex 本地 AI 工作记录、飞书/钉钉加签 6 渠道推送与开源社区反馈审查闭环。

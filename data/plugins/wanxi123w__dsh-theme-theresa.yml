@@ -1,0 +1,6 @@
+url: https://github.com/wanxi123w/dsh-theme-theresa
+name: wanxi123w/dsh-theme-theresa
+category: theme
+description:
+  en: 'Theresa theme for DeepSeek Harness with an ivory, ink and rose palette, full-page background, frosted glass and falling petals. Note: registers HTTP routes without DSH route admission.'
+  zh: 特蕾西娅主题：象牙白、墨与淡玫瑰配色，整页背景图、毛玻璃与飘落花瓣。注：注册了未接入 DSH 路由准入的 HTTP 路由。

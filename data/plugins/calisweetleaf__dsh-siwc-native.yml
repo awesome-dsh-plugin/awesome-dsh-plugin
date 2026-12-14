@@ -1,0 +1,6 @@
+url: https://github.com/calisweetleaf/dsh-siwc-native
+name: calisweetleaf/dsh-siwc-native
+category: model
+description:
+  en: Native Sign in with ChatGPT provider for DeepSeek Harness (Cordis). OAuth, live model discovery, Responses streaming, reasoning replay and cache affinity.
+  zh: DeepSeek Harness (Cordis) 的原生 Sign in with ChatGPT 模型提供方：OAuth 登录、实时模型发现、Responses 流式传输、推理回放与缓存亲和。

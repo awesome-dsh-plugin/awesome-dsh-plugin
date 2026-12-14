@@ -1,0 +1,6 @@
+url: https://github.com/baizhuo990/dsh-GPT-SoVITS-v5-connect
+name: baizhuo990/dsh-GPT-SoVITS-v5-connect
+category: voice
+description:
+  en: Local GPT-SoVITS voice panel for DSH. Connect to the GPT-SoVITS install on your own machine, switch trained models, synthesize speech from text, and run the whole training pipeline (slice, transcribe, label, train SoVITS and GPT) with optional AI assistance. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 本地 GPT-SoVITS 语音面板。连接本机的 GPT-SoVITS，切换已训模型、按文字合成语音，并支持一站式训练（切片、识别、标注、SoVITS 与 GPT 训练）与可选的 AI 辅助。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

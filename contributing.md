@@ -9,13 +9,46 @@ Thanks for helping grow the list! / 感谢参与！
 Open a PR that adds **one file**, named after your repo — `data/plugins/<owner>__<repo>.yml`:
 
 ```yaml
-url: https://github.com/owner/repo        # must match the repo exactly / 必须与仓库完全一致
-name: owner/repo                          # link text shown in the list / 列表中显示的链接文字
-category: ui                              # see the category list below / 见下方分类列表
+url: https://github.com/owner/repo
+name: owner/repo
+category: ui
 description:
   en: One-line description ending with a period.
-  zh: 一句话描述，以句号结尾。   # optional — a maintainer will add it / 可选，维护者会补
+  zh: 一句话描述，以句号结尾。
 ```
+
+What each field is / 每个字段是什么：
+
+- `url` — the repository's own address, exactly as GitHub shows it. Monorepos point at the subdirectory: `https://github.com/owner/repo/tree/main/packages/my-plugin`. / 仓库地址，与 GitHub 上显示的一致。monorepo 指到子目录。
+- `name` — the link text. Use `owner/repo`; for a monorepo subpackage use `owner/repo#subname`, where `subname` is the last segment of the subdirectory path. / 列表里显示的链接文字。写 `owner/repo`；monorepo 子包写 `owner/repo#subname`，`subname` 取子目录路径的最后一段。
+- `category` — one of the values listed below. / 下方列出的取值之一。
+- `description.en` — required, one line, ends with a period, states what the plugin does. / 必填，单行，以句号结尾，说明它做什么。
+- `description.zh` — optional; a maintainer will add it if you leave it out. / 可选，不写维护者会补。
+
+Two optional fields, when they apply / 两个可选字段（适用时）：
+
+- `icon: https://raw.githubusercontent.com/owner/repo/main/assets/icon-180.png` — a GitHub-hosted raster image used as the storefront tile (png/jpg/jpeg/webp; vectors are not accepted). Without it the card falls back to the owner's avatar. / GitHub 图床上的位图，用作市场卡片图标（png/jpg/jpeg/webp，不收矢量图）。不写则回退到作者头像。
+- `tarball: https://github.com/owner/repo/releases/download/v1.0.0/my-plugin-1.0.0.tgz` — a prebuilt package attached to a GitHub Release, for plugins that cannot be installed from source. / 预构建包，指向 GitHub Release 附件，给无法从源码安装的插件用。
+
+Do not put comments in the file: whatever is in the YAML is data, and a copied example comment ends up in your entry. / 不要在文件里写注释：YAML 里的东西就是数据，连示例注释一起复制，它就成了你条目的一部分。
+
+### What is enforced, and what a maintainer reads / 哪些是自动检查的，哪些是人看的
+
+Worth knowing before you polish the wrong thing / 先说清楚，免得你在没人检查的地方较劲：
+
+**Checked automatically (a red X, no reviewer involved) / 自动检查（直接红叉，不经过人）：**
+
+- `filename` — must equal the slug the `url` produces (`owner__repo.yml`, or `owner__repo--packages-my-plugin.yml` for a subdirectory). / 必须与 `url` 推出的 slug 一致。
+- `url` — must be a `https://github.com/owner/repo` link. / 必须是这种形状的链接。
+- `category` — must be one of the values listed below. / 必须是下方列出的取值之一。
+- `description.en` — must be present, non-empty, and a single line. / 必须存在、非空、单行。
+- `icon` / `tarball` — when present, must be hosted on GitHub and be the right kind of file (raster image, `.tgz`). / 出现时必须托管在 GitHub 且文件类型正确。
+
+**Read by a maintainer, not by CI / 由维护者阅读，不由 CI 判定：**
+
+- the **shape of `name`**. We ask new submissions for `owner/repo` (`owner/repo#subname` for monorepos) because the name is the link text, and a reader should be able to tell where it goes. CI only rejects a `name` that names a *different* repository. Entries written before this convention existed keep their display names — please don't reformat someone else's entry. / **`name` 的写法**。我们请新投稿写成 `owner/repo`（monorepo 用 `owner/repo#subname`），因为它是链接文字，读者应当能看出它指向哪里。CI 只拒「`name` 指向另一个仓库」这一种。这条约定之前写下的条目保留它们原来的显示名——不要去改别人的条目。
+- the **`#sub` label** when the `url` points at a subdirectory, and the reverse case. Both are conventions, reviewed by a human, and a near miss is fixed rather than bounced. / `url` 指到子目录时的 `#sub` 标签，以及反过来那种情况。两者都是约定，由人来看；不够准的会被直接改，不会被打回。
+- whether the description is **accurate** and the category **fits**. / 描述是否属实、分类是否贴切。
 
 **Only `description.en` is required.** If you can't write the Chinese, leave `zh` out and a maintainer will add it — a missing translation is our work, not a reason to bounce your plugin. / **只有 `description.en` 是必填的。** 写不了中文就不写 `zh`，维护者会补上——缺翻译是我们的活，不该成为你的插件被打回的理由。
 
@@ -24,9 +57,10 @@ description:
 Want to preview what your line will look like? Regenerating locally is fine, and committing the result is still accepted — it just has to match / 想预览你那一行长什么样？本地重新生成没问题，把结果一起提交也照样接受，只是必须与数据源一致：
 
 ```sh
-npm ci
-node scripts/generate-readme.mjs
+npm ci && node scripts/generate-readme.mjs
 ```
+
+That command is also the closest thing to a local pre-check: it runs the same entry validation CI runs and exits non-zero, printing what is wrong, so a filename or `url` mistake shows up on your machine instead of in a red X. / 这条命令同时是最接近本地自查的东西：它跑的就是 CI 跑的那套条目校验，出错会以非零退出并打印原因——文件名或 `url` 写错，在你自己的机器上就看得见，不必等一个红叉。
 
 ⚠️ **A description containing `: ` must be quoted** — otherwise YAML reads it as a nested key. / **描述中含 `: `（冒号加空格）时必须加引号**，否则 YAML 会把它当成嵌套键：
 
@@ -71,6 +105,14 @@ Requirements / 要求：
       - id: your-plugin-id
         name: your-package-name
   ```
+### Installing what you just published / 装你刚发的那一版
+
+Two things surprise almost every author on their first release, both measured on DSH 0.2.2-rc.5 (it bundles pnpm 11.28.5) on 2026-12-03, on a profile built with `--from-default-profile web`. / 第一次发版时几乎人人都会撞上这两件事，都在 DSH 0.2.2-rc.5 上量过。
+
+- **`dsh plugin add <pkg>` does not install a version published in the last 24 hours.** pnpm silently resolves to the newest release that is at least 24h old — measured: `dsh-mobile-plugin` resolved to `0.5.153` (published 25.00h earlier) and skipped `0.5.154` (22.14h); `dsh-agent-compare` resolved to `3.4.1` (84.5h) and skipped `3.6.1` (23.23h). To try your own release right away, name the version: `dsh plugin add <pkg>@1.2.3`. / **不会装 24 小时内发布的版本**——pnpm 会静默落到发布满 24 小时的最新版（实测：落到 25.00h 那一版，跳过 22.14h 的）。要马上试自己刚发的版本，写明确版本号。
+
+- **A dependency that needs a build script blocks every install in that profile, not just yours.** `node-pty` and friends make `dsh plugin add` exit 1 with `ERR_PNPM_IGNORED_BUILDS`, and every later `dsh plugin add` in the same profile fails the same way — measured 10 of 10 unrelated packages, all of which install cleanly in a fresh profile. One key unblocks it: `allowBuilds: { node-pty: true }` in the profile's `pnpm-workspace.yaml` (pnpm 11 replaced `onlyBuiltDependencies`; the old key is silently ignored). Users won't find that on their own, so a plugin that needs a native build is a good candidate for the `tarball` field above. / **一个需要构建脚本的依赖会卡住整个 profile 的安装**：`dsh plugin add` 以 `ERR_PNPM_IGNORED_BUILDS` 退出 1，之后同一个 profile 里每一次 add 都同样失败（实测 10 个无关包 10/10 失败，它们在全新 profile 里全部成功）。修法是在 profile 的 `pnpm-workspace.yaml` 里加 `allowBuilds`（pnpm 11 已把 `onlyBuiltDependencies` 换掉，旧键写了等于没写）。用户自己找不到这一行，所以需要原生构建的插件适合走上面的 `tarball`。
+
 - The repo contains real, working code — placeholder, name-squat, or README-only repos don't qualify. / 仓库需有真实可用的代码——占位仓库、纯 README 仓库不收。
 - The repo is at least **1 day old**. (There is no commit-count bar: history length measures development habit, not quality — see #4196.) / 仓库**创建满 1 天**。（没有提交数门槛：历史长短反映的是开发习惯而非质量，见 #4196。）
 
@@ -104,7 +146,7 @@ What that review looks at / 评审会看：
 
 If you're updating your own entry, **change only your own entry**. Editing the READMEs by hand is the usual way this goes wrong: line positions shift as the list grows, and an edit lands on a neighbour. That's why the READMEs are generated — edit your `data/plugins/<owner>__<repo>.yml` and regenerate. / 如果你在更新自己的条目，**请只改自己那一条**。手工编辑 README 是这类事故的常见起因：列表增长会让行号移位，改动就落到了邻居身上。这正是 README 改为生成的原因——请编辑你自己的 `data/plugins/<owner>__<repo>.yml` 再重新生成。
 
-Feedback comes as a PR comment naming exactly what to change. Being sent back for an inaccurate description isn't a rejection of the plugin — fix the line and it goes in. / 反馈会以 PR 评论给出，明确指出要改什么。因描述不准确被打回不是对插件本身的否定——改好那一行即可收录。
+Feedback comes as a PR comment naming exactly what to change. Being sent back for an inaccurate description isn't a rejection of the plugin — fix the line and it goes in. What the resulting `held: author` label means, and how it gets retired, is described in the section **After review** below. / 反馈会以 PR 评论给出，明确指出要改什么。因描述不准确被打回不是对插件本身的否定——改好那一行即可收录。
 
 **One thing worth saying plainly:** we are not judges of plugin quality, and being on this list — or not being on it — is not a verdict on your work. Plenty of good software will never be here, and a slot here proves nothing beyond meeting the rules above. We have no interest in being that arbiter. The rules exist for one reason: someone landing on this page should be able to install what they pick and have it do what the line said it would. Thanks for bearing with them.
 
@@ -139,6 +181,14 @@ Recommended for a better install experience / 推荐（更好的安装体验）�
   "peerDependencies": { "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0" }
   ```
 
+**A brand-new package name is not installable the moment `npm publish` returns.** Two shapes were observed on npm 11.10.1: sometimes the first publish leaves only a `0.0.0-stage` placeholder (`dist-tags.latest` points at it, and publishing the same version a second time attaches the real one); sometimes the version is registered immediately while its tarball answers `{"error":"Not found"}` for a few minutes. Either way `npm publish` prints `+ name@version` and either way the package cannot be installed yet. Judge by the artifact, not by the message — check that `registry.npmjs.org/<name>` shows `dist-tags.latest` equal to your version **and** that `dist.tarball` downloads, before submitting, because a reviewer checks the entry against the registry.
+
+**包名是新的时，`npm publish` 返回那一刻还不一定装得上。** 在 npm 11.10.1 上观察到两种形态：有时第一次发布只留下一个 `0.0.0-stage` 占位包（`dist-tags.latest` 指向它，把同一版本再发一次才挂上真正的版本）；有时版本立刻登记成功，而它的 tarball 在几分钟内返回 `{"error":"Not found"}`。两种情况下 `npm publish` 都会打印 `+ name@version`，两种情况下此刻都装不上。判断标准看产物不看提示——确认 `registry.npmjs.org/<name>` 里 `dist-tags.latest` 等于你的版本，**并且** `dist.tarball` 能下载，再提交；因为评审会拿 registry 核对条目。
+
+**A registry mirror can keep serving the empty placeholder as `latest`.** Measured on 2026-11-23: `registry.npmmirror.com` still reported `dist-tags.latest = 0.0.0-stage` for a package whose upstream `latest` had been `0.1.0` for hours, and installing through it failed before any of the package code ran (`ERR_PNPM_TARBALL_EXTRACT … Invalid checksum for TAR header`). Readers in China get a mirror by default, so verify the install from a clean profile — `dsh plugin --profile <name> add <package>` — before saying the entry works. When a mirror's `latest` is a `-stage` placeholder, ask it to refetch (`curl -X PUT https://registry.npmmirror.com/<name>/sync`) and wait: the sync usually lands within minutes, and it does not update instantly.
+
+**镜像可能一直把那个空壳占位包当作 `latest`。** 2026-11-23 实测：某个包在上游 `latest` 已经是 `0.1.0` 好几个小时之后，`registry.npmmirror.com` 仍报 `dist-tags.latest = 0.0.0-stage`，照它安装会在包代码跑起来之前就失败（`ERR_PNPM_TARBALL_EXTRACT … Invalid checksum for TAR header`）。国内读者默认走镜像，所以在说条目可用之前，先在一个干净 profile 里真的装一遍：`dsh plugin --profile <name> add <package>`。如果镜像的 `latest` 是个 `-stage` 占位版，让它重新抓取（`curl -X PUT https://registry.npmmirror.com/<name>/sync`）然后等——通常几分钟内跟上，但不是立刻。
+
 The website rebuilds automatically after merge — no need to touch anything else. / 合并后网站自动重建，无需改动其他文件。
 
 ### One PR, at most 3 entries / 一个 PR 最多 3 条
@@ -161,6 +211,31 @@ Every PR runs, in order / 每个 PR 依次运行：
 4. **`awesome-lint`** and the site build — locale parity, separators, dates, screenshots. / `awesome-lint` 与站点构建：双语一致性、分隔符、日期、截图。
 
 If a check fails it says exactly what to change. Push a fix to the same branch — no need to open a new PR. / 检查失败时会明确指出要改什么。在同一分支上推送修复即可，无需重开 PR。
+
+
+### After review: the held label, and CI that isn't yours to fix / 评审之后：held 标签与那些不归你修的 CI
+
+A maintainer who needs changes applies **`held: author`** to the pull request. The label pauses the PR in the merge queue — nothing is broken and your PR has not been rejected; it is waiting for the changes to be made and re-read. / 需要修改时，维护者会给 PR 打上 **`held: author`** 标签。它只是让这条 PR 在合并队列里暂停——没有坏、也没有被拒；它在等修改完成、然后被重新读过。
+
+**What to do / 该怎么做：**
+
+- Push your fixes to the same branch, then leave **one** comment saying what you changed. That is the whole signal. Pushing repeatedly "to be safe" or commenting again does not speed anything up — the merge queue does not look at either until a human re-reviews. / 把修复推到同一分支，然后留**一条**评论说明改了什么。这就是全部需要的信号。为求安心反复推送、连发追问都不会更快——在有人重新评审之前，队列两边都看不到变化。
+- The label is never removed automatically; only a re-review can retire it. That is deliberate — an automatic unhold would merge things nobody re-read. / 标签不会自动消失，只有重新评审才能摘掉。这是刻意的——自动解除会让没人复核过的东西被合并进去。
+- You can check your own status in the **"Held pull requests that may have healed"** tracking issue, which is regenerated every day at 06:19 UTC. If your PR appears there, your push or comment has already been seen — no further ping is needed. / 你可以在**「Held pull requests that may have healed」**跟踪 issue 里自查状态，它每天 06:19 UTC 刷新一次。如果你的 PR 出现在那里，说明你的推送或评论已经被记录——不需要再催。
+
+**Reading the table / 怎么读那张表：**
+
+- A `—` in the **gate** column means the Submission gate never ran. Almost always this means the branch conflicts with `main`: a conflicted pull request has no merge ref, so GitHub never creates its check run at all. For submissions this conflict is virtually always in the generated README lines, and it cannot be fixed by pushing: regenerating the READMEs yourself is exactly what once left 218 of 296 open pull requests unmergeable, none over anything a human wrote. The remedy is a maintainer rebase onto `main` — nothing you do to your branch changes that column. / **gate** 一栏是 `—`，说明 Submission gate 从未运行。几乎总是因为分支与 `main` 冲突：冲突的 PR 没有 merge ref，GitHub 根本不会为它创建检查运行。对投稿来说，冲突几乎都在生成的 README 行上，而且靠推送解决不了——自己重新生成 README 正是历史上让 296 条开放 PR 里 218 条无法合并的原因，而那些冲突没有一行来自人写的内容。解决办法是维护者把它 rebase 到 `main`；你在自己分支上做什么都改变不了这一栏。
+- A red **check** is most often the `READMEs match data/plugins` step on a branch whose README snapshot predates a later merge — the maintainer regenerates those while merging, so it is not yours to fix. It can also be `awesome-lint` or the stale-fork guard, and those **are** yours. / **check** 一栏红，最常见的是 `READMEs match data/plugins`——你的分支上的 README 快照落后于之后的某次合并，维护者在合并时会重新生成，不归你修。但也可能是 `awesome-lint` 或陈旧 fork 守卫，那些**归你修**。
+- The gate verdict is a snapshot, and stale ones are re-run automatically: a submission blocked at "0.5 days old" qualifies by itself a few hours later, and when the gate itself is updated, older verdicts get refreshed on open PRs. You do not need to push an empty commit to re-trigger anything. / gate 的结论是快照，过期的会自动重跑：被「仓库 0.5 天大」挡住的投稿几小时后自己就达标了；gate 自身更新后，开放 PR 上的旧结论也会被刷新。你不需要推空提交来重触发任何东西。
+
+Once a re-review finds your changes good, the label is retired and the PR re-enters the queue on its own — you will see the label gone before you see the merge. / 一旦重评审认可了你的修改，标签被摘掉、PR 自己回到队列——你会先看到标签消失，然后才是合并。
+
+### Icon / 图标（optional / 可选）
+
+A storefront tile: one GitHub-hosted raster image (`png`, `jpg`, `jpeg`, `webp`), declared as `icon:` in your entry. It is drawn at ~96px, so a square image reads best. Omit it and storefronts fall back to the owner's GitHub avatar. SVG and third-party image hosts are refused — the listing does not make visitors fetch images from hosts it cannot vouch for.
+
+市场卡片图标：在条目里用 `icon:` 声明一张 **GitHub 托管的位图**（`png`/`jpg`/`jpeg`/`webp`）。卡片约 96px 显示，方形图最清楚；不写则回退到作者头像。SVG 与第三方图床会被拒绝——列表不会让访客去不可担保的图床取图。
 
 ### Screenshots / 截图（optional, recommended / 可选，推荐）
 
@@ -219,5 +294,15 @@ Entries under the **Themes & Appearance / 主题与外观** category automatical
 **主题与外观**分类下的条目会自动进入 [dsh-market](https://github.com/dsh-market/dsh-market) 插件市场的**主题 Tab**，用户可一键安装、切换、卸载——主题/皮肤类插件请务必放这个分类，不要放 UI 增强。支持 monorepo 子包：直接链接子目录，如 `https://github.com/owner/repo/tree/main/packages/my-theme`。
 
 ## Removing or updating / 移除与更新
+
+### GitHub Release statistics / GitHub 发行统计
+
+The catalog keeps npm's rolling 30-day `downloads` separate from `githubReleaseDownloads`, the lifetime total for all assets in a public repository's Releases (packages, checksums and companion files, including prereleases but excluding drafts). These are download events, not installations or users. Consumers must label the source and scope and must not combine the two counts or sort lifetime totals as if they shared npm's window. A missing or incomplete probe leaves the prior complete count and its original timestamp; an unknown count is never zero. `starsCheckedAt` and `githubReleaseDownloadsCheckedAt` identify the observation, not the consumer's request time.
+
+For GitHub-only entries with a fixed Release tarball, `version` and `releaseManifest` come from the linked package's `package.json` at that selected tag, including a monorepo subdirectory when present. `releaseManifest.tarball` must match the current entry before its version or host declarations are used. The probe does not replace the author's install URL with a repository-wide latest release, and never runs package code. New or changed tags are read on the next build; counts refresh daily through a separate cache. Unpinned, foreign or unavailable manifests remain unknown.
+
+目录将 npm 近 30 天的 `downloads` 与 `githubReleaseDownloads` 分开。后者是公开仓库发行附件的累计下载次数，包括安装包、校验和配套文件及预发行，不包括草稿；不代表安装次数或用户数。展示须标明来源与范围，不相加，也不放进同一个 npm 时间窗口排序。探测失败保留上次完整结果及原采集时间，未知不写成零。Star 和发行下载量各自提供采集时间。
+
+仅 GitHub 发布且声明固定发行包的条目，从对应标签、对应子目录的 `package.json` 读取版本与宿主声明，消费方必须核对 `releaseManifest.tarball` 与当前安装地址完全相同。不会自动换成仓库的 latest，也不执行包代码。新标签随构建读取，统计量通过独立缓存每日刷新；无法核实的清单保持未知。
 
 PRs fixing descriptions, moving entries between categories, or removing dead projects are equally welcome. / 修正描述、调整分类、移除失效项目的 PR 同样欢迎。

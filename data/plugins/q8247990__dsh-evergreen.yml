@@ -1,0 +1,7 @@
+url: https://github.com/q8247990/dsh-evergreen
+name: q8247990/dsh-evergreen
+category: memory
+description:
+  en: 'Shared workspace knowledge for DSH: register knowledge topics as plain Markdown; AI writes outside registered topics become reviewable proposals first.'
+  zh: '工作区共享知识层：知识按主题登记成 Markdown，AI 写到没登记的地方先转成待审提案，改动自动留痕，重复过时的定期整理。'
+icon: https://raw.githubusercontent.com/q8247990/dsh-evergreen/main/market/icons/dsh-evergreen.png

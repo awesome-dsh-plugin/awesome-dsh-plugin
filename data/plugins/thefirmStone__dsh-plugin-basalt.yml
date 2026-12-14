@@ -1,0 +1,6 @@
+url: https://github.com/thefirmStone/dsh-plugin-basalt
+name: thefirmStone/dsh-plugin-basalt
+category: model
+description:
+  en: 'Local Basalt inference for DSH: control the server, register it as a model provider, detect the GPU, and plan which models fit.'
+  zh: '把本机 Basalt 推理服务接入 DSH：控制服务、注册为模型 provider、识别显卡，并按上下文规划可运行模型。'

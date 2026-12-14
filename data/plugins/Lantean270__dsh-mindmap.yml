@@ -1,0 +1,7 @@
+url: https://github.com/Lantean270/dsh-mindmap
+name: Lantean270/dsh-mindmap
+category: session
+description:
+  en: Draws a live node map of the steps an agent takes in one session — a stage per turn with tool and question branches, draggable node positions remembered per session, and a jump-back action that scrolls the conversation to that turn and focuses the composer.
+  zh: 把一个会话里 agent 做过的每一步画成实时节点图：每轮一个阶段节点，下面挂工具调用和提问的支线；节点可拖拽、位置按会话记住，点节点能跳回会话里的那一轮继续。
+icon: https://raw.githubusercontent.com/Lantean270/dsh-mindmap/main/icon-180.png

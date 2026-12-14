@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-bored
+name: jj55582498-ship-it/dsh-bored
+category: fun
+description:
+  en: 'After 20 minutes without user activity, posts a single message of blank lines ending with "I am so bored", then waits for the next idle stretch.'
+  zh: '晾着这个会话超过 20 分钟不理，就一次性发出一串空白行并在结尾加一句「我好无聊」，然后等下一个空闲时段。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-bored/main/assets/icon-180.png

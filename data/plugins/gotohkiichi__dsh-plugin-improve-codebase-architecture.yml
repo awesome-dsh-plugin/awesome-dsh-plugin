@@ -1,0 +1,7 @@
+url: https://github.com/gotohkiichi/dsh-plugin-improve-codebase-architecture
+name: gotohkiichi/dsh-plugin-improve-codebase-architecture
+category: git
+icon: https://raw.githubusercontent.com/gotohkiichi/dsh-plugin-improve-codebase-architecture/main/assets/icon-180.png
+description:
+  en: 'Adds /improve-codebase-architecture: a read-only pass over a chosen subtree that applies a deletion test to find deepening opportunities, writes a self-contained offline HTML report with inline SVG before/after diagrams to docs/architecture-reviews/, then questions the chosen candidate inside plan mode until it becomes a decision.'
+  zh: '提供 /improve-codebase-architecture：对选定子树做只读扫描，用删除测试找出可深化之处，把带内联 SVG 前后对照图的自包含 HTML 报告写到 docs/architecture-reviews/，再在 plan mode 里把选中的候选追问成一个决定。'

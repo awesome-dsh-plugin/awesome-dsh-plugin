@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/dsh-novel-game
+name: DrizzleGig/dsh-novel-game
+category: workflow
+description:
+  en: 'Turn a game you legally own into readable fanfic material. dsh-novel-game extracts the story, text and settings a game shows to players — RPG Maker MV/MZ, Ren''Py, KiriKiri, NScripter, Godot, Unity text tables, Wolf RPG and plain text files — into a browsable script with choices and routes, character cards, glossary terms and a quote basket. Export a chaptered story draft, a canon JSON and a pre-writing brief into your workspace; the game folder stays read-only, everything runs locally, and every quote keeps its source pointer.'
+  zh: '小说同人的游戏剧情 canon：把你合法拥有的游戏变成能读、能查、能写的同人资料。「游戏剧情」读取玩家能看到的剧情、文本和设定——支持 RPG Maker MV/MZ、Ren''Py、KiriKiri、NScripter、Godot、Unity 文本表、Wolf RPG 与通用文本文件——整理成可通读的剧本（带选项与路线）、人物卡、词条和台词摘录篮。一键导出按章剧情稿、canon JSON 与写前简报；游戏目录只读、全程本地、每条引用都带出处。'

@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/WarmPass/tree/main/packages/harness
+name: zhiyuanvision-lang/WarmPass#harness
+category: session
+description:
+  en: 'AI Chat History & Session Handoff · WarmPass: resume session context from Claude Code, Codex, Cursor, VS Code or Antigravity, switch agent without pasting transcripts, and keep session memory in a local capsule under 1,500 tokens.'
+  zh: 'AI 对话历史续聊与会话迁移 · WarmPass：列出 Claude Code、Codex、Cursor、VS Code、Antigravity 的历史对话，选一个做会话接力、换工具接着做，只带不超过 1500 Token 的上下文记忆摘要，本机只读。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/WarmPass/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/zhiyuanvision-lang/WarmPass/releases/download/v0.1.4/dsh-warmpass-0.1.4.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/wkylnj/dsh-channel-health
+name: wkylnj/dsh-channel-health
+category: model
+description:
+  en: Check DSH model channels for availability, first-token latency, output speed, lmfpd fingerprints and unscored animated pelican SVGs.
+  zh: 检测 DSH 模型渠道的存活、首响应、输出速度、lmfpd 指纹和不评分的鹈鹕 SVG 动画。

@@ -1,0 +1,7 @@
+url: https://github.com/AeolusJack/dsh-vpn-proxy
+name: AeolusJack/dsh-vpn-proxy
+category: dev
+description:
+  en: Routes DeepSeek Harness network traffic through your VPN's local HTTP proxy when it is running and falls back to a direct connection otherwise, with automatic detection and periodic re-checking on Windows and macOS.
+  zh: 检测到 VPN 的本地 HTTP 代理时，自动让 DeepSeek Harness 的全部网络请求走代理，未检测到时回退直连，并在 Windows 与 macOS 上定时重检。
+icon: https://raw.githubusercontent.com/AeolusJack/dsh-vpn-proxy/master/assets/icon.png

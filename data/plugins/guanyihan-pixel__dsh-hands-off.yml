@@ -1,0 +1,8 @@
+url: https://github.com/guanyihan-pixel/dsh-hands-off
+name: guanyihan-pixel/dsh-hands-off
+category: workflow
+icon: https://raw.githubusercontent.com/guanyihan-pixel/dsh-hands-off/main/assets/icon-180.png
+tarball: https://github.com/guanyihan-pixel/dsh-hands-off/releases/download/v1.0.0/dsh-hands-off-1.0.0.tgz
+description:
+  en: 'Adds a fourth permission preset that keeps the workspace sandbox but removes approval prompts, so a whole batch can run unattended; operations outside the workspace fail immediately instead of waiting for you.'
+  zh: '给权限选择器加第四个预设：沙箱仍是工作区，但不再弹批准框，整段任务可以无人值守跑完；越界操作立即失败，而不是停下来等你点允许。'

@@ -1,0 +1,6 @@
+url: https://github.com/shaoxia386/dsh-plugin-session-delete-complete
+name: shaoxia386/dsh-plugin-session-delete-complete
+category: session
+description:
+  en: 'Deletes DSH sessions from the session and workspace menus: removes the log, projection cache and workspace bookkeeping, with a pre-delete digest preview, a per-workspace batch panel, and a subagent cascade that leaves side conversations alone.'
+  zh: '在会话菜单和工作区菜单里删除 DSH 会话：清掉日志、投影缓存与工作区记账，带删除前摘要预览、按工作区的批量面板，子代理会话级联删除、侧对话保留。'

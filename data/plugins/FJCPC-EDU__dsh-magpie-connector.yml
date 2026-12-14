@@ -1,0 +1,6 @@
+url: https://github.com/FJCPC-EDU/dsh-magpie-connector
+name: FJCPC-EDU/dsh-magpie-connector
+category: model
+description:
+  en: 'Connects the magpie gateway to DeepSeek Harness: model catalog injection, provider quotas, library skills, Artifact, MCP tools and shared memory. Requires DSH 0.2.3+ and uses native host authentication for all HTTP routes.'
+  zh: '把 magpie 网关接到 DeepSeek Harness：模型目录注入、供应商额度、资源库技能、Artifact、MCP 工具与共享记忆。需要 DSH 0.2.3+，全部 HTTP 路由使用宿主原生鉴权。'

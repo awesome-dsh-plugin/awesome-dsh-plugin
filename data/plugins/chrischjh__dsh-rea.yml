@@ -1,0 +1,6 @@
+url: https://github.com/chrischjh/dsh-rea
+name: chrischjh/dsh-rea
+category: tools
+description:
+  en: 'Bridges the rea-agents MCP server into DSH through a supported-Node launcher, adding about 274 mcp__rea__* tools, the reverse-engineer-anything skill, a readiness check and an update/compatibility check.'
+  zh: '把 rea-agents 的 MCP 服务器经支持版本 Node 的启动器接入 DSH，新增约 274 个 mcp__rea__* 工具、reverse-engineer-anything skill、就绪自检与更新兼容检查。'

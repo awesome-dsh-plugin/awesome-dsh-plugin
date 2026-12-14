@@ -1,0 +1,7 @@
+url: https://github.com/iamwuzhanglin/dsh-session-recycler-cross
+name: iamwuzhanglin/dsh-session-recycler-cross
+category: session
+tarball: https://github.com/iamwuzhanglin/dsh-session-recycler-cross/releases/download/v0.5.1/dsh-session-recycler-cross-0.5.1.tgz
+description:
+  en: 'Cross-platform session manager for DeepSeek Harness: move a conversation to a restorable recycle bin, or purge it with its whole subagent tree, sidebar ledger, projection cache, log lines and exclusive attachments. Scans the files a conversation actually wrote (including paths outside the workspace), opens the most recently changed directory and highlights them in the system file manager. Based on zhezhi33/dsh-session-recycler v0.3.0, adding macOS and Linux support: upstream hardcodes spawn("explorer.exe"), whose ENOENT arrives as an asynchronous error event that try/catch cannot catch, crashing the whole host. Installs as dsh-session-recycler-cross, so it can sit alongside the original. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '跨平台 DSH 会话管理：对话移入可恢复的回收站，或彻底清除——连带整条子代理树、侧栏账本、投影缓存、日志与专属附件。能扫出一条对话真正写过的文件（含工作区之外的路径），打开最近改动的那个目录并在系统文件管理器中高亮。基于 zhezhi33/dsh-session-recycler v0.3.0 适配 macOS 与 Linux：上游硬编码 spawn("explorer.exe")，ENOENT 是异步 error 事件，try/catch 接不住，会让整个 DSH 宿主崩溃。包名为 dsh-session-recycler-cross，可与原版共存。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

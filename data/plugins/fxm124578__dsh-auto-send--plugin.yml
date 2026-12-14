@@ -1,0 +1,6 @@
+url: https://github.com/fxm124578/dsh-auto-send/tree/main/plugin
+name: fxm124578/dsh-auto-send#plugin
+category: ui
+description:
+  en: Schedule the composer draft to send at a chosen time.
+  zh: 把输入框里的草稿定时发送出去。

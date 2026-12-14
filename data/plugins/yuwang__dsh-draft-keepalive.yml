@@ -1,0 +1,6 @@
+url: https://github.com/yuwang/dsh-draft-keepalive
+name: yuwang/dsh-draft-keepalive
+category: ui
+description:
+  en: 'Keeps unsent composer attachments per session, so images and files pasted into the input are still there after you switch conversations or reload the page: the bytes are mirrored in IndexedDB and handed back through the official createDrafts/addAttachments channel, and they stop coming back once the message is sent or you remove them. Clicking an attachment in the draft opens it enlarged, with previous/next buttons, arrow keys and a position counter for moving across the draft images.'
+  zh: '按会话保住输入框里尚未发送的图片与文件：切换会话或刷新页面后回到该会话，它们会经官方 createDrafts/addAttachments 通道自动放回；消息发出或手动移除后不再恢复。点击草稿中的附件可放大查看，并用左右按钮、键盘方向键和位置计数在同一草稿的多张图片间翻页。'

@@ -1,0 +1,9 @@
+url: https://github.com/Apollo-lwx/rsi-boot/tree/main/packages/dsh-rsi-boot
+name: Apollo-lwx/rsi-boot#dsh-rsi-boot
+category: memory
+description:
+  en: >-
+    Turns your repository into long-term memory for coding agents. rsi serves 16 MCP tools that recall past lessons, conflicts and review findings, save new ones during work, and record whether each practice was followed. Memory lives in the repo under .rsi/ as YAML and Markdown, so it travels with git and needs no API key or cloud account. One host mechanism serves Claude Code, Cursor, Codex and DeepSeek Harness, so a lesson learned in one of them shows up in the others.
+  zh: >-
+    把仓库变成编码 agent 的长期记忆。rsi 提供 16 个 MCP 工具，用来召回历史做法、踩坑记录与评审结论，把新经验写回仓库，并记录某条做法有没有被真正执行。记忆以 YAML 和 Markdown 存放在仓库的 .rsi/ 里，随 git 迁移，不需要 API Key 或云账号。同一套机制同时服务 Claude Code、Cursor、Codex 和 DeepSeek Harness，在一个工具里学到的东西在其它工具里也能召回。
+icon: https://raw.githubusercontent.com/Apollo-lwx/rsi-boot/main/packages/dsh-rsi-boot/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/5alex52/dsh-quota-strip
+name: 5alex52/dsh-quota-strip
+category: usage
+description:
+  en: 'A strip at the foot of the DeepSeek Harness window with the used share, a progress bar and the time left in each window for Alibaba Token Plan, OpenCode Go and OpenRouter.'
+  zh: 'DeepSeek Harness 窗口底部的额度条：显示 Alibaba Token Plan、OpenCode Go 和 OpenRouter 每个窗口的已用比例、进度条与剩余时间。'
+icon: https://raw.githubusercontent.com/5alex52/dsh-quota-strip/main/assets/icon-180.png

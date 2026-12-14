@@ -1,0 +1,8 @@
+url: https://github.com/PolarVag/dsh-autofit
+name: PolarVag/dsh-autofit
+category: dev
+description:
+  en: Turns an existing repository or a plugin installed for another agent tool into an installable DSH plugin, keeping its behaviour and the original author's signature. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把已有仓库或其他 Agent 软件里的插件改造成可安装的 DSH 插件，保留原有行为与原作者签名。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/PolarVag/dsh-autofit/main/assets/icon-180.png
+tarball: https://github.com/PolarVag/dsh-autofit/releases/download/v1.1.0/dsh-autofit-1.1.0.tgz
