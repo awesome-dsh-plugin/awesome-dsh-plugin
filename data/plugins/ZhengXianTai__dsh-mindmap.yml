@@ -2,5 +2,5 @@ url: https://github.com/ZhengXianTai/dsh-mindmap
 name: ZhengXianTai/dsh-mindmap
 category: ui
 description:
-  en: 'A map-first DeepSeek Harness (DSH) plugin: the session tree is the main mind map, and a frosted floating chat forks a child subtopic when you send its first message. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 'DeepSeek Harness（DSH）插件：会话树就是主面板思维导图；在毛玻璃浮窗里发送第一条消息，会生成子话题节点。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+  en: 'Turns the DSH session tree into a main-panel mind map: branches isolate their own context in large projects to prevent context explosion. Fork subtopics, chat in a frosted float, get AI titles and summaries, rewind turns, rename or archive; drag to pan, right-click or two-finger tap to fit, click a node to center, and +/- to zoom around the cursor.'
+  zh: '把DSH会话树变成主面板思维导图：大型工程按分支隔离上下文，避免上下文爆炸；子话题分叉、毛玻璃浮窗、AI标题与概要、轮次回退、重命名归档；拖动平移、右键适配、单击节点居中，+/-以鼠标为中心缩放。'
