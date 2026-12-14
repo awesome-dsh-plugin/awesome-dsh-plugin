@@ -1,0 +1,6 @@
+url: https://github.com/nevercanner/dsh-context-bridge
+name: nevercanner/dsh-context-bridge
+category: session
+description:
+  en: 'Automatic and manual session handoff for DSH: archive the conversation into a handoff document, open a new session seeded with it, inherit the sidebar session-bus name; trigger manually from the session menu any time.'
+  zh: 'DSH 会话自动/手动交接：跑到配置轮数（菜单可选 15/20/25/30/40/50）自动归档并建新会话接续、继承侧边栏会话名；侧边栏菜单随时可手动触发。旧上下文完整归档，交接文档带原始要求与工具轨迹。'
