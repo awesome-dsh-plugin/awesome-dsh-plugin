@@ -1739,6 +1739,7 @@ dsh plugin --profile web add dshmarket
 - [loaf/dsh-resource-radar](https://github.com/loaf/dsh-resource-radar) — 资源雷达：左侧导航中的福利、好价、开源与资讯聚合工作台。刷新时经宿主端无 CORS 路由抓取 RSS，用 DSH 默认模型对每条做筛选、形态分流、27 类分类、获取 方式与星级定级并翻译成中文，按频道展示；支持收藏、三级筛选、屏蔽词防火墙、 数据源管理与持久化存储。
 - [lof6yo/dsh-just-settings](https://github.com/lof6yo/dsh-just-settings) — 把侧栏左下角的「更多」菜单换成一个直接打开设置的按钮。
 - [loftspire/dsh-shot](https://github.com/loftspire/dsh-shot) — 给 DSH 输入框左侧加一个相机按钮（仅 Windows）：冻结整块桌面并压暗，鼠标悬停即选中整个窗口，或直接拖框选区，可用矩形、椭圆、箭头、画笔标注，确认后把裁好的 PNG 直接放进草稿附件。
+- [LohriX/dsh-memo](https://github.com/LohriX/dsh-memo) — DSH 右侧栏便签墙与本会话备忘：支持置顶、搜索、六色、勾选完成、回收站、Markdown 导出、一键引用到输入框，本机 JSON 存储，并提供 memo 工具。
 - [lokih1028/dsh-plugin-canvas-pro](https://github.com/lokih1028/dsh-plugin-canvas-pro) — 为 DSH Web 增加 Canvas 抽屉与八个模型工具，用于创建、局部补丁、版本管理和导出 HTML、Markdown、Mermaid、SVG 与 React 工件。
 - [lokih1028/dsh-prompt-optimizer](https://github.com/lokih1028/dsh-prompt-optimizer) — DSH 输入框一键提示词结构化增强与润色插件。
 - [Lone-Jade/dsh-side-chat](https://github.com/Lone-Jade/dsh-side-chat) — 右侧栏并行侧边聊天：读取主对话最近文本作为背景，围绕当前任务答疑，只读、不打断主对话。
@@ -3771,6 +3772,7 @@ dsh plugin --profile web add dshmarket
 - [lninghaha/dsh-hub-oauth-gateway](https://github.com/lninghaha/dsh-hub-oauth-gateway) — DSH Web 用量中心：本地 SQLite 历史、HUD 与仪表盘、Hub 账户与额度快照、自定义定价与订阅费用账本、CSV/JSON 导出，并含 coding 计划 OAuth 与可选回环 OpenAI/Anthropic 网关。
 - [LobotomyCorporation/dsh-token-bar](https://github.com/LobotomyCorporation/dsh-token-bar) — 在每条回复的图标行里画一条单轮用量条：灰/黄/绿分段条配百分比图例，显示该轮未缓存输入、缓存读取与输出的拆分与各自占比。
 - [logghT/dsh-today-eat](https://github.com/logghT/dsh-today-eat) — DSH 饮食管家：口味与营养档案、九种目标/场景饮食阶段与子目标、饭点提醒、附近餐厅搜索、1000 道本地原创菜谱与采买清单、周计划，以及只存本机的饮食记录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [LohriX/dsh-frugal](https://github.com/LohriX/dsh-frugal) — DSH 成本纪律：十二条可勾选规则，超长工具输出按行折叠、可选重复输出去重，保留错误行并把原文落盘，累计节省在重启后保留。
 - [LohriX/dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger) — 按轮查看本机 DSH 会话的 token 消耗与人民币费用估算，表格可拖动列宽、展开全屏、导出 CSV，并提供 token_ledger 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [lonerJQ/dsh-token-budget-live](https://github.com/lonerJQ/dsh-token-budget-live) — 在输入框下方显示实时 token 用量与花费、账户余额、每日和每月预算，并按工作区、会话、模型统计；每条请求按发生时的峰谷价计价。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Looriann/dsh-cost-ledger](https://github.com/Looriann/dsh-cost-ledger) — 「费用」标签页：按天、按模型统计 token 花费并折算成人民币，堆叠柱状图对齐 DeepSeek 官方控制台，悬停即可看到当天每个模型花了多少；内置阿里百炼官方价目表 142 个模型（千问、DeepSeek、Kimi、GLM、MiniMax），缓存命中按官方 10% 规则计价；查不到价的模型明确标为「未定价」并可一键手填，绝不静默算成 0。
