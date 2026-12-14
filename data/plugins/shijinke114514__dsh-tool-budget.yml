@@ -1,0 +1,7 @@
+url: https://github.com/shijinke114514/dsh-tool-budget
+name: shijinke114514/dsh-tool-budget
+category: usage
+description:
+  en: 'Hides the tool groups a request does not need and picks a reasoning effort for each request, so unused tool schemas stop costing prompt tokens; reduces tool-schema tokens by 69% on average across 50 benchmark tasks.'
+  zh: '按消息隐藏用不上的工具组，并为每条请求选择推理等级，让闲置的工具 schema 不再常驻计费；50 条基准任务平均减少 69% 的工具 schema token。'
+tarball: https://github.com/shijinke114514/dsh-tool-budget/releases/download/v0.4.0/dsh-tool-budget-0.4.0.tgz
