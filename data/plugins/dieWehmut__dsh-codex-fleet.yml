@@ -1,0 +1,7 @@
+url: https://github.com/dieWehmut/dsh-codex-fleet
+name: dieWehmut/dsh-codex-fleet
+category: workflow
+tarball: https://github.com/dieWehmut/dsh-codex-fleet/releases/download/v0.1.0/dsh-codex-fleet-0.1.0.tgz
+description:
+  en: 'Batch-dispatch Codex CLI subagents from DeepSeek Harness: parallel runs, job status, follow-up messages to existing threads, record reading, and cancellation.'
+  zh: '在 DeepSeek Harness 中批量派发 Codex CLI 子代理：并行运行、任务状态查询、向已有线程续发消息、记录读取与取消。'
