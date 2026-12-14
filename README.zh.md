@@ -3117,7 +3117,7 @@ dsh plugin --profile web add dshmarket
 - [yomisix37/dsh-cite-ask](https://github.com/yomisix37/dsh-cite-ask) — 在任意消息里选中文字即可就地提问，把这段引文和自动编号的问题一起放进输入框；一条消息可批注多段，让回答逐条对应，不必再复制粘贴原文。
 - [YONAN1269/dsh-sidebar-suite](https://github.com/YONAN1269/dsh-sidebar-suite) — 为 DeepSeek Harness 提供两种可切换的侧栏布局（标签页 / 浮层）与一个不改动布局的「官方默认」，以及默认全部展开的会话列表、默认在退出 DSH 时删除的临时会话和第三方 tab 注册接口，并在插件详情页设置默认布局与反馈入口。
 - [yongfanbeta/dsh-pomodoro](https://github.com/yongfanbeta/dsh-pomodoro) — DSH 番茄钟：经典 25/5/15 计时，可将每次专注关联当前会话任务或手动输入项目名，内置统计面板与全年热力图，配可拖动悬浮计时卡与角落迷你药丸，数据本地持久化并支持导出 CSV。
-- [Yoomu-nia/dsh-file-provenance](https://github.com/Yoomu-nia/dsh-file-provenance) — 文件出处：一个侧边栏面板，回答工作区里每个文件是哪个会话写的、为了什么写的。回溯全部历史会话日志建立索引，之后写入的文件实时进索引；索引存 DSH 主目录、可随时重建；还会列出没有会话记录的文件（命令行或脚本产物等）。附带 file_provenance 工具供 agent 查询与标注用途。全程本地，不联网。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [Yoomu-nia/dsh-file-provenance](https://github.com/Yoomu-nia/dsh-file-provenance) — 文件出处：一个侧边栏面板，回答工作区里每个文件是哪个会话写的、为了什么写的。回溯全部历史会话日志建立索引，之后写入的文件实时进索引；索引存 DSH 主目录、可随时重建；还会列出没有会话记录的文件（命令行或脚本产物等）。附带 file_provenance 工具供 agent 查询与标注用途。全程本地，不联网。它的 HTTP 路由需通过 DSH 宿主的访问检查。
 - [YooRarely/dsh-open-explorer](https://github.com/YooRarely/dsh-open-explorer) — 在 DSH 会话标题和工作区菜单中添加按钮，用系统文件管理器打开当前 Workspace 根目录。
 - [YoungHarmony/dsh-lego-io-preview](https://github.com/YoungHarmony/dsh-lego-io-preview) — 在 DSH 侧栏预览 BrickLink Studio 的 .io 乐高模型：旋转缩放真实 LDraw 几何、显示件数，内置零件之外的部分按需从本机 Studio 安装读取。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [youqisibun/dsh-claude-effort-slider](https://github.com/youqisibun/dsh-claude-effort-slider) — 给 DeepSeek Harness 用的六档推理强度滑条，第六档 Ultracode 会在轨道上铺开一层向左流动的像素纹理，浮层与纹理跟随界面明暗自动切换。
@@ -3773,7 +3773,7 @@ dsh plugin --profile web add dshmarket
 - [LobotomyCorporation/dsh-token-bar](https://github.com/LobotomyCorporation/dsh-token-bar) — 在每条回复的图标行里画一条单轮用量条：灰/黄/绿分段条配百分比图例，显示该轮未缓存输入、缓存读取与输出的拆分与各自占比。
 - [logghT/dsh-today-eat](https://github.com/logghT/dsh-today-eat) — DSH 饮食管家：口味与营养档案、九种目标/场景饮食阶段与子目标、饭点提醒、附近餐厅搜索、1000 道本地原创菜谱与采买清单、周计划，以及只存本机的饮食记录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [LohriX/dsh-frugal](https://github.com/LohriX/dsh-frugal) — DSH 成本纪律：十二条可勾选规则，超长工具输出按行折叠、可选重复输出去重，保留错误行并把原文落盘，累计节省在重启后保留。
-- [LohriX/dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger) — 按轮查看本机 DSH 会话的 token 消耗与人民币费用估算，表格可拖动列宽、展开全屏、导出 CSV，并提供 token_ledger 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [LohriX/dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger) — 按轮查看本机 DSH 会话的 token 消耗、耗时与人民币费用估算，支持拖动列宽、全屏展开、CSV 导出、按日费用图表，并提供 token_ledger 工具。
 - [lonerJQ/dsh-token-budget-live](https://github.com/lonerJQ/dsh-token-budget-live) — 在输入框下方显示实时 token 用量与花费、账户余额、每日和每月预算，并按工作区、会话、模型统计；每条请求按发生时的峰谷价计价。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Looriann/dsh-cost-ledger](https://github.com/Looriann/dsh-cost-ledger) — 「费用」标签页：按天、按模型统计 token 花费并折算成人民币，堆叠柱状图对齐 DeepSeek 官方控制台，悬停即可看到当天每个模型花了多少；内置阿里百炼官方价目表 142 个模型（千问、DeepSeek、Kimi、GLM、MiniMax），缓存命中按官方 10% 规则计价；查不到价的模型明确标为「未定价」并可一键手填，绝不静默算成 0。
 - [Lornatang/dsh-plugin#dsh-caveman](https://github.com/Lornatang/dsh-plugin/tree/main/packages/workflow/dsh-caveman) — 为 DeepSeek Harness 提供 Caveman 技能与工具：响应风格、可恢复的工具结果压缩、模型路由、浏览器工具和委派。
