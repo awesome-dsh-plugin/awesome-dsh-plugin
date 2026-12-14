@@ -1,0 +1,7 @@
+url: https://github.com/winlin926/mobile-review/tree/main/plugins/dsh-mobile-review
+name: winlin926/mobile-review#dsh-mobile-review
+category: dev
+description:
+  en: Opens a localhost dev server on a real phone via QR code, lets you tap an element to leave a note, and hands the note to your coding agent over MCP.
+  zh: 用手机扫码打开本机 localhost 开发页面，点选元素写批注，再通过 MCP 交给 AI 编程工具读取和修改代码。
+icon: https://raw.githubusercontent.com/winlin926/mobile-review/main/plugins/dsh-mobile-review/assets/icon-180.png
