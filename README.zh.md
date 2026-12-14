@@ -2662,7 +2662,7 @@ dsh plugin --profile web add dshmarket
 - [Toximiner/dsh-tokmeter](https://github.com/Toximiner/dsh-tokmeter) — 在输入栏状态栏中实时显示当前流式响应解码速度（tok/s）的插件。
 - [TPSCE/dsh-side-assistant](https://github.com/TPSCE/dsh-side-assistant) — 侧边栏助手：知道主会话已完成的回合，跟随主 Agent 正在跑的步骤与后台 job，在面板里回答问题；模型、上下文预算与回答风格可配置。
 - [tr1v3r/dsh-quote-followup](https://github.com/tr1v3r/dsh-quote-followup) — 在网页会话中划选文本，以原生引用 chip 插入输入框，进行针对性追问。
-- [Tracest/dsh-session-inbox](https://github.com/Tracest/dsh-session-inbox) — 顶部工具区与原布局切换，上方直接查看会话，下方收纳工作中与已整理；支持原生菜单、搜索高亮、键盘操作及整理备份。中文界面。DSH 0.2.1-rc.5：macOS 桌面版已验证；Windows 桌面版已检查冷启动、1280×820 与 1471×1200 下的紧凑/原布局、搜索、项目筛选和原生会话菜单。Linux 及任意第三方插件组合仍未验证。
+- [Tracest/dsh-session-inbox](https://github.com/Tracest/dsh-session-inbox) — 紧凑的中文会话侧栏，支持搜索、原生菜单、可撤销整理、列表备份和原布局切换。0.6.1 修复了 DSH 0.3 的侧栏兼容问题，已在 Windows x64 和 macOS 桌面版 0.3.0-rc.2 上验证。
 - [TreatTrick/dsh-plugin-reply-with-images](https://github.com/TreatTrick/dsh-plugin-reply-with-images) — 为 DeepSeek Harness 回答自动搜索并嵌入参考图片，支持目录表格、三图拼贴、横向图集与单图四种布局，内置 Bing/360/百度/Wikimedia Commons 回退链、原生附件持久化与可选 Web 端排版增强。
 - [tsonglew/dsh-media-preview](https://github.com/tsonglew/dsh-media-preview) — better-sidebar 音视频预览器：原生播放器内联播放 mp4/webm/mkv/mov 等视频与 mp3/flac/wav 等音频，自带支持 HTTP Range 拖动的流式媒体路由。
 - [tsonglew/dsh-workspace-search](https://github.com/tsonglew/dsh-workspace-search) — VS Code 式工作区关键词搜索 Tab（better-sidebar 扩展）：同时匹配文件名与文件内容，结果按文件分组带行号，点击在侧栏编辑器打开。
@@ -3943,7 +3943,7 @@ dsh plugin --profile web add dshmarket
 - [Shuaige-Da/dsh-cost-pill](https://github.com/Shuaige-Da/dsh-cost-pill) — 把本次会话的估算费用直接写进输入框上方的 Token 用量胶囊，并在用量弹窗里为每个分项补上金额与预估合计，按 DeepSeek 官方高峰与空闲时段价（人民币）计算。
 - [shuijhu/dsh-quota-autoresume](https://github.com/shuijhu/dsh-quota-autoresume) — 把因套餐额度耗尽而中断的会话挂起，到了下一个重置时间点再自动续跑：插件监听 session/event 的轮次结束与 agent/error，识别 429、限流、余额不足这类额度失败后把会话挂起而不是任其丢失；到达本地时间的下一个重置时段（默认 00:00、05:00、10:00、15:00、20:00，可精确到分钟修改）时投递一条简短的「继续」提示词，让智能体从中断处接着做。挂起记录在重启后依然保留，启动时若已错过重置会立即续跑，任务正常完成则自动清除记录；另提供 /quota-resume 命令与 quota_autoresume 工具（status、resume_now、forget）查看和控制续跑队列。
 - [SilverIodide42/dsh-usage-panel-plus](https://github.com/SilverIodide42/dsh-usage-panel-plus) — 独立的 DSH 用量统计面板，改自 HaoyueQin 的 dsh-usage-statistics-panel（MIT）：按会话拆分并可下钻模型、逐行缓存命中率、「全部」时间范围与 CSV 导出。
-- [SimpsonJiang/dsh-codex-usage-meter](https://github.com/SimpsonJiang/dsh-codex-usage-meter) — DeepSeek Harness 用量统计：状态栏显示当前会话费用拆分，每轮对话完成后显示本轮费用并可点击查看缓存命中、缓存未命中与输出明细，统计页提供 Codex 风格的 KPI 卡片、53 周活动热力图、每周柱状图与聊天用量排行（含每个聊天的模型 / 推理强度占比），按 DeepSeek 峰谷价计费。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [SimpsonJiang/dsh-codex-usage-meter](https://github.com/SimpsonJiang/dsh-codex-usage-meter) — DeepSeek Harness 用量统计：状态栏显示当前会话费用拆分，每轮对话完成后显示本轮费用并可点击查看缓存命中、缓存未命中与输出明细，统计页提供 Codex 风格的 KPI 卡片、53 周活动热力图、每周柱状图与聊天用量排行（含每个聊天的模型 / 推理强度占比与辅助调用归属），总览 / 按天 / 按模型 / 按会话自动对账，按 DeepSeek 峰谷价计费。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [sincos45/dsh-tjusai](https://github.com/sincos45/dsh-tjusai) — 天津大学人工智能学院算力服务平台（tjusai.xzinfra.com）配套插件：DSH 启动时或按固定时间自动签到、签到后自动开启额度刷新消费、输入框上方一行用量（点开看明细）、带退出登录的设置页，以及子代理会话标题栏的模型徽标。需要自己的平台账号。
 - [Six6stRINgs/dsh-thinking-token-stat](https://github.com/Six6stRINgs/dsh-thinking-token-stat) — 在底部 Dock 添加模型思考 token 统计信息的轻量化插件。
 - [sixzjd/dsh-usage-dashboard](https://github.com/sixzjd/dsh-usage-dashboard) — DSH 用量看板：在 Web UI 展示按模型、会话与日期的 token 用量与成本统计、缓存命中率与余额组件。
