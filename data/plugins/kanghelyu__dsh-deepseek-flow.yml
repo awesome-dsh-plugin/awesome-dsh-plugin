@@ -1,0 +1,6 @@
+url: https://github.com/kanghelyu/dsh-deepseek-flow
+name: kanghelyu/dsh-deepseek-flow
+category: workflow
+description:
+  en: 'Visual Markdown workflow editor for DeepSeek Harness: auto-create workflows with routing and benchmark gates, live step tracking, and a built-in RSI loss loop.'
+  zh: 'DeepSeek Harness 的可视化 Markdown 工作流编辑器：一步自动创建带路由门、基准门与内置 RSI 损失循环的工作流，支持实时步骤追踪。'
