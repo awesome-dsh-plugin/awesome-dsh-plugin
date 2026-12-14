@@ -1,0 +1,6 @@
+url: https://github.com/taptaq/dsh-xingchi-auto-compact
+name: taptaq/dsh-xingchi-auto-compact
+category: session
+description:
+  en: Uses DSH Basic to summarize Xingchi conversations after 85 assistant replies on selected providers, keeping at least the latest 20 replies and their tool calls.
+  zh: 在指定的星驰渠道上，助手回复达到 85 次时调用 DSH Basic 压缩对话，至少保留最近 20 次回复及其工具调用。
