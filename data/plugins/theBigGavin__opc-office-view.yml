@@ -1,0 +1,15 @@
+name: OPC Office View
+slug: opc-office-view
+repo: https://github.com/theBigGavin/opc-office-view
+description: "A floating office board panel for DSH: see which of your AI agents is working, idle or blocked right now. Zero-config pure-DOM overlay from a JSON board spec. Free beta; hosted version in preparation."
+category: devtools
+tags:
+  - kanban
+  - multi-agent
+  - dashboard
+  - transparency
+language: JavaScript
+license: MIT
+homepage: https://github.com/theBigGavin/opc-office-view
+requires:
+  - dsh
