@@ -1,0 +1,7 @@
+url: https://github.com/crazy3water/dsh-web-health
+name: crazy3water/dsh-web-health
+category: dev
+description:
+  en: 'Adds a /health route to the DSH web server: one JSON document with the process uptime, the listener coordinates, the running DSH release and a live self-probe that turns a wedged server into a 503.'
+  zh: '给 DSH Web 服务加一个 /health 接口：一份 JSON 报出进程运行时长、监听地址、DSH 版本，外加一次真实自检——服务器卡死时它会返回 503。'
+icon: https://raw.githubusercontent.com/crazy3water/dsh-web-health/main/assets/icon-180.png
