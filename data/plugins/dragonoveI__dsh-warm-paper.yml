@@ -3,5 +3,5 @@ name: dragonoveI/dsh-warm-paper
 category: ui
 icon: https://raw.githubusercontent.com/dragonoveI/dsh-warm-paper/main/assets/icon-180.png
 description:
-  en: Inspect and trim what each turn really sends — system-prompt sections, context blocks and tool schemas — then hide unused tools from one drawer with a staged apply, in a warm paper palette instead of white-on-black.
-  zh: 逐会话查看并裁剪一轮请求真正送进模型的内容——系统提示分段、上下文块、工具 schema；一个抽屉里隐藏用不到的工具，改动暂存后一次应用；配色是暖纸色而非纯黑白。
+  en: Inspect what a request actually sends — prompt sections, context blocks and tool schemas — hide unused tools from one drawer with a staged apply, and switch on one of two warm themes (paper light, brown dark).
+  zh: 分开看一轮请求真正送进模型的内容：提示词分段、上下文块与工具 schema，一个抽屉里隐藏不用的工具并暂存改动；另附可切换的暖色主题（暖纸浅色与暖褐深色）。
