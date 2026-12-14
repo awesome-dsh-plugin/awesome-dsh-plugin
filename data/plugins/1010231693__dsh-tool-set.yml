@@ -1,6 +1,7 @@
 url: https://github.com/1010231693/dsh-tool-set
 name: 1010231693/dsh-tool-set
 category: tools
+icon: https://raw.githubusercontent.com/1010231693/dsh-tool-set/master/icon.svg
 description:
   en: 'Manage DSH tools and skills with Enabled / On-demand / Disabled states across global and per-preset scopes. On-demand items load their parameters through tool_info and become callable for the session; disabled items disappear from the tool list, system prompt and skill catalog. Includes config export/import that skips items missing on the target machine. Unconfigured items keep native behavior.'
   zh: '按全局与预设两级，用「启用 / 按需 / 禁用」三态管理 DSH 的工具与技能：按需条目经 tool_info 取参数后本会话内可调用，禁用条目从工具清单、系统提示词和技能目录彻底消失；支持配置导出导入，换机器时自动忽略不存在的条目。未配置条目保持原生行为。'
