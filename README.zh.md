@@ -10191,6 +10191,7 @@ dsh plugin --profile web add dshmarket
 - [PyModel/dsh-research-plugins#dsh-tavily](https://github.com/PyModel/dsh-research-plugins/tree/main/packages/dsh-tavily) — Tavily 网页搜索：设置页开关，关闭时回落到 DeepSeek 内置搜索；免密钥可用搜索与内容提取，配置 API Key 后解锁爬取与站点地图等 MCP 工具。
 - [qcann/dsh-chat-in-harness](https://github.com/qcann/dsh-chat-in-harness) — 与会话无关的 chat.deepseek.com 浮窗，用 webview 渲染，可拖动、缩放、调不透明度，可选悬浮球。不调接口、不存凭据、不注入脚本。
 - [qoqpqpq/dsh-web-preview](https://github.com/qoqpqpq/dsh-web-preview) — 把本地网页服务安全地嵌进 DSH 界面：同源代理绕开远程浏览器的 localhost/混合内容限制，任意 localhost 端口可用，并附控制台/网络/错误工具箱，实时捕获 iframe 内真实行为。
+- [QqiqiQ/dsh-use-your-real-browser#sighthand-dsh](https://github.com/QqiqiQ/dsh-use-your-real-browser/tree/main/sighthand-dsh) — 把你真实在用的 Chrome 交给 AI：15 个 browser_* 工具读真实渲染的页面并完成点击、输入、拖拽、悬停、对话框、iframe、40 步脚本与视频取帧，侧边栏负责配对、预览与急停。
 - [Qthinoyy/dsh-browser-control-edge](https://github.com/Qthinoyy/dsh-browser-control-edge) — Edge 浏览器控制：在日常已登录的 Edge 上读取、点击、填写自绘控件、上传文件、截图与抓包，默认在后台标签执行；仅 Windows、需完全权限，并需手动加载随包 Edge 扩展。
 - [QuantumKuba/dsh-webstack](https://github.com/QuantumKuba/dsh-webstack) — 为 DeepSeek Harness (ctx.web) 提供 SearXNG 搜索与 Scrapling 多级抓取 Provider，支持 SSRF 防护与 Markdown 格式转换。
 - [regrevia/dsh-inner-browser-use](https://github.com/regrevia/dsh-inner-browser-use) — 不另开窗口：用右栏内置浏览器，同一份 cookie、同一处登录，指针走到哪点到哪。
