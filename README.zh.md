@@ -2240,6 +2240,7 @@ dsh plugin --profile web add dshmarket
 - [qicheng-YAN/dsh-send-to-chat](https://github.com/qicheng-YAN/dsh-send-to-chat) — 把文件路径、目录路径或选中的行范围从编辑器、表格或文件树发进 DSH 对话，变成可跳回原处的引用胶囊。
 - [qichuang321/dsh-web-terminal](https://github.com/qichuang321/dsh-web-terminal) — 嵌入 DSH Web GUI 的 Windows 终端 dock。它占用官方 shell.bottom 槽位：显示时真正分屏（三列高度自动让位而非被盖住），隐藏后空间归还且 PTY 会话不销毁。每个会话是 node-pty 起的本地 ConPTY 子进程，浏览器用 xterm.js 渲染，经 loopback 限定的 WebSocket 传输（带背压与 resize 去抖）。其他插件可通过宿主 registerView API 与 window CustomEvent 通道注册终端或 DOM 视图。
 - [qijin-3/dsh-annotate](https://github.com/qijin-3/dsh-annotate) — 在 DSH 桌面端的内置浏览器里标注页面元素，并把反馈直接发进当前对话。
+- [qiling12138/dsh-modelbadge](https://github.com/qiling12138/dsh-modelbadge) — 在会话中显示当前模型标识与输入状态栏，提供空输入全局历史、四个功能开关，以及 / 和 /k 双入口快捷输入。
 - [qing-gu-web/dsh-prompt-expansion](https://github.com/qing-gu-web/dsh-prompt-expansion) — 输入框按钮、/optimize 命令与 optimize_prompt 工具，把提示词改写成分层编号的规格说明，并保持变量、代码块、URL 与数字不变。
 - [Qing8-Max/dsh-native-shot](https://github.com/Qing8-Max/dsh-native-shot) — DSH 输入框上的截图按钮（Windows）：拖出可吸附其它窗口边缘的选区，画笔/裁剪后直接插入对话；进程内抓屏，不落盘。两个 HTTP 路由都通过 ctx.connection.requestRejection 接入宿主认证。
 - [qingqingqinqin/dsh-prompt-enhance](https://github.com/qingqingqinqin/dsh-prompt-enhance) — 在 DSH 输入框工具栏上加一个魔杖按钮，点一下把当前草稿改写为结构化提示词并原地回填，可一键撤回原文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -2608,7 +2609,7 @@ dsh plugin --profile web add dshmarket
 - [tcgbp/dsh-flash](https://github.com/tcgbp/dsh-flash) — DSH Web 快捷控制面板核心：可独立浮动的快捷面板，开关项由其它插件通过 quickControl 服务注册，内置皮肤系统与中英文 i18n；dock-base 工作台集成由 dock-flash 适配器单独提供。
 - [TecFancy/dsh-mobile](https://github.com/TecFancy/dsh-mobile) — DSH Web 移动端适配插件：侧边栏/详情抽屉浮层化、输入栏与设置页响应式适配，桌面零回归。
 - [TelethaMithril/dsh-hot-restart-row](https://github.com/TelethaMithril/dsh-hot-restart-row) — 在 DSH 账号菜单「退出登录」下面加一行「热重启」：原地对账 profile 插件树并刷新页面，不重启 DSH 进程，当前对话不丢。0.2.7 起该行改为由 index.html 注入的普通脚本（不再是 dsh.client 条目），因此本插件不会再导致启动时出现「web boot: N entries did not activate」。
-- [Tera-Dark/dsh-desk-kit](https://github.com/Tera-Dark/dsh-desk-kit) — 侧栏标签页与可选独立桌面悬浮球里的定时提醒、能贴截图的随手便签、按功能自动归类的网页收藏格子和结构化 AES-256-GCM 加密保险库，另带 27 个 Agent 工具、全局搜索与备份导入；数据只落在本机 ~/.dsh/desk-kit。它的 HTTP 接口只接受本机回环地址，靠 Host、Origin 与 x-desk-kit 头校验而不是 DSH 会话鉴权，因此本机其它进程可以调用。
+- [Tera-Dark/dsh-desk-kit](https://github.com/Tera-Dark/dsh-desk-kit) — 适配 DSH 0.2/0.3 新版顶栏与侧栏的随手台（可选独立桌面悬浮球）：集成定时提醒、能贴截图的随手便签、按功能自动归类的网页收藏格子、结构化 AES-256-GCM 加密保险库与 AI 跑图提示词工作台（变量槽位、一键复制、Ctrl+Alt+P 热调出），另带 27 个 Agent 工具、全局搜索与备份导入；数据只落在本机 ~/.dsh/desk-kit。它的 HTTP 接口只接受本机回环地址，靠 Host、Origin 与 x-desk-kit 头校验而不是 DSH 会话鉴权，因此本机其它进程可以调用。
 - [tero0224-droid/dsh-locale-zh-tw](https://github.com/tero0224-droid/dsh-locale-zh-tw) — 在網頁介面加入繁體中文（台灣），查詢字串時把內建簡體字典轉成正體，官方日後新增的字串也自動涵蓋，不需重新翻譯。
 - [Testiphi/dsh-stage-prose](https://github.com/Testiphi/dsh-stage-prose) — 让 DeepSeek Harness 在长任务中像 Codex 一样“边干边说”：每 N 步静默触发进度提醒，完工自动折叠，内置原生设置页（免刷新切换正文保留）与 Timeline 协同。
 - [Teyvat0/dsh-sidebar-compact](https://github.com/Teyvat0/dsh-sidebar-compact) — 为 DeepSeek Harness 左侧栏加上收起/展开、248px 紧凑模式与面板列表折叠。
@@ -11741,7 +11742,7 @@ dsh plugin --profile web add dshmarket
 - [873360545/dsh-auto-shutdown](https://github.com/873360545/dsh-auto-shutdown) — 仅 Windows：在「设置 → 通用」增加一个开关，本次对话完成后按设定延迟（默认 60 秒，可设 5–86400 秒）自动关机，并弹出原生倒计时窗口，点一下即执行 shutdown /a 取消本次关机。
 - [912D/dsh-plugin-symbai-deepseek](https://github.com/912D/dsh-plugin-symbai-deepseek) — 用 DeepSeek 把大白话业务规则转成可读、可导出的规则链，再由 171 原子前向链引擎确定性执行；业务数据留在本机，生成规则时只发送字段名与规则文本，附完整逻辑库/数据库工作台。
 - [988hj7tczd-oss/dsh-workflow-templates](https://github.com/988hj7tczd-oss/dsh-workflow-templates) — 预置 Workflow 模板库：12 个可复用编排脚本模板，提供 wf_template_list / wf_template_search / wf_template_run / wf_template_validate 工具与模板格式静态校验。
-- [991206772-debug/dsh-agentrix](https://github.com/991206772-debug/dsh-agentrix) — DSH Agentrix 管理委派任务并核对验收证据。1.8.13 修复跨会话历史 review/blocked 任务残留写锁导致新会话等待，在 delegation_status 中补全脱敏写冲突归属查询，并将 delegation_plan 校验改为一次返回全部可修复问题。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。
+- [991206772-debug/dsh-agentrix](https://github.com/991206772-debug/dsh-agentrix) — DSH Agentrix 管理委派任务并核对验收证据。1.8.15 适配新版 DSH ToolRegistry 接口，修复等待死锁与跨阶段无限恢复，新增独审 schema 与无进展核验停滞熔断、需求转实施一次性重评估提醒及非严格主控接管正规验收，新任务显式必填 reviewPolicy 与 reviewReason。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。
 - [9931666/dsh-plugin-crossfire](https://github.com/9931666/dsh-plugin-crossfire) — 对抗式评审：把一个已定稿的方案摆上台，让只读红队专家按维度分头攻击，再把发言拆成逐条可裁决的缺陷由你逐一认定或驳回。它不产出方案、不改代码、不自动修复。
 - [9931666/dsh-plugin-roundtable](https://github.com/9931666/dsh-plugin-roundtable) — 把 DeepSeek Harness 会话变成可视化圆桌会议：环形专家拓扑、连线协作、汇聚网关、代理思考，以及「针锋相对」红队评审（观点支持/驳回）。
 - [A18953901111/dsh-agentflow](https://github.com/A18953901111/dsh-agentflow) — 声明式多智能体工作流引擎：把 YAML 模板编译成编排脚本，带硬性 agent 预算、引用锚点核查、运行产物与侧栏面板。
