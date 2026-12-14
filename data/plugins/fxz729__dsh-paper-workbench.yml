@@ -2,7 +2,6 @@ url: https://github.com/fxz729/dsh-paper-workbench
 name: fxz729/dsh-paper-workbench
 category: tools
 description:
-  en: 'Paper Workbench brings per-paper AI chat, PDF reading and annotations, Zotero integration and multilingual translation to DSH. Independently maintained by fxz729, derived from GGboya/dsh-paper-reader 1.6.1. Back up the shared default library and install only one reader per profile. Supports Harness 0.2.2-rc.1 through 0.2.x and 0.3.0-rc.1 with Node 24.9+. Chat context controls require 0.3.0-rc.1. Annotations save locally without an editor license. Native Windows popouts require optional setup.'
-  zh: 'DSH 文献工作台支持按篇 AI 对话、PDF 阅读与批注、Zotero 联动和多语言翻译。由 fxz729 独立维护，源自 GGboya/dsh-paper-reader 1.6.1。沿用原文献目录，迁移前请备份，同一配置仅安装其中一个。支持 DSH 0.2.2-rc.1 至 0.2.x 和 0.3.0-rc.1，需 Node 24.9 及以上。会话隔离需 0.3.0-rc.1，批注保存在本地，无需额外许可。Windows 独立窗口可按需配置。'
+  en: 'Translate PDFs in batches, compare the original and translated text side by side, annotate papers and keep conversations by paper. Connect local Zotero. Optional Windows popouts require setup. Derived from GGboya/dsh-paper-reader. Back up the shared library and use only one reader in a profile.'
+  zh: '批量翻译 PDF，分屏核对原文与译文，按篇保存批注、摘录和对话，联动本机 Zotero。Windows 独立窗口需另行配置。基于 GGboya/dsh-paper-reader 扩展，使用共用文献库时请先备份，同一配置只启用一个阅读器。'
 icon: https://raw.githubusercontent.com/fxz729/dsh-paper-workbench/main/lib/workbench.png
-tarball: https://github.com/fxz729/dsh-paper-workbench/releases/download/v1.4.2/fxz729-dsh-paper-workbench-1.4.2.tgz
