@@ -2,7 +2,7 @@ url: https://github.com/suger93c-sudo/dsh-rental-advisor
 name: suger93c-sudo/dsh-rental-advisor
 category: tools
 description:
-  en: Searches public Beijing rental listings, embeds real listing photos, ranks up to eight matches with commute context, and refines results from conversational feedback.
-  zh: 在北京公开租房来源中搜索房源，把真实房源图和通勤信息带进推荐，最多八套，支持看图核验和对话反馈重搜。
+  en: Searches public Beijing rental listings, shows real listing photos and estimated commute context by default, verifies photos when needed, and refines results from conversational feedback.
+  zh: 在北京公开租房来源中搜索房源，默认展示真实房源图和通勤粗估，支持看图核验、按条件排序和对话反馈重搜。
 icon: https://raw.githubusercontent.com/suger93c-sudo/dsh-rental-advisor/main/assets/icon-180.png
-tarball: https://github.com/suger93c-sudo/dsh-rental-advisor/releases/download/v1.1.0/dsh-rental-advisor-1.1.0.tgz
+tarball: https://github.com/suger93c-sudo/dsh-rental-advisor/releases/download/v1.2.0/dsh-rental-advisor-1.2.0.tgz
