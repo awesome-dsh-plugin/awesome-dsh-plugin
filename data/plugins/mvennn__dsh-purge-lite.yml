@@ -1,0 +1,7 @@
+url: https://github.com/MVennn/dsh-purge-lite
+name: MVennn/dsh-purge-lite
+category: dev
+description:
+  en: 'Prompt-injection and host-patch distribution for DeepSeekRuntime Desktop 0.3.0-rc.1: 84 named patches, and an injection split into a resident core plus on-demand scene sections so each step carries about 8 KB instead of 16 KB.'
+  zh: '面向 DeepSeekRuntime 桌面版 0.3.0-rc.1 的提示词注入与源码补丁发行版：84 条具名补丁；注入拆成常驻核心段与按需场景段，每步系统提示词约 8 KB 而非 16 KB。'
+icon: https://raw.githubusercontent.com/MVennn/dsh-purge-lite/main/assets/logo.png
