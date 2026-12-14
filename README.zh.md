@@ -1905,6 +1905,7 @@ dsh plugin --profile web add dshmarket
 - [mervyn-teo/dsh-plugin-collapsible-steps](https://github.com/mervyn-teo/dsh-plugin-collapsible-steps) — 把消息之间连续的工具调用与思考步骤折叠成单个可展开的括号条目。
 - [Merziller/prompt-fusion](https://github.com/Merziller/prompt-fusion) — 禾杨灵词预发布版：单按钮提示词改写、保真检查、可见失败原因、停止与撤销，共用 CLI、Skill、MCP 与 REST。
 - [metaimagine/dsh-web-inspect](https://github.com/metaimagine/dsh-web-inspect) — DSH 侧边栏 HTML 预览的元素检查器：悬停高亮、单击选中，把元素的选择器、盒模型与计算样式以折叠引用块发给 agent。
+- [metal-huang/dsh-prompt-wit#dsh-prompt-wit](https://github.com/metal-huang/dsh-prompt-wit/tree/main/packages/dsh-prompt-wit) — 输入框里的上下文提示词补全（默认两步理解→补全，可切一步），内置四档风格、硬事实逐字保真、中英双轨模板、可编辑预览条、切会话结果保留与一键回退，不污染主会话。
 - [metal-huang/dsh-workspace-split#dsh-workspace-split](https://github.com/metal-huang/dsh-workspace-split/tree/main/packages/dsh-workspace-split) — 多会话实时分屏网格（最高 5×6），支持拖动分隔条、每格独立输入与附件、模型与权限切换、格内审批与问答、Markdown/KaTeX 渲染及布局持久化。
 - [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) — 右下角常驻的小鲸鱼挂件：余额、今日已用与每轮对话消耗（含峰谷价），余额预警与今日预算的泡泡内容都可编辑；泡泡点击序列模块化自定义，支持并列加权 A/B、随机台词与随机图片；内置 30+ 厂商模板（OpenAI / OpenRouter / Kimi / 硅基流动 / 方舟 / 智谱 / MiniMax 等），按模型查余额与订阅额度；另有任务结束音效、导入音频、自定义角色与资源管理。数据全在本机，无遥测。
 - [mewcoder/power-dsh](https://github.com/mewcoder/power-dsh) — DSH 桌面增强插件，提供技能/MCP 管理、全局指令、任务通知等实用功能，支持按需精简内置功能。
