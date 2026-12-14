@@ -1,0 +1,6 @@
+url: https://github.com/Kiseki1911/dsh-masterchat
+name: Kiseki1911/dsh-masterchat
+category: ui
+description:
+  en: 'A workspace-free global chat panel for DSH: chat directly, dispatch tasks to workspace sessions in the background, and review results in hand cards.'
+  zh: '不绑定工作区的全局聊天面板：可直接对话，也可把任务后台派发到 DSH 工作区会话，并通过回报手牌查看结果。'
