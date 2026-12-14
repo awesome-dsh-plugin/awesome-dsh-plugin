@@ -1,0 +1,6 @@
+url: https://github.com/1Lany2a/dsh-post-owner/tree/main/plugins/dsh-domain-bridge
+name: 1Lany2a/dsh-post-owner#dsh-domain-bridge
+category: session
+description:
+  en: Assign AI sessions to persistent roles, route messages and work events by role, and carry goals and progress across session handoffs.
+  zh: 为 AI 会话分配岗位，按岗位投递消息和工作事件，换会话后可接续原岗位的目标与进度。

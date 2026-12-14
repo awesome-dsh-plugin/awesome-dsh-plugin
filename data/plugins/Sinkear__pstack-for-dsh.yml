@@ -1,0 +1,7 @@
+url: https://github.com/Sinkear/pstack-for-dsh
+name: Sinkear/pstack-for-dsh
+category: workflow
+description:
+  en: "Ports the pstack agent workflow system to DSH as 55 installable skills, plus a prompt bar for saving, searching and inserting reusable prompts."
+  zh: "把 pstack 的严谨智能体工作流移植到 DSH：随包提供 55 个可调用技能，并提供可收藏、搜索、一键插入的常用提示词栏。"
+icon: https://raw.githubusercontent.com/Sinkear/pstack-for-dsh/main/assets/icon-180.png

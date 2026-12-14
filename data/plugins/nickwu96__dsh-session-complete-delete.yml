@@ -1,0 +1,7 @@
+url: https://github.com/nickwu96/dsh-session-complete-delete
+name: nickwu96/dsh-session-complete-delete
+category: session
+description:
+  en: Permanently delete a DSH session from its ⋯ menu, removing its log file, projection cache, search index rows, workspace entry and cascaded subagent sessions, after a confirmation dialog names the exact folder and file. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 从会话「⋯」菜单彻底删除一个会话，清掉日志文件、投影缓存、搜索索引记录、工作区条目与级联的子代理会话，删除前确认框列出具体文件夹与文件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/nickwu96/dsh-session-complete-delete/main/assets/icon-180.png

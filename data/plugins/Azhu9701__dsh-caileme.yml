@@ -1,0 +1,7 @@
+url: https://github.com/Azhu9701/dsh-caileme
+name: Azhu9701/dsh-caileme
+category: usage
+icon: https://raw.githubusercontent.com/Azhu9701/dsh-caileme/main/extensions/caileme/icon.png
+description:
+  en: CaiLeMe tracks free AI offers with opt-in daily scans, guides manual SiliconFlow voucher claims and links to donations and the author’s optional paid AI relay.
+  zh: 采了么汇总公开的 AI 免费额度，可开启每日监测。引导用户到硅基流动官网手动领券、核对到账，在本机记录券面并检查 Magpie 模型目录。面板含自愿打赏和作者自营付费中转站的外链，使用插件无需付费。

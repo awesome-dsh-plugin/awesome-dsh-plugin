@@ -1,0 +1,7 @@
+url: https://github.com/Azhu9701/dsh-stack-compass
+name: Azhu9701/dsh-stack-compass
+category: dev
+icon: https://raw.githubusercontent.com/Azhu9701/dsh-stack-compass/main/assets/icon-180.png
+description:
+  en: 'Read GitHub Trending with full descriptions, compare locked dependencies with upstream releases, and review updates to dependencies, plugins and skills before applying them. Note: registers HTTP routes without DSH route admission.'
+  zh: '阅读 GitHub 热门项目的完整简介，按锁文件核对版本差距，校验并确认依赖、插件和 Skill 的更新。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
