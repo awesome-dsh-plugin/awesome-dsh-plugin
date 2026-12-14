@@ -2,7 +2,7 @@ url: https://github.com/mrbISNB/dsh-session-cleaner
 name: mrbISNB/dsh-session-cleaner
 category: session
 description:
-  en: "Adds a sidebar panel that lists every session on disk - including archived, side, rewind, subagent, taskboard and review sessions - with search, workspace/type/status/time filters, a details drawer with a compact preview of what was actually said, CSV export, clipboard copy, and a recoverable trash whose permanent delete needs a typed confirmation. Supports DeepSeek Harness 0.2.0-rc.2 through 0.3.0-rc.1."
-  zh: "在侧边栏新增「会话管理」面板，列出磁盘上的全部会话（含归档、侧栏对话、回退、子会话、任务板与审查类），支持搜索、工作区/类型/状态/时间筛选、详情查看（可直接预览精简的会话内容）、CSV 导出、复制清单，以及可恢复的回收站，永久删除需输入确认口令。兼容 DeepSeek Harness 0.2.0-rc.2 至 0.3.0-rc.1。"
+  en: "Adds a sidebar panel that lists every session on disk - including archived, side, rewind, subagent, taskboard and review sessions - with search, workspace/type/status/time filters, a details drawer preview (your prompts and the assistant's replies, errors only, no code or tool noise), CSV export, clipboard copy, and a recoverable trash whose permanent delete needs a typed confirmation. Supports DeepSeek Harness 0.2.0-rc.2 through 0.3.0-rc.1. Written and maintained by AI (Doubao)."
+  zh: "在侧边栏新增「会话管理」面板，列出磁盘上的全部会话（含归档、侧栏对话、回退、子会话、任务板与审查类），支持搜索、工作区/类型/状态/时间筛选、详情预览（只看用户提问与助手回复和报错，不显示代码与工具调用）、CSV 导出、复制清单，以及可恢复的回收站，永久删除需输入确认口令。兼容 DeepSeek Harness 0.2.0-rc.2 至 0.3.0-rc.1。本项目由 AI（豆包）编写与维护。"
 icon: https://raw.githubusercontent.com/mrbISNB/dsh-session-cleaner/main/icon.png
-tarball: https://github.com/mrbISNB/dsh-session-cleaner/releases/download/v1.2.1/mrbisnb-dsh-session-cleaner-1.2.1.tgz
+tarball: https://github.com/mrbISNB/dsh-session-cleaner/releases/download/v1.2.3/mrbisnb-dsh-session-cleaner-1.2.3.tgz
