@@ -1,0 +1,7 @@
+url: https://github.com/2842530297/pae-dsh-plugin/tree/master/packages/dsh-pae
+name: 2842530297/pae-dsh-plugin#dsh-pae
+category: dev
+description:
+  en: 'Analyze Ascend NPU workloads locally in DSH: profiling hot ops, KV cache estimation, scheduler what-if simulation, and host thread analysis, with raw files never leaving the machine.'
+  zh: '在 DSH 内本地分析昇腾 NPU 负载：热算子 Profiling、KV Cache 估算、调度仿真与 Host 线程分析，原始文件不出本机。'
+icon: https://raw.githubusercontent.com/2842530297/pae-dsh-plugin/master/assets/icon-180.png
