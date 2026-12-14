@@ -4,4 +4,4 @@ category: tools
 description:
   en: 'Argus + Arke Windows tools inside DSH: live system monitor and in-DSH file browse / whole-computer search panels, agent diagnostics over the official Argus MCP bridge and Arke Integration API v1, confirmation-gated process operations; both engines bundled for zero-download setup on Windows x64.'
   zh: '把 Argus 与 Arke 两款 Windows 工具接入 DSH：实时系统监控与 DSH 内文件浏览/全盘搜索面板、基于官方 Argus MCP 桥接与 Arke 集成 API v1 的 Agent 诊断、带确认闸门的进程操作；双引擎内置，Windows x64 零下载开箱即用。'
-icon: https://raw.githubusercontent.com/WilShi/dsh-argus/main/market/icons/argus.svg
+icon: https://raw.githubusercontent.com/WilShi/dsh-argus/main/market/icons/argus.png
