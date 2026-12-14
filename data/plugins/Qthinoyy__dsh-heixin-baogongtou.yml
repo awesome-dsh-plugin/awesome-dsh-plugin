@@ -1,0 +1,6 @@
+url: https://github.com/Qthinoyy/dsh-heixin-baogongtou
+name: Qthinoyy/dsh-heixin-baogongtou
+category: tools
+description:
+  en: "Tracks every agent's progress (phase, current tool, idle time, failures, tokens), reports stalled agents, and can inject a reminder into a stuck agent."
+  zh: "记录所有智能体（主会话与子代理）的进度——阶段、当前工具、静默时长、失败次数与 token；卡住时告警，并可向该智能体注入一条提醒。"

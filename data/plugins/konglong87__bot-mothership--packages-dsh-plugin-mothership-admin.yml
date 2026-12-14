@@ -1,0 +1,6 @@
+url: https://github.com/konglong87/bot-mothership/tree/main/packages/dsh-plugin-mothership-admin
+name: konglong87/bot-mothership#dsh-plugin-mothership-admin
+category: identity
+description:
+  en: Open your mothership's admin page from the DSH sidebar, in a new window or embedded in the panel. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 侧栏里打开你的母舰管理后台，新窗口或嵌入面板都可以。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

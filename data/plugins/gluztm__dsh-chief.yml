@@ -2,7 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "A quiet sidekick beside DeepSeek Harness: stays out of the way in plain chats, speaks alerts & takes wake-word commands, sends 6-channel mobile pagers, syncs Theme Studio skins, and guards workspaces before execution."
-  zh: '蹲在 DeepSeek Harness 旁的小助手：普通窗口不打扰，支持音箱告警与唤醒遥控、6 通道手机传呼、主题多端同步、三层档案检索与执行前安全拦截。'
+  en: "DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences."
+  zh: 'DSH 参谋长 v3.0.0 把协作重心从单次对话移到任务线。换个新对话，接着用原来的目标、任务板和工程档案。支持只读风险复核、精简与专家模式，全局偏好和项目记忆分开保存。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
-tarball: https://github.com/gluztm/dsh-chief/releases/download/v2.0.1/dsh-chief-2.0.1.tgz

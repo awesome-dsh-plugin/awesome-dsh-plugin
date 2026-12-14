@@ -1,0 +1,6 @@
+url: https://github.com/cotton1candy/dsh-cua-desktop
+name: cotton1candy/dsh-cua-desktop
+category: browser
+description:
+  en: 'Connects the computer-use runtime bundled in the ChatGPT desktop app to a DSH profile as a stdio MCP server, exposing its persistent JavaScript kernel as the mcp__cua__js tool for clicking, typing, scrolling, accessibility trees and screenshots in Chrome and any macOS app. Needs ChatGPT.app, the Codex/ChatGPT Chrome extension, and macOS Accessibility and Screen Recording permissions.'
+  zh: '把 ChatGPT 桌面端自带的电脑操控运行时接入 DSH profile：以 stdio MCP 服务器暴露其常驻 JavaScript 内核，agent 通过 mcp__cua__js 在 Chrome 与任意 macOS 应用中点击、输入、滚动、读取无障碍树并截图。需 ChatGPT.app、Codex/ChatGPT Chrome 扩展，以及 macOS 辅助功能与屏幕录制权限。'

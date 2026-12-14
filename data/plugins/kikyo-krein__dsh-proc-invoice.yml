@@ -1,0 +1,7 @@
+url: https://github.com/kikyo-krein/dsh-proc-invoice
+name: kikyo-krein/dsh-proc-invoice
+category: tools
+description:
+  en: 'Procurement invoice toolkit: orders, e-invoices, issuing tracker, price comparison, tax verification and monthly reports.'
+  zh: '采购发票管家：抓电商订单、下载与批量申请电子发票、开票跟踪、订单比价，并把每张发票送国家税务总局查验、留存截图与月度汇编。'
+icon: 'https://raw.githubusercontent.com/kikyo-krein/dsh-proc-invoice/main/icon.png'

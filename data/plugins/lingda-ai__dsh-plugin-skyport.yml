@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-skyport
+name: lingda-ai/dsh-plugin-skyport
+category: ui
+description:
+  en: Suite dashboard for a DSH profile — today's spend, budget left this period, backup count and license status in one pane — marking a module that is not installed instead of showing numbers, and exposing skyport_summary and skyport_license tools to the agent. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 空港套件驾驶舱：一屏显示今天的会话花费、本周期预算剩余、机库备份数与套件授权状态；未安装的模块明确标注而不编数字，并向 agent 提供 skyport_summary 与 skyport_license 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

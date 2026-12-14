@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/tools
+name: ITC-cloud-soft/biz-ai#tools
+category: tools
+description:
+  en: 'Gives the DSH agent the business tools of each Bridge v1 business system, generated from the manifest that system publishes (read tools for its declared GET endpoints, and optionally propose tools), and gates every call on the asking employee''s own delegation: the agent reads only what that employee may see, group chats are refused by default, and its only write is a proposal that changes nothing until a person adopts it in the business system; needs a Bridge v1 business system and bridge-identity from the same repository.'
+  zh: 按 Bridge v1 业务系统发布的 manifest，为 DSH 的 agent 生成业务工具（声明的 GET 接口生成读工具，可选生成提议工具），每次调用都按提问员工本人的委托放行：agent 只读得到这个员工能看的数据，群聊默认拒绝，唯一的写是一条提议，人在业务系统里采纳之前什么都不会变；需要实现 Bridge v1 的业务系统和同一仓库里的 bridge-identity。

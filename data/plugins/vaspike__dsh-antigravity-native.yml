@@ -1,0 +1,6 @@
+url: https://github.com/vaspike/dsh-antigravity-native
+name: vaspike/dsh-antigravity-native
+category: model
+description:
+  en: Uses existing Antigravity CLI logins for native DSH model selection, persistent ACP conversations, and streaming chat.
+  zh: 复用已登录的 Antigravity CLI，在 DSH 原生界面中提供模型选择、持久化 ACP 会话和流式对话。

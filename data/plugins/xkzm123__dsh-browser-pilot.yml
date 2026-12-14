@@ -1,0 +1,8 @@
+url: https://github.com/xkzm123/dsh-browser-pilot
+name: xkzm123/dsh-browser-pilot
+category: browser
+description:
+  en: 'Drives the Edge or Chrome window you already have open — no restart, no remote debugging port — through 24 agent tools for page snapshots, ref-based clicks, React-safe input, screenshots, cookies and opt-in JavaScript, plus a network capture ring for fetch, XHR and WebSocket.'
+  zh: '直接操控你已经打开的 Edge/Chrome（不重启、不开远程调试端口），24 个工具覆盖页面快照、按 ref 点击、React 受控输入、截图、cookie 与按需 JavaScript，并能采集 fetch/XHR/WebSocket 网络记录。'
+icon: https://raw.githubusercontent.com/xkzm123/dsh-browser-pilot/main/assets/icon-180.png
+tarball: https://github.com/xkzm123/dsh-browser-pilot/releases/latest/download/dsh-browser-pilot.tgz

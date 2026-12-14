@@ -1,0 +1,7 @@
+url: https://github.com/0x5446/rowel/tree/main/dsh-plugin
+name: 0x5446/rowel#dsh-plugin
+category: remote
+icon: https://raw.githubusercontent.com/0x5446/rowel/main/site/public/_/media/icon-180.png
+description:
+  en: 'Runs Bridle inside dsh so the Rowel iPhone app can reach it: permission requests arrive as lock-screen pushes and are answered from the phone, conversations stream with tool cards, new ones can be started; phone and Mac talk over a Noise IK end-to-end encrypted tunnel, through a relay that only forwards ciphertext or directly on the same Wi-Fi.'
+  zh: '在 dsh 里运行 Bridle，供 Rowel iPhone 客户端连接：权限请求以锁屏推送送达并可在手机上批准，对话带工具卡片实时显示，也能新建对话；手机与 Mac 之间走 Noise IK 端到端加密通道，经只转发密文的中继，同一 Wi-Fi 下直连。'

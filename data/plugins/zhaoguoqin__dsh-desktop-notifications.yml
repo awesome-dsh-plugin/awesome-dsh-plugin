@@ -1,0 +1,7 @@
+url: https://github.com/zhaoguoqin/dsh-desktop-notifications
+name: zhaoguoqin/dsh-desktop-notifications
+category: notify
+icon: https://raw.githubusercontent.com/zhaoguoqin/dsh-desktop-notifications/main/assets/icon-180.png
+description:
+  en: Shows a Windows toast when a turn finishes or a tool call waits for approval.
+  zh: 回合结束或有工具调用等待审批时弹出 Windows 通知。

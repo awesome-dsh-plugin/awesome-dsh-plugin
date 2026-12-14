@@ -1,7 +1,7 @@
 url: https://github.com/JiuYue-sky/dsh-ww-auto-model-extractor
 name: JiuYue-sky/dsh-ww-auto-model-extractor
 category: tools
-tarball: https://github.com/JiuYue-sky/dsh-ww-auto-model-extractor/releases/download/v0.1.2/dsh-ww-auto-model-extractor-0.1.2.tgz
+tarball: https://github.com/JiuYue-sky/dsh-ww-auto-model-extractor/releases/download/v0.2.0/dsh-ww-auto-model-extractor-0.2.0.tgz
 icon: https://raw.githubusercontent.com/JiuYue-sky/dsh-ww-auto-model-extractor/main/icon.png
 description:
   en: 'Unofficial Windows-only Wuthering Waves stylized Blender showcase and UE handoff pipeline with 5 dsh_ww_* tools and 1 bundled skill: audits texture channels, assembles an isolated Blender toon-shaded .blend with baked motions and facial shape keys without touching host preferences, and outputs a standardized UE handoff manifest.'

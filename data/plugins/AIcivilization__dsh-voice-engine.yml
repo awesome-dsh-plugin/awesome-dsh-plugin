@@ -2,5 +2,5 @@ url: https://github.com/AIcivilization/dsh-voice-engine
 name: AIcivilization/dsh-voice-engine
 category: voice
 description:
-  en: 'A voice engine for DSH and any app that needs a voice: read aloud, dubbing with subtitles, audiobooks with a voice per character, your own cloned voice, real-time speech and transcription; pick free or paid sources (iFLYTEK, Edge, local Ming, Xiaomi MiMo, DeepSeek TTS, SiliconFlow or any OpenAI-compatible service) and share them with other plugins, dsh-her and AnyAudio.'
-  zh: '声音引擎：给 DSH 和所有需要声音的软件提供声音——朗读、配音字幕、按角色配音的有声书、克隆自己的声音、实时发音、转写；讯飞、Edge、本机 Ming、小米 MiMo、DeepSeek 语音、硅基流动和任何 OpenAI 兼容的语音免费收费任选，也给别的插件、dsh-her、AnyAudio 用。'
+  en: 'AI-driven voice studio: say what you want, the AI proposes changes, you listen, pick and approve. Dubbing, audiobooks with a voice per character, re-voicing on subtitle timing, background music and sound effects, cloned voices, transcription and real-time speech; free or paid voices (iFLYTEK, Edge, local Ming, Xiaomi MiMo, DeepSeek TTS or any OpenAI-compatible service), also shared with other apps.'
+  zh: 'AI 驱动的声音工作台：说要什么，AI 交改动单，你试听、挑方案、拍板。配音、按角色配音的有声书、按字幕时间重新配音、加背景音乐和音效、克隆声音、转写、实时发音；讯飞、Edge、本机 Ming、小米 MiMo、DeepSeek 语音和任何 OpenAI 兼容的语音免费收费任选，也给别的软件用。'

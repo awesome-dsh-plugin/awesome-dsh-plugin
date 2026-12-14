@@ -1,0 +1,7 @@
+url: https://github.com/oopstls/dsh-attention-context
+name: oopstls/dsh-attention-context
+category: session
+description:
+  en: Let the model partition and fold its own context via cache-hitting background tidying, with multi-block compaction and deep recall.
+  zh: 由模型自主决定上下文分块与折叠，支持命中缓存的后台整理、多块全局压缩与多层原文召回。
+icon: https://raw.githubusercontent.com/oopstls/dsh-attention-context/main/assets/icon-180.png

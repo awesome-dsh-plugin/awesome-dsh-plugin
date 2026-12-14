@@ -1,0 +1,7 @@
+url: https://github.com/YeeZTech/dsh-dianshu-market
+name: YeeZTech/dsh-dianshu-market
+category: market
+icon: https://raw.githubusercontent.com/YeeZTech/dsh-dianshu-market/master/icon.png
+description:
+  en: 'Dianshu data marketplace for DeepSeek Harness: browse datasets, download and decrypt purchases, call purchased data APIs, and publish datasets with client-side sealing and on-chain records. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 典枢数据市场：浏览与检索数据集、下载解密已购数据、调用已购数据 API，以及在本地完成封装加密与上链的数据集发布。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
