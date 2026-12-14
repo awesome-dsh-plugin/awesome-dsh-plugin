@@ -1,0 +1,6 @@
+url: https://github.com/xwy258/dsh-token-stats
+name: xwy258/dsh-token-stats
+category: usage
+description:
+  en: 'DSH plugin that totals token usage across every session, including archived ones, and serves a local stats page.'
+  zh: 汇总 DSH 全部会话（含已归档）的 token 消耗，并提供本地统计页面。
