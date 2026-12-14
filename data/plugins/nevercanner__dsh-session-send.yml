@@ -1,0 +1,6 @@
+url: https://github.com/nevercanner/dsh-session-send
+name: nevercanner/dsh-session-send
+category: session
+description:
+  en: 'Session bus for DSH: independent sessions and agents message each other and wake each other up — no human copying prompts between windows. Steer, follow-up or notify delivery; reply guard nudges missed replies.'
+  zh: 'DSH 会话总线：彼此独立的会话/智能体互相发消息并唤醒对方——不用人在窗口间复制粘贴。支持 steer/followup/notify 三种投递，回复守卫会催办漏掉的回复。'
