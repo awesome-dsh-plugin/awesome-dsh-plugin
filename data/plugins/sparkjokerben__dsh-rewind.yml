@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-rewind
+name: sparkjokerben/dsh-rewind
+category: session
+description:
+  en: Per-turn Git work-tree checkpoints with an in-place `/rewind` picker that restores files, the model-visible conversation, or both; it can also compact a turn range and undo the last rewind.
+  zh: 按轮次为 Git 工作树留检查点，提供就地 `/rewind` 选择器，可还原文件、模型可见对话或两者，也能压缩某轮范围并撤销上一次回退。
