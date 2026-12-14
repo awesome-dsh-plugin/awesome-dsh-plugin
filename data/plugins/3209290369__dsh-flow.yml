@@ -1,0 +1,6 @@
+url: https://github.com/3209290369/dsh-flow
+name: 3209290369/dsh-flow
+category: workflow
+description:
+  en: Prefetches relevant files, reads them in parallel, deduplicates content, retries transient read errors, saves task progress, and reminds the agent to verify changes.
+  zh: dsh-flow 自动预读相关文件，支持多文件并行读取、重复内容去重、临时读取错误重试、任务进度保存与恢复，以及修改后的验证提醒。
