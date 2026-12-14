@@ -1,0 +1,7 @@
+url: https://github.com/wubinstu/dsh-deepseek-stepfun-usage
+name: wubinstu/dsh-deepseek-stepfun-usage
+category: usage
+tarball: https://github.com/wubinstu/dsh-deepseek-stepfun-usage/releases/latest/download/dsh-deepseek-stepfun-usage.tgz
+description:
+  en: 'Focused DSH Web GUI plugin showing official DeepSeek and StepFun API balances, StepFun Step Plan usage, and DeepSeek peak/off-peak periods with countdown.'
+  zh: '专注的 DSH Web GUI 插件：显示 DeepSeek 与阶跃星辰官方 API 余额、阶跃 Step Plan 套餐用量，以及 DeepSeek 峰谷时段和切换倒计时。'
