@@ -2,5 +2,5 @@ url: https://github.com/JayceHuang/dsh-hxm-bdmx
 name: JayceHuang/dsh-hxm-bdmx
 category: model
 description:
-  en: 'Runs local GGUF models in DSH through llama.cpp: reads the computer''s memory and GPU, marks which catalog models fit and recommends one, downloads it from ModelScope with resume and SHA-256 checks, installs and starts llama-server, and registers it as a DSH model (optionally the default), restoring the previous default on stop. Includes a speed test and an 11-task check-up scored by code. Tested on Apple Silicon macOS and on Windows 10 with an NVIDIA card; Linux is untested.'
-  zh: '在 DSH 里通过 llama.cpp 运行本地 GGUF 模型：读取电脑的内存和显卡，标出清单里哪些模型跑得动并推荐一个；从魔搭下载，支持断点续传并核对 SHA-256；自动安装并启动 llama-server，把它注册为 DSH 的模型（可设为默认），停止时还原原来的默认模型。附带测速和由程序判分的 11 题体检。已在苹果芯片 macOS 和 Windows 10（N 卡）上实测，Linux 未实测。'
+  en: 'Runs local LLMs on your own computer inside DSH: reads its memory and GPU and recommends a model that fits (Qwen4, Qwen3.5 and others), then downloads, starts and connects it to DSH in one click, so chats stay on the machine and cost no tokens. Downloads from ModelScope with resume and SHA-256 checks, runs them with llama.cpp, includes a speed test and an 11-task check-up, and unloads the model after 15 idle minutes to free memory. Tested on Apple Silicon macOS and on Windows with an NVIDIA card; Linux is untested.'
+  zh: '在电脑上跑本地大模型的 DSH 插件：按你电脑的内存和显卡推荐跑得动的模型（千问 4、千问 3.5 等），一键下载、启动并接入 DSH，对话在本机完成，不花 token 费。从魔搭下载，支持断点续传并核对文件，用 llama.cpp 运行；附带测速和 11 题体检；闲置 15 分钟自动卸载、让出内存。已在苹果芯片 Mac 和 Windows（N 卡）实测，Linux 未实测。'
