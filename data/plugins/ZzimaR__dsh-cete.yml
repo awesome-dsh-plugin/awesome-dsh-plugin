@@ -2,6 +2,6 @@ url: https://github.com/ZzimaR/dsh-cete
 name: ZzimaR/dsh-cete
 category: agi
 description:
-  en: A multi-agent workbench for DeepSeek Harness with private agent chats and shared team rooms that support coordinator-led delegation, relay handoffs, roundtable discussions, and asynchronous tasks.
-  zh: DeepSeek Harness 的多智能体工作台，提供智能体私聊和共享团队群聊，支持协调者分工、接力交接、圆桌讨论与异步任务。
+  en: Run a team of agents in DeepSeek Harness, with a coordinator who delegates work, teammates who hand it off in a shared workspace, and an inbox for background task results.
+  zh: 在 DeepSeek Harness 里组建智能体团队，让协调者拆分任务、成员在共享工作区接力，后台任务完成后把结果送回收件箱。
 icon: https://raw.githubusercontent.com/ZzimaR/dsh-cete/main/docs/screenshots/market-icon.png
