@@ -1,0 +1,7 @@
+url: https://github.com/smellingtiger/dsh-rerun-rewind
+name: smellingtiger/dsh-rerun-rewind
+category: ui
+description:
+  en: 'Rerun a user instruction with the same or another model, or rewind the conversation to before that instruction in a new branch, leaving the original chat untouched.'
+  zh: '对同一条指令换模型重跑，或回退到这条指令之前、在新分支里走另一条路；原对话保持不变。'
+icon: https://raw.githubusercontent.com/smellingtiger/dsh-rerun-rewind/main/assets/icon-180.png
