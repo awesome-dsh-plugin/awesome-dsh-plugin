@@ -1,0 +1,7 @@
+url: https://github.com/peng6yu/dsh-motion-mode
+name: peng6yu/dsh-motion-mode
+category: workflow
+description:
+  en: A motion-pass agent preset for DeepSeek Harness — decides one of 119 motion directions instead of asking, writes the film as a scene-and-beat plan a checker refuses when it cannot be read, renders it to MP4, and looks at the frames before handoff.
+  zh: 给 DeepSeek Harness 的动效模式 agent 预设——自己从 119 个动效方向里定一个而不是追问，把片子写成按场景与节拍计的 plan 并先过机器校验，渲染成 MP4，交付前逐帧看片。
+icon: https://raw.githubusercontent.com/peng6yu/dsh-motion-mode/main/assets/icon-180.png
