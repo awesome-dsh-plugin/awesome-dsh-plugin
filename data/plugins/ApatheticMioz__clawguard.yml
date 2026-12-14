@@ -1,0 +1,5 @@
+url: https://github.com/ApatheticMioz/clawguard
+name: ApatheticMioz/clawguard
+category: security
+description:
+  en: 'Zero-dependency security scanner that audits AI agent infrastructure - harness configs, MCP server definitions, and SKILL.md skills - against 26 rules mapped to 2026 incidents.'
