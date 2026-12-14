@@ -2,5 +2,5 @@ url: https://github.com/M1ser1es/dsh-recycle-center
 name: M1ser1es/dsh-recycle-center
 category: session
 description:
-  en: Delete DSH sessions into the Windows Recycle Bin and restore them from DSH within 7 days; also clears the image cache and unreferenced attachments.
-  zh: 将 DSH 会话删进 Windows 回收站，七天内可在 DSH 内手动恢复；附带清理图片缓存与无归属附件。
+  en: Delete DSH sessions into the Windows Recycle Bin, restore them from DSH within 7 days, and clean the image cache and unreferenced attachments.
+  zh: 将DSH会话删进Windows回收站，七天内可在DSH内手动恢复，附带清理图片缓存/无归属附件功能
