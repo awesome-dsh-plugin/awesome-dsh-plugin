@@ -1,0 +1,6 @@
+url: https://github.com/hamjja/dsh-cot-translation-fast
+name: hamjja/dsh-cot-translation-fast
+category: ui
+description:
+  en: 'Streams Chinese translations into expanded DSH reasoning blocks, with newest-block priority, a Chinese reasoning title, and remembered expand and translate preferences.'
+  zh: '把 DSH 展开的思考块流式翻译成中文，优先处理最新思考块，并提供中文标题与展开、翻译记忆。'
