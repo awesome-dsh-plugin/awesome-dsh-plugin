@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-sideby-note
+name: miorin-chan/dsh-sideby-note
+category: ui
+description:
+  en: 'Workspace and global sidebar notes with file attachments, voice dictation, composer fill, and session summary capture; fork of Rayle8/dsh-aside-note without Tencent RUM telemetry.'
+  zh: '支持工作区与全局侧栏视图、文件附件、语音听写、一键填入草稿及会话总结归档的对话旁便笺；基于 Rayle8/dsh-aside-note 改版并移除腾讯云 RUM 统计。'
