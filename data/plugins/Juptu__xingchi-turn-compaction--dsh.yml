@@ -1,0 +1,6 @@
+url: https://github.com/Juptu/xingchi-turn-compaction/tree/main/dsh
+name: Juptu/xingchi-turn-compaction#dsh
+category: session
+description:
+  en: Compacts older conversation history on configured Xingchi routes while preserving recent replies and complete tool-call pairs.
+  zh: 在配置的星驰路由上压缩较早的对话历史，同时保留近期回复和完整工具调用配对。

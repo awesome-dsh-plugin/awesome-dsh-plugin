@@ -1,0 +1,6 @@
+url: https://github.com/Smazinge/cangjie
+name: Smazinge/cangjie
+category: skill
+description:
+  en: 'Distills books, long videos, podcasts and courses into executable agent skills through an RIA-TV++ pipeline, with an in-panel runner for doctor, compile and rollback, a one-click transcription runtime, and delivery of extracted openings and questions into a target skill''s workspace. Note: registers HTTP routes without DSH route admission.'
+  zh: 把书、长视频、播客、课程蒸馏成可执行技能：内置 RIA-TV++ 流水线与确定性脚本，面板可跑 doctor / compile / replan-output / rollback，支持一键配置转写环境与本地音视频、视频号链接转写，并把蒸馏出的开头与问题直接投递到目标技能工作区。注：注册了未接入 DSH 路由准入的 HTTP 路由。

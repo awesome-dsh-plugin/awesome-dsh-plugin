@@ -1,0 +1,8 @@
+url: https://github.com/liangTc/dsh-become-human/tree/main/plugins/become-human-web
+name: liangTc/dsh-become-human#become-human-web
+category: agi
+description:
+  en: Become Human is a personal agent that remembers conversations, follows goals and develops new plugins with the owner's approval.
+  zh: Become Human 是具有人格和长期记忆的个人 Agent，能按目标行动，并在主人批准后开发和安装新插件。
+icon: https://raw.githubusercontent.com/liangTc/dsh-become-human/v0.7.2/docs/assets/avatar-pixel-icon.png
+tarball: https://github.com/liangTc/dsh-become-human/releases/download/v0.7.3/dsh-become-human-web-0.7.3.tgz

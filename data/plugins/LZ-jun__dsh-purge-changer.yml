@@ -1,0 +1,7 @@
+url: https://github.com/LZ-jun/dsh-purge-changer
+name: LZ-jun/dsh-purge-changer
+category: session
+description:
+  en: 'Adds a purge agent preset whose persona takes over the system prompt, and copies any session with its full history into the mode you pick, replacing only the system prompt; the preset and the menu exist only while the plugin is installed.'
+  zh: '新增「破甲模式」预设（persona 独占 system prompt）；会话右键可把完整历史复制到任一模式，只替换 system prompt。预设与菜单都随插件安装出现、卸载消失。'
+icon: https://raw.githubusercontent.com/LZ-jun/dsh-purge-changer/main/assets/icon-512.png

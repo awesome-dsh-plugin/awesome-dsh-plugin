@@ -1,0 +1,6 @@
+url: https://github.com/liudengxing/dsh-deveco-connect
+name: liudengxing/dsh-deveco-connect
+category: model
+description:
+  en: "Connects the DevEco Code models signed in on this machine to DSH through a self-healing local proxy."
+  zh: "将本机登录的 DevEco Code 模型接入 DSH，通过一个自愈的本地代理守护。"

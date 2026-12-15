@@ -1,0 +1,7 @@
+url: https://github.com/pidongqianqian/dsh-session-content-search
+name: pidongqianqian/dsh-session-content-search
+category: session
+icon: https://raw.githubusercontent.com/pidongqianqian/dsh-session-content-search/main/assets/icon-180.png
+description:
+  en: 'Searches earlier sessions'' messages, workspace file names, and optionally file contents from the @ menu, inserting the hit as a session or file reference. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 @ 菜单里按会话正文、文件名或（可选的）文件正文搜索，并把命中项插入为会话或文件引用。注：注册了未接入 DSH 路由准入的 HTTP 路由。
