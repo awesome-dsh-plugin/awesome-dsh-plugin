@@ -1,0 +1,6 @@
+url: https://github.com/Mengzeovo/dsh-priority-subagent
+name: Mengzeovo/dsh-priority-subagent
+category: model
+description:
+  en: 'Ranked automatic model candidate queue and per-route reasoning effort preferences for DSH 0.3 PTC subagent delegation, mounted inside the official Subagent settings page with official defaultModel fallback and a version-scoped local PTC companion bundle.'
+  zh: '面向 DSH 0.3 PTC 子代理委派的有序自动模型候选队列与逐路由推理强度偏好，直接挂载在官方「子智能体」设置页下方，支持官方 defaultModel 回退与按版本隔离的本机 PTC 伴生覆盖包。'
