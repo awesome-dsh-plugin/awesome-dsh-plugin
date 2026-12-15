@@ -8423,6 +8423,7 @@ dsh plugin --profile web add dshmarket
 - [iTanzhao/dsh-d365-kit](https://github.com/iTanzhao/dsh-d365-kit) — 面向 Dynamics 365 CE / Dataverse 的 DSH 工具箱：15 个工具，支持跨环境查询元数据与解决方案层、快照与差异、字段影响面反查、迁移风险评估、GitLab MR 检查、契约漂移、环境健康，以及需人工确认的元数据写入。
 - [ITC-cloud-soft/biz-ai#tools](https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/tools) — 按 Bridge v1 业务系统发布的 manifest，为 DSH 的 agent 生成业务工具（声明的 GET 接口生成读工具，可选生成提议工具），每次调用都按提问员工本人的委托放行：agent 只读得到这个员工能看的数据，群聊默认拒绝，唯一的写是一条提议，人在业务系统里采纳之前什么都不会变；需要实现 Bridge v1 的业务系统和同一仓库里的 bridge-identity。
 - [ItLeLeYa/dsh-pdl-center](https://github.com/ItLeLeYa/dsh-pdl-center) — PDL 井数据整理加载中台：以批次工作台与六步向导驱动 PDL 引擎，把原始井资料按井归集、汇总成交付表，并导出 GeoEast 可直接导入的加载包，附带运行记录与参考库。
+- [iTraceur/dsh-wechat-mp-search](https://github.com/iTraceur/dsh-wechat-mp-search) — 通过搜狗微信搜索检索微信公众号文章并抓取正文，提供同构的 MCP server 入口。
 - [ItsRain-Gu/dsh-unreal-mcp](https://github.com/ItsRain-Gu/dsh-unreal-mcp) — 把 DSH 内置的 MCP 客户端注册到虚幻引擎 5.9 本地的 Unreal MCP 服务器（http://127.0.0.1:8000/mcp）；当编辑器启用 Unreal MCP 与 All Toolsets 插件运行时，将编辑器的工具集暴露为 mcp__unreal-mcp__* 工具。
 - [ityyq777/dsh-workbench#calendar](https://github.com/ityyq777/dsh-workbench/tree/main/packages/calendar) — DSH 日历：本地日历、事件、参与人与提醒，工作台 agent 可搜索。
 - [ityyq777/dsh-workbench#connector](https://github.com/ityyq777/dsh-workbench/tree/main/packages/connector) — DSH 连接器：定义 RSS/Webhook 来源并同步条目进工作台，凭据留在本机，按来源查看运行记录。
