@@ -1,0 +1,6 @@
+url: https://github.com/NekogamiJam/dsh-responses-persistent
+name: NekogamiJam/dsh-responses-persistent
+category: model
+description:
+  en: Adds Codex-style Persistent reasoning with a local clock and renewable time budget to OpenAI Responses models in DeepSeek Harness; not OpenAI's hosted Persistent API.
+  zh: 为 DSH 的 OpenAI Responses 模型提供 Codex 风格持续推理、本地时钟与可刷新预算，非 OpenAI 托管 Persistent API。
