@@ -1815,6 +1815,7 @@ dsh plugin --profile web add dshmarket
 - [LWLAymh/dsh-tool-emoji](https://github.com/LWLAymh/dsh-tool-emoji) — 把工具卡片前面的图标换成 emoji，同时保留原卡片全部内容。
 - [lx459/dsh-notepad-panel](https://github.com/lx459/dsh-notepad-panel) — DSH Web 界面的记事本面板，支持多个纯文本笔记、搜索与本地自动保存。
 - [lxj5820/dsh-boot-animation](https://github.com/lxj5820/dsh-boot-animation) — 用全窗口短片替换内核启动页，片尾交叉溶解进入界面；素材池、进入方式与淡入时长都能在「设置 → 插件」里调整。
+- [lxy0714/dsh-prompt-polish](https://github.com/lxy0714/dsh-prompt-polish) — 把输入框草稿改写为更清晰的提示词，且先给你看改动：贴着按钮弹出的对比浮层提供 5 档强度、6 种玩法、三档对比、面板内历史与撤销/恢复，模型可跟随会话默认或固定指定。
 - [ly14278/dsh-prompt-brief](https://github.com/ly14278/dsh-prompt-brief) — 输入框右侧加一个「优化」按钮：把一句话的口语需求改写成结构化产品简报——一句话定位、3–6 条核心功能、视觉参考、设计规范（配色/尺寸等令牌），左右并排对照原文，可接受回填输入框、重新生成一版，或取消保持原文；不占布局、没有设置页，直接调用你已配置的模型渠道。
 - [LyaxZ/dsh-fonttune](https://github.com/LyaxZ/dsh-fonttune) — DeepSeek Harness 的字体插件：对话有自己的字体、字号、行高、字重、字距、词距、段距与首行缩进，界面字体跟随对话，代码独立成轴并支持连字；亮色与暗色可各调一套，整套配置存为预设，另有一个悬浮调参面板。
 - [LyaxZ/dsh-goodies](https://github.com/LyaxZ/dsh-goodies) — 模型菜单里的思考强度滑块、运行状态旁的实时速度与本轮用量、每条回答的输入/输出/缓存成绩单，以及每轮结束的完成通知；各自独立开关，只作用于界面。
@@ -12274,6 +12275,7 @@ dsh plugin --profile web add dshmarket
 - [luokexiaoguo/dsh-team-mode](https://github.com/luokexiaoguo/dsh-team-mode) — 把一个任务拆给带职责定义的子代理（产品、调研、架构、前端、后端、测试、部署），每个角色都有独立会话与写入范围；汇报用结构化字段回收，并在会话面板里以列表和组织图谱两种视图汇总。
 - [lusblead/dsh-Kingdom](https://github.com/lusblead/dsh-Kingdom) — DSH 里的 Agent 王国：领地、角色绑定/换届/会话归属（含模型/Agent 身份），plan→派发→执行→验收治理闭环（Worker 自述≠完成事实），附本地 GUI 操作台。
 - [LUXBYA/dsh-project-hooks](https://github.com/LUXBYA/dsh-project-hooks) — 按工作区隔离的项目钩子：每轮注入项目上下文，提交前跑编译门禁。内置配置面板与运行日志。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [lxy0714/dsh-omni-mode](https://github.com/lxy0714/dsh-omni-mode) — 跨项目、质量优先的原生 Agent 预设：只认可识别标签的推理选档、基于官方裁剪器的三档自适应信息保留、拍板前先访谈的设计决策技能，以及含代码出图（SVG/PNG/GIF/MP4）在内的 13 个随包技能。不是新模型，也不是权限绕过工具。
 - [lyhue1991/dsh-pi-preset](https://github.com/lyhue1991/dsh-pi-preset) — Pi 智能体预设，提供 Pi 风格提示词、Pi 编程工具、非阻塞 Bash 和 DSH 技能及目标工具，以 Full access 权限运行。
 - [lyingloong/dsh-auto-workflow](https://github.com/lyingloong/dsh-auto-workflow) — DeepSeek Harness 的持久化并发节点图工作流，支持 agent、命令、HTTP、人工、fan-out/join、gate 与子工作流节点。
 - [lyjsyyds/dsh-blue-moon-translator](https://github.com/lyjsyyds/dsh-blue-moon-translator) — 蓝月翻译——把 Codex 式的执行沟通搬进 DSH：开工先复述任务，每个阶段给一句短更新，收尾交代改了什么、影响如何；由宿主侧提示词契约注入，不靠模型自己记着。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
