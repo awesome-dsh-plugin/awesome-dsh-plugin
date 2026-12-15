@@ -1,0 +1,8 @@
+url: https://github.com/KaFuuChino2006/dsh-continuous-mode
+name: KaFuuChino2006/dsh-continuous-mode
+category: workflow
+description:
+  en: 'Adds a persistent refinement mode to the DSH model menu: AI decides when complex work needs sustained polishing, authors the native goal, raises reasoning effort, enables Agent Teams, and runs an independent evidence-based review pass.'
+  zh: '在 DSH 模型菜单中加入可拖动的星云持续模式开关：由 AI 判断复杂任务是否需要持续打磨并自行创建目标，提升推理档位、联动 Agent Teams，并在交付前运行独立证据复查。'
+icon: https://raw.githubusercontent.com/KaFuuChino2006/dsh-continuous-mode/main/assets/icon-180.png
+tarball: https://github.com/KaFuuChino2006/dsh-continuous-mode/releases/latest/download/dsh-continuous-mode.tgz
