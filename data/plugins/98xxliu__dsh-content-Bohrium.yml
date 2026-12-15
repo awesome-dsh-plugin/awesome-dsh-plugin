@@ -1,0 +1,7 @@
+url: https://github.com/98xxliu/dsh-content-Bohrium
+name: 98xxliu/dsh-content-Bohrium
+category: model
+icon: https://raw.githubusercontent.com/98xxliu/dsh-content-Bohrium/main/assets/icon.png
+description:
+  en: 'Bohrium model-gateway provider for DSH with a multi-account pool (SciX desktop and web QR login, account switching, automatic failover), per-model enable, image-input and default reasoning-effort settings, Chinese error messages, and a visual settings panel.'
+  zh: '把 Bohrium 模型网关接入 DSH：账号池支持 SciX 桌面端与网页扫码登录、多账号切换和失败自动换号，逐模型可启停、开关图片输入并设置默认推理强度，报错中文化，设置页提供可视化账号与模型面板。'
