@@ -1,0 +1,7 @@
+url: https://github.com/work8mi/dsh-zero-g-xmas-ui
+name: work8mi/dsh-zero-g-xmas-ui
+category: theme
+icon: https://raw.githubusercontent.com/work8mi/dsh-zero-g-xmas-ui/main/assets/logo.png
+description:
+  en: "Antigravity-inspired Christmas theme for DSH Web & Desktop: Midnight, Aurora, Frost, and Auto palettes via ctx.theme.overrideTokens, a sculpted composer snow cap with adjustable thickness, typing frost shimmer with caret ice sparkles, zero-gravity canvas snowfall, and a compact control popover."
+  zh: "反重力风格的 DSH Web / Desktop 圣诞主题：通过 ctx.theme.overrideTokens 提供暗夜、极光、初雪与跟随明暗四套配色，支持输入框顶缘雕塑积雪与厚度无级调节、打字结冰闪烁与光标冰晶星光、失重飘雪画布及右下角紧凑控制面板。"
