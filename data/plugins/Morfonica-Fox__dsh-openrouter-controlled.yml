@@ -1,0 +1,6 @@
+url: https://github.com/Morfonica-Fox/dsh-openrouter-controlled
+name: Morfonica-Fox/dsh-openrouter-controlled
+category: model
+description:
+  en: 'OpenRouter routing for DeepSeek Harness: one Configured model routes through the models, providers and priority order picked in its composer panel, with per-model sampling parameters, data-policy filters, forced request-body JSON and a live request-body preview.'
+  zh: '给 DeepSeek Harness 的 OpenRouter 路由：模型选择器里只有一个 Configured，请求按对话框面板里选的模型、供应商与优先级顺序走；每个模型可独立配置采样参数、数据政策筛选、强制 JSON 请求体，并带请求体实时预览。'
