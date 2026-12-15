@@ -1,0 +1,7 @@
+url: https://github.com/sparkjokerben/dsh-gooftoken-plugin
+name: sparkjokerben/dsh-gooftoken-plugin
+category: remote
+description:
+  en: 'A GoofToken sidebar panel for DeepSeek Harness: account and quota, model catalog and web search setup, plus host-level remote control that serves the full WebUI to WeChat Mini Programs through a relay.'
+  zh: '面向 DeepSeek Harness 的「若智词元」侧栏面板：账号与额度、模型目录与网页搜索配置，以及宿主级远控——经中继把完整 WebUI 直出到微信小程序。'
+icon: https://raw.githubusercontent.com/sparkjokerben/dsh-gooftoken-plugin/main/assets/icon.png

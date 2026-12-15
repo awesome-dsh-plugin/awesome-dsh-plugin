@@ -16,7 +16,7 @@ import { execSync } from 'node:child_process'
 import { Marked } from 'marked'
 import LOCALES from '../site/locales.mjs'
 import COMMENTS from '../site/comments.mjs'
-import { CAPABILITY_LABELS, CATEGORY_INTROS, FLAGSHIP_CATS, GUIDES } from '../site/guides-content.mjs'
+import { CAPABILITY_LABELS, CATEGORY_INTROS, FLAGSHIP_CATS, GUIDES, GUIDE_FAQS } from '../site/guides-content.mjs'
 import { CAT_IDS as ENTRY_CAT_IDS, readEntries } from './lib/entries.mjs'
 import { buildMarketIndex } from './lib/market-index.mjs'
 import { firstAddedDate } from './lib/added-dates.mjs'
@@ -504,14 +504,30 @@ const hreflangs = [
 // homepage HTML to >2.1 MB and pushed the AdSense <script> tag past Google's
 // verification scan budget.
 const JSONLD_TOP = 50
-const jsonld = (url) => JSON.stringify({
+const snapshotDate = [...ordered].map((e) => e.added).sort().pop()
+const datasetJsonld = (url) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Awesome DSH Plugin — Audited DeepSeek Harness Plugin Catalog',
+  description: `Open, continuously audited catalog of ${N} DeepSeek Harness (dsh) plugins with verified npm mappings, 30-day downloads, GitHub stars, and static capability scan metadata.`,
+  url,
+  dateModified: snapshotDate,
+  license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  creator: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${ORIGIN}/plugins.json`,
+  },
+})
+const jsonld = (url) => JSON.stringify([{
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Awesome DSH Plugin',
   url,
   numberOfItems: N,
   itemListElement: ranked(null).slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+}, datasetJsonld(url)])
 
 // Thousands separators, en-US in both locales on purpose: the number is a
 // count, not prose, and letting it follow the locale would make the two
@@ -567,6 +583,7 @@ function buildRows(loc, only, limit) {
     // and `data-dl="0"` would rank them alongside a published package nobody
     // installs. The client reads presence, so omitting is the encoding.
     const attrs = [
+      `data-slug="${esc(e.slug)}"`,
       `data-cat="${e.cat}"`,
       e.downloads != null ? `data-dl="${e.downloads}"` : '',
       e.stars != null ? `data-stars="${e.stars}"` : '',
@@ -583,6 +600,7 @@ function buildRows(loc, only, limit) {
       <a class="desc-link" href="${loc.urlPath}p/${slugHref(e.slug)}/" tabindex="-1"><p>${esc(e.descs[loc.code])}</p></a>
       <div class="foot">
         <a class="tag" href="${loc.urlPath}${e.cat}/">${loc.categories[e.cat]}</a>
+        <button type="button" class="stack-btn" data-stack="${esc(e.slug)}" aria-pressed="false">${loc.strings.STACK_ADD}</button>
         <details class="inst">
           <summary aria-haspopup="menu">${loc.strings.INSTALL_BTN} ▾</summary>
           <div class="menu" role="menu">
@@ -702,11 +720,129 @@ const INDEX_LINE = `    <div class="indexline">
 
 
 const FEATURED_GUIDE_SLUGS = [
-  'how-to-choose-dsh-plugins',
+  'best-dsh-plugins-2026',
+  'dsh-route-admission-and-023-migration',
   'dsh-plugin-security-model',
-  'how-to-publish-dsh-plugin',
   'curated-starter-stacks',
 ]
+
+// Live audited GEO data blocks injected into editorial guides at build time so
+// third-party structured tables, methodology, and timestamps never go stale.
+const pct = (part, whole) => (whole > 0 ? `${((part * 100) / whole).toFixed(1)}%` : '0.0%')
+function buildLiveEcosystemStatsTable(loc) {
+  const npmCnt = ordered.filter((e) => e.npm).length
+  const tgzCnt = ordered.filter((e) => !e.npm && e.tarball).length
+  const ghCnt = N - npmCnt - tgzCnt
+  const scannedEntries = ordered.filter((e) => capabilitiesMap[e.url] !== undefined)
+  const scannedCnt = scannedEntries.length
+  const capCount = (cap) => scannedEntries.filter((e) => capabilitiesMap[e.url].capabilities.includes(cap)).length
+  const isZh = loc.code === 'zh'
+  const rows = [
+    [isZh ? '目录总收录插件' : 'Total audited plugins', fmtNum(N), '100%'],
+    [isZh ? '已校验 npm 预构建包' : 'Verified npm packages', fmtNum(npmCnt), pct(npmCnt, N)],
+    [isZh ? 'Release 预构建压缩包（无 npm）' : 'Prebuilt Release tarballs (no npm)', fmtNum(tgzCnt), pct(tgzCnt, N)],
+    [isZh ? 'GitHub 仓库源码安装' : 'GitHub repository source', fmtNum(ghCnt), pct(ghCnt, N)],
+    [isZh ? '已完成静态能力扫描' : 'Statically scanned for capabilities', fmtNum(scannedCnt), pct(scannedCnt, N)],
+    [isZh ? '已扫描中含网络访问（network）' : 'Scanned plugins with network access', fmtNum(capCount('network')), pct(capCount('network'), scannedCnt)],
+    [isZh ? '已扫描中含文件写入（fs-write）' : 'Scanned plugins with file writes', fmtNum(capCount('fs-write')), pct(capCount('fs-write'), scannedCnt)],
+    [isZh ? '已扫描中含命令执行（shell）' : 'Scanned plugins with shell commands', fmtNum(capCount('shell')), pct(capCount('shell'), scannedCnt)],
+    [isZh ? '已扫描中涉及凭据/密钥路径（credentials）' : 'Scanned plugins referencing credentials', fmtNum(capCount('credentials')), pct(capCount('credentials'), scannedCnt)],
+  ]
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '审计维度' : 'Audited metric'}</th><th>${isZh ? '插件数量' : 'Plugins'}</th><th>${isZh ? '占比' : 'Share'}</th></tr></thead>
+  <tbody>
+${rows.map(([k, v, p]) => `    <tr><td>${k}</td><td><strong>${v}</strong></td><td>${p}</td></tr>`).join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveCategoryBenchmarkTable(loc) {
+  const isZh = loc.code === 'zh'
+  const rows = CAT_IDS.map((id) => {
+    const list = ranked(id)
+    if (!list.length) return ''
+    const npmCnt = list.filter((e) => e.npm).length
+    const top = list[0]
+    const catHref = `${loc.urlPath}${id}/`
+    const topHref = `${loc.urlPath}p/${slugHref(top.slug)}/`
+    return `    <tr><td><a href="${catHref}">${esc(loc.categories[id])}</a></td><td><strong>${fmtNum(list.length)}</strong></td><td>${pct(npmCnt, list.length)}</td><td><a href="${topHref}" translate="no">${esc(top.name)}</a></td></tr>`
+  }).filter(Boolean)
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '分类' : 'Category'}</th><th>${isZh ? '收录数' : 'Listed'}</th><th>${isZh ? 'npm 覆盖率' : 'npm share'}</th><th>${isZh ? '代表高活跃条目' : 'Top audited entry'}</th></tr></thead>
+  <tbody>
+${rows.join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveTopPlugins2026Table(loc) {
+  const isZh = loc.code === 'zh'
+  const flagships = [...FLAGSHIP_CATS]
+  const rows = []
+  for (const id of flagships) {
+    const picks = ranked(id).slice(0, 3)
+    for (const e of picks) {
+      const dist = e.npm ? (isZh ? 'npm 预构建' : 'npm verified') : (e.tarball ? 'Release .tgz' : 'GitHub')
+      const dl = e.downloads != null ? fmtNum(e.downloads) : '—'
+      const st = e.stars != null ? `★ ${fmtNum(e.stars)}` : '—'
+      rows.push(`    <tr><td><a href="${loc.urlPath}${id}/">${esc(loc.categories[id])}</a></td><td><a href="${loc.urlPath}p/${slugHref(e.slug)}/" translate="no"><strong>${esc(e.name)}</strong></a></td><td>${dist}</td><td>${dl}</td><td>${st}</td></tr>`)
+    }
+  }
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '核心场景' : 'Workflow'}</th><th>${isZh ? '插件' : 'Plugin'}</th><th>${isZh ? '安装源' : 'Source'}</th><th>${isZh ? '30天下载' : '30d downloads'}</th><th>GitHub</th></tr></thead>
+  <tbody>
+${rows.join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveStarterStackCtas(loc) {
+  const isZh = loc.code === 'zh'
+  const topSlug = (cat) => ranked(cat).find((e) => e.npm)?.slug ?? ranked(cat)[0]?.slug
+  const stacks = [
+    {
+      label: isZh ? '打开「代码开发与评审」装机单 →' : 'Open Engineering & Code Review Stack →',
+      cats: ['market', 'session', 'dev', 'memory'],
+    },
+    {
+      label: isZh ? '打开「研究阅读与长文写作」装机单 →' : 'Open Research & Writing Stack →',
+      cats: ['tools', 'docs', 'theme', 'session'],
+    },
+    {
+      label: isZh ? '打开「后台自动化与通知」装机单 →' : 'Open Automation & Remote Stack →',
+      cats: ['workflow', 'notify', 'ui'],
+    },
+  ]
+  return `<p>${stacks.map((s) => {
+    const slugs = [...new Set(s.cats.map(topSlug).filter(Boolean))]
+    const href = `${loc.urlPath}?stack=${encodeURIComponent(slugs.join(','))}&stackOnly=1`
+    return `<a class="stack-cta" href="${href}">${esc(s.label)}</a>`
+  }).join('\n')}</p>`
+}
+
+function expandGuideBody(body, loc) {
+  return body
+    .replaceAll('{{LIVE_ECOSYSTEM_STATS_TABLE}}', () => buildLiveEcosystemStatsTable(loc))
+    .replaceAll('{{LIVE_CATEGORY_BENCHMARK_TABLE}}', () => buildLiveCategoryBenchmarkTable(loc))
+    .replaceAll('{{LIVE_TOP_PLUGINS_2026_TABLE}}', () => buildLiveTopPlugins2026Table(loc))
+    .replaceAll('{{LIVE_STARTER_STACK_CTAS}}', () => buildLiveStarterStackCtas(loc))
+}
+
+function renderFaqSection(faqs, loc) {
+  if (!faqs || !faqs.length) return ''
+  return `<section class="faq-box" aria-labelledby="guide-faq-title">
+  <h2 id="guide-faq-title">${esc(loc.strings.GUIDE_FAQ_TITLE)}</h2>
+  <div class="faq-list">
+${faqs.map((item) => `    <details class="faq-item"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join('\n')}
+  </div>
+</section>`
+}
 
 function buildHomeEditorialBand(loc) {
   const featured = FEATURED_GUIDE_SLUGS
@@ -929,7 +1065,7 @@ for (const loc of LOCALES) {
     description: loc.GUIDES_DESC,
     url: indexUrl,
     inLanguage: loc.htmlLang,
-  }, {
+  }, datasetJsonld(indexUrl), {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
@@ -969,6 +1105,7 @@ for (const loc of LOCALES) {
     .replaceAll('__LEAD__', () => esc(loc.GUIDES_LEAD))
     .replaceAll('__META_ROW__', () => '')
     .replaceAll('__BODY__', () => guideCards)
+    .replaceAll('__FAQ__', () => '')
     .replaceAll('__RELATED__', () => '')
   for (const [k, v] of Object.entries(loc.strings)) indexPage = indexPage.replaceAll(`__T_${k}__`, () => v)
   const indexDir = 'docs' + loc.guidesPath.replace(/\/$/, '')
@@ -984,7 +1121,8 @@ for (const loc of LOCALES) {
       ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.guidesPath}${g.slug}/">`),
       `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}${g.slug}/">`,
     ].join('\n')
-    const articleJsonld = JSON.stringify([{
+    const faqs = GUIDE_FAQS[g.slug]?.[loc.code] ?? []
+    const articleSchemas = [{
       '@context': 'https://schema.org',
       '@type': 'Article',
       headline: copy.title,
@@ -1003,7 +1141,19 @@ for (const loc of LOCALES) {
         { '@type': 'ListItem', position: 2, name: loc.strings.NAV_GUIDES, item: indexUrl },
         { '@type': 'ListItem', position: 3, name: copy.title, item: url },
       ],
-    }])
+    }]
+    if (faqs.length) {
+      articleSchemas.push({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      })
+    }
+    const articleJsonld = JSON.stringify(articleSchemas)
     const relatedGuides = [
       GUIDES[(i + 1) % GUIDES.length],
       GUIDES[(i + 2) % GUIDES.length],
@@ -1036,7 +1186,8 @@ ${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(
       .replaceAll('__H1__', () => esc(copy.title))
       .replaceAll('__LEAD__', () => esc(copy.lead))
       .replaceAll('__META_ROW__', () => `<div class="meta-row"><span>${esc(g.readMin[loc.code])}</span><span>${esc(g.updated)}</span></div>`)
-      .replaceAll('__BODY__', () => copy.body)
+      .replaceAll('__BODY__', () => expandGuideBody(copy.body, loc))
+      .replaceAll('__FAQ__', () => renderFaqSection(faqs, loc))
       .replaceAll('__RELATED__', () => relatedHtml)
     for (const [k, v] of Object.entries(loc.strings)) articlePage = articlePage.replaceAll(`__T_${k}__`, () => v)
     const outDir = 'docs' + pagePath.replace(/\/$/, '')
@@ -1295,6 +1446,18 @@ ${readmeHtml}
     const scannedRow = capRecord?.scannedAt
       ? `\n      <dt>${esc(loc.strings.P_AUDIT_SCANNED_AT)}</dt>\n      <dd>${esc(String(capRecord.scannedAt).slice(0, 10))}</dd>`
       : ''
+    const distPlain = e.npm
+      ? `${loc.strings.P_AUDIT_NPM_VERIFIED}${e.version ? ` (v${e.version})` : ''}`
+      : e.tarball
+        ? loc.strings.P_AUDIT_TARBALL
+        : loc.strings.P_AUDIT_GH_ONLY
+    const capsPlain = capRecord === undefined
+      ? loc.strings.P_AUDIT_CAPS_UNSCANNED
+      : capRecord.capabilities.length === 0
+        ? loc.strings.P_AUDIT_CAPS_NONE
+        : capRecord.capabilities.map((cap) => CAPABILITY_LABELS[cap]?.[loc.code]?.name ?? cap).join(', ')
+    const shareAuditText = `${e.name} — ${distPlain} | ${loc.strings.P_AUDIT_CAPS}: ${capsPlain} | ${url}`
+    const stackAddHref = `${loc.urlPath}?stack=${encodeURIComponent(e.slug)}&stackOnly=1`
     const auditSection = `<section class="panel" aria-labelledby="audit-heading">
     <h2 id="audit-heading">${esc(loc.strings.P_AUDIT)}</h2>
     <dl class="audit-dl">
@@ -1303,6 +1466,10 @@ ${readmeHtml}
       <dt>${esc(loc.strings.P_AUDIT_CAPS)}</dt>
       <dd>${capHtml}</dd>${redlinesRow}${scannedRow}
     </dl>
+    <div class="audit-actions">
+      <button type="button" data-copy-text="${esc(shareAuditText)}">${esc(loc.strings.P_AUDIT_COPY)}</button>
+      <a href="${stackAddHref}">${esc(loc.strings.P_AUDIT_STACK)}</a>
+    </div>
     <p class="audit-note">${esc(loc.strings.P_AUDIT_DISCLAIMER)} <a href="${loc.guidesPath}dsh-plugin-security-model/">${esc(loc.strings.NAV_GUIDES)} →</a></p>
   </section>`
 

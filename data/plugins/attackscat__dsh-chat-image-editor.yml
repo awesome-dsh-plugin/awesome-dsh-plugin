@@ -1,0 +1,7 @@
+url: https://github.com/attackscat/dsh-chat-image-editor
+name: attackscat/dsh-chat-image-editor
+category: vision
+tarball: https://github.com/attackscat/dsh-chat-image-editor/releases/download/v0.1.0/dsh-chat-image-editor-0.1.0.tgz
+description:
+  en: The image editor for DSH conversations. Right-click any image in a chat — one you sent or one the assistant sent — to draw freehand strokes, straight lines, arrows, circles and rectangles, add text, and crop, then copy the annotated image to the clipboard or download it. Everything runs locally in the browser, so the original image is never uploaded or altered.
+  zh: DSH 对话图片编辑器（图片编辑器）。在任意对话里右键自己或助手发出的图片，即可画笔涂鸦、画直线、箭头、圆圈和矩形、添加文字、裁剪，完成后一键复制或下载标注好的图片。编辑全部在本地浏览器里完成，不会上传原图，也不改动聊天记录。

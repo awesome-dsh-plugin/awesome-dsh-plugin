@@ -1,0 +1,7 @@
+url: https://github.com/wudi1919/DSH-PID-
+name: wudi1919/DSH-PID-
+category: dev
+description:
+  en: 'Chassis PID tuning advisor: identifies the drive and its motors from source, calibrates geometry and units first, runs reciprocating motion tests across low, mid and high speeds, charts every round with metrics plus a per-leg forward/reverse comparison, and iterates at most five rounds per session before reporting.'
+  zh: '底盘 PID 调参顾问：从源码识别电机与底盘类型，先标定几何与量纲，按低/中/高三档速度跑往复运动测试，每轮出折线图与指标并做正/反向逐腿对比，每个会话最多迭代 5 轮后出报告。'
+icon: https://raw.githubusercontent.com/wudi1919/DSH-PID-/main/assets/icon-180.png
