@@ -1,0 +1,6 @@
+url: https://github.com/H1d3rOne/dsh-network-proxy
+name: H1d3rOne/dsh-network-proxy
+category: remote
+description:
+  en: Configure HTTP proxy routing for DeepSeek Harness in-process network requests.
+  zh: 为 DeepSeek Harness 进程内网络请求配置 HTTP 代理。

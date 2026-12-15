@@ -1,0 +1,7 @@
+url: https://github.com/whalezhao/dsh-plugin-agent-memory
+name: whalezhao/dsh-plugin-agent-memory
+category: memory
+description:
+  en: Selects an agent of a team from a self-hosted Tencent agent-memory Hub as the session expert, then recalls that agent's long-term memories into every turn and can write each turn back to its memory block. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在输入框左侧选择自建腾讯 agent-memory Hub 团队里的 agent 作为专家，把它的长期记忆召回并注入每轮对话，也可以把每轮对话写回它的记忆块。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/whalezhao/dsh-plugin-agent-memory/main/store/icon.png

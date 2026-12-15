@@ -1,0 +1,7 @@
+url: https://github.com/dalishuishou1528/dsh-plugin-yinshu
+name: dalishuishou1528/dsh-plugin-yinshu
+category: security
+description:
+  en: 'Mask audit files for external AI processing, then restore the original values after the AI edits them; the reversible mapping stays in a local encrypted vault.'
+  zh: '把审计资料脱敏后再交给外部 AI 加工，加工完按本机映射还原真实值；映射库只存本机加密区、不上传。'
+icon: https://raw.githubusercontent.com/dalishuishou1528/dsh-plugin-yinshu/main/assets/icon-180.png

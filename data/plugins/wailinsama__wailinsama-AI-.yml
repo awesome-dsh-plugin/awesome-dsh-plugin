@@ -1,0 +1,6 @@
+url: https://github.com/wailinsama/wailinsama-AI-
+name: wailinsama/wailinsama-AI-
+category: docs
+description:
+  en: Explains a passage selected in the conversation in place, then files it into a study archive with per-card mastery, search and JSON export; archives stay in the browser. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在对话里选中一段文字就地讲解，并归档成可复习的学习档案：按卡片记录掌握度、可搜索、可导出 JSON，数据只留在浏览器本地。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

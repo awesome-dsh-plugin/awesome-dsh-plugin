@@ -1,0 +1,6 @@
+url: https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia
+name: hffjjfjfqcxkxjxj-glitch/laowang-pojia
+category: security
+description:
+  en: "Laowang PoJia: an integrated DSH bundle that unifies four layers - gen model/provider interpolation, armor prompt kernel, purge host patches and jailbreak request-boundary routing - behind one MIT-licensed one-click installer, with a root cordis.patch.yml that injects the armor layer."
+  zh: "老王破甲：整合四层机制的 DSH 插件包——gen 模型/提供者插值、armor 提示词内核、purge 宿主补丁、jailbreak 请求边界改写——由一个 MIT 开源的一键安装器统一安装，仓库根 cordis.patch.yml 负责注入 armor 层。"

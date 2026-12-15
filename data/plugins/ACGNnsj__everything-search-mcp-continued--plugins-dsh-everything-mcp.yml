@@ -1,0 +1,6 @@
+url: https://github.com/ACGNnsj/everything-search-mcp-continued/tree/main/plugins/dsh-everything-mcp
+name: ACGNnsj/everything-search-mcp-continued#dsh-everything-mcp
+category: tools
+description:
+  en: 'Windows file search inside DeepSeek Harness: connects the built-in DSH MCP client to the dsh-everything-search-mcp stdio server (launched with npx) and exposes two read-only tools, search and status. search runs 1-8 queries per call against the Everything index (root, recursive, kind, regex, sort, count, offset, and size or date columns) and returns compact rows with next_offset and matched-byte totals; status reports connection state, the selected Everything instance and index readiness. Requires Windows with Everything running and npx on PATH.'
+  zh: '在 DeepSeek Harness 里用 Everything 搜索 Windows 文件：通过 DSH 内置的 MCP 客户端连接由 npx 启动的 dsh-everything-search-mcp stdio 服务器，提供 search 与 status 两个只读工具。search 每次调用可对 Everything 索引批量执行 1–8 条查询（root、recursive、kind、regex、sort、count、offset，以及大小、日期等列），返回紧凑行、next_offset 续页和匹配文件字节数合计；status 报告连接状态、所选 Everything 实例与索引就绪情况。需要 Windows 上运行着 Everything，且 PATH 中有 npx。'

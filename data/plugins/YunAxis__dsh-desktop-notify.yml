@@ -1,0 +1,8 @@
+url: https://github.com/YunAxis/dsh-desktop-notify
+name: YunAxis/dsh-desktop-notify
+category: notify
+description:
+  en: Push desktop notifications for various DSH session events. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 为 DSH 的多种会话事件推送桌面通知。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/YunAxis/dsh-desktop-notify/main/assets/deepseek-whale.png
+tarball: https://github.com/YunAxis/dsh-desktop-notify/releases/latest/download/dsh-desktop-notify.tgz

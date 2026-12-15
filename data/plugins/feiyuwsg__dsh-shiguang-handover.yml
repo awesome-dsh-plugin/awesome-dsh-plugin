@@ -1,0 +1,6 @@
+url: https://github.com/feiyuwsg/dsh-shiguang-handover
+name: feiyuwsg/dsh-shiguang-handover
+category: session
+description:
+  en: Gives the agent a handover notebook — a three-line "where I stopped / next step / under what condition" block, a checklist and a whitelist, plus a read-only self-check that reports red, yellow and green without editing anything.
+  zh: 给 AI 一本交班本：收工写三行「停在哪／下一步／什么前提下做」，外加清单、白名单，以及一次只报不改的体检（红黄绿）。

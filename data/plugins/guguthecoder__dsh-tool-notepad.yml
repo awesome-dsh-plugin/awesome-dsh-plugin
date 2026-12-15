@@ -1,0 +1,6 @@
+url: https://github.com/guguthecoder/dsh-tool-notepad
+name: guguthecoder/dsh-tool-notepad
+category: ui
+description:
+  en: 'A notepad in the left sidebar: several notes autosave in this browser, and the clipboard can be inserted into the current note with one click.'
+  zh: '左侧栏笔记本：多份笔记自动保存在当前浏览器里，可把剪贴板内容一键插入当前笔记。'

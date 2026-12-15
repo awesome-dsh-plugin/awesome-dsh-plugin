@@ -1,0 +1,6 @@
+url: https://github.com/RegularsYr7/dsh-vision-relay
+name: RegularsYr7/dsh-vision-relay
+category: vision
+description:
+  en: 'Let a text-only DSH main model see images. An admission bridge lets the image into the session, a runtime-discovered vision model transcribes it into a durable chat message, and a vision_describe tool re-reads any image on demand.'
+  zh: '让纯文本主模型看见图片：入站桥把图放进会话，运行时自动发现可识图的模型并把图转写成持久消息，另配 vision_describe 工具按需重读任意图片。'

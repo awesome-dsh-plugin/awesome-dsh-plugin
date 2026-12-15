@@ -1,0 +1,6 @@
+url: https://github.com/ku3nez/dsh-spend-panel
+name: ku3nez/dsh-spend-panel
+category: usage
+description:
+  en: Local spend analytics for DeepSeek Harness that estimates USD costs by session, model, project, operation, and turn from local session logs, with cache and pricing caveats and Russian, English, and Chinese UI.
+  zh: 本地 DeepSeek Harness 花费分析，按会话、模型、项目、操作和轮次从本地会话日志估算美元费用，考虑缓存与价格表，支持俄语、英语和中文界面。

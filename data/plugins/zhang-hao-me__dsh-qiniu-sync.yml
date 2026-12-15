@@ -1,0 +1,7 @@
+url: https://github.com/zhang-hao-me/dsh-qiniu-sync
+name: zhang-hao-me/dsh-qiniu-sync
+category: session
+tarball: https://github.com/zhang-hao-me/dsh-qiniu-sync/releases/latest/download/dsh-qiniu-sync.tgz
+description:
+  en: Backs up and syncs DSH sessions, skills, agent presets, plugin inventory and chosen workspace output files to a Qiniu Kodo bucket over the S3 protocol, with independent per-section switches, idempotent pushes, path mapping between machines, and two-step confirmation for destructive actions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把 DSH 的会话记录、Skills、Agent 预设、插件清单与指定目录的产出文件，通过七牛云 Kodo（S3 协议）备份并跨机同步：九个分区独立开关、按内容哈希幂等推送、跨机路径映射、危险操作二次确认。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -2,7 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: 'Let AI manage AI and take the day off. It minds the flow itself, stops a runaway before it costs you, keeps working while you are away, and asks before touching your workspace.'
-  zh: 'AI 管 AI，你当甩手掌柜 —— 它自己盯流程，跑崩了先拦住。不用守着屏幕，越权改工作区会先问你。'
+  en: "DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences."
+  zh: 'DSH 参谋长 v3.0.0 把协作重心从单次对话移到任务线。换个新对话，接着用原来的目标、任务板和工程档案。支持只读风险复核、精简与专家模式，全局偏好和项目记忆分开保存。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
-tarball: https://github.com/gluztm/dsh-chief/releases/download/v1.6.0/dsh-chief-1.6.0.tgz

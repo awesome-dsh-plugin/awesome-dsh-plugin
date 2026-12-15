@@ -1,0 +1,7 @@
+url: https://github.com/wh1te-sn0w/dsh-restart-button
+name: wh1te-sn0w/dsh-restart-button
+category: ui
+description:
+  en: 'Adds a Restart button next to the Edit menu in the DSH desktop title bar on Windows, with a confirmation prompt before the whole app restarts.'
+  zh: '在 DSH 桌面版标题栏「编辑」右侧加一个「重启」按钮，确认后重启整个桌面程序。'
+icon: https://raw.githubusercontent.com/wh1te-sn0w/dsh-restart-button/main/assets/icon-180.png

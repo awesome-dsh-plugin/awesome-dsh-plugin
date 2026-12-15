@@ -1,0 +1,6 @@
+url: https://github.com/caticat/dsh-session-finder
+name: caticat/dsh-session-finder
+category: ui
+description:
+  en: 'Quick session search overlay with a persistent inline "Archived" toggle (Alt+A / Option+A), space-separated multi-term search across titles, workspaces, IDs, and messages, active-first recency ranking with timestamps, one-click unarchive-and-open, and an optional Desktop Ctrl+K toggle.'
+  zh: '快捷会话搜索浮层，搜索框内置可持久化记忆的「含已归档」二态切换按钮（Alt+A / Option+A），支持空格分隔多词检索标题、工作区、Session ID 与正文、活跃优先与更新时间展示、已归档一键恢复并打开，桌面端支持一键切换或还原 Ctrl+K。'

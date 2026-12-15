@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-younikeys
+name: jj55582498-ship-it/dsh-younikeys
+category: fun
+description:
+  en: 'Tracks typing time, backspaces, pauses and instant pastes, feeds them to the model, and forces a greasy CEO-style mind-reading monologue before the real answer.'
+  zh: '统计打字耗时、退格次数、停顿与秒粘贴并隐式喂给模型，强制先来一段油腻霸总读心独白，再用 --- 分隔给出正经回答。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-younikeys/main/assets/icon-180.png

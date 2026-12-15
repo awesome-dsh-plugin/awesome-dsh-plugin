@@ -1,0 +1,7 @@
+url: https://github.com/chfeizy/dsh-paste-as-file
+name: chfeizy/dsh-paste-as-file
+category: ui
+description:
+  en: Turn long pasted text in the chat input into a .txt attachment, DeepSeek Web style.
+  zh: 把聊天输入框里的长文本粘贴自动转为 .txt 附件，对齐 DeepSeek 网页版行为。
+icon: https://raw.githubusercontent.com/chfeizy/dsh-paste-as-file/main/assets/icon-180.png

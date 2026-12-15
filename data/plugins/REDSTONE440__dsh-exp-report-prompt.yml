@@ -1,0 +1,7 @@
+url: https://github.com/REDSTONE440/dsh-exp-report-prompt
+name: REDSTONE440/dsh-exp-report-prompt
+category: ui
+description:
+  en: "Composes a previewable prompt for an ordinary university lab report from a folder, subject, reference files, process records and a template, then fills the composer or sends it."
+  zh: "把文件夹、科目、参考资料、过程记录及数据、报告模板和备注拼成一段可预览的实验报告提示词，再填入或发送给 DSH；面向一般大学实验报告。"
+icon: https://raw.githubusercontent.com/REDSTONE440/dsh-exp-report-prompt/main/assets/icon-180.png

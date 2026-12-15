@@ -1,0 +1,8 @@
+url: https://github.com/PaysNatal/dsh-paddleOCR-local
+name: PaysNatal/dsh-paddleOCR-local
+category: vision
+description:
+  en: Local PaddleOCR-VL OCR for images and PDFs, with furigana handling, a settings tab, and one-click model download from ModelScope or Hugging Face.
+  zh: 本地 PaddleOCR-VL 识别图片与 PDF，支持振假名处理、设置页签，以及从 ModelScope 或 Hugging Face 一键下载模型。
+icon: https://raw.githubusercontent.com/PaysNatal/dsh-paddleOCR-local/main/assets/icon-180.png
+tarball: https://github.com/PaysNatal/dsh-paddleOCR-local/releases/download/v1.2.0/dsh-paddleOCR-local-1.2.0.tgz

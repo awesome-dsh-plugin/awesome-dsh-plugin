@@ -1,0 +1,7 @@
+url: https://github.com/FukeWang/dsh-context-squeeze
+name: FukeWang/dsh-context-squeeze
+category: usage
+icon: https://raw.githubusercontent.com/FukeWang/dsh-context-squeeze/main/assets/icon-180.png
+description:
+  en: 'Compresses aged conversation turns into structured summaries and lets the agent expand any summary back to the original log on demand.'
+  zh: '把较旧的对话轮次压缩成结构化摘要，并允许 Agent 按需展开原始日志。'

@@ -1,0 +1,7 @@
+url: https://github.com/Arrosam/dsh-fishball/tree/main/dsh-fishball/packages/core
+name: Arrosam/dsh-fishball#core
+category: agi
+description:
+  en: 'The Fishball coordinator for a dedicated DSH: one long-lived manager session that watches the DSH instances you link to it through their dsh-agent-connector, settles their permission requests, questions and plan reviews or brings them to you as question cards, and keeps a Task Board, persona, reminders and private Skills; it turns the whole DSH into Fishball (other agent presets are switched off), so install it only on a DSH set aside for Fishball, and use dsh-fishball for the one-install setup.'
+  zh: '专用 DSH 上的 Fishball 协调者：一个长期运行的管理会话，照看你通过 dsh-agent-connector 链接给它的各个 DSH 实例，处理它们的权限请求、提问和计划评审，或以提问卡片的形式交给你，并维护任务看板、人设、提醒和私有 Skills；它会把整个 DSH 变成 Fishball（其他 agent 预设会被关闭），因此只应安装在专门留给 Fishball 的 DSH 上，要一次安装完成配置请使用 dsh-fishball。'
+icon: https://raw.githubusercontent.com/Arrosam/dsh-fishball/main/dsh-fishball/packages/core/assets/fishball-core-icon-256.png

@@ -1,0 +1,7 @@
+url: https://github.com/jamesZrc/dsh-mobile-wechat
+name: jamesZrc/dsh-mobile-wechat
+category: ui
+description:
+  en: 'Native mobile interface for DSH web on narrow screens: chat list, conversation page, task groups, skills, usage and settings, while the desktop layout stays unchanged.'
+  zh: 给 DSH 手机端的原生移动界面：会话列表、聊天页、任务组、技能、用量与设置，只在手机窄屏生效，PC 端保持原样。
+icon: https://raw.githubusercontent.com/jamesZrc/dsh-mobile-wechat/main/assets/icon-180.png

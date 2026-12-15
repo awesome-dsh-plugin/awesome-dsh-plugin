@@ -1,0 +1,7 @@
+url: https://github.com/rjdcrbqj/dsh-sourcing-workbench
+name: rjdcrbqj/dsh-sourcing-workbench
+category: workflow
+description:
+  en: Cross-border Amazon US sourcing and operations workbench with automated chart collection, daily multi-sheet Excel archiving, FBA/FBM profit review, and an in-panel AI assistant. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 跨境亚马逊选品与全流程运营工作台，支持官网顺序并行采集、每日单 Excel 多 Sheet 归档、FBA/FBM 利润复核与内置 AI 助手。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+tarball: https://github.com/rjdcrbqj/dsh-sourcing-workbench/releases/download/v1.3.0/dsh-sourcing-workbench-1.3.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/chenkezhen480/dsh-world
+name: chenkezhen480/dsh-world
+category: agi
+description:
+  en: 'Companion-oriented personal agent for DSH: self-waking life line, memory architecture, companion compaction strategy, persona cards, 3D cottage, WeChat and QQ channels, reusable UI procedures with fallback, and multi-world instances, with evaluation reports in docs/test/. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测数据。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

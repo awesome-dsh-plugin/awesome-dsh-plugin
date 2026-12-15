@@ -1,0 +1,7 @@
+url: https://github.com/AeolusJack/d01-suite
+name: AeolusJack/d01-suite
+category: ui
+description:
+  en: 'A two-pane cockpit for DeepSeek Harness: a market board (A-share breadth, limit-up pools, global indices, crypto) beside a local quant desk with paper fills, a discipline plan written before the run, an AI review that may only veto, a strategy library, notes and an archive. Keys, ledger and notes stay on your own machine. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DSH 的双屏驾驶舱：一边行情看板（A 股涨跌分布、涨停梯队、全球指数与币市），一边本机量化台（纸面撮合、开跑前先写纪律、AI 复盘只许否决不许加仓、策略库、笔记与档案）。密钥、账本与笔记都留在你自己机器上。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/AeolusJack/d01-suite/master/docs/images/icon.png

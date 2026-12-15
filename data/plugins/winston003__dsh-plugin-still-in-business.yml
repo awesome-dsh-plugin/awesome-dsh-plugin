@@ -1,0 +1,6 @@
+url: https://github.com/winston003/dsh-plugin-still-in-business
+name: winston003/dsh-plugin-still-in-business
+category: fun
+description:
+  en: 'Still in Business (活过第一年): a standalone-playable business simulation DSH plugin — a 365-day garage-company run on a bundled web front end with an in-browser engine; saves stay in the browser, the UI ships six languages, and feature exposure is configurable per deployment and per user.'
+  zh: 活过第一年（Still in Business）：单机可玩的经营模拟 DSH 插件——经营一家车库公司 365 天；随包前端 + 浏览器内引擎，进度存浏览器，界面六种语言，功能入口可按部署与用户两级裁剪。

@@ -1,0 +1,7 @@
+url: https://github.com/doubleLLL3/dsh-awesome-workspace-ux
+name: doubleLLL3/dsh-awesome-workspace-ux
+category: ui
+icon: https://raw.githubusercontent.com/doubleLLL3/dsh-awesome-workspace-ux/main/assets/icon-180.png
+description:
+  en: Orders workspace groups by recent activity, collects pinned conversations into a shelf above the list, pins workspaces, tints each group with a coloured left edge and marks remote ones, and shows the current workspace beside the composer.
+  zh: 工作区按最近活动排序，把置顶的对话收进列表上方的置顶区，支持工作区置顶，整组浅色底加左侧色条区分工作区并标记远程工作区，还能在输入框旁显示当前工作区。

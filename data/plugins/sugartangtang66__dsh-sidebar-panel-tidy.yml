@@ -1,0 +1,6 @@
+url: https://github.com/sugartangtang66/dsh-sidebar-panel-tidy
+name: sugartangtang66/dsh-sidebar-panel-tidy
+category: ui
+description:
+  en: Folds the sidebar panel entries, the sidebar footer actions and the input-bar plugin buttons into collapsible checklists, and groups the settings rail into Official and Plugins blocks with drag-to-reorder, so a crowded DSH stays tidy and plugins installed later keep folding themselves.
+  zh: 把 DSH 侧栏「更多」里的插件面板入口、侧栏底部的动作入口和输入框下方一排插件按钮都收成可折叠的收纳清单，逐项勾选整理；设置面板左栏按官方、插件分组且可拖拽排序。只依赖宿主声明的槽位，新装插件会自动并入，兼容插件新增与改名。

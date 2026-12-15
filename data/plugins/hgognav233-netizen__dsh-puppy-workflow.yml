@@ -1,0 +1,7 @@
+url: https://github.com/hgognav233-netizen/dsh-puppy-workflow
+name: hgognav233-netizen/dsh-puppy-workflow
+category: session
+icon: https://raw.githubusercontent.com/hgognav233-netizen/dsh-puppy-workflow/main/media/icon-180.png
+description:
+  en: 'Beginner view of a running session as a small 3D island garden: puppies act out every real tool call, sub-agent and approval, and a whale stands for the model; opens from the puppy button beside the conversation input or the left navigation.'
+  zh: '给新手看的会话画面，一座三维小岛花园：小狗演出每一次真实的工具调用、子 Agent 和审批，鲸鱼代表大模型；从对话输入框旁的小狗按钮或左侧导航打开。'

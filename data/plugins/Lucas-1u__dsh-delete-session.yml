@@ -1,0 +1,6 @@
+url: https://github.com/Lucas-1u/dsh-delete-session
+name: Lucas-1u/dsh-delete-session
+category: session
+description:
+  en: 'Deletes a DSH session in two modes: session only, or session plus the files it created, with preview, hash verification, backup before deletion, and refresh of connected clients.'
+  zh: '删除 DSH 会话，支持“仅删会话”与“连同会话产物一起删”两种模式；删除前预览并校验文件哈希、先备份，再清理会话记录并刷新已连接客户端。'
