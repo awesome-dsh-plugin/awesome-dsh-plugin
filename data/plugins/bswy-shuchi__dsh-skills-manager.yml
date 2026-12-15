@@ -1,0 +1,6 @@
+url: https://github.com/bswy-shuchi/dsh-skills-manager
+name: bswy-shuchi/dsh-skills-manager
+category: tools
+description:
+  en: "Skills page for the DSH sidebar: every discovered skill grouped by source, with its invocation state as a switch written straight back to SKILL.md."
+  zh: 在 DSH 左侧栏管理技能：按来源列出全部技能，直接在 SKILL.md 上开关模型/用户调用。
