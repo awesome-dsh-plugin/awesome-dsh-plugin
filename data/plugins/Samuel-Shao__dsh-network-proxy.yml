@@ -1,0 +1,7 @@
+url: https://github.com/Samuel-Shao/dsh-network-proxy
+name: Samuel-Shao/dsh-network-proxy
+category: tools
+description:
+  en: 'Choose how DeepSeek Harness reaches the network on Windows: direct, a manual HTTP proxy server, or the Windows system proxy, edited in a Network proxy row under Settings → General and applied without a restart. It covers requests through the DSH process-wide fetch stack; SOCKS, PAC, child processes, worker threads and browser pages are not covered. Its HTTP routes accept same-origin requests only.'
+  zh: 选择 Windows 上 DeepSeek Harness 访问网络的方式：「直连」「指定代理服务器」或「跟随 Windows 系统代理」，在「设置 → 通用」的「网络代理」一行里编辑，保存即生效、无需重启。仅作用于走 DSH 进程级 fetch 栈的请求；不支持 SOCKS 与 PAC，子进程、worker 线程与浏览器页面不经过它。它的 HTTP 路由只接受同源请求。
+icon: https://raw.githubusercontent.com/Samuel-Shao/dsh-network-proxy/main/assets/icon-256.png
