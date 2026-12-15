@@ -3,5 +3,5 @@ name: 98xxliu/dsh-content-Bohrium
 category: model
 icon: https://raw.githubusercontent.com/98xxliu/dsh-content-Bohrium/main/assets/icon.png
 description:
-  en: 'Unofficial Bohrium model-gateway provider for DSH (not affiliated with Bohrium, SciX or DeepSeek) with a multi-account pool (SciX desktop and web QR login, account switching, automatic failover), a photon balance readout next to the model selector, a per-turn photon cost next to the turn usage, per-model enable, image-input and default reasoning-effort settings, and Chinese error messages.'
-  zh: '非官方 Bohrium 模型网关插件（与 Bohrium、SciX、DeepSeek 官方无关）：账号池支持 SciX 桌面端与网页扫码登录、多账号切换和失败自动换号，模型选择器旁显示玻尔光子余额，每条回复的「用量」旁显示本轮消耗的光子，逐模型可启停、开关图片输入并设置默认推理强度，报错中文化。'
+  en: 'Unofficial Bohrium model-gateway provider for DSH (not affiliated with Bohrium, SciX or DeepSeek) with a multi-account pool (SciX desktop and web QR login, account switching, automatic failover), a clickable Bohrium photon balance popover (per-account balances, refresh, settings jump), a per-turn photon cost next to the turn usage, price-relative model multipliers in the model picker, per-model enable, image-input and default reasoning-effort settings, and Chinese error messages.'
+  zh: '非官方 Bohrium 模型网关插件（与 Bohrium、SciX、DeepSeek 官方无关）：账号池支持 SciX 桌面端与网页扫码登录、多账号切换和失败自动换号，模型选择器旁显示玻尔光子余额（点击弹出账号池余额面板，可刷新、跳设置、切换账号），每条回复的「用量」旁显示本轮消耗的光子，模型选择器显示按目录价折算的倍率，逐模型可启停、开关图片输入并设置默认推理强度，报错中文化。'
