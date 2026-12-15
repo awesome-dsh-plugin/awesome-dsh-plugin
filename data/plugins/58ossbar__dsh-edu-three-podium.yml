@@ -3,5 +3,5 @@ name: 58ossbar/dsh-edu-three-podium
 category: docs
 icon: https://raw.githubusercontent.com/58ossbar/dsh-edu-three-podium/main/assets/icon-180.png
 description:
-  en: 'Lesson-prep workbench for teachers: course skeleton, textbook body, attachments, assignments, exam papers with auto-generation and scheduling, version history and backup.'
-  zh: '教师备课工作台：课程骨架、教材正文、节点资料、作业库、试卷库（AI 组卷与安排考试）、版本历史与备份迁移。'
+  en: 'Three Podium (三尺讲台) is a lesson-prep workbench for teachers: course skeleton, textbook body, attachments, assignments, exam papers with auto-generation and scheduling, version history, backup, and per-class teaching progress.'
+  zh: '三尺讲台，教师的 DSH 备课工作台：课程骨架、教材正文、节点资料、作业库、试卷库（AI 组卷与安排考试）、版本历史与备份迁移、按班级记录授课进度；树节点按当前位置自动编号，增删、移动后自动重排。'
