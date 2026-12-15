@@ -1,7 +1,8 @@
 url: https://github.com/cscschenshan/dsh-quick-queue
 name: cscschenshan/dsh-quick-queue
 category: ui
+icon: https://raw.githubusercontent.com/cscschenshan/dsh-quick-queue/main/icon.png
 description:
-  en: "Adds click-to-send quick reply buttons and an ordered task queue beside the conversation composer, with editable snippets and draggable, collapsible layouts."
-  zh: "在会话输入框旁提供可点击的快捷发送按钮与按顺序执行的任务队列，支持自定义短语、拖动和折叠布局。"
+  en: "Adds click-to-send quick reply buttons and an ordered task queue beside the conversation composer, with editable snippets, draggable and collapsible layouts, and a group filter."
+  zh: "在会话输入框旁提供可点击的快捷发送按钮与按顺序执行的任务队列，支持可编辑短语、拖动和折叠布局以及分组筛选。"
 tarball: https://github.com/cscschenshan/dsh-quick-queue/releases/latest/download/dsh-quick-queue.tgz
