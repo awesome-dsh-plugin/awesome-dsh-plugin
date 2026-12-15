@@ -1,0 +1,8 @@
+url: https://github.com/xiaoxiao19810912/dsh-virtual-screen-kit/tree/main/packages/dsh-screen-cost-optimizer
+name: xiaoxiao19810912/dsh-virtual-screen-kit#dsh-screen-cost-optimizer
+category: usage
+description:
+  en: Audits a virtual-screen session's token usage and estimated DeepSeek Flash cost from local DSH projections, identifies context replay and screenshot-heavy history, and enables earlier automatic compaction with oversized tool-result pruning.
+  zh: 从本地 DSH 投影审计虚拟屏会话的 token 用量与 DeepSeek Flash 估算费用，识别历史重放和截图占比重等问题，并启用更早的自动压缩和超大工具结果裁剪。
+icon: https://raw.githubusercontent.com/xiaoxiao19810912/dsh-virtual-screen-kit/main/assets/icon-cost.png
+tarball: https://github.com/xiaoxiao19810912/dsh-virtual-screen-kit/releases/download/v0.1.0/dsh-screen-cost-optimizer.tgz

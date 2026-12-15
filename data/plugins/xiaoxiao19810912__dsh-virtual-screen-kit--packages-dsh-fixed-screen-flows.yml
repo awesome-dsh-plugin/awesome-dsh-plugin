@@ -1,0 +1,8 @@
+url: https://github.com/xiaoxiao19810912/dsh-virtual-screen-kit/tree/main/packages/dsh-fixed-screen-flows
+name: xiaoxiao19810912/dsh-virtual-screen-kit#dsh-fixed-screen-flows
+category: workflow
+description:
+  en: Compiles declarative fixed-screen action flows into one short deterministic cua_run_code program with a confirmation gate for clicks and typing, unique-window checks, and screenshots saved only to disk.
+  zh: 把声明式的固定虚拟屏操作流程编译成一个简短的确定性 cua_run_code 程序，为点击和输入设置确认闸门，校验窗口唯一匹配，并让截图只落盘而不回传图片。
+icon: https://raw.githubusercontent.com/xiaoxiao19810912/dsh-virtual-screen-kit/main/assets/icon-flow.png
+tarball: https://github.com/xiaoxiao19810912/dsh-virtual-screen-kit/releases/download/v0.1.0/dsh-fixed-screen-flows.tgz
