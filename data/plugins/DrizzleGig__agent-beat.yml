@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/agent-beat
+name: DrizzleGig/agent-beat
+category: workflow
+description:
+  en: 'A local decision ledger for DeepSeek Harness that gates write, edit and apply_patch calls with evidence and risk checks, records reversible file snapshots, and provides a native right-sidebar decision-tree workbench.'
+  zh: '面向 DeepSeek Harness 的本地决策账本：用证据与风险检查门禁 write、edit、apply_patch 写入，保存可回滚文件快照，并在右侧边栏提供原生决策树工作台。'
