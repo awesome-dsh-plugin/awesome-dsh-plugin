@@ -1,0 +1,6 @@
+url: https://github.com/edwardashcombe-design/dsh-interactive-ui
+name: edwardashcombe-design/dsh-interactive-ui
+category: ui
+description:
+  en: Render interactive checklists and progress bars inside DeepSeek Harness chat messages, with persistent state the AI can read and update.
+  zh: 在 DeepSeek Harness 聊天消息中渲染可交互的清单和进度条，状态持久保存并可由 AI 读取和更新。
