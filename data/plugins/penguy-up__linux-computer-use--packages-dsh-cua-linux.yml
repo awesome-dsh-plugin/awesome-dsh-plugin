@@ -1,0 +1,6 @@
+url: https://github.com/penguy-up/linux-computer-use/tree/main/packages/dsh-cua-linux
+name: penguy-up/linux-computer-use#dsh-cua-linux
+category: tools
+description:
+  en: Native Linux Wayland and AT-SPI2 Computer Use provider for DeepSeek Harness.
+  zh: 面向 DeepSeek Harness 的 Linux Wayland 与 AT-SPI2 原生 Computer Use 插件。
