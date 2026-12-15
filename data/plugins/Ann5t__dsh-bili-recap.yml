@@ -1,0 +1,7 @@
+url: https://github.com/Ann5t/dsh-bili-recap
+name: Ann5t/dsh-bili-recap
+category: workflow
+description:
+  en: "Turn a Bilibili link into a timestamped recap with images: subtitles first, DeepSeek ASR fallback, demand-driven frame review by a child agent, and local Markdown plus a self-contained HTML copy."
+  zh: "把 B 站视频链接变成带时间戳、图文并茂的视频回顾：优先使用字幕，没有可用字幕时用 DeepSeek ASR，子代理按需抽帧核验，并生成 Markdown 与单文件 HTML。"
+tarball: https://github.com/Ann5t/dsh-bili-recap/releases/download/v0.1.0/dsh-bili-recap-0.1.0.tgz
