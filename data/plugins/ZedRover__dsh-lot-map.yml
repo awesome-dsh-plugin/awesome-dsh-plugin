@@ -1,0 +1,6 @@
+url: https://github.com/ZedRover/dsh-lot-map
+name: ZedRover/dsh-lot-map
+category: ui
+description:
+  en: 'Shows a live map of agent tool calls, model steps, files, shell, agents, and errors beside the chat.'
+  zh: '在聊天旁的右侧边栏实时展示智能体的工具调用、模型步骤、文件、终端、智能体和错误状态。'
