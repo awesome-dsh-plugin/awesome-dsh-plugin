@@ -1,0 +1,6 @@
+url: https://github.com/winson-young/dsh-apifox-docs
+name: winson-young/dsh-apifox-docs
+category: docs
+description:
+  en: Scans ThinkPHP, Laravel, and webman APIs, previews OpenAPI 3.0.3, and syncs selected endpoints to Apifox after confirmation.
+  zh: 静态扫描 ThinkPHP、Laravel 和 webman 接口，预览 OpenAPI 3.0.3，并在确认后将选定的接口同步到 Apifox。
