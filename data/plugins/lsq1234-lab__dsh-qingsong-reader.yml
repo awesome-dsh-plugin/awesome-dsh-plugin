@@ -1,0 +1,7 @@
+url: https://github.com/lsq1234-lab/dsh-qingsong-reader
+name: lsq1234-lab/dsh-qingsong-reader
+category: ui
+tarball: https://github.com/lsq1234-lab/dsh-qingsong-reader/releases/download/v1.0.0/dsh-qingsong-reader-1.0.0.tgz
+description:
+  en: A local PDF paper reader with section progress, knowledge-card reviews, a focus timer, and optional AI plain-language explanations.
+  zh: 本地解析并阅读 PDF 论文，带章节进度、知识点抽卡、专注计时和可选的 AI 人话解读。
