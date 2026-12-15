@@ -1,0 +1,5 @@
+url: https://github.com/Miguel156/dsh-ungrouped-sessions
+name: Miguel156/dsh-ungrouped-sessions
+category: session
+description:
+  en: 'Opens new sessions under Ungrouped when no workspace is chosen explicitly and links or moves sessions between workspaces from the context menu, making the destination workspace folder the working directory unless the user chose another directory explicitly.'
