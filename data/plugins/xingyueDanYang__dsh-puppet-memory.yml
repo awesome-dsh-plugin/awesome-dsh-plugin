@@ -1,0 +1,8 @@
+url: https://github.com/xingyueDanYang/dsh-puppet-memory
+name: xingyueDanYang/dsh-puppet-memory
+category: memory
+tarball: https://github.com/xingyueDanYang/dsh-puppet-memory/releases/latest/download/dsh-puppet-memory.tgz
+description:
+  en: 'Local cross-session memory for DeepSeek Harness: distills chats into retrievable layered records and three core cards, injecting persona, relations, notes and recent context when needed; entries carry provenance, all data stays in the home directory as plain text with zero dependencies, plus a settings panel, backup and self-check.'
+  zh: '给 DeepSeek Harness 的本地跨会话记忆：把聊天沉淀成可检索的分层记录与三张核心卡，按需注入人设、关系、笔记和近期上下文；条目带出处，数据全在家目录，纯文本、零依赖，附设置面板、备份与自检。'
+icon: https://raw.githubusercontent.com/xingyueDanYang/dsh-puppet-memory/main/icon.png

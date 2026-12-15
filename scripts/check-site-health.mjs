@@ -43,9 +43,17 @@ const catalogUrl = args.get('catalog-url')
 const catalogDir = args.get('catalog-dir')
 const tolerance = Number(args.get('tolerance') ?? 300)
 
-// A plugin page link, as both sites render it: href="/p/<slug>/". Anchored to
-// the exact path so a locale-prefixed link or an asset URL cannot inflate it.
-const PAGE_LINK = /href="\/p\/[^"#?]*"/g
+// Plugin pages are counted from catalog.json, not from the homepage's HTML or
+// sitemap.xml. The homepage is windowed (rendering only the first 24 cards
+// until JS hydrates), and sitemap.xml intentionally lists only indexable
+// high-signal plugins while tail detail pages remain live with noindex.
+// catalog.json is emitted by the exact same build-site.mjs run and carries one
+// entry per rendered /p/<slug>/ detail page.
+function countLivePages(jsonText) {
+  const data = JSON.parse(jsonText)
+  if (!Array.isArray(data?.items)) throw new Error('catalog.json had no items array')
+  return new Set(data.items.map((item) => item?.slug).filter(Boolean)).size
+}
 
 function fail(lines) {
   console.error(`\nFAIL — site health check could not confirm the site is current.\n${lines}\n`)
@@ -68,10 +76,6 @@ async function fetchText(url, attempts = 3) {
     }
   }
   throw new Error(`${url} — ${last.message}`)
-}
-
-function countLivePages(html) {
-  return new Set(html.match(PAGE_LINK) ?? []).size
 }
 
 function countCatalog(dir) {
@@ -114,10 +118,10 @@ try {
 
 let actual
 try {
-  actual = countLivePages(await fetchText(live))
+  actual = countLivePages(await fetchText(new URL('/catalog.json', live).href))
 } catch (err) {
   fail(
-    `  what:  the live site could not be read — ${err.message}\n` +
+    `  what:  the live site's catalog.json could not be read — ${err.message}\n` +
     `  why:   this check cannot tell a stale site from an unreachable one, so it\n` +
     `         reports the failure rather than passing silently.\n` +
     `  next:  confirm ${live} responds, then re-run this workflow.`

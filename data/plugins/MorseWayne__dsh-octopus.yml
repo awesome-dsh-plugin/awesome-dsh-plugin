@@ -1,0 +1,7 @@
+url: https://github.com/MorseWayne/dsh-octopus
+name: MorseWayne/dsh-octopus
+category: agi
+icon: https://raw.githubusercontent.com/MorseWayne/dsh-octopus/main/docs/images/icon-180.png
+description:
+  en: Multi-agent workbench for DSH (formerly dsh-team-router) — task-category model routing with account-aware smart selection, local CLI agent orchestration (Codex / AGY) with an embedded AGY engine, live session viewer with multi-turn resume, and isolated Git worktree diff/merge review.
+  zh: DSH 多智能体工作台（原 dsh-team-router）：按任务类别选模并支持账号感知的智能路由，编排本机 CLI Agent（Codex / AGY，内置 AGY 引擎），提供实时会话视图与多轮续聊，以及隔离 Git Worktree 的 Diff/合并审查。

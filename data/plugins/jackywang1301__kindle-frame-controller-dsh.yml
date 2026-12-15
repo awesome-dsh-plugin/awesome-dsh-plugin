@@ -1,0 +1,7 @@
+url: https://github.com/jackywang1301/kindle-frame-controller-dsh
+name: jackywang1301/kindle-frame-controller-dsh
+category: skill
+description:
+  en: 'Ships a skill that drives a jailbroken Kindle e-ink reader as a rotating display: 758x1024 grayscale rendering, an HTTP slideshow server, SSH push, a four-page info panel fed by a JSON data layer, a work-log ledger, and a workday gate that skips weekends and public holidays.'
+  zh: 把越狱 Kindle 当轮播屏用的技能：758×1024 灰度渲染、HTTP 轮播服务、SSH 直刷、JSON 数据层驱动的四页信息面板、工作台账，以及跳过周末与法定节假日的工作日门禁。
+icon: https://raw.githubusercontent.com/jackywang1301/kindle-frame-controller-dsh/main/assets/icon-180.png

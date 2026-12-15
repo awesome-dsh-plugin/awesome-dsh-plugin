@@ -1,0 +1,7 @@
+url: https://github.com/Kanadego/dsh-shiori
+name: Kanadego/dsh-shiori
+category: memory
+description:
+  en: 'Layered memory for DSH agents: a resident persona card, an always-injected core with derived topic index, trigger-recalled spark cards, and on-demand topic notes, with curation, forgetting and a native web panel.'
+  zh: '面向 DSH Agent 的分层记忆：人设卡常驻，核心记忆与派生索引每轮注入，Spark 卡片按触发词浮回，专题按需展开，并自带整理、遗忘与原生 Web 面板。'
+icon: https://raw.githubusercontent.com/Kanadego/dsh-shiori/main/icon.png

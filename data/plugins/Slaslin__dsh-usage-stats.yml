@@ -1,0 +1,6 @@
+url: https://github.com/Slaslin/dsh-usage-stats
+name: Slaslin/dsh-usage-stats
+category: usage
+description:
+  en: Adds a Usage tab that merges DeepSeek Harness, Codex CLI and Claude Code logs into per-request tokens, cache hit, estimated cost, speed and first-token time, with provider quota, range/provider/model filters and a daily models.dev price sync. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 新增「用量」标签页，把 DeepSeek Harness、Codex CLI 与 Claude Code 的日志合成同一张账：每次请求的 token、缓存命中、估算成本、速度与首字耗时，并带供应商额度、按时间/供应商/模型筛选，以及 models.dev 每日价格同步。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

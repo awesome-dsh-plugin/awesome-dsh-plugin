@@ -1,0 +1,6 @@
+url: https://github.com/creeperrilakkuma-creator/dsh-mc-zdy-all
+name: creeperrilakkuma-creator/dsh-mc-zdy-all
+category: theme
+description:
+  en: Browser-side UI studio with nine tabs (theme, wallpaper, fonts, icons, parts, decorations, brand, layout, advanced). Derives roughly 170 --dsw-* theme tokens from a small palette, paints wallpaper, glass and grain through a single stylesheet, and registers a sidebar entry plus its main panel. Settings live in the browser's localStorage; no host services are called.
+  zh: 浏览器端界面工坊，九个页签（主题/壁纸/字体/图标/部件/装饰/品牌/布局/高级）：从一小组配色推导约 170 个 --dsw-* 主题变量，用一张样式表绘制壁纸、玻璃与颗粒效果，并在侧栏注册入口与主面板。设置只写入当前浏览器的 localStorage，不调用宿主服务。

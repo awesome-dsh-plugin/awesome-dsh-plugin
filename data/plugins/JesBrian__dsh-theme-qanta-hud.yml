@@ -1,0 +1,7 @@
+url: https://github.com/JesBrian/dsh-theme-qanta-hud
+name: JesBrian/dsh-theme-qanta-hud
+category: theme
+description:
+  en: 'Qan[T]-style HUD theme after the Gundam 00 cockpit menu: a boot clip plays while the shell loads, a cockpit wallpaper with a slow sky-blue light sweep sits behind every column, the centre ring with cyan wings frames the blank home, and the palette turns sky-blue on navy with a daylight variant for light mode.'
+  zh: '00Q 风格 HUD 主题（高达00 驾驶舱菜单）：外壳加载时播放启动动画，驾驶舱壁纸叠加缓慢的天蓝光效铺在所有栏目背后，空白首页显示中央圆环与青色翼弧，配色为深蓝底天蓝（#7DD3FC），并为浅色模式提供日光变体。'
+icon: https://raw.githubusercontent.com/JesBrian/dsh-theme-qanta-hud/main/assets/icon-180.png

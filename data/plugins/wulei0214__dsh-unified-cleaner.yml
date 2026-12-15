@@ -1,0 +1,7 @@
+url: https://github.com/wulei0214/dsh-unified-cleaner
+name: wulei0214/dsh-unified-cleaner
+category: session
+description:
+  en: "One place to clean DeepSeek Harness local data: deep session purge (disk logs, projection cache, workspace accounting and the subagent cascade), disk cache reclamation with expiry rules, and workspace temp-file hygiene. Batch select with a preview step, and every deletion goes to the Recycle Bin so it can be restored."
+  zh: 'DSH 一体化清理：会话深度清理（磁盘日志、投影缓存、工作区记账与子代理级联）、带过期判断的磁盘缓存回收、工作区临时文件卫生。支持批量勾选并先出预览，删除一律进系统回收站可还原。'
+icon: https://raw.githubusercontent.com/wulei0214/dsh-unified-cleaner/main/assets/icon-180.png

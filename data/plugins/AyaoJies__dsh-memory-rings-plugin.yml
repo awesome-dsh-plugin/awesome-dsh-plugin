@@ -1,0 +1,6 @@
+url: https://github.com/AyaoJies/dsh-memory-rings-plugin
+name: AyaoJies/dsh-memory-rings-plugin
+category: memory
+description:
+  en: Condenses every DeepSeek Harness conversation into hour, day, month and year memories the model can search on its own. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把每轮对话按小时/天/月/年逐级压缩成本地记忆，并交给模型自行检索。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,7 @@
+url: https://github.com/Kelsonz/dsh-assets-view
+name: Kelsonz/dsh-assets-view
+category: ui
+description:
+  en: Adds an Assets tab to each DSH conversation with the files it saved or delivered, type and extension filters, platform-aware native share/copy/reveal actions, and an in-app preview.
+  zh: 在 DSH 会话顶部添加「产物 / Assets」页签，列出本会话保存或交付的文件，支持类型与后缀筛选、按平台显示的原生分享 / 拷贝 / 定位操作，以及内置预览。
+icon: https://raw.githubusercontent.com/Kelsonz/dsh-assets-view/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/iTraceur/dsh-voice-to-text
+name: iTraceur/dsh-voice-to-text
+category: voice
+icon: https://raw.githubusercontent.com/iTraceur/dsh-voice-to-text/main/assets/icon-180.png
+description:
+  en: Transcribes audio and video into timestamped, speaker-diarized transcripts using local Whisper or Paraformer (sherpa-onnx offline) or cloud ASR (Volcengine, Aliyun, Tencent, OpenAI), with a workbench, player and agent tools.
+  zh: 把音频/视频转成带说话人分离、带时间戳的逐字稿，支持本地 Whisper/Paraformer（sherpa-onnx 离线）或云端 ASR（火山引擎、阿里云、腾讯云、OpenAI），含工作台、播放器与 Agent 工具。

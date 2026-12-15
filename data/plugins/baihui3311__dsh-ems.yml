@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-ems
+name: baihui3311/dsh-ems
+category: workflow
+description:
+  en: 'Local SQLite equipment lifecycle management with inspection, maintenance, repair, downtime/release/transfer/stocktake/scrap workflows and reports; zero external dependencies, offline-ready, LAN multi-device access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '本地 SQLite 设备全生命周期管理，覆盖点检、保养、维修、停机/允产/迁移/盘点/报废闭环与报表，零外部依赖、断网可用、局域网多端。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

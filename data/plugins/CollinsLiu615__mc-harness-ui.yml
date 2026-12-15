@@ -1,0 +1,7 @@
+url: https://github.com/CollinsLiu615/mc-harness-ui
+name: CollinsLiu615/mc-harness-ui
+category: theme
+description:
+  en: Block-world skin with cave and plains palettes, hard 2px edges, inlined pixel fonts, chests for projects, a swinging tool per running task, a permission-driven game-mode badge, and reasoning effort shown as ores.
+  zh: 把 DeepSeek Harness 换成方块世界的皮肤：洞穴与平原两套色板、2px 硬边、内联像素字体，工作区是箱子、运行中的任务是会挥动的工具，状态条按权限亮出游戏模式，推理强度用矿物表示。
+icon: https://raw.githubusercontent.com/CollinsLiu615/mc-harness-ui/main/assets/icon-180.png
