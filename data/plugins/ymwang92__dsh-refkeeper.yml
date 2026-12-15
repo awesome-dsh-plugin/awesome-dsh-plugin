@@ -2,6 +2,6 @@ url: https://github.com/ymwang92/dsh-refkeeper
 name: ymwang92/dsh-refkeeper
 category: tools
 description:
-  en: Collects the papers a DeepSeek Harness conversation cited, checks each one against Crossref, OpenAlex, arXiv and DataCite, and exports the confirmed entries as BibTeX or RIS.
-  zh: 收集对话里引用过的文献，逐条到 Crossref、OpenAlex、arXiv、DataCite 核对，通过核对的导出为 BibTeX 或 RIS。
+  en: 'Collects the papers a DeepSeek Harness conversation cited, checks each one against Crossref, OpenAlex, arXiv, DataCite, PubMed and Open Library, and exports the confirmed entries as BibTeX, RIS or CSL-JSON. Also ships as an MCP server for other AI clients, with a Zotero translator and an audit of which references were really verified.'
+  zh: '收集对话里引用过的文献，逐条到 Crossref、OpenAlex、arXiv、DataCite、PubMed 与 Open Library 核对，通过核对的导出为 BibTeX、RIS 或 CSL-JSON。另提供可接入其他 AI 客户端的 MCP server、Zotero 翻译器，以及一份说明哪些参考文献确实核实过的审计报告。'
 icon: https://raw.githubusercontent.com/ymwang92/dsh-refkeeper/main/docs/images/icon.png
