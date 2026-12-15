@@ -1,0 +1,6 @@
+url: https://github.com/KiLiMe/dsh-privacy-ui
+name: KiLiMe/dsh-privacy-ui
+category: security
+description:
+  en: Hides login and feedback UI entries, reply ratings, and upload switches, and turns off Session Log, telemetry, and product analytics uploads.
+  zh: 隐藏登录与意见反馈入口、回答评价和上传开关，并关闭会话日志、遥测与产品分析上传。
