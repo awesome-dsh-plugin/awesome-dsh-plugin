@@ -11625,7 +11625,7 @@ dsh plugin --profile web add dshmarket
 - [SAXEM1997/specpowers](https://github.com/SAXEM1997/specpowers) — 为 DeepSeek Harness 注册 6 个 SDD+TDD 工作流技能：把 OpenSpec 规格编写与 Superpowers 测试驱动纪律衔接为带审查 Gate 的 Phase 0-4 流水线，零运行时依赖。
 - [sbVAN/dsh-skill-mimo](https://github.com/sbVAN/dsh-skill-mimo) — 实时技能提供器：把小米 MiMo（MiMo Desktop / MiMoCode）的全部 skill 读进 DSH 会话技能目录——engine-config 下的引擎内置技能（该目录缺失时从 app.asar 解包）、MiMoCode 全局与项目根、extensions.json 里扩展贡献的技能目录，以及 MiMo 自己的 skillPathCompat 开关启用的品牌兼容根。
 - [Scodive/Paper-Agent-Skills](https://github.com/Scodive/Paper-Agent-Skills) — 面向 DeepSeek Harness 的科研写作技能包：依据提供的实验记录与文献修订论文、准备逐条 rebuttal、生成汇报 storyboard；每个技能内置 Python 工具，用于打包证据并在本地校验修改。
-- [scstar0405-stack/dsh-ops-preset](https://github.com/scstar0405-stack/dsh-ops-preset) — 面向小白到专家的 Windows 与 Linux 系统排障 Agent 预设：大白话提问、四档沟通深度，先只读后动手、L0–L4 变更护栏与脱敏 Bug 反馈导出。
+- [scstar0405-stack/dsh-ops-preset](https://github.com/scstar0405-stack/dsh-ops-preset) — 面向小白到专家的 Windows 与 Linux 系统排障 Agent 预设：大白话提问、四档沟通深度与输入框快捷换档、先只读后动手与 L0–L4 变更护栏、首次使用声明、工具集自检与脱敏 Bug 反馈导出。
 - [Severin189/finals-tutor](https://github.com/Severin189/finals-tutor) — 根据课件、课堂转写和历年试题梳理理工科期末考点，生成期末复习大纲。先讲清推导，再带学生做例题和变式，最后给出独立练习。
 - [sh-lsy/dsh-qwen-media](https://github.com/sh-lsy/dsh-qwen-media) — Token Plan 图像与视频生成技能：文生图、图像编辑、连贯组图、文生视频、图生视频与参考生视频，并提供按能力对比的模型与输出规格选择。
 - [shenhe3939-debug/local-solution-first](https://github.com/shenhe3939-debug/local-solution-first) — 给 DeepSeek Harness 的「先找本地现成方案、再用证据验证」技能：动手实现、移植、选依赖、排查工具之前，先在项目与本机分层检索已有方案，用可核对的证据判断能否复用，必要条件或风险不满足时明确拒绝复用，并写清哪些结论无法核实。以 DSH 组合包（dsh.bundle）注册到 ctx.skills。
