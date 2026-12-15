@@ -2,6 +2,6 @@ url: https://github.com/higreter/dsh-weekly-goal
 name: higreter/dsh-weekly-goal
 category: workflow
 description:
-  en: A workspace journal for DeepSeek Harness that records daily work and learning notes, then uses your configured model to generate weekly and monthly reports and AI-assisted goal reviews, with optional templates, version history and an AI chat tab.
-  zh: 为 DeepSeek Harness 提供工作日志，记录每天的工作与学习内容，再用已配置的模型生成周报、月报和 AI 目标复盘，支持可选模板、版本历史与 AI 对话。
+  en: Turn AI chats into editable journal drafts, search past tasks, and review monthly goals using daily notes and weekly and monthly reports in DeepSeek Harness and DSH Go.
+  zh: 把 AI 对话整理成可编辑的日志草稿，确认后并入日记。支持查找历史任务、生成周报和月报、对照目标复盘，提供 DSH Go 原生界面。
 icon: https://raw.githubusercontent.com/higreter/dsh-weekly-goal/main/assets/icon-180.png
