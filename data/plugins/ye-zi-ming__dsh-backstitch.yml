@@ -2,7 +2,7 @@ url: https://github.com/ye-zi-ming/dsh-backstitch
 name: ye-zi-ming/dsh-backstitch
 category: workflow
 description:
-  en: "dsh-backstitch helps users adjust prompts, task breakdown and checks after repeated corrections, then compare first-pass results and manual fixes on similar tasks. Personal, non-commercial use only."
+  en: "Helps users adjust prompts, task breakdown and checks after repeated corrections, then compare first-pass results and manual fixes on similar tasks. Personal, non-commercial use only."
   zh: "回形针在你反复补改或重新说明需求时，建议如何调整提问、任务拆分和验收方式，帮助你对比同类任务的一次通过和亲自补改情况。限个人非商业使用。"
 icon: https://raw.githubusercontent.com/ye-zi-ming/dsh-backstitch/main/assets/icon.png
 tarball: https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.2/dsh-backstitch-0.1.2.tgz
