@@ -1,5 +1,5 @@
-url: https://github.com/dawangjiaowolaixunshan-dot/dsh-image-video-canvas-bslab
-name: dawangjiaowolaixunshan-dot/dsh-image-video-canvas-bslab
+url: https://github.com/bslab-cn/dsh-image-video-canvas-bslab
+name: bslab-cn/dsh-image-video-canvas-bslab
 category: vision
 description:
   en: "Multi-engine AI image generation & video infinite canvas for DSH & DSH Go (BSLab Suite, formerly dsh-banana-canvas): text-to-image, image-to-video (Veo / Omni), five-channel auto-fallback across Google Flow (Nano Banana 3), Gemini Web, ChatGPT Web, OpenAI-compatible APIs (GPT Image / FLUX / Seedream) & LocalAI, pixel-locked inpainting, offline BiRefNet cutout, layered transparent SVG, inline video frame capture, 2K/4K upscale, contact sheets & ZIP export."

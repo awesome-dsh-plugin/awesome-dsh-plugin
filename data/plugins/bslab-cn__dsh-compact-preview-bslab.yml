@@ -1,5 +1,5 @@
-url: https://github.com/dawangjiaowolaixunshan-dot/dsh-compact-preview-bslab
-name: dawangjiaowolaixunshan-dot/dsh-compact-preview-bslab
+url: https://github.com/bslab-cn/dsh-compact-preview-bslab
+name: bslab-cn/dsh-compact-preview-bslab
 category: ui
 description:
   en: "Context compaction, preview & sidebar power-pack for DSH & DSH Go (BSLab Suite, formerly dsh-finder-reveal): 65% auto context compression (/compact), live-reload HTML error canvas, 3D STL/3MF preview, direct Word/Excel/PPT (docx/xlsx/pptx) open, sidebar project pin & AI finished/approval auto-pin, live progress monitor (ETA), Finder reveal & ZIP export, zero-scroll Markdown cards, and auto thread titling."

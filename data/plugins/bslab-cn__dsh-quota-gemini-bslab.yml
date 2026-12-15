@@ -1,5 +1,5 @@
-url: https://github.com/dawangjiaowolaixunshan-dot/dsh-quota-gemini-bslab
-name: dawangjiaowolaixunshan-dot/dsh-quota-gemini-bslab
+url: https://github.com/bslab-cn/dsh-quota-gemini-bslab
+name: bslab-cn/dsh-quota-gemini-bslab
 category: remote
 description:
   en: "Unified Antigravity, Claude Code, Codex & Free Gemini quota/usage hub for DSH & DSH Go mobile (BSLab Suite, formerly dsh-go-effort): dual-ring 5h/weekly usage & quota meter with reset countdown, smart reasoning-effort router, free 600K Gemini Desktop & Web dual-channel engine, remote control & safe queued host restart (/dsh-host), /md reader, and /compact bridge."
