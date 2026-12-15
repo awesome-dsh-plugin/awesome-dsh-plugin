@@ -1,0 +1,7 @@
+url: https://github.com/xkk6663/kharon-ide/tree/main/packages/dsh-kharon-cockpit
+name: xkk6663/kharon-ide#dsh-kharon-cockpit
+category: dev
+description:
+  en: 'Sidebar cockpit for local Zephyr firmware projects: build, flash, serial monitor and debug steps, with every run and its evidence exposed to the agent over MCP.'
+  zh: '本地 Zephyr 固件工程的右栏驾驶舱：编译、烧录、串口监视、断点调试，每轮 run 与它的证据都通过 MCP 交给 agent。'
+icon: https://raw.githubusercontent.com/xkk6663/kharon-ide/main/packages/dsh-kharon-cockpit/assets/market-icon.png
