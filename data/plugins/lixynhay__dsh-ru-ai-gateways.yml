@@ -1,0 +1,6 @@
+url: https://github.com/lixynhay/dsh-ru-ai-gateways
+name: lixynhay/dsh-ru-ai-gateways
+category: model
+description:
+  en: Adds six Russian-market AI API gateways to DeepSeek Harness with model catalogs, balance checks, pricing, search and one-click model installation.
+  zh: 将六个俄罗斯 AI API 网关接入 DeepSeek Harness，支持模型目录、余额查询、价格、搜索与一键安装模型。
