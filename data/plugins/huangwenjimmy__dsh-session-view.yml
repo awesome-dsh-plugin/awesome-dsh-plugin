@@ -1,0 +1,7 @@
+url: https://github.com/huangwenjimmy/dsh-session-view
+name: huangwenjimmy/dsh-session-view
+category: session
+description:
+  en: Session view panel that searches session content by relevance, groups sessions by workspace with open, rename, pin and archive actions, and keeps untouched titles summarized from the conversation.
+  zh: 会话视图面板：按相关度搜索会话内容，按工作区分组管理会话（打开、重命名、固定、归档），并让未手动命名的标题随对话持续总结。
+icon: https://raw.githubusercontent.com/huangwenjimmy/dsh-session-view/main/assets/icon-180.png
