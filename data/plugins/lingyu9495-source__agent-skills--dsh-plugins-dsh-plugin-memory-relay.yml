@@ -1,6 +1,7 @@
 url: https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-memory-relay
 name: lingyu9495-source/agent-skills#dsh-plugin-memory-relay
 category: memory
+tarball: https://github.com/lingyu9495-source/agent-skills/releases/download/memory-plugins-v1.0.0/dsh-plugin-memory-relay-1.0.0.tgz
 description:
   en: 'Local plain-text memory and handoff snapshots for DSH so a new session picks up where the last one stopped, with Chinese phrase recall and no network calls.'
   zh: '给 DSH 的本地明文记忆与交接快照：新会话能接着上次继续，支持中文整句召回，全程零出网零计费。'
