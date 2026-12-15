@@ -1,9 +1,3 @@
-# DSH 社区插件目录条目（awesome-dsh-plugin）
-# 用途：在 awesome-dsh-plugin 仓库提 PR 时，把本文件内容保存为
-#   data/plugins/qunzhi007__dsh-task-pilot.yml
-# 字段格式来自社区目录 contributing.md（社区事实标准，非 DSH 第一方官方）。
-# 提 PR 前请对照 awesome-dsh-plugin 仓库当时的 contributing.md 再核对一遍字段。
-
 url: https://github.com/qunzhi007/dsh-task-pilot
 name: qunzhi007/dsh-task-pilot
 category: workflow
