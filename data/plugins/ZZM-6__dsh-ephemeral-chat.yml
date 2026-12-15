@@ -1,0 +1,7 @@
+url: https://github.com/ZZM-6/dsh-ephemeral-chat
+name: ZZM-6/dsh-ephemeral-chat
+category: ui
+icon: https://raw.githubusercontent.com/ZZM-6/dsh-ephemeral-chat/main/assets/icon.png
+description:
+  en: 'Opens a temporary side chat about text selected in a DeepSeek Harness conversation, without adding to the main thread.'
+  zh: '在 DeepSeek Harness 对话中划选文字，打开不进入主对话的临时对话，用来问清不熟悉的名词或句子。'
