@@ -1,5 +1,5 @@
 url: https://github.com/dly-collab/dsh-dongleya
-name: dly-collab/dsh-dongleya
+name: dly-collab/dsh-dongleya#html5-courseware-game-3d-picturebook
 category: tools
 description:
   en: 'Dongleya official plugin for DeepSeek Harness: create responsive single-file HTML5 courseware, 3D demos, educational games, and picture books offline with static audit, connect via OAuth2 PKCE, and sync cloud drafts.'
