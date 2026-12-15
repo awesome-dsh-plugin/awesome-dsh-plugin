@@ -1,0 +1,7 @@
+url: https://github.com/MrQINbili/dsh-color-picker
+name: MrQINbili/dsh-color-picker
+category: ui
+icon: https://raw.githubusercontent.com/MrQINbili/dsh-color-picker/main/assets/icon-180.png
+description:
+  en: 'Reads exact pixel colors from screenshots through an eyedropper popup above the composer and a pick_color tool for the agent, with HEX, RGB, HSL, region averages, and dominant palettes; supports macOS, Windows, and Linux.'
+  zh: '在输入框上方弹出取色面板，并可让 Agent 调用 pick_color 读取截图的精确 HEX、RGB、HSL、区域平均色和主色板；支持 macOS、Windows 和 Linux。'
