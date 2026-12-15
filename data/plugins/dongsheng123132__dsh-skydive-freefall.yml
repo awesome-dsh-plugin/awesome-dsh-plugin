@@ -1,0 +1,7 @@
+url: https://github.com/dongsheng123132/dsh-skydive-freefall
+name: dongsheng123132/dsh-skydive-freefall
+category: skill
+description:
+  en: 'Skydive-style computer use for DeepSeek Harness: two skills around the MIT open-source Freefall macOS agent - install, dry-run and MCP wiring via dsh-mcp-client - plus a goal-loop skill.'
+  zh: '给 DeepSeek Harness 的 Skydive 式电脑操作：围绕 MIT 开源的 Freefall macOS agent 的两个 skill（安装、dry-run、MCP 接入），加一个目标循环 skill。'
+icon: https://raw.githubusercontent.com/dongsheng123132/dsh-skydive-freefall/main/assets/icon-180.png
