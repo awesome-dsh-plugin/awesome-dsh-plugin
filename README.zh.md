@@ -4078,7 +4078,7 @@ dsh plugin --profile web add dshmarket
 - [xiaobaijunya/dsh-cost-meter](https://github.com/xiaobaijunya/dsh-cost-meter) — 按 DeepSeek 模型价目与峰谷时段估算用量费用：每轮对话与底边栏 token 统计旁显示人民币金额，子智能体费用单独列出。
 - [xiaoniangaoh/dsh-token-gist](https://github.com/xiaoniangaoh/dsh-token-gist) — 累计统计输入、输出、缓存读取与缓存写入 token 总用量，删除对话也不会丢失；支持 Gist 备份、按天明细、侧边栏卡片与 /token-usage 命令。
 - [XiaoOu2024/dsh-self-review](https://github.com/XiaoOu2024/dsh-self-review) — 在最终回答送达前先扣住，交给一次独立、最小上下文的模型调用重新推导并校验，只放出校验后的文本，用户看不到草稿。被复核的回答多一次模型请求，文字出现前会多几秒。
-- [xiaoxiao19810912/dsh-virtual-screen-kit#dsh-screen-cost-optimizer](https://github.com/xiaoxiao19810912/dsh-virtual-screen-kit/tree/main/packages/dsh-screen-cost-optimizer) — 从本地 DSH 投影审计虚拟屏会话的 token 用量与 DeepSeek Flash 估算费用，识别历史重放和截图占比重等问题，并启用更早的自动压缩和超大工具结果裁剪。
+- [xiaoxiao19810912/dsh-virtual-screen-kit#dsh-screen-cost-optimizer](https://github.com/xiaoxiao19810912/dsh-virtual-screen-kit/tree/main/packages/dsh-screen-cost-optimizer) — 从本地 DSH 投影审计虚拟屏会话的 token 用量与 DeepSeek Flash 估算费用，识别历史重放和截图占比重等问题，启用更早的自动压缩和超大工具结果裁剪，并只对选择加入的定时虚拟屏会话降低推理档位。
 - [xiaoyangz233/dsh-account-balance-badge](https://github.com/xiaoyangz233/dsh-account-balance-badge) — 在输入框下方显示已登录账户的余额，点开可看当天自首次读数起的余额减少与当前高峰/低谷时段。
 - [xiaweiliang060035/dsh-opencode-go-usage](https://github.com/xiaweiliang060035/dsh-opencode-go-usage) — 悬浮组件实时显示 OpenCode Go 各 key 用量（滚动/每周/每月），限流预警，自动发现 key 池。
 - [Xidong-AI/dsh-rate-limiter](https://github.com/Xidong-AI/dsh-rate-limiter) — 按 provider 令牌桶主动限速，超限请求在发出前延迟排队而非失败，避免触发上游 429。
