@@ -1,0 +1,8 @@
+url: https://github.com/yywlp/dsh-plugin-turn-chime
+name: yywlp/dsh-plugin-turn-chime
+category: notify
+description:
+  en: Plays a short chime on Windows when a main DeepSeek Harness conversation turn finishes normally; subagent turns, interrupts and failed turns stay silent.
+  zh: Windows 下主对话一轮正常完成时播放一声短提示音；子代理回合、中断与失败的回合保持安静。
+icon: https://raw.githubusercontent.com/yywlp/dsh-plugin-turn-chime/main/assets/icon-512.png
+tarball: https://github.com/yywlp/dsh-plugin-turn-chime/releases/download/v1.0.0/dsh-plugin-turn-chime-1.0.0.tgz
