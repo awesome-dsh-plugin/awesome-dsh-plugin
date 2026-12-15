@@ -2934,6 +2934,7 @@ dsh plugin --profile web add dshmarket
 - [xiaobaga281/dsh-effort-mosaic](https://github.com/xiaobaga281/dsh-effort-mosaic) — 把 DSH 模型菜单的「推理等级」一行换成连续滑轨，三套风格可切换：贴近滑块处密实、向左逐渐脱离网格漂散的像素马赛克粒子墙；最高档用软边盖板擦出四团云交融、带飘移星尘的霓虹胶囊轨道；以及以超椭圆节点为档位刻度、最高档甩出极光波幕并从波峰甩出音符的编排轨道。滑块形状、尺寸、填充、强调色、最高档点亮与光晕动画、粒子越界效果均可在插件设置中调整。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [xiaoBai8512/dsh-ai-radar](https://github.com/xiaoBai8512/dsh-ai-radar) — 侧栏行业日报：抓 X 与 Hacker News 的候选帖，按热度、新颖度与讨论度打分，由模型编辑挑出值得点开的条目，并整理公开回复里反复出现的问题。行业、关键词与信源账号可在面板里改。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [xiaochouxia11/dsh-input-assistant](https://github.com/xiaochouxia11/dsh-input-assistant) — 为 DeepSeek Harness 输入框提供原生引用、按会话的本地历史，以及含已安装插件、技能、模型、推理、状态和会话动作的添加菜单。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [xiaocxiaohai666/dsh-prompt-board](https://github.com/xiaocxiaohai666/dsh-prompt-board) — 在 DSH 会话标题栏加入提示词词板，从随包词库点选正向与负向词条，并可提交本机 ComfyUI 工作流，无需离开当前页面。
 - [Xiaofei-fei/dsh-prompt-history](https://github.com/Xiaofei-fei/dsh-prompt-history) — 为 DSH Web 输入框提供终端式体验：↑/↓ 历史（前缀搜索、Ctrl+R）、Codex 风格的历史补全与下一句预测（Tab/→ 接受）、选中工具栏（复制/引用/侧聊追问）、右键直接粘贴、可拖动会话目录，以及能在右栏并行跑第二条 agent 线程的侧聊（fork 全上下文、浮动/分屏、双向桥接、并发写提醒）。
 - [xiaokaizhou/dsh-media-preview](https://github.com/xiaokaizhou/dsh-media-preview) — 在 DSH 聊天记录中自动将本地音视频路径渲染为可播放预览：将路径替换为同源 /api/media-preview/* 路由支持的 <audio>/<video> 播放器，并返回明确的错误状态码。
 - [XiaoleC05/dsh-assist-suite](https://github.com/XiaoleC05/dsh-assist-suite) — 侧栏对话助手：工作区长期记忆、语音与提示词输入增强，以及给回复、注释、文档和网页文案分别选的 15 种表达风格。
@@ -4809,7 +4810,7 @@ dsh plugin --profile web add dshmarket
 - [AndrewGPU/dsh-codex-cli-native](https://github.com/AndrewGPU/dsh-codex-cli-native) — 采用 MIT 许可的 DSH 适配器，通过另行安装的官方 Codex CLI 提供对话、DSH 工具及图片输入。
 - [angusggsimid/dsh-antigravity-acp](https://github.com/angusggsimid/dsh-antigravity-acp) — 通过官方 Antigravity ACP 接入 Gemini，工具经反向隧道在本机执行。默认模型是 Gemini 3.8 Flash，路线可以改成 agy 接受的其他模型 id。
 - [anheon/dsh-connect-codearts](https://github.com/anheon/dsh-connect-codearts) — 使用华为云 IAM 访问密钥将码道 CodeArts Doer 模型接入 DeepSeek Harness，支持模型发现、积分余额和自动签到开关。
-- [AnoneX2/dsh-retry-and-switch](https://github.com/AnoneX2/dsh-retry-and-switch) — 按会话重试临时模型请求失败，并可按顺序轮换提供方、模型和思考强度。
+- [AnoneX2/dsh-retry-and-switch](https://github.com/AnoneX2/dsh-retry-and-switch) — 请求模型失败后自动重试，支持在选定的多个模型中进行轮换重试。
 - [Ansonfishing/dsh-model-manager](https://github.com/Ansonfishing/dsh-model-manager) — DSH Web 视图中的本地 LLM 推理服务控制面板:服务注册表与健康检查/停止控制、llama.cpp / SGLang / vLLM 命名参数 profile(保存前做 KV/显存校验)、GPU 探测与 tok/s 测速。
 - [antonio-mastropaolo/dsh-anthropic-membership](https://github.com/antonio-mastropaolo/dsh-anthropic-membership) — 用 Claude Pro/Max 会员登录 DeepSeek Harness（无需 API key），将 Anthropic 请求图片长边压到 2000px，精简 /compact 摘要请求，并显示 5 小时/每周套餐用量百分比与 DSH 消息数。
 - [anye-99/dsh-codearts-auth](https://github.com/anye-99/dsh-codearts-auth) — 华为云 CodeArts 浏览器登录，并把 CodeBuddy、WorkBuddy、LobsterAI、Qoder（国际版与中国版）、TRAE、Cline、Loomy、Raccoon Work、MiniMax Code、TeleAgent、ZCode、Step Code、Antigravity 注册为 LLM 提供商；各 provider 独立账号池，其中多家在同一面板内提供额度余额与每日签到。
@@ -12257,6 +12258,7 @@ dsh plugin --profile web add dshmarket
 - [lambeta/dsh-first-mate](https://github.com/lambeta/dsh-first-mate) — 先做计划，再把每个独立片段连同一份自足的 brief 交给船员子智能体；在 git 仓库里每位船员各占一个 worktree，一位失败不会连带取消其他，结果以证据形式回来（分支、路径、摘要）。右侧栏的「船员」页签实时展示运行，船员挂载自己的 agent preset，因此即使本会话只读，它们也能写文件、跑命令。
 - [lanechenhku/dsh-post-draft-auto](https://github.com/lanechenhku/dsh-post-draft-auto) — 本地出稿工作台（DSH 插件）：post_facts 先把带 sourceUrl 的事实抓回来（bioRxiv/medRxiv DOI 元数据、npm 包、线上版本与发行说明、任意网页），模型再写英文主推与中文回复（各自标 280 计权字数）并生成 1200×675 卡片（出 PNG 需本机 headless Chrome，没有只给 SVG）。右侧栏「出稿」页签与本地工作台可列出草稿、按纯文本复制两稿、标记已发；标记只追加本地台账，真正发到 X 仍由你手动完成——没有 X API、不碰凭据、零依赖。post_save 拒绝没有 facts 的稿子，正文里出现事实中查不到的数字会被记成 blocker。
 - [LaoLiang-agent/HarnessKit](https://github.com/LaoLiang-agent/HarnessKit) — 面向个人开发者与小团队的多 Agent 工程流程框架：七个角色、四档流程、人工审批点、护栏，以及随任务归档持续沉淀规格与经验的共享资产仓库。
+- [laose66/dsh-idle-shutdown](https://github.com/laose66/dsh-idle-shutdown) — 在所有对话都空闲且处于设定时间段内时关闭电脑，带可撤销倒计时。
 - [LarryE135/dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) — 面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行时、glob/grep 只读并发、计划模式面板与阶段门控、可选交付门，并在 Windows x64 默认附带无需 Git Bash/WSL 的 Bash 工具 fl_bash（底层开源 Rust 解释器 flash-sh.exe，默认 fail-closed 审批）。
 - [laytop/dsh-planexecverif](https://github.com/laytop/dsh-planexecverif) — DeepSeek Harness 组合工具：用模型 A 规划、用户选方案、模型 B 执行、模型 C 核对（PASS/FAIL），失败时带返工项回到 B 重试。其 HTTP 路由接入 DSH 宿主准入检查（connection.requestRejection/admit），并回退到回环地址与同源校验。
 - [lb290/dsh-zentao-ai-workbench](https://github.com/lb290/dsh-zentao-ai-workbench) — DSH 侧栏禅道工作台：粘贴禅道浏览页链接读取 Bug/任务/需求，多选后交给当前或新会话（带入描述、最近动态、截图转真实图片附件、其它附件落盘可读），AI 处理完把备注与状态（已解决、已关闭、重新激活、开始、完成等）单条或批量回写禅道，面板与 5 个 Agent 工具都能写；Bug 的备注与状态回写已实测通过，任务与需求表单走同一套代码路径。
