@@ -1,0 +1,7 @@
+url: https://github.com/miaoyiming234/dsh-openkodo-usage
+name: miaoyiming234/dsh-openkodo-usage
+category: usage
+tarball: https://github.com/miaoyiming234/dsh-openkodo-usage/releases/download/v1.2.0/dsh-openkodo-usage-1.2.0.tgz
+description:
+  en: Adds a chip to the DSH Session title bar showing this task's estimated OpenKodo plan-credit spend, including per-model credit multipliers, and the remaining plan allowance.
+  zh: 在 DSH 会话顶部标题栏显示本次任务的 OpenKodo 额度消耗估算（含模型倍率）与剩余套餐额度。
