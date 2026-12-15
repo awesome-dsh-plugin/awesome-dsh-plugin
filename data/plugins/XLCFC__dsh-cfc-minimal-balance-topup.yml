@@ -1,0 +1,6 @@
+url: https://github.com/XLCFC/dsh-cfc-minimal-balance-topup
+name: XLCFC/dsh-cfc-minimal-balance-topup
+category: ui
+description:
+  en: Shows the signed-in DeepSeek account balance in the left sidebar footer above Settings and refreshes it every 30 seconds. Hover for wallet and bonus details; click the amount to refresh. The 紧急充值 button opens the official top-up page inside the desktop Harness window (¥10 and Alipay preselected), where 立即充值 generates a payment QR code. Without the native view it opens a browser tab. Requires a signed-in DeepSeek account; API-key balances are not shown, and the plugin does not read API keys or tokens.
+  zh: 在左侧栏底部、设置按钮上方显示已登录 DeepSeek 账户的钱包余额，每 30 秒刷新一次。悬停可查看各钱包与赠送余额明细，点击金额立即刷新。「紧急充值」按钮在桌面端 Harness 内打开官方充值页（默认 ¥10 与支付宝），在该页点击「立即充值」生成付款二维码；无法使用原生视图时改为浏览器标签页打开。需要已登录 DeepSeek 账户，不显示 API Key 余额，插件不读取 API Key 或令牌。
