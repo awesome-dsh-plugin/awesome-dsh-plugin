@@ -2,6 +2,6 @@ url: https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare
 name: lijiaqi-AI-Product-Manager/dsh-agent-compare
 category: workflow
 description:
-  en: 'Compare 2–4 answers, files or live pages in the main DSH Desktop or Web conversation. Pick styles, compare blind or openly, and review what you adopt. The Chinese/English interface keeps the chosen result and reasons in context.'
-  zh: '鲸挑细选 AgentCompare。在 DSH 桌面端或 Web 主对话中比较 2–4 版回答、文件或可操作网页。可选择风格、盲选或公开对比，再审查采用。界面支持中英双语，保留选择结果与理由。'
+  en: 'Compare 2–6 answers, files or live pages in DSH Desktop or Web, choose blind or openly and review changes before applying them in an interface available in 11 languages.'
+  zh: '鲸挑细选 AgentCompare 支持 11 种界面语言，可在 DSH 桌面版或 Web 主对话中比较 2–6 版回答、文件或可操作网页，盲选或公开对照后审阅并采用改动。'
 icon: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/main/assets/icon.png
