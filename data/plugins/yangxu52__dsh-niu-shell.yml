@@ -1,0 +1,6 @@
+url: https://github.com/yangxu52/dsh-niu-shell
+name: yangxu52/dsh-niu-shell
+category: tools
+description:
+  en: Bundles the Niubash runtime for DSH on Windows x64 and adds a niu tool for running bash commands, with DSH sandbox integration, timeouts, background jobs, and UTF-8 output with spill files.
+  zh: 为 Windows x64 上的 DSH 内置 Niubash 运行时并新增 niu 工具执行 bash 命令，支持 DSH 沙箱集成、超时、后台任务，以及带完整输出文件的 UTF-8 输出。
