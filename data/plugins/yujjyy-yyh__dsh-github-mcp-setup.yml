@@ -1,0 +1,7 @@
+url: https://github.com/yujjyy-yyh/dsh-github-mcp-setup
+name: yujjyy-yyh/dsh-github-mcp-setup
+category: tools
+icon: https://raw.githubusercontent.com/yujjyy-yyh/dsh-github-mcp-setup/main/assets/icon-180.png
+description:
+  en: Connects GitHub to DeepSeek Harness through your own GitHub OAuth App and adds the GitHub MCP server as a connector.
+  zh: 通过你自己的 GitHub OAuth App 为 DeepSeek Harness 授权 GitHub，并添加 GitHub MCP 服务器连接器。
