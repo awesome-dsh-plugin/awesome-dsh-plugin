@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-plan-grilling
+name: ZZR-rui-997/dsh-plan-grilling
+category: skill
+description:
+  en: "Interview a plan before work starts: rounds of grilling questions on goal, scope, acceptance criteria and failure modes, plus fact-checking delegated to independent lookups, so a wrong first step does not cost a whole rework."
+  zh: "开工前对方案本身做分轮拷问：目标、范围、验收标准、失效模式逐层问透，事实外派独立核实，拦住「开头第一步错、后面全返工」。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-plan-grilling/main/icon.png
