@@ -2,5 +2,5 @@ url: https://github.com/qq111987654321/dsh-emberwick
 name: qq111987654321/dsh-emberwick
 category: session
 description:
-  en: 'At local midnight it arms a one-shot flag; at the next turn start in that session, burns old tool results into one-line summaries, keeping recent outputs and every conversation message intact. Subagent sessions are skipped; original events stay in the session log.'
-  zh: '每天零点立一个待烧标记；下一轮对话开始时，把这个会话里旧的工具结果烧成一行摘要，只保留最近几条输出和全部对话消息；不碰子代理和其他会话，原文仍留在会话日志里，可按需回查。'
+  en: 'At local midnight it arms a one-shot flag; at the next turn start it compacts old tool-using work turns into one plugin snapshot — reasoning, tool calls, and tool results are burned while the visible conclusions stay. Pure chat turns and the current turn are untouched.'
+  zh: '每天零点立一个待烧标记；下一轮对话开始时，把旧的、用过工具的工作回合压成一条插件快照——思考、工具调用和工具回显烧掉，保留当时写下的结论；纯聊天回合和当前回合不动。'
