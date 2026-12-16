@@ -1,5 +1,5 @@
-url: https://github.com/MootingMozart/dsh-agent-company
-name: MootingMozart/dsh-agent-company
+url: https://github.com/FoldingSpaceIntelligence/dsh-agent-company
+name: FoldingSpaceIntelligence/dsh-agent-company
 category: workflow
 description:
   en: Runs a persistent AI company inside DSH with a partner and three role sessions, a shared ledger, self-scheduled wake-ups, owner approvals, and a manual in-plugin update button.
