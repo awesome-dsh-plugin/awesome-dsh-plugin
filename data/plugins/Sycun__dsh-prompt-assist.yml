@@ -2,6 +2,6 @@ url: https://github.com/Sycun/dsh-prompt-assist
 name: Sycun/dsh-prompt-assist
 category: ui
 description:
-  en: Press Tab in an empty composer to predict the next prompt from recent messages, or pause while typing to preview an inline completion and a rewrite in one model call. Tab accepts the suggestion without sending it.
-  zh: 在空输入框按 Tab，根据当前会话预测下一句。开启自动预览后，停笔时一次模型调用可同时给出灰字续写和整段改写，按 Tab 只采纳灰字，不发送。
+  en: Preview up to three context-aware completions, accept one with Tab, and review prompt rewrites with highlighted changes and protected terms.
+  zh: 结合当前会话预测下一句或续写半句，最多提供 3 个候选，按 Tab 采纳，整段改写时高亮差异并保护指定术语。
 icon: https://raw.githubusercontent.com/Sycun/dsh-prompt-assist/main/assets/icon-180.png
