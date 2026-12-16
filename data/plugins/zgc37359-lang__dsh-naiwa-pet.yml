@@ -1,0 +1,7 @@
+url: https://github.com/zgc37359-lang/dsh-naiwa-pet
+name: zgc37359-lang/dsh-naiwa-pet
+category: fun
+description:
+  en: Desktop pets for the DSH Web UI that play eleven-row Codex-style sprite sheets from live agent state, swapping six bundled skins as the agent starts, works, finishes or fails.
+  zh: DSH Web UI 的桌宠：按 8×11 的 Codex 精灵图逐帧播放，跟着 agent 开始、干活、收工、报错换动作，六套内置皮肤随状态自动切换。
+icon: https://raw.githubusercontent.com/zgc37359-lang/dsh-naiwa-pet/main/assets/icon-180.png
