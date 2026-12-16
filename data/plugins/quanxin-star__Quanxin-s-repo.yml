@@ -1,0 +1,6 @@
+url: https://github.com/quanxin-star/Quanxin-s-repo
+name: quanxin-star/Quanxin-s-repo
+category: memory
+description:
+  en: Represents emotion as the rhythm of two signals, promote and suppress, whose twelve-bit patterns map to eight emotions; rounds of emotion grow into feelings bound to a specific subject and linked in a three-tier network. Mood is kept per conversation while the feeling layer carries across them. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 用「促进」与「抑制」两个信号排成的节奏表示情绪，一段段情绪长成绑在具体对象上的情感，并沿三层网络联立出更复杂的情感；情绪每段对话各算一份，情感层跨对话延续。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

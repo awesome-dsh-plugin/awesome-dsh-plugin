@@ -1,0 +1,6 @@
+url: https://github.com/ruichina/dsh-session-delete
+name: ruichina/dsh-session-delete
+category: session
+description:
+  en: Permanently deletes sessions from the sidebar row menu, the hover trash button, or the session_delete agent tool, removing the stored logs, projection cache and workspace entry instead of only archiving them.
+  zh: 从侧边栏行菜单、悬停垃圾桶按钮或 session_delete 智能体工具永久删除会话，连同已保存日志、投影缓存和工作区条目一起清掉，而不只是归档隐藏。

@@ -1,0 +1,6 @@
+url: https://github.com/atorber/dsh-ctxirang-token-hub
+name: atorber/dsh-ctxirang-token-hub
+category: model
+description:
+  en: 'Connects China Telecom Cloud Xingchen Token Plan (Personal and Enterprise) as DSH model providers over its OpenAI-compatible gateway, exposing 9 models under ctxirang-personal and ctxirang-enterprise. Ships a dedicated Settings page with write-only APP Key storage, per-plan enable switches that add or remove models without a restart, and a built-in connectivity test.'
+  zh: '将天翼云星辰 Token Plan 个人版与企业版经 OpenAI 兼容网关接入 DSH，在 ctxirang-personal 与 ctxirang-enterprise 路由下提供 9 个模型。自带独立设置页，支持只写不回显的 APP Key 配置、无需重启即可即时上下线模型的套餐开关与内置连通性测试。'

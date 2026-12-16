@@ -43,13 +43,17 @@ const catalogUrl = args.get('catalog-url')
 const catalogDir = args.get('catalog-dir')
 const tolerance = Number(args.get('tolerance') ?? 300)
 
-// Plugin pages are counted from sitemap.xml, not from the homepage's links.
-// The homepage is windowed (it renders a fixed slice of entries and loads the
-// rest on scroll), so counting href="/p/<slug>/" there measures the window,
-// not the site: on 2026-10-19 it reported 48 pages against a 5,945-entry
-// catalog and failed every day from at least 2026-10-10. The sitemap lists
-// every page in both locales, which is what this check actually wants.
-const PAGE_LOC = /<loc>([^<]+)<\/loc>/g
+// Plugin pages are counted from catalog.json, not from the homepage's HTML or
+// sitemap.xml. The homepage is windowed (rendering only the first 24 cards
+// until JS hydrates), and sitemap.xml intentionally lists only indexable
+// high-signal plugins while tail detail pages remain live with noindex.
+// catalog.json is emitted by the exact same build-site.mjs run and carries one
+// entry per rendered /p/<slug>/ detail page.
+function countLivePages(jsonText) {
+  const data = JSON.parse(jsonText)
+  if (!Array.isArray(data?.items)) throw new Error('catalog.json had no items array')
+  return new Set(data.items.map((item) => item?.slug).filter(Boolean)).size
+}
 
 function fail(lines) {
   console.error(`\nFAIL — site health check could not confirm the site is current.\n${lines}\n`)
@@ -72,22 +76,6 @@ async function fetchText(url, attempts = 3) {
     }
   }
   throw new Error(`${url} — ${last.message}`)
-}
-
-function countLivePages(xml) {
-  const slugs = new Set()
-  for (const m of xml.matchAll(PAGE_LOC)) {
-    let pathname
-    try {
-      pathname = new URL(m[1]).pathname
-    } catch {
-      continue
-    }
-    if (pathname.startsWith('/zh/')) continue
-    const page = /^\/p\/(.+?)\/?$/.exec(pathname)
-    if (page) slugs.add(page[1])
-  }
-  return slugs.size
 }
 
 function countCatalog(dir) {
@@ -130,10 +118,10 @@ try {
 
 let actual
 try {
-  actual = countLivePages(await fetchText(new URL('/sitemap.xml', live).href))
+  actual = countLivePages(await fetchText(new URL('/catalog.json', live).href))
 } catch (err) {
   fail(
-    `  what:  the live site's sitemap could not be read — ${err.message}\n` +
+    `  what:  the live site's catalog.json could not be read — ${err.message}\n` +
     `  why:   this check cannot tell a stale site from an unreachable one, so it\n` +
     `         reports the failure rather than passing silently.\n` +
     `  next:  confirm ${live} responds, then re-run this workflow.`

@@ -1,0 +1,7 @@
+url: https://github.com/YZDame/suhuang-lite
+name: YZDame/suhuang-lite
+category: workflow
+description:
+  en: Runs Zhixue grading in DeepSeek Harness with Markdown rubrics, bundled grading skills, and aggregate statistics export.
+  zh: 在 DeepSeek Harness 中用 Markdown 评分细则批改智学网答卷，内置细则生成、站点适配和统计 Skills。
+icon: https://raw.githubusercontent.com/YZDame/suhuang-lite/main/chrome/icons/icon128.png

@@ -1,0 +1,6 @@
+url: https://github.com/ruochen361/dsh-handover
+name: ruochen361/dsh-handover
+category: session
+description:
+  en: "Folds a completed DSH turn into a six-section task brief (goal, done, open items, key files and locations, constraints and preferences, acceptance criteria) and opens it as an editable draft in a new session, without sending it or touching the source session. The brief is generated with the source conversation's model; retries reuse a 5-minute success cache, in-flight requests are cancelled when the page closes, and the turn window, output limit, draft mode and language are configurable."
+  zh: "把一轮已结束的 DSH 对话折叠成六段式任务书（目标、已完成、未完成、关键文件与位置、约束与偏好、验收标准），以可编辑草稿开在新会话里——不自动发送、不改动原会话。任务书沿用原会话的模型生成；重试命中 5 分钟成功缓存，页面关闭会中止在飞请求，回看轮数、输出上限、草稿模式与语言均可配置。"

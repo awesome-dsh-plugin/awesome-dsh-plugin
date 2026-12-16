@@ -1,0 +1,6 @@
+url: https://github.com/Jettlin927/dsh-safe-swarm
+name: Jettlin927/dsh-safe-swarm
+category: workflow
+description:
+  en: Lock-free MVCC/OCC transaction engine, AST/config contract guard, causal partial rollback, and dashboard for multi-worker swarms.
+  zh: 面向多 Worker 并发蜂群的无锁 MVCC/OCC 事务引擎、跨文件 AST/配置契约校验、因果最小局部回滚与战情大盘。

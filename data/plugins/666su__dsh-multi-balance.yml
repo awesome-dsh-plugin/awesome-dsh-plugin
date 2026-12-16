@@ -1,0 +1,7 @@
+url: https://github.com/666su/dsh-multi-balance
+name: 666su/dsh-multi-balance
+category: usage
+icon: https://raw.githubusercontent.com/666su/dsh-multi-balance/main/assets/icon-180.png
+description:
+  en: One composer-dock pill that shows the balance of the vendor the current conversation is using, plus that conversation token spend. Reads DeepSeek by account sign-in and queries Volcengine, Alibaba Cloud, Tencent Cloud, Baidu AI Cloud, Kimi and Zhipu through their own read-only billing APIs; credentials stay in a local 0600 file. Every HTTP route is admitted by the harness first (Host/Origin fence plus an authenticated peer).
+  zh: 输入框下方一条余额，跟随当前对话所用厂商，并显示该对话的 token 花费。DeepSeek 走账号登录免 Key；火山方舟、阿里云、腾讯云、百度智能云、Kimi、智谱分别走各自只读计费接口，凭证保存在本地 0600 文件。所有 HTTP 路由先经宿主准入层校验（Host/Origin 围栏 + 已认证 Peer）。

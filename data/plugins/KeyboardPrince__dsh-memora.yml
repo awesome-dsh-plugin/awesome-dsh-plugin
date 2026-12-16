@@ -1,0 +1,6 @@
+url: https://github.com/KeyboardPrince/dsh-memora
+name: KeyboardPrince/dsh-memora
+category: memory
+description:
+  en: 'Cross-session memory and persona for DeepSeek Harness: transparent Markdown docs + L1 topic shards, bi-temporal fact timeline & local entity graph, FTS5 + vector hybrid search, secret guardrails, and native DSH workbench + right-sidebar inspector.'
+  zh: 'DeepSeek Harness 跨会话记忆与人格插件：透明 Markdown + L1 专题分片、中文分词 FTS5 + 向量混合检索、2-Hop 本地实体图谱、双时态事实时间线、零模型整理与原生 DSH 工作台。'

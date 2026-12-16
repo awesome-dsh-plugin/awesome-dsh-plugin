@@ -1,0 +1,6 @@
+url: https://github.com/0xnolanyu/anycubic-mcp/tree/main/dsh-plugin
+name: 0xnolanyu/anycubic-mcp#dsh-plugin
+category: tools
+description:
+  en: 'Anycubic cloud printer plugin for DeepSeek Harness: a skill plus an MCP server bridge. The Python server (anycubic-mcp, installed separately) uploads and starts G-code, checks slot colours against the job, screens the bed by camera with a vision model and runs a local print queue. The session token is read from your signed-in Anycubic desktop app and stored locally. Tested on a Kobra X with an ACE 2 Pro.'
+  zh: 'Anycubic 云打印插件：一个技能加一个 MCP 服务桥接。Python 服务端（anycubic-mcp，需另行安装）负责上传并启动 G-code、核对料槽颜色与任务是否一致、用相机加视觉模型检查床面、运行本地打印队列。会话令牌从本机已登录的 Anycubic 桌面端读取，只存本地。已在 Kobra X + ACE 2 Pro 上实测。'

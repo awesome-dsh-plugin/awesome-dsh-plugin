@@ -1,0 +1,8 @@
+url: https://github.com/Lin-Liszt/dsh-aemeath-theme
+name: Lin-Liszt/dsh-aemeath-theme
+category: theme
+description:
+  en: 'A Wuthering Waves Aemeath theme for DSH with a pixel window frame, clear glass dock cards (with a white-card toggle), circular clickable portraits, a 4K splash, three looping video backdrops and a starlight pink/cyan skin. Includes a wallpaper / avatar manager. All HTTP routes require same-origin checks.'
+  zh: '《鸣潮》爱弥斯主题：像素窗框、可切换白底的透明玻璃卡片、圆形可点击头像、4K 开屏、三段循环视频背景与星辉粉紫皮肤；附带壁纸/头像管理面板。所有 HTTP 路由均已加同源校验。'
+icon: https://raw.githubusercontent.com/Lin-Liszt/dsh-aemeath-theme/main/icon.png
+tarball: https://github.com/Lin-Liszt/dsh-aemeath-theme/releases/download/v1.9.14/dsh-aemeath-theme.tgz

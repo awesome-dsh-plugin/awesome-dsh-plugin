@@ -1,0 +1,7 @@
+url: https://github.com/lingxiao-daniel/dsh-personal-workbench-zentao
+name: lingxiao-daniel/dsh-personal-workbench-zentao
+category: tools
+description:
+  en: 'ZenTao personal workbench: one panel over the stories, bugs and tasks you created or that are assigned to you — plus local offline tasks — with a configurable risk engine that ranks what is overdue, due soon, stalled or blocked, and seven tools that let the agent read and update them.'
+  zh: '禅道个人工作台：把我创建的或指派给我的需求、缺陷、任务与线下任务汇总到一个面板，带可配置的风险引擎（逾期、临近到期、停滞、阻塞排序），并注册 7 个工具供 Agent 读写。'
+icon: https://raw.githubusercontent.com/lingxiao-daniel/dsh-personal-workbench-zentao/main/assets/icon-180.png

@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/GlotGrid/tree/main/packages/harness
+name: zhiyuanvision-lang/GlotGrid#harness
+category: dev
+description:
+  en: 'Checks local JSON, YAML, ARB, XCStrings, and XML copy for missing translations and hardcoded strings.'
+  zh: '本机检查 JSON、YAML、ARB、XCStrings 和 XML 文案，找出漏翻和写死在代码里的字符串。'
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/GlotGrid/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/zhiyuanvision-lang/GlotGrid/releases/download/v0.1.0/dsh-glotgrid-0.1.0.tgz

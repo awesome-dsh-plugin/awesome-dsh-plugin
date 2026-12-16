@@ -1,0 +1,7 @@
+url: https://github.com/while-xiaohan/dsh-douyin-autopilot/tree/main/dsh-plugin
+name: while-xiaohan/dsh-douyin-autopilot#dsh-plugin
+category: fun
+description:
+  en: 'Douyin autopilot for DeepSeek Harness that auto-scrolls the recommendation feed, picks one video, comments on it and sometimes mentions you.'
+  zh: '抖音自动巡航：在 DeepSeek Harness 右侧栏自动刷推荐流，挑一条视频写评论，并按概率 @ 你。'
+icon: https://raw.githubusercontent.com/while-xiaohan/dsh-douyin-autopilot/main/dsh-plugin/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/Zhaoyan-September/dsh-mimo-kit
+name: Zhaoyan-September/dsh-mimo-kit
+category: tools
+description:
+  en: 'Single-key MiMo toolbox for DeepSeek Harness: ASR transcription, TTS with voice cloning, and Batch API at half price.'
+  zh: 'DSH 单 key MiMo 工具箱：语音转写、语音合成（含音色克隆）、批量推理半价通道。'

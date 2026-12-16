@@ -1,0 +1,6 @@
+url: https://github.com/YuanweiWu911/dsh-plugin-cut-screen
+name: YuanweiWu911/dsh-plugin-cut-screen
+category: ui
+description:
+  en: 'Adds a WeChat-style screenshot button to the DSH composer: drag a region, copy the crop to the clipboard, and attach it to the message.'
+  zh: 在 DSH 输入框工具行加一个微信式截图按钮：拖拽框选，把裁剪结果复制到剪贴板并插入消息。

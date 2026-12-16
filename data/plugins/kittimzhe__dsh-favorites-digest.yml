@@ -1,0 +1,6 @@
+url: https://github.com/kittimzhe/dsh-favorites-digest
+name: kittimzhe/dsh-favorites-digest
+category: browser
+description:
+  en: 'Exports your own Douyin and Xiaohongshu web collections to Markdown via /favorites: drives a logged-in browser session over Playwright CDP, confirms login with hard signals (session cookies, avatar-vs-login-button probe) instead of trusting homepage strings, aborts rather than exporting the logged-out recommendation feed, identifies open-source projects in collected items via the GitHub search API, and renders a per-collection digest with provenance. Personal backup tool: own account, own data only.'
+  zh: '通过 /favorites 把自己的抖音、小红书网页收藏导出为 Markdown：用登录态浏览器（Playwright CDP）驱动，登录判定用硬信号（会话 cookie、头像对登录按钮的探针）而非首页字符串，未登录时中止而不是导出推荐流，用 GitHub 搜索 API 识别收藏中的开源项目，并按收藏渲染带出处的汇总。个人备份工具——仅自己账号、自己数据。'

@@ -1,0 +1,7 @@
+url: https://github.com/lzzut/tarot-astrology/tree/main/dsh-plugin
+name: lzzut/tarot-astrology#dsh-plugin
+category: skill
+description:
+  en: Adds tarot spreads and natal-chart readings to the agent — 78 cards drawn by a local script, 14 spreads, astrology computed on your machine with no third-party API and no account.
+  zh: 给 agent 加上塔罗与本命盘解读：本地脚本洗牌抽牌、14 种牌阵、星盘在本机算，不调第三方接口、不需要账号，出生数据不出本机。
+icon: https://raw.githubusercontent.com/lzzut/tarot-astrology/main/dsh-plugin/icon-180.png

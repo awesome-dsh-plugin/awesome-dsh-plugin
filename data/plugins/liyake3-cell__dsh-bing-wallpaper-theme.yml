@@ -1,0 +1,7 @@
+url: https://github.com/liyake3-cell/dsh-bing-wallpaper-theme
+name: liyake3-cell/dsh-bing-wallpaper-theme
+category: theme
+description:
+  en: Sets the DeepSeek Harness conversation background to Bing's wallpaper of the day and refreshes it automatically.
+  zh: 将 DeepSeek Harness 对话页面背景设为必应每日壁纸，并每天自动更新。
+icon: https://raw.githubusercontent.com/liyake3-cell/dsh-bing-wallpaper-theme/main/assets/icon.png

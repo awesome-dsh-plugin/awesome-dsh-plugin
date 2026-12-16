@@ -1,0 +1,6 @@
+url: https://github.com/Bobnemimimmi/dsh-content-width-ruler
+name: Bobnemimimmi/dsh-content-width-ruler
+category: ui
+description:
+  en: 'Shows the live width offset of the conversation body and of both sidebars from their native defaults while dragging DSH''s native resize handles, with an optional snap step for the conversation body.'
+  zh: '拖动 DSH 原生拖拽条时，实时显示会话正文与左右侧边栏宽度相对各自默认值的偏移，正文支持可选的位置吸附步长。'

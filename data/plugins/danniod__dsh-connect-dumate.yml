@@ -1,0 +1,6 @@
+url: https://github.com/danniod/dsh-connect-dumate
+name: danniod/dsh-connect-dumate
+category: model
+description:
+  en: 'Connect DeepSeek Harness (DSH) to DuMate (Baidu Dazi) cloud models through a managed account pool.'
+  zh: '让 DeepSeek Harness（DSH）通过托管账号池使用 DuMate（百度搭子）云端模型。'

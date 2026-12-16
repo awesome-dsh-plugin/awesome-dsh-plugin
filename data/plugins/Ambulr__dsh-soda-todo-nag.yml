@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-todo-nag
+name: Ambulr/dsh-soda-todo-nag
+category: workflow
+description:
+  en: 'Reminds the agent to create its todo list, keep it updated, and close it before answering - the nudge is injected after tool results when the list goes stale.'
+  zh: '提醒模型建 todo 列表、持续更新、收尾前关表；列表停着不动时，提醒注入在工具结果之后。'

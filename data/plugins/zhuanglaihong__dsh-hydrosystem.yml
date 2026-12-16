@@ -1,0 +1,8 @@
+url: https://github.com/zhuanglaihong/dsh-hydrosystem
+name: zhuanglaihong/dsh-hydrosystem
+category: tools
+icon: https://raw.githubusercontent.com/zhuanglaihong/dsh-hydrosystem/main/assets/icon-180.png
+tarball: https://github.com/zhuanglaihong/dsh-hydrosystem/releases/latest/download/dsh-hydrosystem.tgz
+description:
+  en: "Hydrology workbench for DeepSeek Harness: a sidebar panel (data / models / artifacts) plus 13 agent tools covering dataset registration, directory size, basin maps, per-basin integrity and usability checks, time-series reading and inspection, quality control and repair, NSE/KGE diagnostics, eight plot kinds, unit conversion, and calibration and validation of 10 built-in rainfall-runoff models plus onboarded external Python models; provisions its own local Python environment and keeps reusable, content-keyed artifacts."
+  zh: "水文工作台：侧边栏三页（数据/模型/产物）+ 13 个 agent 工具，覆盖数据集登记、目录大小、流域地图、逐流域完整性与可用性核查、时序读取与体检、质检修复、NSE/KGE 指标诊断、8 种绘图、单位换算，以及 10 个内置降雨径流模型的率定与验证期评估，支持接入外部日尺度 Python 模型；自动准备本地 Python 环境，产物按内容键复用。"

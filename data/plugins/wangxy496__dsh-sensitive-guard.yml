@@ -1,0 +1,7 @@
+url: https://github.com/wangxy496/dsh-sensitive-guard
+name: wangxy496/dsh-sensitive-guard
+category: security
+description:
+  en: 'Keeps your keys out of the model context: API keys you paste, .env files your agent reads and passwords in tool results become <SG_> placeholders before the model sees them. Plaintext stays AES-256-GCM encrypted on your machine — click the lock to reveal, export it for shell use. 221 gitleaks rules plus .env/JSON field detection. HTTP routes pass DSH host-session admission and are loopback-only by default (opt-in allowCidrs), checking Host literal, same-origin and JSON content-type, so DNS rebinding and cross-site calls are blocked.'
+  zh: '密钥贴进对话前自动打码，模型永远看不到真值。API Key、agent 读到的 .env、工具返回的密码，在进入模型上下文前换成 <SG_> 占位符；明文 AES-256-GCM 加密留在本机，点小锁才现形，可导出给命令用。内置 221 条 gitleaks 规则与 .env/JSON 字段识别。HTTP 路由先过 DSH 宿主会话准入、默认仅回环（可配 allowCidrs），校验 Host 字面量、同源与 JSON content-type，已堵 DNS rebinding 与跨站调用。'
+icon: https://raw.githubusercontent.com/wangxy496/dsh-sensitive-guard/main/assets/icon-180.png

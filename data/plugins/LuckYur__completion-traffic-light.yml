@@ -1,0 +1,6 @@
+url: https://github.com/LuckYur/completion-traffic-light
+name: LuckYur/completion-traffic-light
+category: ui
+description:
+  en: 'A traffic light under the composer plus a floating window on the desktop: red while a task runs, amber when a session waits for you, green when it finishes. Click either light to jump to the waiting session (or the first running one); right-click the desktop window to choose a background picture, and it remembers its position and collapses when idle. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 输入框下方的红绿灯加桌面置顶小窗：运行中亮红、等你处理亮黄、完成亮绿。点一下跳到等待中的会话（没有就跳运行中的）；桌面小窗右键「选择背景图」可换背景，还会记住位置、空闲时收起。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

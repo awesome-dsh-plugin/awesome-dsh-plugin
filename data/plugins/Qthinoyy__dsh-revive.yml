@@ -1,0 +1,8 @@
+url: https://github.com/Qthinoyy/dsh-revive
+name: Qthinoyy/dsh-revive
+category: session
+description:
+  en: "Session recycle bin: bring archived DSH sessions back into their original workspace, or delete their logs for good, from one panel listing each session’s title, workspace, size and time."
+  zh: "回收站（会话归档）：把已归档的 DSH 会话集中到一张面板，显示标题、工作区、大小与时间，可恢复回原工作区，或彻底删除日志。"
+icon: https://raw.githubusercontent.com/Qthinoyy/dsh-revive/main/assets/icon-180.png
+tarball: https://github.com/Qthinoyy/dsh-revive/releases/download/v1.1.1/ouyangqiusheng-dsh-revive-1.1.1.tgz

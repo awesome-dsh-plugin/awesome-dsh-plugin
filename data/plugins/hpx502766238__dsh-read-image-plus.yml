@@ -1,0 +1,6 @@
+url: https://github.com/hpx502766238/dsh-read-image-plus
+name: hpx502766238/dsh-read-image-plus
+category: vision
+description:
+  en: Replaces the built-in read_image so one call reads several images at once, from local paths or http(s) URLs, and, when a prompt is given, answers it in a separate model call so only the text answer enters the context. Also registers read_image_plus for run_code sessions, where the built-in tool accepts only a single image.
+  zh: 替换内置 read_image：一次读取多张图片（本地路径或 http(s) URL）；传入 prompt 时改用独立模型调用作答，只把文字答案带入上下文。另注册 read_image_plus 供 run_code 会话使用，因为内置工具在该场景下只接受单张图片。

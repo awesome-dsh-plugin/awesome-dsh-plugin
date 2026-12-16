@@ -1,0 +1,6 @@
+url: https://github.com/Jackson-118/dsh-menu
+name: Jackson-118/dsh-menu
+category: ui
+description:
+  en: Adds a 「菜单」 button beside DSH's 应用/编辑 menus with restart (Ctrl+R, HARNESS whale boot screen), process resource usage, and DSH's native settings window (Ctrl+,). The sidebar settings gear ships separately as Jackson-118/dsh-setting since 1.6.0. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH「应用」「编辑」右侧加「菜单」按钮，含重启（Ctrl+R，HARNESS+鲸鱼启动页）、进程资源占用、原生设置（Ctrl+,）。左下角设置齿轮自 1.6.0 起为独立插件 Jackson-118/dsh-setting。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

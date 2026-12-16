@@ -1,0 +1,6 @@
+url: https://github.com/mujiannan/dsh-synced-tabs
+name: mujiannan/dsh-synced-tabs
+category: ui
+description:
+  en: One shared set of open DSH sessions across every device on the same host — a session tab strip that stays consistent between desktop and phone, with workspace grouping, running, waiting and unread status dots, and a bottom bar that collapses into a drawer on narrow screens.
+  zh: 同一宿主下的所有设备共享一份「打开过」的会话集合：一条在电脑与手机之间保持一致状态的标签栏，带 workspace 分组、运行中/等待回答/完成未读状态点，窄屏时横条贴底并收进抽屉。

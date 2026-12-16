@@ -1,0 +1,6 @@
+url: https://github.com/Haruka06317/dsh-connect-autoclaw
+name: Haruka06317/dsh-connect-autoclaw
+category: model
+description:
+  en: 'Registers the models of a locally signed-in AutoClaw desktop account as an `autoclaw` provider in DSH, reading the app credential store instead of an API key. Adds per-model enable and image switches, context overrides, a credit balance view and failover between local accounts before any output. A derivative of lehuaner/dsh-connect-autoclaw (MIT); do not install both, because each registers the same `autoclaw` provider.'
+  zh: '把本机已登录的 AutoClaw 桌面端账号模型注册为 DSH 的 `autoclaw` 供应商，读取应用自身的凭据存储而非 API Key。支持逐模型启用与图片开关、上下文覆盖、积分余额查看，以及在首输出前切换本机账号。本项目是 lehuaner/dsh-connect-autoclaw（MIT）的衍生版；两者注册同一个 `autoclaw` 供应商，请勿同时安装。'

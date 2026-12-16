@@ -1,0 +1,8 @@
+url: https://github.com/Lightfrom/dsh-one-click-restart
+name: Lightfrom/dsh-one-click-restart
+category: ui
+description:
+  en: 'Adds a one-click Restart action to the DeepSeek Harness sidebar, so installing, updating or removing a plugin can take effect without a terminal: the app quits, relaunches, and refreshes the page once the new instance answers.'
+  zh: '在 DeepSeek Harness 侧边栏加入一键重启：安装、更新或卸载插件后通常要重启才能生效，这个按钮免去终端操作——退出应用、重新启动，并在新实例就绪后自动刷新页面。'
+icon: https://raw.githubusercontent.com/Lightfrom/dsh-one-click-restart/main/assets/icon-180.png
+tarball: https://github.com/Lightfrom/dsh-one-click-restart/releases/latest/download/dsh-one-click-restart.tgz
