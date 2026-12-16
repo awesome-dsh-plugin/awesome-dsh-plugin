@@ -1,0 +1,6 @@
+url: https://github.com/guishen101/dsh-codex-continuity
+name: guishen101/dsh-codex-continuity
+category: ui
+description:
+  en: Adds a Codex-style model slider and an infinity persistent mode to the DSH model menu, with untimed, timed and token-budget controls.
+  zh: 在 DSH 模型菜单里加入 Codex 同款的模型滑块与 ∞ 持续模式，支持不定时、定时和 Token 预算。
