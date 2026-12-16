@@ -1,0 +1,6 @@
+url: https://github.com/MootingMozart/dsh-agent-company
+name: MootingMozart/dsh-agent-company
+category: workflow
+description:
+  en: Runs a persistent AI company inside DSH with a partner and three role sessions, a shared ledger, self-scheduled wake-ups, owner approvals, and a manual in-plugin update button.
+  zh: 在 DSH 里运行持续协作的 AI 公司：合伙人与三个岗位各有独立会话，共享台账并自动续跑，由本人审批关键事项；侧栏面板内置手动检查更新与一键更新按钮。
