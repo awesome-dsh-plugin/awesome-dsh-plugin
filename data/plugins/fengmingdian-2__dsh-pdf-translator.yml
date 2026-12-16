@@ -1,0 +1,7 @@
+url: https://github.com/fengmingdian-2/dsh-pdf-translator
+name: fengmingdian-2/dsh-pdf-translator
+category: tools
+description:
+  en: "Translates academic PDFs into Chinese Markdown and faithful-layout PDFs with DSH or OpenAI-compatible models, preserving tables, figure OCR, inline formatting and clickable citations."
+  zh: "使用 DSH 或 OpenAI 兼容模型把学术 PDF 翻译为中文 Markdown 与保留原排版的 PDF，保留表格、图内文字 OCR、行内格式与可点击引用。"
+icon: https://raw.githubusercontent.com/fengmingdian-2/dsh-pdf-translator/main/assets/icon-256.png
