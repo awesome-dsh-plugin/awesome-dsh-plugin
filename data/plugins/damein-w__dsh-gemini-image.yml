@@ -1,0 +1,6 @@
+url: https://github.com/damein-w/dsh-gemini-image
+name: damein-w/dsh-gemini-image
+category: vision
+description:
+  en: Generate and edit images by driving the Gemini web app with two agent tools, with the browser-automation and terms-of-service caveats stated up front.
+  zh: 通过驱动 Gemini 网页版提供两个生图、改图工具，并在文档开头说明浏览器自动化与服务条款的风险。
