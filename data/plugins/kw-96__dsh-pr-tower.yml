@@ -1,0 +1,7 @@
+url: https://github.com/kw-96/dsh-pr-tower
+name: kw-96/dsh-pr-tower
+category: git
+tarball: https://github.com/kw-96/dsh-pr-tower/releases/download/v0.1.5/dsh-pr-tower-0.1.5.tgz
+description:
+  en: 'Watches newly merged GitHub pull requests, reviews them in isolated worktree DSH sessions, and optionally fixes issues, runs checks and opens a Draft pull request; a completed fix pull request can be merged from the task list after user confirmation.'
+  zh: '监测 GitHub 新合入的 PR，在隔离 worktree 的 DSH 会话中完成审查，并可选地自动修复、运行检查与创建 Draft PR；已完成的修复 PR 可在任务列表经用户确认后合并。'
