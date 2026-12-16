@@ -1,0 +1,8 @@
+url: https://github.com/caseclose/dsh-whip-supervisor
+name: caseclose/dsh-whip-supervisor
+category: workflow
+description:
+  en: 'Watches main-agent turns for assistant messages that only think and call tools with no user-visible text, then asks a separate supervisor model for a one-line Chinese nudge and injects it with agent.steer as a notice; falls back to a built-in line when the supervisor call fails or times out.'
+  zh: '监听主 agent 的 assistant 消息：连续几步只有思考和工具调用、没有用户可见文字时，请另一个监督模型生成一句中文催促，经 agent.steer 以 notice 注入；监督模型失败或超时则回退到内置文案。'
+icon: https://raw.githubusercontent.com/caseclose/dsh-whip-supervisor/main/assets/icon-180.png
+tarball: https://github.com/caseclose/dsh-whip-supervisor/releases/download/v0.1.3/dsh-whip-supervisor-0.1.3.tgz
