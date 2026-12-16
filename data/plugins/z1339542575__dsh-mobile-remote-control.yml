@@ -1,0 +1,6 @@
+url: https://github.com/z1339542575/dsh-mobile-remote-control
+name: z1339542575/dsh-mobile-remote-control
+category: remote
+description:
+  en: Control DeepSeek Harness (DSH) from a phone over LAN or stable Cloudflare tunnels, with QR login, custom access PINs and a sidebar dashboard.
+  zh: 通过局域网或稳定的 Cloudflare 隧道用手机控制 DeepSeek Harness (DSH)，提供二维码登录、自定义访问密码与侧栏仪表盘。
