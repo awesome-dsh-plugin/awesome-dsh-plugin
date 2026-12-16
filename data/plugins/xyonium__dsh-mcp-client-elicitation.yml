@@ -1,0 +1,6 @@
+url: https://github.com/xyonium/dsh-mcp-client-elicitation
+name: xyonium/dsh-mcp-client-elicitation
+category: tools
+description:
+  en: 'Community fork of the DeepSeek Harness MCP client that routes MCP form elicitation through ctx.userQuestions: server-requested fields appear as a native question card with a review step and Accept/Decline buttons.'
+  zh: 'DeepSeek Harness MCP 客户端的社区分支：将 MCP 表单 elicitation 路由到 ctx.userQuestions，服务器请求的字段以原生问题卡片展示，包含复核步骤和 Accept/Decline 按钮。'
