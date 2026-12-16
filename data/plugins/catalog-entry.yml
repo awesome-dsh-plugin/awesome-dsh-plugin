@@ -1,0 +1,7 @@
+url: https://github.com/Kirakila7/dsh-skydive-lite
+name: Kirakila7/dsh-skydive-lite
+category: tools
+tarball: https://github.com/Kirakila7/dsh-skydive-lite/releases/download/v0.1.0/dsh-skydive-lite-0.1.0.tgz
+description:
+  en: 'Skydive-style companion for DSH Computer Use: a composer bar, skydive_status/begin/end tools, a /skydive command and a skill for watched desktop tasks through DSH CUA, with honest turn-based limits and instructions to ask before high-risk actions.'
+  zh: '给 DSH Computer Use 加一个 Skydive 式副驾：输入框状态条、skydive_status/begin/end 工具、/skydive 命令与 skill，通过 DSH CUA 完成你在旁边看着的桌面任务，明确回合制限制，并要求模型在高风险动作前先询问。'
