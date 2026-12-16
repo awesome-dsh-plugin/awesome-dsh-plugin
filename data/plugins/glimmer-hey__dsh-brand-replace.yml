@@ -1,0 +1,6 @@
+url: https://github.com/glimmer-hey/dsh-brand-replace
+name: glimmer-hey/dsh-brand-replace
+category: ui
+description:
+  en: 'Replaces the sidebar brand text with your own text or image, with font, weight, italic, image fit, width and alignment controls plus a live preview; leaves the host branding untouched until configured.'
+  zh: '把侧边栏品牌文字换成自定义文字或图片，可调字体、字重、斜体、图片填充、宽度与对齐，带实时预览；未配置时保持宿主原样。'
