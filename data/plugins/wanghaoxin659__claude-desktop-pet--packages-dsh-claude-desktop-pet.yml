@@ -5,4 +5,4 @@ description:
   en: 'Puts a Claude-style pet on your macOS desktop: 166 animations in 20 categories with a right-click picker, click and idle reactions, drag feedback, and native actions that open or quit apps, play music and send WeChat messages, plus optional chat with your own NVIDIA NIM key.'
   zh: '把 Claude 风格桌宠装进 DSH：166 个动作分 20 类可右键选，支持点击互动、待机轮播、拖拽反馈，还能开关应用、放音乐、发微信；可选用自己的 NVIDIA NIM Key 聊天。'
 icon: https://raw.githubusercontent.com/wanghaoxin659/claude-desktop-pet/main/packages/dsh-claude-desktop-pet/assets/logo.png
-tarball: https://github.com/wanghaoxin659/claude-desktop-pet/releases/download/plugin-v0.1.0/dsh-claude-desktop-pet-0.1.0.tgz
+tarball: https://github.com/wanghaoxin659/claude-desktop-pet/releases/download/plugin-v0.1.1/dsh-claude-desktop-pet-0.1.1.tgz
