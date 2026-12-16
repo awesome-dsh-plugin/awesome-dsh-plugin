@@ -1,5 +1,5 @@
-url: https://github.com/hu-p/lesoon-dsh-agent/tree/main/packages/dsh-knowledge-base
-name: hu-p/lesoon-dsh-agent#dsh-knowledge-base
+url: https://github.com/hu-p/hp-dsh-agent/tree/main/packages/dsh-knowledge-base
+name: hu-p/hp-dsh-agent#dsh-knowledge-base
 category: memory
 description:
   en: 'Knowledge base plugin: turns daily DeepSeek Harness conversations into knowledge candidates for per-item review, then writes approved entries to a GitHub repository and provides search, editing, change history, health checks and a user profile document.'
