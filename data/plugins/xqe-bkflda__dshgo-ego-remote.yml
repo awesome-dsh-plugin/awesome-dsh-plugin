@@ -1,0 +1,6 @@
+url: https://github.com/xqe-bkflda/dshgo-ego-remote
+name: xqe-bkflda/dshgo-ego-remote
+category: browser
+description:
+  en: 'Streams the page in the agent browser to any LAN browser over WebSocket and forwards clicks, typing and scrolling back through CDP.'
+  zh: '把 agent 浏览器里的页面通过 WebSocket 推给局域网任意浏览器，点击、输入、滚动经 CDP 回传原页面。'
