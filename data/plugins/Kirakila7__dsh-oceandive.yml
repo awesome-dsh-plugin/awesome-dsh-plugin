@@ -1,0 +1,7 @@
+url: https://github.com/Kirakila7/dsh-oceandive
+name: Kirakila7/dsh-oceandive
+category: tools
+tarball: https://github.com/Kirakila7/dsh-oceandive/releases/download/v0.2.0/dsh-oceandive-0.2.0.tgz
+description:
+  en: 'OceanDive — a supervised desktop companion for DSH Computer Use: a composer bar, oceandive_status/begin/end tools, an /oceandive command and a dsh-oceandive skill for watched desktop tasks through DSH CUA, with honest turn-based limits and instructions to ask before high-risk actions.'
+  zh: 'OceanDive — 给 DSH Computer Use 打造的可监督桌面副驾：输入框状态条、oceandive_status/begin/end 工具、/oceandive 命令与 dsh-oceandive skill，通过 DSH CUA 完成你在旁边看着的桌面任务，明确回合制限制，并要求模型在高风险动作前先询问。'
