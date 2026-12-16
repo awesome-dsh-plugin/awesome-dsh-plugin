@@ -1,0 +1,6 @@
+url: https://github.com/kabuda2004/dsh-wake-loop
+name: kabuda2004/dsh-wake-loop
+category: session
+description:
+  en: 'Wakes one DSH session on a schedule with a role and an action you set, so a long task keeps going until the agent reports it is done.'
+  zh: '按设定间隔唤醒同一个 DSH 会话，每次带上你设定的角色和动作，让长期任务持续推进，直到智能体回复完成标记。'
