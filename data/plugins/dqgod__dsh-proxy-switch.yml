@@ -2,5 +2,5 @@ url: https://github.com/dqgod/dsh-proxy-switch
 name: dqgod/dsh-proxy-switch
 category: tools
 description:
-  en: Switch between the Windows system proxy and a custom HTTP(S) proxy, route model streams by provider, and compare proxied and direct HTTPS connections before saving.
-  zh: 在 Windows 系统代理和自定义 HTTP(S) 代理之间切换，按提供商分流模型请求，并可在保存前对比代理与直连的 HTTPS 连通性。
+  en: Toggle a custom HTTP(S) proxy, route model streams by provider, and test HTTPS connections using the active route or an unsaved proxy address.
+  zh: 一键切换自定义 HTTP(S) 代理，按提供商分流模型请求，并可测试当前路由或未保存的代理地址能否连接 HTTPS 网站。
