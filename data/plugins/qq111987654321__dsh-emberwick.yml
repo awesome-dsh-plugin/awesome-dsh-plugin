@@ -2,5 +2,5 @@ url: https://github.com/qq111987654321/dsh-emberwick
 name: qq111987654321/dsh-emberwick
 category: session
 description:
-  en: 'Burns old tool results in a DeepSeek Harness session into one-line summaries at agent creation and local midnight, keeping recent outputs and every conversation message intact.'
-  zh: '在 agent 创建时和每天零点，把会话里旧的工具结果烧成一行摘要，只保留最近几条输出和全部对话消息；原文仍留在会话日志里，可按需回查。'
+  en: 'Burns old tool results in a DeepSeek Harness session into one-line summaries daily at local midnight, keeping recent outputs and every conversation message intact.'
+  zh: '每天零点，把会话里旧的工具结果烧成一行摘要，只保留最近几条输出和全部对话消息；原文仍留在会话日志里，可按需回查。'
