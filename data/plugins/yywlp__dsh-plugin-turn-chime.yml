@@ -2,7 +2,7 @@ url: https://github.com/yywlp/dsh-plugin-turn-chime
 name: yywlp/dsh-plugin-turn-chime
 category: notify
 description:
-  en: Plays a short chime on Windows when a main DeepSeek Harness conversation turn ends (completed or failed) or when an agent is waiting for your answer, pins those conversations to the top of the sidebar workspace list (waiting ones first), and shows the unread count as a red badge on the DeepSeek Harness taskbar button; click an entry to reopen a conversation and scroll the sidebar to its row.
-  zh: Windows 下主对话回合结束（完成或失败）或代理开始等你回答时播放一声短提示音，把对应会话置顶在侧边栏工作区列表顶端（等你回答的排最前），并在 Windows 任务栏的 DeepSeek Harness 按钮上显示未读数量红色徽标；点条目即可重新打开该会话并把侧边栏滚动定位到它那一行。
+  en: Plays a short chime on Windows when a main DeepSeek Harness conversation turn ends (completed or failed) or when an agent is waiting for your answer, pins those conversations to the top of the sidebar workspace list (waiting ones first), and shows how many conversations need you (waiting for an answer, or finished and unread) as a red badge on the DeepSeek Harness taskbar button; click an entry to reopen a conversation and scroll the sidebar to its row.
+  zh: Windows 下主对话回合结束（完成或失败）或代理开始等你回答时播放一声短提示音，把对应会话置顶在侧边栏工作区列表顶端（等你回答的排最前），并在 Windows 任务栏的 DeepSeek Harness 按钮上显示需要你处理的对话数（等你回答的、已完成未读的都算）红色徽标；点条目即可重新打开该会话并把侧边栏滚动定位到它那一行。
 icon: https://raw.githubusercontent.com/yywlp/dsh-plugin-turn-chime/main/assets/icon-512.png
-tarball: https://github.com/yywlp/dsh-plugin-turn-chime/releases/download/v1.4.1/dsh-plugin-turn-chime-1.4.1.tgz
+tarball: https://github.com/yywlp/dsh-plugin-turn-chime/releases/download/v1.5.0/dsh-plugin-turn-chime-1.5.0.tgz
