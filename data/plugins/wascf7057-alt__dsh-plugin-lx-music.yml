@@ -1,0 +1,6 @@
+url: https://github.com/wascf7057-alt/dsh-plugin-lx-music
+name: wascf7057-alt/dsh-plugin-lx-music
+category: ui
+description:
+  en: 'Windows-only LX Music panel for the DSH right sidebar with synced lyrics, translations, playback controls, playlist browsing, search, one-click song selection, hidden background launch and last-played memory. Requires LX Music installed with its local Open API enabled.'
+  zh: 'Windows 专用的落雪音乐右侧栏面板：同步歌词与翻译、播放控制、歌单浏览与搜索、点歌、后台隐藏启动和上次播放记忆。需要本机安装落雪音乐并开启开放 API。'
