@@ -1,0 +1,6 @@
+url: https://github.com/LIUkang669/dsh-safe-plugin-updater
+name: LIUkang669/dsh-safe-plugin-updater
+category: tools
+description:
+  en: Checks installed DSH plugins for compatible updates from their original registry, lets you confirm upgrades, records before and after versions, restores the previous version on failure, and never upgrades DSH itself.
+  zh: 检查已安装 DSH 插件在原 registry 的兼容更新，由你确认升级并记录前后版本，失败时恢复旧版本，绝不升级 DSH 本体。
