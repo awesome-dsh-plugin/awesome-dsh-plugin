@@ -1,0 +1,7 @@
+url: https://github.com/Lewis973/dsh-ux-boost
+name: Lewis973/dsh-ux-boost
+category: ui
+description:
+  en: DSH UX plugin that appends your global AGENTS.md constraints to every message without duplicating DSH's own injection, manages left-sidebar panel pins across restarts, adds a permanent session delete action to the sidebar session menu, and folds chosen settings entries.
+  zh: DSH 体验优化插件：全局约束提醒（DSH 已内置注入时自动跳过、不占额外 token）、侧栏置顶管理、会话永久删除、设置页折叠（可逐个选择折叠项）。
+tarball: https://github.com/Lewis973/dsh-ux-boost/releases/download/v1.0.1/local-dsh-ux-boost-1.0.1.tgz
