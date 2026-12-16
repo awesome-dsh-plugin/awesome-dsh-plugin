@@ -1,0 +1,6 @@
+url: https://github.com/18477514055/dsh-isolated-workspaces
+name: 18477514055/dsh-isolated-workspaces
+category: tools
+description:
+  en: 'Isolated multi-workspace layer: each workspace runs in its own web host with independent plugins, MCP servers, models, permissions and project ledger, plus whitelist-driven tool gating and 12 main-interface tools to create, configure, inspect and delegate tasks to workspaces.'
+  zh: '多工作空间隔离层：每个工作空间运行在独立 Web Host 中，拥有各自的插件、MCP、模型、权限与项目台账；支持白名单驱动的工具门控，并提供 12 个主界面工具来创建、配置、体检工作空间及派发跨空间任务。'
