@@ -1,5 +1,5 @@
-url: https://github.com/kukafeiii/dsh-lifecycle
-name: kukafeiii/dsh-lifecycle
+url: https://github.com/kukafeiii/dsh-powerhub
+name: kukafeiii/dsh-powerhub
 category: ui
 description:
   en: 'Adds a Control Center (掌控台) panel to the DSH sidebar with three controls: restart DSH, shut down DSH, and a Windows start-at-sign-in toggle.'
