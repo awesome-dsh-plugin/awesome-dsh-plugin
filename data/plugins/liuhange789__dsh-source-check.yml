@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-source-check
+name: liuhange789/dsh-source-check
+category: tools
+description:
+  en: 'Opens every citation in an answer, compares the page with the sentence that cites it and grades the pair as supported, partial, unsupported, dead or unreachable, including a literal comparison of the numbers in the claim. One request per link, no crawling, plus an offline mode that only lists citations.'
+  zh: '把回答里的每条引用打开，与引用它的那句话比对，给出支持、部分支持、不支持、死链或打不开的评级，并逐字核对声明里的数字。每条链接只请求一次、不爬站，另有只列引用的离线模式。'
