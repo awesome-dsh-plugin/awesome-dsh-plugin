@@ -1,0 +1,8 @@
+url: https://github.com/BOlantha/dsh-composer-beam
+name: BOlantha/dsh-composer-beam
+category: ui
+description:
+  en: Adds a soft flowing border-beam highlight around the DSH message composer, colors the reasoning-effort chip with a left-to-right shimmer, and shows small brand logos before model names in the composer model picker.
+  zh: 给 DSH 消息输入框加一圈柔和流光；推理等级显示为带左到右流光的分档彩色小标签；输入框模型选择器在模型名前显示小品牌图标。
+icon: https://raw.githubusercontent.com/BOlantha/dsh-composer-beam/main/assets/icon-180.png
+tarball: https://github.com/BOlantha/dsh-composer-beam/releases/download/v1.2.2/dsh-composer-beam-1.2.2.tgz
