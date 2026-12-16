@@ -1,0 +1,7 @@
+url: https://github.com/mikel38487/cvc-catalog-sync-plugin
+name: mikel38487/cvc-catalog-sync-plugin
+category: model
+description:
+  en: "DeepSeek Harness plugin for CheapVibeCode: syncs the model catalog and reasoning levels, shows price-multiplier badges in the model picker and the account balance in the sidebar, and provides switchable automatic domain fallback."
+  zh: "DeepSeek Harness 的 CheapVibeCode 插件：同步模型目录和推理等级，在模型选择器中显示价格倍率徽章，在侧栏显示账户余额，并支持可关闭的自动域名回退。"
+icon: https://raw.githubusercontent.com/mikel38487/cvc-catalog-sync-plugin/main/assets/icon-180.png

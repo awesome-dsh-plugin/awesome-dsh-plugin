@@ -1,0 +1,7 @@
+url: https://github.com/Wuqiu-Ying/dsh-sculta-3d
+name: Wuqiu-Ying/dsh-sculta-3d
+category: tools
+description:
+  en: 'Bring the sculta WASM modeling engine into DSH: four modeling tools plus a plugin-owned engine updater, a /scu3d workbench with a rotatable GLB preview, and watertight export to GLB, STEP, STL and 3MF.'
+  zh: '把 sculta WASM 建模引擎接进 DSH：四个建模工具加一个插件自带的引擎更新工具，/scu3d 工作台内嵌可旋转的 GLB 预览，支持水密导出 GLB、STEP、STL、3MF。'
+icon: https://raw.githubusercontent.com/Wuqiu-Ying/dsh-sculta-3d/main/assets/icon-180.png

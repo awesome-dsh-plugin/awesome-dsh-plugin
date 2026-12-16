@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-plugin
+name: miorin-chan/dsh-atlas-plugin
+category: market
+description:
+  en: 'Plugin Atlas bundle with a unified settings outline for a Plugins panel shortcut, default Plugins landing tab, local plugin source reload, and pre-update security review drafts.'
+  zh: '插件模块化改良计划聚合包，自带统一成员大纲与设置面板，集成插件面板快捷键、侧栏插件入口默认页签、本地插件来源重装与更新前安全审计草稿。'
