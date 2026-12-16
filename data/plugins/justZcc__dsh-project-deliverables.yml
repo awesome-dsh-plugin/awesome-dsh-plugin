@@ -1,0 +1,6 @@
+url: https://github.com/justZcc/dsh-project-deliverables
+name: justZcc/dsh-project-deliverables
+category: session
+description:
+  en: 'Organizes DeepSeek Harness sessions, deliverable folders, and project groups: prefixes automatic session titles with MMDD, creates or binds a shared project folder on first file write, lets new conversations reuse an existing project folder, and groups multi-session projects in the sidebar.'
+  zh: '整理 DeepSeek Harness 的会话、项目交付目录和分组：自动标题加 MMDD 前缀，首次写文件时创建或绑定共享项目目录，新对话可复用已有项目目录，并在侧栏聚合多会话项目。'
