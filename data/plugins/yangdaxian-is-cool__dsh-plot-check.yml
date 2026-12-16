@@ -1,0 +1,6 @@
+url: https://github.com/yangdaxian-is-cool/dsh-plot-check
+name: yangdaxian-is-cool/dsh-plot-check
+category: tools
+description:
+  en: Check continuity across chapters of a Chinese novel, compare character states, objects and expenses against cited lines, and optionally send selected passages to the DSH model for review.
+  zh: 剧情对照帮助中文小说作者核对跨章的人物状态、物件去向与收支，定位前后原句，也可授权 DSH 模型审读选定片段。
