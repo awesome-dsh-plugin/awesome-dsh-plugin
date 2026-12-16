@@ -1,0 +1,6 @@
+url: https://github.com/bswy-shuchi/dsh-attention-notify
+name: bswy-shuchi/dsh-attention-notify
+category: tools
+description:
+  en: Pops one Windows notification per pending confirmation card — one toast per card, never collapsed into one — and clicking it jumps back to the session that asked.
+  zh: 有待确认的卡片时，弹一条系统通知（每张卡片一条，互不覆盖）
