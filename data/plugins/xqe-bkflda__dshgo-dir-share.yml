@@ -1,0 +1,6 @@
+url: https://github.com/xqe-bkflda/dshgo-dir-share
+name: xqe-bkflda/dshgo-dir-share
+category: tools
+description:
+  en: 'Built-in FTP and WebDAV servers that expose the DSH Go workspace folder to file managers such as MT Manager.'
+  zh: '内置 FTP 与 WebDAV 服务端，把 DSH Go 工作区目录开放给 MT 管理器等文件管理器挂载读写。'
