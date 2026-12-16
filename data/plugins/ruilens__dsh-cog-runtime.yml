@@ -1,0 +1,7 @@
+url: https://github.com/ruilens/dsh-cog-runtime
+name: ruilens/dsh-cog-runtime
+category: agi
+description:
+  en: Tracks task dependencies, evidence and decisions in the workspace. It checks files and runs verification commands locally before marking tasks complete.
+  zh: 在工作区记录任务依赖、证据和决策，标记任务完成前会核对文件或在本机执行验证命令。
+tarball: https://github.com/ruilens/dsh-cog-runtime/releases/download/v0.6.2/dsh-cog-runtime-0.6.2.tgz

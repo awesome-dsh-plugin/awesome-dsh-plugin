@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-runtime
+name: miorin-chan/dsh-atlas-runtime
+category: dev
+description:
+  en: 'Runtime Atlas bundle with a unified settings outline for opt-in external Service Hosts (herdr, wezterm, tmux, pm2) and external ACP coding agent delegation and sessions.'
+  zh: '运行时模块化改良计划聚合包，自带统一成员大纲与设置面板，按需桥接外部服务宿主（herdr、wezterm、tmux、pm2）与外部 ACP 智能体委派及多轮会话，两项默认关闭。'

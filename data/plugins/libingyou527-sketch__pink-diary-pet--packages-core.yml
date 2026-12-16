@@ -1,0 +1,7 @@
+url: https://github.com/libingyou527-sketch/pink-diary-pet/tree/main/packages/core
+name: libingyou527-sketch/pink-diary-pet#core
+category: fun
+icon: https://raw.githubusercontent.com/libingyou527-sketch/pink-diary-pet/main/packages/core/assets/logo.png
+description:
+  en: 'DSH Web UI desktop pet forked from dsh-pet 0.3.8, adding structured memory blocks, a pink diary panel with read/write tools, chat image input and optional local GPT-SoVITS voice; pet animations, fonts and meme assets are not bundled and must be supplied by the user.'
+  zh: '基于 dsh-pet 0.3.8 定制的 DSH Web UI 桌宠，增加结构化记忆块、带读写工具的粉色日记面板、聊天图片输入和可选的本地 GPT-SoVITS 语音；桌宠动画、字体与 memes 表情包素材不随包分发，需用户自备。'

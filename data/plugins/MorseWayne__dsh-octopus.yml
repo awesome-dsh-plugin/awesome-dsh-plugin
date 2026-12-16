@@ -3,5 +3,5 @@ name: MorseWayne/dsh-octopus
 category: agi
 icon: https://raw.githubusercontent.com/MorseWayne/dsh-octopus/main/docs/images/icon-180.png
 description:
-  en: Multi-agent workbench for DSH (formerly dsh-team-router) — task-category model routing with account-aware smart selection, local CLI agent orchestration (Codex / AGY) with an embedded AGY engine, live session viewer with multi-turn resume, and isolated Git worktree diff/merge review.
-  zh: DSH 多智能体工作台（原 dsh-team-router）：按任务类别选模并支持账号感知的智能路由，编排本机 CLI Agent（Codex / AGY，内置 AGY 引擎），提供实时会话视图与多轮续聊，以及隔离 Git Worktree 的 Diff/合并审查。
+  en: Delegate to Codex CLI, embedded Antigravity (AGY), or OpenCode on request in Standard mode, or let Octopus Coordinator split the work across isolated Git worktrees and review the diffs with you before merging.
+  zh: 在 DSH 里调度 Codex CLI、内置 Antigravity（AGY）和 OpenCode。标准模式按需派单，Octopus 总控主动拆分任务并验收。各 Agent 可在独立 Git 工作树并行改代码，你可以逐行审阅差异，再决定是否合入。

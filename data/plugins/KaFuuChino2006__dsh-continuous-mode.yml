@@ -1,0 +1,8 @@
+url: https://github.com/KaFuuChino2006/dsh-continuous-mode
+name: KaFuuChino2006/dsh-continuous-mode
+category: workflow
+description:
+  en: 'GPT-style persistent refinement for the DSH model menu: a draggable reasoning-strength slider, a click-to-enter starfield crystal ∞ tube, manual-first activation with opt-in AI autonomy, and a pause button. AI authors native goals, links Agent Teams, and runs fail-closed blind review with evidence.'
+  zh: '在 DSH 模型菜单中加入持续打磨模式：普通推理强度可拖动，点击 ∞ 展开星云水晶管；默认由用户手动开启，可在设置中允许 AI 自主选择；支持暂停、AI 自主设定原生目标、联动 Agent Teams、只读盲审与失败即退回复核。'
+icon: https://raw.githubusercontent.com/KaFuuChino2006/dsh-continuous-mode/main/assets/icon-180.png
+tarball: https://github.com/KaFuuChino2006/dsh-continuous-mode/releases/latest/download/dsh-continuous-mode.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/XXX95-del/audit-dsh-1x
+name: XXX95-del/audit-dsh-1x
+category: security
+description:
+  en: Deterministic code audit engine for Solidity and JavaScript with attested, replayable results.
+  zh: 确定性代码审计引擎（Solidity 与 JavaScript），结论可举证、可回放。
