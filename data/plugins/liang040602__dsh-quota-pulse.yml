@@ -1,0 +1,7 @@
+url: https://github.com/liang040602/dsh-quota-pulse
+name: liang040602/dsh-quota-pulse
+category: usage
+description:
+  en: Shows the current model provider's account balance or coding-plan quota above the DSH composer.
+  zh: 在 DSH 输入框上方显示当前模型供应商的账户余额或套餐额度。
+tarball: https://github.com/liang040602/dsh-quota-pulse/releases/download/v0.1.0/dsh-quota-pulse-0.1.0.tgz
