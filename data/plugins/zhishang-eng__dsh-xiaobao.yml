@@ -1,0 +1,7 @@
+url: https://github.com/zhishang-eng/dsh-xiaobao
+name: zhishang-eng/dsh-xiaobao
+category: workflow
+description:
+  en: 'Cross-project attention assistant: triages project task boards into one next action, deepens a request into an agent-ready task brief, runs subtasks with independent review, and sends daily digests and WeChat Work commands.'
+  zh: '跨项目的注意力助理：把多个项目的任务看板整理成下一步该做什么，把一句话交办深化成 Agent 可执行的任务稿，监管带独立审核的子任务，并支持每日简报与企业微信指令。'
+tarball: https://github.com/zhishang-eng/dsh-xiaobao/releases/download/v0.10.1/dsh-xiaobao-0.10.1.tgz
