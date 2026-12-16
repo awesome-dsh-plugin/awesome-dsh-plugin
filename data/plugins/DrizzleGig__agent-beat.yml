@@ -2,5 +2,5 @@ url: https://github.com/DrizzleGig/agent-beat
 name: DrizzleGig/agent-beat
 category: workflow
 description:
-  en: 'Turn every important choice into a clear record you can revisit: let your assistant move ahead within limits you set, pause risky changes for your approval, trace results back to the decision that caused them, and branch to another path without losing the original work.'
-  zh: '让助手放手推进，也让每个重要决定有据可查：只在您设定的授权范围内自动选择，遇到风险就停下来等您确认；结果不满意时，可以追溯当初的选择，回到那个决定点换一条路，原来的路线和成果仍然完整保留。'
+  en: 'A host-agnostic decision ledger and DSH workbench that turn recorded AI choices into reviewable decision points: keep alternatives and evidence, choose automatic (within user-granted limits), critical, or item-by-item review, browse the decision tree, and preview rollback or a fork from a recorded choice.'
+  zh: '通用的决策账本与 DSH 决策工作台：把已记录的 AI 选择变成可回看的决策点，保存备选与依据，可选择全自动（仅在用户授权范围内）、关键处询问或逐项确认，在决策树中浏览，并预览已有决定的回退或改选分支。'
