@@ -1,0 +1,7 @@
+url: https://github.com/Recatcher27/zotero-dsh-translate/tree/main/dsh
+name: Recatcher27/zotero-dsh-translate#dsh
+category: docs
+description:
+  en: Translates text from Zotero PDFs with a selected DSH model and returns it to the Windows layout service.
+  zh: 用所选 DSH 模型翻译 Zotero 文献正文, 并将译文返回 Windows 本地排版服务.
+tarball: https://github.com/Recatcher27/zotero-dsh-translate/releases/download/v1.3.2/dsh-paper-translate-1.3.2.tgz
