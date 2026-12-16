@@ -2,6 +2,7 @@ url: https://github.com/Sycun/dsh-prompt-assist
 name: Sycun/dsh-prompt-assist
 category: ui
 description:
-  en: Preview up to three context-aware completions, accept one with Tab, and review prompt rewrites with highlighted changes and protected terms.
-  zh: 结合当前会话预测下一句或续写半句，最多提供 3 个候选，按 Tab 采纳，整段改写时高亮差异并保护指定术语。
+  en: Preview prompt edits and accept completions with Tab using the current chat and optional user and project memory.
+  zh: 结合当前会话预览提示词改写，按 Tab 预测下一句或采纳灰字续写，可选用用户和当前项目的记忆。
 icon: https://raw.githubusercontent.com/Sycun/dsh-prompt-assist/main/assets/icon-180.png
+tarball: https://github.com/Sycun/dsh-prompt-assist/releases/download/v0.4.0/dsh-prompt-assist-0.4.0.tgz
