@@ -1,0 +1,6 @@
+url: https://github.com/Wooooooooood/ai-fiction-writer
+name: Wooooooooood/ai-fiction-writer
+category: skill
+description:
+  en: Registers ten novel-writing skills (market analysis, outline, characters, knowledge base, worldbuilding, logic checks, progress tracking, drafting, de-AI-tone quality checks, and multi-perspective review) that work on local Markdown files under .novel/.
+  zh: 注册十个小说创作 Skill（扫榜拆文、大纲编排、角色档案、知识库、世界构建、逻辑预防、进度管理、正文写作、去 AI 味质检和多视角审稿），围绕工作区 `.novel/` 下的本地 Markdown 文件工作。

@@ -2,6 +2,6 @@ url: https://github.com/YuLaiZ/dsh-quip
 name: YuLaiZ/dsh-quip
 category: fun
 description:
-  en: Append a one-line backstage aside after every completed AI reply in DeepSeek Harness via an independent model call without entering the main context, with 5 built-in personas (Whale-chan default), custom prompts, selectable models and languages, default secret redaction, local generation logs, and optional session-log records. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在 DeepSeek Harness 每轮回复末尾通过独立模型调用生成一句幕后碎碎念，不进入主对话上下文；内置大肥鱼等 5 套风格并支持自定义提示词、模型与语言切换、默认素材脱敏、本机生成记录持久化及可选写入会话日志。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Done with the task—time to mumble about it. After every completed AI reply in DeepSeek Harness, invite Whale-chan (a snack-loving, slacking-prone cyber blue whale) to drop a one-line backstage aside via an independent model call without nibbling on your main context; ships with 5 built-in personas, custom prompts, selectable models and languages, default secret redaction, local generation logs, and optional session-log records.
+  zh: 干完活总得嘀咕两句吧？每轮 AI 回复完成后，请爱干饭又爱摸鱼的赛博大肥鱼通过独立模型调用在末尾补一句心里话——修完 Bug 甩尾邀功，踩了坑懒洋洋吐槽，绝不偷吃主对话上下文。内置 5 套人设与自定义提示词，支持自选模型与语言、默认素材脱敏、本机留存及可选写入会话日志。
 icon: https://raw.githubusercontent.com/YuLaiZ/dsh-quip/main/icon.png

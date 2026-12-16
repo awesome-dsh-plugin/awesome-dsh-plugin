@@ -2,5 +2,5 @@ url: https://github.com/forkgo430/dsh-gui-forkgo/tree/main/dsh-bundle
 name: forkgo430/dsh-gui-forkgo#dsh-bundle
 category: tools
 description:
-  en: 'Gives DeepSeek Harness eyes and hands on a Windows desktop: eight MCP tools cover screen capture, mouse and keyboard input, window and process control, files, the registry, PowerShell, the clipboard, virtual desktops and an isolated child session, plus a skill that teaches the model the order to call them in.'
-  zh: '给 DeepSeek Harness 装上 Windows 桌面的眼睛和手：8 个 MCP 工具覆盖截屏、鼠标键盘、窗口与进程、文件、注册表、PowerShell、剪贴板、虚拟桌面与独立子会话，另附一份教模型按什么顺序调用它们的技能。'
+  en: 'Gives DeepSeek Harness eyes and hands on a Windows desktop: ten MCP tools cover screen capture, mouse and keyboard input, window and element-tree inspection, a Python script orchestrator that chains multi-step flows in one call, programs and processes, files, the registry, PowerShell, the clipboard, virtual desktops and an isolated child session, plus a skill that teaches the model the order to call them in.'
+  zh: '给 DeepSeek Harness 装上 Windows 桌面的眼睛和手：10 个 MCP 工具覆盖截屏、鼠标键盘、窗口与元素树、把多步流程写成 Python 脚本一次跑完、程序与进程、文件、注册表、PowerShell、剪贴板、虚拟桌面与独立子会话，另附一份教模型按什么顺序调用它们的技能。'

@@ -1,0 +1,7 @@
+url: https://github.com/msz-legend/dsh-mobile-agent
+name: msz-legend/dsh-mobile-agent
+category: remote
+description:
+  en: 'Access DeepSeek Harness Desktop from a phone browser or Android app with password pairing, streaming replies and tool approvals; the Agent also gets phone-control tools and one-approval workflows. Note: registers HTTP routes without DSH route admission.'
+  zh: 用手机浏览器或 Android App 接入 DeepSeek Harness Desktop：密码配对、流式回显、工具审批；Agent 还能获得手机操作工具与一次审批即可运行的工作流。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/msz-legend/dsh-mobile-agent/main/logo.png
