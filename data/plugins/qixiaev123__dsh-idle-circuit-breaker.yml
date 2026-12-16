@@ -1,0 +1,8 @@
+url: https://github.com/qixiaev123/dsh-idle-circuit-breaker
+name: qixiaev123/dsh-idle-circuit-breaker
+category: security
+description:
+  en: 'Breaks stalled read-only agent loops in DeepSeek Harness: when the same target keeps repeating, no closing action has landed, and token spend exceeds an auto-derived model-capacity budget, it cancels the turn and asks the agent to report the blocker.'
+  zh: 'DeepSeek Harness 空转熔断：当同一目标反复出现、一段时间没有闭环动作且 Token 消耗越过按模型容量自动推导的预算时，中断当前 Turn 并要求 Agent 汇报卡点。'
+icon: https://raw.githubusercontent.com/qixiaev123/dsh-idle-circuit-breaker/main/assets/icon-180.png
+tarball: https://github.com/qixiaev123/dsh-idle-circuit-breaker/releases/download/v0.1.0/dsh-idle-circuit-breaker-0.1.0.tgz
