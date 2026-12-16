@@ -1,0 +1,6 @@
+url: https://github.com/TSH009/dsh-strong-shot-prompt
+name: TSH009/dsh-strong-shot-prompt
+category: skill
+description:
+  en: 'Adds a control-first storyboard skill and tools for DeepSeek Harness that turn plain-language video ideas into shot-list prompts with per-shot timecodes, F numbers, framing, camera, focus, sound and exclusion control specs, plus a frame timeline calculator and a pre-delivery audit.'
+  zh: '为 DeepSeek Harness 增加强控分镜 Skill 和工具：把白话视频创意写成包含逐镜时间码、F 帧号、构图、运镜、焦点、声音与禁止项的提示词，并提供帧号时间轴计算器和交付前控制审核。'
