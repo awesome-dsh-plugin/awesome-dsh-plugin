@@ -1,0 +1,6 @@
+url: https://github.com/mymofo/dsh-zuiyan
+name: mymofo/dsh-zuiyan
+category: security
+description:
+  en: Scans DSH composer drafts locally for API keys, tokens, private keys and other sensitive data, lets you mask selected hits before sending, and can undo the last mask.
+  zh: 在 DSH 输入框本地检查 API 密钥、令牌、私钥等敏感内容，可勾选打码后再发送，并支持撤销最近一次打码。
