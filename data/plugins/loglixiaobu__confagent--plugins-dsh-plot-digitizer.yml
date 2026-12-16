@@ -2,7 +2,7 @@ url: https://github.com/loglixiaobu/confagent/tree/main/plugins/dsh-plot-digitiz
 name: loglixiaobu/confagent#dsh-plot-digitizer
 category: tools
 description:
-  en: Digitize one colored series from a single-panel 2-D paper plot: click three axis calibration points, preview and correct points, and export CSV with provenance.
-  zh: 从单面板二维论文图中提取一条彩色曲线或标记点：点选三个坐标轴标定点，预览并修正数据点，导出带来源信息的 CSV。
+  en: 'Digitize one colored series from a single-panel 2-D paper plot: click three axis calibration points, preview and correct points, and export CSV with provenance.'
+  zh: '从单面板二维论文图中提取一条彩色曲线或标记点：点选三个坐标轴标定点，预览并修正数据点，导出带来源信息的 CSV。'
 icon: https://raw.githubusercontent.com/loglixiaobu/confagent/main/plugins/dsh-plot-digitizer/assets/icon-180.png
 tarball: https://github.com/loglixiaobu/confagent/releases/download/v0.1.0/dsh-plot-digitizer-0.1.0.tgz
