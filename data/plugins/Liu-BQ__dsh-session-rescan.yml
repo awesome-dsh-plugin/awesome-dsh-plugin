@@ -1,0 +1,6 @@
+url: https://github.com/Liu-BQ/dsh-session-rescan
+name: Liu-BQ/dsh-session-rescan
+category: session
+description:
+  en: 'Shows sessions written by other dsh processes (headless runs, another terminal) in the running web/desktop UI without a restart: announced on the next poll, grouped under the workspace of their directory and titled from the stored log; marked as running while the other process writes, and opened live, growing as events are stored instead of freezing on a stopped view. Polls the persistence listing, probes the session write lock (Windows, timed elsewhere), and reuses the official api-session events, WorkspaceRegistry and SessionController.'
+  zh: '让其他 dsh 进程（headless 运行、另一个终端）写出的会话不用重启就出现在正在运行的 web/桌面端：按目录归入所属工作区，标题取自已落盘的日志；另一进程还在写时显示为进行中，此时点开可实时查看，对话随事件落盘逐步增长，而不是停在“已停止”。轮询持久化列表，探测会话写锁（Windows 上探测，其他平台按时间判断），复用官方的 api-session 事件、WorkspaceRegistry 与 SessionController。'
