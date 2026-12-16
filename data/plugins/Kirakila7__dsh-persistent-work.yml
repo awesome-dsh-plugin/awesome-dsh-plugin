@@ -1,0 +1,7 @@
+url: https://github.com/Kirakila7/dsh-persistent-work
+name: Kirakila7/dsh-persistent-work
+category: workflow
+tarball: https://github.com/Kirakila7/dsh-persistent-work/releases/download/v0.1.0/dsh-persistent-work-0.1.0.tgz
+description:
+  en: 'Adds a persistent work mode for the current session in DSH: a /persistent [on|off|status] command, persistent instructions, a 24-hour UTC deadline context, persistent_time and persistent_sleep tools, and hides ask_user_question while active. It is a prompt-and-tool emulation for any DSH model, not native persistent reasoning.'
+  zh: '为 DSH 当前会话加持续工作模式：/persistent [on|off|status] 开关、持久工作指令、24 小时 UTC 期限上下文、persistent_time 与 persistent_sleep 工具，开启期间隐藏 ask_user_question。它是适用于任意 DSH 模型的提示词与工具仿真，不是模型原生的 persistent reasoning。'
