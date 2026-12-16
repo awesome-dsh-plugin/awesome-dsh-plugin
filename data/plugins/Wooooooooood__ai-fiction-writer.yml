@@ -2,5 +2,5 @@ url: https://github.com/Wooooooooood/ai-fiction-writer
 name: Wooooooooood/ai-fiction-writer
 category: skill
 description:
-  en: Registers ten novel-writing skills (market analysis, outline, characters, knowledge base, worldbuilding, logic checks, progress tracking, drafting, de-AI-tone quality checks, and multi-perspective review) that work on local Markdown files under .novel/.
-  zh: 注册十个小说创作 Skill（扫榜拆文、大纲编排、角色档案、知识库、世界构建、逻辑预防、进度管理、正文写作、去 AI 味质检和多视角审稿），围绕工作区 `.novel/` 下的本地 Markdown 文件工作。
+  en: DeepSeek Harness plugin for long-form novel writing that registers ten skills covering market analysis, outline, characters, knowledge base, worldbuilding, logic checks, progress, drafting, de-AI-tone quality checks, and revision, with pre-draft logic cards and approval gates on local Markdown files.
+  zh: 面向长篇小说的 DeepSeek Harness 插件：注册十个 Skill，覆盖扫榜拆文、大纲、角色、知识库、世界构建、逻辑预防、进度、正文、去 AI 味与多视角审稿；正文动笔前先出微逻辑卡和细纲等作者确认，数据保存在本地 Markdown 文件里。
