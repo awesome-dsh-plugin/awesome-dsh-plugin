@@ -2,6 +2,6 @@ url: https://github.com/MichailLis/dsh-rust-guidelines
 name: MichailLis/dsh-rust-guidelines
 category: dev
 description:
-  en: 'Turns the Microsoft Pragmatic Rust Guidelines into agent behavior: the agent consults the rules before Rust work, new Rust source files and Cargo manifest changes are refused until it does, an audit checks written Rust for enforceable violations, rustfmt refuses files that do not parse when the toolchain is available, and turns that changed Rust are prompted to cite the rules. A searchable sidebar reference with all 90 rules and a review checklist is included.'
+  en: 'Turns the Microsoft Pragmatic Rust Guidelines into agent behavior: the agent consults the rules before Rust work, by default new Rust source files and Cargo manifest changes are refused until it does, an audit checks written Rust for detectable violations, a rustfmt parse check reports blocking errors for files that do not parse when the toolchain is available, and a turn that consulted the rules and changed Rust is prompted to cite them if none were cited. A searchable sidebar reference with all 90 rules and a review checklist is included.'
 icon: https://raw.githubusercontent.com/MichailLis/dsh-rust-guidelines/main/assets/icon-180.png
 tarball: https://github.com/MichailLis/dsh-rust-guidelines/releases/latest/download/dsh-rust-guidelines.tgz
