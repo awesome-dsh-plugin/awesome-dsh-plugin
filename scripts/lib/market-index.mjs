@@ -16,6 +16,7 @@
 import semver from 'semver'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
 import { slugOf, slugHref } from './terms.mjs'
+import { dshRangeOf } from './dsh-range.mjs'
 
 export const INDEX_ORIGIN = 'https://awesome-dsh-plugin.com'
 
@@ -122,9 +123,7 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
     if (typeof record.version !== 'string' || record.version === '') { skipped.noVersion += 1; continue }
     if (!Number.isInteger(record.publishedAt)) { skipped.noPublishTime += 1; continue }
 
-    const dsh = typeof record.enginesDsh === 'string' && semver.validRange(record.enginesDsh) !== null
-      ? record.enginesDsh
-      : undefined
+    const dsh = dshRangeOf(record)
     const description = localized(entry.description)
     const plugin = {
       name: record.npm,

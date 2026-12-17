@@ -34,6 +34,7 @@
 import fs from 'node:fs'
 import LOCALES from '../site/locales.mjs'
 import { publishedNpmName } from './lib/npm-name.mjs'
+import { peerDshRange } from './lib/dsh-range.mjs'
 import { listedProbeUrls, selectProbeUrls } from './lib/probe-target.mjs'
 
 const MAP_FILE = 'data/npm-map.json'
@@ -81,10 +82,20 @@ const needsVersionBackfill = (entry) => Boolean(entry?.npm) && !hasVersionKey(en
 const hasPublishKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'publishedAt')
 const needsPublishBackfill = (entry) => Boolean(entry?.npm) && hasVersionKey(entry) && !hasPublishKey(entry)
 
+// One-shot backfill for rows recorded before `peerDsh` existed. Same reasoning
+// as the publish-time backfill: the packument is already being fetched, and
+// without the key the market index cannot tell "declares no DSH range" from
+// "not looked at yet".
+const hasPeerKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'peerDsh')
+const needsPeerBackfill = (entry) =>
+  Boolean(entry?.npm) && hasVersionKey(entry) && hasPublishKey(entry) && !hasPeerKey(entry)
+
 const pendingFull = urls.filter((url) => needsFullProbe(map[url]))
 const pendingVersion = urls.filter((url) => !needsFullProbe(map[url]) && needsVersionBackfill(map[url]))
 const pendingPublish = urls.filter((url) => !needsFullProbe(map[url]) && !needsVersionBackfill(map[url]) && needsPublishBackfill(map[url]))
-console.log(`${urls.length} listed, ${pendingFull.length} full probe(s), ${pendingVersion.length} version backfill(s), ${pendingPublish.length} publish-time backfill(s)`)
+const pendingPeer = urls.filter((url) =>
+  !needsFullProbe(map[url]) && !needsVersionBackfill(map[url]) && !needsPublishBackfill(map[url]) && needsPeerBackfill(map[url]))
+console.log(`${urls.length} listed, ${pendingFull.length} full probe(s), ${pendingVersion.length} version backfill(s), ${pendingPublish.length} publish-time backfill(s), ${pendingPeer.length} peer-range backfill(s)`)
 
 async function fetchJson(url) {
   const res = await fetch(url, {
@@ -103,7 +114,7 @@ async function fetchJson(url) {
  * pass can tell "known absent" from "not backfilled yet".
  */
 function publishFields(meta, latest) {
-  if (latest === null) return { publishedAt: null, enginesDsh: null }
+  if (latest === null) return { publishedAt: null, enginesDsh: null, peerDsh: null }
   const iso = meta.time?.[latest]
   const seconds = typeof iso === 'string' ? Math.floor(Date.parse(iso) / 1000) : NaN
   const manifest = meta.versions?.[latest]
@@ -112,6 +123,7 @@ function publishFields(meta, latest) {
   return {
     publishedAt: Number.isInteger(seconds) && seconds > 0 ? seconds : null,
     enginesDsh: dsh,
+    peerDsh: dsh === null ? peerDshRange(manifest) : null,
   }
 }
 
@@ -177,6 +189,7 @@ async function runBatch(label, pending, worker) {
 await runBatch('full', pendingFull, probe)
 await runBatch('version-backfill', pendingVersion, backfillVersion)
 await runBatch('publish-backfill', pendingPublish, backfillVersion)
+await runBatch('peer-backfill', pendingPeer, backfillVersion)
 
 if (!targeted) {
   const listed = new Set(urls)
