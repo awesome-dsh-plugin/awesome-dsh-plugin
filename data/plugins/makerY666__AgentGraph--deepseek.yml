@@ -1,0 +1,7 @@
+url: https://github.com/makerY666/AgentGraph/tree/main/deepseek
+name: makerY666/AgentGraph#deepseek
+category: workflow
+description:
+  en: Shows live task progress below the composer in existing chats. Open the local task graph to trace blocking dependencies and review acceptance evidence for completed tasks.
+  zh: 在已有对话的输入框下方实时显示任务进度。点击打开本地任务图，追踪阻塞进度的前置任务，查看已完成任务的验收记录。
+tarball: https://github.com/makerY666/AgentGraph/releases/download/v1.6.0/AgentGraph-DeepSeek.tgz
