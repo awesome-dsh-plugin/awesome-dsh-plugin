@@ -1,0 +1,7 @@
+url: https://github.com/chunnim1/dsh-ai-growth
+name: chunnim1/dsh-ai-growth
+category: memory
+description:
+  en: 'Local-first personal growth memory for DeepSeek Harness: five modules for todos, collaboration rules, per-turn memories, lessons learned, and review-first sync from other agents; a prominent switch can disable automation and prompt injection, with zero-extra-token lightweight archiving and optional AI refinement.'
+  zh: '面向 DeepSeek Harness 的本地成长档案：待办、协作规则、逐轮记忆、经验与跨 Agent 同步五个模块；顶部一键开关可停用自动整理和规则注入，支持零额外整理 token 的轻量留档与可选 AI 精炼，外部同步须人工确认后才进入规则。'
+tarball: https://github.com/chunnim1/dsh-ai-growth/releases/download/v0.2.3/dsh-ai-growth-0.2.3.tgz
