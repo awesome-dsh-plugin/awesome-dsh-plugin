@@ -1,0 +1,7 @@
+url: https://github.com/geniusbabyboyrobot-lab/dsh-auto-proxy
+name: geniusbabyboyrobot-lab/dsh-auto-proxy
+category: skill
+description:
+  en: 'Registers an auto-proxy skill that tests the direct route, starts local Clash Verge when needed, and applies proxy environment variables only to the current command.'
+  zh: '注册 auto-proxy 技能：先探测直连，必要时启动本机 Clash Verge，并只对当前命令注入代理环境变量。'
+icon: https://raw.githubusercontent.com/geniusbabyboyrobot-lab/dsh-auto-proxy/main/assets/icon-180.png
