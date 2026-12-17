@@ -2,6 +2,6 @@ url: https://github.com/chunnim1/dsh-ai-growth
 name: chunnim1/dsh-ai-growth
 category: memory
 description:
-  en: 'Correctable second-brain memory for DeepSeek Harness: per-turn AI refinement, cumulative synthesis every four rounds, same-model quality audits, explicit corrections that suppress bad inferences from future recall, user-confirmed task status, privacy preflight with sensitive-topic and credential pauses, local hybrid recall, transparent cache-aware token usage, and five editable Markdown modules. A prominent switch disables recording, injection and model calls; AI inferences never become confirmed rules automatically.'
-  zh: '面向 DeepSeek Harness 的可纠正第二大脑：逐轮 AI 语义精炼、每四轮累计阶段整合、同模型质量抽检、可标记录错/过时/别用的反馈、用户确认待办状态、云端步骤隐私预检、本地混合召回、区分缓存命中的透明 token 用量与五册可编辑 Markdown；顶部大开关可停用记录、注入和模型调用，AI 推断不会自动变成已确认规则。'
-tarball: https://github.com/chunnim1/dsh-ai-growth/releases/download/v0.4.0/dsh-ai-growth-0.4.0.tgz
+  en: 'Correctable second-brain memory for DeepSeek Harness. v0.5 adds a real checkable to-do list with completed items and undo, clear separation between human tasks and AI candidates, five color-coded modules, and two quick toggles in the chat composer: master growth and AI refinement. Includes per-turn AI refinement, cumulative synthesis every four rounds, same-model quality audits, explicit memory corrections, privacy preflight, local hybrid recall, transparent cache-aware token usage, and four editable Markdown files. Turning the master switch off stops recording, injection and model calls.'
+  zh: '面向 DeepSeek Harness 的可纠正第二大脑。v0.5 新增真正可勾选的待办清单（自动移入已完成、可撤销）、人工待办与 AI 候选分区、五色模块导航，以及聊天输入条上的「总结」「精炼」两个快捷开关；保留逐轮 AI 语义精炼、每四轮阶段整合、同模型质量抽检、记忆纠错反馈、隐私预检、本地混合召回、缓存感知用量与四份可编辑 Markdown。总开关关闭后停止记录、注入与模型调用。'
+tarball: https://github.com/chunnim1/dsh-ai-growth/releases/download/v0.5.0/dsh-ai-growth-0.5.0.tgz
