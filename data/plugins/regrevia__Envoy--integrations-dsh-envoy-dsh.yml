@@ -2,6 +2,6 @@ url: https://github.com/regrevia/Envoy/tree/main/integrations/dsh/envoy-dsh
 name: regrevia/Envoy#dsh-envoy
 category: browser
 description:
-  en: 'Read links, local videos, PDFs and Office files. Envoy matches keyframes to transcripts, hands videos to compatible models and resumes interrupted downloads and transcription. Install envoy-dsh for DSH or envoy@envoy for Claude Code and Codex.'
-  zh: '读取链接、本地视频、PDF 和 Office 文件。关键帧与转写按时间对齐，支持把视频交给能直接看视频的模型，也能续传下载、接着转写。DSH 安装 envoy-dsh，Claude Code 和 Codex 安装 envoy@envoy。'
+  en: 'Read links, videos, PDFs and Office files with source references. With CLI access, pick replay windows from captions, audio changes or minute reports and compare local exports for changes. Install envoy-dsh for DSH or envoy@envoy for Claude Code and Codex.'
+  zh: '读取链接、视频、PDF 和 Office 文件，保留原文和时间码。有本地 CLI 时，可按字幕、音量变化或分钟报表挑选回放片段，也能只看本地清单的新增和修订。DSH 安装 envoy-dsh，Claude Code 和 Codex 安装 envoy@envoy。'
 icon: https://raw.githubusercontent.com/regrevia/Envoy/main/integrations/dsh/envoy-dsh/icon.png
