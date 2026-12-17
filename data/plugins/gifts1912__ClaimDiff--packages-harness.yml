@@ -2,7 +2,7 @@ url: https://github.com/gifts1912/ClaimDiff/tree/main/packages/harness
 name: gifts1912/ClaimDiff#harness
 category: git
 description:
-  en: 'Right-sidebar AI code review and git diff workspace: groups working-tree, staged, or branch diffs into a clickable feature-by-feature review guide, checks agent claims against actual code changes to flag missing or silent edits, and opens file hunks in place.'
-  zh: '右侧栏 AI 代码审查与 Git Diff 导读工作台：将工作区、暂存区或分支改动聚合成可点击的按功能导读，逐项核对 AI 声称完成的内容与真实代码改动以标记漏改与暗改，并支持就地展开代码块审阅。'
+  en: 'Git Diff Review & Split Commit · ClaimDiff: AI code review in the right sidebar that groups working-tree, staged, or branch git diffs by feature, flags claims with no matching code and edits the summary never mentions, then commits or reverts one feature at a time.'
+  zh: 'AI代码审查与Git拆分提交 · ClaimDiff：在右侧栏把工作区、暂存区或分支的 Git Diff 按功能点分组做代码审查和代码对比，标出总结里说了但没改、改了却没说的地方；审完按功能点拆分提交或撤销。'
 icon: https://raw.githubusercontent.com/gifts1912/ClaimDiff/main/packages/vscode/images/icon-512.png
 tarball: https://github.com/gifts1912/ClaimDiff/releases/download/v0.2.9/dsh-claimdiff-0.2.9.tgz
