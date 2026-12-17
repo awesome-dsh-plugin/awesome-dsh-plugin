@@ -1,0 +1,6 @@
+url: https://github.com/yshao6854-png/dsh-aliyun-coupons
+name: yshao6854-png/dsh-aliyun-coupons
+category: ui
+description:
+  en: Shows Aliyun cash coupon face value, balance, validity and total in a right-sidebar panel via QueryCashCoupons; credentials stay on the local machine.
+  zh: 在右侧栏面板通过 QueryCashCoupons 展示阿里云代金券面额、余额、有效期与合计；凭据只存本机。
