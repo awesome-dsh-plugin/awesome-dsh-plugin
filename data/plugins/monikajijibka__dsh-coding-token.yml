@@ -1,5 +1,5 @@
-url: https://github.com/monikajijibka/coding-token
-name: monikajijibka/coding-token
+url: https://github.com/monikajijibka/dsh-coding-token
+name: monikajijibka/dsh-coding-token
 category: tools
 description:
   en: Adds a focused coding Agent preset with token-usage observability and a built-in code-review skill for DeepSeek Harness.
