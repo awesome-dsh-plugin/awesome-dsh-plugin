@@ -4,4 +4,4 @@ category: tools
 description:
   en: Video download panel for DeepSeek Harness with a download-mode selector, video quality cards, download queue and history, and a native folder picker; supports Bilibili, Douyin, Xiaohongshu, yt-dlp and browser sources.
   zh: DeepSeek Harness 的视频下载面板：下载方式选择、视频画质卡片、下载队列与历史，以及系统原生文件夹选择器；支持 B 站、抖音、小红书、yt-dlp 与浏览器来源。
-tarball: https://github.com/xin96536129-art/dsh-video-downloader-pro/releases/download/v0.4.0/dsh-video-downloader-pro-0.4.0.tgz
+tarball: https://github.com/xin96536129-art/dsh-video-downloader-pro/releases/download/v0.4.1/dsh-video-downloader-pro-0.4.1.tgz
