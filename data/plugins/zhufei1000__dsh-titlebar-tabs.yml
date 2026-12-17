@@ -2,6 +2,6 @@ url: https://github.com/zhufei1000/dsh-titlebar-tabs
 name: zhufei1000/dsh-titlebar-tabs
 category: ui
 description:
-  en: Session tabs in the DSH titlebar with running, waiting, failed, unread and read states, adjustable caption color, font size and selected-tab outline, and newest-first ordering for running Sessions.
-  zh: DSH 顶部标题栏里的会话标签条：进行中、等待选择、出错、完成未读与已读一眼分开，可调标题颜色、字体大小与选中外框颜色，进行中的会话按开始时间从晚到早排。
+  en: Session tabs in the DSH titlebar with five status icons, newest-first running order, marquee titles, overflow and history menus, and caption, font, outline and tab-count settings.
+  zh: DSH 顶部标题栏里的会话标签条：五种状态各有图标，支持选中标题走马灯、标签溢出与历史分组、关闭恢复，以及标题颜色、字体大小、外框颜色和标签数量等设置。
 icon: https://raw.githubusercontent.com/zhufei1000/dsh-titlebar-tabs/main/assets/icon-180.png
