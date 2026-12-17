@@ -1,0 +1,8 @@
+url: https://github.com/ashuai365/dsh-plugin-antou
+name: ashuai365/dsh-plugin-antou
+category: ui
+description:
+  en: Personal workbench for tasks, notes and long-term tracking, with search, JSON backup, editable profile, project management (rename/recolor/reorder), subtask deadlines, custom tags, local attachments, reminders and repeats, first-run onboarding (demo or blank), task editing (title/project/priority/estimate/due), unified counts across screens, cascade delete with undo, five switchable skins and local-only data.
+  zh: 个人工作任务工作台：待办、备忘、长期追踪，带搜索、JSON 备份、资料编辑、项目管理（改名/换色/排序）、子任务截止、自定义标签、本机附件、提醒与重复、首次引导（示例或空白）、任务完整编辑（标题/项目/优先级/预计/截止）、四个页面统一计数、可撤销的级联删除、五套皮肤，数据只存本机。
+icon: https://raw.githubusercontent.com/ashuai365/dsh-plugin-antou/main/assets/icon-180.png
+tarball: https://github.com/ashuai365/dsh-plugin-antou/releases/download/v0.5.0/dsh-plugin-antou-0.5.0.tgz

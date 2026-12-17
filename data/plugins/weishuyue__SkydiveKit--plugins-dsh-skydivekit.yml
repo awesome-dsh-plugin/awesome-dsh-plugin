@@ -1,0 +1,7 @@
+url: https://github.com/weishuyue/SkydiveKit/tree/main/plugins/dsh-skydivekit
+name: weishuyue/SkydiveKit#dsh-skydivekit
+category: voice
+icon: https://raw.githubusercontent.com/weishuyue/SkydiveKit/main/docs/dsh-market/icon-180.png
+description:
+  en: Start and stop voice control from the DSH sidebar, transcribe Mandarin locally and use DeepSeek to read the screen and control apps on Apple silicon Macs with the separate SkydiveKit desktop runtime.
+  zh: 在 DSH 侧栏启动或停止语音控制，本机转写普通话，通过 DeepSeek 读屏和操作应用。适用于 Apple 芯片 Mac，需另装 SkydiveKit 桌面运行时。

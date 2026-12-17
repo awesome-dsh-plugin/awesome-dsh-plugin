@@ -1,0 +1,7 @@
+url: https://github.com/shiopang/dsh-remote-claude
+name: shiopang/dsh-remote-claude
+category: remote
+tarball: https://github.com/shiopang/dsh-remote-claude/releases/download/v0.3.3/dsh-remote-claude-0.3.3.tgz
+description:
+  en: Drives Claude Code CLI on remote SSH hosts with an ephemeral-token loopback MCP bridge, A/B/C/D workspace routing, and passive quota tracking.
+  zh: 让你的claude在vm/vps中打黑工，通过 SSH 与临时令牌回环 MCP 桥驱动远端 Claude Code CLI，支持 A/B/C/D 工作区路由与被动额度监控。

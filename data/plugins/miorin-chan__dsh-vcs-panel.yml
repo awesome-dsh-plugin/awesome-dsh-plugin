@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-vcs-panel
+name: miorin-chan/dsh-vcs-panel
+category: git
+description:
+  en: 'Right-sidebar VCS tab for Git and Jujutsu: working changes, syntax-highlighted diffs, commit lane graph, upstream sync, and branch, tag, and commit actions.'
+  zh: '右侧栏 Git 与 Jujutsu 版本控制面板：工作区改动、语法高亮差异、提交历史轨道图、上游同步，以及分支、标签与提交操作。'

@@ -2,5 +2,5 @@ url: https://github.com/morphz-ai/morphize/tree/main/packages/dsh-plugin
 name: morphz-ai/morphize#dsh-plugin
 category: memory
 description:
-  en: Structured Context (MVCC context_tx, Inbox/Mind, critical-pressure tool gate) and SQLite FTS5 Memory (recall) plugin with a sidebar Context panel and /context command. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 结构化上下文（MVCC context_tx、Inbox/Mind、临界压力工具门控）与 SQLite FTS5 记忆召回（recall）插件，附带侧边栏上下文面板与 /context 命令。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Structured Context (MVCC context_tx, Inbox/Mind, critical-pressure tool gate) and SQLite FTS5 Memory (recall) plugin with a sidebar Context panel and /context command.
+  zh: 结构化上下文（MVCC context_tx、Inbox/Mind、临界压力工具门控）与 SQLite FTS5 记忆召回（recall）插件，附带侧边栏上下文面板与 /context 命令。

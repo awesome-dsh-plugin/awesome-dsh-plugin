@@ -1,0 +1,7 @@
+url: https://github.com/sukuangllp/dsh-bookmarks-dsh030
+name: sukuangllp/dsh-bookmarks-dsh030
+category: ui
+description:
+  en: Bookmarks for DSH assistant replies with notes and tags, a cross-session bookmark center with a two-column layout, and one-click Markdown export. This is a compatibility build of dsh-bookmarks 0.1.5 for dsh 0.3.0, where the upstream package no longer renders its UI.
+  zh: 给 DSH 助手回复加收藏（可附笔记与标签），带双栏收藏中心和 Markdown 导出；这是 dsh-bookmarks 0.1.5 面向 dsh 0.3.0 的兼容构建，上游原包在 0.3 上不显示界面。
+tarball: https://github.com/sukuangllp/dsh-bookmarks-dsh030/releases/download/v0.1.5-local.dsh030.4/dsh-bookmarks-0.1.5-local.dsh030.4.tgz

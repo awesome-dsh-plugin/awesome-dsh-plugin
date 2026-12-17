@@ -1,0 +1,6 @@
+url: https://github.com/uodc/dsh-session-circle/tree/main/session-circle-bundle
+name: uodc/dsh-session-circle#session-circle-bundle
+category: session
+description:
+  en: 'Connects existing DSH sessions into named groups where a member asks another member by alias, assigns a task, or replies, with each answer returning to the asking session and a dashboard that creates, renames, and removes groups, manages members, and shows invite codes.'
+  zh: '把已有的 DSH 会话连成具名交流群：成员按别名向另一成员提问、派发任务或回复，答复回到提问的会话；看板用于新建与重命名交流群、管理成员与邀请码。'

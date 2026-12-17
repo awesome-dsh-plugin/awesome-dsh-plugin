@@ -1,0 +1,7 @@
+url: https://github.com/flying-viber/dsh-user-manager
+name: flying-viber/dsh-user-manager
+category: security
+description:
+  en: 'Multi-user management (SQLite/MySQL/Postgres or LDAP), per-user session isolation, and light-theme login UI with custom branding and logo upload. Note: registers HTTP routes without DSH route admission.'
+  zh: 多用户管理（SQLite/MySQL/Postgres 或 LDAP）、按用户会话隔离，以及支持自定义名称与上传 Logo 的浅色登录界面。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/flying-viber/dsh-user-manager/releases/download/v1.1.0/dsh-user-manager-1.1.0.tgz

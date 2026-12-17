@@ -1,0 +1,6 @@
+url: https://github.com/zyggood/dsh-step-meter
+name: zyggood/dsh-step-meter
+category: usage
+description:
+  en: Injects one per-step status line reporting context occupancy, step delta, cumulative tokens, and elapsed time.
+  zh: 每模型步注入一行状态计量，报告上下文占用与增量、累计 token 及耗时。

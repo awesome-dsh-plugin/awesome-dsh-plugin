@@ -1,0 +1,7 @@
+url: https://github.com/Rheasilvia/dsh-swarmbeat
+name: Rheasilvia/dsh-swarmbeat
+category: workflow
+icon: https://raw.githubusercontent.com/Rheasilvia/dsh-swarmbeat/main/docs/brand/market.png
+description:
+  en: Run /swarmit to split work across agents on a shared message board, wake members with @mention, and replay the handoff graph.
+  zh: 输入 /swarmit 把任务分给多个智能体，在共享消息板上协作，用 @mention 唤醒成员并回放交接关系图。

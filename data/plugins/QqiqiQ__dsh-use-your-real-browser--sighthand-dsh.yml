@@ -1,0 +1,8 @@
+url: https://github.com/QqiqiQ/dsh-use-your-real-browser/tree/main/sighthand-dsh
+name: QqiqiQ/dsh-use-your-real-browser#sighthand-dsh
+category: browser
+description:
+  en: "Drives the Chrome you are actually using: 15 browser_* tools read the real rendered page and click, type, drag, hover, handle dialogs and iframes, run 40-step scripts and grab video frames, with a side panel for pairing, preview and a hard stop."
+  zh: "把你真实在用的 Chrome 交给 AI：15 个 browser_* 工具读真实渲染的页面并完成点击、输入、拖拽、悬停、对话框、iframe、40 步脚本与视频取帧，侧边栏负责配对、预览与急停。"
+icon: https://raw.githubusercontent.com/QqiqiQ/dsh-use-your-real-browser/main/sighthand-dsh/icon.png
+tarball: https://github.com/QqiqiQ/dsh-use-your-real-browser/releases/latest/download/dsh-use-your-real-browser.tgz

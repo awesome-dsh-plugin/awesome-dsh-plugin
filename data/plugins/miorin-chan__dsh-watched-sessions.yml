@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-watched-sessions
+name: miorin-chan/dsh-watched-sessions
+category: ui
+description:
+  en: 'Adds a drag-and-drop Watched section at the top of the sidebar to keep chosen sessions pinned in custom order, collapsible or filtered to those needing attention.'
+  zh: '在左侧栏顶部新增可拖拽排序的「常驻会话」分区，支持折叠列表或仅筛选显示当前需要关注的常驻会话。'

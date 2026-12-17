@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-gooftoken-ui
+name: sparkjokerben/dsh-gooftoken-ui
+category: ui
+description:
+  en: Shared Web UI library for Gooftoken plugins that adapts native session history, including the transcript, turn rail and compaction cards, through ctx.gooftokenUi.history and provides the bottom toast service ctx.gooftokenUi.toast.
+  zh: Gooftoken 插件共用的 Web UI 库：通过 ctx.gooftokenUi.history 适配原生会话历史（对话记录、回合导航与压缩卡片），并提供底部提示服务 ctx.gooftokenUi.toast。
