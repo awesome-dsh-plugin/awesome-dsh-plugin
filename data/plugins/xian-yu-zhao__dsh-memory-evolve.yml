@@ -1,0 +1,6 @@
+url: https://github.com/xian-yu-zhao/dsh-memory-evolve
+name: xian-yu-zhao/dsh-memory-evolve
+category: memory
+description:
+  en: 'Adds layered long-term memory for DeepSeek Harness (global, user, project, git-branch and daily tracks) with confirmation-gated self-evolution, skill management, four-track todos, external CLI agent dispatch, prompt injection, session review, and multi-session orchestration, broadcasting and search.'
+  zh: '为 DeepSeek Harness 带来分层长期记忆（全局 / 用户 / 项目 / GIT 分支 / 每日），以及经用户确认的自我进化、技能管理、四轨待办、外部 CLI 代理调度、提示词注入、会话评审，和多会话编排、广播与搜索。'
