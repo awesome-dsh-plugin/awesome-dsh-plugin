@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/GlotGrid/tree/main/packages/harness
+name: gifts1912/GlotGrid#harness
+category: dev
+description:
+  en: 'Checks local JSON, YAML, ARB, XCStrings, and XML copy for missing translations and hardcoded strings.'
+  zh: '本机检查 JSON、YAML、ARB、XCStrings 和 XML 文案，找出漏翻和写死在代码里的字符串。'
+icon: https://raw.githubusercontent.com/gifts1912/GlotGrid/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/GlotGrid/releases/download/v0.1.6/dsh-glotgrid-0.1.6.tgz
