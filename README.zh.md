@@ -9168,6 +9168,7 @@ dsh plugin --profile web add dshmarket
 - [ozanstn1-stack/dsh-drive-backup](https://github.com/ozanstn1-stack/dsh-drive-backup) — 基于 rclone 的备份工具，含四个工具：目标清单、本地/远端状态、rclone check 校验，以及带预演与审计行的审批式 copy/sync 传输。需已安装 rclone 并用 `rclone config` 配好远端；插件不读取 rclone 配置或凭据。
 - [ozanstn1-stack/dsh-port-map](https://github.com/ozanstn1-stack/dsh-port-map) — 只读的 Linux 端口、服务与 Caddy 路由地图：监听套接字及其所属 unit 或容器、反向服务视图，以及 reverse_proxy 存活检查。需要 iproute2（ss），docker 与 Caddyfile 可选。
 - [ozanstn1-stack/dsh-vps-ops](https://github.com/ozanstn1-stack/dsh-vps-ops) — 先读后写的 VPS 运维工具：systemd 状态与操作、磁盘占用、Docker 状态、日志尾部、可配置备份与静默时段计划。
+- [OZONGO/dsh-vibe-learning](https://github.com/OZONGO/dsh-vibe-learning) — 为 DSH 增加侧边栏学习面板：把问题变成带图示的分步与对比讲解，可对选中段落就地追问并划线标记，并提供主题地图、复述反馈、自动批改的自测和间隔复习。
 - [pachellber-marine/dsh-current-time](https://github.com/pachellber-marine/dsh-current-time) — 每一步都把精确的当前时间、星期与 UTC 时刻注入模型运行时上下文，时区可配置，模型不用再猜今天几号。
 - [pachellber-marine/dsh-request-retry](https://github.com/pachellber-marine/dsh-request-retry) — DSH 模型请求遇到中继网关的瞬时故障（5xx 过载、无可用通道、限流、流被截断）时自动重试；指数退避，每次尝试有上限，整体窗口 8 小时。
 - [pageonelab/agentrouter-dsh](https://github.com/pageonelab/agentrouter-dsh) — 在 DeepSeek Harness 中查找研究数据服务、免费询价、按美元上限批准调用，并查看费用回执。
