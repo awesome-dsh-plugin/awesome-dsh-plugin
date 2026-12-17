@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/frontend-ui-design-linter-domcraft/tree/main/packages/harness
+name: gifts1912/frontend-ui-design-linter-domcraft#harness
+category: ui
+description:
+  en: 'AI Slop UI Linter & WCAG Contrast · DomCraft: frontend design review for HTML, JSX, Vue and CSS. UI design system presets, accessibility (a11y) contrast checks, 72 local rules that flag purple gradients, neon glow and off-grid spacing, and the source line for each finding.'
+  zh: '前端去AI味与UI规范检查 · DomCraft：前端设计与界面设计审查，用 72 条本机规则检查 HTML、JSX、Vue、CSS 里的紫色渐变、霓虹阴影和不齐的间距，做 WCAG 对比度检查与无障碍检查，定位到源码行，可套用 10 套设计系统和设计规范。'
+icon: https://raw.githubusercontent.com/gifts1912/frontend-ui-design-linter-domcraft/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/frontend-ui-design-linter-domcraft/releases/download/v0.3.3/dsh-domcraft-0.3.3.tgz
