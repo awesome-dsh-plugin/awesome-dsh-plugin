@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-byo-service-hosts
+name: miorin-chan/dsh-byo-service-hosts
+category: dev
+description:
+  en: 'Delegates dev servers and long-running background services to external terminal or process hosts (herdr, wezterm, tmux, pm2, or custom CLI profiles) while keeping short jobs in DSH.'
+  zh: '将开发服务器等常驻服务托管到外部终端或进程管理器（herdr、wezterm、tmux、pm2 或自定义 CLI），短期命令继续留在 DSH 内执行。'

@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-ios-top-clearance
+name: miorin-chan/dsh-ios-top-clearance
+category: remote
+description:
+  en: 'Adds top safe-area clearance in the phone-width iOS Home Screen Web app so the DSH header stays below iOS''s scroll-edge top blur band.'
+  zh: '在手机宽度的 iOS 主屏幕 Web 应用中为顶部补充留白，使 DSH 标题栏避开 iOS 顶部滚动模糊带遮挡。'

@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-workspace-title-badge
+name: miorin-chan/dsh-workspace-title-badge
+category: ui
+description:
+  en: 'Displays the current session''s workspace name as a badge beside the conversation title in flat-list mode, with a workspace actions menu excluding Delete.'
+  zh: '在平铺列表模式下于会话标题旁显示所属工作区标签，并提供不含删除项的工作区快捷操作菜单。'

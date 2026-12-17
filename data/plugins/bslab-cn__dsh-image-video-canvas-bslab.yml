@@ -1,0 +1,6 @@
+url: https://github.com/bslab-cn/dsh-image-video-canvas-bslab
+name: bslab-cn/dsh-image-video-canvas-bslab
+category: vision
+description:
+  en: "Multi-engine AI image generation & video infinite canvas for DSH & DSH Go (BSLab Suite, formerly dsh-banana-canvas): text-to-image, image-to-video (Veo / Omni), five-channel auto-fallback across Google Flow (Nano Banana 3), Gemini Web, ChatGPT Web, OpenAI-compatible APIs (GPT Image / FLUX / Seedream) & LocalAI, pixel-locked inpainting, offline BiRefNet cutout, layered transparent SVG, inline video frame capture, 2K/4K upscale, contact sheets & ZIP export."
+  zh: "DSH 与 DSH Go 手机端五通道多引擎 AI 生图/画图/文生图与视频无限画布（BSLab 系列，原 dsh-banana-canvas）：串联 Google Flow（Nano Banana 3）、Veo 图生视频、Gemini/ChatGPT 网页端、OpenAI 兼容接口（GPT Image/FLUX/Seedream）与 LocalAI 智能接力，支持编号圈选像素锁精修、离线 BiRefNet 秒抠、自由积木转透明分层 SVG、视频原地播放抽帧、2K/4K 超分、审稿接触表与 ZIP 打包。"

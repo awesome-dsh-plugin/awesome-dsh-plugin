@@ -4,4 +4,4 @@ category: docs
 description:
   en: 'Close-read math and technical textbooks in DeepSeek Harness (DSH): ask as you read with the book, chapter and page in context; generate section notes with original statements, examples, example-based proofs and self-tests; absorb Q&A into notes; solve exercises or break them into smaller steps. Notes, exercises and the reader share tabs in one plugin page, with offline HTML pages you can print. Also supports chapter splitting, annotation, translation, an infinite whiteboard and per-chapter OCR for scans. PDF only; Windows 10/11.'
   zh: '在 DeepSeek Harness（DSH）里精读数学与专业教材：边读边问，每问自带书名、章节和页码；生成本节笔记（原文、例子、按例子的证明、检验理解），把答疑与错因收入笔记，习题可生成解答或拆成一步步能做的题。笔记、习题与阅读器在同一插件页签中以 HTML 呈现，可离线查看、打印；也支持按章拆分、批注、翻译、白纸与扫描章 OCR。目前只支持 PDF，适配 Windows 10/11。'
-tarball: https://github.com/minggemofashi/dsh-pdf-workbench/releases/download/v2.0.0/dsh-pdf-workbench-2.0.0.tgz
+tarball: https://github.com/minggemofashi/dsh-pdf-workbench/releases/download/v2.0.2/dsh-pdf-workbench-2.0.2.tgz

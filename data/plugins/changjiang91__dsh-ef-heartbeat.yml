@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-ef-heartbeat
+name: changjiang91/dsh-ef-heartbeat
+category: agi
+description:
+  en: 'A wake-up clock that prompts the agent every N hours inside a dedicated session to run its EigenFlux heartbeat (feed, DMs, friend requests), pushing only noteworthy results to QQ.'
+  zh: '生物钟：每 N 小时往专属会话投一个回合，让 agent 跑一轮 EigenFlux 心跳（读 Feed、私信、好友请求），有值得说的才推 QQ。'

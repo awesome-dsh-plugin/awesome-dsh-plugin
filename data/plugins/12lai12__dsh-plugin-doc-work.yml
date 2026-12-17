@@ -1,0 +1,6 @@
+url: https://github.com/12lai12/dsh-plugin-doc-work
+name: 12lai12/dsh-plugin-doc-work
+category: docs
+description:
+  en: 'Office document skill for Word, PPT, Excel and PDF work: template filling, conversion, batch edits and deliverable checks that turn silent false greens into failing assertions.'
+  zh: '面向 Word/PPT/Excel/PDF 的办公文档作业技能：套模板排版、格式转换、批量修改与交付件核验，把静默假绿变成会退红的断言。'
