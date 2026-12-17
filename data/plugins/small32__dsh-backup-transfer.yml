@@ -1,0 +1,7 @@
+url: https://github.com/small32/dsh-backup-transfer
+name: small32/dsh-backup-transfer
+category: market
+description:
+  en: 'Packs the profile configuration and every third-party plugin into a timestamped ZIP and backs it up to any http:// or https:// WebDAV server; from the Settings panel you restore fully or config-only, and export or import the same ZIP locally.'
+  zh: '把 profile 配置与全部第三方插件打包成带时间戳的 ZIP，备份到任意 http:// 或 https:// WebDAV 服务器；在设置页完整写回或仅写回配置，也可本地导出或导入同格式 ZIP。'
+icon: https://raw.githubusercontent.com/small32/dsh-backup-transfer/main/assets/icon-180.png
