@@ -1,0 +1,6 @@
+url: https://github.com/glimmer-hey/deepseek-harness-version-notes
+name: glimmer-hey/deepseek-harness-version-notes
+category: ui
+description:
+  en: Shows the running Harness version beside the sidebar brand and opens that version release notes in a theme-matched overlay.
+  zh: 在侧栏品牌行常驻当前版本号，点开用与宿主一致的浮层查看该版本的更新说明。
