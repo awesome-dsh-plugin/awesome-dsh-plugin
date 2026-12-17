@@ -1,0 +1,7 @@
+url: https://github.com/Kevinxie024/dsh-orphan-cleaner
+name: Kevinxie024/dsh-orphan-cleaner
+category: tools
+description:
+  en: 'Finds orphaned chat attachments in DSH and lets you review, quarantine, restore, or purge them.'
+  zh: '找出 DSH 聊天附件里没人再引用的孤儿文件，可预览、隔离、恢复或彻底清理。'
+icon: https://raw.githubusercontent.com/Kevinxie024/dsh-orphan-cleaner/main/assets/icon-180.png
