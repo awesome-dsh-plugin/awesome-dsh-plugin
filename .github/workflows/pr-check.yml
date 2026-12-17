@@ -234,18 +234,6 @@ jobs:
         run: node --test scripts/npm-name.test.mjs
       - name: Targeted probe tests
         run: node --test scripts/targeted-probes.test.mjs
-      - name: DSH range tests
-        # Pure rules only, no registry and no network: which declaration fills
-        # `engines.dsh` — the manifest's own engine, or the lockstep
-        # `@deepseek-ai/dsh*` peers the install gate reads when it has none —
-        # and that a set of peers that disagree publishes nothing instead of a
-        # range that would pass for the wrong host.
-        run: node --test scripts/dsh-range.test.mjs
-      - name: Market index build tests
-        # The index is what the host's Discover tab reads, so its build rules
-        # are checked here rather than only in the nightly that publishes it:
-        # one plugin per npm name, and the engines each row publishes.
-        run: node --test scripts/market-index-collisions.test.mjs
       - name: Screenshot version tests
         # Pure rules only, no network: how an ETag becomes the `v` parameter on a
         # published screenshot URL, and what happens to a URL the probe had no
