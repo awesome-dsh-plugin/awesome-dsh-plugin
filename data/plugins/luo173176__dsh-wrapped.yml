@@ -1,0 +1,7 @@
+url: https://github.com/luo173176/dsh-wrapped
+name: luo173176/dsh-wrapped
+category: usage
+icon: https://raw.githubusercontent.com/luo173176/dsh-wrapped/main/assets/icon-180.png
+description:
+  en: 'Folds the local session logs into an eight-slide year-in-review deck inside the web GUI: sessions, messages, tool calls, tokens, a 24-hour typing histogram and a yearly title. Reads through the session query service rather than the session files, and makes no model or network calls.'
+  zh: '把本地会话日志折成 Web 界面里的 8 屏年度报告：会话、对话、工具调用、Token、24 小时作息柱状图与年度称号。通过会话查询服务读取而不是直接读会话文件，也不发模型或网络请求。'
