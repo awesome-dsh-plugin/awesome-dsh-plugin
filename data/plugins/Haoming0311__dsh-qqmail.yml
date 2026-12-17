@@ -1,0 +1,6 @@
+url: https://github.com/Haoming0311/dsh-qqmail
+name: Haoming0311/dsh-qqmail
+category: tools
+description:
+  en: 'Mailbox tools for QQ Mail (IMAP or browser backend) and Petal Mail (browser only): list recent messages, grab bodies into dated HTML archives with an index, and let a conversation watch for mail by sender, subject keyword or type with a Mailbox console for pending items and proactive delivery (proactive delivery asks for confirmation first).'
+  zh: 'QQ 邮箱（IMAP / 浏览器后端）与花瓣邮箱（仅浏览器）的邮件工具：列出最近邮件、把正文抓取归档为按日期整理的 HTML 并建立索引；可在控制台按发件人 / 主题关键词 / 类型登记邮件索要，命中后把摘要与正文送进对话，主动投递会先请求确认。'
