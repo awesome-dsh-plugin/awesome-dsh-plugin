@@ -1,0 +1,6 @@
+url: https://github.com/ikunops/dsh-model-quick-controls
+name: ikunops/dsh-model-quick-controls
+category: model
+description:
+  en: 'Replaces the composer model selector with a menu that puts the reasoning-effort slider and the agent-teamwork switch in the root, removing the two submenus.'
+  zh: '替换输入框的模型选择器：把推理档位滑杆和智能体团队开关直接放到菜单顶层，去掉原来的两个二级子菜单。'
