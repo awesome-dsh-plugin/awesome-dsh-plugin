@@ -1,6 +1,7 @@
 url: https://github.com/ABK3528/dsh-projects
 name: ABK3528/dsh-projects
 category: session
+icon: https://raw.githubusercontent.com/ABK3528/dsh-projects/main/assets/icon-180.png
 description:
   en: "Claude Projects-style projects on top of DSH workspaces: a Projects page to create, search, star and archive projects; per-project instructions, uploaded or pasted files and a memory file the agent is asked to keep current, stored in the project folder's .dsh-project/ and added to the system prompt of every session in that folder (files inline up to 32k tokens, otherwise listed for the agent to read); and a project page that starts, pins and archives its threads."
   zh: "在 DSH 工作区之上提供 Claude Projects 式的项目：项目页可新建、搜索、星标和归档项目；每个项目有自己的指令、上传或粘贴的文件，以及一份让智能体持续维护的记忆文件，都存放在项目文件夹的 .dsh-project/ 里，并注入该文件夹下每个会话的系统提示（文件在 32k token 以内全文内联，超出则列出路径供智能体读取）；项目详情页可直接开新讨论串，并置顶、归档讨论串。"
