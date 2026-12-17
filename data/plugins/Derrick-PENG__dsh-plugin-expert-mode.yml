@@ -1,7 +1,7 @@
-url: https://github.com/Derrick-PENG/dsh-expert-mode
-name: Derrick-PENG/dsh-expert-mode
+url: https://github.com/Derrick-PENG/dsh-plugin-expert-mode
+name: Derrick-PENG/dsh-plugin-expert-mode
 category: session
 description:
   en: 'Adds a session-scoped expert mode toggle in the composer and /expert (legacy /rigor) commands; when on, six working rules are appended to the system prompt and tool calls are blocked until the agent restates the request and the user confirms.'
   zh: '在输入框加一个会话级「专家模式」开关，并提供 /expert（兼容旧 /rigor）指令；开启后向系统提示追加六条做事规则，非纯确认轮次的工具调用先被拦住，等复述需求并获用户确认后再放行。'
-icon: https://raw.githubusercontent.com/Derrick-PENG/dsh-expert-mode/main/assets/icon.png
+icon: https://raw.githubusercontent.com/Derrick-PENG/dsh-plugin-expert-mode/main/assets/icon.png
