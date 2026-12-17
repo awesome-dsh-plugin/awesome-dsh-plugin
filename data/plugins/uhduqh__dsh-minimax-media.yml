@@ -1,0 +1,8 @@
+url: https://github.com/uhduqh/dsh-minimax-media
+name: uhduqh/dsh-minimax-media
+category: vision
+description:
+  en: Generates images and videos with MiniMax models in chat, saving results to the workspace. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在对话里用 MiniMax 模型生成图片和视频，并把结果保存到工作区。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/uhduqh/dsh-minimax-media/main/assets/icon-180.png
+tarball: https://github.com/uhduqh/dsh-minimax-media/releases/download/v1.0.0/dsh-minimax-media-1.0.0.tgz

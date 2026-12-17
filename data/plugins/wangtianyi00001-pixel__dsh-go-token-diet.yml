@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-go-token-diet
+name: wangtianyi00001-pixel/dsh-go-token-diet
+category: usage
+description:
+  zh: 看清上下文被谁吃掉：输入框上方显示占用率，面板按工具排行输出、读本机 daemon 的实时构成、逐次缓存体检（未缓存 vs 真正新内容）；一键折叠最旧区间，另带自动折叠（每 90 秒巡检，超 15% 才动手）。本地只读，不改日志。
+  en: See which tool results eat your context - usage strip above the composer, a panel ranking output by tool, live context breakdown from the local daemon, and a per-request cache checkup (uncached vs genuinely new content); one-tap folding of the oldest ranges plus auto-fold every 90 s above 15% context. Read-only, no log edits.

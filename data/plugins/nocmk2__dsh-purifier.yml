@@ -1,0 +1,7 @@
+url: https://github.com/nocmk2/dsh-purifier
+name: nocmk2/dsh-purifier
+category: ui
+icon: https://raw.githubusercontent.com/nocmk2/dsh-purifier/main/docs/icon.png
+description:
+  en: 'Web profile bundle adding a transparent collapsible sidebar, Command Deck (Cmd+Shift+K / /deck), modal Vim layer, inline ! shell console, /side forks, draft completion, cross-agent session import, 41 live settings, and Purifier Core (Protoss/Zerg/Terran modes).'
+  zh: 'Web 配置包：提供透明毛玻璃可折叠侧栏、Command Deck（Cmd+Shift+K / /deck）、模态 Vim 层、内联 ! 命令面板、/side 分栏对话、草稿补全、跨工具会话导入、41 项实时设置项，以及 Purifier Core（Protoss/Zerg/Terran 三种编排模式）。'

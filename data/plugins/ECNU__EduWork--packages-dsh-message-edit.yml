@@ -1,0 +1,6 @@
+url: https://github.com/ECNU/EduWork/tree/main/packages/dsh-message-edit
+name: ECNU/EduWork#dsh-message-edit
+category: session
+description:
+  en: "Edit sent user messages and attachments, then resend through a native DSH fork while preserving the original conversation in the archive; includes persistent edit drafts."
+  zh: "编辑已发送的用户消息和附件，通过 DSH 原生分叉重新发送，原对话保留在归档中，并支持编辑草稿保留。"

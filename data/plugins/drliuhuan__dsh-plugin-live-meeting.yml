@@ -1,0 +1,6 @@
+url: https://github.com/drliuhuan/dsh-plugin-live-meeting
+name: drliuhuan/dsh-plugin-live-meeting
+category: voice
+description:
+  en: Windows meeting assistant with local SenseVoice transcription, voice-based speaker labels, context-aware text correction, minutes, Q&A with optional PubMed/MSD/arXiv retrieval, and role-aware speech drafts. Requires the official Voice Input bundle. The microphone must be toggled manually; it does not follow the mute/unmute state of meeting apps. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: Windows 会议助手：本地 SenseVoice 转写、声纹区分发言人、上下文校正、纪要、可选 PubMed/MSD/arXiv 检索的问答与按角色生成的讲词串词。需启用官方语音输入组合包。麦克风必须手动切换，尚不能跟随会议软件的开麦或静音状态。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

@@ -1,0 +1,6 @@
+url: https://github.com/jiangzairan/dsh-web-share-gate
+name: jiangzairan/dsh-web-share-gate
+category: remote
+description:
+  en: Password-protected reverse proxy that shares the DSH web UI, with one isolated workspace and chat history per account.
+  zh: 用账号密码把 DSH 网页界面分享出去，每个账号自动拥有独立的工作区和对话记录。

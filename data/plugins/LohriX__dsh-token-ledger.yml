@@ -1,0 +1,6 @@
+url: https://github.com/LohriX/dsh-token-ledger
+name: LohriX/dsh-token-ledger
+category: usage
+description:
+  en: Per-turn token usage, elapsed time and RMB cost estimates for local DSH sessions, with resizable columns, full-screen view, CSV export, a per-day cost chart and a token_ledger tool.
+  zh: 按轮查看本机 DSH 会话的 token 消耗、耗时与人民币费用估算，支持拖动列宽、全屏展开、CSV 导出、按日费用图表，并提供 token_ledger 工具。

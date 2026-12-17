@@ -1,7 +1,7 @@
 url: https://github.com/AXTUT/dsh-gesture-control
-name: dsh-gesture-control
+name: AXTUT/dsh-gesture-control
 category: vision
-tarball: https://github.com/AXTUT/dsh-gesture-control/releases/download/v0.1.6/dsh-gesture-control-0.1.6.tgz
+tarball: https://github.com/AXTUT/dsh-gesture-control/releases/download/v0.1.9/dsh-gesture-control-0.1.9.tgz
 description:
-  en: 'Experimental one-hand gesture control for DSH sessions; requires the Windows Desktop 0.12.1 media-permission patch and Harness 0.2.1-rc.2.'
-  zh: '用单手手势操作 DSH 会话的实验插件；需 Windows Desktop 0.12.1 媒体权限补丁和 Harness 0.2.1-rc.2。'
+  en: 'Control DSH with hand gestures. Answer ordinary questions from other sessions in an automatic pop-up without switching, then use a thumbs-up to close it and refocus the current input when the queue is clear.'
+  zh: '手势控制：用单手手势操作 DSH；无需切换会话，就能在自动弹出的小窗回答其他会话的普通题。待答清空后，用点赞手势收起小窗并回到当前输入框。'

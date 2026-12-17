@@ -1,0 +1,6 @@
+url: https://github.com/zhaoyanbo1/dsh-screenshot
+name: zhaoyanbo1/dsh-screenshot
+category: ui
+description:
+  en: 'Screenshot button for the DeepSeek Harness composer on macOS and Windows: drag-select a region and turn it into an image attachment. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 输入框的截图按钮（macOS 与 Windows）：拖选一块区域，直接变成图片附件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

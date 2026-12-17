@@ -1,0 +1,7 @@
+url: https://github.com/L-aaaaaaa/dsh-token-cost-usage
+name: L-aaaaaaa/dsh-token-cost-usage
+category: usage
+description:
+  en: 'Per-call usage and cost panel: one bar per model call splitting context, cache, reasoning and answer, a separate cost band priced by DeepSeek peak and off-peak rates, this-session/today/project scopes, budget alerts, and CSV or PNG export.'
+  zh: '逐次调用的用量与费用面板：每次模型调用一根柱，拆开上下文、缓存、思考与回答；费用单独一条带，按 DeepSeek 高峰与空闲价折算；本会话、今天、本项目三个视图，带预算提醒与 CSV、PNG 导出。'
+tarball: https://github.com/L-aaaaaaa/dsh-token-cost-usage/releases/download/v0.2.1/dsh-token-cost-usage-0.2.1.tgz

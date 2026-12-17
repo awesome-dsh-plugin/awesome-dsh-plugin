@@ -1,0 +1,8 @@
+url: https://github.com/joythatway/dsh-offpeak-send
+name: joythatway/dsh-offpeak-send
+category: usage
+tarball: https://github.com/joythatway/dsh-offpeak-send/releases/download/v1.0.0/joythatway-dsh-offpeak-send-1.0.0.tgz
+description:
+  en: 'Composer switch that queues messages during DeepSeek peak pricing and delivers them automatically when the next off-peak window starts. Images are staged on the host so they survive the delay, and a queue panel can view, edit, supplement or cancel queued messages.'
+  zh: '输入框工具栏的「谷价时发送」开关：DeepSeek 峰价时段回车改为排队，到谷价窗口自动发回同一会话；图片在宿主落盘，能跟着延后送达；队列面板可查看、修改、补充、取消。'
+icon: https://raw.githubusercontent.com/joythatway/dsh-offpeak-send/main/assets/icon-180.png

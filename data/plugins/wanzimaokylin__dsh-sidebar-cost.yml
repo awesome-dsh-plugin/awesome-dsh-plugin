@@ -1,0 +1,6 @@
+url: https://github.com/wanzimaokylin/dsh-sidebar-cost
+name: wanzimaokylin/dsh-sidebar-cost
+category: usage
+description:
+  en: Shows the estimated cost of every session next to its row in the sidebar, computed from that session's cumulative token usage.
+  zh: 在侧栏每个会话行右侧显示该会话的累计消耗金额，由该会话的累计 token 用量换算。

@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-plugin-entry
+name: miorin-chan/dsh-plugin-entry
+category: market
+description:
+  en: 'Lets you choose which landing tab (such as Installed or Discover) opens by default when clicking the Plugins button in the sidebar.'
+  zh: '自定义点击左侧栏「插件」按钮时默认打开的落地页签（如已安装或发现页）。'

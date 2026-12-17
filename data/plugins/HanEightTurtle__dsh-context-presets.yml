@@ -1,0 +1,7 @@
+url: https://github.com/HanEightTurtle/dsh-context-presets
+name: HanEightTurtle/dsh-context-presets
+category: ui
+icon: https://raw.githubusercontent.com/HanEightTurtle/dsh-context-presets/main/icon-180.png
+description:
+  en: 'Context presets for DeepSeek Harness: browse prompt sections, runtime context, tool schemas, skills, and session injections in a sidebar catalog, toggle entries, rewrite prompt or context text, bind presets to workspaces and model names, and inspect what a session actually received.'
+  zh: 'DeepSeek Harness 的上下文预设：在侧栏目录里浏览系统提示段落、运行时上下文、工具 schema、技能和会话注入，逐条启用或禁用，段落与上下文可改写；预设可按工作区与模型名绑定，并查看会话实际收到的内容。'

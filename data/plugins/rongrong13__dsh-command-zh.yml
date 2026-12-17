@@ -1,0 +1,6 @@
+url: https://github.com/rongrong13/dsh-command-zh
+name: rongrong13/dsh-command-zh
+category: ui
+description:
+  en: Translates the slash-command descriptions of installed plugins into Chinese and writes them back in place, so the DSH command menu reads in Chinese.
+  zh: 把已安装插件的斜杠命令说明翻成中文并写回插件文件，让 DSH 的命令菜单显示中文。

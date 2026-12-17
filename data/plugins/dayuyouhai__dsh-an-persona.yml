@@ -1,0 +1,7 @@
+url: https://github.com/dayuyouhai/dsh-an-persona
+name: dayuyouhai/dsh-an-persona
+category: agi
+icon: https://raw.githubusercontent.com/dayuyouhai/dsh-an-persona/main/assets/icon-180.png
+description:
+  en: 'Companion persona plugin for DSH: long-term memory kept in a local SQLite file and never uploaded, its own Chinese word segmentation for recall instead of FTS5, a persona that drifts automatically as you talk, a settings-page panel for memories, life timeline and persona pages, and bundled QQ and WeChat channel sub-plugins.'
+  zh: 'DSH 陪伴人格插件：长期记忆存在本机 SQLite 文件中、不上传，中文召回用自建切词而不是 FTS5，人格随对话自动漂移，设置页面板可查记忆、生活线与人格页，并内置 QQ 与微信通道子插件。'

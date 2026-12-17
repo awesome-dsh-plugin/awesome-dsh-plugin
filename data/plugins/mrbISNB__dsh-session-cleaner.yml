@@ -1,0 +1,8 @@
+url: https://github.com/mrbISNB/dsh-session-cleaner
+name: mrbISNB/dsh-session-cleaner
+category: session
+description:
+  en: "Adds a sidebar panel that lists every session on disk, with search, workspace/type/status/time filters, a details drawer, CSV export, clipboard copy, and a recoverable trash with a typed confirmation for permanent deletes."
+  zh: "在侧边栏新增「会话管理」面板，列出磁盘上的全部会话，支持搜索、工作区/类型/状态/时间筛选、详情查看、CSV 导出、复制清单，以及可恢复的回收站；永久删除需要输入确认口令。"
+icon: https://raw.githubusercontent.com/mrbISNB/dsh-session-cleaner/main/icon.png
+tarball: https://github.com/mrbISNB/dsh-session-cleaner/releases/download/v1.0.0/dsh-session-cleaner-1.0.0.tgz

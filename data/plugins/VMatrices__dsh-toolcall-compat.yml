@@ -1,0 +1,6 @@
+url: https://github.com/VMatrices/dsh-toolcall-compat
+name: VMatrices/dsh-toolcall-compat
+category: tools
+description:
+  en: Corrects empty optional arguments in DSH tool calls, with model and provider allowlists and an opt-in retry for third-party tools.
+  zh: 修正常见的 DSH 工具调用空参数错误，支持模型和提供方白名单，并可为第三方工具开启单次重试。

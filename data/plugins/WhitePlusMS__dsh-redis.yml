@@ -1,0 +1,7 @@
+url: https://github.com/WhitePlusMS/dsh-redis
+name: WhitePlusMS/dsh-redis
+category: tools
+description:
+  en: Manage Redis connections, browse keys and values across six data types, and query or update data from a DSH conversation.
+  zh: 在 DSH 中管理 Redis 连接、浏览六种数据类型的键值，并在对话中查询和更新数据。
+tarball: https://github.com/WhitePlusMS/dsh-redis/releases/latest/download/dsh-redis.tgz

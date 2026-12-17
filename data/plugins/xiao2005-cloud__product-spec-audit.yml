@@ -1,0 +1,7 @@
+url: https://github.com/xiao2005-cloud/product-spec-audit
+name: xiao2005-cloud/product-spec-audit
+category: skill
+description:
+  en: Six skills that turn a one-line idea into a reviewable product spec, then audit the spec for consistency before review.
+  zh: 六个技能：把一句话构想落成可评审的规格，再在送评审前审它的一致性。
+icon: https://raw.githubusercontent.com/xiao2005-cloud/product-spec-audit/main/icon-180.png

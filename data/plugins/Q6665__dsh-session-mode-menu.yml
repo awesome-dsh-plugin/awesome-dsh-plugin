@@ -1,0 +1,7 @@
+url: https://github.com/Q6665/dsh-session-mode-menu
+name: Q6665/dsh-session-mode-menu
+category: ui
+description:
+  en: 'Shows which Agent preset (mode) a session was created with in the sidebar session context menu, with the preset description on click; read-only.'
+  zh: '在侧栏会话右键菜单显示该会话使用的 Agent 预设（模式），点击可查看预设说明；只读。'
+tarball: https://github.com/Q6665/dsh-session-mode-menu/releases/latest/download/dsh-session-mode-menu.tgz

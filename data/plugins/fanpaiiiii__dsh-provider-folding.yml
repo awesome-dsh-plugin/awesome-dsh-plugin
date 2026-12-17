@@ -1,0 +1,7 @@
+url: https://github.com/fanpaiiiii/dsh-provider-folding
+name: fanpaiiiii/dsh-provider-folding
+category: ui
+description:
+  en: Collapses model picker groups by provider and remembers which groups are expanded.
+  zh: 在模型选择器中按提供商折叠模型列表，并记住各组的展开状态。
+tarball: https://github.com/fanpaiiiii/dsh-provider-folding/releases/download/v1.0.0/dsh-provider-folding-1.0.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-aihot
+name: hongmaple0820/dsh-plugin-pack#dsh-aihot
+category: model
+description:
+  en: AI news and model quota tracker with hot topics, digests, free-token directory, model reset calendars, and 8 read-only aihot_* tools. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 聚合 AI 每日快讯、热榜专题、免费额度、大模型重置日历、排行榜与 8 个只读 aihot_* 工具的 AI 资讯工作台插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

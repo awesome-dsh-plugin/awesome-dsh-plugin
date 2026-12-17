@@ -1,0 +1,6 @@
+url: https://github.com/yimengsuper2432/dsh-anime-denoise
+name: yimengsuper2432/dsh-anime-denoise
+category: vision
+description:
+  en: "Removes the fish-scale noise that GPT image models leave on anime and illustration output, using ESRGAN or CUGAN at 60% scale plus an L0 smoothing pass, and returns a PNG at the original size."
+  zh: "去掉 GPT 生图在二次元插画上留下的鱼鳞纹噪点：ESRGAN/CUGAN 缩到 60% 再上采样回原尺寸，加一道 L0 平滑，输出与原图同尺寸的 PNG。"

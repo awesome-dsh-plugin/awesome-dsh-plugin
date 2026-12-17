@@ -1,0 +1,7 @@
+url: https://github.com/bqtree/dsh-plugin-recite
+name: bqtree/dsh-plugin-recite
+category: tools
+icon: https://raw.githubusercontent.com/bqtree/dsh-plugin-recite/main/assets/icon-180.png
+description:
+  en: "Recall practice for any text in DeepSeek Harness: keep a personal article library, review on a configurable Ebbinghaus timeline, write the text from memory, and get a four-dimension fit score with missed clauses, a character diff, JSON backup and import, and five recite_* agent tools."
+  zh: "在 DeepSeek Harness 里背诵任意文本：维护个人文章库，按可配置的艾宾浩斯时间表复习，凭记忆默写全文后给出四维拟合度、漏写的分句与逐字对照，支持 JSON 备份导入导出和五个 recite_* Agent 工具。"

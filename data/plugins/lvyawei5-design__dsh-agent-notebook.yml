@@ -1,0 +1,8 @@
+url: https://github.com/lvyawei5-design/dsh-agent-notebook
+name: lvyawei5-design/dsh-agent-notebook
+category: memory
+description:
+  en: A sidebar notebook where the assistant keeps what matters — decisions, preferences, results, and artifact locations — with pinning, inline edit/undo/redo, per-conversation switches, and automatic cleanup of stale records.
+  zh: 左侧栏记事本：助手自己判断只记重要的（决定、偏好、结果、文件/插件/位置），支持置顶、更改/撤回/重做、按对话开关，并会自动清理过时记录。
+icon: https://raw.githubusercontent.com/lvyawei5-design/dsh-agent-notebook/main/assets/icon-180.png
+tarball: https://github.com/lvyawei5-design/dsh-agent-notebook/releases/latest/download/dsh-agent-notebook.tgz

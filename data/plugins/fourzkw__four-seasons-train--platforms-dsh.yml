@@ -1,0 +1,7 @@
+url: https://github.com/fourzkw/four-seasons-train/tree/main/platforms/dsh
+name: fourzkw/four-seasons-train#dsh
+category: theme
+description:
+  en: Animated WebGL train wallpaper for DeepSeek Harness with configurable seasons, speed, and background opacity.
+  zh: 为 DeepSeek Harness 提供实时渲染的四季列车聊天背景，可调节季节、车速和背景透明度。
+tarball: https://github.com/fourzkw/four-seasons-train/releases/download/v1.3.2/dsh-plugin-four-seasons-train-1.0.0.tgz

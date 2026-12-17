@@ -1,0 +1,7 @@
+url: https://github.com/550AW/dsh-token-furnace
+name: 550AW/dsh-token-furnace
+category: fun
+description:
+  en: A deliberately useless DeepSeek Harness bundle that provides one no-op token_furnace tool and a /token slash command to burn tokens and produce nothing.
+  zh: 一个故意无用的 DeepSeek Harness 插件：提供一个空转的 token_furnace 工具和 /token 斜杠命令，专门烧 token 且什么也不产出。
+icon: https://raw.githubusercontent.com/550AW/dsh-token-furnace/main/icon.png

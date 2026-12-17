@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-fractur
+name: jj55582498-ship-it/dsh-fractur
+category: fun
+description:
+  en: 'Cuts your message at a random point the moment you press Enter, so both the model and your own bubble see only half the sentence.'
+  zh: '按下回车瞬间随机剪断你的输入，AI 和你自己的气泡都只剩前半截。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-fractur/main/assets/icon-180.png

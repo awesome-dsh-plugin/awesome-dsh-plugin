@@ -1,0 +1,6 @@
+url: https://github.com/Demerier/dsh-image-forge
+name: Demerier/dsh-image-forge
+category: vision
+description:
+  en: DeepSeek Harness plugin for local image generation and reference-image editing through ComfyUI, with Qwen-Image and MOSS-Image model selection and board-based result management. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 的本机出图与参考图编辑插件，通过 ComfyUI 支持 Qwen-Image、MOSS-Image 模型选择，并按画板归档成果。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
