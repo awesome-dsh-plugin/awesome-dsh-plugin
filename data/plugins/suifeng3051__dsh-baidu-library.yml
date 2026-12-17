@@ -1,0 +1,7 @@
+url: https://github.com/suifeng3051/dsh-baidu-library
+name: suifeng3051/dsh-baidu-library
+category: docs
+icon: https://raw.githubusercontent.com/suifeng3051/dsh-baidu-library/main/assets/icon-360.png
+description:
+  en: 'Baidu Netdisk document library in the left sidebar: edit Markdown with live preview and autosave, and upload, preview, or edit Office files in a local app under 我的应用数据/bdpan (requires the bdpan CLI installed and signed in).'
+  zh: '百度网盘文档库：在左侧栏管理「我的应用数据 / bdpan」下的 Markdown 与 Office 文件，支持语法高亮、实时预览、自动保存，以及 Office 只读预览和用本机应用编辑写回（需本机已安装并登录 bdpan 命令行）。'
