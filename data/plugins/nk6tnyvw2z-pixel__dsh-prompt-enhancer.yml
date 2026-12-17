@@ -1,0 +1,6 @@
+url: https://github.com/nk6tnyvw2z-pixel/dsh-prompt-enhancer
+name: nk6tnyvw2z-pixel/dsh-prompt-enhancer
+category: ui
+description:
+  en: 'Adds an Enhance prompt button below the chat input that rewrites plain text into a structured, professional prompt using the selected model.'
+  zh: 在输入框下方添加"增强提示词"按钮，用所选模型把大白话改写成结构化的专业提示词。
