@@ -1,0 +1,6 @@
+url: https://github.com/prosup/dsh-sketch-mode
+name: prosup/dsh-sketch-mode
+category: ui
+description:
+  en: 'Sketch mode for the DSH web GUI: draw on a touch screen and send the sketch to the agent as an image attachment.'
+  zh: 'DSH 网页端手绘模式：在触摸屏上手绘图形，草图作为图片附件随消息发送给智能体。'
