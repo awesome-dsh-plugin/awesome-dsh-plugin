@@ -1,0 +1,6 @@
+url: https://github.com/NBZ668/dsh-memory-recall-lite/tree/main/plugin
+name: NBZ668/dsh-memory-recall-lite#plugin
+category: memory
+description:
+  en: Matches each user turn against memory/index.md and injects the hits as pointers through the dynamic runtime-context channel, so the agent recalls relevant pages instead of forgetting to look them up.
+  zh: 每轮拿用户这句话去翻记忆目录，命中的页当指针塞进上下文，不用模型自己想起来去翻。
