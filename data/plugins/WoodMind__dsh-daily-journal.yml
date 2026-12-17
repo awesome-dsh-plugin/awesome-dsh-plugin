@@ -1,0 +1,6 @@
+url: https://github.com/WoodMind/dsh-daily-journal
+name: WoodMind/dsh-daily-journal
+category: session
+description:
+  en: 'Turns a day of DeepSeek Harness work into a three-line Markdown report in a right-sidebar tab, grouped into work, study and personal research, with session counts and git commits. Exports Word or Markdown, writes an all-day Calendar event, pushes to WeCom, Feishu or any webhook, and builds itself daily.'
+  zh: '把一天的工作汇成右侧栏里的一页 Markdown 日报：三行摘要，按工作、学习、个人研究分组，列出会话、git 提交与手写事项。可导出 Word 或 Markdown、写入日历全天事件、推送到企业微信/飞书/任意 webhook，并按天自动生成。'

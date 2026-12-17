@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-timeguard
+name: MeliodasYa/dsh-timeguard
+category: security
+description:
+  en: 'Pre-execute local firewall and file snapshot rollback panel: takes SHA-256 snapshots before file edits with line-diff restore, and blocks destructive or secret-exposing shell commands.'
+  zh: '工具前置防火墙与文件快照回滚面板：在编辑文件前保存 SHA-256 快照并支持逐行差异恢复，拦截高危破坏性命令与密钥泄露风险。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-timeguard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-timeguard/releases/download/v0.1.0/dsh-timeguard-0.1.0.tgz

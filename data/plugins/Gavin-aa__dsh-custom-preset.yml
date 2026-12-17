@@ -1,0 +1,6 @@
+url: https://github.com/Gavin-aa/dsh-custom-preset
+name: Gavin-aa/dsh-custom-preset
+category: agi
+description:
+  en: 'Derives the custom agent preset from the live standard preset at startup, replacing only the persona prompt with your own prompt.md, so the preset follows DSH updates instead of freezing at copy time.'
+  zh: '启动时从当前的标准预设派生「自定义模式」，只把预设提示词换成你自己的 prompt.md，标准预设增改插件时跟着走，而不是留下一份会过期的冻结副本。'

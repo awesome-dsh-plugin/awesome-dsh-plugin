@@ -1,0 +1,8 @@
+url: https://github.com/syskuku/syskuku-dsh-design
+name: syskuku/syskuku-dsh-design
+category: dev
+description:
+  en: 'A local UI design canvas in the DSH right sidebar with an AI co-editor, component comments, design.md, and HTML, PDF, and Flutter export.'
+  zh: '在 DSH 右侧栏里画界面、改图层的本地 UI 设计器，支持 AI 同稿改稿、组件评论、design.md 设计系统，以及 HTML、PDF 和 Flutter 工程导出。'
+icon: https://raw.githubusercontent.com/syskuku/syskuku-dsh-design/main/assets/icon.png
+tarball: https://github.com/syskuku/syskuku-dsh-design/releases/download/v0.2.2/local-dsh-design-studio-0.2.2.tgz
