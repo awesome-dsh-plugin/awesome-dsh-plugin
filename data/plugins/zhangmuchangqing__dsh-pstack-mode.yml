@@ -4,4 +4,4 @@ category: workflow
 description:
   en: 'Agent preset for engineering playbooks, independent verification, evidence-based reporting, and on-demand UI design guidance.'
   zh: '提供工程剧本、独立验证、证据报告和按需 UI 设计指导的 Agent 预设。'
-tarball: https://github.com/zhangmuchangqing/dsh-pstack-mode/releases/download/v1.5.0-rc.4/dsh-pstack-mode.tgz
+tarball: https://github.com/zhangmuchangqing/dsh-pstack-mode/releases/download/v1.5.0-rc.5/dsh-pstack-mode.tgz
