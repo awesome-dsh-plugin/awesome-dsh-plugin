@@ -1,0 +1,7 @@
+url: https://github.com/chendb888/dsh-application-blueprint-library
+name: chendb888/dsh-application-blueprint-library
+category: ui
+description:
+  en: 'Application development blueprint library: read-only DSH plugin that auto-syncs the official blueprint catalog (categories, counts, game summaries, original covers, blueprint and source links) from a public website mirror, with a packaged offline snapshot fallback; it registers no routes or tools.'
+  zh: '应用开发图纸库：只读 DSH 插件，从公开网站镜像自动同步正式图纸目录（分类、数量、游戏摘要、原版封面、图纸与源码入口），内置离线快照兜底；不注册路由或工具，不改动看板。'
+tarball: https://github.com/chendb888/dsh-application-blueprint-library/releases/download/v0.2.0/dsh-application-blueprint-library-0.2.0.tgz
