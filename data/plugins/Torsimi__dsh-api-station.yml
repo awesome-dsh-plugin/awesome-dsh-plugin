@@ -1,0 +1,8 @@
+url: https://github.com/Torsimi/dsh-api-station
+name: Torsimi/dsh-api-station
+category: model
+description:
+  en: 'Multi-site model gateway for DSH that connects New API, Sub2API, and OpenAI-compatible sites with per-key model groups, selectable API protocols, balance and usage tracking.'
+  zh: 'API管理站：面向 DSH 的多站点模型网关，可接入 New API、Sub2API 与 OpenAI 兼容站点，按密钥管理模型组并选择请求协议，查看余额与用量。'
+icon: https://raw.githubusercontent.com/Torsimi/dsh-api-station/main/assets/icon-180.png
+tarball: https://github.com/Torsimi/dsh-api-station/releases/download/v0.1.1/dsh-api-station-0.1.1.tgz
