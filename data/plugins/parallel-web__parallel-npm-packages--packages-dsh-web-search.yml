@@ -1,0 +1,7 @@
+url: https://github.com/parallel-web/parallel-npm-packages/tree/main/packages/dsh-web-search
+name: parallel-web/parallel-npm-packages#dsh-web-search
+category: browser
+icon: https://raw.githubusercontent.com/parallel-web/parallel-npm-packages/main/packages/dsh-web-search/icon.png
+description:
+  en: Choose Parallel for web_search, web_fetch or both to search the web and read pages and PDFs without an API key, subject to usage limits. Connect a Parallel account for in-depth research and recurring web monitoring.
+  zh: 可分别为 web_search 和 web_fetch 选择 Parallel，在免费额度内无需 API 密钥即可搜索网页、读取网页和 PDF。连接 Parallel 账号后，还可进行深度研究并定期监测网页变化。
