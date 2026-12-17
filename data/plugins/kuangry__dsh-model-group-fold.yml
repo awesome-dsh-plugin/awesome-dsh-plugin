@@ -1,0 +1,6 @@
+url: https://github.com/kuangry/dsh-model-group-fold
+name: kuangry/dsh-model-group-fold
+category: ui
+description:
+  en: Adds collapsible provider groups, pinning, drag sorting with edge scrolling, model hiding, and a Magpie suffix-group view to the model picker.
+  zh: 为模型菜单添加供应商分组折叠、置顶、支持边缘自动滚动的拖动排序、模型隐藏和 Magpie 后缀分组视图。
