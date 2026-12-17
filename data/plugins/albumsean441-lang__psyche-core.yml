@@ -1,0 +1,8 @@
+url: https://github.com/albumsean441-lang/psyche-core
+name: albumsean441-lang/psyche-core
+category: memory
+description:
+  en: 'Recalls long-term memories, tracks conversation state per speaker and provides a local console for reviewing memory sources and conflicts.'
+  zh: 召回长期记忆，按发言人跟踪对话状态，并在本地控制台追溯记忆来源、处理新旧记忆冲突。
+icon: https://raw.githubusercontent.com/albumsean441-lang/psyche-core/main/assets/icon-180.png
+tarball: https://github.com/albumsean441-lang/psyche-core/releases/download/v0.5.0/dsh-companion-lab-0.5.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/xiaobaga281/dsh-goal-iteration
+name: xiaobaga281/dsh-goal-iteration
+category: workflow
+description:
+  en: 'Goal self-iteration for DeepSeek Harness: the anchor stays verbatim, each round sharpens a single focus, and an independent verifier audits the round — pass completes the goal, fail writes the next focus and continues.'
+  zh: '目标自迭代：锚点逐字不改，每轮只锐化一个焦点，轮末由独立验证器对照锚点审计——通过即收工，未通过自动写下一轮焦点继续。'

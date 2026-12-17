@@ -1,6 +1,7 @@
 url: https://github.com/benz-ai-x/dsh-research-graph
 name: benz-ai-x/dsh-research-graph
 category: session
+icon: https://raw.githubusercontent.com/benz-ai-x/dsh-research-graph/main/docs/assets/promotion/icon.png
 description:
-  en: "Session graph for DeepSeek Harness: find a Session, branch from any completed turn, and merge 2–3 Sessions into one new Session; saves Knowledge Cards with exact turn-level sources for reuse in follow-up Sessions, and replaces the built-in sidebar to add Workspace folders."
-  zh: "DeepSeek Harness 的会话图谱：找回会话、从任意已完成的轮次分支、把 2–3 个会话汇合成一个新会话；保存带精确轮次来源的知识卡片并在后续会话中复用，并以自带侧栏替换内置侧栏来提供工作区文件夹。"
+  en: "Find, branch, and merge DeepSeek Harness Sessions on one canvas; adds Workspace folders, Research Topics, and Knowledge Cards with exact turn-level sources."
+  zh: "在一张画布上找回、分支并汇聚 DeepSeek Harness 会话，提供工作区文件夹、研究主题和带精确轮次来源的知识卡片。"

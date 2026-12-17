@@ -1,6 +1,7 @@
 url: https://github.com/PM25000/dsh-ths-holdings
 name: PM25000/dsh-ths-holdings
-category: fun
+category: tools
+icon: https://raw.githubusercontent.com/PM25000/dsh-ths-holdings/master/assets/icon.png
 description:
-  en: Floating card showing your real position P&L (今日盈亏), Shanghai Composite Index, and intraday chart, auto-synced from the Tonghuashun investment-ledger — no manual watchlist setup.
-  zh: 悬浮卡片，自动同步同花顺投资账本的真实持仓盈亏，显示今日盈亏、上证指数和当日走势图，无需手动添加股票。
+  en: 'Reads your actual holdings directly from the Tonghuashun investment ledger, with no manual watchlist setup. A floating card displays today''s P&L and the Shanghai Composite Index, while a portfolio report Skill supports chat queries and scheduled reports. Supports Cookie sign-in with intraday charts or official Tonghuashun MCP authorization. Note: registers HTTP routes without DSH route admission.'
+  zh: 直接读取同花顺投资账本中的真实持仓，无需手动添加股票。悬浮卡片显示今日盈亏和上证指数，持仓报告 Skill 支持聊天查询和定时生成报告。支持 Cookie 登录（含分时图）和同花顺官方 MCP 授权。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,6 @@
+url: https://github.com/DawnFz/dsh-antigravity-preset
+name: DawnFz/dsh-antigravity-preset
+category: agi
+description:
+  en: 'Antigravity agent mode preset for DSH: ships 10 tools (read_file, write_file, edit_file, run_command, update_steps, update_focus, orchestrator hand-off/replan, and swarm/swarm_post), a dual-model Planner/Executor/Reviewer orchestrator (/orchestrator) with a read-only planning guard and friction replan, native subagent swarm coordination (/swarm) with optional Git worktree isolation and a sidebar board/members/graph panel, 9-section continuation compaction, and a workflow-orchestration skill.'
+  zh: '面向 DSH 的 Antigravity 智能体模式预设：提供 10 个工具（read_file、write_file、edit_file、run_command、update_steps、update_focus、编排交接/重规划与 swarm/swarm_post）、带只读规划护栏与摩擦自动重规划的双模型 Orchestrator（/orchestrator）、基于原生子代理的 Swarm 协作（/swarm，支持可选 Git worktree 隔离与侧栏消息板/成员/关系图面板）、9 段式续写压缩与 workflow-orchestration 技能。'

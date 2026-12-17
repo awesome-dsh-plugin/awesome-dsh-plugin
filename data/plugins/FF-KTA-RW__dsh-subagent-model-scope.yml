@@ -1,0 +1,6 @@
+url: https://github.com/FF-KTA-RW/dsh-subagent-model-scope
+name: FF-KTA-RW/dsh-subagent-model-scope
+category: model
+description:
+  en: Per-workspace and per-session allow-lists for the models a DSH subagent may use, applied to sessions that already exist.
+  zh: 按工作区、按会话收窄子代理可用的模型白名单，对已存在的会话也即时生效。

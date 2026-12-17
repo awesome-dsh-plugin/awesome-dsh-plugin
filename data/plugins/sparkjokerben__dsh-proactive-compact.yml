@@ -1,0 +1,7 @@
+url: https://github.com/sparkjokerben/dsh-proactive-compact
+name: sparkjokerben/dsh-proactive-compact
+category: session
+description:
+  en: Adds a model-callable `summary` tool that condenses older history mid-turn and continues the task, with optional resume notes and focus guidance, configurable system-prompt guidance, and a right-sidebar activity panel.
+  zh: 提供模型可调用的 `summary` 工具，在运行中把较早历史压缩成摘要并继续当前任务，支持可选续跑备注与摘要重点、可配置的系统提示指导，以及右侧栏活动面板。
+icon: https://raw.githubusercontent.com/sparkjokerben/dsh-proactive-compact/main/assets/icon-dark-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/kamasylvia/dsh-warp-prism
+name: kamasylvia/dsh-warp-prism
+category: workflow
+icon: https://raw.githubusercontent.com/kamasylvia/dsh-warp-prism/main/assets/icon-180.png
+description:
+  en: 'Warp probe dispatcher with two modes: Transport forwards a task as-is to a local CLI probe (pi/omp/codex/kilo/claude) and locks DSH tools; Phasing keeps DSH tools but hands everything a probe can do over to it. Probes keep full context and sessions, and pi can plan read-only first, then execute after approval.'
+  zh: 折跃棱镜：运输/相位双模式。运输把整句任务原样交给本机 CLI 探机（pi/omp/codex/kilo/claude），DSH 只负责开门；相位解锁 DSH 工具，但一切能交给探机的活仍交给探机。探机保留完整上下文与会话，pi 可先出只读方案、经批准后执行。

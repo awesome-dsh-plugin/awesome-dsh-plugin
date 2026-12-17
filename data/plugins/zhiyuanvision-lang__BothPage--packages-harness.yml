@@ -1,0 +1,8 @@
+url: https://github.com/zhiyuanvision-lang/BothPage/tree/main/packages/harness
+name: zhiyuanvision-lang/BothPage#harness
+category: memory
+description:
+  en: 'AI Notes, Todos & Daily Journal · NoteButler: capture Markdown notes in 30 seconds, track todo progress, keep a diary or work log, make a weekly report, and ask to find any note. Local Markdown + Git. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: AI 笔记待办与日记周报 · NoteButler：30 秒记笔记，列计划待办并记录进度，写日记和工作日志，生成周报；想查直接问笔记管家。本机 Markdown + Git。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/zhiyuanvision-lang/BothPage/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/zhiyuanvision-lang/BothPage/releases/download/v0.3.4/dsh-bothpage-0.3.4.tgz

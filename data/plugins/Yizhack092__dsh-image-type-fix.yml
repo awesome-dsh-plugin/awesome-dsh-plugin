@@ -1,0 +1,7 @@
+url: https://github.com/Yizhack092/dsh-image-type-fix
+name: Yizhack092/dsh-image-type-fix
+category: tools
+description:
+  en: Corrects image uploads whose extension lies about the real bytes (a JPEG saved as .png) by detecting the actual format and declaring the matching media type; covers the chat composer and infinite-canvas file nodes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 上传前检测图片真实字节，修正「扩展名是 .png、内容其实是 JPEG」导致的格式误拒，按真实类型声明；聊天输入框与无限画布文件节点均生效。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/Yizhack092/dsh-image-type-fix/releases/download/v1.0.0/dsh-image-type-fix-1.0.0.tgz

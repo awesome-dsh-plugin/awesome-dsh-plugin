@@ -1,0 +1,7 @@
+url: https://github.com/dwlheht/okx-auto-trade
+name: dwlheht/okx-auto-trade
+category: tools
+description:
+  en: 'OKX auto-trading and market watch: 11 strategies x 3 risk tiers across SWAP, FUTURES, SPOT and OPTION (options buy-side only), with a fail-closed risk gate and a margin budget hard cap.'
+  zh: 'OKX自动交易：按已确认板块自动买卖并常驻盯盘，支持永续/交割/现货/期权（期权仅买方），含 11 策略 × 3 档位、fail-closed 风控闸与保证金预算硬上限。'
+icon: https://raw.githubusercontent.com/dwlheht/okx-auto-trade/main/assets/icon-180.png

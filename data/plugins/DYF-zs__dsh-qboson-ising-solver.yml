@@ -2,5 +2,5 @@ url: https://github.com/DYF-zs/dsh-qboson-ising-solver
 name: DYF-zs/dsh-qboson-ising-solver
 category: tools
 description:
-  en: DeepSeek Harness plugin that exposes QBoson Kaiwu Ising solving as an agent-callable solve_ising tool.
-  zh: 将 QBoson Kaiwu 的 Ising 矩阵求解能力作为 solve_ising Agent Tool 接入 DeepSeek Harness。
+  en: QBoson plugin for DeepSeek Harness supporting Kaiwu QUBO/Ising modeling, KPP energy-model training, SPQC hardware solving and result validation, with Python environment setup and browser-based SDK authorization.
+  zh: 玻色量子（QBoson）DeepSeek Harness 插件，支持 Kaiwu QUBO / Ising 建模、KPP 能量模型训练、SPQC 真机求解与结果验证，并提供 Python 环境准备和浏览器 SDK 授权。

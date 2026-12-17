@@ -192,17 +192,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/1052326311/dsh-plan-lattice": {
-    "version": "0.3.0",
-    "spec": "tarball:https://github.com/1052326311/dsh-plan-lattice",
-    "capabilities": [
-      "fs-write",
-      "fs-read"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/1069137617/dsh-reasoning-tiers": {
     "version": "0.3.0",
     "spec": "npm:dsh-reasoning-tiers@0.3.0",
@@ -5124,19 +5113,6 @@
       "network",
       "env",
       "host-runtime"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/Bay-Zeddie/dsh-agent-instructions": {
-    "version": "0.4.13",
-    "spec": "github:Bay-Zeddie/dsh-agent-instructions",
-    "capabilities": [
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
     ],
     "redLines": [],
     "scannedAt": "2026-09-24T17:02:46.730Z",
@@ -15002,14 +14978,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/heiheiha798/dsh-plugin-response-window": {
-    "version": "0.2.0",
-    "spec": "github:heiheiha798/dsh-plugin-response-window",
-    "capabilities": [],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/heiheiha798/dsh-plugin-subagent-delete": {
     "version": "0.2.1",
     "spec": "github:heiheiha798/dsh-plugin-subagent-delete",
@@ -17866,20 +17834,6 @@
     ],
     "redLines": [],
     "scannedAt": "2026-09-24T17:41:52.360Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/JeffreySuen-x/dsh-skill-dossier": {
-    "version": "0.2.0",
-    "spec": "github:JeffreySuen-x/dsh-skill-dossier",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
   "https://github.com/Jensen-Yao/dsh-model-palette": {
@@ -24911,19 +24865,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/MAOLEIJIN/dsh-mattpocock-skills": {
-    "version": "0.1.0",
-    "spec": "github:MAOLEIJIN/dsh-mattpocock-skills",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/maoyuching/dsh-voice-chat": {
     "version": "0.3.1",
     "spec": "github:maoyuching/dsh-voice-chat",
@@ -27449,22 +27390,6 @@
       "env"
     ],
     "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/MyPanda-Hash/CHENGXIAO": {
-    "version": "0.2.0",
-    "spec": "github:MyPanda-Hash/CHENGXIAO",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [
-      "uses plaintext http:// to 8.134.255.221:7332"
-    ],
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
@@ -31362,20 +31287,6 @@
     "capabilities": [],
     "redLines": [],
     "scannedAt": "2026-09-24T17:41:52.360Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/Pummelchen/TinyTitan/tree/main/plugins/dsh-tinytitan": {
-    "version": "0.1.0",
-    "spec": "github:Pummelchen/TinyTitan",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "env",
-      "llm"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
   "https://github.com/Punky971210/dsh-punky-swarm/tree/main/packages/dsh-punky-swarm": {
@@ -39073,14 +38984,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/Waldsatte/dsh-theme-taojian": {
-    "version": "0.1.0",
-    "spec": "github:Waldsatte/dsh-theme-taojian",
-    "capabilities": [],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/Walvez/dsh-codex-sync": {
     "version": "1.6.1",
     "spec": "github:Walvez/dsh-codex-sync",
@@ -39530,17 +39433,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/webkubor/dsh-mirror": {
-    "version": "0.7.1",
-    "spec": "github:webkubor/dsh-mirror",
-    "capabilities": [
-      "fs-read",
-      "network"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/Wedomizing/Dsh_genshin_nicole_skin": {
     "version": "0.3.7",
     "spec": "github:Wedomizing/Dsh_genshin_nicole_skin",
@@ -39986,24 +39878,6 @@
       "fs-read"
     ],
     "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/wenzetan/dsh-llm-newapi": {
-    "version": "0.1.7-rc.1-v0.3",
-    "spec": "github:wenzetan/dsh-llm-newapi",
-    "capabilities": [
-      "fs-write",
-      "fs-read",
-      "network",
-      "credentials",
-      "env",
-      "llm"
-    ],
-    "redLines": [
-      "reads credentials/secrets AND has network access",
-      "uses plaintext http:// to gw.local:3000"
-    ],
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
@@ -42991,23 +42865,6 @@
     "capabilities": [],
     "redLines": [],
     "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/xrn1997/dsh-novel": {
-    "version": "0.3.0",
-    "spec": "npm:@xrn1997/dsh-novel@0.3.0",
-    "capabilities": [
-      "shell",
-      "dynamic-code",
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [
-      "uses plaintext http:// to www.ibm.com"
-    ],
-    "scannedAt": "2026-09-24T17:41:52.360Z",
     "tool": "dsh-trust-check@0.1.13"
   },
   "https://github.com/xsoc1/math-research-dsh": {

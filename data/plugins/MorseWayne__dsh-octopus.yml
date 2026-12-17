@@ -1,0 +1,7 @@
+url: https://github.com/MorseWayne/dsh-octopus
+name: MorseWayne/dsh-octopus
+category: agi
+icon: https://raw.githubusercontent.com/MorseWayne/dsh-octopus/main/docs/images/icon-180.png
+description:
+  en: Delegate to Codex CLI, embedded Antigravity (AGY), or OpenCode on request in Standard mode, or let Octopus Coordinator split the work across isolated Git worktrees and review the diffs with you before merging.
+  zh: 在 DSH 里调度 Codex CLI、内置 Antigravity（AGY）和 OpenCode。标准模式按需派单，Octopus 总控主动拆分任务并验收。各 Agent 可在独立 Git 工作树并行改代码，你可以逐行审阅差异，再决定是否合入。

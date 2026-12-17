@@ -3,5 +3,5 @@ name: ranranyya/dsh-taskbridge
 category: workflow
 icon: https://raw.githubusercontent.com/ranranyya/dsh-taskbridge/master/docs/assets/icon-256.png
 description:
-  en: 'Let Codex and Antigravity focus on planning and review while DeepSeek Harness runs heavy coding and test loops in isolated Git worktrees: wait silently without polling, approve out-of-sandbox calls per fingerprint, and conflict-check before syncing accepted changes back to save flagship model quota.'
-  zh: '让 Codex 与 Antigravity 专注架构规划与验收，把重度写代码和跑测试交给 DeepSeek Harness 在独立 Git worktree 中并行执行：不污染主分支、静默长等免轮询、越权调用按参数指纹逐次审批，验收通过后经冲突预检安全写回原目录，大幅节省主力模型配额。'
+  en: 'Let Codex and Antigravity focus on planning and code review while DeepSeek Harness handles heavy coding and test loops directly in your authorized Git repository — cuts host model costs by 65%–75% with per-repo locking, zero-polling long waits, per-project permission controls, verified deliveries, and multi-stage runs.'
+  zh: '让 Codex 与 Antigravity 专注架构规划与代码审查，把重度编码和反复测试交给 DeepSeek Harness 直接在授权 Git 仓库中串行协作（跨仓库可并行）：实测降低 65%–75% 宿主模型费用，支持后台零轮询静默长等、按项目权限管控、交付校验与多阶段连续运行。'

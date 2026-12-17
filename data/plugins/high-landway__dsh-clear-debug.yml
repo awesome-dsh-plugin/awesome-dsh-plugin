@@ -1,0 +1,6 @@
+url: https://github.com/high-landway/dsh-clear-debug
+name: high-landway/dsh-clear-debug
+category: dev
+description:
+  en: 'Requires the agent to declare the scope of a code change before editing source, refuses edits outside it, verifies the claimed result against output recorded in the session, and records one executable invariant per fix. It gates only the agent''s edit and write tools; your own editor is never blocked.'
+  zh: '要求 agent 在修改源码前先声明改动范围，并拒绝范围外的编辑；核验验证输出是否真的存在于会话记录中；每次修复沉淀一条可执行的不变量。它只拦 agent 的 edit 与 write 调用，你自己的编辑器不受影响。'

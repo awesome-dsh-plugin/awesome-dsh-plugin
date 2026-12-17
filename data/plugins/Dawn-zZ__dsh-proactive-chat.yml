@@ -1,0 +1,6 @@
+url: https://github.com/Dawn-zZ/dsh-proactive-chat
+name: Dawn-zZ/dsh-proactive-chat
+category: notify
+description:
+  en: Schedules proactive chat turns that wake a session at set intervals and inject an emotional, context-aware opening that follows up on earlier conversation; splits each reply into semantic short messages delivered one by one with typewriter-like pacing, then pushes them to WeChat through the host outbound bridge. Scopes are global, workspace, or explicitly registered sessions; each proactive turn consumes one model credit. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 定时唤醒会话并注入带情绪、会追问前文的开场引导，让 AI 主动找你聊天；把每轮回复按语义拆成短消息逐条投递，模拟打字节奏，经宿主出站桥推送到微信。生效范围分全局、工作区与显式登记的会话；每次主动唤醒消耗一次模型额度。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/yang5989/dsh-session-peek
+name: yang5989/dsh-session-peek
+category: session
+description:
+  en: 'One session_peek tool that reports every session running in the same Harness process: status, turn and step, provider/model, in-flight tool calls, error count, last reply and the text being streamed right now; inspect one by short id, or wait until a watched session moves. Streamed text stays in memory.'
+  zh: '用一个 session_peek 工具报告同一 Harness 进程里所有正在运行的会话：状态、轮次与步骤、provider/model、正在跑的工具、报错次数、最近回复以及此刻流式输出的文字；可按短 id 查看单个会话，或等待被观察的会话有动静。流式文字只存在内存里。'

@@ -1,0 +1,6 @@
+url: https://github.com/thefirmStone/dsh-plugin-basalt
+name: thefirmStone/dsh-plugin-basalt
+category: model
+description:
+  en: 'Local Basalt inference for DeepSeek Harness: register the server as a model provider, control it, detect the GPU, and plan which model packs fit with live community throughput data.'
+  zh: '把本机 Basalt 推理服务接入 DeepSeek Harness：注册为模型 provider、控制服务、识别显卡，并按上下文规划可运行模型，附社区实时测速。'

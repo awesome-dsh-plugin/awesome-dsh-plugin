@@ -1,0 +1,8 @@
+url: https://github.com/Laniakea5C/dsh-comfyui-canvas-control
+tarball: https://github.com/Laniakea5C/dsh-comfyui-canvas-control/releases/download/v2.0.0/dsh-comfyui-canvas-control-2.0.0.tgz
+name: Laniakea5C/dsh-comfyui-canvas-control
+category: tools
+icon: https://raw.githubusercontent.com/Laniakea5C/dsh-comfyui-canvas-control/main/assets/icon-180.png
+description:
+  en: 'Two installs required: the store installs only the DSH plugin. Extract the ComfyUI-DSH-Canvas node ZIP from GitHub Releases into ComfyUI/custom_nodes/, restart ComfyUI and refresh the canvas. Edit the live graph together in DSH split view, wire nodes, tune parameters, run batches and collect outputs.'
+  zh: '需分开安装：商店只安装 DSH 插件。请从本插件 GitHub Releases 下载 ComfyUI-DSH-Canvas 节点 ZIP，解压到 ComfyUI/custom_nodes/，重启 ComfyUI 并刷新画布。可在 DSH 分屏中与助手一起编辑工作流、连线、改参数、批量运行并取回结果。'

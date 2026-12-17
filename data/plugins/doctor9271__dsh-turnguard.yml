@@ -1,0 +1,6 @@
+url: https://github.com/doctor9271/dsh-turnguard
+name: doctor9271/dsh-turnguard
+category: security
+description:
+  en: 'A three-position execution gate for DeepSeek Harness - read-only, execute and full - that blocks disk writes and paid-provider calls until a person switches modes. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的三档执行闸门——只读、执行、全权——在人手动切档前挡住磁盘写入与付费接口调用。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/z3377097916-web/diffbite
+name: z3377097916-web/diffbite
+category: git
+icon: https://raw.githubusercontent.com/z3377097916-web/diffbite/main/docs/assets/icon-180.png
+tarball: https://github.com/z3377097916-web/diffbite/releases/download/v1.0.0/diffbite-1.0.0.tgz
+description:
+  en: 'Zero-dependency diff-scoped mutation testing and AI-slop static auditor registering 4 native tools (diffbite_mutate, diffbite_slop_audit, diffbite_gate, diffbite_list_mutants) across JS/TS and Python diffs with 8 mutation operators in isolated sandboxes, 7 fake-test/slop detectors, and PR evidence cards.'
+  zh: '零运行时依赖的 Diff 级增量变异测试与 AI-Slop 静态审计工具，注册 4 个原生工具（diffbite_mutate、diffbite_slop_audit、diffbite_gate、diffbite_list_mutants），在隔离沙箱中对 JS/TS 与 Python 改动行执行 8 类变异算子验证测试有效性，并检测 7 类假测试与代码缺陷。'

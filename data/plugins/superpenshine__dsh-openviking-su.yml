@@ -1,0 +1,6 @@
+url: https://github.com/superpenshine/dsh-openviking-su
+name: superpenshine/dsh-openviking-su
+category: memory
+description:
+  en: Several OpenViking accounts for dsh-memory-plugin, one per conversation, chosen from a dropdown under the composer, so each conversation's messages and the model's memory tools follow its own account.
+  zh: 为 dsh-memory-plugin 提供多个 OpenViking 账户，在输入框下方下拉里逐对话选择，让每个对话的消息与模型调用的记忆工具都归各自的账户。

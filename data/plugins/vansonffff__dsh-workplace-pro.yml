@@ -1,0 +1,7 @@
+url: https://github.com/vansonffff/dsh-workplace-pro
+name: vansonffff/dsh-workplace-pro
+category: workflow
+description:
+  en: Multi-project workspace with task and calendar views, split sessions, session handoffs, and agent delegation with dependency and approval gates.
+  zh: 在工作区管理多个项目的任务和日程，支持双列会话、跨会话交接，以及带前置依赖和人工审批的智能体任务委派。
+tarball: https://github.com/vansonffff/dsh-workplace-pro/releases/download/v0.2.0-rc.3/dsh-workplace-pro-0.2.0-rc.3.tgz
