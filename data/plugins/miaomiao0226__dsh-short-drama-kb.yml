@@ -1,0 +1,6 @@
+url: https://github.com/miaomiao0226/dsh-short-drama-kb
+name: miaomiao0226/dsh-short-drama-kb
+category: memory
+description:
+  en: Gives DSH agents a local self-updating short-drama production knowledge base with search, paginated reading, and append-only capture of verified experience.
+  zh: 为 DSH 智能体提供可检索、分页阅读的本地短剧制作知识库，并把实测有效的经验追加写入本地活页手册。
