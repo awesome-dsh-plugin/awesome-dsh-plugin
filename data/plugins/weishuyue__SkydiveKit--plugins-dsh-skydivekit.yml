@@ -3,5 +3,5 @@ name: weishuyue/SkydiveKit#dsh-skydivekit
 category: voice
 icon: https://raw.githubusercontent.com/weishuyue/SkydiveKit/main/docs/dsh-market/icon-180.png
 description:
-  en: Control Mac apps by voice from the DSH sidebar with local Mandarin transcription and DeepSeek screen reading. Search conversations and optionally save text history locally. Requires Apple silicon and the separate SkydiveKit desktop runtime.
-  zh: 在 DSH 侧栏用语音操作 Mac 应用，普通话在本机转写，DeepSeek 根据截图读屏。支持搜索对话和可选的本机文字历史保存。适用于 Apple 芯片 Mac，需另装 SkydiveKit 桌面运行时。
+  en: Control Mac apps by voice from the DSH sidebar with local Mandarin transcription and DeepSeek screen reading. Search conversations and optionally save text history locally. On Apple silicon, the first launch downloads Electron and local speech components automatically.
+  zh: 在 DSH 侧栏用语音操作 Mac 应用，普通话在本机转写，DeepSeek 根据截图读屏。支持搜索对话和可选的本机文字历史保存。适用于 Apple 芯片 Mac，首次启动自动下载 Electron 和本机语音组件。
