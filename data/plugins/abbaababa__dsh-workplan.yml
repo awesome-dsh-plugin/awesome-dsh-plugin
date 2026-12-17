@@ -2,5 +2,5 @@ url: https://github.com/abbaababa/dsh-workplan
 name: abbaababa/dsh-workplan
 category: workflow
 description:
-  en: 'Auto-splits tasks, saves time and tokens; warm, cute UI, easy for anyone.'
-  zh: '自动把复杂任务拆成小步骤，按难易分配算力，省时省钱；暖色可爱界面，小白一看就会用。'
+  en: 'Splits big tasks in parallel, saves tokens, resumes limits, verifies outputs.'
+  zh: '自动把复杂任务拆成小步骤并行干，按难易省钱省Token；遇限流原地续跑不重来，自动验真防遗漏重复，小白也能稳拿高质量成品。'

@@ -1,0 +1,7 @@
+url: https://github.com/secwsstest/dsh-calendar-lite
+name: secwsstest/dsh-calendar-lite
+category: ui
+icon: https://raw.githubusercontent.com/secwsstest/dsh-calendar-lite/main/docs/icon-180.png
+description:
+  en: 'Lightweight month-view calendar and task list for DeepSeek Harness, with tag filtering, full-text search, recycle bin, summary view and a /cltask command for recording tasks from natural language. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 提供的轻量月历与任务清单，支持标签筛选、全文搜索、回收站、摘要视图，以及用 /cltask 命令以自然语言记任务。注：注册了未接入 DSH 路由准入的 HTTP 路由。

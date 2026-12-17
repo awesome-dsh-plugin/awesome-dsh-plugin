@@ -1,0 +1,7 @@
+url: https://github.com/q35888/dsh-english-gym-z
+name: q35888/dsh-english-gym-z
+category: usage
+description:
+  en: 'Resident English-practice widget forked from KYCOMING/dsh-english-gym 0.9.14: adds UK/US speech with audio pre-warming, progressive FSRS word study, phrase chunk and translation drills, live spoken-English coach, daily reading with sentence breakdown, in-panel word lookup, and independent model selection.'
+  zh: '常驻输入框的英语练习挂件（基于 KYCOMING/dsh-english-gym 0.9.14 二次增强）：新增英美双口音朗读与预热、循序渐进 FSRS 单词学习、短语语块与语序训练、口语实战伴随、今日精读与逐句拆解、面板内划词查义与独立学习模型。'
+icon: https://raw.githubusercontent.com/q35888/dsh-english-gym-z/main/assets/icon-180.png

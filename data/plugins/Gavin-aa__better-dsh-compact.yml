@@ -1,0 +1,6 @@
+url: https://github.com/Gavin-aa/better-dsh-compact
+name: Gavin-aa/better-dsh-compact
+category: session
+description:
+  en: 'Replaces the compaction backend in four shipped presets with a three-section checkpoint (events, per-turn process, cross-turn anchors), adds /better-compact with an optional note, asks once before an automatic pass, and retries a summary stream that stalls.'
+  zh: '把四个出厂预设的压缩后端换成三段式检查点（事件、逐轮过程、跨轮锚点），提供可附备注的 /better-compact，自动压缩前先问一句，摘要流卡住时自动重试。'

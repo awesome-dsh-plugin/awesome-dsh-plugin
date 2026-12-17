@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-quiet-context-menu
+name: miorin-chan/dsh-quiet-context-menu
+category: ui
+description:
+  en: 'Suppresses accidental single-item native Copy context menus on unselected areas while preserving selection Copy, input edit menus, and DSH context menus.'
+  zh: '抑制在按钮、空白处或未划选正文上右键时误弹的单条目系统 Copy 菜单，同时保留划选文本复制、输入框编辑菜单与内置右键菜单。'

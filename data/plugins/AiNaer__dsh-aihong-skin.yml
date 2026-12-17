@@ -1,0 +1,7 @@
+url: https://github.com/AiNaer/dsh-aihong-skin
+name: AiNaer/dsh-aihong-skin
+category: theme
+description:
+  en: Switch between three day and night themes in DeepSeek Harness Desktop and Web, with separate preferences for each theme.
+  zh: 在 DeepSeek Harness 桌面端和 WebUI 的设置中切换三套国风昼夜皮肤，分别保存个性化选项。
+icon: https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/assets/aihong-180.png
