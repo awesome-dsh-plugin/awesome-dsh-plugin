@@ -1,0 +1,6 @@
+url: https://github.com/x-man97/dsh-remote-workspace
+name: x-man97/dsh-remote-workspace
+category: remote
+description:
+  en: 'Remote workspaces for DeepSeek Harness: run the DSH runtime on a remote host over SSH or WSL, render the remote UI locally, and install or sync local plugins.'
+  zh: 'DeepSeek Harness 远程工作区：通过 SSH 或 WSL 在远端主机运行 DSH 运行时，本地渲染远端界面，并可将本地插件安装或同步到远端。'
