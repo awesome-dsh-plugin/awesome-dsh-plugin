@@ -11963,6 +11963,7 @@ dsh plugin --profile web add dshmarket
 - [yuhhhong/dsh-skill-status](https://github.com/yuhhhong/dsh-skill-status) — 在会话标题栏显示已确认加载的技能数量，点击「技能」打开右侧面板，查看完整正文是否仍在当前主助手上下文中，以及各次加载的正文版本与来源。
 - [YushuoWang29/tsinghua-student-ppt](https://github.com/YushuoWang29/tsinghua-student-ppt) — 为学生汇报整理材料、撰写讲稿，按 40 种版式和 5 套配色制作与核验可编辑的清华风格答辩 PPT。
 - [yyliucha/dsh-skill-switcher](https://github.com/yyliucha/dsh-skill-switcher) — 在输入框弹层和设置页里把每个 agent 技能切换为「全开 / 仅用户 / 已关闭」，只改写 SKILL.md 的调用字段；列出宿主可见的全部技能，并提供 skill_manager 工具。
+- [zarzy8/quiz-buddy](https://github.com/zarzy8/quiz-buddy) — 给出文档自动出题，支持自备题库和正常的复习资料，现版本仅支持出选择题，多选题，判断题。
 - [zcmilan/lelogin-skill](https://github.com/zcmilan/lelogin-skill) — 提供 LeLogin 技能，用于凭据注入和已登录业务系统调用，避免向模型暴露明文秘密。
 - [Zenjibad/skill-injector-plugin](https://github.com/Zenjibad/skill-injector-plugin) — 在 DSH 会话中自动注入所选技能（如 caveman、ponytail）：每轮提示或仅在会话开始时，含设置页与输入区指示。
 - [zhaiyateng/dsh-design-skills](https://github.com/zhaiyateng/dsh-design-skills) — 设计美学技能包：10 种风格（深色 SaaS、极简白、新拟态、粗野主义、毛玻璃、日式极简、便当盒、赛博朋克、蒸汽波、装饰艺术），每种含 token、组件规则、禁用清单与验收清单，附可运行落地页 demo。
@@ -12723,6 +12724,7 @@ dsh plugin --profile web add dshmarket
 - [qinghuidaqzp/dsh-night-shift](https://github.com/qinghuidaqzp/dsh-night-shift) — 在右侧栏提供「夜班鲸」面板：白天把不急的任务（指令与工作区/目录）加入夜班清单，到 DeepSeek 空闲半价时段（可配北京时间开始时间，自动避开工作日高峰双倍价，支持串行或限并发）自动为每个任务开新会话执行，次日给出晨报卡片，汇总完成/失败/卡住状态、改动文件、执行命令、token 与费用、相比高峰省下的钱，以及无人值守时因需人工确认而未执行的步骤。
 - [qinvnb/dsh-cn-workday-schedule](https://github.com/qinvnb/dsh-cn-workday-schedule) — 宿主机侧中国法定工作日与工作周定时增强插件，按国务院节假日与周末调休自动推进绑定的原生自动化任务，提供设置页与 cn_workday_schedule 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [qiqll/dsh-task-suite](https://github.com/qiqll/dsh-task-suite) — 把单个 DSH Agent 变成一支工程团队：Markdown 任务池、主 Agent 调度、后台 worker 交付、机器验收；需求可异步投递，附实时面板。
+- [qiuYliangM/dsh-codex-bridge](https://github.com/qiuYliangM/dsh-codex-bridge) — PeerBridge 双向协作桥让 DeepSeek Harness 和本机 Codex 互发消息、管理工程与会话，并支持按会话选择 Codex 模型和推理强度。
 - [qiyuxi24/dsh-lanes](https://github.com/qiyuxi24/dsh-lanes) — DeepSeek Harness 的待办清单、待办事项与任务管理：一个全局 Markdown 任务账本，常驻提示词段落、21 个 todo_* 工具，以及带日历、课表（课程表，含课程、会议与考试）与艾森豪威尔四象限的侧栏面板，可用于时间管理。填好截止日期与工作量后，优先级、紧迫度与重要度由插件派生，不必自己打分；agent 只能把任务推进到待验收，结案需要负责人写下证据并签字。
 - [QlzqQlzq/dsh-dual-agent-presets](https://github.com/QlzqQlzq/dsh-dual-agent-presets) — 安装两个可选 Agent Preset：默认不暴露 Shell 的通用 Agent，以及面向真实代码仓库的 Coding Pro。
 - [quaner1234-cmd/dsh-subagent-watchdog](https://github.com/quaner1234-cmd/dsh-subagent-watchdog) — 当原生可续接 DSH 子代理因明确的 max-tokens 终止时自动续接一次，然后停止介入。
