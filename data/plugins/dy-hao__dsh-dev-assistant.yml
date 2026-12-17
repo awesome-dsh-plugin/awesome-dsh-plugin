@@ -1,0 +1,7 @@
+url: https://github.com/dy-hao/dsh-dev-assistant
+name: dy-hao/dsh-dev-assistant
+category: workflow
+description:
+  en: 'A personal developer assistant for DSH: it splits a plain-language request into tracked tasks, runs each in an ordinary DSH session, and provides a task board, embedded native chat, and global and project memory.'
+  zh: '小助（Dev Assistant）：把一句白话拆成任务，在普通 DSH 会话里执行，并提供任务看板、嵌入的原生聊天以及全局/项目记忆。'
+tarball: https://github.com/dy-hao/dsh-dev-assistant/releases/download/v0.3.0/dsh-dev-assistant-0.3.0.tgz
