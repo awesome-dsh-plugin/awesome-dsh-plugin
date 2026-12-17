@@ -7180,7 +7180,7 @@ dsh plugin --profile web add dshmarket
 - [CDeZT/better-basicfun](https://github.com/CDeZT/better-basicfun) — 原生 DSH 基础插件：注册持久化默认工作区，分页只读查看插件、skills、memory、会话、storage、settings、credentials 与 DSH_HOME 文件，并将 CLIProxyAPI 的模型能力同步到原生 Provider 设置。
 - [CeilCelia/dsh-eli-mode#packages/eli-mode](https://github.com/CeilCelia/dsh-eli-mode/tree/main/packages/eli-mode) — 知识库驱动的 Agent 预设：wiki 长期记忆、网页知识库、管理页、可选界面润色。
 - [Chance722/dsh-inbox](https://github.com/Chance722/dsh-inbox) — dsh 的个人收件箱：输入框的 /inbox 或侧栏面板把链接、图片、文本与账密收进本地仓库，先按本地规则、再由有每日上限的模型分类，可在面板里筛选、搜索与编辑；对话里让助手按需检索取回，账密正文加密落盘，可选 WebDAV 或 S3 远端同步记录与附件字节。目前只在 Windows 实测。
-- [changjiang91/dsh-memcore](https://github.com/changjiang91/dsh-memcore) — 统一记忆内核（DSH 插件）：SQLite 事件库 + 预算化提示注入（长期底色、按消息召回、日记、人格卡）+ 设置面板，含梗词典、识海关系图与定时写日记/蒸馏。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [changjiang91/dsh-memcore](https://github.com/changjiang91/dsh-memcore) — 统一记忆内核（DSH 插件）：SQLite 事件库 + 预算化提示注入（长期底色、按消息召回、日记、人格卡）+ 设置面板，含梗词典、识海关系图与定时写日记/蒸馏。已发布到 npm（dsh-memcore 0.2.6）；0.2.3 起面板 HTTP 路由全部先过 DSH 的 connection.requestRejection 信任栅栏（Host/Origin 校验 + 登录态校验，服务缺失时 fail-closed 拒绝）。
 - [changmingjuebumaimeng3666/dsh-metabolism](https://github.com/changmingjuebumaimeng3666/dsh-metabolism) — 上下文代谢：每次压缩掉的原文都归档到本地，只留一行指针；需要细节时按关键词或日期把原话捞回来。
 - [chaos-miku/dsh-error-atlas](https://github.com/chaos-miku/dsh-error-atlas) — 把 DSH 的运行错误与编程任务复盘渲染成可交互的 GPU 图谱，并把记录下来的教训送回模型上下文。
 - [cheeseRatRat/dsh-benwo](https://github.com/cheeseRatRat/dsh-benwo) — 本我回响之核 —— 给 DSH 的本地优先「人格与记忆」插件。数据永不离开你的磁盘。
