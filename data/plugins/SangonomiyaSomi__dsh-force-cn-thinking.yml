@@ -1,0 +1,6 @@
+url: https://github.com/SangonomiyaSomi/dsh-force-cn-thinking
+name: SangonomiyaSomi/dsh-force-cn-thinking
+category: session
+description:
+  en: Translates the built-in model-facing system prompts, runtime and time context, skill descriptions, and tool definitions of DeepSeek Harness into Simplified Chinese on outbound requests.
+  zh: 在模型请求出站前，将 DeepSeek Harness 内置的系统提示词、运行时上下文、时间上下文、技能目录与工具定义翻译为简体中文。
