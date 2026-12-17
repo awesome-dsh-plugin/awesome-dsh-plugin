@@ -2,6 +2,6 @@ url: https://github.com/chunnim1/dsh-ai-growth
 name: chunnim1/dsh-ai-growth
 category: memory
 description:
-  en: 'Local-first second-brain memory for DeepSeek Harness: per-turn AI refinement of memories, lessons and candidate preferences, cumulative synthesis every four rounds with evidence and confidence, on-demand recall, transparent token usage, and five editable Markdown modules. A prominent switch disables recording, injection and model calls; AI inferences never become confirmed rules automatically.'
-  zh: '面向 DeepSeek Harness 的本地第二大脑：逐轮 AI 语义精炼记忆、经验与待验证偏好，每四轮累计阶段整合并保留证据与置信度，支持按需召回、透明 token 用量和五册可编辑 Markdown；顶部大开关可停用记录、注入和模型调用，AI 推断不会自动变成已确认规则。'
-tarball: https://github.com/chunnim1/dsh-ai-growth/releases/download/v0.3.1/dsh-ai-growth-0.3.1.tgz
+  en: 'Correctable second-brain memory for DeepSeek Harness: per-turn AI refinement, cumulative synthesis every four rounds, same-model quality audits, explicit corrections that suppress bad inferences from future recall, user-confirmed task status, privacy preflight with sensitive-topic and credential pauses, local hybrid recall, transparent cache-aware token usage, and five editable Markdown modules. A prominent switch disables recording, injection and model calls; AI inferences never become confirmed rules automatically.'
+  zh: '面向 DeepSeek Harness 的可纠正第二大脑：逐轮 AI 语义精炼、每四轮累计阶段整合、同模型质量抽检、可标记录错/过时/别用的反馈、用户确认待办状态、云端步骤隐私预检、本地混合召回、区分缓存命中的透明 token 用量与五册可编辑 Markdown；顶部大开关可停用记录、注入和模型调用，AI 推断不会自动变成已确认规则。'
+tarball: https://github.com/chunnim1/dsh-ai-growth/releases/download/v0.4.0/dsh-ai-growth-0.4.0.tgz
