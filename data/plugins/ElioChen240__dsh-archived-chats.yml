@@ -1,0 +1,6 @@
+url: https://github.com/ElioChen240/dsh-archived-chats
+name: ElioChen240/dsh-archived-chats
+category: session
+description:
+  en: Adds an Archived chats settings page and a sidebar Delete chat action to search, unarchive, and permanently delete a conversation's local logs, archive entries, cache, and search index.
+  zh: 在设置中增加「已归档的聊天」页面，并在侧栏对话菜单加入「删除对话」；可搜索、筛选、取消归档，并永久删除会话日志、归档登记、缓存和搜索索引。
