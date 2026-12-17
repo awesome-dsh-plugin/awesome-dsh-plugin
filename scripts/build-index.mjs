@@ -26,8 +26,13 @@ const OUT_FILE = 'docs/index.json'
 const checkOnly = process.argv.includes('--check')
 
 const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
+const readMap = (file) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {})
+// The sort keys a reader can order by. Absent files degrade the same way the
+// site build degrades: the key is declared, the values are simply missing.
+const downloads = readMap('data/downloads.json')
+const stars = readMap('data/stars.json')
 const entries = readEntries()
-const { index, skipped, refused } = buildMarketIndex({ entries, npmMap, locales: LOCALES })
+const { index, skipped, refused } = buildMarketIndex({ entries, npmMap, locales: LOCALES, downloads, stars })
 
 const listable = entries.length - skipped.noNpm - skipped.noVersion - skipped.noPublishTime - skipped.refused
 console.log(`index: ${index.plugins.length} of ${entries.length} entries listed`)

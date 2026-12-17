@@ -14,7 +14,7 @@ const SUBDIR = 'https://github.com/Tests4gptplay/dsh-dots/tree/main/packages/dsh
 const entry = (url, name, category = 'tools') => ({ url, name, category, description: { en: `${name} in one line.` } })
 const record = (npm, version = '1.0.1') => ({ npm, version, publishedAt: 1763200000 })
 
-const build = (entries, npmMap) => buildMarketIndex({ entries, npmMap, locales: LOCALES })
+const build = (entries, npmMap, extra = {}) => buildMarketIndex({ entries, npmMap, locales: LOCALES, ...extra })
 
 test('lists a monorepo root and its subdirectory once when they resolve to the same package', () => {
   const { index, skipped, refused } = build(
@@ -89,4 +89,34 @@ test('leaves engines out when neither field holds a usable range', () => {
   })
   // The parser fills an absent group with {}, so the absence shows as no `dsh`.
   assert.equal(index.plugins[0].versions[0].engines.dsh, undefined)
+})
+
+test('declares the sort keys a reader can order by, and fills the ones it has', () => {
+  // format 1 refuses a plugin sort value whose key the index does not declare,
+  // so both halves have to be written for the Discover tab to offer "most
+  // used first" on a list of 8,400 entries.
+  const { index } = build(
+    [entry(ROOT, 'Owner/repo')],
+    { [ROOT]: record('counted') },
+    { downloads: { [ROOT]: { downloads: 4210 } }, stars: { [ROOT]: { stars: 37 } } },
+  )
+  assert.deepEqual(Object.keys(index.metadata.sortKeys), ['downloads', 'stars', 'updated'])
+  assert.equal(index.metadata.sortKeys.updated.order, 'desc')
+  const sortKeys = index.plugins[0].metadata.sortKeys
+  assert.equal(sortKeys.downloads, 4210)
+  assert.equal(sortKeys.stars, 37)
+  assert.equal(sortKeys.updated, 1763200000)
+})
+
+test('omits a sort key with no measurement but keeps a measured zero', () => {
+  const { index } = build(
+    [entry(ROOT, 'Owner/repo')],
+    { [ROOT]: record('half-counted') },
+    { downloads: { [ROOT]: { downloads: 0 } } },
+  )
+  const sortKeys = index.plugins[0].metadata.sortKeys
+  // Zero downloads is a fact about a published package, not a missing value.
+  assert.equal(sortKeys.downloads, 0)
+  assert.equal('stars' in sortKeys, false)
+  assert.equal(sortKeys.updated, 1763200000)
 })
