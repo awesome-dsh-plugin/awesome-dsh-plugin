@@ -1,6 +1,7 @@
+---
 url: https://github.com/no-Lord/dsh-github-console
 name: no-Lord/dsh-github-console
 category: ui
 description:
-  en: A GitHub console in the DSH right sidebar for repos, issues, pull requests, file browsing, global search and notifications. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: DSH 右侧栏的 GitHub 控制台，支持仓库/Issue/PR、文件浏览、全站搜索与通知。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: A GitHub console in the DSH right sidebar for repos, issues, pull requests, file browsing, global search and notifications. Requires DSH 0.3.x; every HTTP route declares auth: 'required' and is admitted by the DSH host (connection/webserver authorize) before the handler runs, plus a custom x-ghc-client header.
+  zh: DSH 右侧栏的 GitHub 控制台，支持仓库/Issue/PR、文件浏览、全站搜索与通知。需要 DSH 0.3.x；全部 HTTP 路由声明 auth: 'required'，进入处理前由 DSH 宿主（connection / webserver authorize）做准入校验，并额外要求 x-ghc-client 请求头。
