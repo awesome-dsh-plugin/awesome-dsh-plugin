@@ -1,0 +1,8 @@
+url: https://github.com/JackRBlack/dsh-hector-bell
+name: JackRBlack/dsh-hector-bell
+category: fun
+description:
+  en: Ring the Hector bell on the moments you pick — send, confirm, a pending choice, a finished reply, or an error/stop — with per-moment switches on the plugin page under Plugins → Installed plugins.
+  zh: 在你选定的时机播放叮叮叔铃声——发送消息、确认或提交、需要做选择、回复输出完毕、回复出错或被停止——在「插件 → 已安装插件 → 叮叮叔模拟器」页逐项开关。
+icon: https://raw.githubusercontent.com/JackRBlack/dsh-hector-bell/main/assets/icon-180.png
+tarball: https://github.com/JackRBlack/dsh-hector-bell/releases/download/v0.4.0/dsh-hector-bell-0.4.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/Jae1010/dsh-session-toast-notification
+name: Jae1010/dsh-session-toast-notification
+category: notify
+description:
+  en: 'Shows system notifications when a DeepSeek Harness session finishes a turn, asks a question or waits for approval, naming the session, outcome and folder: on Windows you can answer or approve from the notification and configure per-event sounds, volume, quiet hours, taskbar flashing and click-to-open; on macOS reminders go through the app window (beta, no buttons).'
+  zh: 'DeepSeek Harness 会话一轮结束、中途提问或等待授权时弹系统通知，写明会话、状态与目录：Windows 下可在通知里回答或授权，并可配置三类提示音、音量、静音时段、任务栏闪烁与点击跳回会话；macOS 经应用窗口提醒（beta，无按钮）。'

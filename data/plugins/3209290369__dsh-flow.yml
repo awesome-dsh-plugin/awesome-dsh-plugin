@@ -1,0 +1,7 @@
+url: https://github.com/3209290369/dsh-flow
+name: 3209290369/dsh-flow
+category: workflow
+description:
+  en: Prefetches relevant files in parallel, deduplicates repeated reads, and restores task progress within a session.
+  zh: "并行预读相关文件，减少重复读取，并在同一会话中恢复任务进度。"
+tarball: https://github.com/3209290369/dsh-flow/releases/download/v2.1.0/dsh-flow-2.1.0.tgz

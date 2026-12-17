@@ -1,0 +1,8 @@
+url: https://github.com/albumsean441-lang/psyche-dsh-im
+name: albumsean441-lang/psyche-dsh-im
+category: identity
+description:
+  en: 'Connects QQ bot chats to DSH sessions through Tencent’s official SDK, attaches quoted images to follow-up questions and shows delivery receipts in the session panel.'
+  zh: 通过腾讯官方 SDK 将 QQ 机器人的私聊和群聊接入 DSH 会话，追问时附上引用图片，并在会话面板显示投递回执。
+icon: https://raw.githubusercontent.com/albumsean441-lang/psyche-dsh-im/main/assets/icon-180.png
+tarball: https://github.com/albumsean441-lang/psyche-dsh-im/releases/download/v0.2.0/dsh-companion-im-0.2.0.tgz

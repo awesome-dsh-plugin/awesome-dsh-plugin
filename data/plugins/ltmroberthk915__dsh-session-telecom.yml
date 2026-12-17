@@ -3,5 +3,5 @@ name: ltmroberthk915/dsh-session-telecom
 category: session
 description:
   en: 'Message DSH sessions across projects, read history and usage without waking a chat, or interrupt a blocking tool on request. Windows Desktop supports planned restarts and automatic crash recovery. Recovery starts a model turn and defers to DSH Session Auto Resume when enabled.'
-  zh: '跨项目收发消息，静默查看会话记录和用量，按需中断阻塞的工具。Windows 桌面支持计划重启续接，默认在崩溃后自动恢复工作，每次续跑会调用模型。启用官方会话续跑后由官方处理意外中断。'
+  zh: '会话通话支持跨项目、跨会话通信，可收发消息，静默查看会话记录和用量，按需中断阻塞的工具。Windows 桌面支持计划重启续接，默认开启自动崩溃恢复，每次续跑会调用模型。启用官方会话续跑后由官方处理意外中断。'
 tarball: https://github.com/ltmroberthk915/dsh-session-telecom/releases/download/v1.8.1/dsh-session-telecom-1.8.1.tgz

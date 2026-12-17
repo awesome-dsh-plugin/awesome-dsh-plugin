@@ -1,0 +1,6 @@
+url: https://github.com/Mcpy/a2a-inbox/tree/main/dsh-a2a-inbox
+name: Mcpy/a2a-inbox#dsh-a2a-inbox
+category: tools
+description:
+  en: 'A2A v1.0 inbox for DeepSeek Harness: peers deliver messages over a Bearer-token JSON-RPC endpoint, the agent reads them with tools and replies explicitly, and a settings panel shows the incoming and outgoing connections. Currently interoperates with the pi and QwenPaw implementations: DSH, pi and QwenPaw agents can message each other. Note: registers HTTP routes without DSH route admission.'
+  zh: 给 DeepSeek Harness 的 A2A v1.0 收件箱：对端通过带 Bearer 凭据的 JSON-RPC 端点投递消息，agent 用工具读取并显式回复，设置页显示入站与出站连接。当前已与 pi、QwenPaw 实现互通，DSH、pi、QwenPaw 三方之间可以互相发消息。注：注册了未接入 DSH 路由准入的 HTTP 路由。
