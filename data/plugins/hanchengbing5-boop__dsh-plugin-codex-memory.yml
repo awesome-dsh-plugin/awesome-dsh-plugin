@@ -2,6 +2,6 @@ url: https://github.com/hanchengbing5-boop/dsh-plugin-codex-memory
 name: hanchengbing5-boop/dsh-plugin-codex-memory
 category: memory
 description:
-  en: Stores global and workspace memories in local Markdown, consolidates new notes incrementally, and retrieves records with source references.
-  zh: 用本地 Markdown 分别保存全局和工作区记忆，增量整合新笔记，支持检索记忆并追溯出处。
-tarball: https://github.com/hanchengbing5-boop/dsh-plugin-codex-memory/releases/download/v0.2.1/dsh-plugin-codex-memory-0.2.1.tgz
+  en: Local Markdown memory with sidebar Memory Center, inline entry add/delete, query-aware recall, incremental consolidation, and source tracking.
+  zh: 本地 Markdown 跨会话记忆，提供左侧边栏记忆中心与实时状态卡、全文单条增删、按需动态召回、增量整合与出处追溯。
+tarball: https://github.com/hanchengbing5-boop/dsh-plugin-codex-memory/releases/download/v0.2.4/dsh-plugin-codex-memory-0.2.4.tgz
