@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/DomCraft/tree/main/packages/harness
+name: gifts1912/DomCraft#harness
+category: ui
+description:
+  en: 'AI Slop UI Linter & WCAG Contrast · DomCraft: checks HTML, JSX, Vue and CSS with 72 local rules (purple gradients, neon glow, off-grid spacing), reports contrast failures, points at the source line, and applies 10 design system presets.'
+  zh: '前端去AI味与UI规范检查 · DomCraft：用 72 条本机规则检查 HTML、JSX、Vue、CSS 里的紫色渐变、霓虹阴影和不齐的间距，测算 WCAG 对比度，定位到源码行，可套用 10 套设计系统。'
+icon: https://raw.githubusercontent.com/gifts1912/DomCraft/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/DomCraft/releases/download/v0.3.2/dsh-domcraft-0.3.2.tgz
