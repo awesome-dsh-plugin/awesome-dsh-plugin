@@ -8,8 +8,11 @@
 //   dsh 0.3.0-rc.3: requirements {"engines.dsh":"... || 0.3.0-rc.1 || 0.3.0-rc.2"}
 //   dsh: nothing was installed.
 //
-// A package that declares no `engines.dsh` is let through, so "no range" is not
-// a failure and is not counted as one.
+// A package that declares no `engines.dsh` is *not* automatically fine: the
+// runtime then checks every `@deepseek-ai/dsh*` peerDependency against the same
+// version and refuses on an unmet peer. `dshmarket@1.69.0` was blocked exactly
+// that way (`peerDependencies["@deepseek-ai/dsh-settings"]: 0.2.x`, no engines).
+// Only an entry that declares neither is let through.
 //
 // Usage:
 //   node scripts/check-engines.mjs                       # published index.json
@@ -44,10 +47,14 @@ export function rowsOf(doc) {
   const entries = Array.isArray(doc?.plugins) ? doc.plugins : []
   return entries.map((plugin) => {
     const version = plugin.versions?.[0] ?? {}
+    // peerDependencies 只在输入带它时才存在；已发布的 index.json 不带，这正是「只读 index
+    // 算不出真实结论」的原因（见 README 的更正段）。
+    const peers = version.peerDependencies
     return {
       name: plugin.name,
       version: version.version ?? null,
       range: version.engines?.dsh ?? null,
+      ...(peers !== undefined && peers !== null && typeof peers === 'object' ? { peers } : {}),
       entry: plugin.title ?? plugin.homepage ?? plugin.name,
       category: plugin.metadata?.category ?? null,
     }
@@ -63,28 +70,60 @@ export function rowsOf(doc) {
  *   out of range    → refused, which is what a user sees as "cannot install"
  */
 export function evaluate(rows, target) {
-  const declared = rows.filter((row) => typeof row.range === 'string' && row.range !== '')
+  const withEngines = rows.filter((row) => typeof row.range === 'string' && row.range !== '')
   const refused = []
   let malformed = 0
-  for (const row of declared) {
-    if (semver.validRange(row.range) === null) {
-      malformed += 1
+  let peerDeclared = 0
+  let nothingDeclared = 0
+
+  const peerRefusal = (peers) => {
+    const unmet = []
+    for (const [dep, range] of Object.entries(peers ?? {})) {
+      if (dep !== '@deepseek-ai/dsh' && !dep.startsWith('@deepseek-ai/dsh-')) continue
+      if (typeof range !== 'string') continue
+      const effective = ['workspace:^', 'workspace:~', 'workspace:*'].includes(range) ? target : range
+      if (semver.validRange(effective) === null) { unmet.push({ dep, range, unreadable: true }); continue }
+      if (!semver.satisfies(target, effective, { includePrerelease: true })) unmet.push({ dep, range })
+    }
+    return unmet
+  }
+
+  for (const row of rows) {
+    if (typeof row.range === 'string' && row.range !== '') {
+      // engines.dsh 独占判定：它存在时 peer 被运行时忽略，这里也一样。
+      if (semver.validRange(row.range) === null) { malformed += 1; continue }
+      if (semver.satisfies(target, row.range, { includePrerelease: true })) continue
+      const pins = rcPins(row.range)
+      refused.push({ ...row, by: 'engines.dsh', rcPinned: pins.length >= 2 ? pins : null })
       continue
     }
-    if (semver.satisfies(target, row.range, { includePrerelease: true })) continue
-    const pins = rcPins(row.range)
-    refused.push({ ...row, rcPinned: pins.length >= 2 ? pins : null })
+    if (row.peers !== undefined) {
+      const unmet = peerRefusal(row.peers)
+      if (unmet.length > 0) { refused.push({ ...row, by: 'peerDependencies', unmet, rcPinned: null }); continue }
+      const dshPeers = Object.keys(row.peers).filter((d) => d === '@deepseek-ai/dsh' || d.startsWith('@deepseek-ai/dsh-'))
+      if (dshPeers.length > 0) { peerDeclared += 1; continue }
+      nothingDeclared += 1
+      continue
+    }
+    // 输入源根本没有 peer 信息（已发布的 index.json 只带 engines）：不能断言它装得上。
+    nothingDeclared += 1
   }
+
   refused.sort((a, b) => a.name.localeCompare(b.name))
+  const peersVisible = rows.some((row) => row.peers !== undefined)
   return {
     summary: {
       target,
       entries: rows.length,
-      declareRange: declared.length,
-      noRange: rows.length - declared.length,
+      declareRange: withEngines.length,
+      nothingDeclared,
+      peerDeclared,
+      peersVisible,
       malformedRange: malformed,
       refused: refused.length,
-      refusedShare: declared.length === 0 ? 0 : +((refused.length / declared.length) * 100).toFixed(1),
+      refusedByEngines: refused.filter((r) => r.by === 'engines.dsh').length,
+      refusedByPeers: refused.filter((r) => r.by === 'peerDependencies').length,
+      refusedShare: withEngines.length === 0 ? 0 : +((refused.length / withEngines.length) * 100).toFixed(1),
       rcPinned: refused.filter((row) => row.rcPinned).length,
     },
     refused,
@@ -107,10 +146,17 @@ export async function readPublishedIndex(fetchImpl = fetch) {
 
 function report({ summary, refused }, source) {
   const lines = [
-    `${summary.refused} of ${summary.declareRange} entries that declare engines.dsh refuse DSH ${summary.target} ` +
-      `(${summary.refusedShare}%); ${summary.noRange} declare none and are let through; ` +
-      `${summary.malformedRange} declare a range semver cannot read.`,
+    `${summary.refused} refuse DSH ${summary.target}: ${summary.refusedByEngines} by engines.dsh, ` +
+      `${summary.refusedByPeers} by an unmet @deepseek-ai/dsh* peerDependency.`,
+    `${summary.declareRange} entries declare engines.dsh; ${summary.peerDeclared} declare no engines but a dsh peer; ` +
+      `${summary.nothingDeclared} declare neither. ${summary.malformedRange} declare a range semver cannot read.`,
   ]
+  if (!summary.peersVisible) {
+    lines.push(
+      'input carries no peerDependencies (index.json records only engines), so the peer count is 0 by construction — ' +
+        'treat this as a floor, not a total.',
+    )
+  }
   if (summary.rcPinned > 0) {
     lines.push('', `${summary.rcPinned} pin individual pre-releases, so they drop out again on every rc release:`)
     for (const row of refused.filter((r) => r.rcPinned).slice(0, 10)) {
@@ -119,7 +165,10 @@ function report({ summary, refused }, source) {
   }
   if (refused.length > 0) {
     lines.push('', `Refused (first 40 of ${refused.length}):`)
-    for (const row of refused.slice(0, 40)) lines.push(`  ${row.name}@${row.version ?? '?'}  ${row.range}`)
+    for (const row of refused.slice(0, 40)) {
+      const detail = row.by === 'engines.dsh' ? `engines.dsh: ${row.range}` : row.unmet.map((u) => `${u.dep}: ${u.range}`).join(' · ')
+      lines.push(`  ${row.name}@${row.version ?? '?'}  [${row.by}] ${detail}`)
+    }
     if (refused.length > 40) lines.push(`  … and ${refused.length - 40} more (--json for all)`)
   }
   lines.push('', `source: ${source}`)
