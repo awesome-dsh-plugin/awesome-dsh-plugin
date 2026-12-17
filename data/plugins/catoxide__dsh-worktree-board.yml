@@ -1,0 +1,8 @@
+url: https://github.com/catoxide/dsh-worktree-board
+name: catoxide/dsh-worktree-board
+category: git
+description:
+  en: 'Worktree board for DeepSeek Harness: see every checkout of a repository in the right sidebar, measure ahead and behind by real content instead of commit count, merge with an explicit fast-forward, merge-commit, or rebase strategy, and expose five guarded tools for the agent.'
+  zh: '给 DeepSeek Harness 用的工作树面板：右侧栏里看清一个仓库的所有检出，领先落后按真实内容算而不是提交条数，合并方式必须显式选（快进 / 合并提交 / 变基），另外给 Agent 五个受约束的工具。'
+icon: https://raw.githubusercontent.com/catoxide/dsh-worktree-board/main/assets/icon-180.png
+tarball: https://github.com/catoxide/dsh-worktree-board/releases/download/v1.0.0/dsh-worktree-board-1.0.0.tgz
