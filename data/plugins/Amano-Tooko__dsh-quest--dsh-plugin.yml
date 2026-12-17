@@ -1,0 +1,6 @@
+url: https://github.com/Amano-Tooko/dsh-quest/tree/main/dsh-plugin
+name: Amano-Tooko/dsh-quest#dsh-plugin
+category: workflow
+description:
+  en: 'Task execution and governance layer for AI coding agents: DAG plans, detached background processes, machine-verified acceptance, receipts, auto-fix and a live dashboard.'
+  zh: '给 AI 编程助手的任务执行与治理层：DAG 任务线、独立后台进程、机器判据验收、回执路由、自动修复与控制台画板。'

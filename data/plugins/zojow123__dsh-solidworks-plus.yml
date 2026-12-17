@@ -1,0 +1,6 @@
+url: https://github.com/zojow123/dsh-solidworks-plus
+name: zojow123/dsh-solidworks-plus
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to a running SOLIDWORKS desktop session on Windows with 24 tools and a bundled bridge for part, sheet-metal, surface and assembly modeling, mass-property and interference checks, drawings, and DXF/DWG, STEP, image and Blender-readable vertex-coloured PLY export; read-only by default. This fork adds sheet metal, surfaces, threads, face_fillet and coloured PLY to upstream @dshworks/dsh-solidworks 0.2.1, verified on SOLIDWORKS 2026 SP4.1.'
+  zh: '通过内置 Windows 桥接与 24 个工具让 DeepSeek Harness 连接本机运行中的 SOLIDWORKS，覆盖零件、钣金、曲面与装配建模、质量属性与干涉检查、工程图，以及 DXF/DWG、STEP、图片与 Blender 可读的逐角顶点色 PLY 导出，默认只读。本分支在上游 @dshworks/dsh-solidworks 0.2.1 基础上新增钣金、曲面、螺纹、face_fillet 与彩色 PLY，这些新增能力在 SOLIDWORKS 2026 SP4.1 上实测。'

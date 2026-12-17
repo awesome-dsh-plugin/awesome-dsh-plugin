@@ -1,0 +1,6 @@
+url: https://github.com/edwardashcombe-design/dsh-interactive-ui
+name: edwardashcombe-design/dsh-interactive-ui
+category: ui
+description:
+  en: Universal generative UI for DeepSeek Harness chat messages. The AI renders 12 interactive components (checklists, progress, selection, tables, comparisons, timeline, forms, flashcards, calendar, counter, tabs, accordion) inline when useful, with persistent state it can read and update.
+  zh: 在 DeepSeek Harness 聊天消息中按对话上下文生成 12 种可交互组件（清单、进度条、选择、表格、对比、时间线、表单、记忆卡、日历、计数器、标签页、折叠面板），状态持久保存，AI 可读取并修改。
