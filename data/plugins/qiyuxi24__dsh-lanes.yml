@@ -2,6 +2,6 @@ url: https://github.com/qiyuxi24/dsh-lanes
 name: qiyuxi24/dsh-lanes
 category: workflow
 description:
-  en: 'A todo list and task manager for DeepSeek Harness: one global Markdown task ledger, an always-on prompt section, 21 todo_* tools, and a sidebar panel with a calendar, a class timetable (courses, meetings and exams) and an Eisenhower matrix for time management. You enter a deadline and an effort estimate; priority, urgency and importance are then derived instead of scored by hand. An agent can only move a task to review, and closing it needs evidence and a sign-off from the owner. Note: registers HTTP routes without DSH route admission.'
-  zh: DeepSeek Harness 的待办清单、待办事项与任务管理：一个全局 Markdown 任务账本，常驻提示词段落、21 个 todo_* 工具，以及带日历、课表（课程表，含课程、会议与考试）与艾森豪威尔四象限的侧栏面板，可用于时间管理。填好截止日期与工作量后，优先级、紧迫度与重要度由插件派生，不必自己打分；agent 只能把任务推进到待验收，结案需要负责人写下证据并签字。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'A todo list and task manager for DeepSeek Harness: one global Markdown task ledger, an always-on prompt section, 21 todo_* tools, and a sidebar panel with a calendar, a class timetable (courses, meetings and exams) and an Eisenhower matrix for time management. You enter a deadline and an effort estimate; priority, urgency and importance are then derived instead of scored by hand. An agent can only move a task to review, and closing it needs evidence and a sign-off from the owner.'
+  zh: DeepSeek Harness 的待办清单、待办事项与任务管理：一个全局 Markdown 任务账本，常驻提示词段落、21 个 todo_* 工具，以及带日历、课表（课程表，含课程、会议与考试）与艾森豪威尔四象限的侧栏面板，可用于时间管理。填好截止日期与工作量后，优先级、紧迫度与重要度由插件派生，不必自己打分；agent 只能把任务推进到待验收，结案需要负责人写下证据并签字。
 icon: https://raw.githubusercontent.com/qiyuxi24/dsh-lanes/main/assets/icon-180.png
