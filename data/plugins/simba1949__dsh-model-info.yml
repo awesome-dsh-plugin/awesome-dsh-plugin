@@ -1,0 +1,6 @@
+url: https://github.com/simba1949/dsh-model-info
+name: simba1949/dsh-model-info
+category: ui
+description:
+  en: Displays model provider, badge, availability date, reasoning effort and agent teamwork status in the conversation input.
+  zh: 在会话输入框显示模型供应商、徽标、可用日期、推理等级和团队协作状态。
