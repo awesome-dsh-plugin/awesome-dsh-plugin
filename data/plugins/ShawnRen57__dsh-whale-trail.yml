@@ -2,7 +2,7 @@ url: https://github.com/ShawnRen57/dsh-whale-trail
 name: ShawnRen57/dsh-whale-trail
 category: ui
 description:
-  en: Turn local Harness activity into a pixel aquarium with 160 species, collectible badges, companion task signals and a shareable year in review.
-  zh: 鲸迹根据本机对话点亮徽章、解锁 160 种水族生物，在新对话页布置像素水族馆，跟随鲸鱼娘查看任务状态，分享年度航海护照。
-tarball: https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v4.0.0/dsh-whale-trail-4.0.0.tgz
-icon: https://raw.githubusercontent.com/ShawnRen57/dsh-whale-trail/main/assets/png-256/days.1.png
+  en: Whale Trail — Earn badges and collect sea creatures as you chat. Build a pixel aquarium on your new chat page.
+  zh: 鲸迹 · Whale Trail — 和 Agent 对话，解锁徽章和海洋生物，在新会话页打造自己的像素水族馆。
+tarball: https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v4.0.1/dsh-whale-trail-4.0.1.tgz
+icon: https://raw.githubusercontent.com/ShawnRen57/dsh-whale-trail/v4.0.1/icon.png
