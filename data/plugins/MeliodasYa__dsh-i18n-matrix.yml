@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-i18n-matrix
+name: MeliodasYa/dsh-i18n-matrix
+category: dev
+description:
+  en: 'Zero-token i18n locale parity matrix and interpolation placeholder verifier ({name}, {{count}}, %s) that cross-checks code t() calls against nested translation JSONs and fills missing keys.'
+  zh: '零 Token 多语言翻译矩阵与插值占位符校验器：对齐各语种缺失键、排查 {name}/%s 等插值变量错乱、核对源码 t() 漏建键并支持安全补全 [TODO] 占位条目。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-i18n-matrix/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-i18n-matrix/releases/download/v0.1.0/dsh-i18n-matrix-0.1.0.tgz

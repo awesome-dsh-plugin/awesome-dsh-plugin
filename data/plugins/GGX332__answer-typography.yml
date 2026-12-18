@@ -1,0 +1,7 @@
+url: https://github.com/GGX332/answer-typography
+name: GGX332/answer-typography
+category: ui
+description:
+  en: 'Styles DeepSeek Harness assistant markdown by importance and information type, giving headings, emphasized text, inline code, blockquotes, lists and tables distinct colors and visual markers.'
+  zh: '为 DeepSeek Harness 的助手回答按重要程度与信息类型分层排版，让标题、加粗重点、行内代码、引用块、列表与表格各有不同的颜色与视觉标记。'
+icon: https://raw.githubusercontent.com/GGX332/answer-typography/main/assets/icon-180.png

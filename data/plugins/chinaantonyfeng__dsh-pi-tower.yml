@@ -1,0 +1,6 @@
+url: https://github.com/chinaantonyfeng/dsh-pi-tower
+name: chinaantonyfeng/dsh-pi-tower
+category: ui
+description:
+  en: 'One panel to chat with seven CLI coding agents (Claude Code, Codex, Hermes, Pi, OpenClaw, OpenCode and MiniMax Code), with previews for their deliverables. Note: registers HTTP routes without DSH route admission.'
+  zh: 在一个界面里调用七家 CLI 编程助手（Claude Code、Codex、Hermes、Pi、OpenClaw、OpenCode、MiniMax Code），并可直接预览它们交付的产物。注：注册了未接入 DSH 路由准入的 HTTP 路由。

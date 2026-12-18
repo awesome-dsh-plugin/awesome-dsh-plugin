@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/PactPulse/tree/main/packages/harness
+name: gifts1912/PactPulse#harness
+category: dev
+description:
+  en: 'API Contract Drift & OpenAPI Mock · PactPulse: compares backend routes, OpenAPI 3.x (Swagger) specs and frontend fetch/axios calls to mark API mismatches, sends .http and SSE requests in a local API client, and runs a mock server on 127.0.0.1.'
+  zh: '接口调试与前后端联调 · PactPulse：本机对比后端路由、OpenAPI（Swagger）接口文档和前端调用，标出字段不一致、漏传参数等问题，可发送 .http 和 SSE 请求做 API 调试，并在 127.0.0.1 启动接口 Mock 服务。'
+icon: https://raw.githubusercontent.com/gifts1912/PactPulse/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/PactPulse/releases/download/v0.1.5/dsh-pactpulse-0.1.5.tgz

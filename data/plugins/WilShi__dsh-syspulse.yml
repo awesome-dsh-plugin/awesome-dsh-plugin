@@ -1,0 +1,7 @@
+url: https://github.com/WilShi/dsh-syspulse
+name: WilShi/dsh-syspulse
+category: tools
+description:
+  en: 'Fully self-implemented cross-platform (macOS/Windows/Linux) system monitor and file manager inside DSH: bento overview, process tree and batch operations, 24h history, four-view explorer with rich preview (md/html/office/zip/tar/pdf/video/fonts), Space quick-look, right-click menu, open-edit in local apps, tabs/dual-pane/compare, archives as folders, content search, batch rename with undo, checksums, 30-day history with device curves and events timeline, confirmation-gated operations; Rust engine bundled for zero-download setup, idle ~8MB RSS; DSH 0.2 and 0.3 supported.'
+  zh: '完全自研的跨平台（macOS/Windows/Linux）DSH 系统监控与文件管理：bento 概览、进程树与批量操作、24h 历史、四视图资源管理器与富预览（md/html/office/zip/tar/pdf/视频/字体）、Space 快览、右键菜单、本地应用打开编辑、多标签/双栏/比较、压缩包当文件夹、内容搜索、批量重命名可撤销、校验和、30 天历史+设备曲线+事件时间线、确认闸门操作；Rust 引擎内置零下载、空闲约 8MB 内存；支持 DSH 0.2 与 0.3。'
+icon: https://raw.githubusercontent.com/WilShi/dsh-syspulse/main/market/icons/pulse.png

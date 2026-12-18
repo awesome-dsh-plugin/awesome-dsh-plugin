@@ -1,0 +1,8 @@
+url: https://github.com/ye-zi-ming/dsh-backstitch
+name: ye-zi-ming/dsh-backstitch
+category: workflow
+description:
+  en: "Helps you see how AI may interpret a request, rewrite it, and decide when to clarify or wait. Offers optional per-message reviews and tracks eight collaboration skills. Proprietary license."
+  zh: "回形针帮你看懂 AI 可能怎样理解你的话，改写提示词，判断何时补充、纠偏或等待。可按轮复盘或开启自动分析，追踪八项协作能力。专有许可允许内部部署和收费客户项目。"
+icon: https://raw.githubusercontent.com/ye-zi-ming/dsh-backstitch/main/assets/icon.png
+tarball: https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz

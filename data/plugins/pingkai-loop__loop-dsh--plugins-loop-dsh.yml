@@ -1,0 +1,7 @@
+url: https://github.com/pingkai-loop/loop-dsh/tree/main/plugins/loop-dsh
+name: pingkai-loop/loop-dsh#loop-dsh
+category: dev
+description:
+  en: Connect DeepSeek Harness to Loop through OAuth sign-in, a plugin-managed loop daemon, an attached runtime, and bidirectional session sync.
+  zh: 通过 OAuth 登录、插件自管的 loop 守护进程、附加运行时与会话双向同步，把 DeepSeek Harness 接入 Loop。
+tarball: https://github.com/pingkai-loop/loop-dsh/releases/latest/download/loop-dsh.tgz
