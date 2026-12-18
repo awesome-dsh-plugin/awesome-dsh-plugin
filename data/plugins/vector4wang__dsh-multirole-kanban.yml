@@ -1,0 +1,7 @@
+url: https://github.com/vector4wang/dsh-multirole-kanban
+name: vector4wang/dsh-multirole-kanban
+category: ui
+icon: https://raw.githubusercontent.com/vector4wang/dsh-multirole-kanban/main/docs/images/icon-180.png
+description:
+  en: 'Multi-role parallel Q&A kanban panel in the DSH sidebar: configure custom AI roles and system prompts, stream Markdown replies in parallel with independent per-role multi-turn context, switch between adaptive grid and swimlane layouts, collapse disabled roles, pick a dedicated chat model, and rename or pin sessions.'
+  zh: 'DSH 侧边栏多角色并行问答看板：支持自定义角色与引导词、多角色流式 Markdown 并行回复与独立多轮上下文、自适应网格/泳道布局切换、关闭角色折叠栏、看板独立模型选择以及历史会话重命名与置顶。'
