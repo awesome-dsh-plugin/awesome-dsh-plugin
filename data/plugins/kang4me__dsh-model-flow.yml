@@ -1,0 +1,6 @@
+url: https://github.com/kang4me/dsh-model-flow
+name: kang4me/dsh-model-flow
+category: model
+description:
+  en: 'Model dispatch for DSH: routes requests across multiple model platforms with priority failback, round-robin, cooldowns and quota or error failover, managed from a drag-and-sortable panel.'
+  zh: 'DSH 模型调度插件：多平台优先级回切、轮询、冷却与配额/异常回退，提供可拖拽排序的调度面板。'
