@@ -1,0 +1,7 @@
+name: ByronYe/byron-theme
+url: https://github.com/ByronYe/byron-theme
+category: theme
+icon: https://raw.githubusercontent.com/ByronYe/byron-theme/main/assets/icon-512.png
+description:
+  en: "A single-package appearance workbench for the DeepSeek Harness Web GUI, offering One Dark-inspired colors, layout and output typography controls, Ctrl+wheel zoom, and Ctrl+Enter newline."
+  zh: "面向 DeepSeek Harness Web GUI 的单包外观工作台，提供 One Dark 风格配色、布局与输出排版控制、Ctrl+滚轮缩放和 Ctrl+回车换行。"
