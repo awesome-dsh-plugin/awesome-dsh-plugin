@@ -1,0 +1,7 @@
+url: https://github.com/caticat/dsh-desk-pet
+name: caticat/dsh-desk-pet
+category: ui
+icon: https://raw.githubusercontent.com/caticat/dsh-desk-pet/master/icon.png
+description:
+  en: A pixel whale perches on the composer, switches among nine poses as context usage and session activity change, and sends clickable completion notifications that reopen the conversation.
+  zh: 默认的像素大肥鱼趴在输入框上，随上下文占用、会话活动和拖拽切换九种姿态，点击完成通知即可跳回对应会话。
