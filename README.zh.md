@@ -7292,7 +7292,7 @@ dsh plugin --profile web add dshmarket
 - [Daphne999/dsh-qq-archive](https://github.com/Daphne999/dsh-qq-archive) — 把会话日志归档成本地可检索的聊天库：逐帧解码几千帧相接的 zstd 日志，抽取 user/assistant 文本入 SQLite，提供同步/检索/统计三个工具。幂等导入，不依赖外部服务，数据不出本机。
 - [Dataojitori/horon](https://github.com/Dataojitori/horon) — 给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。
 - [Dawncoral/wallaby-memory#npm](https://github.com/Dawncoral/wallaby-memory/tree/main/extras/memory-cli/npm) — LongMemEval-S 达 482/500（96.4%，作答模型 Claude Opus 5.5）的纯 Markdown 项目记忆：人机分读（INDEX.md 一行定位文档），npx wallaby-memory init 一键适配 13 款 Agent，进项目文件夹就能用，不用装数据库，服务本身也不调用任何模型。支持按月分卷与按项目域拆分（可回滚）、记录每次经命令行或 MCP 写入的是哪个 Agent 并防 ID 冲突；CAPABILITIES.md 配 route 改前提示复用、少让 AI 重复造轮子；自带 10 工具 MCP 服务、health_check.py 10 项体检（保持项目区整洁）与 reconcile.py 2 项对账，AI 用 memory_propose 提的新事实先进 PROPOSALS.md，等你批准。
-- [Dayi-Z/dsh-learn-wiki](https://github.com/Dayi-Z/dsh-learn-wiki) — DSH 的纠错式补料知识库：agent 反复撞同一堵墙时，后台 worker 在限流下联网抓取、蒸馏结果先落暂存区，只有两段式 commit 才能进入召回——无来源的页面一律拒绝。
+- [Dayi-Z/dsh-learn-wiki](https://github.com/Dayi-Z/dsh-learn-wiki) — DeepSeek Harness 的本地资料库与知识库：以文件夹树存放原始文件，用语义（本地向量）、全文与结构三路混合检索，记录取用次数让常用资料浮现，用视觉模型给图片打内容标签，并把 L1 知识页与会话经验归档为 Markdown 文档。无需守护进程或数据库服务。
 - [ddt2501/dsh-doubao-memory](https://github.com/ddt2501/dsh-doubao-memory) — 人格记忆系统：SQLite 事实记忆（带遗忘衰减）、wiki 人格抽象、每轮住相、按需召回工具；人格数据留在用户自己的目录。
 - [DDVIP/dsh-memory-yuan](https://github.com/DDVIP/dsh-memory-yuan) — 基于 Markdown 文件的长期记忆：十三个工具、L0/L1/L2 三层注入、体检与结构检查，外加带星图的控制台面板。界面路由走 DSH 的浏览器信任闸，只有本部署自己的页面能调用。
 - [dearbld/dsh-living-memory](https://github.com/dearbld/dsh-living-memory) — 单文件本地 SQLite 的自整理活记忆——夜巡引擎自动去重、合并、衰减、建链，七信号 RRF 混合检索（FTS5+jieba 中文优先分词、可选向量 KNN、图谱 PPR），带类型知识图谱，冲突检测标记矛盾而非静默覆写，Web 遥测面板。
