@@ -2,5 +2,5 @@ url: https://github.com/Anlerway/dsh-session-navigator
 name: Anlerway/dsh-session-navigator
 category: session
 description:
-  en: 'Manage DSH sessions the way Windows Explorer manages files: move, delete, search, archive, favorite and flag sessions as to-dos, and organize them with tags, notes and folders across workspaces. An AI pass can summarize a session and write its notes and tags in one go.'
-  zh: '像 Windows 资源管理器那样管理 DSH 的会话：进行会话转移、删除、搜索、归档、收藏、待办等操作，对您的会话进行标签、备注，使用文件夹分组，方便地管理您的会话和工作区。同时也可以调用 AI 对您的会话进行一键总结、备注、修改标签。'
+  en: 'Manage DSH sessions the way Windows Explorer manages files: organize them in a folder tree generated from your workspaces, create folders with unlimited nesting, rename sessions, add tags and notes, search titles, notes and tags, optionally including conversation content, mark favorites, to-dos and pins, archive sessions, cut and paste across workspaces, restore deleted sessions from the recycle bin, and export as Markdown or JSONL. AI can summarize a session into a title, description and tags; the navigator also opens as a floating panel, detached window or right sidebar, with optional browser-style session tabs, a session tree that can replace the native DSH workspace list, and wallpaper support in the detached window.'
+  zh: '像 Windows 资源管理器那样管理 DSH 会话：目录树按工作区自动生成，可新建文件夹并无限嵌套，支持重命名会话、添加标签和备注，按标题、备注、标签或对话正文搜索，收藏、待办、置顶、归档，跨工作区剪切粘贴，从回收站还原已删除的会话，并可导出为 Markdown 或 JSONL。AI 可一键生成会话的标题、描述和标签；提供浮窗、独立窗口和右侧栏三种打开方式，可选浏览器式会话标签页，可将 DSH 左侧工作区列表整体换成插件自己的会话树，独立窗口还支持更换壁纸。'
