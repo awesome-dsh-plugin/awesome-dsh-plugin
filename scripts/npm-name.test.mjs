@@ -27,3 +27,16 @@ test('the classic root listing keeps its scoped npm package after main becomes D
 test('the independent Dot MCP subpackage resolves its own unscoped npm identity', () => {
   assert.equal(publishedNpmName('Tests4gptplay/dsh-dots/tree/main/packages/dsh-dot-mcp', 'dsh-dot-mcp'), 'dsh-dot-mcp')
 })
+
+test('the Feishu channel resolves its published scoped npm identity without renaming the source bundle', () => {
+  assert.equal(publishedNpmName('TryToFindHeart/dsh-feishu-mcp', 'dsh-feishu-mcp'), '@zuiyunlu/dsh-feishu-mcp')
+})
+
+test('a similarly named package in another repository does not inherit the Feishu mapping', () => {
+  assert.equal(publishedNpmName('other/dsh-feishu-mcp', 'dsh-feishu-mcp'), 'dsh-feishu-mcp')
+})
+
+test('the Feishu mapping does not override a future source-declared npm identity', () => {
+  assert.equal(publishedNpmName('TryToFindHeart/dsh-feishu-mcp', '@zuiyunlu/dsh-feishu-mcp'), '@zuiyunlu/dsh-feishu-mcp')
+  assert.equal(publishedNpmName('TryToFindHeart/dsh-feishu-mcp', 'other-name'), 'other-name')
+})
