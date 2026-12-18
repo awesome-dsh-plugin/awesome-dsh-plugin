@@ -1,0 +1,7 @@
+url: https://github.com/KawaiiSparkle/dsh-newapi-pricing
+name: KawaiiSparkle/dsh-newapi-pricing
+category: model
+tarball: https://github.com/KawaiiSparkle/dsh-newapi-pricing/releases/download/v0.7.1/dsh-newapi-pricing-0.7.1.tgz
+description:
+  en: 'New-API relay console for DeepSeek Harness: auto-reuses DSH keys, aggregates pricing and 24h availability, ranks models across 11 official benchmarks, verifies model identity, and hot-syncs providers and default models.'
+  zh: 'DeepSeek Harness 专用 New-API 全功能控制台：自动复用 DSH Key、聚合分组定价与 24h 可用率、结合 11 路官方榜单选型、四重模型验真防混流，并支持免重启热同步 Provider 与默认模型。'
