@@ -1,0 +1,7 @@
+url: https://github.com/Xunflash/dsh-workflow-canvas
+name: Xunflash/dsh-workflow-canvas
+category: workflow
+icon: https://raw.githubusercontent.com/Xunflash/dsh-workflow-canvas/main/assets/icon-180.png
+description:
+  en: Minimal infinite-canvas kernel for DeepSeek Harness multi-agent workflows, Graphdown and Python DSLs, and extensible skill packs.
+  zh: 面向 DeepSeek Harness 的极简无限画布多智能体工作流内核，支持 Graphdown 与 Python DSL 编排及可扩展技能包。
