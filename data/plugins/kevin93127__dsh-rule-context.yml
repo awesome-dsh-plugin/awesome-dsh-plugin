@@ -1,0 +1,6 @@
+url: https://github.com/kevin93127/dsh-rule-context
+name: kevin93127/dsh-rule-context
+category: workflow
+description:
+  en: 'Manage global and project-level rules for DeepSeek Harness with an always-loaded L0 rule base, task-specific L1 rule packs loaded on demand via rule_context_load, a settings page, and one-click read-only rule analysis. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 提供用户级与项目级规则的 L0/L1 分级管理：每次会话自动加载 L0 规则底座，L1 任务分类规则按需加载；并提供规则编辑、升降级、历史版本、项目级规则导入与一键只读解析。注：注册了未接入 DSH 路由准入的 HTTP 路由。

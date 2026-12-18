@@ -1,0 +1,6 @@
+url: https://github.com/cjleay001/xcode-deepseek-harness-acp
+name: cjleay001/xcode-deepseek-harness-acp
+category: dev
+description:
+  en: 'Use DeepSeek Harness as an Xcode ACP agent with on-demand project, build, test, simulator, debugging and diagnostics tools.'
+  zh: 将 DeepSeek Harness 接入 Xcode ACP，按需调用项目、构建、测试、模拟器、调试和诊断工具。

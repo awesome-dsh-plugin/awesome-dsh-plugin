@@ -1,0 +1,7 @@
+url: https://github.com/wuxinTLH/dsh-cubism
+name: wuxinTLH/dsh-cubism
+category: tools
+description:
+  en: Connects DSH to a local Live2D Cubism studio for layered PSD export and supported Editor document and parameter operations.
+  zh: 将 DSH 接入本地 Live2D Cubism 工作台，支持分层 PSD 导出及编辑器文档和参数操作。
+tarball: https://github.com/wuxinTLH/dsh-cubism/releases/download/v0.0.3a/dsh-cubism-0.0.3-a.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/zuoyunlai/dsh-daylens
+name: zuoyunlai/dsh-daylens
+category: usage
+description:
+  en: 'Records foreground-window activity on Windows and generates local daily statistics, optional AI reports and behavioral portraits, and usage reminders.'
+  zh: '记录 Windows 前台窗口使用情况，生成本地每日统计、可选 AI 日报与行为画像，并提供使用提醒。'

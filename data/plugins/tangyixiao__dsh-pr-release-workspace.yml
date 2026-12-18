@@ -2,7 +2,7 @@ url: https://github.com/tangyixiao/dsh-pr-release-workspace
 name: tangyixiao/dsh-pr-release-workspace
 category: git
 description:
-  en: "Read-only GitHub pull request and release workspace for DSH with diffs, comments, CI checks and local review drafts. Reads GitHub through the GitHub CLI, which must be installed and signed in with gh auth login. Enforces synchronous host trust checks and owner admission on every HTTP request; missing methods, failures and invalid or asynchronous verdicts fail closed. Version 0.1.11 adds DSH 0.3.0-rc.2 (Cordis 4.2 / React 19) compatibility alongside DSH 0.2.2-rc.1 through 0.2.2-rc.5."
-  zh: "在 DSH 中只读查看 GitHub 拉取请求与发布状态，浏览差异、评论和 CI 检查，并保存本地评审草稿。所有 GitHub 读取都经由 GitHub CLI，需先安装并执行 gh auth login 登录。每条 HTTP 请求均强制执行同步宿主信任检查与 owner 准入，缺方法、异常、无效或异步返回均拒绝。0.1.11 已适配 DSH 0.3.0-rc.2（Cordis 4.2 / React 19），同时兼容 DSH 0.2.2-rc.1 至 0.2.2-rc.5。"
-icon: https://raw.githubusercontent.com/tangyixiao/dsh-pr-release-workspace/v0.1.11/assets/logo.webp
-tarball: https://github.com/tangyixiao/dsh-pr-release-workspace/releases/download/v0.1.11/dsh-pr-release-workspace-0.1.11.tgz
+  en: "Read-only GitHub pull request and release workspace for DSH with diffs, comments, CI checks and local review drafts. Reads GitHub through the GitHub CLI, which must be installed and signed in with gh auth login. Enforces synchronous host trust checks and owner admission on every HTTP request; missing methods, failures and invalid or asynchronous verdicts fail closed. Version 0.1.12 adds DSH 0.3.0-rc.3 and 0.3.0-rc.2 (Cordis 4.2 / React 19) compatibility alongside DSH 0.2.2-rc.1 through 0.2.2-rc.5."
+  zh: "在 DSH 中只读查看 GitHub 拉取请求与发布状态，浏览差异、评论和 CI 检查，并保存本地评审草稿。所有 GitHub 读取都经由 GitHub CLI，需先安装并执行 gh auth login 登录。每条 HTTP 请求均强制执行同步宿主信任检查与 owner 准入，缺方法、异常、无效或异步返回均拒绝。0.1.12 已适配 DSH 0.3.0-rc.3 与 0.3.0-rc.2（Cordis 4.2 / React 19），同时兼容 DSH 0.2.2-rc.1 至 0.2.2-rc.5。"
+icon: https://raw.githubusercontent.com/tangyixiao/dsh-pr-release-workspace/v0.1.12/assets/logo.webp
+tarball: https://github.com/tangyixiao/dsh-pr-release-workspace/releases/download/v0.1.12/dsh-pr-release-workspace-0.1.12.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/zmm863-commits/dsh-longscroll
+name: zmm863-commits/dsh-longscroll
+category: session
+icon: https://raw.githubusercontent.com/zmm863-commits/dsh-longscroll/main/icon.png
+description:
+  en: 'Zero-model context window management for DeepSeek Harness: near the budget it rolls over to a fresh window by archiving the previous window verbatim (searchable with ctx_history), hands over concrete anchors (task, latest user request, last action, last assistant reply, user constraints, pinned rules and tool facts), keeps working notes in ctx_notes with a notes/STALE gate, and adds tiered and grace reminders with a seven-item handoff checklist, /longscroll plus a composer button, a Settings section for switches, thresholds, pinned rules and provider overrides, and recovery of zero-output max-tokens turns.'
+  zh: 'DeepSeek Harness 的零模型上下文窗口管理：接近预算时换到新窗口，旧窗口原样无损归档（可用 ctx_history 逐字检索），交接锚点写入任务、最新用户请求、最后动作、最后助手回复、用户约束、固定规则与工具事实；工作笔记存在 ctx_notes 并有笔记缺失/STALE 门；另有带七项交接清单的分级与 grace 提醒、/longscroll 命令与输入框按钮、设置页（开关/阈值/固定规则/按供应商覆盖）以及零输出 max-tokens 回合的自愈续跑。'

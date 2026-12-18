@@ -1,0 +1,6 @@
+url: https://github.com/twstt/dsh-anchored-lite
+name: twstt/dsh-anchored-lite
+category: agi
+description:
+  en: Anchors a session's first request to shell plus read (edit for fixes, write for builds) and restores the full tool catalog after the first tool call.
+  zh: 把会话首轮请求锚定到 shell 与 read（修复类加 edit、构建类加 write），首个工具调用后恢复完整工具目录。

@@ -1,0 +1,6 @@
+url: https://github.com/KeyboardPrince/dsh-session-studio
+name: KeyboardPrince/dsh-session-studio
+category: session
+description:
+  en: 'Session organization studio for DeepSeek Harness: permanent deletion (JSONL & SQLite) with pre-delete preview, cascade and orphan sweep; Settings console for storage stats, workspace ranking, snapshot slimming, Markdown export, batch archive/delete, and toggleable recent-activity workspace ordering.'
+  zh: 'DeepSeek Harness 会话管理中枢插件：在会话行菜单提供永久删除会话（彻底销毁日志目录、投影缓存与回退快照，级联清理子代理并支持孤儿清扫），并按最近活动自动排列侧边栏工作区。'

@@ -2,5 +2,5 @@ url: https://github.com/EricWang1358/dsh-web-studyhub
 name: EricWang1358/dsh-web-studyhub
 category: tools
 description:
-  en: 'Study workspace for DeepSeek Harness: imports your own PDF, DOCX, PPTX and Markdown materials plus lecture recordings, turns them into source-cited flashcards, quizzes and open questions, and schedules spaced review with FSRS-6 in a built-in web panel. Imported recordings are transcribed with your own SiliconFlow, Groq or Gemini key; live classes can instead use an on-device SenseVoice engine that needs no key (about 239 MB on first install); requires DSH 0.2.0-rc.2 or later but below 0.3.'
-  zh: 'DSH 的学习工作台：导入自己的 PDF、DOCX、PPTX、Markdown 资料与课堂录音，生成带出处引用的卡片、测验与开放题，按 FSRS-6 安排间隔复习，自带网页面板。导入的录音需用自备的 SiliconFlow、Groq 或 Gemini 密钥转写；课堂实录可改用本机 SenseVoice 引擎，无需密钥（首次约下载 239 MB）；需要 DSH 0.2.0-rc.2 及以上、0.3 以下。'
+  en: 'StudyHub supports DSH 0.3.0-rc.4. Turn course files into questions linked to their sources and review them with FSRS-6. From StudyHub 5.9.0, open Plugins → StudyHub → Check for updates. If DSH flags an older copy as incompatible, use the reinstall steps in the repository. Imported recordings need a transcription provider key. Live classes can use local SenseVoice.'
+  zh: 'StudyHub 支持 DSH 0.3.0-rc.4。导入课件，生成能点回原页的题目，按 FSRS-6 复习。5.9.0 起可在「插件 → StudyHub」检查更新。旧版若显示不兼容，请按仓库中文指南重装。导入录音转写需自备服务密钥，课堂实录可用本机 SenseVoice。'

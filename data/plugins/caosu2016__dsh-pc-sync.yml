@@ -1,0 +1,6 @@
+url: https://github.com/caosu2016/dsh-pc-sync
+name: caosu2016/dsh-pc-sync
+category: session
+description:
+  en: 'Cross-PC sync: syncs DeepSeek Harness session logs, attachments, and workspace files between PCs through your own private Git repository, with automatic sync, workspace conflict copies, and a sync status page. Intended for one active PC at a time.'
+  zh: '多 PC 同步（Cross-PC sync）：通过你自己的私有 Git 仓库在多台 PC 之间同步 DeepSeek Harness 会话日志、附件与工作区文件，支持自动同步、工作区冲突副本和同步状态页。适用于同一时间只在一台 PC 上操作的场景。'

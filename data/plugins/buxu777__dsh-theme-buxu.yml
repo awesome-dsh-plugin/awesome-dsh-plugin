@@ -1,0 +1,8 @@
+url: https://github.com/buxu777/dsh-theme-buxu
+name: buxu777/dsh-theme-buxu
+category: theme
+description:
+  en: 'Buxu Skin — 18 color schemes for DSH (charcoal gold by default) with matching accent colors and reasoning-bar gradients, up to 6 custom palettes, paper-grain texture, glass depth, palette-aware conversation avatars and a settings page.'
+  zh: '不虚 · 质肤——18 套配色（默认炭金），强调色与推理强度条随配色切换，可自定义最多 6 套配色，带纸纹质感、透视玻璃、按配色自适应的对话头像与独立设置页。'
+icon: https://raw.githubusercontent.com/buxu777/dsh-theme-buxu/main/assets/icon-180.png
+tarball: https://github.com/buxu777/dsh-theme-buxu/releases/download/v0.14.0/dsh-theme-buxu-0.14.0.tgz
