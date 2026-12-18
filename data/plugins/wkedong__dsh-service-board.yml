@@ -1,0 +1,7 @@
+url: https://github.com/wkedong/dsh-service-board
+name: wkedong/dsh-service-board
+category: dev
+icon: https://raw.githubusercontent.com/wkedong/dsh-service-board/main/assets/icon-180.png
+description:
+  en: "Service board for DeepSeek Harness: background jobs, agent and sidebar terminals grouped by workspace, with ports and health."
+  zh: "DSH 服务面板：按工作区分组展示后台任务、agent 终端与侧边栏终端，含端口与健康状态。"
