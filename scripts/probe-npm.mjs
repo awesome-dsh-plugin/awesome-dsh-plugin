@@ -95,12 +95,25 @@ async function fetchJson(url) {
   return res.json()
 }
 
+const DSH_PEER = /^@deepseek-ai\/dsh(?:-|$)/
+const CURRENT_DSH = new Set(['workspace:*', 'workspace:^', 'workspace:~'])
+
+function peerDshRange(manifest) {
+  const peers = typeof manifest?.peerDependencies === 'object' && manifest.peerDependencies !== null
+    ? manifest.peerDependencies
+    : {}
+  const ranges = Object.entries(peers).flatMap(([name, range]) =>
+    DSH_PEER.test(name) && typeof range === 'string' && !CURRENT_DSH.has(range) ? [range.trim()] : [])
+  const used = [...new Set(ranges)].filter((range) => range !== '' && range !== '*')
+  return used.length === 0 ? null : used.join(' ')
+}
+
 /**
  * Publish facts of the `latest` version, straight from the packument this
  * probe already fetched: the market index needs a Unix-seconds publish time
  * per version, and the Discover tab filters by the DSH range a package
- * declares (`engines.dsh`). Absent values are recorded as null so a later
- * pass can tell "known absent" from "not backfilled yet".
+ * declares (`engines.dsh`, or its DSH peer ranges). Absent values are recorded
+ * as null so a later pass can tell "known absent" from "not backfilled yet".
  */
 function publishFields(meta, latest) {
   if (latest === null) return { publishedAt: null, enginesDsh: null }
@@ -108,10 +121,10 @@ function publishFields(meta, latest) {
   const seconds = typeof iso === 'string' ? Math.floor(Date.parse(iso) / 1000) : NaN
   const manifest = meta.versions?.[latest]
   const engines = manifest?.engines
-  const dsh = typeof engines === 'object' && engines !== null && typeof engines.dsh === 'string' ? engines.dsh : null
+  const declared = typeof engines === 'object' && engines !== null && typeof engines.dsh === 'string' ? engines.dsh : null
   return {
     publishedAt: Number.isInteger(seconds) && seconds > 0 ? seconds : null,
-    enginesDsh: dsh,
+    enginesDsh: declared ?? peerDshRange(manifest),
   }
 }
 
