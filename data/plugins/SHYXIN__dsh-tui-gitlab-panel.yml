@@ -1,0 +1,6 @@
+﻿url: https://github.com/SHYXIN/dsh-tui-gitlab-panel
+name: SHYXIN/dsh-tui-gitlab-panel
+category: tools
+description:
+  en: GitLab MR/Issue side panel for dsh-TUI (company GitLab). Powered by glab CLI or Gitee-style PAT - no tokens pass through the plugin process. v0 scaffold with onboarding checklist; v1 data layer pending work-environment access.
+  zh: 公司 GitLab 的 MR / Issue 收件侧栏面板。数据通路走 glab CLI 或 REST + PAT，token 不经过插件进程。v0 骨架含接入引导态（instanceUrl / glab / 工作区 remote 三项状态 + checklist），v1 取数待公司环境接入后实现。
