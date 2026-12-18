@@ -1,0 +1,7 @@
+url: https://github.com/snow-cht2026/dsh-finance-workbench
+name: snow-cht2026/dsh-finance-workbench
+category: ui
+description:
+  en: Finance job-hunting workbench for DeepSeek Harness with a Kanban board, resume checklist, interview question bank, difficulty self-assessment, job snapshot browser, live AI job search, and AI JD-resume diagnosis.
+  zh: 金途工作台：面向金融求职的 DeepSeek Harness 插件，提供岗位看板、简历自检、面试题库、岗位难度自评、岗位检索快照、联网实时搜岗与 JD 简历 AI 深度诊断。
+tarball: https://github.com/snow-cht2026/dsh-finance-workbench/releases/download/v1.0.6/dsh-finance-workbench-1.0.6.tgz
