@@ -1,0 +1,8 @@
+url: https://github.com/zjbyxy/dsh-jarvis-startup
+name: zjbyxy/dsh-jarvis-startup
+category: ui
+description:
+  en: Plays a J.A.R.V.I.S.-style reactor, nebula and armor HUD startup animation over DeepSeek Harness, with an automatic eight-briefing tour.
+  zh: 在 DeepSeek Harness 上播放贾维斯风格的反应堆、星云与战甲 HUD 开机动画，并自动依次播报八段简报。
+icon: https://raw.githubusercontent.com/zjbyxy/dsh-jarvis-startup/main/assets/icon.png
+tarball: https://github.com/zjbyxy/dsh-jarvis-startup/releases/download/v1.2.0/dsh-jarvis-startup-1.2.0.tgz
