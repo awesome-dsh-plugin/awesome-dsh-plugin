@@ -1,0 +1,7 @@
+url: https://github.com/imfun777/dsh-project-files
+name: imfun777/dsh-project-files
+category: session
+description:
+  en: "Adds a Project files sidebar page that lists workspace and session folders, DSH session titles, last-modified times, log and cache paths, and deletes projects or sessions; project-folder removal is opt-in and protected directories are refused."
+  zh: "在侧边栏增加“项目文件”页面，显示项目与会话的文件夹、DSH 会话标题、最近修改时间、日志和缓存路径，并支持删除项目或会话；删除项目文件夹需要额外确认，受保护目录会被拒绝。"
+tarball: https://github.com/imfun777/dsh-project-files/releases/download/v1.0.1/dsh-project-files-1.0.1.tgz
