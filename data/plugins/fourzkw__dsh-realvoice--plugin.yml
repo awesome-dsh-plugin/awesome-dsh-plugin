@@ -1,0 +1,6 @@
+url: https://github.com/fourzkw/dsh-realvoice/tree/main/plugin
+name: fourzkw/dsh-realvoice#plugin
+category: voice
+description:
+  en: RealVoice transcribes recordings, lets you replay and correct timestamped segments, exports Markdown, TXT and SRT files, and synthesizes speech from text.
+  zh: RealVoice 真声可转写录音，按时间戳回听和校对片段，导出 Markdown、TXT 或 SRT 文件，也能将文字合成为语音。
