@@ -1,0 +1,6 @@
+url: https://github.com/arfarfgit/dsh-relay
+name: arfarfgit/dsh-relay
+category: workflow
+description:
+  en: 'Session relay for DeepSeek Harness: named projects pair one coordinator session with worker sessions; the coordinator dispatches one job per message, and a lane reply wakes it as a relay message with a consent gate that refuses further dispatches until the user speaks or approves a plan.'
+  zh: 'DeepSeek Harness 的会话中继：命名项目把一个协调者会话与若干工作会话配对；协调者每条消息派发一个任务，工作会话的回复以中继消息唤醒协调者；同意门禁会拒绝再次派发，直到用户发言或批准一个计划。'
