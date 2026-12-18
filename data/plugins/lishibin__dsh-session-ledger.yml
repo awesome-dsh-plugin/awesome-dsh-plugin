@@ -1,0 +1,6 @@
+url: https://github.com/lishibin/dsh-session-ledger
+name: lishibin/dsh-session-ledger
+category: memory
+description:
+  en: Lets users search past conversations, review the source and confirm what to save as a workspace memory linked to the original chat.
+  zh: 在工作区内搜索历史对话，核对原话并确认后保存为长期记忆，可从记忆回到原会话。

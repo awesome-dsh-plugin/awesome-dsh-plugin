@@ -1,0 +1,7 @@
+url: https://github.com/lemonmmice/dsh-agent-toolchain/tree/main/plugins/dsh-memory
+name: lemonmmice/dsh-agent-toolchain#dsh-memory
+category: memory
+tarball: https://github.com/lemonmmice/dsh-agent-toolchain/releases/download/dsh-memory-v1.0.0/dsh-memory-1.0.0-win32-x64.tgz
+description:
+  en: 'Save verified facts with evidence and reusable lessons in SQLite, then recall them across coding sessions by project, key or full-text search. Optional remote embeddings support vector retrieval. Windows x64 with Node.js 24.'
+  zh: '将有证据的事实和可复用的经验分别保存到 SQLite，新会话可按项目、键名或全文检索找回。可选远程嵌入模型进行向量检索，适用于 Windows x64 和 Node.js 24。'

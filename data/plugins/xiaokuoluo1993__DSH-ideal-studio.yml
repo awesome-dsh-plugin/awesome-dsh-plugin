@@ -1,0 +1,16 @@
+url: https://github.com/xiaokuoluo1993/DSH-ideal-studio
+name: xiaokuoluo1993/DSH-ideal-studio
+category: theme
+description:
+  en: >-
+    A local-first designer workbench interface layer for DeepSeek Harness:
+    frosted glass, progressive disclosure, eleven accent palettes, a unified
+    token and status dock, six synthesized sound sets with optional task-failure
+    cues, and local snapshots. A Windows-tested theme plugin; it does not bundle
+    the companion quickbar or add drawing or cloud-creation tools.
+  zh: >-
+    DSH-ideal studio：面向本地优先的设计师工作台界面层。保留原生 DSH 对话与效率，
+    以磨砂玻璃、渐进披露、十一套主题色、统一的上下文与状态胶囊、六组含可选任务失败
+    提示的 Web Audio 音色和本地版本回档重塑视觉与体验。Windows 实测的主题插件，
+    不包含独立伴侣工具栏，不增加绘图或云创作工具。
+icon: https://raw.githubusercontent.com/xiaokuoluo1993/DSH-ideal-studio/main/assets/icon-512.png

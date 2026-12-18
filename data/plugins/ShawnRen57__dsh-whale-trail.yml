@@ -2,7 +2,7 @@ url: https://github.com/ShawnRen57/dsh-whale-trail
 name: ShawnRen57/dsh-whale-trail
 category: ui
 description:
-  en: Earn 91 badges and collect 160 species in a pixel aquarium with day and night lighting, 20 aquatic encounters and a personal year in review.
-  zh: 日常使用 Harness 即可收集 91 枚徽章、解锁 160 种海洋生物，在昼夜交替的像素水族馆里发现 20 组共栖场景，还能生成年度航海回顾。
-tarball: https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v3.1.0/dsh-whale-trail-3.1.0.tgz
+  en: Turn local Harness activity into a pixel aquarium with 160 species, collectible badges, companion task signals and a shareable year in review.
+  zh: 鲸迹根据本机对话点亮徽章、解锁 160 种水族生物，在新对话页布置像素水族馆，跟随鲸鱼娘查看任务状态，分享年度航海护照。
+tarball: https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v4.0.0/dsh-whale-trail-4.0.0.tgz
 icon: https://raw.githubusercontent.com/ShawnRen57/dsh-whale-trail/main/assets/png-256/days.1.png

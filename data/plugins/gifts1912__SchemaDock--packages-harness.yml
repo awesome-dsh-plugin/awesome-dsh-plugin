@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/SchemaDock/tree/main/packages/harness
+name: gifts1912/SchemaDock#harness
+category: dev
+description:
+  en: 'ER Diagram & SQL Migration Risk · SchemaDock: draws a database ER diagram from local SQL, Prisma or Drizzle schemas, scores migration risk for dropped columns, table locks and missing foreign key indexes, dry-runs SQL inside a SQLite transaction, and makes seed data.'
+  zh: '数据库ER图与SQL迁移风险检查 · SchemaDock：本机把 SQL、Prisma、Drizzle 表结构画成 ER 图，查出删列、锁表、外键缺索引等数据库迁移风险并打分，在 SQL沙箱（SQLite 事务）里试跑后回滚，并生成测试数据。'
+icon: https://raw.githubusercontent.com/gifts1912/SchemaDock/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/SchemaDock/releases/download/v0.1.6/dsh-schemadock-0.1.6.tgz

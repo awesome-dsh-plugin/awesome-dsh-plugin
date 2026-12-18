@@ -1,0 +1,6 @@
+url: https://github.com/yangxu52/dsh-niu-shell
+name: yangxu52/dsh-niu-shell
+category: tools
+description:
+  en: Provides niu, a Windows-native Bash tool for DeepSeek Harness (DSH) on Windows x64, running bash commands through a bundled Niubash runtime out of the box without WSL, MSYS, or a separately installed niu, with host sandbox integration, timeouts, background jobs, UTF-8 output, and spill files for large outputs.
+  zh: 为 Windows x64 上的 DeepSeek Harness（DSH）提供名为 niu 的 Windows 原生 Bash 工具，通过随包内置的 Niubash 运行时执行 bash 命令，开箱即用，无需 WSL、MSYS 或单独安装 niu，支持宿主沙箱集成、超时、后台任务，输出采用 UTF-8 编码，大输出会写入 spill 文件。

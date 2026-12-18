@@ -3,5 +3,5 @@ name: MrQINbili/dsh-color-picker
 category: ui
 icon: https://raw.githubusercontent.com/MrQINbili/dsh-color-picker/main/assets/icon-180.png
 description:
-  en: 'Reads exact pixel colors from screenshots through an eyedropper popup above the composer and a pick_color tool for the agent, with HEX, RGB, HSL, region averages, and dominant palettes; supports macOS, Windows, and Linux.'
-  zh: '在输入框上方弹出取色面板，并可让 Agent 调用 pick_color 读取截图的精确 HEX、RGB、HSL、区域平均色和主色板；支持 macOS、Windows 和 Linux。'
+  en: 'Reads exact pixel colors from screenshots through an eyedropper popup above the composer and a pick_color tool for the agent, with HEX, RGB, HSL, region averages, and dominant palettes; two eyedropper buttons sit beside the design-studio toggle when the composer has room and collapse into its pop-up menu when space runs out. Supports macOS, Windows, and Linux. Note: registers HTTP routes without DSH route admission.'
+  zh: 在输入框上方弹出取色面板，并可让 Agent 调用 pick_color 读取截图的精确 HEX、RGB、HSL、区域平均色和主色板；输入框空间足够时两颗取色按钮直接显示在设计台开关旁，空间不足时才折叠进它的上拉菜单。支持 macOS、Windows 和 Linux。注：注册了未接入 DSH 路由准入的 HTTP 路由。

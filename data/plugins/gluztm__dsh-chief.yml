@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v3.1.0 for DeepSeek Harness tracks goals and task lines across chats, adding cross-chat Q&A dedup, verification anti-weakening gates, evidence provenance ledgers, 3-pool hard budgets and on-demand compact summaries."
-  zh: 'DSH 参谋长 v3.1.0 跨对话串起目标与任务线，面向长程无人值守全面加固：跨窗同题单答与回执返工、防私改验收门槛、考官核验来源台账、三池隔离硬预算、按段增量看板与压缩摘要按需查看。'
+  en: "DSH Chief v3.2.0 for DeepSeek Harness tracks goals and task lines across chats, adding ground-truth/index memory separation, Dream Roam 3.0 & light SOP reuse, zero-dep LaTeX MathML rendering, positive shell allowlist hardening, and explicit SECURITY.md boundaries."
+  zh: 'DSH 参谋长 v3.2.0 跨对话串起目标与任务线，升级可信长期记忆与防幻觉生命周期、梦境漫游 3.0 与轻版 SOP 复用、零依赖 LaTeX 公式渲染、正向终端白名单与并发锁加固，并发布 SECURITY.md 明确安全边界。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

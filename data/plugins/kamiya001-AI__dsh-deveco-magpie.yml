@@ -1,0 +1,7 @@
+url: https://github.com/kamiya001-AI/dsh-deveco-magpie
+name: kamiya001-AI/dsh-deveco-magpie
+category: model
+icon: https://raw.githubusercontent.com/kamiya001-AI/dsh-deveco-magpie/main/assets/icon-180.png
+description:
+  en: Unwraps the DevEco Code OAuth token and pushes it into the Magpie gateway, re-checking every 5 minutes. The gateway is started on demand in the background (no console window); tools report its connection state, the live lifetime, and force a resync.
+  zh: 把 DevEco Code 的 OAuth token 解出来推进 Magpie 网关，每 5 分钟检查一次、变了就同步；网关由插件在后台按需拉起（无控制台窗口），并可用工具查连接状态、剩余时间或强制同步。

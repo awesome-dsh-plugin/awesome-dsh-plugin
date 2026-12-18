@@ -1,4 +1,5 @@
 {
+  "https://github.com/finogeeks/finsafe/tree/main/integrations/dsh": "2026-11-14",
   "https://github.com/01Virex/dsh-status-rotator": "2026-08-14",
   "https://github.com/030611/dsh-telemetry-redactor": "2026-08-14",
   "https://github.com/030611/dsh-verification-receipt": "2026-08-14",
@@ -738,7 +739,20 @@
   "https://github.com/miorin-chan/dsh-vcs-panel": "2026-11-18",
   "https://github.com/amethyst-cosmos/meeting-crew/tree/main/mode": "2026-12-01",
   "https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub": "2026-12-16",
-  "Chip-G0202/PaperEcho/tree/main/integrations/dsh-paperecho": "2026-12-15",
-  "KunWu1980/dsh-douyin-ob": "2026-11-12",
-  "gifts1912/InkMap/tree/main/packages/harness": "2026-12-02"
+  "https://github.com/Chip-G0202/PaperEcho/tree/main/integrations/dsh-paperecho": "2026-12-15",
+  "https://github.com/KunWu1980/dsh-douyin-ob": "2026-11-12",
+  "https://github.com/gifts1912/InkMap/tree/main/packages/harness": "2026-12-02",
+  "https://github.com/iHeadWater/dsh-hydrosystem": "2026-12-10",
+  "https://github.com/Haoming0311/dsh-toolbox": "2026-11-10",
+  "https://github.com/gifts1912/frontend-ui-design-linter-domcraft/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/ClaimDiff/tree/main/packages/harness": "2026-12-04",
+  "https://github.com/gifts1912/KeepFix/tree/main/packages/harness": "2026-12-10",
+  "https://github.com/gifts1912/WarmPass/tree/main/packages/harness": "2026-12-10",
+  "https://github.com/gifts1912/ArchLens/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/GlotGrid/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/PactPulse/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/ProofStage/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/SchemaDock/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/SheetForge/tree/main/packages/harness": "2026-12-11",
+  "https://github.com/gifts1912/ShipShield/tree/main/packages/harness": "2026-12-11"
 }

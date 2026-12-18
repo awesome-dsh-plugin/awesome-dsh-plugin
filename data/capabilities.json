@@ -2112,36 +2112,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/a1113622001/dsh-auto-update": {
-    "version": "0.1.1",
-    "spec": "github:a1113622001/dsh-auto-update",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/a1113622001/dsh-session-stats-panel": {
-    "version": "0.1.2",
-    "spec": "github:a1113622001/dsh-session-stats-panel",
-    "capabilities": [
-      "dynamic-code",
-      "fs-read",
-      "network",
-      "credentials",
-      "env"
-    ],
-    "redLines": [
-      "reads credentials/secrets AND has network access"
-    ],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/a179-sanae/dsh-auto-collapse": {
     "version": "0.2.1",
     "spec": "github:a179-sanae/dsh-auto-collapse",

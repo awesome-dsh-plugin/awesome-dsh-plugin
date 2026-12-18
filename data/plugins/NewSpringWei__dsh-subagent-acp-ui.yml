@@ -1,6 +1,7 @@
 url: https://github.com/NewSpringWei/dsh-subagent-acp-ui
 name: NewSpringWei/dsh-subagent-acp-ui
 category: ui
+tarball: https://github.com/NewSpringWei/dsh-subagent-acp-ui/releases/download/v0.1.3/dsh-subagent-acp-ui-0.1.3.tgz
 description:
   en: 'Adds a management page, a connectivity probe, and live entry switches for the official DeepSeek Harness ACP subagent provider, wiring several ACP agents in as delegatable subagents.'
   zh: '为 DeepSeek Harness 官方 ACP 子智能体 provider 提供目标管理页、连通性检测与入口开关，把多个 ACP agent 接入为可委派的子智能体。'
