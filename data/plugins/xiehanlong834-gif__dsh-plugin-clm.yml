@@ -1,0 +1,6 @@
+url: https://github.com/xiehanlong834-gif/dsh-plugin-clm
+name: xiehanlong834-gif/dsh-plugin-clm
+category: session
+description:
+  en: CLM adds an optional coding preset that summarizes older messages in the background while the conversation continues. It checks that the history and request settings still match before applying the summary, keeping recent turns and tool calls paired with their results.
+  zh: CLM 后台压缩提供独立的编程会话预设，在对话继续时提前整理早期消息。应用摘要前会核对历史和请求配置，保留近期对话及成对的工具调用与结果。
