@@ -1,0 +1,7 @@
+url: https://github.com/sunwei1999/dsh-sz-workbench
+name: sunwei1999/dsh-sz-workbench
+category: ui
+description:
+  en: Personal AI workbench with today's task board, natural-language quick-add, live weather/market/news briefing, and one-click AI workflows with embedded conversation.
+  zh: 个人 AI 工作台插件，集成今日待办看板、中文自然语言智能添加、实时天气/行情/热点日报与内嵌实时对话的一键 AI 自动流程。
+tarball: https://github.com/sunwei1999/dsh-sz-workbench/releases/download/v1.5.0/dsh-sz-workbench-1.5.0.tgz
