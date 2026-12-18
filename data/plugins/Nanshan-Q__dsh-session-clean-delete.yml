@@ -1,0 +1,6 @@
+url: https://github.com/Nanshan-Q/dsh-session-clean-delete
+name: Nanshan-Q/dsh-session-clean-delete
+category: session
+description:
+  en: Permanently delete sidebar sessions and batch-clean a workspace, removing logs, projection caches, workspace records and subagent sessions.
+  zh: 彻底删除侧边栏会话并批量清理工作区，一并清除日志、投影缓存、工作区记录与子代理会话。
