@@ -1,0 +1,7 @@
+url: https://github.com/No1ssr/dsh-model-endpoint-fixed
+name: No1ssr/dsh-model-endpoint-fixed
+category: remote
+icon: https://raw.githubusercontent.com/No1ssr/dsh-model-endpoint-fixed/main/assets/icon-180.png
+description:
+  en: 'Publishes the model the DSH profile is using as an OpenAI-compatible HTTP endpoint on a LAN or public address, and serves image_url content parts as real image blocks instead of rejecting them; community fork of Xxsttb/dsh-model-endpoint with streamed tool-call names sent once per call.'
+  zh: '把当前 DSH profile 使用的模型发布为 OpenAI 兼容 HTTP 端点，可绑定局域网或公网地址；接受 image_url 内容块并作为真正的图片块转发，而不再一律拒绝。基于 Xxsttb/dsh-model-endpoint 的社区分叉，流式工具调用名每次调用只发送一次。'
