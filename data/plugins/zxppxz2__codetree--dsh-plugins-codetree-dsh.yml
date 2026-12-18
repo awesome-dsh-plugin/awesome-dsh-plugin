@@ -1,0 +1,7 @@
+url: https://github.com/zxppxz2/codetree/tree/main/dsh-plugins/codetree-dsh
+name: zxppxz2/codetree#codetree-dsh
+category: dev
+description:
+  en: 'C# code analysis for DeepSeek Harness: runs dotnet build for compiler diagnostics, builds a Roslyn semantic call graph with exact and possible edges, adds git diff impact, test mapping, hotspots and review state, and exposes read-only follow-up queries.'
+  zh: '用 CodeTree 分析 C# 工程：运行 dotnet build 收集编译诊断，建立 Roslyn 语义调用图（精确与可能边），叠加 git diff 影响、测试映射、热点与审阅状态，并提供只读查询工具。'
+tarball: https://github.com/zxppxz2/codetree/releases/download/v0.2.3/codetree-dsh-plugin-0.2.3.tgz
