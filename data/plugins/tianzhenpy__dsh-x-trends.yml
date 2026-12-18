@@ -1,0 +1,7 @@
+url: https://github.com/tianzhenpy/dsh-x-trends
+name: tianzhenpy/dsh-x-trends
+category: ui
+tarball: https://github.com/tianzhenpy/dsh-x-trends/releases/download/v0.1.0/dsh-x-trends-0.1.0.tgz
+description:
+  en: "Sidebar panel for X (Twitter) trending topics: keyless getdaytrends boards across 60+ regions with cross-region dedup and ranking, Chinese translation and a daily topic summary via the host's configured model, filter/search/jump-to-X, a daily scheduled fetch with Markdown archiving, and silent cleanup of previous rounds."
+  zh: "X（推特）热搜侧栏面板：免密钥抓取 getdaytrends 全球 60+ 区域榜单，跨区去重排序，调用宿主配置的模型翻译成中文并生成每日主题总结，支持筛选/搜索/跳转 X，每日定时抓取并存档 Markdown，成功后无感清理旧数据、只留最新一轮。"
