@@ -1,0 +1,6 @@
+url: https://github.com/Y8962314/dsh-draw-meme
+name: Y8962314/dsh-draw-meme
+category: fun
+description:
+  en: 'Draws a meme image locally from a one-line request, darkens it, adds the caption, and saves it to the local meme library; no ComfyUI required.'
+  zh: '一句话画表情包：本地扩散模型出图、自动压暗加中文并收进表情库，不需要 ComfyUI。'
