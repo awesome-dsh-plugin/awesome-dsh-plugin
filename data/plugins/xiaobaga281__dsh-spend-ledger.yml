@@ -1,0 +1,7 @@
+url: https://github.com/xiaobaga281/dsh-spend-ledger
+name: xiaobaga281/dsh-spend-ledger
+category: usage
+tarball: https://github.com/xiaobaga281/dsh-spend-ledger/releases/download/v1.6.1/dsh-spend-ledger-1.6.1.tgz
+description:
+  en: 'Token spend ledger for DeepSeek Harness: a sidebar row shows the account balance and official peak/off-peak state with a 24-hour strip and price table; the settings page renders a daily usage heatmap, cache efficiency, usage composition, 14-day trend and per-day session detail, merging duplicate model calls by message id and keeping a durable day ledger after a session is deleted.'
+  zh: 'Token 用量账本：侧栏常驻余额与官方峰谷状态、24 小时条和价目表；设置页提供每日用量热力图、缓存效率、用量构成、14 天趋势和当天会话明细，重复模型调用按消息 ID 合并，会话删除后日账本仍保留用量记录。'
