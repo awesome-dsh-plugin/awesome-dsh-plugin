@@ -1,6 +1,7 @@
 url: https://github.com/leoxiaofei/dsh-zai-coding-plan
 name: leoxiaofei/dsh-zai-coding-plan
 category: model
+tarball: https://github.com/leoxiaofei/dsh-zai-coding-plan/releases/download/v0.1.0/dsh-zai-coding-plan-0.1.0.tgz
 description:
   en: Zhipu GLM Coding Plan model provider for DeepSeek Harness with multi-account quota tracking, automatic account switching, and a composer quota badge.
   zh: DeepSeek Harness 的智谱 GLM Coding Plan 模型接入插件，支持多账号额度查询、自动切换账号，并在输入区显示额度徽标。
