@@ -1,0 +1,6 @@
+url: https://github.com/Venpor/dsh-skill-manager
+name: Venpor/dsh-skill-manager
+category: skill
+description:
+  en: "Manages global DSH skills from a Plugins-page tab: create, edit, delete and import from ZIP, next to a read-only overview of other profile configuration."
+  zh: "在 Plugins 页管理全局 DSH 技能（新建、编辑、删除、ZIP 导入），并只读总览 profile 里其它非插件配置。"
