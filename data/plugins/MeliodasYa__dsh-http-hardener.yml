@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-http-hardener
+name: MeliodasYa/dsh-http-hardener
+category: security
+description:
+  en: 'Zero-token CORS, Cookie attributes, CSP, and Open Redirect security auditor with hardened middleware templates (Express, Next.js, FastAPI) enforcing safe relative redirects and strict headers.'
+  zh: '零 Token Web 响应安全盾：排查 CORS 凭证配通配符、Cookie 缺 HttpOnly/Secure、弱 CSP 策略与开放重定向漏洞，并生成 Express/Next.js/FastAPI 安全响应头模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-http-hardener/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-http-hardener/releases/download/v0.1.0/dsh-http-hardener-0.1.0.tgz
