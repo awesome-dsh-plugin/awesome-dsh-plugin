@@ -1,0 +1,6 @@
+url: https://github.com/Lyuuu22222/dsh-restart
+name: Lyuuu22222/dsh-restart
+category: ui
+description:
+  en: Adds a keyboard-accessible restart button beside Edit in the Windows title bar, checks active agents and jobs before quitting, and retries failed launches.
+  zh: 在 Windows 标题栏的「编辑」旁添加支持键盘操作的重启按钮，退出前检查运行中的 Agent 和后台作业，启动失败时自动重试。
