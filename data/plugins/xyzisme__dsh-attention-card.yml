@@ -1,6 +1,7 @@
 url: https://github.com/xyzisme/dsh-attention-card
 name: xyzisme/dsh-attention-card
 category: notify
+icon: https://raw.githubusercontent.com/xyzisme/dsh-attention-card/main/icon.png
 description:
   en: Pops up an in-page card and a Windows always-on-top window when an agent needs approval or an answer, with buttons that reply directly.
   zh: 当 agent 需要审批或提问时，弹出页面内卡片和 Windows 独立置顶小窗，点按钮即可直接答复。
