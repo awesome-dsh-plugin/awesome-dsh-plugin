@@ -1,0 +1,6 @@
+url: https://github.com/xiaofang1998/dsh-streamer-mode
+name: xiaofang1998/dsh-streamer-mode
+category: ui
+description:
+  en: Mirror DSH in a read-only Windows audience window with selective masking, folded tool logs, frame freeze and automatic blanking on session changes.
+  zh: 在独立只读窗口中展示 DSH 会话，支持选择性脱敏、折叠工具日志、画面定格和切换会话自动遮屏，适用于 Windows x64。
