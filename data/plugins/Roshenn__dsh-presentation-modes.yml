@@ -1,0 +1,7 @@
+url: https://github.com/Roshenn/dsh-presentation-modes
+name: Roshenn/dsh-presentation-modes
+category: ui
+description:
+  en: Four in-chat presentation modes for DeepSeek Harness — comparison matrix, flow diagram, checklist and board — rendered from fences the model writes, each mode toggleable.
+  zh: 四种会话内表达形态：对比矩阵、流程图、清单、交付看板；模型写 fence，插件渲染成组件，每种可单独开关。
+icon: https://raw.githubusercontent.com/Roshenn/dsh-presentation-modes/main/assets/icon-180.png
