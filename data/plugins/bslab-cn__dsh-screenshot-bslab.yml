@@ -1,0 +1,6 @@
+url: https://github.com/bslab-cn/dsh-screenshot-bslab
+name: bslab-cn/dsh-screenshot-bslab
+category: tools
+description:
+  en: 'WeChat-style instant screenshot, markup, and annotation tool for DeepSeek Harness (BSLab Suite): Option+A capture, smart window hiding, Retina annotation overlay (boxes, arrows, numbered callouts, mosaic redaction, crop), clipboard annotate, and auto-attach to composer.'
+  zh: 'DSH 微信风格一键截图与高清标注神器（BSLab）：Option+A 秒截即发、智能隐藏窗口、Retina 标注浮层（红框/箭头/序号/马赛克打码/二次裁剪）、剪贴板标注与自动附图入框，兼容 DSH 0.3.0。'
