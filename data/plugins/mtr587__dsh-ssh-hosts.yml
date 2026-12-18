@@ -1,0 +1,6 @@
+url: https://github.com/mtr587/dsh-ssh-hosts
+name: mtr587/dsh-ssh-hosts
+category: remote
+description:
+  en: 'SSH server manager with a bilingual DSH sidebar page: password, private-key, SSH agent and TOTP 2FA login, ~/.ssh/config import, proxy or jump-host routing, command and remote-path policies, SFTP directory transfer, background jobs, PTY execution, and a persistent shell.'
+  zh: '带双语 DSH 侧边栏页面的 SSH 服务器管理插件：支持密码、私钥、SSH agent 与 TOTP 2FA 登录、~/.ssh/config 导入、代理或跳板机、命令与远端路径策略、SFTP 目录传输、后台任务、PTY 与持久 shell。'
