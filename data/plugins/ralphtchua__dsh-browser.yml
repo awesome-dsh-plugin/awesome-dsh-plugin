@@ -2,6 +2,6 @@ url: https://github.com/ralphtchua/dsh-browser
 name: ralphtchua/dsh-browser
 category: browser
 description:
-  en: Watch an agent use Chrome in DSH Web, take over a tab, review sensitive actions and test desktop and mobile layouts.
-  zh: 在 DSH Web 中实时查看智能体操作 Chrome，随时接管标签页、审批敏感操作，并测试桌面和移动端布局。
+  en: Automate Chrome directly from DSH Web with a live browser panel, interactive page controls, human takeover and configurable approval rules. Includes isolated browser profiles, managed Chrome installation, screenshots and responsive web application testing.
+  zh: 在 DSH Web 中让智能体自动操作 Chrome。你可以通过实时浏览器面板与网页交互，随时手动接管，并为敏感操作设置审批规则。插件还支持独立的浏览器配置文件、自动安装 Chrome、网页截图和响应式布局测试。
 tarball: https://github.com/ralphtchua/dsh-browser/releases/download/v0.63.0-rc.4/dsh-browser-0.63.0-rc.4.tgz
