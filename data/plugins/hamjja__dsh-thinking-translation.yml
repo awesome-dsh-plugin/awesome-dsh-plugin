@@ -1,0 +1,6 @@
+url: https://github.com/hamjja/dsh-thinking-translation
+name: hamjja/dsh-thinking-translation
+category: ui
+description:
+  en: '0-token thinking translation for DSH: streams reasoning into Chinese in the browser, adding no tokens to the model context and spending none of the model's capability or intelligence; includes newest-block priority, a Chinese reasoning title, and remembered expand/translate preferences.'
+  zh: '0 Token 占用的 DSH 思考翻译：在浏览器端把思考内容流式翻译成中文，不向模型上下文增加 Token，也不占用主模型能力，因此不会挤占模型智力；支持最新思考优先、中文标题和展开/翻译记忆。'
