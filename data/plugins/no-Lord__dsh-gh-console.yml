@@ -1,6 +1,6 @@
 ---
-url: https://github.com/no-Lord/dsh-github-console
-name: no-Lord/dsh-github-console
+url: https://github.com/no-Lord/dsh-gh-console
+name: no-Lord/dsh-gh-console
 category: ui
 description:
   en: A GitHub console in the DSH right sidebar for repos, issues, pull requests, file browsing, global search and notifications. Requires DSH 0.3.x; every HTTP route declares auth: 'required' and is admitted by the DSH host (connection/webserver authorize) before the handler runs, plus a custom x-ghc-client header.
