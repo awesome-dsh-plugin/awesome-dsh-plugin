@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-quota-multi
+name: orphiczhou/dsh-mroute#plugin-quota-multi
+category: usage
+description:
+  en: 'Quota dashboard for DSH with a Xiaomi MiMo adapter (fork of Minokun/dsh-quota): queries Kimi, DeepSeek, Zhipu and MiMo via official APIs, falling back to MCP tools for other platforms.'
+  zh: '额度面板（Minokun/dsh-quota 的 fork，新增小米 MiMo 适配）：官方 API 直查 Kimi/DeepSeek/智谱/MiMo，其余平台回退 MCP。'
