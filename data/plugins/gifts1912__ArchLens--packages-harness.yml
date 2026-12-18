@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/ArchLens/tree/main/packages/harness
+name: gifts1912/ArchLens#harness
+category: dev
+description:
+  en: 'Codebase Graph & Blast Radius · ArchLens: maps the dependency graph of a local TypeScript, JavaScript, Python, Go or Rust codebase, runs impact analysis before a refactor (callers, routes, tests), and finds circular dependency cycles and architecture layer violations.'
+  zh: '代码依赖图与改动影响分析 · ArchLens：本机索引 TypeScript、JavaScript、Python、Go、Rust 的依赖关系图，重构前算出受影响的调用方、路由和测试（爆炸半径），找出循环依赖和跨层引用，并生成代码架构导读。'
+icon: https://raw.githubusercontent.com/gifts1912/ArchLens/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/ArchLens/releases/download/v0.1.5/dsh-archlens-0.1.5.tgz

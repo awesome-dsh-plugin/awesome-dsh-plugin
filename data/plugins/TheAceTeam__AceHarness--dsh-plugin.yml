@@ -1,5 +1,5 @@
 url: https://github.com/TheAceTeam/AceHarness/tree/main/dsh-plugin
-name: TheAceTeam/AceHarness#dsh-plugin
+name: TheAceTeam/AceHarness#dsh-aceharness
 category: workflow
 description:
   en: Plan and run role-based multi-agent work in DSH with dependency-aware task lists, state-machine workflows, a LangX/YAML workflow library, and live execution boards.

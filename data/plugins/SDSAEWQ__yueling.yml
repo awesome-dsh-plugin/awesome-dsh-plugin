@@ -2,6 +2,6 @@ url: https://github.com/SDSAEWQ/yueling
 name: 月令 Yueling
 category: ui
 description:
-  en: 'Yueling (月令) — a solar-term card for the DSH Web UI: a dot under the conversation header unfolds into today''s term, its three pentads, how long until the next term, a day-pillar reading, and a year table of all 24 terms. The hexagram page casts coins and keeps a seven-day log; the jieqi skill is bundled.'
-  zh: '月令：DSH Web UI 的二十四节气卡片，标题栏下沿一颗圆点，展开今日节气与三候、距下个节气几天几时辰、日柱三行提示和全年交节时刻；卦页可以用铜钱摇一卦并回看七天。内置 jieqi skill。'
+  en: 'Yueling (月令) — a solar-term card for the DSH Web UI. A dot under the conversation header unfolds into the running solar term, its three pentads (each with a plain-language gloss, plus the traditional flower for each pentad from Minor Cold to Grain Rain), the lunar date and moon phase, the month message hexagram, and the countdown to the next term; collapsed, one quiet line beside the dot reads 大雪 · 14 days to Winter Solstice. The hexagram page casts coins (right-clicking a day removes it, twice to confirm), the day-pillar page gives three lines of advice, the year table lists all 24 exact term times, and 存图 exports today as an image — 3:4 on click, a 1:1 square on right-click. Terms and the lunar calendar are computed locally from solar longitude, and the jieqi skill is bundled.'
+  zh: '月令：DSH Web UI 的二十四节气卡片。标题栏下沿一颗圆点，悬停展开今日节气、三候（每候一句白话，小寒到谷雨还带花信风）、农历与月相、当月消息卦，以及距下个节气的天时辰；收起时旁边留一行「大雪 · 距冬至 14 天」。卦页用铜钱摇卦，右键删掉某一天的卦要按两次确认；日柱页给三行提示，年表列全年二十四次交节时刻；「存图」把今天导出成图片（左键 3:4，右键 1:1 方图，先进剪贴板）。节气与农历按天文黄经本地计算，内置 jieqi skill。'
 icon: https://raw.githubusercontent.com/SDSAEWQ/yueling/main/docs/icon.png

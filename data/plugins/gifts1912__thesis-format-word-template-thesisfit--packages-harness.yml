@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/thesis-format-word-template-thesisfit/tree/main/packages/harness
+name: gifts1912/thesis-format-word-template-thesisfit#harness
+category: docs
+description:
+  en: 'Thesis Format & Word Template · ThesisFit: fits a thesis (.docx) to your school''s Word template, builds the table of contents, chapter headers and numbered figure captions, and formats references to GB/T 7714 (2015 or 2025). Files are processed locally.'
+  zh: '毕业论文排版与论文格式调整 · ThesisFit：把论文套进学校的 Word 论文模板，自动生成目录、分章页眉和图表题注编号，参考文献格式统一为 GB/T 7714（2015 或 2025 版）；文件在本机解析和生成。'
+icon: https://raw.githubusercontent.com/gifts1912/thesis-format-word-template-thesisfit/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/thesis-format-word-template-thesisfit/releases/download/v0.1.4/dsh-thesis-format-word-template-thesisfit-0.1.4.tgz

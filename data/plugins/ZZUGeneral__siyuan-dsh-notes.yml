@@ -1,6 +1,7 @@
 url: https://github.com/ZZUGeneral/siyuan-dsh-notes
 name: ZZUGeneral/siyuan-dsh-notes
 category: docs
+icon: https://raw.githubusercontent.com/ZZUGeneral/siyuan-dsh-notes/main/icon.png
 description:
-  en: Read, search and write SiYuan Notes through 17 siyuan_* tools behind read/write/daily/danger switches, with a settings page for server, API token and default notebook, and a chat-side drawer that browses notebooks, runs full-text search and previews Markdown. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 用 17 个 siyuan_* 工具读写思源笔记，按读 / 写 / 日记 / 删除四组开关控制；自带设置页填写服务器地址、API Token 与默认笔记本，聊天侧抽屉可浏览笔记本、全文检索并预览 Markdown。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Read, search and write SiYuan Notes through 20 siyuan_* tools behind read/write/daily/danger switches, including backlink lookup, asset upload and download; a settings page for server, API token and default notebook, and a chat-side drawer that browses notebooks, previews Markdown and quick-appends notes. Its HTTP routes are guarded by a Host/Origin/Sec-Fetch-Site trust boundary.
+  zh: 用 20 个 siyuan_* 工具读写思源笔记（含反链查询、附件上传与下载），按读 / 写 / 日记 / 删除四组开关控制；自带设置页填写服务器地址、API Token 与默认笔记本，聊天侧抽屉可浏览笔记本、预览 Markdown 并轻写入。其 HTTP 路由带 Host/Origin/Sec-Fetch-Site 信任围栏，陌生来源一律 403。

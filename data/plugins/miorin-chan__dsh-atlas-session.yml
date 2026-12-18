@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-session
+name: miorin-chan/dsh-atlas-session
+category: session
+description:
+  en: 'Session Atlas bundle with a unified settings outline for next actions, closing notes, preset switching, macOS sounds, title history, rewind, translation, queue icon, and autopin.'
+  zh: '会话模块化改良计划聚合包，自带统一成员大纲与设置面板，集成下一步建议、私人结语、模式切换、macOS 提示音、标题历史、回退、翻译、排队提示与自动置顶。'

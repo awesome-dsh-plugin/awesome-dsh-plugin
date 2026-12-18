@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-workspace
+name: miorin-chan/dsh-atlas-workspace
+category: ui
+description:
+  en: 'Workspace Atlas bundle with a unified settings outline for session search, workspace switching, sidebar file preview, title badges, and per-workspace presets.'
+  zh: '工作区模块化改良计划聚合包，自带统一成员大纲与设置面板，集成会话检索、工作区切换、侧栏文件预览、标题工作区标签与工作区默认预设。'

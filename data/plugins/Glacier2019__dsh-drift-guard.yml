@@ -1,0 +1,6 @@
+url: https://github.com/Glacier2019/dsh-drift-guard
+name: Glacier2019/dsh-drift-guard
+category: workflow
+description:
+  en: 'Keeps an agent anchored to the human task: scores answer coverage per session, confirms borderline drift with one small model call, and injects a short re-alignment reminder. Note: registers HTTP routes without DSH route admission.'
+  zh: 以人类任务为锚点逐轮评估回答覆盖率，边界情况用小模型确认后注入简短纠偏提醒，让长会话不跑偏。注：注册了未接入 DSH 路由准入的 HTTP 路由。

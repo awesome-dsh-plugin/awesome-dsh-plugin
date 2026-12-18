@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "A quiet sidekick beside DeepSeek Harness: 0-byte muted defaults, standalone L0 advisor with live progress & vision passthrough, KV prefix-cache-safe digest, cross-chat collab, Cognitive Desktop, 5 V3 themes, 5-color 3D Memory Starfield & Archive Wiki, and audited guardrails."
-  zh: '蹲在 DeepSeek Harness 旁的小助手：0 字节默认静默、独立 L0 顾问把关（双位置进度条/识图/三层开关）、长会话 KV 前缀缓存保护、跨对话协同、常驻认知桌面、五套主题、五色 3D 记忆星空与档案分家及 6 通道传呼和事前安全防护。'
+  en: "DSH Chief v3.2.0 for DeepSeek Harness tracks goals and task lines across chats, adding ground-truth/index memory separation, Dream Roam 3.0 & light SOP reuse, zero-dep LaTeX MathML rendering, positive shell allowlist hardening, and explicit SECURITY.md boundaries."
+  zh: 'DSH 参谋长 v3.2.0 跨对话串起目标与任务线，升级可信长期记忆与防幻觉生命周期、梦境漫游 3.0 与轻版 SOP 复用、零依赖 LaTeX 公式渲染、正向终端白名单与并发锁加固，并发布 SECURITY.md 明确安全边界。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

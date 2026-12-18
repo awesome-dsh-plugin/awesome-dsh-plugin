@@ -1,0 +1,6 @@
+url: https://github.com/kuchaguangjie/dsh-date-clock
+name: kuchaguangjie/dsh-date-clock
+category: ui
+description:
+  en: "Shows the date, weekday, live clock, and Chinese statutory holiday in the session header toolbar without adding a row."
+  zh: "在会话标题栏右侧已有工具行中显示日期、星期、实时时钟和中国法定节假日，不额外占用布局行。"

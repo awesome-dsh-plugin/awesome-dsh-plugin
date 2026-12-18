@@ -1,0 +1,6 @@
+url: https://github.com/pgccc/live-compact/tree/main/packages/dsh-live-compact-pro
+name: pgccc/live-compact#dsh-live-compact-pro
+category: usage
+description:
+  en: Shortens older tool results locally, keeps recent tool calls intact, and lets the model retrieve omitted lines from backups for the same session.
+  zh: 在本机将较早的工具输出压缩为摘录，保留最近的工具调用，并允许模型从当前会话的备份中回查省略的原文。

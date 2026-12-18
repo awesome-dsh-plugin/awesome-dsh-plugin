@@ -2,5 +2,5 @@ url: https://github.com/zaki-zeyi/dsh-follow
 name: zaki-zeyi/dsh-follow
 category: workflow
 description:
-  en: Set a topic in one sentence to track updates across the web daily, receive WeChat and Feishu notifications, and collect findings in a structured knowledge base. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化聚合情报库。（如：追踪股票公司信息、最新 AI 模型发布、找工作招聘岗位最新发布、行业资讯、热门游戏、短剧和动漫发布、最新 AI 技术、热词搜索趋势等。一切皆可自定义。）【关键词：每日全网关注追踪｜最新资讯｜新闻动态｜飞书微信推送｜沉淀聚合总库｜录音转录聚合总库】。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 【Web-wide News Tracking Platform / Industry Research Workbench】 Define a topic in one sentence, track updates across the web daily, get automatic WeChat and Feishu notifications, and collect findings in a structured intelligence library.  ——— (Track updates on public companies, job postings, popular game, short-drama and anime releases, industry news, the latest AI model releases, trending search terms, and industry news. Every topic is customizable.) ——【Keywords — Daily Web-wide Tracking | Latest Updates | News | WeChat and Feishu Notifications | Centralized Research Library | Audio Transcript Library】.
+  zh: 【全网资讯追踪平台/调研行研工作台】：一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化聚合信息情报库。  ———（如：追踪股票公司信息、找工作岗位发布、热门游戏短剧动漫发布、行业资讯、最新AI模型发布、热词搜索趋势、行业资讯等。一切皆可自定义） ——【关键词：每日全网关注追踪｜最新资讯｜新闻动态｜飞书微信推送｜沉淀聚合总库｜录音转录聚合总库】

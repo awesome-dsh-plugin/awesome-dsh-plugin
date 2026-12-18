@@ -1,0 +1,6 @@
+url: https://github.com/Lewis973/dsh-self-quiz
+name: Lewis973/dsh-self-quiz
+category: tools
+description:
+  en: 'Generates brand-new exam papers instead of sampling a question bank: plan the knowledge points, write one question per point, audit the result by deterministic rules, then have the model solve every question independently and verify its own answer before a question is kept, with one repair round before dropping it. Question types are fully editable and drive the prompt, the answer validation and the page layout; live A4 preview, teacher/student PDF export, share packages, printing to PDF through the device print dialog with no extra dependency, and knowledge cards. Ships with no subjects.'
+  zh: 'AI 出新题卷：先规划考点，再按考点逐题写，程序规则审核后让模型独立解一遍并核对答案，审不过先重写再审一次才丢。题型可自定义增删改，并同步驱动出题提示词、答案校验与卷面留白；支持 A4 实时预览、教师版/学生版 PDF、分享包，以及用设备自带打印对话框存 PDF（不依赖 Chrome，手机可用），另有知识点卡片。插件不含科目，题库自行导入。'

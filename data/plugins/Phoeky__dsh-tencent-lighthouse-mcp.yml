@@ -1,0 +1,6 @@
+url: https://github.com/Phoeky/dsh-tencent-lighthouse-mcp
+name: Phoeky/dsh-tencent-lighthouse-mcp
+category: tools
+description:
+  en: 'Tencent Cloud Lighthouse MCP bridge: browser OAuth sign-in from a settings page, a composer switch that exposes no tools when off, and two entry tools (lighthouse_list_tools / lighthouse_call) in place of the upstream tool list, with $ref/anyOf/format flattened for strict gateways; ships 9 Lighthouse ops skills.'
+  zh: '腾讯云 Lighthouse 轻量应用服务器 MCP 桥接：在设置页用浏览器 OAuth 登录，对话框下方开关关闭时不暴露任何工具，开启时用两个入口工具（lighthouse_list_tools / lighthouse_call）代替上游完整工具列表，并为严格网关展开 $ref/anyOf/format；附带 9 个轻量云运维技能。'

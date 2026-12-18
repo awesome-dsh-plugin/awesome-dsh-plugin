@@ -2,5 +2,5 @@ url: https://github.com/MegaPandas/dsh-stock-research
 name: MegaPandas/dsh-stock-research
 category: tools
 description:
-  en: Provides snapshot-based research and question answering for individual A-share and US stocks.
-  zh: 基于数据快照提供 A 股与美股的单股研究和问答。
+  en: Answers questions about individual A-share and US stocks and coordinates multiple agents to research each stock from a fixed data snapshot, saving evidence and reports for review.
+  zh: 基于固定数据快照回答 A 股与美股个股问题，协调多个智能体开展研究，保留证据和报告供复盘。

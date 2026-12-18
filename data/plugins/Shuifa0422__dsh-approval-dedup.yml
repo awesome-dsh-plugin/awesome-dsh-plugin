@@ -1,0 +1,6 @@
+url: https://github.com/Shuifa0422/dsh-approval-dedup
+name: Shuifa0422/dsh-approval-dedup
+category: security
+description:
+  en: 'Auto-approves a repeated sandbox-escalation request within the same DSH conversation, matching on the requesting tool, the requested and effective sandbox mode, and the target path or normalised command with its working directory, and writes an audit row naming the earlier request it matched. A request it cannot judge with certainty, or one whose mode is wider than what was already granted, goes to the normal approval flow. Ships off by default: set enabled: true in its config row to turn it on.'
+  zh: '同一 DSH 会话内对重复的沙箱提权请求自动放行：按请求工具、目标沙箱模式、当前生效模式与目标路径（或折叠空白后的命令及其工作目录）四项匹配，并写一条审计记录指明命中的是哪一次先前请求。无法确定判定、或请求模式比已批准的更宽时，一律走原有审批流程。默认关闭，在其配置行把 enabled 设为 true 即可开启。'

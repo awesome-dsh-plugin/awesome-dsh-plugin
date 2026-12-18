@@ -1,0 +1,6 @@
+url: https://github.com/sunclxxx/dsh-webdesk
+name: sunclxxx/dsh-webdesk
+category: ui
+description:
+  en: 'Windows 10/11 (x64) desktop shell for DSH: opens the Web UI in WebView2, hides the console, and provides a compact tray window and native approval notifications.'
+  zh: '面向 Windows 10/11 (x64) 的 DSH 桌面外壳：使用 WebView2 打开 Web UI，隐藏终端窗口，并提供托盘窗口和原生审批通知。'

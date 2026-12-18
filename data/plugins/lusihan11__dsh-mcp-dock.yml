@@ -1,0 +1,6 @@
+url: https://github.com/lusihan11/dsh-mcp-dock
+name: lusihan11/dsh-mcp-dock
+category: tools
+description:
+  en: Installs, toggles, health-checks and test-calls external MCP servers (npx, pip-venv, uvx, http) from one manifest and a local panel, without editing app.asar.
+  zh: 用一份清单和一个本地面板安装、启停、体检和试调用 MCP 服务器（npx、pip-venv、uvx、http），不修改 app.asar。
