@@ -1,0 +1,7 @@
+url: https://github.com/lili-luo/dsh-plugin-bundle/tree/main/dsh-mistral-pool
+name: lili-luo/dsh-plugin-bundle#dsh-mistral-pool
+category: model
+description:
+  en: Manage a Mistral key pool with priority and weighted routing across Vibe ACP and direct HTTP modes.
+  zh: 在 Mistral Vibe ACP 与直连 HTTP 模式间切换，按优先级和权重管理多个自有密钥。
+icon: https://raw.githubusercontent.com/lili-luo/dsh-plugin-bundle/82a686354e65479808cde02a2c62281d5fa4de26/market/icons/dsh-mistral-pool.png
