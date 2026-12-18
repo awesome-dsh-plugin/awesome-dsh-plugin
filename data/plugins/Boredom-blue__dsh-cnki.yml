@@ -1,0 +1,6 @@
+url: https://github.com/Boredom-blue/dsh-cnki
+name: Boredom-blue/dsh-cnki
+category: tools
+description:
+  en: 'CNKI (中国知网) access for DeepSeek Harness: mounts the cnki-mcp MCP server for article search and metadata, adds cnki_download to save full-text PDF/CAJ with the user''s own CNKI login, and cnki_setup to check uv, uvx and Playwright Chromium.'
+  zh: '接入中国知网（CNKI）：挂载 cnki-mcp 做文献检索与题录，自带 cnki_download 用你自己的知网登录态下载全文 PDF/CAJ，cnki_setup 检查 uv、uvx 与 Playwright Chromium。'
