@@ -1,0 +1,7 @@
+url: https://github.com/1cy3ish/dsh-desktop-notify
+name: 1cy3ish/dsh-desktop-notify
+category: notify
+description:
+  en: 'Native Windows toast notifications for DeepSeek Harness when a turn finishes, the agent asks a question, or a tool needs approval — click to open the session, plus a taskbar badge with the unread count.'
+  zh: 'DeepSeek Harness 的 Windows 原生通知：任务完成、提问或申请权限时弹窗，点击可跳到对应会话，并在任务栏图标上显示未处理数量。'
+icon: https://raw.githubusercontent.com/1cy3ish/dsh-desktop-notify/main/icon.png
