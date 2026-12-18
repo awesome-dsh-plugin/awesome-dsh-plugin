@@ -1,0 +1,6 @@
+url: https://github.com/misakadengdeng/DSH-ChatGPT-SIWC
+name: misakadengdeng/DSH-ChatGPT-SIWC
+category: model
+description:
+  en: 'Unofficial DeepSeek Harness LLM provider that uses Sign in with ChatGPT to run eligible ChatGPT plan usage.'
+  zh: '非官方 DSH 模型供应商：用 Sign in with ChatGPT 登录，使用符合条件的 ChatGPT 套餐额度。'
