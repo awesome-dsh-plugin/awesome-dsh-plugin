@@ -1,0 +1,7 @@
+url: https://github.com/anxiaolei/dsh-review-panel
+name: anxiaolei/dsh-review-panel
+icon: https://raw.githubusercontent.com/anxiaolei/dsh-review-panel/main/assets/icon-180.png
+category: tools
+description:
+  en: 'Sidebar work board aggregating DSH, WorkBuddy, Codex, Claude and Cursor sessions with dynamic categories and AI daily distillation.'
+  zh: '侧栏工作看板，汇聚 DSH、WorkBuddy、Codex、Claude 与 Cursor 会话，支持动态分类与 AI 日报蒸馏。'
