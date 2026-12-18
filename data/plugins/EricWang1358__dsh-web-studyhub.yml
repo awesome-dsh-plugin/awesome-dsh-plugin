@@ -2,5 +2,5 @@ url: https://github.com/EricWang1358/dsh-web-studyhub
 name: EricWang1358/dsh-web-studyhub
 category: tools
 description:
-  en: 'StudyHub supports DSH 0.3.0-rc.3. Turn course files into questions linked to their sources and review them with FSRS-6. From StudyHub 5.9.0, open Plugins → StudyHub → Check for updates. If DSH flags an older copy as incompatible, use the reinstall steps in the repository. Imported recordings need a transcription provider key. Live classes can use local SenseVoice.'
-  zh: 'StudyHub 支持 DSH 0.3.0-rc.3。导入课件，生成能点回原页的题目，按 FSRS-6 复习。5.9.0 起可在「插件 → StudyHub」检查更新。旧版若显示不兼容，请按仓库中文指南重装。导入录音转写需自备服务密钥，课堂实录可用本机 SenseVoice。'
+  en: 'StudyHub supports DSH 0.3.0-rc.4. Turn course files into questions linked to their sources and review them with FSRS-6. From StudyHub 5.9.0, open Plugins → StudyHub → Check for updates. If DSH flags an older copy as incompatible, use the reinstall steps in the repository. Imported recordings need a transcription provider key. Live classes can use local SenseVoice.'
+  zh: 'StudyHub 支持 DSH 0.3.0-rc.4。导入课件，生成能点回原页的题目，按 FSRS-6 复习。5.9.0 起可在「插件 → StudyHub」检查更新。旧版若显示不兼容，请按仓库中文指南重装。导入录音转写需自备服务密钥，课堂实录可用本机 SenseVoice。'

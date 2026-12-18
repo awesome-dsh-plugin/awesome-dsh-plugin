@@ -2,5 +2,5 @@ url: https://github.com/changjiang91/dsh-memcore
 name: changjiang91/dsh-memcore
 category: memory
 description:
-  en: 'One SQLite-backed memory core for DSH: budgeted prompt injection for long-term facts, per-message recall, diary and persona cards, plus a web settings panel with meme dictionary, mind graph and scheduled diary and distillation jobs. Note: registers HTTP routes without DSH route admission.'
-  zh: 统一记忆内核（DSH 插件）：SQLite 事件库 + 预算化提示注入（长期底色、按消息召回、日记、人格卡）+ 设置面板，含梗词典、识海关系图与定时写日记/蒸馏。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'One SQLite-backed memory core for DSH: budgeted prompt injection for long-term facts, per-message recall, diary and persona cards, plus a web settings panel with meme dictionary, mind graph and scheduled diary and distillation jobs. Published on npm as dsh-memcore (0.2.6), and every panel HTTP route since 0.2.3 runs through DSH connection.requestRejection first (host/origin fence plus login-state check, fail-closed when the service is missing).'
+  zh: 统一记忆内核（DSH 插件）：SQLite 事件库 + 预算化提示注入（长期底色、按消息召回、日记、人格卡）+ 设置面板，含梗词典、识海关系图与定时写日记/蒸馏。已发布到 npm（dsh-memcore 0.2.6）；0.2.3 起面板 HTTP 路由全部先过 DSH 的 connection.requestRejection 信任栅栏（Host/Origin 校验 + 登录态校验，服务缺失时 fail-closed 拒绝）。

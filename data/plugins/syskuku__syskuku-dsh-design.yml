@@ -2,7 +2,7 @@ url: https://github.com/syskuku/syskuku-dsh-design
 name: syskuku/syskuku-dsh-design
 category: dev
 description:
-  en: 'A local UI design canvas in the DSH right sidebar with an AI co-editor, component comments, design.md, and HTML, PDF, and Flutter export.'
-  zh: '在 DSH 右侧栏里画界面、改图层的本地 UI 设计器，支持 AI 同稿改稿、组件评论、design.md 设计系统，以及 HTML、PDF 和 Flutter 工程导出。'
+  en: 'DSH sidebar App UI designer recreating Claude Design and Figma: lossless conversion to HTML and Flutter (Dart) code; multi-page, groups, system fonts, design requirements/design.md, HTML/ZIP export, and Agent sync.'
+  zh: 'DSH 侧栏 App UI 设计器 复刻Claude Design、Figma，无损转html、flutter(Dart)代码：多页面、组合、系统字体、设计需求/design.md、HTML/ZIP 导出与 Agent 同步'
 icon: https://raw.githubusercontent.com/syskuku/syskuku-dsh-design/main/assets/icon.png
-tarball: https://github.com/syskuku/syskuku-dsh-design/releases/download/v0.2.2/local-dsh-design-studio-0.2.2.tgz
+tarball: https://github.com/syskuku/syskuku-dsh-design/releases/download/v0.2.3/local-dsh-design-studio-0.2.3.tgz
