@@ -1,0 +1,6 @@
+url: https://github.com/hai9740/dsh-prompt-navigator
+name: hai9740/dsh-prompt-navigator
+category: session
+description:
+  en: Adds a History prompts button and a left-side rail of prompt ticks to the conversation view, with search, keyboard navigation, and click-to-jump for earlier prompts in the current session.
+  zh: 在对话标题栏加「历史提问」按钮与左侧提问刻度轨，列出并搜索当前会话的历史提问，点击跳回对应轮次。
