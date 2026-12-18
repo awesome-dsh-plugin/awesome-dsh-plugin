@@ -2,5 +2,5 @@ url: https://github.com/Lixxcn/dsh-compaction-ratio
 name: Lixxcn/dsh-compaction-ratio
 category: session
 description:
-  en: Adjust the context-usage percentage at which DSH automatically compacts a conversation.
-  zh: 调整 DSH 自动压缩对话的上下文用量比例。
+  en: Adjust when DSH automatically compacts a conversation, with recent-verbatim retention scaled in step.
+  zh: 调整 DSH 自动压缩对话的触发比例，并联动调整近期原文的保留比例。
