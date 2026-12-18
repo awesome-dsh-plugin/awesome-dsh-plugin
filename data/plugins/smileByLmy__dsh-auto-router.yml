@@ -1,0 +1,6 @@
+url: https://github.com/smileByLmy/dsh-auto-router
+name: smileByLmy/dsh-auto-router
+category: model
+description:
+  en: Groups same-named models from several configured channels into one Auto entry in the model selector, then routes each request to the channel order you set and fails over to the next channel when quota, auth or rate limits stop it.
+  zh: 把多个渠道的同名模型合并成模型选择器里的一个 Auto 分组，按你设定的渠道顺序路由请求，并在限额、鉴权或限流失败时自动切到下一个渠道。
