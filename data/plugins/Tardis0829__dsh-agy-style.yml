@@ -1,0 +1,8 @@
+url: https://github.com/Tardis0829/dsh-agy-style
+name: Tardis0829/dsh-agy-style
+category: theme
+description:
+  en: An Antigravity-inspired theme for DeepSeek Harness with a prompt outline, per-turn file diffs and sidebar indicators for running sessions and pending approvals.
+  zh: 为 DeepSeek Harness 提供 Antigravity 风格主题，支持按提问跳转、按轮次对比文件修改，并在侧栏标出运行中和待审批的会话。
+icon: https://github.com/Tardis0829/dsh-agy-style/releases/download/v1.0.0-rc.1/icon.png
+tarball: https://github.com/Tardis0829/dsh-agy-style/releases/download/v1.0.0-rc.1/dsh-agy-style-1.0.0-rc.1.tgz
