@@ -1,0 +1,6 @@
+url: https://github.com/aiyst1982/dsh-ask-inline
+name: aiyst1982/dsh-ask-inline
+category: tools
+description:
+  en: Lets an agent ask for keys, passwords, tokens, or other free-form values in a dialog over the conversation, then returns the answer, masks it as confidential, or writes it straight to the DSH credential file.
+  zh: 让 agent 在对话上方的弹窗里询问密钥、密码、令牌等敏感内容，可返回答案、显示为机密，或直接写入 DSH 凭据文件。
