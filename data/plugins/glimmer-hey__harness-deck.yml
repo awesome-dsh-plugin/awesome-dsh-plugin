@@ -1,0 +1,6 @@
+url: https://github.com/glimmer-hey/harness-deck
+name: glimmer-hey/harness-deck
+category: ui
+description:
+  en: Replaces the sidebar brand text with custom text or image, shows the running Harness version in the brand row with its release notes, and adds a plugin search tab to the Plugins page.
+  zh: 把侧栏品牌文字换成自定义文字或图片，在品牌行显示当前宿主版本号并点开看本版更新说明，还在插件页加了一个「插件搜索」页签。
