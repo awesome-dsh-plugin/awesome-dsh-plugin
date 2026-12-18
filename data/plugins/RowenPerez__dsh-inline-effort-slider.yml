@@ -4,4 +4,4 @@ category: ui
 description:
   en: 'A draggable reasoning-effort slider inside the DeepSeek Harness composer tool row that reads the current model''s advertised levels and saves the selected effort for the next request.'
   zh: '嵌入 DeepSeek Harness 输入框工具行的可拖动推理等级滑块，档位来自当前模型公开支持列表，选择后保存在当前会话并在下一次请求生效。'
-tarball: https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.1.0/dsh-inline-effort-slider-1.1.0.tgz
+tarball: https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.2.0/dsh-inline-effort-slider-1.2.0.tgz
