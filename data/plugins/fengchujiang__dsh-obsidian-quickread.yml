@@ -1,0 +1,8 @@
+url: https://github.com/fengchujiang/dsh-obsidian-quickread
+name: fengchujiang/dsh-obsidian-quickread
+category: memory
+description:
+  en: 'One-page knowledge workbench for DeepSeek Harness that turns links collected from WeChat, Xiaohongshu, Bilibili, Douyin, YouTube and ordinary web pages into AI-structured Obsidian notes, synthesises several sources into a knowledge topic with a mind map, and provides Dataview queries, a pomodoro timer and clock/weather, using a supervised Python FastAPI backend plus a CLI bridge that writes into the vault.'
+  zh: 'DeepSeek Harness 里的一页式个人知识工作台：把微信、小红书、B 站、抖音、YouTube 和普通网页的链接整理成 AI 结构化的 Obsidian 精华笔记，把多份资料交叉分析成带思维导图的知识专题，并提供 Dataview 查询、番茄时钟与时间天气；宿主托管 Python FastAPI 后端，CLI 桥负责把内容真正写进仓库。'
+icon: https://raw.githubusercontent.com/fengchujiang/dsh-obsidian-quickread/main/icon-180.png
+tarball: https://github.com/fengchujiang/dsh-obsidian-quickread/releases/download/v0.21.1/dsh-obsidian-quickread-0.21.1.tgz
