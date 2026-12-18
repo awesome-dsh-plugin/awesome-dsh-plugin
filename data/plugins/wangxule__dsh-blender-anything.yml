@@ -3,6 +3,6 @@ name: wangxule/dsh-blender-anything
 category: tools
 icon: https://raw.githubusercontent.com/wangxule/dsh-blender-anything/main/assets/icon-180.png
 description:
-  en: 'Reference-driven Blender modeling: turns videos, photos and high-resolution stills into labelled contact sheets and detail crops, an evidence-backed scene plan, a headless Blender build, comparison renders, and .blend/.glb deliverables. Adds four `blender_anything_*` tools and the `blender-anything` skill; does not perform camera solving or provide a GUI bridge. Requires Blender 5.2 and Python 3.10+ with Pillow and NumPy; video ingestion also needs OpenCV.'
-  zh: '参考驱动的 Blender 建模：把视频、照片与高清静态图整理为带标注的联系表和细节裁切，形成有证据的场景计划，执行无头 Blender 构建与对比渲染，并导出 .blend/.glb。提供四个 `blender_anything_*` 工具与 `blender-anything` skill；不做相机求解，也不提供 GUI 桥接。需要 Blender 5.2 与 Python 3.10+（Pillow、NumPy；视频另需 OpenCV）。'
-tarball: https://github.com/wangxule/dsh-blender-anything/releases/download/v0.2.0/dsh-blender-anything-0.2.0.tgz
+  en: 'Reference-driven Blender modeling: turns videos, photos and high-resolution stills into labelled contact sheets and detail crops, an evidence-backed scene plan, a headless Blender build, comparison renders, and .blend/.glb deliverables. Adds four `blender_anything_*` tools and the `blender-anything` skill; does not perform camera solving or provide a GUI bridge. Requires Blender 5.2 and Python 3.10+ with Pillow and NumPy; video ingestion prefers ffmpeg (ffprobe recommended) with an OpenCV fallback.'
+  zh: '参考驱动的 Blender 建模：把视频、照片与高清静态图整理为带标注的联系表和细节裁切，形成有证据的场景计划，执行无头 Blender 构建与对比渲染，并导出 .blend/.glb。提供四个 `blender_anything_*` 工具与 `blender-anything` skill；不做相机求解，也不提供 GUI 桥接。需要 Blender 5.2 与 Python 3.10+（Pillow、NumPy）；视频摄取优先 ffmpeg（推荐 ffprobe），OpenCV 兜底。'
+tarball: https://github.com/wangxule/dsh-blender-anything/releases/download/v0.2.1/dsh-blender-anything-0.2.1.tgz
