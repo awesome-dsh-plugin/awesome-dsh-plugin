@@ -1,0 +1,6 @@
+url: https://github.com/wkedong/dsh-connect-tokenhub
+name: wkedong/dsh-connect-tokenhub
+category: model
+description:
+  en: "Connect Tencent Cloud TokenHub to DeepSeek Harness: model catalog in the model selector with official free-trial quota notes, real free-quota balance via Tencent Cloud credentials, a connectivity test, and a tokenhub_list_models tool."
+  zh: "把腾讯云 TokenHub 接入 DeepSeek Harness：模型目录接入模型选择器并标注官方免费体验规则，配置腾讯云 SecretId/SecretKey 后读取账号真实免费额度余量，附连通性测试与 tokenhub_list_models 查询工具。"
