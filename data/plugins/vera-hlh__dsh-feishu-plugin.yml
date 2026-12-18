@@ -1,0 +1,6 @@
+url: https://github.com/vera-hlh/dsh-feishu-plugin
+name: vera-hlh/dsh-feishu-plugin
+category: remote
+description:
+  en: 'Feishu/Lark long-connection bridge for DSH: one topic maps to one session, dual-surface questions and approvals, streaming run cards, Desktop turn summaries and a settings page.'
+  zh: '飞书/Lark 长连接桥接：一个话题对应一个 DSH 会话，提问与审批双发、流式运行卡、Desktop 回合摘要，并带设置页。'
