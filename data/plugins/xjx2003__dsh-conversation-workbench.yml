@@ -1,0 +1,6 @@
+url: https://github.com/xjx2003/dsh-conversation-workbench
+name: xjx2003/dsh-conversation-workbench
+category: session
+description:
+  en: Moves conversations between workspaces or Ungrouped and permanently deletes archived conversations, with backups and rollback.
+  zh: 在工作区与未分组之间安全移动对话并保留历史，也可永久删除已归档对话，提供备份与失败回滚。
