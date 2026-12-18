@@ -1,0 +1,7 @@
+url: https://github.com/KunWu1980/dsh-daily-news
+name: KunWu1980/dsh-daily-news
+category: tools
+icon: https://raw.githubusercontent.com/KunWu1980/dsh-daily-news/main/assets/icon-180.png
+description:
+  en: 'Collects trending lists from Chinese platforms, 21 international outlets and daily briefings into one 20-item news ranking panel, with international headlines auto-translated and custom topic tracking.'
+  zh: '把国内热榜、21 家国际媒体与每日要闻融合成一张 20 条榜单面板，国际标题自动译中，可自定义关注话题。'
