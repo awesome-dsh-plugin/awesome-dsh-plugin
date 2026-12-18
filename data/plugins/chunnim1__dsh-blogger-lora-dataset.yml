@@ -1,0 +1,6 @@
+url: https://github.com/chunnim1/dsh-blogger-lora-dataset
+name: chunnim1/dsh-blogger-lora-dataset
+category: skill
+description:
+  en: Read only the text of a blogger profile and generate a 100-plus-round LoRA dialogue dataset in OpenAI messages JSONL format, with validation.
+  zh: 只读取博主推文文字，生成不少于 100 轮的 LoRA 对话数据集（OpenAI messages JSONL）并校验轮数与格式。
