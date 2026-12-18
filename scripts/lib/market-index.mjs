@@ -16,6 +16,7 @@
 import semver from 'semver'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
 import { slugOf, slugHref } from './terms.mjs'
+import { dshRangeOf } from './dsh-range.mjs'
 
 export const INDEX_ORIGIN = 'https://awesome-dsh-plugin.com'
 
@@ -94,9 +95,11 @@ function localized(description) {
  * @param npmMap - data/npm-map.json: url → { npm, version, publishedAt, enginesDsh }.
  * @param locales - site/locales.mjs: category titles per language.
  * @param origin - the site the index is served from.
+ * @param downloads - data/downloads.json: url → { downloads } (last 30 days, npm).
+ * @param stars - data/stars.json: url → { stars } (GitHub).
  * @returns the validated index plus coverage counts and per-entry refusals.
  */
-export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIGIN }) {
+export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIGIN, downloads = {}, stars = {} }) {
   const categories = categoryDeclarations(locales)
   const spec = {
     format: 1,
@@ -105,7 +108,18 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       en: 'Community-curated DeepSeek Harness (dsh) plugins, from the awesome-dsh-plugin.com list.',
       zh: '来自 awesome-dsh-plugin.com 的社区 DeepSeek Harness（dsh）插件精选。',
     },
-    metadata: { categories },
+    // Declared up front because format 1 refuses a plugin sort value whose key
+    // this object does not declare. The Discover tab sorts by a declared key,
+    // and without these a reader of 8,400 entries can only page through them in
+    // list order or search — there is no "most used first".
+    metadata: {
+      categories,
+      sortKeys: {
+        downloads: { title: { en: 'npm downloads (30 days)', zh: 'npm 下载量（30 天）' }, order: 'desc' },
+        stars: { title: { en: 'GitHub stars', zh: 'GitHub Star' }, order: 'desc' },
+        updated: { title: { en: 'Last published', zh: '最近发布' }, order: 'desc' },
+      },
+    },
     plugins: [],
   }
   const indexUrl = `${origin}/index.json`
@@ -122,9 +136,16 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
     if (typeof record.version !== 'string' || record.version === '') { skipped.noVersion += 1; continue }
     if (!Number.isInteger(record.publishedAt)) { skipped.noPublishTime += 1; continue }
 
-    const dsh = typeof record.enginesDsh === 'string' && semver.validRange(record.enginesDsh) !== null
-      ? record.enginesDsh
-      : undefined
+    const dsh = dshRangeOf(record)
+    // Only the keys that hold a measurement: an absent value is omitted, while
+    // a real zero stays (zero downloads is a fact, not a missing field).
+    const sortKeys = {}
+    const measured = (value) => typeof value === 'number' && Number.isFinite(value)
+    const downloads30 = downloads[entry.url]?.downloads
+    if (measured(downloads30)) sortKeys.downloads = downloads30
+    const starCount = stars[entry.url]?.stars
+    if (measured(starCount)) sortKeys.stars = starCount
+    sortKeys.updated = record.publishedAt
     const description = localized(entry.description)
     const plugin = {
       name: record.npm,
@@ -135,7 +156,7 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       // Everything the format defaults is left out: `keywords: []` and
       // `engines: {}` cost bytes in every one of ~3,000 entries and say
       // nothing. The parser fills both back in.
-      metadata: { category: entry.category },
+      metadata: { category: entry.category, sortKeys },
       versions: [{
         version: record.version,
         publishTimestamp: record.publishedAt,

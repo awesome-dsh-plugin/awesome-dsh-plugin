@@ -243,10 +243,12 @@ test('preflight requires restored coverage while allowing sparse README caches',
 
 test('ordinary npm pass still removes unlisted rows and skips fresh published versions', (t) => {
   const f = fixture(t)
+  // `peerDsh` is part of a row a full probe has already written; without it
+  // the one-shot peer backfill would (correctly) cost one request per row.
   f.put('data/npm-map.json', {
-    [ROOT]: { npm: 'root-pkg', version: '1.0.0', publishedAt: null, checkedAt: FRESH_DATE },
-    [SUB]: { npm: 'sub-pkg', version: '1.0.0', publishedAt: null, checkedAt: FRESH_DATE },
-    [OTHER]: { npm: 'other-pkg', version: '9.0.0', publishedAt: null, checkedAt: FRESH_DATE },
+    [ROOT]: { npm: 'root-pkg', version: '1.0.0', publishedAt: null, enginesDsh: null, peerDsh: null, checkedAt: FRESH_DATE },
+    [SUB]: { npm: 'sub-pkg', version: '1.0.0', publishedAt: null, enginesDsh: null, peerDsh: null, checkedAt: FRESH_DATE },
+    [OTHER]: { npm: 'other-pkg', version: '9.0.0', publishedAt: null, enginesDsh: null, peerDsh: null, checkedAt: FRESH_DATE },
     'https://github.com/Removed/repo': { npm: 'old-pkg' },
   })
   f.put('replies.json', {})
@@ -256,6 +258,32 @@ test('ordinary npm pass still removes unlisted rows and skips fresh published ve
   assert.equal(map[OTHER].version, '9.0.0')
   assert.equal('https://github.com/Removed/repo' in map, false)
   assert.throws(() => readFileSync(join(f.dir, 'requests.jsonl')), /ENOENT/)
+})
+
+test('a row recorded before peerDsh costs one registry request and gains the peer range', (t) => {
+  const f = fixture(t)
+  f.put('data/npm-map.json', {
+    // ROOT predates the field, so it is backfilled once.
+    [ROOT]: { npm: 'root-pkg', version: '1.0.0', publishedAt: 1763200000, enginesDsh: null, checkedAt: FRESH_DATE },
+    // SUB already carries it, OTHER was probed and declares nothing.
+    [SUB]: { npm: 'sub-pkg', version: '1.0.0', publishedAt: 1763200000, enginesDsh: null, peerDsh: '^0.2.2-rc.1', checkedAt: FRESH_DATE },
+    [OTHER]: { npm: 'other-pkg', version: '9.0.0', publishedAt: 1763200000, enginesDsh: null, peerDsh: null, checkedAt: FRESH_DATE },
+  })
+  f.put('replies.json', {
+    'https://registry.npmjs.org/root-pkg': { status: 200, body: {
+      'dist-tags': { latest: '1.0.0' },
+      time: { '1.0.0': '2026-11-15T00:00:00Z' },
+      versions: { '1.0.0': { peerDependencies: { '@deepseek-ai/dsh-settings': '^0.2.2-rc.1' } } },
+    } },
+  })
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: '' })
+  const map = f.get('data/npm-map.json')
+  assert.equal(map[ROOT].peerDsh, '^0.2.2-rc.1')
+  assert.equal(map[SUB].peerDsh, '^0.2.2-rc.1')
+  assert.equal(map[OTHER].peerDsh, null)
+  // The backfill is one-shot: only the row missing the key is asked about.
+  assert.equal(f.requests().length, 1)
+  assert.equal(f.requests()[0].url, 'https://registry.npmjs.org/root-pkg')
 })
 
 test('ordinary README pass still removes unlisted rows and skips fresh content', (t) => {
