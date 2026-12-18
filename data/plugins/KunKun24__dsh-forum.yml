@@ -1,7 +1,8 @@
+install: https://github.com/KunKun24/dsh-forum/releases/latest/download/dsh-forum.tgz
 url: https://github.com/KunKun24/dsh-forum
 name: KunKun24/dsh-forum
 category: ui
 description:
-  en: 'Adds a Community entry to the sidebar that opens deepseek-ai/deepseek-harness Discussions inside DSH: browse threads anonymously, then post, ask, comment, reply, upvote and save after adding your own GitHub token. Posts are authored by your GitHub account, written to the public Discussions, and rendered as Markdown with inline images.'
-  zh: 在侧栏加「社区」，把 deepseek-ai/deepseek-harness 的 Discussions 搬进 DSH：不配令牌也能匿名浏览，配上自己的 GitHub 令牌后可以发帖、提问、评论、回复、点赞、收藏。内容和作者都用你自己的 GitHub 账号，写在公开的 Discussions 里，正文支持 Markdown 与插图。
+  en: 'Adds a Community entry to the sidebar that opens deepseek-ai/deepseek-harness Discussions inside DSH: browse threads anonymously, then post, ask, comment, reply, upvote and save after adding your own GitHub token. The composer autosaves drafts and accepts pasted images. Posts are authored by your GitHub account, written to the public Discussions, and rendered as Markdown with inline images.'
+  zh: 在侧栏加「社区」，把 deepseek-ai/deepseek-harness 的 Discussions 搬进 DSH：不配令牌也能匿名浏览，配上自己的 GitHub 令牌后可以发帖、提问、评论、回复、点赞、收藏。内容和作者都用你自己的 GitHub 账号，写在公开的 Discussions 里，正文支持 Markdown 与插图，发帖页自动保存草稿并支持直接粘贴图片。
 icon: https://raw.githubusercontent.com/KunKun24/dsh-forum/main/assets/icon-180.png
