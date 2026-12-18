@@ -1,0 +1,7 @@
+url: https://github.com/MoYu-YYDS666/dsh-hide-update-button
+name: MoYu-YYDS666/dsh-hide-update-button
+category: ui
+description:
+  en: 'Hides the desktop update download button beside the DSH sidebar account row to prevent accidental clicks; only the update indicator is hidden while the connection indicator stays visible, manual updates in Settings keep working, zero-dependency scoped CSS that restores the button instantly on disable.'
+  zh: '隐藏 DSH 侧边栏账号行旁的桌面更新下载按钮，避免误触；只隐藏更新指示器、保留连接状态指示器，设置页手动更新入口照常可用；零依赖限定范围的 CSS，禁用后按钮立即恢复。'
+icon: https://raw.githubusercontent.com/MoYu-YYDS666/dsh-hide-update-button/main/assets/icon-180.png
