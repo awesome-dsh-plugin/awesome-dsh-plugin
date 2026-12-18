@@ -2,5 +2,5 @@ url: https://github.com/PolinniZhong/dsh-knit
 name: PolinniZhong/dsh-knit
 category: docs
 description:
-  en: "Knit scans the whole workspace (not a recent-files list) and ranks docs, source files, images, and video by relevance to the current conversation — in the DSH sidebar, one click to preview, with the same Context Pack available to your agent. Local-first: lexical by default, no model calls, no network, nothing leaves your machine; optional hybrid is off by default."
-  zh: "Knit 扫描整个工作区（不是「最近打开记录」），按当前对话把最该看的文档、源码、图片和视频排进 DSH 侧边栏——点开即读，同一份排序也交给 Agent。默认纯本地词法检索：不调模型、不出网、内容不出本机；可选混合检索默认关闭。"
+  en: 'Knit scans the whole workspace (not a recent-files list) and ranks docs, source files, images, and video by relevance to the current conversation — in the DSH sidebar, one click to preview, with the same Context Pack available to your agent. Local-first: lexical by default, no model calls, no network, nothing leaves your machine; optional hybrid is off by default. Note: registers HTTP routes without DSH route admission.'
+  zh: Knit 扫描整个工作区（不是「最近打开记录」），按当前对话把最该看的文档、源码、图片和视频排进 DSH 侧边栏——点开即读，同一份排序也交给 Agent。默认纯本地词法检索：不调模型、不出网、内容不出本机；可选混合检索默认关闭。注：注册了未接入 DSH 路由准入的 HTTP 路由。
