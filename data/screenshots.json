@@ -1389,13 +1389,5 @@
     "https://raw.githubusercontent.com/shuxidemosheng/dsh-skill-doctor/main/docs/images/checkup-report.png",
     "https://raw.githubusercontent.com/shuxidemosheng/dsh-skill-doctor/main/docs/images/component-rows.png",
     "https://raw.githubusercontent.com/shuxidemosheng/dsh-skill-doctor/main/docs/images/panel-modes.png"
-  ],
-  "https://github.com/Ansellwan/DeepSeekHarness-Session-Delete": [
-    "https://raw.githubusercontent.com/Ansellwan/DeepSeekHarness-Session-Delete/main/docs/demo.png",
-    "https://raw.githubusercontent.com/Ansellwan/DeepSeekHarness-Session-Delete/main/docs/demo-busy.png",
-    "https://raw.githubusercontent.com/Ansellwan/DeepSeekHarness-Session-Delete/main/docs/demo-confirm.png",
-    "https://raw.githubusercontent.com/Ansellwan/DeepSeekHarness-Session-Delete/main/docs/demo-cleanup.png",
-    "https://raw.githubusercontent.com/Ansellwan/DeepSeekHarness-Session-Delete/main/docs/demo-cleanup-confirm.png",
-    "https://raw.githubusercontent.com/Ansellwan/DeepSeekHarness-Session-Delete/main/docs/demo-cleanup-done.png"
   ]
 }
