@@ -1,0 +1,6 @@
+url: https://github.com/pengivy-yan/dsh-mail
+name: pengivy-yan/dsh-mail
+category: ui
+description:
+  en: A local-first DSH email client with IMAP/SMTP, Gmail API, OAuth sign-in, and model-powered translation.
+  zh: 面向 DSH 的本地邮件客户端，支持 IMAP/SMTP、Gmail API、OAuth 登录和模型翻译。
