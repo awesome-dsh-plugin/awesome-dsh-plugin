@@ -1,0 +1,13 @@
+# awesome-dsh-plugin 收录条目:整份提交就是这一个 YAML。
+# 提交前把两处 <你的GitHub用户名> 换成真实用户名。
+name: dsh-exam-countdown
+owner: zrd050321-dot
+url: https://github.com/zrd050321-dot/dsh-exam-countdown
+category: ui
+description:
+  zh: 常驻窗口右下角的考试倒计时胶囊：考前显示「倒计时 考试 19天」，考试期间变「进行中」，考完变「结束 🎉」。名称、开始/结束日期（只选天）、强调色、宽度、浅色/深色外观和玻璃拟态动效全部可自定义——左端同心弧把手自由拉伸胶囊，拉伸出的空档由一支玻璃管进度条填充、随时间自动缩短；进入会话时自动避让输入框，从不遮挡按键。纯客户端，零网络、零文件访问。
+  en: An exam countdown pill parked flush in the viewport's bottom-right corner: whole days to go, flipping to "in progress" across the exam and "done 🎉" after. Everything is customizable — label, date-only start/end, accent color, width via the concentric-arc drag handle on the left edge (the right edge stays glued to the corner), light/dark skins and a toggleable glass-blur effect. The freed width fills with a glass-tube progress bar that shrinks with time, and the pill hops above the composer card in sessions so no control is ever blocked. Client-only: no network, no fs, no keys.
+# 效果图(仓库建好后即生效;目录 rules 要求 GitHub 域名):
+screenshots:
+  - https://raw.githubusercontent.com/zrd050321-dot/dsh-exam-countdown/main/pill-corner.png
+  - https://raw.githubusercontent.com/zrd050321-dot/dsh-exam-countdown/main/settings-panel.png
