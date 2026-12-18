@@ -1,0 +1,8 @@
+url: https://github.com/Glass-jar-Cc/dsh-progress-notifications
+name: Glass-jar-Cc/dsh-progress-notifications
+category: notify
+description:
+  en: 'Windows progress notifications for DeepSeek Harness: sounds for pending approvals, pending questions or plan reviews, and genuinely completed main-conversation turns, with per-kind switches, strong reminders, quiet hours, background-only play, a searchable Windows sound picker, and a notification center with workspace filters and a sidebar badge.'
+  zh: 'DeepSeek Harness 的 Windows 进度通知插件：在待审批、待回答或计划评审、主对话真正完成时播放 Windows 自带提示音，支持分类开关、强提醒与时长、安静时段、仅后台响铃、可搜索音效，以及带工作区筛选、已读操作和侧栏角标的通知页。'
+icon: https://raw.githubusercontent.com/Glass-jar-Cc/dsh-progress-notifications/main/assets/icon-180.png
+tarball: https://github.com/Glass-jar-Cc/dsh-progress-notifications/releases/download/v2.0.0/dsh-progress-notifications-2.0.0.tgz
