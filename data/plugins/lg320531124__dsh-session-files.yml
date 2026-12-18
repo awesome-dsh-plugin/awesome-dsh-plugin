@@ -1,0 +1,7 @@
+url: https://github.com/lg320531124/dsh-session-files
+name: lg320531124/dsh-session-files
+category: session
+description:
+  en: 'Adds a Files row to the DSH Session panel Environment section that lists files explicitly delivered with present in the current session and opens them directly in the native right-Sidebar preview.'
+  zh: '在 DSH 会话面板的环境栏增加一个「文件」入口，只列当前会话通过 present 明确交付且仍存在的文件，并直接在右侧原生预览中打开。'
+tarball: https://github.com/lg320531124/dsh-session-files/releases/download/v0.1.0/dsh-session-files-0.1.0.tgz
