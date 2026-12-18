@@ -1,0 +1,7 @@
+url: https://github.com/lushiyu5945/dsh-turn-rail-right
+name: lushiyu5945/dsh-turn-rail-right
+category: ui
+tarball: https://github.com/lushiyu5945/dsh-turn-rail-right/releases/latest/download/dsh-turn-rail-right.tgz
+description:
+  en: Moves the conversation turn-navigation rail from the left edge of the chat to the right edge, mirroring its ticks and hover preview.
+  zh: 将对话的轮次导航条从聊天区左边缘移到右边缘，刻度与悬停预览一并镜像。
