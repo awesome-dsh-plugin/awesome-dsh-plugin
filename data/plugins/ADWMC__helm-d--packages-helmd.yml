@@ -1,7 +1,7 @@
 url: https://github.com/ADWMC/helm-d/tree/main/packages/helmd
 name: ADWMC/helm-d#helmd
 category: security
-tarball: https://github.com/ADWMC/helm-d/releases/download/v0.5.2/helmd.tgz
+tarball: https://github.com/ADWMC/helm-d/releases/download/v0.7.1/helm-d.tgz
 description:
-  en: 'Security-analysis plugin for DeepSeek Harness: 33 tools spanning six security domains, evidence/reporting and toolbox, plus the case lifecycle, routing and tool ledger; a session-bound case workflow with an evidence chain, E-id validation and reproducible findings; 362 on-demand references; three hot-swappable persona profiles; and a four-tab workbench (armor / case / intercept / about) with case-state recovery after context compaction.'
-  zh: 'DeepSeek Harness 的安全分析插件：33 个工具覆盖六大安全域、证据/报告与工具集，并提供案件生命周期、路由和工具账本；按会话绑定的案件工作区支持证据链、E 编号校验与可复现结论（repro_cmd）；内置 362 篇按需参考、三档可热切换人设，以及带案件状态恢复的破甲 / Case / 拦截 / 关于四页工作台。'
+  en: 'Security-analysis plugin for DeepSeek Harness: 14 orchestration tools covering the case lifecycle, reference routing and an external-tool catalog, shipping no domain analysers or active probes of its own; a session-bound case workspace that writes tool output to evidence/ and requires every finding to cite an E-id plus a reproducible repro_cmd; 353 reference documents and 9 indexes read on demand through read_reference instead of the system prompt; and a six-tab workbench (armor / case / tools / intercept / settings / about) that hot-swaps four persona profiles over /api/helmd/* without restarting the host.'
+  zh: 'DeepSeek Harness 的安全分析插件：14 个编排工具覆盖 Case 生命周期、路由/参考与外部专业工具目录，自身不内置领域分析器与主动探测；按会话绑定的案件工作区把工具输出自动写入 evidence/，结论必须引用 E 编号并附可复现的 repro_cmd；353 篇参考正文 + 9 个索引经 read_reference 按需读取，不占 system prompt；破甲 / Case / 工具 / 拦截 / 设置 / 关于六页工作台，四档人设经 /api/helmd/* 热切换，无需重启宿主。'
