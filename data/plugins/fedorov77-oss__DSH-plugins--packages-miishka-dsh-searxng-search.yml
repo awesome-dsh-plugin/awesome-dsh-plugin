@@ -1,0 +1,5 @@
+url: https://github.com/fedorov77-oss/DSH-plugins/tree/main/packages/miishka-dsh-searxng-search
+name: fedorov77-oss/DSH-plugins#miishka-dsh-searxng-search
+category: tools
+description:
+  en: 'Routes the agent's web search through a self-hosted SearXNG instance instead of external search APIs.'
