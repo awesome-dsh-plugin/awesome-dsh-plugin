@@ -1,0 +1,6 @@
+url: https://github.com/quark10086/dsh-prompt-workshop
+name: quark10086/dsh-prompt-workshop
+category: ui
+description:
+  en: 'Prompt workshop beside the composer: one click rewrites the draft into a structured prompt (or an image-generation / storyboard prompt), previews it in an editable panel, and writes it back only after you confirm. Keeps up to 5 versions per prompt with history, profiles your keywords and intents, and ships a two-week self-tune task; rewriting the underlying templates needs a three-step confirmation.'
+  zh: '输入框旁的提示词工坊：一键把草稿改写成结构化提示词（图片生成、分镜提示词也可以），结果先在可编辑面板里预览，确认后才回填。每条最多留 5 个版本并带历史，自动积累关键词与意图画像，自带两周一次的自我强化任务；要重写底层模板得过三道确认。'
