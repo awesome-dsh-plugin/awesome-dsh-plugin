@@ -1,0 +1,6 @@
+url: https://github.com/121212165/dsh-plugin-family
+name: 121212165/dsh-plugin-family
+category: market
+description:
+  en: 'Catalog of 25 zero-config plugins for DeepSeek Harness, organized by real workflow: session memory, cost metering and forecast, cross-window task handoff and a multi-IDE hub.'
+  zh: 'DeepSeek Harness 的 25 个零配置插件总目录，按真实工作流组织：会话沉淀、成本计量与预测、跨窗口任务交接、多 IDE 统一入口。'
