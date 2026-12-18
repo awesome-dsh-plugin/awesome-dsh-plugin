@@ -1,0 +1,6 @@
+url: https://github.com/Mswangzi/dsh-deepseek-balance
+name: Mswangzi/dsh-deepseek-balance
+category: usage
+description:
+  en: "Shows total DeepSeek balance (top-up plus bonus) and today's and this month's spend in the Windows DSH title bar. Its details panel breaks down top-up and bonus balance, token usage, request counts and lifetime spend. The eye toggle hides or shows every monetary amount and remembers its state."
+  zh: "在 Windows 版 DSH 顶部标题栏显示 DeepSeek 总余额（充值加赠金）以及今日、本月消费；明细面板列出充值余额、赠金余额、Tokens、调用次数和累计消费。眼睛按钮可隐藏或显示所有金额，并记住隐藏状态。"
