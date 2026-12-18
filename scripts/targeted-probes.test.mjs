@@ -274,3 +274,29 @@ test('ordinary README pass still removes unlisted rows and skips fresh content',
   assert.equal('https://github.com/Removed/repo' in map, false)
   assert.throws(() => readFileSync(join(f.dir, 'requests.jsonl')), /ENOENT/)
 })
+
+test('a targeted legacy K-Line refresh restores the old npm mapping without switching source', t => {
+  const f=fixture(t),legacy='https://github.com/FTShare-Lab/dsh_kline'
+  writeFileSync(join(f.dir,'README.md'),'- [K-Line]('+legacy+') - Charts.\n')
+  const untouched={npm:'other-pkg',version:'9.0.0',checkedAt:FRESH_DATE}
+  f.put('data/npm-map.json',{[legacy]:{npm:null,version:null,checkedAt:FRESH_DATE},[OTHER]:untouched})
+  const replies={
+    'https://raw.githubusercontent.com/FTShare-Lab/dsh_kline/HEAD/package.json':{status:200,body:{name:'superkline'}},
+    'https://registry.npmjs.org/%40ftshare-lab%2Fdsh-kline':{status:200,body:{
+      'dist-tags':{latest:'0.7.1'},
+      versions:{'0.7.1':{repository:{url:'git+https://github.com/FTShare-Lab/dsh_kline.git'},engines:{dsh:'>=0.1.5-rc.2 <0.3.0-0'}}},
+      time:{'0.7.1':'2026-12-09T17:22:29Z'}
+    }}
+  }
+  f.put('replies.json',replies)
+  f.run('probe-npm.mjs',{PROBE_TARGET_REPO:legacy})
+  assert.equal(f.get('data/npm-map.json')[legacy].npm,'@ftshare-lab/dsh-kline')
+  assert.equal(f.get('data/npm-map.json')[legacy].version,'0.7.1')
+  assert.deepEqual(f.get('data/npm-map.json')[OTHER],untouched)
+  assert.equal(f.requests().some(r=>r.url==='https://registry.npmjs.org/superkline'),false)
+  replies['https://registry.npmjs.org/%40ftshare-lab%2Fdsh-kline'].body.versions['0.7.1'].repository.url='https://github.com/another/repo'
+  f.put('replies.json',replies)
+  f.run('probe-npm.mjs',{PROBE_TARGET_REPO:legacy})
+  assert.equal(f.get('data/npm-map.json')[legacy].npm,null,'ownership validation still rejects unrelated repositories')
+  assert.deepEqual(f.get('data/npm-map.json')[OTHER],untouched)
+})
