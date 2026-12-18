@@ -1,0 +1,8 @@
+url: https://github.com/starvingarc/dsh-sleep-staging
+name: starvingarc/dsh-sleep-staging
+category: tools
+description:
+  en: 'Sleep EEG analysis for EDF, CSV and NPZ files attached to the chat: flags abrupt jumps and flat intervals, labels 30-second epochs as W, N1, N2, N3 or R, computes band power and spindle and slow-wave candidates, and lets you review labels and export the results.'
+  zh: '分析附到对话里的睡眠脑电文件（EDF、CSV、NPZ）：标出信号急跳和平坦片段，按 30 秒一段判为 W、N1、N2、N3 或 R，计算频带功率、纺锤波和慢波候选，并支持人工复核与导出。'
+icon: https://raw.githubusercontent.com/starvingarc/dsh-sleep-staging/main/docs/images/icon.png
+tarball: https://github.com/starvingarc/dsh-sleep-staging/releases/latest/download/dsh-sleep-staging.tgz
