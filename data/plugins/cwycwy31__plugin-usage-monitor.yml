@@ -1,0 +1,6 @@
+url: https://github.com/cwycwy31/plugin-usage-monitor
+name: cwycwy31/plugin-usage-monitor
+category: usage
+description:
+  en: Per-plugin usage, health, and model-call watchdog for DeepSeek Harness, with tool-loop brakes, token and stall alerts, and self-contained issue reports for AI.
+  zh: DeepSeek Harness 插件用量与健康面板：统计工具调用、错误和延迟，暂停循环工具，监控模型调用的 token、卡顿与无进展循环，并可复制问题交给 AI。
