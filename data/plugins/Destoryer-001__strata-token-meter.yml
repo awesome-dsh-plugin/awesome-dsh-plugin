@@ -2,5 +2,5 @@ url: https://github.com/Destoryer-001/strata-token-meter
 name: Destoryer-001/strata-token-meter
 category: usage
 description:
-  en: Adds a top-bar live token speed meter and usage chart to DSH for DeepSeek cloud and local Strata IQ3/IQ4 models, with cloud and local day totals shown separately.
-  zh: 在 DSH 顶部显示实时 Token 速度计与用量图表，支持 DeepSeek 云端及本地 Strata IQ3/IQ4 模型，并分别显示云端与本地今日总量。
+  en: Adds a DSH top-bar live token meter for DeepSeek cloud and local Strata Qwen4 models, plus collaboration that asks a DeepSeek helper for targeted help when a local primary model is stuck.
+  zh: 在 DSH 顶部显示实时 Token 速度计与用量图表，并为本地 Qwen4 主模型提供向 DeepSeek 辅助模型求助的协同功能；支持 DeepSeek 云端与本地 Strata 模型。
