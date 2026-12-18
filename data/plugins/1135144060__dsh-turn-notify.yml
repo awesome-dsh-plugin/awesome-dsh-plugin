@@ -1,0 +1,7 @@
+url: https://github.com/1135144060/dsh-turn-notify
+name: 1135144060/dsh-turn-notify
+category: notify
+description:
+  en: 'macOS only: posts a system notification when a turn finishes, when it is interrupted, and when a question is waiting for your answer, using the session title as the body; clicking the notification brings DeepSeek Harness back to the front. Subagent sessions are skipped.'
+  zh: 'macOS 专用：一轮任务完成或中断、以及有提问等你回答时发系统通知，正文显示会话标题，点击通知可切回 DeepSeek Harness；子 agent 会话不提醒。'
+icon: https://raw.githubusercontent.com/1135144060/dsh-turn-notify/main/icon.png
