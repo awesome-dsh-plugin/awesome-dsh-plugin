@@ -27,3 +27,13 @@ test('the classic root listing keeps its scoped npm package after main becomes D
 test('the independent Dot MCP subpackage resolves its own unscoped npm identity', () => {
   assert.equal(publishedNpmName('Tests4gptplay/dsh-dots/tree/main/packages/dsh-dot-mcp', 'dsh-dot-mcp'), 'dsh-dot-mcp')
 })
+
+test('Dairy resolves its public npm identity without renaming the source bundle', () => {
+  assert.equal(publishedNpmName('shanzhubibi/Dairy-dsh-theme', '@local/dairy-dsh-theme'), 'dairy-dsh-theme')
+})
+
+test('the Dairy mapping is restricted to the exact listing and local identity', () => {
+  assert.equal(publishedNpmName('other/dairy-dsh-theme', '@local/dairy-dsh-theme'), '@local/dairy-dsh-theme')
+  assert.equal(publishedNpmName('shanzhubibi/dairy-dsh-theme/tree/main/packages/other', '@local/dairy-dsh-theme'), '@local/dairy-dsh-theme')
+  assert.equal(publishedNpmName('shanzhubibi/dairy-dsh-theme', 'future-dairy'), 'future-dairy')
+})
