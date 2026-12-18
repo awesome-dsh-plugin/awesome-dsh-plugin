@@ -1,0 +1,6 @@
+url: https://github.com/alexqingfu/dsh-book-reader
+name: alexqingfu/dsh-book-reader
+category: ui
+description:
+  en: 'Read TXT, Markdown, EPUB, or text PDF books and import a reading-record bundle shared by someone else as a book with their notes and Q&As; ask your configured DSH model about selections, write and search notes, then export a shareable reading record bundle.'
+  zh: '读书台：导入 TXT、Markdown、EPUB 或文字版 PDF 电子书，也能把别人带笔记和答疑的读书记录包当书导入；划选段落向 DSH 模型提问，记笔记并检索，读完导出可分享的读书记录包。'
