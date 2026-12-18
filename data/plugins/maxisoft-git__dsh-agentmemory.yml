@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-agentmemory
+name: maxisoft-git/dsh-agentmemory
+category: memory
+description:
+  en: Read-only viewer for the local agentmemory daemon in the left sidebar, showing memories, lessons, sessions and slots, with per-tab search and a project filter on memories, lessons and sessions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在左侧边栏只读查看本地 agentmemory 守护进程：记忆、经验、会话与槽位，各标签页可搜索，记忆、经验和会话可按项目筛选。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-agentmemory/main/assets/icon-180.png

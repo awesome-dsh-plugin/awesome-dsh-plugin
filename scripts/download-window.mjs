@@ -14,3 +14,71 @@ export function downloadResult(body, name, window, checkedAt) {
   }
   return { downloads: row.downloads, checkedAt, start: row.start, end: row.end }
 }
+
+/**
+ * Parse one `registry.npmmirror.com/downloads/point/<start>:<end>/<pkg>` reply.
+ * A 404 means the package has not been synced or downloaded on npmmirror (0),
+ * while any malformed or date-mismatched 200 throws so a stale reply never
+ * overwrites good data.
+ */
+export function npmmirrorDownloadResult(status, body, name, window) {
+  if (status === 404) return 0
+  if (status !== 200 || !body || body.package !== name || body.start !== window.start || body.end !== window.end
+      || !Number.isSafeInteger(body.downloads) || body.downloads < 0) {
+    throw new Error('Missing, invalid, or stale npmmirror download response')
+  }
+  return body.downloads
+}
+
+/** Recover an already-fresh npmjs.org count from disk for the same window. */
+export function existingNpmEntry(entry, window) {
+  if (!entry || entry.start !== window.start || entry.end !== window.end || typeof entry.checkedAt !== 'string') {
+    return null
+  }
+  const npm = Number.isSafeInteger(entry.npm) && entry.npm >= 0
+    ? entry.npm
+    : entry.npmmirror === undefined && Number.isSafeInteger(entry.downloads) && entry.downloads >= 0
+      ? entry.downloads
+      : null
+  if (npm === null) return null
+  return { downloads: npm, checkedAt: entry.checkedAt, start: entry.start, end: entry.end }
+}
+
+/**
+ * Combine an npmjs.org 30-day count with an optional npmmirror count for the
+ * same window. When npmmirror failed (`null`), carry forward a same-window
+ * cached mirror count if present, otherwise omit `npmmirror` instead of
+ * fabricating zero.
+ */
+export function combineDownloads(npmEntry, npmmirrorCount, previousEntry = undefined) {
+  const npm = npmEntry.downloads
+  if (Number.isSafeInteger(npmmirrorCount) && npmmirrorCount >= 0) {
+    return {
+      downloads: npm + npmmirrorCount,
+      npm,
+      npmmirror: npmmirrorCount,
+      checkedAt: npmEntry.checkedAt,
+      start: npmEntry.start,
+      end: npmEntry.end,
+    }
+  }
+  if (previousEntry
+      && previousEntry.start === npmEntry.start && previousEntry.end === npmEntry.end
+      && Number.isSafeInteger(previousEntry.npmmirror) && previousEntry.npmmirror >= 0) {
+    return {
+      downloads: npm + previousEntry.npmmirror,
+      npm,
+      npmmirror: previousEntry.npmmirror,
+      checkedAt: npmEntry.checkedAt,
+      start: npmEntry.start,
+      end: npmEntry.end,
+    }
+  }
+  return {
+    downloads: npm,
+    npm,
+    checkedAt: npmEntry.checkedAt,
+    start: npmEntry.start,
+    end: npmEntry.end,
+  }
+}

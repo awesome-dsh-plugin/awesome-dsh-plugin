@@ -1,0 +1,6 @@
+url: https://github.com/LanFeng97/dsh-skill-groups
+name: LanFeng97/dsh-skill-groups
+category: skill
+description:
+  en: Group skills quickly and toggle them per workspace; groups you do not need never enter the context and never waste tokens. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 快捷 skill 编组并按工作区快捷启停，不需要的 skill 组不进入上下文浪费 token。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

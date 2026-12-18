@@ -1,0 +1,6 @@
+url: https://github.com/promoteAI/dsh-deeptutor
+name: promoteAI/dsh-deeptutor
+category: usage
+description:
+  en: 'A pure-JS study mode: six model-facing tools (study_teach, study_quiz, study_kb, study_review, study_plan, study_mastery) drive knowledge-base retrieval, quiz generation with local rule-based grading, and a wrong-answer notebook with spaced repetition. Answers are graded through /api/study/grade with an explainable daily plan and an ELO-lite per-topic mastery model; every graded miss is written to .study/wrong-answers.json with a 1-day due rule. The web client registers two chat fences (deeptutor-dashboard, deeptutor-quiz) and three sidebar pages (notebook, knowledge base, review). Storage dual-writes JSON and better-sqlite3, with a pluggable retriever and a multi-session Study Server (tools/demo-server.mjs). No Python dependency.'
+  zh: '纯 JS 学习模式：六个模型侧工具（study_teach、study_quiz、study_kb、study_review、study_plan、study_mastery）驱动知识库检索、出题与本地规则判分、错题本间隔复习。作答经 /api/study/grade 判分，附可解释的每日学习计划与 ELO-lite 主题掌握度模型；每道判错的题写入 .study/wrong-answers.json 并执行 1 天到期复习规则。Web 端注册两个聊天围栏（deeptutor-dashboard、deeptutor-quiz）和三个侧边栏页（错题本、知识库、温习）。存储为 JSON 与 better-sqlite3 双写，检索器可插拔，并带多会话 Study Server（tools/demo-server.mjs）。零 Python 依赖。'

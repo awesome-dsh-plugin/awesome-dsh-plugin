@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-misrnderstafd
+name: jj55582498-ship-it/dsh-misrnderstafd
+category: fun
+description:
+  en: 'Swaps one to three nouns or verbs in each message before the model sees it, so the reply answers a subtly altered request while your original text stays on screen.'
+  zh: '在消息进入模型前随机替换其中 1～3 个名词或动词，只改模型看到的那份，窗口里仍是原文。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-misrnderstafd/main/assets/icon-180.png

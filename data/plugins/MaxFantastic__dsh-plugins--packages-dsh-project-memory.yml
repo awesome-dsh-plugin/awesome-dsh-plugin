@@ -1,0 +1,8 @@
+url: https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-project-memory
+name: MaxFantastic/dsh-plugins#dsh-project-memory
+category: memory
+icon: https://raw.githubusercontent.com/MaxFantastic/dsh-plugins/main/packages/dsh-project-memory/assets/icon.png
+tarball: https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-project-memory-v0.1.0/dsh-project-memory-0.1.0.tgz
+description:
+  en: Transparent cross-session workspace and global memory with .dsh/memory.md mirroring, /remember command, optional agent tool, and Settings UI editor.
+  zh: 透明可控的跨会话工作区与全局记忆系统，支持 .dsh/memory.md 双向镜像、/remember 指令、可选模型工具与设置页可视化管理。

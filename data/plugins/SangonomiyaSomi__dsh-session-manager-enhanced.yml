@@ -1,0 +1,8 @@
+url: https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced
+name: SangonomiyaSomi/dsh-session-manager-enhanced
+category: session
+icon: https://raw.githubusercontent.com/SangonomiyaSomi/dsh-session-manager-enhanced/main/assets/icon-180.png
+tarball: https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced/releases/download/v0.2.3/dsh-session-manager-enhanced-0.2.3.tgz
+description:
+  en: 'Enhanced session manager for the DSH Web UI: list sessions across workspaces, select many, move, archive, delete, export/import zip or tar.gz backups, rescue unsent composer drafts, safely remove orphan projection-cache files, and sync sessions incrementally to your own Git repository, manually or automatically.'
+  zh: DSH Web 会话管理增强版：跨工作区列出会话，支持多选、移动、归档、删除、导入导出 zip/tar.gz 备份，救援输入框里的草稿，安全清理无对应会话的孤立投影缓存文件，并支持手动或自动把会话增量同步到自己的 Git 仓库。

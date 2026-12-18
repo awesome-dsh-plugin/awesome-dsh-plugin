@@ -1,0 +1,7 @@
+url: https://github.com/Coldwings/dsh-quire
+name: Coldwings/dsh-quire
+category: ui
+description:
+  en: Interactive result pages for DeepSeek Harness sessions, with a workspace-aware panel and host-mediated follow-ups.
+  zh: 把 DeepSeek Harness 会话结果变成可交互页面的工作台，支持工作区请求与 Host 中介的追问。
+icon: https://raw.githubusercontent.com/Coldwings/dsh-quire/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/Archmonger/dsh-user-input-markdown
+name: Archmonger/dsh-user-input-markdown
+category: ui
+description:
+  en: Render submitted user chat bubbles as markdown in DeepSeek Harness using the same native MarkdownText renderer DSH uses for LLM responses, so bold, lists, tables, code fences and math in your own messages appear formatted exactly as in assistant replies.
+  zh: 使用 DSH 渲染 LLM 回复的同款原生 MarkdownText 组件渲染用户发送的聊天消息气泡，让你消息中的粗体、列表、表格、代码围栏与公式按与助手回复完全一致的 Markdown 排版显示。

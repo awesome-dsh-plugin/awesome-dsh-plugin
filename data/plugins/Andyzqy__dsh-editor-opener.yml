@@ -1,0 +1,6 @@
+url: https://github.com/Andyzqy/dsh-editor-opener
+name: Andyzqy/dsh-editor-opener
+category: tools
+description:
+  en: Opens DSH chat file references in Windows apps using configurable file rules, automatic app detection, and custom executable paths.
+  zh: 按文件名或扩展名在 Windows 应用中打开 DSH 聊天文件引用，支持自动检测应用和自定义可执行文件路径。

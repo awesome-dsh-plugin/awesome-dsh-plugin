@@ -1,0 +1,7 @@
+url: https://github.com/shenlongze/dsh-ops-kit
+name: shenlongze/dsh-ops-kit
+category: remote
+icon: https://raw.githubusercontent.com/shenlongze/dsh-ops-kit/main/assets/icon-180.png
+description:
+  en: 'Server operations over SSH from a DSH chat: multi-host overview, health score, service monitors, backups and restore, TLS certificates, cron, config rollback, one-click deploy and AI diagnosis.'
+  zh: '通过 SSH 从 DSH 面板做服务器运维：多机概览、健康分、服务监控、备份与恢复、证书管理、计划任务、配置回滚、一键发布与中文 AI 诊断。'

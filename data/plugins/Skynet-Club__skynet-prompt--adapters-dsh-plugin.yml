@@ -1,0 +1,7 @@
+url: https://github.com/Skynet-Club/skynet-prompt/tree/main/adapters/dsh-plugin
+name: Skynet-Club/skynet-prompt#dsh-plugin
+category: ui
+description:
+  en: Adds a prompt picker to the DSH composer that browses 99 sourced prompts by scene and inserts the Chinese or English text at the cursor.
+  zh: 在 DSH 输入框加入提示词选择器，按场景浏览 99 条带出处的提示词，把中文或英文正文补到光标处。
+icon: https://raw.githubusercontent.com/Skynet-Club/skynet-prompt/main/assets/icon.png

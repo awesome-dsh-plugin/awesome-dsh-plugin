@@ -1,0 +1,6 @@
+url: https://github.com/qinghuidaqzp/dsh-package-check
+name: qinghuidaqzp/dsh-package-check
+category: security
+description:
+  en: 'Looks a package up before the agent installs or runs it: npm, pnpm, yarn, bun, npx and dlx, pip, uv, poetry, pdm and pipx commands are parsed on tools/pre-execute. A name that does not exist on npm or PyPI is denied; packages first published under 30 days ago, with under 100 npm downloads last week, one typo away from a popular package, or deprecated need approval. Uses public read-only registry endpoints, and an unreachable registry never blocks the command.'
+  zh: 'Agent 装包或运行包之前先查一查：在 tools/pre-execute 上解析 npm、pnpm、yarn、bun、npx、dlx、pip、uv、poetry、pdm、pipx 命令；npm 或 PyPI 上不存在的包名直接拦下，首次发布不满 30 天、npm 上周下载不到 100 次、和常用包只差一个字母或已弃用的包先问你。只访问公开的只读查询接口，查询失败时不阻挡命令。'

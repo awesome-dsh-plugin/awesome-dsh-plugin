@@ -1,0 +1,7 @@
+url: https://github.com/Phoenix1x/dsh-workspace-hygiene
+name: Phoenix1x/dsh-workspace-hygiene
+category: session
+icon: https://raw.githubusercontent.com/Phoenix1x/dsh-workspace-hygiene/main/assets/icon.png
+description:
+  en: 'Keeps a DSH workspace clean: injects a per-session temp-file discipline and DSH_TMP, moves temp files left by finished sessions into a recoverable .dsh-trash, and deletes empty directories in place instead of storing them.'
+  zh: 'DSH 工作区临时文件卫生：给每个会话下发临时文件纪律并注入 DSH_TMP，把已结束会话留下的临时文件移入可还原的 .dsh-trash，空目录就地删掉、不进暂存区。'

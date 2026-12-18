@@ -1,0 +1,6 @@
+url: https://github.com/nana-no-lab/dsh-mode-switch
+name: nana-no-lab/dsh-mode-switch
+category: ui
+description:
+  en: Switch whole sets of workspace skills from the composer dock, with a mode editor and a generic library backend.
+  zh: 在输入框 dock 一键切换整套工作区技能模式，并支持在界面内编辑模式和通用技能库后端。

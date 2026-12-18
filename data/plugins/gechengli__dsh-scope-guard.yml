@@ -1,0 +1,6 @@
+url: https://github.com/gechengli/dsh-scope-guard
+name: gechengli/dsh-scope-guard
+category: dev
+description:
+  en: Checks agent file writes and dependency-install commands against declared project scope before DeepSeek Harness dispatches them.
+  zh: 在 DeepSeek Harness 执行工具之前，检查代理的文件写入和依赖安装命令是否符合声明的项目范围。

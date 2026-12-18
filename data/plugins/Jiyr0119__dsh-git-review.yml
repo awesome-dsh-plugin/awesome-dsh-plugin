@@ -1,0 +1,6 @@
+url: https://github.com/Jiyr0119/dsh-git-review
+name: Jiyr0119/dsh-git-review
+category: git
+description:
+  en: 'Git review in the DSH right sidebar: per-file diffs, per-hunk stage and unstage, amend with the previous subject, and read-only comparison against a branch or commit.'
+  zh: 'DSH 右侧栏的 Git 变更审阅：逐文件 diff、按 hunk 暂存与取消暂存、带上次 subject 的 amend，以及针对分支或提交的只读对比。'

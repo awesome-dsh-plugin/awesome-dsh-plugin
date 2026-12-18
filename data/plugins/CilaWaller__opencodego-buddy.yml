@@ -1,0 +1,7 @@
+url: https://github.com/CilaWaller/opencodego-buddy
+name: CilaWaller/opencodego-buddy
+category: model
+description:
+  en: 'Keep your opencode-go and nvidia model lists fresh and honest: one minimal chat request per subscribed model, then writes back the ones that answer, keeping already-listed models through a transient failure, on a schedule if you want it automatic. One settings card covers opencode-go and nvidia — a probe page that marks each model with its measured decode rate, a log page with the subscription balance, a refresh page for the auto-refresh schedule and the session header, and a usage page that counts the real conversation sent through either route.'
+  zh: '让你的 opencode-go 与 nvidia 可用模型列表保持最新：给每个订阅模型发一次最小对话请求，把真正能对话的写回 llm-pi-ai 路由，已在目录里的模型遇到暂时失败也会保留，也可以按计划自动刷新。一张设置卡同时管 opencode-go 与 nvidia：探活页按历史实测速度标注每个模型，日志页附订阅余额，刷新页设定自动刷新与会话头，用量页统计本机经两条路由发出的真实对话与逐模型速度。'
+icon: https://raw.githubusercontent.com/CilaWaller/opencodego-buddy/main/assets/icon-512.png

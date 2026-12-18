@@ -1,0 +1,7 @@
+url: https://github.com/MVennn/dsh-workflow-gate
+name: MVennn/dsh-workflow-gate
+category: workflow
+description:
+  en: 'A three-stage workflow facade for DSH agents: opening recap, progress lines, final-answer gates and G1-G5 checks, triggered on multi-step tasks.'
+  zh: '给 DSH agent 的三段式工作流门面：开工复述、进度句、最终答复门与 G1-G5 检查，多步任务触发。'
+icon: https://raw.githubusercontent.com/MVennn/dsh-workflow-gate/main/assets/icon.png

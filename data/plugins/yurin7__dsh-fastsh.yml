@@ -1,0 +1,6 @@
+url: https://github.com/yurin7/dsh-fastsh
+name: yurin7/dsh-fastsh
+category: tools
+description:
+  en: 'Automatically installs the latest fastsh release on Windows and exposes it as the default native DSH shell tools fastsh_run and fastsh_run_batch for fully accessible sessions.'
+  zh: '在 Windows 上自动安装 fastsh 最新正式版，并作为原生 DSH 默认 shell 工具 fastsh_run 和 fastsh_run_batch 使用；仅完全访问会话可用。'

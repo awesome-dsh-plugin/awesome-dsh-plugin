@@ -1,0 +1,6 @@
+url: https://github.com/shi01485/answer-me-with-md
+name: shi01485/answer-me-with-md
+category: skill
+description:
+  en: 'Turns a complex answer into a structured Markdown document on disk: the bundled DSH skill writes the draft and a zero-dependency CLI validates Mermaid diagrams, normalizes the title and saves the file.'
+  zh: '把复杂回答整理成结构化 Markdown 文档并保存到磁盘：随包的 DSH 技能写草稿，零依赖 CLI 校验 Mermaid 图、规范标题并命名落盘。'

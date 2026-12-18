@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-plugin-security-audit
+name: miorin-chan/dsh-plugin-security-audit
+category: security
+description:
+  en: 'Adds a pre-update security review action on plugin cards that drafts an agent prompt comparing the installed plugin against the incoming version.'
+  zh: '在待更新插件上提供安全审计入口，自动起草对比当前已安装版本与待更新版本代码差异的安全审查对话草稿。'

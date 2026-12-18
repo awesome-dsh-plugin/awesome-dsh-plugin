@@ -1,0 +1,8 @@
+url: https://github.com/ddyfight/dsh-plugin-geo-audit
+name: ddyfight/dsh-plugin-geo-audit
+category: tools
+description:
+  en: '5-pillar GEO (Generative Engine Optimization) website auditor with 6 agent tools, /geo command, 11 search/AI crawler probes, mobile fallback detection, sitemap prerender scan, RAG chunking simulator, strict A-F scoring, 5-file Fix-Pack generator, and DSH LLM diagnosis.'
+  zh: '面向国内外主流 AI 搜索引擎的五维 GEO 官网体检插件，提供 6 个对话工具与 /geo 命令，支持 11 大爬虫实测、移动端吞内页侦测、Sitemap 预渲染轻扫、RAG 切块模拟、严格 A–F 熔断评分、5 份修复代码包生成，并复用 DSH 模型做诊断与召回模拟。'
+icon: https://raw.githubusercontent.com/ddyfight/dsh-plugin-geo-audit/main/assets/icon-180.png
+tarball: https://github.com/ddyfight/dsh-plugin-geo-audit/releases/download/v2.1.0/dsh-plugin-geo-audit-2.1.0.tgz

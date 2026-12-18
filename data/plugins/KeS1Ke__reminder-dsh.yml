@@ -2,5 +2,5 @@ url: https://github.com/KeS1Ke/reminder-dsh
 name: KeS1Ke/reminder-dsh
 category: notify
 description:
-  en: 'Windows native notifications and a taskbar badge for DeepSeek Harness: toasts on task completion and approval requests titled with the session name, quick reply and approve/deny buttons on the toast, and an unread count on the taskbar icon (opt-in in Settings; needs PowerShell 7 on PATH).'
-  zh: '为 DeepSeek Harness 提供 Windows 原生系统通知与任务栏角标：任务完成和审批请求时弹出以会话名为标题的系统通知，可在通知里快速回复或允许/拒绝审批，任务栏图标显示未读完成数（需在设置中开启，并要求 PATH 中有 PowerShell 7）。'
+  en: 'Completion and approval notifications for DeepSeek Harness on Windows x64, with a native Rust helper (via optional win32-x64 subpackage or verified GitHub Release fallback), optional AI summaries, quick replies, links to the original session, and an opt-in taskbar badge. Version 0.2.6 supports DSH 0.2.2-rc.1 through 0.3.x with per-instance isolation and reliability hardening.'
+  zh: '为 Windows x64 上的 DeepSeek Harness 提供完成与审批通知，通过可选子包或 SHA-256 校验的 GitHub Release 提供 Rust 原生助手，支持可选 AI 总结、通知内回复、点击跳回原会话和可独立开启的任务栏角标。0.2.6 支持 DSH 0.2.2-rc.1 至 0.3.x，新增多实例隔离与可靠性加固。'

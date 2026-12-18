@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-kanban-dsh
+name: leecyno1/newma-kanban-dsh
+category: session
+description:
+  en: Adds a five-column session and task board to the DSH sidebar using the separately installed Newma Kanban local service. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 侧栏提供五列会话与任务看板，需要单独安装并运行 Newma 看板本机服务。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/leecyno1/newma-kanban-dsh/releases/download/v0.4.1/handoff-session-sync-0.4.1.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/MIrrorQ0/dsh-gemini-video
+name: MIrrorQ0/dsh-gemini-video
+category: vision
+description:
+  en: Send local video or audio files directly to Gemini native v1beta endpoints with auto-splitting and per-origin API key settings.
+  zh: 通过 Gemini 原生 v1beta 接口直接分析本地视频和音频，支持自动分段与按站点单独配置 API Key。

@@ -1,0 +1,6 @@
+url: https://github.com/shuo-huge/dsh-openui
+name: shuo-huge/dsh-openui
+category: ui
+description:
+  en: Renders OpenUI Lang programs in chat as native DSH UI (cards, metrics, tables and charts) and teaches the agent the grammar.
+  zh: 把 OpenUI Lang 程序渲染成聊天里的原生界面（卡片、指标、表格、图表），并教会智能体该语法。

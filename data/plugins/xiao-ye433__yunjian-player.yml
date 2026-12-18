@@ -1,0 +1,7 @@
+url: https://github.com/xiao-ye433/yunjian-player
+name: xiao-ye433/yunjian-player
+category: fun
+description:
+  en: 'A guofeng lyric player for the DSH sidebar with local audio and LRC library, LRCLIB lyrics, per-character effects, favorites, and song-matched backgrounds.'
+  zh: '左侧栏古风歌词播放器：本地音乐与 LRC 曲库、LRCLIB 歌词、逐字跟随特效、收藏夹和跟随歌曲生成的背景。'
+icon: https://raw.githubusercontent.com/xiao-ye433/yunjian-player/main/assets/icon-180.png

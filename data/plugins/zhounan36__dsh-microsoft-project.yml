@@ -1,0 +1,7 @@
+url: https://github.com/zhounan36/dsh-microsoft-project
+name: zhounan36/dsh-microsoft-project
+category: tools
+description:
+  en: Reads Microsoft Project plans (.mpp) into tasks, resources and dependencies with the MPXJ parser, and writes progress, tasks, links and resources back through Project COM/Interop after a dry run and a backup. Imports Markdown tables, CSV, Excel or YAML plan documents; three tools.
+  zh: 用 MPXJ 解析器读取 Microsoft Project 计划（.mpp 的任务、资源、依赖），再通过 Project COM/Interop 在预演并备份后回写进度、任务、前置关系与资源；导入支持 Markdown 表格、CSV、Excel、YAML 计划文档，共三个工具。
+icon: https://raw.githubusercontent.com/zhounan36/dsh-microsoft-project/main/assets/icon-180.png

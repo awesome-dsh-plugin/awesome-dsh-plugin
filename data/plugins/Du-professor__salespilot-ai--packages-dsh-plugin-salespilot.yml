@@ -1,0 +1,8 @@
+url: https://github.com/Du-professor/salespilot-ai/tree/main/packages/dsh-plugin-salespilot
+name: Du-professor/salespilot-ai#dsh-plugin-salespilot
+category: tools
+description:
+  en: 'Enterprise multi-knowledge-base product selection, multimodal fault diagnosis, and page-cited RAG tools with five pre-sales skills.'
+  zh: '企业级多知识库产品选型、多模态故障识图排查与页码级可溯源 RAG 工具集，内置 5 项售前技能。'
+icon: https://raw.githubusercontent.com/Du-professor/salespilot-ai/main/packages/dsh-plugin-salespilot/assets/icon-180.png
+tarball: https://github.com/Du-professor/salespilot-ai/releases/download/v0.4.0/dsh-plugin-salespilot-0.4.0.tgz

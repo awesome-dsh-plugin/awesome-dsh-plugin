@@ -1,0 +1,7 @@
+url: https://github.com/Xiaofufufu/dsh-stand-up-reminder
+name: Xiaofufufu/dsh-stand-up-reminder
+category: notify
+description:
+  en: 'A sit-down countdown in the DSH interface that covers the app with a full-screen overlay when it is due, and unlocks only after you check in and finish the break timer.'
+  zh: 'DSH 界面里的久坐倒计时，到点用全屏遮罩挡住应用，必须点「我已起身」并活动够时长才解锁，为中度腰间盘突出配置，支持锁屏超时自动跳过。'
+icon: https://raw.githubusercontent.com/Xiaofufufu/dsh-stand-up-reminder/main/assets/icon-180.png

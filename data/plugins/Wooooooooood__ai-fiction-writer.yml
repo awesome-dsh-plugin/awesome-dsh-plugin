@@ -1,0 +1,6 @@
+url: https://github.com/Wooooooooood/ai-fiction-writer
+name: Wooooooooood/ai-fiction-writer
+category: workflow
+description:
+  en: AI fiction writer is a DeepSeek Harness plugin for long-form novel writing that registers ten skills covering market analysis, outline, characters, knowledge base, worldbuilding, logic checks, progress, drafting, de-AI-tone quality checks, and revision, with pre-draft logic cards and approval gates on local Markdown files, plus an optional, off-by-default character-ensemble mode, controlled from the plugin settings, where key characters act through temporary subagents before drafting.
+  zh: AI 小说创作助手是面向长篇小说的 DeepSeek Harness 插件：注册十个 Skill，覆盖扫榜拆文、大纲、角色、知识库、世界构建、逻辑预防、进度、正文、去 AI 味与多视角审稿；正文动笔前先出微逻辑卡和细纲等作者确认，数据保存在本地 Markdown 文件里；另有默认关闭、可在插件设置中开启的角色合演模式，关键角色先由临时子智能体推演，再由主智能体统稿。
