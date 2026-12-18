@@ -1,0 +1,5 @@
+url: https://github.com/korwin86/dsh-clarity
+name: korwin86/dsh-clarity
+category: security
+description:
+  en: 'Agreement-gate plugin for DeepSeek Harness: the agent proposes a plan and waits for your confirmation before touching files or running commands.'
