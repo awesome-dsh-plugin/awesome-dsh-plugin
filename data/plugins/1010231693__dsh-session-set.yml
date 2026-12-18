@@ -1,6 +1,7 @@
 url: https://github.com/1010231693/dsh-session-set
 name: 1010231693/dsh-session-set
 category: session
+icon: https://raw.githubusercontent.com/1010231693/dsh-session-set/master/assets/icon-180.png
 description:
   en: Delete archived DSH sessions with restore and permanent cache clearing.
   zh: 一个可以删除 DSH 归档会话的插件，支持还原、清空会话缓存。
