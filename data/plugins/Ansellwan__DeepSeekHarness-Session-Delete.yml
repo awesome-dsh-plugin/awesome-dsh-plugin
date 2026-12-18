@@ -1,0 +1,6 @@
+url: https://github.com/Ansellwan/DeepSeekHarness-Session-Delete
+name: Ansellwan/DeepSeekHarness-Session-Delete
+category: session
+description:
+  en: Adds the missing per-session Delete action to the sidebar session menu, plus a bottom cleanup panel that batch-clears or removes whole session groups.
+  zh: 在侧栏会话菜单补上官方缺失的「删除会话」，侧栏底部另有「清理分组」面板，可批量清空整组会话或清空并移除分组。
