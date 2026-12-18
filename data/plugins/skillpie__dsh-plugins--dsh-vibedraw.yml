@@ -1,0 +1,7 @@
+url: https://github.com/skillpie/dsh-plugins/tree/main/dsh-vibedraw
+name: skillpie/dsh-plugins#dsh-vibedraw
+category: ui
+description:
+  en: 'Draws architecture, flow, sequence, swimlane, mind-map and six other diagram types from one sentence as animated SVG via a bundled skill, and collects them in a sidebar panel with zoom, SVG/PNG export, and per-branch collapse for mind maps. Any diagram can be given a public link served through the author''s relay dsh.skillpie.cn. On activation it enables the official custom plugin index bundle and adds the SkillPie index source. Its HTTP routes check the Origin header but have no DSH session check, so a web page open in your browser could call them.'
+  zh: '用内置技能把一句话画成带动画的 SVG 技术图表，支持架构图、流程图、时序图、泳道图、思维导图等十一种类型，并收录到侧栏面板，可缩放、导出 SVG/PNG，思维导图可按分支收起。任何一张图都能开公网链接，经作者运营的中转站 dsh.skillpie.cn 对外提供。激活时会启用官方「自定义插件索引」并添加 SkillPie 索引源。它的 HTTP 路由只校验 Origin、没有 DSH 会话检查，浏览器里打开的网页可以调用它们。'
+icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-vibedraw/assets/icon-180.png
