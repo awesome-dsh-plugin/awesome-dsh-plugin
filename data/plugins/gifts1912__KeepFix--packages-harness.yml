@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/KeepFix/tree/main/packages/harness
-name: gifts1912/KeepFix#harness
-category: git
-description:
-  en: 'AI Refactor & Regression Guard · KeepFix: mines surviving bug fix commits from Git history, warns the agent before it edits a guarded file, and flags a fix that a refactor deleted or reordered. Runs locally.'
-  zh: 'AI代码重构防回归与Bug修复保护 · KeepFix：从 Git 历史找出仍然生效的 Bug 修复，智能体重构、改代码前先提醒，修复被误删或顺序颠倒时标出，防止老 Bug 复发；本机运行。'
-icon: https://raw.githubusercontent.com/gifts1912/KeepFix/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/KeepFix/releases/download/v0.1.8/dsh-keepfix-0.1.8.tgz
