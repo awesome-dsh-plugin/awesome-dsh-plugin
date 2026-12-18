@@ -1,0 +1,7 @@
+url: https://github.com/vector4wang/dsh-rd-agent-team
+name: vector4wang/dsh-rd-agent-team
+category: workflow
+description:
+  en: Configure arbitrary R&D role nodes and per-node models to orchestrate DSH Agent Teams, with a shared run ledger and a right-sidebar team board.
+  zh: 可自定义研发角色节点与独立模型，编排 DSH Agent Team，并提供共享运行账本与右侧栏团队看板。
+icon: https://raw.githubusercontent.com/vector4wang/dsh-rd-agent-team/main/assets/icon-180.png
