@@ -1,30 +1,49 @@
 {
-  "name": "awesome-dsh-plugin",
-  "version": "0.1.0",
-  "description": "A curated list of DeepSeek Harness (dsh) plugins · DeepSeek Harness 插件精选列表",
-  "homepage": "https://awesome-dsh-plugin.com",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/awesome-dsh-plugin/awesome-dsh-plugin.git"
+  "name": "dsh-free-time",
+  "version": "0.1.1",
+  "description": "自由时间（dsh-free-time）：DSH 插件。用现实世界的时间当预算，一轮一轮往下做事——开了窗口以后，每做完一件事调一次 free_time，没到点就再来一轮，到点自动收。",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2"
   },
-  "license": "CC0-1.0",
-  "files": [
-    "README.md",
-    "README.zh.md"
-  ],
   "keywords": [
-    "awesome",
-    "awesome-list",
-    "dsh",
-    "dsh-plugin",
     "deepseek-harness",
-    "deepseek"
+    "dsh-plugin",
+    "free-time",
+    "autonomy"
   ],
-  "devDependencies": {
-    "@deepseek-ai/dsh-plugin-market-index": "^0.2.1-alpha.4",
-    "dsh-trust-check": "^0.2.1",
-    "js-yaml": "^5.3.0",
-    "marked": "^18.0.9",
-    "semver": "^7.8.5"
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "tests",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node tests/smoke.mjs"
   }
 }
