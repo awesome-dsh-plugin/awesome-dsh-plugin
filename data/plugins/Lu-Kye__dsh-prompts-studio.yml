@@ -1,0 +1,6 @@
+url: https://github.com/Lu-Kye/dsh-prompts-studio
+name: Lu-Kye/dsh-prompts-studio
+category: ui
+description:
+  en: Browse design and game prompts with rendered previews and recorded effects in the DSH sidebar, check models, token usage and skills, then edit a prompt and insert it into a draft.
+  zh: 在 DSH 右侧栏浏览设计和游戏提示词，查看作品预览、特效实录、生成模型、Token 用量和技能，编辑后插入会话草稿。
