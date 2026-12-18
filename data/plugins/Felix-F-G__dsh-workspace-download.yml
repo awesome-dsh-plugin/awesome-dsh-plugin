@@ -1,0 +1,6 @@
+url: https://github.com/Felix-F-G/dsh-workspace-download
+name: Felix-F-G/dsh-workspace-download
+category: ui
+description:
+  en: 'Downloads workspace files and folders from the DSH Web sidebar: streamed single-file downloads, resumable Range requests, streamed ZIP archives with exclusions, sorting and size/modified columns.'
+  zh: '在 DSH Web 右侧栏下载工作区文件与文件夹：流式单文件下载、可续传的 Range 请求、带排除规则的流式 ZIP，以及排序和大小/修改时间显示。'
