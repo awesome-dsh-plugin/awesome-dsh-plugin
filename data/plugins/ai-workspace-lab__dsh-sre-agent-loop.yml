@@ -1,0 +1,6 @@
+url: https://github.com/ai-workspace-lab/dsh-sre-agent-loop
+name: ai-workspace-lab/dsh-sre-agent-loop
+category: workflow
+description:
+  en: Four-bot SRE closed-loop orchestrator with Alertmanager/Owl ingestion, deduplication, and Markdown RCA.
+  zh: 支持 Alertmanager 与 Owl 接入、告警去重及 Markdown RCA 的四角色 SRE 闭环编排插件。

@@ -1,0 +1,6 @@
+url: https://github.com/ai-workspace-lab/dsh-connector-otel-prom
+name: ai-workspace-lab/dsh-connector-otel-prom
+category: tools
+description:
+  en: OpenTelemetry, Prometheus, VictoriaMetrics, Loki, and Alertmanager read-only connector with Vault KV v2 auth.
+  zh: 对接 OTel、Prometheus、VictoriaMetrics、Loki 与 Alertmanager 的 Vault 托管只读可观测连接器。
