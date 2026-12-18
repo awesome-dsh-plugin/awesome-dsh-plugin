@@ -1,0 +1,7 @@
+url: https://github.com/chen-baiqiu/dsh-turn-editor
+name: chen-baiqiu/dsh-turn-editor
+category: ui
+description:
+  en: Edit, delete or roll back a single conversation turn via session forks, leaving the original conversation untouched.
+  zh: 通过分支会话对单次提问进行修改、删除或回退，原对话保持不变。
+icon: https://raw.githubusercontent.com/chen-baiqiu/dsh-turn-editor/main/icon.svg
