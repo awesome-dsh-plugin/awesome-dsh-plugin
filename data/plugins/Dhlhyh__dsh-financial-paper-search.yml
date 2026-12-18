@@ -1,0 +1,7 @@
+url: https://github.com/Dhlhyh/dsh-financial-paper-search
+name: Dhlhyh/dsh-financial-paper-search
+category: skill
+description:
+  en: "Bundles the financial-paper-search skill for discovering, verifying, deduplicating and archiving global finance working papers. Supports source-checked public PDF status, a 100-point research-relevance rubric, Chinese summaries and DOCX compilation for bond, gold, tokenisation and RWA research."
+  zh: "捆绑“金融论文搜索”技能，用于检索、核验、去重和归档全球金融工作论文。支持公开原文PDF状态核验、百分制研究匹配度评分、中文摘要，以及面向债券、黄金、代币化和RWA研究的DOCX中文编译。"
+tarball: https://github.com/Dhlhyh/dsh-financial-paper-search/releases/download/v1.0.0/dsh-financial-paper-search-1.0.0.tgz
