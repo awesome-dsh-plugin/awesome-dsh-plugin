@@ -1,0 +1,7 @@
+url: https://github.com/tao-legend/dsh-notes-workbench
+name: tao-legend/dsh-notes-workbench
+category: ui
+icon: https://raw.githubusercontent.com/tao-legend/dsh-notes-workbench/main/assets/icon-180.png
+description:
+  en: Adds a local Markdown notes workbench in the DSH right sidebar with tags, images, search, and preview mode.
+  zh: 在 DSH 右侧栏提供本地 Markdown 笔记工作台，支持标签、图片、搜索与预览模式。
