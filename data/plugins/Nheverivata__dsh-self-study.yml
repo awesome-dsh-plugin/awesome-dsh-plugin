@@ -1,0 +1,6 @@
+url: https://github.com/Nheverivata/dsh-self-study
+name: Nheverivata/dsh-self-study
+category: tools
+description:
+  en: 'Self-study ledger: a dependency-ordered curriculum, sessions, Feynman explanations, quizzes and review cards kept as plain files. No scheduling, no streaks, no scores.'
+  zh: '把课纲、便签、讲解、复习卡写成普通文件的自学插件：不排程、不记连续天数、不打分。'
