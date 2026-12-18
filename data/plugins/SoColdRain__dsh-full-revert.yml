@@ -1,0 +1,6 @@
+url: https://github.com/SoColdRain/dsh-full-revert
+name: SoColdRain/dsh-full-revert
+category: git
+description:
+  en: Trae-style "revert this round" for DSH. Snapshots the workspace before every turn, then restores changed files, deletes files that turn created, and hides its messages, all in one click from a hover button on any message.
+  zh: 类似 Trae 的「回退本轮」：每轮开始前自动快照工作区，一键还原被改的文件、删除该轮新建的文件并隐藏这轮对话，从任意消息的悬停按钮即可触发。
