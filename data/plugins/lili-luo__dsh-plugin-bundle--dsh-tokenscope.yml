@@ -1,0 +1,7 @@
+url: https://github.com/lili-luo/dsh-plugin-bundle/tree/main/dsh-tokenscope
+name: lili-luo/dsh-plugin-bundle#dsh-tokenscope
+category: usage
+description:
+  en: Explore local DSH usage in a calendar, drill into each model by provider and estimate USD costs with custom rates.
+  zh: 从本地会话事件生成用量日历，按模型展开各供应商明细，支持自定义单价和美元估算。
+icon: https://raw.githubusercontent.com/lili-luo/dsh-plugin-bundle/82a686354e65479808cde02a2c62281d5fa4de26/market/icons/dsh-tokenscope.png
