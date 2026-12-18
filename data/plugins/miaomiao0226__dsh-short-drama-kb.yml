@@ -1,0 +1,6 @@
+url: https://github.com/miaomiao0226/dsh-short-drama-kb
+name: miaomiao0226/dsh-short-drama-kb
+category: memory
+description:
+  en: A local, self-updating short-drama production manual for DSH agents. Bundles ComfyUI + Toonflow workflows, templates, and a start/search/read/learn/note tool; verified lessons stay in the user's own on-device copy. No network calls or uploads.
+  zh: 给 DSH 智能体的本地短剧制作手册：内置 ComfyUI + Toonflow 主产线、剧本/分镜/提示词/声音/质检流程与模板；用 start/search/read 查阅，用 learn/note 把实测经验写回自己的本机副本，越用越懂你的产线。纯本地、不上传知识、无需额外依赖。
