@@ -1,0 +1,8 @@
+url: https://github.com/cpf505213159/dsh-season-fx
+name: cpf505213159/dsh-season-fx
+category: ui
+description:
+  en: "Adds a pastel anime four-season ambient overlay to the DSH web UI — a full-screen canvas with a real-clock day/night sky, per-season scenery and weather (spring petals, summer rain and frogs, autumn wind and geese, winter snow and a snowman), a draggable season/theme control pill, and composer typing/send reactions."
+  zh: "为 DSH 网页界面叠加一层淡雅动漫风四季氛围：全屏 Canvas 呈现实时昼夜天光、四季景物与天气（春花、夏雨青蛙、秋风大雁、冬雪雪人），提供可拖拽的季节/主题控制胶囊，并对输入框打字与发送做出反应。"
+icon: https://raw.githubusercontent.com/cpf505213159/dsh-season-fx/main/assets/icon.png
+tarball: https://github.com/cpf505213159/dsh-season-fx/releases/download/v2.5.0/dsh-season-fx-2.5.0.tgz
