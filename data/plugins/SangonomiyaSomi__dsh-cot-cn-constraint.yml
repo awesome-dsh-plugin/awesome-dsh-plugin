@@ -1,0 +1,6 @@
+url: https://github.com/SangonomiyaSomi/dsh-cot-cn-constraint
+name: SangonomiyaSomi/dsh-cot-cn-constraint
+category: agi
+description:
+  en: Windows desktop plugin for DeepSeek Harness that replaces model-facing prompt text in app.asar and profile plugin files with Simplified Chinese, managed by two sidebar switches for official prompts and third-party plugin instructions; it raises the chance that the model keeps its chain of thought in Chinese but cannot guarantee it will not switch to English mid-reasoning.
+  zh: 面向 DSH Windows 桌面版的提示词中文约束插件：在侧栏「提示词管理」面板提供官方提示词与第三方插件说明两个开关，把 app.asar 与 profile 内模型可见的系统提示词、动态注入的上下文、技能说明、工具说明替换为中文（可还原并自动备份），以提高模型思维链保持中文的概率；不能保证推理中途不会突然跳到英文。
