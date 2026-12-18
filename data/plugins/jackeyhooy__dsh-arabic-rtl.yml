@@ -1,0 +1,7 @@
+url: https://github.com/jackeyhooy/dsh-arabic-rtl
+name: jackeyhooy/dsh-arabic-rtl
+category: ui
+description:
+  en: Adds an Arabic interface language and right-to-left Web UI layout for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 添加阿拉伯语界面和从右向左的 Web UI 布局。
+icon: https://raw.githubusercontent.com/jackeyhooy/dsh-arabic-rtl/main/assets/icon-180.png
