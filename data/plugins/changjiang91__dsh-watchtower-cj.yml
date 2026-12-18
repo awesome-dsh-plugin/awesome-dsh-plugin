@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-watchtower-cj
+name: changjiang91/dsh-watchtower-cj
+category: dev
+description:
+  en: 'Watches a local QQ bot stack and runs scheduled maintenance: every 120 s it checks whether SnowLuma''s WebUI port 5099 is listening and restarts it when it is not (10-minute cooldown), runs maintenance.py daily and weekly to write mind_graph snapshots, and exposes a settings panel with three HTTP routes.'
+  zh: '盯住本机 QQ 机器人：每 120 秒体检 SnowLuma 的 5099 端口，掉线就重启（10 分钟冷却）；到点跑 maintenance.py 的 daily 与 weekly 并生成 mind_graph 快照；带设置面板和三个接口。'
