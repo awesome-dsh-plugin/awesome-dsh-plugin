@@ -1,0 +1,7 @@
+url: https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-memory-hub
+name: lingyu9495-source/agent-skills#dsh-plugin-memory-hub
+category: memory
+tarball: https://github.com/lingyu9495-source/agent-skills/releases/download/memory-plugins-v1.0.0/dsh-plugin-memory-hub-1.0.0.tgz
+description:
+  en: 'Shared long-term memory hub for DSH agents: one self-hosted store that every agent reads and writes, with handoff snapshots, Chinese phrase recall and a four-step cross-agent recall check.'
+  zh: '给 DSH 智能体用的共享长期记忆中枢：一份自托管记忆库全员读写，带交接快照、中文整句召回与跨智能体四步验收。'
