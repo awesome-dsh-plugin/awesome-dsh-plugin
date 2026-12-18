@@ -2,5 +2,5 @@ url: https://github.com/lijinghui/dsh-tariff-gate
 name: lijinghui/dsh-tariff-gate
 category: usage
 description:
-  en: Pauses armed goals during expensive peak hours and resumes them in cheap windows, asks before running a peak step, and tracks a per-goal task checklist with progress chips and a panel.
-  zh: 峰期自动暂停已武装的目标、谷期自动恢复，峰期开工前先问 A/B/C/D，并提供目标任务清单、进度胶囊与面板。
+  en: Peak/off-peak tariff gate (peak-valley) for DeepSeek Harness: pauses armed goals during expensive peak hours, resumes them in cheap off-peak windows to save cost, asks A/B/C/D before a peak step, and tracks per-goal task checklists with progress chips and a panel.
+  zh: 峰谷闸门：按谷峰时段自动暂停/恢复目标——峰期自动暂停已武装的目标、谷期自动恢复（省钱省 token），峰期开工前先问 A/B/C/D，并提供目标任务清单、进度胶囊与面板。
