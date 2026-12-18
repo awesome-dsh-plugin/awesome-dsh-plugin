@@ -1,0 +1,7 @@
+url: https://github.com/txz1006/dsh-html-card
+name: txz1006/dsh-html-card
+category: ui
+description:
+  en: Adds an html_card tool that renders a model-supplied HTML fragment as a card in the conversation, keeps it visible after the turn ends, and offers a Copy image button on the card.
+  zh: 给模型一个 html_card 工具，在对话里按需嵌入渲染后的 HTML 卡片（回合结束后仍可见），卡片上可复制为图片。
+icon: https://raw.githubusercontent.com/txz1006/dsh-html-card/main/assets/icon-180.png
