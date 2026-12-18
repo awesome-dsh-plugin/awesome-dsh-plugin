@@ -2,6 +2,6 @@ url: https://github.com/lg320531124/dsh-session-files
 name: lg320531124/dsh-session-files
 category: session
 description:
-  en: 'Adds a global Files row to the DSH Session panel Environment section that lists existing files explicitly delivered with present across all sessions, grouped by their source session, and opens them directly in the native right-Sidebar preview.'
-  zh: '在 DSH 会话面板的环境栏增加全局「文件」入口，汇总所有会话通过 present 明确交付且仍存在的文件，按来源会话分组统计，并直接在右侧原生预览中打开。'
-tarball: https://github.com/lg320531124/dsh-session-files/releases/download/v0.2.0/dsh-session-files-0.2.0.tgz
+  en: 'Adds a per-session Files row to the DSH Session panel Environment section that lists existing files explicitly delivered with present in that session, follows documents relocated within their original folder tree, and opens them directly in the native right-Sidebar preview.'
+  zh: '在 DSH 会话面板的环境栏增加按会话统计的「文件」入口：只列出当前会话通过 present 明确交付且仍存在的文件，可追踪原目录树内被移动的文档，并直接在右侧原生预览中打开。'
+tarball: https://github.com/lg320531124/dsh-session-files/releases/download/v0.2.1/dsh-session-files-0.2.1.tgz
