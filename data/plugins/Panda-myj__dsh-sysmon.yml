@@ -1,0 +1,7 @@
+url: https://github.com/Panda-myj/dsh-sysmon
+name: Panda-myj/dsh-sysmon
+category: ui
+icon: https://raw.githubusercontent.com/Panda-myj/dsh-sysmon/main/assets/icon.png
+description:
+  en: "Adds a CPU, GPU and memory status bar to the Harness conversation header, sampled from the machine running the Harness or from a dsh-remote server over the SSH login that plugin already configured."
+  zh: "在 Harness 会话头部加一条 CPU / GPU / 内存状态栏，数据来自运行 Harness 的本机，或经 dsh-remote 已有的 SSH 登录采样的远程服务器。在两者之间点击切换，选择会记住。"
