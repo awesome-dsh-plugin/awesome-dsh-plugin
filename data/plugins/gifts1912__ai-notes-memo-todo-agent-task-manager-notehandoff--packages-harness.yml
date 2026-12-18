@@ -3,5 +3,5 @@ name: gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff#harness
 category: docs
 description:
   en: 'AI Notes & Agent Task Manager for Developers · NoteHandoff: quick capture for developer notes, memos, ideas, reading notes and todo items. AI suggests tags and filing; search or ask your notes and get answers with citations. A local personal knowledge base and second brain with Markdown export; the desktop app can hand a task to Claude or Antigravity.'
-  zh: '程序员AI笔记与Agent任务管理 · NoteHandoff：程序员笔记、备忘录、随手记、灵感、读书笔记和待办事项（todo）记在一处，AI 建议标签与归类，笔记搜索和笔记问答标明出处，可作本地个人知识库与第二大脑，支持 Markdown 导出；桌面版可把待办交给 Claude、Antigravity 智能体执行。'
+  zh: '程序员AI笔记与Agent任务管理 · NoteHandoff：记下来，问得到，还能交给 Agent 去做。随手记下想法、方案和待办，AI 帮你归类，提问时按原话回答并标明出处；待办还能直接交给 Claude、Antigravity 去做，笔记始终保存在你的电脑上。适合程序员笔记、备忘录、待办事项、灵感、读书笔记和笔记整理，笔记搜索、笔记问答都标明出处，也可作个人知识库，支持 Markdown 导出。'
 icon: https://raw.githubusercontent.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/main/assets/icon.png
