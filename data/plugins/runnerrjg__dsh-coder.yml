@@ -1,0 +1,6 @@
+url: https://github.com/runnerrjg/dsh-coder
+name: runnerrjg/dsh-coder
+category: ui
+description:
+  en: "A code workbench for DeepSeek Harness: explorer, multi-tab Monaco editor with inline review of the agent's edits, the official conversation embedded beside it and a terminal, plus an authenticated write channel over the read-only workspace files."
+  zh: "DeepSeek Harness 的代码工作台：资源管理器、可内联审阅 agent 改动的 Monaco 多标签编辑器、并排嵌入的官方会话与终端，并在只读的 workspace 文件之上提供带鉴权的写通道。"
