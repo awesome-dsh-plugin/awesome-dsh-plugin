@@ -1,0 +1,7 @@
+url: https://github.com/Ruiming-cn/ruiming-dsh-plugins/tree/main/packages/dsh-turn-notify
+name: Ruiming-cn/ruiming-dsh-plugins#dsh-turn-notify
+category: notify
+description:
+  en: 'Windows toast notifications for DeepSeek Harness when the agent waits for your approval, answer or plan review, when a turn you asked for completes, and when a turn ends badly; separate switches control each group and the sound.'
+  zh: 为 DeepSeek Harness 提供 Windows 系统通知：Agent 等待你批准、回答或审阅计划时，你发起的轮次完成时，以及轮次异常结束时发送提醒；各通知类别和提示音可分别开关。
+tarball: https://github.com/Ruiming-cn/ruiming-dsh-plugins/releases/download/dsh-turn-notify-v1.0.1/dsh-turn-notify-1.0.1.tgz

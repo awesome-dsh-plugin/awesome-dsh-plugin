@@ -1,0 +1,7 @@
+url: https://github.com/Ruiming-cn/ruiming-dsh-plugins/tree/main/packages/dsh-session-delete
+name: Ruiming-cn/ruiming-dsh-plugins#dsh-session-delete
+category: session
+description:
+  en: 'Adds a Delete session action to every session menu with a confirmation dialog: moves the stored session directory into a session-trash folder and removes the session from its workspaces, archive and pins.'
+  zh: 在 DSH 侧栏每个会话的菜单中加入“删除会话”及确认对话框：把存储的会话目录移入 session-trash 文件夹，并将该会话从所在工作区、归档与固定中移除。
+tarball: https://github.com/Ruiming-cn/ruiming-dsh-plugins/releases/download/dsh-session-delete-v1.1.1/dsh-session-delete-v1.1.1.tgz
