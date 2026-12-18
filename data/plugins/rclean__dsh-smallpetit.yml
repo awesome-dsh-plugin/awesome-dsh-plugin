@@ -1,0 +1,6 @@
+url: https://github.com/rclean/dsh-smallpetit
+name: rclean/dsh-smallpetit
+category: tools
+description:
+  en: Installs, launches and configures the smallpetit helper for Petit Planet through that app's own MCP server, without touching licences or controlling the game.
+  zh: 安装、启动并配置「星布谷地辅助」(smallpetit)：调用该软件自带的 MCP 修改任务选项，不涉及授权，也不操作游戏。
