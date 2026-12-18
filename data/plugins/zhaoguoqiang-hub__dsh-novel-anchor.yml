@@ -1,0 +1,6 @@
+url: https://github.com/zhaoguoqiang-hub/dsh-novel-anchor
+name: zhaoguoqiang-hub/dsh-novel-anchor
+category: ui
+description:
+  en: 'Anchor writing panel for DSH: browse genre, world, character and writing setting packs, and open your works in an embedded writing workspace. Requires a running local Anchor (aeocc) web service.'
+  zh: 锚点写作面板：在 DSH 中浏览题材、世界、人物、写法设定包，并在内嵌写作工作区打开作品；需要本地运行锚点（aeocc）Web 服务。
