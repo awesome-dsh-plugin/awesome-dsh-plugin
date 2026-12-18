@@ -1,0 +1,7 @@
+url: https://github.com/cheklov-spec/hybrid-vault
+name: cheklov-spec/hybrid-vault
+category: security
+icon: https://raw.githubusercontent.com/cheklov-spec/hybrid-vault/main/assets/icon-180.png
+description:
+  en: 'Local encrypted credential vault that catches pasted API keys in the chat draft before sending, stores keys with per-record AES-256-GCM encryption, and connects MCP servers by saved reference so secrets stay out of model context and chat history.'
+  zh: '本地加密凭据库：在发送前识别粘贴到聊天草稿中的 API 密钥并替换为引用，使用每条记录独立的 AES-256-GCM 加密存储，并通过保存的引用连接 MCP 服务器，避免密钥进入模型上下文和聊天记录。'
