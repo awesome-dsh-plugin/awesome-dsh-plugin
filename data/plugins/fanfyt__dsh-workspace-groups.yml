@@ -1,0 +1,6 @@
+url: https://github.com/fanfyt/dsh-workspace-groups
+name: fanfyt/dsh-workspace-groups
+category: ui
+description:
+  en: Collapsible custom categories for DSH sidebar workspaces, with inline category management, drag-and-drop assignment, and Host-persisted state.
+  zh: 为 DSH 侧栏工作区提供可折叠的自定义分类，支持内联管理分类、拖动归类与由 Host 持久化的分类状态。
