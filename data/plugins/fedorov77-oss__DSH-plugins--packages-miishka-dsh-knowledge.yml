@@ -1,0 +1,5 @@
+url: https://github.com/fedorov77-oss/DSH-plugins/tree/main/packages/miishka-dsh-knowledge
+name: fedorov77-oss/DSH-plugins#miishka-dsh-knowledge
+category: docs
+description:
+  en: 'Searches every project's documents through a local SQLite full-text index and returns cited fragments.'
