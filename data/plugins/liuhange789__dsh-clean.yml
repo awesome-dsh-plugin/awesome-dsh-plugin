@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-clean
+name: liuhange789/dsh-clean
+category: dev
+description:
+  en: 'Finds the disk that DSH installs leave behind, including old generations, duplicate modules, caches, logs, tarballs and oversized session files, and shows the size of each group. Dry-run by default, moves the chosen groups into a recycle bin that restores in one command, and leaves project files untouched.'
+  zh: '找出 DSH 安装留下的磁盘占用，包括旧 generation、重复模块、缓存、日志、tarball 与超大会话文件，并标出每组的大小。默认 dry-run，确认后移入回收站且可一条命令恢复，不碰项目文件。'
