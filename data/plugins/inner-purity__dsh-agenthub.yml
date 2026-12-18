@@ -1,0 +1,6 @@
+url: https://github.com/inner-purity/dsh-agenthub
+name: inner-purity/dsh-agenthub
+category: memory
+description:
+  en: 'File-first project context and verified knowledge for DSH agents: reads a local AgentHub Seed, injects project context and verified-only recall, captures candidates for review, and adds tools and a UI for knowledge review and Seed/plugin version management.'
+  zh: '面向 DSH Agent 的文件优先项目上下文与已验证知识：读取本地 AgentHub Seed，注入项目上下文与仅 verified 的自动召回，将候选知识交给用户审阅，并通过工具和页面管理知识审阅及 Seed/插件版本。'
