@@ -1,0 +1,6 @@
+url: https://github.com/HaoDavis/dsh-skill-tags
+name: HaoDavis/dsh-skill-tags
+category: skill
+description:
+  en: Groups DSH global skills into tags and scopes a workspace or conversation to its chosen groups, with search, download and removal of skills from skills.sh.
+  zh: 给 DSH 的全局技能做标签分组，让工作区或单个对话只使用选定的技能组；还可从 skills.sh 搜索、下载和删除技能。
