@@ -1,0 +1,7 @@
+url: https://github.com/gc233402-blip/dsh-pec-cg/tree/main/work
+name: gc233402-blip/dsh-pec-cg#work
+category: remote
+description:
+  en: 'Phone gateway for DSH: pair by QR, control sessions and models, upload photos and files, and queue follow-ups while a turn runs.'
+  zh: '手机远程控制电脑上的 DSH：扫码配对、会话与模型控制、拍照/相册/文件上传，任务运行中也能排队插话。'
+icon: https://raw.githubusercontent.com/gc233402-blip/dsh-pec-cg/main/market/icons/dsh-pec-cn.png
