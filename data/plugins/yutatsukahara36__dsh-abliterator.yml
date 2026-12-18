@@ -1,0 +1,6 @@
+url: https://github.com/yutatsukahara36/dsh-abliterator
+name: yutatsukahara36/dsh-abliterator
+category: model
+description:
+  en: 'Abliterator.ai provider for DeepSeek Harness: adds an `abliterator` route (OpenAI Chat Completions, https://abliterator.ai/v1) with two abliterated models, Kimi K3.1 Pro and DeepSeek V4.1 Flash, each with 1M context, image input and reasoning levels from off to max; bring your own API key.'
+  zh: 'Abliterator.ai 的 DSH 模型供应商：添加 `abliterator` 路由（OpenAI Chat Completions，https://abliterator.ai/v1），内置两个已去除拒答（abliterated）的模型 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash，均支持 1M 上下文、图片输入及 off 到 max 的推理档位；需自备 API Key。'
