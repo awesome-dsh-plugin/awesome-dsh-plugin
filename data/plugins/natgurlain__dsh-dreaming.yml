@@ -2,6 +2,6 @@ url: https://github.com/natgurlain/dsh-dreaming
 name: natgurlain/dsh-dreaming
 category: memory
 description:
-  en: 'Once a day, after you have been idle, reads each workspace''s new sessions and updates a versioned memory of short rules that cite their sessions, loads the best rules into every new conversation, drafts SKILL.md files for your approval, and reports every change, with /dream report and /dream rollback.'
-  zh: '每天在你空闲时读取各工作区的新会话，更新带版本的记忆（每条都是引用来源会话的简短规则），把最有用的规则载入每个新对话，起草 SKILL.md 供你批准，并报告每次改动；可用 /dream report 查看、/dream rollback 撤销。'
-tarball: https://github.com/natgurlain/dsh-dreaming/releases/download/v0.3.4/dsh-dreaming-plugin-v0.3.4.tgz
+  en: 'Once a day, after you have been idle, reads each workspace''s new sessions and updates a versioned memory of short rules that cite their sessions, loads the best rules into every new conversation, turns procedures you repeat into SKILL.md skills that are checked, improved and archived without approval, and reports every change, with /dream report, /dream learn and /dream rollback.'
+  zh: '每天在你空闲时读取各工作区的新会话，更新带版本的记忆（每条都是引用来源会话的简短规则），把最有用的规则载入每个新对话；把你反复做的流程写成 SKILL.md 技能，自动检查、改进和归档，无需审批；并报告每次改动。可用 /dream report 查看、/dream learn 从当前对话生成技能、/dream rollback 撤销。'
+tarball: https://github.com/natgurlain/dsh-dreaming/releases/download/v0.4.0/dsh-dreaming-plugin-v0.4.0.tgz

@@ -2,5 +2,5 @@ url: https://github.com/Fushena/dsh-qwen-token-plan-full
 name: Fushena/dsh-qwen-token-plan-full
 category: model
 description:
-  en: 'Unofficial Qwen Token Plan provider: registers a `qwen-token-plan-full` route with a model catalog fetched from the gateway, Responses and Chat Completions protocols, server-side built-in tools, image and video generation tools, and per-entitlement budget tracking that disables a benefit once its quota is exhausted.'
-  zh: 非官方千问 Token Plan 全能路由插件：注册 `qwen-token-plan-full` 路由，从网关拉取模型目录，支持 Responses 与 Chat Completions 双协议、服务端内置工具、图片与视频生成工具，并按权益做预算跟踪，额度耗尽即停用对应权益。
+  en: 'Unofficial Qwen Token Plan provider for DSH 0.2.x/0.3.x: registers a `qwen-token-plan-full` route with persistent dynamic catalog snapshots, official Bailian doc spec parsing (1M context and non-chat filtering) and capability probing, Responses and multimodal Chat protocols, server-side built-in tools, 7 Bailian MCP equity services, image/speech/video generation tools, and a two-layer quota panel with per-entitlement budget tracking. Note: registers HTTP routes without DSH route admission.'
+  zh: 非官方阿里云百炼千问 Token Plan 模型接入插件（兼容 DSH 0.2.x/0.3.x）：注册 `qwen-token-plan-full` 路由，支持动态目录快照持久化、百炼官方文档规格解析（自动识别 1M 上下文与过滤非对话模型）与能力探测、Responses 与多模态 Chat 双协议、服务端内置工具、7 项百炼 MCP 权益通道、生图/语音/视频生成工具，以及两层免费额度面板与按项预算跟踪。注：注册了未接入 DSH 路由准入的 HTTP 路由。

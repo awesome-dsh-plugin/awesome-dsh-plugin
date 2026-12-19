@@ -1,0 +1,6 @@
+url: https://github.com/pgccc/live-compact/tree/main/packages/dsh-live-compact-pro
+name: pgccc/live-compact#dsh-live-compact-pro
+category: usage
+description:
+  en: Automatically compacts older tool output in long sessions, keeps recent steps intact and lets you recall the original text. Track compaction counts and estimated token savings by model over time.
+  zh: 长会话中自动压缩旧工具输出，保留近期步骤，随时回查原文。按模型查看压缩次数和节省的 token 趋势。

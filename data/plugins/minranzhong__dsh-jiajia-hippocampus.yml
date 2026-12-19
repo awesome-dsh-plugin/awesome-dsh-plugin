@@ -1,0 +1,7 @@
+url: https://github.com/minranzhong/dsh-jiajia-hippocampus
+name: minranzhong/dsh-jiajia-hippocampus
+category: memory
+description:
+  en: 'A local-first, citable memory engine for DeepSeek Harness with 27 CLI subcommands, a prebuilt 952-word literary lexicon and 9 word-level literary rulers.'
+  zh: '面向 DeepSeek Harness 的本地长期记忆引擎：27 个子命令，内置 952 词词级文学库与 9 把词级文学尺。'
+tarball: https://github.com/minranzhong/dsh-jiajia-hippocampus/releases/download/v1.0.2/dsh-jiajia-hippo1-1.0.2.tgz

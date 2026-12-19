@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-sidebar-shortcut-swap
+name: miorin-chan/dsh-sidebar-shortcut-swap
+category: ui
+description:
+  en: 'Swaps the default left-sidebar and right-sidebar toggle keyboard shortcuts when both commands still use their unmodified defaults without conflicts.'
+  zh: '当左右侧栏开关均仍使用无冲突的默认快捷键时，自动对调两者的键位并写入键盘快捷键设置。'

@@ -1,0 +1,7 @@
+url: https://github.com/zeusxx/dsh-model-highlight
+name: zeusxx/dsh-model-highlight
+category: ui
+description:
+  en: "Show model logos, highlight changes from a saved model or provider, and switch back from the model menu."
+  zh: "在模型按钮显示厂商图标，切换到其他模型或渠道时用品牌色提醒，可从菜单一键切回日常选择。"
+icon: https://raw.githubusercontent.com/zeusxx/dsh-model-highlight/main/assets/icon-180.png

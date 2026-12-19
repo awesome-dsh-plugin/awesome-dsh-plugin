@@ -2,5 +2,5 @@ url: https://github.com/zhanyao/dsh-code-view
 name: zhanyao/dsh-code-view
 category: ui
 description:
-  en: 'IDEA-style Java code viewer in the conversation Code tab: project tree, file tabs, definition/reference/implementation/call-hierarchy navigation, MyBatis Mapper XML, Lombok, in-file and project search, editing with mtime conflict checks, and a Git changes panel.'
-  zh: '会话顶部「代码」标签里的 IDEA 风格 Java 代码查看器：项目树、文件标签页、定义/引用/实现/调用层次跳转、MyBatis Mapper XML、Lombok、文件内与全项目搜索、带 mtime 冲突检测的编辑保存，以及 Git 变更面板。'
+  en: 'IDEA-style Java code viewer and agent-ready Java code index for DeepSeek Harness: navigation, call chains and impact analysis, change review, semantic merge pre-check, test selection and runs, and 17 read-only code_* tools.'
+  zh: 面向 DeepSeek Harness 的 IDEA 风格 Java 代码查看器与智能体代码索引：支持跳转导航、调用链与影响分析、变更审阅、语义合并预检、测试筛选与运行，以及 17 个只读 code_* 工具。

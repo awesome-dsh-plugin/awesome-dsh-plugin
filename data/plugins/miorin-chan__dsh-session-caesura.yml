@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-caesura
+name: miorin-chan/dsh-session-caesura
+category: session
+description:
+  en: 'Saves a private closing note at the end of a conversation to record progress or takeaways without sending another message to the model.'
+  zh: '在对话末尾保存私人结语笔记，用于记录进度或心得，而不会向模型发送新消息。'

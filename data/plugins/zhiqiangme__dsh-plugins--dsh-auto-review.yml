@@ -1,0 +1,6 @@
+url: https://github.com/zhiqiangme/dsh-plugins/tree/main/dsh-auto-review
+name: zhiqiangme/dsh-plugins#dsh-auto-review
+category: security
+description:
+  en: 'Settings for the built-in auto-review plugin: select a review model and reasoning effort from the configured providers, enable auto-review for new sessions, restrict reviews to sensitive operations, set a timeout and retry once after failures, request Chinese denial reasons, and ask whether to allow a blocked call once.'
+  zh: 为内置自动审查插件提供设置面板：从已配置的提供商中选择审查模型及思考强度，新会话默认开启自动审查，可仅审查敏感操作、设置超时并在失败后重试一次，要求用中文说明拒绝原因，并在拦截时询问是否放行一次。

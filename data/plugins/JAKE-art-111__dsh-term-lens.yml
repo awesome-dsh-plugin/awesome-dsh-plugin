@@ -1,0 +1,6 @@
+url: https://github.com/JAKE-art-111/dsh-term-lens
+name: JAKE-art-111/dsh-term-lens
+category: ui
+description:
+  en: 'A floating magnifier for DeepSeek Harness that explains a term — or a whole sentence you cannot follow — in plain language, with related concepts, an example, a translation and optional web verification with source domains.'
+  zh: '悬浮放大镜：划选或输入名词、或直接粘贴一段看不懂的话，立刻得到通俗定义、相关概念、例子与中英互译；名词可选联网核验并给出带域名的来源。'

@@ -1,0 +1,6 @@
+url: https://github.com/42ans/frontend-skill-atlas/tree/main/plugin
+name: 42ans/frontend-skill-atlas#plugin
+category: skill
+description:
+  en: 'Frontend design knowledge base as a DeepSeek Harness plugin: 729 sourced entries, 10 skills, and brief, lookup and check tools.'
+  zh: '前端设计知识库（DeepSeek Harness 插件）：729 条可溯源条目、10 个技能，以及 brief / lookup / check 三个工具。'

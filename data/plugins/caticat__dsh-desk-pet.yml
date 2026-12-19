@@ -1,0 +1,8 @@
+url: https://github.com/caticat/dsh-desk-pet
+name: caticat/dsh-desk-pet
+category: ui
+icon: https://raw.githubusercontent.com/caticat/dsh-desk-pet/master/icon.png
+tarball: https://github.com/caticat/dsh-desk-pet/releases/download/v0.5.0/dsh-desk-pet-0.5.0.tgz
+description:
+  en: A desktop pet sits on the composer and switches among 16 poses based on context usage and session activity. Users can preview poses, import skins and click completion notifications to reopen a conversation.
+  zh: 桌宠趴在输入框上，随上下文占用和会话活动切换 16 种姿态，支持动作预览和本地导入皮肤，点击完成通知可返回对应会话。

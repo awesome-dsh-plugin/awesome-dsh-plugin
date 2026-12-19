@@ -1,0 +1,7 @@
+url: https://github.com/Milkoto2233/dsh-bailian-coupon
+name: Milkoto2233/dsh-bailian-coupon
+category: usage
+description:
+  en: 'Shows the remaining Alibaba Cloud Bailian student voucher balance in a draggable night-crow widget docked at the bottom-right of the DSH workspace, with a seven-day usage chart and per-day detail, two display styles, and warning colors when the balance runs low. The balance is read through the Alibaba Cloud BSS OpenAPI with a RAM AccessKey or from the console page in a headless browser, and the plugin registers a bailian_balance tool for agents. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 工作区右下角显示一只可拖动的夜鸦挂件，展示阿里云百炼学生代金券的剩余余额，附带近 7 天用量柱状图与按天明细、两种显示样式和余额偏低时的预警配色。余额数据通过 RAM AccessKey 调用阿里云 BSS OpenAPI 或由无头浏览器读取控制台页面获得，插件同时注册了 bailian_balance 工具供 Agent 查询。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Milkoto2233/dsh-bailian-coupon/main/icon.png

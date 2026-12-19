@@ -2,6 +2,6 @@ url: https://github.com/wzmstudio/dsh-comsol
 name: wzmstudio/dsh-comsol
 category: tools
 description:
-  en: Adds MCP tools and a sidebar for editing, solving and viewing results from COMSOL Multiphysics 6.1 on Windows. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-tarball: https://github.com/wzmstudio/dsh-comsol/releases/download/v0.1.0/wzmstudio-dsh-comsol-0.1.0.tgz
+  en: Adds MCP tools and a sidebar for editing, solving and viewing results from COMSOL Multiphysics 6.1 on Windows.
+  zh: 在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。
+tarball: https://github.com/wzmstudio/dsh-comsol/releases/download/v0.1.1/wzmstudio-dsh-comsol-0.1.1.tgz

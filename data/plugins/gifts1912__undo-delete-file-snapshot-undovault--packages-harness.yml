@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/undo-delete-file-snapshot-undovault/tree/main/packages/harness
+name: gifts1912/undo-delete-file-snapshot-undovault#harness
+category: tools
+description:
+  en: 'Undo Delete & File Snapshot · UndoVault: takes a file snapshot before the agent deletes, moves or overwrites files from a command, and restores them (rollback) from a timeline with per-file diffs. Works with or without Git; the backup stays local.'
+  zh: 'AI误删恢复与文件快照回滚 · UndoVault：智能体用命令删除、移动、覆盖文件前自动拍文件快照，误删后可在时间线里恢复文件、逐个查看差异并回滚；有没有 Git 仓库都能用，备份只存本机。'
+icon: https://raw.githubusercontent.com/gifts1912/undo-delete-file-snapshot-undovault/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/undo-delete-file-snapshot-undovault/releases/download/v0.1.5/dsh-undo-delete-file-snapshot-undovault-0.1.5.tgz

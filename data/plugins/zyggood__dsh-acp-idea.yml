@@ -1,0 +1,6 @@
+url: https://github.com/zyggood/dsh-acp-idea
+name: zyggood/dsh-acp-idea
+category: dev
+description:
+  en: Interactive ACP v1 bridge for JetBrains IntelliJ IDEA supporting live DSH Desktop loopback bridging, streaming, native diffs/locations, presets, modes, plans, and IDEA MCP forwarding.
+  zh: 面向 JetBrains IntelliJ IDEA 的交互式 ACP v1 桥接插件，支持直连运行中 DSH Desktop、流式输出、原生 Diff/位置、预设/模式/计划与 IDEA 内置 MCP 透传。

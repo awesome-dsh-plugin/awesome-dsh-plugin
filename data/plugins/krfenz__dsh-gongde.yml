@@ -1,6 +1,7 @@
 url: https://github.com/krfenz/dsh-gongde
 name: krfenz/dsh-gongde
 category: fun
+icon: https://raw.githubusercontent.com/krfenz/dsh-gongde/main/assets/icon-180.png
 description:
   en: "A cyber wooden fish for the composer dock: knock it, or let the agent knock it, and watch merit accumulate across days, ranks and streaks. Plays a soft synthesized tok, remembers your total, and asks nothing of you."
   zh: "输入栏里的一只赛博木鱼：随手一敲，或让 agent 替你敲，功德按天累积，境界从凡人一路到佛。自带合成的「咚」声，会记住你的累计，除此之外什么都不要。"

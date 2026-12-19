@@ -1,0 +1,7 @@
+url: https://github.com/caticat/dsh-session-order
+name: caticat/dsh-session-order
+category: session
+tarball: https://github.com/caticat/dsh-session-order/releases/download/v1.1.1/local-dsh-session-order-1.1.1.tgz
+description:
+  en: Keeps sidebar sessions sorted by name, following the interface language, with the most recently updated first when names match; the sidebar's own Manual sort mode is the switch.
+  zh: 让侧栏会话按名称排序，排序规则跟随界面语言，名称相同时最近更新的在前；侧栏自带的「手动排序」即为开关。

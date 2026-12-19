@@ -1,0 +1,7 @@
+url: https://github.com/weedlu/dsh-conversation-finder
+name: weedlu/dsh-conversation-finder
+category: ui
+icon: https://raw.githubusercontent.com/weedlu/dsh-conversation-finder/main/tangdou-avatar.png
+description:
+  en: Adds a find bar to the current DSH conversation, with a magnifier beside the session title, a find bar above the composer, a Mod+F shortcut on Desktop, and a Find in conversation action in the selection pill. It searches currently rendered message and tool text literally and case-insensitively, including Chinese substrings, highlights matches in place, and steps through them with Enter and Shift+Enter.
+  zh: 在当前 DSH 会话里加查找功能，包括会话标题旁的放大镜、输入框上方的查找条、Desktop 的 Mod+F 快捷键，以及选中文字后浮动条中的「在对话中查找」。它按字面、不区分大小写地搜索当前 Chat 视图已渲染的消息和工具文字，支持中文子串，匹配会就地高亮，可用 Enter / Shift+Enter 逐个跳转。

@@ -1,0 +1,6 @@
+url: https://github.com/AGE-1000/dsh-visualstudio-using
+name: AGE-1000/dsh-visualstudio-using
+category: dev
+description:
+  en: Controls the Visual Studio debugger over EnvDTE, covering breakpoints, stepping, locals, stack, output, CPU and memory sampling, and scripted auto-debug runs.
+  zh: 通过 EnvDTE 控制 Visual Studio 调试器，支持断点、单步、局部变量、调用栈、输出、CPU 与内存采样以及自动调试。

@@ -1,0 +1,7 @@
+url: https://github.com/maratizna/dsh-expenses
+name: maratizna/dsh-expenses
+category: usage
+description:
+  en: 'Token, request and tool-call accounting for every DSH session: per-folder and per-session tables, subagent roll-up, subscription math and a local request journal.'
+  zh: '为 DSH 每个会话统计 token、请求与工具调用：按文件夹和会话的表格、子代理汇总、订阅折算与本地请求日志。'
+icon: https://raw.githubusercontent.com/maratizna/dsh-expenses/main/assets/icon-180.png

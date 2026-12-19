@@ -1,6 +1,6 @@
 url: https://github.com/sizhe03/dsh-appshot
 name: sizhe03/dsh-appshot
-category: ui
+category: vision
 description:
   en: 'On Windows, press both Ctrl keys to add the active window image and the text the app makes available to your DSH draft. This can include text outside the visible area, such as paragraphs below the fold or messages the app has already loaded. If the app exposes no text, the snapshot contains the image only.'
   zh: 在 Windows 上同时按下左右两个 Ctrl，把当前窗口的截图和应用提供的文字一起放进 DSH 草稿。网页下方的段落、已加载但滚出画面的消息，只要应用通过无障碍接口提供，也能随快照带上。应用不提供文字时，快照仍会保留截图。
