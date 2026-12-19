@@ -1,0 +1,8 @@
+url: https://github.com/ustcwzyu/dsh-recent-sessions
+name: ustcwzyu/dsh-recent-sessions
+category: session
+description:
+  en: Shows 1–20 recently updated sessions across workspaces in a collapsible list above the original folders, with directory labels and native session menus on DSH 0.3.0-rc.4.
+  zh: 在工作区顶部按更新时间列出跨目录的最近会话，保留下方的原列表，显示文件夹名并复用原生会话菜单，可折叠或选择显示 1–20 条，仅适配 DSH 0.3.0-rc.4。
+icon: https://raw.githubusercontent.com/ustcwzyu/dsh-recent-sessions/main/assets/icon-180.png
+tarball: https://github.com/ustcwzyu/dsh-recent-sessions/releases/download/v1.0.0/dsh-recent-sessions-1.0.0.tgz
