@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-dictation-refine
+name: miorin-chan/dsh-dictation-refine
+category: voice
+description:
+  en: Refines unsent drafts manually with preview, undo, and personal or workspace glossaries, plus optional rule or model cleanup after Qwen3-ASR dictation.
+  zh: 支持以预览、撤销及个人/工作区术语表手动整理未发草稿，并可在千问3-ASR 转写后按规则或模型自动精简（手动整理不限输入来源）。
