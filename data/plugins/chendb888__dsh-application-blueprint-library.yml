@@ -1,0 +1,6 @@
+url: https://github.com/chendb888/dsh-application-blueprint-library
+name: chendb888/dsh-application-blueprint-library
+category: ui
+description:
+  en: '同步正式图纸，并把固定游戏资料交给 DSH 看板与模型.'
+  zh: '自动同步、按图纸版本导入新看板、按任务读取玩法与验收资料。'
