@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/invoice-duplicate-expense-report-invosift/tree/main/packages/harness
+name: gifts1912/invoice-duplicate-expense-report-invosift#harness
+category: docs
+description:
+  en: 'Duplicate Invoice & Expense Report · InvoSift: reads Chinese e-invoices in PDF, OFD and XML from a folder, lists number, date and amount, flags duplicate claims, and fills your company''s expense Excel template; files are parsed on your computer and invoices are not verified with the tax authority.'
+  zh: '电子发票查重与报销表 · InvoSift：批量读取 PDF、OFD、数电票 XML 三种发票，汇总号码、日期、金额，找出重复报销，按公司模板填好报销 Excel；文件在本机解析，不查验真伪。'
+icon: https://raw.githubusercontent.com/gifts1912/invoice-duplicate-expense-report-invosift/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/invoice-duplicate-expense-report-invosift/releases/download/v0.1.6/dsh-invoice-duplicate-expense-report-invosift-0.1.6.tgz
