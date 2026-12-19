@@ -2,5 +2,5 @@ url: https://github.com/miorin-chan/dsh-atlas-list
 name: miorin-chan/dsh-atlas-list
 category: ui
 description:
-  en: 'List Atlas bundle with a unified settings outline for three-mode sidebar filtering, draft markers, watched sessions, active background jobs, and collapsed status counts.'
-  zh: '列表模块化改良计划聚合包，自带统一成员大纲与设置面板，集成左侧栏三态过滤、未发草稿标记、常驻会话、跨会话后台任务与合起侧栏状态计数。'
+  en: List Atlas bundle with a unified settings outline for sidebar list modes, draft markers, workspace subtitles, watched sessions, approvals, jobs, and counts.
+  zh: 列表模块化改良计划聚合包，自带统一成员大纲与设置面板，集成侧栏列表视图、草稿标记、工作区副标题、常驻会话、侧栏待审批、后台任务与合起状态计数。
