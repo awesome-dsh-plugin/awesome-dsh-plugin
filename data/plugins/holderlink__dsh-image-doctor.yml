@@ -1,0 +1,6 @@
+url: https://github.com/holderlink/dsh-image-doctor
+name: holderlink/dsh-image-doctor
+category: tools
+description:
+  en: "Check whether an image has real transparency or a baked checkerboard background, and whether white clothing will merge with it."
+  zh: "检查图片是不是真透明：有 alpha 还是烘焙棋盘格，白衣服会不会和背景粘在一起。"
