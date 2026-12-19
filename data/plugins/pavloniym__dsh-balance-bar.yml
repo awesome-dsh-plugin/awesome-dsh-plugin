@@ -1,0 +1,5 @@
+url: https://github.com/pavloniym/dsh-balance-bar
+name: pavloniym/dsh-balance-bar
+category: usage
+description:
+  en: Shows the DeepSeek account balance in the DSH sidebar with a configurable progress target and currency selector.
