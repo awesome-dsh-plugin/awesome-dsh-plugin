@@ -1,0 +1,7 @@
+url: https://github.com/Lincoln-cn/dsh-jcodeindex
+name: Lincoln-cn/dsh-jcodeindex
+category: tools
+description:
+  en: Bundles JCodeIndex as a DSH MCP server and usage skill for local Java/Spring code navigation, including symbols, references, call graphs, API routes, Spring bean dependencies and related tests. Requires Java 21+ and a configured project root; tools load on demand by default.
+  zh: 将 JCodeIndex 以 DSH MCP 服务器和内置技能的形式提供，用于本地 Java/Spring 代码导航：符号、引用、调用图、API 路由、Spring Bean 依赖与相关测试。需要 Java 21+ 并配置项目根目录；工具默认按需加载。
+tarball: https://github.com/Lincoln-cn/dsh-jcodeindex/releases/download/v0.1.1/dsh-jcodeindex-0.1.1.tgz
