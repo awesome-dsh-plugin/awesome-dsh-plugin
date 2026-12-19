@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-mroute
+name: orphiczhou/dsh-mroute#plugin-mroute
+category: model
+description:
+  en: 'Model route advisor for DSH: ranks API channels finance-first (monthly > voucher > prepaid) with live balance reads, and offers dispatch pre-check, model pick and eval tools.'
+  zh: 'DSH 模型路由顾问：按付费类型优先级排序渠道并读取余额，提供派遣预检、选型建议与模型评测工具。'

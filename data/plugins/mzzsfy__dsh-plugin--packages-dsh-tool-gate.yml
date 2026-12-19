@@ -2,6 +2,6 @@ url: https://github.com/mzzsfy/dsh-plugin/tree/main/packages/dsh-tool-gate
 name: mzzsfy/dsh-plugin#dsh-tool-gate
 category: tools
 description:
-  en: 'Deferred tool loading gate, applied at the global layer and at every per-agent scope layer: allowlisted tools are injected in full, the rest carry a defer_loading mark so the host search chain (tool_search) can activate them on demand; on routes without native deferred loading the marked tools are folded into placeholders that keep tool names and argument shapes visible. A settings card configures the allowlist.'
-  zh: '工具白名单延迟加载,全局层与全部 per-agent scope 层同时生效:白名单内工具全量注入,其余打 defer_loading 标,由宿主 tool_search 检索链按需激活;无原生延迟加载能力的三方路由折叠为保留名字与参数骨架的占位。设置卡可视配置白名单。'
+  en: 'Loads tool descriptions on demand to save input tokens: on supported model connections the AI first sees full descriptions of frequently used tools and looks up the rest when needed, while routes without native deferred loading fall back to placeholders plus a tool_search lookup. A settings card under Settings → Tool lazy loading chooses the frequently used tools; the rest are per-layer allowlist folded.'
+  zh: '按需加载工具说明以节省输入 token:在支持的模型连接上,AI 先看常用工具的完整说明,其余可用工具等用到时再查;不支持原生延迟加载的路由降级为占位说明加 tool_search 按需检索。可在「设置 → 工具懒加载」选择常用工具,其余工具在全局层与 per-agent scope 层按白名单折叠。'
 icon: https://raw.githubusercontent.com/mzzsfy/dsh-plugin/main/assets/icons/png/dsh-tool-gate.png

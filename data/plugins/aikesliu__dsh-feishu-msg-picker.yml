@@ -1,0 +1,7 @@
+url: https://github.com/aikesliu/dsh-feishu-msg-picker
+name: aikesliu/dsh-feishu-msg-picker
+category: tools
+description:
+  en: "Feishu message picker for DeepSeek Harness: browse chats, read history, and quote messages into the composer via a local lark-cli login."
+  zh: "DeepSeek Harness 的飞书消息引用插件：通过本机 lark-cli 用户登录浏览会话、查看聊天记录，并勾选消息把原文插入输入框。"
+tarball: https://github.com/aikesliu/dsh-feishu-msg-picker/releases/download/v0.1.7/dsh-feishu-msg-picker-0.1.7.tgz

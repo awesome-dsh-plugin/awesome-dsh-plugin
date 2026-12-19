@@ -2,7 +2,7 @@ url: https://github.com/ashtina980-arch/dsh-ai-girl-office
 name: ashtina980-arch/dsh-ai-girl-office
 category: theme
 icon: https://raw.githubusercontent.com/ashtina980-arch/dsh-ai-girl-office/main/icon.png
-tarball: https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/download/v1.1.0/dsh-ai-girl-office-1.1.0.tgz
+tarball: https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/download/v1.2.0/dsh-ai-girl-office-1.2.0.tgz
 description:
-  en: AI Girl Office pairs four pixel-art themes with twelve scenes and character portraits that switch by model, workspace or manual selection.
-  zh: AI娘事务所提供四套像素主题、十二张场景与双立绘，可按模型、工作区或手动切换。
+  en: An immersive AI character theme plugin for DSH. Give every AI a world of its own. Includes four distinct pixel-art themes for DeepSeek, GPT, Claude, and Gemini, featuring twelve fantasy scenes, dual character portraits, and matching UI designs. Supports automatic model-based switching, workspace binding, and manual theme selection.
+  zh: 专为 DSH 打造的沉浸式 AI 角色主题插件。让每一位 AI 都拥有自己的专属世界。提供 DeepSeek、GPT、Claude、Gemini 四套独立像素主题，内置十二张幻想场景、角色双立绘与配套界面美化，支持模型自动联动、工作区绑定及手动切换。

@@ -1,6 +1,7 @@
 url: https://github.com/caticat/dsh-session-delete
 name: caticat/dsh-session-delete
 category: session
+tarball: https://github.com/caticat/dsh-session-delete/releases/download/v0.2.1/local-session-delete-0.2.1.tgz
 description:
   en: 'Adds native-styled sidebar menus and confirmation dialogs to permanently delete a session or delete a workspace with its sessions, including logs, projection caches, linked subagents, schedules, spill files and unreferenced chat attachments; project files on disk are kept, and active sessions can be stopped first.'
   zh: '在侧栏菜单中加入原生风格的确认弹窗，支持永久删除单个会话，或删除工作区及其全部会话（也可仅清理已归档会话）：一并清理日志、投影缓存、关联子智能体、定时任务、溢出临时文件及不再被其他会话引用的对话附件；不动磁盘上的项目文件，运行中的会话可先停止再删除。'

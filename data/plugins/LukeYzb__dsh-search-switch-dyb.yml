@@ -1,0 +1,7 @@
+url: https://github.com/LukeYzb/dsh-search-switch-dyb
+name: LukeYzb/dsh-search-switch-dyb
+category: ui
+description:
+  en: 'Switchable conversation UI tweaks for DeepSeek Harness: find in this chat or every chat by title, content or both with case, whole-word and regex options plus recent searches, fuzzy @ candidates, a draggable composer height, pinned plugin switches, and left-aligned decision buttons.'
+  zh: '可单独开关的对话界面修正：当前会话 / 全部会话搜索（标题、内容或两者，区分大小写、整词、正则、最近搜索）、@ 候选模糊匹配、可拖动输入框高度、操控开关中心、确认按钮靠左。'
+icon: https://raw.githubusercontent.com/LukeYzb/dsh-search-switch-dyb/main/assets/icon-256.png

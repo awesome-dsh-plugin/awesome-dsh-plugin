@@ -1,0 +1,7 @@
+url: https://github.com/aniu66y-source/dsh-tool-call-guard
+name: aniu66y-source/dsh-tool-call-guard
+category: security
+icon: https://raw.githubusercontent.com/aniu66y-source/dsh-tool-call-guard/main/icon.png
+description:
+  en: 'Intercepts malformed tool calls whose id or name is empty before they enter session history, retries the step a bounded configurable number of times, and shows live interception statistics on the plugin page.'
+  zh: '在工具调用的 id 或名称为空时，于其进入会话历史前整体拦截，按可配置的有限次数自动重试，并在插件页实时显示拦截统计。'

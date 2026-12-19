@@ -1,0 +1,7 @@
+url: https://github.com/suifeng3051/dsh-baidu-library
+name: suifeng3051/dsh-baidu-library
+category: docs
+icon: https://raw.githubusercontent.com/suifeng3051/dsh-baidu-library/main/assets/icon-360.png
+description:
+  en: 'Native DSH document library plugin: edit Markdown with live preview and autosave in the left sidebar, preview PDF, HTML, Word, PowerPoint, and Excel files, and upload, download, or read directly from Baidu Netdisk. Built-in library tools let agents load, query, and write library documents on demand (requires the bdpan CLI installed and signed in).'
+  zh: 'DSH 原生资料库插件：天然兼容 DeepSeek Harness，在左侧栏编辑 Markdown（实时预览、自动保存），预览 PDF/HTML 与 Word/PowerPoint/Excel 文件，上传下载读取直连百度网盘；内置库工具让 Agent 随时查询、读取和写入资料库文档（需本机安装并登录 bdpan 命令行）。'

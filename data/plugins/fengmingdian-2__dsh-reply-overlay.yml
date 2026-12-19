@@ -2,5 +2,5 @@ url: https://github.com/fengmingdian-2/dsh-reply-overlay
 name: fengmingdian-2/dsh-reply-overlay
 category: ui
 description:
-  en: Windows-only always-on-top sticky note that shows the latest DSH assistant reply without stealing focus; keeps a scrollable reply history on disk, with configurable opacity, colors, font size, drag and resize, a click-through toggle with its own hotkey, a boss key and a tray menu mirroring the note menu. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 仅 Windows 的置顶半透明便签：显示 DSH 最新回复且不抢焦点；保留可回看的历史记录，支持透明度/颜色/字号/拖动缩放、穿透热键与老板键、托盘菜单。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Windows-only always-on-top sticky note that shows the latest DSH assistant reply without stealing focus; keeps a scrollable reply history on disk, with configurable opacity, colors, font size, drag and resize, a click-through toggle with its own hotkey, a boss key and a tray menu mirroring the note menu. Since v0.2.6 it starts only when summoned with the /overlay command. The read-only status route is anonymous at the DSH layer. Note: registers HTTP routes without DSH route admission.'
+  zh: 仅 Windows 的置顶半透明便签：显示 DSH 最新回复且不抢焦点；保留可回看的历史记录，支持透明度/颜色/字号/拖动缩放、穿透热键与老板键、托盘菜单。自 v0.2.6 起仅在通过 /overlay 手动调出时启动；只读的 status 路由在 DSH 层为匿名。注：注册了未接入 DSH 路由准入的 HTTP 路由。

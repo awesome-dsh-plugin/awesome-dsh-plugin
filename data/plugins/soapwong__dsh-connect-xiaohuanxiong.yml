@@ -1,0 +1,8 @@
+url: https://github.com/soapwong/dsh-connect-xiaohuanxiong
+name: soapwong/dsh-connect-xiaohuanxiong
+category: model
+icon: https://raw.githubusercontent.com/soapwong/dsh-connect-xiaohuanxiong/main/icons/dsh-connect-xiaohuanxiong-128.png
+tarball: https://github.com/soapwong/dsh-connect-xiaohuanxiong/releases/latest/download/dsh-connect-xiaohuanxiong.tgz
+description:
+  en: 'Connects SenseTime Xiaohuanxiong (Raccoon) models to DSH 0.1.7-0.3.x over an authenticated local loopback OpenAI-compatible shim, with browser OAuth, QR code sign-in, manual token or desktop-app credential import, live model catalog discovery, thinking-level mapping, and a standalone CLI. Note: registers HTTP routes without DSH route admission.'
+  zh: 通过带鉴权的本地回环 OpenAI 兼容层将商汤小浣熊（Raccoon）模型接入 DSH 0.1.7-0.3.x，支持浏览器 OAuth、扫码登录、手动填入令牌或导入桌面客户端登录态，提供实时模型目录发现、思考强度映射与独立 CLI。注：注册了未接入 DSH 路由准入的 HTTP 路由。

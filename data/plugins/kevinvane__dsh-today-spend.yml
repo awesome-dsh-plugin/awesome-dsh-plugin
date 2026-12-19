@@ -1,0 +1,7 @@
+url: https://github.com/kevinvane/dsh-today-spend
+name: kevinvane/dsh-today-spend
+category: usage
+description:
+  en: 'Shows estimated model spend for today below the composer, with budget progress, cache-hit savings, peak/off-peak split, session attribution and CSV/JSON export.'
+  zh: '在输入框下方显示今日模型调用估算花费，并提供预算进度、缓存节省、峰谷拆分、会话归因与 CSV/JSON 导出。'
+tarball: https://github.com/kevinvane/dsh-today-spend/releases/download/v2.3.1/local-today-spend-2.3.1.tgz

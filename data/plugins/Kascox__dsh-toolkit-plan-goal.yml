@@ -1,0 +1,6 @@
+url: https://github.com/Kascox/dsh-toolkit-plan-goal
+name: Kascox/dsh-toolkit-plan-goal
+category: workflow
+description:
+  en: 'Adds an Execute as goal action to DSH plan review that approves the plan, creates a persistent goal, and continues execution across goal rounds.'
+  zh: '在 DSH 计划评审卡中增加「以目标模式执行」，批准计划并创建持久目标，由目标续行机制继续执行。'

@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-lark-kb-mcp
+name: orphiczhou/dsh-mroute#plugin-lark-kb-mcp
+category: tools
+description:
+  en: 'Mounts the official @larksuiteoapi/lark-mcp knowledge-base server into DSH via dsh-mcp-client with credential injection, exposing Bitable, Docx, Drive and Wiki tools; requires your own Feishu app credentials.'
+  zh: '经 dsh-mcp-client 把官方 lark-mcp 知识库工具挂进 DSH，支持凭据注入，提供飞书多维表格/文档/云盘/知识库工具；需自备飞书应用凭据。'

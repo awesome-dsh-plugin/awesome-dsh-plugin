@@ -2,5 +2,5 @@ url: https://github.com/yvaine2007/dsh-context-manager
 name: yvaine2007/dsh-context-manager
 category: memory
 description:
-  en: Auto-compaction threshold control plus SQLite tool-output offload with ctx_search/ctx_resume; a context pill and management panel in the chat bar.
-  zh: 自动压缩阈值控制 + 工具输出卸载到本地 SQLite(FTS5),提供 ctx_search/ctx_resume 检索;输入栏胶囊与上下文管理面板。
+  en: Auto-compaction threshold control, SQLite tool-output offload with ctx_search/ctx_resume, and one-click LLM-generated session handoff (HANDOFF.md) viewable in the context panel.
+  zh: 自动压缩阈值控制 + 工具输出卸载到本地 SQLite(FTS5),提供 ctx_search/ctx_resume 检索;一键 LLM 生成交接文档(HANDOFF.md),可在上下文面板查看。

@@ -1,0 +1,7 @@
+url: https://github.com/q35888/novel-reader-z
+name: q35888/novel-reader-z
+category: fun
+description:
+  en: Read local TXT, MD, and EPUB books inline inside tool-call rows with fixed-height paging, chapter search, and boss-key hiding.
+  zh: 将本地 TXT、MD 与 EPUB 小说嵌入工具调用行内阅读，支持固定高度分页、章节跳转与老板键隐藏。
+icon: https://raw.githubusercontent.com/q35888/novel-reader-z/main/assets/icon-180.png

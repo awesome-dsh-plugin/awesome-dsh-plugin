@@ -1,0 +1,6 @@
+url: https://github.com/DingLiPlus/dsh-t3-model-picker-enhanced
+name: DingLiPlus/dsh-t3-model-picker-enhanced
+category: ui
+description:
+  en: 'Enhanced unofficial fork of yusufameri/dsh-t3-model-picker: the composer trigger shows the active reasoning effort as a small pill read from host-declared metadata, and the picker footer restores the Agent Team collaboration entry rendered from host-registered options with its official detail pane.'
+  zh: 'yusufameri/dsh-t3-model-picker 的非官方增强版：触发器上以轻量胶囊外显当前生效的推理等级（读取宿主声明而非硬编码），并在选择器底栏恢复智能体团队协作入口，渲染宿主注册的条目并打开官方详情页。'

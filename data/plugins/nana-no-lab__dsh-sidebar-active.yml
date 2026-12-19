@@ -1,0 +1,7 @@
+url: https://github.com/nana-no-lab/dsh-sidebar-active
+name: nana-no-lab/dsh-sidebar-active
+category: ui
+icon: https://raw.githubusercontent.com/nana-no-lab/dsh-sidebar-active/main/assets/icon-180.png
+description:
+  en: A compact collapsible Active group for the DSH sidebar with running, waiting and unread sessions, group-local retention for finished rows, a fixed sidebar order of native pinned block, Active group and ordinary conversations, session archiving with a task-listing confirmation popover and undo, a touch/narrow More actions menu, subagent roll-up, inline approvals, and Alt+J / Alt+K cycling.
+  zh: 在 DSH 左侧栏提供一个可折叠的“进行中”分组，汇总运行中、等待处理和未读完成的会话；侧栏顺序稳定为原生置顶、进行中、普通会话，已完成会话可在分组内暂留，归档前用确认浮层列出会被停止的工作并在成功后支持撤销，触屏或窄屏可从“更多操作”菜单暂留和归档，另有子代理归并展开、行内审批及 Alt+J / Alt+K 循环跳转。
