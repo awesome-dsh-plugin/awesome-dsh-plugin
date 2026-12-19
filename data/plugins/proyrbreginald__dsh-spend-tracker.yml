@@ -1,0 +1,7 @@
+url: https://github.com/proyrbreginald/dsh-spend-tracker
+name: proyrbreginald/dsh-spend-tracker
+category: usage
+icon: https://raw.githubusercontent.com/proyrbreginald/dsh-spend-tracker/main/assets/icon-180.png
+description:
+  en: "Estimates per-turn and session spending from local DSH session logs, adds a left-sidebar cost page with charts and model breakdowns, and shows the account balance."
+  zh: "按本地 DSH 会话日志估算每轮与整段会话花费，在左侧栏提供费用统计页（今日/近 7 天/近 30 天、趋势图、模型分布），并显示当前 DeepSeek 账号余额。"
