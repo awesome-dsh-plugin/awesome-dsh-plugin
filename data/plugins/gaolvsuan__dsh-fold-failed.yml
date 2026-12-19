@@ -2,5 +2,5 @@ url: https://github.com/gaolvsuan/dsh-fold-failed
 name: gaolvsuan/dsh-fold-failed
 category: ui
 description:
-  en: 'Collapse sections of a reply by heading or content type, and fold the process or full conversation turn after a failure or interruption.'
-  zh: '按标题或内容类型折叠回复小节，失败或中断后可收起执行过程或整个轮次。'
+  en: 'Folds reply sections by heading or content type and collapses a turn or its intermediate steps after a failure, interruption or follow-up answer.'
+  zh: '可按标题或内容类型折叠回复小节，回合失败、中断或中途补答后也能收起执行过程或整轮对话。'
