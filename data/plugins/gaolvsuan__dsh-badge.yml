@@ -3,5 +3,5 @@ name: gaolvsuan/dsh-badge
 category: notify
 icon: https://raw.githubusercontent.com/gaolvsuan/dsh-badge/main/assets/icon-dot-180.png
 description:
-  en: Shows unread counts and pending questions on the browser tab and Windows taskbar. Completion chimes can be muted on a timer.
-  zh: 在浏览器标签页和 Windows 任务栏显示未读数和待回答问题，支持回合结束提示音和定时静音。
+  en: 'Shows unread turns and pending questions on the browser tab and Windows taskbar, with timed mute and shared completion chimes across same-origin tabs.'
+  zh: '在浏览器标签页和 Windows 任务栏显示未读数和待回答问题，支持定时静音，同源标签页会合并同一回合的提示音。'
