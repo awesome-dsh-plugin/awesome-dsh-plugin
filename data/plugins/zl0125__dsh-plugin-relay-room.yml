@@ -1,0 +1,7 @@
+url: https://github.com/zl0125/dsh-plugin-relay-room
+name: zl0125/dsh-plugin-relay-room
+category: session
+description:
+  en: Compare independent answers from multiple AI agents, discuss them in a shared workspace chat, and search the conversation history.
+  zh: 在同一工作区群聊中对比多个 AI 的独立回答，继续讨论并检索历史消息。
+icon: https://raw.githubusercontent.com/zl0125/dsh-plugin-relay-room/master/docs/icon-180.png
