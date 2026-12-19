@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/wechat-markdown-article-format-welayout/tree/main/packages/harness
+name: gifts1912/wechat-markdown-article-format-welayout#harness
+category: docs
+description:
+  en: 'WeChat Markdown & Article Format · WeLayout: turns Markdown or Word drafts into WeChat Official Account HTML with inline styles, keeps lists, code and tables in forms the editor preserves, turns outside links into reference notes, and previews in the sidebar with one-click copy.'
+  zh: '公众号排版与Markdown转公众号 · WeLayout：把 Markdown 或 Word 稿排成可直接粘贴进微信公众号后台的格式，样式内联，列表、代码、表格不易走样，外链转文末参考链接，右侧栏预览后一键复制；排版在本机完成。'
+icon: https://raw.githubusercontent.com/gifts1912/wechat-markdown-article-format-welayout/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/wechat-markdown-article-format-welayout/releases/download/v0.1.5/dsh-wechat-markdown-article-format-welayout-0.1.5.tgz
