@@ -1,0 +1,7 @@
+url: https://github.com/alei37/dsh-weaveflow
+name: alei37/dsh-weaveflow
+category: ui
+description:
+  en: "Multi-board collaboration canvas in the right sidebar that maps a workspace's Markdown workflow files to draggable nodes and edges, with six canvas_* agent tools, scoped tickets, proposals, previews, freeze protection, review gates and live SSE sync across sessions."
+  zh: "右侧边栏的多画板协作工作流画布：把工作区里的 Markdown 流程文件映射为可拖拽的节点与连线，提供六个 canvas_* Agent 工具、范围票据、提议、预览、冻结保护、审批门以及跨会话的实时 SSE 同步。"
+tarball: https://github.com/alei37/dsh-weaveflow/releases/latest/download/dsh-weaveflow.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-path-guard
+name: MeliodasYa/dsh-path-guard
+category: security
+description:
+  en: 'Zero-token path traversal and Zip Slip auditor flagging request input reaching path.join/resolve, sendFile, fs and open() sinks, tarfile.extractall() without filter, unchecked archive entry paths, startsWith(root) prefix bypasses, and naive ''../'' stripping, with a safeJoin/safe_join generator.'
+  zh: '零 Token 路径穿越与 Zip Slip 审计器：揪出请求参数直达 path.join/resolve、sendFile、fs 与 open() 的文件读写、未加 filter 的 tarfile.extractall()、未校验的压缩包条目路径、startsWith(root) 前缀绕过以及可被 ''....//'' 绕过的 ''../'' 过滤，并生成 safeJoin/safe_join 安全拼接函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-path-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-path-guard/releases/download/v0.1.0/dsh-path-guard-0.1.0.tgz

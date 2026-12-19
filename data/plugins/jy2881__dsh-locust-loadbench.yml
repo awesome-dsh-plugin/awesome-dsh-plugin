@@ -2,6 +2,6 @@ url: https://github.com/jy2881/dsh-locust-loadbench
 name: jy2881/dsh-locust-loadbench
 category: dev
 description:
-  en: 'Locust load-testing workbench in the DSH right sidebar: natural-language API intake, task composition, dry runs, local or SSH-distributed runs, and reports. Note: registers HTTP routes without DSH route admission.'
-  zh: DSH 右侧栏的 Locust 压测工作台：自然语言录入接口、编排任务、试跑，支持本机或 SSH 分布式执行并查看报告。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Locust load-testing workbench in the DSH right sidebar: natural-language API intake, task composition, dry runs, local or SSH-distributed runs, and reports.'
+  zh: DSH 右侧栏的 Locust 压测工作台：自然语言录入接口、编排任务、试跑，支持本机或 SSH 分布式执行并查看报告。
 icon: https://raw.githubusercontent.com/jy2881/dsh-locust-loadbench/master/assets/icon-256.png

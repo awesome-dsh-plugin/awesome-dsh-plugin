@@ -1,0 +1,6 @@
+url: https://github.com/iibyteCoder/dsh-plugins/tree/main/packages/control-hub
+name: iibyteCoder/dsh-plugins#control-hub
+category: session
+description:
+  en: 'Ten cross-session tools for DeepSeek Harness — list, read, search, create, edit, archive, restore, message, wake and wait on sessions, each with its own policy, plus a Chinese configuration console on the plugin page.'
+  zh: 'DeepSeek Harness 的 10 个跨会话工具——列出、查看、搜索、创建、修改、归档、恢复会话，以及投递消息、唤醒、等待；每个工具都有独立策略，并在插件详情页提供中文配置台。'

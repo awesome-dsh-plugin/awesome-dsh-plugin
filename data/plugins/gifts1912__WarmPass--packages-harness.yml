@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/WarmPass/tree/main/packages/harness
-name: gifts1912/WarmPass#harness
-category: session
-description:
-  en: 'AI Chat History & Session Handoff · WarmPass: resume session context from Claude Code, Codex, Cursor, VS Code or Antigravity, switch agent without pasting transcripts, and keep session memory in a local capsule under 1,500 tokens.'
-  zh: 'AI 对话历史续聊与会话迁移 · WarmPass：列出 Claude Code、Codex、Cursor、VS Code、Antigravity 的历史会话和对话记录，选一个做会话接力、换工具接着做，只带不超过 1500 Token 的上下文记忆摘要，本机只读。'
-icon: https://raw.githubusercontent.com/gifts1912/WarmPass/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/WarmPass/releases/download/v0.1.10/dsh-warmpass-0.1.10.tgz
