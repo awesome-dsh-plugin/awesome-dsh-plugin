@@ -2,5 +2,5 @@ url: https://github.com/miorin-chan/dsh-atlas-profile
 name: miorin-chan/dsh-atlas-profile
 category: market
 description:
-  en: 'Adds an Atlas tab under native Settings to switch between four Modular Improvement Plan experience profiles and toggle common high-level preferences.'
-  zh: '在原生设置页新增「模块化改良计划」一级页签，支持一键切换四套高层体验方案与常用功能开关。'
+  en: Adds Settings → Atlas to combine tasks, tune session switching and sidebar or right-panel layout, and preview setting and bundle diffs before applying.
+  zh: 在原生「设置 → 模块化改良计划」页签中组合使用场景，调整会话切换、左栏整理与右栏布局，应用前预览变更差异与所需安装的成员包。
