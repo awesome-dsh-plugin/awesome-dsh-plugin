@@ -2,5 +2,5 @@ url: https://github.com/Weaxs/stock-analysis-plugin/tree/main/dsh
 name: Weaxs/stock-analysis-plugin#dsh
 category: tools
 description:
-  en: Track a stock watchlist, review financial statements, screen stocks, and backtest trading strategies.
-  zh: 跟踪自选股行情、查阅财报、筛选股票和回测交易策略。
+  en: Track stocks across six markets on one dashboard, ask which of your watchlist stocks fell the most today, and use chat to compare financials, screen stocks, and backtest strategies.
+  zh: 在一张仪表盘上跟踪六个市场的自选股，直接问「今天哪几只跌得最多？」也能用中文对比财报、筛选股票和回测策略。
