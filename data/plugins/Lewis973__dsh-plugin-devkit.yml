@@ -4,4 +4,4 @@ category: dev
 description:
   en: 'DSH plugin-authoring teaching skill and host tools: read-only plugin_check with P0/P1/P2 findings, plugin_scaffold with four templates, plugin_pack, plugin_trial and plugin_clean. Teaches frontend and backend plugin work, merge/simplify rules, and an automatic final GitHub plus plugin-market publishing step.'
   zh: 'DSH 插件开发教学 skill 与 Host 工具：只读 plugin_check（P0/P1/P2）、四种模板 plugin_scaffold、plugin_pack、plugin_trial、plugin_clean；教其他会话做插件前后端、合并精简，最后自动提交 GitHub 与插件市场。'
-tarball: https://github.com/Lewis973/dsh-plugin-devkit/releases/download/v0.3.0/dsh-plugin-devkit-0.3.0.tgz
+tarball: https://github.com/Lewis973/dsh-plugin-devkit/releases/download/v0.3.1/dsh-plugin-devkit-0.3.1.tgz
