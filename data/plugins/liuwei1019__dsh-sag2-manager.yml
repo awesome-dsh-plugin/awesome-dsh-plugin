@@ -1,7 +1,0 @@
-url: https://github.com/liuwei1019/dsh-sag2-manager
-name: liuwei1019/dsh-sag2-manager
-category: tools
-description:
-  en: 'Manage local SAG2 knowledge bases in DeepSeek Harness: browse libraries and documents, drag-and-drop import, delete documents or libraries, per-conversation library picker, and six sag2_* search/ingest Host tools. Local SQLite FTS5/BM25 index + Qwen3-Reranker-0.6B reranker; needs a local SAG2 Python 3.11+ runtime.'
-  zh: '在 DeepSeek Harness 中管理本地 SAG2 知识库：查看分区和文档、拖拽导入文件、删除文档或分区、为每个会话选择检索分区，并通过六个 Host 工具检索（本地 SQLite FTS5/BM25 索引 + Qwen3-Reranker-0.6B 重排模型）。需要本地 SAG2 Python 运行环境（Python 3.11+）。'
-icon: https://raw.githubusercontent.com/liuwei1019/dsh-sag2-manager/main/assets/icon-180.png
