@@ -2,6 +2,6 @@ url: https://github.com/Lincoln-cn/dsh-jcodeindex
 name: Lincoln-cn/dsh-jcodeindex
 category: tools
 description:
-  en: Bundles JCodeIndex as a DSH MCP server, usage skill and settings card for local Java/Spring code navigation. Tick DSH workspaces or use the brand-marked folder context menu to enable indexing without typing paths. New or changed projects index automatically in the background. Works with Java 21+ or an optional SHA-256-verified GraalVM native binary downloaded explicitly from the plugin settings. Tools load on demand by default.
-  zh: 将 JCodeIndex 以 DSH MCP 服务器、内置技能和设置卡片的形式提供，用于本地 Java/Spring 代码导航。可直接勾选 DSH 工作区，或通过带 JCodeIndex 品牌图标的目录右键菜单启用索引，无需手填路径；新增或变更的项目会自动在后台建立索引。支持 Java 21+，也可在插件设置中按需显式下载经 SHA-256 校验的 GraalVM 原生版，不再强制依赖 JDK。工具默认按需加载。
-tarball: https://github.com/Lincoln-cn/dsh-jcodeindex/releases/download/v0.3.2/dsh-jcodeindex-0.3.2.tgz
+  en: Bundles JCodeIndex as a DSH MCP server, usage skill, settings card and a standalone Code Index sidebar panel for local Java/Spring navigation. Tick DSH workspaces or use the brand-marked folder menu; new projects index automatically. The panel shows real per-project status, index size, symbol/file counts, elapsed time and logs, and adds/removes or rebuilds workspaces without deleting indexes. Works with Java 21+ or an optional SHA-256-verified GraalVM native binary downloaded explicitly from settings. Tools load on demand by default.
+  zh: 将 JCodeIndex 以 DSH MCP 服务器、内置技能、设置卡片和独立「代码索引」侧栏面板的形式提供，用于本地 Java/Spring 代码导航。可勾选 DSH 工作区或使用带品牌图标的目录右键菜单，新项目自动后台索引。面板展示各项目真实状态、索引体积、符号/文件数、用时和日志，可添加、移除工作区或重建索引，移除不删已有索引。支持 Java 21+，也可在设置中显式下载经 SHA-256 校验的 GraalVM 原生版。工具默认按需加载。
+tarball: https://github.com/Lincoln-cn/dsh-jcodeindex/releases/download/v0.4.0/dsh-jcodeindex-0.4.0.tgz
