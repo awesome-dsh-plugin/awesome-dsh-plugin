@@ -2,5 +2,5 @@ url: https://github.com/miorin-chan/dsh-atlas-mobile
 name: miorin-chan/dsh-atlas-mobile
 category: remote
 description:
-  en: 'Mobile Atlas bundle with a unified settings outline for phone Web UI left-edge swipe-back navigation and iOS Home Screen top blur clearance.'
-  zh: '移动端模块化改良计划聚合包，自带统一成员大纲与设置面板，集成手机版 Web 界面左缘侧滑返回与 iOS 主屏幕应用顶部模糊带留白。'
+  en: Mobile Atlas bundle with a unified settings outline for phone left-edge swipe-back navigation, iOS Home Screen top clearance, and tap-to-focus composer.
+  zh: 移动端模块化改良计划聚合包，自带统一成员大纲与设置面板，集成手机版 Web 左缘侧滑返回、iOS 主屏幕顶部留白与点按输入框再聚焦。
