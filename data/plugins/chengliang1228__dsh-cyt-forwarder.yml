@@ -1,0 +1,6 @@
+url: https://github.com/chengliang1228/dsh-cyt-forwarder
+name: chengliang1228/dsh-cyt-forwarder
+category: tools
+description:
+  en: 'Local freight-forwarding workspace for DeepSeek Harness - hosts the ChengyunTong backend with data kept on this machine, covering orders, inquiries, documents, finance and AI staff.'
+  zh: '辰运通货代工作台：在 DeepSeek Harness 本地托管辰运通后端，数据只存本机，涵盖订单、询价、单证、财务与 AI 数字员工。'

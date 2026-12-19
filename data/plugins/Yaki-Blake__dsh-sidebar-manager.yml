@@ -1,0 +1,8 @@
+url: https://github.com/Yaki-Blake/dsh-sidebar-manager
+name: Yaki-Blake/dsh-sidebar-manager
+category: ui
+description:
+  en: 'Docks hidden DSH Web sidebar entries into the native More menu: toggle each entry there, restore all with one click, and keep Desktop hidden preferences in a local JSON file.'
+  zh: '把 DSH Web 侧边栏中被隐藏的入口集中收纳进原生「更多」菜单：在菜单内逐项显示/隐藏、一键全部恢复；桌面端将隐藏偏好保存到本地 JSON 文件。'
+icon: https://raw.githubusercontent.com/Yaki-Blake/dsh-sidebar-manager/main/assets/icon-180.png
+tarball: https://github.com/Yaki-Blake/dsh-sidebar-manager/releases/download/v0.1.0/dsh-sidebar-manager-0.1.0.tgz

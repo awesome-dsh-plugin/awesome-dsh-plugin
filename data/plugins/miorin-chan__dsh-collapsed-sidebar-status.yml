@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-collapsed-sidebar-status
+name: miorin-chan/dsh-collapsed-sidebar-status
+category: ui
+description:
+  en: 'Shows non-zero running, needs-attention, completed, and pinned session counts beside the collapsed left-sidebar toggle, with a grouped quick-jump popover.'
+  zh: '在左侧栏合起时于展开按钮旁显示运行中、待处理、已完成与置顶会话的非零计数，点击可弹出分组列表快速跳转。'

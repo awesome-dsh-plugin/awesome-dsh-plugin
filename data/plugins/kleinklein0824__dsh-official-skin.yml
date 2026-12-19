@@ -1,7 +1,7 @@
 url: https://github.com/kleinklein0824/dsh-official-skin
 name: kleinklein0824/dsh-official-skin
 category: theme
-tarball: https://github.com/kleinklein0824/dsh-official-skin/releases/download/v1.1.9/dsh-official-skin-1.1.9.tgz
+tarball: https://github.com/kleinklein0824/dsh-official-skin/releases/download/v1.1.11/dsh-official-skin-1.1.11.tgz
 description:
-  en: 'DeepSeek-site-inspired skin for DSH Web and Desktop with dark aurora, particle whale and constellation backgrounds, a light glass theme, one host-synced theme toggle, and theme-aware titlebar colors; 1.1.9 declares DSH ^0.3.0-rc.1 and was loaded in a real 0.3.0-rc.1 Desktop profile, with the source review, host compatibility checks and isolated React/DOM tests of 1.1.8 carried over.'
-  zh: '灵感来源于 DeepSeek 官网的 DSH Web 与 Desktop 皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.9 声明支持 DSH ^0.3.0-rc.1，已在真实 0.3.0-rc.1 Desktop profile 中加载，并沿用 1.1.8 的源码、宿主兼容检查与隔离 React/DOM 验证。'
+  en: 'DeepSeek-site-inspired skin for DSH Web and Desktop with dark aurora, particle whale and constellation backgrounds, a light glass theme, one host-synced theme toggle, and theme-aware titlebar colors; 1.1.10 fixes background animations being paused by hidden persistent dialogs on DSH 0.3.0-rc.4, verified in a real 0.3.0-rc.4 Desktop profile with 35 passing UI checks and declared support for DSH ^0.3.0-rc.1. Version 1.1.11 keeps the same runtime code and syncs the published documentation; it is published to npm and available from the GitHub v1.1.11 Release, including its prebuilt tarball.'
+  zh: '灵感来源于 DeepSeek 官网的 DSH Web 与 Desktop 皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停背景动画的问题，已在真实 0.3.0-rc.4 Desktop profile 验证粒子交互并通过 35 项界面回归，声明支持 DSH ^0.3.0-rc.1。1.1.11 与 1.1.10 的运行时代码相同，同步了发布后的文档；1.1.11 已发布到 npm 与 GitHub Release（v1.1.11），并提供预构建安装包。'

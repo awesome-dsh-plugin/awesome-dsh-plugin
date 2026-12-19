@@ -1,0 +1,6 @@
+url: https://github.com/Shuifa0422/dsh-todo-guard
+name: Shuifa0422/dsh-todo-guard
+category: workflow
+description:
+  en: 'Keeps an agent todo list accurate throughout a task with a compaction-surviving rule, stale-list reminders, and an end-of-turn reconciliation check, and renders it in a separate floating card beside the chat with collapse, 10-row scrolling, and hover marquee.'
+  zh: '通过抗压缩规则、陈旧清单提醒和收尾校验让待办清单实时反映真实进度，并在对话右侧的独立浮动卡片中显示（支持折叠、最多 10 条滚动查看和长文本悬停滚动）。'

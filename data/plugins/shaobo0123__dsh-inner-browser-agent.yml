@@ -1,0 +1,6 @@
+url: https://github.com/shaobo0123/dsh-inner-browser-agent
+name: shaobo0123/dsh-inner-browser-agent
+category: browser
+description:
+  en: Zero-dependency plugin with 13 browser_* tools driving the built-in right-sidebar browser via a JS, CDP, and Computer Use 3-tier strategy.
+  zh: 零运行时依赖驱动 DSH 右侧内置浏览器，提供 13 个 browser_* 工具与 JS、CDP 及官方 Computer Use 三级执行策略。

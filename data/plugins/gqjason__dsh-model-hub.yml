@@ -1,0 +1,8 @@
+url: https://github.com/gqjason/dsh-model-hub
+name: gqjason/dsh-model-hub
+category: ui
+description:
+  en: Replaces the composer model picker with a three-pane popover featuring provider switching, a 5-stop particle reasoning slider, a 24h/7d/30d token and cost chart, live provider-first model pricing, and multi-provider quota tracking.
+  zh: 替换输入框模型选择器为三栏聚合浮窗，集成供应商切换、五档粒子流光推理滑条、24h/7天/30天 Token 与费用柱状图、实时供应商优先模型定价及多平台配额余额。
+icon: https://raw.githubusercontent.com/gqjason/dsh-model-hub/main/docs/icon.png
+tarball: https://github.com/gqjason/dsh-model-hub/releases/latest/download/dsh-model-hub.tgz

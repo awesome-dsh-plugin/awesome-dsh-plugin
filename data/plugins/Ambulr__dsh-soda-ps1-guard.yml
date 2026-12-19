@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-ps1-guard
+name: Ambulr/dsh-soda-ps1-guard
+category: dev
+description:
+  en: 'Prepends a UTF-8 BOM to .ps1 scripts right before they run, so Windows PowerShell 5.1 stops mangling non-ASCII paths in BOM-less scripts.'
+  zh: '执行 .ps1 前给不带 BOM 的 UTF-8 脚本补 BOM，防止 Windows PowerShell 5.1 按 GBK 解码把中文路径变成乱码。'

@@ -1,0 +1,6 @@
+url: https://github.com/luoy-oss/dsh-chat-history-editor
+name: luoy-oss/dsh-chat-history-editor
+category: ui
+description:
+  en: Edit sent user messages in place from the main composer while keeping original attachments and replacing the later conversation in the same Session.
+  zh: 在主输入框中原地编辑已发送的用户消息，保留原消息附件并可添加新附件，同时替换当前会话中该消息之后的全部内容。

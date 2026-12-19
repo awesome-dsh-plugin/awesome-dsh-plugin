@@ -1,0 +1,6 @@
+url: https://github.com/glimmer-hey/skill-center
+name: glimmer-hey/skill-center
+category: skill
+description:
+  en: 'Visual manager for DeepSeek Harness skills: browse skills by source or function, toggle which ones the model may call, install from four community skill repositories, and keep the bundled open-pstack pack updated.'
+  zh: '技能中心：按来源层级或功能场景浏览本机技能，逐项开关模型调用，从四个社区技能仓库安装技能，并保持内置的 open-pstack 技能包为最新。'
