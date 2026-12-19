@@ -1,0 +1,6 @@
+url: https://github.com/wwweeerrr123/scidata-pipeline/tree/main/dsh-plugin
+name: wwweeerrr123/scidata-pipeline#dsh-plugin
+category: tools
+description:
+  en: 'Registers three DSH tools that run the SciData-Pipeline Python CLI on simulation and experiment logs: a built-in demo, config-driven cleaning with a metrics summary, and config validation.'
+  zh: 把 SciData-Pipeline 的 Python CLI 注册成三个 DSH 工具：跑内置演示、按 YAML 配置清洗并汇总指标、运行前校验配置。
