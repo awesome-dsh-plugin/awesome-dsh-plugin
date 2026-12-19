@@ -1,0 +1,7 @@
+url: https://github.com/weishenmeqibuliaoming/dsh-everything-http
+name: weishenmeqibuliaoming/dsh-everything-http
+category: tools
+description:
+  en: Search files and folders across local disks through the Everything index, with everything_search (query syntax, folder filter, paging, sorting) and everything_status, using an isolated auto-started Everything HTTP server.
+  zh: 通过本机 Everything 索引在本机所有磁盘按文件名或路径秒搜文件和文件夹：everything_search 支持 Everything 搜索语法、目录过滤、分页与排序，everything_status 负责自检与自动启动，使用独立的 Everything HTTP 服务。
+icon: https://raw.githubusercontent.com/weishenmeqibuliaoming/dsh-everything-http/main/assets/icon-180.png
