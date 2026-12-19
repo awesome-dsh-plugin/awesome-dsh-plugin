@@ -1,0 +1,6 @@
+url: https://github.com/Antigen-1/dsh-progressive-writing
+name: Antigen-1/dsh-progressive-writing
+category: workflow
+description:
+  en: 'A stage-gated progressive writing workflow for DSH: independent subagents study cases, verify facts and draft and review a structured outline for user approval, then write paragraph by paragraph against verified facts before consistency review and fidelity-gated polish.'
+  zh: '面向 DSH 的分阶段渐进式写作工作流：由独立子代理学习范文、核验事实并起草与审阅结构化大纲，用户批准后依据已核验事实逐段写作，再做全文一致性检查与保真润色。'
