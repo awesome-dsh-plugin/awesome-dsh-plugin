@@ -2,5 +2,5 @@ url: https://github.com/intelfabs/dsh-image-text-select
 name: intelfabs/dsh-image-text-select
 category: vision
 description:
-  en: 'Adds local OCR to the stock DSH right-sidebar image viewer so recognized text becomes natively selectable and copyable while the original image controls, gestures, and context menu stay in place. English and Simplified Chinese models are bundled offline; German, French, Spanish, Italian, Portuguese, Japanese, Korean, Russian, Dutch, and Vietnamese Tesseract packs can be downloaded on demand in Settings → OCR Languages, SHA-256 verified, and then used offline. Note: registers HTTP routes without DSH route admission.'
-  zh: 为 DSH 自带的右侧栏图片查看器加入本地 OCR：识别出的文字可直接划选和复制，原有的图片操作、手势和右键菜单保持不变。内置可离线使用的英语和简体中文模型；德语、法语、西班牙语、意大利语、葡萄牙语、日语、韩语、俄语、荷兰语和越南语 Tesseract 语言包可在「设置 → OCR 语言包」中按需下载，经 SHA-256 校验后即可离线使用。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Adds local OCR to the stock DSH right-sidebar image viewer so recognized text becomes natively selectable and copyable while the original image controls, gestures, and context menu stay in place. English and Simplified Chinese models are bundled offline; German, French, Spanish, Italian, Portuguese, Japanese, Korean, Russian, Dutch, and Vietnamese Tesseract packs can be downloaded on demand in Settings → OCR Languages, SHA-256 verified, and then used offline.'
+  zh: 为 DSH 自带的右侧栏图片查看器加入本地 OCR：识别出的文字可直接划选和复制，原有的图片操作、手势和右键菜单保持不变。内置可离线使用的英语和简体中文模型；德语、法语、西班牙语、意大利语、葡萄牙语、日语、韩语、俄语、荷兰语和越南语 Tesseract 语言包可在「设置 → OCR 语言包」中按需下载，经 SHA-256 校验后即可离线使用。
