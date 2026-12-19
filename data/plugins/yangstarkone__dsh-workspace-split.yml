@@ -2,6 +2,6 @@ url: https://github.com/yangstarkone/dsh-workspace-split
 name: yangstarkone/dsh-workspace-split
 category: ui
 description:
-  en: 'Splits the DSH sidebar into a workspace column and a session column: workspace names on the left, the selected workspace''s sessions in the middle, with up to two workspace levels (top-level workspaces can have direct sub-workspaces), expand/collapse, a folder picker to attach an existing folder or create a new one, aggregated running badges, execution-time or manual workspace sorting, search, running indicators, and workspace and session actions.'
-  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：左栏只列工作区文件名，中栏列出所选工作区的会话，支持最多两级工作区（根工作区可直接带子工作区并展开收起）、添加子工作区时从父目录选择已有文件夹或新建文件夹、父工作区聚合运行中数量、按最近执行时间或手动拖动排序、搜索、运行中标记以及工作区和会话操作。'
-tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.4/dsh-workspace-split-0.1.4.tgz
+  en: 'Splits the DSH sidebar into a workspace column and a session column. The workspace column supports up to two levels (top-level workspaces with direct sub-workspaces), expand/collapse, a folder picker to attach an existing folder or create a new one, aggregated running badges, unread-reply dots, execution-time or manual drag sorting, and search. The session column offers Global and Workspace filters, sorts sessions by most recent update with 10 per page and load-more, and selecting a global session highlights its source workspace.'
+  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：工作区栏支持最多两级（根工作区可直接带子工作区）、展开收起、从父目录选择已有文件夹或新建文件夹、父工作区聚合运行中数量与未读回复蓝点、按最近执行时间或手动拖动排序、搜索；会话栏提供【全局】/【工作区】两种筛选，按最近更新时间倒序、每次加载 10 个并可继续加载，点击全局会话会联动选中它所属的工作区。'
+tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.5/dsh-workspace-split-0.1.5.tgz
