@@ -1,0 +1,7 @@
+url: https://github.com/weiwei286576/dsh-breeze-read-aloud
+name: weiwei286576/dsh-breeze-read-aloud
+category: voice
+tarball: https://github.com/weiwei286576/dsh-breeze-read-aloud/releases/latest/download/dsh-breeze-read-aloud.tgz
+description:
+  en: Breeze TTS read-aloud for DSH with account voice selection, speed, volume and expressiveness controls, manual or automatic playback, and optional daily Breeze credit check-in via a dedicated browser sign-in flow.
+  zh: 将 Breeze TTS 接入 DSH 的朗读插件：可选择账号音色、调节语速、音量、情感表现，支持手动或自动朗读，并可通过专用浏览器登录 Breeze 自动获取 Cookie，用于每日积分签到。
