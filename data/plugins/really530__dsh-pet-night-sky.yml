@@ -2,6 +2,6 @@ url: https://github.com/really530/dsh-pet-night-sky
 name: really530/dsh-pet-night-sky
 category: fun
 description:
-  en: Night-sky-girl desktop pet for DeepSeek Harness with 35 illustrated poses, a page overlay, and a transparent always-on-top desktop window on macOS.
-  zh: 星夜少女桌宠：35 张插画姿态，支持 DSH 页面内悬浮，以及 macOS 上的透明置顶桌面窗口。
+  en: Night-sky-girl desktop pet for DeepSeek Harness with 35 illustrated poses, desktop mode on by default, and a transparent always-on-top window. Turn desktop mode off for the in-page pet; looks best in dark mode.
+  zh: 星夜少女桌宠：35 张姿态图，默认桌面模式，关闭后回到 DSH 页面内显示。暗黑模式下效果更好。
 icon: https://raw.githubusercontent.com/really530/dsh-pet-night-sky/main/icon.png
