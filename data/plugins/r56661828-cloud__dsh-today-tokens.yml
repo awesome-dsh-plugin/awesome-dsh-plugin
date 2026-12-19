@@ -1,0 +1,6 @@
+url: https://github.com/r56661828-cloud/dsh-today-tokens
+name: r56661828-cloud/dsh-today-tokens
+category: usage
+description:
+  en: Shows today's token usage and request count as a row at the foot of the DSH Web sidebar, next to the account menu, and opens a usage dashboard with four summary cards (today's tokens, requests and success rate, 7-day tokens), a 7-day bar-and-line chart and a per-day details table; usage is folded from the local session logs into a per-session ledger under the DSH home directory and reconciled in the background, with no cost or per-model breakdown (needs DSH 0.3.0-rc.3 or a later 0.3.x release).
+  zh: 在 DSH Web 侧栏底部、账号菜单旁显示今日 tokens 用量与请求次数，点击打开用量仪表盘：四张摘要卡片（今日 Token、今日请求、今日成功率、近 7 日 Token）、近 7 日柱线双轴图表和每日明细表；用量由本机会话日志按会话分区记入 DSH 主目录下的账本并在后台对账，不显示费用，也不按模型拆分（需要 DSH 0.3.0-rc.3 或更高的 0.3.x 版本）。
