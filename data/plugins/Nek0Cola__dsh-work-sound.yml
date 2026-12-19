@@ -1,0 +1,7 @@
+url: https://github.com/Nek0Cola/dsh-work-sound
+name: Nek0Cola/dsh-work-sound
+category: fun
+description:
+  en: Adds playful random sound cues to DeepSeek Harness with a bundled 26-clip CC0 audience-laughter pack, per-action random pools, random pitch shifts, and section or per-action mutes.
+  zh: 给 DeepSeek Harness 带来会随机整活的侧边栏工作音效台：内置 26 条 CC0 观众笑声，支持按动作随机选池、随机变调，以及分板块或单动作静音。
+icon: https://raw.githubusercontent.com/Nek0Cola/dsh-work-sound/main/icon.png
