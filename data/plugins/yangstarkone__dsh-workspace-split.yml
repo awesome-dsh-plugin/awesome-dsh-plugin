@@ -2,6 +2,6 @@ url: https://github.com/yangstarkone/dsh-workspace-split
 name: yangstarkone/dsh-workspace-split
 category: ui
 description:
-  en: 'Splits the DSH sidebar into a workspace column and a session column: workspace names on the left, the selected workspace''s sessions in the middle, with one-level nested sub-workspaces, expand/collapse, aggregated running badges, execution-time or manual workspace sorting, search, running indicators, and workspace and session actions.'
-  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：左栏只列工作区文件名，中栏列出所选工作区的会话，并支持一层子工作区、展开收起、父工作区聚合运行中数量、按最近执行时间或手动排序、搜索、运行中标记以及工作区和会话操作。'
-tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.3/dsh-workspace-split-0.1.3.tgz
+  en: 'Splits the DSH sidebar into a workspace column and a session column: workspace names on the left, the selected workspace''s sessions in the middle, with up to two workspace levels (top-level workspaces can have direct sub-workspaces), expand/collapse, a folder picker to attach an existing folder or create a new one, aggregated running badges, execution-time or manual workspace sorting, search, running indicators, and workspace and session actions.'
+  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：左栏只列工作区文件名，中栏列出所选工作区的会话，支持最多两级工作区（根工作区可直接带子工作区并展开收起）、添加子工作区时从父目录选择已有文件夹或新建文件夹、父工作区聚合运行中数量、按最近执行时间或手动拖动排序、搜索、运行中标记以及工作区和会话操作。'
+tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.4/dsh-workspace-split-0.1.4.tgz
