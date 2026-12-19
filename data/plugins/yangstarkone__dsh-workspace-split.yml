@@ -2,6 +2,6 @@ url: https://github.com/yangstarkone/dsh-workspace-split
 name: yangstarkone/dsh-workspace-split
 category: ui
 description:
-  en: 'Splits the DSH sidebar into workspaces and sessions. Top-level workspaces aggregate subtree running/unread badges. In Workspace view, parent and child workspaces form separate groups with dividers: each shows three ordinary sessions by default (pinned, running, unread and blank stay visible), has its own load-more counter, live status badges and a + button; child groups can collapse or be dragged whole. Also includes two-level folder picking, execution-time/manual sorting, search and a Global newest-first feed with 10 per page.'
-  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：一级只列顶层父工作区并汇总整棵子树的运行中/未读状态；【工作区】视图按父、子工作区分组并用分割线隔开，每组默认显示 3 条普通会话，置顶、运行中、未读和空白会话始终可见，组内自带加载更多和独立计数、动态状态徽标、显式 + 新建会话，子工作区可折叠并支持整组拖动排序；同时保留两级目录选择器、按执行时间或手动排序、搜索，以及按最近更新倒序每页 10 条的【全局】视图。'
-tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.6/dsh-workspace-split-0.1.6.tgz
+  en: 'Splits the DSH sidebar into workspaces and sessions. Top-level workspaces aggregate subtree running/unread badges. In Workspace view, tinted folder headers make parent and child workspaces distinct from session rows, with no divider clutter: each group shows three ordinary sessions by default (pinned, running, unread and blank stay visible), has its own load-more chevron with no text or counters, live status badges and a + button; child groups can collapse or be dragged whole. Also includes two-level folder picking, execution-time/manual sorting, search and a Global newest-first feed with 10 per page.'
+  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：一级只列顶层父工作区并汇总整棵子树的运行中/未读状态；【工作区】视图用带底色的文件夹标题区分目录与会话行，父、子工作区各成板块并去掉分割线，每组默认显示 3 条普通会话，置顶、运行中、未读和空白会话始终可见，组内自带独立计数、动态状态徽标、显式 + 新建会话和纯向下箭头加载更多（不显示文字和数量），子工作区可折叠并支持整组拖动排序；同时保留两级目录选择器、按执行时间或手动排序、搜索，以及按最近更新倒序每页 10 条的【全局】视图。'
+tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.7/dsh-workspace-split-0.1.7.tgz
