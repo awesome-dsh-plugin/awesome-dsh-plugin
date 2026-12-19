@@ -1,0 +1,5 @@
+url: https://github.com/TheStreamCode/dsh-translator
+name: TheStreamCode/dsh-translator
+category: tools
+description:
+  en: Adds a Translator sidebar page that translates between 187 languages with the active default chat model, streaming output and bounded rolling history.
