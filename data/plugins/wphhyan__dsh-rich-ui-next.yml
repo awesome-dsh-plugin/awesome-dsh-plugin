@@ -1,0 +1,6 @@
+url: https://github.com/wphhyan/dsh-rich-ui-next
+name: wphhyan/dsh-rich-ui-next
+category: ui
+description:
+  en: ChatGPT-style rich answers inside DeepSeek Harness with entity panels, KPI cards, charts, tables, layers, and local controls. A DSH 0.3+ compatible fork of dsh-rich-ui.
+  zh: 在 DeepSeek Harness 中呈现 ChatGPT 风格的富文本回答，支持实体面板、指标卡、图表、表格、分层图与本地控件，兼容 DSH 0.3+，是 dsh-rich-ui 的维护分支。
