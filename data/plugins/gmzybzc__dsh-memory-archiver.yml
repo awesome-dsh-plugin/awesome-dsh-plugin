@@ -1,5 +1,5 @@
-url: https://github.com/imaused/dsh-memory-archiver
-name: imaused/dsh-memory-archiver
+url: https://github.com/gmzybzc/dsh-memory-archiver
+name: gmzybzc/dsh-memory-archiver
 category: memory
 description:
   en: 'Approval-free memory archiving for DeepSeek Harness: writes Markdown memory files without approval prompts, backs the old file up before any overwrite, marks a revised conclusion as status: superseded in one call, and prunes old backups after 30 days by default (optional size cap). The writable scope is hard-limited to configured memory roots (default ~/.dsh/memory). Companion to dsh-kb-lite, which indexes these files and down-weights superseded ones. Host-only, no npm dependencies; requires Node.js 18+.'
