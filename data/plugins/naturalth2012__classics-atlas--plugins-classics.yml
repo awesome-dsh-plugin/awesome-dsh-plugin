@@ -1,0 +1,7 @@
+url: https://github.com/naturalth2012/classics-atlas/tree/master/plugins/classics
+name: naturalth2012/classics-atlas#classics
+category: fun
+icon: https://raw.githubusercontent.com/naturalth2012/classics-atlas/master/plugins/classics/assets/icon-180.png
+description:
+  en: 'Three Chinese classics as one knowledge-graph plugin: Journey to the West as an 81-trial task chain, Romance of the Three Kingdoms as a faction chronicle with 30 romance-versus-history comparisons, and Dream of the Red Chamber as a household network, sharing one engine between a sidebar panel and sixteen agent tools, with relation graphs, era timelines, passage anchors, curated reading paths and recomputable statistics that state their sample sizes.'
+  zh: '三部中国古典名著装进一个知识图谱插件：西游记的 81 难任务链、三国演义的势力编年（含 30 组演义与史书对照）、红楼梦的家族网络；侧边栏面板与 16 个对话工具共用同一套引擎，含关系图谱、纪元时间线、原文段落锚点、导读路径，以及带样本量的可复算统计。'
