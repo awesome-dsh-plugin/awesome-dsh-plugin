@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-paperlens
+name: gugewang76-ops/dsh-paperlens
+category: tools
+description:
+  en: Checks repeated measurements, image overlaps and figure references in manuscripts, with a browser-side review panel and exportable reports.
+  zh: 论文核查助手在浏览器中核对重复读数、图片局部重合、图号与结论方向，支持逐项复核和导出报告。
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-paperlens/main/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-paperlens/releases/download/v0.1.6/dsh-paperlens-0.1.6.tgz
