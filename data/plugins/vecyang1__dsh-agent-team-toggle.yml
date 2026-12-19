@@ -1,0 +1,6 @@
+url: https://github.com/vecyang1/dsh-agent-team-toggle
+name: vecyang1/dsh-agent-team-toggle
+category: ui
+description:
+  en: 'Adds a one-click pill to the composer left tool row that switches Agent Team collaboration on or off for the current session, without opening the model menu. It asks before turning off when the session already used a model, shows a toast on failure, and hides itself in subagent sessions.'
+  zh: '在输入框左侧工具行加一枚一键胶囊按钮，直接切换当前会话的智能体团队协作开关，不用再点开模型菜单。会话已有模型记录时关闭前会先确认，切换失败弹出提示，在子代理会话中自动隐藏。'
