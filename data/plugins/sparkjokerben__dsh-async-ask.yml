@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-async-ask
+name: sparkjokerben/dsh-async-ask
+category: workflow
+description:
+  en: Adds an optional timeout to the native ask_user_question tool for root agents, so a call can return pending and let the agent continue while the question remains answerable.
+  zh: 为根 Agent 的原生 ask_user_question 增加可选超时，超时后返回 pending，让 Agent 继续工作，提问仍可在原生界面回答。
