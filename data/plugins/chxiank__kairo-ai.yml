@@ -1,0 +1,7 @@
+url: https://github.com/chxiank/kairo-ai
+name: chxiank/kairo-ai
+category: fun
+icon: https://raw.githubusercontent.com/chxiank/kairo-ai/main/icon.png
+description:
+  en: 'A pixel-art office for DeepSeek Harness that shows the agent team tree, gives each agent a name and job title, displays current activity, and animates assignments, reports, and chats as slow deliveries.'
+  zh: '把 DeepSeek Harness 的 agent 团队变成一间像素办公室：用团队树展示层级，为每位成员取正式名字和职务，显示当前工作，并用慢节奏动画表现派工、报告和悄悄话。'
