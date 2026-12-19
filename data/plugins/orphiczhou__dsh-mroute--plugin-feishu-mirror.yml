@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-feishu-mirror
+name: orphiczhou/dsh-mroute#plugin-feishu-mirror
+category: notify
+description:
+  en: 'Feishu/Lark bot bridge for DSH (fork of dsh-feishu): mirrors each root session to a private Feishu group, with card interactions, background push and phone-side session control.'
+  zh: 'DSH 飞书机器人桥（dsh-feishu 的 fork）：按根会话镜像到飞书私聊群，支持卡片交互、后台推送与手机端控制会话。'
