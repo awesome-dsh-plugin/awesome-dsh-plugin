@@ -1,0 +1,7 @@
+url: https://github.com/glentao-dev/dsh-gongcheng-suanliang
+name: glentao-dev/dsh-gongcheng-suanliang
+category: skill
+description:
+  en: Adds a bundled construction cost estimation skill for quantity takeoff, quota consumption, source-traced prices, fee build-up, and bid checks.
+  zh: 提供随包分发的建筑工程造价技能，覆盖工程算量、定额消耗量、询价出处、取费汇总与报价复核。
+tarball: https://github.com/glentao-dev/dsh-gongcheng-suanliang/releases/download/v0.1.0/dsh-gongcheng-suanliang-0.1.0.tgz
