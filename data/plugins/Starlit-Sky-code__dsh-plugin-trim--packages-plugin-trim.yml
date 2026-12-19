@@ -1,0 +1,7 @@
+url: https://github.com/Starlit-Sky-code/dsh-plugin-trim/tree/main/packages/plugin-trim
+name: Starlit-Sky-code/dsh-plugin-trim#plugin-trim
+category: dev
+description:
+  en: 'Plugin cost audit and compatibility checkup for DeepSeek Harness: attributable context cost, a read-only compaction-stack audit, and a reversible trim plan whose measured result settles after a restart.'
+  zh: 'DSH 插件成本审计与兼容性体检：可归属上下文成本、只读压缩链路审计，以及可回滚的精简方案，重启后结算实测收益。'
+icon: https://raw.githubusercontent.com/Starlit-Sky-code/dsh-plugin-trim/main/packages/plugin-trim/icon.png
