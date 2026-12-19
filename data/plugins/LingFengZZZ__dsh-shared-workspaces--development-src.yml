@@ -1,0 +1,7 @@
+url: https://github.com/LingFengZZZ/dsh-shared-workspaces/tree/master/development/src
+name: LingFengZZZ/dsh-shared-workspaces#src
+category: remote
+icon: https://raw.githubusercontent.com/LingFengZZZ/dsh-shared-workspaces/master/ICON.png
+description:
+  en: Shares a Windows workspace between two computers over Tailscale, virtual LAN software (Astral, MCTier) or public IPv6, letting a collaborator browse, edit, upload and download project files and share the host's native DeepSeek Harness conversation with per-device permissions.
+  zh: 通过 Tailscale、虚拟组网软件（Astral、MCTier）或公网 IPv6 在两台 Windows 电脑间共享同一个 DeepSeek Harness 工作区：协作者可按设备独立授予的权限浏览、编辑、上传和下载项目文件，并共用主机的原生对话。
