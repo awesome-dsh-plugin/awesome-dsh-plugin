@@ -1,0 +1,6 @@
+url: https://github.com/Iwen-source/mock-reality-check
+name: Iwen-source/mock-reality-check
+category: skill
+description:
+  en: 'DSH skill plugin that audits Python and TypeScript unit tests for hallucinated mock targets, return-schema drift, call-signature mismatches, hollow assertions, and surviving sandbox micro-mutants.'
+  zh: '面向 Python 与 TypeScript 的单元测试真伪审计技能插件，通过静态 AST 契约对撞与隔离沙盒微变异拦截幻觉 Mock、返回结构漂移、调用签名冲突、空壳断言与假绿灯测试。'
