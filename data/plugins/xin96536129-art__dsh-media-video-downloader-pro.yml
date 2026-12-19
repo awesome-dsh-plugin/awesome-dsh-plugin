@@ -1,0 +1,7 @@
+url: https://github.com/xin96536129-art/dsh-media-video-downloader-pro
+name: xin96536129-art/dsh-media-video-downloader-pro
+category: tools
+description:
+  en: Video download panel for DeepSeek Harness with resolution, frame rate and codec controls, Bilibili/Douyin/Xiaohongshu/yt-dlp support, download queue and history, and a native folder picker.
+  zh: DeepSeek Harness 的视频下载面板：支持分辨率、帧率与编码选择，B站/抖音/小红书/yt-dlp 多平台下载、队列与历史、系统原生文件夹选择器。
+tarball: https://github.com/xin96536129-art/dsh-media-video-downloader-pro/releases/download/v1.0.0/dsh-media-video-downloader-pro-1.0.0.tgz
