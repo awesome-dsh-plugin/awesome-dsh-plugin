@@ -3,5 +3,5 @@ name: tangolee/dsh-sidebar-tuner
 category: ui
 icon: https://raw.githubusercontent.com/tangolee/dsh-sidebar-tuner/main/assets/icon-180.png
 description:
-  en: 'Sidebar workbench for DSH: a persistent model-driven icon rail in Compact native or Floating bar style; 326 bundled Lucide icons with right-click customisation of rail entries and workspace folders; session-tree scale and row height; body typography and terminal ligatures; a footer fold bar, independent footer-actions and account-entry scaling, and a master switch that restores the native sidebar.'
-  zh: 'DSH 侧栏工作台：模型驱动的常驻图标列，支持紧凑原生与悬浮条两种风格、326 枚内置 Lucide 图标及图标列/工作区文件夹右键换图标，提供会话树缩放与行高、正文排版与终端连字、底部折叠条、底部操作区与账号入口独立缩放，以及恢复原生侧栏的侧栏管理总开关。'
+  en: 'Sidebar workbench for DSH: a persistent model-driven icon rail in Compact native or Floating bar style; 326 bundled Lucide icons with right-click customisation of rail entries and workspace folders; session-tree scale and row height; body typography and terminal ligatures; a footer fold bar, independent footer-actions and account-entry scaling, and a master switch that restores the native sidebar. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 侧栏工作台：模型驱动的常驻图标列，支持紧凑原生与悬浮条两种风格、326 枚内置 Lucide 图标及图标列/工作区文件夹右键换图标，提供会话树缩放与行高、正文排版与终端连字、底部折叠条、底部操作区与账号入口独立缩放，以及恢复原生侧栏的侧栏管理总开关。注：注册了未接入 DSH 路由准入的 HTTP 路由。
