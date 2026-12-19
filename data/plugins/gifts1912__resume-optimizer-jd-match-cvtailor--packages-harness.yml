@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor/tree/main/packages/harness
+name: gifts1912/resume-optimizer-jd-match-cvtailor#harness
+category: docs
+description:
+  en: 'Resume Optimizer & JD Match · CVTailor: compares your resume with a job description line by line, shows the sentence that proves each requirement or marks it missing, and writes suggested edits that never invent experience back into your Word file as tracked changes.'
+  zh: '简历优化与JD岗位匹配 · CVTailor：把简历和岗位描述逐条对照，标出每项要求的证据句和缺失项，给出不编造经历的简历修改建议，并以修订形式写回你的 Word 简历；简历在本机解析。'
+icon: https://raw.githubusercontent.com/gifts1912/resume-optimizer-jd-match-cvtailor/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor/releases/download/v0.1.6/dsh-resume-optimizer-jd-match-cvtailor-0.1.6.tgz
