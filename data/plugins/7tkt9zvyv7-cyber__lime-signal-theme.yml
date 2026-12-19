@@ -2,7 +2,7 @@ url: https://github.com/7tkt9zvyv7-cyber/lime-signal-theme
 name: 7tkt9zvyv7-cyber/lime-signal-theme
 category: theme
 description:
-  en: "An industrial-neon theme for DeepSeek Harness with coordinated obsidian and acid-paper appearances, cobalt accents, an animated spray-paint mural, terminal-style cards, opt-in boot intro and reasoning slider, accessibility preferences, and a runtime CSS-module adapter for DSH version changes."
-  zh: "适用于 DeepSeek Harness 的工业霓虹双外观主题：黑曜石与酸纸配色、钴蓝强调色、动态喷漆涂鸦、终端式卡片，默认只改视觉；可选开机动画与思考强度滑条，并带无障碍偏好与运行时 DSH 版本适配。"
+  en: "A purely visual industrial-neon theme for DeepSeek Harness with coordinated obsidian and acid-paper appearances, cobalt accents, an animated spray-paint mural, terminal-style cards, accessibility preferences, and a runtime CSS-module adapter for DSH version changes."
+  zh: "适用于 DeepSeek Harness 的纯视觉工业霓虹双外观主题：黑曜石与酸纸配色、钴蓝强调色、动态喷漆涂鸦、终端式卡片与无障碍偏好，并带运行时 DSH 版本适配。"
 icon: https://raw.githubusercontent.com/7tkt9zvyv7-cyber/lime-signal-theme/main/assets/icon-180.png
-tarball: https://github.com/7tkt9zvyv7-cyber/lime-signal-theme/releases/download/v1.25.0/lime-signal-theme-1.25.0.tgz
+tarball: https://github.com/7tkt9zvyv7-cyber/lime-signal-theme/releases/download/v1.26.0/lime-signal-theme-1.26.0.tgz
