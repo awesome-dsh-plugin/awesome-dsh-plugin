@@ -2,7 +2,7 @@ url: https://github.com/tangyixiao/dsh-sylvan-appearance
 name: tangyixiao/dsh-sylvan-appearance
 category: theme
 description:
-  en: "Native appearance settings for DeepSeek Harness with the Sylvan theme, a live theme editor and JSON import/export. Version 0.1.2 adds DSH 0.3.0-rc.3 compatibility alongside DSH 0.3.0-rc.2 alongside DSH Web 0.2.2-rc.3 and Desktop 0.2.2-rc.5."
-  zh: "在 DSH 设置中切换、编辑和分享主题。内置 Sylvan · 松雨，支持实时预览和 JSON 导入导出。0.1.2 已适配并在 DSH 0.3.0-rc.3 验证，支持 0.3.0-rc.2/rc.3，同时保留 0.2.2-rc.3 至 0.2.2-rc.5 兼容。"
-tarball: https://github.com/tangyixiao/dsh-sylvan-appearance/releases/download/v0.1.2/dsh-sylvan-appearance-0.1.2.tgz
-icon: https://raw.githubusercontent.com/tangyixiao/dsh-sylvan-appearance/v0.1.2/icon.png
+  en: "Native appearance settings for DeepSeek Harness with the Sylvan theme, a live theme editor and JSON import/export. Version 0.1.3 adds DSH 0.3.0-rc.4 compatibility alongside DSH 0.3.0-rc.2 and 0.3.0-rc.3 alongside DSH Web 0.2.2-rc.3 and Desktop 0.2.2-rc.5."
+  zh: "在 DSH 设置中切换、编辑和分享主题。内置 Sylvan · 松雨，支持实时预览和 JSON 导入导出。0.1.3 已适配并在 DSH 0.3.0-rc.4 验证，支持 0.3.0-rc.2/rc.3/rc.4，同时保留 0.2.2-rc.3 至 0.2.2-rc.5 兼容。"
+tarball: https://github.com/tangyixiao/dsh-sylvan-appearance/releases/download/v0.1.3/dsh-sylvan-appearance-0.1.3.tgz
+icon: https://raw.githubusercontent.com/tangyixiao/dsh-sylvan-appearance/v0.1.3/icon.png
