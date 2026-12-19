@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-regex-explain
+name: liuhange789/dsh-regex-explain
+category: dev
+description:
+  en: 'Explains a regular expression token by token, tests it in a child process with a 400ms timeout, flags ReDoS risk and builds a pattern from positive and negative examples.'
+  zh: '逐段解释正则表达式的每个 token、捕获组、常见坑与 ReDoS 风险，在 400ms 超时子进程中安全测试，并能从正反例构造正则。'
