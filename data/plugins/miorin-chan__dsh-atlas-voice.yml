@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-voice
+name: miorin-chan/dsh-atlas-voice
+category: voice
+description:
+  en: Voice Atlas bundle with a unified settings outline combining opt-in Qwen3-ASR local speech input and dictated draft refinement with customizable glossaries.
+  zh: 语音模块化改良计划聚合包，自带统一成员大纲与设置面板，集成默认关闭的千问3-ASR 本地语音输入与支持术语表的口述草稿整理。
