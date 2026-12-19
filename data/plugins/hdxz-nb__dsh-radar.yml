@@ -1,0 +1,6 @@
+url: https://github.com/hdxz-nb/dsh-radar
+name: hdxz-nb/dsh-radar
+category: tools
+description:
+  en: 'Scans the current workspace stack and recommends five curated DSH plugins with a shareable card.'
+  zh: '扫描当前项目技术栈，推荐五个经过核验的 DSH 插件并生成可分享卡片。'
