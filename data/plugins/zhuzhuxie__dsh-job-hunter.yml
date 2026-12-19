@@ -1,0 +1,6 @@
+url: https://github.com/zhuzhuxie/dsh-job-hunter
+name: zhuzhuxie/dsh-job-hunter
+category: skill
+description:
+  en: 'Runs a job-hunting research pipeline skill: reads the resume, collects job constraints, fans out four parallel subagent investigations (policy verification, openings and companies, remote and overseas options, local market) and returns a sourced report with an action list.'
+  zh: '求职调研 skill 插件：读简历、采集求职约束，四路并行子代理调研（政策核实、岗位公司、远程驻外、本地市场），汇总成带来源 URL 与行动清单的方案报告。'
