@@ -1,0 +1,6 @@
+url: https://github.com/jeromekai/dsh-tools-access
+name: jeromekai/dsh-tools-access
+category: security
+description:
+  en: Adds intent-based tool access control to DeepSeek Harness with per-turn tool allowlists, call quotas, high-risk approval, audit logging, and a read-only web console.
+  zh: 为 DeepSeek Harness 增加基于意图的工具访问控制：按轮次限制工具范围、设置调用额度、审批高风险工具、记录审计日志，并提供只读 Web 控制台。
