@@ -2,5 +2,5 @@ url: https://github.com/jscodev/dsh-turn-changes
 name: jscodev/dsh-turn-changes
 category: ui
 description:
-  en: 'Per-turn changed-file card for DSH: lists files written, edited, or deleted this turn by file tools and shell scripts, with line counts and diffs.'
-  zh: 'DSH 每轮改动文件卡片：列出本轮由文件工具和 shell 脚本写入、编辑或删除的文件，附行数统计与 diff。'
+  en: 'Per-turn changed-file card for DSH: lists the files this turn wrote, edited, or deleted through file tools or shell scripts, inside or outside the workspace, with line counts and unified diffs; other sessions, editors, and build output stay off the card, and the file list and line counts restore from session history after a client restart.'
+  zh: 'DSH 每轮改动文件卡片：列出本轮通过文件工具或 shell 脚本写入、编辑或删除的文件（工作区内外都算），带行数统计与统一 diff；别的会话、编辑器保存与构建产物不上卡，客户端重启后从会话历史恢复文件列表与行数。'
