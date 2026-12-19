@@ -1,0 +1,7 @@
+url: https://github.com/phoenixyun/dsh-plugin-deliverables-panel
+name: phoenixyun/dsh-plugin-deliverables-panel
+category: ui
+description:
+  en: 'Adds a Deliverables section below Environment in the DSH session panel: it lists files declared through the present tool for the current session (deduplicated by path, newest declaration first), opens a clicked file in the right-sidebar document preview, and folds lists longer than six rows. Verified on DSH 0.3.0-rc.4.'
+  zh: '在 DSH 会话面板的「环境」下方增加独立的「交付物」节：列出当前会话通过 present 工具声明过的文件（按路径去重、最新声明在前），点击文件在右侧边栏的文档预览中打开，超过 6 条时折叠显示。已在 DSH 0.3.0-rc.4 验证。'
+tarball: https://github.com/phoenixyun/dsh-plugin-deliverables-panel/releases/download/v0.1.0/dsh-plugin-deliverables-panel-0.1.0.tgz
