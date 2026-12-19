@@ -1,0 +1,7 @@
+url: https://github.com/ahmedshahmy/dsh-off-peak-lock
+name: ahmedshahmy/dsh-off-peak-lock
+category: usage
+description:
+  en: 'Checks DeepSeek peak hours before an interactive DeepSeek step and asks for confirmation in a warning card: proceed at peak rates, or wait until off-peak, when a queued prompt is woken automatically. A turn already running when peak begins is stopped instead, and scheduled tasks, subagents and non-DeepSeek models are skipped. Includes an off_peak_status tool.'
+  zh: '在 DeepSeek 高峰时段拦截交互式 DeepSeek 提问，用警告卡片询问是按高峰价继续还是等到错峰：选择等待的提问会留在队列中，并在恢复错峰价时自动唤醒。若回合在高峰开始后才运行到下一步，则只会停止该回合。定时任务、子代理和非 DeepSeek 模型不受影响，错峰提问直接放行，另有 off_peak_status 工具查询当前时段。'
+tarball: https://github.com/ahmedshahmy/dsh-off-peak-lock/releases/download/v0.1.0/dsh-off-peak-lock-0.1.0.tgz
