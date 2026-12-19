@@ -1,0 +1,6 @@
+url: https://github.com/ZHAOPENGqin/dsh-red-point
+name: ZHAOPENGqin/dsh-red-point
+category: notify
+description:
+  en: Shows a red unread count on the Windows taskbar icon for DeepSeek Harness sessions that finished or are waiting for approval or an answer.
+  zh: 在 Windows 任务栏的 DeepSeek Harness 图标上显示红色未读数量，标记已结束或等待授权、回答的会话。
