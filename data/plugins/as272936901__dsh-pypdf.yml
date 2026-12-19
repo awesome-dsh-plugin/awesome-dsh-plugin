@@ -1,0 +1,7 @@
+url: https://github.com/as272936901/dsh-pypdf
+name: as272936901/dsh-pypdf
+category: docs
+icon: https://raw.githubusercontent.com/as272936901/dsh-pypdf/main/assets/icon-180.png
+description:
+  en: 'Parses PDFs with a bundled Python + pypdf engine, registering four agent tools (pypdf_info, pypdf_extract_text, pypdf_extract_images, pypdf_render_page) as the fallback when pdfjs-based tools fail or for Chinese and CNIPA patent PDFs.'
+  zh: '用捆绑 Python + pypdf 引擎解析 PDF：注册 pypdf_info / pypdf_extract_text / pypdf_extract_images / pypdf_render_page 四个 Agent 工具，作为 pdfjs 系工具解析失败或中文、专利 PDF 提取不稳时的兜底方案。'
