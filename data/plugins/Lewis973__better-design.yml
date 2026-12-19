@@ -1,17 +1,7 @@
-dXJsOiBodHRwczovL2dpdGh1Yi5jb20vTGV3aXM5NzMvYmV0dGVyLWRlc2ln
-bgpuYW1lOiBMZXdpczk3My9iZXR0ZXItZGVzaWduCmNhdGVnb3J5OiB1aQpk
-ZXNjcmlwdGlvbjoKICBlbjogRGVzaWduIFN0dWRpbzogb25lIGxpZ2h0d2Vp
-Z2h0IHBsdWdpbiBmb3IgZWRpdGFibGUgUFBUWC9IVE1MIGRlY2tzLCB3ZWIg
-ZGVja3MsIHNvY2lhbCBjYXJkcywgcGFnZSBsYXlvdXQsIGRlLUFJIGVkaXRp
-bmcsIHZvaWNlIHByb2ZpbGUgYW5kIHdvcmtzIGxpYnJhcnkuIE1lcmdlcyBk
-c2gtcHB0IGFuZCBkc2gtZ3VpemFuZy1kZXNpZ24gaW50byB0d28gdG9vbHMg
-KGRlc2lnbiwgZGVzaWduX2xpYnJhcnkpIHdpdGggYSBsaWdodCBwYWdlLgog
-IHpoOiDorr7orqHlt6XlnYrvvJrmioogZHNoLXBwdCDkuI4gZHNoLWd1aXph
-bmctZGVzaWduIOiejeWQiOaIkOS4gOS4qui9u+mHj+aPkuS7tuKAlOKAlOWP
-r+e8lui+kSBQUFRYL+e9kemhteaUvuaYoOOAgee9kemhtSBQUFTjgIHlm77m
-lofljaHniYfjgIHnvZHpobXmjpLniYjjgIHljrsgQUkg5ZGz44CB5Liq5Lq6
-6K+t5rCU5qGj5qGI5LiO5L2c5ZOB5bqT77yb5bel5YW35ZCI5bm25Li6IGRl
-c2lnbiDkuI4gZGVzaWduX2xpYnJhcnkg5Lik5Liq77yM5bim6L276YeP6aG1
-6Z2i44CCCnRhcmJhbGw6IGh0dHBzOi8vZ2l0aHViLmNvbS9MZXdpczk3My9i
-ZXR0ZXItZGVzaWduL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjIuMC9iZXR0ZXIt
-ZGVzaWduLTAuMi4wLnRnego=
+url: https://github.com/Lewis973/better-design
+name: Lewis973/better-design
+category: ui
+description:
+  en: Design Studio: one lightweight plugin for editable PPTX/HTML decks, web decks, social cards, page layout, de-AI editing, voice profile and works library. Merges dsh-ppt and dsh-guizang-design into two tools (design, design_library) with a light page.
+  zh: 设计工坊：把 dsh-ppt 与 dsh-guizang-design 融合成一个轻量插件——可编辑 PPTX/网页放映、网页 PPT、图文卡片、网页排版、去 AI 味、个人语气档案与作品库；工具合并为 design 与 design_library 两个，带轻量页面。
+tarball: https://github.com/Lewis973/better-design/releases/download/v0.4.1/better-design-0.4.1.tgz
