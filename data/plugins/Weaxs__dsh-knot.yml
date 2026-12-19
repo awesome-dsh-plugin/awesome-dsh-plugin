@@ -1,0 +1,6 @@
+url: https://github.com/Weaxs/dsh-knot
+name: Weaxs/dsh-knot
+category: remote
+description:
+  en: Connect to ACP agents, Hermes, OpenClaw, and remote DSH instances from DeepSeek Harness.
+  zh: 在 DeepSeek Harness 中连接 ACP 智能体、Hermes、OpenClaw 和远程 DSH 实例。
