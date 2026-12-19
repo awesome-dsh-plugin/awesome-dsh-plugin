@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-model-presets
+name: miorin-chan/dsh-model-presets
+category: model
+description:
+  en: Saves provider, model, and reasoning effort combinations as presets in the composer model menu, switching via slider or list with drag reordering.
+  zh: 将提供方、模型与思考等级保存为预设，在输入框模型菜单中以滑块或列表一键切换，支持拖拽排序与最近使用推荐。
