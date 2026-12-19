@@ -1,7 +1,7 @@
 url: https://github.com/Mswangzi/dsh-deepseek-balance
 name: Mswangzi/dsh-deepseek-balance
 category: usage
-tarball: https://github.com/Mswangzi/dsh-deepseek-balance/releases/download/v1.0.3/mswangzi-dsh-deepseek-balance.tgz
+tarball: https://github.com/Mswangzi/dsh-deepseek-balance/releases/download/v1.0.4/mswangzi-dsh-deepseek-balance.tgz
 description:
-  en: "Shows total DeepSeek balance (top-up plus bonus) and today's and this month's spend in the bottom-right corner of the DSH window, aligned with the bottom status bar. Its details panel breaks down top-up and bonus balance, token usage, request counts and lifetime spend. The eye toggle hides or shows every monetary amount and remembers its state."
-  zh: "在 DSH 窗口右下角显示 DeepSeek 总余额（充值加赠金）以及今日、本月消费，并与底部状态栏对齐；明细面板列出充值余额、赠金余额、Tokens、调用次数和累计消费。眼睛按钮可隐藏或显示所有金额，并记住隐藏状态。"
+  en: "Shows total DeepSeek balance (top-up plus bonus) and today's and this month's spend in the bottom-right corner of the DSH window, aligned with the bottom status bar. A decorative roof with three cats sits above the strip; click it to cycle four styles. The details panel breaks down top-up and bonus balance, token usage, request counts and lifetime spend. The eye toggle hides or shows every monetary amount and remembers its state."
+  zh: "在 DSH 窗口右下角显示 DeepSeek 总余额（充值加赠金）以及今日、本月消费，并与底部状态栏对齐；小条上方有一片坐着三只小猫的装饰屋檐，点击可切换四种风格。明细面板列出充值余额、赠金余额、Tokens、调用次数和累计消费。眼睛按钮可隐藏或显示所有金额，并记住隐藏状态。"
