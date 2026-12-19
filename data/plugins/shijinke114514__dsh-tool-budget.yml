@@ -2,6 +2,6 @@ url: https://github.com/shijinke114514/dsh-tool-budget
 name: shijinke114514/dsh-tool-budget
 category: usage
 description:
-  en: 'Hides the tool groups a request does not need and picks a reasoning effort for each request, so unused tool schemas stop costing prompt tokens; reduces tool-schema tokens by 69% on average across 50 benchmark tasks.'
-  zh: '按消息隐藏用不上的工具组，并为每条请求选择推理等级，让闲置的工具 schema 不再常驻计费；50 条基准任务平均减少 69% 的工具 schema token。'
-tarball: https://github.com/shijinke114514/dsh-tool-budget/releases/download/v0.4.0/dsh-tool-budget-0.4.0.tgz
+  en: 'Cuts prompt tokens for DeepSeek Harness: hides the tool groups a request does not need, picks a reasoning effort per message from task structure, and selects the right session mode (chat, standard, PTC, creator…) for a new conversation. 69.7% fewer tool-schema tokens on a 103-tool catalog; a composer-row switch hands reasoning and mode back to manual.'
+  zh: '给 DeepSeek Harness 省 token：按消息隐藏用不上的工具组，按任务结构为每条消息选推理等级，并为新会话自动选对模式（聊天/标准/PTC/创造等）。103 个工具的真实目录上平均少 69.7% 的工具 schema token；输入框工具行的开关可随时交回手动。'
+tarball: https://github.com/shijinke114514/dsh-tool-budget/releases/download/v0.6.0/dsh-tool-budget-0.6.0.tgz
