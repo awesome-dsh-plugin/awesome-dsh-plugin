@@ -1,0 +1,7 @@
+url: https://github.com/1501343347/dsh-wechat-analysis
+name: 1501343347/dsh-wechat-analysis
+category: tools
+description:
+  en: Distills WeChat group chat history into Chinese HTML reports and PNG long images.
+  zh: 将微信群聊记录蒸馏成中文 HTML 报告与 PNG 长图。
+tarball: https://github.com/1501343347/dsh-wechat-analysis/releases/download/v1.0.0/dsh-wechat-analysis-1.0.0.tgz
