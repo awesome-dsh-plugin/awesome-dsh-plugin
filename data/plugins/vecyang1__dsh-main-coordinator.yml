@@ -1,0 +1,8 @@
+url: https://github.com/vecyang1/dsh-main-coordinator
+name: vecyang1/dsh-main-coordinator
+category: workflow
+tarball: https://github.com/vecyang1/dsh-main-coordinator/releases/download/v0.1.0/dsh-main-coordinator-0.1.0.tgz
+icon: https://raw.githubusercontent.com/vecyang1/dsh-main-coordinator/main/assets/icon-180.png
+description:
+  en: 'Pinned main-coordinator thread that lists, searches and reads threads across every workspace, dispatches and follows up tasks, and relays worker reports back when a turn ends.'
+  zh: '常驻的主协调线程：跨所有工作区列出、搜索和阅读线程，派发与跟进任务，并在被派发的线程回合结束时自动收到汇报。'
