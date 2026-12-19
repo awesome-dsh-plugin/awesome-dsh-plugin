@@ -1,0 +1,7 @@
+url: https://github.com/Yzm889/ok-use-dsh
+name: Yzm889/ok-use-dsh
+category: tools
+tarball: https://github.com/Yzm889/ok-use-dsh/releases/download/v0.1.0/ok-use-dsh-0.1.0.tgz
+description:
+  en: Registers ok-use as a stdio MCP server for DSH, using the separately installed upstream executable to expose screenshot, mouse, keyboard, window and command tools.
+  zh: 将 ok-use 注册为 DSH 的 stdio MCP 服务器，通过另行安装的上游程序提供截图、鼠标、键盘、窗口和命令工具。
