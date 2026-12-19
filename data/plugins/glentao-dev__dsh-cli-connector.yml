@@ -1,0 +1,7 @@
+url: https://github.com/glentao-dev/dsh-cli-connector
+name: glentao-dev/dsh-cli-connector
+category: dev
+description:
+  en: Adds a CLI Connector entry to the DSH sidebar that lists command wrappers in ~/.dsh/bin, inspects forwarding targets, runs configured health-check arguments, copies commands, and reveals wrappers in the file manager; commands are described in ~/.dsh/cli-connector.json.
+  zh: 在 DSH 侧栏添加 CLI 连接器，列出 ~/.dsh/bin 下的命令包装器，查看转发目标、执行已配置的检测参数、复制命令并在文件管理器中定位；命令通过 ~/.dsh/cli-connector.json 配置。
+icon: https://raw.githubusercontent.com/glentao-dev/dsh-cli-connector/main/assets/icon-180.png
