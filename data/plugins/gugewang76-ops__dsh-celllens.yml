@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-celllens
+name: gugewang76-ops/dsh-celllens
+category: tools
+description:
+  en: Compare human cell line RNA expression and subcellular localization, inspect Human Protein Atlas microscopy images, and export evidence tables.
+  zh: 用「蛋白在哪里」比较人类细胞系的 RNA 表达和亚细胞定位，逐图核对 Human Protein Atlas 实验记录与原图，导出证据表。
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-celllens/v0.1.4/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-celllens/releases/download/v0.1.4/dsh-celllens-0.1.4.tgz
