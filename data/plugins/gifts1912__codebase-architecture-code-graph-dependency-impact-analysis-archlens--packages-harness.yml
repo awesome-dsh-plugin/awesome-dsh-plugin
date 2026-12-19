@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness
+name: gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens#代码架构图-依赖图-代码图谱
+category: dev
+description:
+  en: 'Codebase Graph & Blast Radius · ArchLens: builds a code graph (dependency graph) of a local TypeScript, JavaScript, Python, Go or Rust codebase, runs impact analysis before a refactor (callers, routes, tests), finds circular dependency cycles and architecture layer violations, and generates an onboarding tour.'
+  zh: '代码依赖图与改动影响分析 · ArchLens：本机把 TypeScript、JavaScript、Python、Go、Rust 代码库索引成代码图谱（依赖关系图），重构前算出影响范围：受影响的调用方、路由和测试（爆炸半径）；做代码架构分析与依赖分析，画出可视化架构图，找出循环依赖和跨层引用，并生成代码导读，方便接手陌生代码库。'
+icon: https://raw.githubusercontent.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/releases/download/v0.1.6/dsh-archlens-0.1.6.tgz
