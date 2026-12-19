@@ -1,5 +1,5 @@
-url: https://github.com/GuyeQiuchen/dsh-fish-jiyu
-name: GuyeQiuchen/dsh-fish-jiyu
+url: https://github.com/GuyeQiuchen/dsh-compack-carp
+name: GuyeQiuchen/dsh-compack-carp
 category: session
 description:
   en: 'Linear-projection context compaction: near history stays verbatim, mid history becomes one fact line per block, far history keeps only keywords plus seq pointers. Every projection is rebuilt from the raw session log, so it never accumulates no matter how often it runs; anything cut stays recallable by seq or keyword.'
