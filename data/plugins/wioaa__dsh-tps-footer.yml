@@ -4,4 +4,4 @@ category: ui
 description:
   en: Displays estimated live TPS and average TPS for completed responses in the DeepSeek Harness composer footer.
   zh: 在 DeepSeek Harness 输入框底部显示估算的即时 TPS 和已完成回复的平均 TPS。
-tarball: https://github.com/wioaa/dsh-tps-footer/releases/download/v0.1.0/dsh-tps-footer-0.1.0.tgz
+tarball: https://github.com/wioaa/dsh-tps-footer/releases/download/v0.1.1/dsh-tps-footer-0.1.1.tgz
