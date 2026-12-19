@@ -1,0 +1,6 @@
+url: https://github.com/Elvin429/dsh-session-cmd
+name: Elvin429/dsh-session-cmd
+category: session
+description:
+  en: 'Real session deletion for DeepSeek Harness: a red trash button after each session row timestamp opens a confirmation dialog with the session name, moves the session into a recycle bin where it can be restored or purged, and keeps a live trash count in the left rail.'
+  zh: '给 DeepSeek Harness 补上真正的会话删除：会话行时间后面一个红色垃圾桶，确认框显示会话名称；删除后进入会话回收站，可恢复或彻底删除，左栏实时显示回收站条数。'
