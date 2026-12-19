@@ -2,5 +2,5 @@ url: https://github.com/gaolvsuan/dsh-sidebar-font
 name: gaolvsuan/dsh-sidebar-font
 category: ui
 description:
-  en: 'Scales the DSH sidebar text, row heights and icons together from 11 to 16 pixels, with a - / + size step in the sidebar More menu, on its own panel page and on the plugin page. The conversation keeps its own font size.'
-  zh: '把 DSH 侧边栏的文字、行高和图标一起按 11–16px 等比缩放，侧栏「更多」、插件自带的面板页和插件页里都能用 − / + 调；会话正文仍用自己的字号。'
+  en: 'Scales sidebar text from 10 to 16 px with matching row heights and icons, syncing the setting across same-origin windows while keeping chat text unchanged.'
+  zh: '可将侧栏字号调至 10–16px，行高和图标随之缩放，同源窗口自动同步设置，会话正文字号保持不变。'
