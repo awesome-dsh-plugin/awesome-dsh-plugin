@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-local-plugin-reload
+name: miorin-chan/dsh-local-plugin-reload
+category: market
+description:
+  en: 'Badges locally linked plugins and lets you edit their recorded source address on the plugin detail page to uninstall and reinstall from source.'
+  zh: '为本地链接安装的插件显示标记，并支持在插件详情页编辑来源地址后一键卸载并从该来源重新安装。'

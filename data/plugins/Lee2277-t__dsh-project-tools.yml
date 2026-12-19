@@ -1,0 +1,6 @@
+url: https://github.com/Lee2277-t/dsh-project-tools
+name: Lee2277-t/dsh-project-tools
+category: dev
+description:
+  en: 'Run local projects as DSH tools through a tools.json registry: project_list lists the registered commands and project_run passes argument arrays through without a shell.'
+  zh: '把本机已有的项目注册成 DSH 工具：project_list 列出 tools.json 里的项目与参数，project_run 原样透传参数数组、不过 shell。'

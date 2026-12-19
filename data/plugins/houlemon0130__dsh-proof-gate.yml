@@ -1,0 +1,7 @@
+url: https://github.com/houlemon0130/dsh-proof-gate
+name: houlemon0130/dsh-proof-gate
+category: dev
+description:
+  en: 'Turn-end verification, anti-tampering diff checks, and parallel multi-lens adversarial review for dsh.'
+  zh: '面向 dsh 的回合末自动验证、防篡改差异检查与多视角并行对抗审校门禁。'
+tarball: https://github.com/houlemon0130/dsh-proof-gate/releases/download/v0.1.0/dsh-proof-gate-0.1.0.tgz

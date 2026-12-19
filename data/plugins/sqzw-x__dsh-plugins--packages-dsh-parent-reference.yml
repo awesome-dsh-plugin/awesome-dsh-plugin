@@ -1,0 +1,6 @@
+url: https://github.com/sqzw-x/dsh-plugins/tree/main/packages/dsh-parent-reference
+name: sqzw-x/dsh-plugins#dsh-parent-reference
+category: ui
+description:
+  en: 'Extends the @ file-reference menu with parent-directory browsing: type @.. or @../ to list and filter files and folders outside the current workspace, then press Tab to descend into folders. Workspace-local @ completion is unchanged; this plugin replaces the built-in local file-reference provider and requires DSH 0.3.x (0.3.0-rc.2 or newer).'
+  zh: '为 @ 文件引用菜单增加上级目录浏览：输入 @.. 或 @../ 即可列出并筛选当前工作区之外的文件和文件夹，按 Tab 可继续进入目录。工作区内的 @ 补全保持原样；本插件替换内置的本地文件引用 provider，需要 DSH 0.3.x（0.3.0-rc.2 起）。'

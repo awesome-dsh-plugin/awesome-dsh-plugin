@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-continuity
+name: miorin-chan/dsh-atlas-continuity
+category: workflow
+description:
+  en: 'Continuity Atlas bundle with a unified settings outline for the Git/Jujutsu VCS panel, Sideby Note workspace notes, and opt-in Resonance spatial paper co-reading.'
+  zh: '脉络模块化改良计划聚合包，自带统一成员大纲与设置面板，集成 Git/Jujutsu 版本管理面板、边记部工作区便笺及默认关闭的共鸣模式空间论文共读。'

@@ -1,0 +1,7 @@
+url: https://github.com/shenzh21/dsh-zh-thinking-toggle
+name: shenzh21/dsh-zh-thinking-toggle
+category: agi
+icon: https://raw.githubusercontent.com/shenzh21/dsh-zh-thinking-toggle/main/assets/icon-180.png
+description:
+  en: 'Adds a per-conversation Chinese-thinking switch beside the DSH composer: off by default, state folded from durable session commands and inherited through the session tree; when enabled, a required user-role runtime context (plus two auxiliary system-prompt sections) asks the model to reason internally in Simplified Chinese without changing the reply language.'
+  zh: '在 DSH 输入框工具行旁加入按对话独立的「中文思考」开关：默认关闭，状态由会话日志中的命令事件折叠得到并可随分叉/子代理继承；开启时以 required 的 user-role 运行时上下文（辅以首尾两段系统提示）要求模型用简体中文进行内部推理，不改变最终回复语言。'

@@ -1,0 +1,7 @@
+url: https://github.com/vansonffff/dsh-runtime-bridge
+name: vansonffff/dsh-runtime-bridge
+category: model
+description:
+  en: Connects local AGY, Codex, and WorkBuddy CLIs to DSH Desktop as model providers and native subagents, with session resume and host approval prompts.
+  zh: 将本机 AGY、Codex 和 WorkBuddy CLI 接入 DSH Desktop 的模型列表和原生子代理，支持会话恢复和宿主审批。
+tarball: https://github.com/vansonffff/dsh-runtime-bridge/releases/download/v0.1.0-dev.12/dsh-runtime-bridge-0.1.0-dev.12.tgz

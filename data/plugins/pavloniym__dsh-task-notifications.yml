@@ -1,0 +1,5 @@
+url: https://github.com/pavloniym/dsh-task-notifications
+name: pavloniym/dsh-task-notifications
+category: notify
+description:
+  en: Shows local DSH task notifications in Russian and English, hiding chat titles and error details in system notifications by default.

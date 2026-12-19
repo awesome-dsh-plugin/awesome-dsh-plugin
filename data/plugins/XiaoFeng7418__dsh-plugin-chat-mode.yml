@@ -4,4 +4,4 @@ category: session
 description:
   en: 'Adds a lightweight chat preset that omits workflow prompts and environment snapshots, with optional web search, DeepThink controls, configurable tones, and image, text, and DOCX support.'
   zh: '为 DSH 添加轻量聊天预设，省略工作流提示和环境快照，并支持深度思考、按需联网搜索、语气设置，以及图片、文本与 DOCX 附件。'
-tarball: https://github.com/XiaoFeng7418/dsh-plugin-chat-mode/releases/download/v0.7.0/dsh-plugin-chat-mode-0.7.0.tgz
+tarball: https://github.com/XiaoFeng7418/dsh-plugin-chat-mode/releases/download/v0.7.1/dsh-plugin-chat-mode-0.7.1.tgz

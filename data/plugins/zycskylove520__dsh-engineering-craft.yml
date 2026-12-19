@@ -2,5 +2,5 @@ url: https://github.com/zycskylove520/dsh-engineering-craft
 name: zycskylove520/dsh-engineering-craft
 category: workflow
 description:
-  en: DeepSeek Harness plugin suite with stage gates, handoff artifacts, project memory and a strict six-role subagent pipeline.
-  zh: DeepSeek Harness 工程流程插件套件：阶段门、交接物、工程记忆，以及顺序严格的六岗位 subagent 流水线。
+  en: 'Drives AI through a six-role engineering pipeline (product to architecture to dev to test to review to ops) with a stage gate and handoff artifacts at each step, and keeps project memory across sessions locally or on remote servers over SSH/ADB.'
+  zh: '让 AI 按产品→架构→研发→测试→评审→运维的六岗位流水线做工程，每岗有阶段门和交接物留痕；工程记忆支持本机与远端服务器（SSH/ADB），换会话也能接着上次的进度继续。'

@@ -1,0 +1,7 @@
+url: https://github.com/HANPU5838/recallnest
+name: HANPU5838/recallnest
+category: memory
+icon: https://raw.githubusercontent.com/HANPU5838/recallnest/main/icon.png
+description:
+  en: "Local long-term memory for DeepSeek Harness: 16 tools, 4 recall channels (keyword, entity, bge-m3 vectors, graph expansion) fused with RRF, FSRS-style decay and consolidation, conflict arbitration, an audit chain and optional static encryption; JSONL storage stays on the machine."
+  zh: "DeepSeek Harness 的本地长期记忆：16 个工具、4 路召回（关键词、实体、bge-m3 向量、图扩展）经 RRF 融合，FSRS 式衰减与巩固、冲突裁决、审计链与可选静态加密；JSONL 存储留在本机。"

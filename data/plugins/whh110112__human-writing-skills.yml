@@ -2,6 +2,6 @@ url: https://github.com/whh110112/human-writing-skills
 name: whh110112/human-writing-skills
 category: skill
 description:
-  en: Multilingual writing, chunked long-form collaboration and continuity review, with on-demand DSH delegation discovery. Requires Python 3.10+ on PATH.
-  zh: 多语言润色、长文分块协作与上下文一致性审查，按需检查 DSH 智能体委派能力。需要 PATH 上有 Python 3.10+。
-tarball: https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.3.3/dsh-advanced-human-writing.tgz
+  en: 'Multilingual writing, narrative-anchoring lint, chunked long-form boards, and an 8-language / 8-genre Frosted Glass Studio UI for DSH 0.3+. Requires Python 3.10+. Note: registers HTTP routes without DSH route admission.'
+  zh: 多语言去 AI 润色、叙事衔接锚点诊断、长篇分块看板与 8 语 / 8 大体裁卡片透明毛玻璃工作台（支持 DSH 0.3+）。需要 PATH 上有 Python 3.10+。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz

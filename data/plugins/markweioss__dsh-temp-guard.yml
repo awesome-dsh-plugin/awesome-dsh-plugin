@@ -1,0 +1,7 @@
+url: https://github.com/markweioss/dsh-temp-guard
+name: markweioss/dsh-temp-guard
+category: session
+description:
+  en: 'Makes the temp-file convention enforceable in DeepSeek Harness: writes of temporary artifacts into a workspace root are refused before the tool runs, and the refusal tells the agent the absolute path of the task directory to use instead. Task directories are named `_tmp/<date>_<task>/` from the session title, temp files written to the wrong place are relocated into that directory, entries left in `_tmp/` that are not task directories are swept at the end of a turn, and a /task-dir command prints or pins the current task directory.'
+  zh: '把「临时产物写入 `_tmp/<日期>_<任务名>/`」从约定变成机制：写入工作区根目录的临时产物在工具执行前被拒绝，拒绝信息给出当前任务目录的绝对路径；任务目录名取自会话标题，写错位置的临时文件被移入该目录，`_tmp/` 下非任务目录的条目在回合结束时清理，/task-dir 命令可打印或钉住当前任务目录。'
+icon: https://raw.githubusercontent.com/markweioss/dsh-temp-guard/main/assets/icon-180.png

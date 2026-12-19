@@ -1,0 +1,7 @@
+url: https://github.com/sozercaniekosmosa/dsh-pi-agent
+name: sozercaniekosmosa/dsh-pi-agent
+category: dev
+icon: https://raw.githubusercontent.com/sozercaniekosmosa/dsh-pi-agent/main/assets/icon-180.png
+description:
+  en: Runs DeepSeek Harness sessions on the Pi coding agent loop through a headless `pi --mode rpc` child, registering a "Режим PI" preset while every other mode keeps DSH's own loop, and delegates subagents to `pi -p`.
+  zh: 让 DeepSeek Harness 会话通过无头 `pi --mode rpc` 子进程运行在 Pi 编码代理循环上，注册「Режим PI」预设，其余模式仍使用 DSH 自身的循环，并可将子代理交给 `pi -p`。
