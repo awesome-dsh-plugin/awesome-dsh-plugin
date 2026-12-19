@@ -2,6 +2,6 @@ url: https://github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive
 name: CanaryJing/dsh-big-fat-whale-maid-adaptive
 category: agi
 description:
-  en: 'Agent preset with adaptive tool presentation and environment-aware shell routing. Ports modules from yjh051108/dsh-routing-suite and xiaobright/dsh-anchored-standard (the former is listed here), so do not enable it alongside those presets. Requires DSH 0.2.2 or later; high uses PTC with on-demand tool unlocks and max uses PTC with the full available tool catalog.'
-  zh: '提供自适应工具呈现与环境适配 Shell 路由的智能体预设。复用了从 yjh051108/dsh-routing-suite 与 xiaobright/dsh-anchored-standard 移植的模块（前者已收录），不要与这两个预设同时启用。需要 DSH 0.2.2 及以上；high 使用 PTC 与按需解锁，max 使用 PTC 与完整可用工具目录。'
-tarball: https://github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive/releases/download/v3.2.4/dsh-preset-big-fat-whale-maid-adaptive-3.2.4.tgz
+  en: 'Agent preset with adaptive tool presentation and environment-aware shell routing. Ports modules from yjh051108/dsh-routing-suite and xiaobright/dsh-anchored-standard (the former is listed here), so do not enable it alongside those presets. v3.3.0 requires DSH ^0.3.0-rc.2. Native low, on-demand PTC high, full PTC max; incremental session recovery and worktree-aware shell routing. For DSH 0.2.2 use v3.2.4.'
+  zh: '提供自适应工具呈现与环境适配 Shell 路由的智能体预设。复用了从 yjh051108/dsh-routing-suite 与 xiaobright/dsh-anchored-standard 移植的模块（前者已收录），不要与这两个预设同时启用。v3.3.0 适配 DSH ^0.3.0-rc.2，low 原生、high 按需 PTC、max 全量 PTC；增量恢复长会话，Shell 跟随工作树切换。DSH 0.2.2 请使用 v3.2.4。'
+tarball: https://github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive/releases/download/v3.3.0/dsh-preset-big-fat-whale-maid-adaptive-3.3.0.tgz

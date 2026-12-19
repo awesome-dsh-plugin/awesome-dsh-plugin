@@ -1,0 +1,6 @@
+url: https://github.com/keinbk/egressgate/tree/main/plugins/dsh-egressgate
+name: 'keinbk/egressgate#dsh-egressgate'
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to a local EgressGate checkout over MCP and gives the agent five release-control tools: certify, gate, sign, seal and identity.'
+  zh: '通过 MCP 将 DeepSeek Harness 连接到本地 EgressGate 检出目录，为智能体提供五个发布控制工具：certify、gate、sign、seal 和 identity。'

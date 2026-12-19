@@ -1,0 +1,6 @@
+url: https://github.com/Kascox/dsh-toolkit-contract-dashboard
+name: Kascox/dsh-toolkit-contract-dashboard
+category: ui
+description:
+  en: 'Adds a read-only Binance USDT-margined perpetual futures dashboard to the DSH sidebar with the top 15 crypto contracts by 24-hour volume, a TradFi equity-contract tab, prices, funding rates, open interest and a local watchlist.'
+  zh: '在 DSH 侧栏增加只读的币安 USDT 本位永续合约行情面板：按 24 小时成交额列出前 15 个币种永续合约，另有 TradFi 美股合约、价格、资金费率、持仓量与本地自选。'
