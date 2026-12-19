@@ -1,0 +1,6 @@
+url: https://github.com/inpopo1943/dsh-plain-narrator
+name: inpopo1943/dsh-plain-narrator
+category: identity
+description:
+  en: 'Plain-language work narration for non-specialists: asks the assistant to explain in plain Simplified Chinese, in visible conversation text, what it is doing, why, and what comes next, with a one-time nudge when it starts a tool call without narrating.'
+  zh: '给非专业人士用的工作解说插件：让助手用通俗的简体中文在对话正文里说明自己在做什么、为什么这样做、接下来做什么，忘了先说明就动手时会收到一次温和提醒。'
