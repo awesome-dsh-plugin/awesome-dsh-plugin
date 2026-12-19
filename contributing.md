@@ -25,8 +25,9 @@ What each field is / 每个字段是什么：
 - `description.en` — required, one line, ends with a period, states what the plugin does. / 必填，单行，以句号结尾，说明它做什么。
 - `description.zh` — optional; a maintainer will add it if you leave it out. / 可选，不写维护者会补。
 
-Two optional fields, when they apply / 两个可选字段（适用时）：
+Optional fields, when they apply / 可选字段（适用时）：
 
+- `surfaces: [acp, headless]` — list the environments the plugin supports. Choose one or more of `web`, `acp`, `headless`, `sdk` without duplicates. Omit if unknown. Format 1 exposes these as `surface-acp`, `surface-headless`, etc. in each plugin's `metadata.labels`. / 声明插件支持的运行环境，从上述四项中选择一项或多项，不重复。未知时省略。索引通过插件的 `metadata.labels` 发布对应的 `surface-*` 标签。
 - `icon: https://raw.githubusercontent.com/owner/repo/main/assets/icon-180.png` — a GitHub-hosted raster image used as the storefront tile (png/jpg/jpeg/webp; vectors are not accepted). Without it the card falls back to the owner's avatar. / GitHub 图床上的位图，用作市场卡片图标（png/jpg/jpeg/webp，不收矢量图）。不写则回退到作者头像。
 - `tarball: https://github.com/owner/repo/releases/download/v1.0.0/my-plugin-1.0.0.tgz` — a prebuilt package attached to a GitHub Release, for plugins that cannot be installed from source. / 预构建包，指向 GitHub Release 附件，给无法从源码安装的插件用。
 

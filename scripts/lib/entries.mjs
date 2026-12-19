@@ -20,6 +20,13 @@ export const PLUGINS_DIR = 'data/plugins'
 export const LOCALE_CODES = ['en', 'zh']
 export const BASE_LOCALE = 'en'
 
+export const SURFACE_TITLES = {
+  web: { en: 'Web UI', zh: '网页界面' },
+  acp: { en: 'ACP', zh: 'ACP' },
+  headless: { en: 'Headless', zh: '无界面' },
+  sdk: { en: 'SDK', zh: 'SDK' },
+}
+
 // Category order is canonical: it drives README section order, site ordering,
 // chips and the sitemap. Kept in sync with CAT_IDS in build-site.mjs and the
 // two `categories` blocks in site/locales.mjs (reorder-categories.py rewrites
@@ -163,7 +170,7 @@ export function tarballProblem(value) {
 // but a reader could not have known that, and neither could the reviewer
 // without going to look. Refusing the key is how the file stays honest about
 // what it does.
-const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'file'])
+const ENTRY_KEYS = new Set(['url', 'name', 'category', 'surfaces', 'description', 'icon', 'tarball', 'file'])
 
 /** Validate shape. Returns an array of human-readable problems (empty = ok). */
 export function validateEntries(entries) {
@@ -208,6 +215,14 @@ export function validateEntries(entries) {
     }
     if (!CAT_IDS.includes(e.category)) {
       problems.push(`${at}: "category" must be one of ${CAT_IDS.join(', ')} (got ${JSON.stringify(e.category)})`)
+    }
+    const { surfaces } = e
+    if (surfaces !== undefined && (
+      !Array.isArray(surfaces) || surfaces.length === 0 ||
+      surfaces.some((id) => typeof id !== 'string' || !Object.hasOwn(SURFACE_TITLES, id)) ||
+      new Set(surfaces).size !== surfaces.length
+    )) {
+      problems.push(`${at}: "surfaces" must be a non-empty list of distinct values from ${Object.keys(SURFACE_TITLES).join(', ')}`)
     }
     for (const loc of LOCALE_CODES) {
       const d = e.description?.[loc]
@@ -269,6 +284,7 @@ export function dumpEntry(e) {
     LOCALE_CODES.filter((loc) => typeof e.description?.[loc] === 'string' && e.description[loc].trim()).map((loc) => [loc, e.description[loc]]),
   )
   const doc = { url: e.url, name: e.name, category: e.category, description }
+  if (e.surfaces) doc.surfaces = e.surfaces
   if (e.tarball) doc.tarball = e.tarball
   return yamlDump(doc, { lineWidth: -1, noRefs: true, quotingType: '"', forceQuotes: false })
 }

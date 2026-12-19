@@ -15,6 +15,7 @@
  */
 import semver from 'semver'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
+import { SURFACE_TITLES } from './entries.mjs'
 import { slugOf, slugHref } from './terms.mjs'
 
 export const INDEX_ORIGIN = 'https://awesome-dsh-plugin.com'
@@ -98,6 +99,7 @@ function localized(description) {
  */
 export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIGIN }) {
   const categories = categoryDeclarations(locales)
+  const labels = {}
   const spec = {
     format: 1,
     title: { en: 'Awesome DSH Plugin', zh: 'Awesome DSH Plugin 插件精选' },
@@ -105,7 +107,7 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       en: 'Community-curated DeepSeek Harness (dsh) plugins, from the awesome-dsh-plugin.com list.',
       zh: '来自 awesome-dsh-plugin.com 的社区 DeepSeek Harness（dsh）插件精选。',
     },
-    metadata: { categories },
+    metadata: { categories, labels },
     plugins: [],
   }
   const indexUrl = `${origin}/index.json`
@@ -126,6 +128,10 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       ? record.enginesDsh
       : undefined
     const description = localized(entry.description)
+    const surfaces = entry.surfaces ?? []
+    for (const id of surfaces) {
+      if (Object.hasOwn(SURFACE_TITLES, id)) labels[`surface-${id}`] ??= { title: SURFACE_TITLES[id] }
+    }
     const plugin = {
       name: record.npm,
       title: entry.name,
@@ -135,7 +141,10 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       // Everything the format defaults is left out: `keywords: []` and
       // `engines: {}` cost bytes in every one of ~3,000 entries and say
       // nothing. The parser fills both back in.
-      metadata: { category: entry.category },
+      metadata: {
+        category: entry.category,
+        ...(surfaces.length ? { labels: surfaces.map((id) => `surface-${id}`) } : {}),
+      },
       versions: [{
         version: record.version,
         publishTimestamp: record.publishedAt,
