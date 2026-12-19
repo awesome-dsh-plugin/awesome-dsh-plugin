@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-pdf-study
+name: 16bh/dsh-pdf-study
+category: tools
+description:
+  en: Read and manage local PDFs inside DeepSeek Harness with continuous reading, highlights, page notes and in-place Q&A.
+  zh: 在 DeepSeek Harness 内阅读和管理本地 PDF，支持连续阅读、划线批注与就地问答。
+tarball: https://github.com/16bh/dsh-pdf-study/releases/latest/download/dsh-pdf-study.tgz
