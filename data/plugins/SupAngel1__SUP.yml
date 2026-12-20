@@ -1,0 +1,6 @@
+url: https://github.com/SupAngel1/SUP
+name: SupAngel1/SUP
+category: ui
+description:
+  en: 'A pond data workbench for DeepSeek Harness with pond profiles, feed and water-quality records, charts, an AI assistant that analyzes data and answers questions, and Markdown report generation. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的养殖数据工作台，支持塘口档案、投喂与水质记录、图表分析，以及能结合数据问答、分析问题并生成 Markdown 文档的 AI 助手。注：注册了未接入 DSH 路由准入的 HTTP 路由。

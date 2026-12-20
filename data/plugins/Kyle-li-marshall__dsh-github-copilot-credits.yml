@@ -1,0 +1,7 @@
+url: https://github.com/Kyle-li-marshall/dsh-github-copilot-credits
+name: Kyle-li-marshall/dsh-github-copilot-credits
+category: usage
+description:
+  en: Shows GitHub Copilot AI credit usage for the current billing cycle in the DeepSeek Harness sidebar and a settings page, matching the GitHub Copilot usage dashboard and reusing the GitHub Copilot OAuth credential already stored by DSH.
+  zh: 在 DeepSeek Harness 侧边栏和设置页展示当前计费周期的 GitHub Copilot AI credits 用量，与 GitHub Copilot 用量面板一致，复用 DSH 已保存的 GitHub Copilot OAuth 凭据。
+icon: https://raw.githubusercontent.com/Kyle-li-marshall/dsh-github-copilot-credits/main/assets/icon-180.png

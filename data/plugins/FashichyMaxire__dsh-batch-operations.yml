@@ -1,0 +1,7 @@
+url: https://github.com/FashichyMaxire/dsh-batch-operations
+name: FashichyMaxire/dsh-batch-operations
+category: market
+tarball: https://github.com/FashichyMaxire/dsh-batch-operations/releases/download/v2.5.0/dsh-batch-operations-2.5.0.tgz
+description:
+  en: 'All-in-one Batch operations tab for DSH Plugins: policy-aware updates, grouped search with localized titles, per-plugin and bulk enable/disable/delete, custom groups, operation history, recovery inbox, and a built-in manual with interactive tours. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 插件页的「批量操作」：按语义化版本策略批量更新，按中文和英文名称搜索并分组管理，支持单个或批量启用、停用和删除、自定义组、操作历史、恢复收件箱，以及可搜索的内置手册和可视化指导。注：注册了未接入 DSH 路由准入的 HTTP 路由。

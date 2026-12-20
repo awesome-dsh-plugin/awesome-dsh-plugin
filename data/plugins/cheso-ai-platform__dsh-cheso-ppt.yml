@@ -1,0 +1,7 @@
+url: https://github.com/cheso-ai-platform/dsh-cheso-ppt
+name: cheso-ai-platform/dsh-cheso-ppt
+category: tools
+description:
+  en: Use Cheso in DeepSeek Harness to create and edit PowerPoint (PPT) presentations from ideas, documents, and research.
+  zh: 使用腾讯 Cheso 创意平台，将创意、文档或研究资料做成 PPT，从智能生成到团队协作，一站式搞定。
+icon: https://raw.githubusercontent.com/cheso-ai-platform/dsh-cheso-ppt/main/assets/icon-180.png

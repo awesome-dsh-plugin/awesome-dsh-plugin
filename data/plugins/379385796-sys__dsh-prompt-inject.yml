@@ -2,6 +2,6 @@ url: https://github.com/379385796-sys/dsh-prompt-inject
 name: 379385796-sys/dsh-prompt-inject
 category: identity
 description:
-  en: "MIT adaptation of H1a3x's prompt-template manager with default/workspace inheritance, direct per-Agent Preset template assignment or no injection, localized settings and revision-checked automatic saves. Verified on Windows Desktop RC5 and 0.2.2-rc.1/0.2.2-rc.3/0.2.2-rc.5; cannot be installed alongside upstream H1a3x/dsh-prompt-inject."
-  zh: "基于 H1a3x 原作的 MIT 提示词模板管理维护版，支持默认与工作区继承、逐 Agent 预设指定模板或不注入、本地化设置及修订号保护的自动保存。已验证 Windows Desktop RC5 与 0.2.2-rc.1/0.2.2-rc.3/0.2.2-rc.5；不能与上游 H1a3x/dsh-prompt-inject 同装。"
-tarball: https://github.com/379385796-sys/dsh-prompt-inject/releases/download/v0.1.8/dsh-prompt-inject-0.1.8.tgz
+  en: MIT adaptation of H1a3x's prompt-template manager with default/workspace inheritance, direct per-Agent Preset template assignment or no injection, localized settings and revision-checked automatic saves. Verified on Windows x64 DSH Desktop 0.3.0-rc.4 (isolated profile install/load and 24 tests; no browser GUI run); 0.2.x is not supported (use v0.1.8 for 0.2.2-rc.5); cannot be installed alongside upstream H1a3x/dsh-prompt-inject.
+  zh: 基于 H1a3x 原作的 MIT 提示词模板管理维护版，支持默认与工作区继承、逐 Agent 预设指定模板或不注入、本地化设置及修订号保护的自动保存。已在 Windows x64 DSH Desktop 0.3.0-rc.4 上验证（隔离 Profile 安装/加载与 24 项测试；未做浏览器 GUI 实测）；不支持 0.2.x（0.2.2-rc.5 请使用 v0.1.8）；不能与上游 H1a3x/dsh-prompt-inject 同装。
+tarball: https://github.com/379385796-sys/dsh-prompt-inject/releases/download/v0.1.9/dsh-prompt-inject-0.1.9.tgz

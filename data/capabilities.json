@@ -16519,20 +16519,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/Icstick/dsh-adaptive-context": {
-    "version": "0.6.0",
-    "spec": "github:Icstick/dsh-adaptive-context",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/Icstick/dsh-context-maid": {
     "version": "0.3.0",
     "spec": "github:Icstick/dsh-context-maid",

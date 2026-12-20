@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/InkMap/tree/main/packages/harness
-name: gifts1912/InkMap#harness
-category: docs
-description:
-  en: 'Markdown Mindmap · Inkmap: opens local Markdown (.md, .markmap.md) files in the right sidebar as a mindmap (mind map) built from the outline of headings and lists, with Mermaid flowchart editing on the canvas; edits are written back to the file. Supports KaTeX math, GFM tables, screenshot paste to <doc>.assets/, 9 layouts, presentation mode, and PNG/SVG/HTML export.'
-  zh: 'Markdown 思维导图 · Inkmap：在右侧栏把本地 Markdown（.md、.markmap.md）的标题和列表大纲打开成可编辑的思维导图（脑图），流程图可直接在画布上改，也能显示 Mermaid 架构图；修改实时写回源文件。支持 KaTeX 公式、表格、截图贴图存到 <文档名>.assets/、9 种布局、逐节点演示，以及导出 PNG/SVG/HTML。'
-icon: https://raw.githubusercontent.com/gifts1912/InkMap/main/assets/logo-400.png
-tarball: https://github.com/gifts1912/InkMap/releases/download/v0.3.47/dsh-inkmap-0.3.47.tgz
