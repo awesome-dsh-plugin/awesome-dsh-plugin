@@ -2,6 +2,6 @@ url: https://github.com/xiaoaoshan/dsh-pixel-office
 name: xiaoaoshan/dsh-pixel-office
 category: ui
 description:
-  en: Pixel Office shows up to eight active subagents at their desks. Click a desk to see the assignment, current action and execution step.
-  zh: 鲸鱼事务所把主管和最多八名在岗的子智能体画进像素办公室，点击工位就能查看分工、当前动作和执行步骤。
-tarball: https://github.com/xiaoaoshan/dsh-pixel-office/releases/download/v4.12.12/dsh-pixel-office-4.12.12.tgz
+  en: Modern agents are getting better at working on their own, but I often feel left out of the loop. Who is doing the research? Who is writing code? When the screen says “Waiting for subagents”, who am I waiting for? I built Pixel Office for DeepSeek Harness so I could see at a glance what each agent is doing and click a desk to see its assignment and steps.
+  zh: 我觉得，现代智能体越来越擅长自己完成任务，却越来越忽视和人的交互。尤其是多个智能体一起工作的时候。任务派出去了，到底有几个智能体在干活？谁在查资料，谁在写代码？屏幕上写着「等待子智能体」，可到底在等谁？我想一眼就能看清这些，所以做了「鲸鱼事务所」。这是一个给 DeepSeek Harness 用的多智能体可视化插件。每个开工的智能体都会在像素办公室里入座，头顶的气泡显示它正在做什么。点一下工位，还能看到具体的分工和执行步骤。
+tarball: https://github.com/xiaoaoshan/dsh-pixel-office/releases/download/v4.12.13/dsh-pixel-office-4.12.13.tgz
