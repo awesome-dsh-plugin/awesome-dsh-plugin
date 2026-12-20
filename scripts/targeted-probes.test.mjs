@@ -152,6 +152,29 @@ test('an exact listed subpackage URL refreshes only that entry', (t) => {
     'README cache retains compact JSON serialization')
 })
 
+test('npm publish facts derive the DSH range from exact peers when engines.dsh is absent', (t) => {
+  const f = fixture(t)
+  f.put('data/npm-map.json', {
+    [ROOT]: { npm: 'root-pkg', version: '1.0.0', checkedAt: FRESH_DATE },
+  })
+  f.put('replies.json', {
+    'https://raw.githubusercontent.com/Owner/repo/HEAD/package.json': { status: 200, body: { name: 'root-pkg' } },
+    'https://registry.npmjs.org/root-pkg': { status: 200, body: {
+      'dist-tags': { latest: '2.0.0' }, repository: 'github:Owner/repo',
+      time: { '2.0.0': '2026-10-24T10:00:00.000Z' },
+      versions: { '2.0.0': { peerDependencies: {
+        '@deepseek-ai/dsh-llm': '2.0.0-rc.1',
+        '@deepseek-ai/dsh-session': '2.0.0-rc.1',
+        '@deepseek-ai/cordis': '^4.0.0',
+      } } },
+    } },
+  })
+  f.run('probe-npm.mjs')
+  const npmMap = f.get('data/npm-map.json')
+  assert.equal(npmMap[ROOT].publishedAt, Math.floor(Date.parse('2026-10-24T10:00:00.000Z') / 1000))
+  assert.equal(npmMap[ROOT].enginesDsh, '2.0.0-rc.1')
+})
+
 test('an unlisted repository root is rejected when only its subpackage is listed', (t) => {
   const f = fixture(t)
   writeFileSync(join(f.dir, 'README.md'), `- [plugin](${SUB}) - Description.\n`)
