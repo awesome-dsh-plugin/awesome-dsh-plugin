@@ -2,5 +2,5 @@ url: https://github.com/345dfh1/dsh-meme-book
 name: 345dfh1/dsh-meme-book
 category: memory
 description:
-  en: Adds a local meme and slang handbook that agents can search by term, alias or pinyin, read by meaning and usage, and update through explicit teach and forget tools.
-  zh: 为智能体提供本地梗和黑话手册，可按词条、别名或拼音检索，按含义与用法阅读，并通过明确的教授和遗忘工具更新。
+  en: Adds a local meme and slang handbook that agents can search by term, alias, or pinyin, learn from Bilibili videos and owner-approved QQ chats, and manage on a dedicated page.
+  zh: 为智能体提供本地梗和黑话手册，支持按词条、别名或拼音检索，从 B站视频和主人认可的 QQ 聊天中学习，并在独立页面管理。
