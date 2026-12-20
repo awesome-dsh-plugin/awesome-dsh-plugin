@@ -53,6 +53,7 @@ if (targeted && !fs.existsSync(MAP_FILE)) throw new Error('targeted refresh requ
 const map = fs.existsSync(MAP_FILE) ? JSON.parse(fs.readFileSync(MAP_FILE, 'utf8')) : {}
 
 const today = new Date().toISOString().slice(0, 10)
+const unpublishedVerdict = () => ({ npm: null, version: null, checkedAt: today })
 const ageDays = (entry) =>
   entry?.checkedAt ? (Date.now() - new Date(entry.checkedAt).getTime()) / 86400000 : Infinity
 
@@ -111,9 +112,10 @@ async function fetchJson(url) {
     headers: { accept: 'application/json', 'user-agent': 'awesome-dsh-plugin-npm-probe' },
     signal: AbortSignal.timeout(10000),
   })
-  if (!res.ok) throw new Error(`HTTP ${res.status}`)
+  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { httpStatus: res.status })
   return res.json()
 }
+const isNotFound = (error) => error?.httpStatus === 404
 
 /**
  * Publish facts of the `latest` version, straight from the packument this
@@ -142,9 +144,18 @@ async function probe(url) {
   try {
     const pkg = await fetchJson(`https://raw.githubusercontent.com/${repo}/HEAD/${sub ? sub + '/' : ''}package.json`)
     const declaredName = typeof pkg.name === 'string' ? pkg.name : null
-    if (declaredName === null) return { npm: null, version: null, checkedAt: today }
+    if (declaredName === null) return unpublishedVerdict()
     const name = publishedNpmName(repoPath, declaredName)
-    const meta = await fetchJson(`https://registry.npmjs.org/${encodeURIComponent(name)}`)
+    let meta
+    try {
+      meta = await fetchJson(`https://registry.npmjs.org/${encodeURIComponent(name)}`)
+    } catch (error) {
+      // A registry 404 is a definitive "not published" verdict, not a transient
+      // failure: drop the previously recorded package instead of keeping it
+      // alive forever. 429/5xx/timeouts still fall through and keep the old row.
+      if (isNotFound(error)) return unpublishedVerdict()
+      throw error
+    }
     // Registry documents can retain repository metadata from the first
     // publication at the top level. Resolve the current `latest` manifest
     // first so repository renames in later releases are recognized.
@@ -152,7 +163,7 @@ async function probe(url) {
     const repository = (latest === null ? null : meta.versions?.[latest]?.repository) ?? meta.repository
     const repoField = typeof repository === 'string' ? repository : repository?.url ?? ''
     const linked = repoField.toLowerCase().includes(repo.toLowerCase())
-    if (!linked) return { npm: null, version: null, checkedAt: today }
+    if (!linked) return unpublishedVerdict()
     // Always write the version key. Keep a prior string when latest is absent.
     return {
       npm: name,
@@ -161,7 +172,7 @@ async function probe(url) {
       checkedAt: today,
     }
   } catch {
-    return null // network failure or 404 chain — keep whatever we had
+    return null // network failure or a non-registry 404 — keep whatever we had
   }
 }
 
@@ -175,7 +186,8 @@ async function backfillVersion(url) {
     // Write the key even when latest is missing (null), so push-time backfill
     // does not re-trigger forever on typeof-null checks.
     return { npm: name, version: latest ?? priorVersion(url), ...publishFields(meta, latest), checkedAt: today }
-  } catch {
+  } catch (error) {
+    if (isNotFound(error)) return unpublishedVerdict()
     return null
   }
 }
@@ -187,7 +199,7 @@ async function runBatch(label, pending, worker) {
     const results = await Promise.all(batch.map(async (url) => [url, await worker(url)]))
     for (const [url, result] of results) {
       if (result !== null) map[url] = result
-      else if (map[url] === undefined) map[url] = { npm: null, version: null, checkedAt: today }
+      else if (map[url] === undefined) map[url] = unpublishedVerdict()
     }
     done += batch.length
     console.log(`${label} ${done}/${pending.length}`)
