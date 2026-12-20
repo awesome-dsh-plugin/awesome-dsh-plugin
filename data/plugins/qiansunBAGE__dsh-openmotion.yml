@@ -1,0 +1,6 @@
+url: https://github.com/qiansunBAGE/dsh-openmotion
+name: qiansunBAGE/dsh-openmotion
+category: tools
+description:
+  en: Mounts a locally installed OpenMotion runtime as the openmotion MCP server in DeepSeek Harness and registers its bundled skills.
+  zh: 把本机已安装的 OpenMotion 运行时挂载为 DeepSeek Harness 的 openmotion MCP 服务器，并注册其自带技能。
