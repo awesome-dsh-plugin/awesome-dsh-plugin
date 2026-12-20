@@ -1,0 +1,7 @@
+url: https://github.com/58ossbar/dsh-edu-video
+name: 58ossbar/dsh-edu-video
+category: ui
+icon: https://raw.githubusercontent.com/58ossbar/dsh-edu-video/main/assets/icon-512.png
+description:
+  en: A guided DSH video workbench that turns scripts, screenshots and voiceovers into storyboarded short videos with covers, SRT subtitles and publishing copy.
+  zh: 向导式 DSH 短视频工作台，把文案、截图和配音制作成分镜短片、封面、SRT 字幕与发布文案。
