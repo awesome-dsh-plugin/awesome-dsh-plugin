@@ -4,4 +4,4 @@ category: session
 description:
   en: 'DeepSeek Chat sidecar: open web DeepSeek Chat beside the session, then pick and import a shared conversation as DSH session context. DeepSeek forbids embedding, so the panel opens Chat in a new tab and reads a pasted share link instead.'
   zh: 'DeepSeek 侧车：在会话旁打开网页版 DeepSeek Chat，把分享链接里的对话按轮次拆开，勾选要的段落一键导入为新会话上下文。DeepSeek 禁止内嵌，因此面板在新标签页打开 Chat，再读取粘贴的分享链接。'
-icon: https://raw.githubusercontent.com/minye870407-lang/dsh-deepseek-sidecar/main/icon.svg
+icon: https://raw.githubusercontent.com/minye870407-lang/dsh-deepseek-sidecar/main/assets/icon-180.png
