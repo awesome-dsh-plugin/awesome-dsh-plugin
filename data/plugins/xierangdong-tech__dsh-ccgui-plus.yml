@@ -1,0 +1,8 @@
+url: https://github.com/xierangdong-tech/dsh-ccgui-plus
+name: xierangdong-tech/dsh-ccgui-plus
+category: model
+description:
+  en: 'Unofficial fork of dsh-ccgui for DeepSeek Harness: switches the CLI executor mid-session with a handoff card, refreshes the model catalog when the picker opens, and adds a token usage ledger.'
+  zh: 'dsh-ccgui 的非官方修改版：同一会话内可随时切换 CLI 执行体并附交接卡，打开模型菜单时刷新模型目录，并附用量账本。'
+icon: https://raw.githubusercontent.com/xierangdong-tech/dsh-ccgui-plus/main/assets/logo.png
+tarball: https://github.com/xierangdong-tech/dsh-ccgui-plus/releases/download/v0.1.0/dsh-ccgui-plus-0.1.0.tgz
