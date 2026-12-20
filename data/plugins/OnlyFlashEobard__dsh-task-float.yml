@@ -1,0 +1,6 @@
+url: https://github.com/OnlyFlashEobard/dsh-task-float
+name: OnlyFlashEobard/dsh-task-float
+category: ui
+description:
+  en: "Windows desktop overlay for DeepSeek Harness that stays on top of other windows and shows the current task's status, phase, checklist progress, recent output and elapsed time, with attention chips for other tasks; it is read-only, remembers its position and collapsed state, and offers optional auto-start."
+  zh: "面向 DeepSeek Harness 的 Windows 桌面任务悬浮窗：置于其他窗口之上，展示当前任务的状态、阶段、清单进度、最近输出与耗时，并用提醒标签汇总其他任务；窗口只读，会记住位置和折叠状态，可选自动启动。"
