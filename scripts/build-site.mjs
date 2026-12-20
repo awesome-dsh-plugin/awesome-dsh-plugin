@@ -183,12 +183,27 @@ const N = ordered.length
 const dates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {}
 const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
 
+const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
+const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
+// Missing (not yet bootstrapped, or an entry with no npm package) is a
+// normal, permanent state for most entries — unlike stars.json, absence
+// here needs no publish-blocking floor of its own: probe-downloads.mjs
+// already refuses to WRITE the file on a bad run, so whatever is on disk is
+// the last known-good result, or nothing yet.
+const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
+
 // The plugin market index (format 1) that hosts read as a market source.
 // Built here rather than in a second pass so the page can tell whether THIS
 // deploy actually carries one: a push build restores the probe cache, and a
 // cache from before the publish-time field existed lists nothing — in that
 // case the panel is left out instead of advertising a URL that 404s.
-const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, locales: LOCALES, origin: ORIGIN })
+//
+// Built after the download and star maps are read, because the index declares
+// those two as sort keys: a reader with 8,400 entries and no sort key can only
+// page in list order, which is the one ordering nobody wants.
+const builtIndex = buildMarketIndex({
+  entries: readEntries(), npmMap, locales: LOCALES, origin: ORIGIN, downloads: downloadsMap, stars: starsMap,
+})
 const indexBuilt = builtIndex.index.plugins.length > 0
 // Minified, not pretty: the host that reads this has a fixed 15 s fetch
 // timeout (dsh 0.2.1 `fetchTimeoutMs`), and one-space indentation added 25%
@@ -199,14 +214,6 @@ if (indexBuilt) fs.writeFileSync('docs/index.json', JSON.stringify(builtIndex.in
   const unpublished = skipped.noNpm + skipped.noVersion
   console.log(`index: ${index.plugins.length} listed (${unpublished} entries have no npm package or version yet${skipped.noPublishTime > 0 ? `, ${skipped.noPublishTime} await a publish-time probe` : ''})`)
 }
-const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
-const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
-// Missing (not yet bootstrapped, or an entry with no npm package) is a
-// normal, permanent state for most entries — unlike stars.json, absence
-// here needs no publish-blocking floor of its own: probe-downloads.mjs
-// already refuses to WRITE the file on a bad run, so whatever is on disk is
-// the last known-good result, or nothing yet.
-const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 // Capability disclosure (#401), from probe-capabilities.mjs. An entry absent
 // here was NOT scanned — the surfaces print that as 未检出, never as clean.
 const capabilitiesMap = fs.existsSync('data/capabilities.json') ? JSON.parse(fs.readFileSync('data/capabilities.json', 'utf8')) : {}
