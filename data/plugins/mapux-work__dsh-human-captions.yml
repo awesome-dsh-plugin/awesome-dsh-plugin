@@ -1,0 +1,5 @@
+url: https://github.com/mapux-work/dsh-human-captions
+name: mapux-work/dsh-human-captions
+category: ui
+description:
+  en: Adds the Russian interface locale with human first-person captions for reasoning, tool rows and background-job statuses in DeepSeek Harness.
