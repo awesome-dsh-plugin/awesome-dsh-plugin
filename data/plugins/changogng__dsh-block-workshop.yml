@@ -2,6 +2,6 @@ url: https://github.com/changogng/dsh-block-workshop
 name: changogng/dsh-block-workshop
 category: tools
 description:
-  en: Minecraft resource workshop for DeepSeek Harness with Modrinth and CurseForge search, DSH-model-assisted Chinese search and introductions, dependency and add-on recommendations, modpack and map management, constraint-aware batch updates, snapshots with rollback, GitHub Releases binding for local mods, read-only crash diagnosis, NeoForge 1.21+ compatibility checks, instance audits, hardware tuning, themed modpack building, non-destructive AI compatibility adaptation, and localization v2.
-  zh: 面向 DeepSeek Harness 的 Minecraft 资源工坊：支持 Modrinth 与 CurseForge 多源检索、DSH 模型辅助的中文搜索与简介、依赖与附属推荐、整合包与地图管理、版本约束感知的批量更新、快照回滚、本地模组 GitHub Releases 绑定、全场景只读崩溃诊断、NeoForge 1.21+ 兼容检查，以及智能工坊的实例深度体检、硬件性能调优、主题整合包搭建、改造指令与 AI 保活适配、汉化 v2。
-tarball: https://github.com/changogng/dsh-block-workshop/releases/download/v2.1.6/dsh-block-workshop-2.1.6.tgz
+  en: Minecraft (MC) resource workshop for DeepSeek Harness with Modrinth and CurseForge search, DSH-model-assisted Chinese search and introductions, dependency and add-on recommendations, modpack and map management, constraint-aware batch updates, snapshots with rollback, GitHub Releases binding for local mods, read-only crash diagnosis, NeoForge 1.21+ compatibility checks, instance audits, hardware tuning, themed modpack building, non-destructive AI compatibility adaptation, and localization v2.
+  zh: 面向 DeepSeek Harness 的我的世界（Minecraft / MC）资源工坊：支持 Modrinth 与 CurseForge 多源检索、DSH 模型辅助的中文搜索与简介、依赖与附属推荐、整合包与地图管理、版本约束感知的批量更新、快照回滚、本地模组 GitHub Releases 绑定、全场景只读崩溃诊断、NeoForge 1.21+ 兼容检查，以及智能工坊的实例深度体检、硬件性能调优、主题整合包搭建、改造指令与 AI 保活适配、汉化 v2。
+tarball: https://github.com/changogng/dsh-block-workshop/releases/download/v2.2.0/dsh-block-workshop-2.2.0.tgz
