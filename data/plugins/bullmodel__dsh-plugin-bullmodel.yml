@@ -1,7 +1,0 @@
-url: https://github.com/BullModel/dsh-plugin-bullmodel
-name: BullModel/dsh-plugin-bullmodel
-category: model
-description:
-  en: BullModel OpenAI-compatible multi-model provider and zero-key live pricing, $1 budget simulation, and setup helper tools.
-  zh: BullModel OpenAI 兼容多模型提供商与无 Key 实时比价、$1 预算估算及配置工具。
-icon: https://raw.githubusercontent.com/BullModel/dsh-plugin-bullmodel/main/assets/icon-400.png
