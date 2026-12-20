@@ -1,0 +1,6 @@
+url: https://github.com/panyuxun/dsh-plugin-hydraulic-cylinder-wall-check
+name: panyuxun/dsh-plugin-hydraulic-cylinder-wall-check
+category: skill
+description:
+  en: 'DeepSeek Harness skill bundle that screens hydraulic-cylinder wall thickness with thick-wall stress checks, material allowables and thickness tables, and reports PASS/WARN/FAIL engineering estimates in Markdown or JSON.'
+  zh: '面向液压缸缸筒的厚壁强度与壁厚校核技能包：按压力、材料和公差计算应力、所需壁厚与耐压安全裕度，输出带判据的 Markdown 或 JSON 工程估算报告（PASS/WARN/FAIL），非认证工具。'
