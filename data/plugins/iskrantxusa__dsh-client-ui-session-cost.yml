@@ -1,0 +1,7 @@
+url: https://github.com/iskrantxusa/dsh-client-ui-session-cost
+name: iskrantxusa/dsh-client-ui-session-cost
+category: usage
+description:
+  en: Shows an estimated session cost pill in the DeepSeek Harness composer dock, priced with DeepSeek list rates (peak/off-peak, cache hit/miss).
+  zh: 在 DeepSeek Harness 输入框下方显示会话费用估算，按 DeepSeek 官方价格（高峰/低谷、缓存命中/未命中）计算。
+icon: https://raw.githubusercontent.com/iskrantxusa/dsh-client-ui-session-cost/main/preview.png
