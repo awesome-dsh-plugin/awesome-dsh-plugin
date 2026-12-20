@@ -1,0 +1,7 @@
+url: https://github.com/KratosLee-6/dsh-ponytail
+name: KratosLee-6/dsh-ponytail
+category: identity
+icon: https://raw.githubusercontent.com/KratosLee-6/dsh-ponytail/main/assets/logo-dark.png
+description:
+  en: "DeepSeek Harness adaptation of Ponytail 5.4.0 (upstream: DietrichGebert/ponytail, MIT): minimal-change system-prompt rules with /ponytail levels (off, lite, full, ultra), status and default commands, and seven bundled skills including review, audit, debt, gain, help and task-to-pr."
+  zh: "Ponytail 5.4.0（上游 DietrichGebert/ponytail，MIT）的 DeepSeek Harness 适配：注入最小改动系统提示词规则，提供 /ponytail 档位/状态/默认命令，以及 review、audit、debt、gain、help、task-to-pr 七个内置技能。"
