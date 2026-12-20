@@ -1,0 +1,7 @@
+url: https://github.com/pengqian1/dsh-skill-organizer
+name: pengqian1/dsh-skill-organizer
+category: skill
+icon: https://raw.githubusercontent.com/pengqian1/dsh-skill-organizer/main/assets/icon-180.png
+description:
+  en: "Make DeepSeek Harness's slash menu usable with Chinese display names, categories, pinning, soft hide and disable controls, usage statistics, and AI organizing while keeping system skills read-only and never changing SKILL.md files."
+  zh: 让 DSH 的 / 斜杠菜单真正好用：用户技能中文化、分类置顶、隐藏与停用、右侧详情抽屉、调用统计，并用当前对话模型 AI 整理；系统技能只读保护，不改任何 SKILL.md。
