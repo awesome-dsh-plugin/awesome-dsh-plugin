@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v3.2.0 for DeepSeek Harness tracks goals and task lines across chats, adding ground-truth/index memory separation, Dream Roam 3.0 & light SOP reuse, zero-dep LaTeX MathML rendering, positive shell allowlist hardening, and explicit SECURITY.md boundaries."
-  zh: 'DSH 参谋长 v3.2.0 跨对话串起目标与任务线，升级可信长期记忆与防幻觉生命周期、梦境漫游 3.0 与轻版 SOP 复用、零依赖 LaTeX 公式渲染、正向终端白名单与并发锁加固，并发布 SECURITY.md 明确安全边界。'
+  en: "DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI."
+  zh: 'DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

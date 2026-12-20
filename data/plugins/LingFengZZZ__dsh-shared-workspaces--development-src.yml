@@ -1,0 +1,7 @@
+url: https://github.com/LingFengZZZ/dsh-shared-workspaces/tree/master/development/src
+name: LingFengZZZ/dsh-shared-workspaces#src
+category: remote
+icon: https://raw.githubusercontent.com/LingFengZZZ/dsh-shared-workspaces/master/development/src/icon.png
+description:
+  en: Share a workspace with friends over NAT traversal, virtual LAN, or IPv6.
+  zh: 使用内网穿透、虚拟组网或 IPv6 把工作区共享给好友。
