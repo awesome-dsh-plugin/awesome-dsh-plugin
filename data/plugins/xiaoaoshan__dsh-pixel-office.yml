@@ -1,0 +1,7 @@
+url: https://github.com/xiaoaoshan/dsh-pixel-office
+name: xiaoaoshan/dsh-pixel-office
+category: ui
+description:
+  en: Pixel Office shows up to eight active subagents at their desks. Click a desk to see the assignment, current action and execution step.
+  zh: 鲸鱼事务所把主管和最多八名在岗的子智能体画进像素办公室，点击工位就能查看分工、当前动作和执行步骤。
+tarball: https://github.com/xiaoaoshan/dsh-pixel-office/releases/download/v4.12.12/dsh-pixel-office-4.12.12.tgz
