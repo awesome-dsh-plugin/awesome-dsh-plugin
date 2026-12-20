@@ -1,0 +1,8 @@
+url: https://github.com/daiyun169/dsh-xiaokeai-pet
+name: daiyun169/dsh-xiaokeai-pet
+category: fun
+icon: https://raw.githubusercontent.com/daiyun169/dsh-xiaokeai-pet/main/assets/store-icon.png
+tarball: https://github.com/daiyun169/dsh-xiaokeai-pet/releases/download/v2.1.3/dsh-xiaokeai-pet-2.1.3.tgz
+description:
+  en: 'Animated unicorn desktop pet for DeepSeek Harness (window mode or borderless transparent macOS desktop companion) with a 6-state idle machine, a Christmas pixel sandbox above the composer featuring six buddies, movable props, cliff-edge parachute drops, accumulating snow cleared by four snowplow liveries, fullscreen Santa-costumed Xiaokeai reindeer sleigh flyovers, and a native Settings page. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 独角兽桌宠（支持窗口内悬浮与 macOS 无边框透明原生桌面模式），内置 6 态鲜活待机、输入框上方圣诞像素沙盒（6 位小伙伴、可拖拽物理道具、边缘掉落降落伞、动态积雪与 4 款涂装铲雪车清雪）、全屏圣诞小可爱驯鹿雪橇飞跃与原生设置页。注：注册了未接入 DSH 路由准入的 HTTP 路由。

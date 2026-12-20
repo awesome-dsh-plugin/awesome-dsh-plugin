@@ -1,0 +1,7 @@
+url: https://github.com/Kaiii-create/dsh-trae-suite
+name: Kaiii-create/dsh-trae-suite
+category: model
+description:
+  en: Adds Trae CN models to DeepSeek Harness with an in-app authorization dialog that generates and copies the official link and listens for the callback, plus an opt-in account pool, daily check-in, usage, and text-to-image.
+  zh: '为 DeepSeek Harness 接入 Trae 中国区模型，并提供应用内授权弹窗：生成和复制官方链接、监听回调；另含默认关闭的账号池、每日签到、用量与文生图。'
+icon: https://raw.githubusercontent.com/Kaiii-create/dsh-trae-suite/main/assets/icon-180.png

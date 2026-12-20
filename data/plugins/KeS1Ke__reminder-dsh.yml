@@ -2,5 +2,5 @@ url: https://github.com/KeS1Ke/reminder-dsh
 name: KeS1Ke/reminder-dsh
 category: notify
 description:
-  en: 'Completion and approval notifications for DeepSeek Harness on Windows x64, with a bundled Rust helper, optional AI summaries, quick replies, links to the original session, and an opt-in taskbar badge. Version 0.2.5 supports DSH 0.2.2-rc.1 through 0.3.x.'
-  zh: '为 Windows x64 上的 DeepSeek Harness 提供完成与审批通知，内置 Rust 原生助手，支持可选 AI 总结、通知内回复、点击跳回原会话和可独立开启的任务栏角标。0.2.5 支持 DSH 0.2.2-rc.1 至 0.3.x。'
+  en: 'Completion and approval notifications for DeepSeek Harness on Windows x64, with a native Rust helper (via optional win32-x64 subpackage or verified GitHub Release fallback), optional AI summaries, quick replies, links to the original session, and an opt-in taskbar badge. Version 0.2.6 supports DSH 0.2.2-rc.1 through 0.3.x with per-instance isolation and reliability hardening.'
+  zh: '为 Windows x64 上的 DeepSeek Harness 提供完成与审批通知，通过可选子包或 SHA-256 校验的 GitHub Release 提供 Rust 原生助手，支持可选 AI 总结、通知内回复、点击跳回原会话和可独立开启的任务栏角标。0.2.6 支持 DSH 0.2.2-rc.1 至 0.3.x，新增多实例隔离与可靠性加固。'

@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-aggressive-sidebar
+name: miorin-chan/dsh-aggressive-sidebar
+category: ui
+description:
+  en: 'Expands the right sidebar up to the left sidebar edge (or fullscreen via settings) on wide windows and moves keyboard focus into the active right-sidebar page.'
+  zh: '在宽窗口下默认将右侧栏展开至左侧栏右缘（可在设置中切为全屏），并在打开时将键盘焦点移入当前活动页。'

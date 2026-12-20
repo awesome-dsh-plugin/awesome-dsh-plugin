@@ -1,0 +1,7 @@
+url: https://github.com/yujinruiicu/dsh-restart
+name: yujinruiicu/dsh-restart
+category: tools
+icon: https://raw.githubusercontent.com/yujinruiicu/dsh-restart/main/assets/icon-180.png
+description:
+  en: 'Adds a Restart DSH pill under the message composer, a /restart-dsh command and a restart_dsh agent tool; each one ends the running process and starts a fresh instance, with the desktop window reopening itself and a command-line host respawning detached. Note: registers HTTP routes without DSH route admission.'
+  zh: 在消息输入框下方添加「重启 DSH」按钮，并提供 /restart-dsh 命令与 restart_dsh 工具；三者都会结束当前进程并重新启动——桌面版窗口自动重开，命令行宿主以分离进程重新拉起。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/caseclose/dsh-whip-supervisor
+name: caseclose/dsh-whip-supervisor
+category: workflow
+description:
+  en: 'Watches main-agent turns for assistant messages that only think and call tools with no user-visible text, then asks a separate supervisor model (configurable in Settings or cordis.patch.yml) for a one-line Chinese nudge and injects it with agent.steer as a notice; supports per-turn abort, agent/disposed cleanup, PTC sub-tool awareness, and static fallback on failure.'
+  zh: '监听主 agent 的 assistant 消息：连续几步只有思考和工具调用、没有用户可见文字时，由独立监督模型（可在设置页或 cordis.patch.yml 配置）生成一句中文催促并经 agent.steer 以 notice 注入；支持每轮独立取消、会话销毁清理、PTC 子工具识别及失败静态回退。'
+icon: https://raw.githubusercontent.com/caseclose/dsh-whip-supervisor/main/assets/icon-180.png
+tarball: https://github.com/caseclose/dsh-whip-supervisor/releases/download/v0.2.0/dsh-whip-supervisor-0.2.0.tgz

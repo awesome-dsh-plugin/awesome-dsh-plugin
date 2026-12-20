@@ -1,0 +1,6 @@
+url: https://github.com/feverZHONG/dsh-plugin-persona-workbench
+name: feverZHONG/dsh-plugin-persona-workbench
+category: identity
+description:
+  en: A DSH web UI plugin that edits grouped persona fields, binds one persona per session and injects the selected context groups into system prompts, including recovery after context compaction. It also supports avatar cropping to WebP, character-card import/export and local revision history.
+  zh: DSH WebUI 角色人设插件：分组编辑角色字段，每个会话同一时间只应用一个人设，并把已启用的上下文分组注入系统提示，上下文压缩后继续生效；另支持头像裁剪与 WebP、角色卡导入导出和本地版本历史。
