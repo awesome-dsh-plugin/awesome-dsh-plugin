@@ -8180,17 +8180,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/CREAIT-nl/dsh-plugins/tree/main/tailnet-gateway": {
-    "version": "0.1.0",
-    "spec": "github:CREAIT-nl/dsh-plugins",
-    "capabilities": [
-      "shell",
-      "network"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/CREAIT-nl/dsh-plugins/tree/main/think-level": {
     "version": "0.1.0",
     "spec": "github:CREAIT-nl/dsh-plugins",
@@ -8208,16 +8197,6 @@
       "shell",
       "fs-write",
       "fs-read",
-      "network"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/CREAIT-nl/dsh-plugins/tree/main/tool-disclosure": {
-    "version": "0.1.0",
-    "spec": "github:CREAIT-nl/dsh-plugins",
-    "capabilities": [
       "network"
     ],
     "redLines": [],
