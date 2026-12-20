@@ -5898,6 +5898,7 @@ dsh plugin --profile web add dshmarket
 - [FanFFF/dsh-qqbot-plus](https://github.com/FanFFF/dsh-qqbot-plus) — 一次安装的 DSH QQ 机器人整合包：挂载 @zaofan/dsh-qqbot 网关（群/私聊对话、识图 OCR、TTS 语音、表情包库、群管理、定时唤醒、多账号），并额外提供 Bing 搜索、全网热榜、论文检索与开放获取 PDF 摘录、B 站视频解读、QQ 音乐卡片解析、Canvas 代码动画视频（规划→预览→自审→渲染 MP4）、群聊主动心跳、森空岛每日签到、token 用量统计、跨会话投递和群投票工具。
 - [feverZHONG/dsh-plugin-persona-workbench](https://github.com/feverZHONG/dsh-plugin-persona-workbench) — DSH WebUI 角色人设插件：分组编辑角色字段，每个会话同一时间只应用一个人设，并把已启用的上下文分组注入系统提示，上下文压缩后继续生效；另支持头像裁剪与 WebP、角色卡导入导出和本地版本历史。
 - [FNOSP/fnos-dsh#dsh-codex-auth-plugin](https://github.com/FNOSP/fnos-dsh/tree/main/plugins/dsh-codex-auth-plugin) — 为 DeepSeek Harness 提供 ChatGPT 账号登录：走 Codex 浏览器 OAuth，无需 API Key、无需选择工作空间；把登录结果接到 pi-ai 的 Codex provider，可设置新会话默认的 Codex 模型与思考强度，并按账号自己的目录接口刷新模型列表，在输入区展示 5 小时与每周用量窗口。
+- [fooying/ai-souls](https://github.com/fooying/ai-souls) — 提供浏览器面板与 `soul` 工具：从 AISoulHub.io 或 ZIP 包加载可携带的 AI 灵魂、本地创造灵魂，并赋予当前会话、全部会话或注册为新会话预设。
 - [Freakz2z/dsh-catgirl-plugin](https://github.com/Freakz2z/dsh-catgirl-plugin) — DeepSeek Harness 的省 token 人格运行时：本地渲染猫娘风味，并支持渐进式工具 schema 披露。
 - [g4yzx/dsh-persona-cetacea](https://github.com/g4yzx/dsh-persona-cetacea) — 把可配置的鲸鱼娘人格注入 DeepSeek Harness 所有智能体的系统提示词。
 - [gaoyou6inguge-lang/dsh-scoundrel](https://github.com/gaoyou6inguge-lang/dsh-scoundrel) — 按会话记录的 Scoundrel 人格开关（默认关闭），可通过输入框胶囊按钮或 /scoundrel on|off 切换，仅在开启时注入对应系统提示段。
