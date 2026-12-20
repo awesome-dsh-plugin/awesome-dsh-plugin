@@ -1,0 +1,7 @@
+url: https://github.com/blizardexe/dsh-plugin-naidanpet
+name: blizardexe/dsh-plugin-naidanpet
+category: ui
+description:
+  en: 'Adds Naidan, a draggable desktop pet, to DeepSeek Harness with gaze tracking, session-driven expressions, light and warm-night skins, lark chirps, custom lines, and a rolling mode.'
+  zh: '为 DeepSeek Harness 添加可拖拽的奶蛋桌宠，支持眼神跟随、随会话状态变化的表情、亮色与暖夜灯两套皮肤、百灵鸟叫声、自定义台词和滚蛋模式。'
+icon: https://raw.githubusercontent.com/blizardexe/dsh-plugin-naidanpet/main/assets/icon-180.png
