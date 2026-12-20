@@ -1,0 +1,6 @@
+url: https://github.com/HellxEggplant/dsh-xp-luna-complete
+name: HellxEggplant/dsh-xp-luna-complete
+category: theme
+description:
+  en: 'Windows XP Luna theme for the DeepSeek Harness Web UI with the Fusion Pixel 12px pixel font bundled in one install: a blue taskbar sidebar, Luna title bars, translucent conversation and plugin windows with adjustable opacity and blur, a wallpaper settings page, and a pixel font applied while the theme is active. Light mode only. Based on dsh-xp-luna and dsh-xp-pixel-font.'
+  zh: '把 Windows XP Luna 主题与 Fusion Pixel 12px 点阵字体合在一个安装里：蓝色任务栏侧栏、Luna 标题栏、可调透明度的半透明会话与插件窗口、可导入壁纸的设置页，以及只在主题生效时替换正文的点阵字体。仅浅色模式。基于 dsh-xp-luna 与 dsh-xp-pixel-font。'
