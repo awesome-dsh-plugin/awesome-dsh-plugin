@@ -2,6 +2,6 @@ url: https://github.com/yangstarkone/dsh-workspace-split
 name: yangstarkone/dsh-workspace-split
 category: ui
 description:
-  en: 'Splits the DSH sidebar into workspace and session columns. In Workspace view, the selected parent workspace sessions sit directly under the top conversation header (directory name and new-session button, no duplicate parent directory bar); child workspaces use compact tinted folder headers with collapse, whole-group drag sorting, own dynamic badges and plus. Each group shows three ordinary sessions by default (pinned, running, unread and blank stay visible) with arrow-only load more, no text counters or divider clutter. Also includes a Global newest-first feed with 10 per page, two-level folder picking, execution-time/manual sorting and search.'
-  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：【工作区】视图中，所选父工作区的会话直接显示在顶部「会话 / 目录名 +」标题下面，不再重复显示父目录栏；父工作区为空时统一用顶部加号。子工作区用紧凑的带底色文件夹标题，支持折叠、整组拖动排序、独立动态状态徽标和加号；每组默认显示 3 条普通会话，置顶、运行中、未读和空白会话始终可见，块内加载更多只保留纯向下箭头，不显示文字、数量或分割线。【全局】视图仍按最近更新倒序每页 10 条，并保留两级文件夹选择、执行时间/手动排序、搜索、置顶归档与两栏折叠。'
+  en: 'Splits the DSH sidebar into workspace and session columns: grouped sessions per workspace, global/workspace filters, collapsible and drag-sortable child workspaces, two-level folder picking, search, pin/archive, and time or manual sorting.'
+  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：按工作区分组显示会话，支持全局/工作区筛选、子工作区折叠与整组排序、两级目录选择、搜索、置顶归档及按时间或手动排序。'
 tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.8/dsh-workspace-split-0.1.8.tgz
