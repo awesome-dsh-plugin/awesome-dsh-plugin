@@ -17,6 +17,9 @@
 //      future scanner is a change to this file rather than to the catalog
 //      data or to any surface reading it.
 
+import { lstatSync } from 'node:fs'
+import { join } from 'node:path'
+
 /**
  * Output shapes this code understands. 2 adds `facts[]` and `evidence[].rule`;
  * the fields this file copies (`capabilities`, `redLines`) are the same in 1.
@@ -48,16 +51,31 @@ export function repoOf(url) {
 /**
  * The subdirectory an entry lives in, or null for a whole-repo entry.
  *
- * The scanner is pointed at the subdirectory because that is what the user
- * installs (#path:/ specs): scanning the monorepo root would report the
- * capabilities of every sibling package as if they were this plugin's.
+ * The subdirectory belongs to the source repository. A published package
+ * already contains just that plugin.
  */
 export function subdirOf(url) {
   const path = url.replace('https://github.com/', '')
-  if (!path.includes('/tree/')) return null
-  const tail = path.split('/tree/')[1] ?? ''
-  const parts = tail.split('/')
-  return parts.length > 1 ? parts.slice(1).join('/') : null
+  const [, , tree, , ...parts] = path.split('/')
+  return tree === 'tree' && parts.length > 0 ? parts.join('/') : null
+}
+
+/** Only a GitHub source archive preserves the repository's directory layout. */
+export function scanDirectory(root, url, kind) {
+  if (!lstatSync(root).isDirectory()) throw new Error('invalid archive root')
+  const sub = kind === 'github' ? subdirOf(url) : null
+  if (sub === null) return root
+
+  // Walk actual directories only. A missing or linked package must never
+  // redirect the scan to the repository root or a sibling plugin.
+  let dir = root
+  for (const part of sub.split('/')) {
+    // Exclude dot segments, Windows path separators, drive prefixes and trailing dots/spaces.
+    if (!part || /[\\:]|[. ]$/.test(part)) throw new Error(`invalid subdirectory: ${sub}`)
+    dir = join(dir, part)
+    if (!lstatSync(dir, { throwIfNoEntry: false })?.isDirectory()) throw new Error(`no such subdirectory: ${sub}`)
+  }
+  return dir
 }
 
 /**
