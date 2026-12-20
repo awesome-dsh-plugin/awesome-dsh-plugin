@@ -1,0 +1,6 @@
+url: https://github.com/the1here2me/dsh-plugins/tree/main/plugins/dsh-workspace-tree
+name: the1here2me/dsh-plugins#dsh-workspace-tree
+category: dev
+description:
+  en: 'Replaces the sidebar workspace area with named workspaces that bind multiple directories, showing live files, per-folder session counts, hover lists, archiving, file preview, and session and folder actions.'
+  zh: '将侧栏工作区区域改为两级文件树：命名工作区可绑定多个目录，显示实时文件、目录会话计数、悬浮列表、归档、文件预览以及会话和文件夹操作。'
