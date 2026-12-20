@@ -1,0 +1,7 @@
+url: https://github.com/mutucun/dsh-Linux-Computer-Use
+name: mutucun/dsh-Linux-Computer-Use
+category: tools
+description:
+  en: 'Adds Linux desktop observation and control to DeepSeek Harness: screenshots, pointer and keyboard input, AT-SPI actions, native Wayland, generic Wayland, X11 and portal adapters.'
+  zh: '让 DeepSeek Harness 观察和操作 Linux 桌面：支持截图、鼠标键盘输入、AT-SPI 控件动作、原生 Wayland、通用 Wayland、X11 和桌面门户适配器。'
+tarball: https://github.com/mutucun/dsh-Linux-Computer-Use/releases/download/v0.7.2/dsh-computer-use-archlinux-0.7.2.tgz
