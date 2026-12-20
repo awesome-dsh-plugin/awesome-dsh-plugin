@@ -1,0 +1,8 @@
+url: https://github.com/balue8246-maker/dsh-clapperboard
+name: balue8246-maker/dsh-clapperboard
+category: workflow
+icon: https://raw.githubusercontent.com/balue8246-maker/dsh-clapperboard/main/docs/tile.png
+tarball: https://github.com/balue8246-maker/dsh-clapperboard/releases/download/v0.4.2/dsh-clapperboard-0.4.2.tgz
+description:
+  en: Study reference clips, try three openings with your own images, annotate frames and compare cuts in DeepSeek Harness on macOS.
+  zh: 在 Mac 版 DeepSeek Harness 里拆解参考片，用自己的图片试三个开场，逐帧圈注并对比不同版本。
