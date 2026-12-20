@@ -1,0 +1,6 @@
+url: https://github.com/Prorejm/dsh-opensoursesave
+name: Prorejm/dsh-opensoursesave
+category: tools
+description:
+  en: 'Search open-access papers and book catalogs, resolve DOIs, and run a preservation workflow with downloads, SHA-256 manifests, .torrent files, qBittorrent seeding, and ISO/optical media building.'
+  zh: '检索开放获取论文与图书目录、解析 DOI，并完成下载、SHA-256 清单、种子制作、qBittorrent 做种与 ISO 光盘刻录等保存流程。'
