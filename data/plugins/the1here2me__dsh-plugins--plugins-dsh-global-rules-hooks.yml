@@ -1,0 +1,6 @@
+url: https://github.com/the1here2me/dsh-plugins/tree/main/plugins/dsh-global-rules-hooks
+name: the1here2me/dsh-plugins#dsh-global-rules-hooks
+category: dev
+description:
+  en: 'Configures the global AGENTS.md and a Markdown rule library from DSH settings, with one independently selected rule file for each supported DSH hook.'
+  zh: '在 DSH 设置中管理全局 AGENTS.md 与规则库，并为每个受支持的 DSH 钩子分别选择一个 Markdown 规则文件。'
