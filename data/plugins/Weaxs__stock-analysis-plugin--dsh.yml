@@ -2,5 +2,5 @@ url: https://github.com/Weaxs/stock-analysis-plugin/tree/main/dsh
 name: Weaxs/stock-analysis-plugin#dsh
 category: tools
 description:
-  en: dsh-stock-analysis brings six markets into one watchlist dashboard and lets you compare earnings, screen stocks, and backtest strategies in chat.
+  en: Use dsh-stock-analysis to track stocks across six markets on one dashboard, compare earnings, screen stocks, and backtest strategies in chat.
   zh: dsh-stock-analysis 把 A 股、港股、美股、日股、韩股和台股自选股放在同一张仪表盘上，还能在对话中对比财报、筛选股票、回测策略。
