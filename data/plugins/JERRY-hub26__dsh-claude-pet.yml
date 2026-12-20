@@ -3,5 +3,5 @@ name: JERRY-hub26/dsh-claude-pet
 category: fun
 description:
   en: "Claude desktop pet for DeepSeek Harness: three forms (Q chibi / youth / adult), each with blink, magnifier thinking and quill writing poses. Stays on your desktop after minimizing; optional reasoning-effort-to-form mapping (off by default). Adjustable glass texture (0–100) for the settings page and chatter bubbles; touch-friendly graphical settings; no model or API key, pure client-side."
-  zh: "DeepSeek Harness 桌宠：Q 版、青年版、成年版三种形象，每只都会眨眼、举放大镜思考、握羽毛笔书写；窗口最小化后仍留在桌面，可选按推理强度切换形象（默认关闭）。设置页和碎碎念气泡支持可调玻璃质感（0–100）；图形化、触屏友好设置；不需要模型或 API Key，纯客户端。"
+  zh: "DeepSeek Harness 桌宠：Q 版、青年版、成年版三种形象，每只都会眨眼、举放大镜思考、握羽毛笔书写；最小化后仍留在桌面，可选按推理强度切换形象（默认关闭）。设置页和碎碎念气泡支持可调玻璃质感（0–100，0 关闭）；右键只有碎碎念、查看余额两项；全图形化、触屏友好设置；不需要模型、API Key，纯客户端。"
 icon: https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/main/icon.png
