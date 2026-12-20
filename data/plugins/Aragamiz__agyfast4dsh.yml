@@ -1,0 +1,6 @@
+url: https://github.com/Aragamiz/agyfast4dsh
+name: Aragamiz/agyfast4dsh
+category: tools
+description:
+  en: 'Integrates INK-Q/agy-fast batched tools (batch_search, quick_outline, read_slices, apply_edits, run_checks) into DSH by auto-configuring the built-in MCP client for local agy-fast with a bundled native fallback, cached workspace snapshots, and a Settings UI.'
+  zh: '将 INK-Q/agy-fast 的五个批处理工具（batch_search、quick_outline、read_slices、apply_edits、run_checks）接入 DSH：自动探测本地 agy-fast 并写入内置 MCP 客户端配置，未安装时回退至零依赖原生实现，并附带缓存工作区快照与设置面板。'
