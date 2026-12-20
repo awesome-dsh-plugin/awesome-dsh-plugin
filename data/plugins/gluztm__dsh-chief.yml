@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI."
-  zh: 'DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。'
+  en: "DSH Chief v3.4.0 for DeepSeek Harness adds a Collaboration Waiting Center with 4-node delegation receipts (job/delivery/review/decision), multi-job aggregation, compaction-safe dedupe, exact-ID restart reconciliation, and controlled reminders."
+  zh: 'DSH 参谋长 v3.4.0 新增协同页等待中心与四节点独立回执（作业/交付/复核/采纳），支持多并发作业聚合、长日志压缩防回退、重启精确 ID 自动对账与受控超时提醒。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
