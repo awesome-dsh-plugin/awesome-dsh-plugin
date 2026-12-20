@@ -2,6 +2,6 @@ url: https://github.com/lzx6133-cloud-all/dsh-skydive-win
 name: lzx6133-cloud-all/dsh-skydive-win
 category: ui
 description:
-  en: 'An always-on-top Windows floating panel that runs its own DSH session: ask it anything, let it drive the current window, and clear its approval cards just by saying "allow" out loud. Your main conversation stays untouched.'
-  zh: 'Windows 桌面常驻浮窗，跑一段独立的 DSH 会话：直接提问、让它操作当前窗口，授权卡片随口说「允许」就过，不占用主对话。'
+  en: 'Windows floating panel with private DSH sessions, in-panel approval and optional voice commands.'
+  zh: 'Windows 置顶电脑助手，跟随主窗口模型，独立会话和授权卡片，语音命令默认关闭。'
 icon: https://raw.githubusercontent.com/lzx6133-cloud-all/dsh-skydive-win/main/whale-256.png
