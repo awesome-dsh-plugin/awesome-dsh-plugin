@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-watchtower-cj
+name: changjiang91/dsh-watchtower-cj
+category: tools
+description:
+  en: 'Watchdog and backup panel for DSH. Every guarded target is one editable row in the settings panel — probe it by port, process, command line, HTTP request or a custom command, and start, restart or stop it through spawn, shell or a command-line match. Presets cover SnowLuma, NapCat, QQ, WeChat, an HTTP health endpoint, a custom command and a blank target, and targets can be added or deleted freely. It also runs your maintenance script on a schedule and keeps the last result.'
+  zh: 'DSH 的守护与备份面板。每个守护目标都是设置面板里可编辑的一行——按端口、进程、命令行、HTTP 请求或自定义命令探活，用 spawn、shell 或命令行匹配把它拉起、重启、停掉。内置 SnowLuma、NapCat、QQ、微信、HTTP 健康检查、自定义命令和空白目标等预设，目标可自由增删。还会按计划运行你的维护脚本做备份，并保留上次运行结果。'
