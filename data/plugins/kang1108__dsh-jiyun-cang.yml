@@ -1,0 +1,8 @@
+url: https://github.com/kang1108/dsh-jiyun-cang
+name: kang1108/dsh-jiyun-cang
+category: skill
+description:
+  en: Packages the local-first Jidian warehouse PWA as a DeepSeek Harness skill for launching the app and guiding material requests, approvals, issuing, receiving, stock checks, and backup summaries.
+  zh: 将本地优先的机电云仓 PWA 封装为 DeepSeek Harness 技能，用于启动应用并指导领料、审批、发料、入库、库存核对和备份摘要。
+icon: https://raw.githubusercontent.com/kang1108/dsh-jiyun-cang/main/icon.png
+tarball: https://github.com/kang1108/dsh-jiyun-cang/releases/download/v1.0.7/dsh-jiyun-cang.tgz
