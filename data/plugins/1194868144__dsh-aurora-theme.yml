@@ -2,6 +2,6 @@ url: https://github.com/1194868144/dsh-aurora-theme
 name: 1194868144/dsh-aurora-theme
 category: theme
 description:
-  en: 'Dual-mode light (Aurora Frost) and dark (Aurora Night) frosted glass theme overriding host dsw and dsh-market sticky tokens, with visibility-aware prism shooting stars, black-line Claude-chan brand icons, composer-rim pixel whale-girls that lift above docked todo/queue panels, and live hot-switch cleanup. Note: registers HTTP routes without DSH route admission.'
-  zh: 浅色（极光冰晶）与深色（极光夜幕）双模式磨砂玻璃主题，覆盖宿主 dsw 与 dsh-market 吸顶令牌，带后台暂停的棱镜流星星空、黑线条 Claude 大小姐品牌图标、自动避让任务栏与排队栏的像素鲸鱼娘，以及免重启热切换清理。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: Dual-mode light (Aurora Frost) and dark (Aurora Night) frosted glass theme overriding host dsw and dsh-market sticky tokens, with visibility-aware prism shooting stars, black-line Claude-chan brand icons, composer-rim pixel whale-girls that lift above docked todo/queue panels, and live hot-switch cleanup.
+  zh: 浅色（极光冰晶）与深色（极光夜幕）双模式磨砂玻璃主题，覆盖宿主 dsw 与 dsh-market 吸顶令牌，带后台暂停的棱镜流星星空、黑线条 Claude 大小姐品牌图标、自动避让任务栏与排队栏的像素鲸鱼娘，以及免重启热切换清理。
 icon: https://raw.githubusercontent.com/1194868144/dsh-aurora-theme/main/assets/icon-180.png
