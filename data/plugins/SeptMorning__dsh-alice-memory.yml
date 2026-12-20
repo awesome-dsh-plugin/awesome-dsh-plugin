@@ -2,5 +2,5 @@ url: https://github.com/SeptMorning/dsh-alice-memory
 name: SeptMorning/dsh-alice-memory
 category: memory
 description:
-  en: Local layered memory for DeepSeek Harness with rolling session records, a time-sliced long-term handbook, a short summary, on-demand reading, and newest-first keyword search across global and project scopes.
-  zh: 为 DeepSeek Harness 提供本地分层记忆：会话记录滚动存档，整理时生成按时间分片的长期手册和简短摘要；支持全局与项目作用域，按需读取，关键词检索按时间从新到旧。
+  en: Persistent layered memory for agents — make your Harness persistent.
+  zh: 为 Agent 提供持久的分层记忆，让 Harness 成为有记忆的 Harness。
