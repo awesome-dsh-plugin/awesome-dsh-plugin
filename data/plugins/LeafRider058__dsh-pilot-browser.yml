@@ -2,6 +2,5 @@ url: https://github.com/LeafRider058/dsh-pilot-browser
 name: LeafRider058/dsh-pilot-browser
 category: browser
 description:
-  en: 'Antigravity-style interactive AI sidebar browser for DSH: unrestricted CDP screencast rendering, real-time virtual cursor with click ripples, live agent status HUD, human-in-the-loop takeover, auto-reveal sidebar, and 11 AI browser tools.'
-  zh: 'Antigravity 风格 DSH 交互式 AI 侧边浏览器：基于 CDP 实时串流无限制打开任意网页、独立虚拟鼠标与点击动效、AI 实时状态 HUD、一键人机接管、首次打开自动弹栏、桌面缩放适配与 11 个 AI 浏览器工具。'
-tarball: https://github.com/LeafRider058/dsh-pilot-browser/releases/download/v0.1.2/dsh-pilot-browser-0.1.2.tgz
+  en: 'Antigravity-style interactive AI sidebar browser for DSH: CDP screencast rendering, real-time virtual cursor with click ripples, multi-tab strip, persistent profiles & cookie manager, OAuth popups, CAPTCHA/dialog takeover, live status HUD, and 11 AI tools.'
+  zh: 'Antigravity 风格 DSH 交互式 AI 侧边浏览器：CDP 实时串流无限制打开任意网页、独立虚拟鼠标与点击动效、多标签条、持久化登录态与 Cookie 管理、OAuth 弹窗与 CAPTCHA/对话框接管、AI 实时状态 HUD 及 11 个 AI 工具。'
