@@ -1,5 +1,5 @@
-url: https://github.com/Nanshan-Q/dsh-session-clean-delete
-name: Nanshan-Q/dsh-session-clean-delete
+url: https://github.com/mingze26120/dsh-session-clean-delete
+name: mingze26120/dsh-session-clean-delete
 category: session
 description:
   en: Permanently delete sidebar sessions and batch-clean a workspace, removing logs, projection caches, workspace records and subagent sessions.
