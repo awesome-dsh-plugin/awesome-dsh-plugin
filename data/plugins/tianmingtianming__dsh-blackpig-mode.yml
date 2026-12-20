@@ -1,0 +1,7 @@
+url: https://github.com/tianmingtianming/dsh-blackpig-mode
+name: tianmingtianming/dsh-blackpig-mode
+category: workflow
+description:
+  en: Agent preset bundle for DeepSeek Harness that keeps the root session as a coordinator which delegates hands-on work to subagents, tracks dispatched tasks with separate basis and reason fields, and adds a root-session task panel and subagent model picker.
+  zh: DeepSeek Harness 的黑猪模式 agent preset bundle：根会话作为协调者，把动手工作交给子代理，只记录真正派出的任务并用独立的依据/理由字段验收，另带根会话任务面板与子代理模型选择。
+tarball: https://github.com/tianmingtianming/dsh-blackpig-mode/releases/download/v1.2.0/dsh-blackpig-mode-1.2.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-md-handoff
+name: 16bh/dsh-md-handoff
+category: workflow
+description:
+  en: 'Adds a configurable "upload to" split button to file delivery cards: it turns the presented path plus your own prompt, optionally naming a skill, into a new turn, with any number of destinations to switch between.'
+  zh: '在文件交付卡片的动作区加一个可配置的「上传到」分裂按钮：点击后按你写的提示词（可指定 skill，也可以只给提示词）把该文件路径发进当前会话，目标源可配任意多个。'
+tarball: https://github.com/16bh/dsh-md-handoff/releases/latest/download/dsh-md-handoff.tgz

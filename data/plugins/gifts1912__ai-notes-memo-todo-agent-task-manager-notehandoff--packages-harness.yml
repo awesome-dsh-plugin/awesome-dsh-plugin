@@ -1,0 +1,7 @@
+url: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/tree/main/packages/harness
+name: gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff#AI笔记-待办-备忘录
+category: docs
+description:
+  en: 'AI Notes & Agent Task Manager for Developers · NoteHandoff: write it down, ask it back, hand it to an agent. Jot down ideas, plans and to-dos; AI files your notes and answers cite their source. To-dos can go to DeepSeek, Claude or Antigravity; notes stay local. Memos, to-do list, reading notes, knowledge base.'
+  zh: '程序员AI笔记与Agent任务管理 · NoteHandoff：记下来，问得到，还能交给 Agent 去做。随手记下想法、方案和待办，AI 帮你归类整理笔记，笔记问答标明出处；待办还能交给 deepseek、Claude、Antigravity，笔记留在本机。备忘录、待办事项、读书笔记、个人知识库、笔记整理。'
+icon: https://raw.githubusercontent.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/main/assets/icon.png

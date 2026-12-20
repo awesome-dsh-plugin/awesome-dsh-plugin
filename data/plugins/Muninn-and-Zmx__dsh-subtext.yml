@@ -2,5 +2,5 @@ url: https://github.com/Muninn-and-Zmx/dsh-subtext
 name: Muninn-and-Zmx/dsh-subtext
 category: identity
 description:
-  en: Reads what a message means beneath its literal wording in everyday chat, then steps aside the moment work starts.
-  zh: 日常对话里读字面底下那一层，一进工作就自动让位。
+  en: Reads what a message means beneath its literal wording in everyday chat, then steps aside the moment work starts. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 日常对话里读字面底下那一层，一进工作就自动让位。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/Wayen-319/deepseek-balance-plugin
+name: Wayen-319/deepseek-balance-plugin
+category: usage
+description:
+  en: 'Shows your DeepSeek API account balance in the message composer toolbar and refreshes it automatically. Click the amount to see topped-up and granted credit, refresh now, or paste an API key. The key stays in the local credentials store, is never shown in full, and is never sent to the model.'
+  zh: '在输入框工具栏显示 DeepSeek API 账户余额，并自动定时刷新。点击金额可查看充值余额与赠送余额、立即刷新或填写 API Key。密钥只保存在本机凭据存储中，不会显示完整内容，也不会发送给模型。'

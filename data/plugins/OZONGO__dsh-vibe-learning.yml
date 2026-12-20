@@ -1,0 +1,6 @@
+url: https://github.com/OZONGO/dsh-vibe-learning
+name: OZONGO/dsh-vibe-learning
+category: tools
+description:
+  en: 'Adds a Learning sidebar panel to DSH: turns a question into illustrated answers with step-by-step and comparison figures, lets you ask about selected text in anchored note cards and leave marks, and adds a topic map, retell feedback, auto-graded self-tests and spaced review.'
+  zh: '为 DSH 增加侧边栏学习面板：把问题变成带图示的分步与对比讲解，可对选中段落就地追问并划线标记，并提供主题地图、复述反馈、自动批改的自测和间隔复习。'

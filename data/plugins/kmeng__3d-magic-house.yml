@@ -1,0 +1,7 @@
+url: https://github.com/kmeng/3d-magic-house
+name: kmeng/3d-magic-house
+category: ui
+description:
+  en: 'A left-sidebar workshop for a child with a Bambu Lab P2S: spin or pick a print idea, size it in a hand-written 3D view of the 256 mm build volume, move it along an idea-to-done board with a six-item checklist, read LAN print progress and temperatures (read-only), and collect a star per finished print. The magic_house agent tool reads and updates the same board.'
+  zh: '给孩子的拓竹 P2S 左侧栏小工坊：转盘或灵感卡选一个打印想法，在自写的 3D 视图里按 256 毫米打印范围量尺寸，沿「想法→建模→打印→完成」推进并逐项勾选六条打印前检查，只读显示局域网打印进度与温度，每完成一件得一颗星。magic_house 工具让 agent 读写同一份清单。'
+icon: https://raw.githubusercontent.com/kmeng/3d-magic-house/main/assets/icon-180.png

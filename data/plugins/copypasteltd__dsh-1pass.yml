@@ -1,0 +1,7 @@
+url: https://github.com/copypasteltd/dsh-1pass
+name: copypasteltd/dsh-1pass
+category: security
+description:
+  en: 'A dsh-vault fork with a password-management workbench and opt-in encrypted cloud backups.'
+  zh: 'dsh-vault 的分支，提供密码管理工作台与可选的加密云备份。'
+tarball: https://github.com/copypasteltd/dsh-1pass/releases/download/v1.11.0/dsh-vault-1.11.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/hopetonp/voicemesh-dsh-voice
+name: hopetonp/voicemesh-dsh-voice
+category: voice
+description:
+  en: Adds two-way voice conversations to DeepSeek Harness on Web and Desktop through realtime speech providers or a configurable speech pipeline.
+  zh: 通过实时语音服务或可配置语音管道，为 Web 端和桌面端 DeepSeek Harness 提供双向语音对话能力。

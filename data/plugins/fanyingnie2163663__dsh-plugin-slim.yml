@@ -1,0 +1,7 @@
+url: https://github.com/fanyingnie2163663/dsh-plugin-slim
+name: fanyingnie2163663/dsh-plugin-slim
+category: tools
+icon: https://raw.githubusercontent.com/fanyingnie2163663/dsh-plugin-slim/main/assets/icon-180.png
+description:
+  en: Checks installed DSH plugins' always-loaded tool definitions and 30-day usage, lets you sleep idle ones with pre-write snapshots and one-click undo, and registers zero Agent tools.
+  zh: 体检 DSH 已装插件的常驻工具定义体积与近 30 天用量，支持写前快照备份与一键休眠吃灰插件、随时恢复，自身不注册任何 Agent 工具。

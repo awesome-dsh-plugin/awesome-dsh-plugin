@@ -1,0 +1,6 @@
+url: https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/work-queue
+name: JoreyYan/dsh-durable-work#work-queue
+category: workflow
+description:
+  en: 'SQLite-backed job queue for plugins that feed events to agents: deduplicates by source and event id, runs jobs in per-user sessions with separate lanes, and picks unfinished jobs up again after a restart.'
+  zh: '给向 agent 投递事件的插件用的 SQLite 任务队列：按来源和事件 id 去重，在每个用户自己的会话里分车道执行，重启后接着办没办完的任务。'

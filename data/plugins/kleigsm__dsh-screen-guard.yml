@@ -1,0 +1,8 @@
+url: https://github.com/kleigsm/dsh-screen-guard
+name: kleigsm/dsh-screen-guard
+category: security
+description:
+  en: On-screen indicator, audit log, high-risk shell and injected-input detection, plus one-key pause/stop for DSH desktop control on Windows.
+  zh: 为 DSH 的桌面操作提供屏幕提示、审计日志、高风险脚本/模拟输入检测，以及一键暂停/停止（Windows）。
+icon: https://raw.githubusercontent.com/kleigsm/dsh-screen-guard/main/assets/icon-180.png
+tarball: https://github.com/kleigsm/dsh-screen-guard/releases/latest/download/dsh-screen-guard.tgz

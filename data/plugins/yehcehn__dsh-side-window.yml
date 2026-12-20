@@ -1,0 +1,6 @@
+url: https://github.com/yehcehn/dsh-side-window
+name: yehcehn/dsh-side-window
+category: ui
+description:
+  en: 'A window that docks to the right edge of the screen and runs the full DSH web UI inside it. Called up with a hotkey; Windows only for now.'
+  zh: 可以召唤一个从右侧滑出的窗口，内置了网页版dsh，可以同步主dsh的对话，可以随时快捷键唤出，无需打开主dsh页面占据视觉中心。目前只做了Windows的适配。

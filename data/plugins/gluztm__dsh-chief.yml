@@ -1,8 +1,7 @@
 url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
-category: agi
+category: workflow
 description:
-  en: 'Right-sidebar multi-agent command panel with 4 chief_* tools: pyramid subagent DAG, cross-session relay, native /goal and subagentchat integration, lazy-loaded 4-tier cold archive cabinet, global pinned boundaries, and session handoff.'
-  zh: '常驻右侧栏的多代理参谋面板（含 4 个 chief_* 工具）：金字塔子代理拓扑、跨会话信使联动、原生 /goal 与子代理分屏对接、四层懒加载冷存储档案柜、图钉全局边界与一键会话交接。'
+  en: "DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI."
+  zh: 'DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
-tarball: https://github.com/gluztm/dsh-chief/releases/download/v1.0.0/dsh-chief-1.0.0.tgz

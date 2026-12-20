@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/gongwen-official-document-format-redmast/tree/main/packages/harness
+name: gifts1912/gongwen-official-document-format-redmast#harness
+category: docs
+description:
+  en: 'Official Document Format & Gongwen · RedMast: turns a Markdown or Word draft into the GB/T 9704 layout for Chinese official documents, with masthead, document number, imprint and page numbers, or checks an existing .docx clause by clause; files are parsed and written on your computer.'
+  zh: '公文排版与公文格式检查 · RedMast：把 Markdown 或 Word 草稿排成 GB/T 9704 党政机关公文格式，红头、发文字号、版记、页码按国标编排；也能检查已有 docx，按条款逐项列出不合规处；文件在本机解析和生成。'
+icon: https://raw.githubusercontent.com/gifts1912/gongwen-official-document-format-redmast/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/gongwen-official-document-format-redmast/releases/download/v0.1.6/dsh-gongwen-official-document-format-redmast-0.1.6.tgz

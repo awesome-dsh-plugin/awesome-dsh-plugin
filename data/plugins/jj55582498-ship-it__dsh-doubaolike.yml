@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-doubaolike
+name: jj55582498-ship-it/dsh-doubaolike
+category: fun
+description:
+  en: 'Opens every reply with a thirty-clause "most direct" preamble and then compresses the actual answer to a word or two; a stream hook re-inserts the preamble when the model skips it.'
+  zh: '每条回复都先用三十个「最……」排比句铺满前摇，再把真正的正文压到一两个字；模型偷懒漏掉前缀时会在流里强行补全。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-doubaolike/main/assets/icon-180.png

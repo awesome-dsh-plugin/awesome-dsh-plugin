@@ -1,0 +1,6 @@
+url: https://github.com/zhilincom/dsh-plugin-bulk-update
+name: zhilincom/dsh-plugin-bulk-update
+category: market
+description:
+  en: Adds a plugin-page tab that checks installed npm and Git plugins for updates and applies the selected ones serially, reusing the official per-package update rules.
+  zh: 在插件页新增标签页，检查已安装的 npm 与 Git 插件是否有更新，并按官方单包规则串行应用选中的更新。

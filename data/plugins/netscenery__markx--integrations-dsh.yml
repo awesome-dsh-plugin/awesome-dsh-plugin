@@ -1,0 +1,7 @@
+url: https://github.com/netscenery/markx/tree/main/integrations/dsh
+name: netscenery/markx#dsh
+category: docs
+description:
+  en: 'Structured Markdown tools for DeepSeek Harness: markx_outline, markx_read, markx_links, markx_diagnostics and markx_edit read and edit .md and .mx documents by section id.'
+  zh: 'DeepSeek Harness 的结构化 Markdown 工具：markx_outline、markx_read、markx_links、markx_diagnostics、markx_edit 按节 id 读写和编辑 .md / .mx 文档。'
+icon: https://raw.githubusercontent.com/netscenery/markx/main/integrations/dsh/market/icon-180.png

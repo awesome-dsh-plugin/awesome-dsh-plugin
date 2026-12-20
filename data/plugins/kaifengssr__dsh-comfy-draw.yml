@@ -1,0 +1,6 @@
+url: https://github.com/kaifengssr/dsh-comfy-draw
+name: kaifengssr/dsh-comfy-draw
+category: tools
+description:
+  en: Adds comfy_draw and comfy_status tools that generate images with saved local ComfyUI workflows.
+  zh: 增加 comfy_draw 与 comfy_status 工具，用本机 ComfyUI 已保存的工作流出图。

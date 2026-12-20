@@ -1,0 +1,8 @@
+url: https://github.com/ZHIFANSONG/dsh-workdouyin
+name: ZHIFANSONG/dsh-workdouyin
+category: fun
+description:
+  en: "Opens Douyin in the right sidebar while a DSH Desktop session is working, plays muted when autoplay is blocked, and pauses with reminders when the turn ends or DSH needs input."
+  zh: "DSH 桌面版会话运行时在右侧栏自动打开抖音并尝试播放；对话结束或需要你处理时自动暂停并提醒。"
+icon: https://raw.githubusercontent.com/ZHIFANSONG/dsh-workdouyin/main/docs/icon-180.png
+tarball: https://github.com/ZHIFANSONG/dsh-workdouyin/releases/download/v0.1.0/dsh-workdouyin-0.1.0.tgz

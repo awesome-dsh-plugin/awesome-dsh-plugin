@@ -1,0 +1,8 @@
+url: https://github.com/9host-bot/dsh-qianfan
+name: 9host-bot/dsh-qianfan
+category: model
+description:
+  en: 'Baidu Qianfan Token Plan provider for DSH: OpenAI-compatible routes, a curated model catalog, and multi-account settings, with thinking-effort controls.'
+  zh: '百度千帆 Token Plan 的 DSH 供应商：兼容 OpenAI 路由，内置精选模型目录与多账号设置，支持思考强度控制。'
+icon: https://raw.githubusercontent.com/9host-bot/dsh-qianfan/main/assets/icon-180.png
+tarball: https://github.com/9host-bot/dsh-qianfan/releases/latest/download/dsh-qianfan.tgz

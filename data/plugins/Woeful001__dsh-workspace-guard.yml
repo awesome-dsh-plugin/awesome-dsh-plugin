@@ -1,0 +1,6 @@
+url: https://github.com/Woeful001/dsh-workspace-guard
+name: Woeful001/dsh-workspace-guard
+category: security
+description:
+  en: "Tool-layer guard that refuses tool writes landing on a drive root or outside the allowed directories, with a Settings page for the rules."
+  zh: "工具层写盘守卫：拦截写到盘根或越界目录的工具调用，并在设置页里配置规则。"

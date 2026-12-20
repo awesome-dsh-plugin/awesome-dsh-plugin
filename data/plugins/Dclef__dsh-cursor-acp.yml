@@ -1,0 +1,6 @@
+url: https://github.com/Dclef/dsh-cursor-acp
+name: Dclef/dsh-cursor-acp
+category: model
+description:
+  en: 'Native Cursor CLI ACP model provider: Cursor models appear in the DSH model picker grouped by family with their real reasoning tiers, tool calls round-trip through a private loopback MCP bridge so DSH keeps every approval and sandbox, per-model isolated config dirs allow concurrent models, plus multi-account login, period quota and a self-hosted settings panel.'
+  zh: 'Cursor CLI ACP 原生模型提供方：Cursor 模型按 family 进入 DSH 模型选择器并带真实推理档位，工具调用经私有 loopback MCP 桥回到 DSH 审批与沙箱，按模型隔离配置目录支持多模型并发，另有多账号登录、周期额度与自带设置面板。'

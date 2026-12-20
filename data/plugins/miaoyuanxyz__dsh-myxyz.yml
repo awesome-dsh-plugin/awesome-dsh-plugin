@@ -1,0 +1,7 @@
+url: https://github.com/miaoyuanxyz/dsh-myxyz
+name: miaoyuanxyz/dsh-myxyz
+category: memory
+icon: https://raw.githubusercontent.com/miaoyuanxyz/dsh-myxyz/main/assets/icon-180.png
+description:
+  en: Global rules with bundled defaults, a persona, experience log and eight skills for each workspace, Bing plus Baidu multi-engine search, Windows desktop tools and a one-click local vision installer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 自带默认规则的全局记忆，每个工作区独立的人格、经验库与八个技能，Bing 与百度多引擎搜索，Windows 桌面工具与一键本地视觉安装。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

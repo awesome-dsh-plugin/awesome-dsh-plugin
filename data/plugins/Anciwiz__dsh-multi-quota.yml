@@ -1,0 +1,6 @@
+url: https://github.com/Anciwiz/dsh-multi-quota
+name: Anciwiz/dsh-multi-quota
+category: usage
+description:
+  en: Floating quota capsule for OpenCode Go, ChatGPT Plus and Gemini AI Pro with reset countdowns and 1% manual calibration. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 悬浮胶囊看板，展示 OpenCode Go、ChatGPT Plus、Gemini AI Pro 的额度与重置倒计时，支持 1% 精度手动校准。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

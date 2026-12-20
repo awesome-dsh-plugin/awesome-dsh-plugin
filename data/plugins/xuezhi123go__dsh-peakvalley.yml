@@ -1,0 +1,7 @@
+url: https://github.com/xuezhi123go/dsh-peakvalley
+name: xuezhi123go/dsh-peakvalley
+category: workflow
+tarball: https://github.com/xuezhi123go/dsh-peakvalley/releases/download/v0.1.7/dsh-peakvalley-0.1.7.tgz
+description:
+  en: 'Parks new turns of DeepSeek-model sessions during DeepSeek peak hours before any model request is sent, lets running turns finish uninterrupted, and resumes parked turns automatically off-peak; peak windows, holidays and notices are configurable, and a persisted per-session switch (default on) is always visible in the composer tool row and in the session panel card. The quick switch shows a single compact status word ("Pause" / "Wait" / "Continue" / "Bypass") with visible failure/retry feedback and the /peakvalley command.'
+  zh: '在 DeepSeek 峰时自动挂起 DeepSeek 模型会话的新回合（不发出模型请求），正在执行的回合跑完不打断，进入谷时后自动继续；峰时窗口、节假日与提示文案可配置，输入区工具行常驻快捷开关、会话面板卡片和 /peakvalley 命令提供按会话持久化的开关（默认开启）。快捷开关只显示一个两字状态词（「暂停 / 等待 / 继续 / 直通」），切换或读取失败时会显示可见的失败/重试提示。'

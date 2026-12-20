@@ -1,0 +1,6 @@
+url: https://github.com/Roozenlz/dsh-connect-workbuddy-gateway
+name: Roozenlz/dsh-connect-workbuddy-gateway
+category: model
+description:
+  en: 'Exposes the WorkBuddy models registered by dsh-connect-workbuddy over one HTTP base URL in four protocols (OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemini). It listens on its own fixed port so the base URL does not follow the DSH port, binds loopback until opened to the LAN, and prunes each key''s model checklist against the upstream catalogue, so a model unticked or delisted there drops out here. Region suffixes separate models offered in both the CN and Intl pools, and reasoning efforts are passed through for the client to choose. Its public routes check only the API key, not Origin, so a web page could call them.'
+  zh: '把 dsh-connect-workbuddy 注册的 WorkBuddy 模型以四种协议（OpenAI Chat Completions、OpenAI Responses、Anthropic Messages、Gemini）开放成一个 HTTP base URL。网关自己监听固定端口，地址不随 DSH 端口漂移；默认只绑回环，可按需开放给局域网；勾选清单跟着上游目录退场，上游取消勾选或下架的模型这里也会消失。国内版与国际版重名时加区域后缀区分，推理档位交给客户端自己选。对外路由只校验 API key、不校验 Origin，浏览器里打开的网页可以调用。'

@@ -1,0 +1,6 @@
+url: https://github.com/limingzxc/BlockPilot/tree/main/integrations/dsh-blockpilot
+name: limingzxc/BlockPilot#dsh-blockpilot
+category: tools
+description:
+  en: 'Minecraft modpack tools for DSH: preflight checks, crash-log diagnosis, lock-file verification, modpack deploy and missing-mod backfill, and launch-command generation that never starts the game.'
+  zh: 'DSH 里的 Minecraft 整合包工具：预检、崩溃日志归因、按 lock.json 校验已装文件、部署整合包与补装缺失模组，并生成启动命令（不代启动游戏）。'

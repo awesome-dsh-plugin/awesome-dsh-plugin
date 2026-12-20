@@ -1,0 +1,7 @@
+url: https://github.com/darkttsave/dsh-rmuc-qbank
+name: darkttsave/dsh-rmuc-qbank
+category: tools
+description:
+  en: 'RMUC question-bank workbench: paste screenshots, plain text or JSONL, ground each answer in a bundled handbook knowledge base with PDF page numbers, cross-check with up to three models, and export CSV or HTML for team aggregation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: RMUC 题库工作台：截图、文字或 JSONL 三种方式录入题目，内置手册知识库检索出依据与 PDF 页码，最多三个模型联合判定，人工核对后导出 CSV 或 HTML 汇总。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/darkttsave/rm_KnowledgeBase/releases/latest/download/dsh-rmuc-qbank.tgz

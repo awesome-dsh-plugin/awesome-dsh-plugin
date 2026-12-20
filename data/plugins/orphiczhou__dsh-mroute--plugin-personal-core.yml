@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-personal-core
+name: orphiczhou/dsh-mroute#plugin-personal-core
+category: agi
+description:
+  en: 'Chief-of-staff kernel for DSH: project ledger, goals, cross-project subagent dispatch, long-term memory, skills and watchers via assistant_* tools.'
+  zh: 'DSH 参谋长内核：项目册、目标、跨项目派发、长期记忆、技能与值守（assistant_* 工具）。'

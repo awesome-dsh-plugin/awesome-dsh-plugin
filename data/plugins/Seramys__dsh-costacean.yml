@@ -1,0 +1,6 @@
+url: https://github.com/Seramys/dsh-costacean
+name: Seramys/dsh-costacean
+category: usage
+description:
+  en: 'A local cost meter for DeepSeek Harness: prices each session from per-model rates, breaks spend down by workspace, preset, model, tool, source and session, tracks cache and peak/off-peak savings separately, and turns budgets amber at 80% and red at 100%. Runs entirely locally with no network requests.'
+  zh: 'DSH 的成本表：按模型计价，把花费切到工作区、预设、模型、工具、来源和会话六个维度，缓存与峰谷单独算账，预算到 80% 变琥珀、100% 变红。纯本地运行，不发起网络请求。'

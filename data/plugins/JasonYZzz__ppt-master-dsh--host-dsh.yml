@@ -1,0 +1,7 @@
+url: https://github.com/JasonYZzz/ppt-master-dsh/tree/main/host/dsh
+name: JasonYZzz/ppt-master-dsh#dsh
+category: docs
+description:
+  en: Turn a brief into an editable PowerPoint deck in DSH chat, choose a template, request changes slide by slide, and resume a saved draft before export.
+  zh: 在 DSH 对话中把简报做成可编辑的 PowerPoint，选择模板、逐页提出修改意见，也可保存草稿，稍后继续审阅并导出。
+tarball: https://github.com/JasonYZzz/ppt-master-dsh/releases/download/v0.2.1/ppt-master-dsh-0.2.1.tgz

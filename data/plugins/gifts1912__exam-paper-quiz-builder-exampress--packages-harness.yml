@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/exam-paper-quiz-builder-exampress/tree/main/packages/harness
+name: gifts1912/exam-paper-quiz-builder-exampress#harness
+category: docs
+description:
+  en: 'Exam Paper Maker & Quiz Builder · ExamPress: picks questions from your own Word or Excel question bank by topic, type and difficulty, lays them out as a two-column A3 Word exam paper with a binding line and page numbers, and adds an answer page and a blueprint table.'
+  zh: '试卷排版与题库组卷 · ExamPress：从自己的 Word 或 Excel 题库按知识点、题型和难度选题出试卷，排成 A3 双栏、带密封线和页码的 Word 试卷，并生成答案页和双向细目表；题库在本机读取。'
+icon: https://raw.githubusercontent.com/gifts1912/exam-paper-quiz-builder-exampress/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/exam-paper-quiz-builder-exampress/releases/download/v0.1.4/dsh-exam-paper-quiz-builder-exampress-0.1.4.tgz

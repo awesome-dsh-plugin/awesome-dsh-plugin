@@ -1,0 +1,6 @@
+url: https://github.com/liudengxing/dsh-deveco-connect
+name: liudengxing/dsh-deveco-connect
+category: model
+description:
+  en: "Connects DevEco Code models to DSH through a local proxy, supporting browser login or manual JWT import."
+  zh: "将 DevEco Code 模型通过本地代理接入 DSH，支持浏览器登录或通过 JWT 手动导入。"

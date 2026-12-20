@@ -1,0 +1,8 @@
+url: https://github.com/masterwsws/dsh-memory-constraint
+name: masterwsws/dsh-memory-constraint
+category: memory
+icon: https://raw.githubusercontent.com/masterwsws/dsh-memory-constraint/main/assets/icon-180.png
+tarball: https://github.com/masterwsws/dsh-memory-constraint/releases/download/v0.4.1/dsh-memory-constraint-0.4.1.tgz
+description:
+  en: 'Memory constraint panel for DeepSeek Harness: precisely bind memory constraints to help quickly set up projects and agents. Edit global and per-workspace AGENTS.md, keep a reusable memory library, bind memories to conversations, a workspace or global; bound memories are injected into the session, skipped when unchanged via hash dedup and re-injected only when they change, with per-conversation switches and subagent opt-in. Works on Windows, macOS and Linux. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 记忆约束面板：精准绑定记忆约束，帮助快速搭建项目和智能体。可编辑全局与各工作区的 AGENTS.md，维护可复用的记忆库，并将会话、工作区或全局的长期记忆注入当前会话。注入内容未变化时按哈希去重跳过，变化后才重新注入；支持按会话单独开关及子代理可选，兼容 Windows、macOS 和 Linux。注：注册了未接入 DSH 路由准入的 HTTP 路由。

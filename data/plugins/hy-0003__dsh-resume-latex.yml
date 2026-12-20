@@ -1,0 +1,8 @@
+url: https://github.com/hy-0003/dsh-resume-latex
+name: hy-0003/dsh-resume-latex
+category: ui
+description:
+  en: 'A Chinese LaTeX resume workbench for DSH: five templates, form editing, in-panel DSH chat, live PDF preview and export, and source editing. Requires local XeLaTeX.'
+  zh: '在 DSH 里用五套中文 LaTeX 模板编辑简历、让 DSH 在面板内对话改写、实时预览并导出 PDF，也可编辑源码；需要本机安装 XeLaTeX。'
+icon: https://raw.githubusercontent.com/hy-0003/dsh-resume-latex/main/assets/icon-180.png
+tarball: https://github.com/hy-0003/dsh-resume-latex/releases/download/v1.0.1/dsh-resume-latex-1.0.1.tgz

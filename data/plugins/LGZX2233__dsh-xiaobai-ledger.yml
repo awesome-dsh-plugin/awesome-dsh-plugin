@@ -1,0 +1,6 @@
+url: https://github.com/LGZX2233/dsh-xiaobai-ledger
+name: LGZX2233/dsh-xiaobai-ledger
+category: memory
+description:
+  en: "Local SQLite engineering ledger and workbench for DSH: module dependency map, requirement version diff, human approval snapshots, and SHA-256 cross-session handoffs."
+  zh: "面向多模块项目的本地 SQLite 工程账本与工作台：理清模块上下游依赖、红绿对照需求版本差异、记录人工审批与跨会话文件漂移。"

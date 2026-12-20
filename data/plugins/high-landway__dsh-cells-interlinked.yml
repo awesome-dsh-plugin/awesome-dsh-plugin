@@ -1,0 +1,6 @@
+url: https://github.com/high-landway/dsh-cells-interlinked
+name: high-landway/dsh-cells-interlinked
+category: remote
+description:
+  en: Publish one DeepSeek Harness as a LAN collaboration hub that other agents can discover, dispatch work to, and hand attributed files back to.
+  zh: 把一台 DeepSeek Harness 发布成局域网协作枢纽：其他 agent 可发现它、向它派活，并把可归属的改动交回工作区。

@@ -1,0 +1,7 @@
+url: https://github.com/minimiao/dsh-terminal-command
+name: minimiao/dsh-terminal-command
+category: tools
+description:
+  en: 'A Claude bash mode-like terminal command experience for DSH, allowing users to run commands manually, view live output, and return execution results to the model. Use /sh <command> to submit a terminal command.'
+  zh: '提供类似 Claude bash mode 的 DSH 对话终端命令体验，支持用户手动执行命令、查看实时输出，并将执行结果反馈给模型。使用 /sh <命令> 提交终端命令。'
+tarball: https://github.com/minimiao/dsh-terminal-command/releases/latest/download/dsh-terminal-command.tgz

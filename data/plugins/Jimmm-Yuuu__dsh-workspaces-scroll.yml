@@ -1,0 +1,6 @@
+url: https://github.com/Jimmm-Yuuu/dsh-workspaces-scroll
+name: Jimmm-Yuuu/dsh-workspaces-scroll
+category: ui
+description:
+  en: Gives every expanded workspace in the DSH sidebar its own fixed-height window over all of its sessions, with the workspace header pinned and the session rows scrolling inside it, instead of a Show more button; the window holds a configurable number of session rows (3 to 99, or -1 for the shipped short list).
+  zh: 让左侧栏每个展开的工作区在自己的固定高度窗口里浏览全部会话，标题行固定不动、会话行在窗口内滚动，替代「展开其余」；窗口行数可设置（3 到 99 行，-1 恢复原版短列表）。

@@ -1,0 +1,8 @@
+url: https://github.com/KINGs74/dsh-pet
+name: KINGs74/dsh-pet
+category: ui
+description:
+  en: Windows-only desktop overlay for DSH — a native always-on-top pet window, separate from the browser page, that shows live task progress and completion alerts, drags across screens with position and size saved, composes one-line messages or voice input in place, and installs extra pets from Petdex. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DSH 的 Windows 桌面浮层——独立的原生置顶宠物窗口（不在网页内），显示实时任务进度和完成提醒，可跨屏拖动并记住位置与大小，就地写单行草稿或语音输入，还能从 Petdex 安装新宠物。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+tarball: https://github.com/KINGs74/dsh-pet/releases/download/v0.4.1/dsh-pet-0.4.1.tgz
+icon: https://raw.githubusercontent.com/KINGs74/dsh-pet/main/icon.png

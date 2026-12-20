@@ -1,0 +1,7 @@
+url: https://github.com/iridyne/replica
+name: iridyne/replica
+category: skill
+icon: https://raw.githubusercontent.com/iridyne/replica/main/docs/assets/icon.png
+description:
+  en: Chinese writing review, minimal local edits with fact/scope protection, and personal voice library.
+  zh: 中文写作复核、带事实与范围保护的局部改稿，以及个人语气库。

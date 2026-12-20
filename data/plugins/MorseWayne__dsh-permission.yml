@@ -1,0 +1,6 @@
+url: https://github.com/MorseWayne/dsh-permission
+name: MorseWayne/dsh-permission
+category: security
+description:
+  en: Adds a tiered approval mode for local development, with ordered project and global file rules, a preview that does not execute the operation, and optional model review with human fallback.
+  zh: 为本地开发添加分级审批模式，可按优先级配置项目和全局文件规则，在不执行操作的情况下预览判定结果，也可交给独立模型复核，模型不可用时转人工确认。

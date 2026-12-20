@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/hpc-quantchem-workflow
+name: yangdw2024/hpc-quantchem-workflow
+category: skill
+description:
+  en: 'Zero-hardcoding skill bundle and Bash/Python stdlib toolkit for SSH HPC clusters (SGE, Slurm, PBS): SSH onboarding and login-node safety rules, .fchk/.fch property parser, Gaussian 16 workflow input generator (Opt+Freq, TD-DFT, S1 opt, reorganization energy, dimer coupling), Marcus charge-transfer kinetics calculator, and 11-mode queued Multiwfn_noGUI batch runner.'
+  zh: 零硬编码 SSH 超算集群（SGE、Slurm、PBS）与量化/有机光电技能及脚本套件：SSH 接入与登录节点保护规范、.fchk/.fch 性质解析、Gaussian 16 输入生成（Opt+Freq / TD-DFT / S1 优化 / 内重组能 / 二聚体耦合）、Marcus 电荷转移速率计算与 11 项 Multiwfn_noGUI 队列批处理。

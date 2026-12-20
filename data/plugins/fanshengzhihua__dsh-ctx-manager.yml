@@ -1,0 +1,6 @@
+url: https://github.com/fanshengzhihua/dsh-ctx-manager
+name: fanshengzhihua/dsh-ctx-manager
+category: session
+description:
+  en: 'Provides three tools for the model: the first views and searches context content, including content that has already been replaced; the second replaces context content and keeps the original retrievable (with a dry run); the third enters a special state in which new context produced while in that state is replaced with a summary on exit (disabled by default, opt-in). Each turn, it also provides context information to the model.'
+  zh: '为模型提供三个可使用的工具，第一个工具可以查看和搜索上下文内容（包括已经被替换的）；第二个工具可以替换上下文内容，并保存可取回的原文（支持试运行）；第三个工具可以进入一种特殊状态，在这种特殊状态内的新产生的上下文，会在退出这种状态的时候替换为一段摘要（默认关闭，可按需启用）。每轮为模型提供上下文信息。'

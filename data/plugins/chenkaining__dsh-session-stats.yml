@@ -1,0 +1,6 @@
+url: https://github.com/chenkaining/dsh-session-stats
+name: chenkaining/dsh-session-stats
+category: usage
+description:
+  en: Shows the current session's workspace, model, token usage, and output speed in a row below the composer.
+  zh: 在输入框下方一行显示当前会话的工作区、模型、token 用量与输出速度。

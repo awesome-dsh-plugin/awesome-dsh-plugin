@@ -1,0 +1,7 @@
+url: https://github.com/KhalilYamber/dsh-ZZZagent-skins
+name: KhalilYamber/dsh-ZZZagent-skins
+category: theme
+description:
+  en: 'A glass theme for the DSH web UI: a full-window wallpaper, a translucent message board and input card, a swappable wallpaper, and a toggle back to the native look. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 网页端的玻璃主题：壁纸铺满窗口，消息板与输入卡半透明；壁纸可换，可一键关回原生外观。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/KhalilYamber/dsh-ZZZagent-skins/releases/download/v0.3.3/dsh-remielle-dan-0.3.3.tgz

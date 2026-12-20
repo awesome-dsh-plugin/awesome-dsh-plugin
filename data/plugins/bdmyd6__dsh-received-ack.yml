@@ -1,0 +1,6 @@
+url: https://github.com/bdmyd6/dsh-received-ack
+name: bdmyd6/dsh-received-ack
+category: ui
+description:
+  en: 'Adds a Get button and graded thumbs-up/down ratings to finished assistant replies, then sends them to the model on the next user message without starting a turn.'
+  zh: '为已完成的助手回复添加独立的 Get 已收到按钮和分级赞踩，在用户下次发消息时将确认和评分传给模型，不会主动启动新一轮。'

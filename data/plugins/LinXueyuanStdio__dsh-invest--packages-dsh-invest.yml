@@ -1,0 +1,7 @@
+url: https://github.com/LinXueyuanStdio/dsh-invest/tree/main/packages/dsh-invest
+name: LinXueyuanStdio/dsh-invest#dsh-invest
+category: tools
+description:
+  en: 'One line, DeepSeek Harness scales returns. Investment workbench core for DSH: the invest page, chart library, window manager, watchlist storage, strategy execution and data-source service surface.'
+  zh: '一句话，让 DeepSeek Harness 创造财富。DSH 投资工作台内核：投资页、图表库、窗口管理器、自选存储、策略执行与数据源服务面。'
+icon: https://raw.githubusercontent.com/LinXueyuanStdio/dsh-invest/main/assets/brand/icon-180.png

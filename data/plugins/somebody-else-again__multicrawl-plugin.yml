@@ -1,0 +1,6 @@
+url: https://github.com/somebody-else-again/multicrawl-plugin
+name: somebody-else-again/multicrawl-plugin
+category: tools
+description:
+  en: Collect structured content from Bilibili, Zhihu, Weibo, Douyin, Xiaohongshu and Kuaishou into 18-column CSV or Excel from a sidebar panel, with QR-code login, per-platform reports, search history, and automatic first-load installation of the Python library and its dependencies. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧边栏采集 B站/知乎/微博/抖音/小红书/快手 的结构化内容并导出 18 列 CSV/Excel，支持扫码登录、逐平台报告、搜索历史，首次加载自动安装 Python 库及全部依赖。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

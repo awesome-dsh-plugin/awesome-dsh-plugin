@@ -1,0 +1,6 @@
+url: https://github.com/XuGreyly/dsh-better-rail
+name: XuGreyly/dsh-better-rail
+category: ui
+description:
+  en: 'Adds a collapsible Recent section under Workspaces in the DSH sidebar and gives each workspace a Lucide icon, with an offline 2,275-icon catalog, per-workspace color, and icon size, stroke, saturation, brightness and opacity controls. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 侧栏工作区下方加一个可折叠的「最近」对话栏，并给每个工作区设置 Lucide 图标：离线 2,275 个图标、每个工作区独立配色，图标尺寸/描边/饱和度/亮度/透明度可调。注：注册了未接入 DSH 路由准入的 HTTP 路由。

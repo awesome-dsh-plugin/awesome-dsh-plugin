@@ -1,0 +1,7 @@
+url: https://github.com/Sxm0215/dsh-budget-bar
+name: Sxm0215/dsh-budget-bar
+category: usage
+tarball: https://github.com/Sxm0215/dsh-budget-bar/releases/download/v0.1.1/dsh-budget-bar-0.1.1.tgz
+description:
+  en: 'A balance and cost bar under the composer: balance, today spend, last-turn cost and cache hit rate collapsed into one line, with a seven-day chart, per-chat breakdown and daily detail on expand. Reads local DSH session usage plus the official balance endpoint; never goes through the model and costs zero tokens, and sends nothing anywhere except that one official request.'
+  zh: 输入框下方的余额 / 花费看板：折叠时一条显示余额、今日花费、上一轮花费与缓存命中率，展开是七天柱状图、按会话拆分和按天明细。数据来自本地 DSH 会话用量与官方余额接口——不经过模型、不烧 token，除那一个官方请求外不发任何数据。

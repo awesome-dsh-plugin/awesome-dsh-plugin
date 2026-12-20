@@ -1,0 +1,6 @@
+url: https://github.com/shuimu1hao/dsh-termux-bootstrap
+name: shuimu1hao/dsh-termux-bootstrap
+category: dev
+description:
+  en: 'One-shot Termux repair for DSH: rebuilds the Android flock binding, patches the boot entry and the dsh launcher, installs pnpm when missing, then automatically installs the companion dsh-termux-shell plugin (termux_bash plus the session-log hard-link fallback) and disables itself.'
+  zh: '在 Termux 上一键修复 DSH 的 Android 环境问题（flock 绑定、启动入口、dsh 启动器、pnpm），并附带安装同作者的 dsh-termux-shell 终端插件（提供 termux_bash 与会话日志兜底），完成后自动关闭本插件。'

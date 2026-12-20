@@ -1,0 +1,7 @@
+url: https://github.com/AwenJackson/dsh-image-gen
+name: AwenJackson/dsh-image-gen
+category: tools
+description:
+  en: 'Generate images from the chat: flip the on/off pill under the composer and the model draws, with files written into the workspace, the image inlined in the reply, and a running usage total. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在对话里直接出图：点亮输入框下方的「生图」开关，图片落在工作区并内联显示在回复里，每张图记一笔用量与费用；设置页可配任意 OpenAI Images 兼容接口。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/AwenJackson/dsh-image-gen/releases/latest/download/dsh-image-gen.tgz
