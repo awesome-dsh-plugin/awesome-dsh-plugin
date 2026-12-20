@@ -4,3 +4,4 @@ category: session
 description:
   en: Automatically cleans up AI session intermediate files via tool-call ledgers, distinguishing batch jobs from iterative tasks, with archive-to-clean and auto-rollback.
   zh: 按工具调用台账自动清理会话过程文件，区分一次性作业与迭代任务，支持归档即清、外部暂存真删与反悔自动回滚。
+icon: https://raw.githubusercontent.com/YUANHONGSHENG/dsh-settle-ledger/main/assets/icon.png

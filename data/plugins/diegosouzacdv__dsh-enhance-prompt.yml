@@ -2,5 +2,5 @@ url: https://github.com/diegosouzacdv/dsh-enhance-prompt
 name: diegosouzacdv/dsh-enhance-prompt
 category: ui
 description:
-  en: 'Adds a ✨ button and an /enhance command that rewrite the composer draft through the session''s LLM, plus a live Task Plan panel that tracks todo_write lists, subagent sub-tasks and token usage. Note: registers HTTP routes without DSH route admission.'
-  zh: 为输入框添加 ✨ 按钮和 /enhance 命令，通过会话模型改写提示词；并提供实时任务计划面板，跟踪 todo_write 列表、子代理子任务与 token 用量。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Adds a ✨ button and an /enhance command that rewrite the composer draft through the session''s LLM, plus a live Task Plan panel that tracks todo_write lists, subagent sub-tasks and token usage.'
+  zh: 为输入框添加 ✨ 按钮和 /enhance 命令，通过会话模型改写提示词；并提供实时任务计划面板，跟踪 todo_write 列表、子代理子任务与 token 用量。

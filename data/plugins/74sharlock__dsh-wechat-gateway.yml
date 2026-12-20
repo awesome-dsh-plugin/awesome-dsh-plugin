@@ -1,0 +1,6 @@
+url: https://github.com/74sharlock/dsh-wechat-gateway
+name: 74sharlock/dsh-wechat-gateway
+category: identity
+description:
+  en: 'WeChat channel for DeepSeek Harness: scan a QR code to bind a bot, send instructions from your phone and receive results, with an optional persona chat bot. Note: registers HTTP routes without DSH route admission.'
+  zh: 把微信接入 DeepSeek Harness：扫码绑定后可在手机上发指令、收结果，还可选带人格的聊天 bot。注：注册了未接入 DSH 路由准入的 HTTP 路由。

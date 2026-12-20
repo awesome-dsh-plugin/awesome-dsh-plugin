@@ -4,4 +4,4 @@ category: git
 description:
   en: Read-only sidebar inbox for public GitHub pull requests across repositories, with review and CI changes, merge conflict status, and Markdown reports.
   zh: 在 DSH 侧边栏汇总跨仓库的公开 GitHub PR，跟踪评审、CI 和冲突变化，并可复制 Markdown 报告。
-tarball: https://github.com/liu-657667/dsh-github-pr-report/releases/download/v0.3.2/dsh-github-pr-report-0.3.2.tgz
+tarball: https://github.com/liu-657667/dsh-github-pr-report/releases/download/v0.3.3/dsh-github-pr-report-0.3.3.tgz

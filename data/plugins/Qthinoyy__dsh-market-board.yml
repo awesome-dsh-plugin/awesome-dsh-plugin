@@ -2,7 +2,7 @@ url: https://github.com/Qthinoyy/dsh-market-board
 name: Qthinoyy/dsh-market-board
 category: dev
 description:
-  en: "Read-only dashboard: npm version and engines compatibility, weekly downloads, GitHub stars, marketplace listing status (upstream entry plus site page), latest audit result, and PR CI and merge state — all on one screen."
-  zh: "只读上架看板：一屏看全各插件的 npm 版本与 engines 兼容性、7 天下载量、GitHub Stars、市场收录状态（上游条目 + 官网页面）、最近一次审计结果，以及 PR 的 CI 与合并状态。"
+  en: "Read-only listing board: lists the plugins under an owner straight from the marketplace catalog (type another owner at the top; defaults to Qthinoyy), with npm version and engines compatibility, weekly downloads, GitHub stars, marketplace listing status, latest audit result and listing stage on one screen."
+  zh: "只读上架看板：按 owner 从市场目录自动列出该 owner 名下的插件（顶部输入框可换人，默认 Qthinoyy），一屏看全 npm 版本与 engines 兼容性、7 天下载量、GitHub Stars、市场收录状态、最近一次审计结果与上架阶段。"
 icon: https://raw.githubusercontent.com/Qthinoyy/dsh-market-board/main/assets/icon-180.png
-tarball: https://github.com/Qthinoyy/dsh-market-board/releases/download/v0.2.0/ouyangqiusheng-dsh-market-board-0.2.0.tgz
+tarball: https://github.com/Qthinoyy/dsh-market-board/releases/download/v0.3.1/ouyangqiusheng-dsh-market-board-0.3.1.tgz

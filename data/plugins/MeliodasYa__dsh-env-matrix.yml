@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-env-matrix
+name: MeliodasYa/dsh-env-matrix
+category: workflow
+description:
+  en: 'Six-layer environment variable parity matrix: audits code, .env, .env.example, Dockerfile, docker-compose, and GitHub Actions without reading secret values, flags live secrets in .env.example, detects port mismatches, and syncs safe placeholders.'
+  zh: '六层环境变量对齐矩阵：零明文读取并交叉核验代码、.env、.env.example、Dockerfile、Compose 与 CI 变量，告警示例模板真密钥泄露与容器端口冲突，并支持安全补齐占位符。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-env-matrix/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-env-matrix/releases/download/v0.1.0/dsh-env-matrix-0.1.0.tgz

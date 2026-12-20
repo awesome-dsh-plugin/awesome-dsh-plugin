@@ -5,4 +5,4 @@ description:
   en: 'DSH sidebar App UI designer recreating Claude Design and Figma: lossless conversion to HTML and Flutter (Dart) code; multi-page, groups, system fonts, design requirements/design.md, HTML/ZIP export, and Agent sync.'
   zh: 'DSH 侧栏 App UI 设计器 复刻Claude Design、Figma，无损转html、flutter(Dart)代码：多页面、组合、系统字体、设计需求/design.md、HTML/ZIP 导出与 Agent 同步'
 icon: https://raw.githubusercontent.com/syskuku/syskuku-dsh-design/main/assets/icon.png
-tarball: https://github.com/syskuku/syskuku-dsh-design/releases/download/v0.2.3/local-dsh-design-studio-0.2.3.tgz
+tarball: https://github.com/syskuku/syskuku-dsh-design/releases/download/v0.2.6/local-dsh-design-studio-0.2.6.tgz

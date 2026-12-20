@@ -2,7 +2,7 @@ url: https://github.com/BOlantha/dsh-composer-beam
 name: BOlantha/dsh-composer-beam
 category: ui
 description:
-  en: Adds a soft flowing border-beam highlight around the DSH message composer, softly colors the composer border while the model is working, colors the reasoning-effort chip with a left-to-right shimmer, shows small brand logos before model names in the composer model picker, and lets you customize the idle and busy border colors in Settings (the default look stays unchanged when fields are left empty).
-  zh: 给 DSH 消息输入框加一圈柔和流光；模型工作时输入框边框变为蓝紫渐变；推理等级显示为带左到右流光的分档彩色小标签；输入框模型选择器在模型名前显示小品牌图标；设置页可自定义空闲与忙碌边框颜色，留空时保持默认外观。
+  en: "Wake up the DSH composer with a living border: calm blue at idle, a blue-violet sweep while the model is working, and a matching glow. It also adds a smooth, responsive, Claude-style reasoning-effort panel with a Canvas starfield rail, hover previews, wheel switching, live drag readouts and a springy release, colored effort labels, model brand marks, amber glow for pending approvals/questions, a clickable activity pill, a frosted-glass composer with adjustable opacity/blur/saturation, glow tuning, manageable full appearance presets (rename, reorder, duplicate) that include glow and glass, optional model-linked accents, low-motion mode and a low-performance mode, keyboard-friendly segmented controls and JSON settings export/import. Pure Web UI decoration: no tools, network requests, or telemetry."
+  zh: "让 DSH 输入框拥有一圈会呼吸的流光：空闲蓝色、忙碌蓝紫渐变，并在出现、结束与待处理状态自然扫入 / 收回。自带丝滑跟手的推理强度面板（Canvas 星轨、悬停预览、滚轮切档、拖动文案实时刷新、松手回弹）、彩色推理等级、模型品牌 Logo、待处理卡片金色流光、可点击的活动提示胶囊、可调毛玻璃与光晕、保存颜色与光晕/毛玻璃的可管理（重命名 / 排序 / 复制）的完整外观预设、可选的按模型联动配色、低动态模式与低性能模式，设置页支持键盘切换与快捷管理，以及设置 JSON 导出 / 导入。设置里可自定义 1–7 个空闲 / 忙碌颜色、跟随推理等级配色，并分别调整左右 / 上下光晕的大小与长度。纯 Web UI：不注册工具、不联网、不上传数据。"
 icon: https://raw.githubusercontent.com/BOlantha/dsh-composer-beam/main/assets/icon-180.png
-tarball: https://github.com/BOlantha/dsh-composer-beam/releases/download/v1.3.0/dsh-composer-beam-1.3.0.tgz
+tarball: https://github.com/BOlantha/dsh-composer-beam/releases/download/v1.4.5/dsh-composer-beam-1.4.5.tgz

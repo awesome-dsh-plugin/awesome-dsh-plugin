@@ -2,6 +2,6 @@ url: https://github.com/JERRY-hub26/dsh-claude-pet
 name: JERRY-hub26/dsh-claude-pet
 category: fun
 description:
-  zh: '可自定义不同推理强度对应的人物形象：调高推理强度，她就换成更成熟的形态。Q 版 / 青年版 / 成年版三种 Claude 形象，每一只都有完整的三套动作——眨眼、举放大镜思考、握羽毛笔写字。窗口最小化后留在桌面，右键只有碎碎念、查看余额两项。设置全图形化，移动端也能用。'
-  en: 'Assign a different Claude form to each reasoning effort level - raise the effort and she grows up. Three forms (chibi, youth, adult), each with a full pose set: blink, magnifier while thinking, quill while writing. Stays on your desktop after the window is minimised; the right-click menu holds exactly two items: chatter and a balance check. Fully graphical, touch-friendly settings.'
+  en: "Liquid-glass desktop pet for DeepSeek Harness: three Claude forms (Q版 chibi / 青年版 youth / 成年版 adult), each with a full pose set (blink, magnifier, quill). Optional reasoning-effort-to-form mapping, touch-friendly graphical settings, and a 0–100 liquid-glass intensity slider for settings and chatter bubbles. Stays on your desktop after minimising; right-click menu has exactly two items: 碎碎念 muttering and 查看余额 balance check. No model, no API key, pure client-side."
+  zh: "给 DeepSeek Harness 的网页界面加一只液体玻璃质感的 Claude 桌宠：可自定义不同推理强度对应的人物形象（可选，默认关闭）——Q 版、青年版、成年版三种形象，每一只都有完整的三套动作（眨眼、举放大镜思考、握羽毛笔书写）。设置页和碎碎念气泡共用磨砂玻璃质感，0–100 强度滑杆可调；窗口最小化后留在桌面，右键只有碎碎念、查看余额两项；全图形化、触屏友好的设置，不需要模型，不需要 API Key，纯客户端。"
 icon: https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/main/icon.png

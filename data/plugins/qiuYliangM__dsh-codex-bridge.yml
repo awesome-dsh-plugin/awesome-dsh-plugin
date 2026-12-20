@@ -2,6 +2,6 @@ url: https://github.com/qiuYliangM/dsh-codex-bridge
 name: qiuYliangM/dsh-codex-bridge
 category: workflow
 description:
-  en: 'PeerBridge connects DSH and local Codex for two-way messaging, project and session management, and per-session Codex model and reasoning settings. Note: registers HTTP routes without DSH route admission.'
-  zh: PeerBridge 双向协作桥让 DeepSeek Harness 和本机 Codex 互发消息、管理工程与会话，并支持按会话选择 Codex 模型和推理强度。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-tarball: https://github.com/qiuYliangM/dsh-codex-bridge/releases/download/v0.6.1/peerbridge-dsh-plugin-0.6.1.tgz
+  en: 'PeerBridge connects DSH and local Codex for two-way messaging, project and session management, and per-session model and reasoning settings in both directions. Note: registers HTTP routes without DSH route admission.'
+  zh: PeerBridge 双向协作桥让 DeepSeek Harness 和本机 Codex 互发消息、管理工程与会话，并支持双向按会话选择模型和推理强度。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/qiuYliangM/dsh-codex-bridge/releases/download/v0.7.1/peerbridge-dsh-plugin-0.7.1.tgz

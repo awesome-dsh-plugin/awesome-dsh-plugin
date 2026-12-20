@@ -1,0 +1,6 @@
+url: https://github.com/gmzybzc/dsh-memory-briefing
+name: gmzybzc/dsh-memory-briefing
+category: memory
+description:
+  en: 'Automatically injects a memory briefing into the system prompt of each root agent: recent changes across configured memory roots, the previous session state card, and up to three workspace-relevant conclusions (optionally ranked via the local BM25 engine of dsh-kb-lite). Sub-agents are skipped; no runtime npm dependencies.'
+  zh: '每个会话自动把记忆简报注入根 agent 的系统提示：配置的记忆根中最近更新的记忆、上一轮会话状态卡，以及最多三条与当前工作区相关的结论（可用 dsh-kb-lite 的本地 BM25 引擎召回）。子智能体不注入；无运行时 npm 依赖。'
