@@ -1,6 +1,6 @@
 
 url: https://github.com/Xinghe607/dsh-model-hider
-name: Xinghe607/dsh-model-hider
+name: dsh-model-hider
 category: ui
 description:
   en: Temporarily hide provider groups so they disappear from the model list, with one-click restore and no config changes.
