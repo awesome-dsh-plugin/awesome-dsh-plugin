@@ -1,0 +1,8 @@
+url: https://github.com/sizhe03/dsh-muse-connect
+name: sizhe03/dsh-muse-connect
+category: model
+description:
+  en: Adds Muse as a chat model on Windows using an unofficial web session. DSH manages tool approvals and execution. Alpha builds may trigger account restrictions. Use a test account and avoid your main account.
+  zh: 在 Windows 上通过非官方网页会话把 Muse 接入模型选择器，支持对话和由 DSH 审批、执行的工具调用。Alpha 版有账号受限风险，优先用小号，不建议使用大号。
+icon: https://raw.githubusercontent.com/sizhe03/dsh-muse-connect/main/market/icon.webp
+tarball: https://github.com/sizhe03/dsh-muse-connect/releases/download/v0.2.0-alpha.20/dsh-muse-connect-0.2.0-alpha.20.tgz
