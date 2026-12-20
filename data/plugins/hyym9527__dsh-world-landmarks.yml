@@ -1,0 +1,7 @@
+url: https://github.com/hyym9527/dsh-world-landmarks
+name: hyym9527/dsh-world-landmarks
+category: ui
+description:
+  en: 'Adds a sidebar entry that opens a self-contained WebGL gallery of the Eiffel Tower, the Great Wall of China, the Forbidden City, and the Taj Mahal, with orbit, zoom, keyboard controls, and auto-rotate.'
+  zh: '在左侧边栏添加「地标 3D」入口，打开一间自包含的 WebGL 展厅，展示埃菲尔铁塔、中国长城、紫禁城与泰姬陵，支持环绕、缩放、键盘操作与自动旋转。'
+tarball: https://github.com/hyym9527/dsh-world-landmarks/releases/download/v1.0.0/dsh-world-landmarks-1.0.0.tgz
