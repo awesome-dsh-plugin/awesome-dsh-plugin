@@ -1,0 +1,6 @@
+url: https://github.com/kongbaiming/dsh-mijia
+name: kongbaiming/dsh-mijia
+category: tools
+description:
+  en: Controls Mijia smart-home devices from a DSH panel or through chat tools.
+  zh: 通过 DSH 面板或聊天工具查看和控制米家智能家居设备。
