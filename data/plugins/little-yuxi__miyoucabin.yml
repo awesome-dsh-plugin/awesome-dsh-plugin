@@ -1,0 +1,6 @@
+url: https://github.com/little-yuxi/miyoucabin
+name: little-yuxi/miyoucabin
+category: notify
+description:
+  en: 'Starts MiyouCabin, a self-hosted QQ group plugin platform focused on miHoYo game plugins, with its web console, health check, and clean shutdown.'
+  zh: 在 DSH 旁启动米游鱼舱（米游游戏插件优先的开源 QQ 群插件平台）及其网页控制台，等待健康检查通过，并在插件卸载或停用时停止进程。

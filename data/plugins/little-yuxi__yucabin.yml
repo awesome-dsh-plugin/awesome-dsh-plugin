@@ -1,6 +1,0 @@
-url: https://github.com/little-yuxi/yucabin
-name: little-yuxi/yucabin
-category: notify
-description:
-  en: 'Starts a local YuCabin QQ group-assistant service and web console, waits for its health endpoint, and stops it when the plugin is unloaded.'
-  zh: 在 DSH 旁启动本机鱼舱 QQ 群生活助理服务与网页控制台，等待健康检查通过，并在插件卸载或停用时停止该进程。
