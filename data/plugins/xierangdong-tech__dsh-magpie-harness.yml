@@ -1,0 +1,7 @@
+url: https://github.com/xierangdong-tech/dsh-magpie-harness
+name: xierangdong-tech/dsh-magpie-harness
+category: model
+description:
+  en: 'Unofficial fork of dsh-ccgui for DeepSeek Harness: lists only magpie-gateway routing-group models, switches the CLI executor per turn with a handoff card, and reports token usage.'
+  zh: 'dsh-ccgui 的非官方改版：模型列表只列 magpie 网关路由组模型，可在同一会话按轮切换 CLI 执行体并生成交接卡，并显示每轮 token 用量。'
+icon: https://raw.githubusercontent.com/xierangdong-tech/dsh-magpie-harness/main/assets/logo.png
