@@ -1,0 +1,7 @@
+url: https://github.com/fanyue-z/dsh-session-cabinet
+name: fanyue-z/dsh-session-cabinet
+category: session
+description:
+  en: 'Adds a hover quick-delete icon to sidebar session rows and a right-click menu for a recycle bin with undo, moving sessions to another workspace, batch management, and exporting sessions to Markdown, HTML, PDF, Word, TXT, JSON and long PNG.'
+  zh: '在侧栏会话行悬停时提供快速删除图标，并在右键菜单中提供回收站（可撤销、到期自动清理）、移动工作区、批量管理，以及 Markdown、HTML、PDF、Word、TXT、JSON 和长图 PNG 导出。'
+icon: https://raw.githubusercontent.com/fanyue-z/dsh-session-cabinet/main/icon.png
