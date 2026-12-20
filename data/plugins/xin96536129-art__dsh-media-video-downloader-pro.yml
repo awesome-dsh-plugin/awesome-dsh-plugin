@@ -1,0 +1,7 @@
+url: https://github.com/xin96536129-art/dsh-media-video-downloader-pro
+name: xin96536129-art/dsh-media-video-downloader-pro
+category: tools
+description:
+  en: 'Video understanding and download plugin for DeepSeek Harness with timestamped contact sheets, quality and audio selection, cover preview, download jobs and history, and Bilibili/Douyin/Xiaohongshu/yt-dlp support. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的视频理解与下载插件：按时间窗抽帧拼图、画质与音轨选择、封面预览、下载队列与历史记录，支持 B 站、抖音、小红书和 yt-dlp。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/xin96536129-art/dsh-media-video-downloader-pro/releases/download/v2.0.0/dsh-media-video-downloader-pro-2.0.0.tgz

@@ -2,5 +2,5 @@ url: https://github.com/lipan1122/-/tree/main/dsh-genie
 name: lipan1122/-#dsh-genie
 category: security
 description:
-  en: 'A DeepSeek Harness plugin with 9 prompt overlays, thinking-safe automatic refusal retry (7 frames with frame timeout and budget), 42 specialist playbooks, 26 knowledge topics, 19 DSH tools, 77 attack scripts (76 nv_attack subcommands), route-aware prompt slicing, web admin takeover and card-key bypass, doc weaponization, anti-crawl, crypto/hash tooling, game/ACE toolkit, MCP stdio server and live status checks.'
-  zh: 'DeepSeek Harness 插件：9 段提示词叠加、thinking 安全拒绝自动重试（7 帧，含单帧超时与总预算）、42 个专家 playbook、26 个知识主题、19 个 DSH 工具、77 个攻击脚本（nv_attack 76 个子命令）、按类目裁剪提示词、网站管理员接管与卡密绕过、文档武器化、反爬、密码学/哈希工具、游戏/ACE 工具链、MCP stdio 服务与实时生效状态检查。'
+  en: 'DeepSeek Harness plugin with 9 prompt overlays, thinking-safe automatic refusal retry, 42 specialist playbooks, 26 knowledge topics, 19 DSH tools, 77 attack scripts (76 nv_attack subcommands), 194 bundled security skills (Web/API hunt, bounty, AI/MCP, kernel, mobile, AD, cloud and supply-chain), a redesigned full-width workbench UI with live host/patch status, REA MCP bridge, MCP stdio server, context-injection optimization, and cross-platform Windows/macOS/Linux installers.'
+  zh: 'DeepSeek Harness 插件：9 段提示词叠加、thinking 安全拒绝自动重试、42 个专家 playbook、26 个知识主题、19 个 DSH 工具、77 个攻击脚本（nv_attack 76 个子命令）、194 个内置安全技能（Web/API 狩猎、赏金、AI/MCP、内核、移动端、AD、云与供应链），带实时宿主/补丁状态的全宽重设计工作台 UI、REA MCP 桥、MCP stdio 服务、上下文注入优化与 Windows/macOS/Linux 跨平台安装脚本。'
