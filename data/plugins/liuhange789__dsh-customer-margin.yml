@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-customer-margin
+name: liuhange789/dsh-customer-margin
+category: tools
+description:
+  zh: "按订单号对齐订单、材料成本与人工工时，计算单客户和单订单真实毛利，并区分材料超支与工时超支。"
+  en: "Joins orders, material costs and labor hours by order ID to calculate true per-order and per-customer margin, separating material overruns from labor overruns."

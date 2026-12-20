@@ -1,0 +1,7 @@
+url: https://github.com/MoYu-YYDS666/dsh-session-token-total
+name: MoYu-YYDS666/dsh-session-token-total
+category: usage
+description:
+  en: 'Shows the current DSH session token usage in a pill below the composer as two figures: net (input + cache write + output) and cache-inclusive (equal to the Statistics panel Context + Output); click for a breakdown of input, cache read, cache write and output with reconciliation notes. One counter per session, global, zero dependencies, reading the durable tokenUsage projection.'
+  zh: '在 DSH 输入框下方的胶囊中同时显示两个口径的当前会话 token 用量：净用量（输入 + 缓存写 + 输出）与含缓存累计（等于统计面板「上下文 + 输出」）；点击展开输入、缓存读、缓存写、输出的明细与口径说明。每会话独立统计，全局生效，零依赖，读取持久化 tokenUsage 投影。'
+icon: https://raw.githubusercontent.com/MoYu-YYDS666/dsh-session-token-total/main/assets/icon-180.png

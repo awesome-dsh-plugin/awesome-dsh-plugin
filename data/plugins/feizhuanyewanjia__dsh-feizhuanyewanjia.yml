@@ -1,0 +1,7 @@
+url: https://github.com/feizhuanyewanjia/dsh-feizhuanyewanjia
+name: feizhuanyewanjia/dsh-feizhuanyewanjia
+category: workflow
+icon: https://raw.githubusercontent.com/feizhuanyewanjia/dsh-feizhuanyewanjia/main/assets/icon-512.png
+description:
+  en: 'Task gates for DSH. For any deliverable (site, deck, game, report, drawing) the agent restates the requirement, splits it into 3-8 verifiable gates, and waits for acceptance after each. Gates can run check scripts that refuse to pass. Built for beginners to save tokens: catch mistakes in a text table, not after 244 steps.'
+  zh: 'DSH 的任务关卡闸门。长任务开始前先复述需求（目标/交付物/约束），拆成 3 到 8 道可验收的关卡，逐关停下等你确认；关卡可挂校验脚本，不通过就拒绝过关。给新手省 token 用：把错误拦在一张文字表里，而不是 244 步之后。'

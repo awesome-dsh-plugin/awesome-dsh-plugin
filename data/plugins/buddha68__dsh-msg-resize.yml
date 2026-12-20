@@ -1,0 +1,8 @@
+url: https://github.com/buddha68/dsh-msg-resize
+name: buddha68/dsh-msg-resize
+category: theme
+icon: https://raw.githubusercontent.com/buddha68/dsh-msg-resize/main/assets/icon-180.png
+tarball: https://github.com/buddha68/dsh-msg-resize/releases/download/v3.0.1/dsh-msg-resize-3.0.1.tgz
+description:
+  en: 'Turn the DSH chat area into a floating window with no visible handles: drag the top edge to move, hover any edge or corner to resize in 8 directions, double-click to reset. Position and size persist across reloads, and movement is clamped to the conversation pane.'
+  zh: '把 DSH 对话区变成没有把手的浮窗：按住顶部拖动，悬停四边/四角即可八向缩放，双击复位；位置与尺寸自动记住，移动范围限制在对话窗格内。'

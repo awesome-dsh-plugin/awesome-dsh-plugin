@@ -1,0 +1,6 @@
+url: https://github.com/fanpaisk/dsh-quote-jump
+name: fanpaisk/dsh-quote-jump
+category: session
+description:
+  en: Click a quote in the DSH composer to jump back to its source message and highlight only the quoted text.
+  zh: 点击 DSH 输入框中的引用，跳回该引用所属的来源消息，并只高亮被引用的文字。

@@ -1,0 +1,7 @@
+url: https://github.com/zitayita/dsh-prove
+name: zitayita/dsh-prove
+category: tools
+description:
+  en: 'Makes an agent record evidence before it claims a task is done, and asks for proof when a "finished" claim arrives without any.'
+  zh: '让 agent 在说「做完了」之前先留下证据；没有证据的完成时会被拦下来，要求补上。'
+icon: https://raw.githubusercontent.com/zitayita/dsh-prove/main/icon.png

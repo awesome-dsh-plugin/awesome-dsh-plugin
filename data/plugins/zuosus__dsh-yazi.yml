@@ -1,0 +1,7 @@
+url: https://github.com/zuosus/dsh-yazi
+name: zuosus/dsh-yazi
+category: ui
+description:
+  en: 'Adds a Yazi tab to the DSH session view row that runs the local yazi file manager in a real PTY rooted at the session workspace, with a WebSocket bridge and xterm.js in the panel.'
+  zh: '在 DSH 会话视图栏加入 Yazi 标签，通过 WebSocket 桥接与 xterm.js 在面板里运行真实 PTY 中的本地 yazi 文件管理器，根目录为会话工作区。'
+icon: https://raw.githubusercontent.com/zuosus/dsh-yazi/main/icon.webp

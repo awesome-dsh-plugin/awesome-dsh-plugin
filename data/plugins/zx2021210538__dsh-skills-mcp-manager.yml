@@ -1,0 +1,6 @@
+url: 'https://github.com/zx2021210538/dsh-skills-mcp-manager'
+name: 'zx2021210538/dsh-skills-mcp-manager'
+category: ui
+description:
+  en: 'Reuse your existing Claude Code skills in DSH. Give each project its own MCP tools, keep shared tools available everywhere, and pick exactly which tools each server exposes. Forked from j62268781-alt/dsh-skills-mcp-manager (MIT). Both use the same plugin ID and cannot be installed together. Installs and update checks use npm.'
+  zh: '把 Claude Code 的现成技能带进 DSH。写文档时开站内搜索，切到代码项目就收起来。GitHub 工具太多？只勾这次要用的几个。 本插件从 j62268781-alt/dsh-skills-mcp-manager（MIT）分叉，两者使用同一个插件 ID，不能同时安装。通过 npm 安装和检查更新。'

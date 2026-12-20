@@ -1,0 +1,6 @@
+url: https://github.com/shallinta/dsh-session-gateway
+name: shallinta/dsh-session-gateway
+category: session
+description:
+  en: Expose existing DeepSeek Harness sessions to external agents with queue/steer dispatch, delegated approvals, and streamed results over HTTP and MCP.
+  zh: 把 DSH 已有会话按授权卡片开放给外部 Agent，支持 queue/steer 派发、委托审批和结果流式推送，可走 HTTP 或 MCP。

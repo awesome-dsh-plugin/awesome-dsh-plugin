@@ -1,0 +1,7 @@
+url: https://github.com/frf373/dsh-rea-switch
+name: frf373/dsh-rea-switch
+category: tools
+icon: https://raw.githubusercontent.com/frf373/dsh-rea-switch/main/assets/icon.png
+description:
+  en: Adds an on/off switch for the REA MCP server to the DSH settings page by reading and writing the disabled line of the rea-mcp entry in the home-level $DSH_HOME/cordis.patch.yml, the layer DSH applies last and which the plugins-page toggle cannot override; it also restores a missing disabled line on startup with a timestamped backup. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 设置页给 REA MCP 加一个开关，直接读写 home 级 $DSH_HOME/cordis.patch.yml 里 rea-mcp 条目的 disabled 行——这一层 DSH 最后应用，插件页的开关压不过它；插件启动时还会补回缺失的 disabled 行并留一份带时间戳的备份。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

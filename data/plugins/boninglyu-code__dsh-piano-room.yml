@@ -1,0 +1,7 @@
+url: https://github.com/boninglyu-code/dsh-piano-room
+name: boninglyu-code/dsh-piano-room
+category: fun
+icon: https://raw.githubusercontent.com/boninglyu-code/dsh-piano-room/main/assets/icon-180.png
+description:
+  en: 'Classical piano salon in the sidebar: searches Chinese or English piano repertoire, plays it through a host-side proxy that forwards Range so seeking works, browses 13 composers'' popular works, and keeps a local play-count ranking and favourites. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 侧边栏里的古典钢琴厅：中英文搜索钢琴曲，经 Host 代理透传 Range 边下边播，可按 13 位作曲家浏览热门作品，并保留本机播放次数排行与收藏。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

@@ -1,0 +1,6 @@
+url: https://github.com/manbo-chen/dsh-key-nodes
+name: manbo-chen/dsh-key-nodes
+category: ui
+description:
+  en: Marks a conversation turn as a key node — an always-visible amber bar under that turn, plus a session-header list of marked turns that jumps back to one.
+  zh: 把某一轮对话标成关键节点——该轮末尾常显一条琥珀色标记条，会话标题栏还会列出所有标记轮次，点一条直接跳回去。

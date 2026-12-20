@@ -1,0 +1,7 @@
+url: https://github.com/observer130/dsh-multihost
+name: observer130/dsh-multihost
+category: remote
+description:
+  en: Brings local and remote DeepSeek Harness workspaces and sessions together in the official sidebar, ready to browse and open in one place.
+  zh: 把本机与多台远端 DeepSeek Harness 的工作区、会话集中到官方侧栏，统一浏览、点开即用。
+icon: https://raw.githubusercontent.com/observer130/dsh-multihost/master/assets/icon.png

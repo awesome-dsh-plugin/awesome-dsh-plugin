@@ -1,0 +1,6 @@
+url: https://github.com/wxsimon2022/dsh-metaontic-image
+name: wxsimon2022/dsh-metaontic-image
+category: vision
+description:
+  en: MetaOntic Image generates and edits images in DSH chats, with model comparison, a gallery, an infinite canvas, and local ComfyUI workflows.
+  zh: MetaOntic智能绘图支持在 DSH 对话中生成和编辑图片，并提供多模型对比、图库、无限画布和本地 ComfyUI 工作流。

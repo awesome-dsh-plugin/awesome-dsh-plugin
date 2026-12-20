@@ -1,0 +1,6 @@
+url: https://github.com/7starsseeker/dsh-task-anchor
+name: 7starsseeker/dsh-task-anchor
+category: session
+description:
+  en: 'Keeps a mid-turn message from quietly displacing the task in progress: a system-prompt contract guides how interjections are handled; a snapshot written when the message is queued renders a same-turn anchor with the interrupted work, recent progress, and every interjection with its event number; open todo items carry over as a suspended-work reminder in later turns until finished or cancelled; and by default a turn closing with unfinished todos or handing over to a queued message gets one reminder steered back into it; it softens drift rather than removing it.'
+  zh: '中途插话时别让原任务被悄悄挤掉：系统提示契约引导模型处理插话；消息排入下一步时写快照，同一回合就渲染插话锚，列出被打断的工作、进度，以及每条插话和它的事件号；未完成的 todo 项在后续回合继续以「挂起工作」提醒，直到完成或取消；默认情况下，带着未完成 todo 收尾或转交排队消息的回合还会收到一条追加的提醒（agent.steer），让剩余工作被明确交代，而不是静默丢掉——它缓解注意力漂移，但不消除。'

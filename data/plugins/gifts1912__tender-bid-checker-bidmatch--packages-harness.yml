@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/tender-bid-checker-bidmatch/tree/main/packages/harness
+name: gifts1912/tender-bid-checker-bidmatch#harness
+category: docs
+description:
+  en: 'Tender Compliance & Bid Checker · BidMatch: extracts the starred mandatory clauses, qualification and scoring items from a tender, finds each response in your bid with page or section references, and flags omissions and deviations before you submit; files are parsed on your computer.'
+  zh: '标书检查与投标文件响应核对 · BidMatch：从招标文件抽出★号实质性条款、资格和评分项，在投标文件里逐条找到响应并标出页码或章节，提交前标出漏答、负偏离和废标风险，导出响应表；文件在本机解析。'
+icon: https://raw.githubusercontent.com/gifts1912/tender-bid-checker-bidmatch/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/tender-bid-checker-bidmatch/releases/download/v0.1.6/dsh-tender-bid-checker-bidmatch-0.1.6.tgz

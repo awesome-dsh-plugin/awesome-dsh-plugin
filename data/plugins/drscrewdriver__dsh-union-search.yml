@@ -1,0 +1,6 @@
+url: https://github.com/drscrewdriver/dsh-union-search
+name: drscrewdriver/dsh-union-search
+category: browser
+description:
+  en: 'DSH federated web search, grown out of dsh-free-search: 68 usable engines — 51 run with no API key at all (including 17 freemium sign-up-credit ones), 17 paid with your own key. Combined with the star plugin dsh-browser-cdp to reuse your logged-in browser, Baidu, Google, Sogou, 360 and other browser-tier engines (9 in total) are searched for free with no search API key at all; plus keyless vertical slots for images, baike, news, video, wiki and dev. Features: auto smart routing, per-engine toggles with fallback priority, parallel top-3 merge, multi_search cross-source search, failure-aware fallback, time filtering, platform search, web_fetch and a web settings UI; experimental free advance_fetch does whole-page GFM-Markdown or CSS-selector extraction. Paid engines need your own keys (optional).'
+  zh: 脱胎于 dsh-free-search 的 DSH 联合联网搜索插件，68 个可用引擎：51 个免 API key 开箱即用（含 17 个送额度 freemium），17 个需 key 付费。结合明星项目 dsh-browser-cdp 复用已登录浏览器，百度、谷歌、搜狗、360 等 9 个浏览器档引擎全免费直搜，无需任何搜索 API key；另有免 key 的图片、百科、新闻、视频、wiki、程序员垂直槽。支持自动智能路由、逐引擎开关与回退优先级、并行 top-3 融合、multi_search 跨源搜索、失败感知回退、时间过滤、平台搜索、web_fetch 与网页设置界面；实验性 advance_fetch 免费整页 GFM-Markdown 或 CSS 选择器抽取。付费引擎需自备 key（可选）。

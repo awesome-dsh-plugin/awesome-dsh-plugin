@@ -1,0 +1,7 @@
+url: https://github.com/Arrosam/dsh-fishball/tree/main/dsh-connector/packages/dsh-connector
+name: Arrosam/dsh-fishball#dsh-connector
+category: session
+description:
+  en: 'Lets other agents and your phone drive this DSH: any MCP client (Claude Code, your own scripts, another DSH) connects with a per-agent token over MCP with OAuth 2.1 to start sessions, read them and answer their permission requests, questions and plan reviews; pair a phone by scanning a QR code over a Cloudflare Quick Tunnel, hand a session over or take it back from its menu, and let the bundled Watchdog supervise sessions with its own model; Fishball itself is in dsh-fishball.'
+  zh: '让其他 agent 和你的手机操控此 DSH：任何 MCP 客户端（Claude Code、你自己的脚本、另一个 DSH）都可以凭每个 agent 各自的令牌，通过带 OAuth 2.1 的 MCP 连接，启动会话、读取会话并回答其中的权限请求、提问和计划评审；通过 Cloudflare Quick Tunnel 扫二维码配对手机，从会话菜单移交会话或将其收回，并让内置的 Watchdog 用自己的模型监督会话；Fishball 本身在 dsh-fishball 中。'
+icon: https://raw.githubusercontent.com/Arrosam/dsh-fishball/main/dsh-connector/packages/dsh-connector/assets/connector-icon-256.png

@@ -1,0 +1,8 @@
+url: https://github.com/yonho01-collab/dsh-voice-global
+name: yonho01-collab/dsh-voice-global
+category: voice
+description:
+  en: "Global phone-style voice channel for DeepSeek Harness: a DSH-style call bar with compact and expanded modes, host-theme following, automatic microphone mute while the agent works, and timestamped call history in a dedicated sidebar folder."
+  zh: "DeepSeek Harness 的全局语音频道：DSH 风格的语音通话条（一条状态 / 展开对话两档）、跟随宿主主题、AI 工作时自动静音，并在侧栏「语音频道」文件夹按时间保存通话记录。"
+icon: https://raw.githubusercontent.com/yonho01-collab/dsh-voice-global/main/assets/icon-180.png
+tarball: https://github.com/yonho01-collab/dsh-voice-global/releases/download/v0.5.0/dsh-voice-global-0.5.0.tgz

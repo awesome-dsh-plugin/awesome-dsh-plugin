@@ -1,0 +1,7 @@
+url: https://github.com/skillpie/dsh-plugins/tree/main/dsh-coupons
+name: skillpie/dsh-plugins#dsh-coupons
+category: ui
+icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-coupons/assets/icon-180.png
+description:
+  en: 'A WeChat ClawBot coupon assistant in the DSH sidebar: sign in with WeChat, bind a ClawBot, browse recommended deals, view Taobao and JD orders and points, redeem points to WeChat Wallet, and manage the bot welcome message and binding; it connects to the author operated coupons.skillpie.cn service.'
+  zh: 'DSH 侧栏里的微信 ClawBot 查券助手：微信登录并绑定 ClawBot 后，可浏览好物推荐、查看淘宝和京东订单与积分、把积分兑换到微信零钱，并管理机器人欢迎语和绑定状态；服务由作者的 coupons.skillpie.cn 提供。'

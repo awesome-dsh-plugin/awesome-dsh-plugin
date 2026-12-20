@@ -1,0 +1,7 @@
+url: https://github.com/fluxvita/saveslot-dsh-plugin
+name: fluxvita/saveslot-dsh-plugin
+category: memory
+description:
+  en: Connects DSH to the user's SaveSlot records over MCP (api.saveslot.ai) and adds three skills, for when to read and record, setting up a new kind of record, and a review built on the records.
+  zh: 通过 MCP（api.saveslot.ai）把 DSH 连到用户的 SaveSlot 记录，并带三个技能：何时读和记、开始记一类新东西、基于记录做回顾。
+icon: https://raw.githubusercontent.com/fluxvita/saveslot-dsh-plugin/main/assets/icon-180.png

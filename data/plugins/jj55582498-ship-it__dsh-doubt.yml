@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-doubt
+name: jj55582498-ship-it/dsh-doubt
+category: fun
+description:
+  en: 'Rewrites your message before it reaches the model, turning periods and spaces into question marks while sparing decimals and file extensions.'
+  zh: '在消息送进模型前把句号与空格改写成问号、句尾补问号，同时避开小数点和文件后缀。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-doubt/main/assets/icon-180.png

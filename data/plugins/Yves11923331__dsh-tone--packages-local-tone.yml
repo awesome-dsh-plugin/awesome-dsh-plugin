@@ -1,0 +1,6 @@
+url: https://github.com/Yves11923331/dsh-tone/tree/main/packages/local-tone
+name: Yves11923331/dsh-tone#local-tone
+category: tools
+description:
+  en: Injects one chosen prose voice per turn - dubbing, classical Chinese translation, Maoist, or officialese - at the end of the model context, pulling DeepSeek V4.1 flash off its default filler-sentence loop. Only the voice name is given, never a checklist, because a rule list just swaps one stock phrasing for another.
+  zh: 每轮在上下文末尾注入一句文体指令（配音腔/文言文翻译腔/毛选腔/公文腔），把 DeepSeek V4.1 flash 从默认的套话句式里拽出来。只给文体名不给细则——规定「必须包含哪些词」只会把一种套话换成另一种。

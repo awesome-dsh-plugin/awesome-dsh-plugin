@@ -1,0 +1,7 @@
+url: https://github.com/ChrisGanbare/dsh-plugin-conflict-guardian
+name: ChrisGanbare/dsh-plugin-conflict-guardian
+category: dev
+description:
+  en: Reports conflicts among visible DSH plugins and checks candidate bundles or simulated plugin activation offline without changing the profile.
+  zh: 报告 DSH 宿主可见的插件冲突，支持离线检查候选插件包或模拟启用条目，不修改当前配置。
+tarball: https://github.com/ChrisGanbare/dsh-plugin-conflict-guardian/releases/download/v0.1.0-preview.1/dsh-plugin-conflict-guardian-0.1.0.tgz

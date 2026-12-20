@@ -1,0 +1,6 @@
+url: https://github.com/Delthin/dsh-plugins/tree/main/packages/session-search-index
+name: Delthin/dsh-plugins#session-search-index
+category: session
+description:
+  en: 'Reuse a local full-text index across restarts so agents can search past sessions with the native tools and existing workspace permissions.'
+  zh: '在本机建立会话全文索引，重启后直接复用。智能体仍用官方搜索工具，只能查找当前工作区的会话。'

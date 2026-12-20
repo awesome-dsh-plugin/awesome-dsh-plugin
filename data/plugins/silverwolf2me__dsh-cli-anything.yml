@@ -1,0 +1,7 @@
+url: https://github.com/silverwolf2me/dsh-cli-anything
+name: silverwolf2me/dsh-cli-anything
+category: skill
+description:
+  en: 'Brings the CLI-Anything 7-phase playbook into DSH as a skill with a DSH adapter and nine field-tested pitfalls; requires DSH 0.2.0 or newer, and fetches the upstream playbook at a pinned commit.'
+  zh: '把 CLI-Anything 的 7 阶段规程做成 DSH 技能，附 DSH 适配层与九条实战坑；需要 DSH 0.2.0+，按锁定的 commit 拉取上游文档。'
+icon: https://raw.githubusercontent.com/silverwolf2me/dsh-cli-anything/main/assets/icon-180.png

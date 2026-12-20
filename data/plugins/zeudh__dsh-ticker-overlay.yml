@@ -1,0 +1,7 @@
+url: https://github.com/zeudh/dsh-ticker-overlay
+name: zeudh/dsh-ticker-overlay
+category: ui
+description:
+  en: Pins a translucent always-on-top strip to the top of the screen so a DSH session stays readable and interruptible whatever sits in front of it - a fullscreen game, a shared screen, another window - with scrollable history, an inline reply box and a stop button.
+  zh: 在屏幕最上方贴一条半透明字幕条，DSH 会话被全屏游戏、共享屏幕或别的窗口整个盖住时，照样看得见进度、发得进消息、一键叫停，也能翻历史。
+icon: https://raw.githubusercontent.com/zeudh/dsh-ticker-overlay/main/assets/icon.png

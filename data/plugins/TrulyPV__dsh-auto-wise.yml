@@ -1,0 +1,7 @@
+url: https://github.com/TrulyPV/dsh-auto-wise
+name: TrulyPV/dsh-auto-wise
+category: workflow
+description:
+  en: Adds four collaboration principles (proactive, humble, communicative, innovative), a once-per-turn push_decide tool that schedules a delayed wake-up while work remains, and a confirmation gate for high-risk shell actions.
+  zh: 为智能体注入主动、谦虚、善于沟通、创新四条协作原则；每轮通过 push_decide 登记后续唤醒；对高风险 shell 操作先征求确认。
+tarball: https://github.com/TrulyPV/dsh-auto-wise/releases/download/v1.0.0/dsh-auto-wise-1.0.0.tgz

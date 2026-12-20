@@ -1,0 +1,6 @@
+url: https://github.com/gjy1992/dsh-wd-snapshot
+name: gjy1992/dsh-wd-snapshot
+category: dev
+description:
+  en: 'Snapshots the session working directory at every turn end and, after the next user message, injects one context notice naming the files that changed outside the agent''s view, so the model re-reads them before overwriting.'
+  zh: '在每个回合结束时为会话工作目录拍摄快照（路径 + mtime + 大小），下一次用户消息后若发现文件被外部改动，就注入一条点名具体文件的上下文提示，让模型在覆盖前重新读取。'

@@ -1,0 +1,7 @@
+url: https://github.com/mymofo/dsh-ghd-freedownload
+name: mymofo/dsh-ghd-freedownload
+category: tools
+description:
+  en: Shows Ghost Downloader's progress, speed and remaining time above the DSH composer, with switch-source, cancel and open-file actions, and dark-mode support.
+  zh: 在 DSH 输入框上方显示 Ghost Downloader 的下载进度、速度与剩余时间，支持换源、取消、打开文件，并适配深色模式。
+icon: https://raw.githubusercontent.com/mymofo/dsh-ghd-freedownload/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/JacobYixi/ladybug-yoyo-pomodoro
+name: JacobYixi/ladybug-yoyo-pomodoro
+category: ui
+description:
+  en: 'A fan-made round Ladybug yoyo Pomodoro for DSH: a 25-minute host-owned timer that opens into a draggable frosted-glass widget, with a copyable update prompt. Not official. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 粉丝制作的瓢虫少女悠悠球番茄钟：宿主统一计时的 25 分钟番茄钟，展开为可拖动、可缩放的圆形毛玻璃小组件，支持复制更新指令。非官方出品。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/JacobYixi/ladybug-yoyo-pomodoro/main/assets/icon-180.png

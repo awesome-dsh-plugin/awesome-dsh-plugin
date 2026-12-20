@@ -1,0 +1,6 @@
+url: https://github.com/Jackson-118/dsh-virtual-desktop
+name: Jackson-118/dsh-virtual-desktop
+category: tools
+description:
+  en: 'On Windows, opens a second desktop in a child session inside DSH as a rounded mini window or resizable large window in the chat area, and registers vd_* tools so the AI can take screenshots and send mouse, drag, scroll, keyboard, text, hotkey and Edge actions there without touching the main desktop; supports up to five parallel virtual cursors.'
+  zh: 在 Windows 上用独立子会话在 DSH 里打开第二块桌面，以圆角小屏或可缩放的大窗贴在对话区，并注册 vd_* 工具让 AI 在虚拟桌面里截屏、移动、点击、拖拽、滚动、输入文本、按组合键或打开 Edge，不影响主桌面；支持最多 5 只虚拟鼠标并行操作。

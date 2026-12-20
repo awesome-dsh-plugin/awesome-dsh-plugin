@@ -1,0 +1,7 @@
+url: https://github.com/handelxh/dsh-zed-cc-workbench
+name: handelxh/dsh-zed-cc-workbench
+category: session
+description:
+  en: 'Cross-workspace DSH session overview with Chinese message search, Zed thread rename sync, archive controls, and Claude Code sessions resumed in an embedded terminal.'
+  zh: '跨工作区的 DSH 会话总览：中文正文搜索、Zed 线程改名同步、归档管理，以及可在页面内终端恢复的 Claude Code 会话。'
+icon: https://raw.githubusercontent.com/handelxh/dsh-zed-cc-workbench/main/docs/icon-180.png

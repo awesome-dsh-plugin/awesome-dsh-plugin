@@ -1,0 +1,8 @@
+url: https://github.com/suger93c-sudo/dsh-rental-advisor
+name: suger93c-sudo/dsh-rental-advisor
+category: tools
+description:
+  en: Searches public Beijing rental listings, estimates commute time without any API key, strictly enforces chosen communities and verified requirements, shows real listing photos, and refines results from conversational feedback.
+  zh: 在北京公开租房来源中搜索房源，默认提供免费通勤时间估算，严格按指定小区与有证据的条件筛选，展示真实房源图，并支持看图核验和对话反馈重搜。
+icon: https://raw.githubusercontent.com/suger93c-sudo/dsh-rental-advisor/main/assets/icon-180.png
+tarball: https://github.com/suger93c-sudo/dsh-rental-advisor/releases/download/v1.3.0/dsh-rental-advisor-1.3.0.tgz

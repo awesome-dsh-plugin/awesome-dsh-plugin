@@ -1,0 +1,7 @@
+url: https://github.com/mymofo/dsh-page-reload
+name: mymofo/dsh-page-reload
+category: ui
+description:
+  en: Reloads the DSH interface and connection state from the session header, without restarting the desktop app; tooltip follows the app language.
+  zh: 在会话标题栏一键重载 DSH 界面与连接状态，不必重启桌面应用；悬停提示跟随应用语言。
+icon: https://raw.githubusercontent.com/mymofo/dsh-page-reload/main/assets/icon-180.png

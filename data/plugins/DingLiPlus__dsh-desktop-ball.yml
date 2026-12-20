@@ -1,0 +1,6 @@
+url: https://github.com/DingLiPlus/dsh-desktop-ball
+name: DingLiPlus/dsh-desktop-ball
+category: ui
+description:
+  en: Windows desktop status ball that aggregates DeepSeek Harness session states in a draggable liquid-glass overlay, snaps into a tone-changing edge rail, and opens a hover panel for switching sessions or clearing reminders.
+  zh: Windows 桌面状态悬浮球，以可拖动的液态玻璃浮层聚合展示 DeepSeek Harness 会话状态，可吸附屏幕边缘收成随状态变色的贴边细条，悬停即可查看、打开会话或清零提醒。

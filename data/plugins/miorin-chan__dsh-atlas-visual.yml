@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-visual
+name: miorin-chan/dsh-atlas-visual
+category: ui
+description:
+  en: 'Visual Atlas bundle with a unified settings outline for a Claude-like skin, sidebar brand, wide right sidebar, collapsed start, shortcut swap, peak clock, hidden account card, and quiet context menus.'
+  zh: '外观模块化改良计划聚合包，自带统一成员大纲与设置面板，集成 Claude 风格皮肤、侧栏品牌、宽屏右侧栏、启动收起左侧栏、快捷键对调、峰谷时钟、隐藏账号卡与安静右键菜单。'

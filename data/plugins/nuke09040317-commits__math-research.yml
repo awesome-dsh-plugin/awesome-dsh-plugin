@@ -1,0 +1,6 @@
+url: https://github.com/nuke09040317-commits/math-research
+name: nuke09040317-commits/math-research
+category: skill
+description:
+  en: Low-RAM, token-frugal AI math research and Math-to-Code skill built for 8-16 GB Windows machines with zero third-party dependencies (Python stdlib only). Includes a memory-capped Lean 4 runner (direct lean.exe, incremental snapshots, hard working-set cap), compact log summarizer (up to ~24x smaller error logs), axiom/anti-cheat auditor, 28-item pitfalls guide, and an exact-vs-float oracle testing example.
+  zh: 面向 8–16 GB Windows 与有限 Token 预算的轻量数学研究与 Math-to-Code 技能（纯 Python 标准库，零外部依赖）。主打本地确定性计算替代心算、防蓝屏内存硬限 Lean 4 运行器（跳过 lake.exe 空挂 + 增量快照）、报错日志压缩摘要（实测最高约 24×）、公理/反作弊审计脚本、28 条避坑手册与精确/浮点对拍示例。

@@ -1,0 +1,7 @@
+url: https://github.com/lewisyoung0914/dsh-ops-workbench
+name: lewisyoung0914/dsh-ops-workbench
+category: dev
+description:
+  en: 'SSH ops workbench for DeepSeek Harness: a four-column panel with host metrics, systemd services, Kubernetes and Docker resources, an SFTP file browser with a tabbed editor, an interactive terminal, QPS sampling and error logs.'
+  zh: '面向 DeepSeek Harness 的 SSH 运维工作台：四列面板，把主机指标、systemd 服务、Kubernetes 与 Docker 资源、SFTP 文件浏览与多标签编辑器、交互式终端、QPS 采样和错误日志集中到一处。'
+icon: https://raw.githubusercontent.com/lewisyoung0914/dsh-ops-workbench/main/assets/icon-180.png

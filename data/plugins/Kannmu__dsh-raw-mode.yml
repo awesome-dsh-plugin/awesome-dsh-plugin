@@ -1,0 +1,6 @@
+url: https://github.com/Kannmu/dsh-raw-mode
+name: Kannmu/dsh-raw-mode
+category: workflow
+description:
+  en: A Windows agent preset for DeepSeek Harness that exposes PowerShell and image reading, previews long tool output, and archives full tool results locally.
+  zh: Windows 上的 DeepSeek Harness 智能体预设，提供 PowerShell 和读图工具，为长工具输出生成预览，并在本地归档完整工具结果。

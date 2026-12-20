@@ -1,0 +1,6 @@
+url: https://github.com/loveandbeepbrother/dsh-galatea/tree/main/team
+name: loveandbeepbrother/dsh-galatea#team
+category: workflow
+description:
+  en: 'Role-based teams for large projects. Each role (such as producer, programmer, numbers designer, artist, reviewer) is its own DSH session; they talk in a team group chat with @-mentions and broadcasts, track work on a shared board (announcements, tasks, merges, decisions, playtests), and each member works on its own git branch that a reviewer rebases onto main, tests and merges. Major changes wait for your approval on the desktop Team panel. Requires the Galatea framework.'
+  zh: '把大项目交给一组分工的角色。每个角色（如制作人、程序、数值、美术、审核）是一个 DSH 会话，在 team 群里用 @ 和广播传话，在共用看板上记公告、任务、待合流、待拍板和待试玩；每个成员在自己的 git 分支上干活，由审核 rebase 到主线、跑测试后合入。重大改动要你在桌面 Team 面板批准。需要先装 Galatea 框架。'

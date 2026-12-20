@@ -1,0 +1,7 @@
+url: https://github.com/veritaswiki/dsh-caffeinate
+name: veritaswiki/dsh-caffeinate
+category: tools
+description:
+  en: 'Runs macOS caffeinate with -w bound to the DSH host process id, so the sleep-prevention process exits when the host exits, and exposes /keepawake to report status and switch modes. macOS only. Mode defaults to running-only: assertions are held only while an agent turn is running, so an idle DSH lets the Mac sleep; /keepawake always holds them for the whole session, and the display still sleeps unless display sleep is enabled.'
+  zh: '以 -w 把 macOS caffeinate 绑定到 DSH 宿主进程 pid，宿主退出即随之退出；并提供 /keepawake 指令查看状态与切换模式。仅限 macOS。默认 running-only：只在 agent 轮次执行期间持有断言，DSH 空闲时允许 Mac 休眠；/keepawake always 才在整个会话期间阻止休眠；除非显式允许，屏幕仍正常息屏。'
+icon: https://raw.githubusercontent.com/veritaswiki/dsh-caffeinate/main/assets/icon-180.png

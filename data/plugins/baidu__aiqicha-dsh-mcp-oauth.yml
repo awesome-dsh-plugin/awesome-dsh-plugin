@@ -1,0 +1,6 @@
+url: https://github.com/baidu/aiqicha-dsh-mcp-oauth
+name: baidu/aiqicha-dsh-mcp-oauth
+category: tools
+description:
+  en: 'Connect an Aiqicha account to DeepSeek Harness over OAuth 2.1 (PKCE) and query company registration, shareholders, outbound investments, business and judicial risks, and intellectual property from the official Aiqicha remote MCP server.'
+  zh: '通过 OAuth 2.1（PKCE）授权爱企查账号，在 DeepSeek Harness 中查询企业工商登记、股东与对外投资、经营与司法风险、知识产权等数据，服务来自爱企查官方远程 MCP Server。'

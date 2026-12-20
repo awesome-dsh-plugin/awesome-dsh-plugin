@@ -1,0 +1,6 @@
+url: https://github.com/Gavin-aa/dsh-research-preset
+name: Gavin-aa/dsh-research-preset
+category: skill
+description:
+  en: 'Adds a research agent preset whose 59-skill catalog carries a 14-line routing map, plus four preset-scoped commands (/env, /api-check, /paper-status, /bib-check) and a commit-pinned sync manifest.'
+  zh: '加一个科研预设：59 个科研 skill 配一张 14 行路由表，另带四个预设内命令（/env、/api-check、/paper-status、/bib-check）和按 commit 固定的同步清单。'
