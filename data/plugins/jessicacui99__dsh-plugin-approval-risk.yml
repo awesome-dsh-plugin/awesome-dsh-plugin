@@ -1,0 +1,7 @@
+url: https://github.com/jessicacui99/dsh-plugin-approval-risk
+name: jessicacui99/dsh-plugin-approval-risk
+category: security
+icon: https://raw.githubusercontent.com/jessicacui99/dsh-plugin-approval-risk/main/assets/icon-180.png
+description:
+  en: Explains each pending tool approval inside the card, with the session's current model writing the risk level, likely effects, and requested sandbox scope, while a local rule summary appears immediately as a fallback.
+  zh: 在审批卡片里解释每次待批准的工具调用：由会话当前模型写出风险等级、具体后果与申请的沙箱范围，模型回答前先显示本地规则判断作为兜底。
