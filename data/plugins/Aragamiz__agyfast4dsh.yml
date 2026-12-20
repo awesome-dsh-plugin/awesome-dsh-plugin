@@ -2,5 +2,5 @@ url: https://github.com/Aragamiz/agyfast4dsh
 name: Aragamiz/agyfast4dsh
 category: tools
 description:
-  en: 'Integrates INK-Q/agy-fast batched tools (batch_search, quick_outline, read_slices, apply_edits, run_checks) into DSH by checking and auto-configuring the built-in MCP client for local agy-fast, with an optional bundled native Beta mode, cached workspace snapshots, and a Settings UI.'
-  zh: '将 INK-Q/agy-fast 的五个批处理工具（batch_search、quick_outline、read_slices、apply_edits、run_checks）接入 DSH：启动时自动检测本地 agy-fast 并配置内置 MCP 客户端（未安装时默认停用并提示安装），可选内置零依赖原生 Beta 模式，并附带缓存工作区快照与设置面板。'
+  en: 'Brings and adapts agy-fast for DeepSeek Harness (dsh). Combines multi-file edits, searches, and shell/outline calls into single local invocations and injects a <50 ms workspace snapshot on session start, significantly reducing task latency, token quota usage, and upload traffic — runs strictly via official extension APIs without patching the client or altering conversation context.'
+  zh: '把agyfast引入并适配dsh。通过合并多种编辑搜索和调用为单次本地调用，并在会话启动时一次性注入 <50 ms 的工作区快照，显著降低任务耗时、Token 折算额度与上传流量——仅基于官方扩展接口运行，不修改客户端程序，不影响上下文。'
