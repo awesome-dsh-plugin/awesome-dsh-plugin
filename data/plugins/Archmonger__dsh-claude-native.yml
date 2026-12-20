@@ -1,0 +1,5 @@
+url: https://github.com/Archmonger/dsh-claude-native
+name: Archmonger/dsh-claude-native
+category: model
+description:
+  en: 'Adds a claude-native model provider that drives the installed Claude Code CLI through the official Agent SDK, using the existing Claude login.'
