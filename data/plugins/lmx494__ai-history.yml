@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/ai-history
+name: lmx494/ai-history
+category: workflow
+description:
+  en: "Workflow-engine history slot for DeepSeek Harness: turns run traces into step-by-step records and knowledge-card drafts, without writing to the official memory store."
+  zh: 面向 DeepSeek Harness 的工作流 history 槽位零件：把运行轨迹生成分步实录与知识卡草稿，不写正式记忆库。
