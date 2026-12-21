@@ -1,0 +1,6 @@
+url: https://github.com/D2336074275/dsh-screen-pet
+name: D2336074275/dsh-screen-pet
+category: vision
+description:
+  en: Adds screen snapshots, a background frame buffer, optional OCR, scripted mouse and keyboard control, and a roaming desktop pet with privacy levels, cloned-voice speech and self-memory. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 截图、后台帧缓冲、可选 OCR、脚本化鼠标键盘控制，以及可漫游的桌宠（带隐私等级、克隆语音、自主记忆）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/mako-o-o/dsh-session-notifier
+name: mako-o-o/dsh-session-notifier
+category: notify
+description:
+  en: Desktop notifications for DSH sessions — replies, turn completion, session end, approvals, questions, errors and subagent completion — with click-to-session, eight separate event switches, quiet hours that never silence approvals, a privacy switch that keeps message text off the banner, and a Web Audio tone per event type.
+  zh: DSH 会话桌面通知：回复、轮次完成、会话结束、审批、提问、出错与子代理完成时弹系统通知，点击直达对应会话；八类事件分别开关，免打扰时段不会静音审批，另有隐藏正文的隐私开关，并按事件类型合成提示音。

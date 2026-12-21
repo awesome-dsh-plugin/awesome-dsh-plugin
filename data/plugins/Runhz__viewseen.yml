@@ -1,0 +1,7 @@
+url: https://github.com/Runhz/viewseen
+name: Runhz/viewseen
+category: tools
+tarball: https://github.com/Runhz/viewseen/releases/download/v0.9.3/viewseen-0.9.3.tgz
+description:
+  en: Windows desktop control fork with input target checks, explicit verification of window state, and on-screen indicators for windowed and full-screen operations.
+  zh: Windows 桌面控制分支，支持输入目标校验、窗口状态验证，以及普通窗口和全屏操作时的屏幕提示。

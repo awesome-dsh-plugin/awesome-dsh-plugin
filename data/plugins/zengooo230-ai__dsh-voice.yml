@@ -1,0 +1,6 @@
+url: https://github.com/zengooo230-ai/dsh-voice
+name: zengooo230-ai/dsh-voice
+category: voice
+description:
+  en: Speech output for DeepSeek Harness — one say tool that synthesizes text with MiniMax TTS, plays it through the machine speakers and returns the WAV file. Playback blocks until it finishes, so consecutive calls stay in order; the shipped configuration already names a voice, and a voice id the account cannot resolve falls back to a system voice instead of failing.
+  zh: 给每个会话一副嗓子——say 工具用 MiniMax 合成语音、从本机音箱播放并返回 WAV，播放结束才返回所以连着说不会叠在一起；包里预置了音色，装上不配也能出声，账号解析不了那个音色时自动退到系统音色。

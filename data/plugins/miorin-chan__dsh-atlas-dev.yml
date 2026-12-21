@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-atlas-dev
+name: miorin-chan/dsh-atlas-dev
+category: dev
+description:
+  en: 'Switch installed bundles and aggregate sub-plugins between npm and local checkouts via overlays, and surface slot crashes, silent retirements, and long frames.'
+  zh: '通过托管 overlay 在 npm 与本地工作区检出间切换插件包及聚合子插件，不改动源码目录，并监测客户端插槽崩溃、静默退槽、加载失败与单包长帧阻塞。'

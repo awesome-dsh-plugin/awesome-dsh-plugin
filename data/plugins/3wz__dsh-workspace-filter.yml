@@ -1,0 +1,6 @@
+url: https://github.com/3wz/dsh-workspace-filter
+name: 3wz/dsh-workspace-filter
+category: ui
+description:
+  en: 'Adds a workspace filter button to the DSH sidebar header. Filters the session list to selected workspaces in single- or multi-select mode across the flat, by-workspace and workspace-tree views, lets you drag to reorder workspaces in sync with the built-in grouping, and shows the active selection in the sidebar title.'
+  zh: '为 DSH 侧边栏标题栏增加工作区筛选按钮。单选或多选工作区后，在单列表、按工作区、按工作区树三种分组下只显示所选工作区的会话；可拖动排序工作区并同步到内置「按工作区」分组；侧边栏标题随筛选状态显示「全部会话」、所选工作区名称或「多选会话」。'

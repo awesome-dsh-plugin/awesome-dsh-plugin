@@ -2,5 +2,6 @@ url: https://github.com/Pudge1996/dsh-composer-stretch
 name: Pudge1996/dsh-composer-stretch
 category: ui
 description:
-  en: Expand button for the DSH Web UI composer — appears at 3+ lines, stretches to near-fullscreen height, auto-collapses on send, and inserts a newline on Enter or Shift+Enter in expanded mode while Cmd/Ctrl+Enter sends.
-  zh: 输入框全屏扩展按钮——内容达 3 行以上时出现，点击扩展至全屏高度，发送后自动折叠；扩展模式下 Enter 与 Shift+Enter 换行，Cmd/Ctrl+Enter 发送。
+  en: Expand button for the DSH Web UI composer — appears at 3+ lines, expands to a viewport-aware height capped at 70vh / 720px, auto-collapses on send, and inserts a newline on Enter or Shift+Enter in expanded mode while Cmd/Ctrl+Enter sends. For DSH 0.3.x.
+  zh: 输入框扩展按钮——内容达 3 行以上时出现，点击扩展至随视口自适应、最高 70vh / 720px 的高度，发送后自动折叠；扩展模式下 Enter 与 Shift+Enter 换行，Cmd/Ctrl+Enter 发送。适用于 DSH 0.3.x。
+tarball: https://github.com/Pudge1996/dsh-composer-stretch/releases/download/v0.3.0/dsh-composer-stretch-0.3.0.tgz

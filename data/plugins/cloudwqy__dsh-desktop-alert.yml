@@ -1,0 +1,6 @@
+url: https://github.com/cloudwqy/dsh-desktop-alert
+name: cloudwqy/dsh-desktop-alert
+category: notify
+description:
+  en: Windows desktop alerts for DeepSeek Harness, delivered as native toasts or as click-through desktop danmaku, when a tool needs your approval, the model waits for an answer, or a turn finishes.
+  zh: DSH 挂在后台时的 Windows 桌面提醒：需要授权、等你回答或一轮跑完时，弹出系统通知或者盖在桌面上、点不到也不挡操作的全屏弹幕。

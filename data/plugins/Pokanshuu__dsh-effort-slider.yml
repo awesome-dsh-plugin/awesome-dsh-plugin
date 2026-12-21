@@ -1,0 +1,7 @@
+url: https://github.com/Pokanshuu/dsh-effort-slider
+name: Pokanshuu/dsh-effort-slider
+category: ui
+description:
+  en: Codex-style reasoning-effort slider inside the composer model menu. Drag to preview the level name, release to apply once, and the top level turns purple with a sweeping sheen and a particle stream that stays inside the bar. The model entry moves into the same block, leaving it as the only submenu.
+  zh: 把输入框模型菜单里的推理等级换成 Codex 风格的内联滑块：拖动预览档位名、松手只提交一次；拉满转紫，带扫光与裁在滑道内的流动粒子。模型入口并入同一块，成为菜单里唯一的二级入口。
+icon: https://raw.githubusercontent.com/Pokanshuu/dsh-effort-slider/main/assets/icon-180.png

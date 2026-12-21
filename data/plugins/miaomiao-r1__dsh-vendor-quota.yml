@@ -1,0 +1,6 @@
+url: https://github.com/miaomiao-r1/dsh-vendor-quota
+name: miaomiao-r1/dsh-vendor-quota
+category: usage
+description:
+  en: Shows aggregated remaining vendor credits and account counts in the model selector.
+  zh: 在模型选择器中按厂商汇总显示剩余额度和账户数量。

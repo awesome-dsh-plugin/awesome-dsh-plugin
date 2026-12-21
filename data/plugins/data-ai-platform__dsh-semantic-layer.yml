@@ -1,0 +1,6 @@
+url: https://github.com/data-ai-platform/dsh-semantic-layer
+name: data-ai-platform/dsh-semantic-layer
+category: tools
+description:
+  en: Semantic layer for AI data analysis and Text-to-SQL in DeepSeek Harness, enabling agents to reuse business metrics, table relationships and analysis rules to answer natural language questions with read-only SQL across MySQL, PostgreSQL, SQLite and other databases.
+  zh: 面向 DeepSeek Harness 的 AI 数据分析语义层（Semantic Layer），支持指标口径管理、表关系建模和业务规则复用，让智能体通过自然语言问数（Text-to-SQL），对 MySQL、PostgreSQL、SQLite 等数据库执行只读 SQL 查询。

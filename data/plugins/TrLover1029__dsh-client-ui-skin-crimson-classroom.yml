@@ -1,0 +1,7 @@
+url: https://github.com/TrLover1029/dsh-client-ui-skin-crimson-classroom
+name: TrLover1029/dsh-client-ui-skin-crimson-classroom
+category: theme
+description:
+  en: A Classroom of the Elite skin for the DeepSeek Harness web GUI, with dawn and night palettes that follow the app appearance, a draggable pill that switches the backdrop, the sidebar illustration and the corner frame independently (each with its own brightness and opacity sliders), a Japanese title wordmark on the welcome screen, and double-line frames on the composer and the sidebar rows.
+  zh: 《欢迎来到实力至上主义的教室》主题的 DeepSeek Harness 网页皮肤：晨光 / 夜色双配色跟随 App 外观切换；可拖动的胶囊独立切换主背景、侧栏插画与角框，并各带亮度、透明度滑块；欢迎页换成日文题字横条；输入框与侧栏条目使用双线框。
+icon: https://raw.githubusercontent.com/TrLover1029/dsh-client-ui-skin-crimson-classroom/main/assets/plugin-icon.png

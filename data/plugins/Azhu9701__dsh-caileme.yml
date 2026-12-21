@@ -1,0 +1,7 @@
+url: https://github.com/Azhu9701/dsh-caileme
+name: Azhu9701/dsh-caileme
+category: usage
+icon: https://raw.githubusercontent.com/Azhu9701/dsh-caileme/main/extensions/caileme/icon.png
+description:
+  en: CaiLeMe lists about 300 public AI free-tier, cloud and GPU-compute channels in four categories, ranks them by value for effort, walks through today's claims with one keypress, stores your own invite codes and backups locally, and records SiliconFlow voucher checks and Magpie catalog results. Free to use; the panel links to voluntary donations and the author’s optional paid relay.
+  zh: 采了么把约 300 个公开羊毛渠道分成四类（模型额度/云服务/算力/中转站），按性价比排序，支持今日领取一键过一遍、常用渠道筛选、⌘K 直达、本地邀请码与备份导出导入，记录硅基流动券到账核对并检查 Magpie 模型目录。使用插件无需付费；面板含自愿打赏和作者自营付费中转站外链。

@@ -1,0 +1,6 @@
+url: https://github.com/xiaobaga281/dsh-archive-sessions
+name: xiaobaga281/dsh-archive-sessions
+category: session
+description:
+  en: 'Session manager for DeepSeek Harness: search archived sessions, inspect on-disk size, then multi-select to restore or permanently delete them, with tombstone protection and per-session cleanup retries. Note: registers HTTP routes without DSH route admission.'
+  zh: 会话管理：在设置页搜索已归档会话、查看磁盘占用，多选恢复或永久删除；带墓碑保护与残留清理重试。注：注册了未接入 DSH 路由准入的 HTTP 路由。

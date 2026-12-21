@@ -1,0 +1,8 @@
+url: https://github.com/777676773/dsh-memo
+name: 777676773/dsh-memo
+category: ui
+description:
+  en: 'Small desktop memo window for UKUI: add multiple memos with due and reminder times, pin or strike-through them, set daily/weekly/monthly recurring tasks that spawn to-dos when due, press Win+M to show it, and keep it in the tray with a right-click menu and timed reminders.'
+  zh: '面向 UKUI 桌面的小窗口备忘录：快速添加多条备忘并分别设置到期与提醒时间，支持置顶、完成后划线、每天/每周/每月周期任务（到点自动生成待办）、Win+M 呼出、托盘常驻与右键菜单以及到时提醒。'
+icon: https://raw.githubusercontent.com/777676773/dsh-memo/main/assets/icon-512.png
+tarball: https://github.com/777676773/dsh-memo/releases/download/v1.0.5/dsh-memo-1.0.5.tgz

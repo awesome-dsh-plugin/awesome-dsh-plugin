@@ -1,0 +1,7 @@
+url: https://github.com/proktophantasmist/dsh-izanami-kai
+name: proktophantasmist/dsh-izanami-kai
+category: dev
+icon: https://raw.githubusercontent.com/proktophantasmist/dsh-izanami-kai/main/assets/icon-180.png
+description:
+  en: Intercepts repeated identical tool calls, refuses execution from the second one on, and closes the turn when the repeat count hits its limit.
+  zh: 拦下同一工具、同一参数的重复调用，第二次起不再执行，重复到上限时收束本轮。

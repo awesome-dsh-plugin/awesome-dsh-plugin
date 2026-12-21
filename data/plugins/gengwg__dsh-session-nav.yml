@@ -1,0 +1,6 @@
+url: https://github.com/gengwg/dsh-session-nav
+name: gengwg/dsh-session-nav
+category: session
+description:
+  en: Alt+Up/Down moves to the previous or next session and Alt+Shift+Up/Down to the previous or next workspace, in sidebar order, also while typing a message.
+  zh: Alt+上/下 切换到上一个或下一个会话，Alt+Shift+上/下 切换到上一个或下一个工作区，按侧边栏顺序，输入消息时也可用。

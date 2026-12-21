@@ -1,0 +1,7 @@
+url: https://github.com/T-splines/dsh-lite
+name: T-splines/dsh-lite
+category: ui
+description:
+  en: "Minimal, low-traffic mobile Web/PWA for DeepSeek Harness: bilingual UI, session list grouped by workspace, question and approval cards answered from the phone."
+  zh: "极致精简、低流量的 DeepSeek Harness 移动端 Web/PWA：中英双语，会话列表按 Workspace 分组，问答卡与审批卡可在手机上直接回答。"
+tarball: https://github.com/T-splines/dsh-lite/releases/latest/download/dsh-lite.tgz

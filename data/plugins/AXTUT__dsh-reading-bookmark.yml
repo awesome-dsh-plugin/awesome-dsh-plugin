@@ -1,0 +1,7 @@
+url: https://github.com/AXTUT/dsh-reading-bookmark
+name: AXTUT/dsh-reading-bookmark
+category: session
+tarball: https://github.com/AXTUT/dsh-reading-bookmark/releases/download/v1.1.2/dsh-reading-bookmark-1.1.2.tgz
+description:
+  en: 'Reading Bookmarks saves multiple paragraph positions within each DSH conversation, with notes and shortcuts to return. Bookmarks stay in the local client.'
+  zh: '阅读书签夹在每个 DSH 会话中保存多个段落位置，可加备注并用快捷键跳回。书签只保存在本机客户端。'

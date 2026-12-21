@@ -2,6 +2,6 @@ url: https://github.com/xiaoxiaolelang-ai/dsh-next-move
 name: xiaoxiaolelang-ai/dsh-next-move
 category: ui
 description:
-  en: "Per-turn next-step suggestions under each reply: a 2x2 grid of up to four clickable actions, each tagged with a stance (cautious / standard / bold / alternative / stop), projected from that turn's own tool result instead of a shared per-session store. Renamed from dsh-next-steps to stay distinguishable in the crowded next-step namespace."
-  zh: "在每轮回复下方按 2×2 给出最多四条可点的下一步建议，每条带一个立场标签（稳健 / 标准 / 激进 / 另一条路 / 停），按轮次投影，不会把上一轮的建议带到下一轮。原名 dsh-next-steps，为避免与市面上大量同类插件混淆而改名。"
-tarball: https://github.com/xiaoxiaolelang-ai/dsh-next-move/releases/download/v0.1.21/dsh-next-move-0.1.21.tgz
+  en: "Shows a 2x2 grid of next-step suggestions under every assistant reply: one recommended action plus alternatives in four stances (standard, cautious, bold, stop). Click to send, Shift-click to only fill the composer, or use Alt + 1 to 4. Suggestions come from the model through a tool and are stored per turn, so history never shows another turn card. Since 0.1.27 a turn where the model skips the tool no longer repeats the previous suggestions: a card labelled generic appears immediately, and when the host can run it one tiny extra model call (200 tokens, 8s timeout) replaces it with actions grounded in that turn. The fallback is configurable: generic, none or stale."
+  zh: "每轮回复下方给出 2×2 的下一步建议卡片：一条推荐项加若干备选，分「标准 / 谨慎 / 推进 / 停止」四种取向；点击直接发送，按住 Shift 只填入草稿，也可用 Alt + 数字键触发。建议由模型通过工具产出，按轮次记录，历史轮次不会出现别人的卡片。0.1.27 起，模型漏调工具时不再回显上一轮建议：先显示标注「通用建议」的兜底卡片，宿主能补调用时再用一次极小模型请求（200 token、8 秒超时）换成贴合本轮的动作；兜底方式可配置为 generic / none / stale。"
+tarball: https://github.com/xiaoxiaolelang-ai/dsh-next-move/releases/download/v0.1.27/dsh-next-move-0.1.27.tgz

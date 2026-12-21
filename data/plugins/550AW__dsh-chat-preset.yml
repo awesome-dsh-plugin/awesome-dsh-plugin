@@ -1,0 +1,7 @@
+url: https://github.com/550AW/dsh-chat-preset
+name: 550AW/dsh-chat-preset
+category: session
+description:
+  en: Adds a chat-only agent preset (Chat Mode) to DeepSeek Harness with only web_search and web_fetch tools, a 50k-token effective context guard and automatic compaction.
+  zh: 为 DeepSeek Harness 增加「聊天模式」Agent preset：只带 web_search 与 web_fetch 的对话助手，默认 50000 token 有效上下文并自动压缩。
+icon: https://raw.githubusercontent.com/550AW/dsh-chat-preset/main/icon-v2.png

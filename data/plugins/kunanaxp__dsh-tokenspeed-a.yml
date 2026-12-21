@@ -1,0 +1,8 @@
+url: https://github.com/kunanaxp/dsh-tokenspeed-a
+name: kunanaxp/dsh-tokenspeed-a
+category: usage
+description:
+  en: "Per-session output speed (tok/s) in a composer-dock pill, switchable between the current step and the current turn, with a panel showing per-step and per-turn history of output tokens, model time, tool time, TTFT and speed from provider-reported usage and persisted timings."
+  zh: "在输入框停靠区显示会话的输出速度（tok/s），可切换本步 / 本轮口径；面板按每步和每轮列出输出 token、模型用时、工具用时、TTFT 与速度，只用厂商上报的 usage 和持久化时间戳计算。"
+icon: https://raw.githubusercontent.com/kunanaxp/dsh-tokenspeed-a/main/assets/icon-180.png
+tarball: https://github.com/kunanaxp/dsh-tokenspeed-a/releases/latest/download/dsh-tokenspeed-a.tgz

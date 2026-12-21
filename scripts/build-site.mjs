@@ -16,6 +16,7 @@ import { execSync } from 'node:child_process'
 import { Marked } from 'marked'
 import LOCALES from '../site/locales.mjs'
 import COMMENTS from '../site/comments.mjs'
+import { CAPABILITY_LABELS, CATEGORY_INTROS, FLAGSHIP_CATS, GUIDES, GUIDE_FAQS } from '../site/guides-content.mjs'
 import { CAT_IDS as ENTRY_CAT_IDS, readEntries } from './lib/entries.mjs'
 import { buildMarketIndex } from './lib/market-index.mjs'
 import { firstAddedDate } from './lib/added-dates.mjs'
@@ -498,14 +499,35 @@ const hreflangs = [
   `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}">`,
 ].join('\n')
 
-const jsonld = (url) => JSON.stringify({
+// Cap ItemList JSON-LD to the top 50 download-ranked entries while keeping the
+// true total in numberOfItems. Serializing all 15,000+ plugins inline inflated
+// homepage HTML to >2.1 MB and pushed the AdSense <script> tag past Google's
+// verification scan budget.
+const JSONLD_TOP = 50
+const snapshotDate = [...ordered].map((e) => e.added).sort().pop()
+const datasetJsonld = (url) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Awesome DSH Plugin — Audited DeepSeek Harness Plugin Catalog',
+  description: `Open, continuously audited catalog of ${N} DeepSeek Harness (dsh) plugins with verified npm mappings, 30-day downloads, GitHub stars, and static capability scan metadata.`,
+  url,
+  dateModified: snapshotDate,
+  license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  creator: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${ORIGIN}/plugins.json`,
+  },
+})
+const jsonld = (url) => JSON.stringify([{
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Awesome DSH Plugin',
   url,
   numberOfItems: N,
-  itemListElement: ordered.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+  itemListElement: ranked(null).slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+}, datasetJsonld(url)])
 
 // Thousands separators, en-US in both locales on purpose: the number is a
 // count, not prose, and letting it follow the locale would make the two
@@ -561,6 +583,7 @@ function buildRows(loc, only, limit) {
     // and `data-dl="0"` would rank them alongside a published package nobody
     // installs. The client reads presence, so omitting is the encoding.
     const attrs = [
+      `data-slug="${esc(e.slug)}"`,
       `data-cat="${e.cat}"`,
       e.downloads != null ? `data-dl="${e.downloads}"` : '',
       e.stars != null ? `data-stars="${e.stars}"` : '',
@@ -577,6 +600,7 @@ function buildRows(loc, only, limit) {
       <a class="desc-link" href="${loc.urlPath}p/${slugHref(e.slug)}/" tabindex="-1"><p>${esc(e.descs[loc.code])}</p></a>
       <div class="foot">
         <a class="tag" href="${loc.urlPath}${e.cat}/">${loc.categories[e.cat]}</a>
+        <button type="button" class="stack-btn" data-stack="${esc(e.slug)}" aria-pressed="false">${loc.strings.STACK_ADD}</button>
         <details class="inst">
           <summary aria-haspopup="menu">${loc.strings.INSTALL_BTN} ▾</summary>
           <div class="menu" role="menu">
@@ -695,6 +719,168 @@ const INDEX_LINE = `    <div class="indexline">
     </div>`
 
 
+const FEATURED_GUIDE_SLUGS = [
+  'best-dsh-plugins-2026',
+  'dsh-route-admission-and-023-migration',
+  'dsh-plugin-security-model',
+  'curated-starter-stacks',
+]
+
+// Live audited GEO data blocks injected into editorial guides at build time so
+// third-party structured tables, methodology, and timestamps never go stale.
+const pct = (part, whole) => (whole > 0 ? `${((part * 100) / whole).toFixed(1)}%` : '0.0%')
+function buildLiveEcosystemStatsTable(loc) {
+  const npmCnt = ordered.filter((e) => e.npm).length
+  const tgzCnt = ordered.filter((e) => !e.npm && e.tarball).length
+  const ghCnt = N - npmCnt - tgzCnt
+  const scannedEntries = ordered.filter((e) => capabilitiesMap[e.url] !== undefined)
+  const scannedCnt = scannedEntries.length
+  const capCount = (cap) => scannedEntries.filter((e) => capabilitiesMap[e.url].capabilities.includes(cap)).length
+  const isZh = loc.code === 'zh'
+  const rows = [
+    [isZh ? '目录总收录插件' : 'Total audited plugins', fmtNum(N), '100%'],
+    [isZh ? '已校验 npm 预构建包' : 'Verified npm packages', fmtNum(npmCnt), pct(npmCnt, N)],
+    [isZh ? 'Release 预构建压缩包（无 npm）' : 'Prebuilt Release tarballs (no npm)', fmtNum(tgzCnt), pct(tgzCnt, N)],
+    [isZh ? 'GitHub 仓库源码安装' : 'GitHub repository source', fmtNum(ghCnt), pct(ghCnt, N)],
+    [isZh ? '已完成静态能力扫描' : 'Statically scanned for capabilities', fmtNum(scannedCnt), pct(scannedCnt, N)],
+    [isZh ? '已扫描中含网络访问（network）' : 'Scanned plugins with network access', fmtNum(capCount('network')), pct(capCount('network'), scannedCnt)],
+    [isZh ? '已扫描中含文件写入（fs-write）' : 'Scanned plugins with file writes', fmtNum(capCount('fs-write')), pct(capCount('fs-write'), scannedCnt)],
+    [isZh ? '已扫描中含命令执行（shell）' : 'Scanned plugins with shell commands', fmtNum(capCount('shell')), pct(capCount('shell'), scannedCnt)],
+    [isZh ? '已扫描中涉及凭据/密钥路径（credentials）' : 'Scanned plugins referencing credentials', fmtNum(capCount('credentials')), pct(capCount('credentials'), scannedCnt)],
+  ]
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '审计维度' : 'Audited metric'}</th><th>${isZh ? '插件数量' : 'Plugins'}</th><th>${isZh ? '占比' : 'Share'}</th></tr></thead>
+  <tbody>
+${rows.map(([k, v, p]) => `    <tr><td>${k}</td><td><strong>${v}</strong></td><td>${p}</td></tr>`).join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveCategoryBenchmarkTable(loc) {
+  const isZh = loc.code === 'zh'
+  const rows = CAT_IDS.map((id) => {
+    const list = ranked(id)
+    if (!list.length) return ''
+    const npmCnt = list.filter((e) => e.npm).length
+    const top = list[0]
+    const catHref = `${loc.urlPath}${id}/`
+    const topHref = `${loc.urlPath}p/${slugHref(top.slug)}/`
+    return `    <tr><td><a href="${catHref}">${esc(loc.categories[id])}</a></td><td><strong>${fmtNum(list.length)}</strong></td><td>${pct(npmCnt, list.length)}</td><td><a href="${topHref}" translate="no">${esc(top.name)}</a></td></tr>`
+  }).filter(Boolean)
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '分类' : 'Category'}</th><th>${isZh ? '收录数' : 'Listed'}</th><th>${isZh ? 'npm 覆盖率' : 'npm share'}</th><th>${isZh ? '代表高活跃条目' : 'Top audited entry'}</th></tr></thead>
+  <tbody>
+${rows.join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveTopPlugins2026Table(loc) {
+  const isZh = loc.code === 'zh'
+  const flagships = [...FLAGSHIP_CATS]
+  const rows = []
+  for (const id of flagships) {
+    const picks = ranked(id).slice(0, 3)
+    for (const e of picks) {
+      const dist = e.npm ? (isZh ? 'npm 预构建' : 'npm verified') : (e.tarball ? 'Release .tgz' : 'GitHub')
+      const dl = e.downloads != null ? fmtNum(e.downloads) : '—'
+      const st = e.stars != null ? `★ ${fmtNum(e.stars)}` : '—'
+      rows.push(`    <tr><td><a href="${loc.urlPath}${id}/">${esc(loc.categories[id])}</a></td><td><a href="${loc.urlPath}p/${slugHref(e.slug)}/" translate="no"><strong>${esc(e.name)}</strong></a></td><td>${dist}</td><td>${dl}</td><td>${st}</td></tr>`)
+    }
+  }
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '核心场景' : 'Workflow'}</th><th>${isZh ? '插件' : 'Plugin'}</th><th>${isZh ? '安装源' : 'Source'}</th><th>${isZh ? '30天下载' : '30d downloads'}</th><th>GitHub</th></tr></thead>
+  <tbody>
+${rows.join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveStarterStackCtas(loc) {
+  const isZh = loc.code === 'zh'
+  const topSlug = (cat) => ranked(cat).find((e) => e.npm)?.slug ?? ranked(cat)[0]?.slug
+  const stacks = [
+    {
+      label: isZh ? '打开「代码开发与评审」装机单 →' : 'Open Engineering & Code Review Stack →',
+      cats: ['market', 'session', 'dev', 'memory'],
+    },
+    {
+      label: isZh ? '打开「研究阅读与长文写作」装机单 →' : 'Open Research & Writing Stack →',
+      cats: ['tools', 'docs', 'theme', 'session'],
+    },
+    {
+      label: isZh ? '打开「后台自动化与通知」装机单 →' : 'Open Automation & Remote Stack →',
+      cats: ['workflow', 'notify', 'ui'],
+    },
+  ]
+  return `<p>${stacks.map((s) => {
+    const slugs = [...new Set(s.cats.map(topSlug).filter(Boolean))]
+    const href = `${loc.urlPath}?stack=${encodeURIComponent(slugs.join(','))}&stackOnly=1`
+    return `<a class="stack-cta" href="${href}">${esc(s.label)}</a>`
+  }).join('\n')}</p>`
+}
+
+function expandGuideBody(body, loc) {
+  return body
+    .replaceAll('{{LIVE_ECOSYSTEM_STATS_TABLE}}', () => buildLiveEcosystemStatsTable(loc))
+    .replaceAll('{{LIVE_CATEGORY_BENCHMARK_TABLE}}', () => buildLiveCategoryBenchmarkTable(loc))
+    .replaceAll('{{LIVE_TOP_PLUGINS_2026_TABLE}}', () => buildLiveTopPlugins2026Table(loc))
+    .replaceAll('{{LIVE_STARTER_STACK_CTAS}}', () => buildLiveStarterStackCtas(loc))
+}
+
+function renderFaqSection(faqs, loc) {
+  if (!faqs || !faqs.length) return ''
+  return `<section class="faq-box" aria-labelledby="guide-faq-title">
+  <h2 id="guide-faq-title">${esc(loc.strings.GUIDE_FAQ_TITLE)}</h2>
+  <div class="faq-list">
+${faqs.map((item) => `    <details class="faq-item"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join('\n')}
+  </div>
+</section>`
+}
+
+function buildHomeEditorialBand(loc) {
+  const featured = FEATURED_GUIDE_SLUGS
+    .map((slug) => GUIDES.find((g) => g.slug === slug))
+    .filter(Boolean)
+  const cards = featured.map((g) => {
+    const copy = g[loc.code]
+    const href = `${loc.guidesPath}${g.slug}/`
+    return `      <li>
+        <span class="etag">${esc(g.tag[loc.code])}</span>
+        <h3><a href="${href}">${esc(copy.title)}</a></h3>
+        <p>${esc(copy.desc)}</p>
+      </li>`
+  }).join('\n')
+  return `  <section class="editorial" aria-labelledby="editorial-home-title">
+    <div class="editorial-head">
+      <h2 id="editorial-home-title">${esc(loc.strings.HOME_GUIDES_TITLE)}</h2>
+      <a class="all-link" href="${loc.guidesPath}">${esc(loc.strings.HOME_GUIDES_ALL)}</a>
+    </div>
+    <p>${esc(loc.strings.HOME_GUIDES_SUB)}</p>
+    <ul class="editorial-grid">
+${cards}
+    </ul>
+  </section>\n`
+}
+
+function buildCategoryEditorialBand(loc, id) {
+  const intro = CATEGORY_INTROS[id]?.[loc.code]
+  if (!intro) return ''
+  return `  <section class="editorial" aria-labelledby="editorial-cat-title">
+    <div class="editorial-head">
+      <h2 id="editorial-cat-title">${esc(intro.heading)}</h2>
+      <a class="all-link" href="${loc.guidesPath}">${esc(loc.strings.HOME_GUIDES_ALL)}</a>
+    </div>
+    ${intro.body}
+  </section>\n`
+}
+
 const master = fs.readFileSync('site/template.html', 'utf8')
 
 for (const loc of LOCALES) {
@@ -709,13 +895,17 @@ for (const loc of LOCALES) {
     .replaceAll('__LANG__', () => loc.htmlLang)
     .replaceAll('__TITLE__', () => loc.TITLE)
     .replaceAll('__DESC__', () => loc.DESC.replace('{N}', N))
+    .replaceAll('__ROBOTS__', () => '')
     .replaceAll('__URL__', () => ORIGIN + loc.urlPath)
     .replaceAll('__HREFLANGS__', () => hreflangs)
     .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
     .replaceAll('__LOCALE_LINKS__', () => localeLinks(loc))
     .replaceAll('__SEARCH_PH__', () => loc.SEARCH_PH)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__GUIDES__', () => loc.guidesPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__EDITORIAL_BAND__', () => buildHomeEditorialBand(loc))
     .replaceAll('__LANG_REDIRECT__', () => langRedirect(loc))
     .replaceAll('__FEED__', () => loc.feed)
     .replaceAll('__CATALOG__', () => catalogUrl)
@@ -738,19 +928,23 @@ for (const loc of LOCALES) {
 }
 
 // Category pages: /{cat}/ per locale
-const catJsonld = (url, id) => JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'ItemList',
-  name: 'Awesome DSH Plugin',
-  url,
-  numberOfItems: ordered.filter((e) => e.cat === id).length,
-  itemListElement: ordered.filter((e) => e.cat === id).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+const catJsonld = (url, id) => {
+  const list = ranked(id)
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Awesome DSH Plugin',
+    url,
+    numberOfItems: list.length,
+    itemListElement: list.slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+  })
+}
 for (const loc of LOCALES) {
   const catBytes = []
   for (const id of CAT_IDS) {
     const n = ordered.filter((e) => e.cat === id).length
     if (!n) continue
+    const flagship = FLAGSHIP_CATS.has(id)
     const catCatalog = catalogPayload(loc, id)
     const catCatalogJson = JSON.stringify(catCatalog)
     const catCatalogUrl = catalogHref(`${loc.urlPath}${id}/catalog.json`, catCatalogJson)
@@ -771,22 +965,27 @@ for (const loc of LOCALES) {
         .replace('{CAT}', loc.categories[id])
         .replaceAll('{N}', n)
         .replace('{TOP}', catTop(id, loc))))
+      .replaceAll('__ROBOTS__', () => (flagship ? '' : '<meta name="robots" content="noindex, follow">\n'))
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => catHreflangs)
       .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}${id}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__SEARCH_PH__', () => loc.SEARCH_PH)
-    .replaceAll('__HOME__', () => loc.urlPath)
-    .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__GUIDES__', () => loc.guidesPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
+      .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__EDITORIAL_BAND__', () => (flagship ? buildCategoryEditorialBand(loc, id) : ''))
       .replaceAll('__LANG_REDIRECT__', () => '')
       .replaceAll('__FEED__', () => loc.feed)
       .replaceAll('__CATALOG__', () => catCatalogUrl)
       // A category page renders only its own rows, so its counters start from
       // that number, not the site total. See the index block for why these are
       // server-rendered. The search counter starts at the baked slice.
+      .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
       .replaceAll('__CARD_COUNT__', () => String(n))
       .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, n)))
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
+      .replaceAll(AD_HEAD_TOKEN, () => (flagship ? adHead() : ''))
     for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
     const outDir = loc.out.replace(/index\.html$/, '') + id
     fs.mkdirSync(outDir, { recursive: true })
@@ -801,36 +1000,200 @@ for (const loc of LOCALES) {
   }
 }
 
-// Privacy page: /privacy/ per locale. The body is prose, not UI strings, so it
-// lives in its own per-locale file (site/privacy.<code>.html) rather than in
-// the locale registry — but the registry still declares it, so a new language
-// fails loudly here instead of silently shipping an English privacy notice.
+// Prose pages: /privacy/ and /about/ per locale. The bodies are prose, not UI
+// strings, so each lives in its own per-locale file (site/{privacy,about}.<code>.html)
+// referenced from site/locales.mjs.
 const privacyMaster = fs.readFileSync('site/privacy-template.html', 'utf8')
-for (const loc of LOCALES) {
-  if (!fs.existsSync(loc.privacyBody)) {
-    console.error(`${loc.readme}'s locale declares privacyBody ${loc.privacyBody}, which does not exist`)
+function renderProsePage(loc, { bodyFile, pagePath, title, desc, pathFor }) {
+  if (!fs.existsSync(bodyFile)) {
+    console.error(`${loc.readme}'s locale declares ${bodyFile}, which does not exist`)
     process.exit(1)
   }
-  const url = ORIGIN + loc.privacyPath
+  const url = ORIGIN + pagePath
   const pHreflangs = [
-    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.privacyPath}">`),
-    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}">`,
+    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${pathFor(l)}">`),
+    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${pathFor(LOCALES[0])}">`,
   ].join('\n')
   let page = privacyMaster
     .replaceAll('__LANG__', () => loc.htmlLang)
-    .replaceAll('__TITLE__', () => esc(loc.PRIVACY_TITLE))
-    .replaceAll('__DESC__', () => esc(loc.PRIVACY_DESC))
+    .replaceAll('__TITLE__', () => esc(title))
+    .replaceAll('__DESC__', () => esc(desc))
     .replaceAll('__URL__', () => url)
     .replaceAll('__HREFLANGS__', () => pHreflangs)
     .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__GUIDES__', () => loc.guidesPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
+    .replaceAll('__PRIVACY__', () => loc.privacyPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
-      .map((l) => `<a class="lang-btn" href="${l.privacyPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
-    .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(loc.privacyBody, 'utf8').trimEnd())
+      .map((l) => `<a class="lang-btn" href="${pathFor(l)}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
+    .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(bodyFile, 'utf8').trimEnd())
   for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
-  const outDir = 'docs' + loc.privacyPath.replace(/\/$/, '')
+  const outDir = 'docs' + pagePath.replace(/\/$/, '')
   fs.mkdirSync(outDir, { recursive: true })
   fs.writeFileSync(`${outDir}/index.html`, page)
+}
+for (const loc of LOCALES) {
+  renderProsePage(loc, {
+    bodyFile: loc.privacyBody,
+    pagePath: loc.privacyPath,
+    title: loc.PRIVACY_TITLE,
+    desc: loc.PRIVACY_DESC,
+    pathFor: (l) => l.privacyPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.aboutBody,
+    pagePath: loc.aboutPath,
+    title: loc.ABOUT_TITLE,
+    desc: loc.ABOUT_DESC,
+    pathFor: (l) => l.aboutPath,
+  })
+}
+
+// Editorial Guides hub (/guides/) and individual long-form guide articles (/guides/{slug}/)
+const guideMaster = fs.readFileSync('site/guide-template.html', 'utf8')
+for (const loc of LOCALES) {
+  const indexUrl = `${ORIGIN}${loc.guidesPath}`
+  const indexHreflangs = [
+    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.guidesPath}">`),
+    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}">`,
+  ].join('\n')
+  const indexJsonld = JSON.stringify([{
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: loc.GUIDES_H1,
+    description: loc.GUIDES_DESC,
+    url: indexUrl,
+    inLanguage: loc.htmlLang,
+  }, datasetJsonld(indexUrl), {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: loc.strings.CRUMB_ALL, item: `${ORIGIN}${loc.urlPath}` },
+      { '@type': 'ListItem', position: 2, name: loc.strings.NAV_GUIDES, item: indexUrl },
+    ],
+  }])
+  const guideCards = `<ul class="guide-grid">\n${GUIDES.map((g) => {
+    const copy = g[loc.code]
+    const href = `${loc.guidesPath}${g.slug}/`
+    return `  <li class="guide-card">
+    <span class="tag">${esc(g.tag[loc.code])}</span>
+    <h2><a href="${href}">${esc(copy.title)}</a></h2>
+    <p>${esc(copy.desc)}</p>
+    <div class="meta"><span>${esc(g.readMin[loc.code])}</span><span>${esc(g.updated)}</span></div>
+  </li>`
+  }).join('\n')}\n</ul>`
+  let indexPage = guideMaster
+    .replaceAll('__LANG__', () => loc.htmlLang)
+    .replaceAll('__TITLE__', () => esc(loc.GUIDES_TITLE))
+    .replaceAll('__DESC__', () => esc(loc.GUIDES_DESC))
+    .replaceAll(AD_HEAD_TOKEN, () => adHead())
+    .replaceAll('__URL__', () => indexUrl)
+    .replaceAll('__HREFLANGS__', () => indexHreflangs)
+    .replaceAll('__OG_TYPE__', () => 'website')
+    .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
+    .replaceAll('__JSONLD__', () => ldSafe(indexJsonld))
+    .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__GUIDES__', () => loc.guidesPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
+    .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
+      .map((l) => `<a class="lang-btn" href="${l.guidesPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
+    .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><span>${loc.strings.NAV_GUIDES}</span>`)
+    .replaceAll('__KICKER__', () => esc(loc.GUIDES_KICKER))
+    .replaceAll('__H1__', () => esc(loc.GUIDES_H1))
+    .replaceAll('__LEAD__', () => esc(loc.GUIDES_LEAD))
+    .replaceAll('__META_ROW__', () => '')
+    .replaceAll('__BODY__', () => guideCards)
+    .replaceAll('__FAQ__', () => '')
+    .replaceAll('__RELATED__', () => '')
+  for (const [k, v] of Object.entries(loc.strings)) indexPage = indexPage.replaceAll(`__T_${k}__`, () => v)
+  const indexDir = 'docs' + loc.guidesPath.replace(/\/$/, '')
+  fs.mkdirSync(indexDir, { recursive: true })
+  fs.writeFileSync(`${indexDir}/index.html`, indexPage)
+
+  for (let i = 0; i < GUIDES.length; i++) {
+    const g = GUIDES[i]
+    const copy = g[loc.code]
+    const pagePath = `${loc.guidesPath}${g.slug}/`
+    const url = `${ORIGIN}${pagePath}`
+    const gHreflangs = [
+      ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.guidesPath}${g.slug}/">`),
+      `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}${g.slug}/">`,
+    ].join('\n')
+    const faqs = GUIDE_FAQS[g.slug]?.[loc.code] ?? []
+    const articleSchemas = [{
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: copy.title,
+      description: copy.desc,
+      datePublished: g.updated,
+      dateModified: g.updated,
+      inLanguage: loc.htmlLang,
+      mainEntityOfPage: url,
+      author: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+      publisher: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+    }, {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: loc.strings.CRUMB_ALL, item: `${ORIGIN}${loc.urlPath}` },
+        { '@type': 'ListItem', position: 2, name: loc.strings.NAV_GUIDES, item: indexUrl },
+        { '@type': 'ListItem', position: 3, name: copy.title, item: url },
+      ],
+    }]
+    if (faqs.length) {
+      articleSchemas.push({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      })
+    }
+    const articleJsonld = JSON.stringify(articleSchemas)
+    const relatedGuides = [
+      GUIDES[(i + 1) % GUIDES.length],
+      GUIDES[(i + 2) % GUIDES.length],
+      GUIDES[(i + 3) % GUIDES.length],
+    ]
+    const relatedHtml = `<section class="related-box" aria-labelledby="related-guides-title">
+  <h2 id="related-guides-title">${esc(loc.strings.GUIDE_RELATED)}</h2>
+  <ul class="related-list">
+${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(r[loc.code].title)}</a><p>${esc(r[loc.code].desc)}</p></li>`).join('\n')}
+  </ul>
+</section>`
+    let articlePage = guideMaster
+      .replaceAll('__LANG__', () => loc.htmlLang)
+      .replaceAll('__TITLE__', () => esc(`${copy.title} — Awesome DSH Plugin`))
+      .replaceAll('__DESC__', () => esc(copy.desc))
+      .replaceAll(AD_HEAD_TOKEN, () => adHead())
+      .replaceAll('__URL__', () => url)
+      .replaceAll('__HREFLANGS__', () => gHreflangs)
+      .replaceAll('__OG_TYPE__', () => 'article')
+      .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
+      .replaceAll('__JSONLD__', () => ldSafe(articleJsonld))
+      .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__GUIDES__', () => loc.guidesPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
+      .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
+        .map((l) => `<a class="lang-btn" href="${l.guidesPath}${g.slug}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
+      .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><a href="${loc.guidesPath}">${loc.strings.NAV_GUIDES}</a><span class="sep">/</span><span>${esc(g.tag[loc.code])}</span>`)
+      .replaceAll('__KICKER__', () => esc(g.tag[loc.code]))
+      .replaceAll('__H1__', () => esc(copy.title))
+      .replaceAll('__LEAD__', () => esc(copy.lead))
+      .replaceAll('__META_ROW__', () => `<div class="meta-row"><span>${esc(g.readMin[loc.code])}</span><span>${esc(g.updated)}</span></div>`)
+      .replaceAll('__BODY__', () => expandGuideBody(copy.body, loc))
+      .replaceAll('__FAQ__', () => renderFaqSection(faqs, loc))
+      .replaceAll('__RELATED__', () => relatedHtml)
+    for (const [k, v] of Object.entries(loc.strings)) articlePage = articlePage.replaceAll(`__T_${k}__`, () => v)
+    const outDir = 'docs' + pagePath.replace(/\/$/, '')
+    fs.mkdirSync(outDir, { recursive: true })
+    fs.writeFileSync(`${outDir}/index.html`, articlePage)
+  }
 }
 
 // Plugin detail pages: /p/{owner}/{repo}[--subdir]/ per locale
@@ -905,8 +1268,24 @@ function renderReadme(rm) {
     return null
   }
 }
+// Index-quality gate: keep every plugin page live and reachable through direct
+// links and in-site search, but only submit high-signal entries to search
+// engines and ads. Measured against the live catalog (2026-12-11), even 0-star
+// npm packages get a median ~1,100 monthly downloads (p95 ~3,248) from mirror
+// and scanner bots, so a low download floor admits thousands of thin entries.
+// Requiring >= 15 GitHub stars or >= 5,000 30-day downloads keeps ~1,500
+// genuinely active plugins indexable (~90% sitemap reduction) while leaving
+// every other plugin live and browsable with noindex, follow.
+const MARKET_ORIGIN = 'https://dshmarket.com'
+function isIndexablePlugin(e) {
+  return (e.stars ?? 0) >= 15 || (e.downloads ?? 0) >= 5000
+}
+const indexableEntries = ordered.filter(isIndexablePlugin)
+
 for (const loc of LOCALES) {
+  const marketBase = `${MARKET_ORIGIN}${loc.urlPath}`
   for (const e of ordered) {
+    const indexable = isIndexablePlugin(e)
     const url = `${ORIGIN}${loc.urlPath}p/${slugHref(e.slug)}/`
     const catUrl = `${loc.urlPath}${e.cat}/`
     const dHreflangs = [
@@ -960,7 +1339,10 @@ for (const loc of LOCALES) {
     const links = [
       `<a href="${e.url}" rel="noopener">${loc.strings.P_GH}</a>`,
       e.npm ? `<a href="https://www.npmjs.com/package/${e.npm}" rel="noopener">${loc.strings.P_NPM}</a>` : '',
-      `<a href="https://github.com/dsh-market/dsh-market" rel="noopener">${loc.strings.P_MARKET} ↗</a>`,
+      `<a href="${marketBase}" rel="noopener">${loc.strings.P_MARKET} ↗</a>`,
+      `<a href="${marketBase}install/" rel="noopener">${loc.strings.P_INSTALL_GUIDE}</a>`,
+      `<a href="${marketBase}guides/permission-labels/" rel="noopener">${loc.strings.P_PERM_GUIDE}</a>`,
+      `<a href="${marketBase}categories/${e.cat}/" rel="noopener">${loc.strings.P_CAT_STATS}</a>`,
     ].filter(Boolean).join('\n      ')
 
     const related = ordered
@@ -1041,8 +1423,59 @@ ${readmeHtml}
     <p class="note"><a href="${rm.htmlUrl}" rel="noopener">${loc.strings.P_README_SRC}</a></p>
   </section>` : ''
 
+    const capRecord = capabilitiesMap[e.url]
+    const distLine = e.npm
+      ? `${esc(loc.strings.P_AUDIT_NPM_VERIFIED)}${e.version ? ` (<code translate="no">v${esc(e.version)}</code>)` : ''}`
+      : e.tarball
+        ? esc(loc.strings.P_AUDIT_TARBALL)
+        : esc(loc.strings.P_AUDIT_GH_ONLY)
+    const capHtml = capRecord === undefined
+      ? esc(loc.strings.P_AUDIT_CAPS_UNSCANNED)
+      : capRecord.capabilities.length === 0
+        ? esc(loc.strings.P_AUDIT_CAPS_NONE)
+        : `<ul class="cap-chips">${capRecord.capabilities.map((cap) => {
+            const meta = CAPABILITY_LABELS[cap]?.[loc.code]
+            const label = meta ? meta.name : cap
+            const tip = meta ? ` title="${esc(meta.desc)}"` : ''
+            return `<li${tip}>${esc(label)}</li>`
+          }).join('')}</ul>`
+    const redlines = (capRecord?.redLines ?? []).filter((r) => !/reads credentials\/secrets AND has network access/i.test(r))
+    const redlinesRow = redlines.length > 0
+      ? `\n      <dt>${esc(loc.strings.P_AUDIT_REDLINES)}</dt>\n      <dd><ul class="audit-redlines">${redlines.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></dd>`
+      : ''
+    const scannedRow = capRecord?.scannedAt
+      ? `\n      <dt>${esc(loc.strings.P_AUDIT_SCANNED_AT)}</dt>\n      <dd>${esc(String(capRecord.scannedAt).slice(0, 10))}</dd>`
+      : ''
+    const distPlain = e.npm
+      ? `${loc.strings.P_AUDIT_NPM_VERIFIED}${e.version ? ` (v${e.version})` : ''}`
+      : e.tarball
+        ? loc.strings.P_AUDIT_TARBALL
+        : loc.strings.P_AUDIT_GH_ONLY
+    const capsPlain = capRecord === undefined
+      ? loc.strings.P_AUDIT_CAPS_UNSCANNED
+      : capRecord.capabilities.length === 0
+        ? loc.strings.P_AUDIT_CAPS_NONE
+        : capRecord.capabilities.map((cap) => CAPABILITY_LABELS[cap]?.[loc.code]?.name ?? cap).join(', ')
+    const shareAuditText = `${e.name} — ${distPlain} | ${loc.strings.P_AUDIT_CAPS}: ${capsPlain} | ${url}`
+    const stackAddHref = `${loc.urlPath}?stack=${encodeURIComponent(e.slug)}&stackOnly=1`
+    const auditSection = `<section class="panel" aria-labelledby="audit-heading">
+    <h2 id="audit-heading">${esc(loc.strings.P_AUDIT)}</h2>
+    <dl class="audit-dl">
+      <dt>${esc(loc.strings.P_AUDIT_SOURCE)}</dt>
+      <dd>${distLine}</dd>
+      <dt>${esc(loc.strings.P_AUDIT_CAPS)}</dt>
+      <dd>${capHtml}</dd>${redlinesRow}${scannedRow}
+    </dl>
+    <div class="audit-actions">
+      <button type="button" data-copy-text="${esc(shareAuditText)}">${esc(loc.strings.P_AUDIT_COPY)}</button>
+      <a href="${stackAddHref}">${esc(loc.strings.P_AUDIT_STACK)}</a>
+    </div>
+    <p class="audit-note">${esc(loc.strings.P_AUDIT_DISCLAIMER)} <a href="${loc.guidesPath}dsh-plugin-security-model/">${esc(loc.strings.NAV_GUIDES)} →</a></p>
+  </section>`
+
     let page = detailMaster
     page = page
+      .replaceAll('__P_AUDIT_SECTION__', () => auditSection)
       .replaceAll('__P_README_SECTION__', () => readmeSection)
       .replaceAll('__P_COMMENTS_SECTION__', () => commentsSection)
       .replaceAll('__LANG__', () => loc.htmlLang)
@@ -1058,15 +1491,21 @@ ${readmeHtml}
         return esc(render(candidates.find((n) => render(n).length <= 65) ?? candidates[candidates.length - 1]))
       })
       .replaceAll('__DESC__', () => esc(metaDesc))
+      .replaceAll('__ROBOTS__', () => (indexable ? '' : '<meta name="robots" content="noindex, follow">\n'))
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => dHreflangs)
       .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
       .replaceAll('__JSONLD__', () => ldSafe(jsonldDetail))
       .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__GUIDES__', () => loc.guidesPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}p/${slugHref(e.slug)}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__CAT_URL__', () => catUrl)
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
+      // Plugin detail pages embed third-party GitHub READMEs, so they deliberately
+      // carry no AdSense script — ads only run on our own original editorial and
+      // flagship category pages.
+      .replaceAll(AD_HEAD_TOKEN, () => '')
       .replaceAll('__CAT_NAME__', () => loc.categories[e.cat])
       .replaceAll('__P_SHORT__', () => esc(short))
       .replaceAll('__P_H1__', () => h1)
@@ -1166,6 +1605,12 @@ const registry = {
       starsCheckedAt: starsMap[e.url]?.checkedAt ?? null,
       ...e.releaseMetadata,
       downloads: e.downloads,
+      ...(Number.isSafeInteger(downloadsMap[e.url]?.npm) && Number.isSafeInteger(downloadsMap[e.url]?.npmmirror)
+        ? {
+            downloadsNpm: downloadsMap[e.url].npm,
+            downloadsNpmmirror: downloadsMap[e.url].npmmirror,
+          }
+        : {}),
       downloadsStart: downloadsMap[e.url]?.start ?? null,
       downloadsEnd: downloadsMap[e.url]?.end ?? null,
       downloadsCheckedAt: downloadsMap[e.url]?.checkedAt ?? null,
@@ -1279,6 +1724,13 @@ const PRIVACY_LASTMOD = (() => {
   const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
   return out || new Date().toISOString().slice(0, 10)
 })()
+const ABOUT_LASTMOD = (() => {
+  const sources = ['site/privacy-template.html', ...LOCALES.map((l) => l.aboutBody)]
+  const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
+  return out || new Date().toISOString().slice(0, 10)
+})()
+const GUIDES_LASTMOD = GUIDES.map((g) => g.updated).sort().pop() || lastAdded
+const FLAGSHIP_CAT_LIST = CAT_IDS.filter((id) => FLAGSHIP_CATS.has(id))
 const alternates = [
   ...LOCALES.map((l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.urlPath}"/>`),
   `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}"/>`,
@@ -1291,19 +1743,37 @@ ${LOCALES.map((l) => `  <url>
     <changefreq>daily</changefreq>
 ${alternates}
   </url>`).join('\n')}
-${LOCALES.flatMap((l) => CAT_IDS.map((id) => `  <url>
+${LOCALES.map((l) => `  <url>
+    <loc>${ORIGIN}${l.guidesPath}</loc>
+    <lastmod>${GUIDES_LASTMOD}</lastmod>
+    <changefreq>weekly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.guidesPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}"/>`].join('\n')}
+  </url>`).join('\n')}
+${LOCALES.flatMap((l) => GUIDES.map((g) => `  <url>
+    <loc>${ORIGIN}${l.guidesPath}${g.slug}/</loc>
+    <lastmod>${g.updated}</lastmod>
+    <changefreq>monthly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.guidesPath}${g.slug}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}${g.slug}/"/>`].join('\n')}
+  </url>`)).join('\n')}
+${LOCALES.flatMap((l) => FLAGSHIP_CAT_LIST.map((id) => `  <url>
     <loc>${ORIGIN}${l.urlPath}${id}/</loc>
     <lastmod>${lastAdded}</lastmod>
     <changefreq>daily</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.urlPath}${id}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}${id}/"/>`].join('\n')}
   </url>`)).join('\n')}
 ${LOCALES.map((l) => `  <url>
+    <loc>${ORIGIN}${l.aboutPath}</loc>
+    <lastmod>${ABOUT_LASTMOD}</lastmod>
+    <changefreq>yearly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.aboutPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].aboutPath}"/>`].join('\n')}
+  </url>`).join('\n')}
+${LOCALES.map((l) => `  <url>
     <loc>${ORIGIN}${l.privacyPath}</loc>
     <lastmod>${PRIVACY_LASTMOD}</lastmod>
     <changefreq>yearly</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.privacyPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}"/>`].join('\n')}
   </url>`).join('\n')}
-${LOCALES.flatMap((l) => ordered.map((e) => `  <url>
+${LOCALES.flatMap((l) => indexableEntries.map((e) => `  <url>
     <loc>${ORIGIN}${l.urlPath}p/${slugHref(e.slug)}/</loc>
     <lastmod>${e.added}</lastmod>
     <changefreq>weekly</changefreq>
@@ -1322,4 +1792,4 @@ fs.writeFileSync('docs/count.json', JSON.stringify({
   schemaVersion: 1, label: 'plugins', message: String(N), color: 'c0392b', cacheSeconds: 300,
 }) + '\n')
 
-console.log(`site built: ${N} rows × ${LOCALES.length} locales + sitemap + count badge`)
+console.log(`site built: ${N} rows (${indexableEntries.length} indexable in sitemap) × ${LOCALES.length} locales + sitemap + count badge`)

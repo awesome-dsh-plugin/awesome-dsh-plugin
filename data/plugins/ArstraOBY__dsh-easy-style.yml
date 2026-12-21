@@ -1,0 +1,7 @@
+url: https://github.com/ArstraOBY/dsh-easy-style
+name: ArstraOBY/dsh-easy-style
+category: ui
+description:
+  en: '为 DeepSeek Harness 提供多套界面风格与完整的全局外观设置，支持动态图片和视频壁纸（本地或Wallpaper Engine资源）、分栏缩放与布局调整、可读性增强、思考图标和文案个性化等，并提供Windows 自启动与窗口自动最大化选项。 Provides multiple interface styles and complete global appearance settings for DeepSeek Harness, supporting dynamic image and video wallpapers (local or Wallpaper Engine resources), pane zoom and layout adjustments, readability enhancements, thinking-icon and copy personalization, plus Windows startup and automatic window maximization options.'
+  zh: '为 DeepSeek Harness 提供多套界面风格与完整的全局外观设置，支持动态图片和视频壁纸（本地或Wallpaper Engine资源）、分栏缩放与布局调整、可读性增强、思考图标和文案个性化等，并提供Windows 自启动与窗口自动最大化选项。 Provides multiple interface styles and complete global appearance settings for DeepSeek Harness, supporting dynamic image and video wallpapers (local or Wallpaper Engine resources), pane zoom and layout adjustments, readability enhancements, thinking-icon and copy personalization, plus Windows startup and automatic window maximization options.'
+icon: https://raw.githubusercontent.com/ArstraOBY/dsh-easy-style/main/assets/icon.png

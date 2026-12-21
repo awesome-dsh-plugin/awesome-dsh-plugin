@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-gov-audit
+name: wangtianyi00001-pixel/dsh-gov-audit
+category: security
+description:
+  en: Records every committed session event into a hash-chained JSONL file, captures tool arguments and message text after redaction, verifies the chain from genesis, and exports an offline-checkable evidence tarball from a phone panel.
+  zh: 把每条已提交的会话事件写进带哈希链的 JSONL，工具参数与消息正文脱敏后一并记录；可从创世哈希重算校验，并在手机面板上一键导出可离线复算的举证包。

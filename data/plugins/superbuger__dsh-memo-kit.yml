@@ -1,0 +1,6 @@
+url: https://github.com/superbuger/dsh-memo-kit
+name: superbuger/dsh-memo-kit
+category: memory
+description:
+  en: 'Long-term memory for DeepSeek Harness: one fact per Markdown file, a bounded index injected into the system prompt, per-turn lexical recall, and conflict reports that you resolve yourself.'
+  zh: '给 DeepSeek Harness 的长期记忆：一条事实一个 Markdown 文件，系统提示只注入有界索引，每轮词法召回，冲突只报告、由你裁决。'

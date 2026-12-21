@@ -2,6 +2,6 @@ url: https://github.com/wzxyisme/dsh-ssh-broker/tree/main/bundle
 name: wzxyisme/dsh-ssh-broker#bundle
 category: remote
 description:
-  en: 'Grants DeepSeek Harness Web conversations access to SSH commands and opt-in SFTP operations, with an encrypted local credential vault.'
-  zh: '为 DeepSeek Harness Web 会话按需授权 SSH 命令和 SFTP 文件操作，凭据保存在本地加密库中。'
-tarball: https://github.com/wzxyisme/dsh-ssh-broker/releases/download/v0.7.3/dsh-ssh-broker-0.7.3.tgz
+  en: 'Add an SSH device once in Settings, then grant the assistant on-demand access to run SSH commands or transfer SFTP files from the conversation sidebar. Credentials stay in a local encrypted vault with host-key fingerprint verification; grants are scoped to the current conversation, time-limited, and revocable anytime; SFTP is off by default and supports directory limits, approval prompts, and SHA-256 verification.'
+  zh: '设置里添加一次 SSH 设备，即可在会话侧栏按需授权 AI 远程执行 SSH 命令、传输 SFTP 文件。凭据保存在本地加密凭据库，添加设备时核验主机指纹；授权只对当前会话生效，可限时、可随时撤销；文件传输默认关闭，开启后可限定远端目录，需审批并带 SHA-256 校验。'
+tarball: https://github.com/wzxyisme/dsh-ssh-broker/releases/download/v0.7.8/dsh-ssh-broker-0.7.8.tgz

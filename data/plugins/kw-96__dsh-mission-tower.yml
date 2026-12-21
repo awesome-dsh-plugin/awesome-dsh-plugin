@@ -1,0 +1,8 @@
+url: https://github.com/kw-96/dsh-mission-tower
+name: kw-96/dsh-mission-tower
+category: dev
+icon: https://raw.githubusercontent.com/kw-96/dsh-mission-tower/main/assets/icon.png
+tarball: https://github.com/kw-96/dsh-mission-tower/releases/download/v0.1.2/dsh-mission-tower-0.1.2.tgz
+description:
+  en: "Mission Tower turns a one-line goal into a verified change for an existing GitHub repository, DSH workspace, or local project, with preview feedback and guardrail rollback for static experiences."
+  zh: "任务塔：用一句话驱动已有 GitHub 仓库、DSH 工作区或本地项目完成实现、独立验证、合并与同步，并为静态体验提供真实反馈闭环与护栏回滚。"

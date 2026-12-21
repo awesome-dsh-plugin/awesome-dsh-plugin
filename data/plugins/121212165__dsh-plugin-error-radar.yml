@@ -1,0 +1,6 @@
+url: https://github.com/121212165/dsh-plugin-error-radar
+name: 121212165/dsh-plugin-error-radar
+category: dev
+description:
+  en: "Reads tool-trace monthly sidecars and reports per-tool error rates, longest failure streaks and p95 latency with low-sample suppression; /radar and a recent-window /health verdict."
+  zh: "读取 tool-trace 的月度调用记录，按工具统计错误率、最长连败和 p95 延迟，并抑制低样本告警；提供 /radar 和近期窗口的 /health 判定。"

@@ -1,0 +1,6 @@
+url: https://github.com/simonhuang1986/dsh-commandcode-go-1216
+name: simonhuang1986/dsh-commandcode-go-1216
+category: model
+description:
+  en: Command Code Go provider for DSH, forked from jiesou/dsh-commandcode-go-provider and updated to use the official CLI /v1/generate protocol with CLI identity headers, with a legacy /alpha/generate fallback.
+  zh: Command Code Go 套餐的 DSH 模型提供方，基于 jiesou/dsh-commandcode-go-provider 二次开发，改用官方 CLI 的 /v1/generate 协议与身份头，并保留 /alpha/generate 回退。

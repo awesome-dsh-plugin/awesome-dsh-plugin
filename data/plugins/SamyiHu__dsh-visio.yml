@@ -2,5 +2,6 @@ url: https://github.com/SamyiHu/dsh-visio
 name: SamyiHu/dsh-visio
 category: docs
 description:
-  en: 'Open and edit Visio (.vsdx) drawings in a DSH panel: live SVG preview, shapes, swimlanes and connectors with side-midpoint routing and no-through-shape checks, .vssx stencil import, layout audit, and a visio tool so the agent can read and modify the drawing. Python stdlib engine, no Visio or Office needed; Python 3.9+ on PATH, Pillow for PNG export and snapshots. Requires Python 3 on PATH.'
-  zh: '在 DSH 面板里打开和编辑 Visio（.vsdx）图纸：实时 SVG 预览，图形、泳道与连接线（侧面中点走线、禁止穿过图形）编辑，支持 .vssx 模具导入与布局检查，另有 visio 工具供 Agent 直接读写图纸。引擎为 Python 标准库，无需安装 Visio 或 Office；需要 PATH 中有 Python 3.9+，PNG 导出与快照另需 Pillow。需要 PATH 里有 Python 3。'
+  en: 'Open and edit Visio (.vsdx) drawings in a DSH panel or floating canvas: live SVG preview, shapes, swimlanes, orthogonal and straight connectors with draggable segment handles, shape list filtering & ID badges, .vssx stencil import, layout audit, and grouped Agent tools (visio_view/draw/connect/export). Renders master instances, embedded pictures, gradients, hatch patterns, shadows, vertical text and line jumps. Python stdlib engine, no Visio or Office needed; Python 3.9+ on PATH, Pillow for PNG export and snapshots.'
+  zh: '在 DSH 面板或浮动画布里打开和编辑 Visio（.vsdx）图纸：实时 SVG 预览，图形、泳道与直角/直线连接线（支持拖拽走线手柄）编辑，形状列表筛选与编号标注，支持 .vssx 模具导入与布局检查，另有分组 Agent 工具（visio_view/draw/connect/export）直接读写图纸。预览还能渲染母版、嵌入图片、渐变、图案填充、阴影、竖排文字和跨线跳线。引擎为 Python 标准库，无需安装 Visio 或 Office；需要 PATH 中有 Python 3.9+，PNG 导出与快照另需 Pillow。'
+icon: https://raw.githubusercontent.com/SamyiHu/dsh-visio/master/docs/icon.png

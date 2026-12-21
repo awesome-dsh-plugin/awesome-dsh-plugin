@@ -1,0 +1,6 @@
+url: https://github.com/MegaPandas/dsh-advisor
+name: MegaPandas/dsh-advisor
+category: agi
+description:
+  en: Lets the main agent consult a second model for a read-only review of architecture decisions, debugging hypotheses, or risky changes.
+  zh: 主模型可调用只读顾问工具，让另一模型独立核查架构方案、排障思路或高风险变更。

@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-tower
+name: lingda-ai/dsh-plugin-tower
+category: workflow
+description:
+  en: Lists the goals, background jobs and scheduled tasks of this machine, shows which are running, blocked or idle, and lets you pause, resume, finish, kill or open the session. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把本机的目标、后台作业与定时任务摊在一屏，标出谁在跑、谁受阻、谁空闲，并可暂停、继续、完成、终止或直接打开会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

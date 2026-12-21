@@ -1,6 +1,6 @@
 url: https://github.com/Raysnows/dsh-live-compact-x
 name: Raysnows/dsh-live-compact-x
-category: usage
+category: session
 description:
-  en: "A compaction scheduler for DeepSeek Harness: it cuts the tail of a conversation before the official compaction threshold, and every cut has to clear measured net-gain and payback-turn gates, so the whole-conversation official summary is deferred to a configurable line. A per-session panel shows what each cut saved, how much cache had to be rebuilt, and when the next knife is due."
-  zh: "DeepSeek Harness 的压缩调度：在官方压缩阈值之前先切会话尾巴，每一刀都要过「净收益 + 回本轮数」两道门槛，把官方整段摘要推迟到一条可配置的启用线；会话里的「压缩」页签显示每一刀省了多少、缓存重算了多少、下一刀什么时候该出。"
+  en: "Context compression for DeepSeek Harness: compresses older conversation history into a summary card while keeping recent turns and the cached prefix intact; choose the current model or a local summarizer. Includes a context and cache-usage view, per-session and all-sessions savings, searchable and recallable compressed history, a bilingual panel, and a language toggle that affects only this plugin."
+  zh: "DeepSeek Harness 的上下文压缩：把较早的对话收成一张摘要卡，同时保留最近几轮和已缓存的前缀；可选当前模型或本地摘要。提供上下文与缓存占用视图、单会话和全部会话统计、可检索找回的压缩历史、中英文面板，以及只切换本插件文字的语言开关。"

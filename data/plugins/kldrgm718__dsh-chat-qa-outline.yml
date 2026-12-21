@@ -1,0 +1,7 @@
+url: https://github.com/kldrgm718/dsh-chat-qa-outline
+name: kldrgm718/dsh-chat-qa-outline
+category: session
+icon: https://raw.githubusercontent.com/kldrgm718/dsh-chat-qa-outline/main/assets/icon.png
+description:
+  en: 'Session Q&A outline panel in the right Sidebar that lists every turn of the current Session with its full question and final answer, ready to search, expand and copy.'
+  zh: '会话问答目录：右侧栏逐轮列出当前会话的完整提问与最终回答，可搜索、可展开、可复制。'

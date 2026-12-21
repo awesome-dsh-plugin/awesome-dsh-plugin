@@ -1,0 +1,8 @@
+url: https://github.com/777676773/dsh-clipboard-history-ukui
+name: 777676773/dsh-clipboard-history-ukui
+category: ui
+description:
+  en: 'System-wide clipboard history for UKUI Wayland/XWayland: Win+V opens a searchable list and restores the chosen text for pasting.'
+  zh: '面向 UKUI 桌面（Wayland/XWayland）的系统级剪贴板历史：按 Win+V 打开可搜索列表，选中文本即可粘贴。'
+icon: https://raw.githubusercontent.com/777676773/dsh-clipboard-history-ukui/main/assets/icon-512.png
+tarball: https://github.com/777676773/dsh-clipboard-history-ukui/releases/download/v1.0.0/dsh-clipboard-history-ukui-1.0.0.tgz

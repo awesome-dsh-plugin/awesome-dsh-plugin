@@ -1,0 +1,6 @@
+url: https://github.com/Error404NotFound1/Window-zoom-DSH
+name: Error404NotFound1/Window-zoom-DSH
+category: ui
+description:
+  en: Scales all in-page DeepSeek Harness content from 50% to 200% with keyboard shortcuts, a brief zoom-level indicator, and a saved preference.
+  zh: 用快捷键将 DeepSeek Harness 页面内所有内容在 50% 到 200% 之间缩放，短暂显示当前比例并保存所选缩放比例。

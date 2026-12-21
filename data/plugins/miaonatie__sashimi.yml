@@ -2,6 +2,6 @@ url: https://github.com/miaonatie/sashimi
 name: miaonatie/sashimi
 category: dev
 description:
-  en: Injects a delivery contract at both ends of the system prompt and gives it a sidebar page to edit the three contract files and every tool limit. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 把交付契约注入 system prompt 的首尾两端，并在左侧栏提供页面，直接编辑三个契约文件与全部工具限额。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Injects a delivery contract into the system prompt through the assembly waterfall, so it survives preset section shadowing, and reports in its sidebar page whether the contract actually reached the model. Its HTTP routes require a loopback host and reject foreign origins.
+  zh: 通过装配流水线把交付契约注入 system prompt，因此不会被预设的同名段落遮蔽；侧栏页面会报告契约是否真的送到了模型。其 HTTP 路由要求回环地址并拒绝外来来源。
 icon: https://raw.githubusercontent.com/miaonatie/sashimi/main/assets/icon-180.png

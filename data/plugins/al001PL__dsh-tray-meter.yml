@@ -1,0 +1,7 @@
+url: https://github.com/al001PL/dsh-tray-meter
+name: al001PL/dsh-tray-meter
+category: usage
+description:
+  en: Windows taskbar strip showing DeepSeek account balance, today's observed spend, and peak/off-peak pricing with a countdown, plus a tray panel for current-session tokens and estimated cost.
+  zh: Windows 任务栏三段式状态条：常驻显示 DeepSeek 账户余额、今日已用与峰时／谷时倒计时，并可展开查看本会话 Token 和估算费用。
+tarball: https://github.com/al001PL/dsh-tray-meter/releases/download/v1.1.1/dsh-tray-meter-1.1.1.tgz

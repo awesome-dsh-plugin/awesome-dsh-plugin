@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/ShipShield/tree/main/packages/harness
+name: gifts1912/ShipShield#harness
+category: security
+description:
+  en: 'Secret Scan & SBOM License Check · ShipShield: local code security scanner that finds leaked API keys (redacted), slopsquatting and typosquatting packages and CWE issues, checks dependency licenses for GPL risk, and exports a CycloneDX SBOM.'
+  zh: '密钥泄露检查与代码安全扫描 · ShipShield：发版前在本机做密钥扫描（API Key 自动脱敏）和代码漏洞扫描，检测 AI 幻觉包、仿冒依赖等供应链安全风险，生成 CycloneDX SBOM 并检查 GPL 开源协议风险。'
+icon: https://raw.githubusercontent.com/gifts1912/ShipShield/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/ShipShield/releases/download/v0.1.5/dsh-shipshield-0.1.5.tgz

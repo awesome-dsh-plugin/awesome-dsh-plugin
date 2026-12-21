@@ -1,0 +1,6 @@
+url: https://github.com/Elgwia-dsh/dsh-download-router
+name: Elgwia-dsh/dsh-download-router
+category: tools
+description:
+  en: Routes every download across seven transports (node, python, curl, wget, aria2c, PowerShell, BITS) plus mirror variants, picks the fastest route against a baseline measured at setup, and exposes download, download_status and download_baseline tools.
+  zh: 为每次下载在七套传输栈（node、python、curl、wget、aria2c、PowerShell、BITS）与镜像变体中择优，按部署时测得的基准判断快慢；对外提供 download、download_status、download_baseline 三个工具。

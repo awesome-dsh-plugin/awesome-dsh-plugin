@@ -1,0 +1,7 @@
+url: https://github.com/andy-ax/dsh-turn-pins
+name: andy-ax/dsh-turn-pins
+category: ui
+description:
+  en: Pin chat replies into a draggable floating list, jump back to any pinned turn, and write a short note on each pin.
+  zh: 把回复钉进一个可拖动的浮层列表，点一下跳回那一轮，还能给每条钉子写备注。
+icon: https://raw.githubusercontent.com/andy-ax/dsh-turn-pins/main/assets/icon-180.png

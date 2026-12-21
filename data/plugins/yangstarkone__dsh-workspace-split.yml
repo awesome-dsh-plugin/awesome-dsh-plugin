@@ -1,0 +1,7 @@
+url: https://github.com/yangstarkone/dsh-workspace-split
+name: yangstarkone/dsh-workspace-split
+category: ui
+description:
+  en: 'Splits the DSH sidebar into workspace and session columns: grouped sessions per workspace, global/workspace filters, collapsible and drag-sortable child workspaces, two-level folder picking, search, pin/archive, and time or manual sorting.'
+  zh: '把 DSH 侧边栏拆成工作区栏与会话栏：按工作区分组显示会话，支持全局/工作区筛选、子工作区折叠与整组排序、两级目录选择、搜索、置顶归档及按时间或手动排序。'
+tarball: https://github.com/yangstarkone/dsh-workspace-split/releases/download/v0.1.8/dsh-workspace-split-0.1.8.tgz

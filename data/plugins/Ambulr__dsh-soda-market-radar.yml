@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-market-radar
+name: Ambulr/dsh-soda-market-radar
+category: market
+description:
+  en: 'Market radar for DeepSeek Harness: watches the GitHub pull requests and repositories you care about (PR state, CI, comments, reviews, inline comments, labels, pushes, stars, issues, new PRs) and wakes an idle session only when something actually changed. Collection can run entirely on a Cloudflare Worker while the local half only transports state files; settings page for the watch list and notification types.'
+  zh: '市场雷达：盯 GitHub 上你在意的 PR 和仓库（PR 状态 / CI / 评论 / review / 行内批注 / 标签 / 新提交 / star / issue / 新 PR），只有真的变了才唤醒空闲会话；采集可全放 Cloudflare Worker，本地只管搬运状态文件；插件带设置页管监控列表和通知类型。'

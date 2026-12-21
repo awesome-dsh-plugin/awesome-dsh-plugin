@@ -4,5 +4,4 @@ category: fun
 description:
   en: A calendar icon in the conversation header; click it for today's date, weekday and lunar date plus that day's slice of your own calendar content file (default ~/.happyhackingcalendar/content.txt, configurable), and let the model read the same page through the hhc_today tool. Ported from the VS Code Hacking Programming Calendar. Ships code only, so you supply the content. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
   zh: 在会话标题栏加一个日历图标，点开看当天的日期、星期、农历，以及你自备的日历内容文件里当天那一段（默认 ~/.happyhackingcalendar/content.txt，可配置），模型也能通过 hhc_today 工具读取同一页。移植自 VS Code 的「了不起的程序员」编程日历，只分发代码，内容由你自备。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-icon: https://raw.githubusercontent.com/16bh/dsh-hhc/main/screenshots/icon.png
-tarball: https://github.com/16bh/dsh-hhc/releases/download/v0.1.0/dsh-hhc-0.1.0.tgz
+tarball: https://github.com/16bh/dsh-hhc/releases/latest/download/dsh-hhc.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/CM-Silence/dsh-mo-anything
+name: CM-Silence/dsh-mo-anything
+category: workflow
+description:
+  en: 'Generate and edit images, audio, and video in DeepSeek Harness with configurable model providers, and extract video frames or transcribe audio on the host.'
+  zh: '在 DeepSeek Harness 中通过可配置的模型服务生成和编辑图像、音频与视频，并在本机抽取视频帧或转写语音。'
+icon: https://raw.githubusercontent.com/CM-Silence/dsh-mo-anything/master/icon.png

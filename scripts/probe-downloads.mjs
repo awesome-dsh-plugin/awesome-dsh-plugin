@@ -38,11 +38,20 @@
  * Usage: node scripts/probe-downloads.mjs
  */
 import fs from 'node:fs'
-import { downloadWindow, downloadResult } from './download-window.mjs'
+import {
+  downloadWindow,
+  downloadResult,
+  npmmirrorDownloadResult,
+  existingNpmEntry,
+  combineDownloads,
+} from './download-window.mjs'
 
 const NPM_MAP_FILE = 'data/npm-map.json'
 const DOWNLOADS_FILE = 'data/downloads.json'
 const CONCURRENCY = 8
+const NPMMIRROR_CONCURRENCY = Math.max(1, Number(process.env.NPMMIRROR_CONCURRENCY ?? 12))
+const SKIP_NPMMIRROR = process.env.SKIP_NPMMIRROR === '1'
+const MIRROR_CIRCUIT_LIMIT = 30
 const BATCH_SIZE = 128
 const RECHECK_DAYS = Number(process.env.PROBE_RECHECK_DAYS ?? 1)
 const PROBE_ALL = process.env.PROBE_ALL === '1'
@@ -67,15 +76,18 @@ const today = new Date().toISOString().slice(0, 10)
 const window = downloadWindow()
 const period = `${window.start}:${window.end}`
 
-const fresh = (entry) =>
+const freshWindow = (entry) =>
   !PROBE_ALL
   && entry !== undefined
   && entry.checkedAt
   && entry.start === window.start && entry.end === window.end
   && (Date.now() - new Date(entry.checkedAt).getTime()) / 86400000 <= RECHECK_DAYS
 
-const pending = published.filter(([url]) => !fresh(map[url]))
-console.log(`${pending.length} to probe${PROBE_ALL ? ' (PROBE_ALL)' : ''}`)
+const freshNpm = (entry) => freshWindow(entry) && existingNpmEntry(entry, window) !== null
+const freshMirror = (entry) => freshWindow(entry) && Number.isSafeInteger(entry?.npmmirror) && entry.npmmirror >= 0
+
+const pending = published.filter(([url]) => !freshNpm(map[url]))
+console.log(`${pending.length} to probe on npmjs.org${PROBE_ALL ? ' (PROBE_ALL)' : ''}`)
 
 // api.npmjs.org rate-limits a runner after roughly 40 individual requests and
 // then rejects the rest instantly. Measured on 2026-08-19: the scoped loop's
@@ -107,8 +119,32 @@ async function fetchJson(url, { attempts = 6 } = {}) {
   }
 }
 
+async function fetchStatusJson(url, { attempts = 4 } = {}) {
+  let wait = 800
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(url, {
+      headers: { accept: 'application/json', 'user-agent': 'awesome-dsh-plugin-downloads-probe' },
+      signal: AbortSignal.timeout(10000),
+    })
+    if (res.ok || res.status === 404) {
+      let body = null
+      try { body = await res.json() } catch { body = null }
+      return { status: res.status, body }
+    }
+    if ((res.status === 429 || res.status >= 500) && attempt < attempts) {
+      const after = Number(res.headers.get('retry-after'))
+      await sleep(Number.isFinite(after) && after > 0 ? after * 1000 : wait)
+      wait *= 2
+      continue
+    }
+    throw new Error(`HTTP ${res.status}`)
+  }
+}
+
 let ok = 0
 let failed = 0
+// Fresh npmjs.org entries collected this run before combining with npmmirror.
+const npmFresh = new Map()
 // A failed probe is only harmless if there is something on disk to fall back
 // to. Where there is not, the entry publishes as `downloads: null` — which in
 // plugins.json is indistinguishable from "this plugin has no npm package at
@@ -127,7 +163,9 @@ for (let i = 0; i < unscoped.length; i += BATCH_SIZE) {
     const body = await fetchJson(`https://api.npmjs.org/downloads/point/${period}/${names.map(encodeURIComponent).join(',')}`)
     for (const [url, entry] of batch) {
       try {
-        map[url] = downloadResult(body, entry.npm, window, today)
+        const res = downloadResult(body, entry.npm, window, today)
+        npmFresh.set(url, res)
+        map[url] = combineDownloads(res, null, map[url])
         ok++
       } catch {
         failed++
@@ -147,7 +185,9 @@ const scoped = pending.filter(([, entry]) => entry.npm.startsWith('@'))
 async function probeScoped([url, entry]) {
   try {
     const body = await fetchJson(`https://api.npmjs.org/downloads/point/${period}/${encodeURIComponent(entry.npm)}`)
-    map[url] = downloadResult(body, entry.npm, window, today)
+    const res = downloadResult(body, entry.npm, window, today)
+    npmFresh.set(url, res)
+    map[url] = combineDownloads(res, null, map[url])
     ok++
   } catch {
     failed++ // keep whatever was already on disk
@@ -177,7 +217,62 @@ for (let i = 0; i < scoped.length; i++) {
 
 if (failed) {
   const kept = failed - failedNoPrior
-  console.log(`${failed} of ${pending.length} probe(s) failed — ${kept} kept a previous value, ${failedNoPrior} had none`)
+  console.log(`${failed} of ${pending.length} npmjs.org probe(s) failed — ${kept} kept a previous value, ${failedNoPrior} had none`)
+}
+
+// Secondary registry: registry.npmmirror.com (China CDN mirror, separate from
+// npmjs.org counts). Best-effort so an npmmirror outage never blocks publishing
+// npmjs.org counts: 404 = 0 mirror downloads; errors preserve any same-window
+// cached mirror count or fall back to npmjs.org-only.
+let mirrorOk = 0
+let mirrorFailed = 0
+if (!SKIP_NPMMIRROR) {
+  const pendingMirror = published
+    .map(([url, entry]) => {
+      const npmBase = npmFresh.get(url) ?? existingNpmEntry(map[url], window)
+      if (npmBase === null) return null
+      if (!npmFresh.has(url) && freshMirror(map[url])) return null
+      return [url, entry.npm, npmBase]
+    })
+    .filter(Boolean)
+
+  console.log(`${pendingMirror.length} to probe on npmmirror`)
+  let nextIdx = 0
+  let consecutiveFailures = 0
+  let circuitOpen = false
+
+  async function mirrorWorker() {
+    while (!circuitOpen) {
+      const i = nextIdx++
+      if (i >= pendingMirror.length) return
+      const [url, name, npmBase] = pendingMirror[i]
+      try {
+        const { status, body } = await fetchStatusJson(
+          `https://registry.npmmirror.com/downloads/point/${period}/${encodeURIComponent(name)}`,
+        )
+        const mirrorCount = npmmirrorDownloadResult(status, body, name, window)
+        map[url] = combineDownloads(npmBase, mirrorCount, map[url])
+        mirrorOk++
+        consecutiveFailures = 0
+      } catch {
+        mirrorFailed++
+        consecutiveFailures++
+        if (consecutiveFailures >= MIRROR_CIRCUIT_LIMIT) {
+          circuitOpen = true
+          console.warn(`npmmirror circuit breaker tripped after ${consecutiveFailures} consecutive failures — keeping npmjs.org counts`)
+          return
+        }
+      }
+      if ((i + 1) % 500 === 0 || i + 1 === pendingMirror.length) {
+        console.log(`npmmirror ${Math.min(i + 1, pendingMirror.length)}/${pendingMirror.length} (ok=${mirrorOk}, failed=${mirrorFailed})`)
+      }
+    }
+  }
+
+  if (pendingMirror.length > 0) {
+    await Promise.all(Array.from({ length: Math.min(NPMMIRROR_CONCURRENCY, pendingMirror.length) }, mirrorWorker))
+    console.log(`npmmirror finished: ${mirrorOk} refreshed, ${mirrorFailed} failed`)
+  }
 }
 
 // Drop entries no longer published (probe-npm.mjs's own verdict is authority
@@ -226,11 +321,11 @@ if (coverage < MIN_COVERAGE) {
   console.error('broke (quota, npmjs.org outage) has recovered; PROBE_ALL=1 forces a full refresh.')
   process.exit(1)
 }
-if (ok === 0 && pending.length) {
+if (ok === 0 && mirrorOk === 0 && pending.length) {
   console.log(`${DOWNLOADS_FILE} left as-is (${have} packages, nothing new to record)`)
   process.exit(0)
 }
 
 const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)))
 fs.writeFileSync(DOWNLOADS_FILE, JSON.stringify(sorted, null, 1) + '\n')
-console.log(`downloads.json written: ${Object.keys(sorted).length} packages (${ok} refreshed this run)`)
+console.log(`downloads.json written: ${Object.keys(sorted).length} packages (${ok} npm + ${mirrorOk} npmmirror refreshed this run)`)

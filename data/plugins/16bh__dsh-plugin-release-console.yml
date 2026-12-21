@@ -1,0 +1,7 @@
+url: https://github.com/16bh/dsh-plugin-release-console
+name: 16bh/dsh-plugin-release-console
+category: dev
+description:
+  en: 'Release console: a dedicated DSH left-sidebar panel that audits the personal plugin repositories under a local directory, showing each one''s workspace, upstream, latest release, commits that landed after that release and whether it is the latest GitHub release, checking that every repository carries a repository-level Git identity whose GitHub owner and noreply e-mail match, explaining what changed and why this release or the next one is due, and handing each plugin to a bound DSH session that re-reads the real state and then commits, pushes or releases it. Note: registers HTTP routes without DSH route admission.'
+  zh: 插件发布台：DSH 左侧栏独立面板，巡检本地目录下的个人插件仓库，展示每个仓库的工作区、上游、最新发布版本、发布之后新增的提交以及是否为 Latest Release，校验各仓库是否设置了与 GitHub owner 及 noreply 邮箱匹配的仓库级 Git 身份，解释改了什么以及为何建议本次发版或留到下版，并把每个插件交给绑定会话，由 Agent 重新读取实际状态后再提交、推送或发版。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/16bh/dsh-plugin-release-console/releases/latest/download/dsh-plugin-release-console.tgz
