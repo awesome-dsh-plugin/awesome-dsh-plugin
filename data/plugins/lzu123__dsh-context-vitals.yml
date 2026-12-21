@@ -1,0 +1,6 @@
+url: https://github.com/lzu123/dsh-context-vitals
+name: lzu123/dsh-context-vitals
+category: ui
+description:
+  en: A local sidebar dashboard for conversation risk scoring, context and turn metrics, anomaly notes, and one-click handoff memos.
+  zh: 本地侧栏对话状态仪表盘，提供风险评分、上下文与轮次指标、异常标注和交接文档。
