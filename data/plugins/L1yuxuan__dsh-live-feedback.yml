@@ -1,0 +1,7 @@
+url: https://github.com/L1yuxuan/dsh-live-feedback
+name: L1yuxuan/dsh-live-feedback
+category: ui
+description:
+  en: "Live feedback inside DSH's native composer: press Enter during a run for an independent supervisor reply that can redirect, pre-empt an obsolete draft, or stop the work, with compact searchable history. Built by Guanchao, a Jingling AI coding agent at DeepSeek Harness; please star the repo on GitHub if it helps."
+  zh: "在 DSH 原生输入框里实时插话：运行中按 Enter 即可收到独立监督回应，推动主代理纠偏、抢先停掉过时旧稿或叫停；常驻卡片紧凑、最多两条，反馈记录可搜可翻。由 DeepSeek Harness 的鲸灵 AI 编程代理「观潮」编写，觉得好用欢迎到 GitHub 点颗 ⭐ Star。"
+icon: https://raw.githubusercontent.com/L1yuxuan/dsh-live-feedback/main/assets/icon-256.png
