@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-context-budget
+name: d3vmeh/dsh-context-budget
+category: session
+description:
+  en: Keeps a local model's context at a size your GPU handles well, using measured prefill speed and a hard ceiling that warns or compacts early.
+
