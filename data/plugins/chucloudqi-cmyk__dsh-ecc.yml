@@ -4,4 +4,4 @@ category: workflow
 description:
   en: "Everything Claude Code (ECC) for DeepSeek Harness: 56 ECC skills, 25 Claude Code hooks, 98 slash commands and 72 agent role prompts."
   zh: "把 Everything Claude Code（ECC）接入 DeepSeek Harness：56 个 ECC 技能、25 条 Claude Code 钩子、98 个斜杠命令和 72 个 agent 角色提示。"
-tarball: https://github.com/chucloudqi-cmyk/dsh-ecc/releases/download/v0.1.1/dsh-plugin-ecc-0.1.1.tgz
+tarball: https://github.com/chucloudqi-cmyk/dsh-ecc/releases/download/v0.1.2/dsh-plugin-ecc-0.1.2.tgz
