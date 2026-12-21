@@ -2,6 +2,6 @@ url: https://github.com/xian-yu-zhao/dsh-context-manager
 name: xian-yu-zhao/dsh-context-manager
 category: session
 description:
-  en: 'Manages the model context of a DSH session: removes single messages or whole conversation turns (roll back to the start of a turn) and can restore them later.'
-  zh: '管理 DSH 会话的模型上下文：按条或按整轮移除消息（可回退到某一轮的开始），之后还能恢复。'
-tarball: https://github.com/xian-yu-zhao/dsh-context-manager/releases/download/v1.11.1/xian-yu-zhao-dsh-context-manager-1.11.1.tgz
+  en: 'Removes single messages or whole conversation turns from a DSH session''s model context without touching the raw log — restorable later; old tool results are auto-pruned by default.'
+  zh: '把某一条消息或整整一轮对话从模型上下文里摘掉，原始日志不改，摘掉的还能放回去；默认自动清理旧工具结果。'
+tarball: https://github.com/xian-yu-zhao/dsh-context-manager/releases/download/v1.12.0/xian-yu-zhao-dsh-context-manager-1.12.0.tgz

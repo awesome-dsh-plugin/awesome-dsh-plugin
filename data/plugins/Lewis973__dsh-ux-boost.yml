@@ -1,0 +1,7 @@
+url: https://github.com/Lewis973/dsh-ux-boost
+name: Lewis973/dsh-ux-boost
+category: ui
+description:
+  en: DSH UX plugin that merges same-name model rows across providers with hover channel switching, folds settings with a selectable default-open section, adds a lightweight session delete card, sidebar pin management and global AGENTS.md reminders, offers optional answer-first output and local skill routing (suggest/auto-load with the skill_find search tool), and bundles the HarnessMM core for guarded tool-decision reuse and protected recursive self-improvement.
+  zh: DSH 体验优化插件：模型渠道合并（同名模型并成一行、悬停切换渠道）、设置页折叠（可选默认打开项）、会话永久删除（轻量确认卡片）、侧栏置顶管理、全局约束提醒、答案先行 / 精简输出（可选）、Skill 路由（仅提醒 / 自动加载 + skill_find 搜索），并内置 HarnessMM 核心（受守卫的工具决策复用、受保护的递归自我改进）。
+tarball: https://github.com/Lewis973/dsh-ux-boost/releases/download/v1.2.5/local-dsh-ux-boost-1.2.5.tgz

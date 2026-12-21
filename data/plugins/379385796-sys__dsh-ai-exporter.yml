@@ -2,6 +2,6 @@ url: https://github.com/379385796-sys/dsh-ai-exporter
 name: 379385796-sys/dsh-ai-exporter
 category: session
 description:
-  en: Export current or historical DSH conversations, including selected turns, to TXT, Markdown and searchable PDF through a Windows native save dialog.
-  zh: 通过 Windows 原生保存窗口，将当前或历史 DSH 会话及选定轮次导出为 TXT、Markdown 和可搜索 PDF。
-tarball: https://github.com/379385796-sys/dsh-ai-exporter/releases/download/v0.1.8/dsh-ai-exporter-0.1.8.tgz
+  en: Export current or historical DSH conversations, including selected turns, to TXT, Markdown and searchable PDF through a Windows native save dialog. v0.1.9 targets Windows DSH Desktop 0.3.0-rc.4; 0.2.2-rc.5 uses v0.1.8. PDF rendering uses an existing Edge or Chrome installation.
+  zh: 通过 Windows 原生保存窗口，将当前或历史 DSH 会话及选定轮次导出为 TXT、Markdown 和可搜索 PDF。v0.1.9 面向 Windows DSH Desktop 0.3.0-rc.4；0.2.2-rc.5 请使用 v0.1.8。PDF 渲染使用本机已有的 Edge 或 Chrome。
+tarball: https://github.com/379385796-sys/dsh-ai-exporter/releases/download/v0.1.9/dsh-ai-exporter-0.1.9.tgz

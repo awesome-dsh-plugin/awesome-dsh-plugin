@@ -1,0 +1,8 @@
+url: https://github.com/hongxin/tim-3d-studio
+name: hongxin/tim-3d-studio
+category: tools
+description:
+  en: 'Exact rational NURBS, Catmull–Clark/Loop subdivision and Sculta solids in a live 3D Studio shared with the DeepSeek Harness chat agent. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 对话与实时 3D 造型台共享的文档中，进行精确有理 NURBS、Catmull–Clark/Loop 细分与 Sculta 实体建模。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/hongxin/tim-3d-studio/main/docs/assets/icon-180.png
+tarball: https://github.com/hongxin/tim-3d-studio/releases/latest/download/tim-harness-3d-modeling.tgz

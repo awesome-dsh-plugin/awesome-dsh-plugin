@@ -3,5 +3,5 @@ name: LiuZhiDun/continue-learning
 category: memory
 icon: https://raw.githubusercontent.com/LiuZhiDun/continue-learning/main/icon-180.png
 description:
-  en: A learning layer that helps AI agents remember what was learned in conversation, turning it into FSRS-scheduled flashcards, source-backed reviews, and a local-first Markdown knowledge base.
-  zh: 给 AI Agent 加一个「记得住」的学习层，把对话里的理解变成 FSRS 间隔复习卡片、带来源与判据的回顾，并沉淀为本地优先的 Markdown 知识库。
+  en: A local learning layer that turns your AI agent into a coach, it teaches and demonstrates in conversation, captures understanding as source-backed cards, guides recall, and distills it into portable Markdown pages with FSRS scheduling.
+  zh: 装在 AI Agent 里的本地学习层，Agent 当你的教练，在对话里教你、示范，把理解收成带来源的卡片，再带你回忆、指出差距；FSRS 安排复习，理解沉淀成可带走的 Markdown 知识页。

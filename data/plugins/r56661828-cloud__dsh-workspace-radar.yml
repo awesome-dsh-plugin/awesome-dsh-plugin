@@ -2,5 +2,5 @@ url: https://github.com/r56661828-cloud/dsh-workspace-radar
 name: r56661828-cloud/dsh-workspace-radar
 category: session
 description:
-  en: Adds a session radar entry to the DSH Web sidebar that opens a panel of sessions grouped by workspace, with running, unread and awaiting-confirmation cards that filter the list, plus a state-driven notification card for each session; unread marks are kept by the host so they agree across browsers. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 在 DSH Web 侧栏加一个「会话雷达」入口，点开是按工作区分组的会话面板，进行中、未读、待确认三张状态卡可作筛选，另有每个会话一条、随状态出现和消失的通知卡；未读标记由 Host 保存，跨浏览器一致。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: Adds a session radar entry to the DSH Web sidebar that opens a panel of sessions grouped by workspace, with running, unread and awaiting-confirmation cards that filter the list, plus a state-driven notification card for each session; unread marks are kept by the host so they agree across browsers (requires DSH >= 0.3.0-rc.2).
+  zh: 在 DSH Web 侧栏加一个「会话雷达」入口，点开是按工作区分组的会话面板，进行中、未读、待确认三张状态卡可作筛选，另有每个会话一条、随状态出现和消失的通知卡；未读标记由 Host 保存，跨浏览器一致（需要 DSH >= 0.3.0-rc.2）。

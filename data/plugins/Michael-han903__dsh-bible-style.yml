@@ -1,0 +1,7 @@
+url: https://github.com/Michael-han903/dsh-bible-style
+name: Michael-han903/dsh-bible-style
+category: fun
+description:
+  en: 'Adds a /bible slash command that rewrites a sentence in Chinese scripture-like prose, with seven styles (和合本, 创世记, 律法, 先知, 诗篇, 福音书, 箴言), using the current DSH model.'
+  zh: '提供 /bible 命令，把一句话改写成中文圣经体，支持和合本、创世记、律法、先知、诗篇、福音书、箴言七种风格，并调用当前 DSH 模型完成改写。'
+tarball: https://github.com/Michael-han903/dsh-bible-style/releases/download/v1.0.0/dsh-bible-style-1.0.0.tgz

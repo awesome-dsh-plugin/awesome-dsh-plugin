@@ -1,0 +1,6 @@
+url: https://github.com/kokodayyyo/dsh-context-trimmer
+name: kokodayyyo/dsh-context-trimmer
+category: session
+description:
+  en: 'Per-turn context editing for DSH sessions: remove intermediate tool calls from a turn, delete whole question-answer turns, or replace a contiguous range of turns with a summary. Optional model tools for the same actions are gated by per-session switches and can require user confirmation before writing.'
+  zh: '为 DSH 会话按轮次修剪模型可见的上下文：可移除某一轮中间的工具调用、删除整轮问答，或把连续若干轮替换为一段摘要。对应的模型工具可分别开启，开关按会话生效，并支持写入前弹出确认卡片。'

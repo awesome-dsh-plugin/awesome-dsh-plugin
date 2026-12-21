@@ -71,25 +71,6 @@ const CAT_IDS = ENTRY_CAT_IDS
 const ldSafe = (s) => s.replaceAll('<', '\\u003c')
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-// ── advertising ─────────────────────────────────────────────────────────────
-// One AdSense head tag, gated behind a build variable. Unset — the default —
-// emits nothing at all, so an unconfigured build is byte-identical to an
-// ad-free one and no third-party script is requested.
-//
-// Auto ads decide placement from this tag alone, so there is no slot markup to
-// write and no reserved height to get wrong. The publisher id is a `vars`
-// entry rather than a secret because it ships in the HTML either way.
-const ADSENSE_CLIENT = process.env.ADSENSE_CLIENT || ''
-const adHead = () =>
-  ADSENSE_CLIENT
-    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>\n`
-    : ''
-// The token sits on its own line in every template, so the match takes the
-// newline with it. Otherwise an unconfigured build leaves a blank line behind
-// and "identical to an ad-free build" stops being literally true — which is
-// the one claim about this feature worth being able to check by diffing.
-const AD_HEAD_TOKEN = '__AD_HEAD__\n'
-
 // Comments are deliberately opt-in. A half-configured widget would otherwise
 // turn every detail page into a broken third-party request, so fail loudly only
 // when a maintainer says it is ready to ship.
@@ -182,13 +163,21 @@ const N = ordered.length
 // ever written back; git history is the ledger.
 const dates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {}
 const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
+const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
+const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
+// Missing (not yet bootstrapped, or an entry with no npm package) is a
+// normal, permanent state for most entries — unlike stars.json, absence
+// here needs no publish-blocking floor of its own: probe-downloads.mjs
+// already refuses to WRITE the file on a bad run, so whatever is on disk is
+// the last known-good result, or nothing yet.
+const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 
 // The plugin market index (format 1) that hosts read as a market source.
 // Built here rather than in a second pass so the page can tell whether THIS
 // deploy actually carries one: a push build restores the probe cache, and a
 // cache from before the publish-time field existed lists nothing — in that
 // case the panel is left out instead of advertising a URL that 404s.
-const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, locales: LOCALES, origin: ORIGIN })
+const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, starsMap, downloadsMap, locales: LOCALES, origin: ORIGIN })
 const indexBuilt = builtIndex.index.plugins.length > 0
 // Minified, not pretty: the host that reads this has a fixed 15 s fetch
 // timeout (dsh 0.2.1 `fetchTimeoutMs`), and one-space indentation added 25%
@@ -199,14 +188,6 @@ if (indexBuilt) fs.writeFileSync('docs/index.json', JSON.stringify(builtIndex.in
   const unpublished = skipped.noNpm + skipped.noVersion
   console.log(`index: ${index.plugins.length} listed (${unpublished} entries have no npm package or version yet${skipped.noPublishTime > 0 ? `, ${skipped.noPublishTime} await a publish-time probe` : ''})`)
 }
-const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
-const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
-// Missing (not yet bootstrapped, or an entry with no npm package) is a
-// normal, permanent state for most entries — unlike stars.json, absence
-// here needs no publish-blocking floor of its own: probe-downloads.mjs
-// already refuses to WRITE the file on a bad run, so whatever is on disk is
-// the last known-good result, or nothing yet.
-const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 // Capability disclosure (#401), from probe-capabilities.mjs. An entry absent
 // here was NOT scanned — the surfaces print that as 未检出, never as clean.
 const capabilitiesMap = fs.existsSync('data/capabilities.json') ? JSON.parse(fs.readFileSync('data/capabilities.json', 'utf8')) : {}
@@ -905,6 +886,8 @@ for (const loc of LOCALES) {
     .replaceAll('__GUIDES__', () => loc.guidesPath)
     .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__EDITORIAL_BAND__', () => buildHomeEditorialBand(loc))
     .replaceAll('__LANG_REDIRECT__', () => langRedirect(loc))
     .replaceAll('__FEED__', () => loc.feed)
@@ -919,7 +902,6 @@ for (const loc of LOCALES) {
     .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
     .replaceAll('__CARD_COUNT__', () => String(N))
     .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, N)))
-    .replaceAll(AD_HEAD_TOKEN, () => adHead())
   for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
   fs.mkdirSync(loc.out.split('/').slice(0, -1).join('/'), { recursive: true })
   fs.writeFileSync(loc.out, page)
@@ -975,6 +957,8 @@ for (const loc of LOCALES) {
       .replaceAll('__GUIDES__', () => loc.guidesPath)
       .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__EDITORIAL_BAND__', () => (flagship ? buildCategoryEditorialBand(loc, id) : ''))
       .replaceAll('__LANG_REDIRECT__', () => '')
       .replaceAll('__FEED__', () => loc.feed)
@@ -985,7 +969,6 @@ for (const loc of LOCALES) {
       .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
       .replaceAll('__CARD_COUNT__', () => String(n))
       .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, n)))
-      .replaceAll(AD_HEAD_TOKEN, () => (flagship ? adHead() : ''))
     for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
     const outDir = loc.out.replace(/index\.html$/, '') + id
     fs.mkdirSync(outDir, { recursive: true })
@@ -1025,6 +1008,8 @@ function renderProsePage(loc, { bodyFile, pagePath, title, desc, pathFor }) {
     .replaceAll('__GUIDES__', () => loc.guidesPath)
     .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
       .map((l) => `<a class="lang-btn" href="${pathFor(l)}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
     .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(bodyFile, 'utf8').trimEnd())
@@ -1047,6 +1032,20 @@ for (const loc of LOCALES) {
     title: loc.ABOUT_TITLE,
     desc: loc.ABOUT_DESC,
     pathFor: (l) => l.aboutPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.termsBody,
+    pagePath: loc.termsPath,
+    title: loc.TERMS_TITLE,
+    desc: loc.TERMS_DESC,
+    pathFor: (l) => l.termsPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.contactBody,
+    pagePath: loc.contactPath,
+    title: loc.CONTACT_TITLE,
+    desc: loc.CONTACT_DESC,
+    pathFor: (l) => l.contactPath,
   })
 }
 
@@ -1087,7 +1086,6 @@ for (const loc of LOCALES) {
     .replaceAll('__LANG__', () => loc.htmlLang)
     .replaceAll('__TITLE__', () => esc(loc.GUIDES_TITLE))
     .replaceAll('__DESC__', () => esc(loc.GUIDES_DESC))
-    .replaceAll(AD_HEAD_TOKEN, () => adHead())
     .replaceAll('__URL__', () => indexUrl)
     .replaceAll('__HREFLANGS__', () => indexHreflangs)
     .replaceAll('__OG_TYPE__', () => 'website')
@@ -1097,6 +1095,8 @@ for (const loc of LOCALES) {
     .replaceAll('__GUIDES__', () => loc.guidesPath)
     .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
       .map((l) => `<a class="lang-btn" href="${l.guidesPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
     .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><span>${loc.strings.NAV_GUIDES}</span>`)
@@ -1169,7 +1169,6 @@ ${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(
       .replaceAll('__LANG__', () => loc.htmlLang)
       .replaceAll('__TITLE__', () => esc(`${copy.title} — Awesome DSH Plugin`))
       .replaceAll('__DESC__', () => esc(copy.desc))
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => gHreflangs)
       .replaceAll('__OG_TYPE__', () => 'article')
@@ -1179,6 +1178,8 @@ ${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(
       .replaceAll('__GUIDES__', () => loc.guidesPath)
       .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
         .map((l) => `<a class="lang-btn" href="${l.guidesPath}${g.slug}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
       .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><a href="${loc.guidesPath}">${loc.strings.NAV_GUIDES}</a><span class="sep">/</span><span>${esc(g.tag[loc.code])}</span>`)
@@ -1500,12 +1501,10 @@ ${readmeHtml}
       .replaceAll('__GUIDES__', () => loc.guidesPath)
       .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}p/${slugHref(e.slug)}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__CAT_URL__', () => catUrl)
-      // Plugin detail pages embed third-party GitHub READMEs, so they deliberately
-      // carry no AdSense script — ads only run on our own original editorial and
-      // flagship category pages.
-      .replaceAll(AD_HEAD_TOKEN, () => '')
       .replaceAll('__CAT_NAME__', () => loc.categories[e.cat])
       .replaceAll('__P_SHORT__', () => esc(short))
       .replaceAll('__P_H1__', () => h1)
