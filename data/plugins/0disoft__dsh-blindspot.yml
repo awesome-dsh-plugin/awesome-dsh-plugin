@@ -1,0 +1,6 @@
+url: https://github.com/0disoft/dsh-blindspot
+name: 0disoft/dsh-blindspot
+category: dev
+description:
+  en: 'Adds task-specific coding reminders for DeepSeek Flash and can verify approved JavaScript edits and suggest patches for supported patterns.'
+  zh: '为 DeepSeek Flash 提供与当前任务相关的编程提示，经用户授权后可检查 JavaScript 文件的修改，并针对支持的代码模式提供补丁建议。'
