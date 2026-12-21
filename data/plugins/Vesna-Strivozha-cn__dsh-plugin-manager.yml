@@ -1,0 +1,6 @@
+url: https://github.com/Vesna-Strivozha-cn/dsh-plugin-manager
+name: Vesna-Strivozha-cn/dsh-plugin-manager
+category: ui
+description:
+  zh: '自整合包工坊（dsh-modpack-kit）拆分出的独立插件管理页。一页启停、搜索和分组插件，分组可与插件市场同步。市场目录与 npm 双源查更新，支持单个或一键更新；重装可保留配置，删除会清理残留。还能检查插件兼容性与缺失依赖，并一键补齐缺失的前置依赖。在悬浮窗里看任务进度，也有多套配色和测试模式。想获得更好的体验，欢迎使用整合包工坊（npm：https://www.npmjs.com/package/dsh-modpack-kit；GitHub：https://github.com/Vesna-Strivozha-cn/dsh-modpack-kit）。开源协议仅禁止商用。'
+  en: 'A standalone plugin manager split from Modpack Hub (dsh-modpack-kit). Enable, disable, search, and group plugins on one page, with groups synced to the plugin marketplace. Check updates from both the marketplace catalog and npm, update one or more in one click, reinstall while keeping your settings, or remove a plugin and clean up leftovers. Check plugin compatibility and missing dependencies, and fix missing dependencies in one click. Follow task progress in a floating window, switch between several color themes, or try Test Mode. For the full experience, try Modpack Hub (npm: https://www.npmjs.com/package/dsh-modpack-kit; GitHub: https://github.com/Vesna-Strivozha-cn/dsh-modpack-kit). The open-source license only prohibits commercial use.'
