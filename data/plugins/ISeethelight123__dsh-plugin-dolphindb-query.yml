@@ -1,6 +1,7 @@
 url: https://github.com/ISeethelight123/dsh-plugin-dolphindb-query
 name: ISeethelight123/dsh-plugin-dolphindb-query
 category: tools
+tarball: https://github.com/ISeethelight123/dsh-plugin-dolphindb-query/releases/download/v1.0.0/dsh-plugin-dolphindb-query-1.0.0.tgz
 description:
   en: Adds the dolphindb_query tool so agents can run paged DolphinDB queries through the DolphinDB REST API.
   zh: 添加 dolphindb_query 工具，让智能体通过 DolphinDB REST API 执行查询并分页返回结果。
