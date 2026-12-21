@@ -1,0 +1,11 @@
+url: https://github.com/9527gxfc/dsh-session-cleaner
+
+name: 9527gxfc/dsh-session-cleaner
+
+category: session
+
+description:
+
+  en: Adds a sidebar entry that lists sessions in the current workspace and archived sessions, permanently deletes selected sessions with their exclusive image attachments, and prunes orphaned images. Deletion is irreversible and always asks for confirmation.
+
+  zh: 在左侧栏添加入口，列出当前工作区会话和已归档会话，可彻底删除选中会话及其独占的图片附件，并清理孤立图片。删除不可恢复，且每次都会二次确认。
