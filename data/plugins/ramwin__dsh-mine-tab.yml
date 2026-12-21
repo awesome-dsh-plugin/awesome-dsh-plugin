@@ -1,0 +1,6 @@
+url: https://github.com/ramwin/dsh-mine-tab
+name: ramwin/dsh-mine-tab
+category: ui
+description:
+  en: 'Adds a Mine tab to the right of the conversation view tabs that lists only your own inputs and choices — messages, question answers, approval decisions, slash commands, and action-card choices — in chronological order without AI output, so a long session is easy to recall.'
+  zh: '在会话顶部「对话」「轨迹」等标签右侧新增「我的」标签，只按时间顺序显示你自己的输入与选择——消息、问答选择、审批决定、斜杠命令与动作卡片选择，不显示 AI 输出，方便几十轮之后快速回忆起这个会话在做什么。'
