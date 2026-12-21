@@ -3,5 +3,5 @@ name: shuxidemosheng/dsh-almanac
 category: fun
 icon: https://raw.githubusercontent.com/shuxidemosheng/dsh-almanac/main/assets/icon-512.png
 description:
-  en: 'Chinese almanac toolbox: daily Yi/Ji almanac (lunar date, GanZhi, ChongSha, Yellow/Black Road deity), BaZi four-pillar chart with DaYun when the gender is given, auspicious-day picking over a date range, and Guanyin oracle lots with a per-zodiac daily fortune. All computation is local; the plugin makes no network requests.'
-  zh: '老黄历工具箱：今日宜忌、农历干支、冲煞、黄道黑道，八字排盘（提供性别时含大运），范围内择吉日，观音灵签与生肖每日运势。纯本地计算，无网络请求。'
+  en: 'Chinese almanac and calendar toolbox: daily Yi/Ji almanac (lunar date, GanZhi, ChongSha, Yellow/Black Road deity, auspicious and inauspicious deities, 28 mansions, hourly fortunes, solar-term phenology), BaZi four-pillar chart with DaYun when the gender is given, auspicious-day picking over a date range, Guanyin oracle lots with a per-zodiac daily fortune, divination panels (LiuYao, MeiHua, XiaoLiuRen, ZiWei), local check-in streaks with a yearly review, and local calendar events with reminders. All computation is local; the plugin makes no network requests.'
+  zh: '老黄历与日历工具箱：今日宜忌、农历干支、冲煞、黄道黑道、吉神宜趋与凶神宜忌、二十八宿、时辰宜忌、节气物候，八字排盘（提供性别时含大运），范围内择吉日，观音灵签与生肖每日运势，六爻/梅花/小六壬/紫微占卜面板，本地打卡记录与年度回顾，本地日程与提醒。纯本地计算，无网络请求。'

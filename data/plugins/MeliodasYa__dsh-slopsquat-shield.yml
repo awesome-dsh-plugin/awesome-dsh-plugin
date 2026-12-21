@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-slopsquat-shield
+name: MeliodasYa/dsh-slopsquat-shield
+category: security
+description:
+  en: 'Pre-install package hallucination (Slopsquatting), typosquat, and lifecycle-script firewall across npm, pnpm, yarn, bun, pip, uv, and cargo with offline edit-distance checks and live registry probes.'
+  zh: 'AI 幻觉包投毒（Slopsquatting）与拼写仿冒前置防火墙：覆盖 7 大包管理器，结合离线编辑距离与官方源实时探测拦截 404 幽灵包、未满 30 天新包及安装钩子。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-slopsquat-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-slopsquat-shield/releases/download/v0.1.0/dsh-slopsquat-shield-0.1.0.tgz

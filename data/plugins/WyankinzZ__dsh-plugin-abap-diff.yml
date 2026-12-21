@@ -2,7 +2,7 @@ url: https://github.com/WyankinzZ/dsh-plugin-abap-diff
 name: WyankinzZ/dsh-plugin-abap-diff
 category: dev
 icon: https://raw.githubusercontent.com/WyankinzZ/dsh-plugin-abap-diff/main/assets/icon.png
-tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.3.2/dsh-plugin-abap-diff-0.3.2.tgz
+tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.3.3/dsh-plugin-abap-diff-0.3.3.tgz
 description:
-  en: Read-only SAP ABAP change tracker and MCP behavior monitor supporting expert and hyperfocused SAP ADT modes, shadow Git history, active syntax/ATC/unit checks, read-only SAP object/TR/ST22 explorer, and multi-system read-only lock.
-  zh: 面向 abap-adt MCP（兼容 expert 与 hyperfocused 模式）的只读 SAP ABAP 变更追踪与 MCP 行为监控插件，支持影子 Git 版本历史、代码大纲、主动语法/ATC/单测质检、SAP 源码/TR/ST22 只读速查及多系统只读保护锁。
+  en: Read-only SAP ABAP change tracker and MCP behavior monitor supporting expert and hyperfocused SAP ADT modes, shadow Git history, active syntax/ATC/unit checks, SE80-style package/source/TR/ST22 explorer with outline quick-jump and multi-tab navigation, and multi-system read-only lock.
+  zh: 面向 abap-adt MCP（完整兼容 expert 与 hyperfocused 单入口模式）的只读 SAP ABAP 变更追踪与行为监控插件，支持影子 Git 版本历史、多行大纲快定位、主动语法/ATC/单测质检、SE80 风格对象/包/函数组/TR 明细/ST22 只读速查、多系统隔离与只读保护锁。

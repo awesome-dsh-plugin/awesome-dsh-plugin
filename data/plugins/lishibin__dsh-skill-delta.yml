@@ -1,0 +1,8 @@
+url: https://github.com/lishibin/dsh-skill-delta
+name: lishibin/dsh-skill-delta
+category: skill
+description:
+  en: Compares answers to the same test cases with the full SKILL.md and with one section omitted at a time. Shows paired outputs and changes in text checks, with a request budget preview and an offline example.
+  zh: 用同一批用例对照完整版 SKILL.md 和每次移除一段后的回答，逐条显示原文和文字检查结果的变化，支持预览请求预算和离线回放样例。
+icon: https://raw.githubusercontent.com/lishibin/dsh-skill-delta/8f7ad46da18023fa93fb6b46b1f054ac69be27b9/docs/icon.png
+tarball: https://github.com/lishibin/dsh-skill-delta/releases/download/v0.1.0/dsh-skill-delta-0.1.0.tgz

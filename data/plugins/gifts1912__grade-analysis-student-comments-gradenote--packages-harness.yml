@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/grade-analysis-student-comments-gradenote/tree/main/packages/harness
+name: gifts1912/grade-analysis-student-comments-gradenote#harness
+category: tools
+description:
+  en: 'Grade Analysis & Student Comments · GradeNote: imports an Excel score sheet, computes averages, pass rates, score bands and progress between exams, and drafts an end-of-term comment for each student from the teacher''s keywords. Names are replaced with codes before the model sees them.'
+  zh: '成绩分析与学生评语生成 · GradeNote：导入 Excel 成绩表，算出均分、优秀率、及格率、分数段和进退步，按老师给的关键词为每个学生起草期末评语；成绩统计在本机完成，交给模型前学生姓名换成代号。'
+icon: https://raw.githubusercontent.com/gifts1912/grade-analysis-student-comments-gradenote/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/grade-analysis-student-comments-gradenote/releases/download/v0.1.4/dsh-grade-analysis-student-comments-gradenote-0.1.4.tgz

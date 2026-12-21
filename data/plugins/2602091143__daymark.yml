@@ -1,7 +1,8 @@
 url: https://github.com/2602091143/daymark
 name: 2602091143/daymark
 category: skill
-tarball: https://github.com/2602091143/daymark/releases/download/v0.3.1/dsh-skill-dashboard-0.3.1.tgz
+tarball: https://github.com/2602091143/daymark/releases/download/v0.4.0/dsh-skill-dashboard-0.4.0.tgz
 description:
   en: Daymark tracks manual and model skill usage, previews upstream changes, and shows new releases from starred GitHub repositories alongside a daily tech digest.
   zh: Daymark 分别统计手动与模型调用技能的情况，支持预览技能上游变更、跟踪 GitHub 收藏仓库的新版本和阅读每日技术资讯。
+icon: https://raw.githubusercontent.com/2602091143/daymark/main/docs/icon.png

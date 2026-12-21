@@ -1,0 +1,6 @@
+url: https://github.com/lovcoxin/dsh-plugin-universal-preview
+name: lovcoxin/dsh-plugin-universal-preview
+category: ui
+description:
+  en: 'Adds right-sidebar previews for legacy-encoded text, read-only hex views of arbitrary binaries, and font specimens.'
+  zh: '为右侧栏补上老编码文本预览、任意二进制的只读十六进制视图，以及字体试排。'

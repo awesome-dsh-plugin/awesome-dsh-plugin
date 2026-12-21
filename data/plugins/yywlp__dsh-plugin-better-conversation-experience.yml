@@ -1,0 +1,8 @@
+url: https://github.com/yywlp/dsh-plugin-better-conversation-experience
+name: yywlp/dsh-plugin-better-conversation-experience
+category: notify
+description:
+  en: 'Plays a short chime when a conversation finishes, fails, or needs your answer, shows how many conversations need attention as a red number on the taskbar icon (like Codex), and lists those conversations at the top of the left sidebar for one-click access.'
+  zh: '在会话完成、失败或需要人工回答问题时会发出提示音，并且会在任务栏图标右上角显示一个红色数字，表示需要处理的会话数量（类似于 Codex）。同时，在 DSH 内有会话遇到上述情况时，会在左侧会话栏最上方列出来，方便直接点击。'
+icon: https://raw.githubusercontent.com/yywlp/dsh-plugin-better-conversation-experience/main/assets/icon-512.png
+tarball: https://github.com/yywlp/dsh-plugin-better-conversation-experience/releases/download/v2.0.0/dsh-plugin-better-conversation-experience-2.0.0.tgz

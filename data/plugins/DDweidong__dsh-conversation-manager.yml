@@ -1,0 +1,6 @@
+url: https://github.com/DDweidong/dsh-conversation-manager
+name: DDweidong/dsh-conversation-manager
+category: session
+description:
+  en: Organize conversations into main and side branches, add assistant answers as decisions with optional notes, create memory-carrying sessions, and manually compact context.
+  zh: 将对话整理成主线与旁支，把 AI 回答添加为带可选备注的决策，创建继承所选上下文的记忆会话，并手动压缩上下文。

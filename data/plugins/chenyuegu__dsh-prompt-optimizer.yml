@@ -1,0 +1,7 @@
+url: https://github.com/chenyuegu/dsh-prompt-optimizer
+name: chenyuegu/dsh-prompt-optimizer
+category: ui
+description:
+  en: 'Adds a composer-toolbar button that rewrites the current draft into a clearer, more executable prompt using the conversation context, with selection-only optimization, a settings page for model and context, and local optimization history. Note: registers HTTP routes without DSH route admission.'
+  zh: 在输入框工具行加一个按钮，结合会话上下文把草稿改写成更适合 AI agent 执行的提示词并原地回填；支持选区优化、模型与上下文设置和本地优化历史。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/chenyuegu/dsh-prompt-optimizer/main/assets/icon-180.png

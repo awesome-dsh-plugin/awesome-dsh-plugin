@@ -3,5 +3,5 @@ name: pidongqianqian/dsh-session-content-search
 category: session
 icon: https://raw.githubusercontent.com/pidongqianqian/dsh-session-content-search/main/assets/icon-180.png
 description:
-  en: "Searches earlier sessions' messages, workspace file names, and optionally file contents from the @ menu, inserting the hit as a session or file reference."
-  zh: 在 @ 菜单里按会话正文、文件名或（可选的）文件正文搜索，并把命中项插入为会话或文件引用。
+  en: "Searches earlier sessions' messages, workspace file names, and optionally file contents from the @ menu, inserting the hit as a session or file reference. A host-side SQLite FTS5 index with CJK bigrams finds Chinese mid-sentence without spaces; it updates incrementally, covers every registered workspace, and keeps file contents off by default behind tickable extension and directory filters."
+  zh: 在 @ 菜单里按会话正文、文件名或（可选的）文件正文搜索，并把命中项插入为会话或文件引用。宿主侧 SQLite FTS5 索引按中文二元切分，不靠空格也能搜到句中；增量更新、覆盖全部已登记工作区，文件正文默认关闭，可按后缀勾选并逐项设置跳过哪些依赖、构建、缓存与运行时目录。

@@ -1,0 +1,7 @@
+url: https://github.com/LyaQanYi/dsh-openkodo
+name: LyaQanYi/dsh-openkodo
+category: model
+description:
+  en: Connects DeepSeek Harness to OpenKodo chat models with per-account model catalogs, plan quota windows and local session token usage.
+  zh: 将 OpenKodo 对话模型接入 DeepSeek Harness，提供按账号区分的模型目录、套餐额度窗口和本地会话 Token 用量。
+tarball: https://github.com/LyaQanYi/dsh-openkodo/releases/download/v0.1.1/dsh-openkodo-0.1.1.tgz

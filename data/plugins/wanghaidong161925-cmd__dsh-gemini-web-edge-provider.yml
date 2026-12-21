@@ -1,0 +1,6 @@
+url: https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider
+name: wanghaidong161925-cmd/dsh-gemini-web-edge-provider
+category: model
+description:
+  en: 'Google Gemini Web LLM provider for DSH: registers 4 modes (Hydrogen, Auto, Neon, Carbon) with 3 reasoning-effort tiers over zero-browser BG3 WebChannel streaming, JSON-bridged local tool calls, isolated Chromium cookie renewal, and post-turn GzXR5e chat cleanup.'
+  zh: '复用本地已登录 `gemini.google.com` 会话的 Gemini Web 模型源：提供 Hydrogen、自动、Neon、Carbon 四档模式与低/中/高三档思考等级，支持零浏览器 BG3 WebChannel 流式输出、DSH 本地工具调用、独立目录 Cookie 自动续期与对话后 GzXR5e 无痕清理。'

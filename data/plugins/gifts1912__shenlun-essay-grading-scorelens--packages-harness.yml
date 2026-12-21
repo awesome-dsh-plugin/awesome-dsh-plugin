@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/shenlun-essay-grading-scorelens/tree/main/packages/harness
+name: gifts1912/shenlun-essay-grading-scorelens#harness
+category: tools
+description:
+  en: 'Shenlun Essay Grading & Feedback · ScoreLens: grades practice essays for China''s civil service exam by extracting scoring points from the given materials with sources, marking each as hit, partial or missed, checking word count and structure, and writing comments into Word. Scores are for reference.'
+  zh: '申论批改与采分点分析 · ScoreLens：从给定材料抽出采分点并标出处，逐条判断作答命中、部分命中或遗漏，检查字数和结构，批注写回 Word，失分点存进本机档案；用于公务员考试（公考）申论练习，结果为参考评分。'
+icon: https://raw.githubusercontent.com/gifts1912/shenlun-essay-grading-scorelens/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/shenlun-essay-grading-scorelens/releases/download/v0.1.4/dsh-shenlun-essay-grading-scorelens-0.1.4.tgz

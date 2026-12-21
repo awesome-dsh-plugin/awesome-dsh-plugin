@@ -2,6 +2,7 @@ url: https://github.com/7icence1Z/dsh-context-classification
 name: 7icence1Z/dsh-context-classification
 category: session
 description:
-  en: Stores context window content by type and supports on-demand context recall.
-  zh: 按内容类型存储上下文窗口中的内容，并支持按需调回上下文。
+  en: Condenses long tool outputs locally, keeps key errors visible, and lets users verify, recall or restore archived results in place. Protects project rules and shows context usage.
+  zh: 自动精简冗长的工具输出，保留关键报错。支持本地归档校验、按需召回、原位恢复、项目规则保护和上下文占用可视化，无需额外调用大模型。
 icon: https://raw.githubusercontent.com/7icence1Z/dsh-context-classification/main/assets/icon-180.png
+tarball: https://github.com/7icence1Z/dsh-context-classification/releases/download/v0.1.1/dsh-context-classification-0.1.1.tgz

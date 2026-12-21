@@ -1,8 +1,0 @@
-url: https://github.com/Chip-G0202/PaperEcho/tree/main/integrations/dsh-cordis
-name: Chip-G0202/PaperEcho#dsh-cordis
-category: workflow
-description:
-  en: Automated academic literature tracking, AI-assisted screening, Zotero integration, and an embedded research workbench.
-  zh: 自动化学术文献追踪、AI 辅助筛选、Zotero 集成及内嵌科研工作台。
-tarball: https://github.com/Chip-G0202/PaperEcho/releases/download/dsh-v3.0.2/paperecho-dsh-cordis-3.0.2.tgz
-icon: https://raw.githubusercontent.com/Chip-G0202/PaperEcho/v3.0/desktop/electron/icons/paperecho.png
