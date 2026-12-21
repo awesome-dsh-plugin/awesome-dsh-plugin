@@ -1,0 +1,6 @@
+url: https://github.com/Pasumao/dsh-plugin-notify
+name: Pasumao/dsh-plugin-notify
+category: notify
+description:
+  en: 'Adds Windows-native Toast notifications to dsh when an agent finishes, stops, errors, waits for a choice, or closes a session, and injects a short Windows environment guidance section into the agent prompt.'
+  zh: 为 dsh 增加 Windows 原生 Toast 通知：agent 完成、停止、出错、等待选择或关闭会话时提醒，并向 agent 系统提示词注入一段简短的 Windows 环境防坑要点。

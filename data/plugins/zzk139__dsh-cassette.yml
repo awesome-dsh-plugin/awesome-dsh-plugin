@@ -1,0 +1,6 @@
+url: https://github.com/zzk139/dsh-cassette
+name: zzk139/dsh-cassette
+category: dev
+description:
+  en: "A flight recorder for agent runs: it records every streamed model response and every tool outcome to a per-workspace .cassette file, then replays the real agent loop from that tape with no network, no tool execution and no cost. A '从这一步分叉 / Redo from here' control on each completed Turn forks the session and carries that Turn's instruction into the child composer, and a right-Sidebar pane expands any tape into per-step model and tool rows."
+  zh: "给 Agent 装一台录像机：把每次模型流式响应和工具结果录进工作区的 .cassette 文件，之后可以零联网、零工具执行、零成本地重跑真实 agent loop。每个已完成轮次下的「从这里重来」会按该轮分叉并带回原话，右侧栏面板可把任意一盘磁带展开成逐条模型/工具步骤。"

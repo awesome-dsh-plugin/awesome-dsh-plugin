@@ -1,0 +1,6 @@
+url: https://github.com/bbbbbigbox/dsh-simple-answer
+name: bbbbbigbox/dsh-simple-answer
+category: session
+description:
+  en: Prompts the model to give concise Chinese replies, supports progress updates based on tool results, and requests one retry if the final answer is missing.
+  zh: 引导模型用简洁中文回答，支持根据工具结果汇报进度，最终答复缺失时提醒模型补答一次。

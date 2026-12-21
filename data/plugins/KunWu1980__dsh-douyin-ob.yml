@@ -1,0 +1,6 @@
+url: https://github.com/KunWu1980/dsh-douyin-ob
+name: KunWu1980/dsh-douyin-ob
+category: tools
+description:
+  en: 'Douyin to Obsidian: paste a video share link and the plugin downloads the video, transcribes the speech offline into a timestamped Chinese note in your Obsidian vault; paste a creator homepage with keywords to list matching videos, review the candidates, then import them as separate notes or as one merged collection. The sidebar panel runs the searches and imports itself. Needs Python 3.10+ with playwright (it drives Edge), PyAV, sherpa-onnx and numpy installed, plus a SenseVoice model placed under %USERPROFILE%\.dsh\douyin-kb\models.'
+  zh: '抖音 → Obsidian：粘贴视频分享链接即下载视频、离线转写为带时间戳的中文笔记写入 Obsidian 库；粘贴博主主页加关键词可列出命中视频，勾选确认后收录为多条单条笔记或一篇合辑。搜索与收录都在侧边栏面板内完成。需要安装 Python 3.10+ 以及 playwright（驱动 Edge）、PyAV、sherpa-onnx 和 numpy，并把 SenseVoice 模型放到 %USERPROFILE%\.dsh\douyin-kb\models。'

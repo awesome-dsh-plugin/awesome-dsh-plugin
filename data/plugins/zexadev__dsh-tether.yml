@@ -1,0 +1,6 @@
+url: https://github.com/zexadev/dsh-tether
+name: zexadev/dsh-tether
+category: remote
+description:
+  en: 'Mobile app for remote access to dsh from your phone: the Android / iOS (iPhone) app pairs with your computer and shows the full dsh web UI on the phone, with approval requests as phone notifications. Peer-to-peer across networks over iroh, no server to set up, with a relay fallback that only carries ciphertext; the Android app can also run dsh on the phone itself. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 手机远程控制电脑上的 dsh:安卓手机 / iOS(iPhone)装上手机端 App,用配对码连上电脑,手机上就是完整的 dsh 网页界面,审批请求以通知推送到手机。移动端跨网络点对点直连(iroh),不用架服务器,打不通才退回只见密文的 relay 中转;安卓手机还能不靠电脑,在手机本地直接运行 dsh。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

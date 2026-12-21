@@ -1,0 +1,6 @@
+url: https://github.com/jsshwqz/cua-hub/tree/main/integrations/dsh-plugin
+name: jsshwqz/cua-hub#dsh-plugin
+category: tools
+description:
+  en: 'Native Rust computer use and 4-mode CDP browser bridge for DSH: exposes 11 tools over cua-hub stdio MCP (Windows UIA / Linux AT-SPI2 semantic controls, diff window_state, ref_id browser automation, and generic cua_hub_call) with automatic SHA-256 verified binary download.'
+  zh: '面向 DSH 的原生 Rust 计算机操控与 4 模式 CDP 浏览器桥接插件：通过 cua-hub stdio MCP 注册 11 个工具（Windows UIA / Linux AT-SPI2 语义控件、diff 窗口状态、ref_id 浏览器操控及通用 cua_hub_call 入口），支持自动拉取并校验 SHA-256 二进制。'

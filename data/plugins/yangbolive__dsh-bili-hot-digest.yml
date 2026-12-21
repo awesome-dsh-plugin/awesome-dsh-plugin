@@ -1,0 +1,6 @@
+url: https://github.com/yangbolive/dsh-bili-hot-digest
+name: yangbolive/dsh-bili-hot-digest
+category: workflow
+description:
+  en: 'Daily digest of trending Bilibili videos: fetches the official popular API, filters by topic (AI/tech/game/knowledge/finance/life or custom keywords), and writes Chinese summaries. An installable DeepSeek Harness skill plugin.'
+  zh: '每日整理 B 站热门视频：调用官方热门 API，按 AI/科技/游戏/知识/财经/生活或自定义关键词筛选，为每条视频生成中文总结报告。可安装的 DeepSeek Harness 技能插件。'

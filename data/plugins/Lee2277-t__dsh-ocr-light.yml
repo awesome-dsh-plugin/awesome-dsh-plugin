@@ -1,0 +1,6 @@
+url: https://github.com/Lee2277-t/dsh-ocr-light
+name: Lee2277-t/dsh-ocr-light
+category: vision
+description:
+  en: Local offline OCR for images and PDFs. Recognizes text with PP-OCRv6 in-process, so it costs no API credits and needs no vision model.
+  zh: 本地离线 OCR，图片和 PDF 逐页转成文字；基于 PP-OCRv6 在本机识别，不联网、不花额度、不走视觉模型。

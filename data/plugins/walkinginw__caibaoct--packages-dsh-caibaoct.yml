@@ -1,0 +1,7 @@
+url: https://github.com/walkinginw/caibaoct/tree/main/packages/dsh-caibaoct
+name: walkinginw/caibaoct#dsh-caibaoct
+category: tools
+icon: https://raw.githubusercontent.com/walkinginw/caibaoct/main/packages/dsh-caibaoct/assets/icon-180.png
+description:
+  en: "Read-only China A-share financial statement forensics via caibaoct.com: 4 tools (caibaoct_stock_ct, caibaoct_screen_pool, caibaoct_industry_radar, caibaoct_market_overview) and a bundled caibaoct-ashare skill for statutory audit redlines, peer-calibrated TTM cashflow ratios, deposit-loan denoising, pre-earnings SHA-256 seal checks, and Shenwan cyclical commodity futures spreads."
+  zh: "接入财报CT（caibaoct.com）只读接口的 A 股公开法定财报排雷插件：注册 4 个工具（caibaoct_stock_ct、caibaoct_screen_pool、caibaoct_industry_radar、caibaoct_market_overview）与内置 caibaoct-ashare 技能，核查审计硬红线、跨年滚动 TTM 同业现金流分位、去噪存贷双高、事前 SHA-256 电子封条及申万九大周期商品期货双口径价差。"

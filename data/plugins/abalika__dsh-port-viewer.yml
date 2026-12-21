@@ -1,0 +1,6 @@
+url: https://github.com/abalika/dsh-port-viewer
+name: abalika/dsh-port-viewer
+category: dev
+description:
+  en: 'Adds a Windows port dashboard to the DSH Web UI that groups local TCP listeners by project, filters them by development service, orphaned or newly appeared ports, and can end a selected process after re-checking its start time and complete listener set. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 网页界面添加 Windows 端口看板，按项目归组本机 TCP 监听端口，支持按开发服务、遗留端口或新增实例筛选，并在复核进程启动时间和全部监听端口后结束指定进程。注：注册了未接入 DSH 路由准入的 HTTP 路由。

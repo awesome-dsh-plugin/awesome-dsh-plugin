@@ -1,0 +1,8 @@
+url: https://github.com/xiaciyiding24/dsh-npd-guardian
+name: xiaciyiding24/dsh-npd-guardian
+category: skill
+description:
+  en: 'Detects 15 manipulation patterns in chat logs, triages risk in four tiers, and delivers six-part coping plans, ready-to-send scripts and a three-stage recovery roadmap.'
+  zh: '识别对话记录中 15 种操纵模式、四级风险分级，输出六段应对方案、可发送话术与三阶段恢复路线图。'
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-npd-guardian/main/assets/icon-180.png
+tarball: https://github.com/xiaciyiding24/dsh-npd-guardian/releases/download/v0.1.0/dsh-npd-guardian-0.1.0.tgz

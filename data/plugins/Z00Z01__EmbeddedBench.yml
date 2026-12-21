@@ -1,0 +1,7 @@
+url: https://github.com/Z00Z01/EmbeddedBench
+name: Z00Z01/EmbeddedBench
+category: dev
+description:
+  en: 'A serial bench you and the agent share: ports with USB identity, background line capture, prompt waiting, multi-step scripts, Modbus decoding, plus reset and flash helpers.'
+  zh: '你和 Agent 共用的串口工作台：带 USB 标识的端口列表、后台按行抓取、等待提示符、多步脚本、Modbus 解码，以及复位与烧录辅助。'
+icon: https://raw.githubusercontent.com/Z00Z01/EmbeddedBench/main/assets/icon-180.png

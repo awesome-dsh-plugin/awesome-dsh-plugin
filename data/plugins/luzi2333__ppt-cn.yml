@@ -1,0 +1,7 @@
+url: https://github.com/luzi2333/ppt-cn
+name: luzi2333/ppt-cn
+category: skill
+description:
+  en: A Chinese-PPT skill that keeps slides from sounding AI-written, with a 13-rule word and structure blacklist and a scanner for finished decks.
+  zh: 做中文 PPT 时别写成 AI 那种腔，含 13 条语言黑名单与一个成品扫描器，产出物是真实的 .pptx。
+icon: https://raw.githubusercontent.com/luzi2333/ppt-cn/main/icon-180.png

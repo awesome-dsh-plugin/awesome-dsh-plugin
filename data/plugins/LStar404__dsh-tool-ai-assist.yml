@@ -1,0 +1,6 @@
+url: https://github.com/LStar404/dsh-tool-ai-assist
+name: LStar404/dsh-tool-ai-assist
+category: tools
+description:
+  en: 'Two-model assistance: ask_ai consults any external text model over OpenAI Chat, OpenAI Responses or Anthropic, and ask_ai_code reads the named workspace files and brings back a full file or unified diff, with an optional gate metering how much the main model may edit without consulting.'
+  zh: '双模型辅助：ask_ai 通过 OpenAI Chat / Responses 或 Anthropic 协议请教任意外部纯文本模型，ask_ai_code 自动读取指定工作目录的文件并取回完整文件或统一 diff，可选开启按额度限制主模型自改的硬闸门。'

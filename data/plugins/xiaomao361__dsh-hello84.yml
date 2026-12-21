@@ -1,0 +1,7 @@
+url: https://github.com/xiaomao361/dsh-hello84
+name: xiaomao361/dsh-hello84
+category: ui
+description:
+  en: A retro Macintosh desktop for DeepSeek Harness with a shared virtual drive for Finder and Terminal, a SoftDisk store for .h84 apps, session browsing in Mini DSH, and a Web Worker WASI runtime.
+  zh: 在 DeepSeek Harness 里展开一台复古 Macintosh。用 Finder 和终端管理同一块虚拟硬盘，从 SoftDisk 安装 .h84 应用，在 Mini DSH 浏览会话，并通过 Web Worker 运行 WASI 程序。
+icon: https://raw.githubusercontent.com/xiaomao361/dsh-hello84/main/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/Kerwin75631591/dsh-auto-continue-quota
+name: Kerwin75631591/dsh-auto-continue-quota
+category: session
+description:
+  en: 'Adds an Auto-continue execution switch to the session composer that schedules one check at the nearest OpenCode Go five-hour, weekly, or monthly quota reset and continues the task only when the previous turn ended because of a quota or rate-limit failure. Note: registers HTTP routes without DSH route admission.'
+  zh: 在会话输入框下方加入「自动延续执行」开关：在 OpenCode Go 的 5 小时、周或月额度窗口中最早到来的重置时间安排一次检查，仅当上一轮因额度或限流失败而中断时才继续原任务。注：注册了未接入 DSH 路由准入的 HTTP 路由。

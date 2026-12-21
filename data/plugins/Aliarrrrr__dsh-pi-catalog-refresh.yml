@@ -1,0 +1,6 @@
+url: https://github.com/Aliarrrrr/dsh-pi-catalog-refresh
+name: Aliarrrrr/dsh-pi-catalog-refresh
+category: model
+description:
+  en: Refresh the display name, context window, and maximum output tokens of installed pi-ai catalog models from a provider's live model listing, without adding routes.
+  zh: 从供应商实时模型列表刷新内置 pi-ai 已安装模型的显示名称、上下文窗口和最大输出，不新增路由。

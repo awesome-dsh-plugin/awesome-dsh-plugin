@@ -1,0 +1,6 @@
+url: https://github.com/plusls/dsh-plugins/tree/main/packages/plugins/dsh-human-tokens
+name: plusls/dsh-plugins#dsh-human-tokens
+category: usage
+description:
+  en: Human-side usage tracker for DeepSeek Harness that estimates the AI characters a person reads from visible progress and active time, counts typed characters and rereads, tracks active reading and typing time, and shows the totals in the sidebar with detail and chart views.
+  zh: DeepSeek Harness 的人类侧用量统计：按可见字符与活跃时间估算实际读入的 AI 文字，统计自己输入的字数、回读与阅读活跃时间，并在侧边栏展示汇总、明细与图表视图。

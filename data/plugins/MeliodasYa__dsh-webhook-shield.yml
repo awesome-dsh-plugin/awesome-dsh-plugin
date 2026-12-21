@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-webhook-shield
+name: MeliodasYa/dsh-webhook-shield
+category: security
+description:
+  en: 'Zero-token webhook signature, raw-body HMAC, 300s replay-window, and event-ID idempotency auditor with hardened template generation for Next.js, Express, and FastAPI webhook receivers.'
+  zh: '零 Token Webhook 安全与幂等审计器：检出缺失签名校验、先反序列化 JSON 再算 HMAC、空密钥回退、防重放窗口缺失及事件重复执行漏洞并生成加固模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-webhook-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-webhook-shield/releases/download/v0.1.0/dsh-webhook-shield-0.1.0.tgz

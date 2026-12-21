@@ -1,0 +1,6 @@
+url: https://github.com/Ryuu-64/dsh-session-tools
+name: Ryuu-64/dsh-session-tools
+category: session
+description:
+  en: 'Delegate tasks between DeepSeek Harness (DSH) conversations: create sessions, send follow-ups, track replies, and control sending and receiving.'
+  zh: '在 DeepSeek Harness（DSH）对话之间分派任务：新建会话、发送后续消息、跟踪回复，并控制发送与接收。'

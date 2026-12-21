@@ -1,0 +1,7 @@
+url: https://github.com/AI4Alpha/ai2e/tree/develop/plugins/workbench
+name: AI4Alpha/ai2e#workbench
+category: tools
+tarball: https://github.com/AI4Alpha/ai2e/releases/download/v0.1.3/ai2e-0.1.3.tgz
+description:
+  en: 'Bundle of AI2E plugins: AI4A account sign-in with the AI2E balance and API keys, a review gate for agent actions, Linear issue delegation, architecture maps, agent skills, team memory, image size limits, prompt rewriting and environment transfer.'
+  zh: 'AI2E 插件集：AI4A 账号登录与 AI2E 余额、密钥，Agent 操作审核，Linear issue 委托，架构图，Agent 技能，团队记忆，图片尺寸上限，提示词改写与环境迁移。'

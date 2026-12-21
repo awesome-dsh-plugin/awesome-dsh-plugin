@@ -1,0 +1,7 @@
+url: https://github.com/guanyihan-pixel/dsh-daily-brief
+name: guanyihan-pixel/dsh-daily-brief
+category: tools
+description:
+  en: Daily brief tool that reads the author's auto-published Chinese and world news digest (10 domestic plus 20 world items with summaries) into a DSH conversation.
+  zh: 每日要闻工具：读取作者每天自动发布的国内与国际要闻（国内 10 条、国际 20 条，带中文摘要），在对话里一句话拿到当天重点。
+tarball: https://github.com/guanyihan-pixel/dsh-daily-brief/releases/download/v0.1.0/dsh-daily-brief-0.1.0.tgz

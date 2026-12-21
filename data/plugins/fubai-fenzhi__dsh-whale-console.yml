@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-whale-console
+name: fubai-fenzhi/dsh-whale-console
+category: ui
+description:
+  en: 'Whale console: start and stop the desktop pet, local voice and local models from one DSH settings panel (MIT).'
+  zh: 鲸鱼娘控制台：一键启动/关闭桌面宠物、本地语音、本地模型（DSH 插件，MIT）。

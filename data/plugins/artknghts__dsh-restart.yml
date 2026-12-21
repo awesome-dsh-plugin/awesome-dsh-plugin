@@ -1,0 +1,6 @@
+url: https://github.com/artknghts/dsh-restart
+name: artknghts/dsh-restart
+category: tools
+description:
+  en: 'Registers restart_dsh, pending_read and pending_clear tools so the assistant can close the DSH window, kill leftover processes and relaunch it through a Windows scheduled task, carrying a pending-continuation note across the restart instead of losing the turn.'
+  zh: '注册 restart_dsh / pending_read / pending_clear 三个工具：让助手自己关掉 DSH 窗口、清理残留进程，再用 Windows 计划任务把它拉起来；重启前没说完的话会先写成接续记录，重启后自动带回来，不必手写。'

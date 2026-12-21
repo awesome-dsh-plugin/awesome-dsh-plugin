@@ -1,0 +1,7 @@
+url: https://github.com/renraeldab/dsh-perception
+name: renraeldab/dsh-perception
+category: workflow
+description:
+  en: 'Event-driven perception loop for one bound session: samples its sources on a 1-120 minute tick and delivers one message only when something changed, as a normal message when the session is idle or a steering injection when it is busy; the watch list, pollers and schedule live in a skill folder the agent edits at runtime.'
+  zh: 为绑定的单个会话提供事件驱动的感知循环：按 1–120 分钟的节拍采样数据源，只在有变化时投递一条消息，会话空闲时作为普通消息、忙碌时作为转向注入；监视项、采样契约与调度都放在 agent 运行时可编辑的技能目录里。
+icon: https://raw.githubusercontent.com/renraeldab/dsh-perception/main/assets/icon-180.png

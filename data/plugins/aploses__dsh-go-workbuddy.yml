@@ -1,0 +1,6 @@
+url: https://github.com/aploses/dsh-go-workbuddy
+name: aploses/dsh-go-workbuddy
+category: tools
+description:
+  en: Native dsh-go panel and pills for WorkBuddy credits, daily check-in, multi-account auto check-in and token usage chart, with the provider bundled. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: WorkBuddy 积分、每日签到、多账号自动签到与 token 用量图的 dsh-go 原生面板和胶囊，自带 provider。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

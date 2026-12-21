@@ -1,0 +1,6 @@
+url: https://github.com/SilenZerOrz/taskboard-workbench
+name: SilenZerOrz/taskboard-workbench
+category: workflow
+description:
+  en: 'Agent-team task workbench for DeepSeek Harness: a sidebar board and requirement view track tasks across backlog, execution, review and done, dispatch work to coding agents, and run multi-role team orchestration on a local SQLite store; also keeps project-memory documents in the repo and offers an optional intranet read-only view guarded by access tokens and a field whitelist. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 面向 DeepSeek Harness 的智能体团队任务工作台：侧栏看板与需求视图跟踪任务从待办、执行、评审到完成，把工作派发给编码智能体，并用本地 SQLite 承载多角色团队编排；同时支持项目记忆文档（随仓库落盘）与可选的内网只读视图（访问令牌 + 字段白名单）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

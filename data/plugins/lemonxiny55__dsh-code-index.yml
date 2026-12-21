@@ -1,0 +1,6 @@
+url: https://github.com/lemonxiny55/dsh-code-index
+name: lemonxiny55/dsh-code-index
+category: tools
+description:
+  en: 'Local static code intelligence: Review Brief, Impact X-Ray, path alias/barrel & monorepo cross-package impact, test command leads, and ArkTS (.ets) support.'
+  zh: '本地静态代码索引与变更分析：提供 Review Brief、Impact X-Ray、路径别名/Barrel 与 Monorepo 跨包影响、测试命令线索及 ArkTS (.ets) 支持。'

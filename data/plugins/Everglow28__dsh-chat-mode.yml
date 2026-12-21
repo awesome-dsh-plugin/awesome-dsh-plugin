@@ -1,0 +1,6 @@
+url: https://github.com/Everglow28/dsh-chat-mode
+name: Everglow28/dsh-chat-mode
+category: ui
+description:
+  en: Adds a Chat Mode toggle to the DeepSeek Harness composer that refuses file and shell tools until the user attaches a file, names one, or explicitly asks for file work.
+  zh: 在 DeepSeek Harness 输入框模式位加一个聊天模式开关:未附上或点名文件、未明确要求文件操作时,宿主直接拒绝文件与终端工具调用。

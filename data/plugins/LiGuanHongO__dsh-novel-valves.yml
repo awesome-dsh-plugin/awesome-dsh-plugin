@@ -1,0 +1,6 @@
+url: https://github.com/LiGuanHongO/dsh-novel-valves
+name: LiGuanHongO/dsh-novel-valves
+category: workflow
+description:
+  en: 'Quality valves for long-form fiction: a per-chapter mechanical gate, a facts ledger for money, numbers and timeline, SHA-256 freezing of published chapters, backfill closure checks and an overall delivery gate, with init, check and freeze tools.'
+  zh: '长篇小说阀门：每章机械门、钱数时间线账本、已发布章节 SHA-256 冻结、补圆闭环与整体交付检查，含 init / check / freeze 三个工具。'

@@ -1,0 +1,6 @@
+url: https://github.com/egsfggr22222/DSH-AndroidCraft
+name: egsfggr22222/DSH-AndroidCraft
+category: dev
+description:
+  en: 'One-click Android SDK environment setup in DSH: create and build Android projects, manage and install APKs, run the emulator in a phone-shaped window, and browse or export files on the phone.'
+  zh: 在 DSH 里一键配置安卓开发环境，创建并编译安卓项目、管理 APK、运行模拟器、浏览手机文件。

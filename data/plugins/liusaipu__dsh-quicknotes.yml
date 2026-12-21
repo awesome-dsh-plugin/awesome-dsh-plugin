@@ -1,0 +1,7 @@
+url: https://github.com/liusaipu/dsh-quicknotes
+name: liusaipu/dsh-quicknotes
+category: ui
+tarball: https://github.com/liusaipu/dsh-quicknotes/releases/download/v1.4.0/dsh-quicknotes-1.4.0.tgz
+description:
+  en: Flomo-style quick notes in the DSH sidebar with Markdown, image attachments and one-shot time reminders, kept in sync across machines through one folder in your own IMAP mailbox. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DSH 侧边栏里的 flomo 风格随手记，支持 Markdown、图片与一次性定时提醒，通过自己邮箱里的一个文件夹经 IMAP 在多台设备间保持同步。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

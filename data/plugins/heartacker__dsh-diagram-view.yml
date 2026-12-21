@@ -1,0 +1,6 @@
+url: https://github.com/heartacker/dsh-diagram-view
+name: heartacker/dsh-diagram-view
+category: docs
+description:
+  en: 'Rich fence rendering for chat and .md previews - mermaid, echarts, wavedrom, Graphviz DOT, markmap, ABC notation, SMILES, PlantUML, math and callouts - plus a full-screen gallery with touch gestures and a cross-session diagram library panel.'
+  zh: '聊天与 .md 预览的富围栏渲染（mermaid、echarts、wavedrom、Graphviz、markmap、ABC 乐谱、SMILES、PlantUML、数学公式、提示块），附全屏画廊（触屏手势）与跨会话图库面板。'

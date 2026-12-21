@@ -1,0 +1,7 @@
+url: https://github.com/USTC-xiaosheng/dsh-system-monitor
+name: USTC-xiaosheng/dsh-system-monitor
+category: ui
+icon: https://raw.githubusercontent.com/USTC-xiaosheng/dsh-system-monitor/main/assets/icon-180.png
+description:
+  en: Floating system monitor bar above the composer and a right sidebar panel showing CPU, memory, GPU and VRAM usage with trend charts.
+  zh: 输入框上方的悬浮监控条与右侧边栏面板，实时显示 CPU、内存、GPU、显存占用及趋势曲线。

@@ -1,0 +1,7 @@
+url: https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin
+name: ShangyuLei-HIT/dsh-remote-ssh-plugin
+category: remote
+tarball: https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin/releases/download/v1.4.4/dsh-remote-ssh-plugin-1.4.4.tgz
+description:
+  en: 'SSH remote development: a Settings panel adds and tests SSH machines, browses remote directories, and registers remote workspaces where the agent runs commands and edits files through remote_* tools. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: SSH 远程开发：在设置面板添加/测试 SSH 机器、通过 SSH 浏览远程目录并注册远程工作区，Agent 通过 remote_* 工具在远端执行命令、编辑文件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

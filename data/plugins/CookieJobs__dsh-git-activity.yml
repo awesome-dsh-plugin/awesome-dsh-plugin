@@ -1,0 +1,7 @@
+url: https://github.com/CookieJobs/dsh-git-activity
+name: CookieJobs/dsh-git-activity
+category: git
+description:
+  en: 'Read-only local Git board for DSH workspaces: follow-up items for Session-linked uncommitted files, long-lived changes, unpushed commits and branches without upstream; an Agent work ledger with evidence labels; read-only worktree status; and Markdown digests grouped by commit type. It never writes to repositories or uses the network. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 工作区的只读本地 Git 看板：列出需要跟进的会话关联未提交文件、长期未提交改动、未推送提交与没有上游的分支；提供带证据标签的 Agent 工作账本、只读 worktree 状态，以及按提交类型分组的 Markdown 摘要。不写入仓库，也不联网。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/CookieJobs/dsh-git-activity/main/assets/icon-180.png

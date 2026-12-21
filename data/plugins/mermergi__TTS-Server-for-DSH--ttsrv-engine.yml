@@ -1,0 +1,6 @@
+url: https://github.com/mermergi/TTS-Server-for-DSH/tree/main/ttsrv-engine
+name: mermergi/TTS-Server-for-DSH#ttsrv-engine
+category: voice
+description:
+  en: 'Import TTS Server engine plugins into DSH and use them as the read-aloud synthesizer, with streaming auto-read, voice cloning and voice design, and a voice library panel.'
+  zh: 把 TTS Server 生态的引擎插件导入 DSH 作为朗读合成后端，支持流式自动朗读、音色克隆与声音设计。

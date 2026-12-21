@@ -1,0 +1,7 @@
+url: https://github.com/theBigGavin/marketingdashboard
+name: theBigGavin/marketingdashboard
+category: tools
+icon: https://raw.githubusercontent.com/theBigGavin/marketingdashboard/main/public/icons/icon-192.png
+description:
+  en: 'Zero-key market data for AI agents: 5 MCP tools plus an AI-infra ROI dashboard and earnings-previews panel, aggregating free public A-share/HK/US endpoints with three-tier upstream fallback.'
+  zh: 零密钥行情数据：5 个 MCP 工具 + AI 基建 ROI 面板与财报前瞻面板，聚合免费公开的 A股/港股/美股源，三层上游降级兜底。

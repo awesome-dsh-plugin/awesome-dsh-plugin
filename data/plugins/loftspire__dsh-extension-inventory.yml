@@ -1,0 +1,6 @@
+url: https://github.com/loftspire/dsh-extension-inventory
+name: loftspire/dsh-extension-inventory
+category: market
+description:
+  en: Settings page that lists everything installed on this machine - skills, CLI tools and plugin bundles - with origin badges, update checks, one-click updates and on/off switches for skills. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 设置页里把本机装的东西列成一张表——技能、命令行工具、插件包，带来源徽标，可检查更新、一键更新、直接开关技能。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

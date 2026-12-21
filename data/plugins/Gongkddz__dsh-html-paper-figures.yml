@@ -1,0 +1,8 @@
+url: https://github.com/Gongkddz/dsh-html-paper-figures
+name: Gongkddz/dsh-html-paper-figures
+category: skill
+description:
+  en: Registers an html-paper-figures skill that draws paper data figures with HTML/CSS and inline SVG, then exports SVG, 600 dpi PNG and vector PDF at the declared insert width through Playwright and a Python finalizer.
+  zh: 注册 html-paper-figures 技能，用 HTML/CSS 与内联 SVG 绘制论文数据插图，再经 Playwright 与 Python 后处理，按声明的插入宽度导出 SVG、600 dpi PNG 与矢量 PDF。
+icon: https://raw.githubusercontent.com/Gongkddz/dsh-html-paper-figures/main/assets/icon-180.png
+tarball: https://github.com/Gongkddz/dsh-html-paper-figures/releases/latest/download/dsh-html-paper-figures.tgz

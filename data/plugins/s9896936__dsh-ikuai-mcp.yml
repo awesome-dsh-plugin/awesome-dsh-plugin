@@ -1,0 +1,6 @@
+url: https://github.com/s9896936/dsh-ikuai-mcp
+name: s9896936/dsh-ikuai-mcp
+category: tools
+description:
+  en: 'Manage an iKuai router through its v4 REST API with a Bearer token: read-only system status, online clients and ten log categories out of the box, write operations gated behind mandatory dry-run confirmation, and router address plus token configured from the plugin page into the local credential store.'
+  zh: 通过爱快路由器 v4 REST API（Bearer 令牌）管理路由器：系统状态、在线客户端与十类日志只读开箱即用，写操作强制 dry-run 两段式确认，路由器地址与令牌可在插件页界面化配置并存入本机凭据库。

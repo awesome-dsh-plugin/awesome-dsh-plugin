@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-procedures
+name: fubai-fenzhi/dsh-procedures
+category: memory
+description:
+  en: 'File-based experience cards for DSH agents: hit-triggered local hints solve mistakes in place — roughly 83–90% fewer tokens on a hit — with a community card library you can pull from and contribute to. The resident hook costs about 440 tokens per turn; card bodies load on demand.'
+  zh: 文件化经验卡：工具报错命中时只注入一行指向本地卡的提示，单次命中约省 83%~90% token；含命中统计、稀有度、跨机同步、社区卡库与通用版。常驻钩子约 440 token/轮，卡正文按需加载。

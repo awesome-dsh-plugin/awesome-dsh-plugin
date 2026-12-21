@@ -1,0 +1,8 @@
+url: https://github.com/Hits-pano/dsh-wechat-typeset
+name: Hits-pano/dsh-wechat-typeset
+category: tools
+description:
+  en: 'Visual editor for WeChat Official Account articles: click any element on the canvas to change its styles in place, browse the source with syntax highlighting, and copy the result as rich text straight into the WeChat editor. It also offers phone-width presets, a left-sidebar entry, and a userscript (Tampermonkey / ScriptCat) that reads drafts back from the official WeChat editor over a fixed local port. Its HTTP routes have no DSH access check, so a web page open in your browser could call them; the draft-receiving port accepts requests from mp.weixin.qq.com only.'
+  zh: '面向微信公众号文章的 HTML 可视化排版编辑器：点画布里的任意元素即可修改它的全部样式，同时能看源码、跳转到对应代码并精确调每一个值，改完可一键复制成富文本粘进微信编辑器。另有手机宽度预设、左侧栏入口，以及配合油猴/脚本猫脚本、通过固定本地端口把公众号官方编辑器的草稿读回插件的功能。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们；草稿接收端口只接受来自 mp.weixin.qq.com 的请求。'
+icon: https://raw.githubusercontent.com/Hits-pano/dsh-wechat-typeset/main/assets/icon-180.png
+tarball: https://github.com/Hits-pano/dsh-wechat-typeset/releases/latest/download/dsh-wechat-typeset.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/MaYucong6/dsh-ai-glassbox
+name: MaYucong6/dsh-ai-glassbox
+category: dev
+description:
+  en: 'Explains file edits and shell commands in a per-session timeline with a floating panel, a module map and Markdown export. Note: registers HTTP routes without DSH route admission.'
+  zh: AI 透视窗将文件修改和终端命令整理为当前会话的解说卡片，提供悬浮时间轴、模块地图和 Markdown 导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。

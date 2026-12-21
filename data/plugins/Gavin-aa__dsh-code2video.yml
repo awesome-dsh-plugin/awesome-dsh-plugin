@@ -1,0 +1,6 @@
+url: https://github.com/Gavin-aa/dsh-code2video
+name: Gavin-aa/dsh-code2video
+category: tools
+description:
+  en: 'Renders video from Manim or Remotion code, extracts stills so the model can look at the frames, scores each render with deterministic checks (black frames, loudness, audio-visual sync, safe area), and diffs two renders with per-frame PSNR.'
+  zh: '用 Manim 或 Remotion 渲染视频，抽出关键帧让模型真的看片，用确定性检查给渲染打分（黑帧、响度、音画同步、安全区），并逐帧 PSNR 对比两次渲染。'

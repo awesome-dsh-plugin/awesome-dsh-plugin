@@ -1,0 +1,6 @@
+url: https://github.com/HCY-PNG-png/dsh-auto-cad
+name: HCY-PNG-png/dsh-auto-cad
+category: tools
+description:
+  en: 'Drives AutoCAD 2026 over COM from DSH: 37 cad_* tools for querying, drawing, editing, plotting, PDF/DXF delivery, BOM extraction, drawing review and GB drawing frames, plus a LISP bridge and a sidebar panel. Windows only, requires a local AutoCAD 2026.'
+  zh: '让 DSH 通过 COM 驱动 AutoCAD 2026：37 个 cad_* 工具覆盖读图查询、绘图、编辑、出图、PDF/DXF 交付、BOM 提取、图纸审查与 GB 国标图框，另带 LISP 桥与侧边栏面板。仅 Windows，需本机安装 AutoCAD 2026。'

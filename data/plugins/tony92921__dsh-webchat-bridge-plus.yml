@@ -1,0 +1,6 @@
+url: https://github.com/tony92921/dsh-webchat-bridge-plus
+name: tony92921/dsh-webchat-bridge-plus
+category: session
+description:
+  en: 'Switch between the official DeepSeek web chat area and your workspace inside DeepSeek Harness; capture the rendered conversation, store it locally, and import it as a native work session with quoted context. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 内切换官方 DeepSeek 网页聊天区与工作区；采集网页已渲染的对话、存为本机归档，并导入为带引用上下文的原生工作会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

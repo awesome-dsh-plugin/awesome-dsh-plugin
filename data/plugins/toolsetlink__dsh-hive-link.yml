@@ -1,0 +1,7 @@
+url: https://github.com/toolsetlink/dsh-hive-link
+name: toolsetlink/dsh-hive-link
+category: ui
+icon: https://raw.githubusercontent.com/toolsetlink/dsh-hive-link/main/docs/icon.png
+description:
+  en: Hive Link shows session activity in a live 3D bee garden with task tracking and replay in the conversation view and sidebar.
+  zh: 蜂群在 DSH 会话页和右侧栏用 3D 蜂园展示成员动态与任务进度，支持查看上下文和历史回放。

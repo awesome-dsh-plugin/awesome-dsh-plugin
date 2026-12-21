@@ -1,0 +1,6 @@
+url: https://github.com/caorui1005/session-recycle
+name: caorui1005/session-recycle
+category: session
+description:
+  en: 'Recycle bin for DSH sessions: right-click delete moves a session to a 7-day trash with restore and immediate permanent delete, clearing caches, session files and conversation-produced workspace files. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 会话回收站：右键删除进入7天回收站，支持还原与立即彻底删除，清理缓存、会话文件及对话产生的工作区文件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

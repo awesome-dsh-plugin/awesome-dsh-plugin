@@ -1,0 +1,6 @@
+url: https://github.com/wqdongezard/dsh-prompt-optimizer
+name: wqdongezard/dsh-prompt-optimizer
+category: tools
+description:
+  en: Rewrites drafts in the DSH web composer with optional clarification questions, side-by-side review of rewrite candidates against the draft, and a reusable prompt library.
+  zh: 在 DSH 网页输入框中改写草稿，可先回答澄清问题、对照原稿审阅多个候选，并保存和复用提示词。

@@ -1,0 +1,7 @@
+url: https://github.com/Teletes/dsh-plan-assistant
+name: Teletes/dsh-plan-assistant
+category: workflow
+icon: https://raw.githubusercontent.com/Teletes/dsh-plan-assistant/main/assets/icon-256.png
+description:
+  en: 'Plan assistant in the DSH left sidebar: a Today agenda in timeline or Eisenhower-quadrant layouts, a month calendar with drag rescheduling, multi-day plans with timed steps, recurring todos, completion statistics, due-time reminders, and a shared plan agent tool with an agent-drafted plan generator.'
+  zh: '左侧栏计划助手：今天的时间轴 / 四象限议程、可拖拽改期的月历、带定时步骤的多天计划、循环待办、完成统计、到期提醒，以及与面板共享同一份数据、可由 agent 起草计划的 plan 工具。'

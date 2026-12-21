@@ -1,0 +1,7 @@
+url: https://github.com/pinb9668/dsh-llm-gateway
+name: pinb9668/dsh-llm-gateway
+category: notify
+icon: https://raw.githubusercontent.com/pinb9668/dsh-llm-gateway/main/icons/llm-gateway-128.png
+description:
+  en: 'Exposes every model registered in DSH through a local OpenAI-compatible gateway (Chat Completions and Responses) so Codex, the ChatGPT desktop app and any OpenAI SDK can use them, and reports a finished task — summary, elapsed time and token usage — to a Feishu, DingTalk or WeCom group bot, or flashes the DSH window instead. Gateway requests are folded by a settle window so a forty-step task sends one message, not forty.'
+  zh: '把 DSH 里已注册的每个模型用本机 OpenAI 兼容端点（Chat Completions 与 Responses）暴露给 Codex、ChatGPT 桌面端和任何 OpenAI SDK，并在任务结束时把概要、耗时与 token 消耗推送到飞书、钉钉或企业微信群机器人，也可以只让 DSH 界面闪动。网关请求按静默窗口聚合，四十步的任务只发一条消息，而不是四十条。'

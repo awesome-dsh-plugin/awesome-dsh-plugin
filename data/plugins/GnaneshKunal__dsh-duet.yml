@@ -1,0 +1,6 @@
+url: https://github.com/GnaneshKunal/dsh-duet
+name: GnaneshKunal/dsh-duet
+category: ui
+description:
+  en: 'A messaging-style app for DSH Web, served at /duet: channels that each keep their own session, tasks, routines, files the agent made, approvals and push notifications, installable as a phone app. Includes local dictation with NVIDIA Parakeet and a hands-free English voice mode that streams spoken replies, can be interrupted mid-sentence, and lets you set its reasoning effort.'
+  zh: '面向 DSH Web 的消息式应用，挂在 /duet：每个频道各自保留会话，另有任务、定时例程、智能体生成的文件、审批与推送通知，可安装为手机应用。内置基于 NVIDIA Parakeet 的本地语音输入，以及免手动的英文语音模式：边生成边朗读回复、可随时插话打断，并可设置推理强度。'

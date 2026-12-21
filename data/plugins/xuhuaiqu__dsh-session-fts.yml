@@ -1,0 +1,6 @@
+url: https://github.com/xuhuaiqu/dsh-session-fts
+name: xuhuaiqu/dsh-session-fts
+category: session
+description:
+  en: Local full-text search over DeepSeek Harness sessions with literal Chinese substring matching, time-range and workspace filters, a sidebar search page, and an agent tool.
+  zh: 为 DeepSeek Harness 提供本地会话全文搜索，支持中文按字面子串命中、时间范围和工作区筛选、侧栏搜索页与智能体工具。

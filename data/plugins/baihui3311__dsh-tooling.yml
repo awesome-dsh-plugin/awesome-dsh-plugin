@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-tooling
+name: baihui3311/dsh-tooling
+category: workflow
+description:
+  en: 'Local SQLite cutting-tool lifecycle management with tool archive, purchase acceptance, spare parts and part-category archives, scrap workflows and reports; zero external dependencies, offline-ready, LAN multi-device access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '本地 SQLite 刀具全生命周期管理，覆盖刀具档案、采购验收、部件与部件分类档案、报废闭环及报表，零外部依赖、断网可用、局域网多端。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

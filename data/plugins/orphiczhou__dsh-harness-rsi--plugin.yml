@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-harness-rsi/tree/main/plugin
+name: orphiczhou/dsh-harness-rsi#plugin
+category: agi
+description:
+  en: 'Runs a Harness-style self-improvement loop inside DSH: propose candidate harness tweaks, probe each one in a real sub-session, diff the behaviour with reproducible evidence, A/B the accepted harness against the base over a task set, and write to a project-local experience library only after you accept it by hand.'
+  zh: '在 DSH 会话里跑 Harness 式递归自改进环：提出候选 harness → 用真实子会话逐个探测 → 给出带可复现证据的行为对比 → 在任务集上让采纳版与 base 做 A/B；六个 rsi_* 工具，候选不等于采纳，写入项目本地经验库必须经人工确认。'

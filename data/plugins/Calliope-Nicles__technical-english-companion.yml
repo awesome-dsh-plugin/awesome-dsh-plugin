@@ -1,0 +1,8 @@
+url: https://github.com/Calliope-Nicles/technical-english-companion
+name: Calliope-Nicles/technical-english-companion
+category: identity
+description:
+  en: 'Multilingual Terminology Companion lets you choose separate languages for replies and technical terms in Codex or DSH on macOS. It defines each selected term the first time it appears in a reply. Supports DSH 0.2.2-rc.1, 0.2.2-rc.3, and 0.2.2-rc.5.'
+  zh: '专业语言伴学让你在 Mac 版 Codex 或 DSH 中分别选择正文和专业名称所用的语言。每条回答在专业名称首次出现时附上释义。支持 DSH 0.2.2-rc.1、0.2.2-rc.3 和 0.2.2-rc.5。'
+icon: https://raw.githubusercontent.com/Calliope-Nicles/technical-english-companion/v2.0.2/assets/pitaya-icon.png
+tarball: https://github.com/Calliope-Nicles/technical-english-companion/releases/download/v4.0.1/dsh-plugin-technical-english-companion-4.0.1.tgz

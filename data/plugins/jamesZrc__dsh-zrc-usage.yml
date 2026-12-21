@@ -1,0 +1,7 @@
+url: https://github.com/jamesZrc/dsh-zrc-usage
+name: jamesZrc/dsh-zrc-usage
+category: usage
+description:
+  en: DeepSeek account balance plus per-day, per-model, per-session and per-call token usage in a draggable floating dashboard, with peak/off-peak cost estimates from local session logs.
+  zh: 可拖动的悬浮仪表盘：DeepSeek 账户余额，以及按天/模型/会话/逐轮的本机 token 用量与峰谷费用估算。
+icon: https://raw.githubusercontent.com/jamesZrc/dsh-zrc-usage/main/assets/icon-180.png

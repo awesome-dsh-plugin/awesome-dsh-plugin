@@ -1,0 +1,10 @@
+url: https://github.com/flying-ovaltine/dsh-taxscale
+name: flying-ovaltine/dsh-taxscale
+category: skill
+
+description:
+  en: 'TaxScale for DeepSeek Harness, a thirty-year tax director as a workbench: a Web panel plus seven tools (compute, reconcile, worksheet, report, import, export, read) and three bundled skills for Chinese enterprise and individual tax — compliance diagnosis, voucher-level review, and tax computation with form-by-form filing guidance. The read tool parses contracts, invoices and statements for tax review. Panel and tools share one engine so the numbers always agree; xlsx and CSV import/export included. Ships 12 reference documents and 7 working templates.'
+  zh: '税衡 · 财税师工作台：左侧边栏面板 + 七个工具（测算、勾稽、底稿、检测报告、导入、导出、读文档）+ 三个技能，覆盖中国企业/个人所得税的合规检测、单据逐张审核、税额测算与申报填报；读文档工具可解析合同、发票、报表做财税审核；面板与工具共用同一套引擎，数字始终一致，支持 xlsx / CSV 导入导出；随包 12 份专题底稿与 7 份作业模板。'
+
+icon: https://raw.githubusercontent.com/flying-ovaltine/dsh-taxscale/main/assets/icon-180.png
+tarball: https://github.com/flying-ovaltine/dsh-taxscale/releases/latest/download/dsh-taxscale.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/SeptMorning/dsh-alice-memory
+name: SeptMorning/dsh-alice-memory
+category: memory
+description:
+  en: 'Make Harness Persistent Again — persistent, layered memory for agents. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 Agent 提供持久的分层记忆，让 Harness 成为有记忆的 Harness。注：注册了未接入 DSH 路由准入的 HTTP 路由。
