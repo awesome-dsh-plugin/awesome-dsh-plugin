@@ -1,0 +1,8 @@
+url: https://github.com/whq217/qilan
+name: whq217/qilan
+category: ui
+icon: https://raw.githubusercontent.com/whq217/qilan/main/assets/icon-180.png
+tarball: https://github.com/whq217/qilan/releases/download/v1.0.0/dsh-qilan-1.0.0.tgz
+description:
+  en: 'Local bookshelf for DSH: a Qilan panel reads EPUB books imported into a local library, with highlights, notes and reading progress stored on disk, and four zero-dependency tools let the model list books, browse chapters, fetch chapter text and search titles or passages from the same library. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 的本地书库书架：左侧栏「栖兰」面板读导入到本地的 EPUB，划线、笔记和阅读进度存在本机；另有四个零依赖工具，让模型列书、翻目录、取章节原文、搜篇名与段落。插件包不带书。注：注册了未接入 DSH 路由准入的 HTTP 路由。

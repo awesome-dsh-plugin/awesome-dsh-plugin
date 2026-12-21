@@ -4,3 +4,4 @@ category: tools
 description:
   en: Manage MCP servers and skills in DSH, including project-specific MCP configuration and overrides.
   zh: 在 DSH 中管理 MCP 服务器和技能，支持项目专属 MCP 配置与覆盖。
+icon: https://raw.githubusercontent.com/OrangeNekoo/dsh-mcp_and_skills-manager/main/packages/dsh-mcp-skills-manager/assets/icon-256.png

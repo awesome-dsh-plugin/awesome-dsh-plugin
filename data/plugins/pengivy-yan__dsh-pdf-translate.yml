@@ -1,0 +1,7 @@
+url: https://github.com/pengivy-yan/dsh-pdf-translate
+name: pengivy-yan/dsh-pdf-translate
+category: docs
+description:
+  en: 'Automatically translates selected text in the native DSH PDF preview using NiuTrans on Windows. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 Windows 版 DSH 的默认 PDF 预览中划词，自动使用小牛翻译。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/pengivy-yan/dsh-pdf-translate/releases/download/v0.4.6/local-dsh-pdf-translate-0.4.6.tgz

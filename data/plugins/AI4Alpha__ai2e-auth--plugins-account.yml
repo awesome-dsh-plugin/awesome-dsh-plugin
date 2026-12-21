@@ -1,0 +1,7 @@
+url: https://github.com/AI4Alpha/ai2e-auth/tree/develop/plugins/account
+name: AI4Alpha/ai2e-auth#account
+category: identity
+tarball: https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.2/ai2e-auth-0.1.2.tgz
+description:
+  en: AI4A account sign-in that shows the AI2E balance and usage and turns new AI2E API keys into model routes.
+  zh: AI4A 账号登录，显示 AI2E 余额与用量，新建的 AI2E API 密钥自动写入模型线路。

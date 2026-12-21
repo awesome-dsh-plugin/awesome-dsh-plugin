@@ -1,6 +1,0 @@
-url: https://github.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation
-name: lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation
-category: session
-description:
-  en: 'Permanently deletes one conversation from the sidebar, previews and removes agent child sessions, stops live Agents, and cleans logs, caches, workspace accounting, and spill files. Note: registers HTTP routes without DSH route admission.'
-  zh: 在侧栏永久删除单条对话，预览并一并删除 Agent 子会话，停止内存中的会话，并清理日志、缓存、工作区账目与 spill 文件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

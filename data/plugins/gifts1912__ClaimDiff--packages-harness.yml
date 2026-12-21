@@ -5,4 +5,4 @@ description:
   en: 'Git Diff Review & Split Commit · ClaimDiff: AI code review in the right sidebar that groups working-tree, staged, or branch git diffs by feature, flags claims with no matching code and edits the summary never mentions, then commits or reverts one feature at a time.'
   zh: 'AI代码审查与Git拆分提交 · ClaimDiff：在右侧栏把工作区、暂存区或分支的 Git Diff 按功能点分组做代码审查和代码对比，标出总结里说了但没改、改了却没说的地方；审完按功能点拆分提交或撤销。'
 icon: https://raw.githubusercontent.com/gifts1912/ClaimDiff/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/ClaimDiff/releases/download/v0.2.9/dsh-claimdiff-0.2.9.tgz
+tarball: https://github.com/gifts1912/ClaimDiff/releases/download/v0.2.10/dsh-claimdiff-0.2.10.tgz

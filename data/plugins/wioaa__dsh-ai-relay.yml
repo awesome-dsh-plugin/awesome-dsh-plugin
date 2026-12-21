@@ -1,0 +1,7 @@
+url: https://github.com/wioaa/dsh-ai-relay
+name: wioaa/dsh-ai-relay
+category: model
+description:
+  en: 'Loopback OpenAI-compatible relay for local programs that forwards through configured DSH models or a custom upstream, with revocable client tokens, rate and usage limits, and a settings panel. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向本机程序的回环 OpenAI 兼容转发插件，可经 DSH 已配置的模型或自定义上游转发，提供可吊销的调用令牌、限流与用量控制及设置面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/wioaa/dsh-ai-relay/releases/download/v0.4.2/dsh-ai-relay-0.4.2.tgz

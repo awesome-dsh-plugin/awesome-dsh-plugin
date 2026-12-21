@@ -1,0 +1,7 @@
+url: https://github.com/JaredWangGH/dsh-connect-doubaomax
+name: JaredWangGH/dsh-connect-doubaomax
+category: model
+description:
+  en: 'Connects Doubao work mode to DeepSeek Harness as a model provider through a loopback OpenAI-compatible gateway, with a Doubao CLI or desktop-cookie backend, QR sign-in, multi-account failover, a settings panel with a DoubaoWork sidebar entry and daily check-in. Note: registers HTTP routes without DSH route admission.'
+  zh: 把豆包工作模式接入 DeepSeek Harness：在本机拉起 OpenAI 兼容回环网关，支持豆包 CLI 或桌面端 Cookie 两种后端、扫码登录、多账号故障转移、DoubaoWork 侧边栏入口与设置面板、每日自动签到领取额度。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/JaredWangGH/dsh-connect-doubaomax/releases/download/v0.9.4/dsh-connect-doubaomax-0.9.4.tgz

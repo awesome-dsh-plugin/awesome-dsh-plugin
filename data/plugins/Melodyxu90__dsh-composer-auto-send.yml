@@ -1,0 +1,6 @@
+url: https://github.com/Melodyxu90/dsh-composer-auto-send
+name: Melodyxu90/dsh-composer-auto-send
+category: ui
+description:
+  en: Adds a composer toggle that auto-sends after Doubao voice input ends, with a 2.5-second cancelable countdown; any key or click cancels and keeps the draft.
+  zh: 在 DSH 输入框旁增加一个开关：豆包语音输入结束后开始 2.5 秒倒计时，任意键或点击可取消并保留草稿；倒计时结束自动发送。

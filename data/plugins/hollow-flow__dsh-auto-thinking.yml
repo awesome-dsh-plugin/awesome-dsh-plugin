@@ -1,0 +1,7 @@
+url: https://github.com/hollow-flow/dsh-auto-thinking
+name: hollow-flow/dsh-auto-thinking
+category: model
+description:
+  en: "Adds an in-place Auto (KV-Aware) option to model reasoning-effort menus by wrapping eligible llm.adapters in memory without altering prompt prefixes, plus standalone kv-effort-proxy, kv-probe, and kv-router-reset CLI tools."
+  zh: "在内存中原地为支持多档推理的模型注入 Auto (KV-Aware) 档位（不改写提示词前缀以保护 KV 缓存，手动档位原样透传），并附带独立多协议代理 kv-effort-proxy、缓存探测 kv-probe 与重置工具 kv-router-reset。"
+tarball: https://github.com/hollow-flow/dsh-auto-thinking/releases/download/v3.1.1/dsh-auto-thinking-3.1.1.tgz
