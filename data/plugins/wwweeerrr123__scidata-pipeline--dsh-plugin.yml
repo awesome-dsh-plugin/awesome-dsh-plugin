@@ -1,0 +1,6 @@
+url: https://github.com/wwweeerrr123/scidata-pipeline/tree/main/dsh-plugin
+name: wwweeerrr123/scidata-pipeline#dsh-plugin
+category: tools
+description:
+  en: 'DSH native tool plugin that wraps the SciData-Pipeline Python CLI for demo, run, and validate workflows.'
+  zh: 'DSH 原生工具插件，用于封装 SciData-Pipeline Python CLI（演示、运行、验证）。'
