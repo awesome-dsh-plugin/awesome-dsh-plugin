@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-die
+name: jj55582498-ship-it/dsh-die
+category: fun
+description:
+  en: 'Sends a blank prompt once a day to nudge the AI into speaking, and archives the conversation the moment you send any message.'
+  zh: '每天给该会话发一个空格提示逼 AI 开口，你若发出任何消息就立刻归档这个对话窗口。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-die/main/assets/icon-180.png

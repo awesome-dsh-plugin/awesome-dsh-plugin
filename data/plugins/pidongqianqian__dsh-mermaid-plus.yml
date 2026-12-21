@@ -1,0 +1,6 @@
+url: https://github.com/pidongqianqian/dsh-mermaid-plus
+name: pidongqianqian/dsh-mermaid-plus
+category: ui
+description:
+  en: 'Renders Mermaid code fences in conversations and Markdown previews as diagrams with a compact ELK layout, selectable rendering modes, in-card zoom and pan, and SVG/PNG export. Note: registers HTTP routes without DSH route admission.'
+  zh: 把对话和 Markdown 预览中的 Mermaid 代码块渲染成图表，默认使用 ELK 紧凑布局，可选渲染模式，支持卡片内缩放平移与 SVG/PNG 导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,7 @@
+url: https://github.com/nakinashi/dsh-mikan
+name: nakinashi/dsh-mikan
+category: tools
+description:
+  en: 'Anime tracker and media library for DeepSeek Harness: browse Mikan seasons, follow subgroups, search seven release sources, queue releases for confirmation, download them, and organise local files. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的追番与媒体库插件：浏览蜜柑新番、按字幕组订阅、在七个搜索源里检索资源、加入点单确认后下载，并整理本地媒体库。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/nakinashi/dsh-mikan/main/assets/icon-180.png

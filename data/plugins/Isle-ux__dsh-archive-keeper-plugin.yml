@@ -1,0 +1,6 @@
+url: https://github.com/Isle-ux/dsh-archive-keeper-plugin
+name: Isle-ux/dsh-archive-keeper-plugin
+category: session
+description:
+  en: Auto-digests archived DSH sessions into structured key points, then lets you keep, summarize or delete each one with a recoverable trash.
+  zh: 归档 DSH 会话后自动提炼结构化要点，逐条决定保留原文 / 只留摘要 / 彻底删除，删除可恢复。

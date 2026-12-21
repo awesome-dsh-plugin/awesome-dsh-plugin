@@ -1,0 +1,7 @@
+url: https://github.com/kleinklein0824/dsh-obsidian-quote/tree/main/harness-plugin
+name: kleinklein0824/dsh-obsidian-quote#dsh-obsidian-quote
+category: memory
+description:
+  en: A DeepSeek Harness citation desk for the separately installed local Vault Quote service. Browse an overview, search registered vaults and folders, inspect an interactive read-only wikilink graph, follow setup guidance, and view redacted diagnostics. Collect, name, and reuse citation sets; open linked notes. It does not install Obsidian or read unregistered folders. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 为单独安装的本地 Vault Quote 服务提供 DeepSeek Harness 引用工作台：概览、已登记知识库/目录检索、只读双链图谱、连接向导与脱敏诊断。可收集并命名引用集、打开关联笔记；不会安装 Obsidian，也不会读取未登记目录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/kleinklein0824/dsh-obsidian-quote/releases/download/0.2.10/dsh-obsidian-quote-panel-0.7.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/mokplp/dsh-bettbox-proxy
+name: mokplp/dsh-bettbox-proxy
+category: security
+icon: https://raw.githubusercontent.com/mokplp/dsh-bettbox-proxy/main/assets/icon-180.png
+description:
+  en: 'Forces all DeepSeek Harness egress through a Bettbox or embedded Mihomo proxy in global mode, fail-closed — direct TCP/TLS, external DNS resolution and non-loopback UDP from the host process are blocked rather than falling back to a direct connection. Note: registers HTTP routes without DSH route admission.'
+  zh: 强制 DeepSeek Harness 的全部出口流量经 Bettbox 或内嵌 Mihomo 代理（全局模式），fail-closed：宿主进程的直连 TCP/TLS、外部域名本地解析与非回环 UDP 一律阻断，绝不降级直连。注：注册了未接入 DSH 路由准入的 HTTP 路由。

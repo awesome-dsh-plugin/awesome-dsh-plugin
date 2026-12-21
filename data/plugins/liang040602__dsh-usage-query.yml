@@ -1,0 +1,7 @@
+url: https://github.com/liang040602/dsh-usage-query
+name: liang040602/dsh-usage-query
+category: usage
+description:
+  en: Shows the current model provider's account balance, coding plan quota or Magpie gateway quota above the DSH composer.
+  zh: 在 DSH 输入框上方显示当前模型供应商的账户余额、套餐额度或 Magpie 网关配额。
+tarball: https://github.com/liang040602/dsh-usage-query/releases/download/v0.3.0/dsh-usage-query-0.3.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/Glacierelk/dsh-skill-policy
+name: Glacierelk/dsh-skill-policy
+category: skill
+description:
+  en: Makes skills manual-only in bulk by provider, model, agent preset and workspace rules, keeping /skill-name invocation without editing shared skill files.
+  zh: 按提供商、模型、Agent 模式和工作区规则批量将技能设为仅手动，保留 /技能名 调用，且不改动共享技能文件。

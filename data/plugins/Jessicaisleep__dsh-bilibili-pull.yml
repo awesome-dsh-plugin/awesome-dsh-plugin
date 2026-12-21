@@ -1,0 +1,6 @@
+url: https://github.com/Jessicaisleep/dsh-bilibili-pull
+name: Jessicaisleep/dsh-bilibili-pull
+category: tools
+description:
+  en: 'Bilibili video analysis in three model-callable tools: bilibili_extract takes the transcript first (platform subtitles, otherwise bcut, sherpa-onnx or whisper-local ASR) and the sharpest frame near any timestamp you ask for, leaving the summary to the calling model; bilibili_login runs the QR login and stores the cookie, bilibili_doctor checks the environment.'
+  zh: 'B 站视频分析插件，3 个可供模型调用的工具：bilibili_extract 先取字幕（平台字幕优先，否则用 bcut / sherpa-onnx / whisper-local 本地 ASR 兜底），并按你指定的时间点抓最清晰的一帧，总结交给调用的模型；bilibili_login 走扫码登录并保存 Cookie，bilibili_doctor 检查运行环境。'

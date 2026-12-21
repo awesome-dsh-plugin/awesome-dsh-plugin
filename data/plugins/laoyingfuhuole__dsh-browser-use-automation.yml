@@ -1,0 +1,6 @@
+url: https://github.com/laoyingfuhuole/dsh-browser-use-automation
+name: laoyingfuhuole/dsh-browser-use-automation
+category: browser
+description:
+  en: 'Uses Playwright to automate the installed Chrome browser in headless mode by default, with Edge as a fallback on Windows when Chrome is absent. Each conversation has its own window and tabs, and website sign-ins are shared across conversations by default.'
+  zh: '通过 Playwright 操作本机 Chrome，默认在后台无界面运行，Windows 找不到 Chrome 时会使用 Edge。每个对话都有独立窗口，可打开多个标签页，网站登录状态默认跨对话共享。'

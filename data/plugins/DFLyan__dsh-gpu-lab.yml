@@ -1,0 +1,6 @@
+url: https://github.com/DFLyan/dsh-gpu-lab
+name: DFLyan/dsh-gpu-lab
+category: tools
+description:
+  en: Monitor NVIDIA GPUs on local and SSH hosts, track training progress, and coordinate GPU reservations across sessions.
+  zh: 监控本机和 SSH 节点的 NVIDIA GPU，跟踪训练进度，跨会话协调 GPU 预留。

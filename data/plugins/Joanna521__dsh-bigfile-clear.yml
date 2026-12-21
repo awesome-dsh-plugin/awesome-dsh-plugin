@@ -1,0 +1,6 @@
+url: https://github.com/Joanna521/dsh-bigfile-clear
+name: Joanna521/dsh-bigfile-clear
+category: tools
+description:
+  en: Scans local drives for non-system files above a configurable threshold and batch-deletes them to Recycle Bin or permanently. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 扫描本地驱动器中超过指定阈值的非系统文件，支持批量清理到回收站或永久删除。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

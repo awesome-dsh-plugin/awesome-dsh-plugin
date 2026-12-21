@@ -1,0 +1,6 @@
+url: https://github.com/AnoneX2/dsh-retry-and-switch
+name: AnoneX2/dsh-retry-and-switch
+category: model
+description:
+  en: Retries transient model-request failures per session, optionally cycling through an ordered provider, model, and reasoning-effort pool.
+  zh: 请求模型失败后自动重试，支持在选定的多个模型中进行轮换重试。

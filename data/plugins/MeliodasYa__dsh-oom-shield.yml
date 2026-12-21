@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-oom-shield
+name: MeliodasYa/dsh-oom-shield
+category: dev
+description:
+  en: 'Zero-token OOM and memory leak auditor for JS/TS and Python flagging unbounded Map caches, unpaginated ORM findMany queries, whole-file handler buffering, unthrottled Promise.all fan-outs, and listener leaks.'
+  zh: '零 Token 内存防爆与泄漏守卫：覆盖 JS/TS 与 Python，识别无界 Map 缓存、整表不分页 ORM 查询、请求内整文件缓冲、无上限并发扇出与监听器句柄泄漏。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-oom-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-oom-shield/releases/download/v0.1.0/dsh-oom-shield-0.1.0.tgz

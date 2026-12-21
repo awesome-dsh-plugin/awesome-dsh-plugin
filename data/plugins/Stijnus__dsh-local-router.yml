@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-local-router
+name: Stijnus/dsh-local-router
+category: model
+description:
+  en: 'Local-first provider routing for DeepSeek Harness, a hardened fork of dsh-local-ai: cloud by default, and a request reaches a local model only when a rule matches. Adds explicit control over what a rule reads, per-rule cloud fallback and failure fallback, mount-time validation of the target model, and fallback telemetry, so a local route that cannot answer does not silently swallow the request.'
+  zh: 'DeepSeek Harness 的本地优先模型路由，是 dsh-local-ai 的加固分支：默认走云端，只有规则匹配时请求才会到达本地模型。新增对规则读取内容的显式控制、按规则配置的云端回退与失败回退、挂载时校验目标模型，以及回退遥测，避免无法作答的本地路由悄悄吞掉请求。'

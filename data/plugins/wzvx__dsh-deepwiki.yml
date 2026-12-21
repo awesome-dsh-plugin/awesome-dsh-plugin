@@ -1,0 +1,10 @@
+url: https://github.com/wzvx/dsh-deepwiki
+name: wzvx/dsh-deepwiki
+category: tools
+description:
+  en: >-
+    Too much DeepWiki content to grasp the point? Summarize a specified project's
+    DeepWiki into a seven-part brief to quickly understand and get started with an
+    open-source project. Supports follow-up questions and caching of past repos.
+  zh: >-
+    DeepWiki内容太多抓不住重点？将指定项目的 DeepWiki 总结为七段速览，快速了解并上手开源项目。支持追问及历史项目缓存。

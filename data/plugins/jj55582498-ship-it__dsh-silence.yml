@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-silence
+name: jj55582498-ship-it/dsh-silence
+category: fun
+description:
+  en: 'Asks one question per day and then silently swallows every reply: your messages are neither shown in the window nor sent to the model.'
+  zh: '每天最多问一个问题，随后静默吞掉你的所有回复：消息既不显示在窗口里，也不会发给模型。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-silence/main/assets/icon-180.png

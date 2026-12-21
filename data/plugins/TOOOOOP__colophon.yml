@@ -1,0 +1,6 @@
+url: https://github.com/TOOOOOP/colophon
+name: TOOOOOP/colophon
+category: session
+description:
+  en: Keeps a local, token-free conclusion digest for each DSH conversation and shows it when you reopen the session.
+  zh: 为每个 DSH 会话生成一份本地的零 token 卷末摘要，重开会话时先看到最终结论，而不是整段历史。

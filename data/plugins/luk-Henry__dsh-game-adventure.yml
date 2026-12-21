@@ -1,0 +1,7 @@
+url: https://github.com/luk-Henry/dsh-game-adventure
+name: dsh-game-adventure
+category: fun
+icon: https://raw.githubusercontent.com/luk-Henry/dsh-game-adventure/main/assets/icon.png
+description:
+  en: 'A small door in your sidebar opens onto a world map where someone lives out his day while you work — heading out, getting into scrapes, and coming home with a story. You do yours, he does his, on the same afternoon. He reads only tool names and timestamps, never your words. Local-only, no tokens, no network.'
+  zh: '侧栏里一扇小木门：推开是一张世界地图，你干活的时候，另一个人在上面过自己的日子——出门、赶路、遇敌、回来记一笔。你忙你的，他过他的，用的是同一个下午。他不看你的对话，只读工具名和时间。本地记录，零 token、不联网。'

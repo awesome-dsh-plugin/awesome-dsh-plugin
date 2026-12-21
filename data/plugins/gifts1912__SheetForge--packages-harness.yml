@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/SheetForge/tree/main/packages/harness
+name: gifts1912/SheetForge#harness
+category: tools
+description:
+  en: 'Excel Data Cleaning & Pivot · SheetForge: cleans local CSV, JSONL and Excel .xlsx spreadsheet files (dedupe, fill blanks, filter), builds a pivot table, joins tables with row and sum checks, and exports .xlsx with live formulas or SVG charts.'
+  zh: 'Excel表格数据清洗与数据透视表 · SheetForge：在本机给 Excel、CSV 表格做数据清洗（去重、补空值、筛选），生成数据透视表，按键多表关联（类似 VLOOKUP）并核对行数和金额总和，导出带公式的 .xlsx 和 SVG 图表。'
+icon: https://raw.githubusercontent.com/gifts1912/SheetForge/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/SheetForge/releases/download/v0.1.5/dsh-sheetforge-0.1.5.tgz

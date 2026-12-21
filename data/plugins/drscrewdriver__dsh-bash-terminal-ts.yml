@@ -2,5 +2,5 @@ url: https://github.com/drscrewdriver/dsh-bash-terminal-ts
 name: drscrewdriver/dsh-bash-terminal-ts
 category: tools
 description:
-  en: Shell tool with four Windows backends (PowerShell / Git Bash / WSL / MSYS2) plus an interactive PTY terminal; the MSYS2 backend starts bash.exe with -lc so /etc/profile puts /usr/bin and /mingw64/bin on PATH, and injects MSYSTEM=MINGW64 into the PTY environment. Written in TypeScript, targets DSH 0.1.2+.
-  zh: 一个 shell 工具：Windows 上支持 PowerShell / Git Bash / WSL / MSYS2 四种后端，外加交互式 PTY 终端；MSYS2 后端以 bash.exe -lc 启动，让 /etc/profile 把 /usr/bin 与 /mingw64/bin 带进 PATH，并为 PTY 环境注入 MSYSTEM=MINGW64。TypeScript 编写，面向 DSH 0.1.2+。
+  en: 'Windows terminal support for DSH: Niubash, PowerShell 7 and Git Bash; continuously updated, with PTC and standard mode terminal presets that cut the token cost of terminal mistakes; also a persistent terminal in the dsh-better-sidebar dock. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 为 Windows 的 DSH 提供 niubash、PowerShell7、gitbash支持，持续更新并提供ptc和标准模式对应的不同终端预设。减少因操作错误而产生的 token 消耗。同时支持侧边栏 better-sidebar下弹出栏的持久化终端。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

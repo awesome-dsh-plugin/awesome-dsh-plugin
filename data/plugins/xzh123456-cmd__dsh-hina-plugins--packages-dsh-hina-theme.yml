@@ -1,0 +1,8 @@
+url: https://github.com/xzh123456-cmd/dsh-hina-plugins/tree/main/packages/dsh-hina-theme
+name: xzh123456-cmd/dsh-hina-plugins#dsh-hina-theme
+category: theme
+description:
+  en: "Lavender porcelain theme for DeepSeek Harness: Hina wallpaper drifting behind translucent surfaces, Gehenna boot crest, halo orbit, click callouts and a looping BGM."
+  zh: "空崎日奈主题：薰衣草瓷感半透明界面、梅墨正文、紫罗兰点缀；日奈壁纸在界面后极慢漂移，开场格黑娜徽标、光环弧线、新会话/发送/关闭音效与循环 BGM。"
+icon: https://raw.githubusercontent.com/xzh123456-cmd/dsh-hina-plugins/main/packages/dsh-hina-theme/assets/icon.png
+tarball: https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-theme.tgz

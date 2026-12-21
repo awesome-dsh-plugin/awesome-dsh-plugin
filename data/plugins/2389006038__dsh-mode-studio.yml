@@ -1,0 +1,8 @@
+url: https://github.com/2389006038/dsh-mode-studio
+name: 2389006038/dsh-mode-studio
+category: identity
+tarball: https://github.com/2389006038/dsh-mode-studio/releases/download/v1.0.0/dsh-mode-studio-1.0.0.tgz
+description:
+  en: 'Create persistent Agent modes in DSH and toggle the tools available to each mode, removing disabled tools from its schemas and guidance to save context.'
+  zh: '在 DSH 中创建可持久保存的 Agent 模式，并按模式逐项开关工具；关闭的工具会从该模式的工具定义与指引中移除，以节省上下文。'
+icon: https://raw.githubusercontent.com/2389006038/dsh-mode-studio/main/assets/icon-180.png

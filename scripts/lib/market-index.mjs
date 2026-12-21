@@ -15,9 +15,33 @@
  */
 import semver from 'semver'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
-import { slugOf } from './terms.mjs'
+import { slugOf, slugHref } from './terms.mjs'
 
 export const INDEX_ORIGIN = 'https://awesome-dsh-plugin.com'
+
+const SORT_KEYS = {
+  github_stars: {
+    title: { en: 'GitHub Stars', zh: 'GitHub Star 数' },
+    order: 'desc',
+  },
+  downloads_30d: {
+    title: { en: '30-day Downloads', zh: '近 30 天下载量' },
+    order: 'desc',
+  },
+}
+
+function isValidMetric(value) {
+  return typeof value === 'number' && Number.isFinite(value) && value >= 0
+}
+
+function sortKeysOf(url, starsMap, downloadsMap) {
+  const values = {}
+  const stars = starsMap?.[url]?.stars
+  if (isValidMetric(stars)) values.github_stars = stars
+  const downloads = downloadsMap?.[url]?.downloads
+  if (isValidMetric(downloads)) values.downloads_30d = downloads
+  return Object.keys(values).length > 0 ? values : undefined
+}
 
 /** Declaration groups shared by every plugin: the list's own categories. */
 function categoryDeclarations(locales) {
@@ -92,11 +116,13 @@ function localized(description) {
 /**
  * @param entries - one record per list entry (`url`, `name`, `category`, `description`).
  * @param npmMap - data/npm-map.json: url → { npm, version, publishedAt, enginesDsh }.
+ * @param starsMap - data/stars.json: url → { stars }.
+ * @param downloadsMap - data/downloads.json: url → { downloads }.
  * @param locales - site/locales.mjs: category titles per language.
  * @param origin - the site the index is served from.
  * @returns the validated index plus coverage counts and per-entry refusals.
  */
-export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIGIN }) {
+export function buildMarketIndex({ entries, npmMap, starsMap = {}, downloadsMap = {}, locales, origin = INDEX_ORIGIN }) {
   const categories = categoryDeclarations(locales)
   const spec = {
     format: 1,
@@ -105,12 +131,16 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       en: 'Community-curated DeepSeek Harness (dsh) plugins, from the awesome-dsh-plugin.com list.',
       zh: '来自 awesome-dsh-plugin.com 的社区 DeepSeek Harness（dsh）插件精选。',
     },
-    metadata: { categories },
+    metadata: { categories, sortKeys: SORT_KEYS },
     plugins: [],
   }
   const indexUrl = `${origin}/index.json`
   const skipped = { noNpm: 0, noVersion: 0, noPublishTime: 0, refused: 0 }
   const refused = []
+  // Which entry claimed each npm name. Format 1 keys plugins by name, so a
+  // monorepo root and one of its subdirectories that resolve to the same
+  // package can only be listed once - that row is spent, not the whole index.
+  const claimed = new Map()
 
   for (const entry of entries) {
     const record = npmMap[entry.url]
@@ -122,16 +152,20 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       ? record.enginesDsh
       : undefined
     const description = localized(entry.description)
+    const sortKeys = sortKeysOf(entry.url, starsMap, downloadsMap)
     const plugin = {
       name: record.npm,
       title: entry.name,
       ...(description === undefined ? {} : { description }),
-      homepage: `${origin}/p/${slugOf(entry.url)}/`,
+      homepage: `${origin}/p/${slugHref(slugOf(entry.url))}/`,
       repository: repositoryOf(entry.url),
       // Everything the format defaults is left out: `keywords: []` and
       // `engines: {}` cost bytes in every one of ~3,000 entries and say
       // nothing. The parser fills both back in.
-      metadata: { category: entry.category },
+      metadata: {
+        category: entry.category,
+        ...(sortKeys === undefined ? {} : { sortKeys }),
+      },
       versions: [{
         version: record.version,
         publishTimestamp: record.publishedAt,
@@ -139,11 +173,22 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
         ...(dsh === undefined ? {} : { engines: { dsh } }),
       }],
     }
+    // A monorepo root and one of its subdirectories can resolve to the same
+    // package (dsh-dots and dsh-dots/packages/dsh-dot-mcp both resolve to
+    // dsh-dot-mcp), and format 1 keys plugins by name: the parser rejects the
+    // document, not the second row. First entry in list order keeps the name.
+    const owner = claimed.get(plugin.name)
+    if (owner !== undefined) {
+      skipped.refused += 1
+      refused.push(`${entry.url}: ${plugin.name} is already listed by ${owner}`)
+      continue
+    }
     // Validate one plugin at a time so a single bad row costs that row, not
     // the whole index; the caller sees exactly which entry and why.
     try {
       parseMarketIndex({ ...spec, plugins: [plugin] }, indexUrl)
       spec.plugins.push(plugin)
+      claimed.set(plugin.name, entry.url)
     } catch (error) {
       skipped.refused += 1
       refused.push(`${entry.url}: ${error.message}`)

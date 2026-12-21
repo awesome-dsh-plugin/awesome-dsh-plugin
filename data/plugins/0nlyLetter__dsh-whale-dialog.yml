@@ -1,0 +1,7 @@
+url: https://github.com/0nlyLetter/dsh-whale-dialog
+name: 0nlyLetter/dsh-whale-dialog
+category: ui
+description:
+  en: 'A blue visual-novel conversation UI that each session enables from the native sidebar entry: fifteen emotion portraits with keyword-based automatic expressions, a character library with importable packs, an illustration/classic background picker, personas, full history, an in-frame composer, IndexedDB storage, JSON backup and a diagnostics report.'
+  zh: '蓝色视觉小说式对话界面：从侧栏入口按会话开启；包含 15 种表情与关键词自动情绪、角色库与角色包、绘卷/经典背景切换、人设、完整历史、画面内输入栏、IndexedDB 存储、JSON 备份与诊断报告。'
+icon: https://raw.githubusercontent.com/0nlyLetter/dsh-whale-dialog/main/assets/icon-180.png

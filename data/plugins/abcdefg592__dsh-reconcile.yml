@@ -1,0 +1,7 @@
+url: https://github.com/abcdefg592/dsh-reconcile
+name: abcdefg592/dsh-reconcile
+category: workflow
+icon: https://raw.githubusercontent.com/abcdefg592/dsh-reconcile/main/assets/icon-180.png
+description:
+  en: "Evidence-backed reconciliation for DeepSeek Harness: the plugin runs each acceptance command and file assertion itself, refuses to check a TASK.md owned by another session, and reports failures separately from unverified items so the ending line cannot be faked by the model."
+  zh: "交账：验收清单写进 TASK.md，命令与文件断言由插件自己跑；别人的清单拒绝执行，未通过与未验证分开报，收尾那一行模型改不了。"

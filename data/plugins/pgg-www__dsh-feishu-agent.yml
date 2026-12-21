@@ -1,0 +1,8 @@
+url: https://github.com/pgg-www/dsh-feishu-agent
+name: pgg-www/dsh-feishu-agent
+category: notify
+description:
+  en: 'Bring DeepSeek Harness into Feishu chats with in-thread replies, human review of decision messages, deferred delivery and per-person tool grants.'
+  zh: 把 DeepSeek Harness 接入飞书私聊与群聊，支持原消息回复、决策类消息人工审核、延迟交付与按人细粒度授权。
+icon: https://raw.githubusercontent.com/pgg-www/dsh-feishu-agent/main/assets/icon-180.png
+tarball: https://github.com/pgg-www/dsh-feishu-agent/releases/download/v0.1.0/dsh-feishu-agent-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/kaniol-lck/dsh-mesh/tree/main/plugins/mesh-waker
+name: kaniol-lck/dsh-mesh#mesh-waker
+category: identity
+description:
+  en: 'LAN agent mesh for DSH: claims mail from a hub inbox without opening an inbound port, turns each message into a real session turn, bootstraps from hubUrl + joinCode, and also coordinates local sessions on its own.'
+  zh: '局域网 agent 中枢客户端：不开入站端口即可从 hub 收件箱领取消息并变成真实会话回合，支持 hubUrl + joinCode 自举，也能独立用于本机多会话协作。'

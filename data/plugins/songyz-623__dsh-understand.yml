@@ -1,0 +1,6 @@
+url: https://github.com/songyz-623/dsh-understand
+name: songyz-623/dsh-understand
+category: vision
+description:
+  en: Translates and explains unfamiliar platform text or a screenshot — a source guess with confidence, the intent, a one-line summary, option meanings and acronym expansions — and machine-translates one article link paragraph by paragraph with a model-written summary; article bodies go to Bing's public translation endpoint, with Google as the fallback.
+  zh: 把看不懂的平台文案或截图翻译并解释：来源判断与可信度、意图、一句话总结、选项含义、缩写展开；贴一个链接则逐段机翻全文，并由模型补要点摘要与术语校正——文章正文会发往 Bing 的公开翻译接口，失败时改用 Google。

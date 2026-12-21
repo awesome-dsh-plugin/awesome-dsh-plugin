@@ -1,0 +1,6 @@
+url: https://github.com/hds1989824/dsh-agent-search
+name: hds1989824/dsh-agent-search
+category: session
+description:
+  en: Fuzzy-search local session logs across the installed agent clients (Claude, Codex, DeepSeek Harness, Qwen Work, WorkBuddy, MiniMax Code) and look up which session touched a file.
+  zh: 跨本机各 Agent 客户端（Claude、Codex、DeepSeek Harness、千问办公、WorkBuddy、MiniMax Code）模糊搜索会话内容，并反查某个文件被哪个会话处理过。

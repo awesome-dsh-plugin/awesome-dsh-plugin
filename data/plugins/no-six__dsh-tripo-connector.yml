@@ -1,0 +1,7 @@
+url: https://github.com/no-six/dsh-tripo-connector
+name: no-six/dsh-tripo-connector
+category: tools
+description:
+  en: Connects Tripo Studio's MCP server so agents can generate 3D models, textures and animations on your own Tripo account, with a working Connect button on the Plugins page.
+  zh: 把 Tripo Studio 的 MCP 服务接到 DSH：用自己的 Tripo 账号生成 3D 模型、贴图与动画，Plugins 页上有真正能用的「连接」按钮。
+icon: https://raw.githubusercontent.com/no-six/dsh-tripo-connector/main/docs/logo.png

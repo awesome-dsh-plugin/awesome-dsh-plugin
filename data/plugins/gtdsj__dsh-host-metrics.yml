@@ -1,0 +1,6 @@
+url: https://github.com/gtdsj/dsh-host-metrics
+name: gtdsj/dsh-host-metrics
+category: ui
+description:
+  en: Shows live host CPU, memory, disk, load, and network metrics (where available) in a compact DSH session-header widget.
+  zh: 在 DSH 会话顶栏显示 CPU、内存、磁盘、负载与网络等主机指标（按平台可用），悬停展开详情。

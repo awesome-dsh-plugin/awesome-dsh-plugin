@@ -2,6 +2,6 @@ url: https://github.com/ltmroberthk915/dsh-session-telecom
 name: ltmroberthk915/dsh-session-telecom
 category: session
 description:
-  en: Copy session IDs, send messages to live or saved sessions, and view session token usage.
-  zh: 复制会话 ID、向在线或已保存的会话发送消息，并查看会话 token 用量。
-tarball: https://github.com/ltmroberthk915/dsh-session-telecom/releases/download/v1.0.0/dsh-session-telecom-1.0.0.tgz
+  en: 'Message DSH sessions across projects, read history and usage without waking a chat, or interrupt a blocking tool on request. Windows Desktop supports planned restarts and automatic crash recovery. Recovery starts a model turn and defers to DSH Session Auto Resume when enabled.'
+  zh: '会话通话支持跨项目、跨会话通信，可收发消息，静默查看会话记录和用量，按需中断阻塞的工具。Windows 桌面支持计划重启续接，默认开启自动崩溃恢复，每次续跑会调用模型。启用官方会话续跑后由官方处理意外中断。'
+tarball: https://github.com/ltmroberthk915/dsh-session-telecom/releases/download/v1.8.1/dsh-session-telecom-1.8.1.tgz

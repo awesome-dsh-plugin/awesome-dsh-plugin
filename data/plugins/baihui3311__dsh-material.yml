@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-material
+name: baihui3311/dsh-material
+category: workflow
+description:
+  en: 'Local SQLite material lifecycle management with material archive, issue/return, inspection, maintenance, repair, usage report, stocktaking and scrap workflows plus full reports; zero external dependencies, offline-ready, LAN multi-device access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '本地 SQLite 物资全生命周期管理，覆盖物资建档、领用/归还、点检、保养、维修、使用汇报、盘点、报废闭环及报表，零外部依赖、断网可用、局域网多端。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

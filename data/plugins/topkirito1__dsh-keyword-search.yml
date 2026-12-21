@@ -1,0 +1,6 @@
+url: https://github.com/topkirito1/dsh-keyword-search
+name: topkirito1/dsh-keyword-search
+category: ui
+description:
+  en: Adds a Ctrl+F search panel to the conversation header with type filters and jump-to-match, expanding folded tool and process content.
+  zh: 在对话头部提供 Ctrl+F 搜索面板，可按类型筛选并跳转到命中消息，命中折叠内容时自动展开。

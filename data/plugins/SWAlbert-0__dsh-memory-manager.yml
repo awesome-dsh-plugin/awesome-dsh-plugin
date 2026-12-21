@@ -1,0 +1,7 @@
+url: https://github.com/SWAlbert-0/dsh-memory-manager
+name: SWAlbert-0/dsh-memory-manager
+category: memory
+tarball: https://github.com/SWAlbert-0/dsh-memory-manager/releases/download/v0.3.0-preview.2/albert-wu-dsh-memory-manager-0.3.0-preview.2.tgz
+description:
+  en: Manage local and project memories, preview relevant context, review suggested facts and set per-session read and write permissions.
+  zh: 管理全局与项目记忆，预览匹配内容、审核候选事实，并按会话控制记忆读写权限。

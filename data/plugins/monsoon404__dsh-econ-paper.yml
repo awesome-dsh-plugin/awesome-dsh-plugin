@@ -1,0 +1,7 @@
+url: https://github.com/monsoon404/dsh-econ-paper
+name: monsoon404/dsh-econ-paper
+category: skill
+icon: https://raw.githubusercontent.com/monsoon404/dsh-econ-paper/main/assets/icon.png
+description:
+  en: Five skills for empirical economics papers — research scoping, OpenAlex and CNKI literature with GB/T 7714 citations, CSMAR/Wind/NBS data cleaning, Stata reghdfe and ivreg2 regressions with esttab tables, and Word thesis formatting with numeric verification.
+  zh: 面向经济学实证论文的五个技能：选题与流程总控、OpenAlex 与知网文献及 GB/T 7714 引用、CSMAR/Wind/统计局数据清洗、Stata reghdfe 与 ivreg2 回归及 esttab 表格、Word 论文排版与数值核验。

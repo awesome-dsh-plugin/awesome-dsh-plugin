@@ -1,0 +1,7 @@
+url: https://github.com/huangyu8675-oss/sidebar-tidy
+name: huangyu8675-oss/sidebar-tidy
+category: ui
+description:
+  en: 'DSH web-sidebar bundle: keeps the session list visually above the plugin row with flex order and caps the plugin row at 32vh with its own scrollbar, so the session list stays visible when many plugins are installed; the collapsed rail is untouched.'
+  zh: 'DSH 网页侧边栏插件：用 flex order 把会话列表视觉上排到插件行上方，插件行限高 32vh 并自带滚动条——装了很多插件时会话列表依然可见；折叠窄轨状态不受影响。'
+icon: https://raw.githubusercontent.com/huangyu8675-oss/sidebar-tidy/main/icon.png
