@@ -1,0 +1,6 @@
+url: https://github.com/peng533-w/dsh-credit-router
+name: peng533-w/dsh-credit-router
+category: model
+description:
+  en: Reads the credit balances cached by provider connection plugins and switches the session's default model to the line whose credits should be burned first, with a virtual auto model that forwards calls to the current target line.
+  zh: 读取各供应商连接插件落盘的积分余额，把会话默认模型切到最该优先消耗的积分线，并提供 auto 虚拟模型把调用转发给当前目标线。
