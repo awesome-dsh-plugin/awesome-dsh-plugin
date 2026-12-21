@@ -6958,6 +6958,7 @@ dsh plugin --profile web add dshmarket
 - [Nioyastra/dsh-rewind-chat](https://github.com/Nioyastra/dsh-rewind-chat) — 对话回溯让你在 DSH 生成回复时也能修改并重发最近一条消息，主聊天和相关子助手一起回溯。附件回溯默认保留原文件，也可移除、替换或追加文档和图片。若 DSH 在下一步才读到追问，还能单独回溯这条追问。
 - [niszhum/dsh-compact-codex](https://github.com/niszhum/dsh-compact-codex) — 以代码从会话日志拼出的交接信息替换 dsh 的压缩后端，采用 Codex 风格的换窗方式：检查点不经过模型摘要，换窗不产生摘要调用。任务账本与换窗前两道门槛让意图、下一步与仍在改动的文件跨窗口留存，模型也可以用 new_context 工具自行换窗。整份重述四个内置 agent preset（与 dsh 0.2.2-rc.1 官方版本一致，升级 dsh 后需重跑 sync-presets.mjs）；空闲缓存保活默认开启，会发真实请求消耗额度（keepalive: false 可关）。
 - [NIU-001-LIU/dsh-win-minimal](https://github.com/NIU-001-LIU/dsh-win-minimal) — Windows 极简模式 preset：单句 persona、三工具、无运行时上下文。
+- [nk6tnyvw2z-pixel/dsh-session-toolkit](https://github.com/nk6tnyvw2z-pixel/dsh-session-toolkit) — 为 DeepSeek Harness 增加侧边栏会话回收站，以及侧边栏插件的拖动排序、固定与收起管理，支持布局偏好持久化和会话恢复。
 - [nlflora/dsh-workspace-heal](https://github.com/nlflora/dsh-workspace-heal) — 有会话绑定的工作区目录被删时自动重建；并把失去归属的会话折叠成摘要，供新会话导入。
 - [No-ni/billion-context-patched](https://github.com/No-ni/billion-context-patched) — ranxianglei/billion-context（MIT）的补丁构建，并内置作者的模型请求加速器：快照复用校验、fork 继承父会话、出站请求体压缩、图片看过一次即折叠。
 - [No1064/dsh-active-sessions](https://github.com/No1064/dsh-active-sessions) — 在侧边栏加入「活动会话」看板，把会话分为进行中、待审核、完成未读和最近会话，并带状态徽标。
@@ -9413,7 +9414,7 @@ dsh plugin --profile web add dshmarket
 - [LStar404/dsh-tool-ai-assist](https://github.com/LStar404/dsh-tool-ai-assist) — 双模型辅助：ask_ai 通过 OpenAI Chat / Responses 或 Anthropic 协议请教任意外部纯文本模型，ask_ai_code 自动读取指定工作目录的文件并取回完整文件或统一 diff，可选开启按额度限制主模型自改的硬闸门。
 - [lsz-asd/dsh-plugin-device-info](https://github.com/lsz-asd/dsh-plugin-device-info) — 只读的 Windows 设备信息工具：每个 Win32 设备类别一个 agent 工具（时间、系统、CPU、内存、磁盘、GPU、网络、电池、进程、USB、音频、打印机），基于 WMI/CIM 与 Node os 采集。
 - [ltl0312/my-dsh-plugins#tlsearch](https://github.com/ltl0312/my-dsh-plugins/tree/main/packages/tlsearch) — 低 Token 联网搜索：只把结果裁成 {title, url, snippet} 三个字段返回，厂商附带的 answer / score / raw_content 等一律不进上下文。后端可在 Tavily、Brave、SearXNG、Google CSE、Exa 五种之间配置，主后端失败时按 fallback / chain 顺序自动切换到下一个可用后端（同一后端去重）。返回的 URL 与摘要经清洗，除去跟踪参数。
-- [ltmroberthk915/dsh-computer-use](https://github.com/ltmroberthk915/dsh-computer-use) — Windows 电脑操作、电脑控制与桌面自动化插件（Codex 风格）：用 UI Automation（UIA）读控件树，按编号标记精确点击、输入、拖拽并回读验证；内置窗口截图、OCR 找字、批量操作与人工接管。默认逐次审批，完全权限会话按授权执行并记入 policy.jsonl。适用于 Windows x64、Node 22+。 在 DSH 中输入 @，可引用已配对的 Chrome 或 Edge 中打开的网页，沿用该页的登录状态。
+- [ltmroberthk915/dsh-computer-use](https://github.com/ltmroberthk915/dsh-computer-use) — 独立社区维护的 DSH 电脑操作增强版。紧跟官方更新，先行提供逐窗只读与后台填单。用 @ 核对 Chrome 或 VS Code 文档，在后台填写小型 WinForms 表单。逐次审批，可接手、查回执。仅支持强制路由认证的 DSH Desktop 0.3.0-rc.4、Windows x64、Node.js 22+。
 - [ltzXiaoYanMo/dsh-auto-check](https://github.com/ltzXiaoYanMo/dsh-auto-check) — 对 DeepSeek Harness 内置自动审查机制进行修改和增强的插件。
 - [lubanqihao9875/dsh-figma-mcp](https://github.com/lubanqihao9875/dsh-figma-mcp) — DSH 的 Figma MCP 一键连接插件。
 - [lubenweimeiyoukaig/dsh-file-upload-local](https://github.com/lubenweimeiyoukaig/dsh-file-upload-local) — 本地文件上传：回形针按钮与拖拽上传、按会话隔离存储到 .dsh-uploads，并提供 read_document 工具分页读文本、对图片 OCR。
@@ -14429,7 +14430,7 @@ dsh plugin --profile web add dshmarket
 - [Yuuyuko-uu/dsh-qq-link](https://github.com/Yuuyuko-uu/dsh-qq-link) — 通过 NapCat HTTP 把 DSH 会话和 QQ 双向打通：AI 说完自动发到 QQ，你在 QQ 里说的话自动转进会话。
 - [ywx1510763412/dsh-fish-distance](https://github.com/ywx1510763412/dsh-fish-distance) — 到点让 DSH 主动发消息：支持固定/随机时间、天气与作息上下文、冷却和跳过工具，内容可由 DSH 自己决定。
 - [yxiaoy6/dsh-taskbar-alert](https://github.com/yxiaoy6/dsh-taskbar-alert) — Windows 上审批、提问或方案确认在等你、或一轮回复完成时，让 DeepSeek Harness 的任务栏按钮闪动。
-- [yywlp/dsh-plugin-better-conversation-experience](https://github.com/yywlp/dsh-plugin-better-conversation-experience) — 在会话完成、失败或需要人工回答问题时会发出提示音，并且会在任务栏图标右上角显示一个红色数字，表示需要处理的会话数量（类似于 Codex）。同时，在 DSH 内有会话遇到上述情况时，会在左侧会话栏最上方列出来，方便直接点击。
+- [yywlp/dsh-plugin-better-experience](https://github.com/yywlp/dsh-plugin-better-experience) — 更好的体验：在会话完成、失败或需要人工回答问题时发出提示音，在 Windows 任务栏图标上显示待处理会话数量的红色数字（类似 Codex），并在左侧会话栏最上方列出这些会话方便直接点击；聊天里 Ctrl+单击本地文件或文件夹链接可在 Windows 资源管理器打开；另集成 /btw 侧问与临时聊天。
 - [yyywaiwaiwia/dsh-whale-notifier](https://github.com/yyywaiwaiwia/dsh-whale-notifier) — 智能体任务完成时弹出可爱鲸娘贴纸提醒，点一下就能跳回对应会话。
 - [YZY131425/dsh-fish-channel](https://github.com/YZY131425/dsh-fish-channel) — 学校通道插件：绑定 DSH 工作区/会话，投递学校消息、通知与主动唤醒；匹配不到会话时先压着，不丢消息、不花 token。其设置页与配置 API 经过 DSH 的 Host/Origin 与浏览器凭据校验。
 - [YZz-S/dsh-notifier](https://github.com/YZz-S/dsh-notifier) — 任务完成或需要确认/输入时发送操作系统原生通知：Windows toast、macOS osascript、Linux notify-send。
