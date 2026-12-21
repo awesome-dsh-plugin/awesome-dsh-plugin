@@ -2,5 +2,5 @@ url: https://github.com/0disoft/dsh-blindspot
 name: 0disoft/dsh-blindspot
 category: dev
 description:
-  en: 'Automatically adds relevant coding reminders for any DSH model. Choose rules and language in Settings, and optionally check approved JavaScript edits and preview patches.'
-  zh: '为所有 DSH 模型自动添加与当前任务相关的编程提示。可在设置中选择规则和语言，也可授权检查 JavaScript 文件的修改并预览补丁。'
+  en: 'Adds configurable coding reminders for any DSH model and flags possible missing Intl.Segmenter fallbacks in JavaScript replies. Supports six languages.'
+  zh: '为所有 DSH 模型提供可配置的编程提示，自动检查 JavaScript 回复中是否可能缺少 Intl.Segmenter 的备用实现。支持六种语言。'
