@@ -1,0 +1,6 @@
+url: https://github.com/Shnani/dsh-wage-counter
+name: Shnani/dsh-wage-counter
+category: ui
+description:
+  en: Real-time wage counter in the DSH conversation header that shows today's earnings and this month's total from monthly pay and configurable work periods, with double or alternating six-day weekends, Chinese statutory holidays and adjusted workdays for 2026-2027, personal and sick leave, and a six-month daily earnings heatmap in settings.
+  zh: 在 DSH 对话右上角实时显示今日已赚与本月累计的工资计数器，按设置的月薪与工作时段计薪，支持双休或大小周、2026–2027 年法定节假日与调休、事假与病假，并在设置页提供近 6 个月每日收益热力图。
