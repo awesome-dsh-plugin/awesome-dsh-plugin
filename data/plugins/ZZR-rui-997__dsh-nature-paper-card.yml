@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-nature-paper-card
+name: ZZR-rui-997/dsh-nature-paper-card
+category: skill
+description:
+  en: "Build a source-grounded deep-reading paper card for one scientific paper: paper-type-aware checks, evidence-first synthesis, grounding lint and quality audit."
+  zh: "论文精读卡：把一篇论文拆成证据链深读卡，论文类型感知的分析检查、十步流水线与 grounding lint。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-nature-paper-card/main/icon.png
