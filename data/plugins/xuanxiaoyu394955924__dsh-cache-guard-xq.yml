@@ -1,0 +1,6 @@
+url: https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq
+name: xuanxiaoyu394955924/dsh-cache-guard-xq
+category: tools
+description:
+  en: Warns when a session's prompt-cache miss rate suggests cache loss, classifies known causes, and offers manual inspection.
+  zh: 会话 prompt-cache 异常时发出预警，归类已知原因，并支持手动检验。
