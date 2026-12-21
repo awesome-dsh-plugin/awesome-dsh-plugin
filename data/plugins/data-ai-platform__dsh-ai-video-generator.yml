@@ -1,0 +1,7 @@
+url: https://github.com/data-ai-platform/dsh-ai-video-generator
+name: data-ai-platform/dsh-ai-video-generator
+category: vision
+description:
+  en: Generate videos from text with a Domery account, preview clips in chat and open Domery to edit or download the full video.
+  zh: 登录 Domery 后用文字生成 AI 视频，在对话中预览短片，前往 Domery 编辑或下载成片。
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-video-generator/main/assets/domery.png
