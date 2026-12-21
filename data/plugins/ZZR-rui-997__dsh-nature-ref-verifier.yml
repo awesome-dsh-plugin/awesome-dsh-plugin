@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-nature-ref-verifier
+name: ZZR-rui-997/dsh-nature-ref-verifier
+category: skill
+description:
+  en: "Verify academic references field by field against DOI registries and multi-source snapshots; flags DOI-year conflicts, author-order anomalies and page drift."
+  zh: "参考文献核验：逐字段多源交叉验证，标记卷年/DOI 冲突、作者顺序异常、页码偏差，输出结构化验证报告。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-nature-ref-verifier/main/icon.png
