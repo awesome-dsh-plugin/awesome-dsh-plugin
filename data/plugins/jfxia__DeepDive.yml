@@ -1,0 +1,8 @@
+url: https://github.com/jfxia/DeepDive
+name: jfxia/DeepDive
+category: workflow
+description:
+  en: 'Runs a multi-step computer-use workflow inside one DeepSeek Harness tool call with accessibility-first actions, adaptive waits, and concise evidence.'
+  zh: '在一次工具调用内执行多步电脑操作流程，优先使用无障碍操作，自动等待界面变化，并返回精简的执行证据。'
+icon: https://raw.githubusercontent.com/jfxia/DeepDive/main/assets/market-icon.png
+tarball: https://github.com/jfxia/DeepDive/releases/download/v1.0.0/dsh-deepdive-1.0.0.tgz
