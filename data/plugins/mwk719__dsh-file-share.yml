@@ -1,0 +1,6 @@
+url: https://github.com/mwk719/dsh-file-share
+name: mwk719/dsh-file-share
+category: tools
+description:
+  en: 'Adds a Share action to the more-actions menu on file cards in Windows DSH Desktop: it copies the selected local file to the system clipboard and restores or opens the main window of WeChat, Feishu or DingTalk, leaving contact selection, pasting and sending to the user.'
+  zh: '在 Windows 桌面版 DSH 的文件卡片更多菜单中增加「分享」操作：把选中的本地文件复制到系统剪贴板，并恢复或打开微信、飞书或钉钉的主窗口，由用户自行选择联系人、粘贴并发送。'
