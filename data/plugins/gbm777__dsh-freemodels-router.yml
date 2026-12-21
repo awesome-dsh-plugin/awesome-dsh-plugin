@@ -1,0 +1,7 @@
+url: https://github.com/gbm777/dsh-freemodels-router
+name: gbm777/dsh-freemodels-router
+category: model
+icon: https://raw.githubusercontent.com/gbm777/dsh-freemodels-router/main/assets/icon-360.png
+description:
+  en: "Registers a virtual freemodels provider with a single freemodels/auto model that routes each request across your already-registered providers, free models first and sorted by parameter count by default. If a candidate fails with a quota, rate-limit, timeout or auth error before any content is emitted, the router cools it down and tries the next candidate in the chain; once content starts the candidate is locked. Picking any concrete model bypasses the router entirely. A read-only routing panel in the Freemodels provider card under Settings → Models shows the current candidate, the candidate order and the full pool ranking."
+  zh: "注册一个虚拟的 freemodels 供应商，提供唯一的 freemodels/auto 模型：请求按免费优先、默认参数量从高到低在所有已注册供应商的模型池中依次接力；候选在尚未产出内容前遇到额度、限流、超时或认证错误时会被冷却并切换到下一位，一旦开始产出内容即锁定。手动选择任何具体模型完全不经过本插件。设置 → 模型 → Freemodels 卡片内的只读路由面板展示当前候选、候选顺序与完整模型池排序。"
