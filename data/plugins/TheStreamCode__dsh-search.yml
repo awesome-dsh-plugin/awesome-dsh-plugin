@@ -1,0 +1,5 @@
+url: https://github.com/TheStreamCode/dsh-search
+name: TheStreamCode/dsh-search
+category: browser
+description:
+  en: Adds a web search provider with optional Exa, Tavily and Brave keys, keyless DuckDuckGo and Bing fallback, weather and scholar tools, and a sidebar API-key page.
