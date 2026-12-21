@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/white_box-work
+name: lmx494/white_box-work
+category: workflow
+description:
+  en: "Code-enforced engineering decision workflow for DeepSeek Harness: splits work into reviewable parts, rates importance, gates high-impact decisions behind human approval, and verifies results with architecture guards and a tamper-evident audit chain."
+  zh: 面向 DeepSeek Harness 的代码强制工程决策流：把工作拆成可审查零件、评定重要性等级，高影响决策必须经人拍板，并用架构守卫与防篡改审计链验收结果。
