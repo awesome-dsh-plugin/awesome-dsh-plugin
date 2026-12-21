@@ -1,0 +1,7 @@
+url: https://github.com/ThinkFlowLab/OpenDirector/tree/main/plugins/deepseek-harness
+name: ThinkFlowLab/OpenDirector#deepseek-harness
+category: vision
+description:
+  en: Storyboard and generate clips with DSH, then swap characters and edit in OpenDirector with cloud or local models.
+  zh: 让 DSH 把剧本拆成分镜、生成视频，再到 OpenDirector 换角色、剪片。支持可灵、Seedance 和本地模型。
+icon: https://raw.githubusercontent.com/ThinkFlowLab/OpenDirector/main/plugins/deepseek-harness/icon.png
