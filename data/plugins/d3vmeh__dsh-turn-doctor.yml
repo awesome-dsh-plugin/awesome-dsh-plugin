@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-turn-doctor
+name: d3vmeh/dsh-turn-doctor
+category: dev
+description:
+  en: Explains why a turn failed, which timeout or setting was responsible and how to fix it, with a /why command.
+
