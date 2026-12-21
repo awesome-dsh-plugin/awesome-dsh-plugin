@@ -2,5 +2,5 @@ url: https://github.com/wwweeerrr123/scidata-pipeline/tree/main/dsh-plugin
 name: wwweeerrr123/scidata-pipeline#dsh-plugin
 category: tools
 description:
-  en: 'Registers three DSH tools that run the SciData-Pipeline Python CLI on simulation and experiment logs: a built-in demo, config-driven cleaning with a metrics summary, and config validation.'
-  zh: 把 SciData-Pipeline 的 Python CLI 注册成三个 DSH 工具：跑内置演示、按 YAML 配置清洗并汇总指标、运行前校验配置。
+  en: 'Cleans simulation and experiment CSV logs through the SciData-Pipeline Python CLI: fills missing values with the median or mean, clips outliers with iqr/mad/zscore/percentile, and writes cleaned.csv plus a summary.json with sample count, mean, std, cost and how many values were filled or clipped. Validates a config before a batch run.'
+  zh: '通过 SciData-Pipeline 的 Python CLI 清洗仿真/实验日志 CSV：按中位数或均值填充缺失，按 iqr/mad/zscore/percentile 截断离群值，写出 cleaned.csv 与 summary.json（样本数、均值、标准差、耗时、填充与截断个数）；跑批前可先校验配置。'
