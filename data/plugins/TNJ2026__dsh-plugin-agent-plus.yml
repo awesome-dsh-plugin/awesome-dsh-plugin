@@ -2,6 +2,6 @@ url: https://github.com/TNJ2026/dsh-plugin-agent-plus
 name: TNJ2026/dsh-plugin-agent-plus
 category: workflow
 description:
-  en: Adds long-term memory, reusable skills, managed agents, delegation, Kanban, and scheduled tasks to DeepSeek Harness.
-  zh: 为 DeepSeek Harness 提供长期记忆、可复用技能、长期智能体、任务委派、看板和定时任务。
-tarball: https://github.com/TNJ2026/dsh-plugin-agent-plus/releases/download/v0.38.0/dsh-plugin-agent-plus-0.38.0.tgz
+  en: Delegates Kanban tasks to persistent agents and supports scheduled runs, long-term memory, and reusable skills.
+  zh: 将看板任务委派给长期智能体，支持定时执行、长期记忆和技能复用。
+tarball: https://github.com/TNJ2026/dsh-plugin-agent-plus/releases/download/v0.38.2/dsh-plugin-agent-plus-0.38.2.tgz
