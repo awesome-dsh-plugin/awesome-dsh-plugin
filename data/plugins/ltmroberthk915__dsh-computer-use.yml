@@ -1,8 +1,8 @@
 url: https://github.com/ltmroberthk915/dsh-computer-use
 name: ltmroberthk915/dsh-computer-use
 category: tools
-tarball: https://github.com/ltmroberthk915/dsh-computer-use/releases/download/v4.0.6/dsh-codex-style-computer-use-4.0.6.tgz
+tarball: https://github.com/ltmroberthk915/dsh-computer-use/releases/download/v5.0.1/dsh-codex-style-computer-use-5.0.1.tgz
 icon: https://raw.githubusercontent.com/ltmroberthk915/dsh-computer-use/main/docs/images/icon-180.png
 description:
-  en: 'Windows computer use, desktop automation and UI Automation (UIA) for DeepSeek Harness, in the Codex style: read control trees, click / type / drag by verified numbered marks, then read back to confirm; window screenshots, OCR, batch actions and human handoff. Per-action approval by default; danger-full-access sessions run under that grant and log to policy.jsonl. Windows x64, Node 22+. In DSH, use @ to select an open tab in a paired Chrome or Edge browser and work with its current sign-in.'
-  zh: 'Windows 电脑操作、电脑控制与桌面自动化插件（Codex 风格）：用 UI Automation（UIA）读控件树，按编号标记精确点击、输入、拖拽并回读验证；内置窗口截图、OCR 找字、批量操作与人工接管。默认逐次审批，完全权限会话按授权执行并记入 policy.jsonl。适用于 Windows x64、Node 22+。 在 DSH 中输入 @，可引用已配对的 Chrome 或 Edge 中打开的网页，沿用该页的登录状态。'
+  en: 'This independent extension tracks built-in DSH Computer Use and offers a preview of new Windows automation workflows. Select a Chrome or VS Code window with @ for a read-only check via UI Automation (UIA), or fill small Windows Forms (WinForms) dialogs in the background. Approve each read or action. If you take over mid-task, check the action receipt and verify the save before continuing. Supports only DSH Desktop 0.3.0-rc.4 with enforced route authentication on Windows x64 and Node.js 22+.'
+  zh: 'DSH 电脑操作增强版由社区独立维护，紧跟官方更新，先行提供逐窗只读核对和后台填单。用 @ 选中 Chrome 或 VS Code 窗口，通过 Windows UI 自动化（UIA）核对文档。填写小型 WinForms 表单时，可在后台操作。上述操作逐次审批。中途接手后，可查操作回执，核对保存结果再继续。仅支持强制路由认证的 DSH Desktop 0.3.0-rc.4，需 Windows x64 和 Node.js 22+。'
