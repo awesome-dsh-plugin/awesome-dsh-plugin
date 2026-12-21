@@ -4,5 +4,5 @@ category: tools
 tarball: https://github.com/ltmroberthk915/dsh-computer-use/releases/download/v5.0.1/dsh-codex-style-computer-use-5.0.1.tgz
 icon: https://raw.githubusercontent.com/ltmroberthk915/dsh-computer-use/main/docs/images/icon-180.png
 description:
-  en: 'This independent extension tracks built-in DSH Computer Use and offers a preview of new Windows automation workflows. Select a Chrome or VS Code window with @ for a read-only check via UI Automation (UIA), or fill small Windows Forms (WinForms) dialogs in the background. Approve each read or action. If you take over mid-task, check the action receipt and verify the save before continuing. Supports only DSH Desktop 0.3.0-rc.4 with enforced route authentication on Windows x64 and Node.js 22+.'
-  zh: 'DSH 电脑操作增强版由社区独立维护，紧跟官方更新，先行提供逐窗只读核对和后台填单。用 @ 选中 Chrome 或 VS Code 窗口，通过 Windows UI 自动化（UIA）核对文档。填写小型 WinForms 表单时，可在后台操作。上述操作逐次审批。中途接手后，可查操作回执，核对保存结果再继续。仅支持强制路由认证的 DSH Desktop 0.3.0-rc.4，需 Windows x64 和 Node.js 22+。'
+  en: 'DSH community preview. Read Chrome or VS Code with @. Fill WinForms in the background. Requires DSH 0.3.0-rc.4 with route auth, Windows x64 and Node.js 22+.'
+  zh: '独立社区维护的 DSH 电脑操作增强版。紧跟官方更新，先行提供逐窗只读与后台填单。用 @ 核对 Chrome 或 VS Code 文档，在后台填写小型 WinForms 表单。逐次审批，可接手、查回执。仅支持强制路由认证的 DSH Desktop 0.3.0-rc.4、Windows x64、Node.js 22+。'
