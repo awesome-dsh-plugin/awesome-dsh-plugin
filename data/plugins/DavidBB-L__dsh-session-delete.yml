@@ -1,0 +1,6 @@
+url: https://github.com/DavidBB-L/dsh-session-delete
+name: DavidBB-L/dsh-session-delete
+category: session
+description:
+  en: 'Real Delete for sessions and workspaces: session logs are removed from disk, and deleting a workspace removes its session logs too.'
+  zh: '会话和工作区的真正删除：会话日志从磁盘上彻底删掉，删工作区时里面的会话日志也一起删。'
