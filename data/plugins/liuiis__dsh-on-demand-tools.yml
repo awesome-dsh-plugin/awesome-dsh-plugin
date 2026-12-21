@@ -1,0 +1,6 @@
+url: https://github.com/liuiis/dsh-on-demand-tools
+name: liuiis/dsh-on-demand-tools
+category: tools
+description:
+  en: Keeps the declared tool table fixed for prompt-cache stability while dormant tools stay callable on demand.
+  zh: 固定声明给模型的工具表以稳定前缀缓存，休眠工具仍可按需调用。
