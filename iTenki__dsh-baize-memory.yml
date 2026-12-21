@@ -1,0 +1,6 @@
+url: https://github.com/iTenki/dsh-baize-memory
+name: iTenki/dsh-baize-memory
+category: memory
+description:
+  en: Shared long-term memory layer for DeepSeek Harness with Memory Portrait, Knowledge Graph, Skills, visual key setup, and lifecycle hooks.
+  zh: 面向 DeepSeek Harness 的跨 AI 共享长期记忆插件，支持记忆画像、知识图谱、Skills、可视化配置与自动 Hook。
