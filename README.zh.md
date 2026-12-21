@@ -6193,6 +6193,7 @@ dsh plugin --profile web add dshmarket
 - [Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — 对话回退：基于持久 Change Ledger 回滚会话与工作区状态。
 - [Anlerway/dsh-session-navigator](https://github.com/Anlerway/dsh-session-navigator) — 像Windows文件管理器的方式管理DSH会话，浏览器标签一样切换会话，更好的侧边栏分类及状态展示——分类、标签、备注、AI 总结、移动、删除、待办、收藏、搜索等。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [Ansellwan/DeepSeekHarness-Session-Delete](https://github.com/Ansellwan/DeepSeekHarness-Session-Delete) — 在侧栏会话菜单补上官方缺失的「删除会话」，侧栏底部另有「清理分组」面板，可批量清空整组会话或清空并移除分组。
+- [Ansellwan/DSH-prompt-polish](https://github.com/Ansellwan/DSH-prompt-polish) — 一键打磨输入框草稿：用当前对话选中的模型重写成清晰可发送的提示词，假设逐条可见，不满意一键还原。
 - [anweat/dsh-context-console](https://github.com/anweat/dsh-context-console) — 上下文控制台：通过轨迹墙与库存视图检查并模拟 DSH 上下文消费，并由内置消息锻造台创建、注入、导入或安全修复会话消息。
 - [anwesc/dsh-qqbot-guard](https://github.com/anwesc/dsh-qqbot-guard) — 为 DeepSeek Harness 官方 QQ 机器人插件（@tencent-connect/dsh-qqbot）提供群聊闸门：群里用关键词代替 @ 唤醒机器人，随后不 @ 也能接着当前话题聊到冷却；对一批消息集中判定该回哪条，并支持合并追问回复。设置页可调整唤醒词、续聊时间、刷屏保护和判定模型，并查看、纠正最近的判定。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [anzhaohao/dsh-side-chat-plus-plus](https://github.com/anzhaohao/dsh-side-chat-plus-plus) — DeepSeek Harness 多标签侧聊增强：可引用整条消息，也可在回复生成中选中文本追问（无需等待回复完成）；右侧停靠面板随 better-sidebar 开关在覆盖与让位间自动切换。
