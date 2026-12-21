@@ -1,0 +1,5 @@
+url: https://github.com/TheStreamCode/dsh-prompt-enhancer
+name: TheStreamCode/dsh-prompt-enhancer
+category: ui
+description:
+  en: Rewrites the composer draft with the chat model or a pinned model and adds a sidebar page to edit or restore the system prompt used for the rewrite.
