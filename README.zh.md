@@ -126,6 +126,7 @@ dsh plugin --profile web add dshmarket
 - [FuRongJun-1999/dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) — 白箱AGI架构探索：元认知（自我认知循环）、持续学习（知识飞轮）、世界模型（条件空间+语义时空图）、自我改进（自举纪律）、零LLM白箱管线与可审计信任护栏。
 - [Gavin-aa/dsh-custom-preset](https://github.com/Gavin-aa/dsh-custom-preset) — 启动时从当前的标准预设派生「自定义模式」，只把预设提示词换成你自己的 prompt.md，标准预设增改插件时跟着走，而不是留下一份会过期的冻结副本。
 - [HanYu-me/dsh-sider-task-reviewer](https://github.com/HanYu-me/dsh-sider-task-reviewer) — 任务审查（Sider Task Reviewer）：用你选的另一个模型（dsh 里的任何模型，可选思考强度）审查当前对话正在做或已经做完的任务。范围可选最后一轮、整个对话或第 N–M 轮；内容可选对话、写出的文件或两者；深度分快速和深入（深入时审查模型还可以读文件、列目录、搜索来核实）。全程只读：插件和审查模型都不会修改任何文件，也不运行任何命令（测试、构建、git 都不运行），需要修改或需要运行才能确认的，都写成建议交给主会话去做。Antigravity（通过 agy CLI 运行的 Gemini）这类会自己用工具的审查模型，以只读的 plan 模式运行。每次审查给出结论（通过 / 有疑问 / 有问题）和带严重度、证据位置、建议的问题列表，按对话保存，可导出 Markdown。同一个对话的审查前后连贯：每次审查都带上之前的结论和讨论；也可以点最近一次报告，在面板里和审查 AI 讨论，它的回答可以放进输入框。右侧边栏「任务审查」页签放设置和报告；输入框旁的盾牌左键审查最后一轮并把建议放进输入框，右键打开菜单。审查结果只有你点按钮时才发给主模型；「连续审查」会自动发送、等主对话修改后再审，直到通过或达到轮数上限（默认 5 轮）。可选的实时审查在每轮结束后审查，只提示不打断。内置四个提示词（标准、理论推导、文献与事实、任务计划），都可以修改，也能新建自己的。发送前隐藏常见的密钥和 token。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [hhpositive9-star/Learning-and-creating-machine](https://github.com/hhpositive9-star/Learning-and-creating-machine) — 学创机：面向 DSH 的持久化学习与创造体系，19 个工具覆盖入库双门、方法论闸、自改闸、溯源连边与混合检索。
 - [highho/dsh-game-studio-presets](https://github.com/highho/dsh-game-studio-presets) — 11 套按工作流阶段切分的游戏开发 agent 预设——概念、设计、实现、美术与音频、QA、发布、叙事、关卡、引擎——外加一个跨阶段委派的总控，附带 37 个技能。把 Claude Code Game Studios（MIT）的 48 个智能体提示词按阶段重组，每个预设只加载本阶段需要的技能。用 dsh plugin add 安装，装完跑一次 node install.mjs 部署预设所引用的技能。
 - [hongcha-dsh/dsh-dev-plan-presets](https://github.com/hongcha-dsh/dsh-dev-plan-presets) — 「开发规划与交付」agent 预设：昂贵主模型只做规划、派工与复核，四个委派工具（recon、review、scribe、develop）在进程内创建子代理，施工子代理完成后直接向主窗口汇报；子代理模型守门把子代理钉在设置页选定的服务商与模型上，主会话永不被改模型。施工子代理可选宿主已安装的任意预设。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [HYClub/deepseek-harness-game-studios](https://github.com/HYClub/deepseek-harness-game-studios) — Claude Code Game Studios（CCGS v1.1.2，MIT）的 DeepSeek Harness 移植：76 个技能、49 个代理与钩子桥。
@@ -7795,6 +7796,7 @@ dsh plugin --profile web add dshmarket
 - [krodon998/dsh-get-memory](https://github.com/krodon998/dsh-get-memory) — 对话开始时自动拉取 GitHub 仓库内容注入上下文，对话结束时提取长期记忆按文件写回并提交；文件权限中心、原生设置页、回合写回指示与全局变动提示。
 - [Kun-Fox/dsh-foxy-memory](https://github.com/Kun-Fox/dsh-foxy-memory) — 把 DSH 的 Foxy 接入 Foxy Memory，支持跨平台召回、本地 JSONL 回退、平台筛选与记忆浏览。需先安装 dsh-foxy。
 - [Kyle-li-marshall/dsh-notion-knowledge](https://github.com/Kyle-li-marshall/dsh-notion-knowledge) — 添加两个 DSH 工具，使用已连接的 Notion 把知识保存为新页面，或追加到已有页面。
+- [L1pm/dsh-plugins#dsh-long-memory](https://github.com/L1pm/dsh-plugins/tree/main/dsh-long-memory) — 跨工作区保存长期记忆并将已确认条目注入每个会话，附带只读侧边栏面板。
 - [lanyun077/dsh-project](https://github.com/lanyun077/dsh-project) — 把多个文件夹与会话收纳为「项目」，共享 PROJECT.md 记忆与 AGENTS.md 指令并注入每个会话，附带项目树侧边栏。
 - [LAYZR114/dsh-project-memory](https://github.com/LAYZR114/dsh-project-memory) — 北极星记忆：DeepSeek Harness 本地优先项目记忆插件。每项目一份 .dsh-memory.json（按 cwd 隔离），提供 memory_read/recall/write/update/delete 工具、/memory 命令与设置页；分级注入（用户画像常驻 + 场景触发记忆带 P1/P2/P3 等级）、语义召回（IDF+同义词层）、底线记忆硬守卫机制（识别禁止语义→授权→拦截 AI 删除；用户可确认绕过）。
 - [lcthe/dsh-hermes-memory](https://github.com/lcthe/dsh-hermes-memory) — DSH 有界持久记忆：memory_save/search/replace/remove/list 覆盖全局、用户、项目、失败四类范围，基于 DSH storage-domain 持久化，写入前做密钥与提示注入扫描，支持会话范围检索、保留期清理与可选的会话开始注入；常驻上下文用 memory_pin/memory_pins/memory_unpin 管理。
@@ -12705,6 +12707,7 @@ dsh plugin --profile web add dshmarket
 - [Ceelog/dsh-plugins#dsh-plugin-scheduled-tasks](https://github.com/Ceelog/dsh-plugins/tree/main/src/plugins/dsh-plugin-scheduled-tasks) — 按项目调度提示词，在全新的无头 Agent 会话中执行，支持单次、固定间隔和 cron 计划，并持久化运行历史。
 - [cemcarolo/dsh-deltaforce-cut](https://github.com/cemcarolo/dsh-deltaforce-cut) — 为 Agent 增加一套《三角洲行动》击杀高光剪辑规程：按横幅区分真击杀与助攻/小兵、用音频瞬态定位真正生效的那一枪、并生成剪映草稿。
 - [CG-7S/dsh-waitiforud](https://github.com/CG-7S/dsh-waitiforud) — 在一个文件夹里执行过任务后，开始下一个任务时模型仍会查看该文件夹内的内容，可能造成上下文混乱、思考量过多、额外消耗 token 等；本插件在每次完成任务后生成一个新的空文件夹并置顶在工作区等待调用，原文件夹会根据任务内容命名，全程在本地执行，安全可靠。
+- [Ch88A/hds-teacher-workbench](https://github.com/Ch88A/hds-teacher-workbench) — 面向教师的本地教学工作台：课程表、成绩分析、错题库、座位表、教案与说题，使用前需输入授权密钥激活。
 - [ChangJiang326/dsh-codex-bridge](https://github.com/ChangJiang326/dsh-codex-bridge) — 在指定 Harness 会话中接入本机已安装并登录的 Codex CLI，提供方案、代码审查和可选图片识别；CLI 需另行安装并授权。已在 Windows 实机验证，macOS 与 Linux 走手动安装 CLI 的方式、尚未实机验收。
 - [changlianxiya-139/dsh-ambiguity-handling](https://github.com/changlianxiya-139/dsh-ambiguity-handling) — 向 dsh system prompt 追加歧义处理规则，让 agent 在猜测前先列出 A/B/C/D 选项请求澄清。
 - [Char-AAA/dsh-inbox-planner](https://github.com/Char-AAA/dsh-inbox-planner) — 把所有 dsh-email 邮箱的新邮件变成带日期的待办：验证码、登录提醒、订阅推广不调用模型直接过滤；附带的 .ics 会议邀请直接读取；用 DSH 默认模型提取要做的事和截止时间（失败时退回规则，可多封并行）；仅抄送的邮件不建待办；跨邮箱去重并标注时间冲突；后来的邮件说改期或取消时，原待办跟着改时间或关闭。待办写入内置的待办面板（带月历，改编自 dsh-sidebar-todo，沿用同一数据文件），可选同步到 dsh-calendar。到点前提醒和每日简报在待办图标上亮红点；面板标题栏有刷新、可忽略发件人的处理记录和 .ics 导出。
@@ -13051,6 +13054,7 @@ dsh plugin --profile web add dshmarket
 - [kw78/academic-agent#academic-dsh-plugin](https://github.com/kw78/academic-agent/tree/main/packages/academic-dsh-plugin) — 本地优先的学业助手：事件溯源的课程、任务、计划、提醒、课程资料与 23 个 DSH 工具。
 - [kx121/dsh-github-digest](https://github.com/kx121/dsh-github-digest) — 到点把会话叫醒，翻你关注的 GitHub 仓库和主题，判断哪些变化值得跟，写成一份日报，顺手记下看过什么；侧边栏能翻历史、看 GitHub 热门榜单。只读，不写 GitHub。
 - [Kyuseilee/dsh-infobridge](https://github.com/Kyuseilee/dsh-infobridge) — 分领域每日信息差情报台：抓取公开 RSS 与网页源，调用 DSH 模型生成带引用的日报与领域摘要。
+- [L1pm/dsh-plugins#dsh-worklog](https://github.com/L1pm/dsh-plugins/tree/main/dsh-worklog) — 每轮任务结束后向工作区自动追加一条可追溯的 Markdown 工作日志，并提供结构化写入与读取末尾记录的工具。
 - [l246804/dsh-pstack](https://github.com/l246804/dsh-pstack) — 将 pstack 智能体工作流体系移植到 dsh：随包提供上游技能、playbook 与参考文档，并加上技能路由、按角色配置模型与按角色路由的子代理。
 - [L3n3L/dsh-resume](https://github.com/L3n3L/dsh-resume) — AI 写简历容易，但写完常会遇到模板不合适、排版溢出、页面留白过多，以及改一处导致全局变形等问题。dsh-resume 专注解决手动修改简历繁琐、低效的问题，让 DSH 覆盖从内容撰写、模板选择到排版调优的完整简历工作流，并支持针对不同求职场景产出合适的简历版本。
 - [l956615272-hub/dsh-weekly-report](https://github.com/l956615272-hub/dsh-weekly-report) — 按你给定的样例风格生成日报/周报/月报：按时间窗口挑选 DSH 会话并只取窗口内的回合，可选合并多个仓库中按作者过滤的 git 提交，再由新会话用只读采集脚本读取证据写出 Markdown 报告；成品进入本地报告库。
@@ -15581,7 +15585,7 @@ dsh plugin --profile web add dshmarket
 - [luokexiaoguo/dsh-redact-gateway](https://github.com/luokexiaoguo/dsh-redact-gateway) — 在模型请求离开本机前，把身份证、手机号、银行卡、邮箱、地址、客户名与密钥替换成编号占位符，响应回来自动回填；映射表加密存本机，每次替换写入带哈希链的审计日志，可导出 CSV。
 - [lvxianchao/dsh-web-guard](https://github.com/lvxianchao/dsh-web-guard) — 给 DSH Web UI 加密码登录，同时修掉反向代理导致的 403，带可吊销会话、管理页和零依赖。
 - [LWLAymh/dsh-edit-guardian](https://github.com/LWLAymh/dsh-edit-guardian) — 文件修改 diff 栏与保留/撤销汇总，以及对 bash/pwsh 危险命令的审批与标红。
-- [lyb-java/dsh-credential-bridge](https://github.com/lyb-java/dsh-credential-bridge) — DeepSeek Harness 的凭证工作台：原生面板、六个仅使用型工具，以及内置 Node 的 KeePassXC 凭证 broker（不再依赖 Python）。可在面板内设置凭证库文件路径，执行主机策略与人工审批、读取 TOTP、校验哈希链审计日志；模型只拿脱敏结果，拿不到密码。
+- [lyb-java/dsh-credential-bridge](https://github.com/lyb-java/dsh-credential-bridge) — DeepSeek Harness 的凭证工作台：原生面板、六个仅使用型工具，以及内置 Node 的 KeePassXC 凭证 broker（不再依赖 Python）。可在面板内设置凭证库文件路径，执行主机策略与人工审批、读取 TOTP、校验哈希链审计日志；模型只拿脱敏结果，拿不到密码。另提供可选的本机可信工具密码引用端点，让 jdbc-mcp-guard 在回环、持有状态 token 且凭证库解锁时获取数据库密码，连接配置不再落明文；每次释放都写审计且可关闭。
 - [maburykh-gif/dsh-plugins#incognito-mode](https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/incognito-mode) — 在输入框工具栏加入「无痕模式」开关。开启后，新会话的日志与投影检查点仅保存在进程内存中，不写入 DSH 主目录，会话 ID 不会进入工作区索引，同时拒绝附件，退出 DSH 后不留本地痕迹。
 - [maburykh-gif/dsh-plugins#pii-guard](https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/pii-guard) — 在 undici 传输层对发往模型的请求做可逆脱敏：把俄罗斯个人数据（СНИЛС、ИНН、ОГРН/ОГРНИП、КПП、БИК、银行账号、俄罗斯护照、ОМС 保单、银行卡、+7 电话、邮箱、地址、姓名）与密钥类数据（API key、JWT、PEM、密码）替换为稳定占位符，并在 SSE/JSON 响应中还原原值，因此服务商只看到占位符，而智能体、工具与会话日志保留真实值。默认 fail-closed，审计日志不写原值，支持 enforce/audit/off 模式、按类别开关、自定义词典与白名单。
 - [MaRi23333/dsh-second-look](https://github.com/MaRi23333/dsh-second-look) — 为 DeepSeek Harness 提供按会话切换的日常与加强审查，日常审查按规则放行常规操作，并在覆盖整个文件等变更前交给独立模型审核。从 0.1.6 起，设置和审查记录接口只接受经 DSH 认证的所有者访问。旧版本用户请升级。
