@@ -1,0 +1,7 @@
+url: https://github.com/nanF009/dsh-session-recycle-panel
+name: nanF009/dsh-session-recycle-panel
+category: session
+description:
+  en: Adds a recycle bin to the DSH sidebar session menu: move a cold session to a local trash with confirmation and undo, restore it from the Trash panel, or permanently delete it after a second confirmation.
+  zh: 为 DSH 侧栏会话菜单加上回收站：冷会话确认后移入本地回收站并可撤销，可在「回收站」面板恢复，或二次确认后彻底删除。
+tarball: https://github.com/nanF009/dsh-session-recycle-panel/releases/download/v0.1.0/dsh-session-recycle-panel-0.1.0.tgz
