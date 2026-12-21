@@ -1,0 +1,6 @@
+url: https://github.com/silverwolf-lv9999/dsh-workbuddy-sandbox
+name: silverwolf-lv9999/dsh-workbuddy-sandbox
+category: remote
+description:
+  en: "Controls WorkBuddy cloud sandboxes from DeepSeek Harness: runs shell commands, reads and writes files, syncs artifacts, drives the cloud agent, and keeps sandboxes alive."
+  zh: "从 DeepSeek Harness 控制 WorkBuddy 云端沙箱：执行命令、读写文件、同步产物、驱动云端 agent，并支持保活。"
