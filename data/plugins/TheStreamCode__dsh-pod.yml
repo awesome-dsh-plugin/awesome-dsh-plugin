@@ -1,0 +1,5 @@
+url: https://github.com/TheStreamCode/dsh-pod
+name: TheStreamCode/dsh-pod
+category: workflow
+description:
+  en: Adds persistent custom expert agents with direct chats, private memory, opt-in routines, Gaze 3D portraits, slash-command teams and native Agent Teams delegation.
