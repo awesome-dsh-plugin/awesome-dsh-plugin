@@ -659,7 +659,7 @@ dsh plugin --profile web add dshmarket
 - [bmixdev/dsh-code-editor](https://github.com/bmixdev/dsh-code-editor) — DeepSeek Harness 的代码编辑器 IDE 面板：文件树、标签页与快速打开、带 AI 内联补全的 Monaco 编辑器、Git 源码管理（分支与提交图），以及基于 PTY 的真实终端面板。
 - [Bobnemimimmi/dsh-content-width-ruler](https://github.com/Bobnemimimmi/dsh-content-width-ruler) — 拖动 DSH 原生拖拽条时，实时显示会话正文与左右侧边栏宽度相对各自默认值的偏移，正文支持可选的位置吸附步长。
 - [Bobnemimimmi/dsh-visible-action-row](https://github.com/Bobnemimimmi/dsh-visible-action-row) — 让每条消息的操作栏（复制、点赞、点踩、分支按钮，时间，以及其他插件添加的内容）无需悬停即可常显。
-- [BOlantha/dsh-composer-beam](https://github.com/BOlantha/dsh-composer-beam) — 让 DSH 输入框拥有一圈会呼吸的流光：空闲蓝色、忙碌蓝紫渐变，并在出现、结束与待处理状态自然扫入 / 收回。自带丝滑跟手的推理强度面板（Canvas 星轨、悬停预览、滚轮切档、拖动文案实时刷新、松手回弹）、彩色推理等级、模型品牌 Logo、待处理卡片金色流光、可点击的活动提示胶囊、可调毛玻璃与光晕、保存颜色与光晕/毛玻璃的可管理（重命名 / 排序 / 复制）的完整外观预设、可选的按模型联动配色、低动态模式与低性能模式，设置页支持键盘切换与快捷管理，以及设置 JSON 导出 / 导入。设置里可自定义 1–7 个空闲 / 忙碌颜色、跟随推理等级配色，并分别调整左右 / 上下光晕的大小与长度。纯 Web UI：不注册工具、不联网、不上传数据。
+- [BOlantha/dsh-composer-beam](https://github.com/BOlantha/dsh-composer-beam) — 给 DSH 输入框加一圈会呼吸的流光（默认关闭，可在设置中开启）：空闲蓝、忙碌蓝紫扫入，已发送消息也有同相位跑马灯，任务完成或出错时会闪淡绿 / 玫红反馈。支持分享主题码、可拖拽的推理强度面板（Canvas 星轨、悬停预览、松手回弹）、毛玻璃与光晕调节、5 套可管理外观预设、自定义 1–7 色、模型联动配色、低动态与低性能模式。纯 Web UI：不注册工具、不联网、不遥测。
 - [boogoo619/dsh-focus-overlay](https://github.com/boogoo619/dsh-focus-overlay) — 专注模式：全屏阅读视图，隐藏标题与输入区，把 AI 工具调用折叠成摘要。
 - [boozik3412/dsh-media-artifacts](https://github.com/boozik3412/dsh-media-artifacts) — 在聊天中预览图片和视频，并浏览同一本地项目中跨会话共享的文件快照。
 - [Boris-boomer/dsh-icon-grid](https://github.com/Boris-boomer/dsh-icon-grid) — 场景无关的 DSH 插件浮动图标网格容器，支持拖拽排序、主题适配与持久化。
@@ -965,6 +965,7 @@ dsh plugin --profile web add dshmarket
 - [doomedwkk/dsh-cyberpunk-boot](https://github.com/doomedwkk/dsh-cyberpunk-boot) — 赛博朋克风格的 DSH 启动动画，Web 客户端与桌面版都能用。窗口首次加载时铺满整窗显示模板字 DSH 标志、六行启动日志和抖动的进度条，随后以分层故障效果过渡露出界面；声音在页面内合成，不含音频文件、不联网，提供三种可切换音色：C 大调铃声、短促的金属提示音、以及「开始游戏」电影感冲击。任意键或点击可跳过，Ctrl+Alt+B 重播，Ctrl+Alt+M 静音，Ctrl+Alt+S 切换音色。
 - [doubility/dsh-open-with-control](https://github.com/doubility/dsh-open-with-control) — 把本机已安装的任意应用加进会话头部的「打开方式」菜单，不限于宿主自带的几个：带真实图标，可调整顺序、设定默认应用、移除后随时恢复。偏好保存在主机上，覆盖 macOS 与 Windows。
 - [doubleLLL3/dsh-awesome-workspace-ux](https://github.com/doubleLLL3/dsh-awesome-workspace-ux) — 工作区按最近活动排序，把置顶的对话收进列表上方的置顶区，支持工作区置顶，整组浅色底加左侧色条区分工作区并标记远程工作区，还能在输入框旁显示当前工作区。
+- [dougen/capability-inventory](https://github.com/dougen/capability-inventory) — 查看 DSH 提供给模型的工具、Skill、指令与 MCP 服务，支持工具和 Skill 开关，以及全局与项目级 MCP 管理。
 - [DQS-PUBLIC/dsh-price-chip](https://github.com/DQS-PUBLIC/dsh-price-chip) — 侧边栏价格小挂件：显示当前 DeepSeek 时段（高峰或空闲）、所选模型每百万 token 的缓存命中、未命中与输出价格，以及账户余额和今日消费。
 - [dragonoveI/dsh-warm-paper](https://github.com/dragonoveI/dsh-warm-paper) — 分开看一轮请求真正送进模型的内容：提示词分段、上下文块与工具 schema，一个抽屉里隐藏不用的工具并暂存改动；另附可切换的暖色主题（暖纸浅色与暖褐深色）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [dream-office/dsh-note-wall](https://github.com/dream-office/dsh-note-wall) — DSH 侧栏便签墙：随手记录灵感，用颜色和分类整理，支持链接与图片，数据只存本机。
@@ -5482,6 +5483,7 @@ dsh plugin --profile web add dshmarket
 - [Jerry2262/dsh-fingerprint](https://github.com/Jerry2262/dsh-fingerprint) — 使用《One Token Is Enough》论文协议，对 DSH 已配置的模型路由采集并比较单 token 行为指纹。
 - [jerry9692/dsh-workbuddy2api-panel](https://github.com/jerry9692/dsh-workbuddy2api-panel) — 读取运行中的 workbuddy2api-panel 的 HTTP 接口，把面板模型连同倍率、国内/国际分区与逐模型思考档位同步进 DSH 的模型选择器，并在设置页与侧边栏徽标中显示剩余额度与用量。
 - [Jesse-njx/dsh-polyglot](https://github.com/Jesse-njx/dsh-polyglot) — DSH 的模型切换器：指向任意 OpenAI 兼容端点，内置精选免费/低价 DeepSeek 服务商预设，免费额度限流时自动回退。
+- [Jessicaisleep/dsh-strata-local](https://github.com/Jessicaisleep/dsh-strata-local) — 在 DeepSeek Harness 中运行本机 STRATA 引擎：环境检查、引擎下载、模型文件夹扫描、每模型独立参数、LLM provider，并可选接入 llama-server 自定义模型 API。
 - [Jessicaisleep/dsh-tela-minimaxh3-ctrl](https://github.com/Jessicaisleep/dsh-tela-minimaxh3-ctrl) — 本地 sfumato-ai/tela（MiniMax-H3）推理引擎工作台，一页之内按顺序排下来：环境体检与引擎/权重安装（目录可指定）、启动按钮之上的启动前参数、按钮之下随请求可调的参数、提示词与参考素材输入；另有 14 个 tela_* 工具覆盖同一批启动、停止、状态、参数与生成操作。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [jett1011586853/dsh-qinghua-console](https://github.com/jett1011586853/dsh-qinghua-console) — 情话中转站（qinghuaend.cn）控制台，一个账号调用 Claude Opus 5.5 / Sonnet 5.5 / Fable 5、GPT-6.1、DeepSeek V4.1：登录后一键把全部模型接入 DSH 模型路由（Claude 走 Anthropic 原生协议，1M 上下文），管理 API 密钥，逐笔查看余额与用量，在线充值。
 - [JiahaoXxX/dsh-model-pool](https://github.com/JiahaoXxX/dsh-model-pool) — 模型选择器用的可配置降级链：有序主链加命名池，按失败码自动切换，支持按模型冷却、分时段预设与子代理角色路由。omdsh-dev/dsh-llm-fallbacks 0.6.5 的 fork；不要与上游同时安装（两边的 profile 行 id 都是 "llm-fallbacks"）。
@@ -5995,6 +5997,7 @@ dsh plugin --profile web add dshmarket
 - [albumsean441-lang/psyche-dsh-im](https://github.com/albumsean441-lang/psyche-dsh-im) — 将 QQ 群聊和私聊接入 DSH，按到达顺序处理图片和文字，逐轮记录投递结果，支持表情包标注和多语种语音合成。
 - [Anarrogantcat/dsh-identity](https://github.com/Anarrogantcat/dsh-identity) — DSH 身份系统：可编辑内核、证据制 traits、按需召回的记忆、心情、关系、精力控频、自主提议与共情；QQ 只是一个可选通道。
 - [Anarrogantcat/dsh-identity-v2](https://github.com/Anarrogantcat/dsh-identity-v2) — 面向 DSH 的人格化 AI 陪伴插件：持久自我与人格、按人记忆与心情、经 ComfyUI 出图；通道是可插拔的适配层，核心不绑死通道。
+- [anwesc/dsh-gezhi](https://github.com/anwesc/dsh-gezhi) — 事件溯源的人格与记忆插件「格·记忆」：六项性格轴、心情与关系台阶随长期对话演变并影响表达；人格记忆支持召回、整理，并可经 git 同步。
 - [Applepinea/dsh-qq-access](https://github.com/Applepinea/dsh-qq-access) — 把 dsh 接到个人 QQ：NapCat 托管与扫码登录、私聊/群聊 AI 回复（含图片理解）与批量节流、本地归档与轮询补漏、群内 @ 与撤回自己刚发的消息、QQ 空间留言，并带左侧栏管理面板。默认任何 QQ 用户私聊该账号（或在群里 @ 它）都会得到 AI 回复；把 access.privateMode / groupMode 设为 allowlist 才限制。主人专属命令仍只对主人生效。
 - [Applepinea/dsh-wechat-access](https://github.com/Applepinea/dsh-wechat-access) — 把 dsh 接到个人微信：通过 HTTP 连接本机 agent-wechat 守护进程（不自带客户端），用 SSE 事件流收消息并按游标续传，异步发送带幂等键；支持本地消息归档、私聊/群聊 AI 回复（含图片理解与分条节流）、群内 @ 与撤回自己刚发的消息，并提供 28 个 wx_* 工具，覆盖记忆、情感、内分泌、虚拟人生、表情包、Steam、天气与联网搜索。主人专属工具仍只对主人生效。首次配置面板会给出 agent-wechat 下载链接与 wx tokens create 命令。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Applepinea/dsh-wechat-assistant](https://github.com/Applepinea/dsh-wechat-assistant) — 个人微信的数字分身：按主人自己的语气起草回复，涉及钱、合同与时间承诺的问题转到文件传输助手等主人决定，主人亲自接手时立刻停手；每个会话可单独设置关系、语气与是否自动回复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -6796,6 +6799,7 @@ dsh plugin --profile web add dshmarket
 - [let-mi-think/wechat-agent-router](https://github.com/let-mi-think/wechat-agent-router) — 按群名把每个微信群会话路由到不同的 Agent 预设，不改动 dsh-wechat-assistant 的任何代码。
 - [lg320531124/dsh-session-files](https://github.com/lg320531124/dsh-session-files) — 在 DSH 会话面板的环境栏增加按会话统计的「文件」入口：只列出当前会话通过 present 明确交付且仍存在的文件，打开可左右滑动、可拖拽左边缘拉伸宽度的文件窗口，可追踪被移动的文档，并直接在右侧原生预览中打开。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [Lhy220402/traceless](https://github.com/Lhy220402/traceless) — 历史回传不再携带旧回合的思考过程，会话日志完整保留，需要时模型可召回原始思考。
+- [Li-0803/dsh-session-search](https://github.com/Li-0803/dsh-session-search) — DSH 会话全文搜索浮窗：按关键词搜索全部本地会话日志，支持 全部 / DeepSeek / User 筛选；点击命中会打开对应会话、逐页回载更早消息，并高亮定位到匹配的消息行。
 - [liangchen-h/dsh-lcstation](https://github.com/liangchen-h/dsh-lcstation) — 把会话事件流折成卡片链画布，另有记忆、调用、产出三个视图；界面中英双语，不占对话模型的调用预算。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) — DeepSeek Harness 的可视化非线性对话工作区：把会话、追问与分支变成可浏览、可拖拽的对话地图。
 - [liangyongde/dsh-session-hard-delete](https://github.com/liangyongde/dsh-session-hard-delete) — 在会话行菜单中加入“永久删除”，把会话日志从磁盘移除并让该行当场从侧栏消失，全程不刷新页面。
@@ -12570,6 +12574,7 @@ dsh plugin --profile web add dshmarket
 - [YLL-KB/dsh-video-to-notes](https://github.com/YLL-KB/dsh-video-to-notes) — 把课程、讲座、教程、会议、演讲等视频整理成结构化学习笔记：用 ffmpeg 提取音轨、Whisper 语音转文字，再生成带分段大纲、重点标记和速查卡的笔记。
 - [ymck-x/dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — DSH 技能管理器，带技能包机制。技能以带版本的包安装，升级时绝不覆盖你改过的文件，只跳过并如实报告。另自带 6 个基础技能、按「你遇到的问题」分组的面板，以及让模型在对话里直接读写技能库的工具。
 - [yongshuai0314/dsh-i-have-adhd](https://github.com/yongshuai0314/dsh-i-have-adhd) — 常驻的 ADHD 友好输出塑形：一个系统提示词区段让回复行动先行、步骤编号、时间估算具体；adhd_on / adhd_off / adhd_status 三个工具让模式跨重启保持。
+- [yuan666-yuan/lceda-pro-skill](https://github.com/yuan666-yuan/lceda-pro-skill) — 嘉立创 EDA 专业版 PCB/原理图自动化技能：经官方 CLI 布局、确定性布线、高速检查与审板。
 - [yuanfeng637-cmyk/dsh-skill-router-and-gate](https://github.com/yuanfeng637-cmyk/dsh-skill-router-and-gate) — DSH 的技能路由与写入门禁：每回合对现有技能目录排序选择，另有一道写入门禁，强制先读后写、去重，并为每次写文件留下四行审计。
 - [YuanyuanMa03/cot-lint](https://github.com/YuanyuanMa03/cot-lint) — 思维链泄漏检测：零依赖 CLI 扫描 AI 留在文档与注释里的会话残留（死设计引用、PR 视角、变更叙述、评审编排），内置 cot-trim 语义修复技能包。
 - [Yue0110-Max/tia-openness-skill](https://github.com/Yue0110-Max/tia-openness-skill) — 注册 tia-openness skill，通过 TIA Portal Openness 接口在不打开界面的情况下读写博途工程（V15.1 至 V20，S7-1200/1500）：列出工程与块、导出与回导块和 PLC 变量表的 XML、编译核验并保存。另注册只读工具 tia_openness_status，报告本机已装的 Openness 版本、辅助程序是否已编译，以及它是否与包内随附的源码一致。
