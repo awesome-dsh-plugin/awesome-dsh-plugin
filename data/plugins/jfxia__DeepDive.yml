@@ -2,7 +2,7 @@ url: https://github.com/jfxia/DeepDive
 name: jfxia/DeepDive
 category: workflow
 description:
-  en: 'Runs a multi-step computer-use workflow inside one DeepSeek Harness tool call with accessibility-first actions, keyboard macros, adaptive waits, opt-in event-driven waits, fine-grained timing, and concise evidence.'
-  zh: '在一次工具调用内执行多步电脑操作流程，优先使用无障碍操作，支持键盘宏、自适应与可选事件驱动等待、细粒度计时，并返回精简的执行证据。'
+  en: 'Runs declarative or bounded pilot computer-use workflows inside one DeepSeek Harness tool call with accessibility-first actions, named multi-window targets, Windows OCR click fallback, keyboard macros, adaptive waits, fine-grained timing, and concise evidence.'
+  zh: '在一次工具调用内执行声明式或有界闭环电脑操作流程，优先使用无障碍操作，支持命名多窗口、Windows OCR 点击兜底、键盘宏、自适应等待、细粒度计时，并返回精简证据。'
 icon: https://raw.githubusercontent.com/jfxia/DeepDive/main/assets/market-icon.png
-tarball: https://github.com/jfxia/DeepDive/releases/download/v1.1.0/dsh-deepdive-1.1.0.tgz
+tarball: https://github.com/jfxia/DeepDive/releases/download/v1.2.0/dsh-deepdive-1.2.0.tgz
