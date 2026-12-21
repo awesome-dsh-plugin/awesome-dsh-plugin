@@ -1,0 +1,6 @@
+url: https://github.com/wzn16/dsh-session-health
+name: wzn16/dsh-session-health
+category: session
+description:
+  en: 'Session-health pill for the DSH conversation header: decompressed log size and durable event count on a three-zone gauge, feel-based calibration (still smooth / a bit laggy) that overrides static thresholds, plus one-click local distillation into a compact handoff that opens a fresh session with context.'
+  zh: '会话顶部健康度胶囊：解压后体量与持久化事件数双维三档刻度，灰色区支持「仍流畅 / 有点卡」体感校准，并可本地提炼交接包一键开启带上下文的新会话。'
