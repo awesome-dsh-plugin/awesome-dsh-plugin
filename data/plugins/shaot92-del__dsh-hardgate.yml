@@ -1,0 +1,6 @@
+url: https://github.com/shaot92-del/dsh-hardgate
+name: shaot92-del/dsh-hardgate
+category: security
+description:
+  en: 'Mechanical governance gate for DeepSeek Harness and Git repositories: detects rule-file tampering, removed or skipped test assertions, leaked secrets, stale waivers, and unsupported report claims.'
+  zh: '面向 DeepSeek Harness 与 Git 仓库的机械治理门禁：检测规则文件篡改、删减或跳过测试断言、凭据泄露、过期豁免与无依据汇报。'
