@@ -1,0 +1,6 @@
+url: https://github.com/BioAIEvolu/dsh-orca-hub
+name: BioAIEvolu/dsh-orca-hub
+category: workflow
+description:
+  en: 'DS Bot hub plugin that coordinates Orca runs, tasks, workers and worktrees through one dsh_orca_hub tool (346 actions).'
+  zh: 'DS Bot 的 Orca 编排中枢插件：通过一个 dsh_orca_hub 工具协调 Run、任务、Worker 与 Worktree（346 个动作）。'
