@@ -1,0 +1,6 @@
+url: https://github.com/Grey0202/dsh-session-bridge
+name: Grey0202/dsh-session-bridge
+category: session
+description:
+  en: Adds session_list_recent and session_send host tools to list recent root sessions and inject messages into another existing DSH session.
+  zh: 提供 session_list_recent 与 session_send 两个宿主工具，用于列出最近的主会话并向另一个已存在的 DSH 会话注入消息。
