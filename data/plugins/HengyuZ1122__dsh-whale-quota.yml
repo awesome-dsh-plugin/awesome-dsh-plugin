@@ -1,0 +1,7 @@
+url: https://github.com/HengyuZ1122/dsh-whale-quota
+name: HengyuZ1122/dsh-whale-quota
+category: usage
+description:
+  en: Click the in-page Live2D whale or use the composer panel to see remaining 5-hour and weekly Codex quotas and reset times on Windows.
+  zh: 在 Windows 上点击页面内的 Live2D 鲸鱼娘，或打开输入框下方的面板，查看本机 Codex 账号的 5 小时和每周剩余额度及重置时间。
+tarball: https://github.com/HengyuZ1122/dsh-whale-quota/releases/download/v1.0.0/dsh-whale-quota-1.0.0.tgz
