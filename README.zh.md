@@ -185,6 +185,7 @@ dsh plugin --profile web add dshmarket
 - [rootsbymenda/dsh-second-angle](https://github.com/rootsbymenda/dsh-second-angle) — 把成品回答里的每条断言，和同一回合工具实际读到的内容对照：引用能在输出里找到的矛盾会在同一回合触发一次纠正；输出不支撑的断言则写进会话日志与 stderr。先跑一遍绝对化措辞与对不上数字的免费扫描，整回合没调用工具的就不进模型。
 - [ruilens/dsh-cog-runtime](https://github.com/ruilens/dsh-cog-runtime) — 在工作区记录任务依赖、证据和决策，标记任务完成前会核对文件或在本机执行验证命令。
 - [samirliu/dsh-goalloop-agentteams](https://github.com/samirliu/dsh-goalloop-agentteams) — 面向 DeepSeek Harness 的确定性目标门控插件：契约先行的 AC 文法（每条检查都是可失败的具名命令），门控自己重跑每条检查、零模型参与；verdict 绑定文件树摘要，文件改动即作废已过审结论；通过 tools/pre-execute 硬拦 update_goal 的完成声明，配合假完成计数，两次被抓住即 BLOCKED；任务级完成声明按作用域分级（strict/goal-only），多任务 Agent Teams 循环不会死锁。
+- [SangonomiyaSomi/dsh-cot-cn-constraint](https://github.com/SangonomiyaSomi/dsh-cot-cn-constraint) — 面向 Windows 桌面版 DeepSeek Harness 的提示词管理插件：把模型可见的官方提示词、动态注入的上下文、技能与工具说明、自动化/续跑等运行时通知以及第三方插件、MCP 与 REA 注入的说明文本替换为简体中文，支持逐项开关、备份还原、第三方说明自动检测翻译和运行时注入自动适配，提高模型思维链保持中文的概率；不改写模型输出，不能保证推理中途不会跳到英文。
 - [shenzh21/dsh-zh-thinking-toggle](https://github.com/shenzh21/dsh-zh-thinking-toggle) — 在 DSH 输入框工具行旁加入按对话独立的「中文思考」开关：默认关闭，状态由会话日志中的命令事件折叠得到并可随分叉/子代理继承；开启时以 required 的 user-role 运行时上下文（辅以首尾两段系统提示）要求模型用简体中文进行内部推理，不改变最终回复语言。
 - [shiliuyu316/dsh-optimization-2027](https://github.com/shiliuyu316/dsh-optimization-2027) — 注入系统提示的五档推理协议——关 / 轻 / 标准 / 深 / 多智能体，分别 0 / 3 / 9 / 17 / 19 条规则——每档旁边标出它给单次请求增加多少 token。此外还有结论台账（承重结论没有证据或检查就判为不支持）、只读分析员简报、当轮即生效的 JSON 声明式自建工具、一个持久的 PowerShell 会话，以及按可配置的消息间隔重发宿主上下文。0 档不注入任何内容，也不挂工具。衍生自 husongan/dsh-deepseek-2027（MIT），不要与上游同装——两者都会往系统提示里注入各自的推理协议段。
 - [shkzhang/dsh-together](https://github.com/shkzhang/dsh-together) — 在同一个 DeepSeek Harness 对话中切换 9 大原生编程智能体，保留各自原生运行时与订阅，并提供上下文交接、共享笔记、AI 自动审批与跨引擎团队协作。
@@ -13025,7 +13026,7 @@ dsh plugin --profile web add dshmarket
 - [JimChen-g/dsh-frontier-repro](https://github.com/JimChen-g/dsh-frontier-repro) — 将 arXiv、实验室官网、官方产物、硬件厂商与可选 X 信号聚合为版本化发布证据包，再以命令、产物、指标和验证者约束 claim 级复现结论。
 - [jimmyzhang219/dsh-plan-and-execute](https://github.com/jimmyzhang219/dsh-plan-and-execute) — 基于 ReactLoopAgent 的 Plan-and-Execute 编排插件，将目标拆解为可审阅的步骤并以 Web UI 卡片呈现。
 - [jinghuaihuaxiang-star/dsh-superagent-desktop](https://github.com/jinghuaihuaxiang-star/dsh-superagent-desktop) — DeepSeek Harness 团队 dsh-superagent 研究原型的桌面 bundle 分支：把名单内的人在 GitHub issue 或飞书里提出的请求变成工单，交给相互隔离的 DSH 会话处理，面板里管理来源、部署、提示词与运行记录。默认只有来源名单里的人能发起工作。GitHub 来源需要 git 2.32+ 与 gh CLI；飞书可选，需要 lark-cli。
-- [jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH) — 将十几种编程助手 CLI、持久终端与远程工作区接入 DSH 原生界面。
+- [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) — 将十几种编程助手 CLI、持久终端与远程工作区接入 DSH 原生界面。原名 Codingns4DSH。
 - [jingzhao-l/iterate-plugin](https://github.com/jingzhao-l/iterate-plugin) — 把 iterate 技能跑成自主闭环：规划、并行审查、原子修复、验证、循环、自动停止，并支持纯评审的 dry-run 模式与元评审最终报告。
 - [JIRBOY/dsh-work-supervisor](https://github.com/JIRBOY/dsh-work-supervisor) — 主智能体的空闲感知监工。顶层会话空闲满一个间隔、且仍有未完成待办、进行中目标或失败回合时，通过普通用户回合投递一条提醒，并带上当前目标、未完成待办与失败原因。不打断正在运行的回合；提醒后出现工具调用即回补提醒额度，无进展则进入可配置的冷却；没有具体未完成工作时保持安静，直到人再次发消息。设置 -> 工作监工可改间隔、任务内容、提醒上限、冷却时长与“无计划也提醒”。不读写文件、不执行命令、不联网、不额外调用模型。
 - [jiuye335/dsh-bot-group-chat](https://github.com/jiuye335/dsh-bot-group-chat) — 把已有的 dsh-bot 机器人拉进侧边栏里的一个聊天群：选中成员后派发，每个成员真实执行一次任务，回答和运行报告都回到群里。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
