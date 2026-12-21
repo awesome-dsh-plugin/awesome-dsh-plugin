@@ -1,0 +1,7 @@
+url: https://github.com/neytsomh/dsh-deepseek-usage-hud
+name: neytsomh/dsh-deepseek-usage-hud
+category: usage
+icon: https://raw.githubusercontent.com/neytsomh/dsh-deepseek-usage-hud/main/assets/icon-180.png
+description:
+  en: Shows DeepSeek balance, today's and this month's spend, and token usage in the DSH top title bar, with spend/token switching, one-click refresh, and value hiding.
+  zh: 在 DSH 顶部标题栏显示 DeepSeek 余额、今日与本月消费及 Token 用量，支持金额/Token 切换、一键刷新和隐藏数值。
