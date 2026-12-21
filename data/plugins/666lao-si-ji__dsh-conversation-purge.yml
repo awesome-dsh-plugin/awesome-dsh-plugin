@@ -1,0 +1,7 @@
+url: https://github.com/666lao-si-ji/dsh-conversation-purge
+name: 666lao-si-ji/dsh-conversation-purge
+category: session
+description:
+  en: Move conversations into a restorable recycle bin with a configurable retention period and automatic expiry, or delete them permanently, individually or in batches, while keeping attachments shared with other conversations or recycle-bin items.
+  zh: 将对话移入可恢复的回收站，支持自定义保留期与到期自动彻底删除，也可单条或批量永久删除；与其他对话或回收站条目共用的附件会保留。
+icon: https://raw.githubusercontent.com/666lao-si-ji/dsh-conversation-purge/main/assets/icon-180.png
