@@ -1,0 +1,7 @@
+url: https://github.com/bitfound/dsh-pet-music
+name: bitfound/dsh-pet-music
+category: ui
+description:
+  en: Let the DSH desktop pet whale girl play your local music library — request songs by chat (pet_music tool), right-click pet menu (play/next/pause), song-switch bubble with dance reaction, and a dock player with reliable seek via loopback Range streaming and media fragments. Degrades gracefully without dsh-pet.
+  zh: 让 DSH 桌宠鲸鱼娘播放你的本地音乐——对话点歌（pet_music 工具）、桌宠右键菜单（点歌/下一首/暂停继续）、切歌气泡与跳舞反应，输入框停靠播放器支持可靠拖动进度（loopback Range 流 + media fragment）。未装 dsh-pet 时自动降级为普通播放器。
+icon: https://raw.githubusercontent.com/bitfound/dsh-pet-music/main/icon.svg
