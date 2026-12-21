@@ -1,0 +1,6 @@
+url: https://github.com/qq123443/dsh-session-delete
+name: qq123443/dsh-session-delete
+category: session
+description:
+  en: 'Manage DeepSeek Harness sessions from the UI or model tools with a recoverable recycle bin, undo, batch deletion, restore, and permanent purge.'
+  zh: '从界面或模型工具管理 DeepSeek Harness 会话，提供可恢复的回收站、撤销、批量删除、恢复与永久清理。'
