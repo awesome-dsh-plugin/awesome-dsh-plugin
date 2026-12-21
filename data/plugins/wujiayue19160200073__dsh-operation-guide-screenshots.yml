@@ -1,0 +1,7 @@
+url: https://github.com/wujiayue19160200073/dsh-operation-guide-screenshots
+name: wujiayue19160200073/dsh-operation-guide-screenshots
+category: skill
+description:
+  en: Adds an operation-guide skill that captures verified foreground Windows screenshots and annotates them with numbered highlights and opaque redactions, without simulated input.
+  zh: 提供操作指引截图技能：截取已核实的前台 Windows 窗口，添加编号高亮与不透明遮盖，不模拟点击或键盘输入。
+tarball: https://github.com/wujiayue19160200073/dsh-operation-guide-screenshots/releases/download/v1.0.0/dsh-operation-guide-screenshots-1.0.0.tgz
