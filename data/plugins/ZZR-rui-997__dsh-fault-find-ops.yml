@@ -2,6 +2,6 @@ url: https://github.com/ZZR-rui-997/dsh-fault-find-ops
 name: ZZR-rui-997/dsh-fault-find-ops
 category: skill
 description:
-  en: "Monthly fault-finding: attack one of your own tools with bad inputs to catch compiles-fine-logic-wrong defects that passive discovery misses."
-  zh: "本月找茬：每月用坏输入主动攻击 1 个自家工具，抓「能编译但逻辑错」类缺陷（被动发现占账本 70%，本规程补主动发现位）。"
+  en: "Monthly fault-injection probe: attack one of your own tools with bad inputs to catch compiles-but-wrong logic defects that passive discovery misses; auto-invoked by the monthly check, also runnable on demand."
+  zh: "本月找茬：每月用坏输入主动攻击 1 个自家工具，抓「能编译但逻辑错」类缺陷（被动发现占账本 70%，本规程补主动发现位）；月检自动调用，也可手动点名。"
 icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-fault-find-ops/main/icon.png
