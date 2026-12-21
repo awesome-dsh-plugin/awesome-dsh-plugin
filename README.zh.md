@@ -5850,7 +5850,7 @@ dsh plugin --profile web add dshmarket
 - [Wahwayhale/dsh-connect-doubao](https://github.com/Wahwayhale/dsh-connect-doubao) — 在 Windows x64 上将豆包接入 DeepSeek Harness，支持对话、付费工作任务和 Seedream 生图，可查看模型计费倍率、Token 用量和剩余额度，也可选用每日签到。0.8.7 适配 DSH 0.3，额度用尽或接近用尽时按额度提示说明恢复时间，Cookie 与查询参数同步更新滚动续期的 msToken，模型请求按顺序发送，默认至少间隔 8 秒并带随机抖动，连续被拒时阶梯暂停 60 秒、5 分钟、15 分钟、最长 1 小时。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Wahwayhale/dsh-connect-miaoshou](https://github.com/Wahwayhale/dsh-connect-miaoshou) — 在 DeepSeek Harness 使用妙手（美团 CatPaw）文字模型。可从实时目录选择模型，查看思考档位、积分倍率、可用积分和套餐。离线目录内置 12 个模型。
 - [wang111928/dsh-huawei-connect](https://github.com/wang111928/dsh-huawei-connect) — 把华为「码道 CodeArts」与「果办 OfficeAce」两个平台的模型接入 DeepSeek Harness：复用已有登录态（码道桌面端或 dsh-codearts 已登录；果办桌面端需在 Windows 上运行并登录），显示各账号积分余量、按平台勾选模型，并按官方客户端形态构造请求。
-- [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) — 复用本地已登录 `gemini.google.com` 会话的 Gemini Web 模型源：提供 Hydrogen、自动、Neon、Carbon 四档模式与低/中/高三档思考等级，支持零浏览器 BG3 WebChannel 流式输出、DSH 本地工具调用、独立目录 Cookie 自动续期与对话后 GzXR5e 无痕清理。
+- [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) — 免 API Key 接入已登录的网页版 Google Gemini，支持四档模型切换、思考强度选择与本地工具调用。
 - [wangnian886/dsh-model-toggle](https://github.com/wangnian886/dsh-model-toggle) — 在 DSH 设置页给自定义（llm-pi-ai）提供商的每个模型加「隐藏 / 显示」开关。隐藏的模型会从对话底部的模型选择器消失，条目原样存档、随时可恢复；禁用或卸载本插件会自动全部还原。内置 DeepSeek 提供商不归本插件管。
 - [wangyemen/agnes-ai-for-dsh](https://github.com/wangyemen/agnes-ai-for-dsh) — 为 llm-pi-ai 预声明 Agnes AI 供应商：4 个多模态对话模型，以及图像与视频生成工具。
 - [wangzhuoyuan229-source/dsh-web#dsh-liangshen](https://github.com/wangzhuoyuan229-source/dsh-web/tree/liangshenswitch/packages/dsh-liangshen) — 梁神模式 agent 预设的分支：按会话分别保存计划/执行模型与思考强度，并在计划模式切换时自动应用。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -8430,6 +8430,7 @@ dsh plugin --profile web add dshmarket
 - [baidu/aiqicha-dsh-mcp-legal-oauth](https://github.com/baidu/aiqicha-dsh-mcp-legal-oauth) — 通过 OAuth 2.1（PKCE）授权爱企查账号，在 DeepSeek Harness 中检索法律法规与裁判案例、生成案情分析与法律文书草稿，并核验引用的案号、法规和法条，服务来自爱企查官方远程 MCP Server。
 - [baidu/aiqicha-dsh-mcp-oauth](https://github.com/baidu/aiqicha-dsh-mcp-oauth) — 通过 OAuth 2.1（PKCE）授权爱企查账号，在 DeepSeek Harness 中查询企业工商登记、股东与对外投资、经营与司法风险、知识产权等数据，服务来自爱企查官方远程 MCP Server。
 - [baidu/aiqicha-dsh-mcp-tender-oauth](https://github.com/baidu/aiqicha-dsh-mcp-tender-oauth) — 通过 OAuth 2.1（PKCE）授权爱企查账号，在 DeepSeek Harness 中检索招标、中标、采购意向和拟建项目公告，查看公告详情，并按企业查询招投标记录，服务来自爱企查官方远程 MCP Server。
+- [baihui3311/M10-AI-Connector](https://github.com/baihui3311/M10-AI-Connector) — 第三方系统统一接入与数据汇聚中枢：WebAPI / MCP 连接器、字段映射写入本机 SQLite、统一日志与异常工单、连接器/组织级调用配额限流、操作审计、目标表管理、Webhook / SMTP 告警渠道、多组织/中英双语/多时区。提供 Web 面板（同源 + 令牌校验）、/connector 命令族与 39 个 MCP 工具。
 - [bailinghub/bailinghub-dsh-plugin](https://github.com/bailinghub/bailinghub-dsh-plugin) — 让本地 DeepSeek Harness 智能体通过 BailingHub，直接操作商城、SaaS 或其他业务系统后台，在现有账号权限内查询数据、修改资料并执行已开放的操作。
 - [baiqiuzhang/dsh-fanout-discipline](https://github.com/baiqiuzhang/dsh-fanout-discipline) — 常驻注入一段 system prompt（order 191），让 agent 每轮开工先判断可并行子线并 spawn 子代理，而不是把独立工作串行化；同时写明不该并行的情形（写依赖、共享输出、显存互斥）。
 - [Baisbt/Baisbt-dsh-service-manager](https://github.com/Baisbt/Baisbt-dsh-service-manager) — 侧边栏整页的 MCP 与技能管理器：增删改启停 MCP 服务器，展开查看工具、点开查看参数，用自选模型翻译技能与工具摘要，统计工具与技能调用次数；另注册 mcp_service 工具，让 Agent 在对话中经审批安装 MCP。
@@ -12491,6 +12492,7 @@ dsh plugin --profile web add dshmarket
 - [WilShi/dsh-skill-station](https://github.com/WilShi/dsh-skill-station) — 侧边栏技能站：扫描 Claude/Codex/Cursor/Gemini 技能目录一键导入，管理全局与项目技能（启停、回收站），支持拖拽文件夹、zip 包与本地路径（不限大小）安装。
 - [wingsky-1/dsh-plugin-hub#packages/dsh-verify-isolated](https://github.com/wingsky-1/dsh-plugin-hub/tree/main/packages/dsh-verify-isolated) — 面向 DSH 插件开发的隔离环境浏览器验证 skill：一条命令拉起临时 DSH_HOME、独立 `verify_<随机>` profile、独立端口与独立浏览器实例，退出自动清理，不污染正在使用的 profile；自带零依赖 raw-CDP 浏览器驱动（快照 / 点击 / 截图 / 求值）与可选隔离审计。
 - [Wisdoverse/dsh-skills-manager-plugin](https://github.com/Wisdoverse/dsh-skills-manager-plugin) — 根据提示词自动激活已安装的 Skill，应用 Skill 声明的生命周期 Hook 与工具策略，并通过设置页或 skill_manager 工具管理 GitHub 托管的 Skill。
+- [wjl-china/python-basics-skill](https://github.com/wjl-china/python-basics-skill) — 面向初学者的 Python 3 编程入门技能，让 AI 当老师分步骤教学。
 - [wjvalue/dsh-answer-me-with-html](https://github.com/wjvalue/dsh-answer-me-with-html) — 把复杂问题回答成一页可视化 HTML：模型只写简短的 Markdown 草稿，随包附带的零依赖 `am` 命令行负责排版、配色与图表坐标。以上游 answer-me-with-html 技能原样内置，是纯技能的 DSH bundle，不含 Host 代码。
 - [WLX2007/DSH-SkillsHub](https://github.com/WLX2007/DSH-SkillsHub) — DSH Web GUI 的技能中心面板——搜索网络技能市场（SkillHub、skills.sh、GitHub），一键安装技能到用户或项目根，并管理本地技能（启停、创建、编辑、删除、预览）。
 - [wmengxiang/dsh-any-skills](https://github.com/wmengxiang/dsh-any-skills) — 从 Codex / Claude Code / OpenCode / GitHub / npm 导入并安装技能到 ~/.dsh/skills，模型自动读取、/技能名 立即可用；对话框旁 ⚡ 一键插入调用，设置页支持按来源/单技能导入、路径与数量展示、卸载与一键恢复。
