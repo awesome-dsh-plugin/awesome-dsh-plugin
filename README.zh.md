@@ -6413,6 +6413,7 @@ dsh plugin --profile web add dshmarket
 - [czr-chu/dsh-session-kit](https://github.com/czr-chu/dsh-session-kit) — DSH 会话管理：全量/精简/压缩导出，工作区打包备份与整体归档/恢复，回收站恢复误删会话，迁移到已有/新建工作区，把会话压缩为更小的新 id 副本，检查附件引用是否可解析，以及不移动文件地归档/恢复整个工作区。
 - [d-mails/dsh-chat-export](https://github.com/d-mails/dsh-chat-export) — 把 DSH 会话导出为 Markdown、HTML 或 PDF，dsh-ui 组件按文档元素排版，PDF 带封面与页码，内嵌图片附件，并默认脱敏敏感信息。
 - [d0ublecl1ck/dsh-session-radar](https://github.com/d0ublecl1ck/dsh-session-radar) — DSH Web 侧边栏的未读、待办与状态读数中枢：铃铛按顺序定位未读会话，快捷键依次走到正在等你输入的会话，⌘⇧, / ⌘⇧. 在访问过的对话之间前后切换；另有总览把未读与待决策会话分两区铺开；底部一行六项会话状态读数，每个图标都能点，点了跳到下一个同类会话；账本落在 host 半边，重启也不丢——未读会话重启后仍然显示行内绿色小标，启动时还会把上次被切断的会话列成清单，一键重发续跑消息。
+- [d17962369-ctrl/dsh-redo-ledger](https://github.com/d17962369-ctrl/dsh-redo-ledger) — 为 DeepSeek Harness 会话记录阶段验收要求、被否尝试的反馈与显式重做提示；可把已验收旧阶段按较早废案压缩为对齐归档并原样重申约束，支持按需只读回查原文以及从压缩前 fork 恢复分支。
 - [d3vmeh/dsh-context-budget](https://github.com/d3vmeh/dsh-context-budget) — 根据实测 prefill 速度与硬性上限将本地模型上下文控制在 GPU 流畅处理的范围内，超限前及时告警或提前压缩。
 - [Da0Mine/dsh-talk-map](https://github.com/Da0Mine/dsh-talk-map) — 会话地图：每个对话都是白板上的一张卡片——工作区是会自动折叠溢出的框，点开是抽屉；卡片位置摆好就不会被打乱；卡片之间的连线承载上下文（拉一条就能带摘要分叉），每张卡还有运行中 / 等你回复 / 待查看 / 已中断的状态灯。
 - [dafeiyu-dev-coder/dsh-auto-archive-cleaner](https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner) — 定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。面板 HTTP 路由已接入宿主的 connection 准入校验（connection.requestRejection），宿主没有该服务时只放行回环地址。
@@ -11170,6 +11171,7 @@ dsh plugin --profile web add dshmarket
 - [ethanweave/dsh-vision-better](https://github.com/ethanweave/dsh-vision-better) — 为纯文本模型提供的图像识别转发：后台调用你配置的 GLM 兼容视觉接口分析图片，原模型在同一会话继续作答，你的消息、图片、模型与历史全程不变。需先运行仓库自带的 patches/apply-core-patch.cmd 给 DSH 打核心补丁，否则带图消息会在入库前被原版 DSH 拒绝（可用 restore 脚本还原）。
 - [eurekame2000/dsh-vision-direct](https://github.com/eurekame2000/dsh-vision-direct) — 给 DSH 的纯文本模型自带一双眼睛：注册自己的 vision_read_image 工具（逐字 OCR、阅读顺序版面、语义、不确定项），粘贴或拖拽的图片在捕获阶段转成本机路径并滚动保留最近若干张，每次接管判定都在 console 带回原因与命中的模型；单张保存上限与启动日志滚动上限均可配置，另可选暴露一个本机 OpenAI/Anthropic 兼容端点；直接连接你自己的上游，不依赖任何外部视觉 CLI，也没有运行时依赖。
 - [Eva7788519/dsh-screenshot-tool](https://github.com/Eva7788519/dsh-screenshot-tool) — 在输入框加相机按钮（预览、下载、复制截图），并提供一个截图工具，把 Windows 桌面截成 PNG 交给模型读取。
+- [evanx00/dsh-comic-trans](https://github.com/evanx00/dsh-comic-trans) — 在 DeepSeek Harness 里翻译漫画整话，支持本地 OCR、后台处理与边译边看。
 - [exoticknight/dsh-labnana](https://github.com/exoticknight/dsh-labnana) — 为 DeepSeek Harness 接入 Labnana 图片生成：文生图 / 图生图 / 精准编辑，含积分预估、余额查询与网页设置界面。
 - [fandc520/dsh-comfyui](https://github.com/fandc520/dsh-comfyui) — 让 DeepSeek Harness 的 Agent 直接驱动本地或远程 ComfyUI：comfyui_run / comfyui_object_info / comfyui_workflow 工具生成与编辑图像、视频，附带工作流库（图工作流提取：按分量 / 主流程 / 整体）、加载区分辨率自动匹配、实时队列、SDXL 与 Wan 2.1 模板、配套 skill 与同源媒体代理。
 - [ffpinkle/dsh-minimax-image](https://github.com/ffpinkle/dsh-minimax-image) — 在 DSH 里用 MiniMax H3-Image 文生图与图生图，使用你自己的 MINIMAX_API_KEY。
@@ -11944,6 +11946,7 @@ dsh plugin --profile web add dshmarket
 - [wuzeno/dsh-library](https://github.com/wuzeno/dsh-library) — 为 DeepSeek Harness 的每个工作区管理本地资料库，并在会话中按需授权参考库内文件。
 - [wx971025/dsh-openspec](https://github.com/wx971025/dsh-openspec) — 在 Web UI 会话标题栏打开当前项目的 openspec/ 目录，浏览、预览、编辑并保存其中的文件，自动跟随会话工作区。
 - [wxsimon2022/dsh-metaontic-content](https://github.com/wxsimon2022/dsh-metaontic-content) — 辅助选题、撰写和修改文章，改编短视频口播稿，并在用户确认后同步到微信公众号草稿箱。
+- [wxsimon2022/dsh-metaontic-media#dsh](https://github.com/wxsimon2022/dsh-metaontic-media/tree/master/apps/dsh) — 用 MetaOntic 撰写文章、生成封面和配图，并将图文导出为 Markdown 或离线 HTML。
 - [xiaciyiding24/announcement-skill](https://github.com/xiaciyiding24/announcement-skill) — 面向 DeepSeek Harness 的公告与合同合规工具，内置 93 套公告模板和 6 套合同模板，支持确定性合规审核、六维风险分析、条款比对与 DOCX/PDF 导出。
 - [xiao0o0/dsh-docs-manager](https://github.com/xiao0o0/dsh-docs-manager) — Markdown 文档管理面板：一个目录一行卡片墙，富文本编辑并保存为 Markdown，支持搜索、置顶、排序与从会话一键记录。接口需通过 DSH 浏览器身份认证，其它网页无法调用。
 - [xiayifan1024/dsh-pdf-math-reader](https://github.com/xiayifan1024/dsh-pdf-math-reader) — DeepSeek Harness 的段落级双语 PDF 阅读器：支持单页、选中文本与全文翻译，提示词要求保留公式、引用与 DOI；术语表强制指定译名，提供双语/仅译文/仅原文三种视图，段落笔记带页面高亮，可基于文档提问，并导出 Markdown 与可打印 HTML。
