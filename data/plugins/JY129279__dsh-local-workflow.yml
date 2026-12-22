@@ -1,7 +1,0 @@
-url: https://github.com/JY129279/dsh-local-workflow
-name: JY129279/dsh-local-workflow
-category: workflow
-description:
-  en: Runs workspace-defined workflows whose deterministic steps execute locally and only pause for one bounded agent step.
-  zh: 运行工作区自定义的工作流：确定性的本地步骤在本机执行，只在唯一的 agent 步骤暂停并把有界提示交给模型，提交答案后继续剩余本地步骤。
-tarball: https://github.com/JY129279/dsh-local-workflow/releases/download/v0.1.0/dsh-local-workflow-0.1.0.tgz
