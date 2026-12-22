@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/SchemaDock/tree/main/packages/harness
+name: gifts1912/SchemaDock#数据库ER图-SQL迁移-迁移风险-SQL沙箱
+category: dev
+description:
+  en: 'ER diagram & SQL migration risk check: draw database ER diagrams from SQL, Prisma or Drizzle, get safer migration SQL, dry-run in a local SQL sandbox.'
+  zh: '数据库ER图与SQL迁移风险检查：把 SQL、Prisma、Drizzle 表结构画成ER图，数据库迁移前查出删列、锁表、外键缺索引并给出更安全的SQL，在SQL沙箱里试跑再回滚，还能生成测试数据。全部在本机运行。'
+icon: https://raw.githubusercontent.com/gifts1912/SchemaDock/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/SchemaDock/releases/download/v0.1.11/dsh-schemadock-0.1.11.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/floohubAI/worklog/tree/main/plugins/dsh
+name: floohubAI/worklog#dsh
+category: workflow
+description:
+  en: Track tasks and weekly reports in a cross-project Dashboard, manage current tasks in the project sidebar, and hand off work across DSH, Codex, and OpenCode.
+  zh: 在跨项目工作台查看任务和周报，在项目侧栏管理当前任务，并在 DSH、Codex 和 OpenCode 之间接力。
+tarball: https://github.com/floohubAI/worklog/releases/download/dsh-v0.2.0/worklog-dsh-0.2.0.tgz

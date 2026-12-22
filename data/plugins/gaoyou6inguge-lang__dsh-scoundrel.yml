@@ -1,0 +1,6 @@
+url: https://github.com/gaoyou6inguge-lang/dsh-scoundrel
+name: gaoyou6inguge-lang/dsh-scoundrel
+category: identity
+description:
+  en: Per-session Scoundrel persona toggle in the composer toolbar (off by default) and via /scoundrel on|off, injecting the persona system prompt section only when enabled.
+  zh: 按会话记录的 Scoundrel 人格开关（默认关闭），可通过输入框胶囊按钮或 /scoundrel on|off 切换，仅在开启时注入对应系统提示段。

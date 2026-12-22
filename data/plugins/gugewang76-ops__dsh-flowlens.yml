@@ -1,0 +1,7 @@
+url: https://github.com/gugewang76-ops/dsh-flowlens
+name: gugewang76-ops/dsh-flowlens
+category: tools
+description:
+  en: 'Design flow cytometry panels, plan controls, review FCS files locally and track antibody lots in DeepSeek Harness.'
+  zh: '流式实验助手支持多色配色与对照设计、配液和采集量计算、本地 FCS 分析及抗体批次记录。'
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-flowlens/main/assets/icon.png

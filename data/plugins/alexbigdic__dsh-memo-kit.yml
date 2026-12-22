@@ -1,0 +1,6 @@
+url: https://github.com/alexbigdic/dsh-memo-kit
+name: alexbigdic/dsh-memo-kit
+category: notify
+description:
+  en: 'Memo list and reminders inside DeepSeek Harness. A chat message such as "remind me tomorrow at 3pm" is captured into a local list, a due reminder pops up in the Web GUI with acknowledge, snooze and complete actions, and a sidebar panel adds, edits, completes, deletes and filters items. The memo_add, memo_list, memo_update and memo_remove tools let the agent read and write the same list; records stay on this machine under DSH_HOME/memo.'
+  zh: 'DSH 里的本地备忘清单与到期提醒：对话里说「提醒我明天下午三点」会自动记下，到期在界面弹出提醒并可「知道了 / 推迟 / 完成」，左侧栏面板支持新增、编辑、勾完成、删除与筛选，memo_add、memo_list、memo_update、memo_remove 四个工具让智能体读写同一份列表。数据只存本机 DSH_HOME/memo。'

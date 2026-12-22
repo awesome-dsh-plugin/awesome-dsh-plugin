@@ -1,0 +1,7 @@
+url: https://github.com/handelxh/dsh-voice
+name: handelxh/dsh-voice
+category: voice
+description:
+  en: 'Voice input, read-aloud and hands-free conversation for DeepSeek Harness. Local Whisper transcribes Chinese or English, replies are spoken with the system voice, and conversation mode keeps listening after each answer. Say anything to interrupt the reading.'
+  zh: '语音输入 + 语音播报 + 连续对话：本机 Whisper 转写中英文，系统语音朗读回复，对话模式自动断句、自动发送、读完继续听，朗读时说话即可打断。'
+icon: https://raw.githubusercontent.com/handelxh/dsh-voice/main/docs/icon-180.png

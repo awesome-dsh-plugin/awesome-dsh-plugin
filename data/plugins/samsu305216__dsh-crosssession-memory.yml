@@ -1,0 +1,6 @@
+url: https://github.com/samsu305216/dsh-crosssession-memory
+name: samsu305216/dsh-crosssession-memory
+category: memory
+description:
+  en: 'Cross-window memory for DeepSeek Harness: archives conversation text, restores a layered digest per window profile, and ships six tools (memory_search, memory_note, memory_tune, memory_forget, memory_profile, memory_import). Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 用的跨窗口记忆插件：自动存档每个窗口的对话原文，新窗口开场按档位带回分层摘要，并提供 memory_search、memory_note、memory_tune、memory_forget、memory_profile、memory_import 六个工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

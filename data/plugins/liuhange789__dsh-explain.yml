@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-explain
+name: liuhange789/dsh-explain
+category: dev
+description:
+  en: 'Explains a pasted DSH, pnpm or Node error with 40 offline rules, returning what broke, the command that usually fixes it, the log lines that matched and whether it is a known issue on the installed dsh version. Falls back to the model only when no rule hits, and labels that answer as a guess.'
+  zh: '用 40 条离线规则解释粘贴进来的 DSH、pnpm 或 Node 报错，给出哪里坏了、哪条命令通常能修、匹配到哪几行日志，以及是否是当前 dsh 版本上的已知问题。没有规则命中时才交给模型，并标明那是推测。'

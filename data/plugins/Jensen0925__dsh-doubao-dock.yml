@@ -1,0 +1,7 @@
+url: https://github.com/Jensen0925/dsh-doubao-dock
+name: Jensen0925/dsh-doubao-dock
+category: model
+description:
+  en: Connects Doubao Work to DeepSeek Harness with browser sign-in, multi-account management, live model and quota discovery, and tool handoff handled by Harness.
+  zh: 将豆包「工作」模式接入 DeepSeek Harness，支持浏览器登录、多账号管理、在线模型与额度查看，以及由 Harness 执行的工具交接。
+icon: https://raw.githubusercontent.com/Jensen0925/dsh-doubao-dock/main/icons/dsh-doubao-dock-256.png

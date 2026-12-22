@@ -1,0 +1,6 @@
+url: https://github.com/HACKED3056/dsh-subagent-dispatch-control
+name: HACKED3056/dsh-subagent-dispatch-control
+category: workflow
+description:
+  en: 'Dispatch subagents from a plan that is approved before any launch, with the /dispatch command, a concurrent-slot limit, a header badge and progress panel, scoped send_interrupt stops, and a task ledger shared across agents.'
+  zh: '通过 /dispatch 命令从先审批后启动的计划里派遣子代理，带并发槽位上限、头部徽标与进度面板、按父会话作用域的 send_interrupt 叫停，以及代理间共享的任务台账。'

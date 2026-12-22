@@ -1,0 +1,6 @@
+url: https://github.com/fufu10103/dsh-mcloud-lingxi
+name: fufu10103/dsh-mcloud-lingxi
+category: model
+description:
+  en: Brings China Mobile Cloud's Lingxi assistant into DeepSeek Harness as a model provider. Sign in by phone number or QR code through a controlled browser window, then pick Lingxi models from the picker; streams replies, offers thinking levels for the models that support them, calls tools, and answers questions about images and documents.
+  zh: 把中国移动云盘「灵犀」接入 DeepSeek Harness，作为一个模型提供商使用。通过受控浏览器窗口扫码或手机号验证码登录，之后即可在模型选择器里挑选灵犀的模型；支持流式输出、按模型能力提供思考档位、工具调用，以及图片与文档提问。

@@ -1,0 +1,6 @@
+url: https://github.com/baidu/aiqicha-dsh-mcp-tender-oauth
+name: baidu/aiqicha-dsh-mcp-tender-oauth
+category: tools
+description:
+  en: 'Connect an Aiqicha account to DeepSeek Harness over OAuth 2.1 (PKCE) to search tender, award, procurement-intention and planned-project notices, read notice details, and look up bidding records for a company through the official Aiqicha remote MCP server.'
+  zh: '通过 OAuth 2.1（PKCE）授权爱企查账号，在 DeepSeek Harness 中检索招标、中标、采购意向和拟建项目公告，查看公告详情，并按企业查询招投标记录，服务来自爱企查官方远程 MCP Server。'

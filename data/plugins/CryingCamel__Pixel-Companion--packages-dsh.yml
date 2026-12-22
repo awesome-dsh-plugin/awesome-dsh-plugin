@@ -1,0 +1,7 @@
+url: https://github.com/CryingCamel/Pixel-Companion/tree/main/packages/dsh
+name: CryingCamel/Pixel-Companion#dsh
+category: fun
+icon: https://raw.githubusercontent.com/CryingCamel/Pixel-Companion/main/assets/icon-256.png
+description:
+  en: 'Seven pixel mascots above the DeepSeek Harness composer that roam, stack, and react to typing, streaming, and model switches.'
+  zh: '常驻DeepSeek Harness输入框上方的7只像素伙伴，支持自由漫游与叠叠乐，并随打字、流式生成和模型切换做出反应。'

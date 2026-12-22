@@ -1,0 +1,6 @@
+url: https://github.com/nayynon/dsh-link-vs
+name: nayynon/dsh-link-vs
+category: voice
+description:
+  en: Gives the dsh-pet desktop pet a voice from the local VoiceStudio app. It registers VoiceStudio's cloned or saved voices as a pet voice provider, and adds a sidebar page to speak, clone and manage voices plus five agent tools. VoiceStudio must be running on this machine; speech never leaves it.
+  zh: 给桌宠用的语音插件：把本机 VoiceStudio 里克隆或保存的音色注册成桌宠的语音 provider，另附侧边栏（朗读、克隆、管理音色）与五个 agent 工具。需本机 VoiceStudio 在运行，语音数据不出本机。

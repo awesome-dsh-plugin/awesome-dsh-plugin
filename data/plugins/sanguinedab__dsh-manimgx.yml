@@ -1,0 +1,7 @@
+url: https://github.com/sanguinedab/dsh-manimgx
+name: sanguinedab/dsh-manimgx
+category: skill
+description:
+  en: Adds a ManimGX scene-authoring best-practices skill and plays rendered MP4 files inline in DSH chat.
+  zh: 提供 ManimGX 场景编写最佳实践技能，并在 DSH 对话中内联播放渲染好的 MP4 文件。
+icon: https://raw.githubusercontent.com/sanguinedab/dsh-manimgx/main/assets/icon-180.png

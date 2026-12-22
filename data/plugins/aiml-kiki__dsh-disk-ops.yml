@@ -2,7 +2,7 @@ url: https://github.com/aiml-kiki/dsh-disk-ops
 name: aiml-kiki/dsh-disk-ops
 category: tools
 description:
-  en: Treemap disk usage map with linked cleanup suggestions, a reviewed trash plan, and an append-only audit log on macOS.
-  zh: 用树图查看 macOS 磁盘占用，联动可清理建议，确认计划后移入废纸篓，并写入追加式审计日志。
+  en: Treemap disk inspection with reviewed, undoable cleanup; DSH workspace health, session archive/pin, and a read-only artifact library for macOS.
+  zh: 用树图查看 macOS 磁盘占用，生成可审计且可撤回的清理计划；同时查看 DSH 工作区健康、归档/固定历史会话、只读产物库。
 icon: https://raw.githubusercontent.com/aiml-kiki/dsh-disk-ops/main/assets/icon-512.png
-tarball: https://github.com/aiml-kiki/dsh-disk-ops/releases/download/v0.1.2/dsh-disk-ops-0.1.2.tgz
+tarball: https://github.com/aiml-kiki/dsh-disk-ops/releases/download/v0.3.5/dsh-disk-ops-0.3.5.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-actual-history
+name: sparkjokerben/dsh-actual-history
+category: session
+description:
+  en: Adds a per-session Actual history toggle to the conversation header that filters the native Chat and Trajectory views to the history the model actually sees, hiding compacted messages without changing the session log or model context.
+  zh: 在会话标题栏增加按会话生效的「实际历史」开关：原生 Chat 与 Trajectory 视图只显示模型实际看到的历史，隐藏已被压缩替换的消息，不修改会话日志或模型上下文。

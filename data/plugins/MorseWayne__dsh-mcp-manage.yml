@@ -1,0 +1,7 @@
+url: https://github.com/MorseWayne/dsh-mcp-manage
+name: MorseWayne/dsh-mcp-manage
+category: tools
+description:
+  en: 'Zero-lock-in upgrade for DSH Web Connectors (disable official first): single mcp_search cuts prompt >90% and keeps cache stable, remote OAuth callback relay, Codex MCP/Skill import with 3-way updates, and 512-tool diagnostics — 100% on official config and native OAuth.'
+  zh: 'DSH Web 官方连接器的零锁定无损增强版（需先停用官方连接器）：100% 沿用官方标准配置与原生 OAuth，用单个 mcp_search 压缩 90%+ 上下文并稳住缓存；补齐远程 SSH 手动回调登录、512 工具诊断、Codex 配置/插件/Skills 一键导入与三方无损升级，以及 v1 一键迁移。'
+icon: https://raw.githubusercontent.com/MorseWayne/dsh-mcp-manage/main/assets/icon-180.png

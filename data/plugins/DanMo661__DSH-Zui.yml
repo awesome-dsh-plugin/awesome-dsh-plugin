@@ -1,0 +1,12 @@
+url: https://github.com/DanMo661/DSH-Zui
+name: DanMo661/DSH-Zui
+category: ui
+icon: https://raw.githubusercontent.com/DanMo661/DSH-Zui/HEAD/assets/icon-256.png
+description:
+  en: >-
+    ZCode-style UI pack for DSH: a two-pane model picker with a thought-effort slider, status
+    capsules for running and finished subagents, a GLM Coding Plan quota ring, live subagent cards
+    and colored permission modes.
+  zh: >-
+    ZCode 风格的 DSH 界面增强：双栏模型选择面板与思考强度滑杆、显示子智能体运行与完成情况的状态胶囊、
+    GLM Coding Plan 额度圆环、子智能体实时卡片、权限模式配色。

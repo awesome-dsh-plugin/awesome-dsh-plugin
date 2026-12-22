@@ -1,0 +1,6 @@
+url: https://github.com/jihulab-com/dsh-gitlab-dap
+name: jihulab-com/dsh-gitlab-dap
+category: git
+description:
+  en: 'Summarizes GitLab merge requests through the GitLab MCP server, and starts, tracks and recovers GitLab Duo Agent Platform code reviews (code_review/v1) after explicit user approval.'
+  zh: '通过 GitLab MCP 服务汇总合并请求，并在用户明确授权后启动、跟踪和恢复 GitLab Duo Agent Platform 代码评审（code_review/v1）。'

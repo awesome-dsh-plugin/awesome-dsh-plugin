@@ -1,0 +1,6 @@
+url: https://github.com/limingle1203/persona-distiller
+name: limingle1203/persona-distiller
+category: identity
+description:
+  en: 'Distills a persona (personality, persona, tone) from casual chats and injects it per session, with a six-dimension owner profile as relationship context. Note: registers HTTP routes without DSH route admission.'
+  zh: 从日常闲聊中蒸馏性格、人设与语气并按会话注入，附六维机主认知卡作为关系语境。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/kanghelyu/dsh-onboard-sync
+name: kanghelyu/dsh-onboard-sync
+category: workflow
+description:
+  en: 'Syncs team engineering standards from a private GitHub repository into DeepSeek Harness, with a shared authoring and review surface, previewable recipe-scoped context injection, DeepSeek Flow workflow bridges, and delivery readiness checks.'
+  zh: '把团队开发流程与踩坑守则放在同一个 GitHub 仓库共享，自动同步为 DeepSeek Harness 中可预览、可按场景注入的上下文，并提供规范创作、PR 审阅、DeepSeek Flow 流程桥、体检、时光机、团队洞察和交付前检查。'
+icon: https://raw.githubusercontent.com/kanghelyu/dsh-onboard-sync/main/assets/icon-180.png
+tarball: https://github.com/kanghelyu/dsh-onboard-sync/releases/download/v10.0.0/dsh-onboard-sync-10.0.0.tgz

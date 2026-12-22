@@ -1,0 +1,7 @@
+url: https://github.com/0sleepingdragon0/dsh-paper-graph/tree/main/packages/dsh-paper-graph
+name: 0sleepingdragon0/dsh-paper-graph#dsh-paper-graph
+category: memory
+description:
+  en: Builds a citation and concept graph from your local PDFs, answers with the exact quote behind every claim, and exports an offline galaxy map.
+  zh: 把本地 PDF 论文建成本地概念图，每条结论都带原文出处，并导出可离线打开的星系图。
+icon: https://raw.githubusercontent.com/0sleepingdragon0/dsh-paper-graph/main/packages/dsh-paper-graph/assets/icon-180.png

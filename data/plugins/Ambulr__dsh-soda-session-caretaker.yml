@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-session-caretaker
+name: Ambulr/dsh-soda-session-caretaker
+category: session
+description:
+  en: 'Archived — merged into dsh-soda-session-keeper. Formerly: memory-change notices, a boot self-check and summary nudges for long-running sessions that never formally end. Kept for reference only.'
+  zh: '已归档——功能并入 dsh-soda-session-keeper。原为长会话看护：记忆变更提醒、开局自查、超时催总结；仅留档，请安装 session-keeper。'

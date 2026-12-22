@@ -1,0 +1,6 @@
+url: https://github.com/bmixdev/dsh-code-editor
+name: bmixdev/dsh-code-editor
+category: ui
+description:
+  en: 'Code-editor IDE panel for DeepSeek Harness: an explorer tree, file tabs with quick open, a Monaco editor with AI inline completions, Git source control with branches and a commit graph, and a real terminal panel running shell profiles over a PTY.'
+  zh: 'DeepSeek Harness 的代码编辑器 IDE 面板：文件树、标签页与快速打开、带 AI 内联补全的 Monaco 编辑器、Git 源码管理（分支与提交图），以及基于 PTY 的真实终端面板。'

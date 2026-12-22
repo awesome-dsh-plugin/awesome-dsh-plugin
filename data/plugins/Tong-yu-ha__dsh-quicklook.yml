@@ -1,0 +1,7 @@
+url: https://github.com/Tong-yu-ha/dsh-quicklook
+name: Tong-yu-ha/dsh-quicklook
+category: tools
+description:
+  en: Press one global hotkey to send the foreground window into the conversation, including its title, process name and file path.
+  zh: 按一下全局快捷键，把当前窗口连同标题、进程名和文件路径直接发进对话，不用截图。
+icon: https://raw.githubusercontent.com/Tong-yu-ha/dsh-quicklook/main/assets/icon-180.png

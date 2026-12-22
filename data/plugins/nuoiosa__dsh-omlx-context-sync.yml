@@ -1,0 +1,6 @@
+url: https://github.com/nuoiosa/dsh-omlx-context-sync
+name: nuoiosa/dsh-omlx-context-sync
+category: model
+description:
+  en: Keeps DeepSeek Harness model context windows aligned with the local oMLX server's max_model_len, checked right before each request.
+  zh: 在每次请求前将 DeepSeek Harness 的模型上下文窗口与本地 oMLX 服务器报告的 max_model_len 保持同步。

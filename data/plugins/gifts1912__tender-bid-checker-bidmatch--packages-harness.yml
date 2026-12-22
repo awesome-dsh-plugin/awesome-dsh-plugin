@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/tender-bid-checker-bidmatch/tree/main/packages/harness
+name: gifts1912/tender-bid-checker-bidmatch#标书检查-废标项检查-投标文件核对
+category: docs
+description:
+  en: 'Bid compliance checker for Chinese-language tenders: extract mandatory clauses and scoring items, find each response in your bid, flag gaps and deviations.'
+  zh: '标书检查与废标项检查：从招标文件（PDF、Word）抽出★号实质性条款、资格项和评分项，逐条核对投标文件并标出页码或章节，提交前标出漏答、负偏离和报价、有效期问题，导出响应对照表；文件在本机解析。'
+icon: https://raw.githubusercontent.com/gifts1912/tender-bid-checker-bidmatch/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/tender-bid-checker-bidmatch/releases/download/v0.1.10/dsh-tender-bid-checker-bidmatch-0.1.10.tgz

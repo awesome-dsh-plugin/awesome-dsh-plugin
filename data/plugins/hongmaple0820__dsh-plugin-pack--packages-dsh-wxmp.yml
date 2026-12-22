@@ -1,0 +1,6 @@
+url: https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-wxmp
+name: hongmaple0820/dsh-plugin-pack#dsh-wxmp
+category: tools
+description:
+  en: WeChat Official Account radar with album subscriptions, WeRead fallback, 7 export formats, RSS/Webhook alerts, and 21 agent tools. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 支持公众号合集免频控订阅、微信读书降级、7 种格式导出、RSS/Webhook 推送与 21 个 Agent 工具的公众号热点雷达插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

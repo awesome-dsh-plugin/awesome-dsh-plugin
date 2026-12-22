@@ -1,0 +1,6 @@
+url: https://github.com/Shuifa0422/dsh-auto-approve
+name: Shuifa0422/dsh-auto-approve
+category: security
+description:
+  en: 'Adds a session-only fourth permission mode (auto-approve) that keeps the workspace-write sandbox while automatically approving every approval request in the current session, with no confirmation dialogs.'
+  zh: '为 DeepSeek Harness 增加仅当前会话生效的第四档权限模式：保留工作区内沙箱，自动批准本会话中的所有审批请求，切换时不弹确认框。'

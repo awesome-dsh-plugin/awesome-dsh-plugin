@@ -1,0 +1,7 @@
+url: https://github.com/yanghoshino59-crypto/dsh-anatomy
+name: yanghoshino59-crypto/dsh-anatomy
+category: ui
+description:
+  en: Adds the Anatomy skill and a clickable sidebar workspace for building detailed interactive isometric SVG figures in DeepSeek Harness.
+  zh: 添加 Anatomy 技能与可点击的侧栏工作台，用于在 DeepSeek Harness 中绘制精细、可交互的等距 SVG 图解。
+icon: https://raw.githubusercontent.com/yanghoshino59-crypto/dsh-anatomy/main/assets/icon-180.png

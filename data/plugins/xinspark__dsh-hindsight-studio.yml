@@ -1,0 +1,6 @@
+url: https://github.com/xinspark/dsh-hindsight-studio
+name: xinspark/dsh-hindsight-studio
+category: memory
+description:
+  en: "Hindsight Studio: deploys and configures the local Hindsight memory stack (engine, PostgreSQL and daemon) from the plugin's own settings page, reports deployment prerequisites, services and components on one status card, lists pending retain operations with a one-click re-queue of the failed ones, flags configuration that is written but not in effect, and opens the Hindsight console in its own panel; a configuration change reaches the daemon without restarting DSH."
+  zh: "Hindsight 记忆工作台：在插件自己的设置页里部署与配置本地 Hindsight 记忆栈（引擎、PostgreSQL、daemon），用一张状态卡汇总部署前置、服务与组件，列出待处理的 retain 操作并可一键重试失败项，标出已写入但未生效的配置，并在独立面板里打开 Hindsight 控制台；改配置后无需重启 DSH 即对 daemon 生效。"

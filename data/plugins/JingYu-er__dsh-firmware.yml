@@ -1,0 +1,6 @@
+url: https://github.com/JingYu-er/dsh-firmware
+name: JingYu-er/dsh-firmware
+category: tools
+description:
+  en: An end-to-end firmware development toolkit for multiple MCU families — environment checks, .ioc configuration, project generation, building, flashing, debugging, and live monitoring.
+  zh: 面向多芯片的固件开发全流程工具——环境探测、.ioc 配置、工程生成、编译、烧录、调试与实时观测。

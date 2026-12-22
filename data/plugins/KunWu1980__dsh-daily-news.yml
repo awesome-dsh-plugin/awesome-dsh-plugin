@@ -1,0 +1,6 @@
+url: https://github.com/KunWu1980/dsh-daily-news
+name: KunWu1980/dsh-daily-news
+category: notify
+description:
+  en: 'Chinese hot-news board that fuses the Zhihu, Baidu and Weibo trending lists with 21 world-media RSS feeds and a daily 60-second brief into one ranked list, translating foreign headlines to Chinese and delivering it on a daily schedule with cached fallback when upstream sources are rate limited.'
+  zh: '中文热点看板：把知乎、百度、微博热榜与 21 家国际媒体的 RSS 及每日 60 秒要闻融合成一张榜单，国际标题自动译成中文，支持每日定时、缓存降级与 webhook / Server酱 / Bark 推送。'

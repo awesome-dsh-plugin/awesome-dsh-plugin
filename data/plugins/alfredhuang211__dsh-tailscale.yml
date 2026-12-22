@@ -1,0 +1,7 @@
+url: https://github.com/alfredhuang211/dsh-tailscale
+name: alfredhuang211/dsh-tailscale
+category: remote
+icon: https://raw.githubusercontent.com/alfredhuang211/dsh-tailscale/master/assets/icon-180.png
+description:
+  en: Runs an embedded tsnet node as a sidecar so the Web GUI is reachable from tailnet devices over a Tailscale-issued TLS certificate, with no local tailscaled install; the plugin registers a connection.authentication provider that accepts only HMAC-signed identity headers from that sidecar and returns the shared owner Peer, with tailnet-wide or per-email allowlist access and automatic trustedHosts and publicUrl updates.
+  zh: 以 sidecar 运行一个内嵌 tsnet 节点，让 Web GUI 通过 Tailscale 签发的 TLS 证书被 tailnet 设备访问，无需在本机安装 tailscaled；插件注册 connection.authentication 提供者，只接受该 sidecar 用 HMAC 签名的身份头并返回共享 owner Peer，支持整个 tailnet 或按邮箱白名单放行，并自动更新 trustedHosts 与 publicUrl。

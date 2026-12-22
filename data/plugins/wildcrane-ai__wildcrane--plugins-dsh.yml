@@ -1,0 +1,7 @@
+url: https://github.com/wildcrane-ai/wildcrane/tree/main/plugins/dsh
+name: wildcrane-ai/wildcrane#dsh
+category: workflow
+description:
+  en: 'Write ~50 lines of STUDIO.md to build a Personal AI Studio—review real outputs, refine in chat, and run DeepSeek Harness across desktop and phone (https://wildcrane.ai/).'
+  zh: '约 50 行 STUDIO.md 就能搭出个人 AI 工作室——随时看预览、对话精调，跨电脑与手机使用本地 DeepSeek Harness（https://wildcrane.ai/）。'
+icon: https://raw.githubusercontent.com/wildcrane-ai/wildcrane/main/brand/web-app-manifest-512x512.png

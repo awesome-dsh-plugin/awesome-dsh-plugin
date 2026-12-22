@@ -1,0 +1,6 @@
+url: https://github.com/aniyyy/dsh-driftguard
+name: aniyyy/dsh-driftguard
+category: workflow
+description:
+  en: Host plugin that keeps long agent runs on track with decision, task, delivery, scope and credential guards, plus output trimming.
+  zh: Host 插件，通过决策、任务、交付、范围与凭据守卫以及输出裁剪，让长时间运行的 Agent 保持正轨。

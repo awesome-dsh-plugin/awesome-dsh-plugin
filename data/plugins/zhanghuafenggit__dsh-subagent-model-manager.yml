@@ -1,0 +1,8 @@
+url: https://github.com/zhanghuafenggit/dsh-subagent-model-manager
+name: zhanghuafenggit/dsh-subagent-model-manager
+category: model
+icon: https://raw.githubusercontent.com/zhanghuafenggit/dsh-subagent-model-manager/main/docs/icon.png
+description:
+  en: Keep reused subagents in sync with the main model or route by member and task keywords, with fallback or stop on failure.
+  zh: 让复用的子智能体持续跟随主模型，或按成员与任务关键词指定模型和推理强度，不可用时可回退或停止。
+tarball: https://github.com/zhanghuafenggit/dsh-subagent-model-manager/releases/download/v1.1.1/dsh-subagent-model-manager-1.1.1.tgz

@@ -1,0 +1,7 @@
+url: 'https://github.com/Yuzhanbo-98/dsh-costbench/tree/main/plugin'
+name: 'Yuzhanbo-98/dsh-costbench#plugin'
+category: 'usage'
+description:
+  en: 'A measured leaderboard of token-saving DeepSeek Harness plugins. The default setup and three plugins each ran 28 fixed tasks four times (448 runs), with cost reconciled against DeepSeek billing, 95% intervals and automatic answer checks. /costbench shows the leaderboard, /costbench check compares it with the plugins in your profile, and /costbench apply --yes installs the recommended setup at the tested versions. The commands make no model calls.'
+  zh: '省 token 插件的实测排行榜：默认配置和 3 个省 token 插件各在 28 个固定任务上跑 4 遍（共 448 次真实运行），花费和 DeepSeek 后台扣费对账，附 95% 区间和自动判分。/costbench 看排行榜，/costbench check 对照你 profile 里装的插件，/costbench apply --yes 按实测时的版本装上推荐配置。命令本身不调用模型。'
+icon: 'https://raw.githubusercontent.com/Yuzhanbo-98/dsh-costbench/main/plugin/icon.png'

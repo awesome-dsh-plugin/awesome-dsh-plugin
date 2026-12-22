@@ -1,0 +1,6 @@
+url: https://github.com/Archmonger/dsh-mcp-and-tools-manager
+name: Archmonger/dsh-mcp-and-tools-manager
+category: tools
+description:
+  en: 'MCP server manager settings page for DeepSeek Harness: list, enable, configure, bind and add MCP servers from the browser, persisted to the profile patch layer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 面向 DeepSeek Harness 的 MCP 服务器管理设置页：在浏览器中查看、启用、配置、绑定并新增 MCP 服务器，改动持久化到配置补丁层。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/cnhemiya/dsh-note
+name: cnhemiya/dsh-note
+category: tools
+description:
+  en: 'DSH sticky-notes plugin：record plain-text notes shared across conversations and send their content to the current conversation for the AI to use directly. Pure front-end implementation; data stays in your browser — no need to switch tools while taking notes, and you stay in control of where your notes go.'
+  zh: DSH 便签插件：在会话内记录纯文本便签，并把内容发送到当前对话供 AI 直接使用。纯前端实现，数据只留在浏览器——记录时不必切换工具，笔记的去向也完全由你掌控。

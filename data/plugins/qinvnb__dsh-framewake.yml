@@ -1,0 +1,8 @@
+url: https://github.com/qinvnb/dsh-framewake
+name: qinvnb/dsh-framewake
+category: ui
+description:
+  en: Startup video and Windows launch window size settings with a multi-video library, custom playback duration (1-300s), contain/cover fitting, and full-window preview.
+  zh: DSH 启动设置插件，支持多视频素材库导入、1–300 秒自定义播放时长、画面比例与全窗口预览，以及 Windows 启动窗口尺寸调整。
+icon: https://raw.githubusercontent.com/qinvnb/dsh-framewake/main/icon.png
+tarball: https://github.com/qinvnb/dsh-framewake/releases/download/v0.4.6/dsh-framewake-0.4.6.tgz
