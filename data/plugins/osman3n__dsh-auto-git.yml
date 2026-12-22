@@ -1,0 +1,7 @@
+url: https://github.com/osman3n/dsh-auto-git
+name: osman3n/dsh-auto-git
+category: git
+description:
+  en: Value-first auto-commit and multi-account Git push for DeepSeek Harness, outside the main conversation.
+  zh: 为 DeepSeek Harness 提供有价值变更自动提交、多账号 Git 推送与仓库引导设置，不干扰主对话。
+icon: https://raw.githubusercontent.com/osman3n/dsh-auto-git/dev/assets/icon.png
