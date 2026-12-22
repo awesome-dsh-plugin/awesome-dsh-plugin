@@ -1,5 +1,5 @@
 url: https://github.com/xxyloker/DSH-local-ocr-plus
-name: DSH Local OCR Plus
+name: xxyloker/DSH-local-ocr-plus
 category: vision
 description:
   en: Adds offline OCR to DeepSeek Harness using the Windows OCR engine, reading text from local image files and images pasted into chat.
