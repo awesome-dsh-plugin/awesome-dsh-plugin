@@ -1,0 +1,7 @@
+url: https://github.com/huageshanqueyi/dsh-handoff-audit
+name: huageshanqueyi/dsh-handoff-audit
+category: workflow
+icon: https://raw.githubusercontent.com/huageshanqueyi/dsh-handoff-audit/main/assets/icon.png
+description:
+  en: 'Three DSH tools for cross-agent development handoff: export local HANDOFF.md and handoff.json with caller-reported tasks, constraints and tests; import them as untrusted context; and verify Git commit, branch, changed files and bounded SHA-256 fingerprints without modifying the workspace. Tested on DSH 0.3.0-rc.2 and 0.3.0-rc.4.'
+  zh: '跨 Agent 开发任务交接插件：提供三个 DSH 工具，将调用方报告的任务、约束、测试及 Git 快照导出为本地 HANDOFF.md 和 handoff.json，作为不可信上下文导入，并只读核验 Commit、分支、改动文件及有限范围内的 SHA-256 内容指纹。已在 DSH 0.3.0-rc.2 和 0.3.0-rc.4 上测试。'
