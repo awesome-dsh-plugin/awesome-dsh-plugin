@@ -1,5 +1,6 @@
 url: https://github.com/SupAngel1/SUP
 name: SupAngel1/SUP
+icon: https://raw.githubusercontent.com/SupAngel1/SUP/main/assets/icon-256.png
 category: tools
 description:
   en: 'Designed for the shift toward intelligent aquaculture, this workspace is built on DeepSeek Harness and focuses on shrimp farming. It creates pond profiles and brings together core data including feed inputs, water-quality tests, aquaculture-health product use and harvest output. Data analysis helps locate problems, while the built-in aquaculture AI assistant forms a dedicated aquaculture model that dynamically identifies risks and offers intelligent recommendations throughout the culture cycle. Note: registers HTTP routes without DSH route admission.'
