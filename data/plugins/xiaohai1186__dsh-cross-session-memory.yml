@@ -1,0 +1,6 @@
+url: https://github.com/xiaohai1186/dsh-cross-session-memory
+name: xiaohai1186/dsh-cross-session-memory
+category: memory
+description:
+  en: 'Local-first cross-session memory for DeepSeek Harness: saves deterministic per-turn session snapshots and recalls a fixed memory card, related past memories, and recent progress before model calls; optional memsearch retrieval is used when available, with local fallback.'
+  zh: 'DeepSeek Harness 的本地优先跨会话记忆插件：每轮保存确定性的会话快照，并在模型调用前召回固定记忆卡、相关旧记忆与最近进度；本机有 memsearch 时可选用其检索，没有时仍可本地降级工作。'
