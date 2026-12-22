@@ -1,0 +1,6 @@
+url: https://github.com/Bright-1n/dsh-qwen-voucher
+name: Bright-1n/dsh-qwen-voucher
+category: usage
+description:
+  en: Shows the available balance of your Qwen vouchers below the composer by polling the local qianwen CLI.
+  zh: 通过本机 qianwen CLI 定时查询，在输入框下方显示千问代金券的可用余额。
