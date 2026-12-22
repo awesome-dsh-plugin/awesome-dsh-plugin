@@ -1,0 +1,8 @@
+url: https://github.com/zxycy/dsh-default-session-folders
+name: zxycy/dsh-default-session-folders
+category: session
+description:
+  en: Creates a dated folder in the DeepSeek Harness default workspace for each new conversation and renames it to the conversation topic.
+  zh: 为 DeepSeek Harness 默认工作区的每个新会话创建独立的日期文件夹，并在会话主题生成后改为「日期-主题」名称。
+icon: https://raw.githubusercontent.com/zxycy/dsh-default-session-folders/main/assets/icon-180.png
+tarball: https://github.com/zxycy/dsh-default-session-folders/releases/download/v1.0.0/dsh-default-session-folders-1.0.0.tgz
