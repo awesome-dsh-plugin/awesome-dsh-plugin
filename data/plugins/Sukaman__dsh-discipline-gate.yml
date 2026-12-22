@@ -2,5 +2,5 @@ url: https://github.com/Sukaman/dsh-discipline-gate
 name: Sukaman/dsh-discipline-gate
 category: workflow
 description:
-  en: "Enforces per-turn discipline in DeepSeek Harness with hit-only red-line and skill notices, preflight work orders before mutating tools, and postflight verification evidence at turn close."
-  zh: "在 DeepSeek Harness 中执行每轮纪律：按命中注入红线与技能提示，改动类工具前要求登记施工单，收尾前要求登记验证证据。"
+  en: "Configurable process guardrails for DeepSeek Harness: hit-only rules, pitfalls and skill notices; preflight work orders before edits; postflight verification; and user-defined document routes for your own docs and subdomains."
+  zh: "可配置的流程守卫：按命中注入规则、已知问题与技能提示，改动前登记施工单，收尾前登记验证；支持用自定义文档路由把任务映射到自己的参考文档与子领域。"
