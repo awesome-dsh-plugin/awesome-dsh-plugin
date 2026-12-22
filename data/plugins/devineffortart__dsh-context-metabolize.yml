@@ -1,0 +1,7 @@
+url: https://github.com/devineffortart/dsh-context-metabolize
+name: devineffortart/dsh-context-metabolize
+category: session
+tarball: https://github.com/devineffortart/dsh-context-metabolize/releases/download/v0.1.0/dsh-context-metabolize-0.1.0.tgz
+description:
+  en: Deterministically hides or folds redundant unsent tool results before each model request, keeps originals in the session log for exact recall, and makes no LLM calls.
+  zh: 在每次模型请求前确定性隐藏或折叠未发送的冗余工具结果，原文保留在会话日志中可逐字取回，不调用 LLM。
