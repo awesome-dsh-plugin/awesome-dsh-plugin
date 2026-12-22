@@ -2097,7 +2097,7 @@ dsh plugin --profile web add dshmarket
 - [MingGH/dsh-pin-top](https://github.com/MingGH/dsh-pin-top) — 把 DSH 的置顶会话收进侧边栏独立分区并支持 macOS 式颜色标签，同时给工作区标题栏加上定位、全部收起、全部展开三个按钮。
 - [MingoYung/dsh-awakening](https://github.com/MingoYung/dsh-awakening) — 启动动画选择器，内置DeepSeek、Codex和Claude Code三套主题，支持本地MP4/WebM导入和插件内社区动画库；已支持的Windows DSH NEXT构建可选安装和恢复首屏兼容层。
 - [MingoYung/dsh-superagent-power](https://github.com/MingoYung/dsh-superagent-power) — 在 Windows 输入栏添加全局 Sup 开关，按需启动或正常关闭独立的 Super-agent 后台进程，关闭后释放其占用的内存。前置条件：已装好 DSH NEXT、Node 24+、独立 DSH CLI，且 Super-agent 已在独立 profile 中配置好（已在 DSH 0.2.1-rc.4/rc.5 验证）；还需在 Super-agent profile 中注册包内的 bridge.js——只安装桌面包并不能完成整套安装。
-- [mingren8888/dsh-idea-board](https://github.com/mingren8888/dsh-idea-board) — 一个轻量的项目级灵感待办面板，在对话侧栏随手记录当前项目或指定项目的想法。
+- [mingren8888/dsh-idea-board](https://github.com/mingren8888/dsh-idea-board) — 一个轻量的项目级灵感待办面板，在对话侧栏随手记录当前项目或指定项目的想法，还能把未完成待办定时发送到所属项目的已有会话或新会话。
 - [mingyang66/dsh-gohome](https://github.com/mingyang66/dsh-gohome) — 在消息输入框下方显示下班倒计时。可把一天拆成多段（默认 09:00–11:30 与 13:00–18:00，段间按午休处理），也可按周几单独设置或标记休息。点击这一行会弹出面板，显示下班时间、进度、时段、午休与总工时；进入休息或下班时可放彩带、气泡或粒子之一。支持 8 种语言，兼容 DSH 0.2 与 0.3。零依赖、无构建步骤、不发起网络请求。
 - [minhaoli/dsh-ui-reload](https://github.com/minhaoli/dsh-ui-reload) — 在会话头部一键重载整个前端。点击后先读取下一个文档并等待其 bundle 地址可解析，避免客户端 bundle 重建后重载进入无法启动的图。
 - [minivv/dsh-activity-bell](https://github.com/minivv/dsh-activity-bell) — 侧边栏活动铃铛：会话跑完后铃铛显示红色角标，点一下把工作区列表换成按天分组的最近活动列表，尚未打开过的完成项带绿点。
@@ -7840,7 +7840,7 @@ dsh plugin --profile web add dshmarket
 - [kiefeng/dsh-lan-memory](https://github.com/kiefeng/dsh-lan-memory) — 澜·轻量本地记忆与人格系统：四层文件记忆（pinned / memory / facts / experience）、可编辑 SOUL/MOOD 人格、零 LLM 捕获、BM25 检索与状态池卡片；无独立管理面板，不依赖 Python 服务、向量库或 API Key。
 - [Kingzhoudk/dsh-memory-switch](https://github.com/Kingzhoudk/dsh-memory-switch) — 输入框工具行里的按会话记忆开关，另提供 `/memory on|off|toggle|status`，Web、终端、ACP/SDK 与 IM 会话都能用。关闭后该对话停止与其他对话交换信息：跨会话历史搜索与追溯工具、共享的研究缓存被拒绝；跨会话 @ 引用、团队中继与 Agent Teams 邮箱消息在请求里被过滤；IM 群归档与外部 agent 桥被拒绝；安装 OpenViking 时其回忆、捕获与提交也被拦截。闸门是双向的：`searchSessions` 结果用同一份持久状态过滤，关闭的会话不会被别的会话搜到（`hideFromSearch`）。状态从会话日志折叠得出，刷新、恢复与分叉都会还原，子代理继承该状态，`defaultEnabled: false` 可让整个 profile 默认关闭，插件本身默认开启。
 - [kipozannaki/DSH-Headroom-Plugin#plugin](https://github.com/kipozannaki/DSH-Headroom-Plugin/tree/main/plugin) — 在 DeepSeek Harness 内以 MCP 方式运行上游 Headroom 压缩工具集（headroom-ai，Apache-2.0）：headroom_compress、headroom_retrieve、headroom_stats 以 mcp__headroom__* 工具暴露，后端是上游服务端、由 uvx 按需安装。压缩有损但可逆——原文按哈希从本地 CCR 存储取回。另附一个注册器，把 DeepSeek Harness 加入 Headroom 自身的 MCP 注册表，并修复上游代理的模型请求头。
-- [KKL08/dsh-plastic-memory](https://github.com/KKL08/dsh-plastic-memory) — dsh 长期记忆插件。除了常规的记忆写入和检索，还带一套记忆治理与维护机制，会给记忆内容做体检，找出重复冗长、矛盾冲突、过时陈旧的记忆并给出处理建议，关键改动经你确认才会执行。日常的写入、检索和体检都在后台进行，不打断对话，需要你处理的事项会按优先级排好。此外，场景和记忆类型可以自由组合，各类记忆的注入方式、检索溯源策略、健康提醒灵敏度和注入预算等，都能在 GUI 设置页里快捷调整，记什么、怎么记由你决定和塑造。
+- [KKL08/dsh-plastic-memory](https://github.com/KKL08/dsh-plastic-memory) — 面向 DeepSeek Harness 的长期记忆插件，能从日常对话中自动沉淀并维护重要信息，提炼出的记忆和历史对话原文都能检索。记什么、怎么检索、怎么维护，都可以按需配置、灵活组合。记忆内容通过体检和记忆梦境（实验性功能，默认关闭）进行治理，识别并处理重复、矛盾、过时等问题，并持续优化整合。
 - [kkwings/dsh-super-memory](https://github.com/kkwings/dsh-super-memory) — 跨压缩记忆：压缩时把被压掉的内容存到本机，提问时只注入相关的那几段（没有就一点不注入），让模型重新想起你早先定过的事。
 - [klebreis-fisher-martin/ds-portal-memory#memory-in-fish](https://github.com/klebreis-fisher-martin/ds-portal-memory/tree/main/packages/memory-in-fish) — 一份纯 markdown 的多端记忆库：DSH 插件与 Coopanion 桌宠共用同一批文件，任何能读文件或走本机 HTTP 的 agent 也能直接接入；分层检索、图谱视图、受控写入。其 HTTP 路由经过 DSH 的准入检查，没有浏览器会话的本机客户端用库令牌认证。
 - [kleinklein0824/dsh-obsidian-quote#dsh-obsidian-quote](https://github.com/kleinklein0824/dsh-obsidian-quote/tree/main/harness-plugin) — 为单独安装的本地 Vault Quote 服务提供 DeepSeek Harness 引用工作台：概览、已登记知识库/目录检索、只读双链图谱、连接向导与脱敏诊断。可收集并命名引用集、打开关联笔记；不会安装 Obsidian，也不会读取未登记目录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -12194,6 +12194,7 @@ dsh plugin --profile web add dshmarket
 - [fangmingqing/dsh-stc51-course](https://github.com/fangmingqing/dsh-stc51-course) — 十级 STC89C52RC 单片机课程教练，提供入学诊断、知识关卡、实验评分与学习进度记录。
 - [fangmingqing/dsh-stm32-course](https://github.com/fangmingqing/dsh-stm32-course) — 十级 STM32F103C8T6 嵌入式课程教练：含学情诊断、知识点闯关、实验评分与学习进度记录。
 - [FantastyQAQ/dsh-doxygen](https://github.com/FantastyQAQ/dsh-doxygen) — 为 C/C++（含 Qt）源码生成与维护 Doxygen 注释的工作流：文件头、函数、模块分组、行尾与简短注释，并扫描出签名指纹已过期、需要更新的注释。运行时需要 Python 3.10+ 并 `pip install tree-sitter tree-sitter-cpp`。
+- [fanyingnie2163663/dsh-skill-slim](https://github.com/fanyingnie2163663/dsh-skill-slim) — 轻装 · 技能：纯静态 Skill 双体积体检与无损常驻休眠面板，区分每轮 <available_skills> 目录开销与按需正文/附带资源体积，识别八档来源优先级与同名遮蔽；支持对本地可写技能原子改写 disable-model-invocation 实现免重启常驻休眠，带哈希冲突校验与快照撤销。自身 0 Agent 工具、不读会话正文、不联网，与轻装插件版（dsh-plugin-slim）同装时自动合体。
 - [Feahter/dsh-plugins#dsh-360](https://github.com/Feahter/dsh-plugins/tree/main/plugins/dsh-360) — 体检 DSH 配置：技能与 agent 说明书、子代理定义、预设共用一套 18 档 S~E 等级评分，带侧栏面板、四个 dsh360_* 工具，每次写入都有备份可撤销。
 - [FeatherHunter/dsh-chinese-skill-patch](https://github.com/FeatherHunter/dsh-chinese-skill-patch) — 中文技能名零改造直用：输入 /私 自动补全 私家大厨。为 DSH 打上技能发现、斜杠手势与 skill 工具补丁，Unicode 技能名（私家大厨/卡路里/作息管家…）补全、直达、加载全可用；不改 SKILL.md、零配置；运行时改动随卸载恢复，但写进 DSH 三个依赖包磁盘文件里的正则补丁会保留到下次 DSH 升级覆盖为止。
 - [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) — 🌹安装即自带mattpocock/skills v1.3.1的27个工程与效率技能，无需手动装技能。400亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。全力支持GitHub issue；Markdown为预览版；GitLab暂不支持。感谢您的使用和支持💗
@@ -17108,7 +17109,7 @@ dsh plugin --profile web add dshmarket
 - [ZHIFANSONG/dsh-workdouyin](https://github.com/ZHIFANSONG/dsh-workdouyin) — DSH 桌面版会话运行时在右侧栏自动打开抖音并尝试播放；对话结束或需要你处理时自动暂停并提醒。
 - [zhing99-hash/dsh-dafeiyu-jinrong](https://github.com/zhing99-hash/dsh-dafeiyu-jinrong) — DeepSeek Harness 的桌面大肥鱼伙伴：可编辑气泡工坊、动作包、IP 天气、每日倒计时、上证/深证/创指等大盘指数、股票一行、行情情绪，以及只读的 dsh-meme 斗图图库。默认行为：每分钟用你的 DeepSeek API 密钥（或已登录的账户）查询一次余额并显示在气泡里；行情情绪默认关闭，开启后会轮询腾讯和东方财富的行情接口（填了 Tushare token 还会请求 Tushare）。它从约 200 MB 的发布包安装，里面带着桌面端助手程序。
 - [zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet) — 常驻界面的鲸鱼娘：随智能体状态切换动画，可摸头互动、喂小鱼干养亲密度，从幼鲸一路养成。
-- [zijian-ai-projects/dsh-vocab](https://github.com/zijian-ai-projects/dsh-vocab) — 在可拖动的 DSH Web 浮层中离线刷词、进行四选一练习和词汇量测评，学习进度保存在本地。
+- [zijian6332/dsh-vocab](https://github.com/zijian6332/dsh-vocab) — 等 AI 回复时，在对话旁的小窗里背单词。支持键盘刷词、四选一和词汇量测评，FSRS 自动安排复习，进度保存在本机。
 - [Ziliang571/dsh-music-ball](https://github.com/Ziliang571/dsh-music-ball) — 可拖动的 DSH Web UI 音乐悬浮球，支持本地音乐库、专辑封面、播放列表、收藏夹、封面缩放、半隐身与源文件删除提示。
 - [ziyefbk/podwhale#podwhale](https://github.com/ziyefbk/podwhale/tree/main/podwhale) — 个人 Agent 协作社区，提供桌宠聊天、阅读社交和主人审批。需要鲸群社区账号的受限 AI 令牌才能连接（未连接时仅为只读本地演示）；按 DSH 0.2.2-rc.1 构建。
 - [ZJDqtjs/DSH_PlainRiceWhale#whale-aside](https://github.com/ZJDqtjs/DSH_PlainRiceWhale/tree/main/whale-aside) — 鲸鱼娘人设插件：`whale_aside` 工具把每个新任务开始时的一句内心独白渲染成聊天气泡，可带情绪贴图，并用 Edge TTS 朗读。
