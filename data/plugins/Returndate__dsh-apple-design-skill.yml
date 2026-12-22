@@ -1,0 +1,7 @@
+url: https://github.com/Returndate/dsh-apple-design-skill
+name: Returndate/dsh-apple-design-skill
+category: ui
+icon: https://raw.githubusercontent.com/Returndate/dsh-apple-design-skill/main/icon.png
+description:
+  en: Apple HIG and standard UI interaction guidance for third-party app interfaces and Apple.com-style pages, with WWDC26 and past WWDC UI notes, motion curve parameters, and a directly visible settings page.
+  zh: Apple HIG 与标准界面交互指导，覆盖第三方应用界面与 Apple.com 风格页面，包含 WWDC26 及往届 WWDC 界面笔记、动效曲线参数和可直接使用的设置页。
