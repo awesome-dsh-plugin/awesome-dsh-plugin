@@ -1,0 +1,6 @@
+url: https://github.com/buorobuoromy/dsh-local-model-launcher
+name: buorobuoromy/dsh-local-model-launcher
+category: model
+description:
+  en: Controls a local model service through existing PowerShell start and stop scripts using three slash commands and a local_model_launcher tool for start, status, and stop.
+  zh: 把已有的 PowerShell 启停脚本封装成三个斜杠命令和一个 local_model_launcher 工具，用于启动、查看状态和停止本地模型服务。
