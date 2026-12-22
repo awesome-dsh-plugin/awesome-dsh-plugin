@@ -1,0 +1,7 @@
+url: https://github.com/YugosStiano/dsh-hwforge
+name: YugosStiano/dsh-hwforge
+category: tools
+description:
+  en: "KiCad 10 hardware design workspace for DeepSeek Harness: per-unit schematic annotations, PCB preferences, regions and routing guides, prompt files, task mailbox, and reviewable PCB changes with DRC checks."
+  zh: "面向 DeepSeek Harness 的 KiCad 10 硬件设计工作台：原理图单元标注、PCB 偏好/区域/指引、提示词文件、任务信箱，以及带 DRC 检查的可审阅 PCB 变更。"
+icon: https://raw.githubusercontent.com/YugosStiano/dsh-hwforge/main/assets/icon-180.png
