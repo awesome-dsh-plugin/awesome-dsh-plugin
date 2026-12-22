@@ -1,0 +1,6 @@
+url: https://github.com/iTenki/dsh-baize-memory
+name: iTenki/dsh-baize-memory
+category: memory
+description:
+  en: Your memory, becoming a second you — a user memory portrait for DeepSeek Harness, with memory strengthening, conflict resolution, a personal knowledge base and Skills, via OAuth, plugin and MCP access, visual key setup, and lifecycle hooks.
+  zh: 所思皆沉淀，所言皆默契 —— 面向 DeepSeek Harness 的用户记忆画像，支持记忆加强, 记忆冲突、个人知识库、Skills、通过OAuth、插件与 MCP 接入、可视化配置与自动 Hook
