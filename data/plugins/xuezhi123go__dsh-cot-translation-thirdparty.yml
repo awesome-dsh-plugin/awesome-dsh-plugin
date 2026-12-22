@@ -1,7 +1,7 @@
 url: https://github.com/xuezhi123go/dsh-cot-translation-thirdparty
 name: xuezhi123go/dsh-cot-translation-thirdparty
 category: model
-tarball: https://github.com/xuezhi123go/dsh-cot-translation-thirdparty/releases/download/v0.1.1/dsh-cot-translation-thirdparty-0.1.1.tgz
+tarball: https://github.com/xuezhi123go/dsh-cot-translation-thirdparty/releases/download/v0.1.2/dsh-cot-translation-thirdparty-0.1.2.tgz
 description:
   en: 'Third-party model provider for reasoning translation: pick any model configured in DSH or follow the current DSH model, choose the reasoning effort (off by default), and run standalone with its own translator and settings form after disabling the official reasoning-translation plugin; Bing, Google, DeepSeek account and official API options remain available.'
   zh: '思考过程机器翻译的第三方模型版：翻译服务可选用 DSH 中已配置的任意模型（默认跟随当前模型），可设置思考强度（默认关闭思考），自带翻译服务与配置表单，关闭官方「思考过程机器翻译」插件后仍可独立使用，并保留 Bing、Google、DeepSeek 账号与官方 API 选项。'
