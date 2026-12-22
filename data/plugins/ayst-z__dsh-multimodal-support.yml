@@ -1,7 +1,7 @@
-url: https://github.com/ayst-z/multimodal-support
-name: ayst-z/multimodal-support
+url: https://github.com/ayst-z/dsh-multimodal-support
+name: ayst-z/dsh-multimodal-support
 category: vision
 description:
   en: 'Native video and audio input bridge for OpenCode Go and Kimi Code models with view_video and listen_audio tools.'
   zh: '为 OpenCode Go 与 Kimi Code 模型提供原生音视频输入桥接及 view_video、listen_audio 工具。'
-tarball: https://github.com/ayst-z/multimodal-support/releases/download/v1.0.0/multimodal-support-1.0.0.tgz
+tarball: https://github.com/ayst-z/dsh-multimodal-support/releases/download/v1.0.0/dsh-multimodal-support-1.0.0.tgz
