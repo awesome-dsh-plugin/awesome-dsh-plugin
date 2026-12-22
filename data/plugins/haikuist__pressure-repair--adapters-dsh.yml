@@ -1,0 +1,6 @@
+url: https://github.com/haikuist/pressure-repair/tree/main/adapters/dsh
+name: haikuist/pressure-repair#dsh
+category: memory
+description:
+  en: Turns rework feedback into bounded, evidence-based repairs and user-approved cross-session rules, so corrections stop repeating.
+  zh: 把返工反馈变成有界、基于证据的修复和用户批准的跨会话规则，让同样的纠正不再重复。
