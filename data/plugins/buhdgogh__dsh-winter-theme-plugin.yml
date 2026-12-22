@@ -2,5 +2,5 @@ url: https://github.com/buhdgogh/dsh-winter-theme-plugin
 name: buhdgogh/dsh-winter-theme-plugin
 category: theme
 description:
-  en: A winter theme for DeepSeek Harness with snowfall, custom backgrounds, and an interactive snowman.
-  zh: 为 DeepSeek Harness 提供飘雪、自定义背景和互动雪人的冰雪主题。
+  en: A winter theme for DeepSeek Harness with snowfall, custom backgrounds, an interactive snowman, a Winter Studio, token usage and cost estimates, and an agent execution timeline.
+  zh: 为 DeepSeek Harness 提供飘雪、自定义背景和互动雪人的冰雪主题，内置冬日工作台、用量与计费面板和 Agent 执行链路。

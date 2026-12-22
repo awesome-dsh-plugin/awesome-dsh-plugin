@@ -1,0 +1,6 @@
+url: https://github.com/SangonomiyaSomi/dsh-cot-cn-constraint
+name: SangonomiyaSomi/dsh-cot-cn-constraint
+category: agi
+description:
+  en: 'Prompt manager for DeepSeek Harness on Windows that switches model-facing official prompts, injected context, skill and tool documentation, runtime notices, and third-party plugin or MCP instructions to Simplified Chinese, with per-item toggles, backup and restore, optional automatic translation of third-party text, and runtime translation of injected system prompts such as REA; it raises the likelihood of Chinese chain-of-thought but cannot guarantee model output stays in Chinese.'
+  zh: '面向 Windows 桌面版 DeepSeek Harness 的提示词管理插件：把模型可见的官方提示词、动态注入的上下文、技能与工具说明、自动化/续跑等运行时通知以及第三方插件、MCP 与 REA 注入的说明文本替换为简体中文，支持逐项开关、备份还原、第三方说明自动检测翻译和运行时注入自动适配，提高模型思维链保持中文的概率；不改写模型输出，不能保证推理中途不会跳到英文。'

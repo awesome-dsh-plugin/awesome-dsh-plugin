@@ -1,0 +1,7 @@
+url: https://github.com/timoduizhang250/dsh-su-studio
+name: timoduizhang250/dsh-su-studio
+category: tools
+description:
+  en: 'Bundles the Windows x64 Hew engine for AI-assisted solid modeling and adds a DSH sidebar preview for .skp and .hew models with a structure tree, heuristic checks, and material information. Note: registers HTTP routes without DSH route admission.'
+  zh: 内置 Windows x64 版 Hew 引擎供 AI 创建和修改实体模型，并在 DSH 侧边栏预览 .skp 和 .hew 模型，提供结构树、启发式结构体检和材质信息。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/timoduizhang250/dsh-su-studio/releases/download/v0.5.0/dsh-su-studio-0.5.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/rhinewg/dsh-music-box
+name: rhinewg/dsh-music-box
+category: ui
+description:
+  en: Local music library and playlist manager with a sidebar player for DeepSeek Harness; supports MP3, FLAC, WAV, OGG, Opus and M4A.
+  zh: 带侧栏播放器与播放列表管理的本地音乐库插件，支持 MP3 / FLAC / WAV / OGG / Opus / M4A。

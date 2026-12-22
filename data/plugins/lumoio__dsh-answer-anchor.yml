@@ -1,0 +1,7 @@
+url: https://github.com/lumoio/dsh-answer-anchor
+name: lumoio/dsh-answer-anchor
+category: ui
+icon: https://raw.githubusercontent.com/lumoio/dsh-answer-anchor/main/assets/icon-180.png
+description:
+  en: "Scrolls the Web Chat to the opening row of the latest turn when an answer finishes, so the question and its answer stay visible together."
+  zh: "每轮回答完成后，自动把 Web Chat 滚回本轮开头（通常是提问所在行），让问题和回答一起留在视野中。"

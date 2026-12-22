@@ -1,0 +1,7 @@
+url: https://github.com/Steven-Cn-w/dsh-sync-folder
+name: Steven-Cn-w/dsh-sync-folder
+category: session
+description:
+  en: 'Packs a workspace''s DSH sessions into one ZIP in a local sync folder and imports packs from other computers, overwriting or creating sessions by event time. Note: registers HTTP routes without DSH route admission.'
+  zh: 把当前工作区的 DSH 会话打包成单个 ZIP 放进本地同步文件夹，并从其他电脑的包导入会话，按事件时间决定覆盖或新建。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Steven-Cn-w/dsh-sync-folder/main/assets/icon-180.png
