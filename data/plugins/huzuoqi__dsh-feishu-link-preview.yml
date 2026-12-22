@@ -1,0 +1,6 @@
+name: huzuoqi/dsh-feishu-link-preview
+url: https://github.com/huzuoqi/dsh-feishu-link-preview
+category: ui
+description:
+  en: Feishu and Lark link title previews for DeepSeek Harness Web 0.3.0 and later, in the composer and sent user messages; private documents use lark-cli and original URLs are preserved.
+  zh: 为 DeepSeek Harness Web 0.3.0 及后续版本提供飞书与 Lark 链接标题预览，显示在输入框和已发送的用户消息中；企业文档通过 lark-cli 查询，复制与发送保留原始 URL。
