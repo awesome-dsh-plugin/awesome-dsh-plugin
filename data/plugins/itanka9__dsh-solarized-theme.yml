@@ -1,0 +1,6 @@
+url: https://github.com/itanka9/dsh-solarized-theme
+name: itanka9/dsh-solarized-theme
+category: theme
+description:
+  en: Automatically switches the whole DeepSeek Harness interface between Solarized Light from 08:00 to 20:00 local time and Solarized Dark at night, including menus, diffs, and code syntax highlighting.
+icon: https://raw.githubusercontent.com/itanka9/dsh-solarized-theme/main/docs/icon-180.png
