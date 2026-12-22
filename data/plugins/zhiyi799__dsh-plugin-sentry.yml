@@ -1,0 +1,6 @@
+url: https://github.com/zhiyi799/dsh-plugin-sentry
+name: zhiyi799/dsh-plugin-sentry
+category: security
+description:
+  en: Audits a dsh plugin before you install it — static A-F risk grade, permission inventory and line-level evidence, without executing the target code.
+  zh: 安装前审计 dsh 插件：静态 A-F 风险评级、权限清单与行级证据，不执行被审计代码。
