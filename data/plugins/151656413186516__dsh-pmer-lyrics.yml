@@ -1,0 +1,7 @@
+url: https://github.com/151656413186516/dsh-pmer-lyrics
+name: 151656413186516/dsh-pmer-lyrics
+category: ui
+description:
+  en: Shows user-visible assistant messages from local DSH conversations in a transparent Windows lyric overlay with hover controls and CUA permission buttons.
+  zh: 把本机 DSH 对话中发给用户的可见助手文字显示为透明歌词悬浮窗，支持悬停控件和 CUA 权限按钮。
+icon: https://raw.githubusercontent.com/151656413186516/dsh-pmer-lyrics/main/assets/icon-180.png
