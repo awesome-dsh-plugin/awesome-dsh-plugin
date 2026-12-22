@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-mesh-inject
+name: tanson515/dsh-mesh-inject
+category: session
+description:
+  en: "Lets another local agent post a message into a DSH session by id, including desktop sessions that the headless CLI cannot resume, and read a session tail for debugging. The two loopback HTTP routes require DSH host authentication (auth: required, owner Peer only) and DSH >=0.2.3."
+  zh: "让另一个本机 agent 按会话 id 向 DSH 会话投递消息（桌面会话也能继续），并提供只读的会话 tail 调试端点。两条本机 HTTP 路由需要 DSH 宿主认证（auth: required，仅 owner Peer），需要 DSH >=0.2.3。"
