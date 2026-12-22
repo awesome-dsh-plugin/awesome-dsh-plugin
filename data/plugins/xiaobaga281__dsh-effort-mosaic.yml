@@ -1,7 +1,6 @@
 url: https://github.com/xiaobaga281/dsh-effort-mosaic
 name: xiaobaga281/dsh-effort-mosaic
 category: ui
-tarball: https://github.com/xiaobaga281/dsh-effort-mosaic/releases/latest/download/dsh-effort-mosaic.tgz
 icon: https://raw.githubusercontent.com/xiaobaga281/dsh-effort-mosaic/main/docs/icon-180.png
 description:
   en: 'Replaces the DSH model-menu reasoning-effort row with a continuous track in three switchable styles: a pixel-mosaic particle wall with a laser dot-matrix mode, a neon capsule with Stardust and Mobius forms whose top tier merges 58 star points into a diamond infinity ring, and a harness track with superellipse node marks, an aurora wave and crest symbols. Knob shapes, sizes, fills, accent colors, top-tier glow, halo edges and particle or wave effects are configurable, with live in-menu preview and commit on close; the settings routes enforce same-origin checks.'
