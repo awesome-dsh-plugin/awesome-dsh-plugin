@@ -1,0 +1,6 @@
+url: https://github.com/WanggIyanChenn/dsh-siwei-public
+name: WanggIyanChenn/dsh-siwei-public
+category: workflow
+description:
+  en: Read-only board for the daily public-writing (Siwei) pipeline, collecting stage ledgers, artifacts and next steps in a sidebar panel; research and lesson lines are not included.
+  zh: 思维工艺公共写作线的只读看板：把每日 DEMO 的阶段台账、产物与下一步收进侧栏面板；不含科研线与备课线。
