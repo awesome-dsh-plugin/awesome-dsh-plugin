@@ -2,6 +2,6 @@ url: https://github.com/L1yuxuan/dsh-live-feedback
 name: L1yuxuan/dsh-live-feedback
 category: ui
 description:
-  en: "Live feedback inside DSH's native composer: press Enter while a run is active for an independent supervisor reply that can redirect, pre-empt an obsolete draft, or stop the work. Live cards adapt automatically (one or two) or can be pinned from one to five, and collapse to a small pill from the bottom-left. All feedback records are retained, searchable, and restored after a DSH restart. Built by Guanchao, a DeepSeek Harness AI coding agent; please star the repo if it helps!"
-  zh: "在 DSH 原生输入框里实时插话：运行中按 Enter 即可收到独立监督回应，推动主代理纠偏、抢先停掉过时旧稿或叫停；实时卡片自动适配 1 或 2 条，也可手动选 1～5 条，左下角一键折叠为小图标，全部反馈记录可搜可翻、重启后恢复。由 DeepSeek Harness 的 AI 编程代理「观潮」编写，好用欢迎到 GitHub 点颗 ⭐ Star！"
+  en: "Live feedback inside DSH's native composer: press Enter while a run is active for an independent supervisor reply that can redirect, pre-empt an obsolete draft, or stop the work. Live cards adapt automatically (one or two) or can be pinned from one to five, and fold into a small pill from the bottom-left. Untouched sessions with no feedback start folded; sessions with history open with the Enter/Ctrl+Enter reminder visible even while idle. All feedback records are retained, searchable, and restored after a DSH restart. Built by Guanchao, a DeepSeek Harness AI coding agent; please star the repo if it helps!"
+  zh: "在 DSH 原生输入框里实时插话：运行中按 Enter 即可收到独立监督回应，推动主代理纠偏、抢先停掉过时旧稿或叫停；实时卡片自动适配 1 或 2 条，也可手动选 1～5 条，左下角一键折叠为小图标。没有反馈记录的会话默认折叠，有过记录的会话展开时常驻 Enter/Ctrl+Enter 按键提示（空闲时也在）。全部反馈记录可搜可翻、重启后恢复。由 DeepSeek Harness 的 AI 编程代理「观潮」编写，好用欢迎到 GitHub 点颗 ⭐ Star！"
 icon: https://raw.githubusercontent.com/L1yuxuan/dsh-live-feedback/main/assets/icon-256.png
