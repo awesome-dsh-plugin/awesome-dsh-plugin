@@ -1,0 +1,5 @@
+url: https://github.com/Sudaec/dsh-deepseek-wallet-footer
+name: Sudaec/dsh-deepseek-wallet-footer
+category: ui
+description:
+  en: Shows the built-in DeepSeek balance above the sign-in row with automatic and manual refresh, an optional bonus balance line, configurable intervals, and eight UI languages.
