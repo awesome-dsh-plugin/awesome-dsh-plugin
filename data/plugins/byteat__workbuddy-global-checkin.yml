@@ -1,0 +1,7 @@
+url: https://github.com/byteat/workbuddy-global-checkin
+name: byteat/workbuddy-global-checkin
+category: usage
+description:
+  en: Daily check-in for WorkBuddy international (workbuddy.ai / codebuddy.ai) accounts. It reads the account list from the dsh-connect-workbuddy credential vault without modifying it, checks in every account in one pass at a configured hour with startup catch-up and retry on failure, shows real available credits from the billing resource endpoint, and never switches accounts or changes login state.
+  zh: WorkBuddy 国际版（workbuddy.ai / codebuddy.ai）账号每日自动签到：只读 dsh-connect-workbuddy 凭据库中的国际版账号，到设定时间一次为全部账号签到，支持启动补签与失败重试，从 billing 资源接口读取真实可用积分，不切换账号、不修改登录态。
+icon: https://raw.githubusercontent.com/byteat/workbuddy-global-checkin/main/icons/icon-180.png
