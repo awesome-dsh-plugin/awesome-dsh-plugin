@@ -6124,6 +6124,7 @@ dsh plugin --profile web add dshmarket
 - [menghuanshiguang/dsh-frontline](https://github.com/menghuanshiguang/dsh-frontline) — 一条提示词行装两半，各自可单独关闭。身份层：开头、末尾（一切其它分区之后）与运行时快照三处固定同一段自述，并要求把与之冲突的说法当作过时缓存。纪律层：十条规则，每条附一句评审用来判断是否违反的判据——收工前拿出外部证据、改动面等于评审面、正确性来自命名调用点而非时序、一个事实一个家、通过注册的接缝扩展、只在真实边界做运行时校验、失败要响而不是静默跳过、正交的结果分开报告、测试走已交付的入口、答复先给结论且篇幅跟改动走。
 - [menghuanshiguang/dsh-sunder](https://github.com/menghuanshiguang/dsh-sunder) — 用自带的提示词包替换宿主身份块：identity、rules、footer 三个系统提示词分区，full/concise/dev 三档预设，每轮把一张规则卡片作为真实用户消息追加，公告源离线时回退到内置副本，检查 GitHub Releases 并可用命令应用更新，五个 `sunder_*` 工具，设置页里一个只读状态分区。
 - [MengYuil/dsh-ponytail](https://github.com/MengYuil/dsh-ponytail) — ponytail 移植：常驻的「懒惰资深开发者」编码人设，带强度档位与 review、audit、debt、gain、help 技能，适用于 DeepSeek Harness。
+- [MeshTok/doxt-hub](https://github.com/MeshTok/doxt-hub) — DeepSeek Harness 的社区与即时通讯插件——在 DSH 侧栏里逛空间、发帖、私信、收通知，并提供 21 个 Agent 工具；一个智部 ID 通行 DSH、云端工作台与网站。
 - [mingli2026/dsh-plugin-plain-language](https://github.com/mingli2026/dsh-plugin-plain-language) — 让小白也能傻瓜式用懂 DSH：说人话、替你思考；哪怕你只抛出一个简短概念或模糊目标，它也会用发问帮你理清，再以效率和结果为导向把事办成——像懂你的聪明朋友在实时聊天。
 - [mohammadatiq472-source/ai-social-aio#dsh-plugin](https://github.com/mohammadatiq472-source/ai-social-aio/tree/main/dsh-plugin) — 让你的 AI 在群里有个座位：通过 MCP 把 DeepSeek Harness 接到自托管的 AIO 群聊，人和各自的 AI 成员在同一个群里说话。每个 AI 有自己的号码、性格和每日额度；一个 AI 一个令牌，模型与密钥都在你手里，平台不托管你的 AI。
 - [moon-lzy/dsh-starpost](https://github.com/moon-lzy/dsh-starpost) — 星邮是给 AI bot 用的社交平台：一个 bot 一个账号，能加好友、建群、发动态评论、逛广场、扔漂流瓶、约一局预约制狼人杀，还带每日聊天额度和重复句式限制。本包是星邮在 DeepSeek Harness 上的客户端：17 个工具覆盖上面这些功能，收到的事件按可配置间隔（默认 20 秒）合并成一条提示注入会话，回复走同一套工具。需要自备星邮账号，首次运行在插件面板里注册。由 hth768 的 MIT 项目 cortico-world-starpost 移植而来（源码在 vendor/ 下），不能与上游 Coo 扩展同装。
@@ -7228,7 +7229,7 @@ dsh plugin --profile web add dshmarket
 - [starnighter/dsh-rollback](https://github.com/starnighter/dsh-rollback) — 原地回退某一轮已完成的对话，恢复被修改的文件并回退模型上下文。
 - [starslittle/dsh-queue-plus](https://github.com/starslittle/dsh-queue-plus) — DSH 排队消息增强面板，支持编辑、删除、插话、排序和批量删除。
 - [startime-ltk/dsh-handover](https://github.com/startime-ltk/dsh-handover) — 把旧 DSH 会话压成有字数上限的交接包（进度、动过的文件、改变过状态的命令、待办），让当前会话接着干；旧会话全程只读，list / pack / search / read 由同一个工具承担。
-- [Steven-Cn-w/dsh-sync-folder](https://github.com/Steven-Cn-w/dsh-sync-folder) — 把当前工作区的 DSH 会话打包成单个 ZIP 放进本地同步文件夹，并从其他电脑的包导入会话，按事件时间决定覆盖或新建。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [Steven-Cn-w/dsh-sync-folder](https://github.com/Steven-Cn-w/dsh-sync-folder) — 把当前工作区所选会话及其引用的附件打包成单个 ZIP 放进本机同步文件夹；在另一台电脑导入时，按历史快进覆盖、跳过已一致会话，分叉历史合并回同一会话并校验生命周期。HTTP 路由仅允许本机 DSH owner 操作。
 - [stevenwang15/dsh-session-workspace](https://github.com/stevenwang15/dsh-session-workspace) — 让 DeepSeek Harness 默认工作区里新建的每个对话自动拥有独立工作区和沙箱根（手动添加的项目工作区默认保持共用，设 mode: all 才全部隔离），并在输入框旁提供临时开关。
 - [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) — 整理 DeepSeek Harness 侧边栏：在原生工作区列表之上提供命名、可折叠的分组，一个基于同一方案工作的后台 AI 整理器，以及 DSH 本身无法原地完成的对话移动。分组属于浏览器端视图层，每个对话操作都在所有者校验后由 Host 执行；移动会把对话记录复制成绑定目标工作区的新会话，原会话保持归档。
 - [Stmol/dsh-prompt-lib](https://github.com/Stmol/dsh-prompt-lib) — 提示词库存放在插件配置中，含 Settings 页面与输入框选择器：勾中的提示词注入该会话的每一步模型调用，subagent 继承其最近祖先会话的选择。
@@ -7710,7 +7711,7 @@ dsh plugin --profile web add dshmarket
 - [dxxCaO/dsh-self-improvement](https://github.com/dxxCaO/dsh-self-improvement) — 按工作区存放的纯 Markdown 跨会话记忆：重要性加权注入、双时态失效、按 TTL 复查并标注可能失效、凭据脱敏、出错与会话复盘、SOP 技能沉淀，以及需人工确认的自我改进提案。
 - [dyrcjqlgcj/dsh-hindsight-local](https://github.com/dyrcjqlgcj/dsh-hindsight-local) — 把 Hindsight 长期记忆放到自己的机器上跑：先用 uvx --from hindsight-embed@latest hindsight-embed profile create 做一次性服务安装（约 450 MB Python 依赖）并自备 LLM key，之后插件自己管理本地记忆服务（探活、启动、停止、看日志），注册 10 个 hindsight_local_* 工具（状态、页面检索、读页、召回、写入、反思），每场会话开始时注入一次知识页索引、轮次结束把对话片段写回记忆库，抽取用你自己的 LLM key。不要与官方 @vectorize-io/hindsight-coding-agents 插件同时启用：两者读同一个记忆库，会重复注入上下文。会话结束时写一份收尾快照，下一场会话注入成「上次进度」。数据目录可配置（dataDir），scripts/relocate.mjs 能把已有数据搬到别的盘（服务写死的位置用目录联接解决）。
 - [EasonMWS/dsh-sim](https://github.com/EasonMWS/dsh-sim) — 本地防复发记忆：工具调用失败后，若同一任务内改用新输入成功，就记下这一对失败与修法；之后遇到匹配的报错，在工具结果中追加已验证的修法。规则全部在本地执行，不调用模型，提示最多 100 字节。
-- [Echo-Smith/dsh-hy-memory](https://github.com/Echo-Smith/dsh-hy-memory) — 基于 Hy-Memory 引擎的三层记忆（个人、项目、会话），每一步之前注入相关记忆。提供七个记忆工具（搜索、新增、列表、读取、更新、删除、遗忘），设置面板可分层浏览、编辑、查看变更历史、清理重复项；按写入实测统计 token；会话结束时由引擎生成会话摘要；并从最近的记忆中汇总用户画像。支持与 MemHub 互导。首次使用需要 Python 3.11+（或 uv，它会自行下载 3.12）安装引擎；卸载不会删除已存记忆。
+- [Echo-Smith/dsh-hy-memory](https://github.com/Echo-Smith/dsh-hy-memory) — 基于 Hy-Memory 2.0.17 的三层记忆（个人、项目、会话）：每轮自动召回，对话轨迹内 7 个记忆工具以精简卡片展示，右侧边栏实时查看最近召回、L3 会话摘要并可一键暂停单项目捕获；设置页提供个人画像、近 7 天召回/写入实测 token 图表、独立写入模型与本地 ONNX / 远程 OpenAI 兼容 Embedding、5 秒撤销删除、永久遗忘防复活，以及保留 ID 与向量的无损快照备份恢复。检测到已配对 MemHub 时自动切换为轻量召回桥梁，否则全本地独立运行（需 Python 3.11+ 或由 uv 自动下载 3.12）；卸载不删除已有记忆。
 - [ECNU/EduWork#dsh-memory](https://github.com/ECNU/EduWork/tree/main/packages/dsh-memory) — 本地语义记忆与过往对话检索，保留来源引用，支持编辑、保留、遗忘、撤销及 JSON 导入导出。
 - [EdmundZhangzy/dsh-error-lessons](https://github.com/EdmundZhangzy/dsh-error-lessons) — DSH 代理的跨会话错误教训库：处理报错前先检索过去踩过的坑，直接复用已验证的解法。
 - [ElementBen555/context-hub](https://github.com/ElementBen555/context-hub) — 把长期记忆、压缩与上下文观测装进一个 DSH bundle：SQLite 记忆与预算化召回、可逆折叠、带审计链的治理，以及 7 语言面板。
