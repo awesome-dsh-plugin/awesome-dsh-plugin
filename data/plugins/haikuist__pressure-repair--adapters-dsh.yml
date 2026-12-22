@@ -1,5 +1,5 @@
-url: https://github.com/haikuist/pressure-repair
-name: haikuist/pressure-repair
+url: https://github.com/haikuist/pressure-repair/tree/main/adapters/dsh
+name: haikuist/pressure-repair#dsh
 category: memory
 description:
   en: Turns rework feedback into bounded, evidence-based repairs and user-approved cross-session rules, so corrections stop repeating.
