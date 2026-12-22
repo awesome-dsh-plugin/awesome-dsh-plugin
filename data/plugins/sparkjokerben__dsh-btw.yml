@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-btw
+name: sparkjokerben/dsh-btw
+category: session
+description:
+  en: A derivative of MichengAI/dsh-btw whose /btw side questions run as one-off child agents through the host Agent Loop with the parent's complete current-turn context, the newest 20 earlier side exchanges replayed per session, explicit one-time feedback to the main conversation, and an execution-time tool whitelist.
+  zh: MichengAI/dsh-btw 的衍生版本，其 /btw 旁问通过宿主 Agent Loop 创建一次性子 Agent，携带父会话当前轮次的完整上下文，按会话重放最近 20 组旁问，支持一次性显式反馈到主对话，并提供执行期工具白名单。
