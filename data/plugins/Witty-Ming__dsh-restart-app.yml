@@ -1,0 +1,7 @@
+url: https://github.com/Witty-Ming/dsh-restart-app
+name: Witty-Ming/dsh-restart-app
+category: ui
+description:
+  en: Adds a Restart button to the DSH desktop title bar that restarts the whole desktop app after a confirmation.
+  zh: 在 DSH 桌面端标题栏「编辑」右侧加一个「重启」按钮，确认后重启整个应用。
+icon: https://raw.githubusercontent.com/Witty-Ming/dsh-restart-app/main/icon.png

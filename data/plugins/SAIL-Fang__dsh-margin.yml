@@ -1,0 +1,7 @@
+url: https://github.com/SAIL-Fang/dsh-margin
+name: SAIL-Fang/dsh-margin
+category: ui
+description:
+  en: 'Inline text selection annotations, latest-message in-place editing (with /skill completion and image preservation), visual document preview annotations for PPT/Word/PDF/Image/HTML, Codex-style sidebar forked chat, and Cmd+F in-session search.'
+  zh: '划词胶囊注释与高亮批注、最近消息原地编辑改写（含 /skill 补全与附图保留）、PPT/Word/PDF/图片/HTML 文档预览画框批注、Codex 风格侧边栏分支对话，以及 Cmd+F 会话内搜索。'
+icon: https://raw.githubusercontent.com/SAIL-Fang/dsh-margin/main/assets/icon-180.png

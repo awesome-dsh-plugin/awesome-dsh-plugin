@@ -1,0 +1,7 @@
+url: https://github.com/zhou200310/dsh-memory
+name: zhou200310/dsh-memory
+category: memory
+tarball: https://github.com/zhou200310/dsh-memory/releases/download/v0.1.0/dsh-memory-0.1.0.tgz
+description:
+  en: 'All-in-one memory and context compression for DSH: a cross-session memory client (fork of ArvinQi/dsh-octop-memory, atom-only recall against octop-memory) bundled with in-session context compression (mounts billion-context). Ships its own recall/capture behaviour with recallCorpus defaulting to atom so raw-conversation noise stays out, and composes both layers in one patch — one install restores the whole stack on a new device.'
+  zh: 'DSH 记忆+上下文压缩 all-in-one：跨会话记忆客户端（fork 自 ArvinQi/dsh-octop-memory，走 octop-memory 原子记忆召回，默认只召回精炼原子、不混原始对话噪声）+ 会话内上下文压缩（挂载 billion-context）。自带召回/上报行为，同一个 patch 合成两层，换设备一条命令装齐全栈。'

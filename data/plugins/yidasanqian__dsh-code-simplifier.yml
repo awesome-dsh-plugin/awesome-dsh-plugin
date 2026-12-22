@@ -1,0 +1,7 @@
+url: https://github.com/yidasanqian/dsh-code-simplifier
+name: yidasanqian/dsh-code-simplifier
+category: skill
+description:
+  en: Registers the code-simplifier skill, which simplifies code changed in the current session without changing its behavior and reports the verification it ran.
+  zh: 注册 code-simplifier 技能，在不改变行为的前提下简化本次会话改动的代码，并报告实际跑过的验证。
+icon: https://raw.githubusercontent.com/yidasanqian/dsh-code-simplifier/main/assets/icon-180.png

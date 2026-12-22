@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-wire-check
+name: MeliodasYa/dsh-wire-check
+category: dev
+description:
+  en: 'Full-stack API route wiring verifier: matches frontend fetch and axios calls against Express, Fastify, Hono, Next.js App Router, FastAPI, Flask, and DSH routes while detecting 404/405 mismatches, empty handlers, and silent catches.'
+  zh: '全栈接口接线核验器：比对前端 fetch/axios 调用与后端路由定义，定位 404 幽灵接口、405 方法不匹配、空壳事件回调与无说明静默空 catch。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-wire-check/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-wire-check/releases/download/v0.1.0/dsh-wire-check-0.1.0.tgz

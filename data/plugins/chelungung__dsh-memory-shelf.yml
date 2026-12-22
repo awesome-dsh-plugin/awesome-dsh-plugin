@@ -1,0 +1,7 @@
+url: https://github.com/chelungung/dsh-memory-shelf
+name: chelungung/dsh-memory-shelf
+category: memory
+description:
+  en: Categorized personal memory for DSH with three-level categories, groups and entries; pick selected memories as conversation background; agent memory tools, optional automatic summaries, and attachments for images, documents, sheets and slides.
+  zh: 给 DSH 的分类化个人记忆库：分类、分组、条目三级结构，可在对话中按需勾选作背景；支持 AI 记忆工具、可选自动总结，以及图片/文档/表格/PPT 附件。
+icon: https://raw.githubusercontent.com/chelungung/dsh-memory-shelf/main/assets/icon-180.png

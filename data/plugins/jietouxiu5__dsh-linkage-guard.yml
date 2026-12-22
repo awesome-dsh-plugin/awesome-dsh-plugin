@@ -1,0 +1,6 @@
+url: https://github.com/jietouxiu5/dsh-linkage-guard
+name: jietouxiu5/dsh-linkage-guard
+category: dev
+description:
+  en: Enforces a configurable change-impact checklist after file writes and steers the agent back at turn end until it settles with evidence.
+  zh: 改完文件后强制走完可配置的检查清单，结算有证据才放行，未结算时收尾把模型拉回来。

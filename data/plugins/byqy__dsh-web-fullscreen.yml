@@ -1,0 +1,7 @@
+url: https://github.com/byqy/dsh-web-fullscreen
+name: byqy/dsh-web-fullscreen
+category: ui
+icon: https://raw.githubusercontent.com/byqy/dsh-web-fullscreen/main/assets/icon-512.png
+description:
+  en: Adds a fullscreen button to the right side of the session header in mobile browsers, putting the whole DSH page into native browser fullscreen.
+  zh: 在移动端浏览器的会话标题栏右侧添加全屏按钮，让整个 DSH 页面进入浏览器原生全屏。

@@ -1,0 +1,7 @@
+url: https://github.com/Aymer1K/dsh-safe-restart
+name: Aymer1K/dsh-safe-restart
+category: dev
+tarball: https://github.com/Aymer1K/dsh-safe-restart/releases/download/v1.0.0/dsh-safe-restart-1.0.0.tgz
+description:
+  en: Windows titlebar restart button and recovery menu for Desktop and web, with a reversible Electron tray patch (single-tray native relaunch without ghost icons), Safe Mode confirmation and one-click restore, crash-loop protection, and an offline rescue CLI.
+  zh: 面向 Windows 桌面端与网页端的标题栏重启按钮与恢复菜单，附带可逆 Electron 托盘补丁（单托盘原生退出无残留图标）、安全模式确认与一键恢复、启动防崩溃隔离及脱机救援 CLI。

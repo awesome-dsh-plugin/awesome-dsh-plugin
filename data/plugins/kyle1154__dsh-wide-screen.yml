@@ -1,0 +1,8 @@
+url: https://github.com/kyle1154/dsh-wide-screen
+name: kyle1154/dsh-wide-screen
+category: ui
+description:
+  en: 'Wide-screen enhancements for the DSH Web GUI: font sizes beyond the built-in caps, visible conversation-width handles, and a draggable composer height.'
+  zh: '面向 DSH Web GUI 的宽屏增强：字号可突破内置上限，内容宽度把手保持可见，输入框高度可拖拽。'
+icon: https://raw.githubusercontent.com/kyle1154/dsh-wide-screen/main/assets/icon-180.png
+tarball: https://github.com/kyle1154/dsh-wide-screen/releases/download/v1.2.0/local-wide-screen-1.2.0.tgz

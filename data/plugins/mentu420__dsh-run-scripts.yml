@@ -1,0 +1,8 @@
+url: https://github.com/mentu420/dsh-run-scripts
+name: mentu420/dsh-run-scripts
+category: ui
+description:
+  en: Runs the package.json scripts of every repository in a DSH workspace from one keyboard-first panel, with one card tracking every running script.
+  zh: 在一个键盘优先的面板里运行 DSH 工作区中每个仓库的 package.json 脚本，所有运行中的脚本汇总在一张卡片上。
+icon: https://raw.githubusercontent.com/mentu420/dsh-run-scripts/main/docs/brand/icon-180.png
+tarball: https://github.com/mentu420/dsh-run-scripts/releases/download/v0.1.0/dsh-run-scripts-0.1.0.tgz

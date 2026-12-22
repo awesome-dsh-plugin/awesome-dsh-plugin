@@ -1,0 +1,7 @@
+url: https://github.com/aspirinaskd/edge-browser-bridge
+name: aspirinaskd/edge-browser-bridge
+category: browser
+description:
+  en: 'Drives the user''s own Edge through a bundled MV3 extension and a local bridge exposed as an MCP server with 21 tools: every action runs in a background tab of the browser the user is already signed into, without stealing focus or starting a new instance; if Edge is closed it is woken minimized and the previous foreground window is restored, and screenshots work while the window stays minimized via offscreen rendering. Requires the extension loaded in Edge; the bridge token is generated locally and read by the stdio adapter.'
+  zh: '通过内置的 MV3 扩展与本地桥接，把用户自己的 Edge 以 21 个工具的 MCP server 交给 Agent：所有操作在用户已登录的浏览器后台标签页里完成，不抢前台、不启动新实例；Edge 关着时会以最小化方式唤醒并归还原来的前台窗口，窗口最小化时也能通过离屏渲染截图。需在 Edge 中加载扩展；桥接令牌在本地生成、由 stdio 适配器读取。'
+icon: https://raw.githubusercontent.com/aspirinaskd/edge-browser-bridge/main/extension/icons/icon128.png

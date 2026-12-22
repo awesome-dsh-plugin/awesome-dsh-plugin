@@ -1,0 +1,7 @@
+url: https://github.com/o12354654/dshgochajiantongbu
+name: o12354654/dshgochajiantongbu
+category: tools
+description:
+  en: 'Sync installed DeepSeek Harness plugins across dsh-go phone and desktop hosts with a compressed sync code; large manifests can be moved as a JSON file instead. Sync only adds missing plugins - it never uninstalls or overwrites existing ones, and only flags version or file mismatches.'
+  zh: '在 dsh-go 手机与电脑主机之间用压缩同步码同步已安装的插件；清单太大时可改用 JSON 清单文件搬运。同步只补装缺失的插件，不卸载也不覆盖已有插件，版本或文件不一致时仅做标记提醒。'
+icon: https://raw.githubusercontent.com/o12354654/dshgochajiantongbu/main/assets/icon-512.png

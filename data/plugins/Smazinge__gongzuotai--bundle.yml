@@ -1,0 +1,7 @@
+url: https://github.com/Smazinge/gongzuotai/tree/main/bundle
+name: Smazinge/gongzuotai#bundle
+category: tools
+description:
+  en: 'Personal monthly scheduling panel for DeepSeek Harness: a calendar month view, typed task list and rule-based auto-scheduler (rest days, meetings, festival nodes), with one-click production launch and upstream sync. Scheduling rules are customized for the author''s workflow, for reference only. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 个人月度排期台：日历月视图、分类型事项清单与规则驱动的自动排期（休息日、会议、节日节点），支持一键制作与上游同步。排期规则为作者个人定制，供参考。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Smazinge/gongzuotai/main/bundle/icon-180.png

@@ -1,0 +1,8 @@
+url: https://github.com/loglixiaobu/dsh-tablekeeper
+name: loglixiaobu/dsh-tablekeeper
+category: docs
+description:
+  en: 'TableKeeper adds an Excel button below a completed reply with Markdown tables. It saves each table to a separate sheet in one local .xlsx file and stores all cells as text to preserve leading zeros and long IDs.'
+  zh: 'TableKeeper 在含 Markdown 表格的完整回复下方添加 Excel 按钮。点击后在本地生成一个 Excel 文件，每张表各占一个工作表，所有单元格按文本保存，保留前导零和长编号。'
+icon: https://raw.githubusercontent.com/loglixiaobu/dsh-tablekeeper/main/assets/tablekeeper.png
+tarball: https://github.com/loglixiaobu/dsh-tablekeeper/releases/download/v1.0.0/dsh-tablekeeper-1.0.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/ZhuYw3927/dsh-ai-collab
+name: ZhuYw3927/dsh-ai-collab
+category: tools
+description:
+  en: 'Gives every AI tool in a repository one shared project memory: an append-only .ai/ JSONL work log, a current-state snapshot, and a zoned AGENTS.md whose user zone automation never overwrites. Global rules ship as switchable modules - a short resident red-line tier plus an on-demand manual - and project rules are inlined into AGENTS.md section 8. Eight tools cover init, read-only status/logs, log append and validation, task list (to-dos and risks in .ai/todos.json, active risks merging into status blockers), cross-project board, disciplines, and session handoff. Writes use a cross-process lock and atomic replacement; TASKS.html and a cross-project dashboard render from the log as self-contained dark pages that collapse to cards on narrow screens. Windows only. Visual introduction: https://zhuyw3927.github.io/dsh-ai-collab/'
+  zh: '给仓库里的各个 AI 工具共用一份项目记忆：只追加的 .ai/ JSONL 工作日志、当前状态快照，以及自动化永不覆盖用户区的分区 AGENTS.md。全局纪律拆成可开关的模块：一组常驻红线 + 一份按需手册；项目纪律内联进 AGENTS.md §8。8 个工具覆盖初始化、只读状态/日志、日志追加与校验、任务清单（待办与风险存 .ai/todos.json，active 风险并入状态阻塞）、跨项目看板、纪律开关与会话交接。写入有跨进程锁与原子替换保护；TASKS.html 与跨项目仪表盘从日志生成，自包含深色页面、窄屏降级为卡片。当前仅支持 Windows。图文介绍：https://zhuyw3927.github.io/dsh-ai-collab/'

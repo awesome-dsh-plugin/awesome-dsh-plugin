@@ -1,0 +1,6 @@
+url: https://github.com/realcloudblue/dsh-deepseek-status-monitor
+name: realcloudblue/dsh-deepseek-status-monitor
+category: usage
+description:
+  en: Adds a floating DeepSeek status, balance, and locally estimated session-spend dashboard to the DSH Web UI.
+  zh: 在 DSH Web 界面提供悬浮的 DeepSeek 服务状态、账户余额与本地估算会话消耗面板。

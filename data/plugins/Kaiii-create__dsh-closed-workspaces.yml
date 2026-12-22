@@ -1,0 +1,6 @@
+url: https://github.com/Kaiii-create/dsh-closed-workspaces
+name: Kaiii-create/dsh-closed-workspaces
+category: ui
+description:
+  en: 'Close a workspace from its right-click menu so it leaves the sidebar without spilling its sessions into Ungrouped, and restore it later from the sidebar footer or Settings.'
+  zh: '在右键菜单里关闭工作区，让它从侧边栏收起而会话不会散落进「未分组」，随时可从侧栏底部或设置里恢复。'

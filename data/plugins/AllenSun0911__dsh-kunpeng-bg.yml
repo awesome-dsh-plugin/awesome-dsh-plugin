@@ -1,0 +1,7 @@
+url: https://github.com/AllenSun0911/dsh-kunpeng-bg
+name: AllenSun0911/dsh-kunpeng-bg
+category: ui
+description:
+  en: 'Adds a 24-second WebGL particle animation — a kun swimming through indigo dusk, turning into a peng and back — as the background of the whole conversation area, with a colour-matched frosted-glass sidebar and lower panel, and sea waves or mountain ridges along the bottom.'
+  zh: '把 24 秒循环的北冥鲲鹏粒子动效设为整个对话主区域的背景，侧栏与下半部换成随主色变化的磨砂玻璃，底部随鲲/鹏相位呈现海浪或山峰。'
+icon: https://raw.githubusercontent.com/AllenSun0911/dsh-kunpeng-bg/main/assets/icon-180.png

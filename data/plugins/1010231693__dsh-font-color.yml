@@ -1,0 +1,7 @@
+url: https://github.com/1010231693/dsh-font-color
+name: 1010231693/dsh-font-color
+category: theme
+description:
+  en: 'Customize colors in DSH conversations: conversation background (with an opacity slider), tool call labels, tool detail text, headings, links and bold text -- six items, each with light and dark values. Built-in presets plus save/delete your own presets, with a live preview.'
+  zh: '自定义 DSH 会话界面颜色：会话背景色（可调透明度）、工具调用标签、工具详情文字、标题、链接、加粗共 6 项，每项浅/深两套值；内置 7 套预设，支持保存和删除自定义预设，改动实时预览。'
+icon: https://raw.githubusercontent.com/1010231693/dsh-font-color/master/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/Rissella2-roii/dsh-session-handoff
+name: Rissella2-roii/dsh-session-handoff
+category: session
+description:
+  en: Adds an "Export session" chip to the composer tool row and a "Session history" row to the sidebar foot. Each export writes one self-contained Markdown handoff document, can open a new session with the continue instruction already in its composer, and stored handoffs can be reopened or permanently deleted.
+  zh: 在输入框工具行加入「导出会话」按钮、侧栏底部加入「历史会话」：每次导出一份自包含的 Markdown 交接文档，可打开新会话并把继续指令预先填进输入框，已导出的文档可重新开启或彻底删除。

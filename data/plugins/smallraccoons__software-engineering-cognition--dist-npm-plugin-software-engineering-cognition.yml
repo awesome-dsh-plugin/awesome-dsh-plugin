@@ -1,0 +1,6 @@
+url: https://github.com/smallraccoons/software-engineering-cognition/tree/main/dist/npm-plugin/software-engineering-cognition
+name: smallraccoons/software-engineering-cognition#software-engineering-cognition
+category: dev
+description:
+  en: 'Software-engineering cognition DSH plugin: audits engineering-artifact closure and multi-agent collaboration via five MCP tools (gate, gap probe, scope, write-points, landing-link).'
+  zh: '软件工程认知 DSH 插件：以五个 MCP 工具审计工程产物闭环与多智能体协作纠偏（门禁、缺口探测、作用域、写入点、落位链接）。'

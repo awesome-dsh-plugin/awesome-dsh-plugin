@@ -1,0 +1,8 @@
+url: https://github.com/xinhang725-code/dsh-commandcode
+name: xinhang725-code/dsh-commandcode
+category: model
+icon: https://raw.githubusercontent.com/xinhang725-code/dsh-commandcode/main/assets/icon-180.png
+tarball: https://github.com/xinhang725-code/dsh-commandcode/releases/download/v0.1.1/dsh-commandcode-0.1.1.tgz
+description:
+  en: 'Command Code Provider API integration with live model discovery, dedicated :free zero-cost model routing, multi-account failover, local usage ledger with Studio calibration, ZDR support, and 7-tab Web console.'
+  zh: 'Command Code 官方 Provider API 集成，支持实时模型发现、独立 :free 免费模型通道、多账号自动切换、本地用量账本与 Studio 校准、零数据保留（ZDR）及 7 标签控制台。'

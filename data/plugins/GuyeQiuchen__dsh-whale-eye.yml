@@ -1,0 +1,6 @@
+url: https://github.com/GuyeQiuchen/dsh-whale-eye
+name: GuyeQiuchen/dsh-whale-eye
+category: vision
+description:
+  en: 'Windows screen capture and control for DeepSeek Harness: pixel-mapped screenshots, selected-region OCR, foreground UI Automation controls, coordinate or control-ID actions, multi-step sequences, direct image receipts, and continuous frame capture.'
+  zh: '给 DeepSeek Harness 用的 Windows 截屏与控制：精确像素映射截图、区域 OCR、前台 UI Automation 控件、按坐标或控件编号操作、多步序列、动作图片回执和连续帧采集。'

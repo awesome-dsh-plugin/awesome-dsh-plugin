@@ -1,0 +1,6 @@
+url: https://github.com/pangh0928/dsh-model-balances
+name: pangh0928/dsh-model-balances
+category: usage
+description:
+  en: Show each configured provider's available balance and today's spend in a card floating left of the DSH composer; drag the card anywhere in the window and double-click to dock it back.
+  zh: 在 DSH 输入框左侧常驻余额卡片，按钱包显示可用余额与今日花费；卡片可拖到窗口任意位置，双击回到输入框左侧。

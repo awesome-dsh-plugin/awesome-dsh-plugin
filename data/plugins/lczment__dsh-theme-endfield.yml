@@ -1,0 +1,7 @@
+url: https://github.com/lczment/dsh-theme-endfield
+name: lczment/dsh-theme-endfield
+category: theme
+icon: https://raw.githubusercontent.com/lczment/dsh-theme-endfield/main/docs/images/market-icon.png
+description:
+  en: 'Endfield theme for DSH Desktop with a Watch menu, an interactive 3D map of recent sessions, an orbital view, and customizable backgrounds. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 桌面端提供终末地主题，可在 Watch 菜单的立体地图上切换近期会话、缩放至轨道视图，并自定义欢迎页和菜单背景。注：注册了未接入 DSH 路由准入的 HTTP 路由。

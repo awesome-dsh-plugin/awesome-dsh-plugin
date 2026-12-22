@@ -1,0 +1,6 @@
+url: https://github.com/wujungithub/wson-stock-mcp
+name: wujungithub/wson-stock-mcp
+category: tools
+description:
+  en: "Read-only A-share post-market data MCP server for DSH: market snapshot, model watch-record performance, trading calendar, user-supplied quotes, and a review brief."
+  zh: "A股盘后只读数据 MCP：大盘快照、模型关注记录表现、交易日历、指定代码行情和复盘事实包。"

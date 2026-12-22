@@ -1,0 +1,6 @@
+url: https://github.com/Applepinea/dsh-wechat-access
+name: Applepinea/dsh-wechat-access
+category: identity
+description:
+  en: 'Personal WeChat channel for dsh: connects to a local agent-wechat daemon over HTTP instead of bundling a client, with SSE event intake and cursor resume, async sends with idempotency keys, local message archive, private and group AI replies with batching and image understanding, group @ mentions and self-recall, plus 28 wx_* tools covering memory, emotion, endocrine, virtual life, stickers, Steam, weather and web search. Owner-only tools stay owner-only. The first-run panel links to agent-wechat downloads and shows the wx tokens create command. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把 dsh 接到个人微信：通过 HTTP 连接本机 agent-wechat 守护进程（不自带客户端），用 SSE 事件流收消息并按游标续传，异步发送带幂等键；支持本地消息归档、私聊/群聊 AI 回复（含图片理解与分条节流）、群内 @ 与撤回自己刚发的消息，并提供 28 个 wx_* 工具，覆盖记忆、情感、内分泌、虚拟人生、表情包、Steam、天气与联网搜索。主人专属工具仍只对主人生效。首次配置面板会给出 agent-wechat 下载链接与 wx tokens create 命令。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

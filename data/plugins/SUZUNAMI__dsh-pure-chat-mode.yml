@@ -1,0 +1,6 @@
+url: https://github.com/SUZUNAMI/dsh-pure-chat-mode
+name: SUZUNAMI/dsh-pure-chat-mode
+category: agi
+description:
+  en: 'Zero-injection Pure Chat agent preset: clears the system prompt and runtime context (including required working-directory:current), blocks all global and agent own-layer tools via a preset-scoped zero-tool executor, restrict, and guard without patching other plugins, and keeps context compaction.'
+  zh: '零注入 Pure Chat 预设：清空系统提示词与运行时上下文（含必需的 working-directory:current），通过预设作用域零工具执行器、restrict 与 guard 通用屏蔽全局层与 agent own 层全部工具（无需给其他插件打补丁），仅保留上下文压缩。'

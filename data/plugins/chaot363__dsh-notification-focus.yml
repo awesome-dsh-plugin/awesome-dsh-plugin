@@ -1,0 +1,8 @@
+url: https://github.com/chaot363/dsh-notification-focus
+name: chaot363/dsh-notification-focus
+category: notify
+description:
+  en: 'Chinese-first Windows toast notifications for DSH Desktop: task finished, approval needed, waiting for your answer and errors, plus an optional idle reminder, a local history of alert summaries, per-session mute, and opt-in in-toast buttons (reject, bring DSH to the front, or approve once with a single-use 120-second token).'
+  zh: '面向中文用户的 DSH Desktop Windows 原生通知：任务完成、需要批准、等你回答、执行出错四类提醒，另加可选空闲提醒、本地提醒摘要历史、按会话免打扰，以及可选的通知内按钮（拒绝 / 切回 DSH / 批准一次，令牌 120 秒一次性）。'
+icon: https://raw.githubusercontent.com/chaot363/dsh-notification-focus/main/assets/icon-transparent.png
+tarball: https://github.com/chaot363/dsh-notification-focus/releases/latest/download/dsh-notification-focus.tgz

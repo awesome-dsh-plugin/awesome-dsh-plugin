@@ -1,0 +1,7 @@
+url: https://github.com/dragonoveI/dsh-warm-paper
+name: dragonoveI/dsh-warm-paper
+category: ui
+icon: https://raw.githubusercontent.com/dragonoveI/dsh-warm-paper/main/assets/icon-180.png
+description:
+  en: 'Inspect what a request actually sends — prompt sections, context blocks and tool schemas — hide unused tools from one drawer with a staged apply, and switch on one of two warm themes (paper light, brown dark). Note: registers HTTP routes without DSH route admission.'
+  zh: 分开看一轮请求真正送进模型的内容：提示词分段、上下文块与工具 schema，一个抽屉里隐藏不用的工具并暂存改动；另附可切换的暖色主题（暖纸浅色与暖褐深色）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
