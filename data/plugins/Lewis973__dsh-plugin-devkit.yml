@@ -1,0 +1,7 @@
+url: https://github.com/Lewis973/dsh-plugin-devkit
+name: Lewis973/dsh-plugin-devkit
+category: dev
+description:
+  en: 'DSH plugin-authoring teaching skill and five host tools (plugin_check, plugin_scaffold, plugin_pack, plugin_trial, plugin_clean) for frontend and backend work, cleanup, and automatic GitHub plus plugin-market publishing.'
+  zh: 'DSH 插件开发教学 skill 与 5 个 Host 工具：检查、脚手架、打包、试装、清理；教其他会话开发插件前后端、清理废文件，并自动提交 GitHub 与插件市场。'
+tarball: https://github.com/Lewis973/dsh-plugin-devkit/releases/download/v0.3.1/dsh-plugin-devkit-0.3.1.tgz

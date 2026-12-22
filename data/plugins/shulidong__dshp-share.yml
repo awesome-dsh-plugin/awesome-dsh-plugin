@@ -1,0 +1,8 @@
+url: https://github.com/shulidong/dshp-share
+name: shulidong/dshp-share
+category: market
+description:
+  en: Export installed DSH plugins as .dshp share files and preview version compatibility, missing dependencies, and optional configuration before installing them.
+  zh: 将已安装的 DSH 插件导出为 .dshp 分享文件，导入时自动解析并校验版本兼容性、缺失依赖与可选配置，确认后一键安装。
+icon: https://raw.githubusercontent.com/shulidong/dshp-share/main/docs/icon.png
+tarball: https://github.com/shulidong/dshp-share/releases/download/v1.0.0/dshp-share-1.0.0.tgz

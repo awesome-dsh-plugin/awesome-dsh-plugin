@@ -1,0 +1,8 @@
+url: https://github.com/zhanghuafenggit/dsh-deepseek-usage
+name: zhanghuafenggit/dsh-deepseek-usage
+category: usage
+icon: https://raw.githubusercontent.com/zhanghuafenggit/dsh-deepseek-usage/main/docs/icon.png
+description:
+  en: Show DeepSeek balance and daily tokens across providers in the sidebar, with estimated spend and unpriced usage.
+  zh: 在侧栏查看 DeepSeek 余额和当日跨服务商 Token 用量，查看预估费用和未计价用量。
+tarball: https://github.com/zhanghuafenggit/dsh-deepseek-usage/releases/download/v1.0.0/dsh-deepseek-usage-1.0.0.tgz

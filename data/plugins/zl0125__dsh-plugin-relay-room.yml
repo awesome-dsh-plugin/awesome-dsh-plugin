@@ -1,0 +1,7 @@
+url: https://github.com/zl0125/dsh-plugin-relay-room
+name: zl0125/dsh-plugin-relay-room
+category: session
+description:
+  en: Run multi-agent workspace group chats with independent answers, ordinary conversation branch import, editable templates, and native AI tools for launching groups and designing templates.
+  zh: 在同一工作区开展多 AI 群聊与独立回答对比，支持普通对话分支导入、可编辑群聊模板与原生 AI 建群及模板工具。
+icon: https://raw.githubusercontent.com/zl0125/dsh-plugin-relay-room/master/docs/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/unclelu/dsh-context-strata
+name: unclelu/dsh-context-strata
+category: session
+description:
+  zh: "DSH 上下文压缩插件：模型自写摘要、按增长主动提醒、指定区间压缩与分层蒸馏，原文永存可逐字取回，与宿主原生 compaction 共存。"
+  en: "Context compression for DSH: model-written summaries, growth-driven nudges, targeted range compression; originals are always retained and retrievable verbatim, coexists with native compaction."

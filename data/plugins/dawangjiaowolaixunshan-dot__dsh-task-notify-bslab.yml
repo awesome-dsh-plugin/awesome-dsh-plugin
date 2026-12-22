@@ -1,0 +1,6 @@
+url: https://github.com/dawangjiaowolaixunshan-dot/dsh-task-notify-bslab
+name: dawangjiaowolaixunshan-dot/dsh-task-notify-bslab
+category: ui
+description:
+  en: "Non-intrusive task completion, approval alert & multi-monitor focus notify for DSH (BSLab Suite): theme-aware frosted left-sidebar cards that never switch your active chat or steal focus, 15s auto-watch for long background tasks & approval/question blocks, in-place window flash, macOS dual-monitor HUD with auto-return, zero-permission active meeting & screen-share shield, persistent snooze & tomorrow 09:30 reminder, Watchlist (Cmd+Shift+D), plus cross-platform browser notification & chime."
+  zh: "DSH 后台任务完成提醒、审批通知与多屏专注插件（BSLab 系列）：默认左侧工作区置顶清透磨砂卡片（绝不切走当前会话、不抢键盘焦点、跟随明暗主题与侧栏宽度），15 秒长任务与审批/提问阻塞全自动提醒，支持原地窗口闪动与 macOS 双屏防打字 HUD 居中呈报、零权限活跃会议与投屏防社死避让（一键放行 60m）、跨重启持久化的稍后提醒与明日 09:30 再办、⌘⇧D 关注列表及跨平台桌面通知与轻音提示。"

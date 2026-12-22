@@ -66,3 +66,34 @@ test('the listed count still matches what build-index expects', () => {
   const listable = entries.length - skipped.noNpm - skipped.noVersion - skipped.noPublishTime - skipped.refused
   assert.equal(index.plugins.length, listable)
 })
+
+test('declares github_stars and downloads_30d sortKeys, keeps real zero, omits missing or invalid values', () => {
+  const U_ZERO = 'https://github.com/a/zero'
+  const U_VAL = 'https://github.com/a/val'
+  const U_BAD = 'https://github.com/a/bad'
+  const entries = [entry(U_ZERO, 'a/zero'), entry(U_VAL, 'a/val'), entry(U_BAD, 'a/bad')]
+  const npmMap = {
+    [U_ZERO]: record('pkg-zero'),
+    [U_VAL]: record('pkg-val'),
+    [U_BAD]: record('pkg-bad'),
+  }
+  const starsMap = {
+    [U_ZERO]: { stars: 0 },
+    [U_VAL]: { stars: 1234 },
+    [U_BAD]: { stars: -5 },
+  }
+  const downloadsMap = {
+    [U_ZERO]: { downloads: 0 },
+    [U_VAL]: { downloads: null },
+    [U_BAD]: { downloads: Number.NaN },
+  }
+  const { index } = buildMarketIndex({ entries, npmMap, starsMap, downloadsMap, locales: LOCALES })
+  assert.deepEqual(index.metadata.sortKeys, {
+    github_stars: { title: { en: 'GitHub Stars', zh: 'GitHub Star 数' }, order: 'desc' },
+    downloads_30d: { title: { en: '30-day Downloads', zh: '近 30 天下载量' }, order: 'desc' },
+  })
+  const byName = Object.fromEntries(index.plugins.map((p) => [p.name, p.metadata.sortKeys]))
+  assert.deepEqual(byName['pkg-zero'], { github_stars: 0, downloads_30d: 0 })
+  assert.deepEqual(byName['pkg-val'], { github_stars: 1234 })
+  assert.deepEqual(byName['pkg-bad'], {})
+})

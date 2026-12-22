@@ -1,0 +1,6 @@
+url: https://github.com/inner-purity/dsh-agenthub
+name: inner-purity/dsh-agenthub
+category: memory
+description:
+  en: 'The AgentHub plugin for DeepSeek Harness. Connects DSH agents to a local AgentHub project context and knowledge base: project context injection, verified-only recall, candidate capture and review, plus Seed and plugin version management.'
+  zh: 'AgentHub 在 DeepSeek Harness 里的插件。把 DSH Agent 接入本地 AgentHub 项目上下文与经验库：项目上下文注入、仅 verified 的自动召回、候选沉淀与审阅，以及 Seed 与插件版本管理。'

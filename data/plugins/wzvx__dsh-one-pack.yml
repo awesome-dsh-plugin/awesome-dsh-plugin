@@ -3,20 +3,20 @@ name: wzvx/dsh-one-pack
 category: tools
 description:
   en: >-
-    Back up and restore a whole DSH environment (installed plugins, DSH and
-    plugin settings, skills, sessions and explicitly registered workspace
-    files) into one private GitHub repository. Multiple machines share a
-    single repo through per-device namespaces that never overwrite each
-    other, and a pull can restore from this device, the latest backup or a
-    chosen device. Push previews a read-only plan before writing, pull backs
-    up local data first, secret-looking settings are redacted and key files
-    are never uploaded. It calls api.github.com with the GitHub token you
-    save in the panel (kept host-side only); its HTTP routes
-    (/one-pack/api/...) require DSH browser auth.
+    Back up and restore a whole DSH environment — installed plugins, DSH and
+    plugin settings, skills and sessions — to one private GitHub repository.
+    Machines share the repository through per-device namespaces that never
+    overwrite each other. Push and pull show a read-only plan first; pull
+    creates a verified backup before touching local data, push creates one
+    after success, and any backup can be restored in one click. A three-way
+    baseline keeps conflicts visible (default: keep local), remote deletions
+    never delete local files, secret-looking settings stay redacted, and key
+    files are never uploaded. The GitHub token is stored host-side only and
+    HTTP routes require DSH browser auth.
   zh: >-
-    把整套 DSH 环境（已装插件、DSH 与插件设置、技能、会话、显式登记的工作区文件）
-    打包同步到一个私有 GitHub 仓库。多台设备共用同一仓库时各写自己的设备命名空间、
-    互不覆盖，拉取可选本设备、最新备份或指定设备；推送前先只读预览计划，拉取前自动
-    备份本地数据；疑似密钥字段写成掩码、密钥文件硬排除，GitHub token 只保存在
-    Host 本地。它会用面板里保存的 token 访问 api.github.com；HTTP 路由
-    （/one-pack/api/…）要求 DSH 浏览器鉴权。
+    把整套 DSH 环境（已装插件、DSH 与插件设置、技能、会话）备份/同步到一个私有
+    GitHub 仓库。多台设备通过各自的命名空间共用同一仓库、互不覆盖；推送和拉取
+    先只读预览计划，拉取前自动创建并校验备份、推送成功后也会留一份备份，任意
+    备份都可一键恢复。三方基线让冲突显式可见（默认保留本机），远端删除永不删除
+    本机文件，疑似密钥字段写成掩码、密钥文件硬排除，GitHub token 只保存在 Host
+    本地，HTTP 路由（/one-pack/api/…）要求 DSH 浏览器鉴权。

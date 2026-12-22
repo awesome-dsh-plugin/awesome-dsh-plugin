@@ -369,7 +369,11 @@ description:
   <li><strong>Review <code>allowBuilds</code> prompts carefully:</strong> Only authorize build scripts for packages you actually intend to install and trust.</li>
   <li><strong>Separate experimental profiles:</strong> Keep work credentials and production repositories in a lean profile with a small, audited set of plugins, and test unfamiliar community plugins in a separate profile.</li>
   <li><strong>Report abuse immediately:</strong> If you spot malicious code, hidden credential exfiltration, or hijacked packages in any listing, open an issue on GitHub or email the maintainer so the entry can be removed promptly.</li>
-</ol>`,
+</ol>
+
+<h2>Live catalog security &amp; distribution snapshot</h2>
+<p>Rather than relying on anecdotes, below is the live, build-time breakdown of install sources and statically detected capability surfaces across the entire audited Awesome DSH Plugin catalog:</p>
+{{LIVE_ECOSYSTEM_STATS_TABLE}}`,
     },
     zh: {
       title: 'DSH 插件安全边界与静态能力扫描原理解析',
@@ -401,7 +405,11 @@ description:
   <li><strong>谨慎放行 <code>allowBuilds</code>：</strong> pnpm 拦截安装期脚本是在保护你，只为你认识且确认要装的包添加白名单。</li>
   <li><strong>主力环境与尝鲜环境分离：</strong> 含公司代码或重要密钥的 profile 只保留少量精挑细选的插件，测试陌生新插件时另开一个干净 profile。</li>
   <li><strong>发现异常及时举报：</strong> 若发现收录条目存在恶意代码、隐蔽窃取凭据或包被劫持，请第一时间在 GitHub 提 issue 或邮件联系维护者下架。</li>
-</ol>`,
+</ol>
+
+<h2>目录实时分发与静态能力快照</h2>
+<p>以下数据在每次构建站点时直接从全量收录插件与静态能力扫描缓存实时统计生成，方便直观了解当前 DSH 插件生态的分发结构与常见权限面：</p>
+{{LIVE_ECOSYSTEM_STATS_TABLE}}`,
     },
   },
   {
@@ -435,7 +443,10 @@ description:
 <p>Pointing DSH directly at a GitHub repository fetches the entire repository snapshot (including docs, tests, and assets). If the repository only commits TypeScript source and defines a <code>prepare</code> script, pnpm halts with <code>ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED</code> until you approve that package under <code>allowBuilds</code> in your profile's <code>pnpm-workspace.yaml</code>. Additionally, if an author pushes commits to <code>main</code> without bumping <code>package.json</code>'s version, floating installs can drift silently between machines.</p>
 
 <h2>When to switch from GitHub to npm</h2>
-<p>Many plugins start out as GitHub-only experiments and later publish to npm once their API stabilizes. When that happens, our npm probe detects the verified <code>repository</code> backlink and updates the catalog's primary install command automatically. Switching an existing GitHub install over to the verified npm package gives you faster upgrades, reliable release-age protection, and clean rollback across versions.</p>`,
+<p>Many plugins start out as GitHub-only experiments and later publish to npm once their API stabilizes. When that happens, our npm probe detects the verified <code>repository</code> backlink and updates the catalog's primary install command automatically. Switching an existing GitHub install over to the verified npm package gives you faster upgrades, reliable release-age protection, and clean rollback across versions.</p>
+
+<h2>Live ecosystem distribution share</h2>
+{{LIVE_ECOSYSTEM_STATS_TABLE}}`,
     },
     zh: {
       title: 'DSH 插件三种安装源对比：npm、Release 压缩包与 GitHub 源码',
@@ -463,7 +474,10 @@ description:
 <p>GitHub 源会拉取整个仓库压缩包（包括测试、图片和文档）。如果仓库只提交了 TypeScript 源码并依赖 <code>prepare</code> 脚本编译，pnpm 会默认拦截并报 <code>ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED</code>，需要你在 profile 的 <code>pnpm-workspace.yaml</code> 里显式放行 <code>allowBuilds</code>。此外，如果作者往默认分支推了新提交却没升版本号，不同机器在同一时间拉到的内容可能并不一致。</p>
 
 <h2>什么时候建议从 GitHub 切换到 npm？</h2>
-<p>很多社区插件早期只在 GitHub 迭代，稳定后才会发布到 npm。一旦作者完成 npm 发布并配置好 <code>repository</code> 反向指向，本站探测脚本会自动把首选安装命令升级为 npm。把旧的 GitHub 源切换为经过校验的 npm 包后，后续升级、国内加速和失败回滚都会稳得多。</p>`,
+<p>很多社区插件早期只在 GitHub 迭代，稳定后才会发布到 npm。一旦作者完成 npm 发布并配置好 <code>repository</code> 反向指向，本站探测脚本会自动把首选安装命令升级为 npm。把旧的 GitHub 源切换为经过校验的 npm 包后，后续升级、国内加速和失败回滚都会稳得多。</p>
+
+<h2>当前目录三种安装源实测占比</h2>
+{{LIVE_ECOSYSTEM_STATS_TABLE}}`,
     },
   },
   {
@@ -601,7 +615,11 @@ description:
 </ul>
 
 <h2>How authors should pick one primary category</h2>
-<p>Every catalog YAML entry chooses one primary category. When a plugin spans two areas — for example, a Git review sidebar that adds both UI panels and Git tools — classify by the <strong>primary user intent</strong> ("why would someone search for this?"). A Git review assistant belongs in <code>git</code>; a general sidebar manager belongs in <code>ui</code>; a pure color palette belongs in <code>theme</code>. Clean primary categorization helps both human browsing and automated discovery inside DSH.</p>`,
+<p>Every catalog YAML entry chooses one primary category. When a plugin spans two areas — for example, a Git review sidebar that adds both UI panels and Git tools — classify by the <strong>primary user intent</strong> ("why would someone search for this?"). A Git review assistant belongs in <code>git</code>; a general sidebar manager belongs in <code>ui</code>; a pure color palette belongs in <code>theme</code>. Clean primary categorization helps both human browsing and automated discovery inside DSH.</p>
+
+<h2>Live 23-category audited breakdown</h2>
+<p>Below is the live distribution of all 23 categories in Awesome DSH Plugin, including total listed plugins, verified npm coverage, and the current top-starred representative entry in each category:</p>
+{{LIVE_CATEGORY_BENCHMARK_TABLE}}`,
     },
     zh: {
       title: 'DSH 生态 23 个插件分类全解析',
@@ -629,7 +647,11 @@ description:
 </ul>
 
 <h2>作者如何为插件选对主分类？</h2>
-<p>每条 YAML 目录只能选一个主分类。当插件横跨两个领域时（例如同时带 UI 面板和 Git 命令的评审助手），请按<strong>用户最核心的搜索意图</strong>归类：专门做代码评审的放 <code>git</code>，通用侧边栏增强放 <code>ui</code>，纯换肤样式放 <code>theme</code>。分类越准确，在网站筛选和 DSH 内置发现页里越容易被对口用户找到。</p>`,
+<p>每条 YAML 目录只能选一个主分类。当插件横跨两个领域时（例如同时带 UI 面板和 Git 命令的评审助手），请按<strong>用户最核心的搜索意图</strong>归类：专门做代码评审的放 <code>git</code>，通用侧边栏增强放 <code>ui</code>，纯换肤样式放 <code>theme</code>。分类越准确，在网站筛选和 DSH 内置发现页里越容易被对口用户找到。</p>
+
+<h2>23 个分类实时收录数据一览</h2>
+<p>下表在每次站点构建时根据真实目录数据自动生成，展示每个分类的当前收录数、npm 预构建覆盖率与代表插件：</p>
+{{LIVE_CATEGORY_BENCHMARK_TABLE}}`,
     },
   },
   {
@@ -670,7 +692,11 @@ description:
 </ul>
 
 <h2>Keep a clean upgrade rhythm</h2>
-<p>Before installing a major DSH update or trying a brand-new plugin category, export your profile manifest as a backup, check whether your installed plugins support the target DSH version, and test changes one at a time. A small, well-understood stack stays fast and predictable month after month.</p>`,
+<p>Before installing a major DSH update or trying a brand-new plugin category, export your profile manifest as a backup, check whether your installed plugins support the target DSH version, and test changes one at a time. A small, well-understood stack stays fast and predictable month after month.</p>
+
+<h2>Launch &amp; share a starter stack in one click</h2>
+<p>Every button below opens the interactive directory preloaded with audited, npm-verified plugins from the corresponding workflow so you can inspect capabilities, tweak selections, copy one combined install command, or share your custom stack URL:</p>
+{{LIVE_STARTER_STACK_CTAS}}`,
     },
     zh: {
       title: '按场景搭配你的 DSH 插件：三套精简不冲突的起步方案',
@@ -705,7 +731,304 @@ description:
 </ul>
 
 <h2>保持稳健的维护节奏</h2>
-<p>每次升级 DSH 大版本或尝鲜新分类前，先备份当前 profile 配置，一次只增删一个插件并观察效果。一套小而精、自己完全摸透的插件栈，用起来远比堆砌几十个半生不熟的插件省心。</p>`,
+<p>每次升级 DSH 大版本或尝鲜新分类前，先备份当前 profile 配置，一次只增删一个插件并观察效果。一套小而精、自己完全摸透的插件栈，用起来远比堆砌几十个半生不熟的插件省心。</p>
+
+<h2>一键打开并分享起步装机单</h2>
+<p>点击下方任意场景入口，会在目录页中自动预填对应方向的高活跃 npm 实测插件组合——你可以自由增删插件、直接复制合并安装命令，或复制专属 URL 分享给同事与朋友：</p>
+{{LIVE_STARTER_STACK_CTAS}}`,
+    },
+  },
+  {
+    slug: 'best-dsh-plugins-2026',
+    updated: '2026-12-13',
+    readMin: { en: '7 min read', zh: '约 6 分钟阅读' },
+    tag: { en: '2026 Benchmark', zh: '2026 实测榜' },
+    en: {
+      title: 'Best DeepSeek Harness (DSH) Plugins in 2026: Audited by Downloads, Stars & Install Source',
+      desc: 'An independent, data-backed 2026 benchmark of the top DeepSeek Harness (dsh) plugins across UI, tools, sessions, memory, workflow, dev, models, and themes — generated live from audited catalog telemetry.',
+      lead: 'With more than 15,000 community entries in the DeepSeek Harness ecosystem, subjective "top 10" blog posts go stale in weeks. This 2026 reference ranks leading plugins across the 8 core workflows directly from audited install-source verification, 30-day npm downloads, and GitHub stars.',
+      body: `<h2>Methodology: how this 2026 benchmark is built</h2>
+<p>Every table on this page is generated automatically during site builds from the open Awesome DSH Plugin dataset — no paid placements, no brand self-submissions, and no manual favoritism. To qualify for the workflow benchmark table below, a plugin must:</p>
+<ol>
+  <li><strong>Be actively listed and reachable:</strong> Dead repositories and removed subpaths are periodically audited and removed via our public decay-review process.</li>
+  <li><strong>Pass distribution verification:</strong> Entries with a verified npm package whose <code>repository</code> field matches GitHub are prioritized alongside high-star community projects.</li>
+  <li><strong>Expose transparent audit metadata:</strong> Clicking any plugin opens its first-party audit panel showing install source, static capability surface, and latest scanned date.</li>
+</ol>
+
+<h2>Top audited DeepSeek Harness plugins across 8 core workflows (2026)</h2>
+<p>Each row shows the highest-signal entries in its flagship category ranked by measured 30-day npm downloads and GitHub stars, together with its primary distribution channel:</p>
+{{LIVE_TOP_PLUGINS_2026_TABLE}}
+
+<h2>One-click shareable 2026 starter stacks</h2>
+<p>Want to test or share a curated combination immediately? Open any starter stack below to generate a one-line CLI install command and a shareable URL (stored strictly in the query string, zero cookies or browser storage):</p>
+{{LIVE_STARTER_STACK_CTAS}}
+
+<h2>Ecosystem health &amp; distribution baseline (2026)</h2>
+<p>Understanding how plugins are distributed across npm, prebuilt GitHub Release tarballs, and GitHub source helps explain why verified npm packages dominate everyday reliability:</p>
+{{LIVE_ECOSYSTEM_STATS_TABLE}}
+
+<h2>How to choose between two high-ranking plugins</h2>
+<ul>
+  <li><strong>Check DSH version compatibility first:</strong> On DSH <code>0.2.3+</code> and <code>0.3.0</code>, prefer plugins that either declare <code>engines.dsh</code> cleanly or implement host HTTP route admission (see our <a href="/guides/dsh-route-admission-and-023-migration/">DSH 0.2.3 &amp; 0.3.0 route admission guide</a>).</li>
+  <li><strong>Compare capability footprints:</strong> If two UI or session plugins solve the same need, favor the one with a narrower static capability set and a verified npm package.</li>
+  <li><strong>Avoid overlapping slots:</strong> Pair one plugin per workflow role rather than stacking three sidebar or memory plugins in the same profile.</li>
+</ul>`,
+    },
+    zh: {
+      title: '2026 年 DeepSeek Harness（DSH）高活跃插件实测榜：按下载量、Star 与安装源拆解',
+      desc: '不靠主观种草——基于 Awesome DSH Plugin 15,500+ 条收录数据、近 30 天 npm 下载量、GitHub Star 与安装源校验实时生成的 2026 八大核心赛道高活跃插件参考榜。',
+      lead: 'DeepSeek Harness 生态已突破 15,500 款社区插件，纯主观的「十大推荐」往往几周就会过时。本页直接基于目录构建时的实测下载量、GitHub Star 与分发方式校验，自动生成 2026 八大高频场景的客观参考榜。',
+      body: `<h2>数据口径与评选原则</h2>
+<p>本页全部排行榜均在构建站点时直接由公开目录数据自动生成——<strong>无商业赞助插队、无品牌自吹、无人工偏心</strong>。进入下表的主力条目统一依据以下客观维度排序与呈现：</p>
+<ol>
+  <li><strong>条目实时存活：</strong> 长期 404 或废弃失效的仓库会通过公开衰减巡检定期核验清理。</li>
+  <li><strong>分发渠道透明：</strong> 优先标明是否具备通过 <code>repository</code> 反向核验的 npm 预构建包，以及 Release 压缩包或 GitHub 源码来源。</li>
+  <li><strong>静态能力可查：</strong> 点击任意插件名称均可进入详情页查看目录核验卡、静态能力扫描标签与最近扫描日期。</li>
+</ol>
+
+<h2>2026 八大核心场景高活跃插件实测表</h2>
+<p>以下按八大旗舰分类列出当前下载量与社区关注度领先的代表插件，方便按需对比选型：</p>
+{{LIVE_TOP_PLUGINS_2026_TABLE}}
+
+<h2>一键打开并分享 2026 装机组合</h2>
+<p>想直接试装或把精简组合发给团队同事？点击下方按钮即可在目录页预加载对应的实测装机单，生成合并安装命令与纯网址参数分享链接：</p>
+{{LIVE_STARTER_STACK_CTAS}}
+
+<h2>2026 全生态分发方式与安全能力基线</h2>
+<p>结合全库统计，可以直观看到为什么日常主力环境优先选择通过校验的 npm 预构建包：</p>
+{{LIVE_ECOSYSTEM_STATS_TABLE}}
+
+<h2>同类高分插件二选一建议</h2>
+<ul>
+  <li><strong>先看 DSH 0.2.3 / 0.3.0 兼容与路由准入：</strong> 若插件注册了本地 HTTP 路由，优先选择已接入宿主 <code>connection.requestRejection</code> / <code>admit</code> 或声明 <code>engines.dsh &gt;=0.2.3</code> 的版本（详见 <a href="/zh/guides/dsh-route-admission-and-023-migration/">DSH 0.2.3 / 0.3.0 路由准入迁移指南</a>）。</li>
+  <li><strong>对比静态权限面：</strong> 功能相近时，优先选权限面更收敛、且带已校验 npm 包的条目。</li>
+  <li><strong>同类不堆叠：</strong> 每个高频角色保留 1 款主力插件即可，避免多个侧边栏或记忆插件互相冲突。</li>
+</ul>`,
+    },
+  },
+  {
+    slug: 'dsh-route-admission-and-023-migration',
+    updated: '2026-12-13',
+    readMin: { en: '6 min read', zh: '约 6 分钟阅读' },
+    tag: { en: 'Security & Migration', zh: '安全与版本迁移' },
+    en: {
+      title: 'DSH 0.2.3 & 0.3.0 HTTP Route Admission Guide: Securing Plugin Web Routes',
+      desc: 'Why legacy webServer.register() routes are reachable from any open browser tab on DSH <=0.2.2, how to migrate with connection.requestRejection, connection.admit, or engines.dsh >=0.2.3 + auth: "required", and how catalog disclosure rules work.',
+      lead: 'If your DeepSeek Harness plugin exposes custom HTTP endpoints via ctx.webServer.register(), DSH 0.2.3 and 0.3.0 introduce host-level route admission. Here is the exact technical matrix for migrating safely and clearing HTTP route risk notices.',
+      body: `<h2>Why unprotected plugin HTTP routes are a real browser risk</h2>
+<p>DeepSeek Harness hosts its local web server on loopback (typically <code>127.0.0.1</code>). When a plugin registers a custom HTTP endpoint with <code>ctx.webServer.register(...)</code> without verifying DSH host connection admission, <strong>any website open in the user's browser</strong> can issue cross-origin or simple requests to that localhost endpoint — potentially reading plugin state or triggering side effects.</p>
+<p>A subtle version trap catches many plugin authors: adding <code>auth: "required"</code> to a route object <strong>only enforces admission on DSH 0.2.3+</strong>. Older DSH <code>0.2.2</code> runtimes ignore the <code>WebRoute.auth</code> field entirely. If your <code>package.json</code> still permits <code>&lt;0.2.3</code> (or omits <code>engines.dsh</code>), users on DSH 0.2.2 remain unprotected unless your handler calls the host connection gate directly.</p>
+
+<h2>Four compliant admission patterns compared</h2>
+<div class="data-table-wrap">
+<table>
+  <thead>
+    <tr><th>Pattern</th><th>Protects DSH &le;0.2.2?</th><th>Protects DSH 0.2.3 / 0.3.0?</th><th>Catalog disclosure needed?</th><th>Best for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>connection.requestRejection(req)</code></td><td>Yes (fail-closed when missing)</td><td>Yes</td><td>No</td><td>Plugins supporting both 0.2.2 and 0.2.3+/0.3.0</td></tr>
+    <tr><td><code>connection.admit(req)</code></td><td>Yes (fail-closed when missing)</td><td>Yes</td><td>No</td><td>Handlers that also inspect the admitted peer</td></tr>
+    <tr><td><code>ctx.connection.fetch.register(...)</code></td><td>Yes</td><td>Yes</td><td>No</td><td>Plugin RPC/fetch endpoints used only by DSH client UI</td></tr>
+    <tr><td><code>auth: "required"</code> + <code>engines.dsh: "&gt;=0.2.3"</code></td><td>N/A (0.2.2 blocked by engine range)</td><td>Yes</td><td>No</td><td>New plugins targeting DSH 0.2.3+ / 0.3.0+ only</td></tr>
+    <tr><td>Custom <code>Host</code>/<code>Origin</code> check only (no DSH admission)</td><td>Partial (bypassable)</td><td>No host auth</td><td><strong>Yes</strong></td><td>Not sufficient to waive disclosure</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Recommended fail-closed pattern (works across 0.2.x &amp; 0.3.x)</h2>
+<pre><code>// Inside your webServer.register() handler:
+const conn = ctx.connection
+if (!conn || typeof conn.requestRejection !== 'function') {
+  res.writeHead(403)
+  res.end('Forbidden')
+  return
+}
+const rejection = conn.requestRejection(req)
+if (rejection) {
+  res.writeHead(rejection)
+  res.end('Forbidden')
+  return
+}</code></pre>
+<p>Notice two details: first, always <strong>fail closed</strong> if <code>connection</code> is missing or lacks <code>requestRejection</code>; second, if your plugin publishes to <strong>npm</strong>, make sure you publish the updated version to <code>latest</code> before opening a catalog PR to remove the HTTP route disclosure — catalog reviews always audit the actual install source (<code>npm &gt; tarball &gt; GitHub</code>).</p>
+
+<h2>Checklist for removing the catalog HTTP route disclosure</h2>
+<ol>
+  <li>Implement one of the four compliant patterns above in every registered HTTP route (including aliased <code>server.register</code> calls).</li>
+  <li>If relying on native <code>auth: "required"</code> without calling <code>requestRejection</code>, narrow <code>engines.dsh</code> (or <code>dsh.engines.dsh</code>) to <code>&gt;=0.2.3</code> (e.g. <code>&gt;=0.2.3</code> or <code>&gt;=0.3.0-rc.1</code>).</li>
+  <li>Publish the patched artifact to your primary install channel (npm <code>latest</code> or versioned Release tarball).</li>
+  <li>Open a PR updating your <code>data/plugins/&lt;owner&gt;__&lt;repo&gt;.yml</code> to remove the disclosure sentence — maintainers verify the published artifact directly before merging.</li>
+</ol>`,
+    },
+    zh: {
+      title: 'DSH 0.2.3 / 0.3.0 路由准入与安全迁移指南：插件 HTTP 路由鉴权实务',
+      desc: '详解为什么 DSH <=0.2.2 下未鉴权的 webServer.register() 路由可被浏览器任意网页调用，对比 4 种合规迁移写法（requestRejection / admit / fetch.register / engines.dsh >=0.2.3），以及如何通过目录复核移除风险提示。',
+      lead: '如果你的 DeepSeek Harness 插件通过 ctx.webServer.register() 注册了本地 HTTP 接口，DSH 0.2.3 与 0.3.0 已引入原生宿主路由准入机制。本文对照目录审核口径，给出一次改到位的迁移方案与避坑清单。',
+      body: `<h2>为什么未做宿主准入的本地 HTTP 路由存在风险？</h2>
+<p>DeepSeek Harness 的本地 Web 服务监听在本机回环地址（通常为 <code>127.0.0.1</code>）。如果插件通过 <code>ctx.webServer.register(...)</code> 注册了自定义接口，却没有接入 DSH 宿主准入校验，<strong>用户在浏览器里打开的任意第三方网页</strong>都可能直接向该本机地址发起请求，进而读取插件数据或触发写操作。</p>
+<p>很多作者容易踩一个版本陷阱：只在路由配置里加上 <code>auth: "required"</code>，<strong>但 <code>package.json</code> 里的 <code>engines.dsh</code> 仍允许 <code>&lt;0.2.3</code>（或未声明）</strong>。由于 DSH <code>0.2.2</code> 会直接忽略 <code>WebRoute.auth</code> 字段，旧版宿主用户依然处于无鉴权暴露状态，因此目录审核仍会要求保留风险披露。</p>
+
+<h2>四种合规路由准入方案对比</h2>
+<div class="data-table-wrap">
+<table>
+  <thead>
+    <tr><th>实现方式</th><th>保护 DSH &le;0.2.2？</th><th>保护 DSH 0.2.3 / 0.3.0？</th><th>是否需要目录风险披露？</th><th>适用场景</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>connection.requestRejection(req)</code></td><td>是（缺失时默认拒绝）</td><td>是</td><td>否</td><td>需同时兼容 0.2.2 与 0.2.3+/0.3.0 的插件</td></tr>
+    <tr><td><code>connection.admit(req)</code></td><td>是（缺失时默认拒绝）</td><td>是</td><td>否</td><td>校验同时还需读取当前连接 Peer 信息</td></tr>
+    <tr><td><code>ctx.connection.fetch.register(...)</code></td><td>是</td><td>是</td><td>否</td><td>仅给插件自身前端 UI 调用的内部接口</td></tr>
+    <tr><td><code>auth: "required"</code> + <code>engines.dsh: "&gt;=0.2.3"</code></td><td>不适用（已阻断 0.2.2 安装）</td><td>是</td><td>否</td><td>仅面向 DSH 0.2.3+ / 0.3.0+ 的新插件</td></tr>
+    <tr><td>仅手写 <code>Host</code>/<code>Origin</code> 或自建 token</td><td>部分可绕过</td><td>未接宿主鉴权</td><td><strong>是</strong></td><td>不足以豁免目录风险提示</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>推荐的默认拒绝（Fail-Closed）写法</h2>
+<pre><code>// 在 webServer.register() 路由入口统一拦截：
+const conn = ctx.connection
+if (!conn || typeof conn.requestRejection !== 'function') {
+  res.writeHead(403)
+  res.end('Forbidden')
+  return
+}
+const rejection = conn.requestRejection(req)
+if (rejection) {
+  res.writeHead(rejection)
+  res.end('Forbidden')
+  return
+}</code></pre>
+<p>注意两个实操关键点：第一，当 <code>connection</code> 不可用时必须<strong>默认拒绝（403）</strong>而不是放行；第二，如果你的插件已发布到 <strong>npm</strong>，请务必先将修复版本发到 npm <code>latest</code> 再提 PR 移除披露——目录审核一律以用户真实安装源（<code>npm &gt; tarball &gt; GitHub</code>）里的可执行代码为准。</p>
+
+<h2>申请移除目录 HTTP 路由风险提示的四步自查</h2>
+<ol>
+  <li>确认每一条 HTTP 路由（含通过别名变量调用的 <code>server.register</code>）均已落入上述四种合规方案之一。</li>
+  <li>若采用原生 <code>auth: "required"</code> 且不调用 <code>requestRejection</code>，请将 <code>engines.dsh</code>（或 <code>dsh.engines.dsh</code>）收窄至 <code>&gt;=0.2.3</code>（例如 <code>&gt;=0.3.0-rc.1</code>）。</li>
+  <li>将修复后的版本同步发布到实际安装源（npm <code>latest</code> 或新的 Release 压缩包）。</li>
+  <li>提交 PR 修改 <code>data/plugins/&lt;owner&gt;__&lt;repo&gt;.yml</code> 删除末尾披露句，维护者复核实际安装源无误后即可合入。</li>
+</ol>`,
     },
   },
 ]
+
+export const GUIDE_FAQS = {
+  'how-to-choose-dsh-plugins': {
+    en: [
+      { q: 'How do I tell if a DeepSeek Harness plugin is actively maintained?', a: 'Check three signals on its detail page: whether it links to a verified npm package with recent versions, whether 30-day npm downloads and GitHub stars show organic adoption, and when its repository was last updated on GitHub.' },
+      { q: 'Does a capability tag like "shell" or "network" mean a plugin is unsafe?', a: 'No. Developer tools, test runners, and web-search plugins legitimately need shell or network access. The static capability card simply tells you which code surfaces to inspect first before trusting the author.' },
+      { q: 'How many plugins should I install in my main DSH profile?', a: 'Most experienced users keep their primary profile lean at 3 to 6 purposeful plugins so startup stays fast, UI slots do not collide, and prompt tool schemas do not bloat token usage.' },
+    ],
+    zh: [
+      { q: '怎么判断一个 DeepSeek Harness 插件是否还在活跃维护？', a: '可以在插件详情页同时看三个信号：是否关联了带版本号的已校验 npm 包、近 30 天 npm 下载量与 GitHub Star 是否稳定，以及 GitHub 仓库最近的提交与发版时间。' },
+      { q: '详情页显示「执行命令」或「联网访问」是不是说明插件不安全？', a: '不是。构建测试工具或联网搜索插件本身就需要命令执行或网络能力。静态能力标签的作用是帮你一眼看出重点审查面，而不是给插件定罪。' },
+      { q: '主力 DSH profile 装多少个插件比较合适？', a: '建议控制在 3–6 个职责清晰的主力插件，既能避免侧边栏/输入框槽位打架，也能防止过多工具定义挤占模型上下文。' },
+    ],
+  },
+  'how-to-publish-dsh-plugin': {
+    en: [
+      { q: 'What is the minimum requirement to get listed in Awesome DSH Plugin?', a: 'A public GitHub repository at least 1 day old containing a valid package.json with a dsh.bundle field, plus a single YAML file under data/plugins/<owner>__<repo>.yml submitted via pull request.' },
+      { q: 'Why did my npm package not link automatically to my catalog entry?', a: 'The automated npm probe only links packages whose package.json repository field points back to the exact GitHub repository URL (and directory, for monorepos). Add the matching repository field and publish a patch release.' },
+      { q: 'Should I edit README.md or README.zh.md in my submission PR?', a: 'No. Only add or edit your YAML file under data/plugins/. Both READMEs and the website regenerate automatically on main after merge.' },
+    ],
+    zh: [
+      { q: '向 Awesome DSH Plugin 投稿的最低门槛是什么？', a: '公开 GitHub 仓库创建满 1 天、package.json 声明有效的 dsh.bundle 字段，并通过 PR 在 data/plugins/<owner>__<repo>.yml 新增单条目 YAML 文件即可。' },
+      { q: '为什么我已经发了 npm 包，目录页显示的还是 GitHub 安装命令？', a: '目录的 npm 探测脚本只会自动关联 package.json 中 repository 字段精确反向指向该 GitHub 仓库（子包需同时填写 directory）的包。补齐 repository 并发布新 patch 版本即可自动关联。' },
+      { q: '提交 PR 时需要我自己修改 README.md 和 README.zh.md 吗？', a: '不需要。PR 中只保留 data/plugins/ 下的 YAML 改动即可，中英文 README 与网站会在合入 main 后自动生成。' },
+    ],
+  },
+  'dsh-plugin-security-model': {
+    en: [
+      { q: 'Are DeepSeek Harness plugins sandboxed from my local filesystem?', a: 'No. DSH plugins run as Node.js modules inside the host runtime with your local OS user permissions. Tool-approval prompts govern when the LLM invokes a tool, not what the plugin process itself can access.' },
+      { q: 'What does "No capabilities detected" on a plugin audit card mean?', a: 'It means static AST/regex analysis found no filesystem, shell, network, or credential patterns in the scanned package. Because obfuscated code or transitive dependencies can evade static checks, it is never a formal security guarantee.' },
+      { q: 'How should I test an unfamiliar community plugin safely?', a: 'Test it in a separate DSH profile without work secrets, pin a specific npm version or 40-character GitHub commit SHA, and review its static capability card and HTTP route disclosures first.' },
+    ],
+    zh: [
+      { q: 'DeepSeek Harness 插件是在沙盒里运行的吗？', a: '不是。DSH 插件以 Node.js 模块形式运行在宿主进程中，拥有与你当前系统用户相同的权限；对话里的工具审批弹窗管的是模型调用时机，并不能把插件进程隔离在沙盒内。' },
+      { q: '审计卡显示「未扫描到能力模式」是否代表绝对安全？', a: '不代表。静态扫描只分析可识别的源码特征，无法覆盖混淆代码或深层间接依赖，因此「未扫描到」仅作参考，不构成安全背书。' },
+      { q: '测试陌生社区插件最稳妥的做法是什么？', a: '单独开一个不含生产密钥和重要项目的测试 profile，优先选择固定版本号的 npm 包或锁定 40 位 commit SHA 的 GitHub 地址，并先阅读详情页能力扫描与路由披露。' },
+    ],
+  },
+  'npm-vs-github-tarball-plugins': {
+    en: [
+      { q: 'Which DSH install source is fastest and most reliable?', a: 'Verified npm packages are the fastest and most reliable option because they ship prebuilt JavaScript over npm/npmmirror CDNs, rarely trigger pnpm allowBuilds prompts, and support exact semver pinning and rollback.' },
+      { q: 'Why does installing from github:owner/repo stop with ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED?', a: 'pnpm blocks lifecycle prepare/build scripts for Git dependencies by default. DSH prints the exact package key to add under allowBuilds in your profile pnpm-workspace.yaml if you trust the repository and want to build it locally.' },
+      { q: 'What is the risk of a /releases/latest/download/ tarball URL with a version number in the filename?', a: 'As soon as the author publishes a newer GitHub Release, /releases/latest/download/ resolves to the new release tag where the old versioned filename returns 404. Use either a version-pinned release tag URL or a stable unversioned asset name.' },
+    ],
+    zh: [
+      { q: '三种安装方式里哪种最快、最不容易报错？', a: '已校验的 npm 预构建包最稳也最快：只下载构建好的精简文件、支持国内镜像加速、几乎不触发 allowBuilds 拦截，且支持精确版本锁定与回滚。' },
+      { q: '用 github:owner/repo 安装时为什么会报 ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED？', a: '因为 pnpm 默认拦截 Git 依赖的 prepare/编译期脚本。如果你信任该仓库，按 DSH 提示把对应包名加入该 profile 的 pnpm-workspace.yaml 的 allowBuilds 后重试即可。' },
+      { q: 'tarball 写成 /releases/latest/download/xxx-1.0.0.tgz 有什么坑？', a: '一旦作者发了新版 Release，latest 会指向新版本标签，带旧版本号的文件名就会立刻 404。应改为固定 tag 路径，或使用不带版本号的稳定资产文件名。' },
+    ],
+  },
+  'building-dsh-skills-and-tools': {
+    en: [
+      { q: 'When should I build a DSH Skill instead of a Tool plugin?', a: 'Build a Skill when the value is reusable domain instructions, review checklists, or prompt workflows that rely on DSH built-in tools. Build a Tool plugin when the model needs deterministic code execution, external API calls, or structured local I/O.' },
+      { q: 'How many tools should one DSH plugin register?', a: 'Keep tool surfaces focused and minimal with crisp parameter schemas and explicit error messages. Registering dozens of overlapping tools inflates every prompt and lowers tool-selection accuracy.' },
+      { q: 'Does a pure Skill entry still need dsh.bundle in package.json?', a: 'Yes. Every entry listed in Awesome DSH Plugin — including category: skill — must declare a valid dsh.bundle manifest so DSH can install and mount it cleanly.' },
+    ],
+    zh: [
+      { q: '什么时候该做 Skill，什么时候该做 Tool 插件？', a: '如果核心价值是可复用的工作流指令、评审清单或领域提示词，且依赖 DSH 自带工具就能完成，优先做 Skill；如果需要确定性脚本计算、外部 API 调用或结构化本地读写，再封装成 Tool 插件。' },
+      { q: '一个插件注册多少个 Tool 比较合适？', a: '尽量职责聚焦、参数定义清晰、报错明确。一次注册几十个功能重叠的工具会挤占模型上下文并显著拉低选工具准确率。' },
+      { q: '纯 Skill 条目提交到目录时还需要 dsh.bundle 吗？', a: '需要。包括 skill 分类在内的所有收录条目都必须在 package.json 中声明有效的 dsh.bundle，确保用户可以直接通过 dsh plugin add 正常安装挂载。' },
+    ],
+  },
+  'dsh-plugin-monorepo-and-subpaths': {
+    en: [
+      { q: 'How are subpath plugins named in data/plugins/ YAML files?', a: 'A subpath URL like https://github.com/owner/repo/tree/main/packages/foo maps to filename data/plugins/owner__repo--packages-foo.yml, with slashes in the subpath converted to hyphens.' },
+      { q: 'How do I link an npm package to a monorepo subpath entry?', a: 'Set repository.url to the GitHub repository URL and repository.directory to the exact relative subpath (for example packages/foo) in that subpackage package.json.' },
+      { q: 'What happens if I move a plugin directory inside my monorepo later?', a: 'Open a PR renaming the YAML file and updating url/name to the new subpath. Maintainers will pin your original added date in data/added-dates.json so your listing history stays intact.' },
+    ],
+    zh: [
+      { q: 'Monorepo 子目录插件在 data/plugins/ 里怎么命名？', a: '形如 https://github.com/owner/repo/tree/main/packages/foo 的子目录条目对应文件名 data/plugins/owner__repo--packages-foo.yml（子路径里的斜杠替换为连字符）。' },
+      { q: 'Monorepo 子包发布到 npm 后怎样让目录自动识别关联？', a: '在子包的 package.json 中同时填写 repository.url（指向仓库地址）与 repository.directory（填写精确相对子路径，如 packages/foo），探测脚本就会自动反向匹配。' },
+      { q: '以后在仓库里重构移动了插件子目录怎么办？', a: '提一个重命名 YAML 并更新 url/name 的 PR 即可，维护者会在 data/added-dates.json 帮你钉回原收录日期，不会丢失历史记录。' },
+    ],
+  },
+  'dsh-ecosystem-categories-explained': {
+    en: [
+      { q: 'How many categories does Awesome DSH Plugin maintain?', a: 'The catalog maintains 23 primary categories: 8 high-volume flagship categories (UI, Tools, Session, Workflow, Dev, Model, Memory, Theme) plus 15 specialized domain categories.' },
+      { q: 'Can one plugin belong to multiple categories?', a: 'Each YAML entry has one primary category to keep navigation clean. Choose the category that matches the primary user intent rather than secondary features.' },
+      { q: 'Why do only 8 flagship category pages appear in the search engine sitemap?', a: 'Focusing search indexing on the 8 editorial flagship categories and high-signal plugin pages prevents thin-page dilution while keeping all 23 categories live and browsable inside the directory.' },
+    ],
+    zh: [
+      { q: 'Awesome DSH Plugin 一共维护了多少个插件分类？', a: '共 23 个主分类，其中包含 8 个高频旗舰分类（UI、工具、会话、工作流、开发、模型、记忆、主题）以及 15 个垂直场景分类。' },
+      { q: '一个插件可以同时挂多个分类吗？', a: '每条 YAML 只对应一个主分类，请按用户搜索该插件时最核心的使用意图归类，避免分类页互相稀释。' },
+      { q: '为什么 23 个分类里只有 8 个旗舰分类进入搜索引擎 sitemap？', a: '将索引权重集中在配有一手选型导览的 8 大旗舰分类和高活跃插件页，可以避免大量薄页稀释整站权重；其余 15 个垂直分类在站内和目录筛选中依然完全可用。' },
+    ],
+  },
+  'curated-starter-stacks': {
+    en: [
+      { q: 'How do shareable DSH Stack links work?', a: 'When you click "+ Stack" on plugins in the directory, their slugs are encoded purely into the URL query string (?stack=...). Copying the link lets anyone open the exact same curated set and copy a combined one-line install command — with zero login, cookies, or browser storage.' },
+      { q: 'Can I install multiple plugins from a starter stack in one command?', a: 'Yes. The Stack bar automatically chains each selected plugin using its verified primary install command (npm first, then tarball, then GitHub) so you can paste and run it directly.' },
+      { q: 'How do I avoid UI conflicts when combining starter plugins?', a: 'Stick to one plugin per role (one sidebar enhancer, one theme, one workflow runner) and test additions one at a time in your profile.' },
+    ],
+    zh: [
+      { q: '可分享 DSH 装机单链接是怎么实现的？', a: '在目录页点击卡片上的「+ 装机单」后，所选插件会纯前端编码进网址参数（?stack=...），不写任何 Cookie 或本地存储。别人打开链接即可看到同一套插件组合并一键复制合并安装命令。' },
+      { q: '装机单支持一条命令连续安装多个插件吗？', a: '支持。装机单栏会自动按每个插件经过校验的首选安装源（npm 优先，其次 Release 压缩包，最后 GitHub）拼接成一行可直接复制执行的安装命令。' },
+      { q: '搭配起步组合时怎么避免界面或功能冲突？', a: '每个职责只留一个主力插件（例如一套主题、一套侧边栏增强、一套工作流编排），每次新增后刷新界面确认无槽位遮挡即可。' },
+    ],
+  },
+  'best-dsh-plugins-2026': {
+    en: [
+      { q: 'How often is the 2026 DeepSeek Harness plugin benchmark updated?', a: 'It regenerates automatically on every catalog build using live npm 30-day download counts, GitHub stars, and active decay-verified entries.' },
+      { q: 'Are any plugins in this 2026 list sponsored or paid placements?', a: 'No. Awesome DSH Plugin is strictly neutral: rankings are computed deterministically from public telemetry and verification checks.' },
+      { q: 'Why do some popular GitHub plugins show no 30-day download count?', a: '30-day download counts are measured from npm and npmmirror for packages with a verified repository backlink. Plugins distributed only via GitHub source or Release tarballs are ranked by GitHub stars instead.' },
+    ],
+    zh: [
+      { q: '这份 2026 DSH 插件实测榜多久更新一次？', a: '每次站点构建都会直接从最新目录、npm 近 30 天下载量与 GitHub Star 探测数据自动重算生成，永不过时。' },
+      { q: '榜单里有没有赞助推广或付费排位？', a: '完全没有。本站保持绝对中立，所有排序均按公开下载量、Star 数与分发校验结果确定性生成。' },
+      { q: '为什么有些高 Star 插件没有显示 30 天下载量？', a: '30 天下载量统计来源于通过 repository 反向校验的 npm / npmmirror 包；仅通过 GitHub 源码或 Release 压缩包分发的插件无 npm 下载口径，因此按 GitHub Star 衡量。' },
+    ],
+  },
+  'dsh-route-admission-and-023-migration': {
+    en: [
+      { q: 'Why is auth: "required" alone not enough if engines.dsh includes 0.2.2?', a: 'DSH 0.2.2 ignores the WebRoute.auth property when serving plugin routes. Either call connection.requestRejection(req) / connection.admit(req) in your handler, or narrow engines.dsh to >=0.2.3 so 0.2.2 hosts cannot install it.' },
+      { q: 'Does checking Host and Origin headers manually replace DSH host admission?', a: 'No. Hand-rolled Origin/Host checks do not validate the DSH host session token or peer admission fence, so the catalog still requires an HTTP route risk disclosure.' },
+      { q: 'My GitHub main branch is fixed, why was my PR to remove the disclosure still held?', a: 'If your plugin is linked to an npm package, DSH installs from npm latest rather than GitHub main. Publish the fixed version to npm latest first so users actually receive the patched code.' },
+    ],
+    zh: [
+      { q: '我已经写了 auth: "required"，为什么 engines.dsh 包含 0.2.2 时还不能去掉风险披露？', a: '因为 DSH 0.2.2 会直接忽略 WebRoute.auth 配置。要么在路由入口显式调用 connection.requestRejection(req) / admit(req)，要么把 engines.dsh 收窄到 >=0.2.3 阻断 0.2.2 安装。' },
+      { q: '我自己校验了 Host / Origin 请求头，能替代 DSH 宿主准入吗？', a: '不能。手写 Host/Origin 检查并未校验 DSH 宿主会话令牌与连接准入栅栏，因此目录审核仍会要求保留路由风险披露。' },
+      { q: '我已经在 GitHub main 修好了，为什么申请去掉披露的 PR 还是被挂起？', a: '如果条目已关联 npm 包，用户实际安装的是 npm latest 而非 GitHub main。请先把修复版发布到 npm latest，审核确认压缩包内代码已更新即可合入。' },
+    ],
+  },
+}

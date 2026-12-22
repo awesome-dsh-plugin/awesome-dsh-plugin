@@ -1,0 +1,6 @@
+url: https://github.com/anwesc/dsh-gezhi
+name: anwesc/dsh-gezhi
+category: identity
+description:
+  en: "An event-sourced persona and memory plugin: six personality axes, mood, and relationship stages evolve through long-term conversation and shape how the model talks, while persona memory can be recalled, organized, and synced through git."
+  zh: "事件溯源的人格与记忆插件「格·记忆」：六项性格轴、心情与关系台阶随长期对话演变并影响表达；人格记忆支持召回、整理，并可经 git 同步。"

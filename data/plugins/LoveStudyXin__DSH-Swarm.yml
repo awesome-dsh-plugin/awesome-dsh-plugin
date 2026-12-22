@@ -1,0 +1,7 @@
+url: https://github.com/LoveStudyXin/DSH-Swarm
+name: LoveStudyXin/DSH-Swarm
+category: workflow
+description:
+  en: 'Coordinate local agents in a DeepSeek Harness desktop panel with independent answers, shared tasks, a timeline, and per-member model and reasoning controls. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 桌面端组织本机智能体独立作答、分工和复核，通过时间轴查看进度，为每位成员单独选择模型与推理等级。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/LoveStudyXin/DSH-Swarm/main/assets/icon-180.png

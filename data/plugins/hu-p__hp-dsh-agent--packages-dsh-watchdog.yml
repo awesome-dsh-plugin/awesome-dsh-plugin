@@ -1,0 +1,6 @@
+url: https://github.com/hu-p/hp-dsh-agent/tree/main/packages/dsh-watchdog
+name: hu-p/hp-dsh-agent#dsh-watchdog
+category: dev
+description:
+  en: 'Configures and signs in to the Watchdog release system, lists application deployment configurations, and previews then executes a quick deployment after explicit confirmation.'
+  zh: '配置并登录 Watchdog 发版系统，查询应用部署配置与发版列表，并在预览确认后执行快速发版。'

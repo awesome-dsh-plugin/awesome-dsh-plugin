@@ -1,0 +1,7 @@
+url: https://github.com/studen-art/dsh-plugin-vitality
+name: studen-art/dsh-plugin-vitality
+category: market
+tarball: https://github.com/studen-art/dsh-plugin-vitality/releases/download/v0.2.1/dsh-plugin-vitality-0.2.1.tgz
+description:
+  en: 'A read-only DeepSeek Harness sidebar dashboard that turns local plugin checkup data into health, update-frequency, and five-tier activity views, with manual refresh and graceful fallback when data is missing. Note: registers HTTP routes without DSH route admission.'
+  zh: 把插件生态的体检结果带进 DSH 右侧栏，只读展示插件健康度、更新频率与五档活力分层，支持刷新，并在数据缺失时优雅降级。注：注册了未接入 DSH 路由准入的 HTTP 路由。

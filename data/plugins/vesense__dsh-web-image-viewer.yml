@@ -1,0 +1,7 @@
+url: https://github.com/vesense/dsh-web-image-viewer
+name: vesense/dsh-web-image-viewer
+category: vision
+description:
+  en: Automatically attaches images from fetched web pages to web_fetch results and adds a view_page_images tool for viewing them.
+  zh: 自动把网页抓取结果中的图片附给助手查看，并提供 view_page_images 工具。
+icon: https://raw.githubusercontent.com/vesense/dsh-web-image-viewer/main/assets/icon-180.png

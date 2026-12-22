@@ -1,0 +1,7 @@
+url: https://github.com/mobius-2046/dsh-config-sync-lite
+name: mobius-2046/dsh-config-sync-lite
+category: dev
+description:
+  en: 'Sync a DSH profile across machines from the sidebar: capture and push, semantic pull, apply, and restore backups.'
+  zh: '在侧栏里同步 DSH 配置：抓取推送、语义合并拉取、铺回本机、备份恢复。'
+icon: https://raw.githubusercontent.com/mobius-2046/dsh-config-sync-lite/main/assets/icon-180.png

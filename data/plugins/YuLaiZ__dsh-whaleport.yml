@@ -1,0 +1,7 @@
+url: https://github.com/YuLaiZ/dsh-whaleport
+name: YuLaiZ/dsh-whaleport
+category: workflow
+description:
+  en: 'Why are Codex and Claude Code working overtime while Whale-chan gets to slack off? Welcome to WhalePort! Multiple AI assistants can send jobs to your local DeepSeek Harness Desktop or Web at the same time via the CLI, HTTP API, or MCP. One whale, several jobs, each in its own session with its own workspace, model, and reasoning effort. Check progress, handle approvals, and collect results without interrupting your chat. Three companion Agent Skills teach other AI assistants how to boss Whale-chan around.'
+  zh: '凭什么 Codex 和 Claude Code 都在加班，大肥鱼却在摸鱼？大肥鱼码头开张了！通过 CLI、HTTP API 或 MCP，多个 AI 助手可以同时给本机 DeepSeek Harness（Desktop / Web）派活。一条鱼打好几份工，一单一个独立会话，工作区、模型和推理强度各自指定。随时催进度、拍审批、收成果，不抢你正在聊的窗口。附赠三套 Agent Skills，手把手教其他 AI 使唤大肥鱼。'
+icon: https://raw.githubusercontent.com/YuLaiZ/dsh-whaleport/main/icon.png

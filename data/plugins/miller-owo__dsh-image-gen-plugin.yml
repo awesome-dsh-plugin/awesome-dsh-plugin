@@ -1,0 +1,6 @@
+url: https://github.com/miller-owo/dsh-image-gen-plugin
+name: miller-owo/dsh-image-gen-plugin
+category: vision
+description:
+  en: 'Generate and edit images with GPT Image, including masked edits, and preview locally saved results in Codex-inspired chat cards with expandable prompts and parameters.'
+  zh: '在对话中用 GPT Image 生成和编辑图片，支持蒙版局部重绘和本地保存，并可在 Codex 风格的卡片中预览图片、展开查看提示词和参数。'
