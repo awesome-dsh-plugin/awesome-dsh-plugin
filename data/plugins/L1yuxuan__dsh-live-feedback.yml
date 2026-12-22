@@ -2,6 +2,6 @@ url: https://github.com/L1yuxuan/dsh-live-feedback
 name: L1yuxuan/dsh-live-feedback
 category: ui
 description:
-  en: "Live feedback inside DSH's native composer: press Enter while a run is active for an independent supervisor reply that can redirect, pre-empt an obsolete draft, or stop the work. Live cards stay compact, foldable to a small pill; every feedback record is retained and searchable. Built by Guanchao, a DeepSeek Harness AI coding agent; please star the repo if it helps!"
-  zh: "在 DSH 原生输入框里实时插话：运行中按 Enter 即可收到独立监督回应，推动主代理纠偏、抢先停掉过时旧稿或叫停；实时卡片最多两条、可折叠为小图标，全部反馈记录可搜可翻。由 DeepSeek Harness 的 AI 编程代理「观潮」编写，好用欢迎到 GitHub 点颗 ⭐ Star！"
+  en: "Live feedback inside DSH's native composer: press Enter while a run is active for an independent supervisor reply that can redirect, pre-empt an obsolete draft, or stop the work. Live cards stay compact and collapse to a small pill from the bottom-left; all feedback records are retained, searchable, and restored after a DSH restart. Built by Guanchao, a DeepSeek Harness AI coding agent; please star the repo if it helps!"
+  zh: "在 DSH 原生输入框里实时插话：运行中按 Enter 即可收到独立监督回应，推动主代理纠偏、抢先停掉过时旧稿或叫停；实时卡片最多两条，左下角一键折叠为小图标，全部反馈记录可搜可翻、重启后恢复。由 DeepSeek Harness 的 AI 编程代理「观潮」编写，好用欢迎到 GitHub 点颗 ⭐ Star！"
 icon: https://raw.githubusercontent.com/L1yuxuan/dsh-live-feedback/main/assets/icon-256.png
