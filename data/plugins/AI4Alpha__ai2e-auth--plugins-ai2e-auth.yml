@@ -1,0 +1,7 @@
+url: https://github.com/AI4Alpha/ai2e-auth/tree/develop/plugins/ai2e-auth
+name: AI4Alpha/ai2e-auth
+category: model
+tarball: https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.6/ai2e-auth-0.1.6.tgz
+description:
+  en: 'AI2E API gateway (https://ai2e.ai4a.dev, free trial) sign-in for DeepSeek Harness (DSH): use Claude, GPT/Codex and Gemini models with an AI4A account; shows the AI2E balance and usage, and new API keys become model routes automatically.'
+  zh: 'AI2E API 中转站（https://ai2e.ai4a.dev，可免费试用）的 DeepSeek Harness（DSH）账号插件：用 AI4A 账号登录即可使用 Claude、GPT/Codex、Gemini 模型，显示余额与用量，新建的 API 密钥自动写入模型线路。'

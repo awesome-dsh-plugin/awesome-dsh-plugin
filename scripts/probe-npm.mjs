@@ -33,6 +33,7 @@
  */
 import fs from 'node:fs'
 import LOCALES from '../site/locales.mjs'
+import { resolveDshCompat } from './lib/dsh-compat.mjs'
 import { publishedNpmName } from './lib/npm-name.mjs'
 import { listedProbeUrls, selectProbeUrls } from './lib/probe-target.mjs'
 
@@ -81,10 +82,29 @@ const needsVersionBackfill = (entry) => Boolean(entry?.npm) && !hasVersionKey(en
 const hasPublishKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'publishedAt')
 const needsPublishBackfill = (entry) => Boolean(entry?.npm) && hasVersionKey(entry) && !hasPublishKey(entry)
 
+// One-shot backfill for cached rows recorded before peerDependencies-derived
+// enginesDsh existed. Rows that already have a non-empty enginesDsh need
+// nothing (DSH ignores peerDependencies whenever engines.dsh is present);
+// rows with publishedAt === null have no latest manifest to inspect.
+const hasEnginesSourceKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'enginesSource')
+const needsCompatBackfill = (entry) =>
+  Boolean(entry?.npm)
+  && hasVersionKey(entry)
+  && hasPublishKey(entry)
+  && entry.publishedAt !== null
+  && !entry.enginesDsh
+  && !hasEnginesSourceKey(entry)
+
 const pendingFull = urls.filter((url) => needsFullProbe(map[url]))
 const pendingVersion = urls.filter((url) => !needsFullProbe(map[url]) && needsVersionBackfill(map[url]))
 const pendingPublish = urls.filter((url) => !needsFullProbe(map[url]) && !needsVersionBackfill(map[url]) && needsPublishBackfill(map[url]))
-console.log(`${urls.length} listed, ${pendingFull.length} full probe(s), ${pendingVersion.length} version backfill(s), ${pendingPublish.length} publish-time backfill(s)`)
+const pendingCompat = urls.filter((url) =>
+  !needsFullProbe(map[url])
+  && !needsVersionBackfill(map[url])
+  && !needsPublishBackfill(map[url])
+  && needsCompatBackfill(map[url]),
+)
+console.log(`${urls.length} listed, ${pendingFull.length} full probe(s), ${pendingVersion.length} version backfill(s), ${pendingPublish.length} publish-time backfill(s), ${pendingCompat.length} compat backfill(s)`)
 
 async function fetchJson(url) {
   const res = await fetch(url, {
@@ -103,15 +123,15 @@ async function fetchJson(url) {
  * pass can tell "known absent" from "not backfilled yet".
  */
 function publishFields(meta, latest) {
-  if (latest === null) return { publishedAt: null, enginesDsh: null }
+  if (latest === null) return { publishedAt: null, enginesDsh: null, enginesSource: null }
   const iso = meta.time?.[latest]
   const seconds = typeof iso === 'string' ? Math.floor(Date.parse(iso) / 1000) : NaN
   const manifest = meta.versions?.[latest]
-  const engines = manifest?.engines
-  const dsh = typeof engines === 'object' && engines !== null && typeof engines.dsh === 'string' ? engines.dsh : null
+  const { enginesDsh, enginesSource } = resolveDshCompat(manifest)
   return {
     publishedAt: Number.isInteger(seconds) && seconds > 0 ? seconds : null,
-    enginesDsh: dsh,
+    enginesDsh,
+    enginesSource,
   }
 }
 
@@ -177,6 +197,7 @@ async function runBatch(label, pending, worker) {
 await runBatch('full', pendingFull, probe)
 await runBatch('version-backfill', pendingVersion, backfillVersion)
 await runBatch('publish-backfill', pendingPublish, backfillVersion)
+await runBatch('compat-backfill', pendingCompat, backfillVersion)
 
 if (!targeted) {
   const listed = new Set(urls)

@@ -1,0 +1,8 @@
+url: https://github.com/jbheat/dsh-screenshot
+name: jbheat/dsh-screenshot
+category: ui
+description:
+  en: 'Adds a Windows screenshot button to the DSH composer: select a region on a separate native topmost overlay, annotate it with rectangles, ellipses, lines, arrows and a pen, then attach the annotated PNG to the draft and copy the same image to the clipboard; optionally hides Harness while capturing.'
+  zh: '给 DSH 输入框加一个 Windows 截图按钮：在独立原生置顶浮层上框选屏幕区域，可用矩形、椭圆、直线、箭头和画笔添加形状标注，确认后把带标注的 PNG 加入草稿附件并同步写入剪贴板；还可选择截图时隐藏 Harness 窗口。'
+icon: https://raw.githubusercontent.com/jbheat/dsh-screenshot/main/assets/icon-180.png
+tarball: https://github.com/jbheat/dsh-screenshot/releases/latest/download/dsh-screenshot.tgz

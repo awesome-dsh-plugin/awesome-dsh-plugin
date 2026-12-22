@@ -1,0 +1,6 @@
+url: https://github.com/westanke/dsh-federation
+name: westanke/dsh-federation
+category: remote
+description:
+  en: Self-contained multi-server federation plugin for DeepSeek Harness. Dispatches tasks to remote DSH agents with real execution and result streaming, broadcasts messages in rooms, and transfers files across hosts with SHA-256 verification. Uses iroh tunnels and private Git rendezvous to connect peers behind NAT in a full mesh.
+  zh: 自包含的多服务器联邦插件。把任务派给远端 DSH agent 真跑并流式回传结果，支持房间广播与跨主机文件传输（SHA-256 校验）。通过 iroh 隧道与私有 Git 会合在 NAT 后全互联。

@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-turn-doctor
+name: d3vmeh/dsh-turn-doctor
+category: dev
+description:
+  en: Explains why a turn failed, which timeout or setting was responsible and how to fix it, with a /why command.
+  zh: 提供 /why 命令，解释单轮对话为何失败、触发了哪项超时或配置以及如何修复。
