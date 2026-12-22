@@ -2,5 +2,5 @@ url: https://github.com/qq111987654321/dsh-yearring
 name: qq111987654321/dsh-yearring
 category: session
 description:
-  en: 'At around 65% context it asks the main model to rewrite the oldest ~15% of the conversation into a new summary card, then replaces that span. Each cycle keeps only the newest card and discards the previous one; the latest three original user turns are kept.'
-  zh: '上下文到 65% 左右时，提醒主模型把最旧约 15% 的对话滚成一张新的《前情详情卡》，再替换那段旧对话；每轮只保留这次的新卡、丢掉上一张旧卡；最近三条原用户对话保留。'
+  en: 'At about 68% context, the main model burns tool/game/reasoning content into short summaries, then rolls old dialogue to about 40%. The detail card is a 28% sliding window; the current turn and in-use tool group are protected.'
+  zh: '上下文到约 68% 时，先让主模型把工具/游戏/思考内容压成短摘要，再把旧话滚到约 40%；详情卡是 28% 的滑动窗口，当前这一轮和在跑的工具组保留。'
