@@ -1,0 +1,8 @@
+url: https://github.com/Lloydly007/dsh-apr
+name: Lloydly007/dsh-apr
+category: workflow
+description:
+  en: 'Operate a configured local Agent Production Runtime (APR) from DeepSeek Harness through six tools for status, reports, integrity checks, task submission, pause/stop control, and bounded run epochs.'
+  zh: '通过六个工具在 DeepSeek Harness 中操作已配置的本地 Agent Production Runtime（APR）：查看状态、报告与完整性，提交任务，暂停/停止控制，并运行有界 epoch。'
+icon: https://raw.githubusercontent.com/Lloydly007/dsh-apr/main/assets/icon-180.png
+tarball: https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz
