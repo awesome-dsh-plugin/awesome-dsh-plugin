@@ -2,6 +2,6 @@ url: https://github.com/koco-co/dsh-opencode-go-usage
 name: koco-co/dsh-opencode-go-usage
 category: usage
 description:
-  en: Shows OpenCode Go subscription usage in the DeepSeek Harness composer — rolling 5-hour, weekly, and monthly windows with reset countdowns, colour-coded by per-window thresholds.
-  zh: 在 DeepSeek Harness 输入框中显示 OpenCode Go 订阅用量：5 小时滚动、每周、每月三个窗口的百分比与重置倒计时，并按各窗口阈值配色。
+  en: Shows OpenCode Go subscription usage in the DeepSeek Harness composer — rolling 5-hour, weekly, and monthly windows with reset countdowns, colour-coded by per-window thresholds. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DeepSeek Harness 输入框中显示 OpenCode Go 订阅用量：5 小时滚动、每周、每月三个窗口的百分比与重置倒计时，并按各窗口阈值配色。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/koco-co/dsh-opencode-go-usage/main/assets/icon-256.png

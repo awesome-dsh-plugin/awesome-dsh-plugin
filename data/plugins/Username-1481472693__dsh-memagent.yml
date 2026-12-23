@@ -1,0 +1,6 @@
+url: https://github.com/Username-1481472693/dsh-memagent
+name: Username-1481472693/dsh-memagent
+category: memory
+description:
+  en: "Growing long-term memory for DeepSeek Harness: every turn recalls memories, mood, goals and reflections into context, writes each reply back, consolidates at night into a memory tree, and can speak up on its own. Python + SQLite only, with a local loopback bridge so the memory engine reuses the model already selected in DSH."
+  zh: "给 DSH 助手一套会成长的长期记忆：每轮召回记忆、情绪、目标与内省并注入上下文，每轮回写，夜间整理成记忆树，必要时主动开口。只需 Python + SQLite，内置本机环回桥让记忆引擎复用 DSH 当前选择的模型。"

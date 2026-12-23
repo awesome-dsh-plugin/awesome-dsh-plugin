@@ -2,5 +2,5 @@ url: https://github.com/kUROITORIII/dsh-annotate
 name: kUROITORIII/dsh-annotate
 category: docs
 description:
-  en: 'Select a sentence in a conversation, leave an annotation, and send a batch for the AI to answer or edit each one; documents open in the right-hand panel with sentence-level annotation, clickable task checkboxes and write-back to your own Markdown files.'
-  zh: '选中对话里的一句话留下批注，攒几条一次发给 AI 逐条回答或逐处修改；对话文档在右侧栏打开，可划句批注、点选任务项，并把结论写回你自己的 Markdown 文件。'
+  en: Select a sentence in a conversation, leave an annotation, and send a batch for the AI to answer or edit each one; documents open in the right-hand panel with sentence-level annotation, clickable task checkboxes and write-back to your own Markdown files. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 选中对话里的一句话留下批注，攒几条一次发给 AI 逐条回答或逐处修改；对话文档在右侧栏打开，可划句批注、点选任务项，并把结论写回你自己的 Markdown 文件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

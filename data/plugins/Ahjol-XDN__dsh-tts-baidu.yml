@@ -2,5 +2,5 @@ url: https://github.com/Ahjol-XDN/dsh-tts-baidu
 name: Ahjol-XDN/dsh-tts-baidu
 category: voice
 description:
-  en: Reads DSH assistant replies aloud through Baidu's keyless speech endpoint, with read and stop buttons under each reply and optional auto-read after every turn.
-  zh: 用百度语音合成朗读 DSH 的助手回复，每条回复下面有朗读和停止按钮，并可在每轮结束后自动朗读。
+  en: Reads DSH assistant replies aloud through Baidu's keyless speech endpoint, with read and stop buttons under each reply and optional auto-read after every turn. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 用百度语音合成朗读 DSH 的助手回复，每条回复下面有朗读和停止按钮，并可在每轮结束后自动朗读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

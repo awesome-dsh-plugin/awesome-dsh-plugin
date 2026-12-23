@@ -1,0 +1,6 @@
+url: https://github.com/ThreeBody6666/dsh-codex-app-provider
+name: ThreeBody6666/dsh-codex-app-provider
+category: model
+description:
+  en: Persistent Codex App Server provider for DeepSeek Harness that reuses one Codex thread per session and keeps transcripts in Codex's own rollout history.
+  zh: 为 DeepSeek Harness 提供持久 Codex App Server 模型，按会话复用 Codex thread，并把对话保存在 Codex 自己的历史中。

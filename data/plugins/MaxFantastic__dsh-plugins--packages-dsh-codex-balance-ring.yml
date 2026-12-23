@@ -2,7 +2,7 @@ url: https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-codex-ba
 name: MaxFantastic/dsh-plugins#dsh-codex-balance-ring
 category: usage
 icon: https://raw.githubusercontent.com/MaxFantastic/dsh-plugins/main/packages/dsh-codex-balance-ring/assets/icon.png
-tarball: https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.2/dsh-codex-balance-ring-0.1.2.tgz
+tarball: https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.3/dsh-codex-balance-ring-0.1.3.tgz
 description:
   en: Minimalist sidebar balance ring with Beijing peak/off-peak DeepSeek whale indicator and native balance popover.
   zh: 极简侧边栏余额进度环，内置北京时间峰谷状态 DeepSeek 鲸鱼指示与原生余额浮层。

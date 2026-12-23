@@ -2,6 +2,6 @@ url: https://github.com/natgurlain/dsh-self-context
 name: natgurlain/dsh-self-context
 category: session
 description:
-  en: 'Implements Self-Context (arXiv:2612.01681): the agent keeps a working graph of goals, findings and dead ends that is shown again every turn, and folds finished steps of its own history into one-line notes it can unfold losslessly, through the context_graph and context_history tools.'
-  zh: '实现 Self-Context（arXiv:2612.01681）：Agent 维护一张记录目标、发现和死路的工作图，每轮都会重新展示；并可把自己历史中已完成的步骤折叠成一行摘要，需要时无损展开。通过 context_graph 和 context_history 两个工具完成。'
-tarball: https://github.com/natgurlain/dsh-self-context/releases/download/v0.1.1/dsh-self-context-plugin-v0.1.1.tgz
+  en: 'Implements Self-Context (arXiv:2612.01681): the agent keeps a working graph of goals, findings and dead ends that is shown again every turn, and folds finished steps of its own history into one-line notes it can unfold losslessly, through the context_graph and context_history tools; a Context pane shows the notes and folds.'
+  zh: '实现 Self-Context（arXiv:2612.01681）：Agent 维护一张记录目标、发现和死路的工作图，每轮都会重新展示；并可把自己历史中已完成的步骤折叠成一行摘要，需要时无损展开。通过 context_graph 和 context_history 两个工具完成；Context 面板展示这些笔记和折叠。'
+tarball: https://github.com/natgurlain/dsh-self-context/releases/download/v0.3.1/dsh-self-context-plugin-v0.3.1.tgz

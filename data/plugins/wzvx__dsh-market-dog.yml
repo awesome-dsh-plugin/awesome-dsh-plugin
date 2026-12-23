@@ -3,10 +3,11 @@ name: wzvx/dsh-market-dog
 category: market
 description:
   en: >-
-    Market Dog, the plugin bloodhound: locate the right plugin from a
-    one-sentence or keyword description with bilingual (Chinese/English)
-    semantic matching. Sort by relevance or downloads; filter by category,
-    update time and stars.
+    Market Dog, the plugin bloodhound: locate the right plugin from a one-sentence or
+    keyword description. Supports AI reranking, exact matching and bilingual
+    (Chinese/English) semantic matching; results sort by relevance or downloads and
+    filter by category, update time, stars and compatibility.
   zh: >-
     Market Dog（寻“plugin”猎犬）：根据一句话或关键词描述快速定位目标插件，
-    中英双语语义匹配，支持相关度、下载量排序及类别/更新时间/Star 筛选。
+    支持 AI精排/精准匹配/中英语义匹配，检索结果支持相关度或下载量排序
+    及类别/更新时间/Star/兼容性筛选。

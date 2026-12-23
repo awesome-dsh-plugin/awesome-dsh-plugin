@@ -1,0 +1,8 @@
+url: https://github.com/BOlantha/dsh-composer-beam
+name: BOlantha/dsh-composer-beam
+category: ui
+description:
+  en: "Wrap the DSH composer in a living glow (off by default; enable it in settings): calm blue at idle, a blue-violet sweep while working, matching marquee rings on sent user messages, and soft green/rose completion or error feedback. Includes shareable theme codes, a draggable reasoning-effort panel with a Canvas starfield rail, frosted-glass and glow tuning, five managed appearance presets plus custom presets, optional model-linked accents, and low-motion / low-performance modes. Pure Web UI: no tools, network requests, or telemetry."
+  zh: "给 DSH 输入框加一圈会呼吸的流光（默认关闭，可在设置中开启）：空闲蓝、忙碌蓝紫扫入，已发送消息也有同相位跑马灯，任务完成或出错时会闪淡绿 / 玫红反馈。支持分享主题码、可拖拽的推理强度面板（Canvas 星轨、悬停预览、松手回弹）、毛玻璃与光晕调节、5 套可管理外观预设、自定义 1–7 色、模型联动配色、低动态与低性能模式。纯 Web UI：不注册工具、不联网、不遥测。"
+icon: https://raw.githubusercontent.com/BOlantha/dsh-composer-beam/main/assets/icon-180.png
+tarball: https://github.com/BOlantha/dsh-composer-beam/releases/latest/download/dsh-composer-beam.tgz

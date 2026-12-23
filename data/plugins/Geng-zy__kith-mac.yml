@@ -1,0 +1,8 @@
+url: https://github.com/Geng-zy/kith-mac
+name: Geng-zy/kith-mac
+category: identity
+description:
+  en: 'Kith for macOS: Apple Silicon AI companion plugin for DeepSeek Harness (QQ, Telegram, Feishu, DingTalk, WeCom, WeChat, Bridge) with SQLite memory, anti-AI polish, voice/video, local MLX/MFLUX, runtime manager, and user extensions. Note: registers HTTP routes without DSH route admission.'
+  zh: Kith for macOS：Apple Silicon 上的多平台 AI 伙伴插件（QQ、Telegram、飞书、钉钉、企业微信、微信与通用 Bridge），集成 SQLite 心智记忆、发前去人机味改写、语音翻唱、视频感知、本地 MLX/MFLUX、运行环境管理与权限化用户扩展。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Geng-zy/kith-mac/main/assets/dafeiyu.jpg
+tarball: https://github.com/Geng-zy/kith-mac/releases/download/v4.0.0/dsh-kith-4.0.0.tgz

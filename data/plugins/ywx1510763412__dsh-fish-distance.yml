@@ -1,0 +1,6 @@
+url: https://github.com/ywx1510763412/dsh-fish-distance
+name: ywx1510763412/dsh-fish-distance
+category: notify
+description:
+  en: Schedules DSH to send proactive messages at fixed or random times, using weather, routine and rest-day context, with cooldowns and an optional skip tool.
+  zh: 到点让 DSH 主动发消息：支持固定/随机时间、天气与作息上下文、冷却和跳过工具，内容可由 DSH 自己决定。

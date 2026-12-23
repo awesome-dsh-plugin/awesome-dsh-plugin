@@ -1,0 +1,7 @@
+url: https://github.com/zer0-lyz/connector-suite-dsh-releases
+name: zer0-lyz/connector-suite-dsh-releases
+category: tools
+description:
+  en: 'Reads and writes the Office and WPS spreadsheets and documents you already have open, with overwrite and table-structure guards. Personal noncommercial use is free; enterprise internal use, client service use and commercial distribution require prior written permission.'
+  zh: '读写你已经打开的 Office 与 WPS 表格和文档，带覆盖保护与表格结构保护。个人非商业使用免费；企业或其他组织的内部使用、为客户提供服务及商业分发须事先取得书面商业授权。'
+tarball: https://github.com/zer0-lyz/connector-suite-dsh-releases/releases/download/v0.3.9/local-connector-suite-dsh-0.3.9.tgz

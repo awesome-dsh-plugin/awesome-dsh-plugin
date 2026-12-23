@@ -1,0 +1,6 @@
+url: https://github.com/DingLiPlus/dsh-t3-model-picker-enhanced
+name: DingLiPlus/dsh-t3-model-picker-enhanced
+category: ui
+description:
+  en: 'An enhanced T3-style model picker for the DeepSeek Harness composer that makes switching convenient and more efficient across multiple providers and models.'
+  zh: '为 DeepSeek Harness 输入框打造的 T3 风格模型选择器增强版。提供便捷的模型切换能力，显著提高多供应商多模型的情况下模型切换体验和效率。'

@@ -1,0 +1,6 @@
+url: https://github.com/llr-xxhh/dsh-shared-ssh
+name: llr-xxhh/dsh-shared-ssh
+category: remote
+description:
+  en: 'Shared interactive terminal for DeepSeek Harness: the user and the agent drive the same PTY session over SSH, Telnet, a local shell, or a serial console, shown beside the chat in the right sidebar, with SFTP file tools.'
+  zh: '人与 Agent 共用的交互式终端：同一 PTY 会话支持 SSH / Telnet / 本机终端 / 串口 Console，显示在会话右侧栏，并提供 SFTP 文件工具。'

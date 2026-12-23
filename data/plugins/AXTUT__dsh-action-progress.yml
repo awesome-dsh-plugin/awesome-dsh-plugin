@@ -1,0 +1,7 @@
+url: https://github.com/AXTUT/dsh-action-progress
+name: AXTUT/dsh-action-progress
+category: ui
+tarball: https://github.com/AXTUT/dsh-action-progress/releases/download/v1.7.0/dsh-action-progress-1.7.0.tgz
+description:
+  en: 'Action Progress shows to-do status, measured project progress, and background jobs above the DSH composer, with an optional progress window on Windows x64 Desktop.'
+  zh: '动作进度在 DSH 输入框上方显示待办状态、实测项目进度和后台作业，Windows x64 桌面版另带进度浮窗。'

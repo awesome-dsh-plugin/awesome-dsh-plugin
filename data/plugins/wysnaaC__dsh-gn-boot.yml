@@ -2,7 +2,7 @@ url: https://github.com/wysnaaC/dsh-gn-boot
 name: wysnaaC/dsh-gn-boot
 category: ui
 description:
-  en: "Windows-only GN-0000 startup animation for the DSH desktop app. The plugin ships no binary and makes no network request: it assembles a frameless Electron shell from the app own runtime via hard links (about 330 MB shown, no extra disk use on the same volume) and points DSH shortcuts at the shell after backing them up; the original shortcuts are restored on removal."
-  zh: "Windows 专用 DSH 桌面端 GN-0000 启动动画。插件不携带二进制、不发起网络请求：安装时从 DSH 自带的 Electron 运行时硬链接出无边框动画壳（同卷不额外占用磁盘），备份后把 DSH 快捷方式指向启动器，卸载时自动还原。"
+  en: 'Windows-only GN-0000 startup animation for the DSH desktop app. The plugin ships no binary and makes no network request: it assembles a frameless Electron shell from the app own runtime via hard links (about 330 MB shown, no extra disk use on the same volume) and points DSH shortcuts at the shell after backing them up; the original shortcuts are restored on removal. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: Windows 专用 DSH 桌面端 GN-0000 启动动画。插件不携带二进制、不发起网络请求：安装时从 DSH 自带的 Electron 运行时硬链接出无边框动画壳（同卷不额外占用磁盘），备份后把 DSH 快捷方式指向启动器，卸载时自动还原。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 icon: https://raw.githubusercontent.com/wysnaaC/dsh-gn-boot/main/docs/icon.png
 tarball: https://github.com/wysnaaC/dsh-gn-boot/releases/latest/download/dsh-gn-boot.tgz

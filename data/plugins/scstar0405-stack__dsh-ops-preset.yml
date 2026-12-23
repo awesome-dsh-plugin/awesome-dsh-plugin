@@ -1,0 +1,6 @@
+url: https://github.com/scstar0405-stack/dsh-ops-preset
+name: scstar0405-stack/dsh-ops-preset
+category: skill
+description:
+  en: 'DSH agent preset for Windows and Linux system troubleshooting, for everyone from beginners to experts: plain-language questions, four communication-depth tiers with an input-box quick switcher, read-only first with L0-L4 change guardrails, a first-run notice, tool-set self-checks, and redacted bug reports.'
+  zh: '面向小白到专家的 Windows 与 Linux 系统排障 Agent 预设：大白话提问、四档沟通深度与输入框快捷换档、先只读后动手与 L0–L4 变更护栏、首次使用声明、工具集自检与脱敏 Bug 反馈导出。'

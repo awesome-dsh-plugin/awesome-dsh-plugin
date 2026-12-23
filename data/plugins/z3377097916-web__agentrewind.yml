@@ -1,0 +1,8 @@
+url: https://github.com/z3377097916-web/agentrewind
+name: z3377097916-web/agentrewind
+category: security
+icon: https://raw.githubusercontent.com/z3377097916-web/agentrewind/main/docs/assets/icon-180.png
+tarball: https://github.com/z3377097916-web/agentrewind/releases/download/v1.0.0/agentrewind-1.0.0.tgz
+description:
+  en: 'Zero-dependency Git-independent SHA-256 content-addressable snapshot time machine registering 6 native tools (rewind_checkpoint, rewind_list, rewind_diff, rewind_restore, rewind_status, rewind_gc) with gzip blob deduplication, deletion-surge alerts, pure-JS Myers unified diff, and surgical per-file or full restore backed by automatic pre-restore safety checkpoints.'
+  zh: '零运行时依赖、独立于 Git 的 SHA-256 内容寻址增量快照时光机，注册 6 个原生工具（rewind_checkpoint、rewind_list、rewind_diff、rewind_restore、rewind_status、rewind_gc），支持 gzip 内容去重、大规模删除预警、纯 JS Myers Diff 及带回滚前自动安全点的单文件/整库时光倒流恢复。'

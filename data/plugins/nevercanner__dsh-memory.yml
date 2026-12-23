@@ -1,0 +1,6 @@
+url: https://github.com/nevercanner/dsh-memory
+name: nevercanner/dsh-memory
+category: memory
+description:
+  en: 'Persistent fact ledger for DSH agents: JSONL facts, hand-written principles and pitfalls, auto review reminders, and an Obsidian mirror. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 智能体长期事实台账：JSONL 事实、手写原则与踩坑、自动复盘提醒、Obsidian 镜像。注：注册了未接入 DSH 路由准入的 HTTP 路由。

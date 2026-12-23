@@ -1,0 +1,6 @@
+url: https://github.com/waterii2020/dsh-style-adjust
+name: waterii2020/dsh-style-adjust
+category: ui
+description:
+  en: Adds a draggable width-ratio slider for the DeepSeek Harness conversation column, with live updates and a 5% step.
+  zh: 为 DeepSeek Harness 对话列添加可拖动宽度比例滑块，拖动即时生效，步进 5%。

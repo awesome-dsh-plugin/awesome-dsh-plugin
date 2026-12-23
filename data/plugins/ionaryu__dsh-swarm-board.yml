@@ -1,0 +1,6 @@
+url: https://github.com/ionaryu/dsh-swarm-board
+name: ionaryu/dsh-swarm-board
+category: workflow
+description:
+  en: 'Adds a /swarm command and a live Swarm panel: a coordinator splits the task across named members that each run in their own subagent session and coordinate on one shared board with @name mentions, with an auditor started by default, an optional plan gate, a survey mode where members vote, and a board saved to disk so it survives a reload. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swarm 启动一名审计员，另有可选的计划门禁和成员投票的 survey 模式，留言板落盘后重载仍可恢复。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

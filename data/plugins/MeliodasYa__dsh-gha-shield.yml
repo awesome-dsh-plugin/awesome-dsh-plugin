@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-gha-shield
+name: MeliodasYa/dsh-gha-shield
+category: security
+description:
+  en: 'Zero-token GitHub Actions workflow auditor and YAML hardener detecting pull_request_target untrusted checkouts, run expression injections, unpinned third-party actions, and broad token permissions.'
+  zh: '零 Token GitHub Actions 流水线安全盾：检出 pull_request_target 提权检出、run 命令插值注入、三方 Action 未锁定 Commit SHA 及过宽写权限，并支持一键加固 YAML。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-gha-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-gha-shield/releases/download/v0.1.0/dsh-gha-shield-0.1.0.tgz

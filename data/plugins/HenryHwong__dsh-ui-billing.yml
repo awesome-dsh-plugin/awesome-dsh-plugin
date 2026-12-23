@@ -1,0 +1,6 @@
+url: https://github.com/HenryHwong/dsh-ui-billing
+name: HenryHwong/dsh-ui-billing
+category: usage
+description:
+  en: Shows the displayed session's whole-log cost and the DeepSeek account balance at the sidebar foot.
+  zh: 在侧边栏底部显示当前会话的整段日志费用与 DeepSeek 账户余额。

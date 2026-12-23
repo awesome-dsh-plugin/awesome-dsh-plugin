@@ -1,0 +1,6 @@
+url: https://github.com/ocren0/dsh-llm-deveco
+name: ocren0/dsh-llm-deveco
+category: model
+description:
+  en: Registers the DevEco Code provider and runs or reuses its local OAuth proxy so DeepSeek Harness can use DevEco's free models.
+  zh: 在 DeepSeek Harness 中注册 DevEco Code 提供方，并运行或复用本地 OAuth 代理，使其可以使用 DevEco 的免费模型。

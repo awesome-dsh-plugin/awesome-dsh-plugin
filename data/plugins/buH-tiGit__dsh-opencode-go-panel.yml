@@ -1,0 +1,7 @@
+url: https://github.com/buH-tiGit/dsh-opencode-go-panel
+name: buH-tiGit/dsh-opencode-go-panel
+category: usage
+tarball: https://github.com/buH-tiGit/dsh-opencode-go-panel/releases/download/v0.1.1/dsh-opencode-go-panel-0.1.1.tgz
+description:
+  en: Adds an OpenCode Go quota section below Context in the DeepSeek Harness session panel, showing used percentages and reset times for the 5-hour, weekly and monthly windows with 60-second auto-refresh and manual refresh.
+  zh: 在 DeepSeek Harness 会话面板的「上下文」下方添加 OpenCode Go 额度分栏，显示 5 小时、每周、每月窗口的已用百分比与重置时间，支持 60 秒自动刷新与手动刷新。

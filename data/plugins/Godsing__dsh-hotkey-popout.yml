@@ -1,0 +1,8 @@
+url: https://github.com/Godsing/dsh-hotkey-popout
+name: Godsing/dsh-hotkey-popout
+category: ui
+description:
+  en: 'Global-hotkey floating panel that renders the full DeepSeek Harness chat window above any macOS app. Note: registers HTTP routes without DSH route admission.'
+  zh: 通过全局快捷键在任意 macOS 应用上方唤出渲染完整 DeepSeek Harness 对话窗口的悬浮面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Godsing/dsh-hotkey-popout/main/assets/icon-180.png
+tarball: https://github.com/Godsing/dsh-hotkey-popout/releases/download/v1.0.0/dsh-hotkey-popout-1.0.0.tgz

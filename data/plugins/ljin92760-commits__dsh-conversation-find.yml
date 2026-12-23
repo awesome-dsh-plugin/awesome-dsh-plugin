@@ -1,0 +1,6 @@
+url: https://github.com/ljin92760-commits/dsh-conversation-find
+name: ljin92760-commits/dsh-conversation-find
+category: ui
+description:
+  en: Search within the current conversation for every message containing a keyword and jump to the matching message.
+  zh: 在当前对话中搜索关键词，列出所有包含关键词的消息，并跳转到对应消息。

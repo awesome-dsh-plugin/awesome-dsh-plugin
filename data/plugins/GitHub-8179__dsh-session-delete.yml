@@ -1,0 +1,6 @@
+url: https://github.com/GitHub-8179/dsh-session-delete
+name: GitHub-8179/dsh-session-delete
+category: session
+description:
+  en: 'Permanently delete DSH sessions from the sidebar menu, and run a local OpenAI and Anthropic compatible API gateway with key authentication, LAN relay and a tabbed settings panel.'
+  zh: 从侧栏菜单永久删除 DSH 会话，并提供本地 OpenAI 与 Anthropic 兼容的 API 网关（密钥鉴权、局域网中继、双标签设置面板）。

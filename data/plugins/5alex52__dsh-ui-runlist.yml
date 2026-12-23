@@ -1,0 +1,7 @@
+url: https://github.com/5alex52/dsh-ui-runlist
+name: 5alex52/dsh-ui-runlist
+category: ui
+description:
+  en: 'Lists the Sessions with work in flight or a pending human answer behind one trigger row in the sidebar foot.'
+  zh: '侧边栏底部的运行中 Session 列表：用一个触发行汇总正在进行或等待人工回答的 Session。'
+icon: https://raw.githubusercontent.com/5alex52/dsh-ui-runlist/main/assets/icon-180.png

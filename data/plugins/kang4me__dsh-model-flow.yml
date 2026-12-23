@@ -1,0 +1,8 @@
+url: https://github.com/kang4me/dsh-model-flow
+name: kang4me/dsh-model-flow
+category: model
+icon: https://raw.githubusercontent.com/kang4me/dsh-model-flow/main/assets/icon.png
+tarball: https://github.com/kang4me/dsh-model-flow/releases/download/v0.0.5/dsh-model-flow-0.0.5.tgz
+description:
+  en: 'Model dispatch for DSH: group registered platforms and models into dispatch groups; a session selecting a group is routed by policy. Providers rate-limit by speed, time window or quota — when a candidate hits a limit, quota exhaustion or error, it is skipped and cooled down and requests move on; after cooldown new requests return to the highest priority, or rotate per call in round-robin. Groups, candidate order and enablement are managed in a sidebar panel with drag-and-drop ordering, merged call records and cooldown countdowns.'
+  zh: '为 DSH 做的模型调度插件：把已登记的多家平台和模型组成调度组，会话选中组后由它按策略派发。厂商限速、限时段、限总量，一个候选撞上配额、限流或异常时自动跳到下一个并进入冷却，冷却到期后新请求先回到最高优先级；也可按每次调用轮询分担。调度组、候选顺序与启停都在侧边栏面板里配置，支持拖拽排序，并合并展示调用记录与冷却倒计时。'

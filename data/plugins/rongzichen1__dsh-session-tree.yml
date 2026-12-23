@@ -1,0 +1,6 @@
+url: https://github.com/rongzichen1/dsh-session-tree
+name: rongzichen1/dsh-session-tree
+category: session
+description:
+  en: 'Groups related DeepSeek Harness sessions into annotated relationship trees and searches session titles, user questions, and assistant answers with multi-keyword AND matching in a sidebar drawer and an agent tool. Note: registers HTTP routes without DSH route admission.'
+  zh: 把相关的 DeepSeek Harness 会话连成带说明的关系树，并在侧栏面板和对话工具里支持按标题、提问、回答进行多关键词同时命中的搜索。注：注册了未接入 DSH 路由准入的 HTTP 路由。

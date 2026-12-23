@@ -1,0 +1,6 @@
+url: https://github.com/Sentryea/dsh-message-controller
+name: Sentryea/dsh-message-controller
+category: session
+description:
+  en: 'Edit sent user messages in place and continue in the same session, folding replaced history into an expandable line, with pause, continue, and queue controls in the composer. Note: registers HTTP routes without DSH route admission.'
+  zh: 在会话内编辑已发送的用户消息并从修改处继续，被替换的历史折叠为可展开的一行，输入框按钮提供暂停、继续与排队状态。注：注册了未接入 DSH 路由准入的 HTTP 路由。

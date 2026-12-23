@@ -3,5 +3,5 @@ url: https://github.com/XunBai/dsh-skill-manager
 name: XunBai/dsh-skill-manager
 category: skill
 description:
-  en: Keeps every DSH skill's real files in one store and enables each skill through directory junctions in the global or a per-workspace skills folder, with no copies or moves; deleting a workspace removes only its links, and a mirror plus check/repair can rebuild the store.
-  zh: 把每个技能的真身统一放进一个仓库，靠目录链接在全局或指定工作区启用，不复制、不搬移；删除工作区只丢链接，并有镜像和检查/修复兜底。
+  en: Keeps every DSH skill's real files in one store and enables each skill through directory junctions in the global or a per-workspace skills folder, with no copies or moves; deleting a workspace removes only its links, and a mirror plus check/repair can rebuild the store. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把每个技能的真身统一放进一个仓库，靠目录链接在全局或指定工作区启用，不复制、不搬移；删除工作区只丢链接，并有镜像和检查/修复兜底。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

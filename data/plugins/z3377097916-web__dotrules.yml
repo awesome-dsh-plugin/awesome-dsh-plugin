@@ -1,0 +1,8 @@
+url: https://github.com/z3377097916-web/dotrules
+name: z3377097916-web/dotrules
+category: dev
+icon: https://raw.githubusercontent.com/z3377097916-web/dotrules/main/docs/assets/icon-180.png
+tarball: https://github.com/z3377097916-web/dotrules/releases/download/v1.0.0/dotrules-1.0.0.tgz
+description:
+  en: 'Zero-dependency single-source-of-truth AI agent rules compiler and health linter registering 5 native tools (rules_compile, rules_drift, rules_lint, rules_init, rules_targets) to compile AGENT.spec.md into CLAUDE.md, AGENTS.md, GEMINI.md, Cursor .mdc, Copilot, Windsurf, and DSH instructions with SHA-256 drift detection and ghost-path/contradiction linting.'
+  zh: '零运行时依赖的跨 AI Agent 规则单一事实源编译器与健康审计工具，注册 5 个原生工具（rules_compile、rules_drift、rules_lint、rules_init、rules_targets），可将 AGENT.spec.md 同步编译至 CLAUDE.md、AGENTS.md、GEMINI.md、Cursor .mdc、Copilot、Windsurf 与 DSH，并支持 SHA-256 漂移检测与幽灵路径/规则冲突检查。'

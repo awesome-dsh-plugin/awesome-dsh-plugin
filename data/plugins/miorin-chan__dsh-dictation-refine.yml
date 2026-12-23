@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-dictation-refine
+name: miorin-chan/dsh-dictation-refine
+category: voice
+description:
+  en: Refines the latest dictation or selected draft text on demand or automatically with Apple, optional local, or DSH models, showing inline reversible diffs in native, ACP, and Sideby Note composers.
+  zh: 使用 Apple 端侧、可选本地或 DSH 模型按需或自动润色最近一次听写或选中草稿，在原生、ACP 与边记部输入框中原位对比改动并支持逐词回退。

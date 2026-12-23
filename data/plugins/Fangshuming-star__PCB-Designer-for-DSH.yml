@@ -2,7 +2,7 @@ url: https://github.com/Fangshuming-star/PCB-Designer-for-DSH
 name: Fangshuming-star/PCB-Designer-for-DSH
 category: tools
 icon: https://raw.githubusercontent.com/Fangshuming-star/PCB-Designer-for-DSH/main/assets/icon-180.png
-tarball: https://github.com/Fangshuming-star/PCB-Designer-for-DSH/releases/download/v1.6.5/dsh-pcb-forge-1.6.5.tgz
+tarball: https://github.com/Fangshuming-star/PCB-Designer-for-DSH/releases/download/v1.7.1/dsh-pcb-forge-1.7.1.tgz
 description:
-  en: 'PCB layout agent: imports KiCad and EasyEDA netlists, places parts, routes with an A* router plus rip-up, pours ground, checks 76 DRC/DFM rules, routing policy (methods, weights, order), a graphical workbench with topology/heat-map/radar, and exports KiCad, EasyEDA Pro and Gerber files through 21 pcb_* tools backed by a bundled Python engine.'
-  zh: 'PCB 自动绘制智能体：导入 KiCad / 嘉立创EDA 网表，自动布局、A* 布线（含拆线重布）、铺铜，按 76 条 DRC/DFM 规则检查，并通过 21 个 pcb_* 工具驱动内置 Python 引擎，输出 KiCad / 嘉立创EDA / Gerber 文件；含策略驱动布线、图形化工作台。'
+  en: 'PCB layout agent: imports KiCad and EasyEDA netlists, places parts, routes with an A* router plus rip-up, pours ground, checks 76 DRC/DFM rules, routing policy (methods, weights, order), a graphical workbench with topology/heat-map/radar, and exports KiCad, EasyEDA Pro and Gerber files through 28 pcb_* tools backed by a bundled Python engine.'
+  zh: 'PCB 自动绘制智能体：导入 KiCad / 嘉立创EDA 网表，自动布局、A* 布线（含拆线重布）、铺铜，按 76 条 DRC/DFM 规则检查，并通过 28 个 pcb_* 工具驱动内置 Python 引擎，输出 KiCad / 嘉立创EDA / Gerber 文件；含策略驱动布线、图形化工作台。'

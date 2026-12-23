@@ -1,0 +1,7 @@
+url: https://github.com/continuing2022/dsh-plugin-panoramic-room
+name: continuing2022/dsh-plugin-panoramic-room
+category: skill
+icon: https://raw.githubusercontent.com/continuing2022/dsh-plugin-panoramic-room/main/assets/icon-180.png
+description:
+  en: 'Ships the panoramic-room skill so any profile can build or refine fixed-view 360° web rooms, where the camera stays put and the user drags to look around: equirectangular panorama and four-directional-image projection onto an inward-facing room, staging from reference shots, CSS3D panels bound to real wall and screen surfaces, hotspot hit-testing that shares one camera and angle convention with the visuals, pitch clamping with shortest-arc auto-turns and drag-to-cancel inertia, and window-light troubleshooting for direct light through the window, time-of-day and material response on floor, wall and ceiling. The skill carries its own projection math, Three.js panorama viewer, surface binding helpers and a Playwright drag-inspection script; it loads lazily and adds no tools.'
+  zh: '内置 panoramic-room skill，让任意 profile 都能搭建或改好固定视点的 360° 网页房间：相机不动、拖动环看；支持单张全景图与四向图投影到内翻的房间、按参考图布景、把 CSS3D 页面绑到真实墙面与屏幕、热点命中与画面共用同一相机与角度约定、最短弧自动转向与按下即接管惯性、俯仰限位，以及窗口采光排查（直射光穿窗、时段与材质响应，覆盖地面、墙面和天花板）。技能自带投影算法、Three.js 全景渲染器、表面绑定工具与 Playwright 拖动巡检脚本，按需懒加载，不新增工具。'
