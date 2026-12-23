@@ -1707,17 +1707,6 @@ const alternates = [
   ...LOCALES.map((l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.urlPath}"/>`),
   `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}"/>`,
 ].join('\n')
-const TERMS_LASTMOD = (() => {
-  const sources = LOCALES.map((l) => l.termsBody)
-  const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
-  return out || lastAdded
-})()
-const CONTACT_LASTMOD = (() => {
-  const sources = LOCALES.map((l) => l.contactBody)
-  const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
-  return out || lastAdded
-})()
-
 const coreSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${LOCALES.map((l) => `  <url>
@@ -1755,18 +1744,6 @@ ${LOCALES.map((l) => `  <url>
     <lastmod>${PRIVACY_LASTMOD}</lastmod>
     <changefreq>yearly</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.privacyPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}"/>`].join('\n')}
-  </url>`).join('\n')}
-${LOCALES.map((l) => `  <url>
-    <loc>${ORIGIN}${l.termsPath}</loc>
-    <lastmod>${TERMS_LASTMOD}</lastmod>
-    <changefreq>yearly</changefreq>
-${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.termsPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].termsPath}"/>`].join('\n')}
-  </url>`).join('\n')}
-${LOCALES.map((l) => `  <url>
-    <loc>${ORIGIN}${l.contactPath}</loc>
-    <lastmod>${CONTACT_LASTMOD}</lastmod>
-    <changefreq>yearly</changefreq>
-${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.contactPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].contactPath}"/>`].join('\n')}
   </url>`).join('\n')}
 </urlset>
 `
