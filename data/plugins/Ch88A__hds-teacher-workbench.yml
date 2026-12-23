@@ -2,6 +2,6 @@ url: https://github.com/Ch88A/hds-teacher-workbench
 name: Ch88A/hds-teacher-workbench
 category: workflow
 description:
-  en: A local workbench for teachers with timetables, score diagnosis, question banks, seating charts, lesson plans and presentation authoring, unlocked with a license key.
-  zh: 面向教师的本地教学工作台：课程表、成绩分析、错题库、座位表、教案与说题，使用前需输入授权密钥激活。
-tarball: https://github.com/Ch88A/hds-teacher-workbench/releases/download/v2.0.1/my-workbench-2.0.1.tgz
+  en: "An integrated local workbench for teachers: timetables, student records (enrollment, boarding, guardians, bank card, left-behind status, parents' ID numbers; class overview with filters by gender, birth date, ID, enrollment status and left-behind status, plus Excel export), score diagnosis, question banks, seating charts, lesson plans and presentation authoring. Activation with a machine-bound license key is required after installation; local data is encrypted with AES-256-GCM."
+  zh: "给中小学教师使用的本地一体化工作台：课程表、学生信息（学籍/住宿/监护人/银行卡，含是否留守儿童、父母身份证号；总览支持按性别、出生日期、身份证、学籍、留守儿童筛选并导出 Excel）、成绩分析、错题库、座位表、教案与说题。安装后需输入授权密钥激活，一个密钥绑定一台电脑；主数据本地 AES-256-GCM 加密。"
+tarball: https://github.com/Ch88A/hds-teacher-workbench/releases/latest/download/hds-teacher-workbench.tgz
