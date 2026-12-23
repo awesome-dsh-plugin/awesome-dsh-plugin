@@ -1,0 +1,5 @@
+url: https://github.com/megazhuk/dsh-plugin-proteinj
+name: megazhuk/dsh-plugin-proteinj
+category: workflow
+description:
+  en: Prompt template library for DeepSeek Harness with scoped folders, favorites, manual sends, and one-off or repeating injections scheduled by time or completed turns in a single chat.
