@@ -1,0 +1,6 @@
+url: https://github.com/SangonomiyaSomi/dsh-rea-deploy
+name: SangonomiyaSomi/dsh-rea-deploy
+category: tools
+description:
+  en: Deploys and health-checks REA for DeepSeek Harness with a standalone control panel, managed runtime, optional engine installers, and official REA skill integration.
+  zh: 为 DeepSeek Harness 提供独立的 REA 部署面板、受管运行时与能力体检，可按需安装支持的逆向工具并接入官方 REA 技能。

@@ -1,0 +1,8 @@
+url: https://github.com/ryan9611/dsh-next-turn-ghost
+name: ryan9611/dsh-next-turn-ghost
+category: ui
+icon: https://raw.githubusercontent.com/ryan9611/dsh-next-turn-ghost/main/assets/icon-180.png
+description:
+  en: Predicts your next message with the conversation's own model and shows it as Tab-acceptable ghost text in the empty composer, without a second inference.
+  zh: 由同一個對話模型順帶預測你的下一句，並在空白輸入框以可按 Tab 採納的灰字顯示，不另外呼叫推論。
+tarball: https://github.com/ryan9611/dsh-next-turn-ghost/releases/download/v0.12.0/dsh-next-turn-ghost-0.12.0.tgz

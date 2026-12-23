@@ -15,6 +15,7 @@
  */
 import semver from 'semver'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
+import { rankingDownloadsOf } from './download-integrity.mjs'
 import { slugOf, slugHref } from './terms.mjs'
 
 export const INDEX_ORIGIN = 'https://awesome-dsh-plugin.com'
@@ -38,7 +39,7 @@ function sortKeysOf(url, starsMap, downloadsMap) {
   const values = {}
   const stars = starsMap?.[url]?.stars
   if (isValidMetric(stars)) values.github_stars = stars
-  const downloads = downloadsMap?.[url]?.downloads
+  const downloads = rankingDownloadsOf(downloadsMap?.[url])
   if (isValidMetric(downloads)) values.downloads_30d = downloads
   return Object.keys(values).length > 0 ? values : undefined
 }

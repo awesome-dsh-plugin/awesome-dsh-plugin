@@ -1,7 +1,0 @@
-url: https://github.com/liangchen82/dsh-disk-index
-name: liangchen82/dsh-disk-index
-category: tools
-description:
-  en: Disk Index MCP for DeepSeek Harness on Windows x64. Adds disk_search, disk_stats and disk_reindex backed by a local Rust index of selected folders; includes filename and path search plus Pro sampled-text search.
-  zh: DSH 的本地硬盘索引插件（Windows x64）。为选定目录建立持久索引，提供 disk_search、disk_stats、disk_reindex 三个 MCP 工具，支持文件名和路径、中文关键词扩展及 Pro 文本头部采样。
-tarball: https://github.com/liangchen82/dsh-disk-index/releases/download/v0.2.0/dsh-disk-index-mcp-0.2.0.tgz
