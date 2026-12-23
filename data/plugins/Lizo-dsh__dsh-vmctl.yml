@@ -1,0 +1,6 @@
+url: https://github.com/Lizo-dsh/dsh-vmctl
+name: Lizo-dsh/dsh-vmctl
+category: tools
+description:
+  en: 'Control local VMware Workstation virtual machines from DeepSeek Harness: VNC screenshots, mouse and keyboard input, power control, guest file transfer and guest shell commands.'
+  zh: '在 DeepSeek Harness 中控制本机 VMware Workstation 虚拟机：VNC 截图、鼠标与键盘输入、电源控制、guest 文件传输和 guest 内 shell 命令。'
