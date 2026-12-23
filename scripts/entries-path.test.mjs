@@ -3,7 +3,7 @@ import test from 'node:test'
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, sep } from 'node:path'
-import { readEntries, validateEntries } from './lib/entries.mjs'
+import { readEntries, validateEntries, dumpEntry, activeNpmData } from './lib/entries.mjs'
 
 const ENTRY = [
   'url: https://github.com/owner/repo',
@@ -62,4 +62,24 @@ test('icon: a GitHub-hosted raster tile is accepted, foreign hosts and SVG are r
   assert.equal(foreign.some((p) => p.includes('"icon" must be hosted on GitHub')), true, foreign.join('\n'))
   const svg = validateEntries([{ ...base, icon: 'https://raw.githubusercontent.com/owner/repo/main/assets/icon.svg' }])
   assert.equal(svg.some((p) => p.includes('raster image')), true, svg.join('\n'))
+})
+
+
+test('explicit fixed Release preference survives refreshed npm caches and only affects its own entry', () => {
+  const base = { url: 'https://github.com/owner/repo', name: 'owner/repo', category: 'tools', description: { en: 'Plugin.' } }
+  const entry = { ...base, tarball: base.url + '/releases/latest/download/plugin.tgz', preferTarball: true }
+  assert.deepEqual(validateEntries([entry]), [])
+  assert.match(dumpEntry(entry), /preferTarball: true/)
+  for (const tarball of [undefined, 'https://github.com/other/repo/releases/latest/download/plugin.tgz',
+    base.url + '/releases/download/v1.0.0/plugin.tgz', entry.tarball + '?query=1']) {
+    assert.ok(validateEntries([{ ...entry, tarball }]).some(p => p.includes('preferTarball')))
+  }
+  assert.ok(validateEntries([{ ...entry, preferTarball: 'true' }]).some(p => p.includes('preferTarball')))
+  const other = 'https://github.com/other/plugin'
+  const raw = { [entry.url]: { npm: 'old-package', version: '1.0.0' }, [other]: { npm: 'other-package' } }
+  assert.deepEqual(activeNpmData([entry], raw), { [other]: raw[other] })
+  assert.equal(raw[entry.url].npm, 'old-package')
+  raw[entry.url].version = '1.1.0'
+  assert.deepEqual(activeNpmData([entry], raw), { [other]: raw[other] })
+  assert.deepEqual(activeNpmData([{ ...entry, preferTarball: false }], raw), raw)
 })

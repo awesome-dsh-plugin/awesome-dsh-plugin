@@ -124,3 +124,13 @@ test('downloads_30d sortKey uses npmjs-only rankDownloads and omits anomaly-flag
   assert.deepEqual(byName['pkg-cap'], { github_stars: 1000, downloads_30d: 2_000_000 })
   assert.deepEqual(byName['pkg-anom'], { github_stars: 8 })
 })
+
+
+test('native npm-only index skips retired npm distribution even with populated probe cache', () => {
+  const githubOnly = { ...entry(ROOT, 'Tests4gptplay/dsh-dots'), tarball: ROOT + '/releases/latest/download/dots.tgz', preferTarball: true }
+  const { index, skipped } = build([githubOnly, entry(SUBDIR, 'Tests4gptplay/dsh-dots#dsh-dot-mcp')], {
+    [ROOT]: record('old-root-package'), [SUBDIR]: record('dsh-dot-mcp'),
+  })
+  assert.deepEqual(index.plugins.map(p => p.name), ['dsh-dot-mcp'])
+  assert.equal(skipped.noNpm, 1)
+})

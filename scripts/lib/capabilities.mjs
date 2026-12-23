@@ -1,3 +1,4 @@
+import { prefersReleaseTarball } from './entries.mjs'
 // Where a plugin's capability facts come from, and what they are allowed to say.
 //
 // The catalog renders "what this plugin touches" — files, network, shell,
@@ -73,8 +74,9 @@ export function subdirOf(url) {
  * @returns {{kind: 'npm'|'tarball'|'github', url: string, spec: string, version: string|null}|null}
  */
 export function scanSourceFor(entry, npmMap = {}, tarballs = {}) {
-  const mapped = npmMap[entry.url]
-  const npmName = mapped?.npm ?? (typeof entry.npm === 'string' && entry.npm !== '' ? entry.npm : null)
+  const preferTarball = prefersReleaseTarball(entry)
+  const mapped = preferTarball ? undefined : npmMap[entry.url]
+  const npmName = preferTarball ? null : mapped?.npm ?? (typeof entry.npm === 'string' && entry.npm !== '' ? entry.npm : null)
   const npmVersion = mapped?.version ?? null
   if (npmName !== null && npmName !== undefined) {
     // The packument's own tarball URL shape; the version comes from the same
@@ -90,7 +92,9 @@ export function scanSourceFor(entry, npmMap = {}, tarballs = {}) {
     }
   }
   const declared = tarballs[entry.url]
-  const tarball = typeof declared === 'string' ? declared : declared?.tarball ?? null
+  const tarball = preferTarball
+    ? (declared?.tarball === entry.tarball && declared.ok === false ? null : entry.tarball)
+    : typeof declared === 'string' ? declared : declared?.tarball ?? null
   if (typeof tarball === 'string' && tarball !== '') {
     return { kind: 'tarball', url: tarball, spec: `tarball:${entry.url}`, version: null }
   }
@@ -113,6 +117,7 @@ export function scanSourceFor(entry, npmMap = {}, tarballs = {}) {
  */
 export function shouldRescan(stored, source, now, recheckDays) {
   if (stored === undefined) return true
+  if (source.kind === 'tarball' && stored.spec?.startsWith('npm:')) return true
   if (source.version !== null) return stored.version !== source.version
   const scannedAt = Date.parse(stored.scannedAt)
   if (!Number.isFinite(scannedAt)) return true

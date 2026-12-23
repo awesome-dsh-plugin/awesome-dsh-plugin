@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /** Repository-wide public Release asset downloads, separate from npm's 30-day counts. */
 import fs from 'node:fs'
-import { readEntries } from './lib/entries.mjs'
+import { readEntries, prefersReleaseTarball } from './lib/entries.mjs'
 import { repoOf } from './lib/probe-updates-graphql.mjs'
 import { repositoryStatistics } from './lib/github-statistics.mjs'
 import { releaseManifestUrl, releaseManifestFacts } from './lib/release-manifest.mjs'
@@ -10,7 +10,7 @@ const file = process.env.RELEASE_METADATA_OUTPUT ?? 'data/releases.json'
 const previous = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {}
 const npm = fs.existsSync('data/npm-map.json') ? JSON.parse(fs.readFileSync('data/npm-map.json', 'utf8')) : {}
 const selected = process.argv.find(arg => arg.startsWith('--repo='))?.slice(7)
-const entries = readEntries().filter(entry => entry.tarball && !npm[entry.url]?.npm && (!selected || repoOf(entry.url) === selected))
+const entries = readEntries().filter(entry => entry.tarball && (prefersReleaseTarball(entry) || !npm[entry.url]?.npm) && (!selected || repoOf(entry.url) === selected))
 const now = new Date().toISOString(), token = process.env.GITHUB_TOKEN
 const stale = entry => process.env.PROBE_ALL === '1' || Date.now() - Date.parse(entry?.checkedAt ?? '') >= 86400000 || !Number.isFinite(Date.parse(entry?.checkedAt ?? ''))
 const pending = entries.filter(entry => stale(previous[entry.url]?.statistics))
