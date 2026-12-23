@@ -1,0 +1,6 @@
+url: https://github.com/xiaoyuanGP/dsh-prompt-optimizer
+name: xiaoyuanGP/dsh-prompt-optimizer
+category: ui
+description:
+  en: "Adds an Optimize button to the DSH composer that rewrites the current draft into a clearer prompt using the selected main agent model."
+  zh: "在输入框旁新增「优化」按钮，使用当前会话已选的主智能体模型把草稿改写为更清晰的提示词。"
