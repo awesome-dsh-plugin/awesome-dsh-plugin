@@ -1,0 +1,7 @@
+url: https://github.com/jasonzeliu-ui/dsh-task-visualizer
+name: jasonzeliu-ui/dsh-task-visualizer
+category: ui
+icon: https://raw.githubusercontent.com/jasonzeliu-ui/dsh-task-visualizer/main/assets/icon-512.png
+description:
+  en: 'Adds a read-only dashboard panel to the DeepSeek Harness sidebar that shows the current task, progress, key risks, required support and next steps, with a task dependency flowchart, live agent, event and deliverable side panels, plus detail views for agent topology, team-task DAG, timeline, tool calls, workspace files and diffs, messages and local history replay.'
+  zh: '在 DeepSeek Harness 侧边栏添加只读的任务看板面板：总览当前任务、进度、关键风险、需要支持的事项与下一步，附任务依赖流程图与活跃 Agent／实时事件／交付结果侧栏，详情视图提供多代理拓扑、团队任务 DAG、时间线、工具调用、工作区文件与差异、消息与观测缺口及本地历史会话回放。'
