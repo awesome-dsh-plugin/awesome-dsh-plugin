@@ -1,0 +1,8 @@
+url: https://github.com/Scienmicroit/dsh-visual-response
+name: Scienmicroit/dsh-visual-response
+category: ui
+description:
+  en: Adds interactive graphs, step-by-step algorithm demos and quizzes to DeepSeek Harness replies.
+  zh: 在 DeepSeek Harness 回答中嵌入可调参数的图表、分步算法演示和互动测验。
+icon: https://raw.githubusercontent.com/Scienmicroit/dsh-visual-response/main/docs/images/icon.png
+tarball: https://github.com/Scienmicroit/dsh-visual-response/releases/download/v1.5.0/dsh-visual-response-1.5.0.tgz
