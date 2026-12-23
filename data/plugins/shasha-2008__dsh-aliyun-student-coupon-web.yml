@@ -1,0 +1,6 @@
+url: https://github.com/shasha-2008/dsh-aliyun-student-coupon-web
+name: shasha-2008/dsh-aliyun-student-coupon-web
+category: usage
+description:
+  en: Shows the balance, used amount, expiry and next claim date of your Aliyun 300 CNY student coupon in the DSH sidebar footer. Read-only BSS OpenAPI; the AccessKey stays on the host.
+  zh: 在 DSH 侧栏页脚显示阿里云 300 元学生券的余额、已用额度、到期时间和下次可领时间。只读 BSS OpenAPI，AccessKey 只保存在宿主机。
