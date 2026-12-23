@@ -1,0 +1,6 @@
+url: https://github.com/pinb9668/dsh-stock-predication
+name: pinb9668/dsh-stock-predication
+category: tools
+description:
+  en: Predicts 159941 (GF NASDAQ-100 ETF) premarket and intraday four-state posture and displays probabilities, evidence and ATR watch levels; loads its scoring strategy from a Gitee repository.
+  zh: 预测 159941（纳指ETF广发）盘前与盘中四态态势，展示概率、依据与 ATR 观察位；每次预测从 Gitee 核心仓库拉取最新策略。
