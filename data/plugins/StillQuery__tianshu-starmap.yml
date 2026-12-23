@@ -1,0 +1,8 @@
+url: https://github.com/StillQuery/tianshu-starmap
+name: StillQuery/tianshu-starmap
+category: docs
+description:
+  en: 'Dual star-map visualizer for local directories and AI-organized knowledge galaxies with zero-token scanning, relation focus, and directory ignore controls.'
+  zh: '天枢·星图：本地知识库与文档目录双星图插件，支持 0-Token 物理目录扫描、AI 认知星系重组、关系聚焦网与目录级忽略控制。'
+icon: https://raw.githubusercontent.com/StillQuery/tianshu-starmap/main/assets/tianshu-icon.png
+tarball: https://github.com/StillQuery/tianshu-starmap/releases/download/v0.1.0/tianshu-dsh-0.1.0.tgz
