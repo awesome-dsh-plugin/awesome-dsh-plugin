@@ -1,0 +1,7 @@
+url: https://github.com/stadrape/dsh-my-message-outline
+name: stadrape/dsh-my-message-outline
+category: ui
+description:
+  en: Right-sidebar outline of only your own messages, with image thumbnails, full-text expansion and click-to-jump.
+  zh: 右侧栏对话目录，只列自己发过的消息，带图片缩略图，可展开全文，点击跳回原文。
+icon: https://raw.githubusercontent.com/stadrape/dsh-my-message-outline/main/assets/icon.png
