@@ -1392,7 +1392,6 @@ dsh plugin --profile web add dshmarket
 - [huanglianqi/dsh-math-render](https://github.com/huanglianqi/dsh-math-render) — 在聊天里渲染 LaTeX：你自己的消息气泡内联渲染公式，输入时还会实时预览草稿里的公式。
 - [huanglianqi/dsh-math-snippets](https://github.com/huanglianqi/dsh-math-snippets) — 输入框里的 LaTeX 片段展开，触发词表直接取自 Obsidian Latex Suite 的默认片段——138 条打完即出，Tab 依次跳 tabstop，142 条全在一份可编辑的 JSON 里。
 - [huangxp12/dsh-plugin-search](https://github.com/huangxp12/dsh-plugin-search) — 在 DeepSeek Harness「插件」页加一条关键词搜索框：边输入边过滤已安装与官方插件卡片，命中范围是卡片标题、描述与包名，空格分隔的多个关键词之间是 AND。
-- [huangyu8675-oss/sidebar-tidy](https://github.com/huangyu8675-oss/sidebar-tidy) — DSH 网页侧边栏插件：用 flex order 把会话列表视觉上排到插件行上方，插件行限高 32vh 并自带滚动条——装了很多插件时会话列表依然可见；折叠窄轨状态不受影响。
 - [huanleyabo/dsh-selection-translate](https://github.com/huanleyabo/dsh-selection-translate) — 在 DSH 网页客户端里选中文字，选区末尾会出现一个翻译按钮，点击即就地翻译这段文字。翻译走宿主 llm 服务，直接复用当前会话已选的模型，无需另外配置 API Key；也可改用任意 OpenAI 兼容端点。结果在保持于视口内的浮层中展示，支持一键复制、一排语言按钮即时重译，默认智能中英互译（中文译英、其他语言译中）。配置保存在宿主端，其中的 API Key 永不下发到浏览器。
 - [HuanYuOWQ/dsh-live-task-progress](https://github.com/HuanYuOWQ/dsh-live-task-progress) — 在 DSH 输入框上方显示长命令、等待任务和下载的实时进度与预计时间，支持查看实时输出、停止和跳过等待，并带有显示测量进度的 download_file 下载工具。
 - [huaxiren6/DSH-QrPairing](https://github.com/huaxiren6/DSH-QrPairing) — DSH WebUI 右下角悬浮「手机连接」二维码按钮：点击在应用内弹层显示配对二维码、6 位短码与倒计时，浏览器与 DSH 桌面端通吃（同源 img 渲染，无 iframe）。
