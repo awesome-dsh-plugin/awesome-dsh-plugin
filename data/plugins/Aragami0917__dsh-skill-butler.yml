@@ -5,4 +5,4 @@ description:
   en: Discovers local DSH skills and checks, updates, and synchronizes dependencies for qualifying sources from a sidebar, using checksum-verified incremental downloads without retaining old versions.
   zh: 在侧栏自动发现本地 DSH 技能，为符合条件的来源检查更新并同步依赖，采用校验和验证的增量下载，不保留旧版本备份。
 icon: https://raw.githubusercontent.com/Aragami0917/dsh-skill-butler/main/assets/icon-180.png
-tarball: https://github.com/Aragami0917/dsh-skill-butler/releases/download/v1.2.0/dsh-skill-butler-1.2.0.tgz
+tarball: https://github.com/Aragami0917/dsh-skill-butler/releases/download/v1.2.1/dsh-skill-butler-1.2.1.tgz
