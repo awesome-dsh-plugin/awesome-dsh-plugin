@@ -1,0 +1,7 @@
+url: https://github.com/fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2
+name: fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2
+category: session
+description:
+  en: 'An MIT-derived Hybrid Workspace variant that links a source session as reference material, with whole-session or latest-three-conversation scope and persistent or one-use association; full-session references follow host context budgets. Beta release for DSH ^0.3.0-rc.4.'
+  zh: '基于 MIT 授权 Hybrid Workspace 的改进版，将来源会话作为参考资料，独立选择整个会话或最近三次对话，以及持续或一次性关联；整个会话引用受宿主预算限制。适用于 DSH ^0.3.0-rc.4 的 Beta 版。'
+tarball: https://github.com/fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2/releases/download/v2.9.0-beta.1/dsh-hybrid-workspace-v2-2.9.0-beta.1.tgz
