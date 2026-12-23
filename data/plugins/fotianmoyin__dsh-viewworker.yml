@@ -1,0 +1,7 @@
+url: https://github.com/fotianmoyin/dsh-viewworker
+name: fotianmoyin/dsh-viewworker
+category: ui
+description:
+  en: 'Render agent-authored interactive interfaces in a right-sidebar tab; clicks, inputs, form submissions and pointer gestures are captured as events that wake the agent, and embedded app baselines can start without regenerating HTML.'
+  zh: '在右侧边栏的 ViewWorker 标签页渲染 Agent 生成的交互界面；点击、输入、表单提交和指针手势会作为事件自动唤醒 Agent，应用文档内嵌的可运行基线可直接启动，无需重新生成 HTML。'
+tarball: https://github.com/fotianmoyin/dsh-viewworker/releases/latest/download/viewworker.tgz
