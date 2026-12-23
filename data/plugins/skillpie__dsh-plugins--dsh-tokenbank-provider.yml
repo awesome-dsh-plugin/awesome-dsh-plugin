@@ -1,0 +1,7 @@
+url: https://github.com/skillpie/dsh-plugins/tree/main/dsh-tokenbank-provider
+name: skillpie/dsh-plugins#dsh-tokenbank-provider
+category: model
+icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-tokenbank-provider/assets/icon-180.png
+description:
+  en: 'One DSH plugin for the SkillPie account: TokenBank account and free/shared models in the composer, a skill marketplace for browsing, installing and publishing skills, and the WeCoup coupon assistant with product search, points and orders; the three services share one login through the author-operated skillpie.cn sites.'
+  zh: '一个 DSH 插件承载 SkillPie 账号下的三项服务：TokenBank 账户与输入框里的免费/共享模型入口、技能市场的发现/安装/发布，以及带商品搜索、积分和订单的微小券查券助手；三个服务通过作者的 skillpie.cn 站点共用一次登录。'
