@@ -1,0 +1,7 @@
+url: https://github.com/skillpie/dsh-plugins/tree/main/dsh-tokenbank-provider
+name: skillpie/dsh-plugins#dsh-tokenbank-provider
+category: model
+icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-tokenbank-provider/assets/icon-180.png
+description:
+  en: 'TokenBank shared models, the SkillPie SKILL marketplace for creating, discovering, installing and publishing skills, and WeCoup, the coupon assistant inside WeChat ClawBot: SkillPie products installed together in one DSH plugin, with more practical sections coming soon. Note: registers HTTP routes without DSH route admission.'
+  zh: 'TokenBank 共享模型、技能派SKILL市场的创作/发现/安装/发布平台，以及装进微信 ClawBot 的查券助手微小券，SkillPie 旗下产品一键装齐，后续将推出更多实用板块。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
