@@ -2,5 +2,5 @@ url: https://github.com/pangh0928/dsh-model-balances
 name: pangh0928/dsh-model-balances
 category: usage
 description:
-  en: Show each configured provider's available balance and today's spend in a card floating left of the DSH composer; drag the card anywhere in the window and double-click to dock it back.
-  zh: 在 DSH 输入框左侧常驻余额卡片，按钱包显示可用余额与今日花费；卡片可拖到窗口任意位置，双击回到输入框左侧。
+  en: "Show every configured model provider's available balance, today's spend and estimated days left in a card left of the DSH composer or in the session side panel. Right-click to switch position, refresh or copy a summary; low balances are highlighted and balance rises are recorded as top-ups. Balances and spend come from the local usage-billing plugin, which must be installed."
+  zh: "在 DSH 输入框左侧或右侧会话面板显示各模型提供商的可用余额、今日花费与估算可用天数；右键可切换位置、刷新或复制余额摘要，低余额标黄、欠费标红，余额上涨记为充值到账。余额与花费来自本机 usage-billing 插件，需先安装该插件。"
