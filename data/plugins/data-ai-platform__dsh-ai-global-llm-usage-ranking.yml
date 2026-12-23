@@ -1,0 +1,8 @@
+url: https://github.com/data-ai-platform/dsh-ai-global-llm-usage-ranking
+name: data-ai-platform/dsh-ai-global-llm-usage-ranking
+category: tools
+description:
+  en: Rank models by token or request volume and compare shares and daily trends within the dataset. Requires a cloud account.
+  zh: 按数据集内的 Token 用量或请求数查看大模型排名，对比份额、环比变化和每日趋势，支持放大交互报告。需登录云端账号。
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-global-llm-usage-ranking/main/assets/usage-ranking.png
+tarball: https://github.com/data-ai-platform/dsh-ai-global-llm-usage-ranking/releases/download/v0.3.6/dsh-ai-global-llm-usage-ranking-0.3.6.tgz
