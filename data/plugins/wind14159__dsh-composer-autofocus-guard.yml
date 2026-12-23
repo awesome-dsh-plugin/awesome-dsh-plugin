@@ -1,0 +1,6 @@
+url: https://github.com/wind14159/dsh-composer-autofocus-guard
+name: wind14159/dsh-composer-autofocus-guard
+category: ui
+description:
+  en: Stops the DSH Web composer from grabbing focus after a session switch on touch devices, so the soft keyboard only opens when you tap the input.
+  zh: 在触屏设备上使用 DSH 网页版时，切换会话不会自动弹出软键盘，只有点击输入框才会弹。
