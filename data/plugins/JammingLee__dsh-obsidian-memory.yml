@@ -2,5 +2,5 @@ url: https://github.com/JammingLee/dsh-obsidian-memory
 name: JammingLee/dsh-obsidian-memory
 category: memory
 description:
-  en: File-native long-term memory for DeepSeek Harness, stored in a dedicated Obsidian Markdown folder with qmd search.
-  zh: 为 DeepSeek Harness 提供文件型长期记忆，直接维护 Obsidian Markdown 目录并通过 qmd 检索。
+  en: File-native long-term memory for DeepSeek Harness, stored in Obsidian Markdown with qmd search and automatic index refresh after writes.
+  zh: 为 DeepSeek Harness 提供文件型长期记忆，直接维护 Obsidian Markdown 目录，通过 qmd 检索并在写入后自动更新索引。
