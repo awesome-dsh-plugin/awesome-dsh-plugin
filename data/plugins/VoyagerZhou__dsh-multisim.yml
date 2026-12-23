@@ -1,0 +1,6 @@
+url: https://github.com/VoyagerZhou/dsh-multisim
+name: VoyagerZhou/dsh-multisim
+category: skill
+description:
+  en: Five Multisim circuit-lab skills for DeepSeek Harness covering experiment creation, circuit debugging, run comparison, requirement verification, and lab report writing; requires a configured multisim MCP server (Multisim 14+ with multisim-mcp).
+  zh: '把五个 Multisim 电路实验技能装进 DeepSeek Harness：创建实验、调试电路、对比方案、核验指标、撰写实验报告；使用前需要已配置 multisim MCP 服务（Multisim 14+ 与 multisim-mcp）。'
