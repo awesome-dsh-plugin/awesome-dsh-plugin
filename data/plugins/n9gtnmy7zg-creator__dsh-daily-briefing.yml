@@ -1,0 +1,7 @@
+url: https://github.com/n9gtnmy7zg-creator/dsh-daily-briefing
+name: n9gtnmy7zg-creator/dsh-daily-briefing
+category: tools
+description:
+  en: 'A configurable daily briefing plugin that fetches weather, picks RSS news, and writes a diary in a scheduled session. Note: registers HTTP routes without DSH route admission.'
+  zh: 一个可配置的每日简报插件，按设定时间在新会话里查询天气、挑选 RSS 新闻并写一篇日记。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/n9gtnmy7zg-creator/dsh-daily-briefing/releases/download/v0.2.1/dsh-daily-briefing-0.2.1.tgz

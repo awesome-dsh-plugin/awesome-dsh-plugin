@@ -1,0 +1,6 @@
+url: https://github.com/yuanarcsin/dsh-token-tide
+name: yuanarcsin/dsh-token-tide
+category: usage
+description:
+  en: 'Read-only DeepSeek Harness usage heatmap with a rolling-year home backdrop, year and month dashboards in the left sidebar, conversation tab, and right sidebar, plus active-time and equivalent-spend estimates. Note: registers HTTP routes without DSH route admission.'
+  zh: 只读的 DeepSeek Harness 用量热力图：新会话首页有滚动全年背景，左侧栏、会话标签与右侧栏可看年/月仪表盘，并估算使用时长与等效消费。注：注册了未接入 DSH 路由准入的 HTTP 路由。

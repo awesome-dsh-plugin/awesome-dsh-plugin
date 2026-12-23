@@ -4,4 +4,4 @@ category: tools
 description:
   en: Distills WeChat group chat history into Chinese HTML reports and PNG long images.
   zh: 将微信群聊记录蒸馏成中文 HTML 报告与 PNG 长图。
-tarball: https://github.com/no-drool-cat/dsh-wechat-analysis/releases/download/v1.0.0/dsh-wechat-analysis-1.0.0.tgz
+tarball: https://github.com/no-drool-cat/dsh-wechat-analysis/releases/download/v1.1.0/dsh-wechat-analysis-1.1.0.tgz

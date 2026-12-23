@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-code-runner
+name: liuhange789/dsh-code-runner
+category: dev
+description:
+  en: 'Runs JavaScript snippets inside the chat: captures console.log output and the return value, enforces a 3s hard timeout and uses a node:vm sandbox without require, process, file system or network globals; also syntax-checks code without running it.'
+  zh: '在对话里直接运行 JavaScript 片段：捕获 console.log 输出与返回值，3 秒硬超时（最长 5 秒），在独立子进程的 node:vm 沙箱中执行且不暴露 require/process/文件系统/网络；另可只查语法不执行。'
