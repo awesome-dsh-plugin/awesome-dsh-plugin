@@ -1,0 +1,7 @@
+url: https://github.com/xyyliuxyy/dsh-project-worktrees
+name: xyyliuxyy/dsh-project-worktrees
+category: git
+description:
+  en: Combines branches from multiple Git repositories into DSH project workspaces, reuses shared branch worktrees, and tracks branch occupancy and synchronization.
+  zh: 将多个 Git 仓库的分支组合为 DSH 项目工作区，复用共享分支 worktree，并跟踪分支占用与同步状态。
+tarball: https://github.com/xyyliuxyy/dsh-project-worktrees/releases/download/v0.6.0/local-dsh-project-worktrees-0.6.0.tgz
