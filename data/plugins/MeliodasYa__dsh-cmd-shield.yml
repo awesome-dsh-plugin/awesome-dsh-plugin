@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-cmd-shield
+name: MeliodasYa/dsh-cmd-shield
+category: security
+description:
+  en: 'Zero-token command and shell injection auditor for JS/TS, Python, Ruby, PHP and Shell flagging interpolated exec/execSync, spawn({ shell:true }), os.system, subprocess shell=True, PHP shell_exec/passthru, and unquoted shell variables, with an argv-array execFile/subprocess rewriter.'
+  zh: '零 Token 命令与 Shell 注入审计器（JS/TS、Python、Ruby、PHP、Shell）：揪出带字符串拼接的 exec/execSync、spawn({ shell:true })、os.system、subprocess shell=True、PHP shell_exec/passthru 与未加引号的 Shell 变量，并一键改写为零 Shell 拆分的 execFile/subprocess 参数数组。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cmd-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-cmd-shield/releases/download/v0.1.0/dsh-cmd-shield-0.1.0.tgz
