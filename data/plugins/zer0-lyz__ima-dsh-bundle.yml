@@ -1,0 +1,6 @@
+url: https://github.com/zer0-lyz/ima-dsh-bundle
+name: zer0-lyz/ima-dsh-bundle
+category: tools
+description:
+  en: Configure IMA connections and select knowledge bases per conversation.
+  zh: 配置 IMA 连接并按对话选择知识库。
