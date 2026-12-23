@@ -54,6 +54,10 @@ jobs:
             // it, short enough that a PR sitting in the queue is re-checked
             // several times before anyone merges it.
             const PASS_STALE_MS = 48 * 3600 * 1000
+            // GitHub will not re-run a workflow run created 30 days ago or more.
+            // Runs that old are dropped while scanning, before they can fill a
+            // `blocking` slot and stop later PRs from being classified (#25239).
+            const RERUN_WINDOW_MS = 30 * 24 * 3600 * 1000
 
             // Housekeeping: a busy API quota is a reason to do less this pass,
             // never a reason to page anyone with a red run. Everything below is
@@ -61,11 +65,13 @@ jobs:
             try {
 
             // One request: recent PR-check runs, indexed by the commit they ran on.
+            // Keep the whole run, not just its id: `created_at` tells us whether
+            // GitHub will still accept a re-run.
             const runs = await github.rest.actions.listWorkflowRuns({
               owner, repo, workflow_id: 'pr-check.yml', per_page: 100,
             })
             const runBySha = new Map()
-            for (const r of runs.data.workflow_runs) if (!runBySha.has(r.head_sha)) runBySha.set(r.head_sha, r.id)
+            for (const r of runs.data.workflow_runs) if (!runBySha.has(r.head_sha)) runBySha.set(r.head_sha, r)
 
             // When did a verdict's own code last change? Anything decided before
             // that was decided by code that is gone. Found the hard way twice:
@@ -141,6 +147,7 @@ jobs:
             const blocking = []
             const revalidate = []
             const speculative = []
+            const tooOld = []
             let requeued = 0
             for (const pr of prs) {
               if (pr.draft) continue
@@ -160,8 +167,31 @@ jobs:
                 continue
               }
 
-              const runId = runBySha.get(pr.head.sha) ?? runIdFrom(check?.details_url)
+              const run = runBySha.get(pr.head.sha)
+              const runId = run?.id ?? runIdFrom(check?.details_url)
               if (!runId) continue // nothing to re-trigger
+
+              // GitHub refuses to re-run a workflow run created 30 days ago or
+              // more. Decide that while scanning, not from the 403 when the
+              // re-run is attempted: a too-old run used to take a `blocking`
+              // slot, the 403 was recorded as `tooOld`, and the same 20
+              // un-runnable PRs filled the slots again on the next pass. The
+              // scan then broke before later, actually re-runnable PRs were
+              // even classified — so #24111 and others were never considered
+              // (#25239).
+              //
+              // The age is free either way. A run from the map above carries
+              // its own `created_at`. On the fallback path, check.details_url
+              // names that run and its check cannot finish before the run was
+              // created, so a check that finished 30+ days ago proves the run
+              // is too old. If neither timestamp is known, fall through and let
+              // the 403 handler below classify it.
+              const runAt = Date.parse(run?.created_at ?? '') || Date.parse(check?.completed_at ?? '')
+              if (runAt && Date.now() - runAt >= RERUN_WINDOW_MS) {
+                tooOld.push(pr.number)
+                core.info(`#${pr.number}: run is over a month old — GitHub will not re-run it; needs a new push or a local merge`)
+                continue
+              }
 
               // A failing `check` usually means the PR's own content is wrong;
               // time will not fix that, and re-running just burns quota.
@@ -317,8 +347,11 @@ jobs:
             speculative.sort((a, b) => a[0].number - b[0].number)
             // GitHub refuses to re-run a workflow run created more than a month
             // ago, and it says so with HTTP 403 — the same status as a rate
-            // limit. This loop used to read every 403 as "rate limited" and stop
-            // the pass. #932's run (created 2026-08-19) crossed 30 days on
+            // limit. The scan above already drops runs whose creation time is
+            // known to be past that window, before they can take a `blocking`
+            // slot; this catch remains for the fallback case where no timestamp
+            // was available. This loop used to read every 403 as "rate limited"
+            // and stop the pass. #932's run (created 2026-08-19) crossed 30 days on
             // 2026-09-18; from then on it sat at the head of the oldest-first
             // speculative tier, and every pass died on it. Measured across the
             // eight passes to 2026-09-23: seven ended on #932. The blocking and
@@ -334,7 +367,6 @@ jobs:
             // on every other 403 too — the 06:45 pass on 2026-09-22 stopped on a
             // 403 for a PR opened that morning, which was not this, and the old
             // code had thrown away the one line that would have said what it was.
-            const tooOld = []
             for (const [pr, runId, why] of [...blocking, ...revalidate, ...speculative]) {
               if (requeued >= MAX) { core.info(`hit MAX_RERUNS=${MAX}, stopping`); break }
               core.info(`#${pr.number}: ${why}`)
