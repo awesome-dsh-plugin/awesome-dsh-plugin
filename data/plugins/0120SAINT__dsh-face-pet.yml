@@ -1,5 +1,6 @@
 url: https://github.com/0120SAINT/dsh-face-pet
 name: 0120SAINT/dsh-face-pet
+icon: https://raw.githubusercontent.com/0120SAINT/dsh-face-pet/main/assets/icon-180.png
 category: fun
 description:
   en: 'A snowy owl pet for the DeepSeek Harness UI: a sidebar avatar medallion, six autonomous behaviours, click gestures, and local token-cost estimation.'
