@@ -3,5 +3,5 @@ name: huageshanqueyi/dsh-handoff-audit
 category: workflow
 icon: https://raw.githubusercontent.com/huageshanqueyi/dsh-handoff-audit/main/assets/icon.png
 description:
-  en: 'v0.1.3: Three DSH tools for local cross-agent handoff. Export paired Markdown/JSON with caller-reported tasks and Git snapshots, import as untrusted context, and verify pair integrity, repository-relative workspace identity, HEAD/branch and scoped changes with bounded SHA-256 fingerprints. Isolated Git checks preserve global ignores and fail closed on hidden index flags. Tested on DSH 0.3.0-rc.2 and 0.3.0-rc.4.'
-  zh: 'v0.1.3：跨 Agent 开发交接插件，提供三个 DSH 工具，将调用方报告的任务与 Git 快照导出为本地 Markdown/JSON 文件对，作为不可信上下文导入，并只读核验配对完整性、仓库相对工作区身份、HEAD/分支、范围内改动及有限 SHA-256 指纹。隔离 Git 检查保留全局忽略规则，遇隐藏索引标记保守返回无法核验。已在 DSH 0.3.0-rc.2 和 0.3.0-rc.4 上测试。'
+  en: 'v0.2.0: Local DSH handoff audit with paired Markdown/JSON export, untrusted import, scoped Git and SHA-256 verification, plus a CLI and stdio MCP adapters for Codex and Antigravity. Tested on DSH rc.2/rc.4 and real Codex host; Antigravity model-session validation is pending.'
+  zh: 'v0.2.0：本地 DSH 交接审计，支持 Markdown/JSON 配对导出、不可信导入、范围内 Git 与 SHA-256 核验，并提供 CLI 及 Codex、Antigravity 本地 stdio MCP 适配。已在 DSH rc.2/rc.4 和真实 Codex 宿主测试，Antigravity 模型会话验证待完成。'
