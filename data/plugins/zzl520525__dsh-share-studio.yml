@@ -1,0 +1,6 @@
+url: https://github.com/zzl520525/dsh-share-studio
+name: zzl520525/dsh-share-studio
+category: session
+description:
+  en: Share selected conversation messages as a local PNG or through a Cloudflare tunnel, encrypted S3-compatible storage, or the official hosted service.
+  zh: 将选中的对话消息导出为本地 PNG，或通过 Cloudflare 隧道、加密的 S3 兼容存储或官方托管服务发布分享。
