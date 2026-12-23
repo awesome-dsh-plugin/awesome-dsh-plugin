@@ -1,0 +1,7 @@
+﻿url: https://github.com/hpuhsp/dsh-hindsight-dashboard
+name: hpuhsp/dsh-hindsight-dashboard
+category: memory
+description:
+  en: Opens the Hindsight control plane in the DSH right-sidebar browser from a sidebar button and starts the pinned official console when needed.
+  zh: 在 DSH 侧栏底部提供图标按钮，点击后用内置右侧栏 Browser 打开 Hindsight 控制面板，并在需要时启动固定版本的官方控制台。
+icon: https://raw.githubusercontent.com/hpuhsp/dsh-hindsight-dashboard/main/assets/icon-180.png
