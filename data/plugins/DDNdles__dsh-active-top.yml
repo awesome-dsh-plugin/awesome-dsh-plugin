@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-active-top
+name: DDNdles/dsh-active-top
+category: session
+description:
+  en: Automatically floats running conversations and their projects to the top of the sidebar list.
+  zh: 自动将正在运行的活跃会话及其所属项目置顶到侧边栏顶部。

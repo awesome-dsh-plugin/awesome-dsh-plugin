@@ -1,0 +1,6 @@
+url: https://github.com/wobuxcm/dsh-incognito
+name: wobuxcm/dsh-incognito
+category: session
+description:
+  en: Per-session incognito mode for DeepSeek Harness — memory in/out switches on the current session, AgentMemory injection and reporting blocked, visibility isolation and live burn-after-read, without spawning a separate sub-agent.
+  zh: DeepSeek Harness 按会话无痕模式：在当前会话上控制记忆带入与写入、阻断 AgentMemory 注入与上报、可见性隔离与阅后即焚，不另开子 Agent。

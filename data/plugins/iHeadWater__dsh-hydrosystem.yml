@@ -1,0 +1,8 @@
+url: https://github.com/iHeadWater/dsh-hydrosystem
+name: iHeadWater/dsh-hydrosystem
+category: tools
+icon: https://raw.githubusercontent.com/iHeadWater/dsh-hydrosystem/main/assets/icon-180.png
+tarball: https://github.com/iHeadWater/dsh-hydrosystem/releases/latest/download/dsh-hydrosystem.tgz
+description:
+  en: "Turn hydrology data into results you can use: register and audit basin datasets, repair quality gaps, run NSE/KGE diagnostics, plot hydrographs, and calibrate GR4J, XAJ and HYMOD models. A three-page workbench (Data · Models · Artifacts) plus 14 agent tools, with its own bundled Python environment — ready right after install."
+  zh: "把水文数据变成能直接用的结果：登记与核查流域数据、修复缺测与异常、算 NSE/KGE 等指标、画水文过程线、率定 GR4J / XAJ / HYMOD 等模型。三页工作台（数据 · 模型 · 产物）+ 14 个对话工具，自带 Python 环境，装完即用。"

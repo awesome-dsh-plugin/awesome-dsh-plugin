@@ -1,0 +1,6 @@
+url: https://github.com/YuanYuan-JC/dsh-plugin-github-push
+name: YuanYuan-JC/dsh-plugin-github-push
+category: git
+description:
+  en: Explicitly commits and pushes the current project to GitHub, creates a feature branch and pull request, and tracks the result in the conversation.
+  zh: 只在你发出推送指令时提交并推送当前项目，自动创建功能分支与 PR，并在会话中跟踪结果。

@@ -1,0 +1,6 @@
+url: https://github.com/Archmonger/dsh-video-input
+name: Archmonger/dsh-video-input
+category: vision
+description:
+  en: 'A watch_video tool that sends a whole video to a video-capable model route as native video parts, or samples frames as image blocks for vision models, with local audio transcription.'
+  zh: 'watch_video 工具：把整段视频以原生视频分片发送给支持视频的模型路由，或抽取关键帧作为图像分块交给视觉模型，并在本地转写音轨。'

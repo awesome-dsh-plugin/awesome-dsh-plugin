@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-payroll-suggest
+name: liuhange789/dsh-payroll-suggest
+category: tools
+description:
+  zh: "按岗位、工龄和绩效分位给出可解释的调薪区间建议，只提供参考，不修改任何薪酬数据。"
+  en: "Suggests an explainable salary-adjustment range from role, tenure and performance percentile, without changing any payroll data."

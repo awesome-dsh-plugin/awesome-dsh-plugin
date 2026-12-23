@@ -1,0 +1,7 @@
+url: https://github.com/Nicelife1450/dsh-modulo
+name: Nicelife1450/dsh-modulo
+category: dev
+description:
+  en: Build an interactive architecture diagram from source with /modulo-architecture, trace file dependencies in both directions, and preview code in the sidebar.
+  zh: 在对话中用 /modulo-architecture 根据源码生成交互式架构图，选中文件可查看它依赖哪些文件、又被哪些文件使用，双击可在侧栏预览源码。
+icon: https://raw.githubusercontent.com/Nicelife1450/dsh-modulo/main/docs/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/LohriX/dsh-memo
+name: LohriX/dsh-memo
+category: ui
+description:
+  en: Right-sidebar sticky-note wall and per-session notes for DSH with pin, search, six colors, completion, trash, Markdown export, quote-to-input, local JSON storage and a memo tool.
+  zh: DSH 右侧栏便签墙与本会话备忘：支持置顶、搜索、六色、勾选完成、回收站、Markdown 导出、一键引用到输入框，本机 JSON 存储，并提供 memo 工具。

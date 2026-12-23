@@ -1,0 +1,6 @@
+url: https://github.com/lijinghui/dsh-tariff-gate
+name: lijinghui/dsh-tariff-gate
+category: usage
+description:
+  en: Pauses armed goals during expensive peak hours and resumes them in cheap windows, asks before running a peak step, and tracks a per-goal task checklist with progress chips and a panel.
+  zh: 峰期自动暂停已武装的目标、谷期自动恢复，峰期开工前先问 A/B/C/D，并提供目标任务清单、进度胶囊与面板。

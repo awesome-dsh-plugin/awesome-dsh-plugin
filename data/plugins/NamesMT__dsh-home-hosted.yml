@@ -2,5 +2,5 @@ url: https://github.com/NamesMT/dsh-home-hosted
 name: NamesMT/dsh-home-hosted
 category: dev
 description:
-  en: "Starts your dsh web and other servers at boot, sets up and manages services like Gitea and Jellyfin just by asking, and puts them all under one home-hosted panel."
-  zh: "让 dsh web 与其他服务器随开机自动启动；只需一句提示就能搭建和管理 Gitea、Jellyfin 等服务，并统一收纳到一个 home-hosted 面板中。"
+  en: "Manage self-hosted services from DeepSeek Harness by prompt or through the home-hosted web panel. Ask dsh to set up Gitea, Jellyfin or a Docker Compose stack, inspect live logs and restart services, with approval controls for agent changes. Start dsh web and your apps at boot, monitor their health and automatically restart failed services. For dsh Remote Connection, choose a LAN or VPN address, add trusted domains and configure the panel’s reverse proxy with automatic HTTPS and dynamic DNS (DDNS) for access over a private network or the internet."
+  zh: "在 DeepSeek Harness 中用自然语言或 home-hosted 网页面板管理自托管服务。让 dsh 搭建 Gitea、Jellyfin 或 Docker Compose 应用栈，查看实时日志、重启服务，并按操作类型设置智能体审批权限。支持 dsh web 与应用开机自启、健康检查和故障自动重启。使用 dsh 远程连接时，可选择局域网或 VPN 地址、添加受信任的域名，并在面板中配置反向代理、自动 HTTPS 和动态 DNS（DDNS），通过私有网络或互联网访问 dsh web。"

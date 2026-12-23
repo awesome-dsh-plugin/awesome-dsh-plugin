@@ -1,0 +1,7 @@
+url: https://github.com/Cyrus0719/dsh-pet-remielle
+name: Cyrus0719/dsh-pet-remielle
+category: fun
+icon: https://raw.githubusercontent.com/Cyrus0719/dsh-pet-remielle/main/docs/pet.png
+description:
+  en: A transparent always-on-top desktop pet for Windows that plays 754 native-resolution animation frames and talks to a real DSH agent session on the desktop, with images and emoji, Markdown replies, a resizable chat card, AI next-step suggestions and a self-healing watchdog.
+  zh: 常驻 Windows 桌面的透明置顶桌宠，754 帧原分辨率动画，能在桌面上直接和真实 DSH 智能体会话对话，支持图片与 emoji、Markdown 回复、可拖动调整大小的聊天卡片、AI 下一步建议，卡住后自动重建窗口恢复。

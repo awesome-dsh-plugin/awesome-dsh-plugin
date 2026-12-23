@@ -1,0 +1,8 @@
+url: https://github.com/veritaswiki/dsh-evolution
+name: veritaswiki/dsh-evolution
+category: skill
+description:
+  en: 'Closed-loop skill self-evolution for DSH: reviews finished turns, distills reusable experience into skill drafts, runs four code-level gates, and waits for approval before writing; every write is recorded in a SHA-256 ledger with single-entry rollback, and drafts are grouped for Tidy review in a desktop workbench or mobile PWA.'
+  zh: 'DSH 闭环技能自进化：回合结束后复盘会话，把经验蒸馏成技能草稿，经四道代码级闸门校验后等你批示再落盘；每次写入都记入 SHA-256 账本，支持按单条回滚，草稿可在桌面工作台或手机 PWA 中按 Tidy 分组审阅。'
+icon: https://raw.githubusercontent.com/veritaswiki/dsh-evolution/main/assets/icon-180.png
+tarball: https://github.com/veritaswiki/dsh-evolution/releases/latest/download/dsh-evolution.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/SleepEggTart/dsh-dev-wrapped
+name: SleepEggTart/dsh-dev-wrapped
+category: usage
+description:
+  en: 'Turns local DSH and Claude Code session logs into a Spotify Wrapped-style year-in-review with statistics, badges, a developer personality, yearly comparison, and a shareable single-file HTML report.'
+  zh: '本地解析 DSH 与 Claude Code 会话日志，生成 Spotify Wrapped 式逐屏年度回顾，包含统计、徽章、开发者人格、年度对比与可分享的单文件 HTML 报告。'

@@ -1,0 +1,8 @@
+url: https://github.com/zeki520/dsh-download-nexus
+name: zeki520/dsh-download-nexus
+category: tools
+tarball: https://github.com/zeki520/dsh-download-nexus/releases/download/v0.7.0/dsh-download-nexus-0.7.0.tgz
+icon: https://raw.githubusercontent.com/zeki520/dsh-download-nexus/main/assets/icon/icon-128.png
+description:
+  en: 'Unified download entry for DeepSeek Harness: one download tool routes each target to Motrix/aria2, built-in direct HTTP, yt-dlp or the HuggingFace CLI, and blocks shell write commands such as curl -o so every download stays trackable. Version 0.7.0 runs all four engines on one background task runtime with stable task references, a durable task ledger that survives reload, and a separate download operations center for overview, live tasks and history.'
+  zh: '统一下载入口：一个 download 工具按目标把下载路由到 Motrix/aria2、内置直连、yt-dlp 与 HuggingFace CLI，并把 curl -o 这类 shell 写盘命令拦下来，让每次下载都可追踪。0.7.0 让四个引擎共用同一个后台任务运行时，返回稳定的 task_ref，任务账本持久化、重载后仍可恢复，并新增独立的下载任务中心，提供总览、实时任务与历史诊断。'

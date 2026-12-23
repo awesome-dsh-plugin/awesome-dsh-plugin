@@ -1,0 +1,6 @@
+url: https://github.com/Ansellwan/DSH-Custom-Wallpaper
+name: Ansellwan/DSH-Custom-Wallpaper
+category: theme
+description:
+  en: "Sets any local image as the DeepSeek Harness Web client wallpaper, with a fill-mode picker (fill / fit / tile / center) and five real-time sliders for wallpaper opacity, surface translucency, dimming, scrim and scrim blur; the settings page lives in DSH Settings under Wallpaper and also accepts drag-in, file pick and panel-scoped Ctrl+V paste; images are downscaled to a 2560px long edge before storage in localStorage."
+  zh: "把本机任意图片设为 DSH Web 客户端壁纸：铺满方式四选一，另有五个滑杆实时调节壁纸不透明度、界面通透度、压暗、压底薄纱与薄纱虚化；设置页内置于「设置 → 壁纸」，支持拖入、选图与仅在面板内生效的 Ctrl+V 粘贴换图；图片入库前压到长边 2560px，存本机 localStorage。"

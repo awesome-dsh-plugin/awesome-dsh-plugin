@@ -1,0 +1,7 @@
+url: https://github.com/1122438/We-Plugin2/tree/main/dsh-world-tree
+name: 1122438/We-Plugin2#dsh-world-tree
+category: memory
+description:
+  en: 'Private knowledge base for DeepSeek Harness: plain Markdown files under ~/.dsh/knowledge, searched with SQLite FTS5 and Chinese bigrams via four model tools (kb_search, kb_read, kb_write, kb_outline). Supports entry and source-text cards, a settings page for editing, category filtering and blocking, a per-conversation switch, citations, and a bundled knowledge-organizing preset.'
+  zh: DeepSeek Harness 的本地私有知识库：真值是 ~/.dsh/knowledge 下的 Markdown 文件，用 SQLite FTS5 与中文 bigram 检索，提供 kb_search / kb_read / kb_write / kb_outline 四个工具；支持条目与原文两种卡片、可编辑、按类目筛选和屏蔽的设置页、会话级开关、引用，以及内置的「知识库整理」预设。
+tarball: https://github.com/1122438/We-Plugin2/releases/download/v1.1.0/dsh-world-tree-1.1.0.tgz

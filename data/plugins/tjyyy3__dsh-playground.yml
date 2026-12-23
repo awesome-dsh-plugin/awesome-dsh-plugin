@@ -1,0 +1,6 @@
+url: https://github.com/tjyyy3/dsh-playground
+name: tjyyy3/dsh-playground
+category: workflow
+description:
+  en: "Bohrium Playground workbench for DSH: browse challenges, dispatch tasks through a workspace controller or subagents, and track submissions and scores."
+  zh: "DSH 的 Bohrium Playground 比赛工作台：浏览赛题，通过工作区主控或子智能体分派任务，并查看提交历史与评分。"

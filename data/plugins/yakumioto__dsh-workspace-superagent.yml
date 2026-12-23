@@ -1,0 +1,6 @@
+url: https://github.com/yakumioto/dsh-workspace-superagent
+name: yakumioto/dsh-workspace-superagent
+category: workflow
+description:
+  en: 'Binds DSH workspaces to Git repositories and IM bots, turning messages into Issues, Worker Runs and pull requests for human review. Note: registers HTTP routes without DSH route admission.'
+  zh: 将 DSH 工作区绑定到 Git 仓库与 IM 机器人，把消息转成 Issue、Worker Run 与待人工评审的 Pull Request。注：注册了未接入 DSH 路由准入的 HTTP 路由。

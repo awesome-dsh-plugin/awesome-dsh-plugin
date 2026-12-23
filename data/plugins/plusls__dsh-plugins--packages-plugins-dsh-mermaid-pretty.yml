@@ -1,0 +1,7 @@
+url: https://github.com/plusls/dsh-plugins/tree/main/packages/plugins/dsh-mermaid-pretty
+name: plusls/dsh-plugins#dsh-mermaid-pretty
+category: docs
+icon: https://raw.githubusercontent.com/plusls/dsh-plugins/main/packages/plugins/dsh-mermaid-pretty/icon-180.png
+description:
+  en: Renders Mermaid code blocks as diagrams, flowcharts and charts in DSH, with light/dark themes, source view, image copy and download, fullscreen zoom and pan.
+  zh: 在 DSH 会话中把 Mermaid 代码块渲染成 ChatGPT 风格图表和流程图，支持亮色和暗色主题、查看源码、复制图片、下载图片、全屏查看、缩放与拖动。

@@ -1,0 +1,7 @@
+url: https://github.com/Ganttfly/dsh-prompt-pool/tree/main/plugin
+name: Ganttfly/dsh-prompt-pool#plugin
+category: ui
+icon: https://raw.githubusercontent.com/Ganttfly/dsh-prompt-pool/main/docs/brand/png/queue-mark-256.png
+description:
+  en: 'Annotate a long conversation in place, turn the marks into prompts, and keep them ready to send in order.'
+  zh: '长会话里就地批注，勾选的批注一键汇总成提示词；常用指令存进池子，按顺序随时发送。'

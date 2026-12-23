@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/payslip-payroll-split-payslice/tree/main/packages/harness
+name: gifts1912/payslip-payroll-split-payslice#工资条拆分-工资表加密-一人一表
+category: tools
+description:
+  en: 'Payslip generator: split an Excel payroll sheet into one password-protected payslip per employee, with email drafts and total checks. Salary data stays local.'
+  zh: '工资条拆分与加密：把工资表（.xlsx）按人拆成工资条，每份单独加打开密码，生成逐人邮件草稿，核对人数和合计；隐藏列、批注、别人的数据不带进单人文件。只在本机处理，工资不经过 AI。'
+icon: https://raw.githubusercontent.com/gifts1912/payslip-payroll-split-payslice/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/payslip-payroll-split-payslice/releases/download/v0.1.9/dsh-payslip-payroll-split-payslice-0.1.9.tgz

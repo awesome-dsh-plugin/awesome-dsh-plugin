@@ -2,5 +2,5 @@ url: https://github.com/chen731215-dev/dsh-tavern-v2
 name: chen731215-dev/dsh-tavern-v2
 category: fun
 description:
-  en: 'Tavern management panel for DeepSeek Harness: character cards, worldbooks and presets with per-session isolation, memory summaries, a character relationship web, one-click plot options and an NSFW mode. The full experience also needs the companion plugins dsh-muv-engine and dsh-muv-table, which render the status bar, the plot options and the variable tables. Card-provided status bars, variable folds and option cards now render inside a sandboxed iframe, so card styles no longer leak into the host UI.'
-  zh: '酒馆管理面板：多角色卡、多世界书、多预设与会话级隔离，记忆总结、角色关系网、剧情选项一键发送，另有 NSFW 模式。完整效果需同时安装伴生插件 dsh-muv-engine 与 dsh-muv-table，用于渲染状态栏、剧情选项与变量表格。角色卡自带的状态栏 / 变量折叠 / 选项卡片在沙盒 iframe 中渲染，卡内样式不再外溢到宿主界面。'
+  en: 'Archived v2 line of the tavern management panel, kept for history only: character cards, worldbooks and presets with per-session isolation, memory summaries, a character relationship web and one-click plot options; the status bar and variable tables needed the companion plugins dsh-muv-engine and dsh-muv-table, which are now built into v3. New installs should use chen731215-dev/dsh-tavern-v3. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 酒馆管理面板的 v2 归档线，仅作历史留存：多角色卡、多世界书、多预设与会话级隔离，记忆总结、角色关系网与剧情选项一键发送；状态栏与变量表格当时需搭配 dsh-muv-engine 与 dsh-muv-table，这两个插件现已并入 v3。新装请使用 chen731215-dev/dsh-tavern-v3。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/bit0620/dsh-worldquant
+name: bit0620/dsh-worldquant
+category: tools
+description:
+  en: 'WorldQuant BRAIN MCP bridge for DeepSeek Harness with a preflight tool and a read-only-first alpha research workflow.'
+  zh: '把 WorldQuant BRAIN MCP 接入 DeepSeek Harness，提供配置自检和只读优先的 Alpha 研究工作流。'

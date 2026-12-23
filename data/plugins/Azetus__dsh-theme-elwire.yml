@@ -1,0 +1,7 @@
+url: https://github.com/Azetus/dsh-theme-elwire
+name: Azetus/dsh-theme-elwire
+category: theme
+description:
+  en: 'Electroluminescent (EL) retro theme for the DSH Web UI — warm-black panels, amber or gold filament type, blooming glow and an always-dark palette. Font and layout stay untouched; an optional CRT-style layer adds scanlines in three intensities and a sweeping band.'
+  zh: 'DSH Web UI 的电致发光（EL）复古主题：暖黑面板、琥珀或金黄灯丝字形、外溢辉光，固定深色。字体与布局保持原样；可选的 CRT 风格「屏幕痕迹」层提供三档扫描线与扫过光带。'
+icon: https://raw.githubusercontent.com/Azetus/dsh-theme-elwire/main/assets/icon-market.png

@@ -1,0 +1,7 @@
+url: https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub
+name: Sunset-Bound/dsh-workbuddy-trae-hub
+category: model
+tarball: https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub/releases/download/v1.1.1/dsh-channel-hub-1.1.1.tgz
+description:
+  en: 'Manage multiple WorkBuddy and Trae accounts, monitor streaming performance, and schedule sessions in DeepSeek Harness. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 中管理多个 WorkBuddy 和 Trae 账号，监控流式响应性能并调度会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

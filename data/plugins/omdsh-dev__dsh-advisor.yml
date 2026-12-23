@@ -2,5 +2,5 @@ url: https://github.com/omdsh-dev/dsh-advisor
 name: omdsh-dev/dsh-advisor
 category: workflow
 description:
-  en: Pair a second model that passively reviews each turn and injects notes.
-  zh: 搭配一个副模型，每轮被动审查并注入见解。
+  en: Pair a second model that passively reviews each turn with notes and predicts your next prompt.
+  zh: 搭配一个副模型，在每轮对话中被动注入见解并预测下一步提示词。

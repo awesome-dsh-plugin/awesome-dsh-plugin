@@ -1,0 +1,7 @@
+url: https://github.com/dodokeke/dsh-emotion-voice
+name: dodokeke/dsh-emotion-voice
+category: voice
+description:
+  en: 'Streaming text-to-speech for DeepSeek Harness: reads the latest reply aloud with a cloned Breeze (ElevenLabs-compatible) voice, five keyless preset voices when no key is set, sentence-level emotion shaping, and playback that starts after the first sentence is synthesized. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 的流式语音朗读：用 Breeze（ElevenLabs 兼容）账号里的复刻音色朗读最新回复，没有 Key 时退回五个免 Key 预设音色，按句子调整语气，第一句合成完就开始播放。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/dodokeke/dsh-emotion-voice/main/docs/icon-180.png

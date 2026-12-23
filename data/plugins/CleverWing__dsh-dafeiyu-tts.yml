@@ -1,0 +1,6 @@
+url: https://github.com/CleverWing/dsh-dafeiyu-tts
+name: CleverWing/dsh-dafeiyu-tts
+category: voice
+description:
+  en: Cloud text-to-speech for DSH with per-session voices, automatic read-aloud that can skip code blocks, and tools for song requests and quota checks. Requires a paid DaFeiYu TTS API key.
+  zh: 为 DSH 提供大肥鱼云端语音合成，支持按会话选择音色、自动朗读时跳过代码块、点歌翻唱和查询额度，需自备大肥鱼 TTS 付费 API Key。

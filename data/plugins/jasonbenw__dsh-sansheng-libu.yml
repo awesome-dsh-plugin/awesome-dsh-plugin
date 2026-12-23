@@ -1,0 +1,8 @@
+url: https://github.com/jasonbenw/dsh-sansheng-libu
+name: jasonbenw/dsh-sansheng-libu
+category: workflow
+description:
+  en: A multi-agent workspace for drafting tasks, tracking parallel departments, comparing Word revisions and comments, and signing off on deliverables.
+  zh: 三省六部多智能体工作台，支持朝堂下旨、君臣密奏、六部并行协作、御案看板、Word 多轮修订与长批注核阅、签收定稿和交付打包。
+icon: https://raw.githubusercontent.com/jasonbenw/dsh-sansheng-libu/main/assets/icon-180.png
+tarball: https://github.com/jasonbenw/dsh-sansheng-libu/releases/download/v3.0.0/dsh-sansheng-libu-3.0.0.tgz

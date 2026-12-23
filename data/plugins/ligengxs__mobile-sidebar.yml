@@ -1,0 +1,7 @@
+url: https://github.com/ligengxs/mobile-sidebar
+name: ligengxs/mobile-sidebar
+category: ui
+icon: https://raw.githubusercontent.com/ligengxs/mobile-sidebar/main/assets/icon-180.png
+description:
+  en: Collapses the left sidebar to zero width with a headerless-view reopen toggle and configurable brand hiding; on mobile (<768px) turns it into an auto-dismissing full-width drawer and reflows Settings into a single-column layout with top tabs.
+  zh: 左侧边栏收起后不占空间（支持无对话头部兜底展开与品牌区隐藏），手机端将侧边栏转为自动收起的全宽抽屉，并将「设置」弹层重排为带顶部标签栏的单列布局。

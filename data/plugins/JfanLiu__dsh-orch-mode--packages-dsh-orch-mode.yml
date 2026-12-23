@@ -1,0 +1,7 @@
+url: https://github.com/JfanLiu/dsh-orch-mode/tree/main/packages/dsh-orch-mode
+name: JfanLiu/dsh-orch-mode#dsh-orch-mode
+category: workflow
+icon: https://raw.githubusercontent.com/JfanLiu/dsh-orch-mode/main/assets/icon-180.png
+description:
+  en: 'Orchestrator preset with a planner/executor split (up to 12 persistent executors), read-only planner policy guard, event-driven non-blocking handoffs, team board and direct chat, and Freehand-style working-set context management.'
+  zh: '编排者预设：编排与执行分离（最多 12 名持久执行者）、编排者只读策略门控、事件驱动非阻塞交付、执行者看板与独立私聊，以及 Freehand 式工作集上下文管理。'

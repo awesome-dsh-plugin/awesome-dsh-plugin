@@ -1,0 +1,7 @@
+url: https://github.com/HanEightTurtle/dsh-plugin-plain-session-id
+name: HanEightTurtle/dsh-plugin-plain-session-id
+category: session
+description:
+  en: Strips a leading prefix from the DSH session id providers receive and lets seeded subagents and conversation forks reuse their lineage's prompt-cache key.
+  zh: 去掉发给模型提供方的 DSH 会话 id 前缀，并让种子子代理与对话分叉复用其谱系的提示缓存键。
+icon: https://raw.githubusercontent.com/HanEightTurtle/dsh-plugin-plain-session-id/main/assets/icon-180.png

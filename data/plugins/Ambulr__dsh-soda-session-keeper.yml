@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-session-keeper
+name: Ambulr/dsh-soda-session-keeper
+category: session
+description:
+  en: 'Session keeper for DeepSeek Harness: per-session idle auto-wake plus session watching with memory-change notices injected at turn start, a boot self-check for overdue audit and marketplace follow-ups, and nudges to write a summary.'
+  zh: '会话看护：按会话开关的空闲自动唤醒 + 看护（回合开头注入记忆变更提醒、开局报告超期的体检与市场跟进、超时催写总结）。'

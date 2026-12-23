@@ -1,0 +1,7 @@
+url: https://github.com/3shisan3/dsh-plugin-model-deck
+name: 3shisan3/dsh-plugin-model-deck
+category: model
+description:
+  en: Choose subscription accounts on the usage dashboard or use read-only native Codex in the main chat (experimental, Windows x64; MIT-NC, noncommercial only).
+  zh: 在用量看板选择订阅账号，或在主聊天续接只读原生 Codex 会话（实验功能限 Windows x64；MIT-NC，仅限非商业用途）。
+tarball: https://github.com/3shisan3/dsh-plugin-model-deck/releases/download/v0.4.2/dsh-plugin-model-deck-0.4.2.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/owenkang/dsh-deveco-code
+name: owenkang/dsh-deveco-code
+category: dev
+description:
+  en: "Adds DevEco Code's HarmonyOS agent capability to DSH: six bundled skills, the ArkTS ruleset, five devecocli tools, the spec_write artifact tool, and five agent presets."
+  zh: '为 DSH 引入 DevEco Code 的 HarmonyOS 智能体能力：六个技能、ArkTS 规则集、五个 devecocli 工具、spec_write 产物工具与五个 agent 预设。'
+icon: https://raw.githubusercontent.com/owenkang/dsh-deveco-code/main/icon-180.png

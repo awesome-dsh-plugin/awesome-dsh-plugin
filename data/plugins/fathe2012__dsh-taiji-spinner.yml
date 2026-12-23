@@ -1,0 +1,7 @@
+url: https://github.com/fathe2012/dsh-taiji-spinner
+name: fathe2012/dsh-taiji-spinner
+category: ui
+icon: https://raw.githubusercontent.com/fathe2012/dsh-taiji-spinner/main/assets/icon.png
+description:
+  en: "Replaces DeepSeek Harness ongoing spinners with a rotating taiji (yin-yang) disc."
+  zh: "把 DeepSeek Harness 的进行中转圈动画换成匀速旋转的太极图（阴阳鱼）。"

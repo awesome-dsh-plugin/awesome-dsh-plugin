@@ -1,0 +1,8 @@
+url: https://github.com/yookee0323/dsh-stock-signal
+name: yookee0323/dsh-stock-signal
+category: market
+icon: https://raw.githubusercontent.com/yookee0323/dsh-stock-signal/main/docs/icon-180.png
+description:
+  en: 'Technical buy and sell signals for A-share, Hong Kong and US tickers: MA, MACD, KDJ, BOLL, volume and divergence rules scored into one verdict, with an entry range, stop, targets and the ticker’s own past hit rate, shown in a sidebar K-line board and available as one chat tool. Read-only delayed close data; it never places orders. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: A 股、港股、美股的买卖点分析：把均线、MACD、KDJ、BOLL、量价与背离规则打成一个结论，给出参考区间、止损、目标与该票历史胜率，配侧边栏 K 线看板和对话工具。只读延时收盘数据，不下单。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/yookee0323/dsh-stock-signal/releases/download/v0.1.0/dsh-stock-signal-0.1.0.tgz

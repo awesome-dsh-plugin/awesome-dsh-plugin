@@ -1,0 +1,7 @@
+url: https://github.com/1122438/We-Plugin3/tree/main/dsh-session-recycle-bin
+name: 1122438/We-Plugin3#dsh-session-recycle-bin
+category: session
+description:
+  en: "Session recycle bin for DeepSeek Harness: a deleted session is moved into a restorable bin instead of being erased, with configurable retention and automatic cleanup; a batch mode adds per-row checkboxes, press-and-drag range selection and per-workspace group selection for moving many sessions at once. Merges dsh-session-purge 0.5.11 with a batch layer and targets DSH 0.3.0-rc.4."
+  zh: "DeepSeek Harness 的会话回收站：删掉的会话被移入可复原的回收站而不是直接抹掉，可设保留时长并自动清理；批量模式支持逐行勾选、按住拖选、按工作区分组全选后一次移入。由 dsh-session-purge 0.5.11 与批量层合并，适配 DSH 0.3.0-rc.4。"
+tarball: https://github.com/1122438/We-Plugin3/releases/download/v1.0.1/dsh-session-recycle-bin-1.0.1.tgz

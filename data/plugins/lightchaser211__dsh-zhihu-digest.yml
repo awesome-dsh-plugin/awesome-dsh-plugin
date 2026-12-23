@@ -1,0 +1,6 @@
+url: https://github.com/lightchaser211/dsh-zhihu-digest
+name: lightchaser211/dsh-zhihu-digest
+category: tools
+description:
+  en: Reads Zhihu collections of yourself or public users after login, lets you select specific articles or whole collections, and generates evidence-checked brief, normal or detailed reading reports with citation-based Q&A, report cleanup and built-in content-safety review.
+  zh: 连接知乎账号后读取自己或指定用户的公开收藏夹，勾选具体文章或整夹，生成精简、正常或详尽的阅读报告，支持引用文章问答、历史报告清理与内容安全审核。

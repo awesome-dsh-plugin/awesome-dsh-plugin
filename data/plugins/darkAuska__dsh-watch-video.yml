@@ -1,0 +1,6 @@
+url: https://github.com/darkAuska/dsh-watch-video
+name: darkAuska/dsh-watch-video
+category: voice
+description:
+  en: "A dsh-watch-video fork with local media transcription, clickable Bilibili timestamps, and study notes with transcript coverage checks."
+  zh: "dsh-watch-video 的 fork，支持本地媒体转录、B 站字幕时间戳跳转，以及带逐字稿覆盖检查的学习笔记。"

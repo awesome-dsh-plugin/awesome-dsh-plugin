@@ -1,0 +1,6 @@
+url: https://github.com/nuscior/dsh-archive-fold
+name: nuscior/dsh-archive-fold
+category: ui
+description:
+  en: Keeps each workspace's archived conversations in an Archived fold at the end of that workspace's section, instead of mixing them into the normal session list.
+  zh: 把每个工作区里被归档的会话收进该工作区末尾的「已归档」折叠行，不再混进正常会话列表。

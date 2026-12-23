@@ -1,0 +1,7 @@
+url: https://github.com/Ethereal-Space-one/long-task-runbook
+name: Ethereal-Space-one/long-task-runbook
+category: workflow
+description:
+  en: Helps agents resume interrupted work from verified checkpoints and stop at the agreed review point.
+  zh: 帮助智能体从核验过的检查点接手中断任务，并在约定的复核点停下。
+tarball: https://github.com/Ethereal-Space-one/long-task-runbook/releases/download/v0.4.0/long-task-runbook-dsh-0.4.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/simons-jiang/dsh-ide-window
+name: simons-jiang/dsh-ide-window
+category: ui
+icon: https://raw.githubusercontent.com/simons-jiang/dsh-ide-window/main/assets/icon-180.png
+description:
+  en: 'Code workspace for the DSH centre panel: workspace file tree, editor tabs, live-updating source with syntax colours, LSP navigation and a screenshot editor; the left navigation column hides while it is open.'
+  zh: '把 DSH 中央面板变成代码工作区：工作区文件树、编辑标签页、带语法高亮的实时源码、LSP 跳转与截图编辑器；打开时自动收起左侧导航栏。'

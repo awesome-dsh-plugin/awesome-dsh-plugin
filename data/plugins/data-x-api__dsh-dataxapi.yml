@@ -1,0 +1,6 @@
+url: https://github.com/data-x-api/dsh-dataxapi
+name: data-x-api/dsh-dataxapi
+category: tools
+description:
+  en: 'Connects DataXAPI''s remote MCP server through DSH''s own MCP client (five tools: find, describe, call, read_more, account) and adds a skill for reading public data from Douyin, Xiaohongshu, WeChat Official Accounts, Weibo, Bilibili, Zhihu, TikTok, YouTube and other platforms. Finding an endpoint and its price needs no key; calls read DATAXAPI_API_KEY from the environment.'
+  zh: '通过 DSH 自带的 MCP 客户端接入 DataXAPI 远程 MCP（五个工具：find、describe、call、read_more、account），并附带一个技能，读取抖音、小红书、微信公众号、微博、B站、知乎、TikTok、YouTube 等平台的公开数据。查接口和价格不需要 Key，真正调用从环境变量 DATAXAPI_API_KEY 读取。'

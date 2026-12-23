@@ -1,0 +1,6 @@
+url: https://github.com/efef3/dsh-echo-guard
+name: efef3/dsh-echo-guard
+category: session
+description:
+  en: Strips standalone filler words out of the model-visible reasoning history and keeps the rest verbatim, with the assistant still the author.
+  zh: 把思考里单独成句的收束词从模型可见历史里删掉，其余原文照录，署名不变。

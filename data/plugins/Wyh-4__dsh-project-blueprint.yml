@@ -1,0 +1,6 @@
+url: https://github.com/Wyh-4/dsh-project-blueprint
+name: Wyh-4/dsh-project-blueprint
+category: dev
+description:
+  en: 'Adds a blueprint tool that records a project structure and an execution-logic diagram before DeepSeek Harness writes any program.'
+  zh: '新增 blueprint 工具，在 DeepSeek Harness 编写任何程序之前记录项目结构与执行逻辑图。'

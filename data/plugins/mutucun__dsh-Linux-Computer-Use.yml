@@ -1,0 +1,8 @@
+url: https://github.com/mutucun/dsh-Linux-Computer-Use
+name: mutucun/dsh-Linux-Computer-Use
+category: tools
+icon: https://raw.githubusercontent.com/mutucun/dsh-Linux-Computer-Use/main/assets/icon-180.png
+description:
+  en: 'Linux desktop Computer Use for DeepSeek Harness: native niri, Sway and Hyprland adapters, generic Wayland, X11 and xdg-desktop-portal, AT-SPI actions, the official DSH cua provider, and live desktop sessions.'
+  zh: '让 DeepSeek Harness 观察和操作 Linux 桌面：原生支持 niri、Sway、Hyprland，兼容通用 Wayland、X11 与 xdg-desktop-portal，支持 AT-SPI 控件动作、官方 DSH cua provider 与实时桌面会话。'
+tarball: https://github.com/mutucun/dsh-Linux-Computer-Use/releases/download/v0.10.0/dsh-linux-computer-use-0.10.0.tgz

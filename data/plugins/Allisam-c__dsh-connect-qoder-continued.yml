@@ -1,0 +1,7 @@
+url: https://github.com/Allisam-c/dsh-connect-qoder-continued
+name: Allisam-c/dsh-connect-qoder-continued
+category: model
+description:
+  en: 'Community-maintained continuation of dingminhua/dsh-connect-qoder (MIT), kept alive for Qoder paid users after the upstream project stopped being maintained. Every HTTP route asks the host admission gate ctx.connection.admit before its handler runs, and a host without that service registers no routes at all, so untrusted or unauthenticated callers are refused.'
+  zh: 'dingminhua/dsh-connect-qoder（MIT）的社区续维护分支，在上游停更后为 Qoder 付费用户继续维护。每条 HTTP 路由都在 handler 之前先问宿主准入 ctx.connection.admit，宿主没挂该 service 时一条路由都不注册，不可信或未认证的调用会被拒绝。'
+icon: https://raw.githubusercontent.com/Allisam-c/dsh-connect-qoder-continued/main/icons/dsh-connect-qoder-128.png

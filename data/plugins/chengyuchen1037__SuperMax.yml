@@ -1,0 +1,7 @@
+url: https://github.com/chengyuchen1037/SuperMax
+name: chengyuchen1037/SuperMax
+category: workflow
+description:
+  en: Multi-round review and refinement plugin for DeepSeek Harness with automatic max reasoning effort and independent subagent checks.
+  zh: 面向 DeepSeek Harness 的多轮审阅交付插件，自动开启最高思考深度并经由独立子智能体逐轮验收修正。
+icon: https://raw.githubusercontent.com/chengyuchen1037/SuperMax/main/docs/assets/icon-256.png

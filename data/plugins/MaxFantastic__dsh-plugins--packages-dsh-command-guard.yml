@@ -1,0 +1,8 @@
+url: https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-command-guard
+name: MaxFantastic/dsh-plugins#dsh-command-guard
+category: security
+icon: https://raw.githubusercontent.com/MaxFantastic/dsh-plugins/main/packages/dsh-command-guard/assets/icon.png
+tarball: https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-command-guard-v0.1.0/dsh-command-guard-0.1.0.tgz
+description:
+  en: Command-level security guard with read-only auto-allow, high-risk and sensitive-path hard-deny, live rule tester, and post-edit auto-verification.
+  zh: 命令级安全守卫插件，支持只读白名单自动放行、高危指令与敏感凭据路径硬拦截、实时规则演练及改后自动校验。

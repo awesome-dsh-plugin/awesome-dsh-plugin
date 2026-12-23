@@ -1,0 +1,6 @@
+url: https://github.com/Leibgo/dsh-dreaming-memory
+name: Leibgo/dsh-dreaming-memory
+category: memory
+description:
+  en: Reads past DSH session logs incrementally, redacts secrets and uses an OpenAI-compatible LLM to extract structured long-term memories into a local index.json; user preferences are injected once per session within a size budget, project memories are injected per turn only when strict BM25 or embedding retrieval clears a relevance threshold, and a memory_search tool queries the whole store. Requires a Python 3.11+ venv set up by hand in the plugin directory.
+  zh: 增量读取 DSH 历史会话日志，脱敏后用 OpenAI 兼容 LLM 抽取结构化长期记忆写入本地 index.json；用户偏好在每个会话按预算注入一次，项目类记忆仅在严格的 BM25 或向量检索过相关性门槛时按轮注入，另提供查全库的 memory_search 工具。需在插件目录手动建 Python 3.11+ 虚拟环境。

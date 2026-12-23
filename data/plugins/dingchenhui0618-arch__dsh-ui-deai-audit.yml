@@ -1,0 +1,6 @@
+url: https://github.com/dingchenhui0618-arch/dsh-ui-deai-audit
+name: dingchenhui0618-arch/dsh-ui-deai-audit
+category: ui
+description:
+  en: 'A mechanical delivery gate for the six anti-AI-slop UI rules on real HTML/CSS/TSX artifacts: 4/8pt spacing only, no large gradients, no emoji icons, explicit named fonts, informative copy, and the six colour tokens (bg/surface/border/text/muted/accent) before component colours. Reports file:line findings with source snippets and fixes, embeds a real headless-browser screenshot, and ships a zero-dependency CLI, an agent tool and a conversation-view panel. Offline; no credentials. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把六条去 AI 味硬门槛做成能跑的交付检查器：对真实 HTML/CSS/TSX 检查 4/8pt 间距、大面积渐变、emoji 图标、显式具名字体、信息型文案，以及 bg/surface/border/text/muted/accent 六个颜色 token。报告带文件行号、原始片段与改法，并内嵌真实浏览器截图；提供零依赖 CLI、agent 工具与会话视图面板。离线运行，不需要凭据。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
