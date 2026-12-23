@@ -1,0 +1,6 @@
+url: https://github.com/mumu1001ai-jpg/dsh-skydive-voice
+name: mumu1001ai-jpg/dsh-skydive-voice
+category: voice
+description:
+  en: 'Windows voice control for DSH with local X-ASR streaming/offline recognition, optional locally imported Qwen3-ASR / GLM-ASR models, wake word and long-term memory, WASAPI-loopback/WebRTC-AEC media isolation, current-app music search and playback, OCR-assisted desktop actions, sticky foreground-app context, and whitelisted Windows actions.'
+  zh: 'Windows 语音控制插件：本地 X-ASR 流式/离线识别，可选本地导入的 Qwen3-ASR / GLM-ASR 模型，支持唤醒词和长记忆、基于 WASAPI 回环与 WebRTC AEC 的媒体声源隔离、当前应用内音乐搜索与播放、OCR 辅助的桌面操作、持续锁定的前台应用上下文与白名单 Windows 动作。'
