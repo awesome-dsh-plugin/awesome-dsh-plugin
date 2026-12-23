@@ -1,0 +1,5 @@
+url: https://github.com/unera/dshcli
+name: unera/dshcli
+category: tools
+description:
+  en: 'Control a running DSH host from outside the browser: a plugin opens a unix socket speaking MCP (JSON-RPC 2.0) and the bundled dshcli CLI talks to it to manage sessions, send messages and notes, read history with attachments, inspect the prompt, list and invoke agent tools, and watch host hooks; the same command set is also a native model-facing tool, and `dshcli mcp` bridges the socket to any stdio MCP client.'
