@@ -1,0 +1,8 @@
+url: https://github.com/liryu631263/dsh-moonfox-boot
+name: liryu631263/dsh-moonfox-boot
+category: ui
+description:
+  en: 'Unofficial fan-made Hsin the Moon Fox boot animation for DeepSeek Harness, using two AI-generated fan-art images and local procedural effects.'
+  zh: '非官方《鸣潮》心月狐同人开机动画，使用两张 AI 同人图与本地程序化特效。'
+icon: https://raw.githubusercontent.com/liryu631263/dsh-moonfox-boot/main/assets/listing/icon-180.png
+tarball: https://github.com/liryu631263/dsh-moonfox-boot/releases/latest/download/dsh-moonfox-boot.tgz
