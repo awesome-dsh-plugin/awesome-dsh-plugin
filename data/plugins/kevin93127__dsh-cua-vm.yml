@@ -1,0 +1,7 @@
+url: https://github.com/kevin93127/dsh-cua-vm
+name: kevin93127/dsh-cua-vm
+category: tools
+icon: https://raw.githubusercontent.com/kevin93127/dsh-cua-vm/main/assets/icon-180.png
+description:
+  en: 'Computer Use backend that runs DSH screen capture, UI automation, mouse, keyboard and clipboard operations inside a dedicated Windows 11 Hyper-V VM, starts the VM on demand, adds a "CUA VM" settings page with a one-click setup session, and restores host CUA when uninstalled. Requires a prepared Windows 11 Hyper-V guest and administrator rights; Windows only.'
+  zh: '把 DSH 的自动电脑操作（截图、UI 自动化、鼠标、键盘与剪贴板）限定在独立的 Windows 11 Hyper-V 虚拟机内执行；支持按需启动 VM、设置页「CUA 虚拟机」与一键配置会话，卸载插件后恢复宿主 CUA。需要预先准备 Windows 11 Hyper-V guest 与管理员权限，仅支持 Windows。'
