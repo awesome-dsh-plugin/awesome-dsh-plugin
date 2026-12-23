@@ -2,6 +2,6 @@ url: https://github.com/eric1145149190/dsh-cpce-portal
 name: eric1145149190/dsh-cpce-portal
 category: tools
 description:
-  en: "Connects DeepSeek Harness to CPCE Webmail, My.SPEED, Blackboard Learn and the CPCE library through 66 tools; Blackboard writes are off by default."
-  zh: "通过 66 个工具把 CPCE 的 Webmail、My.SPEED、Blackboard Learn 与图书馆接入 DeepSeek Harness；默认不开放 Blackboard 写入。"
+  en: "A community DeepSeek Harness plugin for CPCE students: read Webmail, check My.SPEED timetable, exams and grades, browse Blackboard course materials, and search the CPCE library and past papers in one chat."
+  zh: "给 CPCE 学生的社群 DeepSeek Harness 插件：在同一个对话里查 Webmail、My.SPEED 课表、考试与成绩，看 Blackboard 课件，搜图书馆馆藏与历年试卷。"
 icon: https://raw.githubusercontent.com/eric1145149190/dsh-cpce-portal/main/assets/icon-180.png
