@@ -1,0 +1,7 @@
+url: https://github.com/dongshishuinian/dsh-thinking-process-colors
+name: dongshishuinian/dsh-thinking-process-colors
+category: ui
+tarball: https://github.com/dongshishuinian/dsh-thinking-process-colors/releases/download/v0.2.0/dsh-thinking-process-colors-0.2.0.tgz
+description:
+  en: Colors DSH reasoning, tool activity, injected context, and Timeline task updates by category, with Settings-based color editing and custom plugin or tool rules.
+  zh: 按类别为 DSH 的思考、工具过程、上下文注入和时间线任务更新着色，支持在设置中编辑颜色以及自定义插件或工具的颜色规则。
