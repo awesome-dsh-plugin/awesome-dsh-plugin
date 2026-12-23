@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-grpc-doctor
+name: MeliodasYa/dsh-grpc-doctor
+category: dev
+description:
+  en: 'Zero-token gRPC and Protobuf contract auditor for .proto, JS/TS, Python and Go flagging missing zero UNSPECIFIED enum entries, required or unreserved removed fields, plaintext non-local channels, deadline-free RPC calls, and unbounded gRPC server sizes, with a proto3 and deadline helper generator.'
+  zh: '零 Token gRPC 与 Protobuf 契约及可靠性审计器（.proto、JS/TS、Python、Go）：揪出缺失 0 值 UNSPECIFIED 的枚举、proto2 遗留 required 或删除字段未加 reserved 保留号、非本机明文信道、无 deadline 超时调用及无限服务端帧，并生成规范 proto3 与超时客户端代码。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-grpc-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-grpc-doctor/releases/download/v0.1.0/dsh-grpc-doctor-0.1.0.tgz
