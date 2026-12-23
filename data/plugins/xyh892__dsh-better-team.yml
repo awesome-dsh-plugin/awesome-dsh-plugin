@@ -1,0 +1,7 @@
+url: https://github.com/xyh892/dsh-better-team
+name: xyh892/dsh-better-team
+category: workflow
+description:
+  en: Adds lifecycle reliability controls to DeepSeek Harness Agent Teams, including subtree stop cascades, failed-member recovery, quota/rate-limit model fallback, and stuck-task cleanup.
+  zh: 为 DeepSeek Harness 的智能团队补上生命周期可靠性控制：停止时级联收掉整棵子树，失败成员自动恢复，额度耗尽或持续限流时整树切换备用模型，并把卡住的任务放回待领。
+tarball: https://github.com/xyh892/dsh-better-team/releases/download/v1.1.2/dsh-better-team-1.1.2.tgz
