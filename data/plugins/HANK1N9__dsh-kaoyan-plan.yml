@@ -1,7 +1,7 @@
-url: https://github.com/lzhaixuexi/dsh-kaoyan-plan
-name: lzhaixuexi/dsh-kaoyan-plan
+url: https://github.com/HANK1N9/dsh-kaoyan-plan
+name: HANK1N9/dsh-kaoyan-plan
 category: workflow
 description:
   en: Postgraduate entrance exam study planner with a weekly timetable, monthly subject targets, focus logs, progress summaries and an activity calendar; all data stays on the local DSH host.
   zh: 考研学习规划工作台：用每周课表、分科月度目标、专注记录、进度汇总和学习活跃度日历安排备考，数据仅保存在本机 DSH。
-icon: https://raw.githubusercontent.com/lzhaixuexi/dsh-kaoyan-plan/main/assets/icon.png
+icon: https://raw.githubusercontent.com/HANK1N9/dsh-kaoyan-plan/main/assets/icon.png
