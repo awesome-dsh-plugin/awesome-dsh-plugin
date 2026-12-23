@@ -1,0 +1,6 @@
+url: https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant
+name: Hu-Xianying/dsh-fs-chmod-tolerant
+category: tools
+description:
+  en: "Tolerate EINVAL from fchmod and missing hard links so DSH write/edit works on WinFsp/FUSE mounts (rclone, sshfs, UNC workspaces)."
+  zh: "容忍 fchmod 的 EINVAL 与不支持硬链接的文件系统，让 DSH 的 write/edit 在 WinFsp/FUSE 挂载（rclone、sshfs、UNC 工作区）上可用。"
