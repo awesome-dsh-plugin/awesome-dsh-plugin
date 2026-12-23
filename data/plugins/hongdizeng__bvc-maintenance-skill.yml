@@ -1,0 +1,6 @@
+url: https://github.com/hongdizeng/bvc-maintenance-skill
+name: hongdizeng/bvc-maintenance-skill
+category: skill
+description:
+  en: 'Lightweight DSH skill bundle for AI edits to existing projects: records brief per-operation conventions, flags configured code fragments that may have changed, and supports handoff across models and sessions.'
+  zh: '面向 AI 修改已有项目的轻量 DSH 技能包：按具体操作记录简短维护约定，提示配置的代码片段是否变化，并支持跨模型、跨会话交接。'
