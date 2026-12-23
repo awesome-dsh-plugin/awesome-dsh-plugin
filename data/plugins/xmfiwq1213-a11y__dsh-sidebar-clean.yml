@@ -1,0 +1,7 @@
+url: https://github.com/xmfiwq1213-a11y/dsh-sidebar-clean
+name: xmfiwq1213-a11y/dsh-sidebar-clean
+category: ui
+description:
+  en: 'Tucks registered DSH sidebar panels other than Plugins into the official More menu on page load, re-applies this layout after a refresh, and keeps every plugin enabled and reachable from More.'
+  zh: '在 DSH 页面加载时把除「插件」外的已注册侧栏入口收进官方「更多」菜单，刷新后重新应用该布局，同时保持所有插件启用，仍可从「更多」打开每个入口。'
+icon: https://raw.githubusercontent.com/xmfiwq1213-a11y/dsh-sidebar-clean/main/assets/icon.png
