@@ -1,0 +1,7 @@
+url: https://github.com/beyongnd/dsh-go-routine
+name: beyongnd/dsh-go-routine
+category: notify
+description:
+  en: 'Light reminders and a schedule overview for DSH and DSH Go: reminders fire on time without a model call, show in a native status strip and panel on DSH Go, and can push to the phone through ntfy, Bark or webhook; lists built-in scheduled tasks with run-now, offers schedule_create templates, and adds a /remind command and a routine_reminder tool.'
+  zh: '面向 DSH 与 DSH Go 的轻提醒与定时任务总览：提醒到点触发且不调用模型，在 DSH Go 中以原生状态条和面板展示，并可通过 ntfy、Bark 或 webhook 推送到手机；列出内置自动化任务并支持立即运行，提供 schedule_create 模板，另有 /remind 命令与 routine_reminder 工具。'
+tarball: https://github.com/beyongnd/dsh-go-routine/releases/download/v0.1.0/dsh-go-routine-0.1.0.tgz
