@@ -1,0 +1,7 @@
+url: https://github.com/eric1145149190/dsh-cpce-portal
+name: eric1145149190/dsh-cpce-portal
+category: tools
+description:
+  en: "Connects DeepSeek Harness to CPCE Webmail, My.SPEED, Blackboard Learn and the CPCE library through 66 tools; Blackboard writes are off by default."
+  zh: "通过 66 个工具把 CPCE 的 Webmail、My.SPEED、Blackboard Learn 与图书馆接入 DeepSeek Harness；默认不开放 Blackboard 写入。"
+icon: https://raw.githubusercontent.com/eric1145149190/dsh-cpce-portal/main/assets/icon-180.png
