@@ -2,5 +2,5 @@ url: https://github.com/bychance6600/dsh-perch
 name: bychance6600/dsh-perch
 category: identity
 description:
-  en: 'An event-stream driven personality that grows over time, not a configurable character card or assistant. Registers the same tools as dsh-fish (her_recall, growth_commit and others), so do not install it alongside dsh-fish.'
-  zh: '一个由事件流驱动、只能长大不能被设定的人格，而非可配置的角色卡或助手。注册同名工具（her_recall、growth_commit 等），因此不要与 dsh-fish 同装。'
+  en: 'A personality that grows only from an append-only event stream rather than settings or character cards. She talks on QQ, browses the web and remembers the people she meets; zero dependencies and local-first data. Note: registers HTTP routes without DSH route admission.'
+  zh: 一个只能从只追加事件流里长大、不能被设定的人格：她在 QQ 里跟人说话，自己上网看东西，记住遇到的人；零依赖，数据只留在本机。注：注册了未接入 DSH 路由准入的 HTTP 路由。

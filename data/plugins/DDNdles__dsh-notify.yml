@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-notify
+name: DDNdles/dsh-notify
+category: notify
+description:
+  en: Lightweight desktop notification alerts when agent turns finish or need user attention.
+  zh: 轻量桌面通知插件，在任务完成或需要审批时发送系统提醒。

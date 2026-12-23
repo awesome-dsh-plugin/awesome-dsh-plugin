@@ -1,0 +1,7 @@
+url: https://github.com/yixikkjkj/dsh-meideng-astr-explorer
+name: yixikkjkj/dsh-meideng-astr-explorer
+category: ui
+description:
+  en: 'Read-only Meideng Astr Explorer for the DSH right sidebar: browse folders and scripts, highlight task and hook scripts as JavaScript, render comment scripts as Markdown, copy source, and sign in with DSH credentials without taking an edit lock.'
+  zh: 'Meideng Astr Explorer：在 DSH 右侧栏只读浏览 meideng-astr 分组和脚本，task 与 hook 按 JavaScript 高亮，comment 按 Markdown 渲染，可复制源码并通过 DSH 凭据登录，不占用编辑锁。'
+icon: https://raw.githubusercontent.com/yixikkjkj/dsh-meideng-astr-explorer/main/assets/icon-512.png

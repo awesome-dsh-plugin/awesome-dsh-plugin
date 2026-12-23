@@ -3,5 +3,5 @@ name: LiuZhiDun/continue-learning
 category: memory
 icon: https://raw.githubusercontent.com/LiuZhiDun/continue-learning/main/icon-180.png
 description:
-  en: A local learning layer that turns your AI agent into a coach, it teaches and demonstrates in conversation, captures understanding as source-backed cards, guides recall, and distills it into portable Markdown pages with FSRS scheduling.
-  zh: 装在 AI Agent 里的本地学习层，Agent 当你的教练，在对话里教你、示范，把理解收成带来源的卡片，再带你回忆、指出差距；FSRS 安排复习，理解沉淀成可带走的 Markdown 知识页。
+  en: A local-first DSH plugin that stays with you while you learn — your agent explains and demonstrates in conversation, then asks you to try to recall first before pointing out gaps against sources. FSRS schedules reviews, and what you understand becomes portable Markdown knowledge pages you can keep. No rankings or scorekeeping, and no anxiety-driven engagement; all state stays local and the plugin makes no network requests at runtime.
+  zh: 慢慢来，我陪你学。在对话里讲清、示范，让你先自己回忆，再对照来源指出差距。FSRS 按到期排复习，理解沉淀成可带走的 Markdown 知识页。本地运行，不做名次比较、不靠焦虑留人。
