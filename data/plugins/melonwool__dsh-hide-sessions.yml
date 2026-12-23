@@ -1,5 +1,5 @@
-url: https://github.com/melonwool/dsh-session-filter
-name: melonwool/dsh-session-filter
+url: https://github.com/melonwool/dsh-hide-sessions
+name: melonwool/dsh-hide-sessions
 category: ui
 description:
   en: Hide sidebar sessions with editable title rules using prefix, contains, equals, suffix, or regex matching, without archiving or stopping them. Requires dsh-better-workspace enabled as the Web sidebar occupant.
