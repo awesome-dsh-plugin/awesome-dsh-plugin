@@ -1,0 +1,8 @@
+url: https://github.com/XTA007/dsh-ai-plugin-manager
+name: XTA007/dsh-ai-plugin-manager
+category: ui
+tarball: https://github.com/XTA007/dsh-ai-plugin-manager/releases/download/v1.0.0/dsh-ai-plugin-manager-1.0.0.tgz
+description:
+  en: 'Shows every installed DSH plugin as a simple card with an AI-written Chinese display name and a one- or two-sentence plain-language Chinese summary of what the plugin does. The current DSH model writes the notes, and you can toggle plugins from the card, search by Chinese or package name, edit the notes yourself, or let the AI rewrite them.'
+  zh: '把已安装的 DSH 插件显示成中文卡片：AI 自动起中文名并用一两句话说明插件的作用，卡片上可直接启用或停用插件、搜索、手动编辑备注或让 AI 重写，小白也能看懂。'
+icon: https://raw.githubusercontent.com/XTA007/dsh-ai-plugin-manager/main/assets/icon-180.png
