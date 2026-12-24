@@ -1,0 +1,7 @@
+url: https://github.com/harienlook/dsh-notify-bridge
+name: harienlook/dsh-notify-bridge
+category: notify
+icon: https://raw.githubusercontent.com/harienlook/dsh-notify-bridge/main/assets/icon-180.png
+description:
+  en: In-app toasts, system notifications, sounds and title markers for DeepSeek Harness when an approval, question or plan review needs you or a reply finishes, with optional Discord forwarding whose approval cards are clickable and whose executed alerts carry the task token usage.
+  zh: DSH 通知插件：审批、提问、计划复核与回复完成时发页内 toast、系统横幅、提示音与标题标记；需要时把审批与完成转发到 Discord（卡片上直接点同意 / 拒绝），每条已执行提醒附本次任务 token 用量。
