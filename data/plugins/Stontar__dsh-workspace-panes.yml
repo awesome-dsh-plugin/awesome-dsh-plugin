@@ -1,0 +1,6 @@
+url: https://github.com/Stontar/dsh-workspace-panes
+name: Stontar/dsh-workspace-panes
+category: ui
+description:
+  en: 'Turns each workspace session list into its own scrollable pane with a draggable divider between neighbouring panes, replacing repeated Show more clicks.'
+  zh: '把每个工作区的会话列表变成各自可滚动的分栏，栏与栏之间有可拖动的分隔条，替代反复点击「显示更多」。'
