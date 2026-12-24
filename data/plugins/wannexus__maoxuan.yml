@@ -2,6 +2,6 @@ url: https://github.com/wannexus/maoxuan
 name: wannexus/maoxuan
 category: skill
 description:
-  en: 'Adds a default-triggered Maoxuan methodology skill to DSH for software development, debugging, architecture, project planning, work and life decisions, applying investigation, principal contradiction, key aspect and practice verification with a bundled seven-volume corpus (392 articles) and local text query tools.'
-  zh: '为 DSH 添加默认触发的毛选方法论技能：面向开发、排障、架构、项目规划、工作与生活决策，运用调查研究、主要矛盾、矛盾主要方面和实践检验方法，内置七卷 392 篇全文语料及本地检索工具。'
+  en: 'Adds a default-triggered Maoxuan methodology skill to DSH for software development, debugging, architecture, project planning, work and life decisions, applying investigation, principal contradiction, key aspect and practice verification with a bundled seven-volume corpus (392 indexed entries) and local text query tools.'
+  zh: '为 DSH 添加默认触发的毛选方法论技能：面向开发、排障、架构、项目规划、工作与生活决策，运用调查研究、主要矛盾、矛盾主要方面和实践检验方法，内置七卷语料（392 个索引条目）及本地检索工具。'
 tarball: https://github.com/wannexus/maoxuan/releases/download/v1.1.0/maoxuan-1.1.0.tgz
