@@ -1,0 +1,6 @@
+url: https://github.com/Prorejm/dsh-openutau
+name: Prorejm/dsh-openutau
+category: voice
+description:
+  en: 'Drives a local OpenUtau installation through 12 DSH tools: environment checks, voicebank and phonemizer management, project creation, inspection, validation and editing, project import and conversion, mixdown or per-track WAV rendering, and opening projects in the OpenUtau GUI.'
+  zh: '通过 12 个 DSH 工具驱动本机 OpenUtau：检查环境与可用性，管理声库和音素器，创建、查看、校验与编辑工程，导入和转换工程格式，渲染混音或分轨 WAV，并在 OpenUtau GUI 中打开工程。'
