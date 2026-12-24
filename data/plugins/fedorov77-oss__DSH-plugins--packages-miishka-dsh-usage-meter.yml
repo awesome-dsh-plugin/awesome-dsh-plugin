@@ -1,0 +1,5 @@
+url: https://github.com/fedorov77-oss/DSH-plugins/tree/main/packages/miishka-dsh-usage-meter
+name: fedorov77-oss/DSH-plugins#miishka-dsh-usage-meter
+category: usage
+description:
+  en: 'Adds a «Расход» view with token usage and ruble cost per model, plus npm and GitHub download counts.'
