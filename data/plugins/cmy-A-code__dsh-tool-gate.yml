@@ -1,0 +1,6 @@
+url: https://github.com/cmy-A-code/dsh-tool-gate
+name: cmy-A-code/dsh-tool-gate
+category: tools
+description:
+  en: "Per-conversation switches for MCP servers and skills, plus defaults for new conversations."
+  zh: "按会话开关 MCP 服务与技能，并设置新会话默认值。"
