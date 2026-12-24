@@ -1,0 +1,6 @@
+url: https://github.com/Inuyashaosuwali/localmodel-service-restart
+name: Inuyashaosuwali/localmodel-service-restart
+category: model
+description:
+  en: 'Restart the local Strata (llama.cpp) model service from inside DSH: archives configs before every change, boots the new service alongside the old one, then polls /v1/models and auto-rolls back to the archived config on failure; can switch KV cache precision (int8 / q4_0).'
+  zh: '在 DSH 内重启本地 Strata（llama.cpp）模型服务：每次改动前归档配置，先启新服务再停旧服务，轮询 /v1/models 校验，失败自动回滚到归档配置；可切换 KV 缓存精度（int8 / q4_0）。'
