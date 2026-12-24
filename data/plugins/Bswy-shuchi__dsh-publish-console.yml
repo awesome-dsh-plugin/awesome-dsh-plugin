@@ -1,0 +1,6 @@
+url: https://github.com/bswy-shuchi/dsh-publish-console
+name: bswy-shuchi/dsh-publish-console
+category: tools
+description:
+  en: "Publish console for DSH plugins: an account-readiness gate, one filling Form, and four files the Agent can execute."
+  zh: DSH 插件发布控制台：先查账号是否就绪，再填一张表，导出 Agent 可执行的发布件。
