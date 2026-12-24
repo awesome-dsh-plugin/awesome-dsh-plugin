@@ -1,0 +1,7 @@
+url: https://github.com/ZacardFang/dsh-weektrace
+name: ZacardFang/dsh-weektrace
+category: workflow
+description:
+  en: 'Weekly work journal for DeepSeek Harness: it reads the local agent sessions it finds on the machine (DSH, Codex, OpenCode, Pi and others), extracts the work items of the previous week with deterministic read-only rules, lets you review and finalize each issue, and exports a single-file HTML report.'
+  zh: 'DeepSeek Harness 每周工作记录：读取本机检测到的 agent 会话（DSH、Codex、OpenCode、Pi 等），用确定性的只读规则摘录上一周的工作事项，逐项审核后定稿，并导出单文件 HTML 周报。'
+icon: https://raw.githubusercontent.com/ZacardFang/dsh-weektrace/main/assets/icon-180.png
