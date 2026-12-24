@@ -1,0 +1,7 @@
+url: https://github.com/98xxliu/dsh-content-Bohrium
+name: 98xxliu/dsh-content-Bohrium
+category: model
+icon: https://raw.githubusercontent.com/98xxliu/dsh-content-Bohrium/main/assets/icon.png
+description:
+  en: 'Unofficial 玻尔Bohrium (Bohrium) provider for DSH (not affiliated with Bohrium, SciX or DeepSeek). Calls models through the official Bohrium web session (www.bohrium.com token) and consumes the account''s photons; reuses one official web session per DSH session, defaults to low reasoning, and asks the web agent to answer directly without its tools to cut latency. Includes a multi-account pool (SciX desktop and web QR login, account switching, automatic failover), a clickable photon balance popover, a per-turn photon cost next to the turn usage, official usage multipliers, per-model settings, and Chinese error messages. Image input is supported for models whose official Bohrium catalog lists image (Kimi K3 / K3.1 Pro, GLM-5.3-Flash / 5.4, Qwen4-Max); DeepSeek V4.1 Flash 1214 and V4 Pro are text-only. DSH tool calls are not exposed to the web agent.'
+  zh: '玻尔Bohrium 插件（非官方，与玻尔Bohrium、SciX、DeepSeek 官方无关）：默认通过官方网页会话（www.bohrium.com 登录 token）调用模型并消耗账号光子；同一 DSH 会话复用官方会话、默认低推理、默认要求网页 Agent 直接回答以提速。账号池支持 SciX 桌面端与网页扫码登录、多账号切换和失败自动换号；模型选择器旁显示玻尔光子余额（点击弹出账号池余额面板），每条回复的「用量」旁显示本轮消耗的光子，模型选择器显示官方消耗倍率，逐模型可启停和设置默认推理强度，报错中文化。图片输入按官方模型能力开放（Kimi K3 / K3.1 Pro、GLM-5.3-Flash / 5.4、Qwen4-Max 支持图片；DeepSeek V4.1 Flash 1214 / V4 Pro 为纯文本）；DSH 工具调用不传给网页 Agent。'
