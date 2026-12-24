@@ -1,0 +1,7 @@
+url: https://github.com/WayneChan404/dsh-codex-model-sync
+name: WayneChan404/dsh-codex-model-sync
+category: model
+description:
+  en: 'Syncs the GPT model list of ChatGPT Link from the local Codex model cache, with a startup update prompt and confirmation before writing.'
+  zh: '根据本机 Codex 模型缓存同步 ChatGPT Link 的 GPT 模型列表；打开 DSH 时提示可用更新，确认后才写入。'
+icon: https://raw.githubusercontent.com/WayneChan404/dsh-codex-model-sync/main/assets/icon-180.png
