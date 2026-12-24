@@ -1,5 +1,6 @@
 url: https://github.com/DFLyan/dsh-gpu-lab
 name: DFLyan/dsh-gpu-lab
+npm: dsh-gpu-lab
 category: tools
 description:
   en: Monitor NVIDIA GPUs on local and SSH hosts, track training progress, and coordinate GPU reservations across sessions.
