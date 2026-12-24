@@ -1,0 +1,8 @@
+url: https://github.com/KaFuuChino2006/dsh-think-ahead
+name: KaFuuChino2006/dsh-think-ahead
+category: ui
+description:
+  zh: 每次 AI 回复完成后在 DeepSeek Harness 聊天输入框的占位符中显示下一句候选；按一次 Tab 填入，双击 Tab 换一句。每次生成候选都会额外消耗模型 token。
+  en: Shows a likely next chat message inside the DeepSeek Harness composer placeholder after each reply; single Tab fills it and double-tap Tab replaces it. Each suggestion uses extra model tokens.
+icon: https://raw.githubusercontent.com/KaFuuChino2006/dsh-think-ahead/main/assets/icon-180.png
+tarball: https://github.com/KaFuuChino2006/dsh-think-ahead/releases/download/v1.0.0/dsh-think-ahead-1.0.0.tgz

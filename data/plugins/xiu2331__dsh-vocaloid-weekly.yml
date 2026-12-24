@@ -1,0 +1,6 @@
+url: https://github.com/xiu2331/dsh-vocaloid-weekly
+name: xiu2331/dsh-vocaloid-weekly
+category: fun
+description:
+  en: 'Reads the Bilibili "Weekly Vocaloid Chinese Song Ranking" (中V周刊) and answers rank queries in chat: main chart 1-30, secondary 31-110, per-track trends across recent issues, with play counts, comment counts and rank deltas.'
+  zh: '在对话里直接查 B 站「周刊虚拟歌手中文曲排行榜」（中V周刊）：主榜 1-30、副榜 31-110、单曲最近若干期的名次走势，含播放量、评论数与名次涨跌。'

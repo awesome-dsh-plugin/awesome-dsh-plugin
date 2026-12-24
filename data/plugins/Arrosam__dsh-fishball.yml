@@ -3,8 +3,11 @@ name: Arrosam/dsh-fishball
 category: agi
 description:
   en: >-
-    All-in-one embedded Fishball: one install adds a Fishball child DSH managed by
-    this DSH, an MCP 2026-07-28 endpoint with OAuth 2.1 for driving this DSH's
-    sessions from other agents, a cross-DSH connector adapter and a session
-    watchdog, plus a combined Fishball and Connector settings page.
-  zh: Fishball 一体化嵌入版：一次安装加入由本 DSH 托管的 Fishball 子 DSH、供其他 agent 驱动本 DSH 会话的 MCP 2026-07-28 + OAuth 2.1 端点、跨 DSH 连接适配器与会话看护，并提供合并的 Fishball / 连接器设置页。
+    One install sets up Fishball on this DSH: a personal agent in a private child
+    DSH that looks after your other sessions, answering or passing on their
+    permission requests, questions and plan reviews and asking you on question cards
+    above the composer only when it needs you, with a Task Board, a Watchdog and
+    phone pairing by QR code; it includes dsh-agent-connector and fishball-core, so
+    install only this package.
+  zh: '一次安装即可在此 DSH 上配好 Fishball：它是运行在私有子 DSH 中的个人 agent，负责照看你的其他会话，回答或转交它们的权限请求、提问和计划评审，只在需要你时才通过输入框上方的提问卡片问你，并提供任务看板、Watchdog 和扫二维码配对手机；它已包含 dsh-agent-connector 和 fishball-core，只需安装这一个包。'
+icon: https://raw.githubusercontent.com/Arrosam/dsh-fishball/main/assets/fishball-icon-256.png

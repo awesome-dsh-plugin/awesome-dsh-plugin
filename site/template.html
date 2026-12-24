@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
-__AD_HEAD__
-<link rel="canonical" href="__URL__">
+__ROBOTS__<link rel="canonical" href="__URL__">
 __HREFLANGS__
 <link rel="alternate" type="application/atom+xml" title="__TITLE__" href="__FEED__">
 <meta property="og:title" content="__TITLE__">
@@ -177,6 +176,33 @@ h1 em{font-style:normal;color:var(--cinnabar)}
 .toggle{font-size:.83rem;color:var(--ink-2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.34rem .9rem;transition:all .15s ease;white-space:nowrap}
 .toggle:hover{border-color:var(--ink-3);color:var(--ink)}
 .toggle[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.share-view{margin-left:auto;font-size:.8rem;font-weight:560;color:var(--cinnabar-deep);background:var(--card);border:1px solid var(--cinnabar-border);border-radius:999px;padding:.34rem .9rem;min-width:8.6rem;text-align:center;transition:all .15s ease;white-space:nowrap}
+.share-view:hover,.share-view.done{background:var(--cinnabar);border-color:var(--cinnabar);color:var(--on-cinnabar)}
+
+/* ── shareable stack builder bar (URL-query only, hidden when empty) ── */
+.stack-bar{margin-top:1.1rem;background:var(--card);border:1.5px solid var(--cinnabar-border);border-radius:14px;padding:1.05rem 1.2rem;box-shadow:0 4px 16px rgb(43 38 32 / .06)}
+.stack-bar[hidden]{display:none}
+.stack-head{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.stack-head h2{font-family:var(--display);font-size:1rem;font-weight:750;color:var(--ink)}
+.stack-head .stack-sub{font-size:.78rem;color:var(--ink-3)}
+.stack-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.stack-chip{display:inline-flex;align-items:center;gap:.35rem;font-family:var(--mono);font-size:.73rem;background:var(--paper);border:1px solid var(--line-2);border-radius:999px;padding:.2rem .55rem .2rem .7rem;color:var(--ink-2)}
+.stack-chip a:hover{color:var(--cinnabar)}
+.stack-chip button{border:none;background:none;color:var(--ink-3);font-size:.85rem;line-height:1;padding:0 .15rem}
+.stack-chip button:hover{color:var(--cinnabar)}
+.stack-cmd{margin-top:.75rem;font-family:var(--mono);font-size:.74rem;line-height:1.65;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.55rem .8rem;overflow-x:auto;white-space:nowrap}
+.stack-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem;align-items:center}
+.stack-actions button{font-size:.78rem;font-weight:600;border-radius:8px;padding:.38rem .85rem;border:1px solid var(--line-2);background:var(--paper);color:var(--ink-2);transition:all .15s ease;white-space:nowrap}
+.stack-actions button.primary{background:var(--cinnabar);border-color:var(--cinnabar);color:var(--on-cinnabar);min-width:10.5rem}
+.stack-actions button.primary:hover{background:var(--cinnabar-deep);border-color:var(--cinnabar-deep)}
+.stack-actions button.sec{min-width:9.5rem}
+.stack-actions button.sec:hover,.stack-actions button.done{background:var(--cinnabar);border-color:var(--cinnabar);color:var(--on-cinnabar)}
+.stack-actions button.ghost{background:none;border-color:var(--line);color:var(--ink-3)}
+.stack-actions button.ghost:hover{border-color:var(--ink-3);color:var(--ink)}
+.stack-actions button.ghost[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.stack-btn{margin-left:auto;font-size:.74rem;font-weight:580;color:var(--ink-2);background:var(--paper);border:1px solid var(--line-2);border-radius:8px;padding:.3rem .62rem;min-width:5rem;text-align:center;white-space:nowrap;transition:all .15s ease}
+.stack-btn:hover{border-color:var(--cinnabar);color:var(--cinnabar)}
+.stack-btn[aria-pressed="true"]{background:var(--cinnabar-soft);border-color:var(--cinnabar);color:var(--cinnabar-deep)}
 
 /* ── card grid ── */
 ol.dex{--dex-gap:1.05rem;--dex-min:19rem;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--dex-min),1fr));gap:var(--dex-gap);padding-block:1.7rem 2.5rem}
@@ -217,7 +243,7 @@ li.hidden{display:none}
 .noresult button{background:none;border:none;color:var(--cinnabar);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 
 /* ── install dropdown ── */
-.inst{position:relative;margin-left:auto}
+.inst{position:relative}
 .inst summary{list-style:none;font-size:.8rem;font-weight:600;color:var(--cinnabar);
   border:1.5px solid var(--cinnabar);border-radius:8px;padding:.3rem .8rem;cursor:pointer;user-select:none;white-space:nowrap;
   transition:all .15s ease}
@@ -260,6 +286,23 @@ li.hidden{display:none}
 .panel code{font-family:var(--mono);font-size:.9em}
 @media (max-width:760px){.panels{grid-template-columns:1fr}}
 
+/* ── editorial band (homepage guides showcase + flagship category guides) ── */
+.editorial{margin-block:0 1.6rem;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.45rem}
+.editorial-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.7rem}
+.editorial h2{font-family:var(--display);font-size:1.12rem;font-weight:750;letter-spacing:-.012em;color:var(--ink)}
+.editorial .all-link{font-size:.84rem;font-weight:600;color:var(--cinnabar)}
+.editorial .all-link:hover{color:var(--cinnabar-deep);text-decoration:underline;text-underline-offset:3px}
+.editorial p{font-size:.9rem;color:var(--ink-2);line-height:1.68;margin:.45rem 0;max-width:58rem}
+.editorial p code{font-family:var(--mono);font-size:.86em;background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:.04em .32em}
+.editorial p strong{color:var(--ink);font-weight:650}
+.editorial-grid{list-style:none;padding:0;margin-top:.95rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:.75rem}
+.editorial-grid li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.85rem .95rem;display:flex;flex-direction:column;gap:.28rem;transition:border-color .15s ease}
+.editorial-grid li:hover{border-color:var(--cinnabar-border)}
+.editorial-grid .etag{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.07em;color:var(--cinnabar)}
+.editorial-grid h3{font-size:.88rem;font-weight:680;line-height:1.32;color:var(--ink)}
+.editorial-grid h3 a:hover{color:var(--cinnabar)}
+.editorial-grid li p{font-size:.79rem;color:var(--ink-2);margin:0;line-height:1.48;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
 /* ── footer / back-to-top ── */
 footer{border-top:1px solid var(--line);padding-block:1.8rem 2.8rem;color:var(--ink-3);font-size:.8rem}
 footer .frow{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem}
@@ -289,7 +332,8 @@ footer .motto{font-family:var(--mono);color:var(--cinnabar)}
     awesome-dsh-plugin
   </a>
   <div class="nav-links">
-    <a href="https://github.com/dsh-market/dsh-market" rel="noopener" translate="no">dsh-market</a>
+    <a href="__GUIDES__">__T_NAV_GUIDES__</a>
+    <a href="__ABOUT__">__T_ABOUT__</a>
     <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/contributing.md" rel="noopener">__T_NAV_SUBMIT__ ↗</a>
     <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub ↗</a>
     <a href="__FEED__" title="Atom/RSS">RSS</a>
@@ -338,10 +382,27 @@ __INDEX_LINE__
     </label>
     <button type="button" class="toggle" id="fNpm" aria-pressed="false">__T_F_NPM__</button>
     <button type="button" class="toggle" id="fNew" aria-pressed="false">__T_F_RECENT__</button>
+    <button type="button" class="share-view" id="shareView">__T_SHARE_VIEW__</button>
   </div><!--/controls-->
 </div></div>
 
 <main class="wrap">
+__EDITORIAL_BAND__
+  <section class="stack-bar" id="stackBar" hidden aria-labelledby="stack-title">
+    <div class="stack-head">
+      <h2 id="stack-title">__T_STACK_TITLE__ (<span id="stackCount">0</span>)</h2>
+      <span class="stack-sub">__T_STACK_SUB__</span>
+    </div>
+    <div class="stack-chips" id="stackChips"></div>
+    <pre class="stack-cmd" id="stackCmd" translate="no"></pre>
+    <div class="stack-actions">
+      <button type="button" class="primary" id="stackCopyCmd">__T_STACK_COPY_CMD__</button>
+      <button type="button" class="sec" id="stackCopyLink">__T_STACK_COPY_LINK__</button>
+      <button type="button" class="sec" id="stackCopySnippet">__T_STACK_COPY_SNIPPET__</button>
+      <button type="button" class="ghost" id="stackOnlyBtn" aria-pressed="false">__T_STACK_ONLY__</button>
+      <button type="button" class="ghost" id="stackClearBtn">__T_STACK_CLEAR__</button>
+    </div>
+  </section>
   <ol class="dex" id="dex" data-catalog="__CATALOG__" data-only="">
   </ol>
   <noscript><p class="nojs">__T_NOJS__</p></noscript>
@@ -372,7 +433,7 @@ dsh plugin --profile web add github:owner/repo</pre>
 <span id="live" class="sr" aria-live="polite"></span>
 
 <footer><div class="wrap frow">
-  <span>© 2026 awesome-dsh-plugin · <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> · <a href="__ABOUT__">__T_ABOUT__</a> · <a href="__PRIVACY__">__T_PRIVACY__</a> · __T_NOTAFF__ · <span class="motto" translate="no">__T_MOTTO__</span></span>
+  <span>© 2026 awesome-dsh-plugin · <a href="__GUIDES__">__T_NAV_GUIDES__</a> · <a href="__ABOUT__">__T_ABOUT__</a> · <a href="__PRIVACY__">__T_PRIVACY__</a> · <a href="__TERMS__">__T_TERMS__</a> · <a href="__CONTACT__">__T_CONTACT__</a> · <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> · __T_NOTAFF__ · <span class="motto" translate="no">__T_MOTTO__</span></span>
   <span>__T_DISCLAIMER__</span>
 </div></footer>
 
@@ -448,6 +509,15 @@ let query = (urlParams.get('q') || '').toLowerCase();
 let sortBy = urlParams.get('sort') || 'dl';
 let onlyNpm = urlParams.get('npm') === '1';
 let onlyNew = urlParams.get('new') === '1';
+const STACK_LIMIT = 12;
+let stackSlugs = (urlParams.get('stack') || '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean)
+  .filter((s, i, arr) => arr.indexOf(s) === i)
+  .slice(0, STACK_LIMIT);
+let onlyStack = urlParams.get('stackOnly') === '1' && stackSlugs.length > 0;
+let catalogBySlug = new Map();
 // Category pages are already one slice. Their chips are links, so a ?cat=
 // left over from the homepage must not hide every row on top of that.
 const fixedCat = dex.dataset.only || '';
@@ -486,8 +556,118 @@ function syncUrl() {
   sortBy === 'dl' ? p.delete('sort') : p.set('sort', sortBy);
   onlyNpm ? p.set('npm', '1') : p.delete('npm');
   onlyNew ? p.set('new', '1') : p.delete('new');
+  stackSlugs.length ? p.set('stack', stackSlugs.join(',')) : p.delete('stack');
+  onlyStack && stackSlugs.length ? p.set('stackOnly', '1') : p.delete('stackOnly');
   history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
 }
+const stackBar = document.getElementById('stackBar');
+const stackCount = document.getElementById('stackCount');
+const stackChips = document.getElementById('stackChips');
+const stackCmd = document.getElementById('stackCmd');
+const stackOnlyBtn = document.getElementById('stackOnlyBtn');
+const stackCopyCmdBtn = document.getElementById('stackCopyCmd');
+const stackCopyLinkBtn = document.getElementById('stackCopyLink');
+const stackCopySnippetBtn = document.getElementById('stackCopySnippet');
+const stackClearBtn = document.getElementById('stackClearBtn');
+const shareViewBtn = document.getElementById('shareView');
+
+function stackShareUrl() {
+  const u = new URL(location.href);
+  u.search = '';
+  if (stackSlugs.length) {
+    u.searchParams.set('stack', stackSlugs.join(','));
+    u.searchParams.set('stackOnly', '1');
+  }
+  return u.href;
+}
+function stackInstallLine() {
+  const cmds = stackSlugs.map((slug) => {
+    const it = catalogBySlug.get(slug);
+    return it ? it.cmd : `dsh plugin --profile web add github:${slug.replace('--', '#path:/')}`;
+  });
+  return cmds.join(' && ');
+}
+function renderStackBar() {
+  const n = stackSlugs.length;
+  stackBar.hidden = n === 0;
+  stackCount.textContent = String(n);
+  stackOnlyBtn.setAttribute('aria-pressed', String(onlyStack && n > 0));
+  if (!n) {
+    stackChips.replaceChildren();
+    stackCmd.textContent = '';
+  } else {
+    const frag = document.createDocumentFragment();
+    for (const slug of stackSlugs) {
+      const it = catalogBySlug.get(slug);
+      const chip = document.createElement('span');
+      chip.className = 'stack-chip';
+      const a = document.createElement('a');
+      a.href = it ? it.href : `__HOME__p/${slug}/`;
+      a.translate = false;
+      a.textContent = it ? `${it.owner}/${it.short}` : slug;
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.dataset.rmStack = slug;
+      rm.setAttribute('aria-label', 'Remove');
+      rm.textContent = '×';
+      chip.append(a, rm);
+      frag.appendChild(chip);
+    }
+    stackChips.replaceChildren(frag);
+    stackCmd.textContent = stackInstallLine();
+  }
+  for (const b of document.querySelectorAll('button.stack-btn')) {
+    const on = stackSlugs.includes(b.dataset.stack);
+    b.setAttribute('aria-pressed', String(on));
+    b.textContent = on ? '__T_STACK_ADDED__' : '__T_STACK_ADD__';
+  }
+}
+function toggleStackSlug(slug) {
+  if (!slug) return;
+  const idx = stackSlugs.indexOf(slug);
+  if (idx >= 0) {
+    stackSlugs.splice(idx, 1);
+    if (!stackSlugs.length) onlyStack = false;
+  } else {
+    if (stackSlugs.length >= STACK_LIMIT) {
+      live.textContent = '__T_STACK_MAX__';
+      setTimeout(() => { live.textContent = ''; }, 1800);
+      return;
+    }
+    stackSlugs.push(slug);
+  }
+  renderStackBar();
+  if (onlyStack) refresh();
+  else syncUrl();
+}
+async function flashCopy(btn, text) {
+  try { await navigator.clipboard.writeText(text); } catch {}
+  live.textContent = '__T_COPIED__';
+  setTimeout(() => { live.textContent = ''; }, 1500);
+  btn.classList.add('done');
+  const old = btn.textContent;
+  btn.textContent = '✓ __T_COPIED__';
+  setTimeout(() => { btn.classList.remove('done'); btn.textContent = old; }, 1200);
+}
+shareViewBtn.addEventListener('click', () => { syncUrl(); flashCopy(shareViewBtn, location.href); });
+stackCopyCmdBtn.addEventListener('click', () => flashCopy(stackCopyCmdBtn, stackInstallLine()));
+stackCopyLinkBtn.addEventListener('click', () => flashCopy(stackCopyLinkBtn, stackShareUrl()));
+stackCopySnippetBtn.addEventListener('click', () => {
+  const hook = '__T_STACK_HOOK__'.replace('{K}', String(stackSlugs.length));
+  flashCopy(stackCopySnippetBtn, `${hook} ${stackShareUrl()}`);
+});
+stackOnlyBtn.addEventListener('click', () => {
+  if (!stackSlugs.length) return;
+  onlyStack = !onlyStack;
+  renderStackBar();
+  refresh();
+});
+stackClearBtn.addEventListener('click', () => {
+  stackSlugs = [];
+  onlyStack = false;
+  renderStackBar();
+  refresh();
+});
 const q = document.getElementById('q');
 q.value = query;
 const SEARCH_DEBOUNCE_MS = 180;
@@ -520,13 +700,15 @@ fNpm.addEventListener('click', () => { onlyNpm = !onlyNpm; paintToggles(); refre
 fNew.addEventListener('click', () => { onlyNew = !onlyNew; paintToggles(); refresh(); });
 
 document.getElementById('clearFilter').addEventListener('click', () => {
-  activeCat = 'all'; query = ''; q.value = ''; onlyNpm = false; onlyNew = false;
+  activeCat = 'all'; query = ''; q.value = ''; onlyNpm = false; onlyNew = false; onlyStack = false;
   for (const c of document.querySelectorAll('button.chip')) c.classList.toggle('active', c.dataset.cat === activeCat);
   paintToggles();
+  renderStackBar();
   refresh();
 });
 for (const c of document.querySelectorAll('button.chip')) c.classList.toggle('active', c.dataset.cat === activeCat);
 paintToggles();
+renderStackBar();
 
 const live = document.getElementById('live');
 async function copyCmd(btn) {
@@ -535,6 +717,10 @@ async function copyCmd(btn) {
   setTimeout(() => { live.textContent = ''; }, 1500);
 }
 document.addEventListener('click', async (e) => {
+  const sb = e.target.closest('button.stack-btn');
+  if (sb) { toggleStackSlug(sb.dataset.stack); return; }
+  const rmb = e.target.closest('button[data-rm-stack]');
+  if (rmb) { toggleStackSlug(rmb.dataset.rmStack); return; }
   const mi = e.target.closest('.inst .menu > button');
   if (mi) {
     await copyCmd(mi);
@@ -608,7 +794,8 @@ function bootLegacy() {
       const hit = (activeCat === 'all' || li.dataset.cat === activeCat)
         && (!query || li.textContent.toLowerCase().includes(query))
         && (!onlyNpm || 'npm' in li.dataset)
-        && (!onlyNew || li.dataset.added >= cutoff);
+        && (!onlyNew || li.dataset.added >= cutoff)
+        && (!onlyStack || stackSlugs.includes(li.dataset.slug));
       li.classList.toggle('hidden', !hit);
       if (hit) shown++;
     }
@@ -621,12 +808,14 @@ function bootLegacy() {
 
 function bootVirtual(data) {
   const items = data.items.filter((e) => !fixedCat || e.cat === fixedCat);
+  catalogBySlug = new Map(data.items.map((e) => [e.slug, e]));
   for (const e of items) {
     e.hay = `${e.owner}/${e.short} ${e.desc || ''} ${e.tag}`.toLowerCase();
     if (e.stars != null) e.hay += ` ${e.stars}`;
     if (e.dl != null) e.hay += ` ${e.dl}`;
   }
   total.textContent = String(items.length);
+  renderStackBar();
   const fmtNum = (n) => Number(n).toLocaleString('en-US');
   const mounted = new Map();
   let view = [];
@@ -639,7 +828,8 @@ function bootVirtual(data) {
     return (activeCat === 'all' || e.cat === activeCat)
       && (!query || e.hay.includes(query))
       && (!onlyNpm || e.npm)
-      && (!onlyNew || e.added >= cutoff);
+      && (!onlyNew || e.added >= cutoff)
+      && (!onlyStack || stackSlugs.includes(e.slug));
   }
   function catHref(item) {
     const i = item.href.indexOf('p/');
@@ -728,7 +918,14 @@ function bootVirtual(data) {
     cli.append(cliB, cliSpan);
     menu.append(market, cli);
     details.append(summary, menu);
-    foot.append(tag, details);
+    const stackBtn = document.createElement('button');
+    stackBtn.type = 'button';
+    stackBtn.className = 'stack-btn';
+    stackBtn.dataset.stack = item.slug;
+    const inStack = stackSlugs.includes(item.slug);
+    stackBtn.setAttribute('aria-pressed', String(inStack));
+    stackBtn.textContent = inStack ? '__T_STACK_ADDED__' : '__T_STACK_ADD__';
+    foot.append(tag, stackBtn, details);
     li.append(top, desc, foot);
     return li;
   }

@@ -1,0 +1,6 @@
+url: https://github.com/JetRocket8/legion-of-one/tree/main/integrations/deepseek-harness
+name: JetRocket8/legion-of-one#deepseek-harness
+category: ui
+description:
+  en: 'Opens a live 3D sand table in the right sidebar when a program that reports to a local Legion server starts a run: Claude Code, Codex CLI, or your own through an HTTP endpoint. Needs dsh-better-sidebar and the Legion server (Python, legion-of-one on PyPI), both installed separately. Does not show Harness''s own conversations.'
+  zh: '向本机 Legion 服务上报的程序（Claude Code、Codex CLI，或通过 HTTP 接口接入的自有程序）开始任务时，在右侧栏自动打开实时 3D 沙盘。需另行安装 dsh-better-sidebar 和 Legion 服务（Python，PyPI 包 legion-of-one）。不显示 Harness 自身的对话。'

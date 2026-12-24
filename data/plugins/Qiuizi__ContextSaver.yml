@@ -1,0 +1,7 @@
+url: https://github.com/Qiuizi/ContextSaver
+name: Qiuizi/ContextSaver
+category: memory
+description:
+  en: 'ContextSaver stores large tool outputs in local SQLite and returns shorter previews with source IDs. Search and restore text by line, byte range or keyword within the same workspace, session and agent, or use audit mode to index without replacing output.'
+  zh: 'ContextSaver 将大型工具输出存入本地 SQLite，返回带来源 ID 的简短预览。可在同一工作区、会话和 Agent 内搜索，按行、字节范围或关键词恢复原文，也可用审计模式只建索引、保留完整输出。'
+tarball: https://github.com/Qiuizi/ContextSaver/releases/download/v0.2.2/dsh-context-saver-0.2.2.tgz

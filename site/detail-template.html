@@ -6,8 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
-__ROBOTS____AD_HEAD__
-<link rel="canonical" href="__URL__">
+__ROBOTS__<link rel="canonical" href="__URL__">
 __HREFLANGS__
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f2ea">
@@ -176,6 +175,20 @@ ul.rel .desc-link:hover p{color:var(--ink)}
 .panel.readme .note a{color:var(--ink-3)}
 .panel.readme .note a:hover{color:var(--cinnabar)}
 
+.audit-dl{display:grid;grid-template-columns:10rem 1fr;gap:.55rem 1rem;font-size:.86rem;color:var(--ink-2)}
+.audit-dl dt{color:var(--ink-3);font-family:var(--mono);font-size:.76rem;padding-top:.12rem}
+.audit-dl dd{margin:0}
+.cap-chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:0}
+.cap-chips li{font-family:var(--mono);font-size:.74rem;padding:.18rem .52rem;border-radius:6px;background:var(--paper);border:1px solid var(--line);color:var(--ink-2)}
+.audit-note{margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--line);font-size:.79rem;color:var(--ink-3)}
+.audit-note a{color:var(--cinnabar);text-decoration:underline;text-underline-offset:3px}
+.audit-redlines{margin:.35rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.84rem}
+.audit-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line)}
+.audit-actions button,.audit-actions a{display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:580;border:1px solid var(--line-2);border-radius:8px;padding:.4rem .85rem;color:var(--ink-2);background:var(--paper);transition:all .15s ease;white-space:nowrap}
+.audit-actions button{min-width:12.5rem}
+.audit-actions button:hover,.audit-actions button.done,.audit-actions a:hover{color:var(--on-cinnabar);border-color:var(--cinnabar);background:var(--cinnabar)}
+@media (max-width:640px){.audit-dl{grid-template-columns:1fr;gap:.25rem}}
+
 footer{padding-block:1.8rem 2.8rem;border-top:1px solid var(--line);margin-top:clamp(2rem,6vh,3rem);color:var(--ink-3);font-size:.78rem}
 footer a{color:var(--ink-2)}
 footer a:hover{color:var(--cinnabar)}
@@ -194,6 +207,8 @@ footer p+p{margin-top:.5rem}
     awesome-dsh-plugin
   </a>
   <div class="nav-links">
+    <a href="__GUIDES__">__T_NAV_GUIDES__</a>
+    <a href="__ABOUT__">__T_ABOUT__</a>
     __LOCALE_LINKS__
     <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub ↗</a>
   </div>
@@ -227,6 +242,8 @@ footer p+p{margin-top:.5rem}
     <p class="note" style="margin-top:.7rem">__P_INSTALL_NOTE__</p>
   </section>
 
+  __P_AUDIT_SECTION__
+
   __P_README_SECTION__
 
   <section class="panel">
@@ -249,17 +266,18 @@ __P_RELATED__
 
 <footer class="wrap">
   <p>__T_DISCLAIMER__</p>
-  <p>© 2026 awesome-dsh-plugin · <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> · <a href="__ABOUT__">__T_ABOUT__</a> · <a href="__PRIVACY__">__T_PRIVACY__</a> · __T_NOTAFF__</p>
+  <p>© 2026 awesome-dsh-plugin · <a href="__GUIDES__">__T_NAV_GUIDES__</a> · <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin" rel="noopener">GitHub</a> · <a href="__ABOUT__">__T_ABOUT__</a> · <a href="__PRIVACY__">__T_PRIVACY__</a> · <a href="__TERMS__">__T_TERMS__</a> · <a href="__CONTACT__">__T_CONTACT__</a> · __T_NOTAFF__</p>
 </footer>
 
 <script>
 document.addEventListener('click', async (e) => {
-  const btn = e.target.closest('.cmd button');
+  const btn = e.target.closest('.cmd button, [data-copy-text]');
   if (!btn) return;
-  try { await navigator.clipboard.writeText(btn.dataset.cmd); } catch {}
+  const payload = btn.dataset.cmd ?? btn.dataset.copyText ?? '';
+  try { await navigator.clipboard.writeText(payload); } catch {}
   btn.classList.add('done');
   const old = btn.textContent;
-  btn.textContent = '✓';
+  btn.textContent = btn.dataset.copyText ? '✓ __T_COPIED__' : '✓';
   setTimeout(() => { btn.classList.remove('done'); btn.textContent = old; }, 1200);
 });
 

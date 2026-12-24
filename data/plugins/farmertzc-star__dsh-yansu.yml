@@ -2,5 +2,5 @@ url: https://github.com/farmertzc-star/dsh-yansu
 name: farmertzc-star/dsh-yansu
 category: workflow
 description:
-  en: 'Yansu tracks requirements, designs, tasks, and review status from Git-backed Markdown in DeepSeek Harness and prepares handoff drafts in native sessions.'
-  zh: '研序在 DeepSeek Harness 中读取 Git 工作区内的 Markdown，展示需求、设计、任务和验收状态，并在原生会话中准备交接草稿。'
+  en: 'You define the requirements and make key decisions. Yansu coordinates AI agents across design, development, and acceptance testing to reduce back-and-forth and show you the outcome of each requirement.'
+  zh: '你来把控需求和关键决策，研序帮你组织 AI 完成设计、开发和验收。减少反复沟通，让每项需求都有明确的交付结果。'

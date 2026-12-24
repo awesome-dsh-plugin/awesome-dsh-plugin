@@ -1,0 +1,6 @@
+url: https://github.com/BioAIEvolu/dsh-orca-hub
+name: BioAIEvolu/dsh-orca-hub
+category: workflow
+description:
+  en: 'Orca multi-agent orchestration hub for DS Bot and DeepSeek Harness: one dsh_orca_hub tool, 452 actions — runs, tasks, workers, worktrees, decision gates, terminals, browser & desktop automation.'
+  zh: 'DS Bot 的 Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具，452 个动作，Run、Task、Worker、Worktree、决策闸、终端、浏览器与桌面自动化。'

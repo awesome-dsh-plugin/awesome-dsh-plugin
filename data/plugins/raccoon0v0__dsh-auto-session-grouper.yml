@@ -1,0 +1,7 @@
+url: https://github.com/raccoon0v0/dsh-auto-session-grouper
+name: raccoon0v0/dsh-auto-session-grouper
+category: session
+icon: https://raw.githubusercontent.com/raccoon0v0/dsh-auto-session-grouper/main/assets/icon-180.png
+description:
+  en: Automatically files new top-level DSH conversations into dsh-session-grove groups, reusing existing groups first and creating a new themed group only when needed; backfills ungrouped history on first activation, reconciles every 15 new conversations, and preserves manual assignments.
+  zh: 将新的顶层 DSH 对话自动归入 dsh-session-grove 自由分组：优先复用已有分组，确无适配主题才新建；首次启用回填未分组历史，之后每新增 15 个对话巡检一次，并保留手工调整。

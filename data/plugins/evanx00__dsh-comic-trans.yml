@@ -1,0 +1,8 @@
+url: https://github.com/evanx00/dsh-comic-trans
+name: evanx00/dsh-comic-trans
+category: vision
+icon: https://raw.githubusercontent.com/evanx00/dsh-comic-trans/main/assets/icon-180.png
+tarball: https://github.com/evanx00/dsh-comic-trans/releases/download/v0.2.0/dsh-comic-trans-0.2.0.tgz
+description:
+  en: Translates manga and comic chapters inside DeepSeek Harness with local OCR, multiple target languages, a glossary, region re-OCR, direct image URLs and read-as-ready pages.
+  zh: 在 DeepSeek Harness 里把漫画整话翻译成多种语言，支持本地 OCR、术语表、框选补译、图片直链与边译边看。

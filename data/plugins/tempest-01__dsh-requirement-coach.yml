@@ -1,0 +1,7 @@
+url: https://github.com/tempest-01/dsh-requirement-coach
+name: tempest-01/dsh-requirement-coach
+category: workflow
+description:
+  en: Turns rough requirements into self-contained structured prompts with configurable clarifying questions, suggested answer options, user confirmation, correction rounds, source-traceable confirmed items, blocking assumptions, and local history inside DeepSeek Harness.
+  zh: 把零散需求整理成自包含的结构化提示词，支持可配置的澄清问题、建议选项、用户确认、纠错回合、来源可追溯的确认条目、阻塞假设与本机历史记录。
+icon: https://raw.githubusercontent.com/tempest-01/dsh-requirement-coach/main/assets/icon-180.png

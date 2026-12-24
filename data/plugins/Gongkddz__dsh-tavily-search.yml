@@ -1,0 +1,7 @@
+url: https://github.com/Gongkddz/dsh-tavily-search
+name: Gongkddz/dsh-tavily-search
+category: browser
+description:
+  en: 'Tavily-only search plugin: takes over web_search and web_fetch, adds extract, crawl, map, research, and usage tools, and manages multiple API keys with quota cards and a settings UI.'
+  zh: '只保留 Tavily 的搜索插件：接管 web_search 与 web_fetch，提供 extract、crawl、map、research、usage 工具，并支持多 Key 轮换、额度卡片与设置界面。'
+tarball: https://github.com/Gongkddz/dsh-tavily-search/releases/download/v1.0.1/dsh-tavily-search-1.0.1.tgz

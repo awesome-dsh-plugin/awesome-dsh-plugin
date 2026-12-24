@@ -1,0 +1,7 @@
+url: https://github.com/SupAngel1/SUP
+name: SupAngel1/SUP
+icon: https://raw.githubusercontent.com/SupAngel1/SUP/main/assets/icon-256.png
+category: tools
+description:
+  en: 'Designed for the shift toward intelligent aquaculture, Aquaculture Work Platform is built on DeepSeek Harness and focuses on shrimp farming. It creates pond profiles and brings together core data including feed inputs, water-quality tests, aquaculture-health product use and harvest output. Data analysis helps locate problems, while the built-in aquaculture AI assistant forms a dedicated aquaculture model that dynamically identifies risks and offers intelligent recommendations throughout the culture cycle. Note: registers HTTP routes without DSH route admission.'
+  zh: '面向智能化养殖趋势，养殖工作平台基于 DeepSeek Harness 构建，聚焦对虾养殖场景。可完成塘口档案建档，统一归集饲料投喂、水质检测、动保产品使用及养殖产量等核心数据；通过数据分析定位问题，依托内置养殖 AI 助手形成专属养殖大模型，随养殖周期动态洞察风险、提供智能建议。注：注册了未接入 DSH 路由准入的 HTTP 路由。'

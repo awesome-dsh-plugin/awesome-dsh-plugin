@@ -1,0 +1,7 @@
+url: https://github.com/kw-96/dsh-pr-tower
+name: kw-96/dsh-pr-tower
+category: git
+tarball: https://github.com/kw-96/dsh-pr-tower/releases/download/v0.3.1/dsh-pr-tower-0.3.1.tgz
+description:
+  en: 'PR Tower watches newly merged GitHub pull requests and reviews them in isolated worktree DSH sessions, reusing one workspace Session with 50-round handoff; it can create Draft fix pull requests, automatically resolve merge conflicts within a configurable budget, optionally merge fix pull requests, and keep unmerged fix pull requests visible as pending or blocked tasks.'
+  zh: 'PR 防护塔（PR Tower）监测 GitHub 新合入的 PR，在同一工作区的共享 DSH 会话中为每个 PR 使用隔离 worktree 完成审查、修复与验证（满 50 轮接力）；可创建 Draft 修复 PR、在配置的预算内自动解决合并冲突、可选自动合并修复 PR，并以待合并或需处理状态准确展示尚未合并的修复 PR。'

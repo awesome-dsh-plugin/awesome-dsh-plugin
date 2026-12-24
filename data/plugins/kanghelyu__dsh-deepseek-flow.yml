@@ -1,0 +1,7 @@
+url: https://github.com/kanghelyu/dsh-deepseek-flow
+name: kanghelyu/dsh-deepseek-flow
+category: workflow
+tarball: https://github.com/kanghelyu/dsh-deepseek-flow/releases/latest/download/deepseek-flow.tgz
+description:
+  en: 'Visual Markdown workflow editor for DeepSeek Harness: Markdown drives live execution, auto-created DSF-* Skills with routing and benchmark gates, live step tracking with wheel zoom and auto-focus on the running step, built-in one-run RSI that prepares a next-run candidate and promotes or rolls it back automatically, version history, portable JSON workflows, an optional resident Skill that takes over skill-creator, and an embedded public Workflow Hub for reviewing and installing community workflows.'
+  zh: 'DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪（含滚轮缩放与运行中步骤自动聚焦）、内置 RSI——一次跑完并为下一轮准备候选，效果更好自动晋升、否则自动回滚，以及版本历史、JSON 导入导出、可选的常驻 Skill 接管 skill-creator，并内嵌公开工作流市场，可审阅并安装社区工作流。'

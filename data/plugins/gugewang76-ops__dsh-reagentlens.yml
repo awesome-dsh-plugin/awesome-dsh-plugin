@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-reagentlens
+name: gugewang76-ops/dsh-reagentlens
+category: tools
+description:
+  en: Reagent Warehouse automatically searches online for antibodies by target, shows validation images and references by catalog number, and links materials lists to reagent price comparisons in China.
+  zh: 试剂仓库默认按靶点自动联网查找抗体，按货号展示验证图和引用文献，还可从材料清单回查试剂，比较国内同规格的公开报价。
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-reagentlens/v0.5.3/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-reagentlens/releases/download/v0.5.3/dsh-reagentlens-0.5.3.tgz

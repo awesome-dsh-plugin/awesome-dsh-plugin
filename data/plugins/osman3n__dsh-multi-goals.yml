@@ -1,0 +1,6 @@
+url: https://github.com/osman3n/dsh-multi-goals
+name: osman3n/dsh-multi-goals
+category: workflow
+description:
+  en: "Adds an ordered list of side goals under DSH's built-in goal, with a panel above the composer to add, reorder, edit, complete or remove them, agent proposals that wait for your confirmation, and timeline progress merged into the same goal bar."
+  zh: "在 DSH 内置目标下增加有序的支线目标列表：输入框上方的面板可添加、排序、编辑、完成或移除目标，代理由提案修改且须经你确认，同一条目标栏里显示时间线进度。"

@@ -1,0 +1,7 @@
+url: https://github.com/chaoqini/dsh-model-guard
+name: chaoqini/dsh-model-guard
+category: security
+icon: https://raw.githubusercontent.com/chaoqini/dsh-model-guard/main/assets/icon-180.png
+description:
+  en: 'Shows a notice above the composer when the Session is routed to a non-DeepSeek provider.'
+  zh: '当前会话被路由到非 DeepSeek 供应商时，在输入框上方显示一条提示。'

@@ -1,0 +1,6 @@
+url: https://github.com/AlmostDeclaes/dsh-permission-guard
+name: AlmostDeclaes/dsh-permission-guard
+category: security
+description:
+  en: "Restores DSH's permission controls with official components and lets the model request once, count, time, or permanent grants through editable approval forms, with per-agent ledgers, subagent review, and temporary-permission marks."
+  zh: 用官方组件恢复 DSH 的权限控件，让模型可通过可编辑的审批表单申请一次性、按次数、按时间和永久授权，并提供按代理独立的账本、子代理审核与临时权限标记。

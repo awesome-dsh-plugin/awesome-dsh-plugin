@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-jwt-audit
+name: MeliodasYa/dsh-jwt-audit
+category: security
+description:
+  en: 'Zero-token JWT misuse auditor flagging unverified jwt.decode(), verify_signature=False, alg none and missing algorithms allowlists, hardcoded signing secrets, tokens without expiry, ignoreExpiration, and localStorage token storage, with a hardened jsonwebtoken/PyJWT sign-verify generator.'
+  zh: '零 Token JWT 误用审计器：揪出未验签的 jwt.decode()、verify_signature=False、alg none 与缺失 algorithms 白名单（算法混淆）、硬编码签名密钥、无过期时间的令牌、ignoreExpiration 以及存入 localStorage 的令牌，并生成加固版 jsonwebtoken/PyJWT 签发与校验函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-jwt-audit/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-jwt-audit/releases/download/v0.1.0/dsh-jwt-audit-0.1.0.tgz

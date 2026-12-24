@@ -1,0 +1,8 @@
+url: https://github.com/FUA-Studio/dsh-fua-almighty-plugin
+name: FUA-Studio/dsh-fua-almighty-plugin
+category: memory
+tarball: https://github.com/FUA-Studio/dsh-fua-almighty-plugin/releases/download/v0.2.1/dsh-fua-almighty-plugin-0.2.1.tgz
+icon: https://raw.githubusercontent.com/FUA-Studio/dsh-fua-almighty-plugin/main/assets/icon-180.png
+description:
+  zh: "给 DSH 长任务装一个省钱大脑：超长输出自动压缩约 93%，完整日志本地留存；项目记忆与 checkpoint 跨会话续接；fua verify 强制完成前举证，默认 ¥5.00 预算上限、到线提醒与实时成本追踪。单行插入、零运行时依赖，与现有插件兼容。"
+  en: "A cost-and-memory governor for DSH long tasks: compresses oversized tool output by about 93% while spilling full logs locally, carries project memory and checkpoints across sessions, gates done behind evidence, and tracks spend against a CNY 5.00 budget with an alert at the cap. One-row install, zero runtime dependencies, additive compatibility."

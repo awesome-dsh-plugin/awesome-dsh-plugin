@@ -1,0 +1,7 @@
+url: https://github.com/AXTUT/dsh-first-run
+name: AXTUT/dsh-first-run
+category: market
+description:
+  en: 'Choose plugins by task or review a starter pack. See what DSH will install or enable, keep installed versions, and turn off items enabled in the last run.'
+  zh: '新手导航：按用途选插件，或先看推荐清单。区分要安装和要开启的项目，保留已装版本，可关闭上次配置时新开启的插件。'
+tarball: https://github.com/AXTUT/dsh-first-run/releases/download/v0.2.3/dsh-first-run-0.2.3.tgz

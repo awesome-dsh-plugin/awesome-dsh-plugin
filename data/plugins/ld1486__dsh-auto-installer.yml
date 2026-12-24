@@ -1,0 +1,9 @@
+url: https://github.com/ld1486/dsh-auto-installer
+name: ld1486/dsh-auto-installer
+category: market
+description:
+  en: >-
+    Auto-installs a plugin from the community catalog when the agent calls a tool that does not exist. Watches tools/result for UNKNOWN_TOOL, matches the missing tool name against the awesome-dsh-plugin catalog and npm keywords, optionally asks the user for approval, then installs the bundle through the host pluginManager and hot-reloads so the tool becomes available without restarting the session. Also exposes a manual dsh_auto_install tool; disabled by default.
+  zh: >-
+    当模型调用了一个不存在的工具时，自动从社区插件目录查找并安装提供该工具的插件。监听 tools/result 的 UNKNOWN_TOOL 错误，把缺失的工具名与 awesome-dsh-plugin 目录及 npm 关键词匹配，可选地请求用户确认，经宿主 pluginManager 安装对应 bundle 并热重载，让工具无需重启会话即可使用。另提供手动 dsh_auto_install 工具，默认关闭。
+icon: https://raw.githubusercontent.com/ld1486/dsh-auto-installer/master/docs/icon-preview.png

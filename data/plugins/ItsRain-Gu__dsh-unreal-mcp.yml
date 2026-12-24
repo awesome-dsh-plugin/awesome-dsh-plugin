@@ -1,0 +1,6 @@
+url: https://github.com/ItsRain-Gu/dsh-unreal-mcp
+name: ItsRain-Gu/dsh-unreal-mcp
+category: tools
+description:
+  en: 'Registers DSH''s built-in MCP client against Unreal Engine 5.9''s local Unreal MCP server (http://127.0.0.1:8000/mcp), exposing the editor''s toolsets as mcp__unreal-mcp__* tools when Unreal Editor is running with the Unreal MCP and All Toolsets plugins enabled.'
+  zh: '把 DSH 内置的 MCP 客户端注册到虚幻引擎 5.9 本地的 Unreal MCP 服务器（http://127.0.0.1:8000/mcp）；当编辑器启用 Unreal MCP 与 All Toolsets 插件运行时，将编辑器的工具集暴露为 mcp__unreal-mcp__* 工具。'

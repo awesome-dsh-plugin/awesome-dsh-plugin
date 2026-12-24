@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-cycle-breaker
+name: MeliodasYa/dsh-cycle-breaker
+category: dev
+description:
+  en: 'Zero-token Tarjan strongly connected components circular dependency analyzer and minimum feedback-arc edge-cut advisor for JS/TS and Python that ignores compile-time import type edges and exposes barrel index loops.'
+  zh: '零 Token 循环依赖破环器：采用 Tarjan O(V+E) 算法扫描 JS/TS 与 Python 运行时循环导入（自动忽略 import type 纯类型边），定位 index.ts 自指环并给出最小断环边方案。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cycle-breaker/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-cycle-breaker/releases/download/v0.1.0/dsh-cycle-breaker-0.1.0.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/data-ai-platform/dsh-ai-crypto-analysis
+name: data-ai-platform/dsh-ai-crypto-analysis
+category: tools
+description:
+  en: Compare daily spot returns, volatility, drawdowns and turnover in interactive crypto reports. Requires a cloud account.
+  zh: 在对话中比较加密货币现货的每日走势、收益率、波动率、回撤和成交额，支持放大交互报告。需登录云端账号。
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-crypto-analysis/main/assets/crypto.png
+tarball: https://github.com/data-ai-platform/dsh-ai-crypto-analysis/releases/download/v0.6.6/dsh-ai-crypto-analysis-0.6.6.tgz

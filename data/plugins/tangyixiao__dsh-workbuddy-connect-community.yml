@@ -2,7 +2,7 @@ url: https://github.com/tangyixiao/dsh-workbuddy-connect-community
 name: tangyixiao/dsh-workbuddy-connect-community
 category: model
 description:
-  en: "Community-maintained WorkBuddy and WorkBuddy AI model provider using local desktop sign-in. Offers model discovery, per-model context settings, credit display, and bounded records of observed plugin usage. Version 0.1.28 supports DSH 0.2.1 and 0.2.2 RCs 1 through 5 and resolves WorkBuddy 5.12.3+ versioned Windows launcher layouts. It shares provider IDs with the original WorkBuddy bridge, so enable only one bridge."
-  zh: "沿用本机桌面登录的 WorkBuddy 与 WorkBuddy AI 模型提供方，支持模型发现、按模型选择上下文、额度显示及有界的插件用量观测。0.1.28 支持 DSH 0.2.1 和 0.2.2 各自的 rc.1 至 rc.5，并支持 WorkBuddy 5.12.3+ Windows 版本化目录布局与 WorkBuddy-app.exe 发现。与原版 WorkBuddy 桥共用 provider ID，请只启用一个桥。"
-tarball: https://github.com/tangyixiao/dsh-workbuddy-connect-community/releases/download/v0.1.28/dsh-workbuddy-connect-community-0.1.28.tgz
-icon: https://raw.githubusercontent.com/tangyixiao/dsh-workbuddy-connect-community/v0.1.28/assets/logo.webp
+  en: "Community-maintained WorkBuddy and WorkBuddy AI model provider using local desktop sign-in. Offers model discovery, per-model context settings, credit display, and bounded records of observed plugin usage. Version 0.1.32 updates pi-ai to 1.10.0 and retains DSH 0.3.0-rc.4, 0.3.0-rc.3 and 0.3.0-rc.2 (Cordis 4.2, React 19, pi-ai 1.10.0) compatibility alongside DSH 0.2.1 and 0.2.2 RCs 1 through 5, and resolves WorkBuddy 5.12.3+ versioned Windows launcher layouts. It shares provider IDs with the original WorkBuddy bridge, so enable only one bridge."
+  zh: "沿用本机桌面登录的 WorkBuddy 与 WorkBuddy AI 模型提供方，支持模型发现、按模型选择上下文、额度显示及有界的插件用量观测。0.1.32 升级 pi-ai 至 1.10.0 并保留 DSH 0.3.0-rc.4、0.3.0-rc.3 与 0.3.0-rc.2（Cordis 4.2、React 19、pi-ai 1.10.0）兼容，同时保留 DSH 0.2.1 与 0.2.2 各自 rc.1 至 rc.5 兼容，并支持 WorkBuddy 5.12.3+ Windows 版本化目录布局与 WorkBuddy-app.exe 发现。与原版 WorkBuddy 桥共用 provider ID，请只启用一个桥。"
+tarball: https://github.com/tangyixiao/dsh-workbuddy-connect-community/releases/download/v0.1.32/dsh-workbuddy-connect-community-0.1.32.tgz
+icon: https://raw.githubusercontent.com/tangyixiao/dsh-workbuddy-connect-community/v0.1.32/assets/logo.webp

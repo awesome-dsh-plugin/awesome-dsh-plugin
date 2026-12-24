@@ -2,6 +2,6 @@ url: https://github.com/good-saltfish/dsh-multi-session
 name: good-saltfish/dsh-multi-session
 category: session
 description:
-  en: 'Multi-session overview: list every session grouped by workspace with live status, and pin up to three side by side to read their conversation text. Each card says whether a session finished since you last looked, is waiting on your answer, or has stalled mid-turn, and which files it changed. Send a message or interrupt any session without switching away, with a receipt showing whether it was queued, delivered or being processed. Search across all sessions, forward a turn to another, and switch a session''s model from its card.'
-  zh: 多会话一体：在一个会话内按工作区总览全部会话的实时状态，钉住最多三个并排看对话正文。每张卡片标出它自你上次查看后是否跑完、是否卡在等你回话、是否停滞不动，并列出它改过哪些文件。可直接发消息或打断，不用来回切换，消息会显示排队中／已送达／处理中。可以跨全部会话搜索、把一轮对话转发给另一个会话，也能直接在卡片上换模型。
+  en: 'Mission control for DSH sessions: every session grouped by workspace with live status, and up to three pinned side by side to read their conversation text only, with tool calls and their output left out. Each card also says whether a session finished since you last looked, is waiting on your answer, or has stalled mid-turn, and which files it changed. Send, interrupt, search across all sessions, forward a turn, or switch a model without leaving the panel. Note: registers HTTP routes without DSH route admission.'
+  zh: 会话总控台：按工作区实时总览全部会话，最多钉住三个并排，只看我↔AI 的对话正文，不含工具调用与输出。卡片还标出它自你上次查看后是否跑完、是否卡在等你回话、是否停滞，以及改过哪些文件。发消息、打断、跨会话搜索、转发一轮对话、直接换模型都在面板内完成，发送回执显示排队中／已送达／处理中。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/good-saltfish/dsh-multi-session/main/icon.png

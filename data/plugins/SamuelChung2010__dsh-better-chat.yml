@@ -1,0 +1,6 @@
+url: https://github.com/SamuelChung2010/dsh-better-chat
+name: SamuelChung2010/dsh-better-chat
+category: ui
+description:
+  en: Adds a native Chat mode beside Agent in DeepSeek Harness, with web search, deep thinking, local read-only knowledge bases, DeepSeek chat-history import, long-term memory, and Chat-to-Agent handoff.
+  zh: 在 DeepSeek Harness 中加入与 Agent 并列的原生 Chat 模式，支持联网搜索、深度思考、本地只读知识库、DeepSeek 聊天记录导入、长期记忆，以及把对话交给 Agent。

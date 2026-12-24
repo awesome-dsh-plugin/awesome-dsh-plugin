@@ -1,0 +1,6 @@
+url: https://github.com/74sharlock/dsh-soul-shaper
+name: 74sharlock/dsh-soul-shaper
+category: identity
+description:
+  en: 'Role cards for DeepSeek Harness: create persona cards with personality, example dialogue, main prompt and post-instruction fields, bind one per session from the session header, and re-assert the card every turn so the character does not drift.'
+  zh: 'DSH 角色卡插件：给每个对话一个长期角色。每张卡包含名称、描述、性格、示例对话、主提示和后置指令六个字段，每个会话独立选角，每轮都按卡提醒，聊多少轮都不漂移；改卡和切换下一轮即生效。'

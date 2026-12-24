@@ -2,7 +2,7 @@ url: https://github.com/991206772-debug/dsh-agentrix
 name: 991206772-debug/dsh-agentrix
 category: workflow
 description:
-  en: 'DSH Agentrix coordinates delegated tasks and checks acceptance evidence. Version 1.8.13 releases stale cross-session write reservations from persisted review and blocked tasks, exposes redacted write-conflict ownership in delegation_status, and returns all independently fixable plan validation issues in one response. Tested on Windows with PowerShell 7 and Git. Its HTTP routes lack a DSH access check. Configuration writes reject cross-origin browser requests.'
-  zh: 'DSH Agentrix 管理委派任务并核对验收证据。1.8.13 修复跨会话历史 review/blocked 任务残留写锁导致新会话等待，在 delegation_status 中补全脱敏写冲突归属查询，并将 delegation_plan 校验改为一次返回全部可修复问题。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。'
+  en: 'DSH Agentrix coordinates delegated tasks and checks acceptance evidence. Version 1.8.15 adapts to the current DSH ToolRegistry APIs, prevents wait deadlocks and infinite recovery loops, adds reviewer schema and verify-stall circuit breakers, adds a one-time PRD-to-build reassessment reminder, supports non-strict takeover into formal verification, and requires explicit reviewPolicy/reviewReason on new tasks. Tested on Windows with PowerShell 7 and Git. Its HTTP routes lack a DSH access check. Configuration writes reject cross-origin browser requests.'
+  zh: 'DSH Agentrix 管理委派任务并核对验收证据。1.8.15 适配新版 DSH ToolRegistry 接口，修复等待死锁与跨阶段无限恢复，新增独审 schema 与无进展核验停滞熔断、需求转实施一次性重评估提醒及非严格主控接管正规验收，新任务显式必填 reviewPolicy 与 reviewReason。验证环境为 Windows、PowerShell 7 和 Git。HTTP 路由未接入 DSH 访问检查，配置写入拒绝跨来源的浏览器请求。'
 icon: https://raw.githubusercontent.com/991206772-debug/dsh-agentrix/main/assets/icon.png
-tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.13/dsh-agentrix.tgz
+tarball: https://github.com/991206772-debug/dsh-agentrix/releases/download/v1.8.15/dsh-agentrix.tgz

@@ -2,5 +2,5 @@ url: https://github.com/Chemiofitor4096/minecraft-dev-starter
 name: Chemiofitor4096/minecraft-dev-starter
 category: dev
 description:
-  en: Detects Minecraft mod and plugin projects (Fabric, Forge, NeoForge, Architectury, Paper) and runs their Gradle client or server task from the session header, with launch logs in a sidebar tab. One-shot tasks such as data generation and GameTest report a pass or fail verdict when they finish.
-  zh: 识别工作区里的 Minecraft 模组与插件工程（Fabric、Forge、NeoForge、Architectury、Paper），在会话标题栏运行 Gradle 的客户端或服务端任务，日志显示在侧栏标签；数据生成与 GameTest 这类会跑完的任务在结束时给出通过或失败的结论。
+  en: 'Minecraft mod and plugin workspace cockpit: detects Fabric, Forge, NeoForge, Architectury and Paper projects, runs their Gradle client, server, data-generation and GameTest tasks from the session header (logs in a sidebar tab; tasks that finish report a pass or fail verdict), and attaches a human-verification checklist for results only a person can judge: mark each item pass, fail or skip in the Session panel and write a line after a fail. Ten model tools share the same service for scanning, project detail, scaffolding, package rename, launch, logs, launch list, stop, client test and verification, and the run tools are shown only in workspaces holding a runnable project.'
+  zh: 'Minecraft 模组与插件开发工作台：识别 Fabric、Forge、NeoForge、Architectury、Paper 工程，在会话标题栏运行 Gradle 的客户端、服务端、数据生成与 GameTest 任务（日志显示在侧栏标签，会跑完的任务结束时给出通过或失败的结论）；只能由人判断的结果写进「验收」清单，在会话面板里逐条打通过 / 失败 / 跳过，失败可以写一句备注。十个模型工具共用同一套服务（工程识别与详情、脚手架、改包名、启动、日志、实例列表、停止、客户端测试、验收），运行类工具只在确实有可运行工程的工作区里出现。'

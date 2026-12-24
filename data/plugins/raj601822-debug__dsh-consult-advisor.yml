@@ -2,7 +2,7 @@ url: https://github.com/raj601822-debug/dsh-consult-advisor
 name: raj601822-debug/dsh-consult-advisor
 category: model
 description:
-  en: 'Second-model review for DSH: the advisor model reads the full conversation plus tool-call arguments and returns written advice only, with no tools and no write access. It runs in three modes (gate before delivery, consult on hard problems, periodic self-review), redacts paths, emails and long identifiers before every request, and can ask for a per-call confirmation preview.'
-  zh: 'DSH 的第二模型复核：顾问模型只读完整对话与工具调用参数，只返回书面建议，没有工具也没有写入权限。支持三档模式（节点把关、疑难会诊、定时巡检），每次请求前脱敏路径、邮箱与长编号，并可开启逐次确认预览。'
+  en: 'Second-model review for DSH: the advisor model reads the full conversation plus tool-call arguments and returns written advice only, with no tools and no write access. It runs in three modes (gate before delivery, consult on hard problems, periodic self-review), redacts paths, emails and long identifiers before every request, and can ask for a per-call confirmation preview. Since 0.9.0 every failure is visible (rate-limited / 5xx / timeout / unavailable route / unparsable / truncated / cancelled), a configurable fallback route is retried once, the review row can be ignored explicitly, privacy tiers can drop tool output entirely, and every truncation is declared instead of silently cutting the tail.'
+  zh: 'DSH 的第二模型复核：顾问模型只读完整对话与工具调用参数，只返回书面建议，没有工具也没有写入权限。支持三档模式（节点把关、疑难会诊、定时巡检），每次请求前脱敏路径、邮箱与长编号，并可开启逐次确认预览。0.9.0 起所有失败都可见（限流 / 5xx / 超时 / 路由不可用 / 输出无法解析 / 输出被截断 / 取消），可配置降级路由重试一次，审阅行可显式忽略，隐私档位可完全不发工具输出，所有截断都会明说而不是静默切尾。'
 icon: https://raw.githubusercontent.com/raj601822-debug/dsh-consult-advisor/main/assets/icon-180.png
-tarball: https://github.com/raj601822-debug/dsh-consult-advisor/releases/download/v0.6.2/dsh-consult-advisor-0.6.2.tgz
+tarball: https://github.com/raj601822-debug/dsh-consult-advisor/releases/download/v0.9.0/dsh-consult-advisor-0.9.0.tgz

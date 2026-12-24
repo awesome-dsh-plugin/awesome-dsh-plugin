@@ -1,0 +1,6 @@
+url: https://github.com/xxgA717/dsh-plugins-monorepo/tree/main/packages/dsh-task-board
+name: xxgA717/dsh-plugins-monorepo#dsh-task-board
+category: workflow
+description:
+  en: 'Status-bar task panel for DSH-related Windows scheduled tasks and DSH internal schedules: create either kind, run, enable/disable, pause/resume, delete or bulk-manage entries, with an option to remove a task after it runs.'
+  zh: 状态栏定时任务面板：集中列出与 DSH 相关的 Windows 计划任务和 DSH 内部定时任务，支持两类任务的创建、运行、启用/停用、暂停/恢复、删除及批量操作，并可在任务执行后自动删除。

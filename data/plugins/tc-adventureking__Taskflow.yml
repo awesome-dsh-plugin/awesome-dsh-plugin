@@ -1,0 +1,6 @@
+url: https://github.com/tc-adventureking/Taskflow
+name: tc-adventureking/Taskflow
+category: workflow
+description:
+  en: 'Taskflow coordinates agent tasks by dependency and shows progress, outputs and usage in the DSH sidebar on Windows 11 x64 with Python 3.13+. Note: registers HTTP routes without DSH route admission.'
+  zh: Taskflow 按依赖关系调度多 Agent 任务，在 DSH 侧栏展示进度、产物和用量，需 Windows 11 x64 和 Python 3.13+。注：注册了未接入 DSH 路由准入的 HTTP 路由。

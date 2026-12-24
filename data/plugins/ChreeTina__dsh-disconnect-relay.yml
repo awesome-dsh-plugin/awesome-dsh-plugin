@@ -1,0 +1,7 @@
+url: https://github.com/ChreeTina/dsh-disconnect-relay
+name: ChreeTina/dsh-disconnect-relay
+category: workflow
+tarball: https://github.com/ChreeTina/dsh-disconnect-relay/releases/download/v0.3.11/dsh-disconnect-relay-0.3.11.tgz
+description:
+  en: Hand off progress and a relay prompt when switching models in the same DSH chat, or customize automatic retry counts and intervals.
+  zh: 在 DSH 原会话换模型时交接进度和提示词，也可自定义自动重试次数和间隔。

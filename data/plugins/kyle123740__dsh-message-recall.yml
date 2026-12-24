@@ -2,5 +2,5 @@ url: https://github.com/kyle123740/dsh-message-recall
 name: kyle123740/dsh-message-recall
 category: session
 description:
-  en: 'Adds hover Recall / Delete / Delete-onward actions to every message row: removes content from the model context and the transcript together via durable append-only tombstones, with an empty-content guard so old deletions can never break strict providers. Tested on the DSH 2.0 desktop.'
-  zh: 给会话里的每条消息加上「撤回 / 删除 / 删除此处及之后」悬浮按钮：以 append-only 墓碑让内容同时从模型上下文与对话界面消失，带空内容兜底，旧删除不会打回严格校验的 provider。已实测支持 DSH 2.0 桌面版。
+  en: 'Adds always-visible Edit, Recall, Reroll, Delete, and Trim actions below every message: Edit modifies sent prompts and AI replies in place, Recall removes the prompt together with its AI reply and refills the composer, Reroll regenerates in place, and durable append-only replacements keep edits and deletions synced across reloads on DSH 0.1.7–0.3.x. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在每条消息下方固定显示「编辑 / 撤回 / 重roll / 删除 / 删此后」操作按钮：支持原地编辑已发提问与 AI 回复，撤回提问默认连带撤回 AI 回复并回填输入框，重roll 支持原地重生成，以 append-only 替换事件同步更新模型上下文与界面且重启不丢失，兼容 DSH 0.1.7–0.3.x。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

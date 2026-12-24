@@ -1,0 +1,6 @@
+url: https://github.com/the1here2me/dsh-plugins/tree/main/plugins/dsh-workspace-tree
+name: the1here2me/dsh-plugins#dsh-workspace-tree
+category: ui
+description:
+  en: Replaces the DSH workspace sidebar with multi-directory file trees, session lists and counts, archive controls, file previews, active-session directory highlighting and locate, and persisted top session tabs with running-task badges, right-click rename, minimize, close-others/close-all, overflow and reordering; routes implicit new-session actions to the default workspace.
+  zh: 把 DSH 工作区替换为多目录文件树，支持会话列表与计数、归档、文件预览、当前会话目录高亮与定位，以及持久化的顶部页签（运行中任务标记、右键重命名、最小化、关闭其它/关闭全部、溢出收纳和排序）；未指定工作区的新建会话会自动进入默认工作区。

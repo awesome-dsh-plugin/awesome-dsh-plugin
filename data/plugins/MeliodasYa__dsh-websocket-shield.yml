@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-websocket-shield
+name: MeliodasYa/dsh-websocket-shield
+category: security
+description:
+  en: 'Zero-token WebSocket and Socket.IO security auditor for JS/TS and Python flagging missing Upgrade Origin checks (CSWSH), unbounded maxPayload limits, query-string auth tokens, broadcasts lacking bufferedAmount backpressure checks, and uncaught JSON.parse frame handlers, with a WS gate generator.'
+  zh: '零 Token WebSocket 与 Socket.IO 安全审计器（JS/TS、Python）：揪出缺失握手 Origin 校验导致的跨站 WebSocket 劫持（CSWSH）、无限 maxPayload 帧内存打爆、URL 查询串泄露鉴权 Token、广播忽视 bufferedAmount 背压及无 try/catch 裸调 JSON.parse，并生成握手与背压守卫代码。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-websocket-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-websocket-shield/releases/download/v0.1.0/dsh-websocket-shield-0.1.0.tgz
