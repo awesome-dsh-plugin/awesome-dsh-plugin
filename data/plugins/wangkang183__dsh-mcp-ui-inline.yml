@@ -1,0 +1,6 @@
+url: https://github.com/wangkang183/dsh-mcp-ui-inline
+name: wangkang183/dsh-mcp-ui-inline
+category: ui
+description:
+  en: "Renders legacy MCP-UI resources (external URL pages, raw HTML and basic Remote DOM widgets) inline in DSH tool cards, with a confirmed postMessage bridge for notify, link, prompt, intent and same-server MCP tool actions."
+  zh: "在 DSH 工具卡片中内嵌渲染旧式 MCP-UI 资源（外链页面、HTML 与基础 Remote DOM 组件），并通过带确认的 postMessage 桥接 notify、link、prompt、intent 和同服务 MCP 工具调用。"
