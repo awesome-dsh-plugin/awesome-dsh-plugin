@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-eks-rbac-doctor
+name: MeliodasYa/dsh-eks-rbac-doctor
+category: security
+description:
+  en: 'Zero-token Kubernetes RBAC security auditor flagging wildcard verbs/resources, cluster-wide secrets reads, pods/exec container takeover grants, impersonate/escalate/bind escalation verbs, and system:anonymous bindings, with a least-privilege Role builder.'
+  zh: '零 Token Kubernetes RBAC（ClusterRole / RoleBinding）权限审计器：揪出 verbs/resources 通配 ''*''、跨集群读取 secrets、高危 pods/exec 容器接管权限、impersonate/escalate/bind 提权动词及绑定 system:anonymous 匿名用户。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-eks-rbac-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-eks-rbac-doctor/releases/download/v0.1.0/dsh-eks-rbac-doctor-0.1.0.tgz
