@@ -1,0 +1,8 @@
+url: https://github.com/shilei-ray/dsh-firefly-impression
+name: shilei-ray/dsh-firefly-impression
+category: theme
+description:
+  en: A Firefly-inspired visual theme for DeepSeek Harness with four switchable forms, a control dock, and switchable particles, star-bloom click effects and low motion.
+  zh: 受流萤启发的 DeepSeek Harness 视觉主题，提供春、夜、普通燃、全燃四种可切换形态与控制坞，以及可开关的粒子、点击星绽和低动态。
+icon: https://raw.githubusercontent.com/shilei-ray/dsh-firefly-impression/main/assets/icon-180.png
+tarball: https://github.com/shilei-ray/dsh-firefly-impression/releases/download/v0.11.1/dsh-firefly-impression-0.11.1.tgz
