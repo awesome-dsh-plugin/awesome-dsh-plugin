@@ -1,0 +1,8 @@
+
+url: https://github.com/Xinghe607/dsh-model-hider
+name: dsh-model-hider
+category: ui
+description:
+  en: Temporarily hide provider groups so they disappear from the model list, with one-click restore and no config changes.
+  zh: 暂时隐藏不用的模型组，使其不出现在模型列表中，可一键恢复且不改原有配置。
+tarball: https://github.com/Xinghe607/dsh-model-hider/releases/download/v1.0.0/dsh-model-hider-1.0.0.tgz
