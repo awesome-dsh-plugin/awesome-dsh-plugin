@@ -1,0 +1,7 @@
+url: https://github.com/nikopeko/dsh-free-tts
+name: nikopeko/dsh-free-tts
+category: voice
+description:
+  en: Local Qwen3-TTS read-aloud for DSH with cloned voices, pause/resume, continuous reading and pitch-preserving speed control.
+  zh: 为 DSH 提供本地 Qwen3-TTS 朗读，支持克隆音色、暂停继续、持续朗读、括号过滤与保音高倍速。
+tarball: https://github.com/nikopeko/dsh-free-tts/releases/download/v1.0.1/dsh-free-tts-1.0.1.tgz
