@@ -1,0 +1,7 @@
+url: https://github.com/xiaobo1376592/dsh-solo-holdem
+name: xiaobo1376592/dsh-solo-holdem
+category: fun
+description:
+  en: Single-player Texas Hold'em poker against five persona-driven AI opponents, with a native DSH sidebar mode and four deck modes.
+  zh: 单人对战五位有人设的 AI 德州扑克牌手，支持 DSH 原生右栏同屏与四种牌堆玩法。
+icon: https://raw.githubusercontent.com/xiaobo1376592/dsh-solo-holdem/main/assets/icon-180.png
