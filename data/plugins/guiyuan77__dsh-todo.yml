@@ -1,0 +1,7 @@
+url: https://github.com/guiyuan77/dsh-todo
+name: guiyuan77/dsh-todo
+category: ui
+description:
+  en: Global shared todo and notes floating window for every workspace, with full-text preview, in-place editing, drag-to-move and resize with remembered placement, light/dark themes, live refresh, and a workspace_board agent tool. Zero runtime dependencies, no build step.
+  zh: 所有工作区共用一份待办和记事的轻量悬浮窗：支持全文预览、就地编辑、拖动缩放并记住位置、亮暗主题与实时刷新，内置 workspace_board 工具，零运行时依赖、无需构建。
+icon: https://raw.githubusercontent.com/guiyuan77/dsh-todo/main/assets/icon-1024.png
