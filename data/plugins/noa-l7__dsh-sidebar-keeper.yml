@@ -1,0 +1,7 @@
+url: https://github.com/noa-l7/dsh-sidebar-keeper
+name: noa-l7/dsh-sidebar-keeper
+category: ui
+description:
+  en: Keeps chosen global panels in the left sidebar, lets you reorder them and the Panels entry, and folds the rest into expandable, searchable category folders.
+  zh: 把常用全局面板留在左侧栏并可调整顺序（含「功能面板」入口），其余收进可展开、可搜索的分类文件夹。
+tarball: https://github.com/noa-l7/dsh-sidebar-keeper/releases/download/v1.3.4/dsh-sidebar-keeper-1.3.4.tgz
