@@ -1,0 +1,8 @@
+url: https://github.com/Qubit-Fernand/dsh-add-to-conversation
+name: Qubit-Fernand/dsh-add-to-conversation
+category: ui
+description:
+  en: "Select assistant text in DeepSeek Harness to quote it into the composer, and review quoted excerpts in a default-collapsed annotation bar above the composer."
+  zh: "在 DeepSeek Harness 的助手回答里划词，把原文引用进输入框；输入框上方有默认折叠的「N 条注释」栏，列出随消息发送的引文。"
+icon: https://raw.githubusercontent.com/Qubit-Fernand/dsh-add-to-conversation/main/assets/icon-180.png
+tarball: https://github.com/Qubit-Fernand/dsh-add-to-conversation/releases/download/v0.1.0/dsh-add-to-conversation-0.1.0.tgz
