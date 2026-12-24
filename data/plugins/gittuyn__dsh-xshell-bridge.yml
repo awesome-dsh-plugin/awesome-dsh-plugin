@@ -1,0 +1,8 @@
+url: https://github.com/gittuyn/dsh-xshell-bridge
+name: gittuyn/dsh-xshell-bridge
+category: tools
+icon: https://raw.githubusercontent.com/gittuyn/dsh-xshell-bridge/main/assets/icon-180.png
+tarball: https://github.com/gittuyn/dsh-xshell-bridge/releases/latest/download/dsh-xshell-bridge.tgz
+description:
+  en: 'Compliant Windows Xshell 8 SSH and bastion bridge for DSH with native tools, fail-closed policy engine, three review modes (AI auto-review with risk explanations, manual, and full-permission), Windows TopMost and DingTalk approvals with DSH-IM callback relay, session detach controls, and a standalone MCP server.'
+  zh: '面向 Windows Xshell 8 的合规堡垒机与 SSH 桥接插件：零侵入复用已登录的官方 Xshell 8 标签页，内置原生工具、Fail-closed 命令策略引擎、AI 自动审查/手动审查/完全权限三种模式、Windows 顶置弹窗与钉钉协同转发双通道审批、一键解除挂载以及独立 MCP 服务。'
