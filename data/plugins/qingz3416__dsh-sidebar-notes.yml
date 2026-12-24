@@ -1,0 +1,6 @@
+url: https://github.com/qingz3416/dsh-sidebar-notes
+name: qingz3416/dsh-sidebar-notes
+category: ui
+description:
+  en: Adds a Notes entry to the left sidebar that opens a single auto-saving plain-text scratchpad stored in the DSH data directory.
+  zh: 在左侧栏添加「便签」入口，打开一块自动保存的纯文本随手记，内容存放在 DSH 数据目录。
