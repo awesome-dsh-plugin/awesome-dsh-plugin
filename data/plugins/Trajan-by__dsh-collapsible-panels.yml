@@ -1,0 +1,6 @@
+url: https://github.com/Trajan-by/dsh-collapsible-panels
+name: Trajan-by/dsh-collapsible-panels
+category: ui
+description:
+  en: Folds the DeepSeek Harness sidebar's top function list and workspace folder tree into collapsible sections and remembers each section's expanded state locally.
+  zh: 把 DeepSeek Harness 侧栏顶部的功能列表与工作区文件夹树折叠成可收起的分区，并在本地记住每个分区的展开状态。
