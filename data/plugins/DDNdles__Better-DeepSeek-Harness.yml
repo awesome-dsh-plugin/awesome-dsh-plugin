@@ -1,0 +1,7 @@
+url: https://github.com/DDNdles/Better-DeepSeek-Harness
+name: DDNdles/Better-DeepSeek-Harness
+category: tools
+icon: https://raw.githubusercontent.com/DDNdles/Better-DeepSeek-Harness/main/assets/icon-180.png
+description:
+  en: 'All-in-one plugin suite combining 21 dsh-* plugins with Cordis sub-fiber fault isolation, per-module hot toggles, unified GitHub feedback modal, and in-Plugins-page auto-updates.'
+  zh: 一站式 21 合一插件套件，内置 Cordis 子 Fiber 故障隔离、单模块热开关、统一反馈弹窗与插件页自动更新。
