@@ -1,0 +1,8 @@
+url: https://github.com/TAKAKI753-alone/raw-to-social
+name: TAKAKI753-alone/raw-to-social
+category: skill
+description:
+  en: 'DeepSeek Harness skill plugin + plain SKILL.md bundle that batch-exports selected large RAW photos (Sony ARW tested) to social-ready 2048 px sRGB JPEGs from the camera-embedded full-resolution JPEG — orientation fixed, q92 4:4:4, light sharpening, EXIF/GPS stripped, optional 4:5/3:4 crops. No Lightroom/ACR, no network or unattended uploads; not a RAW developer (no tone edits or highlight recovery).'
+  zh: 'DeepSeek Harness 技能插件 + 通用 SKILL.md 包：从相机 RAW 内嵌的全分辨率 JPEG 批量导出 2048 像素 sRGB 社交 JPEG（Sony ARW 已测试），自动校正方向，q92 4:4:4，轻度锐化，移除 EXIF/GPS，可选 4:5 / 3:4 裁切。不依赖 Lightroom/ACR，不联网、不自动上传；不是 RAW 冲印工具，不做调色或高光恢复。'
+icon: https://raw.githubusercontent.com/TAKAKI753-alone/raw-to-social/main/assets/icon-512.png
+tarball: https://github.com/TAKAKI753-alone/raw-to-social/releases/latest/download/raw-to-social.tgz
