@@ -1,0 +1,6 @@
+url: https://github.com/Fuyukun-zju/dsh-cost-attendant
+name: Fuyukun-zju/dsh-cost-attendant
+category: usage
+description:
+  en: Per-turn estimated cost line under each completed reply, including subagents, with an inline token breakdown and editable price presets saved to the profile. Amounts are estimates, not bills.
+  zh: 在每轮已完成的助手回复下方显示估算花费（含子智能体），展开可查看 token 明细并内联选择预设或自定义单价后保存到 profile。金额为估算，不是账单。
