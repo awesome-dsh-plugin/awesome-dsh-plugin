@@ -1,0 +1,8 @@
+url: https://github.com/Lvye-ux/dsh-desktop-icon-studio
+name: Lvye-ux/dsh-desktop-icon-studio
+category: ui
+description:
+  en: This Windows desktop-shortcut icon studio lets you upload and crop an image, choose rounded or square corners, keep transparent PNG corners, and restore the original icon.
+  zh: 上传图片并自由裁剪，为 Windows 桌面快捷方式换上专属图标；支持圆角或直角、透明 PNG 背景，并可随时还原原图标。
+icon: https://raw.githubusercontent.com/Lvye-ux/dsh-desktop-icon-studio/main/assets/icon-180.png
+tarball: https://github.com/Lvye-ux/dsh-desktop-icon-studio/releases/download/v1.0.0/dsh-desktop-icon-studio-1.0.0.tgz
