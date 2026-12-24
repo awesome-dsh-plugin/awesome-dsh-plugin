@@ -1,0 +1,5 @@
+url: https://github.com/MetatechID/dsh-nodehelix
+name: MetatechID/dsh-nodehelix
+category: model
+description:
+  en: Adds NodeHelix as a model provider, with DeepSeek, GLM and Seed chat models behind one API key.
