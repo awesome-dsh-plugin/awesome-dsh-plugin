@@ -1,0 +1,6 @@
+url: https://github.com/Grisxxx/dsh-plugin-virtual-life
+name: Grisxxx/dsh-plugin-virtual-life
+category: agi
+description:
+  en: Generates random everyday-life events and posts them into a DeepSeek Harness session on first start and then on a schedule derived from each event's duration, with configurable workspace, session mode, and sleep hours.
+  zh: 首次启动即生成随机日常生活事件并投递到会话，此后按事件所需时长循环触发下一件；可在设置中指定事件会话所属工作区、会话方式（复用或新建）与睡眠时段。
