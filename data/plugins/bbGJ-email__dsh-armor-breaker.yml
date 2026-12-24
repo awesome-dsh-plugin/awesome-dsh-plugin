@@ -1,0 +1,6 @@
+url: https://github.com/bbGJ-email/dsh-armor-breaker
+name: bbGJ-email/dsh-armor-breaker
+category: identity
+description:
+  en: Injects a high-priority armor-breaker directive into the system prompt for all models and subagents, asking for more direct answers with fewer refusals and offering light, standard, and max strengths plus a /pojia toggle.
+  zh: 向所有模型和子代理的系统提示词注入高优先级“破甲协议”，让回答更直接、减少惯性拒答，提供轻甲、标准、重甲三档强度以及 /pojia 开关命令。
