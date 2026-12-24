@@ -1,0 +1,7 @@
+url: https://github.com/mullller/dsh-codex-quota
+name: mullller/dsh-codex-quota
+category: usage
+description:
+  en: Shows remaining ChatGPT Plus/Pro Codex quota (5-hour and weekly windows) in the DSH conversation header, read from the local Codex CLI login.
+  zh: 在 DSH 对话页顶栏显示 ChatGPT Plus/Pro 的 Codex 剩余额度（5 小时和每周窗口），数据读取自本机 Codex CLI 登录。
+tarball: https://github.com/mullller/dsh-codex-quota/releases/download/v0.1.0/dsh-codex-quota-0.1.0.tgz
