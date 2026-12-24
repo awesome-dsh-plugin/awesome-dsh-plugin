@@ -1,0 +1,6 @@
+url: https://github.com/1200073/dsh-thinking-language
+name: 1200073/dsh-thinking-language
+category: ui
+description:
+  en: "Adds a composer control for switching the model's internal reasoning language: Free, Simplified Chinese, or English."
+  zh: "在输入框工具行切换模型的内部思考语言：自由、简体中文或 English。"
