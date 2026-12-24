@@ -1,5 +1,5 @@
-url: https://github.com/dongsheng123132/dsh-workspace-plugins/tree/main/plugins/dsh-workspace-move-top
-name: dongsheng123132/dsh-workspace-plugins#dsh-workspace-move-top
+url: https://github.com/dongsheng123132/dsh-move-up
+name: dongsheng123132/dsh-move-up
 category: ui
 description:
   en: Adds one action to the workspace menu that moves a workspace to the top once, without a favorites system or automatic reordering.
