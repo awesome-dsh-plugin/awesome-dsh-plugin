@@ -1,0 +1,6 @@
+url: https://github.com/open-data-benchmarks/mcpslim
+name: open-data-benchmarks/mcpslim
+category: tools
+description:
+  en: Free zero-dependency MIT stdio MCP proxy that trims tools/list schemas and bloated JSON tool responses by 55%-95% tokens in Claude Code, Cursor, and Codex.
+  zh: 零依赖开源 MIT MCP 代理，透明裁剪 tools/list Schema 与膨胀 JSON 返回值，在 Claude Code、Cursor 与 Codex 中节省 55%-95% Token。
