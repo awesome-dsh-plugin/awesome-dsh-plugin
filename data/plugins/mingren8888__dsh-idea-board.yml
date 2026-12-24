@@ -1,0 +1,7 @@
+url: https://github.com/mingren8888/dsh-idea-board
+name: mingren8888/dsh-idea-board
+category: ui
+description:
+  en: A lightweight, project-scoped idea inbox and todo board for DeepSeek Harness, with optional scheduled sends to a project session or a new session.
+  zh: 一个轻量的项目级灵感待办面板，在对话侧栏随手记录当前项目或指定项目的想法，还能把未完成待办定时发送到所属项目的已有会话或新会话。
+icon: https://raw.githubusercontent.com/mingren8888/dsh-idea-board/main/assets/icon-512.png

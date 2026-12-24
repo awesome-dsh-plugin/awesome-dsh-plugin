@@ -1,0 +1,7 @@
+url: https://github.com/brightbear2026/research-agent
+name: brightbear2026/research-agent
+category: skill
+description:
+  en: "Registers the deep-research skill: a six-stage, evidence-driven research workflow that produces Markdown and HTML reports with citations, charts, screenshots and evidence matrices, using a bundled research-agent toolkit that it stages into .research-agent/ in the workspace."
+  zh: "注册 deep-research 技能：按六阶段取证流程完成研究，交付带引用、图表、截图和证据矩阵的 Markdown 与 HTML 报告；插件自带 research-agent 工具集，首次使用时复制到工作区的 .research-agent/。"
+icon: https://raw.githubusercontent.com/brightbear2026/research-agent/main/assets/icon-180.png

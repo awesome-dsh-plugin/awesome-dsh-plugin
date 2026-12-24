@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-k8s-hardener
+name: MeliodasYa/dsh-k8s-hardener
+category: security
+description:
+  en: 'Zero-token Kubernetes and Compose workload security auditor flagging privileged containers, host namespaces/mounts, root execution, undropped Linux capabilities, missing resource limits, latest image tags, and serviceAccount token auto-mounting, with a restricted Deployment YAML generator.'
+  zh: '零 Token Kubernetes 与 Compose 工作负载安全审计器：揪出特权容器、hostNetwork/hostPath 宿主机挂载、缺 runAsNonRoot/allowPrivilegeEscalation:false、未清空 Linux Capabilities、缺资源上限、:latest 标签与自动挂载 ServiceAccount Token，并生成符合 Restricted 基线的安全 Deployment YAML。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-k8s-hardener/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-k8s-hardener/releases/download/v0.1.0/dsh-k8s-hardener-0.1.0.tgz

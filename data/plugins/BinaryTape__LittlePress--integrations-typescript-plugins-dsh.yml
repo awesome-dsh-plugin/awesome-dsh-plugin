@@ -1,0 +1,7 @@
+url: https://github.com/BinaryTape/LittlePress/tree/main/integrations/typescript/plugins/dsh
+name: BinaryTape/LittlePress#dsh
+category: ui
+description:
+  en: 'Renders answers from the model you selected in DSH as interactive LittlePress pages, with tables, math, charts, sandboxed widgets and confirm buttons.'
+  zh: '把 DSH 中所选模型的回答渲染成可交互的 LittlePress 页面，支持表格、公式、图表、沙箱小组件和确认按钮。'
+icon: https://raw.githubusercontent.com/BinaryTape/LittlePress/main/docs/brand/logo-512.png

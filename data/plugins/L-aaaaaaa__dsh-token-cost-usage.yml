@@ -1,0 +1,7 @@
+url: https://github.com/L-aaaaaaa/dsh-token-cost-usage
+name: L-aaaaaaa/dsh-token-cost-usage
+category: usage
+description:
+  en: 'Per-call usage and cost panel: one bar per model call splitting context, cache, reasoning and answer, a separate cost band priced by DeepSeek peak and off-peak rates, compaction and summary calls included, cache-miss attribution with request diffs and manual reasons, this-session/today/project scopes, read-only tool statistics and command evaluation, budget alerts, and CSV or PNG export. Its HTTP routes have no DSH access check, so a web page open in your browser could call them. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '逐次调用的用量与费用面板：每次模型调用一根柱，拆开上下文、缓存、思考与回答；费用单独一条带，按 DeepSeek 高峰与空闲价折算；计入压缩/摘要调用；支持缓存未命中归因、相邻请求差异对比与手动归因，本会话、今天、本项目三个视图，只读工具统计与命令评价、预算提醒与 CSV、PNG 导出。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'
+tarball: https://github.com/L-aaaaaaa/dsh-token-cost-usage/releases/download/v0.5.0/dsh-token-cost-usage-0.5.0.tgz

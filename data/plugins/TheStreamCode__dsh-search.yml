@@ -1,0 +1,6 @@
+url: https://github.com/TheStreamCode/dsh-search
+name: TheStreamCode/dsh-search
+category: browser
+description:
+  en: Adds a web search provider with optional Exa, Tavily and Brave keys, keyless DuckDuckGo and Bing fallback, weather and scholar tools, and a sidebar API-key page.
+  zh: 新增联网搜索提供方，可选接入 Exa、Tavily 与 Brave 密钥，支持免密钥 DuckDuckGo 与 Bing 兜底，附带天气、学术检索工具及侧栏 API 密钥配置页。

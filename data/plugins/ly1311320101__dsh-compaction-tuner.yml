@@ -1,0 +1,8 @@
+url: https://github.com/ly1311320101/dsh-compaction-tuner
+name: ly1311320101/dsh-compaction-tuner
+category: session
+description:
+  en: "Settings page for DSH automatic context compaction: trigger/retention percentages, multi-preset selection, per-model fixed-token triggers, and live status feedback."
+  zh: "DSH 上下文自动压缩设置页：全局触发与保留百分比、多预设勾选、按模型固定触发 token，并实时显示各规则生效状态。"
+icon: https://raw.githubusercontent.com/ly1311320101/dsh-compaction-tuner/main/assets/icon-180.png
+tarball: https://github.com/ly1311320101/dsh-compaction-tuner/releases/download/v0.4.1/dsh-compaction-tuner-0.4.1.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/chb2060/dsh-qwen-websearch-fallback
+name: chb2060/dsh-qwen-websearch-fallback
+category: browser
+description:
+  en: Qwen Token Plan web search for DSH with automatic fallback to the official DeepSeek Search API on quota exhaustion.
+  zh: 千问 Token Plan 联网搜索，额度耗尽时自动回退 DeepSeek 官方搜索。

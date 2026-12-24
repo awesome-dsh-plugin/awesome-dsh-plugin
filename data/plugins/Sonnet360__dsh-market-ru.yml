@@ -1,0 +1,7 @@
+url: https://github.com/Sonnet360/dsh-market-ru
+name: Sonnet360/dsh-market-ru
+category: market
+description:
+  en: Russian localization for the DSH Plugin Market - translates plugin descriptions and categories into Russian from a 15,402-entry offline dictionary, with an online fallback for cards missing from it. Search speaks Russian, a user glossary can override any term, favorites are kept, plugin metadata gets a static safety check, and settings can be backed up to JSON. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DSH 插件市场的俄语本地化 - 内置 15402 条离线词典把插件描述与分类翻译成俄语，词典外的卡片可在线补译。支持俄语搜索、用户自定义术语表、收藏夹、基于元数据的安全检查和设置备份为 JSON。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/Sonnet360/dsh-market-ru/main/assets/icon-180.png

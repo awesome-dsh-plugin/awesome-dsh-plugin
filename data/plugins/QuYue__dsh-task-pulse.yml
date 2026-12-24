@@ -1,0 +1,7 @@
+url: https://github.com/QuYue/dsh-task-pulse
+name: QuYue/dsh-task-pulse
+category: ui
+description:
+  en: Live multi-step task progress board for DSH, with a native composer card and /tp commands.
+  zh: 多步任务实时进度看板，带 DSH 输入框卡片和 /tp 命令。
+tarball: https://github.com/QuYue/dsh-task-pulse/releases/download/v4.0.0/quyue1541-dsh-task-pulse-4.0.0.tgz

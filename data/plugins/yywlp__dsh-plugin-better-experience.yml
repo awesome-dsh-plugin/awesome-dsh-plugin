@@ -1,0 +1,8 @@
+url: https://github.com/yywlp/dsh-plugin-better-experience
+name: yywlp/dsh-plugin-better-experience
+category: notify
+description:
+  en: 'Better Experience: plays a short chime when a conversation finishes, fails, or needs your answer, shows how many conversations need attention as a red number on the Windows taskbar icon (like Codex), and lists them at the top of the left sidebar for one-click access. Ctrl+Click a local file or folder link in chat to open it in Windows Explorer. Also adds /btw side questions and temporary chat.'
+  zh: '更好的体验：在会话完成、失败或需要人工回答问题时发出提示音，在 Windows 任务栏图标上显示待处理会话数量的红色数字（类似 Codex），并在左侧会话栏最上方列出这些会话方便直接点击；聊天里 Ctrl+单击本地文件或文件夹链接可在 Windows 资源管理器打开；另集成 /btw 侧问与临时聊天。'
+icon: https://raw.githubusercontent.com/yywlp/dsh-plugin-better-experience/main/assets/icon-512.png
+tarball: https://github.com/yywlp/dsh-plugin-better-experience/releases/download/v3.0.2/dsh-plugin-better-experience-3.0.2.tgz

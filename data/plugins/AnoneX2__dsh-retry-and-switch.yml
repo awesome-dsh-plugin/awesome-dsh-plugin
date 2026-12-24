@@ -3,4 +3,4 @@ name: AnoneX2/dsh-retry-and-switch
 category: model
 description:
   en: Retries transient model-request failures per session, optionally cycling through an ordered provider, model, and reasoning-effort pool.
-  zh: 按会话重试临时模型请求失败，并可按顺序轮换提供方、模型和思考强度。
+  zh: 请求模型失败后自动重试，支持在选定的多个模型中进行轮换重试。

@@ -2,6 +2,6 @@ url: https://github.com/sunmingqi-1/dsh-tree
 name: sunmingqi-1/dsh-tree
 category: session
 description:
-  en: Branch from any answer within a single DSH session and organize the conversation on a canvas alongside editable Markdown notes and code cards.
-  zh: 在同一个 DSH 会话中从任意回答分支追问，在画布上整理对话、Markdown 笔记和代码卡片。
-tarball: https://github.com/sunmingqi-1/dsh-tree/releases/download/v0.9.0-rc.1/dsh-study-tree-0.9.0-rc.1.tgz
+  en: Branch from any answer in a DSH session, organize notes and code on a canvas, and trace function calls in an interactive Code Map.
+  zh: 在同一个 DSH 会话中从任意回答分支追问，在画布上整理笔记和代码，并通过交互式调用图追踪函数调用。
+tarball: https://github.com/sunmingqi-1/dsh-tree/releases/download/v0.10.0/dsh-study-tree-0.10.0.tgz

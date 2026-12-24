@@ -1,0 +1,6 @@
+url: https://github.com/Yi-qing-dev/dsh-quiet-ui
+name: Yi-qing-dev/dsh-quiet-ui
+category: ui
+description:
+  en: 'Hides noisy third-party widgets around the composer with editable global CSS rules, then releases them from the native @ menu: picking an entry shows every hidden widget, clicks the picked one for you and outlines it, and collapses on demand or after 60 seconds. Ships no default rules - add yours by picking elements on the page in Settings. Note: registers HTTP routes without DSH route admission.'
+  zh: 用可编辑的全局 CSS 规则把输入框上下的第三方噪音 UI 藏起来，需要时从原生 @ 菜单放出：选中一项后所有被藏的控件一起出现、自动点一下你选的那个并描高亮；手动收起或 60 秒后自动收。包内不预置任何规则，在「设置 → 界面微调」里点选页面元素即可添加。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,7 @@
+url: https://github.com/BDES23/dsh-claude-widget
+name: BDES23/dsh-claude-widget
+category: ui
+description:
+  en: A Claude-themed adaptation of MeteorNOX/DeepSeek-Balance-Whale-Widget that can run alongside the original with separate settings and usage records. Click the character to see the DSH account balance, then click the bubble once for one of 30 short quotes and again to dismiss it.
+  zh: 基于 MeteorNOX/DeepSeek-Balance-Whale-Widget 改编的 Claude 娘挂件，点击角色查看 DSH 账户余额，点击气泡显示 30 条短语录中的一条，再点收起。可与原版小鲸鱼同时使用，设置和用量记录独立保存。
+icon: https://raw.githubusercontent.com/BDES23/dsh-claude-widget/main/icon.png

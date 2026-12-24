@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-redos-radar
+name: MeliodasYa/dsh-redos-radar
+category: security
+description:
+  en: 'Static catastrophic-backtracking (ReDoS) scanner and worker-thread regex profiler: detects nested quantifiers, ambiguous alternations, overlapping wildcards, and quantified backreferences across JS/TS and Python.'
+  zh: '正则灾难性回溯（ReDoS）静态分析与沙箱压测探针：支持 JS/TS 与 Python，识别嵌套量词、重叠分支与带量词反向引用并在独立 Worker 线程熔断压测。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-redos-radar/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-redos-radar/releases/download/v0.1.0/dsh-redos-radar-0.1.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/ouch007/dsh-chatgpt-look
+name: ouch007/dsh-chatgpt-look
+category: ui
+description:
+  en: Live-configurable ChatGPT-style typography, paragraph spacing, and light-mode colors via a floating drawer, composer-dock reading width slider, per-message context-pruning delete, Ctrl+Click system-app file open, workspace session move, session handoff, archived purge, one-click restart, and sidebar/plugin-page cleanup.
+  zh: 主屏右侧悬浮抽屉实时调节 ChatGPT 风格排版、段落间距与浅色配色，搭配输入框底部阅读宽度滑块；支持单条消息独立删除（同步剔除上下文）、Ctrl+左键默认应用打开文件、跨工作区移动对话、交接并开新对话、已归档彻底删除、一键重启 DSH 及侧栏/插件页精简。
+tarball: https://github.com/ouch007/dsh-chatgpt-look/releases/download/v1.3.0/dsh-chatgpt-look-1.3.0.tgz

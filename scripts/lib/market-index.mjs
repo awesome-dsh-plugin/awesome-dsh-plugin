@@ -15,9 +15,34 @@
  */
 import semver from 'semver'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
+import { rankingDownloadsOf } from './download-integrity.mjs'
 import { slugOf, slugHref } from './terms.mjs'
 
 export const INDEX_ORIGIN = 'https://awesome-dsh-plugin.com'
+
+const SORT_KEYS = {
+  github_stars: {
+    title: { en: 'GitHub Stars', zh: 'GitHub Star 数' },
+    order: 'desc',
+  },
+  downloads_30d: {
+    title: { en: '30-day Downloads', zh: '近 30 天下载量' },
+    order: 'desc',
+  },
+}
+
+function isValidMetric(value) {
+  return typeof value === 'number' && Number.isFinite(value) && value >= 0
+}
+
+function sortKeysOf(url, starsMap, downloadsMap) {
+  const values = {}
+  const stars = starsMap?.[url]?.stars
+  if (isValidMetric(stars)) values.github_stars = stars
+  const downloads = rankingDownloadsOf(downloadsMap?.[url])
+  if (isValidMetric(downloads)) values.downloads_30d = downloads
+  return Object.keys(values).length > 0 ? values : undefined
+}
 
 /** Declaration groups shared by every plugin: the list's own categories. */
 function categoryDeclarations(locales) {
@@ -92,11 +117,13 @@ function localized(description) {
 /**
  * @param entries - one record per list entry (`url`, `name`, `category`, `description`).
  * @param npmMap - data/npm-map.json: url → { npm, version, publishedAt, enginesDsh }.
+ * @param starsMap - data/stars.json: url → { stars }.
+ * @param downloadsMap - data/downloads.json: url → { downloads }.
  * @param locales - site/locales.mjs: category titles per language.
  * @param origin - the site the index is served from.
  * @returns the validated index plus coverage counts and per-entry refusals.
  */
-export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIGIN }) {
+export function buildMarketIndex({ entries, npmMap, starsMap = {}, downloadsMap = {}, locales, origin = INDEX_ORIGIN }) {
   const categories = categoryDeclarations(locales)
   const spec = {
     format: 1,
@@ -105,7 +132,7 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       en: 'Community-curated DeepSeek Harness (dsh) plugins, from the awesome-dsh-plugin.com list.',
       zh: '来自 awesome-dsh-plugin.com 的社区 DeepSeek Harness（dsh）插件精选。',
     },
-    metadata: { categories },
+    metadata: { categories, sortKeys: SORT_KEYS },
     plugins: [],
   }
   const indexUrl = `${origin}/index.json`
@@ -126,6 +153,7 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       ? record.enginesDsh
       : undefined
     const description = localized(entry.description)
+    const sortKeys = sortKeysOf(entry.url, starsMap, downloadsMap)
     const plugin = {
       name: record.npm,
       title: entry.name,
@@ -135,7 +163,10 @@ export function buildMarketIndex({ entries, npmMap, locales, origin = INDEX_ORIG
       // Everything the format defaults is left out: `keywords: []` and
       // `engines: {}` cost bytes in every one of ~3,000 entries and say
       // nothing. The parser fills both back in.
-      metadata: { category: entry.category },
+      metadata: {
+        category: entry.category,
+        ...(sortKeys === undefined ? {} : { sortKeys }),
+      },
       versions: [{
         version: record.version,
         publishTimestamp: record.publishedAt,

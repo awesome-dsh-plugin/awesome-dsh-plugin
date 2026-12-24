@@ -1,0 +1,6 @@
+url: https://github.com/starwalkingzhou/dsh-card-notify
+name: starwalkingzhou/dsh-card-notify
+category: notify
+description:
+  en: A Windows reminder-card plugin for DeepSeek Harness that draws an always-on-top corner card when a turn completes, fails, asks a question or requests approval.
+  zh: DeepSeek Harness 的 Windows 提醒卡片插件：在一轮完成、执行出错、等待回答或等待批准时，在屏幕右下角显示置顶卡片。

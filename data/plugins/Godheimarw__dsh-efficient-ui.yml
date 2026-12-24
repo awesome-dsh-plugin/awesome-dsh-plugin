@@ -1,0 +1,6 @@
+url: https://github.com/Godheimarw/dsh-efficient-ui
+name: Godheimarw/dsh-efficient-ui
+category: ui
+description:
+  en: 'Optional UI enhancements for DSH: left-aligns the chat column and composer, remembers panel widths and collapse state, surfaces recent sessions, and expands workspace, mode and model choices inline on the new-session page, with independent switches for each row in settings.'
+  zh: 'DSH 界面增强插件：会话左对齐、布局记忆、最近会话，以及新会话页工作区、模式、模型全部展开为胶囊，三项在设置中分别开关。'

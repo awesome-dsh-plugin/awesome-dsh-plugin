@@ -1,0 +1,6 @@
+url: https://github.com/jtt0001/dsh-plugins/tree/main/packages/session-hover-summary
+name: jtt0001/dsh-plugins#session-hover-summary
+category: session
+description:
+  en: 'Adds a short Recent summary of a session''s latest work to the official hover card, generated in the background and cached per revision. Note: registers HTTP routes without DSH route admission.'
+  zh: 在官方会话悬浮卡片里补一段「最近」简介，后台静默生成并按 revision 缓存。注：注册了未接入 DSH 路由准入的 HTTP 路由。

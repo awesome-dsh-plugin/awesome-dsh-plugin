@@ -1,0 +1,4 @@
+url: https://github.com/yuan666-yuan/lceda-pro-skill
+name: yuan666-yuan/lceda-pro-skill
+category: skill
+description: {en: 'LCEDA Pro PCB and schematic automation skill via the official CLI, with placement, deterministic routing, high-speed checks and board review.', zh: '嘉立创 EDA 专业版 PCB/原理图自动化技能：经官方 CLI 布局、确定性布线、高速检查与审板。'}

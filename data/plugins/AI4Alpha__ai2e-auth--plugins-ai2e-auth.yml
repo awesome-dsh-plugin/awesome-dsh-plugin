@@ -1,0 +1,7 @@
+url: https://github.com/AI4Alpha/ai2e-auth/tree/develop/plugins/ai2e-auth
+name: AI4Alpha/ai2e-auth
+category: model
+tarball: https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.7/ai2e-auth-0.1.7.tgz
+description:
+  en: 'Sign in to the AI2E API gateway (https://ai2e.ai4a.dev, free trial) with an AI4A account instead of pasting keys: create an API key on the AI2E account page and the plugin adds it as a model route with its model catalog, so Claude, GPT/Codex and Gemini models are ready to pick; balance, plan usage and top-up share one page, and the composer shows the balance. Account plugin only; the ai2e bundle already contains it. Supports DSH 0.2.1-rc.4 to 0.3.x.'
+  zh: '用 AI4A 账号登录 AI2E 中转站（https://ai2e.ai4a.dev，可免费试用），不用手动粘贴密钥：在「AI2E 账户」页创建 API 密钥，插件自动写入模型线路并同步模型目录，Claude、GPT/Codex、Gemini 模型直接可选；余额、套餐用量与充值放在同一个页面，输入框下方显示余额。只含账号功能，ai2e 插件集已包含本插件。支持 DSH 0.2.1-rc.4 到 0.3.x。'

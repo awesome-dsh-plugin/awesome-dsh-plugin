@@ -1,0 +1,6 @@
+url: https://github.com/gengwg/dsh-message-links
+name: gengwg/dsh-message-links
+category: ui
+description:
+  en: Turns http and https addresses in the messages you send into clickable links, and leaves masked secrets masked.
+  zh: 把你发送的消息里的 http 和 https 地址变成可点击的链接，已遮蔽的密钥保持遮蔽。

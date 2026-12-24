@@ -1,0 +1,8 @@
+url: https://github.com/albumsean441-lang/psyche-core
+name: albumsean441-lang/psyche-core
+category: agi
+description:
+  en: 'Explores how agents use long-term memory and speaker context to decide when to reply, track delivery and evaluate new policies through offline replay.'
+  zh: '探索智能体如何结合长期记忆和发言人上下文决定何时接话，跟踪回复是否送达，并通过离线回放评估新策略。'
+icon: https://raw.githubusercontent.com/albumsean441-lang/psyche-core/main/assets/icon-180.png
+tarball: https://github.com/albumsean441-lang/psyche-core/releases/download/v0.8.0/dsh-companion-lab-0.8.0.tgz

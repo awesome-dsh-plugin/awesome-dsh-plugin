@@ -1,0 +1,6 @@
+url: https://github.com/wanxi123w/dsh-theme-march7
+name: wanxi123w/dsh-theme-march7
+category: theme
+description:
+  en: 'March 7 and Moon of the Long Night day-night themes for DeepSeek Harness, switching palette with the clock. Note: registers HTTP routes without DSH route admission.'
+  zh: 三月七与长夜月的 DSH 昼夜主题，配色随时钟在粉白天青与暗红冷青之间切换。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,7 @@
+url: "https://github.com/daisong-ai/dsh-toolcall-repair"
+name: "daisong-ai/dsh-toolcall-repair"
+category: "tools"
+icon: "https://raw.githubusercontent.com/daisong-ai/dsh-toolcall-repair/main/assets/icon-180.png"
+description:
+  en: "Repairs fragmented streaming tool calls from non-compliant OpenAI-compatible gateways in DeepSeek Harness before they become invalid tool calls."
+  zh: "修复不合规的 OpenAI 兼容网关返回的流式工具调用碎片，避免在 DeepSeek Harness 中变成无效的工具调用。"

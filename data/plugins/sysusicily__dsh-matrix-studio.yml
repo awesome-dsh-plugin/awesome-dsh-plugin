@@ -1,0 +1,6 @@
+url: https://github.com/sysusicily/dsh-matrix-studio
+name: sysusicily/dsh-matrix-studio
+category: docs
+description:
+  en: 'Center-column document workbench. Works are stored in the active profile and are not bound to a chat session. Draft, locally rewrite, manually edit, and export HTML and Word documents, with version history.'
+  zh: '宿主中栏里的文档工作台。作品保存在当前 profile，不绑定某一场会话。可起草、局部改写、人工编辑 HTML 与 Word 文档，并支持版本回溯与导出。'

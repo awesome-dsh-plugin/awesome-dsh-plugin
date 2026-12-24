@@ -1,6 +1,7 @@
 url: https://github.com/liqihaoshuai/dsh-relay
 name: liqihaoshuai/dsh-relay
 category: workflow
+tarball: https://github.com/liqihaoshuai/dsh-relay/releases/download/v0.9.1/dsh-subagent-relay-0.9.1.tgz
 description:
-  en: 'Dispatch a task to a subagent, review its result with a separate model, and rework on rejection until it passes or the round limit is reached.'
-  zh: '把任务派给子代理执行，用另一个模型独立审核，不通过就带驳回意见打回重做，直到通过或轮次用尽。'
+  en: 'Dispatch a task to a subagent, review its result with a separate model, and rework on rejection until it passes or the round limit is reached. The reviewer reads the actual file contents it needs to judge (this round''s changes, files named in the task, earlier artifacts, plus anything it explicitly asks for), sees large files as head + declaration skeleton + tail instead of a head/tail cut, and can declare an evidence gap so the plugin gathers the material and re-reviews without spending a worker round. A workspace option points the fingerprint and file reads at a project outside the session directory; a confirmation checklist precedes dispatch, repeated rejections escalate to the user, and instructions given at that checkpoint (including switching the executor model) take effect in the next round.'
+  zh: '把任务派给子代理执行，用另一个模型独立审核，不通过就带驳回意见打回重做，直到通过或轮次用尽。审核方拿得到判定所需的文件真实内容（本轮改动、任务点名文件、前几轮产物，以及它点名要的材料），大文件以「头 + 声明骨架 + 尾」呈现而非头尾硬截断；材料不够时它会显式声明证据缺口，插件补读后重审，不消耗执行轮次。workspace 参数可把指纹与文件读取指向会话目录之外的项目；派发前有确认清单，连续驳回会升级给用户拍板，该节点给的指示（包括换执行者）会在下一轮真正生效。'

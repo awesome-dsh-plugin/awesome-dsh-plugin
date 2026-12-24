@@ -1,0 +1,7 @@
+url: https://github.com/Cokecodeclass/dsh-fish-tank
+name: Cokecodeclass/dsh-fish-tank
+category: fun
+tarball: https://github.com/Cokecodeclass/dsh-fish-tank/releases/download/v0.1.0/cokecodeclass-dsh-fish-tank-0.1.0.tgz
+description:
+  en: A floating aquarium shows remaining context through its water level and lets you feed the fish across 11 aquascapes.
+  zh: 在对话中打开浮动鱼缸，透过水位查看上下文余量，切换 11 款造景并投喂鱼群。

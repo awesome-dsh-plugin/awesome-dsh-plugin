@@ -1,0 +1,6 @@
+url: https://github.com/MWGE22629/dsh-task-board
+name: MWGE22629/dsh-task-board
+category: ui
+description:
+  en: 'Task board for DSH sessions grouped by workspace: cards open as resizable floating windows hosting the full conversation, with live progress previews, quick resume, in-board search, and an optional always-on-top desktop window.'
+  zh: '按工作区分组的 DSH 会话任务看板：卡片可打开为可缩放浮窗承载完整会话，支持实时进度预览、一键继续、板内搜索与可选的桌面置顶窗口。'

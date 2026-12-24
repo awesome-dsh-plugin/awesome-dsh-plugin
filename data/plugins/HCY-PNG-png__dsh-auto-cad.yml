@@ -1,0 +1,6 @@
+url: https://github.com/HCY-PNG-png/dsh-auto-cad
+name: HCY-PNG-png/dsh-auto-cad
+category: tools
+description:
+  en: 'Drives local AutoCAD 2026/2027 over COM from DeepSeek Harness 0.3.0 (RC1–RC4): 39 cad_* tools cover drawing inspection and preview, drawing and editing, layers, text, dimensions and hatching, GB frames and standards, parametric spur/helical gears, internal gears and racks, BOM extraction, batch plotting and PDF export, delivery packaging and read-only delivery verification, plus LISP execution and a CAD sidebar panel. Windows only.'
+  zh: '让 DeepSeek Harness 0.3.0（RC1–RC4）通过 COM 驱动本机 AutoCAD 2026/2027：39 个 cad_* 工具覆盖图纸查询、预览与体检，绘图与编辑，图层、文字、标注与填充，GB 国标图框与标准符号，参数化直/斜齿轮、内齿轮与齿条，BOM 提取，批量出图与 PDF 导出，交付打包与只读交付回读，另含 LISP 执行与 CAD 侧边栏面板。仅支持 Windows。'

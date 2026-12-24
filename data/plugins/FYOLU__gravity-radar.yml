@@ -1,0 +1,8 @@
+url: https://github.com/FYOLU/gravity-radar
+name: FYOLU/gravity-radar
+category: dev
+description:
+  en: 'Local planetary radar for DSH plugin token usage, tool semantic overlap and context health, with sandboxed staging, slimming suggestions and rollback.'
+  zh: '把 DSH 插件的 Token 占用、工具语义重叠与上下文健康度可视化为行星轨道星图的本地工具，支持沙盒演练、智能减负与回滚。'
+icon: https://raw.githubusercontent.com/FYOLU/gravity-radar/main/assets/icon-180.png
+tarball: https://github.com/FYOLU/gravity-radar/releases/download/v0.1.0/gravity-radar-0.1.0.tgz

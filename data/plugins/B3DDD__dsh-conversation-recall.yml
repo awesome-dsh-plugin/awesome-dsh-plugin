@@ -1,0 +1,7 @@
+url: https://github.com/B3DDD/dsh-conversation-recall
+name: B3DDD/dsh-conversation-recall
+category: session
+description:
+  en: "Find an old DSH conversation from a vague memory: fuzzy full-text search across active and archived chats, with optional LLM intent expansion and quoted hot-word tickets from your search history."
+  zh: "只记得一句话时，跨在档与归档的 DSH 对话做本地模糊搜索；可选用当前模型做意图增强，并从搜索历史生成带引号的热词题签。"
+icon: https://raw.githubusercontent.com/B3DDD/dsh-conversation-recall/main/assets/icon-180.png

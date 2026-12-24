@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-sidebar-brand
+name: miorin-chan/dsh-sidebar-brand
+category: ui
+description:
+  en: 'Hides the left-sidebar logo and wordmark or replaces them with a custom local image while keeping the sidebar collapse toggle accessible.'
+  zh: '隐藏左侧栏顶部品牌标志与字标，或将其替换为自定义本地图片，同时完整保留侧栏收起开关。'

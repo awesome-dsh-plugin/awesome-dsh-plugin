@@ -1,0 +1,8 @@
+url: https://github.com/316316kkk/dsh-feiyu-readout
+name: 316316kkk/dsh-feiyu-readout
+category: voice
+description:
+  en: 'Adds a read-aloud switch beside the DeepSeek Harness composer for speaking selected conversation messages or typed text through a user-run local FeiyuVoice CosyVoice3 service. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 输入框的表情旁增加朗读开关，可用自备的本机 FeiyuVoice CosyVoice3 语音服务朗读选中的消息或输入的文字。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/316316kkk/dsh-feiyu-readout/main/docs/icon-180.png
+tarball: https://github.com/316316kkk/dsh-feiyu-readout/releases/download/v0.1.0/dsh-feiyu-readout-0.1.0.tgz

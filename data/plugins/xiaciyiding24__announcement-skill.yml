@@ -1,0 +1,8 @@
+url: https://github.com/xiaciyiding24/announcement-skill
+name: xiaciyiding24/announcement-skill
+category: docs
+description:
+  en: 'Announcement and contract compliance toolkit for DeepSeek Harness with 93 announcement templates, 6 contract templates, deterministic compliance audits, six-dimension risk analysis, clause comparison, and DOCX/PDF export.'
+  zh: '面向 DeepSeek Harness 的公告与合同合规工具，内置 93 套公告模板和 6 套合同模板，支持确定性合规审核、六维风险分析、条款比对与 DOCX/PDF 导出。'
+icon: https://raw.githubusercontent.com/xiaciyiding24/announcement-skill/main/assets/store-icon.png
+tarball: https://github.com/xiaciyiding24/announcement-skill/releases/download/v1.6.0/dsh-announcement-skill-1.6.0.tgz

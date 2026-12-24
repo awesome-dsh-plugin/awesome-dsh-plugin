@@ -2,6 +2,6 @@ url: https://github.com/alkalik/dsh-api-autofix
 name: alkalik/dsh-api-autofix
 category: model
 description:
-  en: Probes relay API L1-L4 compatibility, diagnoses URL/protocol mismatches, and auto-heals runtime errors in DSH.
-  zh: 检测中转 API 的 L1–L4 兼容性与前置地址协议错误，并在 DSH 运行期无感降级自愈参数与上限问题。
-tarball: https://github.com/alkalik/dsh-api-autofix/releases/download/v0.2.0/dsh-api-autofix-0.2.0.tgz
+  en: Say goodbye to model API errors! Automatically adapts third-party relay parameters and silently self-heals common errors out of the box.
+  zh: 告别模型调用报错！自动适配第三方中转 API 参数，遇到常见报错无感自动修复，装上就能安心用。
+tarball: https://github.com/alkalik/dsh-api-autofix/releases/download/v0.2.1/dsh-api-autofix-0.2.1.tgz

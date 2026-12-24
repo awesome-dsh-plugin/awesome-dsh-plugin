@@ -1,0 +1,7 @@
+url: https://github.com/Rextronlim/dsh-session-persona
+name: Rextronlim/dsh-session-persona
+category: identity
+description:
+  en: Adds a /persona command to assign each standard-preset Session its own persona prompt from local plain-text files, with per-Session assignments stored in JSON and a default persona for unassigned Sessions.
+  zh: 为 standard 预设增加 /persona 命令，让每个会话从本地纯文本文件中选择并记住独立的人格提示词，映射保存在 JSON 中，未指定的会话使用默认人格。
+icon: https://raw.githubusercontent.com/Rextronlim/dsh-session-persona/main/assets/icon-180.png
