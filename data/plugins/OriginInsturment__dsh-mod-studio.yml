@@ -1,0 +1,8 @@
+url: https://github.com/OriginInsturment/dsh-mod-studio
+name: OriginInsturment/dsh-mod-studio
+category: dev
+description:
+  en: Project-aware Slay the Spire 2 creation studio with card and content libraries, game-style previews, and explicit code sync.
+  zh: 面向《杀戮尖塔 2》的工程感知创作台，提供卡牌与内容库、游戏风格预览和显式代码同步。
+icon: https://raw.githubusercontent.com/OriginInsturment/dsh-mod-studio/main/icon.png
+tarball: https://github.com/OriginInsturment/dsh-mod-studio/releases/latest/download/dsh-mod-studio.tgz
