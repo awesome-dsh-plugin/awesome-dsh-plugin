@@ -1,0 +1,7 @@
+url: https://github.com/mymofo/dsh-dl-steward
+name: mymofo/dsh-dl-steward
+category: tools
+description:
+  en: Download control plane for DSH agents with resumable multi-connection downloads, source failover, integrity checks, and task controls.
+  zh: 面向 DSH Agent 的下载控制面：支持多连接续传、自动选线、来源完整性校验与任务管理。
+icon: https://raw.githubusercontent.com/mymofo/dsh-dl-steward/main/assets/icon-180.png
