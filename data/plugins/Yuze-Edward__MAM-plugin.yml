@@ -1,0 +1,8 @@
+url: https://github.com/Yuze-Edward/MAM-plugin
+name: Yuze-Edward/MAM-plugin
+category: tools
+description:
+  en: 'Local-first human-in-the-loop handoff monitor for multi-agent DeepSeek Harness: role lanes, handoff-block cards, one-click copy, and a Chinese/English UI.'
+  zh: '本地优先的多角色交接面板：按工作区角色分列、按 handoff 块生成任务卡、一键复制、中英文界面。'
+icon: https://raw.githubusercontent.com/Yuze-Edward/MAM-plugin/main/icon.svg
+tarball: https://github.com/Yuze-Edward/MAM-plugin/releases/download/v1.2.6/dsh-handoff-1.2.6.tgz
