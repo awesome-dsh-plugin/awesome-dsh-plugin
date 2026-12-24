@@ -1,0 +1,6 @@
+url: https://github.com/shaoxia386/dsh-plugin-persona-router
+name: shaoxia386/dsh-plugin-persona-router
+category: identity
+description:
+  en: 'Injects the system-prompt persona for the current model family: nine built-in families each read their own Markdown file, which is re-read when its mtime or size changes without restarting DSH.'
+  zh: '按当前模型家族注入系统提示词人设：九个内置家族各读自己的 Markdown 文件，文件修改后下一次提示词组装即生效，无需重启 DSH。'
