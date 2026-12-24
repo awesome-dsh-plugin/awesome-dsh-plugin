@@ -1,0 +1,7 @@
+url: https://github.com/Tian-unaging/dsh-side-seat
+name: Tian-unaging/dsh-side-seat
+category: vision
+description:
+  en: 'On Windows, watches your screen in real time and occasionally speaks in its own session or a desktop overlay; looks at the screen, images and local videos on request, and keeps a memory of your tastes.'
+  zh: '在 Windows 上实时陪看你的屏幕，并在自己的会话或桌面弹窗里偶尔搭话；可随时叫它看一眼屏幕、图片或本地视频，并记住你的口味与共同经历。'
+tarball: https://github.com/Tian-unaging/dsh-side-seat/releases/download/v1.1.1/dsh-side-seat-1.1.1.tgz
