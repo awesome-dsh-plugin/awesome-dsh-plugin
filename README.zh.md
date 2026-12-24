@@ -4638,7 +4638,7 @@ dsh plugin --profile web add dshmarket
 - [AB-png123/dshplugin](https://github.com/AB-png123/dshplugin) — DSH 启动时把 Hao Wallpaper 新下载的壁纸增量导入 DSH 壁纸引擎（幂等）。需要先装好 Hao Wallpaper 应用、Python 3.8+，以及 dsh-plugin-wallpaper-engine 插件（elysia395/dsh-wallpaper-engine）。支持 macOS 与 Windows。
 - [AbiTssE6/dsh-theme-zzz#dsh-theme-zzz](https://github.com/AbiTssE6/dsh-theme-zzz/tree/master/packages/dsh-theme-zzz) — 《绝区零》风格的 Harness Web 深色主题，包含随鼠标移动的空洞背景。
 - [abuluoshuai/DSH-color-style](https://github.com/abuluoshuai/DSH-color-style) — 为 DeepSeek Harness 提供十种来自 Markdown 阅读器的阅读配色：整个窗口背景与正文排版跟随方案变化，并提供独立设置页切换。
-- [Acct-unknow/dsh-glass-shell](https://github.com/Acct-unknow/dsh-glass-shell) — 毛玻璃换肤：侧边栏、输入卡、卡片与弹层换成磨砂玻璃，模糊、面板透明度与折射强度可调；背景可跟随主题、纯色、双色渐变或上传图片。
+- [Acct-unknow/dsh-glass-shell](https://github.com/Acct-unknow/dsh-glass-shell) — 毛玻璃换肤：侧边栏、输入卡、卡片与弹层换成磨砂玻璃，模糊、面板透明度与折射强度可调；背景可跟随主题、纯色、双色渐变或上传图片。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [acdsh4869/dsh-aqua-theme](https://github.com/acdsh4869/dsh-aqua-theme) — Aqua 玻璃质感主题（适配 DSH v0.2.x 与桌面端 v0.22.3+）：顶栏、侧边栏、输入框、统计行与轨迹视图悬浮在 WebGL 流体板或图片/视频壁纸上的磨砂玻璃片，云母/兼容双布局，模糊、磨砂、色调、亮度可调，海洋装饰（粒子鲸鱼、小鱼、网状交互、鼠标辉光），一键恢复默认，总开关关闭即完全还原原生界面；承 WYH66666666 原作（0.1.x）与 du-u-uck 的 0.1.1-rc.2 适配。
 - [adamcjm/dsh-workbuddy-sky-theme](https://github.com/adamcjm/dsh-workbuddy-sky-theme) — 为 DeepSeek Harness 提供 WorkBuddy 风格主题，含天空蓝浅色与深蓝灰深色两套配色，覆盖 158 个颜色 token，并还原 WorkBuddy 的侧边栏选中行与平涂新会话按钮。
 - [ahian-lee/dsh-bliss-glass](https://github.com/ahian-lee/dsh-bliss-glass) — 让 XP 时代的风景壁纸与现代磨砂玻璃界面同框的主题：DeepSeek Harness Web 界面 之下的固定壁纸底板、经主题 token 应用的面板玻璃样式、支持导入自定义图片的 壁纸选择器与明暗切换按钮——桌面与移动端均可使用。
@@ -8726,7 +8726,7 @@ dsh plugin --profile web add dshmarket
 - [cayan0x/Lume](https://github.com/cayan0x/Lume) — DSH Desktop 人设与记忆插件：从聊天记录、小说、剧本或设定文档蒸馏角色；支持长期与临时记忆、风格学习、认可语料、人设切换纠偏、记忆星图和角色卡导入导出。任务侧仅保留轻量工作纪律，不再注入计划、台账或动态提醒。
 - [cccb1111/dsh-overpromise-guard](https://github.com/cccb1111/dsh-overpromise-guard) — 动手前预判任务可兑现度，执行中由独立监督模型在每次工具结果后更新幻觉度与证据判断。
 - [cccc11f3/dsh-install-radar](https://github.com/cccc11f3/dsh-install-radar) — 知道你每次对话往这台电脑里装了什么。按会话列出真正落到本机的依赖、工具与程序，给出体积、安装位置和卸载后会怎样；也能发现不是会话造成的磁盘增长，比如浏览器自动化留下的临时文件。 清理仅限临时目录且需两步确认；可选的定时清理旧临时目录功能默认关闭。
-- [CECILIALOVE0616/dsh-temp-janitor](https://github.com/CECILIALOVE0616/dsh-temp-janitor) — 列出并清理 DSH 在系统 Temp 下残留的 dsh-workspace-changes-* 快照目录，提供设置页面板与可选右侧栏页签、启动时清理旧宿主残留，并在 Windows 上带确认保护地手动删除。
+- [CECILIALOVE0616/dsh-temp-janitor](https://github.com/CECILIALOVE0616/dsh-temp-janitor) — 列出并清理 DSH 在系统 Temp 下残留的 dsh-workspace-changes-* 快照目录，提供设置页面板与可选右侧栏页签、启动时清理旧宿主残留，并在 Windows 上带确认保护地手动删除。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [cerebrixos-org/dsh-asimovbox](https://github.com/cerebrixos-org/dsh-asimovbox) — 通过 API 密钥认证的工具将 DeepSeek Harness 连接到 AsimovBox，用于创建、更新、渲染和完成视频。
 - [cfour-hi/dsh-plugin-devicex](https://github.com/cfour-hi/dsh-plugin-devicex) — 面向 macOS 与 Windows 的设备检视与操作面板，在侧栏一页展示硬件、系统、软件、网络、安全与进程，执行 19 个白名单操作，并提供需二次确认的磁盘清理扫描、可重复的基准测试，以及 device_info、device_control、device_benchmark 三个 Agent 工具。
 - [CGH999/dsh-chemdraw](https://github.com/CGH999/dsh-chemdraw) — 在 DSH 里读写 ChemDraw 的 .cdx 文件：结构、立体几何、标注、反应箭头和 3D 构象，共 12 个工具；写操作默认 dry-run，落盘前重新读回校验。需要本机已安装并激活 ChemDraw，首次使用前要把 CambridgeSoft.ChemScript.dll 复制到插件的 bin/ 目录、并设置 CHEMDRAW_HOME 指向 ChemDraw 安装目录。
@@ -13770,7 +13770,7 @@ dsh plugin --profile web add dshmarket
 - [ShanJun-pro-max/dsh-novel-workbench](https://github.com/ShanJun-pro-max/dsh-novel-workbench) — 一页式小说创作工作台：章节看板、候选稿逐段评审与合稿、带索引头的剧情总结，以及由大纲、人物卡与前文拼成的写作包。还能导入几本成品书，一次跑完粗扫、精读、汇总并融合成一套写法标准，写进偏好档案，之后每次生成都照着它来。
 - [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) — 为 DeepSeek Harness 提供原生对话生图能力：直接让 Agent 画图，插件自动完成生成并把结果保留在当前会话中。
 - [shawnkuku/aimrule-agent#aimrule](https://github.com/shawnkuku/aimrule-agent/tree/main/aimrule) — AimRule 在 DSH 右侧栏把政策条文、对话记录和源码整理成可编辑的嵌套业务规则画布：节点能指回源码行，重复方法共享同一个模块，并可导出 Mermaid、伪代码、YAML 和测试用例。npm 包名 @aimrule/dsh-plugin-flow。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-- [shehryartali/solaris-dev-shop](https://github.com/shehryartali/solaris-dev-shop) — Solaris Dev Shop: one plugin with 61 specialist workflows plus a Chief of Staff for AI coding harnesses, covering development, code review, testing, DevOps, design, data, security and business operations.
+- [shehryartali/solaris-dev-shop](https://github.com/shehryartali/solaris-dev-shop) — Solaris Dev Shop：集成 61 套专家工作流与一名总协调官（Chief of Staff），覆盖研发、代码评审、测试、DevOps、设计、数据、安全与业务运营。
 - [shengsheng90/DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard) — 本地 SQLite 任务板，以原生覆盖页呈现：项目、任务、评论、关联、附件与工作流自动化，状态流转 backlog → todo → in_progress → in_review → done；提供 `taskboard_*` Agent 工具（Agent 只能提交到 in_review，验收需人工）、无头 JSON CLI 与打包 skill。
 - [shengyvself/dsh-autoresume](https://github.com/shengyvself/dsh-autoresume) — dsh 会话因 web 重启或上游瞬时故障（限流、5xx、余额/配额错误）中断时，自动注入「继续」让本轮接着跑，不需要手动点、不会丢上下文；带死循环守卫，重试没反应就把会话交回给你。
 - [shengyvself/narrative-prompt-polish](https://github.com/shengyvself/narrative-prompt-polish) — DSH 主输入框旁的 ✨ 一键提示词打磨：点击后 Agent 在侧边对话多轮改写草稿，你满意后再手动回填。
