@@ -1,0 +1,6 @@
+url: https://github.com/mcy159/dsh-subagent-seat
+name: mcy159/dsh-subagent-seat
+category: model
+description:
+  en: Per-conversation subagent routing for DeepSeek Harness, with a composer seat that sets the model and reasoning effort every child agent of that conversation uses while the main agent keeps its own model, and inherits the system setting when nothing is chosen.
+  zh: 按会话给子代理分配模型与思考档位，输入框旁的座位选中后该对话派生的子代理都按此路由，主代理保持自己的模型，不选则完全沿用系统设置。
