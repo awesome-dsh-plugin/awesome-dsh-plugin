@@ -1,0 +1,6 @@
+url: 'https://github.com/TongxinSteed/dsh-session-keeper'
+name: 'TongxinSteed/dsh-session-keeper'
+category: 'session'
+description:
+  en: 'Session lifecycle management: reliable deletion, a recycle bin, and storage-path control, with everything running locally so it spends no model tokens.'
+  zh: '会话生命周期管理：可靠删除、回收站与存储路径控制；全部在本机完成，不消耗模型 token。'
