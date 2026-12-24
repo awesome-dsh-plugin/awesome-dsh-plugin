@@ -19,7 +19,7 @@ import COMMENTS from '../site/comments.mjs'
 import { CAPABILITY_LABELS, CATEGORY_INTROS, FLAGSHIP_CATS, GUIDES, GUIDE_FAQS } from '../site/guides-content.mjs'
 import { CAT_IDS as ENTRY_CAT_IDS, readEntries } from './lib/entries.mjs'
 import { buildMarketIndex } from './lib/market-index.mjs'
-import { firstAddedDate } from './lib/added-dates.mjs'
+import { fillMissingAddedDates, firstAddedDate } from './lib/added-dates.mjs'
 import { slugOf, slugHref, termOf } from './lib/terms.mjs'
 import { versionShots } from './lib/screenshot-bust.mjs'
 import { releaseMetadataFor } from './lib/release-manifest.mjs'
@@ -70,25 +70,6 @@ const CAT_IDS = ENTRY_CAT_IDS
 
 const ldSafe = (s) => s.replaceAll('<', '\\u003c')
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-
-// ── advertising ─────────────────────────────────────────────────────────────
-// One AdSense head tag, gated behind a build variable. Unset — the default —
-// emits nothing at all, so an unconfigured build is byte-identical to an
-// ad-free one and no third-party script is requested.
-//
-// Auto ads decide placement from this tag alone, so there is no slot markup to
-// write and no reserved height to get wrong. The publisher id is a `vars`
-// entry rather than a secret because it ships in the HTML either way.
-const ADSENSE_CLIENT = process.env.ADSENSE_CLIENT || ''
-const adHead = () =>
-  ADSENSE_CLIENT
-    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>\n`
-    : ''
-// The token sits on its own line in every template, so the match takes the
-// newline with it. Otherwise an unconfigured build leaves a blank line behind
-// and "identical to an ad-free build" stops being literally true — which is
-// the one claim about this feature worth being able to check by diffing.
-const AD_HEAD_TOKEN = '__AD_HEAD__\n'
 
 // Comments are deliberately opt-in. A half-configured widget would otherwise
 // turn every detail page into a broken third-party request, so fail loudly only
@@ -182,13 +163,21 @@ const N = ordered.length
 // ever written back; git history is the ledger.
 const dates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {}
 const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
+const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
+const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
+// Missing (not yet bootstrapped, or an entry with no npm package) is a
+// normal, permanent state for most entries — unlike stars.json, absence
+// here needs no publish-blocking floor of its own: probe-downloads.mjs
+// already refuses to WRITE the file on a bad run, so whatever is on disk is
+// the last known-good result, or nothing yet.
+const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 
 // The plugin market index (format 1) that hosts read as a market source.
 // Built here rather than in a second pass so the page can tell whether THIS
 // deploy actually carries one: a push build restores the probe cache, and a
 // cache from before the publish-time field existed lists nothing — in that
 // case the panel is left out instead of advertising a URL that 404s.
-const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, locales: LOCALES, origin: ORIGIN })
+const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, starsMap, downloadsMap, locales: LOCALES, origin: ORIGIN })
 const indexBuilt = builtIndex.index.plugins.length > 0
 // Minified, not pretty: the host that reads this has a fixed 15 s fetch
 // timeout (dsh 0.2.1 `fetchTimeoutMs`), and one-space indentation added 25%
@@ -199,14 +188,6 @@ if (indexBuilt) fs.writeFileSync('docs/index.json', JSON.stringify(builtIndex.in
   const unpublished = skipped.noNpm + skipped.noVersion
   console.log(`index: ${index.plugins.length} listed (${unpublished} entries have no npm package or version yet${skipped.noPublishTime > 0 ? `, ${skipped.noPublishTime} await a publish-time probe` : ''})`)
 }
-const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
-const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
-// Missing (not yet bootstrapped, or an entry with no npm package) is a
-// normal, permanent state for most entries — unlike stars.json, absence
-// here needs no publish-blocking floor of its own: probe-downloads.mjs
-// already refuses to WRITE the file on a bad run, so whatever is on disk is
-// the last known-good result, or nothing yet.
-const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 // Capability disclosure (#401), from probe-capabilities.mjs. An entry absent
 // here was NOT scanned — the surfaces print that as 未检出, never as clean.
 const capabilitiesMap = fs.existsSync('data/capabilities.json') ? JSON.parse(fs.readFileSync('data/capabilities.json', 'utf8')) : {}
@@ -243,121 +224,94 @@ if (process.env.SKIP_PUBLISH_CHECKS !== '1' && ordered.length && starsHave / ord
   )
 }
 if (ordered.some((e) => !dates[e.url])) {
-  const log = execSync(`git log --reverse --date-order --format=%x01%cI -p -- ${LOCALES[0].readme}`,
-    { encoding: 'utf8', maxBuffer: 1 << 28 })
-  // A `+` line is not by itself evidence of an addition. Editing an entry's
-  // description rewrites its README line, and the regeneration that follows
-  // shows the same URL as a removal AND a re-addition in one commit. When that
-  // rewritten line happens to be the first one the log ever shows, the entry
-  // gets dated to its last wording change.
-  //
-  // It happens whenever the original line arrived in a merge commit, whose diff
-  // `git log -p` does not emit — so the next REWRITE is the first visible `+`.
-  // Which means the bug fires precisely when a maintainer is working: merging a
-  // description update re-dates the entry it just touched. Measured on
-  // 2026-09-15, two entries moved to that day within one session
-  // (siyuan-codex-bridge 09-11 → 09-15, thinking-token-stat 09-06 → 09-15).
-  //
-  // So a commit that both removes and re-adds a URL is a MODIFICATION and may
-  // not claim the date; the entry is left for the yml ledger below, which knows
-  // when the entry's own file first appeared. Deliberately narrow: entries whose
-  // first visible `+` is a plain addition keep the value they already had
-  // published, even where the yml ledger would say something earlier.
-  const LINE = /^(-|\+)- \[[^\]]+\]\((https:\/\/github\.com\/[^)]+)\)\s*[-—]\s/
-  let cur = null
-  // Within one commit's diff the `-` and its `+` can appear in either order, so
-  // both sides are collected first and judged once the commit ends.
-  let addedHere = new Set()
-  let removedHere = new Set()
-  const rewritten = new Set() // urls whose assigned commit was a rewrite
-  const flush = () => {
-    for (const url of addedHere) {
-      if (dates[url]) continue
-      dates[url] = cur
-      // Only when THIS commit supplied the date does its being a rewrite
-      // matter. A rewrite that lands after a genuine addition changes nothing,
-      // and flagging it would drag correct dates backwards.
-      if (removedHere.has(url)) rewritten.add(url)
+  const deriveFullHistory = () => {
+    const log = execSync(`git log --reverse --date-order --format=%x01%cI -p -- ${LOCALES[0].readme}`,
+      { encoding: 'utf8', maxBuffer: 1 << 28 })
+    // A `+` line is not by itself evidence of an addition. Editing an entry's
+    // description rewrites its README line, and the regeneration that follows
+    // shows the same URL as a removal AND a re-addition in one commit. When that
+    // rewritten line happens to be the first one the log ever shows, the entry
+    // gets dated to its last wording change.
+    //
+    // It happens whenever the original line arrived in a merge commit, whose diff
+    // `git log -p` does not emit — so the next REWRITE is the first visible `+`.
+    // Which means the bug fires precisely when a maintainer is working: merging a
+    // description update re-dates the entry it just touched. Measured on
+    // 2026-09-15, two entries moved to that day within one session
+    // (siyuan-codex-bridge 09-11 → 09-15, thinking-token-stat 09-06 → 09-15).
+    //
+    // So a commit that both removes and re-adds a URL is a MODIFICATION and may
+    // not claim the date; the entry is left for the yml ledger below, which knows
+    // when the entry's own file first appeared. Deliberately narrow: entries whose
+    // first visible `+` is a plain addition keep the value they already had
+    // published, even where the yml ledger would say something earlier.
+    const LINE = /^(-|\+)- \[[^\]]+\]\((https:\/\/github\.com\/[^)]+)\)\s*[-—]\s/
+    let cur = null
+    // Within one commit's diff the `-` and its `+` can appear in either order, so
+    // both sides are collected first and judged once the commit ends.
+    let addedHere = new Set()
+    let removedHere = new Set()
+    const rewritten = new Set() // urls whose assigned commit was a rewrite
+    const flush = () => {
+      for (const url of addedHere) {
+        if (dates[url]) continue
+        dates[url] = cur
+        // Only when THIS commit supplied the date does its being a rewrite
+        // matter. A rewrite that lands after a genuine addition changes nothing,
+        // and flagging it would drag correct dates backwards.
+        if (removedHere.has(url)) rewritten.add(url)
+      }
+      addedHere = new Set()
+      removedHere = new Set()
     }
-    addedHere = new Set()
-    removedHere = new Set()
-  }
-  for (const line of log.split('\n')) {
-    if (line.startsWith('\x01')) {
-      flush()
-      cur = new Date(line.slice(1).trim()).toISOString()
-      continue
+    for (const line of log.split('\n')) {
+      if (line.startsWith('\x01')) {
+        flush()
+        cur = new Date(line.slice(1).trim()).toISOString()
+        continue
+      }
+      const m = line.match(LINE)
+      if (!m) continue
+      if (m[1] === '-') removedHere.add(m[2])
+      else addedHere.add(m[2])
     }
-    const m = line.match(LINE)
-    if (!m) continue
-    if (m[1] === '-') removedHere.add(m[2])
-    else addedHere.add(m[2])
-  }
-  flush()
-  // One `--name-only` pass builds the whole yml ledger, rather than a `git log`
-  // per entry, so the fallback below costs ~1.4s instead of minutes.
-  const ymlLog = execSync(
-    'git log --diff-merges=first-parent --diff-filter=A --format=%x01%cI --name-only -- data/plugins/',
-    { encoding: 'utf8', maxBuffer: 1 << 28 },
-  )
-  const ymlAdded = new Map()
-  let ymlCur = null
-  for (const line of ymlLog.split('\n')) {
-    if (line.startsWith('\x01')) { ymlCur = new Date(line.slice(1).trim()).toISOString(); continue }
-    // Newest → oldest, so later assignments overwrite earlier ones and the map
-    // settles on each file's oldest addition.
-    if (line.startsWith('data/plugins/')) ymlAdded.set(line, ymlCur)
-  }
-  // Only the rewritten ones consult it here — the rest keep whatever the README
-  // pass gave them, including the ~120 entries where the yml ledger would say
-  // something a day or two earlier. Those dates are already published, and
-  // re-dating them is a decision about published data, not a bug fix. This pass
-  // repairs the regression; it does not re-adjudicate the back catalogue.
-  for (const url of rewritten) {
-    const y = ymlAdded.get(entryFiles[url])
-    if (y && y < dates[url]) dates[url] = y
-  }
-  // Second source: the entry's own file under data/plugins/. The README line
-  // used to be the only ledger because the README was the only thing a
-  // submission touched. Since sync-readme.yml took over generation, a PR
-  // carries just the yml and the README line is written by a bot commit
-  // seconds after the merge — so during pr-check the line has no history at
-  // all, and after the merge its history is the bot's, not the author's.
-  //
-  // The yml is the better ledger anyway: one file per entry, added exactly
-  // once, never rewritten by a neighbour's regeneration. README history stays
-  // FIRST so that every date published before this change keeps the value it
-  // already had; this only fills in what that pass could not.
-  let stillUndated = ordered.filter((e) => !dates[e.url])
-  if (stillUndated.length) {
-    for (const e of stillUndated) {
-      const file = entryFiles[e.url]
-      if (!file) continue
-      try {
-        // Oldest "added" commit for that path. Not `-1`, which git applies
-        // before --reverse and would hand back the newest instead.
-        // A canonical filename can first appear in a merge, whose diff the
-        // default log hides: `--diff-filter=A` cannot match a merge because
-        // git computes no diff for one unless asked. Merging #2662 renamed its
-        // three entry files to match their urls and regenerated their README
-        // lines inside the merge, so the files exist under those names in
-        // neither parent and the README pass above is blind to them too. Both
-        // ledgers came up empty and the build refused to run — correctly,
-        // since stamping "now" would make dates flap — which took main's site
-        // build down for four days and turned 130 unrelated pull requests red
-        // on a step no author controls.
-        //
-        // Diagnosed independently, before the maintainer got to it, in #4708,
-        // #4709, #4786, #4821 and #4871; #4821 named the cause down to the
-        // three renamed entries. The lookup itself now lives in
-        // lib/added-dates.mjs so #4756's regression tests can drive it —
-        // this path had no test at all when it took the site down.
-        const iso = firstAddedDate(file)
-        if (iso) dates[e.url] = iso
-      } catch { /* not committed yet — falls through to the error below */ }
+    flush()
+    // One `--name-only` pass builds the whole yml ledger, rather than a `git log`
+    // per entry, so the fallback below costs ~1.4s instead of minutes.
+    const ymlLog = execSync(
+      'git log --diff-merges=first-parent --diff-filter=A --format=%x01%cI --name-only -- data/plugins/',
+      { encoding: 'utf8', maxBuffer: 1 << 28 },
+    )
+    const ymlAdded = new Map()
+    let ymlCur = null
+    for (const line of ymlLog.split('\n')) {
+      if (line.startsWith('\x01')) { ymlCur = new Date(line.slice(1).trim()).toISOString(); continue }
+      // Newest → oldest, so later assignments overwrite earlier ones and the map
+      // settles on each file's oldest addition.
+      if (line.startsWith('data/plugins/')) ymlAdded.set(line, ymlCur)
     }
-    stillUndated = ordered.filter((e) => !dates[e.url])
+    // Only the rewritten ones consult it here — the rest keep whatever the README
+    // pass gave them, including the ~120 entries where the yml ledger would say
+    // something a day or two earlier. Those dates are already published, and
+    // re-dating them is a decision about published data, not a bug fix. This pass
+    // repairs the regression; it does not re-adjudicate the back catalogue.
+    for (const url of rewritten) {
+      const y = ymlAdded.get(entryFiles[url])
+      if (y && y < dates[url]) dates[url] = y
+    }
   }
+  // Second source: the entry's own file under data/plugins/. When
+  // data/added-dates.json already pins the published catalogue, a PR or
+  // post-merge build only has a handful of new entries and jumps straight to
+  // per-file firstAddedDate() instead of walking the full README/plugins git
+  // history (which otherwise takes 40–68 min on CI runners).
+  const stillUndated = fillMissingAddedDates({
+    ordered,
+    dates,
+    entryFiles,
+    deriveFullHistory,
+    lookupFile: firstAddedDate,
+  })
   if (stillUndated.length) {
     // reachable only from a shallow clone or a genuinely uncommitted entry —
     // stamping "now" here would make the output flap between runs
@@ -905,6 +859,8 @@ for (const loc of LOCALES) {
     .replaceAll('__GUIDES__', () => loc.guidesPath)
     .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__EDITORIAL_BAND__', () => buildHomeEditorialBand(loc))
     .replaceAll('__LANG_REDIRECT__', () => langRedirect(loc))
     .replaceAll('__FEED__', () => loc.feed)
@@ -919,7 +875,6 @@ for (const loc of LOCALES) {
     .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
     .replaceAll('__CARD_COUNT__', () => String(N))
     .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, N)))
-    .replaceAll(AD_HEAD_TOKEN, () => adHead())
   for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
   fs.mkdirSync(loc.out.split('/').slice(0, -1).join('/'), { recursive: true })
   fs.writeFileSync(loc.out, page)
@@ -975,6 +930,8 @@ for (const loc of LOCALES) {
       .replaceAll('__GUIDES__', () => loc.guidesPath)
       .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__EDITORIAL_BAND__', () => (flagship ? buildCategoryEditorialBand(loc, id) : ''))
       .replaceAll('__LANG_REDIRECT__', () => '')
       .replaceAll('__FEED__', () => loc.feed)
@@ -985,7 +942,6 @@ for (const loc of LOCALES) {
       .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
       .replaceAll('__CARD_COUNT__', () => String(n))
       .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, n)))
-      .replaceAll(AD_HEAD_TOKEN, () => (flagship ? adHead() : ''))
     for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
     const outDir = loc.out.replace(/index\.html$/, '') + id
     fs.mkdirSync(outDir, { recursive: true })
@@ -1025,6 +981,8 @@ function renderProsePage(loc, { bodyFile, pagePath, title, desc, pathFor }) {
     .replaceAll('__GUIDES__', () => loc.guidesPath)
     .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
       .map((l) => `<a class="lang-btn" href="${pathFor(l)}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
     .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(bodyFile, 'utf8').trimEnd())
@@ -1047,6 +1005,20 @@ for (const loc of LOCALES) {
     title: loc.ABOUT_TITLE,
     desc: loc.ABOUT_DESC,
     pathFor: (l) => l.aboutPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.termsBody,
+    pagePath: loc.termsPath,
+    title: loc.TERMS_TITLE,
+    desc: loc.TERMS_DESC,
+    pathFor: (l) => l.termsPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.contactBody,
+    pagePath: loc.contactPath,
+    title: loc.CONTACT_TITLE,
+    desc: loc.CONTACT_DESC,
+    pathFor: (l) => l.contactPath,
   })
 }
 
@@ -1087,7 +1059,6 @@ for (const loc of LOCALES) {
     .replaceAll('__LANG__', () => loc.htmlLang)
     .replaceAll('__TITLE__', () => esc(loc.GUIDES_TITLE))
     .replaceAll('__DESC__', () => esc(loc.GUIDES_DESC))
-    .replaceAll(AD_HEAD_TOKEN, () => adHead())
     .replaceAll('__URL__', () => indexUrl)
     .replaceAll('__HREFLANGS__', () => indexHreflangs)
     .replaceAll('__OG_TYPE__', () => 'website')
@@ -1097,6 +1068,8 @@ for (const loc of LOCALES) {
     .replaceAll('__GUIDES__', () => loc.guidesPath)
     .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
       .map((l) => `<a class="lang-btn" href="${l.guidesPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
     .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><span>${loc.strings.NAV_GUIDES}</span>`)
@@ -1169,7 +1142,6 @@ ${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(
       .replaceAll('__LANG__', () => loc.htmlLang)
       .replaceAll('__TITLE__', () => esc(`${copy.title} — Awesome DSH Plugin`))
       .replaceAll('__DESC__', () => esc(copy.desc))
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => gHreflangs)
       .replaceAll('__OG_TYPE__', () => 'article')
@@ -1179,6 +1151,8 @@ ${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(
       .replaceAll('__GUIDES__', () => loc.guidesPath)
       .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
         .map((l) => `<a class="lang-btn" href="${l.guidesPath}${g.slug}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
       .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><a href="${loc.guidesPath}">${loc.strings.NAV_GUIDES}</a><span class="sep">/</span><span>${esc(g.tag[loc.code])}</span>`)
@@ -1500,12 +1474,10 @@ ${readmeHtml}
       .replaceAll('__GUIDES__', () => loc.guidesPath)
       .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}p/${slugHref(e.slug)}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__CAT_URL__', () => catUrl)
-      // Plugin detail pages embed third-party GitHub READMEs, so they deliberately
-      // carry no AdSense script — ads only run on our own original editorial and
-      // flagship category pages.
-      .replaceAll(AD_HEAD_TOKEN, () => '')
       .replaceAll('__CAT_NAME__', () => loc.categories[e.cat])
       .replaceAll('__P_SHORT__', () => esc(short))
       .replaceAll('__P_H1__', () => h1)
@@ -1735,7 +1707,7 @@ const alternates = [
   ...LOCALES.map((l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.urlPath}"/>`),
   `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}"/>`,
 ].join('\n')
-fs.writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+const coreSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${LOCALES.map((l) => `  <url>
     <loc>${ORIGIN}${l.urlPath}</loc>
@@ -1773,6 +1745,10 @@ ${LOCALES.map((l) => `  <url>
     <changefreq>yearly</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.privacyPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}"/>`].join('\n')}
   </url>`).join('\n')}
+</urlset>
+`
+const pluginsSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${LOCALES.flatMap((l) => indexableEntries.map((e) => `  <url>
     <loc>${ORIGIN}${l.urlPath}p/${slugHref(e.slug)}/</loc>
     <lastmod>${e.added}</lastmod>
@@ -1780,6 +1756,20 @@ ${LOCALES.flatMap((l) => indexableEntries.map((e) => `  <url>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.urlPath}p/${slugHref(e.slug)}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}p/${slugHref(e.slug)}/"/>`].join('\n')}
   </url>`)).join('\n')}
 </urlset>
+`
+fs.writeFileSync('docs/sitemap-core.xml', coreSitemapXml)
+fs.writeFileSync('docs/sitemap-plugins.xml', pluginsSitemapXml)
+fs.writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${ORIGIN}/sitemap-core.xml</loc>
+    <lastmod>${lastAdded}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>${ORIGIN}/sitemap-plugins.xml</loc>
+    <lastmod>${lastAdded}</lastmod>
+  </sitemap>
+</sitemapindex>
 `)
 
 // shields.io endpoint badge — the READMEs embed this instead of a hand-written

@@ -2,5 +2,5 @@ url: https://github.com/wangjianghu/dsh-document-reader
 name: wangjianghu/dsh-document-reader
 category: docs
 description:
-  en: 'Document & image reader panel: PDF, DOCX, EPUB, HTML, Markdown, text, images and Office decks/sheets, in-document search, selection translation (Bing / Google / your DSH model), editing, plus a doc_reader agent tool, chat context injection and a /doc command.'
-  zh: '文档阅读面板:PDF、DOCX、EPUB、HTML、Markdown、文本、图片与 Office 演示稿/表格一站式阅读;文内搜索、选段三引擎翻译(必应/Google/DSH 模型)、编辑保存;并提供 doc_reader 对话工具、当前文档上下文注入与 /doc 命令,让助手与你同读一份文档。'
+  en: 'Notes reader and Markdown editor panel: read PDF, DOCX, EPUB, HTML, Markdown, text, images and Office files; search names, aliases and note contents across the notes library with back and forward navigation; per-note version history with compare, copy and confirmed restore; fold headings and move sections in the outline; filter notes by folder, tag, status and date; gather checklist items across notes; heading and block links, backlinks that open the citing passage, lossless WYSIWYG editing with drag-to-reorder, selection translation, and doc_reader and note agent tools.'
+  zh: '笔记阅读与 Markdown 编辑面板：阅读 PDF、DOCX、EPUB、HTML、Markdown、文本、图片与 Office；按名称、别名和正文检索整个笔记库，后退与前进恢复现场；逐篇版本历史，可比较、另存副本和确认后恢复；折叠标题、在大纲里移动章节；按目录、标签、状态、日期筛选笔记；跨笔记汇总待办；标题与块链接、反链回查定位到引用段落，所见即所得无损编辑与正文拖动排序，选段翻译，以及 doc_reader 和 note 两个对话工具。'

@@ -2,7 +2,7 @@ url: https://github.com/WyankinzZ/dsh-plugin-abap-diff
 name: WyankinzZ/dsh-plugin-abap-diff
 category: dev
 icon: https://raw.githubusercontent.com/WyankinzZ/dsh-plugin-abap-diff/main/assets/icon.png
-tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.2.1/dsh-plugin-abap-diff-0.2.1.tgz
+tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.4.0/dsh-plugin-abap-diff-0.4.0.tgz
 description:
-  en: Read-only SAP ABAP change tracker supporting expert and hyperfocused SAP MCP modes, per-conversation diff isolation, auto-start settings, and an embedded split/unified diff workbench.
-  zh: 面向 abap-adt MCP（兼容 expert 与 hyperfocused 单工具模式）的只读 SAP ABAP 代码变更追踪插件，支持按对话隔离 Diff、自动开启追踪、影子 Git 仓库与内置分栏/行内对比面板。
+  en: 'SAP Lens (formerly ABAP Diff): Integrated SAP development and business workbench for DSH featuring ABAP shadow Git diff, SE80 explorer, Web SE16N query with cross-table drilldown and visual JOIN builder, cross-system compare, SM37/Spool diagnostics, guarded BAPI sandbox, and visual SAP MCP connection manager.'
+  zh: SAP Lens（原 ABAP Diff）：面向 DSH 的 SAP 开发与业务一体化工作台，提供 ABAP 影子 Git Diff、SE80 速查、Web SE16N 中文查数（支持跨表接力钻取与可视化多表 JOIN）、跨端对数、SM37/Spool 自诊、受控造数沙盒与可视化 SAP MCP 权限连接管理。

@@ -1,0 +1,6 @@
+url: https://github.com/phos9herus/dsh-screenshot-tool
+name: phos9herus/dsh-screenshot-tool
+category: tools
+description:
+  en: Adds a screenshot command to the composer + menu and /screenshot that captures the Windows desktop, lets you crop and annotate the image, and attaches the PNG to the current session draft.
+  zh: 在输入框的＋菜单和 /screenshot 中提供截屏功能：抓取 Windows 桌面、框选并标注，然后把 PNG 作为附件加入当前会话草稿。

@@ -3,5 +3,5 @@ name: huageshanqueyi/dsh-xiumi-skill
 category: skill
 icon: https://raw.githubusercontent.com/huageshanqueyi/dsh-xiumi-skill/main/assets/icon.png
 description:
-  en: 'Xiumi (xiumi.us) WeChat article toolkit that registers a xiumi-wechat-article skill: drafts titles and summaries, lays out posts under a department typography spec, prepares cover and inline images, builds single-file WeChat-ready HTML, checks a draft before publishing, and rewrites existing Xiumi drafts block by block through the Xiumi backend API.'
-  zh: '秀米（xiumi.us）微信公众号推文技能包：随包注册 xiumi-wechat-article 技能，覆盖标题与摘要、正文骨架、部门排版规范、封面与配图、生成可直接粘贴进公众号的单文件 HTML、发布前质检，并能通过秀米后端接口按块改写已有推文而保持排版不动。'
+  en: 'WeChat Official Account article workflow for Xiumi, registering xiumi-wechat-article. Draft headlines and summaries, format articles with department typography or three alternative themes, prepare cover and inline images, export paste-ready single-file HTML, and check layout before publishing. Edit an existing Xiumi draft block by block while preserving its layout, with concurrent-edit checks and local recovery on save failure. Version 1.7.1 verified on DSH 0.3.0-rc.4; Python 3.10+ required for layout and checks.'
+  zh: '秀米微信公众号推文排版与改稿技能：注册 xiumi-wechat-article，适用于校园新媒体及有统一排版规范的公众号团队。支持标题摘要、部门规范（16px 正文、1.8 行距、首行缩进）与三种备选主题、封面配图、可直接粘贴的单文件 HTML 和发文前质检；已有秀米稿件可按块修改文字并保留排版，带并发修改检查和保存失败本地恢复。1.7.1 已通过 DSH 0.3.0-rc.4 兼容测试，排版与质检脚本需 Python 3.10+。'

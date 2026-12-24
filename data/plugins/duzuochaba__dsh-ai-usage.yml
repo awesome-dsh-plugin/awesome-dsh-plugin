@@ -1,0 +1,6 @@
+url: https://github.com/duzuochaba/dsh-ai-usage
+name: duzuochaba/dsh-ai-usage
+category: usage
+description:
+  en: 'Reads token usage from local DSH session logs, breaks cost down by project, model, source and peak/off-peak hours, and adds an efficiency score with savings suggestions.'
+  zh: '从本机会话日志读取 provider 上报的 token 用量，按项目、模型、来源与峰谷时段拆账，并给出效率评分和节省建议。'

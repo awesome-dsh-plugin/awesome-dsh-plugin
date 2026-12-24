@@ -1,0 +1,6 @@
+url: https://github.com/abckfc4/dsh-think-loop-guard
+name: abckfc4/dsh-think-loop-guard
+category: dev
+description:
+  en: "Monitors streaming reasoning for degenerate repetition, aborts the offending attempt, and retries the same agent step with fresh sampling."
+  zh: "监控流式推理中的退化复读，命中后中止当前尝试，并用新采样重试同一个 agent step。"

@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/exam-paper-quiz-builder-exampress/tree/main/packages/harness
+name: gifts1912/exam-paper-quiz-builder-exampress#试卷排版-题库组卷-自动组卷
+category: docs
+description:
+  en: 'Exam paper maker and quiz builder: turn your own Word papers or Excel question bank into an A3 two-column Word paper with answer page and blueprint table.'
+  zh: '试卷排版与题库组卷：把旧的 Word 试卷或 Excel 题库直接当题库，按题型、知识点和难度自动组卷，排成 A3 双栏、带密封线和页码的 Word 试卷，附答案页和双向细目表。公式图片原样保留，组卷排版在本机完成。'
+icon: https://raw.githubusercontent.com/gifts1912/exam-paper-quiz-builder-exampress/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/exam-paper-quiz-builder-exampress/releases/download/v0.1.10/dsh-exam-paper-quiz-builder-exampress-0.1.10.tgz

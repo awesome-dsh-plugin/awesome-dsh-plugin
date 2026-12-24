@@ -1,0 +1,8 @@
+url: https://github.com/grassfish1122/dsh-mermaid-inline
+name: grassfish1122/dsh-mermaid-inline
+category: ui
+description:
+  en: Renders mermaid and mmd fences offline in a network-isolated frame after streaming, with source toggle, zoom, pan, PNG clipboard copy and SVG/PNG export.
+  zh: 流式输出完成后，在禁用网络的隔离框架中离线渲染 mermaid 和 mmd 代码块，支持切换源码、缩放拖动、复制 PNG 和导出 SVG 或 PNG。
+icon: https://raw.githubusercontent.com/grassfish1122/dsh-mermaid-inline/main/assets/icon.png
+tarball: https://github.com/grassfish1122/dsh-mermaid-inline/releases/download/v1.0.0/dsh-mermaid-inline.tgz

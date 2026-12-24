@@ -1,0 +1,6 @@
+url: https://github.com/AH-NAN/dsh-duo
+name: AH-NAN/dsh-duo
+category: workflow
+description:
+  en: 'Dual-track session orchestration: plan, dispatch and converse — the lead agent stays in the conversation while subagents run tasks in the background.'
+  zh: '会话级双线编排：主线 Agent 持续对话、后台子 Agent 并行执行，规划—派发—汇报不互相阻塞。'

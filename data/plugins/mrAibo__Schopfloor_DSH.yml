@@ -1,0 +1,6 @@
+url: https://github.com/mrAibo/Schopfloor_DSH
+name: mrAibo/Schopfloor_DSH
+category: workflow
+description:
+  en: 'Tracks requirements in a numbered manifest, runs tasks in isolated subagents, verifies them with a fresh blind acceptance reviewer and shows them in a compact sidebar tab. Note: registers HTTP routes without DSH route admission.'
+  zh: 使用编号需求清单跟踪需求，在隔离子代理中执行任务，由全新审查者进行盲验收，并在紧凑的侧边栏标签页中显示。注：注册了未接入 DSH 路由准入的 HTTP 路由。

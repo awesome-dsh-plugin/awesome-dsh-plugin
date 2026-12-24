@@ -1,0 +1,6 @@
+url: https://github.com/SakurajimMai/dsh-coralbricks-provider
+name: SakurajimMai/dsh-coralbricks-provider
+category: model
+description:
+  en: 'CoralBricks LLM provider for DeepSeek Harness: registers the coralbricks route with a live /v1/models catalog, API and subscription billing modes, prepaid balance and a settings page.'
+  zh: '为 DeepSeek Harness 提供 CoralBricks 模型路由：实时 /v1/models 目录、API 与订阅两种计费模式、预付余额与设置页。'

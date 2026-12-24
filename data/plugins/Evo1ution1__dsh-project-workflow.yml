@@ -1,0 +1,6 @@
+url: https://github.com/Evo1ution1/dsh-project-workflow
+name: Evo1ution1/dsh-project-workflow
+category: workflow
+description:
+  en: Adds a project knowledge workflow to DSH, injecting documentation rules into the system prompt, registering the project-workflow skill, and providing a tool that scaffolds AGENTS.md and docs/project templates.
+  zh: 为 DSH 增加项目知识工作流：向系统提示注入项目文档规范、注册 project-workflow 技能，并提供工具以非破坏性方式生成 AGENTS.md 与 docs/project 模板。

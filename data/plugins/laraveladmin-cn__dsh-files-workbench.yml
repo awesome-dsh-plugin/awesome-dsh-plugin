@@ -3,5 +3,5 @@ name: laraveladmin-cn/dsh-files-workbench
 category: ui
 icon: https://raw.githubusercontent.com/laraveladmin-cn/dsh-files-workbench/main/assets/icon-180.png
 description:
-  en: 'Makes DSH''s files page work like an IDE: a pinned workspace tree on the left, native code preview on the right, one tab per file (or in place). Adds click-to-jump code navigation, hidden-file toggle, copy path and paste code into chat, symlink preview, and a segmented viewer for oversized files. 19 UI languages, read-only.'
-  zh: 把 DSH 的「文件」页变成 IDE 式工作区：左侧固定目录树、右侧原生代码预览，每个文件一个标签（也可原位替换）；另有点击代码跳转定义、隐藏文件开关、复制路径与把选中代码粘贴到会话、软链接预览、超限文件分段预览，含 19 种界面语言，只读安全。
+  en: 'Makes DSH''s files page work like an IDE: a pinned workspace tree, native code preview, one tab per file (or in place), and ten preview switches. Adds click-to-jump code navigation, preview search, copy path, paste of selected preview content, workspace file/directory paths and Excel/CSV/TSV tables into chat, symlink previews, segmented oversized-file previews, preview auto-refresh, and close-all across sessions or the current pane. 19 UI languages, read-only.'
+  zh: '把 DSH 的「文件」页变成 IDE 式工作区：固定目录树、原生代码预览、每个文件一个标签（也可原位替换）与十个预览开关；另有点击代码跳转、预览内搜索、复制路径、把预览选中内容/工作区文件目录/Excel·CSV·TSV 表格粘贴到会话、软链接按真实目标预览、超限文件分段预览、预览自动刷新，以及跨会话/当前分栏关闭所有标签。19 种界面语言，只读安全。'

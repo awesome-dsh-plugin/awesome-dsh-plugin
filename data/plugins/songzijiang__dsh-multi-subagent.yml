@@ -1,0 +1,7 @@
+url: https://github.com/songzijiang/dsh-multi-subagent
+name: songzijiang/dsh-multi-subagent
+category: tools
+description:
+  en: 'Connect locally installed Antigravity CLI, OpenAI Codex CLI and Claude Code CLI to DSH as switchable external ACP subagents, with composer controls for the switch, engine, permissions, model, reasoning effort and invocation tendency, plus background runs, read-only progress queries and same-session continuation. Supports Windows, macOS and Linux. Note: registers HTTP routes without DSH route admission.'
+  zh: 把本机已安装的 Antigravity CLI、OpenAI Codex CLI 与 Claude Code CLI 接成 DSH 可切换的外部 ACP 子代理，在输入框面板中设置开关、引擎、权限、模型、思考强度与调用倾向，并支持后台运行、只读进度查询和同会话续接；支持 Windows、macOS、Linux。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/songzijiang/dsh-multi-subagent/main/assets/icon-512.png

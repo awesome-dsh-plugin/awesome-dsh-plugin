@@ -1,0 +1,8 @@
+url: https://github.com/caticat/dsh-desk-pet
+name: caticat/dsh-desk-pet
+category: ui
+icon: https://raw.githubusercontent.com/caticat/dsh-desk-pet/master/icon.png
+tarball: https://github.com/caticat/dsh-desk-pet/releases/download/v2.12.0/dsh-desk-pet-2.12.0.tgz
+description:
+  en: Four animated companions sit above the composer. Each has a separate chat, persona and motion preferences. Preview 19 poses, create companions and take local snapshots or request AI pictures in chat.
+  zh: 四款内置伙伴陪伴在输入框上方，各有独立对话、人设和动作偏好。支持预览 19 种姿态、制作伙伴和生成本地生活照，也可在专属对话中请求 AI 绘图。

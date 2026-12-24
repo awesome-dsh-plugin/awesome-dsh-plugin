@@ -1,0 +1,7 @@
+url: https://github.com/Musk-fanX/dsh-vbrain
+name: Musk-fanX/dsh-vbrain
+category: memory
+description:
+  en: 'Second brain for DSH: cloud note recall, concept and memory fields, pulse radar and citation badges. Note: registers HTTP routes without DSH route admission.'
+  zh: 第二大脑插件：云端笔记的语义召回、概念场、记忆场、联想脉冲与引用角标。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Musk-fanX/dsh-vbrain/main/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/Ashe1y/ez-dsh-prompt-optimizer
+name: Ashe1y/ez-dsh-prompt-optimizer
+category: ui
+description:
+  en: 'Adds a sparkle button beside the DSH composer that rewrites the draft prompt with the current session model or a chosen optimization model. It can inspect attached images, optionally include recent conversation context, locally extract text and tables from text-like files and PDF, Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) attachments, optimize only the selected text, and stop an in-progress run; a changed draft is never overwritten.'
+  zh: '在 DSH 输入框旁添加星芒按钮，用当前会话模型或指定的优化模型重写提示词草稿。它可以直接查看附件图片，可选读取最近的会话上下文、在本地解析文本类文件及 PDF、Word（.docx）、Excel（.xlsx）、PowerPoint（.pptx）附件中的文字和表格，支持只优化选中的文字并停止进行中的优化；等待期间草稿发生变化时不会覆盖原稿。'

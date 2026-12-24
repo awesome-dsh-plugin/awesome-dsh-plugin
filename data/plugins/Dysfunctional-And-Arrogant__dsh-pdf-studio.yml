@@ -1,0 +1,7 @@
+url: https://github.com/Dysfunctional-And-Arrogant/dsh-pdf-studio
+name: Dysfunctional-And-Arrogant/dsh-pdf-studio
+category: docs
+description:
+  en: 'Local PDF and Markdown literature library with PDF annotation, article summaries, PubMed metadata completion, and RAG answers linked to document titles and pages. Note: registers HTTP routes without DSH route admission.'
+  zh: 本地 PDF 与 Markdown 文献知识库，支持 PDF 批注、文章总结、PubMed 信息补全，以及可定位到篇名与页码的 RAG 原文问答。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/Dysfunctional-And-Arrogant/dsh-pdf-studio/releases/download/v0.11.0/dsh-pdf-studio-0.11.0.tgz

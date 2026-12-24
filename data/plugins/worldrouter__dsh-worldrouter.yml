@@ -1,0 +1,7 @@
+url: https://github.com/worldrouter/dsh-worldrouter
+name: worldrouter/dsh-worldrouter
+category: model
+description:
+  en: 'Adds a WorldRouter chat-completions provider with streaming text, reasoning and tool calls, configurable credentials, and authenticated model discovery.'
+  zh: '添加 WorldRouter Chat Completions 供应商，支持流式文本、推理与工具调用、凭证配置及鉴权模型发现。'
+icon: https://raw.githubusercontent.com/worldrouter/dsh-worldrouter/main/assets/icon-180.png

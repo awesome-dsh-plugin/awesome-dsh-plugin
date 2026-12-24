@@ -1,0 +1,6 @@
+url: https://github.com/Billshimmer/dsh-next-prompt-suggestion
+name: Billshimmer/dsh-next-prompt-suggestion
+category: ui
+description:
+  en: 'After a turn completes normally, suggests the next prompt as placeholder text in the DeepSeek Harness composer. It prefers a verifiable anchor — an unresolved failed tool result, an unfinished todo, or an explicit assistant question — and otherwise falls back to a conversation-context prediction. Shows a compact 依据/参考 label beside the suggestion, fills only the suggestion text into an editable draft on Tab without sending, and can backfill a completed session on demand. Note: registers HTTP routes without DSH route admission.'
+  zh: 任务正常完成后，在 DeepSeek Harness 输入框的 placeholder 中给出下一步提示词：优先依据未解决的失败工具结果、未完成的 todo 或助手明确提出的确认问题；没有依据时基于对话上下文给出参考建议。建议旁显示简短的“依据”或“参考”标签，按 Tab 可只将建议正文填入可编辑草稿且不会自动发送。重新打开尚无建议的已完成会话时可按需补生成。注：注册了未接入 DSH 路由准入的 HTTP 路由。

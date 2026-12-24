@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone/tree/main/packages/harness
+name: gifts1912/ai-humanizer-chinese-rewrite-plaintone#harness
+category: tools
+description:
+  en: 'AI Humanizer & Chinese Rewrite · PlainTone: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer.'
+  zh: '去AI味改写与文章润色 · PlainTone：逐句标出AI腔和AI痕迹（套话开头、排比堆叠），只改这些句子，做文案润色并把套话改得更口语化，核对数字和引语，输出带修订痕迹的 Word。检测在本机运行。'
+icon: https://raw.githubusercontent.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone/main/assets/icon.png
+tarball: https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone/releases/download/v0.3.12/dsh-ai-humanizer-chinese-rewrite-plaintone-0.3.12.tgz

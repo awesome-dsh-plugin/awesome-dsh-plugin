@@ -1,0 +1,6 @@
+url: https://github.com/AAAAaron/dsh-client-ui-session-panel
+name: AAAAaron/dsh-client-ui-session-panel
+category: session
+description:
+  en: 'Session overview for the DSH Web GUI: a workspace-lane session board, a right-sidebar card list and a draggable floating window, with status filters, auto-hide for sessions idle over 3 days, and archived-session browsing and restore. Note: registers HTTP routes without DSH route admission.'
+  zh: 给 DSH Web GUI 的会话总览面板：工作区泳道看板、右侧栏卡片与可拖动浮窗，支持状态筛选、超 3 天自动收起和已归档会话浏览恢复。注：注册了未接入 DSH 路由准入的 HTTP 路由。

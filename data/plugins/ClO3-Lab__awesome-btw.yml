@@ -1,0 +1,7 @@
+url: https://github.com/ClO3-Lab/awesome-btw
+name: ClO3-Lab/awesome-btw
+category: ui
+description:
+  en: 'Adds /btw, a side-question command: the question runs in a fork child session seeded from the main session context, and the answer appears in a temporary card above the composer, where it can be copied or carried into the next turn; the side session stays read-only under a host-level tool guard, and model and reasoning effort inherit the main session.'
+  zh: '新增 /btw 旁问命令：问题在以主会话上下文为种子的 fork 子会话中运行，回答显示在 composer 上方的临时卡片中，可复制或带进下一轮；侧会话在宿主级工具 guard 下只读，模型与思维等级继承主会话。'
+tarball: https://github.com/ClO3-Lab/awesome-btw/releases/download/v0.3.0/awesome-btw-0.3.0.tgz

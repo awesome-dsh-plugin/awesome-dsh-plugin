@@ -1,0 +1,7 @@
+url: https://github.com/dougen/capability-inventory
+name: dougen/capability-inventory
+category: ui
+icon: https://raw.githubusercontent.com/dougen/capability-inventory/main/icon.png
+description:
+  en: 'Shows the tools, skills, instructions, and MCP servers DSH provides to the model, with switches for tools and skills and management for global and project-level MCP servers.'
+  zh: 查看 DSH 提供给模型的工具、Skill、指令与 MCP 服务，支持工具和 Skill 开关，以及全局与项目级 MCP 管理。

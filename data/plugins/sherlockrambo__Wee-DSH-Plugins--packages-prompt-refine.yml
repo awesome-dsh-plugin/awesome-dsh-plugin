@@ -1,0 +1,8 @@
+url: https://github.com/sherlockrambo/Wee-DSH-Plugins/tree/main/packages/prompt-refine
+name: sherlockrambo/Wee-DSH-Plugins#prompt-refine
+category: ui
+description:
+  en: Refine a draft with the active model and preview the rewrite in the composer before applying it.
+  zh: 使用当前模型优化草稿，在输入框内预览并确认替换，不自动发送。
+icon: https://raw.githubusercontent.com/sherlockrambo/Wee-DSH-Plugins/main/packages/prompt-refine/assets/icon.png
+tarball: https://github.com/sherlockrambo/Wee-DSH-Plugins/releases/download/prompt-refine-v0.1.0/dsh-reasonix-prompt-tuning-0.1.0.tgz

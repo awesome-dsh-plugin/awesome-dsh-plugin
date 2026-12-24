@@ -1,0 +1,6 @@
+url: https://github.com/duzuochaba/dsh-mermaid-doc
+name: duzuochaba/dsh-mermaid-doc
+category: docs
+description:
+  en: 'Renders mermaid code blocks in DSH Markdown document previews as SVG diagrams using a local bundled runtime with strict parsing and SVG sanitisation.'
+  zh: '在 DSH 的 Markdown 文档预览里把 mermaid 代码块渲染成 SVG 图，使用本地自带运行时，严格解析并消毒 SVG。'

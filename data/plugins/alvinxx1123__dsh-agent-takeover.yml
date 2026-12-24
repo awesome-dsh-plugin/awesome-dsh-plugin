@@ -1,0 +1,6 @@
+url: https://github.com/alvinxx1123/dsh-agent-takeover
+name: alvinxx1123/dsh-agent-takeover
+category: session
+description:
+  en: 'Lossless cross-agent session handoff for DeepSeek Harness: discover Codex, Claude Code, Gemini CLI, and Antigravity sessions, build a compact git-grounded capsule, and recall verbatim turns on demand.'
+  zh: 为 DeepSeek Harness 提供跨 Agent 无损会话交接：发现 Codex、Claude Code、Gemini CLI、Antigravity 会话，生成基于当前 git 状态的紧凑交接胶囊，并按需回溯原文。

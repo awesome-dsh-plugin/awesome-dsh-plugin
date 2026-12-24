@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-pkce-guard
+name: MeliodasYa/dsh-pkce-guard
+category: security
+description:
+  en: 'Zero-token OAuth 2.1 and OIDC PKCE security auditor flagging implicit URL access tokens, missing or plain PKCE challenges, missing OAuth state CSRF validation, loose redirect_uri startsWith checks, and unverified id_token splits, with an S256 PKCE and HMAC state generator.'
+  zh: '零 Token OAuth 2.1 与 OIDC PKCE 安全审计器：揪出过时隐式流 URL 令牌、缺失或降级为 plain 的 code_challenge、未校对 state 的授权码回调 CSRF 漏洞、startsWith 宽松匹配 redirect_uri 及未验签直拆 id_token 载荷，并生成 S256 PKCE 与 HMAC 状态防篡改助手。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-pkce-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-pkce-guard/releases/download/v0.1.0/dsh-pkce-guard-0.1.0.tgz

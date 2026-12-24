@@ -1,0 +1,6 @@
+url: https://github.com/18477514055/dsh-isolated-workspaces
+name: 18477514055/dsh-isolated-workspaces
+category: tools
+description:
+  en: 'Multi-workspace layer for DeepSeek Harness: normal mode reuses main plugins and the shared MCP pool, isolated mode uses independent plugin copies, credentials and ports. Includes 20 main-interface orchestration tools, a cross-space agent team board with shared task board and delegation, a workspace doctor, full templates and Fluent 2 UI.'
+  zh: 'DeepSeek Harness 多工作空间插件：普通模式复用主界面插件与共享 MCP 池，隔离模式使用独立插件副本、凭据与端口；提供 20 个主界面编排工具、跨空间智能体团队看板与远程委托、空间体检医生、全维度模板与 Fluent 2 界面。'

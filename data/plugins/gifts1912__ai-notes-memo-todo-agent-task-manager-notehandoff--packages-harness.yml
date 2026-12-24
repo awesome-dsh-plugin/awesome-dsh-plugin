@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/tree/main/packages/harness
+name: gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff#AI笔记-待办-备忘录
+category: docs
+description:
+  en: 'AI Notes & To-Do for Focus · NoteHandoff: jot it down, get back to work. Catch ideas and to-dos mid-task and let AI sort them; ask your notes and every answer cites its source. Hand to-dos to DeepSeek, Claude or Antigravity; notes stay local. Memo, to-do list, reading notes, lab notes, knowledge base.'
+  zh: '不打断思路的AI笔记与待办 · NoteHandoff：想到就记，记完接着做。写论文、做实验、读书、办公时，冒出的想法和待办一句话记下，AI 帮你归类整理，不用停下来想放哪；要用时直接问笔记，每句回答都标出处。待办可以交给 DeepSeek、Claude、Antigravity 去做，你专注手头的事。笔记留在本机。备忘录、论文笔记、读书笔记、实验记录、个人知识库、任务管理、效率工具。'
+icon: https://raw.githubusercontent.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/main/assets/icon.png
+tarball: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/releases/download/v0.2.155/dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-0.2.155.tgz

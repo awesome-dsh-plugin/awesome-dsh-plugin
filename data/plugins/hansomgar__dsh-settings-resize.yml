@@ -2,5 +2,5 @@ url: https://github.com/hansomgar/dsh-settings-resize
 name: hansomgar/dsh-settings-resize
 category: ui
 description:
-  en: 'Resize the Settings dialog and set its transparency from three sliders in General settings; the choice persists across restarts.'
-  zh: 在「通用设置」里用三个滑动条调节设置弹窗的宽度、高度与透明度，重启后仍然保留。
+  en: 'Enhance the DSH settings dialog with sliders for size, transparency and the right sidebar, remember window placement across monitors, hide models per provider, and enable Agent Teams automatically after a model is picked.'
+  zh: 增强 DSH 设置弹窗：四个滑动条调节宽高、透明度与右侧栏宽度，记住窗口位置与最大化状态，可按提供商隐藏模型，选择模型后自动启用智能体团队协作。
