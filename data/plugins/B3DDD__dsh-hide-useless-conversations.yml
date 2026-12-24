@@ -1,0 +1,8 @@
+url: https://github.com/B3DDD/dsh-hide-useless-conversations
+name: B3DDD/dsh-hide-useless-conversations
+category: session
+description:
+  en: Collapse or hide individual messages in DeepSeek Harness, remove hidden messages from later model context while preserving the raw log, and organize conversation history into editable topics for batch management.
+  zh: 在 DeepSeek Harness 中折叠或隐藏单条消息，把隐藏的消息移出后续模型上下文但保留原始日志；还能把对话历史归纳为可编辑的主题选项，便于整理主干与分支、批量收起或移出上下文。
+icon: https://raw.githubusercontent.com/B3DDD/dsh-hide-useless-conversations/main/assets/icon-180.png
+tarball: https://github.com/B3DDD/dsh-hide-useless-conversations/releases/download/v0.1.0/dsh-hide-useless-conversations-0.1.0.tgz
