@@ -1,0 +1,7 @@
+url: https://github.com/vyc5zyf62m-hash/dsh-plugin-gomoku
+name: vyc5zyf62m-hash/dsh-plugin-gomoku
+category: fun
+description:
+  en: 'A floating 25×25 Gomoku game opened from the sidebar, with a built-in DSH opponent, adjustable difficulty, undo, and restart.'
+  zh: '从侧边栏打开的 25×25 悬浮五子棋，内置 DSH 对手，支持调整难度、悔棋和重新开始。'
+icon: https://raw.githubusercontent.com/vyc5zyf62m-hash/dsh-plugin-gomoku/main/assets/icon-180.png
