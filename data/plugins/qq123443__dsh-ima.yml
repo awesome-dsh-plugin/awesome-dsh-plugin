@@ -1,0 +1,6 @@
+url: https://github.com/qq123443/dsh-ima
+name: qq123443/dsh-ima
+category: tools
+description:
+  en: 'Connect ima knowledge bases to DeepSeek Harness: browse libraries and folders, search across libraries, upload files and web pages, read files, and preview documents, images, PDFs, audio and video.'
+  zh: '将 ima 知识库接入 DeepSeek Harness：浏览知识库与文件夹、跨库搜索、上传文件或网页、读取文件，并预览文档、图片、PDF、音视频。'
