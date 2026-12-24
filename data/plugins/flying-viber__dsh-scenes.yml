@@ -1,0 +1,7 @@
+url: https://github.com/flying-viber/dsh-scenes
+name: flying-viber/dsh-scenes
+category: ui
+tarball: https://github.com/flying-viber/dsh-scenes/releases/download/v0.1.0/dsh-scenes-0.1.0.tgz
+description:
+  en: 'Manage scene preset prompts in Settings, switch or lock a scene per session in the composer, override placeholder text, and prepend preset prompts before each message.'
+  zh: '在设置页维护并拖拽排序场景预设提示词，在主对话框按会话切换或锁定场景、替换输入框占位词并在每次发消息前静默前置注入预设提示词。'
