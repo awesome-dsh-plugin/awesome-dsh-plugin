@@ -1,0 +1,6 @@
+url: https://github.com/Dawn-zZ/dsh-pet-reminder
+name: Dawn-zZ/dsh-pet-reminder
+category: notify
+description:
+  en: 'Adds drinking-water and sitting reminders to an installed dsh-pet desktop pet through its public HTTP API and occupancy lock: water reminders escalate through four stages (offering a kettle, demonstrating a drink, tapping the screen, then throwing a large kettle and hiding), and clicking the pet or using the right-click "I drank water" item records a cup; sitting reminders escalate through three stages and degrade to one light bubble every 10 minutes after repeated ignored rounds. Intervals, daily water goal, active time ranges, idle threshold and local daily statistics are configured in Settings → 桌宠提醒; it runs locally without LLM calls, its own TTS, camera use or cloud upload.'
+  zh: '给已安装的 dsh-pet 桌宠增加喝水与久坐提醒，只通过 dsh-pet 公开 HTTP 接口与占用锁指挥动作、气泡和走位：喝水提醒按四级升级（递水壶、示范喝水、敲屏幕、扔大水壶后躲开），点一下宠物或右键「我喝水了」即记一杯；久坐提醒按三级升级，连续多轮无响应后降级为每 10 分钟一条轻量气泡。间隔、每日目标杯数、生效区间、空闲阈值和本机今日统计在「设置 → 桌宠提醒」里调整；只在本机运行，不调模型、不实现 TTS、不上传数据。'
