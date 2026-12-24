@@ -1,0 +1,6 @@
+url: 'https://github.com/wunaihahage/dsh-fulltext-search'
+name: 'wunaihahage/dsh-fulltext-search'
+category: 'session'
+description:
+  en: 'Full-text search across every DSH conversation from a Ctrl+K floating window, listing matching sessions with highlighted excerpts you can drag around the screen.'
+  zh: '跨全部 DSH 会话做全文搜索：Ctrl+K 打开可拖动的浮窗，列出命中的会话并给出高亮摘录。'
