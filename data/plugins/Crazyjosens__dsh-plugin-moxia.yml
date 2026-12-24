@@ -1,0 +1,6 @@
+url: https://github.com/Crazyjosens/dsh-plugin-moxia
+name: Crazyjosens/dsh-plugin-moxia
+category: workflow
+description:
+  en: A right-sidebar novel creation workspace for DeepSeek Harness that organizes material cards, novel projects, outlines, drafts, style profiles, and review workflows.
+  zh: 为 DeepSeek Harness 打造的右侧边栏小说创作工作台，可整理素材卡、作品设定与大纲、正文版本、文风档案，并支持创作与审稿流程。
