@@ -1,0 +1,6 @@
+url: https://github.com/gujiayang890218-ctrl/dsh-findskills
+name: gujiayang890218-ctrl/dsh-findskills
+category: skill
+description.en: Search ClawHub and GitHub for skills from a global left sidebar panel, review card details, and bring a skill name back into the conversation.
+description.zh: 在左侧面板搜索 ClawHub 与 GitHub 上的技能，查看卡片详情，并把技能名带回对话继续处理。
+icon: https://raw.githubusercontent.com/gujiayang890218-ctrl/dsh-findskills/main/icon-180.png
