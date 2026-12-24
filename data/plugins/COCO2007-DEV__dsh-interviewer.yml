@@ -1,0 +1,8 @@
+url: https://github.com/COCO2007-DEV/dsh-interviewer
+name: COCO2007-DEV/dsh-interviewer
+category: workflow
+description:
+  en: 'AI mock-interview plugin for DeepSeek Harness with a 2.5D digital interviewer, voice input and speech playback, professional emotion states, and an adaptive reading interface.'
+  zh: 'DeepSeek Harness 内嵌 AI 模拟面试官：2.5D 数字人、语音输入与朗读、职业化情绪、题目定位和阅读器式对话界面。'
+icon: https://raw.githubusercontent.com/COCO2007-DEV/dsh-interviewer/main/assets/icon.png
+tarball: https://github.com/COCO2007-DEV/dsh-interviewer/releases/download/v0.2.0/dsh-interviewer-0.2.0.tgz
