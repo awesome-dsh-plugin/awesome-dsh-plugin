@@ -3,5 +3,5 @@ name: xian-yu-zhao/dsh-context-manager
 category: session
 description:
   en: 'Removes single messages or whole conversation turns from a DSH session''s model context without touching the raw log — restorable later; old tool results are auto-pruned by default.'
-  zh: '把某一条消息或整整一轮对话从模型上下文里摘掉，原始日志不改，摘掉的还能放回去；默认自动清理旧工具结果。'
-tarball: https://github.com/xian-yu-zhao/dsh-context-manager/releases/download/v1.12.0/xian-yu-zhao-dsh-context-manager-1.12.0.tgz
+  zh: '为 DSH 长会话提供分组清理预览、消息锁定、可恢复的工具结果轻量化和只读清理建议；原始会话日志保留。'
+tarball: https://github.com/xian-yu-zhao/dsh-context-manager/releases/download/v2.0.0/xian-yu-zhao-dsh-context-manager-2.0.0.tgz
