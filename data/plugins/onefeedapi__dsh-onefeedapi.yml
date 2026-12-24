@@ -1,0 +1,6 @@
+url: https://github.com/onefeedapi/dsh-onefeedapi
+name: onefeedapi/dsh-onefeedapi
+category: tools
+description:
+  en: Connects DeepSeek Harness to OneFeedAPI via MCP to check prices and query public social media posts and comments.
+  zh: 通过 MCP 连接 OneFeedAPI，查询接口价格、公开社交媒体帖子和评论。
