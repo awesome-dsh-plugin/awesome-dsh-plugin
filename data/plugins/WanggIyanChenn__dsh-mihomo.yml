@@ -1,0 +1,6 @@
+url: https://github.com/WanggIyanChenn/dsh-mihomo
+name: WanggIyanChenn/dsh-mihomo
+category: tools
+description:
+  en: Run a local mihomo proxy kernel inside DeepSeek Harness and route outbound traffic through it, with a status capsule and settings for node selection, manual mode and node definitions.
+  zh: 在 DeepSeek Harness 里托管本地 mihomo 内核并把出站流量导到本地代理，提供状态胶囊、节点切换、手动模式与节点定义设置。
