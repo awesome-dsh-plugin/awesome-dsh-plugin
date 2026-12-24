@@ -1,0 +1,8 @@
+url: https://github.com/Dank1ng6667/dsh-team-auto-delegation
+name: Dank1ng6667/dsh-team-auto-delegation
+category: workflow
+description:
+  en: Requires explicit low, high, or max effort for native subagent calls and adds a first-delegation gate on eligible roots in DSH Agent Teams.
+  zh: 在 DSH 智能体团队中要求原生子代理调用显式选择低、高或最高推理强度，并在符合条件的原生根代理上先委派再直接工作。
+icon: https://raw.githubusercontent.com/Dank1ng6667/dsh-team-auto-delegation/main/assets/icon-180.png
+tarball: https://github.com/Dank1ng6667/dsh-team-auto-delegation/releases/download/v0.1.0/dsh-team-auto-delegation-0.1.0.tgz
