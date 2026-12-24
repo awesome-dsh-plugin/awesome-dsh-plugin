@@ -1,0 +1,7 @@
+url: https://github.com/ADguyCN990/session-handoff/tree/main/packages/dsh-session-handoff
+name: ADguyCN990/session-handoff#dsh-session-handoff
+category: session
+description:
+  en: 'Distills long multi-session conversations into a compact HANDOFF.md for DeepSeek Harness: deterministic Stage-1 preprocessing, a UTF-8 byte-budget guard, and 4-mode auto routing through the native ctx.llm adapter, with automatic *_stats.json persistence.'
+  zh: '为 DeepSeek Harness 蒸馏超长多会话对话并生成精简 HANDOFF.md：确定性预处理、UTF-8 字节预算防护、基于原生 ctx.llm 适配器的四模式自动路由，并自动持久化 *_stats.json。'
+icon: https://raw.githubusercontent.com/ADguyCN990/session-handoff/main/assets/icon-180.png
