@@ -1,0 +1,6 @@
+url: https://github.com/y4ngshu41/dsh-taskbar-alert
+name: y4ngshu41/dsh-taskbar-alert
+category: notify
+description:
+  en: Flashes the Windows taskbar and shows a native notification card when a DSH turn finishes, fails, or waits for an answer; clicking the card returns to that session.
+  zh: DSH 涓€杞粨鏉熸椂闂儊 Windows 浠诲姟鏍忓苟寮瑰嚭鍘熺敓閫氱煡鍗＄墖锛堟垚鍔熴€佸け璐ャ€佺瓑寰呭洖绛斾笁绉嶅舰鎬侊級锛岀偣鍑诲崱鐗囧洖鍒板搴斾細璇濄€?icon: https://raw.githubusercontent.com/y4ngshu41/dsh-taskbar-alert/main/assets/icon-180.png
