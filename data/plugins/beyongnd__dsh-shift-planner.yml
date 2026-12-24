@@ -1,0 +1,7 @@
+url: https://github.com/beyongnd/dsh-shift-planner
+name: beyongnd/dsh-shift-planner
+category: tools
+description:
+  en: 'Automatic staff scheduling: turns staff skills, availability, time off and shift demand into a fair roster, explains hard-constraint conflicts, and exports xlsx, csv, ics, html and markdown.'
+  zh: '自动排班：根据人员技能、可用时间、请假与班次需求生成满足硬约束并尽量公平的排班表，逐条说明硬约束冲突原因，支持导出 xlsx、csv、ics、html 与 markdown，并提供 /roster 命令。'
+tarball: https://github.com/beyongnd/dsh-shift-planner/releases/download/v0.1.0/dsh-shift-planner-0.1.0.tgz
