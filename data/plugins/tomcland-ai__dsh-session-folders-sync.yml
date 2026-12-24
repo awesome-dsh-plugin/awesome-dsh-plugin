@@ -1,0 +1,7 @@
+url: https://github.com/tomcland-ai/dsh-session-folders-sync
+name: tomcland-ai/dsh-session-folders-sync
+category: session
+description:
+  en: Gives every session its own folder in its working directory, named after the session and kept in sync across rename, fork, archive, and unarchive.
+  zh: 让每个会话在工作目录下拥有一个与会话名称一致的独立文件夹，并随改名、fork、归档与取消归档自动同步。
+tarball: https://github.com/tomcland-ai/dsh-session-folders-sync/releases/download/v0.1.0/dsh-session-folders-sync-0.1.0.tgz
