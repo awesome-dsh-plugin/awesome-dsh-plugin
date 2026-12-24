@@ -1,0 +1,6 @@
+url: https://github.com/zunyu7971-cell/dsh-token-xray
+name: zunyu7971-cell/dsh-token-xray
+category: usage
+description:
+  en: Real-time context X-ray overlay with six-part token breakdown, DeepSeek peak/off-peak prompt cache hit-rate chart, cache-bust attribution, cold zstd session replay, and a scalpel handoff generator.
+  zh: 零依赖上下文 X 光透视仪：实时六大构成拆解、DeepSeek 峰谷计价与缓存省钱账单、缓存断崖归因、冷会话多帧 zstd 直读排行榜与一键瘦身交接手术刀。
