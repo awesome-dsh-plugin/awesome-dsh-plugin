@@ -1,0 +1,6 @@
+url: https://github.com/nuoiosa/dsh-reminder-macos-ios
+name: nuoiosa/dsh-reminder-macos-ios
+category: notify
+description:
+  en: Pings you through macOS Reminders (iCloud-synced to iPhone) when a session turn ends and you are away from DSH; consolidates pings, cancels on read, deletes itself after a TTL.
+  zh: 当会话回合结束而你不在 DSH 时，通过 macOS Reminders（经 iCloud 同步到 iPhone）提醒你；合并提醒、已读取消、到期自动删除。
