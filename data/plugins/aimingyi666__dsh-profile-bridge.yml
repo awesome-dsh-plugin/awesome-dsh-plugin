@@ -1,0 +1,6 @@
+url: https://github.com/aimingyi666/dsh-profile-bridge
+name: aimingyi666/dsh-profile-bridge
+category: dev
+description:
+  en: Bidirectional plugin sync between DSH Web and Desktop profiles with preview, conflict protection, durable jobs, backups and rollback.
+  zh: 在 DSH 网页版与桌面版 profile 之间双向同步插件，支持差异预览、冲突保护、离线持久任务、备份与回滚。
