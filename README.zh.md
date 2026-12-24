@@ -13242,7 +13242,7 @@ dsh plugin --profile web add dshmarket
 - [kamisangk/dsh-sync](https://github.com/kamisangk/dsh-sync) — 通过 WebDAV 或 Git 同步与备份 DeepSeek Harness 的插件、设置、模型、MCP 及 Skill 配置。
 - [kanchengw/dsh-collab](https://github.com/kanchengw/dsh-collab) — DeepSeek Harness 多人协作房间：参与者在各自本地 DSH 中讨论、协调任务、提出并审阅变更。需要 DSH 0.2.0-rc.2 与一个 Git 工作区。
 - [kanghelyu/dsh-deepseek-flow](https://github.com/kanghelyu/dsh-deepseek-flow) — DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪（含滚轮缩放与运行中步骤自动聚焦）、内置 RSI——一次跑完并为下一轮准备候选，效果更好自动晋升、否则自动回滚，以及版本历史、JSON 导入导出、可选的常驻 Skill 接管 skill-creator，并内嵌公开工作流市场，可审阅并安装社区工作流。
-- [kanghelyu/dsh-onboard-sync](https://github.com/kanghelyu/dsh-onboard-sync) — 把团队开发流程与踩坑守则放在同一个 GitHub 仓库共享，自动同步为 DeepSeek Harness 中可预览、可按场景注入的上下文，并提供规范创作、PR 审阅、DeepSeek Flow 流程桥、体检、时光机、团队洞察和交付前检查。
+- [kanghelyu/dsh-onboard-sync](https://github.com/kanghelyu/dsh-onboard-sync) — 把团队开发流程与踩坑守则放在同一个 GitHub 仓库共享，自动同步为 DeepSeek Harness 中可预览、可按场景注入的上下文，并提供规范创作、PR 审阅、DeepSeek Flow 流程桥、体检、时光机、团队洞察和交付前检查；采用两级导航，日常功能置顶、高级工具一键可达，界面中英文随 DSH 语言自动切换。
 - [Kannmu/dsh-raw-mode](https://github.com/Kannmu/dsh-raw-mode) — Windows 上的 DeepSeek Harness 智能体预设，提供 PowerShell 和读图工具，为长工具输出生成预览，并在本地归档完整工具结果。
 - [KanoNoUta/dsh-captain](https://github.com/KanoNoUta/dsh-captain) — GPT 规划依赖 DAG，DeepSeek Worker 自适应并行执行任务，可选 GPT Reviewer 审核增量 Git Diff 并驱动返工轮次。
 - [Karbo123/DSH-EvoResearch#evoresearch-plugin](https://github.com/Karbo123/DSH-EvoResearch/tree/main/packages/evoresearch-plugin) — 科研 agent 套件：长程目标控制（可审计证据链）、定时任务、多智能体专家团队、自进化科研记忆（FTS5 + RRF 召回）、科研项目工作区与自定义工作台界面。
