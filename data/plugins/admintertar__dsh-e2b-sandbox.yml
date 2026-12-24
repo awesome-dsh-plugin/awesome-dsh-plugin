@@ -1,0 +1,7 @@
+url: https://github.com/admintertar/dsh-e2b-sandbox
+name: admintertar/dsh-e2b-sandbox
+category: tools
+tarball: https://github.com/admintertar/dsh-e2b-sandbox/releases/download/v0.1.1/dsh-e2b-sandbox-0.1.1.tgz
+description:
+  en: E2B-compatible sandbox management, command execution, file tools, and workspace upload for DSH, with an Alibaba Cloud preset.
+  zh: 为 DSH 提供兼容 E2B 的沙箱管理、命令执行、文件工具和工作区上传，并内置阿里云预设。
