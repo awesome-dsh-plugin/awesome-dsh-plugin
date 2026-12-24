@@ -1,0 +1,8 @@
+url: https://github.com/juanpimg/dsh-plugin-cua-driver-linux
+name: juanpimg/dsh-plugin-cua-driver-linux
+category: tools
+description:
+  en: 'Linux computer use for DeepSeek Harness through the Cua Driver MCP server: mounts cua-driver as a stdio MCP server, exposes its window, input and screenshot tools as mcp__cua-driver__* tools, enables Wayland on Linux, and documents the KDE KWin target-helper setup for foreground input.'
+  zh: '通过 Cua Driver MCP 服务器为 DeepSeek Harness 提供 Linux 电脑操控：把 cua-driver 作为 stdio MCP 服务器挂载，以 mcp__cua-driver__* 暴露窗口、输入与截图工具，在 Linux 上启用 Wayland，并记录 KDE KWin target helper 的前台输入配置。'
+icon: https://raw.githubusercontent.com/juanpimg/dsh-plugin-cua-driver-linux/main/assets/icon-180.png
+tarball: https://github.com/juanpimg/dsh-plugin-cua-driver-linux/releases/download/v0.1.0/dsh-plugin-cua-driver-linux-0.1.0.tgz
