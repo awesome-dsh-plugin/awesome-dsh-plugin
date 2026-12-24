@@ -1,0 +1,6 @@
+url: https://github.com/yuhuzizai123651/dsh-longcat-pool
+name: yuhuzizai123651/dsh-longcat-pool
+category: model
+description:
+  en: 'Brings LongCat models into dsh with a multi-key rotation pool: paste any number of LongCat API keys and requests rotate across them. A 429 rate-limit immediately retries on the next key, a 402 out-of-balance or 401 invalid key marks that account exhausted and moves on, and each key cools down independently with exponential backoff that respects the server''s retry_after. An exhausted pool answers 503 with Retry-After so a 429 or 402 never reaches the caller. Ships a built-in model catalogue that works offline and refreshes from /v1/models, plus a settings card with masked keys, per-key probing, model visibility toggles and an OpenAI-compatible local endpoint for other clients.'
+  zh: 把 LongCat 模型接入 dsh，并提供多 Key 轮换池：粘贴任意多把 LongCat API Key，请求在多把 Key 之间轮转。遇 429 限流立即换下一把 Key 重试；遇 402 余额不足或 401 Key 无效则标记该账号失效并继续换；每把 Key 独立冷却，指数退避且尊重服务端返回的 retry_after。池子耗尽时回报 503 与 Retry-After，使 429/402 不会传到调用方。内置可离线使用的模型目录并从 /v1/models 刷新，设置卡片提供脱敏 Key 列表、单把探活、模型可见性开关，以及供其他客户端使用的 OpenAI 兼容本地接口。
