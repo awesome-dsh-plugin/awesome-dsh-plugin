@@ -1,0 +1,6 @@
+url: https://github.com/panyuxun/dsh-plugin-inspection-balloon-sheet
+name: panyuxun/dsh-plugin-inspection-balloon-sheet
+category: skill
+description:
+  en: 'DeepSeek Harness skill bundle that turns mechanical part drawings in PDF into a balloon drawing, an editable inspection spreadsheet with tolerance ranges, gauges and OK/NG formulas, and an A3 print-ready PDF.'
+  zh: '把机械零件图纸 PDF 做成检验气泡图、带公差范围、量具列与 OK/NG 判定公式的可编辑检验表，以及 A3 打印版 PDF 的技能包；气泡自动定位并校验三件套，尺寸读数仍需人工复核。'
