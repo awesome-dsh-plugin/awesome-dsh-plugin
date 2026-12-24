@@ -1,0 +1,7 @@
+url: https://github.com/pinb9668/dsh-web
+name: pinb9668/dsh-web
+category: remote
+icon: https://raw.githubusercontent.com/pinb9668/dsh-web/main/icons/task-notify-128.png
+description:
+  en: 'Expose the DeepSeek Harness web UI and other local HTTP services through Cpolar, SSH, Cloudflare or a self-hosted relay, with one-click tokenized public login links, a fixed Cpolar subdomain option and automatic Cpolar client installation on Windows and macOS.'
+  zh: '通过 Cpolar、SSH、Cloudflare 或自建中继把 DeepSeek Harness Web 界面和其他本地 HTTP 服务暴露到公网，支持一键复制并打开带登录令牌的公网地址、固定 Cpolar 二级子域名，以及 Windows / macOS 自动安装 Cpolar 客户端。'
