@@ -3,5 +3,5 @@ name: linsijia1002/dsh-groups-create
 category: ui
 description:
   en: Groups sessions inside each workspace, keeps native session menus and workspace drag ordering, and left-aligns the conversation with an adaptive right sidebar.
-  zh: 在工作区内分组管理会话，保留原生会话菜单与工作区拖动排序，并让主对话左对齐、右侧栏在空间足够时浮层打开。
-tarball: https://github.com/linsijia1002/dsh-groups-create/releases/download/v0.5.0/dsh-groups-create-0.5.0.tgz
+  zh: 为 DeepSeek Harness 侧栏的每个工作区创建会话分组，保留原生右键菜单与工作区拖动排序，支持对话左对齐和右侧栏自适应浮层。
+tarball: https://github.com/linsijia1002/dsh-groups-create/releases/download/v0.5.1/dsh-groups-create-0.5.1.tgz
