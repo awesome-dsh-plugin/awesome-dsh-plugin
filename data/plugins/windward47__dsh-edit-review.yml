@@ -1,0 +1,6 @@
+url: https://github.com/windward47/dsh-edit-review
+name: windward47/dsh-edit-review
+category: git
+description:
+  en: 'Review each file edit the agent makes through the file tools with its diff, keep or revert a single edit, or rewind every edit from a turn onward.'
+  zh: '逐条查看 AI 通过文件工具对文件所做的改动及 diff，可单条保留或还原，也可回退到某一轮之前。'
