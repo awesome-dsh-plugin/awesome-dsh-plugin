@@ -1,0 +1,65 @@
+# Awesome DSH Plugin
+
+> A curated list of 17375 community plugins for DeepSeek Harness (dsh), published as one Markdown file per category for fast reading and retrieval.
+
+The canonical data is one YAML file per plugin under `data/plugins/`. Category files list one plugin per line as `- [name](url) - description`; Chinese files use an em dash as the separator.
+
+## Start here
+
+- [Website](https://awesome-dsh-plugin.com/) — searchable catalog with install commands
+- [English README](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.md)
+- [中文 README](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.zh.md)
+- [Catalog index (JSON)](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/index.json) — per-category counts, file paths and absolute URLs
+- [Source entries](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/tree/main/data/plugins) — one YAML per plugin
+
+## English catalog
+
+- [AGI Architecture Exploration](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/agi.md) — 155 plugins
+- [UI Enhancements](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/ui.md) — 3468 plugins
+- [Usage & Billing](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/usage.md) — 905 plugins
+- [Themes & Appearance](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/theme.md) — 614 plugins
+- [Models & Providers](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/model.md) — 876 plugins
+- [Identity & Communication](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/identity.md) — 209 plugins
+- [Sessions & Messages](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/session.md) — 1374 plugins
+- [Memory](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/memory.md) — 717 plugins
+- [Tools & Capabilities](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/tools.md) — 2521 plugins
+- [WSL & Windows Interop](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/wsl.md) — 91 plugins
+- [Browser & Web](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/browser.md) — 307 plugins
+- [Vision & Multimodal](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/vision.md) — 294 plugins
+- [Voice & Audio](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/voice.md) — 253 plugins
+- [Docs & Rendering](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/docs.md) — 371 plugins
+- [Skills](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/skill.md) — 635 plugins
+- [Workflow & Automation](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/workflow.md) — 1164 plugins
+- [Git & Code Review](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/git.md) — 254 plugins
+- [Notifications & Integrations](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/notify.md) — 520 plugins
+- [Development & Runtime](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/dev.md) — 941 plugins
+- [Security & Permissions](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/security.md) — 498 plugins
+- [Remote & Mobile](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/remote.md) — 455 plugins
+- [Plugin Markets & Managers](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/market.md) — 196 plugins
+- [Just for Fun](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/fun.md) — 557 plugins
+
+## 中文分类
+
+- [🧭 AGI 架构探索](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/agi.md) — 155 个插件
+- [🎨 UI 增强](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/ui.md) — 3468 个插件
+- [💰 用量与计费](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/usage.md) — 905 个插件
+- [🎭 主题与外观](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/theme.md) — 614 个插件
+- [🔌 模型与账号接入](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/model.md) — 876 个插件
+- [🆔 身份与通信](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/identity.md) — 209 个插件
+- [💬 会话与消息](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/session.md) — 1374 个插件
+- [🧠 记忆](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/memory.md) — 717 个插件
+- [🛠️ 工具与能力](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/tools.md) — 2521 个插件
+- [🐧 WSL 与 Windows 互操作](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/wsl.md) — 91 个插件
+- [🌐 浏览器与网页](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/browser.md) — 307 个插件
+- [🖼️ 视觉与多模态](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/vision.md) — 294 个插件
+- [🎙️ 语音与音频](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/voice.md) — 253 个插件
+- [📄 文档与渲染](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/docs.md) — 371 个插件
+- [🧩 技能包](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/skill.md) — 635 个插件
+- [🔁 工作流与自动化](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/workflow.md) — 1164 个插件
+- [🔀 Git 与代码评审](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/git.md) — 254 个插件
+- [🔔 通知与集成](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/notify.md) — 520 个插件
+- [🧑‍💻 开发与运行时](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/dev.md) — 941 个插件
+- [🔒 安全与权限](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/security.md) — 498 个插件
+- [📱 远程与移动端](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/remote.md) — 455 个插件
+- [🛒 插件市场与管理](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/market.md) — 196 个插件
+- [🎮 娱乐](https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/fun.md) — 557 个插件
