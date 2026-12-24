@@ -1,0 +1,6 @@
+url: https://github.com/YBKIKL/dsh-clarify
+name: YBKIKL/dsh-clarify
+category: workflow
+description:
+  en: 'Turns a task name into a checklist of the details still missing, or researches them first and marks each value as verified or guessed. Once the details are settled it splits the task into packages for sub-agents, and a third tab is a canvas for sketching an interface with a note on every element.'
+  zh: '根据任务名先列出还缺哪些信息、配置、参数，或先查证再补并标明「查到的 / 猜的」；信息齐了把任务拆成任务包派给子智能体；第三个标签是画布，可拖出界面草图并逐个元素写说明。'
