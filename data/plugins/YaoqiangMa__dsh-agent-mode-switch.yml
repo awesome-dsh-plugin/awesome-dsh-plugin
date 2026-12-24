@@ -1,5 +1,6 @@
 url: https://github.com/YaoqiangMa/dsh-agent-mode-switch
 name: YaoqiangMa/dsh-agent-mode-switch
+icon: https://raw.githubusercontent.com/YaoqiangMa/dsh-agent-mode-switch/main/assets/icon-180.png
 category: ui
 description:
   en: Switch an already-started session's agent mode from a composer picker or the /mode command, and set the default mode for new tasks.
