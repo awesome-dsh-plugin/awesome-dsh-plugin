@@ -1,0 +1,7 @@
+url: https://github.com/JioCNMoon/dsh-plugin-rea
+name: JioCNMoon/dsh-plugin-rea
+category: security
+icon: https://raw.githubusercontent.com/JioCNMoon/dsh-plugin-rea/main/assets/icon-192.png
+description:
+  en: 'dsh-go phone app plugin that brings REA (Reverse Engineer Anything) to the native interface: capsule shortcuts, status strip and a RE hub panel with six Android reverse-engineering playbooks, plus the bundled reverse-engineer-anything skill knowledge base for analyzing native binaries, APKs, Flutter, JNI, firmware and JavaScript/Electron targets. Uses the upstream REA icon under its MIT license.'
+  zh: 'dsh-go 手机 App 插件：把 REA（逆向一切）接入原生界面，提供胶囊快捷入口、状态条和含六套安卓逆向 playbook 的作战台面板，并随包携带 reverse-engineer-anything 技能知识库，用于分析原生二进制、APK、Flutter、JNI、固件与 JavaScript/Electron 目标。图标采用上游 REA 的 MIT 授权 logo。'
