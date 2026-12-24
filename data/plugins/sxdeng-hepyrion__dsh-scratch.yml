@@ -1,0 +1,6 @@
+url: https://github.com/sxdeng-hepyrion/dsh-scratch
+name: sxdeng-hepyrion/dsh-scratch
+category: session
+description:
+  en: 'A disposable Scratch workspace for DSH: a dedicated working directory whose session logs and files are removed at every Host start, so casual questions and one-off scripts never accumulate in real projects.'
+  zh: '给 DSH 加一个用完即弃的「临时」工作区：宿主每次启动时删除该目录下的会话日志与文件，随手提问和一次性脚本不会留在真实项目里。'

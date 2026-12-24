@@ -1,0 +1,6 @@
+url: https://github.com/sxdeng-hepyrion/better-session-sidebar
+name: sxdeng-hepyrion/better-session-sidebar
+category: session
+description:
+  en: 'Sidebar session management for DSH: workspace groups are reordered by latest activity while the original order is snapshotted and restorable with `mode: manual`; a row menu can permanently delete a session, a Batch panel archives, unarchives or deletes all sessions of a workspace, and the finished-unread marker is repainted red.'
+  zh: '给 DSH 侧栏补会话管理：工作区按最近活动排序（原顺序存快照，可用 `mode: manual` 还原）；会话行菜单可永久删除会话，底部「批量」面板可按工作区归档、取消归档或删除会话，并把“跑完未读”的状态点改成红色。'
