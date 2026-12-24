@@ -1,0 +1,6 @@
+url: https://github.com/qunny0/dafeiyu-effort-forms
+name: qunny0/dafeiyu-effort-forms
+category: ui
+description:
+  en: 'Displays each reasoning-effort choice in the DSH model selector as a different blue fat fish form (off/low/high/max map to 摸鱼/小肥鱼/肥鱼/大肥鱼); only the display name changes, never the reasoningEffort id sent to the model.'
+  zh: '把 DSH 模型选择器里的推理等级名称显示为大肥鱼的不同形态（关闭→摸鱼、低→小肥鱼、高→肥鱼、最大→大肥鱼）；只改显示名称，发给模型的 reasoningEffort id 不变。'
