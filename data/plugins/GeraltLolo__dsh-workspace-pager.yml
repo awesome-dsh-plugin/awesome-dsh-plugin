@@ -1,0 +1,6 @@
+url: https://github.com/GeraltLolo/dsh-workspace-pager
+name: GeraltLolo/dsh-workspace-pager
+category: ui
+description:
+  en: Opens a paginated picker of all workspaces and their sessions from the Workspaces heading in the sidebar.
+  zh: 从侧边栏“工作区”标题打开分页选择器，列出全部工作区及其会话。

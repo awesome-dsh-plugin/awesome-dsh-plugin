@@ -2,6 +2,6 @@ url: https://github.com/liu-657667/dsh-github-pr-report
 name: liu-657667/dsh-github-pr-report
 category: git
 description:
-  en: Read-only sidebar inbox for public GitHub pull requests across repositories, with review and CI changes, merge conflict status, and Markdown reports.
-  zh: 在 DSH 侧边栏汇总跨仓库的公开 GitHub PR，跟踪评审、CI 和冲突变化，并可复制 Markdown 报告。
-tarball: https://github.com/liu-657667/dsh-github-pr-report/releases/download/v0.3.3/dsh-github-pr-report-0.3.3.tgz
+  en: Silkletter is a read-only GitHub developer workbench with a public PR inbox, repository and fork status checks, cached search, pagination, and Markdown reports.
+  zh: 尺素是一款只读 GitHub 开发助手，提供公开 PR 收件箱、仓库与 Fork 状态核验、缓存搜索、分页和 Markdown 报告。
+tarball: https://github.com/liu-657667/dsh-github-pr-report/releases/download/v0.4.0/dsh-github-pr-report-0.4.0.tgz

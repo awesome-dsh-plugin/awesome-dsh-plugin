@@ -1,0 +1,8 @@
+url: https://github.com/Salixialu/dsh-cross-profile
+name: Salixialu/dsh-cross-profile
+category: market
+icon: https://raw.githubusercontent.com/Salixialu/dsh-cross-profile/main/assets/icon-180.png
+tarball: https://github.com/Salixialu/dsh-cross-profile/releases/latest/download/dsh-cross-profile.tgz
+description:
+  en: 'Cross-profile plugin manager for DeepSeek Harness: compare and manage plugin installation, enabling, grouping and removal across every profile in one matrix, with per-profile dashboards, idle-package cleanup, snapshot export/import, AI comparison, task progress and run logs. Note: registers HTTP routes without DSH route admission.'
+  zh: 跨 Profile 插件管理器：在一张矩阵中对比并管理所有 DeepSeek Harness profile 的插件安装、启停、分组与卸载，支持多列差异筛选、Profile 仪表盘、闲置包清理、搭配快照导出导入、AI 对比选型、长任务进度与运行日志。注：注册了未接入 DSH 路由准入的 HTTP 路由。

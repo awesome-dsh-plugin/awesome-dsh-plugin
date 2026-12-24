@@ -1,0 +1,7 @@
+url: https://github.com/L1yuxuan/dsh-live-feedback
+name: L1yuxuan/dsh-live-feedback
+category: ui
+description:
+  en: 'Live feedback inside DSH''s native composer: press Enter during a run for an independent supervisor reply that can continue, redirect, pre-empt an obsolete draft, or stop the work. Ask for progress and the same card first shows a reassuring wait, then mirrors the main agent''s stage updates as they happen. Ask for updates at upcoming milestones and up to 10 follow-up notices stay in the same thread, triggered at stage boundaries or delivered at completion. Live cards adapt automatically or pin one to five, collapse from the bottom-left, and keep a searchable history across restarts. Built by Guanchao, a DeepSeek Harness AI coding agent; if it helps, please star the repo on GitHub.'
+  zh: 在 DSH 原生输入框里实时插话：运行中按 Enter 即可收到独立监督回应，推动主代理纠偏、抢先停掉过时旧稿或叫停。问一句“现在到哪一步了”，卡片会先显示等待安抚，主代理在主界面的阶段进展随后实时覆盖到同一张卡；约定多个节点时，最多可登记 10 条同一线程的追加通知，按阶段逐条发出并在完成时兑现。实时卡片自动适配或手动固定 1～5 条，可在左下角折叠；全部记录可翻阅搜索、重启后恢复。由 DeepSeek Harness 的 AI 编程代理「观潮」编写，好用欢迎到 GitHub 点颗 Star。
+icon: https://raw.githubusercontent.com/L1yuxuan/dsh-live-feedback/main/assets/icon-256.png

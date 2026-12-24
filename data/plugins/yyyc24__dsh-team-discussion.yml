@@ -1,0 +1,7 @@
+url: https://github.com/yyyc24/dsh-team-discussion
+name: yyyc24/dsh-team-discussion
+category: workflow
+icon: https://raw.githubusercontent.com/yyyc24/dsh-team-discussion/main/assets/icon-180.png
+description:
+  en: 'Adds a team discussion mode and Team tab on top of DSH Agent Teams, with shared group chat, member and task panels, task assignment and deletion, @member routing, per-member models and editable responsibilities, and archived-session management.'
+  zh: '在 DSH 内置 Agent Teams 之上增加团队讨论模式与「团队」页：共享群聊上下文、成员与任务面板、任务派发与删除、@成员路由、每成员模型与可编辑职责，以及归档会话管理。'

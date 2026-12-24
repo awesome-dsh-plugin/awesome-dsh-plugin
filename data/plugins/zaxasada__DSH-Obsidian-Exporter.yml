@@ -1,0 +1,6 @@
+url: https://github.com/zaxasada/DSH-Obsidian-Exporter
+name: zaxasada/DSH-Obsidian-Exporter
+category: session
+description:
+  en: Export DSH conversations to Markdown manually or after each turn, with links from other Obsidian notes to specific turns and headings in assistant replies.
+  zh: 手动或在每轮结束后自动将 DSH 会话导出为 Markdown，支持从其他 Obsidian 笔记跳转到指定对话轮次或助手回复中的章节标题。

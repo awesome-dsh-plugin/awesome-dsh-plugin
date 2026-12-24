@@ -1,0 +1,7 @@
+url: https://github.com/happySong66/dsh-plugin/tree/main/dsh-flow-queue
+name: happySong66/dsh-plugin#dsh-flow-queue
+category: workflow
+description:
+  en: 'Runs workspace tasks in order or by dependency in separate DSH sessions, with completion-mark confirmation, unattended model takeover, timeouts, workspace protection, a daily cloud budget, and run-overview and task-plan tabs. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 中按顺序或依赖逐项执行工作区任务，每项使用独立会话，支持漏标补询、无人值守模型接管、超时控制、现场保护、云端每日预算，以及运行概览与任务计划两个视图。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/happySong66/dsh-plugin/main/dsh-flow-queue/icon-180.png

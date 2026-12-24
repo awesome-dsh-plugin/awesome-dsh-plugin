@@ -1,0 +1,7 @@
+url: https://github.com/AndrewGPU/dsh-agy-cli-native
+name: AndrewGPU/dsh-agy-cli-native
+category: model
+description:
+  en: 'Connects DSH to a separately installed Antigravity CLI over ACP, with per-model reasoning levels, session reuse and DSH tool calls.'
+  zh: '通过 ACP 接入另行安装的本机 Antigravity CLI，支持按模型选择推理等级、复用会话和调用 DSH 工具。'
+tarball: https://github.com/AndrewGPU/dsh-agy-cli-native/releases/download/v0.3.4/dsh-agy-cli-native-0.3.4.tgz

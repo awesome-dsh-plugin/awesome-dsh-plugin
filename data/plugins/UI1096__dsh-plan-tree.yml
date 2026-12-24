@@ -1,0 +1,6 @@
+url: https://github.com/UI1096/dsh-plan-tree
+name: UI1096/dsh-plan-tree
+category: workflow
+description:
+  en: 'Live, expandable task plan tree in the DSH right sidebar: confirm the approach once, execute within the confirmed scope, and re-confirm only for material deviations or missing prerequisites.'
+  zh: '在 DeepSeek Harness 右侧边栏实时显示可展开的任务计划树：确认一次执行思路后按范围推进，只有重大偏离或缺少必要条件时才再次确认。'

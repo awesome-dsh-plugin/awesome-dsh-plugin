@@ -1,0 +1,6 @@
+url: https://github.com/chameleonn4/lab-study
+name: chameleonn4/lab-study
+category: tools
+description:
+  en: 'Helps you understand a codebase, including code an AI wrote for you: a study skill asks for your own explanation first, teaches from the code, then gives a Feynman-style check at one of three levels (what it is, how it works, why it is designed that way) with up to two hints. A local MCP server keeps a mastery ledger across sessions, flags concepts for review when their code changes, and suggests a reading route. Four questioning styles include a pressure interviewer. Requires uv; symbol-level parsing covers Python only, other languages are handled by line.'
+  zh: '帮你读懂一个代码仓库，包括 AI 替你写的代码：study 技能先让你说自己的理解，再结合代码讲解，最后按三档难度（是什么、怎么做、为什么这样设计）出费曼检验题，最多给两级线索。本地 MCP 服务跨会话记录掌握情况，代码改动后提醒复核相关概念，并生成阅读路线。提供四种提问风格，包括压力面试官。需要 uv；仅对 Python 做符号级解析，其他语言按行处理。'

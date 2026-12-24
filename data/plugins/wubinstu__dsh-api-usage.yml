@@ -1,0 +1,7 @@
+url: https://github.com/wubinstu/dsh-api-usage
+name: wubinstu/dsh-api-usage
+category: usage
+tarball: https://github.com/wubinstu/dsh-api-usage/releases/latest/download/dsh-api-usage.tgz
+description:
+  en: Extensible DSH Web GUI dashboard showing API balances and subscription quotas on up to six sortable cards, with built-in DeepSeek, StepFun, and OpenCode Go providers and JSON-defined custom providers.
+  zh: 可扩展的 DSH Web GUI 用量看板，以最多六张可排序卡片展示 API 余额与订阅额度，内置 DeepSeek、StepFun 和 OpenCode Go，并支持通过 JSON 配置自定义 Provider。
