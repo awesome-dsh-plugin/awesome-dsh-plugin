@@ -1,0 +1,6 @@
+url: https://github.com/zljsikunf-cpu/dsh-voice-core
+name: zljsikunf-cpu/dsh-voice-core
+category: voice
+description:
+  en: One shared voice core for DeepSeek Harness: local SAPI/Piper first (zero credits), optional Breeze cloud voices, shared by the agent, desktop pet, QQ bridge and companion plugins.
+  zh: DSH 的统一语音底座：本机 SAPI/Piper 零积分优先，云端音色可选，智能体、桌宠、QQ 接入与陪伴插件共用同一份音色配置。
