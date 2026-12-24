@@ -1,0 +1,6 @@
+url: https://github.com/KH2PO4-zzt/dsh-personal-context-injector
+name: KH2PO4-zzt/dsh-personal-context-injector
+category: identity
+description:
+  en: "Injects a concise personal context Markdown into every DSH main conversation, with live reload, a character cap, and an actionable fallback."
+  zh: "在每条 DSH 主对话中注入精简的个人协作上下文，支持实时读取更新、字符数上限与文件异常时的可操作回退。"
