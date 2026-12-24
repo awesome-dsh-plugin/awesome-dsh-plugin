@@ -9637,6 +9637,7 @@ dsh plugin --profile web add dshmarket
 - [luorenyu/dsh-supertools](https://github.com/luorenyu/dsh-supertools) — DSH SuperTools（原 DeepSearch）提供本地会话与项目搜索、文本编辑、Git 变更浏览、侧栏增强、独立流光和原生设置。
 - [lusihan11/dsh-mcp-dock](https://github.com/lusihan11/dsh-mcp-dock) — 用一份清单和一个本地面板安装、启停、体检和试调用 MCP 服务器（npx、pip-venv、uvx、http），不修改 app.asar。
 - [lussey820/dsh-http-tools](https://github.com/lussey820/dsh-http-tools) — HTTP/API 调试工具集：全参数 HTTP 请求（method/headers/body/auth）、curl 命令解析与一步执行、会话内请求历史与响应并排对比、分页 Link 头透出；配合可选 dsh-http-tools-ui 提供 DeepSeek 风格工具卡片。
+- [luyaoyaoqi/dsh-figma-ex-mcp](https://github.com/luyaoyaoqi/dsh-figma-ex-mcp) — 把 EX Mini 桌面端通过本地 MCP 端点接入 DeepSeek Harness：24 个 mcp__figma-ex-mcp__* 工具可读取和修改当前打开的 Figma 设计文件，并控制 EX Mini 窗口与标签页。本插件自身不含代码。
 - [lwfjyjy/dsh-global-ai-translate](https://github.com/lwfjyjy/dsh-global-ai-translate) — 在 DSH 任意位置选中文字，右侧浮出翻译按钮；点击后用默认大模型新发一次独立调用翻译，并在同一悬浮面板里原地显示译文。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [lwfjyjy/dsh-session-prompt-vault](https://github.com/lwfjyjy/dsh-session-prompt-vault) — 在输入框左侧新增提示词库按钮：弹窗管理提示词（增删改查、分组），一键或回车/Tab 插入，支持组合预设与 WebDAV 同步。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [lwfjyjy/dsh-sidebar-copy-file-reference](https://github.com/lwfjyjy/dsh-sidebar-copy-file-reference) — 在右侧文件预览中一键复制/插入文件引用 @相对路径；选中代码行时可复制/插入带行号的引用 @相对路径#L92-L94。
