@@ -1,0 +1,8 @@
+url: https://github.com/zimu2208/dsh-quick-side-ask
+name: zimu2208/dsh-quick-side-ask
+category: ui
+description:
+  en: Adds a one-click Quick ask button to the main DSH composer; using the official Side conversation component, it opens an independent side chat with the current context without adding messages to the main conversation.
+  zh: 在 DSH 主对话输入框旁增加一键「随手问」按钮，基于官方侧边对话组件打开携带当前上下文的独立侧聊，不在主对话中新增消息。
+icon: https://raw.githubusercontent.com/zimu2208/dsh-quick-side-ask/main/assets/icon-180.png
+tarball: https://github.com/zimu2208/dsh-quick-side-ask/releases/latest/download/dsh-quick-side-ask.tgz
