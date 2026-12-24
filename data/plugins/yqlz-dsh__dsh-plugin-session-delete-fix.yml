@@ -1,0 +1,6 @@
+url: https://github.com/yqlz-dsh/dsh-plugin-session-delete-fix
+name: yqlz-dsh/dsh-plugin-session-delete-fix
+category: session
+description:
+  en: "Permanently delete DSH sessions and workspaces, with a fix so sessions used since DSH started can be deleted without restarting DSH by disposing the idle Agent directly; running sessions are stopped first and sessions open elsewhere are still refused."
+  zh: "永久删除 DSH 会话和工作区；并修复 DSH 启动后用过的会话必须先重启才能删除的问题——直接释放空闲 Agent 后再删除；仍在运行的会话会先停止，被其他进程占用的会话仍然拒绝。"
