@@ -13922,7 +13922,6 @@ dsh plugin --profile web add dshmarket
 - [zuiyouli/dsh-workflow-ui](https://github.com/zuiyouli/dsh-workflow-ui) — 对话内工作流运行时间线：横向轨道 + 阶段站 + 子代理药丸 + 循环弧线 + 并行带，替换官方 workflow 工具卡与 workflow-run 聊天节点。客户端脚本扫描让计划站在开跑前全部渲染；状态点与图标对齐 DSH 官方 primitives。
 - [zuosus/dsh-decision-engine](https://github.com/zuosus/dsh-decision-engine) — 给 DeepSeek Harness 的 System-1 决策守卫：在每次工具调用前问模型四个问题 （风险、可逆性、任务相关性、注入嫌疑），据此放行、询问或拦截。
 - [zws20070309/dsh-dispatch-agent-team](https://github.com/zws20070309/dsh-dispatch-agent-team) — 调度模式智能体团队：12 角色编制，队员共用一份逐字节相同的系统提示词以命中缓存；每名队员可单独配置模型、思考强度与预设；派单时绑定任务板并给出写域建议；队员之间可直接投递可复算的取证包；另有 append-only 决策台账、按真实会话事件生成的工作区画布、按线路族策略的保活 ping，以及「自动唤醒」——队员因可重试的一次性错误（例如把工具参数写成非法 JSON）停下时，由插件代 Lead 叫醒它续写，而不是让 Lead 接手任务；还有按角色的工具档开关（队员要么在 run_code 程序里批量调用工具，要么直接拿全套原生工具），以及交付报告的服务端独立判定——作者自评只会记为 self-claimed，不能覆盖其他成员给出的结论。
-- [zycskylove520/dsh-engineering-craft](https://github.com/zycskylove520/dsh-engineering-craft) — 以前台→主控→六执行岗的两层流程驱动工程开发：主控代行阶段门拍板并落盘依据、作为唯一记忆写者并做收尾门合规判定，内置自包含 DSH 专用 skill；工程记忆支持本机与远端服务器（SSH/ADB）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [ZYX121212/dsh-bot](https://github.com/ZYX121212/dsh-bot) — 面向 DSH 0.2.2-rc.1 的 AI 同事工作台预览版，提供持续原生会话、显式记忆和群组路由。
 - [zzd1990/dsh-parallel-dev](https://github.com/zzd1990/dsh-parallel-dev) — 默认拦截缺少「验收通过」独立记录、或验收提交与 worktree HEAD 不一致的团队任务完成操作，并提供依赖 DAG 看板与设置页。
 - [zzhzz/dsh-ask-peer](https://github.com/zzhzz/dsh-ask-peer) — 面向 DSH 的点对点同事 Agent 咨询：可向单个或多个已配置 Peer 提问、异步排队问题、通过签名 Friend Card 推荐发现 Peer，并在 Web UI 审批入站请求。
