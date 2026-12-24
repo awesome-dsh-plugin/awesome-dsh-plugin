@@ -1,0 +1,6 @@
+url: https://github.com/qq111987654321/dsh-yearring
+name: qq111987654321/dsh-yearring
+category: session
+description:
+  en: 'At about 68% context, the main model burns tool/game/reasoning content into short summaries, then rolls old dialogue to about 40%. The detail card is a 28% sliding window; the current turn and in-use tool group are protected.'
+  zh: '上下文到约 68% 时，先让主模型把工具/游戏/思考内容压成短摘要，再把旧话滚到约 40%；详情卡是 28% 的滑动窗口，当前这一轮和在跑的工具组保留。'
