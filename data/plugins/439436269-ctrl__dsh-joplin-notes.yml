@@ -1,0 +1,6 @@
+url: https://github.com/439436269-ctrl/dsh-joplin-notes
+name: 439436269-ctrl/dsh-joplin-notes
+category: tools
+description:
+  en: 'A Joplin workbench in the DSH sidebar: browse, search, edit and create notes through the Joplin Data API with read-back checks and conflict protection. The assistant Joplin tools only read notes or submit local edit/create proposals; applying or undoing requires a human action in the panel.'
+  zh: '在 DSH 侧栏提供 Joplin 工作台：经 Joplin Data API 浏览、搜索、编辑和新建笔记，保存前核对版本并回读校验，外部修改时保留草稿且不静默覆盖。助手的 Joplin 工具只能读取笔记或提交本地改写/新建提案，应用和撤销必须由人在面板上操作。'
