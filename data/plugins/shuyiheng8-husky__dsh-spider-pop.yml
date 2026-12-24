@@ -1,0 +1,8 @@
+url: https://github.com/shuyiheng8-husky/dsh-spider-pop
+name: shuyiheng8-husky/dsh-spider-pop
+category: theme
+description:
+  en: Retro Spider-Man comic collage theme for DeepSeek Harness with a warm paper conversation card, ink-outlined bubbles and composer, a warm Windows titlebar, and responsive phone layouts for DSH Web.
+  zh: DeepSeek Harness 的蜘蛛侠复古漫画拼贴主题，包含暖纸正文卡、墨线气泡与输入区、Windows 暖色标题栏，并适配 DSH Web 手机布局。
+icon: https://raw.githubusercontent.com/shuyiheng8-husky/dsh-spider-pop/main/assets/icon-180.png
+tarball: https://github.com/shuyiheng8-husky/dsh-spider-pop/releases/download/v6.3.1/dsh-spider-pop-6.3.1.tgz
