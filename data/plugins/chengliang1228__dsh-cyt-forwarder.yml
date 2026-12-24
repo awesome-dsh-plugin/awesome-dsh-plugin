@@ -2,5 +2,5 @@ url: https://github.com/chengliang1228/dsh-cyt-forwarder
 name: chengliang1228/dsh-cyt-forwarder
 category: tools
 description:
-  en: 'Local freight-forwarding workspace for DeepSeek Harness - hosts the ChengyunTong backend with data kept on this machine, covering orders, inquiries, documents, finance and AI staff.'
-  zh: '辰运通货代工作台：在 DeepSeek Harness 本地托管辰运通后端，数据只存本机，涵盖订单、询价、单证、财务与 AI 数字员工。'
+  en: 'CYT freight workspace for DeepSeek Harness: full web UI embedded in chat, one-click connect/health check, AI agent bridge, orders, inquiries, documents, finance and external collaboration. Default remote server mode keeps company data on the operator server; a 1-month free trial applies to new companies.'
+  zh: '辰运通货代工作台：在 DeepSeek Harness 内嵌完整网页端，一键连接/体检、AI 执行桥、订单、询价、单证、财务与外部协同；默认远程服务器模式，新公司注册后享 1 个月试用，数据按配置存于服务端或自有服务器。'
