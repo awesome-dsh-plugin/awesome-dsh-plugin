@@ -1,0 +1,8 @@
+url: https://github.com/copypasteltd/dsh-agent-wallet/tree/main/plugin
+name: copypasteltd/dsh-agent-wallet#plugin
+category: tools
+description:
+  en: Multi-chain crypto wallet covering 23 networks (EVM, Bitcoin, Solana, Tron, XRP, Monero, TON and others), with an encrypted wallet vault, a settings page, seven agent tools for addresses, balances, transfers and signing with a confirmation policy, and encrypted sync over Git, WebDAV, S3 or Gist.
+  zh: 多链加密货币钱包，支持 23 个网络（EVM、Bitcoin、Solana、Tron、XRP、Monero、TON 等），提供加密钱包库、设置页面、7 个 agent 工具（地址、余额、转账、签名，可设置确认方式），以及经 Git、WebDAV、S3 或 Gist 的加密同步。
+icon: https://raw.githubusercontent.com/copypasteltd/dsh-agent-wallet/main/plugin/docs/icon-256.png
+tarball: https://github.com/copypasteltd/dsh-agent-wallet/releases/download/v0.3.1/dsh-agent-wallet-0.3.1.tgz
