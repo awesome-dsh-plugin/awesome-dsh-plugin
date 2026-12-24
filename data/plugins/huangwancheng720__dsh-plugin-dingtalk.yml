@@ -1,0 +1,7 @@
+url: https://github.com/huangwancheng720/dsh-plugin-dingtalk
+name: huangwancheng720/dsh-plugin-dingtalk
+category: notify
+description:
+  en: Sends DeepSeek Harness assistant replies to DingTalk through an enterprise-app work notification or a group-robot webhook, with a reply action button, a /dingtalk command, a dingtalk_send tool and optional auto-forward when a turn completes.
+  zh: 把 DeepSeek Harness 的助手回复发送到钉钉，支持企业内部应用工作通知与群机器人 Webhook，提供回复操作条按钮、/dingtalk 命令、dingtalk_send 工具以及回合完成后的可选自动转发。
+tarball: https://github.com/huangwancheng720/dsh-plugin-dingtalk/releases/download/v0.1.0/dsh-plugin-dingtalk-0.1.0.tgz
