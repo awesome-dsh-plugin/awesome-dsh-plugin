@@ -1,0 +1,7 @@
+url: https://github.com/Rocket-bw/dsh-skill-iteration
+name: Rocket-bw/dsh-skill-iteration
+category: skill
+description:
+  en: Review a DSH reply's execution trace, revise a skill from user feedback, and compare separate runs of both versions before choosing which to use.
+  zh: 查看回答的执行记录，根据用户反馈生成技能草稿，分别试跑新旧版本后选择启用哪一版。
+tarball: https://github.com/Rocket-bw/dsh-skill-iteration/releases/download/v0.4.0/dsh-skill-iteration-0.4.0.tgz
