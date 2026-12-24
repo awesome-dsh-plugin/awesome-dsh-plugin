@@ -1,0 +1,6 @@
+url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-schedule
+name: mengfanchun2017/dshwp-plugin#dsh-schedule
+category: workflow
+description:
+  en: 'Schedule plain-text messages from the conversation composer: pick a time, then send; the original text is queued and delivered to the current conversation as a normal user message when due.'
+  zh: '在对话输入框里为普通文本消息设定发送时间：选好时间后点发送只做排期，到点才把原消息作为普通用户消息送入当前对话。'
