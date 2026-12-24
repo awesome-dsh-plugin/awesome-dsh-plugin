@@ -1,0 +1,6 @@
+url: https://github.com/learnerssl/dsh-ubmode
+name: learnerssl/dsh-ubmode
+category: workflow
+description:
+  en: "Persistent Uncle Bob ub-mode discipline rules for DeepSeek Harness: zero tool registration, a configurable mode switch, and one SKILL.md shared by always-on prompt injection and the skill catalog."
+  zh: "把 Uncle Bob 的 ub-mode 纪律规则常驻接入 DeepSeek Harness：零 tool 注册，可配置档位开关，同一份 SKILL.md 供 system prompt 常驻注入与技能目录按需加载。"
