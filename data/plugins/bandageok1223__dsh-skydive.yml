@@ -1,0 +1,7 @@
+url: https://github.com/bandageok1223/dsh-skydive
+name: bandageok1223/dsh-skydive
+category: voice
+description:
+  en: A voice, text and Computer Use desktop companion with a floating glass input bar, screen-circle attachments, optional local OCR and adaptive GUI action receipts.
+  zh: 带悬浮玻璃输入栏、屏幕圈选附件、可选本地 OCR 与自适应 GUI 动作回执的语音、文字及 Computer Use 桌面搭档。
+tarball: https://github.com/bandageok1223/dsh-skydive/releases/download/v1.7.4/dsh-skydive-1.7.4.tgz
