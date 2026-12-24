@@ -1,0 +1,6 @@
+url: https://github.com/ffmu1/dsh-heartfelt
+name: ffmu1/dsh-heartfelt
+category: ui
+description:
+  en: Adds a playful, responsive inner-voice panel to the right sidebar that turns the current turn into a short Chinese reaction.
+  zh: 在 DSH 右侧栏加入会接话的俏皮小鱼，结合本轮对话与思考节选生成一句中文“心里话”。
