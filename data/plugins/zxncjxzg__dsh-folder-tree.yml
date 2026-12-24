@@ -1,7 +1,0 @@
-url: https://github.com/zxncjxzg/dsh-folder-tree
-name: zxncjxzg/dsh-folder-tree
-category: ui
-description:
-  en: Organize workspace and session lists in folders, filter them with tabs, and search session names, questions, and folders in the DeepSeek Harness sidebar.
-  zh: 在 DeepSeek Harness 侧栏里用文件夹收纳工作区与对话，以 Tab 筛选，并搜索会话名、提问与文件夹。
-icon: https://raw.githubusercontent.com/zxncjxzg/dsh-folder-tree/main/assets/icon.png
