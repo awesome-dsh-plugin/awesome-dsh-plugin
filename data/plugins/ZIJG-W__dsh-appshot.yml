@@ -1,0 +1,7 @@
+url: https://github.com/ZIJG-W/dsh-appshot
+name: ZIJG-W/dsh-appshot
+category: vision
+description:
+  en: Capture a Windows application window or a visible screen region, preview the image, and optionally add editable window text to a DeepSeek Harness draft.
+  zh: 截取 Windows 应用窗口或框选屏幕可见区域，预览后加入 DeepSeek Harness 对话草稿，窗口模式下还可编辑并附带界面文字。
+tarball: https://github.com/ZIJG-W/dsh-appshot/releases/download/v1.2.1/local-dsh-appshot-1.2.1.tgz
