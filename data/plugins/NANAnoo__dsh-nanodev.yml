@@ -1,0 +1,6 @@
+url: https://github.com/NANAnoo/dsh-nanodev
+name: NANAnoo/dsh-nanodev
+category: workflow
+description:
+  en: 'NanoDev adds DeepSeek Harness presets for a docs-first, plan-reviewed multi-agent workflow: a lead agent plans and dispatches tasks, workers edit within assigned write scopes, a verifier records build and outcome evidence, a reviewer checks changes read-only, and a scribe curates OKF v0.3 knowledge after user acceptance; it provides a batched nd tool and a file-backed recovery mailbox under .nanodev/temp.'
+  zh: 'NanoDev 为 DeepSeek Harness 增加一组面向文档优先、方案评审的多代理开发工作流预设：lead 负责规划与派发，worker 在分配的写范围内实现，verifier 记录构建与结果验证证据，reviewer 进行只读评审，用户验收后由 scribe 整理 OKF v0.3 知识；还提供合批的 nd 工具和位于 .nanodev/temp 的基于文件的恢复邮箱。'
