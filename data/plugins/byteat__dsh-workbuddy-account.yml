@@ -2,7 +2,7 @@ url: https://github.com/byteat/dsh-workbuddy-account
 name: byteat/dsh-workbuddy-account
 category: model
 icon: https://raw.githubusercontent.com/byteat/dsh-workbuddy-account/main/icons/dsh-workbuddy-account-128.png
-tarball: https://github.com/byteat/dsh-workbuddy-account/releases/download/v5.46.0/dsh-workbuddy-account-5.46.0.tgz
+tarball: https://github.com/byteat/dsh-workbuddy-account/releases/download/v5.47.0/dsh-workbuddy-account-5.47.0.tgz
 description:
   en: Fork of dingminhua/dsh-connect-workbuddy 5.43.1 with workbuddy-global-checkin merged in. Connects locally signed-in WorkBuddy models (CN and international) to DSH, supports account switching and account pools, read-only credit overviews, and daily automatic check-in for all international accounts with a settings panel, agent tool and CLI.
   zh: 基于 dingminhua/dsh-connect-workbuddy 5.43.1，合并 workbuddy-global-checkin 国际版全账号每日自动签到。将本机登录的 WorkBuddy 模型（国内版与国际版）接入 DSH，支持多账号切换、账号池、只读积分概览与国际版全账号每日自动签到（设置页、Agent 工具与 CLI）。
