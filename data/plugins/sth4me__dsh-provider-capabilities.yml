@@ -2,5 +2,5 @@ url: https://github.com/sth4me/dsh-provider-capabilities
 name: sth4me/dsh-provider-capabilities
 category: model
 description:
-  en: "For DSH 0.4.0-alpha.1, watches custom llm-pi-ai providers in the native model configuration, queries each provider's models endpoint, and fills only missing reasoning efforts, input modalities, context window and display name without proxying requests or writing maxTokens."
-  zh: 适用于 DSH 0.4.0-alpha.1：观察原生模型配置中的自定义 llm-pi-ai 供应商，查询其模型目录端点，只补齐缺失的思考档位、输入模态、上下文窗口和显示名；不代理请求，也不写 maxTokens。
+  en: "For DSH 0.4.0-alpha.1, reads custom llm-pi-ai provider model listings and, via native plugin config, auto-appends new models (default), only fills missing fields, or mirrors the listing. Existing values win; maxTokens is never written; no traffic proxy."
+  zh: 适用于 DSH 0.4.0-alpha.1：读取自定义 llm-pi-ai 供应商的模型目录，通过原生插件配置自动追加新模型（默认，只增不删）、仅补缺失字段或完整镜像；保留已有值，不写 maxTokens，不代理流量。
