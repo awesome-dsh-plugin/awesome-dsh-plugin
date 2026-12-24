@@ -1,0 +1,6 @@
+url: https://github.com/tianqi-0515/dsh-research-desktop
+name: tianqi-0515/dsh-research-desktop
+category: tools
+description:
+  en: Fetches web page text, drives Windows app interfaces through UI Automation, and turns videos into text via platform subtitles or local speech recognition, then files findings into a categorized Markdown library. Blocks launching command interpreters with arguments and sending keystrokes to terminal windows.
+  zh: 抓取网页正文、通过 UI Automation 读取并操控 Windows 软件界面、把视频转成文字，并分类归档为 Markdown 资料库。对带参数启动命令解释器和向终端窗口发送按键设有硬性限制。
