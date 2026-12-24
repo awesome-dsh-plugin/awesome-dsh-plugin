@@ -1,0 +1,6 @@
+url: https://github.com/18maofei/dsh-attention-alerts
+name: 18maofei/dsh-attention-alerts
+category: notify
+description:
+  en: Provides sound alerts for DSH approval requests, questions, and completed agent runs, with Windows toast notifications.
+  zh: 在 DSH 审批请求、提问和 Agent 运行结束时发出声音提醒，并在 Windows 上尝试显示系统通知。
