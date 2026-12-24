@@ -1,0 +1,7 @@
+url: https://github.com/Piean/dsh-workspace-tools
+name: Piean/dsh-workspace-tools
+category: ui
+description:
+  en: 'Adds workspace memory, linked folders, recent-first ordering, named workspace creation, bulk archiving and safe cleanup to native DSH workspaces.'
+  zh: '为 DSH 原生工作区提供工作区记忆、关联文件夹、最近活动排序、按名称新建、批量归档与安全清理。'
+icon: https://raw.githubusercontent.com/Piean/dsh-workspace-tools/main/docs/icon-180.png

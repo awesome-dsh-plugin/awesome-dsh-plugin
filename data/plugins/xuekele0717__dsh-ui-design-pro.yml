@@ -1,0 +1,6 @@
+url: https://github.com/xuekele0717/dsh-ui-design-pro
+name: xuekele0717/dsh-ui-design-pro
+category: ui
+description:
+  en: 'Frontend UI design knowledge base with 974 interactive component demos, ready-to-use implementation prompts, usage guidance and a ui_design_pro tool for agents. Note: registers HTTP routes without DSH route admission.'
+  zh: 前端 UI 设计知识库，收录 974 个可交互组件 demo 与实现提示词，并提供供 agent 检索套用的 ui_design_pro 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,6 @@
+url: https://github.com/imoowi/dsh-overtime-calculator
+name: imoowi/dsh-overtime-calculator
+category: tools
+description:
+  en: 'An overtime pay calculator page for the DSH sidebar that estimates pay from a time range or duration, base hourly wage, and overtime multipliers, with a calculate_overtime agent tool and a WeChat mini-program code.'
+  zh: '在 DSH 左侧栏提供加班费计算器，按时间段或时长、基础时薪和加班倍率估算加班费；同时提供 calculate_overtime 工具，并展示「灰灰加班计」微信小程序码。'

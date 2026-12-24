@@ -1,0 +1,7 @@
+url: https://github.com/yuzhoufw86/dsh-handoff-ledger
+name: yuzhoufw86/dsh-handoff-ledger
+category: session
+description:
+  en: "Host-only handoff ledger for long DSH sessions: two bounded tools write goals, constraints, decisions, artifacts and next steps into a workspace Markdown file independent of chat history, with a 4000-char recovery brief, SHA-256-verifiable refs, supersession and checks — no compaction plugin is touched."
+  zh: "面向超长 DSH 会话的 Host 交接台账：两个有界工具把目标、约束、决策、产物与下一步写进与聊天历史独立的工作区 Markdown 文件，支持 4000 字符恢复简报、可校验 SHA-256 的引用、追加式替代与可证伪检查项；不触碰任何压缩插件。"
+tarball: https://github.com/yuzhoufw86/dsh-handoff-ledger/releases/download/v0.2.0/dsh-handoff-ledger-0.2.0.tgz

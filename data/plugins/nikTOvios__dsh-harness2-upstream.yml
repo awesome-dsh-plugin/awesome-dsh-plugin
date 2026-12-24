@@ -1,0 +1,7 @@
+url: https://github.com/nikTOvios/dsh-harness2-upstream
+name: nikTOvios/dsh-harness2-upstream
+category: agi
+description:
+  en: 'DeepSeek Harness port of Google Harness² (google-research/harness2) that leaves the original Python refinement pipeline unmodified and adds a DSH adapter (proposer, selector and rollout sessions run through dsh --profile), exposing the harness2_refine and harness2_status tools and the /harness2 command.'
+  zh: 'Google Harness² 原版 Python 精炼流程原样保留，通过适配层把 proposer、selector 与 rollout 会话接到 dsh --profile，向 DSH 提供 harness2_refine、harness2_status 两个工具和 /harness2 命令。'
+tarball: https://github.com/nikTOvios/dsh-harness2-upstream/releases/download/v0.1.0/dsh-harness2-upstream-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/mazrd/gan-cube-keyboard/tree/main/gan3d-dsh-plugin
+name: mazrd/gan-cube-keyboard#gan3d-dsh-plugin
+category: ui
+description:
+  en: "DeepSeek Harness integration for the GAN cube keyboard (gan3d): starts its local server on activation, keeps the transparent always-on-top 3D cube overlay window running, switches DSH sessions from cube actions and reports the current session. Requires the gan3d project installed locally (set cubeDir) and a GAN12 UI cube."
+  zh: "把 GAN 魔方键盘（gan3d）接入 DeepSeek Harness：激活时拉起本地服务并保持透明置顶的 3D 魔方悬浮窗，方块动作可切换 DSH 会话并上报当前会话。需要本机安装 gan3d 项目（配置 cubeDir），仅适配 GAN12 UI 魔方。"

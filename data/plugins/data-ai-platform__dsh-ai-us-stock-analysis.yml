@@ -1,0 +1,8 @@
+url: https://github.com/data-ai-platform/dsh-ai-us-stock-analysis
+name: data-ai-platform/dsh-ai-us-stock-analysis
+category: tools
+description:
+  en: Compare adjusted US stock prices, returns, volatility and correlations in interactive reports. Requires a cloud account.
+  zh: 在对话中比较美股复权走势、收益率、波动率、回撤和相关性，支持放大交互报告。需登录云端账号。
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-us-stock-analysis/main/assets/us-stock.png
+tarball: https://github.com/data-ai-platform/dsh-ai-us-stock-analysis/releases/download/v0.6.6/dsh-ai-us-stock-analysis-0.6.6.tgz

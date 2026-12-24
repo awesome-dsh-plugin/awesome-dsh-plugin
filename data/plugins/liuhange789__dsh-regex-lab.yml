@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-regex-lab
+name: liuhange789/dsh-regex-lab
+category: dev
+description:
+  en: 'Regex tester inside the chat: live match highlighting, g/i/m/s/u/y flags, capture groups, replace preview, 12 built-in templates and a 500ms sandboxed child-process timeout against ReDoS.'
+  zh: '对话内正则测试：实时高亮匹配（⟦匹配⟧）、标志位、捕获分组、替换预览，内置 12 个模板（邮箱/网址/日期/时间/IP/手机号等），在 500ms 超时的独立子进程中运行，防 ReDoS 卡死。'

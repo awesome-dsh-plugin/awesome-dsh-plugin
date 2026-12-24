@@ -1,0 +1,7 @@
+url: https://github.com/huageshanqueyi/dsh-handoff-audit
+name: huageshanqueyi/dsh-handoff-audit
+category: workflow
+icon: https://raw.githubusercontent.com/huageshanqueyi/dsh-handoff-audit/main/assets/icon.png
+description:
+  en: 'Local cross-agent handoff audit: paired Markdown/JSON export, untrusted import, scoped Git and SHA-256 verification, best-effort credential redaction, CLI and local stdio MCP adapters for Codex and Antigravity. Tested on DSH rc.2/rc.4, Codex direct MCP and Windows Antigravity native MCP.'
+  zh: '本地跨 Agent 交接审计：支持 Markdown/JSON 配对导出、不可信导入、范围内 Git 与 SHA-256 核验、尽力脱敏，以及 CLI 和 Codex、Antigravity 本地 stdio MCP 适配；已验证 DSH rc.2/rc.4、Codex 直接 MCP 调用及 Windows Antigravity 原生 MCP。'
