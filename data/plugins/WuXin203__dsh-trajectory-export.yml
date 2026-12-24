@@ -1,0 +1,8 @@
+url: https://github.com/WuXin203/dsh-trajectory-export
+name: WuXin203/dsh-trajectory-export
+category: ui
+icon: https://raw.githubusercontent.com/WuXin203/dsh-trajectory-export/main/assets/icon-180.png
+tarball: https://github.com/WuXin203/dsh-trajectory-export/releases/download/v0.1.0/dsh-trajectory-export-0.1.0.tgz
+description:
+  en: Adds an Export trajectory menu to the Session header that downloads the whole session or one selected turn as readable Markdown, covering user messages, assistant reasoning and replies, tool calls and results, and background jobs.
+  zh: 在会话头部加一个「导出轨迹」菜单，把整场会话或任意一轮下载成可读 Markdown，包含用户消息、助手思考与回复、工具调用与结果以及后台任务。
