@@ -2,5 +2,5 @@ url: https://github.com/sqmhnca/dsh-win-proxy-auto
 name: sqmhnca/dsh-win-proxy-auto
 category: dev
 description:
-  en: 'Adds automatic proxy switching to DeepSeek Harness: switches the Windows system proxy, git/npm/pip proxy settings and the DSH outbound HTTP proxy on before network tools, starts FlClash when its port is down, and switches them off again afterwards.'
-  zh: '为 DeepSeek Harness 增加自动代理切换：联网工具执行前打开 Windows 系统代理、git/npm/pip 代理和 DSH 自身请求代理，端口未监听时自动启动 FlClash，结束后关闭。'
+  en: 'Personal-use fork of dsh-win-proxy: automatically switches the Windows system proxy, git/npm/pip proxy settings and the DSH outbound HTTP proxy on before network tools, starts FlClash when its port is down, and switches them off afterwards.'
+  zh: '自用修改版（基于 Mowendao/dsh-win-proxy）：联网工具执行前自动打开 Windows 系统代理、git/npm/pip 代理和 DSH 自身请求代理，端口未监听时自动启动 FlClash，结束后关闭。'
