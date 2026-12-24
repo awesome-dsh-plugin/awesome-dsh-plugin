@@ -1,0 +1,6 @@
+url: https://github.com/donglingyu12/dsh-wechat-relay
+name: donglingyu12/dsh-wechat-relay
+category: notify
+description:
+  en: Auto-starts a WeChat ClawBot to DeepSeek Harness relay over ACP so private chats are answered by a separate DSH agent.
+  zh: 随 DSH 自动启动微信 ClawBot 到 DeepSeek Harness 的 ACP 桥接，让私聊由独立 DSH Agent 处理并回复。
