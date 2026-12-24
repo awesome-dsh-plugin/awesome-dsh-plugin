@@ -1,0 +1,6 @@
+url: https://github.com/lihuacatnb/dsh-whale-pc-cleaner
+name: lihuacatnb/dsh-whale-pc-cleaner
+category: tools
+description:
+  en: Adds agent tools that perform a read-only scan of all local fixed drives, summarize disk usage per drive, protect and count video files by default and delete them only when the user explicitly asks, and clean only user-confirmed cache and temporary-file candidates, plus a /whale-guard command showing the protection rules.
+  zh: 增加智能体工具：只读扫描所有本地固定磁盘并逐盘汇总占用，默认保护并统计视频文件、仅在用户明确发话授权后删除，只清理用户明确确认的缓存与临时文件候选项；另有 /whale-guard 命令查看护片规则。
