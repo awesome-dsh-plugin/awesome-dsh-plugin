@@ -1,0 +1,7 @@
+url: https://github.com/princeheng778/dsh-server-manager/tree/main/packages/dsh-hw-hud
+name: princeheng778/dsh-server-manager#dsh-hw-hud
+category: ui
+description:
+  en: 'A DSH title-bar hardware monitor with category tabs for CPU, memory, GPU, power and system; clicking one expands its detail panel with live histograms, CPU/GPU temperatures, per-core load, memory and VRAM clocks, VRAM usage and power. On Windows it reads AMD ADL, PDH, SMBIOS and registry sensors.'
+  zh: '在 DSH 标题栏提供按分类切换的硬件监控：CPU、内存、GPU、功耗与系统。点击分类会展开对应细项，包含实时直方图、CPU/GPU 温度、每核心负载、内存与显存频率、显存占用和功耗。Windows 上通过 AMD ADL、PDH、SMBIOS 与注册表读取传感器。'
+icon: https://raw.githubusercontent.com/princeheng778/dsh-server-manager/main/packages/dsh-hw-hud/docs/assets/icon-180.png
