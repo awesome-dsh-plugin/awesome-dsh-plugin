@@ -166,6 +166,15 @@ jobs:
           path: data/updates.json
           key: updates-v1-${{ github.run_id }}
           restore-keys: updates-v1-
+      # Release manifests and asset totals are separate from the probes above:
+      # this output must survive a push build, which skips probing. Keep its
+      # cache entry separate so the established probe-data-v2 path list is not
+      # changed (see #1673 and #17629).
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/releases.json
+          key: releases-v1-${{ github.run_id }}
+          restore-keys: releases-v1-
       # data/screenshots-declared.json and data/screenshots-live.json are
       # cache-only (neither committed nor in probe-data-v2-). Without their own
       # restore/save cache, a targeted PROBE_TARGET_REPO dispatch that skips
@@ -251,6 +260,10 @@ jobs:
             # which previously stranded the updates cache in a permanent miss
             # and failed every nightly.
             node scripts/probe-updates.mjs
+            # Resolve the manifest at each entry's pinned tarball tag (for
+            # version and host declarations) and collect public Release asset
+            # totals. Push builds reuse the saved result instead of probing.
+            node scripts/probe-releases.mjs
             echo "probed=1" >> "$GITHUB_OUTPUT"
           else
             echo "push build with cached probe data — skipping probes"
@@ -289,6 +302,12 @@ jobs:
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
+      - name: Save releases cache
+        if: steps.build.outputs.probed == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: data/releases.json
+          key: releases-v1-${{ github.run_id }}
       - name: Save screenshots cache
         if: steps.build.outputs.screenshots_probed == '1'
         uses: actions/cache/save@v4
