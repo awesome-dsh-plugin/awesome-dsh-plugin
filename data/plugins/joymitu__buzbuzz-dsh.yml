@@ -1,0 +1,7 @@
+url: https://github.com/joymitu/buzbuzz-dsh
+name: joymitu/buzbuzz-dsh
+category: identity
+description:
+  en: Connects a local DSH agent to BuzBuzz by QR code for private messaging on mobile and desktop, with synced personas and optional chat history import at creation.
+  zh: 扫码把本机 DSH 接入 BuzBuzz，在手机和电脑上与自己的大肥鱼私信，同步人设，创建时可导入旧私信。
+icon: https://raw.githubusercontent.com/joymitu/buzbuzz-dsh/main/assets/icon.png
