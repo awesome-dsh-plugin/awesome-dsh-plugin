@@ -1,0 +1,8 @@
+url: https://github.com/FaustDream/dsh-smart-model-router
+name: FaustDream/dsh-smart-model-router
+category: model
+description:
+  en: 'Task-aware model router: routes screenshots to low-cost vision models, summarizes long documents with a cheap model, runs subagents on economy models, and switches by peak and off-peak time.'
+  zh: '按场景自动选便宜模型：截图走低价视觉模型、长文档经便宜模型摘要、子智能体用经济模型，并按高峰/空闲时段切换。'
+icon: https://raw.githubusercontent.com/FaustDream/dsh-smart-model-router/main/assets/icon-180.png
+tarball: https://github.com/FaustDream/dsh-smart-model-router/releases/latest/download/dsh-smart-model-router.tgz
