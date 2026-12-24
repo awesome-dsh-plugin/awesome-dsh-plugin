@@ -1,0 +1,6 @@
+url: https://github.com/bonyz/dsh-shiyi-memory
+name: bonyz/dsh-shiyi-memory
+category: memory
+description:
+  en: Stores project decisions and preferences in local SQLite, recalls them across sessions, and queues lessons from optional reflection for review.
+  zh: 将项目决策和偏好保存在本地 SQLite 中，跨会话自动召回相关记忆，开启反思后可审核提炼出的经验。
