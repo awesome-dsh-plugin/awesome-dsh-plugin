@@ -1,0 +1,8 @@
+url: https://github.com/545648/dsh-creative-studio
+name: 545648/dsh-creative-studio
+category: ui
+description:
+  en: 'DeepSeek Harness creative workbench: choose the session model and reasoning effort, run WSA web research before creation, drive 22 creative_studio actions (app orchestration, Resolve bridge, web research, folder shortcuts, cleanup prompts) inside the panel, and optionally serve a local HTTP control port with token-protected LAN sharing.'
+  zh: 'DeepSeek Harness 创作工作台：在会话内选择模型与思考强度，创作前通过 WSA 联网检索与参考文献理解需求，面板内驱动 22 个 creative_studio 动作（软件调度、Resolve 桥接、联网检索、文件夹快捷入口、创作后清理提示），并提供带访问码局域网共享的本地 HTTP 控制端口。'
+icon: https://raw.githubusercontent.com/545648/dsh-creative-studio/main/docs/icon.png
+tarball: https://github.com/545648/dsh-creative-studio/releases/download/v1.4.0-beta/dsh-creative-studio-1.4.0-beta.tgz
