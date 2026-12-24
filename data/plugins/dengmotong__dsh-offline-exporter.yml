@@ -1,0 +1,7 @@
+url: https://github.com/dengmotong/dsh-offline-exporter
+name: dengmotong/dsh-offline-exporter
+category: market
+description:
+  en: Export installed or npm DSH plugins with target-platform dependencies for offline installation, and export dshmarket favorites.
+  zh: 将已安装或来自 npm 的 DSH 插件连同目标平台依赖打包为离线安装包，并可导出 dshmarket 收藏。
+tarball: https://github.com/dengmotong/dsh-offline-exporter/releases/download/v0.1.1/dsh-offline-exporter-0.1.1.tgz
