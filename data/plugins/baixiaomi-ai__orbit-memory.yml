@@ -1,0 +1,6 @@
+url: https://github.com/baixiaomi-ai/orbit-memory
+name: baixiaomi-ai/orbit-memory
+category: memory
+description:
+  en: Local-first memory for DeepSeek Harness that warms memories when recalled, brings relevant or due ones back into context, gates settling on verified evidence, shatters contradicted ones into nebula records, and includes an interactive star-map sidebar.
+  zh: 面向 DeepSeek Harness 的本地记忆插件：记忆被想起时加温，按相关度或到期时间回到上下文，需正证据才能落地，被推翻的会碎成星云体，并附带可交互的记忆星图侧栏。
