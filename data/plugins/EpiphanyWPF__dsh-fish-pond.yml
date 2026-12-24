@@ -1,0 +1,6 @@
+url: https://github.com/EpiphanyWPF/dsh-fish-pond
+name: EpiphanyWPF/dsh-fish-pond
+category: agi
+description:
+  en: 'Minimal companion fish-pond plugin for DeepSeek Harness: a named character with its own persona, layered memory, diary, brief and search, plus an hourly self-wake heartbeat that respects its sleep schedule.'
+  zh: 'DeepSeek Harness 的极简养鱼插件：一条有名字和性格的鱼，有自己的鱼窝、人设、分层记忆、日记、便条和检索，并会按作息每小时自己醒来一次。'
