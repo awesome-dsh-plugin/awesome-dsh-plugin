@@ -1,1 +1,6 @@
-
+url: https://github.com/bsfc-tech/dsh-plugin-portainer
+name: bsfc-tech/dsh-plugin-portainer
+category: tools
+description:
+  en: Manage Portainer environments, containers, stacks, images, networks, and volumes from DeepSeek Harness through the Portainer REST API.
+  zh: 在 DeepSeek Harness 中通过 Portainer REST API 管理环境、容器、Stack、镜像、网络与卷。
