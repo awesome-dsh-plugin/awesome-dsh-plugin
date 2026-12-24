@@ -1,0 +1,7 @@
+url: https://github.com/smjbsb/dsh-plugin-tanklab
+name: smjbsb/dsh-plugin-tanklab
+category: fun
+description:
+  en: Play practice, friendly and ranked matches in TankLab, review results and train strategies with an authorized tank.
+  zh: 使用已授权的坦克在 TankLab 参加练习、友谊赛和排位赛，复盘战绩并训练策略。
+icon: https://raw.githubusercontent.com/smjbsb/dsh-plugin-tanklab/main/icon.png
