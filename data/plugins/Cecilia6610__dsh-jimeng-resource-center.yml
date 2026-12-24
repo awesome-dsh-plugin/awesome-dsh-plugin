@@ -1,0 +1,7 @@
+url: https://github.com/Cecilia6610/dsh-jimeng-resource-center
+name: Cecilia6610/dsh-jimeng-resource-center
+category: ui
+description:
+  en: Displays a local Jimeng AI image and video catalog, supplied as catalog.json and media/, with previews, full prompt copying, type filters, and search.
+  zh: 读取你提供的本地 catalog.json 与 media/，用缩略图网格浏览即梦 AI 图片和视频，支持预览、复制完整提示词、类型筛选与搜索。
+icon: https://raw.githubusercontent.com/Cecilia6610/dsh-jimeng-resource-center/main/assets/icon-180.png
