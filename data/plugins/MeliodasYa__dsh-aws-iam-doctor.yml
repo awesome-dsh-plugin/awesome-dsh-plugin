@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-aws-iam-doctor
+name: MeliodasYa/dsh-aws-iam-doctor
+category: security
+description:
+  en: 'Zero-token AWS IAM policy and STS trust auditor flagging wildcard Action/Resource admin grants, iam:PassRole escalation, sts:AssumeRole missing ExternalId, static AWS key literals, and public Principal:''*'' policies, with a least-privilege IAM policy builder.'
+  zh: '零 Token AWS IAM 策略与 STS 信任审计器：揪出 Action/Resource 通配 ''*'' 超级权限、iam:PassRole 通配提权、sts:AssumeRole 缺 ExternalId 遭混淆代理人攻击、硬编码静态访问密钥及公开 Principal:''*'' 策略，并生成最小权限策略模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-aws-iam-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-aws-iam-doctor/releases/download/v0.1.0/dsh-aws-iam-doctor-0.1.0.tgz
