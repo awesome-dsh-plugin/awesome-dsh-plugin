@@ -1,0 +1,6 @@
+url: https://github.com/WantToSnuggle/dsh-ui-tray
+name: WantToSnuggle/dsh-ui-tray
+category: ui
+description:
+  en: Collects plugin buttons registered after it in the composer's left tool slot into a collapsible tray, hiding them when closed and showing them in a floating panel when opened.
+  zh: 把注册在输入框左侧工具位中排在它后面的插件按钮收进一个可折叠托盘，收起时隐藏，展开时在浮层中显示。
