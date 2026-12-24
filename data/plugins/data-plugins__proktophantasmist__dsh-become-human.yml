@@ -1,0 +1,7 @@
+url: https://github.com/proktophantasmist/dsh-become-human
+name: proktophantasmist/dsh-become-human
+category: identity
+icon: https://raw.githubusercontent.com/proktophantasmist/dsh-become-human/main/icon.png
+description:
+  en: Adds a thinking outline and a rule table to the system prompt, catches replies that break the rules, and has the model rewrite them before they reach the user.
+  zh: 每轮给模型注入思考总纲和规则表，输出不合规则时先拦下让模型改写，再交给用户。
