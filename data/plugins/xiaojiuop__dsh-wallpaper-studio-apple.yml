@@ -1,0 +1,8 @@
+url: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple
+name: xiaojiuop/dsh-wallpaper-studio-apple
+category: theme
+description:
+  en: "Sets an image, video, or http(s) media URL as the whole DeepSeek Harness interface background, with fill/fit/tile scaling, an Apple HIG-style settings card, scene presets, and independent controls for background effects and panel transparency. Media stays in the local browser."
+  zh: "把上传的图片、视频或 http(s) 直链铺成整个 DeepSeek Harness 界面的背景，支持填充/适应/平铺、Apple HIG 风格设置卡片、场景预设，以及背景效果与面板透明度的独立调节。素材只保存在本机浏览器，不上传服务器。"
+icon: https://raw.githubusercontent.com/xiaojiuop/dsh-wallpaper-studio-apple/main/icon.png
+tarball: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple/releases/download/v0.3.2-apple.1/dsh-wallpaper-studio-0.3.2-apple.1.tgz
