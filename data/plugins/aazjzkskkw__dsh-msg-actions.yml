@@ -1,0 +1,7 @@
+url: https://github.com/aazjzkskkw/dsh-msg-actions
+name: aazjzkskkw/dsh-msg-actions
+category: session
+description:
+  en: Adds a quote button to the action row of every user message and every finalized assistant reply in the DeepSeek Harness Web chat; one click inserts the whole message into the composer as a quote node, so you can reply to it without selecting text first, and the quote is sent to the model as a Markdown blockquote. The button explains when quoting is unavailable (while a message is sending, in a removed session, or in a non-continuable subagent), and the UI text is localized in eight languages.
+  zh: 在 DeepSeek Harness Web 聊天的每条用户消息和每条已完成的助手回复的操作栏加入「引用」按钮：点一下把整条消息作为引用节点插入输入框，不用先划词选中，随后直接输入回复即可；引用内容以 Markdown 引用块发送给模型。暂不可引用时（正在发送、会话已移除或不可续的子代理）按钮会给出说明；界面文案支持八种语言。
+icon: https://raw.githubusercontent.com/aazjzkskkw/dsh-msg-actions/main/assets/icon-180.png
