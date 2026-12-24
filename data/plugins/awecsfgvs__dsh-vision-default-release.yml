@@ -1,0 +1,6 @@
+url: https://github.com/awecsfgvs/dsh-vision-default-release
+name: awecsfgvs/dsh-vision-default-release
+category: vision
+description:
+  en: Enables image input for custom pi-ai models with missing input declarations while preserving explicit text-only settings.
+  zh: 默认识图为缺少输入声明的 pi-ai 自定义模型开启图片输入，保留明确的纯文本设置。
