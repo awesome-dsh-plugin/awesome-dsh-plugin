@@ -1,0 +1,7 @@
+url: https://github.com/cleanpasteai/clean-paste-ai-mcp
+name: Clean Paste AI
+category: tools
+description:
+  en: 'Clean Paste AI (https://cleanpasteai.com) remote MCP: detect and strip 450+ invisible Unicode characters, em dashes, and Markdown.'
+  zh: 'Clean Paste AI（https://cleanpasteai.com）远程 MCP：检测并清除 450 多种隐形 Unicode、破折号和 Markdown。'
+icon: https://raw.githubusercontent.com/cleanpasteai/clean-paste-ai-mcp/main/assets/icon.png
