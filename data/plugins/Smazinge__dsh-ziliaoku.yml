@@ -1,0 +1,7 @@
+url: https://github.com/Smazinge/dsh-ziliaoku
+name: Smazinge/dsh-ziliaoku
+category: tools
+description:
+  en: 'DSH asset library: registers AI deliverables by date, brand and type after each piece is finalized, then serves them in a searchable sidebar panel with thumbnail previews. Indexes paths only - never moves, copies or deletes your original files.'
+  zh: '资料库：AI 定稿后按时间/品牌/类型登记产物，侧栏面板出索引与素材预览。只登记路径，从不移动、复制或删除原文件。'
+icon: https://raw.githubusercontent.com/Smazinge/dsh-ziliaoku/main/icon.svg

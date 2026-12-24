@@ -1,0 +1,7 @@
+url: https://github.com/Smazinge/dsh-quark-backup
+name: Smazinge/dsh-quark-backup
+category: tools
+description:
+  en: Backs up DSH user data (.dsh), selected DSH workspaces and chosen local folders to Quark Cloud Drive via the official Skill CLI, with a settings panel, lite/full modes, dry-run, live progress and scheduled backups.
+  zh: 通过夸克官方 Skill CLI 把 DSH 用户数据（.dsh）、勾选的 DSH 工作区与自选本地文件夹备份到夸克网盘，带设置面板、轻量/全量模式、预演、实时进度与定时备份。
+icon: https://raw.githubusercontent.com/Smazinge/dsh-quark-backup/main/assets/icon-180.png
