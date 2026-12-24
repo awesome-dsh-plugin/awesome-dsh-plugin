@@ -1,0 +1,6 @@
+url: https://github.com/jtt0001/dsh-plugins/tree/main/packages/motion-polish
+name: jtt0001/dsh-plugins#motion-polish
+category: ui
+description:
+  en: 'Continuity motion for the DSH sidebar and conversation shell: new-session container morph, cards flying into the More menu, menu morph-expand, and group-collapse blur.'
+  zh: '为 DSH 侧栏与会话外壳补连续性动效：新会话容器形变、卡片飞入「更多」、菜单形变展开、分组折叠模糊。'
