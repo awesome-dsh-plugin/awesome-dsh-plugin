@@ -1,0 +1,11 @@
+url: https://github.com/ATH-IKI/dsh-market-es
+name: ATH-IKI/dsh-market-es
+category: market
+description:
+  en: >-
+    Translates the official Plugin Market itself into Spanish. A server-side
+    wrapper around dshmarket's catalog loader rewrites plugin descriptions to
+    Spanish (persistent cache, warmed at startup), so the official Discover
+    shows Spanish cards on desktop and web alike, with a «Traductor ES» switch
+    next to AI search to turn it off. No separate tab or panel.
+icon: https://raw.githubusercontent.com/ATH-IKI/dsh-market-es/main/assets/icon-180.png
