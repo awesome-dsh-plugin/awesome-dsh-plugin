@@ -1,7 +1,0 @@
-url: https://github.com/aitanser/dsh-patchkit/tree/main/plugin
-name: aitanser/dsh-patchkit
-category: dev
-description:
-  en: 'Patch installed DSH plugin bundles with data-only edits: idempotent apply, dry-run, backup, and refuses to guess when upstream changes.'
-  zh: '给已安装的插件 bundle 打数据化补丁：幂等应用、干跑预演、写前备份，上游一变就拒绝猜测。'
-icon: https://raw.githubusercontent.com/aitanser/dsh-patchkit/main/plugin/assets/icon.png
