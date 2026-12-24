@@ -1,0 +1,6 @@
+url: https://github.com/supernova2185/dsh-voice-extensions
+name: supernova2185/dsh-voice-extensions
+category: voice
+description:
+  en: 'Adds Xiaomi MiMo TTS (preset voices, Voice Design, Voice Clone) to the built-in Read aloud plugin: engine, model, and voice selection with preview and 24 curated voice presets.'
+  zh: '为 DSH 内置「语音朗读」增加小米 MiMo 语音合成引擎、音色设计与声音克隆，可选择模型与音色、试听，并内置 24 条精选音色预设。'
