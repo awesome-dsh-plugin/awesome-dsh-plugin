@@ -1,0 +1,8 @@
+url: https://github.com/ZortexHQ/dsh-zortex
+name: ZortexHQ/dsh-zortex
+category: memory
+description:
+  en: Connect authorized apps, search your personal Zortex vault, and run verified cross-app actions via OAuth 2.1 or local Zortex Desktop with 11 bundled skills.
+  zh: 通过 OAuth 2.1 或本地 Zortex Desktop 连接已授权应用、检索个人 Zortex Vault 并执行带回执的跨应用操作，内置 11 项官方技能。
+icon: https://raw.githubusercontent.com/ZortexHQ/dsh-zortex/main/assets/icon.png
+tarball: https://github.com/ZortexHQ/dsh-zortex/releases/download/v0.1.0/dsh-zortex-0.1.0.tgz
