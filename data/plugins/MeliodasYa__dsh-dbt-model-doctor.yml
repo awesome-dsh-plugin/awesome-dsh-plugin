@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-dbt-model-doctor
+name: MeliodasYa/dsh-dbt-model-doctor
+category: dev
+description:
+  en: 'Zero-token dbt SQL and schema auditor flagging hardcoded 3-part tables bypassing {{ ref() }}/{{ source() }}, mart SELECT * schema drift, incremental models missing unique_key or is_incremental(), and schema.yml lacking PK tests, with a clean incremental model template.'
+  zh: '零 Token dbt 数仓建模与契约治理审计器：揪出硬编码三段式生产表名绕过 {{ ref() }}/{{ source() }} 血缘追踪、集市层 SELECT * 引发下游字段漂移、增量模型漏配 unique_key 或 is_incremental() 导致重复行及 schema.yml 缺主键测试。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dbt-model-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-dbt-model-doctor/releases/download/v0.1.0/dsh-dbt-model-doctor-0.1.0.tgz
