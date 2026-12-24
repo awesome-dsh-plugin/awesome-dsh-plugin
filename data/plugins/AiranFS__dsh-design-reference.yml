@@ -1,0 +1,6 @@
+url: https://github.com/AiranFS/dsh-design-reference
+name: AiranFS/dsh-design-reference
+category: ui
+description:
+  en: 'Offline design reference gallery for DeepSeek Harness: search 134 design systems across 12 languages, preview palettes and typography across the gallery or in a message-bar picker, read pinned DESIGN.md sections on demand with /design, and save optional project preferences.'
+  zh: 'DeepSeek Harness 离线设计参考图库：支持 12 种语言检索 134 份设计规范，在主图库或消息栏速查弹窗预览配色与排版、整页对比交互示例，通过 /design 按章节按需读取原文档，并显式保存项目风格偏好。'
