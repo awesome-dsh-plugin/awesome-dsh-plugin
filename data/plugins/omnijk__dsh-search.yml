@@ -1,0 +1,6 @@
+url: https://github.com/omnijk/dsh-search
+name: omnijk/dsh-search
+category: ui
+description:
+  en: 'Browser-style in-page find bar opened with Ctrl+F: highlights every rendered match across the whole page without adding a sidebar entry or panel, shows a match counter, steps through results with Enter or Shift+Enter, and clears highlights on Esc.'
+  zh: '按 Ctrl+F 打开的浏览器风格页面内查找条：高亮整页所有已渲染的匹配项，不添加左侧入口或独立面板，显示匹配计数，用 Enter 或 Shift+Enter 逐项跳转，按 Esc 清除高亮。'
