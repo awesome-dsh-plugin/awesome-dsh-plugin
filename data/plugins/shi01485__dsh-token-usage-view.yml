@@ -2,5 +2,5 @@ url: https://github.com/shi01485/dsh-token-usage-view
 name: shi01485/dsh-token-usage-view
 category: usage
 description:
-  en: 'Adds a compact sidebar card with today''s and cumulative token usage for local DSH sessions, plus a popup with token composition and model distribution backed by its own local ledger.'
-  zh: '在侧栏新增紧凑的用量卡片，显示本机 DSH 今日与累计 Token 消耗；点击可打开详情弹层，查看 Token 构成与模型分布，数据来自插件自有的本地账本。'
+  en: 'Adds a compact sidebar card with today''s and cumulative token usage for local DSH sessions, plus a popup with six time ranges, a 30-day trend, cache hit rate and average usage, token composition, and an expandable model breakdown backed by its own local ledger.'
+  zh: '在侧栏新增紧凑的用量卡片，显示本机 DSH 今日与累计 Token 消耗；点击可打开详情弹层，查看六个时间区间、近 30 天趋势、缓存命中率与平均消耗、Token 构成及可展开的模型分布，数据来自插件自有的本地账本。'
