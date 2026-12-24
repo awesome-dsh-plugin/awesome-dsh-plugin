@@ -1,0 +1,6 @@
+url: https://github.com/huhu-awa/dsh-rtp
+name: huhu-awa/dsh-rtp
+category: tools
+description:
+  en: 'Adds an RTP coordinate panel to DeepSeek Harness for generating random Minecraft Java X/Z coordinates inside the version-aware world border, with named history, editable presets, /tp command copy and smart coordinate input.'
+  zh: '在 DeepSeek Harness 中新增 RTP 随机坐标面板，按 Minecraft Java 版本边境生成随机 X/Z 坐标，支持命名历史、可编辑预设、/tp 指令复制和智能坐标输入。'
