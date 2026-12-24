@@ -1,0 +1,6 @@
+url: https://github.com/ai-workspace-lab/dsh-connector-owl
+name: ai-workspace-lab/dsh-connector-owl
+category: tools
+description:
+  en: Read-only Guance Owl CLI connector with Vault KV v2 credential resolution and stdio MCP server.
+  zh: 基于 Vault KV v2 凭据解析与 stdio MCP 服务的观测云 Owl 只读连接器。
