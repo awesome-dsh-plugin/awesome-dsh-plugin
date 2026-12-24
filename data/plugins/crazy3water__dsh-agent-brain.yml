@@ -2,6 +2,6 @@ url: https://github.com/crazy3water/dsh-agent-brain
 name: crazy3water/dsh-agent-brain
 category: memory
 description:
-  en: 'A brain you own: identity lives in a file on your disk, is injected into the system prompt of every session bound to it, and cannot be rewritten by the model.'
-  zh: '一颗属于你的大脑：身份写在磁盘上的文件里，注入到每个绑定它的会话的 system prompt，模型自己改不了。'
+  en: 'A brain you own: identity and rules live in a file on your disk that the model can read but never rewrite, memories are proposals a human approves, and the brain forgets and consolidates on its own overnight.'
+  zh: '一颗属于你的大脑：身份与规矩写在你磁盘上的文件里，模型只能读不能改；记忆是待你批准的提议；大脑会在夜里自己遗忘与巩固。'
 icon: https://raw.githubusercontent.com/crazy3water/dsh-agent-brain/main/assets/icon-180.png
