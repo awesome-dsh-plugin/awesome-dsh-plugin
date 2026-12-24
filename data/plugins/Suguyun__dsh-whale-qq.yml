@@ -1,0 +1,6 @@
+url: https://github.com/Suguyun/dsh-whale-qq
+name: Suguyun/dsh-whale-qq
+category: identity
+description:
+  en: 'Fork of SenuMirai/dsh-whale-qq (MIT): a QQ group-chat plugin for DSH over OneBot 11/NapCat with personas, mood, memory, member profiles, proactive replies, voice, singing, stickers, diary and optional vision. This fork redesigns the settings page with a persistent status bar, grouped navigation, config search and a per-group workbench, and fixes the unsaved-change indicator so conversation-level edits are included. It keeps the upstream dsh-qq-group plugin id, so it cannot be enabled alongside SenuMirai/dsh-whale-qq.'
+  zh: 'SenuMirai/dsh-whale-qq（MIT）的 fork：基于 OneBot 11 / NapCat 的 DSH QQ 群聊插件，支持人设、心情、记忆、群友画像、主动/被动搭话，以及语音、唱歌、表情包、日记与可选看图。本 fork 重做设置页（常驻状态栏、分组导航、配置搜索、按群工作台），并修复会话级配置未计入未保存提示的问题。插件标识沿用上游 dsh-qq-group，不能与上游同时启用。'
