@@ -1,0 +1,7 @@
+url: https://github.com/MJorgin/dsh-deskmate
+name: MJorgin/dsh-deskmate
+category: session
+description:
+  en: Prompts the active model to share progress in chat and acknowledge mid-task steering, with three presets or a custom silence interval in seconds or minutes.
+  zh: 邻座提醒当前模型在对话里汇报进展、回应中途插话，支持三种预设，也可按秒或分钟设置静默多久后提醒。
+icon: https://raw.githubusercontent.com/MJorgin/dsh-deskmate/main/assets/icon-180.png
