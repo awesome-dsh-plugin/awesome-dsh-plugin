@@ -13218,6 +13218,7 @@ dsh plugin --profile web add dshmarket
 - [jingzhao-l/iterate-plugin](https://github.com/jingzhao-l/iterate-plugin) — 把 iterate 技能跑成自主闭环：规划、并行审查、原子修复、验证、循环、自动停止，并支持纯评审的 dry-run 模式与元评审最终报告。
 - [JIRBOY/dsh-work-supervisor](https://github.com/JIRBOY/dsh-work-supervisor) — 主智能体的空闲感知监工。顶层会话空闲满一个间隔、且仍有未完成待办、进行中目标或失败回合时，通过普通用户回合投递一条提醒，并带上当前目标、未完成待办与失败原因。不打断正在运行的回合；提醒后出现工具调用即回补提醒额度，无进展则进入可配置的冷却；没有具体未完成工作时保持安静，直到人再次发消息。设置 -> 工作监工可改间隔、任务内容、提醒上限、冷却时长与“无计划也提醒”。不读写文件、不执行命令、不联网、不额外调用模型。
 - [jiuye335/dsh-bot-group-chat](https://github.com/jiuye335/dsh-bot-group-chat) — 把已有的 dsh-bot 机器人拉进侧边栏里的一个聊天群：选中成员后派发，每个成员真实执行一次任务，回答和运行报告都回到群里。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [Jiyr0119/dsh-mission-deck](https://github.com/Jiyr0119/dsh-mission-deck) — 会话级任务卡：开局冻结验收标准，逐条记录实测证据，HEAD 变化自动标 stale；缺新鲜证据不能关成已交付；支持计划批准、人工接受、复核子 agent 与跨会话归档续接。
 - [joekytc/dsh-swarm](https://github.com/joekytc/dsh-swarm) — 一个受管的智能体蜂群（swarm）：六种专职 DSH 智能体——编排、规划、知识库桥接、开发，以及方案评审与代码评审——把需求转化为严格阶段流水线；每阶段交付必须先以结构化证据自证，下一阶段才放行；评审只读、代码仅评审通过后合并，追加式事件日志支持全程回放与审计，实时看板同步展示。其设计灵感源自 Hermes Agent kanban。
 - [joeseesun/qiaomu-blog-publisher-dsh](https://github.com/joeseesun/qiaomu-blog-publisher-dsh) — 在 Harness 中管理博客分类、保存草稿，并将图片、音频和视频上传到 R2。
 - [JohnXu22786/file-planning](https://github.com/JohnXu22786/file-planning) — 磁盘持久化的执行规划插件：以 .trail 目录承载里程碑/步骤状态机、依赖标注、审计事件与复盘纪要，提供 dsh 工具、CLI 与技能三种接口。
