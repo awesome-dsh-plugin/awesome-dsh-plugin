@@ -1,0 +1,6 @@
+url: https://github.com/WenqingZong/dsh-cost-sidebar
+name: WenqingZong/dsh-cost-sidebar
+category: usage
+description:
+  en: "Shows each workspace's API cost in the sidebar and replaces session relative times with session costs, using the locally installed dsh-cost-meter ledger; the totals it renders use two decimals and session hover cards show the token breakdown."
+  zh: "在侧边栏显示每个工作区的 API 费用，并把会话的相对时间替换为会话费用；数据来自 dsh-cost-meter 账本，本插件显示的金额保留两位小数，悬停会话可查看 Token 明细。"
