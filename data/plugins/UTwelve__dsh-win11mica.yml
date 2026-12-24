@@ -1,0 +1,8 @@
+url: https://github.com/UTwelve/dsh-win11mica
+name: UTwelve/dsh-win11mica
+category: theme
+description:
+  en: 'Light and dark glass theme with adjustable blur, frost, opacity and card spacing. The optional Windows 11 Mica and Acrylic bridge backs up and modifies the desktop app.asar after separate confirmation.'
+  zh: '浅色与深色玻璃主题，可调模糊、磨砂、不透明度和卡片间距。可选的 Windows 11 云母与亚克力桥接需另行确认，会备份并修改桌面端 app.asar。'
+icon: https://raw.githubusercontent.com/UTwelve/dsh-win11mica/main/assets/icon-180.png
+tarball: https://github.com/UTwelve/dsh-win11mica/releases/download/v0.3.6/dsh-win11mica-0.3.6.tgz
