@@ -1,0 +1,7 @@
+url: https://github.com/donghaiquan-man/dsh-chart
+name: donghaiquan-man/dsh-chart
+category: docs
+description:
+  en: 'Adds a chart tool that turns data or node lists into a single self-contained interactive HTML file with inlined ECharts, ECharts-GL and d3-hierarchy: 23 chart and diagram kinds, SVG/Canvas rendering, data zoom, brush, light/dark themes, an in-page option editor, and PNG/SVG/JSON/HTML export.'
+  zh: '新增 chart 工具，把数据或节点列表生成单一自包含交互式 HTML：内联 ECharts、ECharts-GL 与 d3-hierarchy，支持 23 种图表/关系图、SVG/Canvas 切换、缩放框选、明暗主题、option 编辑器，以及 PNG/SVG/JSON/HTML 导出。'
+icon: https://raw.githubusercontent.com/donghaiquan-man/dsh-chart/main/assets/icon-180.png
