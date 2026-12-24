@@ -1,0 +1,6 @@
+url: https://github.com/June-8644/dsh-voice-announce
+name: June-8644/dsh-voice-announce
+category: notify
+description:
+  en: "Speaks a short Microsoft Edge TTS phrase when a DeepSeek Harness agent finishes, fails, is interrupted, or waits for approval or an answer; each phrase is said three times, pending items are reminded every 10 minutes, announcements stay silent from 21:00 to 09:00, and a draggable cartoon whale pet floats over the DeepSeek Harness window showing the current state."
+  zh: "任务完成、出错、被中断或等待授权/回答时用微软 Edge TTS 连续播报，每句连报 3 遍；未处理的事项每 10 分钟提醒一轮；21:00–09:00 静音；并在 DeepSeek Harness 窗口上显示一只可拖动的蓝鲸桌宠，跟着状态换动作。"
