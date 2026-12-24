@@ -1,0 +1,8 @@
+url: https://github.com/LoadRunner/dsh-pure-wallpaper-mode
+name: LoadRunner/dsh-pure-wallpaper-mode
+category: ui
+description:
+  en: 'Adds a top-right session header button that hides the DSH interface so the wallpaper is visible, with Restore UI and Esc shortcuts to bring it back.'
+  zh: '在会话右上角添加一个图标按钮，点击后隐藏 DSH 界面、只显示壁纸；点击“恢复界面”或按 Esc 即可还原。'
+icon: https://raw.githubusercontent.com/LoadRunner/dsh-pure-wallpaper-mode/main/assets/icon-256.png
+tarball: https://github.com/LoadRunner/dsh-pure-wallpaper-mode/releases/download/v1.1.0/dsh-pure-wallpaper-mode-1.1.0.tgz
