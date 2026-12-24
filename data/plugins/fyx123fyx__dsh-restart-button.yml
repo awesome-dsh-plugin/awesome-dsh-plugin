@@ -1,0 +1,8 @@
+url: https://github.com/fyx123fyx/dsh-restart-button
+name: fyx123fyx/dsh-restart-button
+category: ui
+description:
+  en: Adds a one-click Restart client button to the sidebar footer of DSH Desktop on Windows that backs up the current session and relaunches the whole client on the default page.
+  zh: 为 Windows 上的 DSH Desktop 侧栏底部添加一键「重启客户端」按钮：先备份当前会话，再退出并重新拉起整个桌面客户端，回到默认首页。
+icon: https://raw.githubusercontent.com/fyx123fyx/dsh-restart-button/main/assets/icon-180.png
+tarball: https://github.com/fyx123fyx/dsh-restart-button/releases/download/v1.0.0/dsh-restart-button-1.0.0.tgz
