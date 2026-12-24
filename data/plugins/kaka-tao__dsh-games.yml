@@ -1,0 +1,7 @@
+url: https://github.com/kaka-tao/dsh-games
+name: kaka-tao/dsh-games
+category: fun
+description:
+  en: "A web Gomoku game plugin that lets you play against the AI in DSH and chat with it through in-game messages, inner thoughts, and built-in meme images, with undo and game history."
+  zh: "一款网页五子棋小游戏插件：可以和 DSH 里的 AI 下棋，支持游戏内聊天、心里话、内置表情包，以及悔棋和对局记录。"
+icon: https://raw.githubusercontent.com/kaka-tao/dsh-games/main/assets/icon.png
