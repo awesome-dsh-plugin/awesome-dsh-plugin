@@ -1,0 +1,7 @@
+url: https://github.com/Carlsir/dsh-freefall-voice
+name: Carlsir/dsh-freefall-voice
+category: voice
+tarball: https://github.com/Carlsir/dsh-freefall-voice/releases/download/v0.2.0/dsh-freefall-voice-0.2.0.tgz
+description:
+  en: Add Freefall voice control to the DeepSeek Harness sidebar to understand the screen and drive Windows desktop actions.
+  zh: 在 DeepSeek Harness 左侧栏启停 Freefall 桌面语音控制，理解屏幕并执行 Windows 桌面操作。
