@@ -1,0 +1,7 @@
+url: https://github.com/zhengshengzhan/dsh-home-assistant
+name: zhengshengzhan/dsh-home-assistant
+category: remote
+description:
+  en: Manage Home Assistant through its API and fingerprint-verified SSH from a cross-platform DSH plugin.
+  zh: 通过跨平台 DSH 插件，使用 Home Assistant API 和经过指纹验证的 SSH 管理 Home Assistant。
+tarball: https://github.com/zhengshengzhan/dsh-home-assistant/releases/download/v1.0.3/local-dsh-home-assistant-portable-1.0.3.tgz
