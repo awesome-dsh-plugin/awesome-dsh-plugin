@@ -1,0 +1,6 @@
+url: https://github.com/EliasValenx/memsearch-dsh-config
+name: EliasValenx/memsearch-dsh-config
+category: memory
+description:
+  en: Gear-shaped settings entry in the MemSearch plugin's open page for choosing the model of each memory task and writing ~/.memsearch/config.toml with a backup first.
+  zh: 在 MemSearch 插件展开页上提供齿轮形设置入口，为四个记忆任务挑选模型，并在备份后写回 ~/.memsearch/config.toml。
