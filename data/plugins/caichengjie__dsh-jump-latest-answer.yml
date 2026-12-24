@@ -1,0 +1,6 @@
+url: https://github.com/caichengjie/dsh-jump-latest-answer
+name: caichengjie/dsh-jump-latest-answer
+category: ui
+description:
+  en: Adds up and down buttons to the DSH session header for navigating between user questions and jumping to the bottom.
+  zh: 在 DSH 会话右上角添加向上、向下两个按钮，用来在提问之间逐条跳转，并在最后一条提问后到达会话底部。
