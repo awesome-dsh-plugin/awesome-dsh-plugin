@@ -1,0 +1,6 @@
+url: https://github.com/YaoqiangMa/dsh-agent-mode-switch
+name: YaoqiangMa/dsh-agent-mode-switch
+category: ui
+description:
+  en: Switch an already-started session's agent mode from a composer picker or the /mode command, and set the default mode for new tasks.
+  zh: 在已开始的会话中，通过输入栏选择器或 /mode 命令切换 Agent 模式，并可为新任务设置默认模式。
