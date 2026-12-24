@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek/tree/main/packages/harness
+name: gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek#Office文档预览-PDF预览-Word预览-WPS文档预览
+category: docs
+description:
+  en: 'PDF, Word, Excel and PPT viewer: preview Office documents (docx, xlsx, pptx), PDF, WPS, Pages, Numbers, Keynote and OpenDocument files in the sidebar, with Excel charts shown. Converts Pages and WPS files to Office formats. Runs locally.'
+  zh: 'Office文档预览与PDF预览：Word预览、Excel预览、PPT预览、WPS文档预览，Pages、Numbers、Keynote也能开，Excel图表正常显示；Pages转Word、WPS转Office。本机处理。'
+icon: https://raw.githubusercontent.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek/main/assets/icon.png
+tarball: https://github.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek/releases/download/v0.1.0/dsh-pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek-0.1.0.tgz
