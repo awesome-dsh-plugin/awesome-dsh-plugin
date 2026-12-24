@@ -1,0 +1,7 @@
+url: https://github.com/ethanweave/dsh-dual-mode
+name: ethanweave/dsh-dual-mode
+category: ui
+icon: https://raw.githubusercontent.com/ethanweave/dsh-dual-mode/main/assets/icon-180.png
+description:
+  en: 'Adds a top-level Chat / Work switch that embeds the official DeepSeek web app in a DSH Browser Guest while preserving the native Work workspace, sidebar, and history.'
+  zh: '在顶部加入 Chat / Work 切换：Chat 通过 DSH Browser Guest 使用 DeepSeek 官方网页，Work 保留原生工作区、侧栏和历史，两边切换时保持各自状态。'
