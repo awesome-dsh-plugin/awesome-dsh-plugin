@@ -1,0 +1,7 @@
+url: https://github.com/Luqijian/dsh-subagent-manager
+name: Luqijian/dsh-subagent-manager
+category: model
+description:
+  en: 'Manages the models DeepSeek Harness subagents run on: per-session model pools with reasoning effort, global light/balanced/heavy tiers, usage and cost tracking with token or money budgets, reusable presets, and one-step tier upgrades for finished subagents.'
+  zh: '管理 DeepSeek Harness 子智能体使用的模型：按会话配置模型池与思考强度、全局轻量/均衡/强力分档、用量与费用统计及 tokens 或金额预算、可复用方案，并让已结束的子智能体升一档继续。'
+icon: https://raw.githubusercontent.com/Luqijian/dsh-subagent-manager/main/assets/icon-180.png
