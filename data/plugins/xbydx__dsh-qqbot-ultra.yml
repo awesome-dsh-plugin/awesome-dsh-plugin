@@ -1,0 +1,7 @@
+url: https://github.com/xbydx/dsh-qqbot-ultra
+name: xbydx/dsh-qqbot-ultra
+category: identity
+icon: https://raw.githubusercontent.com/xbydx/dsh-qqbot-ultra/main/assets/icons/qqbot_logo.png
+description:
+  en: "Multi-bot QQ channel for DeepSeek Harness (community-enhanced fork of @tencent-connect/dsh-qqbot 0.5.6): connects several official QQ bots at once, each with its own credentials, connection status, access control, model and prompts; a sidebar panel and top-bar switcher let you add, rename, select and delete bots; one-click export and import of all bot settings; plus private and group chats, per-conversation sessions, streaming replies, vision, file sending, approval and question buttons, proactive delivery, QR-code binding and per-turn chat-scene context."
+  zh: "DeepSeek Harness 的多机器人 QQ 渠道增强版（基于官方 @tencent-connect/dsh-qqbot 0.5.6）：可同时连接多个 QQ 官方机器人，每个机器人拥有独立的凭据、连接状态、访问控制、模型与提示词等设置；侧边栏面板与顶部切换键支持添加、重命名、选择和删除机器人，并可一键导出和导入全部机器人配置；另有私聊与群聊、每会话独立上下文、流式回复、视觉理解、文件发送、审批与提问按钮、主动推送、扫码绑定，以及每轮按真实消息注入的聊天场景上下文。"
