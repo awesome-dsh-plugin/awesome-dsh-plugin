@@ -1,0 +1,6 @@
+url: https://github.com/soapwong/dsh-touguji
+name: soapwong/dsh-touguji
+category: tools
+description:
+  en: Local-first investment portfolio ledger for stocks and funds with screenshot AI import, lossless GBK/CSV preview, snapshot-plus-trade accounting, PnL calendar, and look-through analytics.
+  zh: 本地隐私优先的股基投资账本插件，支持截图 AI 自动分类入账、GB18030 账单无损预检与撤回、快照底仓与增量流水融合核算、盈亏日历及持仓穿透。
