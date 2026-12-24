@@ -5,4 +5,4 @@ description:
   en: Adapts oh-my-openagent for DSH with model selection by role or category, parallel native subagents and execution of approved plans.
   zh: 将 oh-my-openagent 移植到 DSH，按角色或分类选择模型，并行委派原生子代理并执行已批准的计划。
 icon: https://raw.githubusercontent.com/zhouzhaoming/dsh-omo/main/assets/icon-180.png
-tarball: https://github.com/zhouzhaoming/dsh-omo/releases/download/v0.7.18/dsh-omo-0.7.18.tgz
+tarball: https://github.com/zhouzhaoming/dsh-omo/releases/download/v0.7.26/dsh-omo-0.7.26.tgz
