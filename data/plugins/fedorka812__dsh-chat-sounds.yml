@@ -1,0 +1,7 @@
+url: https://github.com/fedorka812/dsh-chat-sounds
+name: fedorka812/dsh-chat-sounds
+category: notify
+description:
+  en: 'Synthesized chimes for chat attention, completion, errors, start and stop, with sidebar row markers, a collapsed-sidebar status lamp and per-event sound settings.'
+  zh: '为 DSH 聊天提供合成提示音（需要你回复、完成、出错、开始、停止），并在侧边栏显示状态标记、折叠时在按钮上显示状态灯，支持按事件设置音量与音色。'
+icon: https://raw.githubusercontent.com/fedorka812/dsh-chat-sounds/main/docs/icon-180.png
