@@ -1,0 +1,6 @@
+url: https://github.com/kkksssmmmm-nuoyier/dsh-token-flap
+name: kkksssmmmm-nuoyier/dsh-token-flap
+category: usage
+description:
+  en: 'Split-flap token counters in the session header for DeepSeek Harness: the current question-and-answer turn and the whole chat on this page, both with a live estimate that rolls while the model streams, shown in Chinese 万/亿 units instead of K/M/B.'
+  zh: '会话页头右侧的机械翻页 token 计数卡片：「本次对话」显示当前一问一答的用量，「全部对话」显示本页对话的累计用量，生成中实时估算并逐格滚动，按中文 万/亿 单位而非 K/M/B 显示。'
