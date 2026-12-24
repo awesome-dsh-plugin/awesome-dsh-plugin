@@ -1,0 +1,6 @@
+url: https://github.com/Ricado-hub/dsh-video-workbench
+name: Ricado-hub/dsh-video-workbench
+category: workflow
+description:
+  en: Plan shots, assemble and check local clips with FFmpeg, and build editable Blender blocking from marked poses.
+  zh: 编排分镜，用 FFmpeg 拼接和检查本地视频，并从标注姿态生成可编辑的 Blender 白模动画。
