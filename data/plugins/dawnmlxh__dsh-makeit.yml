@@ -1,0 +1,6 @@
+url: https://github.com/dawnmlxh/dsh-makeit
+name: dawnmlxh/dsh-makeit
+category: workflow
+description:
+  en: 'Cross-session task cards for DSH: clarifies a request before work starts, researches it on the web, then runs it in a new session or a subagent. Completion needs both the judging model and your own checkbox, and a rejected card produces a one-pass rework brief.'
+  zh: '跨会话任务卡片：开工前澄清需求并联网做功课，再在新会话或子智能体里执行；完成需模型判定与你本人勾选双签，被打回的任务生成一次性返工单。'
