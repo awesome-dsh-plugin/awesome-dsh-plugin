@@ -1,0 +1,8 @@
+url: https://github.com/shuhonggang51-wq/dsh-live-status-hud
+name: shuhonggang51-wq/dsh-live-status-hud
+category: ui
+icon: https://raw.githubusercontent.com/shuhonggang51-wq/dsh-live-status-hud/main/assets/icon-256.png
+tarball: https://github.com/shuhonggang51-wq/dsh-live-status-hud/releases/download/v1.0.4-mobile.8/dsh-live-status-hud-1.0.4-mobile.8.tgz
+description:
+  en: Real-time live activity and Chinese chain-of-thought bubble overlay for DSH, with a built-in mini whale companion, tool-step timeline, session history, and a mobile-adapted layout.
+  zh: DSH 实时任务状态与中文思考链气泡浮层，内置小鲸灵挂件，展示工具步骤时间线与会话历史，并适配手机端布局。
