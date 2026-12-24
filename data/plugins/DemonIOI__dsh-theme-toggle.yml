@@ -1,0 +1,6 @@
+url: https://github.com/DemonIOI/dsh-theme-toggle
+name: DemonIOI/dsh-theme-toggle
+category: ui
+description:
+  en: Adds a compact light, dark, and system appearance switcher (sun, moon, and monitor icons) to the top of the sidebar account menu, applying the choice through the native DSH theme preference.
+icon: https://raw.githubusercontent.com/DemonIOI/dsh-theme-toggle/main/assets/icon-180.png
