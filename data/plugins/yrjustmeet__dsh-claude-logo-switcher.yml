@@ -1,0 +1,7 @@
+url: https://github.com/YRJustMeet/dsh-claude-logo-switcher
+name: YRJustMeet/dsh-claude-logo-switcher
+category: ui
+description:
+  en: Switch the macOS Dock icon between the original DSH logo and the official Claude logo from DSH Settings.
+  zh: 在 DSH 设置中一键切换 macOS 程序坞图标：DSH 原 Logo 与 Claude 官方 Logo。
+icon: https://raw.githubusercontent.com/YRJustMeet/dsh-claude-logo-switcher/main/assets/claude-preview.png
