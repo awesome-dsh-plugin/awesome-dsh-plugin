@@ -1,0 +1,7 @@
+url: https://github.com/yueluo66/dsh-github-accelerator
+name: yueluo66/dsh-github-accelerator
+category: tools
+description:
+  en: Downloads GitHub repositories, release assets and raw files from a DSH session with mirror fallback, parallel range segments, resume, SHA256 verification and zip extraction.
+  zh: 在 DSH 会话里下载 GitHub 仓库、Release 资产与 raw 文件，支持镜像回退、分段并行、断点续传、SHA256 校验与 zip 解压。
+icon: https://raw.githubusercontent.com/yueluo66/dsh-github-accelerator/main/assets/icon-180.png
