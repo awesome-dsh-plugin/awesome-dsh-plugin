@@ -1,0 +1,6 @@
+url: https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq
+name: xuanxiaoyu394955924/dsh-cache-guard-xq
+category: tools
+description:
+  en: Warns when a session's prompt-cache hit rate falls below 50% and uncached tokens pass a context-size threshold, names likely causes, and stops the turn by default; includes manual inspection and reports.
+  zh: 提示缓存命中率低于 50% 且未缓存 token 数达到上下文阈值时预警，指出可能原因并默认中止当前轮；支持手动检验和诊断报告。
