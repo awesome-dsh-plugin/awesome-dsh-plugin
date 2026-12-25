@@ -1,0 +1,7 @@
+url: https://github.com/liubihaha05/dsh-pcb-industrial-design
+name: liubihaha05/dsh-pcb-industrial-design
+category: skill
+description:
+  en: "Packages the PCB industrial design skill with five local tools: engineering calculators, per-user habit memory, Gerber geometry checks, manufacturability metrics and an EasyEDA gateway client."
+  zh: "把 PCB 工业级设计技能封装为插件：提供载流/阻抗计算、按人隔离的习惯记忆、Gerber 几何核验、可制造性指标与嘉立创 EDA 网关五个工具。"
+icon: https://raw.githubusercontent.com/liubihaha05/dsh-pcb-industrial-design/main/assets/icon-180.png
