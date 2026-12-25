@@ -1,0 +1,7 @@
+url: https://github.com/henry1996-yl/dsh-quote-message
+name: henry1996-yl/dsh-quote-message
+category: ui
+description:
+  en: 'Adds a one-click quote button to user and assistant messages, inserting the full message text into the composer as a quoted block.'
+  zh: '为每条用户和助手消息添加一键引用按钮，将整条消息正文以引用块插入输入框。'
+icon: https://raw.githubusercontent.com/henry1996-yl/dsh-quote-message/main/docs/icon.png
