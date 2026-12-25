@@ -1,0 +1,7 @@
+Adds `FaustDream/dsh-smart-model-router` — a task-aware model router for DeepSeek Harness.
+
+- `package.json` declares `dsh.bundle.patch` (`./cordis.patch.yml`) and `engines.dsh` `>=0.3.0-rc.3 <0.4.0-0`.
+- Installable with `dsh plugin --profile <profile> add github:FaustDream/dsh-smart-model-router` or the GitHub Release tarball (`releases/latest/download/dsh-smart-model-router.tgz`).
+- Routes per task to cheaper models: screenshots to low-cost vision models, long documents through a cheap summariser, subagents on economy models, and a peak/off-peak main-model switch. Pure opt-in from the session model menu.
+- 4 local test suites pass (scenario 385, pure 148, client smoke 30, stress 40); repo is public and has the `dsh-plugin` topic.
+- Note: the repository was created on 2026-12-24, so the automatic 1-day repository-age gate will clear on 2026-12-25.

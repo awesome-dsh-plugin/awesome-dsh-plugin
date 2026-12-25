@@ -1,5 +1,5 @@
-url: https://github.com/FaustDream/dsh-smart-model-router
-name: FaustDream/dsh-smart-model-router
+url: https://github.com/FaustDream/dsh-smart-model-router/tree/main/smart-model-router
+name: FaustDream/dsh-smart-model-router#smart-model-router
 category: model
 description:
   en: 'Task-aware model router: routes screenshots to low-cost vision models, summarizes long documents with a cheap model, runs subagents on economy models, and switches by peak and off-peak time.'
