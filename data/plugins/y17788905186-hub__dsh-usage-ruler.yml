@@ -1,0 +1,7 @@
+url: https://github.com/y17788905186-hub/dsh-usage-ruler
+name: y17788905186-hub/dsh-usage-ruler
+category: usage
+description:
+  en: Shows token usage and estimated CNY costs for the current project, today, this week, and this month above the DSH composer, plus the DSH account balance.
+  zh: 在 DSH 输入框上方显示当前项目、今日、本周和本月的 token 用量与人民币估算，并单独显示 DSH 账号余额。
+icon: https://raw.githubusercontent.com/y17788905186-hub/dsh-usage-ruler/main/assets/icon-180.png
