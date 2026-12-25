@@ -3,5 +3,5 @@ name: xsnj-9527/daily-art-gallery
 category: theme
 icon: https://raw.githubusercontent.com/xsnj-9527/daily-art-gallery/main/assets/icon-180.png
 description:
-  en: Daily rotating gallery of 30 public-domain museum artworks with dark theme palettes, zero-flash wallpaper sync, live chat opacity control, and daily_gallery tool.
-  zh: 每日轮换 30 幅博物馆公有领域名画的暗调主题与壁纸插件，支持启动零闪屏壁纸、对话底图透明度实时调节、画廊面板与 daily_gallery 工具。
+  en: 'Daily rotating gallery of 30 public-domain museum artworks with dark theme palettes, zero-flash wallpaper sync, live chat opacity control, and daily_gallery tool. Note: registers HTTP routes without DSH route admission.'
+  zh: 每日轮换 30 幅博物馆公有领域名画的暗调主题与壁纸插件，支持启动零闪屏壁纸、对话底图透明度实时调节、画廊面板与 daily_gallery 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。
