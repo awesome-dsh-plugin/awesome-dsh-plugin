@@ -1,0 +1,7 @@
+url: https://github.com/JinlongLiao/dsh-viaim
+name: JinlongLiao/dsh-viaim
+category: tools
+description:
+  en: Connect your viaim account through OAuth and read your viaim recordings, transcripts, and existing AI summaries with the viaim MCP server.
+  zh: 通过 OAuth 连接 viaim 账号，使用 viaim MCP 服务在对话中查询录音、转写和已有 AI 摘要。
+icon: https://raw.githubusercontent.com/JinlongLiao/dsh-viaim/main/assets/icon-180.png
