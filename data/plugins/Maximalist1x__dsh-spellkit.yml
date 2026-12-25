@@ -1,0 +1,7 @@
+url: https://github.com/Maximalist1x/dsh-spellkit
+name: Maximalist1x/dsh-spellkit
+category: ui
+icon: https://raw.githubusercontent.com/Maximalist1x/dsh-spellkit/main/assets/icon-180.png
+description:
+  en: Offline Russian and English spell checking for the chat and message input, with T9 autocorrect, autocomplete and configurable hotkeys.
+  zh: 离线检查聊天记录和输入框中的俄语和英语拼写，支持 T9 自动更正、自动补全和可配置快捷键。
