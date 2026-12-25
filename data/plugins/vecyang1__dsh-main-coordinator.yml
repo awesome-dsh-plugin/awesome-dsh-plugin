@@ -1,0 +1,9 @@
+url: https://github.com/vecyang1/dsh-main-coordinator
+name: vecyang1/dsh-main-coordinator
+category: workflow
+tarball: https://github.com/vecyang1/dsh-main-coordinator/releases/download/v0.3.2/dsh-main-coordinator-0.3.2.tgz
+icon: https://raw.githubusercontent.com/vecyang1/dsh-main-coordinator/main/assets/icon-180.png
+description:
+  en: 'Pinned dispatch-only main-coordinator thread: lists, searches and reads threads across every workspace, delegates and follows up tasks (investigation and fixes go to worker threads), relays worker reports back when a turn ends (recovering missed reports after a restart), and shows a collapsed-by-default thread board (进行中 / 已完成 / 空闲) above the composer with an optional right-sidebar tab; dispatch is non-blocking.'
+  zh: '常驻的纯调度主协调线程：跨所有工作区列出、搜索和阅读线程，拆分并派发/跟进任务（调查与修复都交给工作线程），在被派发的线程回合结束时自动收到汇报（重启/重载后也会补收漏掉的回报）；输入框上方默认折叠的线程看板按进行中 / 已完成 / 空闲三组展示所有线程，可选在右侧栏以标签页打开；派发后不阻塞等待。'
+
