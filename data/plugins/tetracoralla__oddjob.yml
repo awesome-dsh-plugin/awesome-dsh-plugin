@@ -1,0 +1,7 @@
+url: https://github.com/tetracoralla/oddjob
+name: tetracoralla/oddjob
+category: skill
+icon: https://raw.githubusercontent.com/tetracoralla/oddjob/main/docs/images/icon-180.png
+description:
+  en: 'Registers the oddjob bundled skill for delegating tasks on macOS 14+ (arm64) across eight headless coding CLIs (claude, codex, dsh, agy, opencode, kimi, mcode, zcode) in isolated Git worktrees with flock barrier waits and --verify auto-repair, paired with the native SwiftUI menu-bar monitor and CLI in this repository.'
+  zh: '注册 oddjob 内置技能，用于在 macOS 14+（Apple Silicon）上配合仓库内的原生 SwiftUI 菜单栏监视器与 CLI，在独立 Git 工作树中跨 8 款无头编程 CLI（claude、codex、dsh、agy、opencode、kimi、mcode、zcode）派发任务、执行 flock 零轮询栅栏等待与 --verify 自动验收修复。'
