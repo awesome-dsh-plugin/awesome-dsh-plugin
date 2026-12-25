@@ -1,0 +1,6 @@
+url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/credit-hud
+name: hanwu-git/dsh-plugins#credit-hud
+category: usage
+description:
+  en: "A sidebar-footer credit entry that opens a floating panel listing each connected platform's current balance, read only from that plugin's own read-only route; channels switched off in the unified model center disappear here too."
+  zh: "左下角「积分」入口，浮窗汇总各已接入平台的当前积分余额，数据只读自各插件自身的只读路由；在统一模型中心关闭的渠道这里同步隐藏。"
