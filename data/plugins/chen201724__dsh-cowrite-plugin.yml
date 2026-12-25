@@ -1,0 +1,7 @@
+url: https://github.com/chen201724/dsh-cowrite-plugin
+name: chen201724/dsh-cowrite-plugin
+category: docs
+description:
+  en: "CWG's Cowrite turns conversations into Markdown drafts, lets you review AI edits to selected text before applying them, and exports Markdown with images or a DOCX for WeChat."
+  zh: "CWG 的 Cowrite 写文档插件能把对话整理成初稿，选段与 AI 讨论后确认替换，再导出 Markdown 图文包或公众号 DOCX。"
+icon: https://raw.githubusercontent.com/chen201724/dsh-cowrite-plugin/main/icon.png
