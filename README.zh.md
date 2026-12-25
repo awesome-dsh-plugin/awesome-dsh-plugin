@@ -3415,7 +3415,7 @@ dsh plugin --profile web add dshmarket
 - [yefengliu1/dsh-agent-grid](https://github.com/yefengliu1/dsh-agent-grid) — 把 DSH 侧栏换成固定的 2×4 八席看板，每席显示自己的状态、最近一次工具调用、思考与结果；设置里的开关可随时切回原生侧栏。
 - [yehcehn/dsh-side-window](https://github.com/yehcehn/dsh-side-window) — 可以召唤一个从右侧滑出的窗口，内置了网页版dsh，可以同步主dsh的对话，可以随时快捷键唤出，无需打开主dsh页面占据视觉中心。目前只做了Windows的适配。
 - [yekai1024/dsh-plugin-organizer](https://github.com/yekai1024/dsh-plugin-organizer) — 为 DeepSeek Harness 提供卡片式插件管理，支持按用途分组，并从卡片一键打开配置。
-- [yekz/dsh-connect-credits](https://github.com/yekz/dsh-connect-credits) — dsh-pocket-app 的电脑端配套插件。把已登录连接器路由的余额与积分汇总到 DSH 侧栏，按渠道与账号分组显示，并附带一组手机与桌面端的界面样式收口。Host 路由走 DSH 宿主准入校验，要求 DSH 0.2.3 及以上。
+- [yekz/dsh-connect-credits](https://github.com/yekz/dsh-connect-credits) — 把已登录连接器路由的余额、积分与临期积分汇总到 DSH 侧栏，按渠道与账号分组显示，并附带一组手机与桌面端界面样式收口；安装 dsh-pocket-app 时还可同步到手机端右栏。Host 路由走 DSH 宿主准入校验，要求 DSH 0.2.3 及以上。
 - [Yellster/dsh-regenerate](https://github.com/Yellster/dsh-regenerate) — 在 DSH 回答下方添加重新生成按钮，并支持编辑已发送的用户提问后重新发送。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [yeqing17/dsh-workspace-treeworks](https://github.com/yeqing17/dsh-workspace-treeworks) — 在 DSH 侧边栏用层级分类整理工作区，支持拖拽排序、分类颜色样式和归档会话筛选。
 - [YEYEYEYESHIFU/dsh-result-only-view](https://github.com/YEYEYEYESHIFU/dsh-result-only-view) — Web 对话「只看结果」开关：隐藏思考与工具调用过程，运行中仅保留一条实时状态行，reduced-motion 环境下恢复活动光影，中英双语。原生输入框与 dsh-split-screen 分屏面板内均可用；已适配 DSH 0.1.1 与 0.1.5。
