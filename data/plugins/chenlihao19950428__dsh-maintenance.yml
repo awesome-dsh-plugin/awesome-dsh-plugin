@@ -2,5 +2,5 @@ url: https://github.com/chenlihao19950428/dsh-maintenance
 name: chenlihao19950428/dsh-maintenance
 category: model
 description:
-  en: DSH maintenance panel that refreshes provider model catalogs and sets the default provider, model, and reasoning effort; on Linux/macOS npm-managed Web hosts it also upgrades DSH and restarts the host, while Windows desktop shows only the model tab and uses its built-in updater and quit-and-reopen restart.
-  zh: 维护面板：刷新 provider 模型目录并设置默认 provider、模型与思考强度；Linux/macOS npm 托管 Web 端还支持升级 DSH 与重启宿主，Windows 桌面端只显示模型与默认模型 tab，用自带更新器并退出重进即可。
+  en: DSH maintenance panel that refreshes provider model catalogs, sets the default provider, model, and reasoning effort, updates DSH, and restarts the hosted DSH with built-in scheduling and auto-resume; on Windows desktop only the model tab is shown (built-in updater, quit and reopen).
+  zh: 维护面板：刷新 provider 模型目录、设置默认 provider/模型/思考强度、升级 DSH 本体，并内置宿主重启排程与重启后自动继续；Windows 桌面端只保留模型与默认模型 tab（用自带更新器，重启即退出重进）。
