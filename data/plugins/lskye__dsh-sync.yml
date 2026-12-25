@@ -1,0 +1,6 @@
+url: "https://github.com/lskye/dsh-sync"
+name: "lskye/dsh-sync"
+category: "tools"
+description:
+  en: "WebDAV sync plugin for DSH personal content: pick items to upload or pull (profile files, prompt-inject.md, pet.json, skin-center-active.json, skills, .agent-presets, redteam and linked plugins), template local paths with placeholders so the same remote archive restores on another machine, back up local files before overwriting them on pull with an attempted rollback on failure, and keep the WebDAV password in the DSH credential store rather than in settings, sync content or logs."
+  zh: "DSH 个人内容的 WebDAV 同步插件：勾选要上传或拉取的项（profile 文件、prompt-inject.md、pet.json、skin-center-active.json、skills、.agent-presets、redteam 与关联插件），本机路径以占位符模板化以便同一份远端内容在另一台机器回填，拉取覆盖前先备份本地文件并在失败时尝试回滚，WebDAV 密码保存在 DSH 凭据库中而不写入设置、同步内容或日志。"
