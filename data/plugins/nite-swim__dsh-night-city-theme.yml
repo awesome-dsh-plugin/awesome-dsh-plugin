@@ -1,0 +1,7 @@
+url: https://github.com/nite-swim/dsh-night-city-theme
+name: nite-swim/dsh-night-city-theme
+category: theme
+description:
+  en: A cyberpunk terminal theme with twelve faction palettes, a breach-style startup, live session status, faction slogans, and a shortcut for cycling palettes.
+  zh: 提供十二套阵营配色的赛博朋克终端主题，带入侵式启动提示、实时会话状态、阵营标语，以及循环切换配色的快捷键。
+icon: https://raw.githubusercontent.com/nite-swim/dsh-night-city-theme/main/assets/icon.png
