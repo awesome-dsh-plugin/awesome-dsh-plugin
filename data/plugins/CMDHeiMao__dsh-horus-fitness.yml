@@ -2,5 +2,5 @@ url: https://github.com/CMDHeiMao/dsh-horus-fitness
 name: CMDHeiMao/dsh-horus-fitness
 category: usage
 description:
-    en: 'A golden Eye of Horus widget for DeepSeek Harness with body metrics (BMI, body fat, exercise-bracketed daily intake, a daily calorie range and history) plus a recipe book with automatic energy in kJ and kcal.'
-    zh: '一款 DeepSeek Harness 金色荷鲁斯之眼挂件，提供身体测量（BMI、体脂率、按运动时长分档的每日摄入、每日热量范围与历史记录）与同时显示 kJ/kcal 的菜谱本。'
+    en: 'A golden Eye of Horus widget for DeepSeek Harness with body metrics (BMI, body fat, exercise-bracketed daily intake, a daily calorie range and history), a recipe book with automatic energy in kJ and kcal, and a local notebook for dated plans with individual CNY expenses.'
+    zh: '一款 DeepSeek Harness 金色荷鲁斯之眼挂件，提供身体测量（BMI、体脂率、按运动时长分档的每日摄入、每日热量范围与历史记录）、同时显示 kJ/kcal 的菜谱本，以及记录日期范围与单独人民币花销的记事簿。'
