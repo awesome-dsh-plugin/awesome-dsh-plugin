@@ -1,0 +1,6 @@
+url: https://github.com/lingcSun/dsh-workspace-status-lights
+name: lingcSun/dsh-workspace-status-lights
+category: session
+description:
+  zh: "工作区与会话的侧栏状态灯：工作区行右端常驻一枚状态徽标，绿=有会话回合在执行，蓝=回合已结束但后台任务仍在跑，橙=跑完且未打开查看；工作区折叠时照样可见。另外为空闲但名下有存活后台任务的会话行补一枚蓝色脉动小圆点。状态取自客户端状态服务（sessions.list、jobs 名册、workspaces 快照），不依赖会话行 DOM，完成未读由插件自行记账并持久化。"
+  en: "Sidebar status lights for workspaces and sessions. Each workspace row carries a persistent badge: green while an agent turn is running, blue while the turn has ended but background jobs are still alive, orange for a turn that finished without being opened — visible even when the workspace is collapsed. A small pulsing blue dot is also added to idle session rows that still have live background jobs. State comes from client-side services (sessions.list, the jobs roster, the workspaces snapshot), not from session-row DOM; completed-unread is bookkept by the plugin and persisted."
