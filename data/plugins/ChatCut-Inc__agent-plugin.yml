@@ -1,0 +1,7 @@
+url: https://github.com/ChatCut-Inc/agent-plugin
+name: ChatCut-Inc/agent-plugin
+category: tools
+description:
+  en: 'Connect DeepSeek Harness to local ChatCut Desktop MCP (`mcp__chatcut_desktop__*`) for editable multitrack video editing, talking-head cleanup, captions, motion graphics, viral video remakes, AI media generation, and export.'
+  zh: '直连本机 ChatCut Desktop MCP（`mcp__chatcut_desktop__*`），在 DeepSeek Harness 中完成可编辑多轨视频剪辑、口播精剪、字幕、MG 动效、爆款复刻、AI 素材生成与成片导出。'
+icon: https://raw.githubusercontent.com/ChatCut-Inc/agent-plugin/main/dsh/assets/logo.png
