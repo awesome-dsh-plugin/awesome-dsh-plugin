@@ -1,0 +1,6 @@
+url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/session-groups
+name: dc165015/dsh-plugins#session-groups
+category: session
+description:
+  en: Groups DSH sessions into UI-only task groups with a collapsible group view, a session-menu merge action, and optional leader tools to inspect members and send them messages.
+  zh: 把 DSH 会话归到任务组下：会话菜单「并入其它会话…」、可折叠任务组视图，并可由组长查看组员与派消息；纯 UI 分组，不是 subagent。
