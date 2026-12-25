@@ -5,3 +5,6 @@ description:
   en: Logs into Molipark Tokens inside DSH, shows account balance and today's usage, and adds the account's available chat models to the DSH model list.
   zh: 在 DSH 里登录模力公园账号，查看余额与今日用量，并把账号可用的对话模型一键补进 DSH 模型列表。
 icon: https://raw.githubusercontent.com/pinocaoai/dsh-molipark-tokens/main/assets/icon-180.png
+
+# refreshed 2026-12-25: repository is now older than the 1-day bar, so the
+# submission gate verdict is re-asked against current data.
