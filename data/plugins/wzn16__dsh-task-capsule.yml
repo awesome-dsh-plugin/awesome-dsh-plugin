@@ -2,5 +2,5 @@ url: https://github.com/wzn16/dsh-task-capsule
 name: wzn16/dsh-task-capsule
 category: ui
 description:
-  en: 'Session-header task capsule with color-coded run states, click-to-jump and a multi-task dropdown, plus task notification cards (done / error / waiting-for-confirmation) with synthesized sound and optional system notifications.'
-  zh: '会话 header 常驻任务胶囊（圆点颜色分态、点击跳转、多任务下拉），任务完成、出错、等待确认时弹通知卡，支持合成提示音与可选系统通知。'
+  en: 'Session-header task capsule and persistent task ledger: run states, click-to-jump, grouped recent sessions, completion/approval alerts with synthesized sound, wait-time stats, project filtering, and optional webhooks (DingTalk, Feishu, ntfy).'
+  zh: '会话 header 常驻任务胶囊与持久任务账本：运行状态、点击跳转、会话聚合下拉、完成/确认/选项提醒与合成提示音，并记录等待耗时、支持项目筛选与可选 webhook（钉钉/飞书/ntfy）。'
