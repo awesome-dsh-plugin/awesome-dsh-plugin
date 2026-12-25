@@ -1,0 +1,5 @@
+url: https://github.com/DeadInternetStudios/100x-engineer-skill
+name: DeadInternetStudios/100x-engineer-skill
+category: skill
+description:
+  en: Adds the 14 100x engineering skills to DeepSeek Harness, puts the 100x CLI on its tool PATH, and adapts the skills' subagent delegation and model setup guidance to DSH. Review verification reports unknown because DSH exposes no verification log.
