@@ -1,0 +1,7 @@
+url: https://github.com/3209290369/dsh-opensky
+name: 3209290369/dsh-opensky
+category: tools
+description:
+  en: 'Windows desktop automation for DeepSeek Harness: views the screen and UI controls, sends mouse and keyboard actions in validated batches, and runs local commands or recorded workflows.'
+  zh: "适用于 DeepSeek Harness 的 Windows 桌面操作插件：查看屏幕和界面控件，按校验后的批次执行鼠标键盘操作，并支持本地固定命令与工作流录制回放。"
+tarball: https://github.com/3209290369/dsh-opensky/releases/latest/download/dsh-opensky.tgz

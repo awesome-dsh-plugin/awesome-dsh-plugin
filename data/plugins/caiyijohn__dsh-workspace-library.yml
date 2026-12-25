@@ -1,0 +1,7 @@
+url: https://github.com/caiyijohn/dsh-workspace-library
+name: caiyijohn/dsh-workspace-library
+category: memory
+description:
+  en: "A local-first workspace for DeepSeek Harness on Windows: a global SKILL.md library plus a Markdown knowledge base with PDF, Office, HTML, CSV and text ingestion, a native sidebar browser, keyword search, optional bilingual hybrid retrieval with local reranking, clickable line-level citations, and read-only index diagnostics."
+  zh: "面向 Windows 上 DeepSeek Harness 的本地优先工作区：提供全局 SKILL.md 技能库与 Markdown 知识库，支持将 PDF、Office、HTML、CSV 和文本导入为 Markdown，在原生侧栏浏览器中查看和检索，使用关键词或可选的双语混合检索与本地重排，并附可点击的行级引用和只读索引诊断。"
+tarball: https://github.com/caiyijohn/dsh-workspace-library/releases/download/v2.1.0/dsh-workspace-library-2.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/monikajijibka/dsh-coding-token
+name: monikajijibka/dsh-coding-token
+category: tools
+description:
+  en: Adds a focused coding Agent preset with token-usage observability and a built-in code-review skill for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 增加专注编码的 Coding Agent 预设、Token 用量观测与内置的 code-review 技能。

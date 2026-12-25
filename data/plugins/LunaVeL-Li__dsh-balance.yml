@@ -1,0 +1,6 @@
+url: https://github.com/LunaVeL-Li/dsh-balance
+name: LunaVeL-Li/dsh-balance
+category: usage
+description:
+  en: 'Shows the DeepSeek account balance in the DSH sidebar footer using the signed-in account when available, with an API-key fallback and settings for sidebar visibility and refresh interval. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 侧栏底部显示 DeepSeek 账户余额，优先使用已登录的 DSH 账号，支持 API Key 兜底，并可设置侧栏显示与刷新间隔。注：注册了未接入 DSH 路由准入的 HTTP 路由。

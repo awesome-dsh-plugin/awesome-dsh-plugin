@@ -1,0 +1,6 @@
+url: https://github.com/civen-cn/dsh-skydive
+name: civen-cn/dsh-skydive
+category: voice
+description:
+  en: A Windows voice phone for DeepSeek Harness with an interruptible main agent and background worker subagents.
+  zh: DeepSeek Harness 的 Windows 电话语音插件：可随时打断的主对话 agent 调度后台子 agent 做事。

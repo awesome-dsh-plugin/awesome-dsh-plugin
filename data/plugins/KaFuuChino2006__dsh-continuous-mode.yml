@@ -2,7 +2,7 @@ url: https://github.com/KaFuuChino2006/dsh-continuous-mode
 name: KaFuuChino2006/dsh-continuous-mode
 category: workflow
 description:
-  en: 'GPT-style persistent refinement for the DSH model menu: a draggable reasoning-strength slider, a click-to-enter starfield crystal ∞ tube, manual-first activation with opt-in AI autonomy, and a pause button. AI authors native goals, links Agent Teams, and runs fail-closed blind review with evidence.'
-  zh: '在 DSH 模型菜单中加入持续打磨模式：普通推理强度可拖动，点击 ∞ 展开星云水晶管；默认由用户手动开启，可在设置中允许 AI 自主选择；支持暂停、AI 自主设定原生目标、联动 Agent Teams、只读盲审与失败即退回复核。'
+  en: 'GPT-style persistent quality mode for the DSH model menu: a draggable reasoning-strength slider, a click-to-enter starfield crystal ∞ tube, manual-first activation with opt-in AI autonomy, and a pause button. AI authors native goals and links Agent Teams. Completion runs an isolated fresh-context reviewer in a disposable workspace that can execute real verification and separate blocking defects from optional improvement and innovation advice. Compatible with DSH Desktop 0.3.0-rc.4 subagent history and catalog. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 模型菜单中加入持续打磨模式：普通推理强度可拖动，点击 ∞ 展开星云水晶管；默认由用户手动开启，可在设置中允许 AI 自主选择；支持暂停、AI 自主设定原生目标、联动 Agent Teams。任务完成时由全新上下文的独立 reviewer 在隔离临时目录中真实运行测试、构建或探针，区分阻塞缺陷与可选的改进、创新建议。兼容 DSH Desktop 0.3.0-rc.4 的子智能体历史与目录。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/KaFuuChino2006/dsh-continuous-mode/main/assets/icon-180.png
 tarball: https://github.com/KaFuuChino2006/dsh-continuous-mode/releases/latest/download/dsh-continuous-mode.tgz

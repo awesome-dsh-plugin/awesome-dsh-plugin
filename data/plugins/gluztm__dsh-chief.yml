@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v3.1.0 for DeepSeek Harness tracks goals and task lines across chats, adding cross-chat Q&A dedup, verification anti-weakening gates, evidence provenance ledgers, 3-pool hard budgets and on-demand compact summaries."
-  zh: 'DSH 参谋长 v3.1.0 跨对话串起目标与任务线，面向长程无人值守全面加固：跨窗同题单答与回执返工、防私改验收门槛、考官核验来源台账、三池隔离硬预算、按段增量看板与压缩摘要按需查看。'
+  en: "DSH Chief v4.0.0 delivers a Poteto Mode overhaul with a dual-track Simple Full-Page stage, classic iOS frosted wave voice mode with anytime TTS/STT settings, full-Unicode fuzzy wake word, 5-theme compass wave visuals, and low-spec GPU/CPU optimizations."
+  zh: 'DSH 参谋长 v4.0.0 完成 Poteto Mode 全仓重构，带来精简大屏×专家侧栏双轨成品台、经典 iOS 模糊声波语音模式与随时 TTS/STT 设置、全字库中英文模糊音唤醒、五主题罗盘光感波动场与低配 GPU/CPU 瘦身（内置圣诞雪景彩蛋，1月4日自动收起）。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

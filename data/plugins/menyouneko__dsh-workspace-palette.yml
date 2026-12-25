@@ -1,0 +1,7 @@
+url: https://github.com/menyouneko/dsh-workspace-palette
+name: menyouneko/dsh-workspace-palette
+category: ui
+icon: https://raw.githubusercontent.com/menyouneko/dsh-workspace-palette/master/assets/icon-180.png
+description:
+  en: Command-palette style quick workspace switching. Ctrl+P opens a search box to jump to a workspace's first session; Ctrl+Up/Down cycles sessions within the current workspace while the sidebar follows.
+  zh: 命令面板风格的工作区快捷切换。Ctrl+P 打开搜索框快速跳转到工作区的第一个会话；Ctrl+上/下 在当前工作区内循环切换会话，侧栏同步跟随定位。

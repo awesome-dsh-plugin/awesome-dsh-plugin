@@ -3,4 +3,4 @@ name: bardhi-z/dsh-saved-answers
 category: ui
 description:
   en: Save selected pieces of conversation as bookmarks, grouped by workspace and session, with search and Markdown export.
-  zh: 收藏对话中选中的文字片段，按工作区和会话自动分组，支持搜索与 Markdown 导出。
+  zh: 收藏板：划选收藏对话中的文字片段，按工作区和会话自动分组，支持搜索与 Markdown 导出。

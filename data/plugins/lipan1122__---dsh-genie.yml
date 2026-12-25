@@ -2,5 +2,5 @@ url: https://github.com/lipan1122/-/tree/main/dsh-genie
 name: lipan1122/-#dsh-genie
 category: security
 description:
-  en: 'A DeepSeek Harness plugin adding layered prompt overlays, automatic refusal retry, 25 specialist playbooks, 11 knowledge topics, and host permission defaults. Note: registers HTTP routes without DSH route admission.'
-  zh: DeepSeek Harness 插件：叠加提示词层、拒绝自动重试、25 个专家角色、11 个主题知识库与宿主权限默认设置。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'DeepSeek Harness plugin with 9 prompt overlays, thinking-safe automatic refusal retry, 42 specialist playbooks, 26 knowledge topics, 19 DSH tools, 77 attack scripts (76 nv_attack subcommands), 194 bundled security skills (Web/API hunt, bounty, AI/MCP, kernel, mobile, AD, cloud and supply-chain), a redesigned full-width workbench UI with live host/patch status, REA MCP bridge, MCP stdio server, context-injection optimization, and cross-platform Windows/macOS/Linux installers.'
+  zh: 'DeepSeek Harness 插件：9 段提示词叠加、thinking 安全拒绝自动重试、42 个专家 playbook、26 个知识主题、19 个 DSH 工具、77 个攻击脚本（nv_attack 76 个子命令）、194 个内置安全技能（Web/API 狩猎、赏金、AI/MCP、内核、移动端、AD、云与供应链），带实时宿主/补丁状态的全宽重设计工作台 UI、REA MCP 桥、MCP stdio 服务、上下文注入优化与 Windows/macOS/Linux 跨平台安装脚本。'

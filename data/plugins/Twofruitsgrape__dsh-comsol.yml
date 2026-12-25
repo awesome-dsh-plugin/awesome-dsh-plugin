@@ -1,0 +1,6 @@
+url: https://github.com/Twofruitsgrape/dsh-comsol
+name: Twofruitsgrape/dsh-comsol
+category: tools
+description:
+  en: 'Runs COMSOL Multiphysics workflows from DeepSeek Harness: inspect or edit models, solve steady or time-dependent studies, evaluate and export results, with a bundled engine and verified support for COMSOL 6.2 and 6.4.'
+  zh: '在 DeepSeek Harness 中运行 COMSOL Multiphysics 工作流：检查或修改模型、求解稳态或瞬态研究、求值并导出结果，内置引擎并已验证支持 COMSOL 6.2 与 6.4。'

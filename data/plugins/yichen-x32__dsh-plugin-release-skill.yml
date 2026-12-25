@@ -1,0 +1,6 @@
+url: https://github.com/yichen-x32/dsh-plugin-release-skill
+name: yichen-x32/dsh-plugin-release-skill
+category: skill
+description:
+  en: 'Publish a DSH plugin end to end as one installable skill: scope and version checks, offline acceptance, throwaway-profile install verification, npm publish with integrity review, GitHub Release and community market PRs, plus resume after partial failure.'
+  zh: '把「发布 DSH 插件」做成可安装技能：范围与版本决策、本地验收、临时 profile 安装验证、npm 发包与 integrity 核对、GitHub Release、社区市场 PR 与失败续跑，随插件 bundle 自动注册 ctx.skills。'

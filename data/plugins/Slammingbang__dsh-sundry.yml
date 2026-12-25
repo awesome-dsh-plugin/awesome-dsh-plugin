@@ -1,0 +1,7 @@
+url: https://github.com/Slammingbang/dsh-sundry
+name: Slammingbang/dsh-sundry
+category: dev
+icon: https://raw.githubusercontent.com/Slammingbang/dsh-sundry/main/assets/icon-180.png
+description:
+  en: 'A collection of everyday DSH tweaks: experimental terminal keepalive, a desktop Tools menu for reloading, restarting and reading the running version''s release notes, add-to-chat @ references for native file tabs and dsh-better-sidebar, and a settings-page plugin updater that prefers npm/GitHub with a dshmarket fallback.'
+  zh: 日常 DSH 小改动合集：实验性终端保活，桌面「工具」菜单（刷新/重启 DSH/查看当前版本更新内容），原生文件标签页与 dsh-better-sidebar 的「添加到对话」@引用，以及设置页插件更新（优先 npm/GitHub，dshmarket 兜底）。

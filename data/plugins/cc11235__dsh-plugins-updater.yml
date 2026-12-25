@@ -1,0 +1,6 @@
+url: https://github.com/cc11235/dsh-plugins-updater
+name: cc11235/dsh-plugins-updater
+category: market
+description:
+  en: Checks installed third-party DeepSeek Harness plugins for newer versions, shows their release notes, and updates them one by one or in a batch, with automatic background checks and a sidebar notification dot.
+  zh: 检查已安装的第三方 DeepSeek Harness 插件是否有新版本，展示更新说明，支持逐个或批量更新，并在后台自动检查、在侧栏图标上显示提示点。

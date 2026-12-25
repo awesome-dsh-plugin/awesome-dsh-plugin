@@ -1,0 +1,8 @@
+url: https://github.com/zjw4418/dsh-sketch-attachment
+name: zjw4418/dsh-sketch-attachment
+category: ui
+description:
+  en: Draw in the chat composer and add the sketch to the current draft as a PNG attachment without sending the message.
+  zh: 在聊天输入框打开画板，将手绘草图作为 PNG 附件加入当前草稿，由用户决定何时发送。
+icon: https://raw.githubusercontent.com/zjw4418/dsh-sketch-attachment/main/assets/icon-180.png
+tarball: https://github.com/zjw4418/dsh-sketch-attachment/releases/download/v0.2.0/zjw4418-dsh-sketch-attachment-0.2.0.tgz

@@ -1,7 +1,0 @@
-url: https://github.com/finogeeks/finsafe/tree/main/integrations/dsh/windows
-name: finogeeks/finsafe#finshield
-category: security
-description:
-  en: "FinShield brings OS-enforced sandboxing, file protection and permission controls to DSH (DeepSeek Harness) on Windows and macOS. Zero trust. Zero rewrites. Low latency. Protect privacy and reduce accidental edits and deletions while DSH continues to work normally."
-  zh: "FinShield为Windows和macOS上的DSH（DeepSeek Harness）提供操作系统级沙箱、文件保护与权限控制。零信任、零侵入、低延迟，保护隐私，减少误改、误删，不影响DSH正常工作。"
-icon: https://raw.githubusercontent.com/finogeeks/finsafe/main/integrations/dsh/windows/assets/finshield.png

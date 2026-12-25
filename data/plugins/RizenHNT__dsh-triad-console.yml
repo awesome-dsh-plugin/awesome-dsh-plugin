@@ -1,0 +1,6 @@
+url: https://github.com/RizenHNT/dsh-triad-console
+name: RizenHNT/dsh-triad-console
+category: tools
+description:
+  en: 'Adds a session view for server-side Codex, agy and the default DSH model with separate drafts, stop controls, on-demand quotas and a mobile switcher. Intended for trusted single-user instances. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 会话中使用服务器上的 Codex、agy 和默认模型，宽屏并排、手机切换，支持独立草稿、停止回复和按需查看额度，仅适用于受信任的个人实例。注：注册了未接入 DSH 路由准入的 HTTP 路由。

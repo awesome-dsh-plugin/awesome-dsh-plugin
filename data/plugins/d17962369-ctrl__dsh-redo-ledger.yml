@@ -1,0 +1,6 @@
+url: https://github.com/d17962369-ctrl/dsh-redo-ledger
+name: d17962369-ctrl/dsh-redo-ledger
+category: session
+description:
+  en: Records stage acceptance criteria, rejected-attempt feedback and explicit redo prompts for DeepSeek Harness sessions; compacts an accepted old stage into an alignment archive with invariant constraints, offers read-only recall from the original log, and creates a fork-based restore branch when older text is needed.
+  zh: 为 DeepSeek Harness 会话记录阶段验收要求、被否尝试的反馈与显式重做提示；可把已验收旧阶段按较早废案压缩为对齐归档并原样重申约束，支持按需只读回查原文以及从压缩前 fork 恢复分支。

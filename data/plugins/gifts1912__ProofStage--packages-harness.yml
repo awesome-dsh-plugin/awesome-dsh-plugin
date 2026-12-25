@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/ProofStage/tree/main/packages/harness
+name: gifts1912/ProofStage#视觉回归测试-截图对比-E2E测试
+category: dev
+description:
+  en: 'Visual regression testing: screenshot diff with changed areas boxed, Playwright tests from plain steps, selector healing, and failure causes from trace.zip.'
+  zh: '视觉回归测试与截图对比：对比两张 PNG 截图并框出改动，字体平滑不误报；几行步骤生成 Playwright 自动化测试（E2E测试）；修复失效的选择器；读 trace.zip 或 HAR，查出测试失败的原因。数据不出本机。'
+icon: https://raw.githubusercontent.com/gifts1912/ProofStage/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/ProofStage/releases/download/v0.1.11/dsh-proofstage-0.1.11.tgz

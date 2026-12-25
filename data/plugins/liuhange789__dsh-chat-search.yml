@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-chat-search
+name: liuhange789/dsh-chat-search
+category: session
+description:
+  en: 'Full-text search across all saved DSH sessions: keyword/phrase AND search, relevance ranking, highlighted snippets, since/until date filters and a local index.'
+  zh: '跨全部历史会话的全文搜索：关键词/短语 AND 检索、相关性排序、命中片段、按日期范围筛选，本地索引，支持 .jsonl 与 .jsonl.zstd 会话日志。'
