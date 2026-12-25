@@ -1,0 +1,7 @@
+url: https://github.com/yuzhoufw86/dsh-bot-core
+name: yuzhoufw86/dsh-bot-core
+category: identity
+description:
+  en: "Gives each DeepSeek Harness Bot a scoped identity, private memory and workspace, plus Bot-scoped durable background tasks, a native admin panel and optional Hindsight shared memory and Feishu delivery through a compatible dsh-im installation."
+  zh: "为每个 DeepSeek Harness Bot 提供独立身份、私有记忆与专属工作区，并支持按 Bot 归属的后台任务、原生管理面板、可选 Hindsight 共享记忆，以及通过兼容 dsh-im 安装的飞书交付。"
+tarball: https://github.com/yuzhoufw86/dsh-bot-core/releases/download/v0.3.1/dsh-bot-core-0.3.1.tgz
