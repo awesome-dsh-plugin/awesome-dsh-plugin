@@ -1,0 +1,7 @@
+url: https://github.com/znlgis/dsh-gis-geolibre
+name: znlgis/dsh-gis-geolibre
+category: ui
+description:
+  en: 'Embeds a locally built GeoLibre desktop map in the right sidebar and adds six DSH tools to inspect layers and view state, move the camera, render screenshots, query layer properties with a read-only SQL subset, import data, and open, save or create projects, plus a user-confirmed handoff of bounded map context to the current session.'
+  zh: '在右侧栏嵌入本地构建的 GeoLibre 桌面地图工作台，并提供六个 DSH 工具：查看图层与视图、移动相机、截图渲染、对图层属性执行只读 SQL 子集、导入数据、打开/保存/新建项目，以及经用户确认后把地图上下文交给当前会话。'
+icon: https://raw.githubusercontent.com/znlgis/dsh-gis-geolibre/main/assets/icon-180.png
