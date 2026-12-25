@@ -2,5 +2,5 @@ url: https://github.com/abab641/dsh-help-me-to-ask-everyturn
 name: abab641/dsh-help-me-to-ask-everyturn
 category: agi
 description:
-  en: A fork of DoreiHime/dsh-help-me-to-ask that re-checks every work message and asks clarifying questions when the request is vague or the task is complex, then turns the answers into a task sheet and injects it into the chat. Pure greetings are ignored.
-  zh: DoreiHime/dsh-help-me-to-ask 的修改版：每一轮工作消息都会重新判断，需求模糊或任务复杂时先提问，再把回答整理成任务说明并注入当前聊天。纯寒暄不会触发。
+  en: A fork of DoreiHime/dsh-help-me-to-ask that confirms once at the start of a new long-running task (multi-step, multi-file or cross-system), turns the answers into a task sheet and injects it into the chat. Short tasks, ordinary Q&A, single-step edits and follow-ups to the same task do not trigger it.
+  zh: DoreiHime/dsh-help-me-to-ask 的修改版：只在新的长任务（多步骤、跨文件或跨系统）开始时确认一次，把回答整理成任务说明并注入当前聊天。短任务、普通问答、单步小改动和同一任务的后续消息不会触发。
