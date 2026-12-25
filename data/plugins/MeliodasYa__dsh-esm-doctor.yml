@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-esm-doctor
+name: MeliodasYa/dsh-esm-doctor
+category: dev
+description:
+  en: 'Zero-token Node.js ESM/CJS dual-package auditor flagging wrong ''types'' key order in package.json exports, dual-package stateful singleton splits, CJS dirname/require in .mjs, extensionless relative ESM imports, and unreachable branches after ''default'', with an exports builder.'
+  zh: '零 Token Node.js ESM / CJS 双包陷阱审计器：揪出 package.json exports 中 types 排在 import/default 后面失效、双包并存导致单例状态分裂、在 ESM 里误用 CJS dirname/require、相对导入漏写扩展名及 default 提前截断后续条件，并生成规范 exports。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-esm-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-esm-doctor/releases/download/v0.1.0/dsh-esm-doctor-0.1.0.tgz
