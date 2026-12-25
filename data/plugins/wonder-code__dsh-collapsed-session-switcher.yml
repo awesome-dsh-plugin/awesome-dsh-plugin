@@ -1,0 +1,6 @@
+url: https://github.com/wonder-code/dsh-collapsed-session-switcher
+name: wonder-code/dsh-collapsed-session-switcher
+category: session
+description:
+  en: Adds a grouped, recency-ordered session dropdown beside New Session when the left sidebar is collapsed, highlights the current conversation, and keeps the dropdown visible after switching.
+  zh: 左侧边栏收起时，在「新建会话」按钮右侧提供按工作区分组、组内按最近更新时间排序的会话下拉框，高亮当前会话，切换后入口保持显示。
