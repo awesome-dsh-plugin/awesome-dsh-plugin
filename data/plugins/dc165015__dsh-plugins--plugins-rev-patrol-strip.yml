@@ -1,0 +1,6 @@
+url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/rev-patrol-strip
+name: dc165015/dsh-plugins#rev-patrol-strip
+category: ui
+description:
+  en: Adds a live A-share stock patrol status strip to DSH session headers, reading local intraday patrol outputs.
+  zh: 在 DSH 会话顶部显示个股盘中巡查状态条，读取本地盘中巡查产物并自动刷新。
