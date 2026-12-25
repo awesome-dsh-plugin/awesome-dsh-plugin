@@ -1,0 +1,6 @@
+url: https://github.com/caticat/dsh-session-manager
+name: caticat/dsh-session-manager
+category: session
+description:
+  en: DeepSeek Harness session manager with session and workspace search, alphabetical ordering, permanent session and workspace-data deletion, and reversible sidebar archive hiding for workspaces.
+  zh: DeepSeek Harness 会话管理插件，整合会话与工作区搜索、按名称排序、会话与工作区数据永久删除，并支持可恢复的工作区侧栏归档隐藏。
