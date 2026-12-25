@@ -1,0 +1,6 @@
+url: https://github.com/o-O-0-0/dsh-approval-insight
+name: o-O-0-0/dsh-approval-insight
+category: ui
+description:
+  en: "Adds step context, a concise summary of visible reasoning, and optional on-click AI consequence estimates to approval cards without changing approval decisions."
+  zh: "在审批卡中显示步骤上下文、精简的可见思考摘要，并可按需生成 AI 后果推测，不改变审批决定。"
