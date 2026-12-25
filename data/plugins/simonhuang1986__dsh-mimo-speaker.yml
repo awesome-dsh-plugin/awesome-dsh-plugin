@@ -1,0 +1,6 @@
+url: https://github.com/simonhuang1986/dsh-mimo-speaker
+name: simonhuang1986/dsh-mimo-speaker
+category: voice
+description:
+  en: Adds a read-aloud button to finalized assistant replies in DeepSeek Harness. It synthesizes speech with the Xiaomi MiMo mimo-v2.5-tts model and a selectable preset voice, offers an optional auto-read toggle that is off by default, and provides a mimo_speaker model tool that writes audio files. The plugin reads its API key only from the XIAOMI_API_KEY process environment variable.
+  zh: 为 DeepSeek Harness 的已定稿助手回复添加朗读按钮。使用小米 MiMo mimo-v2.5-tts 模型与可选预置音色合成语音，提供默认关闭的自动播报开关，以及生成音频文件的 mimo_speaker 模型工具。插件只从进程环境变量 XIAOMI_API_KEY 读取 API Key。
