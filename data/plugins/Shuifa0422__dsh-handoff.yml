@@ -1,0 +1,6 @@
+url: https://github.com/Shuifa0422/dsh-handoff
+name: Shuifa0422/dsh-handoff
+category: session
+description:
+  en: 'Hand off a long task to a fresh session via the composer "Handoff" button, /handoff [--cwd DIR] [note], or the dsh_handoff_start agent tool. The current model writes a structured brief (goals, constraints, progress, decisions, next steps) in a one-off stream that does not pollute the old session; the plugin deterministically extracts a file ledger, tool timeline, attachments and readable transcript from the raw session log into a local handoff package. It blocks while background jobs or running subagents are active, supports cross-directory handoff, inherits the model selection, sends the handoff brief as the first message and opens the new session. Its HTTP route has no DSH access check, so a web page open in your browser could call it.'
+  zh: '通过输入框右侧「交接」按钮、/handoff [--cwd 目标目录] [补充说明] 或 dsh_handoff_start 工具把长任务交给新会话：由当前模型用一次性流式调用撰写目标/约束/进度/决策/下一步简报，不污染旧会话；插件从原始会话日志精确提取文件账本、工具时间线、聊天附件副本与可读记录，生成交接包。存在运行中的后台任务或子代理时会先拦下，支持跨目录交接、继承模型选择、发送接手消息并自动跳转新会话。其 HTTP 路由没有 DSH 访问检查，浏览器中打开的网页也可能调用它。'
