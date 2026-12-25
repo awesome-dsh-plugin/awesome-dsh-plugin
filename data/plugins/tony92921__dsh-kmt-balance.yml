@@ -1,6 +1,0 @@
-url: https://github.com/tony92921/dsh-kmt-balance
-name: tony92921/dsh-kmt-balance
-category: usage
-description:
-  en: Shows Kuaimitu balance, API keys and 30-day token usage and spending charts in DeepSeek Harness.
-  zh: 在 DeepSeek Harness 中显示快米兔余额、API Key 管理与近 30 天 token 用量和消费折线图。
