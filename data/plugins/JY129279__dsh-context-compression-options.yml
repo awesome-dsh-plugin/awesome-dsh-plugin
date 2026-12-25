@@ -2,6 +2,6 @@ url: https://github.com/JY129279/dsh-context-compression-options
 name: JY129279/dsh-context-compression-options
 category: session
 description:
-  en: Rebuilds DSH context on compaction from a local priority board with per-input overrides, pre-compression snapshots and expiry reminders, and same-session rollback to a plugin-frozen restoration card.
-  zh: 按本地优先级榜重建 DSH 压缩后的上下文，支持逐条手动纠偏、压缩前快照与到期提醒，并在同一会话把活跃上下文恢复到插件冻结的恢复卡（非原生逐消息无损还原）。
+  en: Rebuilds compacted DSH context from a retention-priority board with per-input grading, notes and locate, pre-compression snapshots, same-session rollback to a restored priority card, and checksum-verified updates hot-loaded by DSH HMR.
+  zh: 在 DSH 会话中按保留优先级榜重建压缩后上下文：可信用户输入可逐条定级、备注和定位；压缩前独立存档；支持同会话回退到重建恢复卡（非原生逐消息无损还原），以及核对摘要与包身份后由 HMR 热加载官方稳定更新。
 tarball: https://github.com/JY129279/dsh-context-compression-options/releases/latest/download/dsh-context-compression-options-latest.tgz
