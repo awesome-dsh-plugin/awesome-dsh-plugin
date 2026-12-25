@@ -1,0 +1,7 @@
+url: https://github.com/MUHAO0908/dsh-anime-whale
+name: MUHAO0908/dsh-anime-whale
+category: fun
+icon: https://raw.githubusercontent.com/MUHAO0908/dsh-anime-whale/main/assets/icon-180.png
+description:
+  en: "A hand-drawn whale pet resting on a blank chat's composer edge: gentle water ripples drift continuously along the top of the input box, and a native-style fish button in the upper right shows your fish-food stock. Each click throws a fish; the whale leaps in from either direction to catch it with an open mouth, with small water beads at entry. Fish are earned automatically from cumulative account token usage: 1 fish per 1,000,000 tokens."
+  zh: "对话框鲸鱼宠物：一只趴在空白新对话输入框上沿的手绘鲸鱼。水面常驻轻柔的微波；右上角的原生风格小鱼按钮显示鱼食库存，每点一次立即抛出一条鱼，鲸鱼会从左或右随机方向跃起、张口接住小鱼，入水时带少量小水珠。喂食无需额外 API Key，每累计消耗 1,000,000 Token 自动增加 1 条鱼食，库存持久化、无上限。"
