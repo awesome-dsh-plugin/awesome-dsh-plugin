@@ -1,0 +1,7 @@
+url: https://github.com/CG-2334/dsh-pec-cg/tree/main/work
+name: CG-2334/dsh-pec-cg#work
+category: remote
+description:
+  en: 'Phone gateway for DSH: pairs by QR or 6-digit code, controls sessions and models, uploads photos and files, and queues follow-ups while a turn runs.'
+  zh: '手机远程控制电脑上的 DSH：扫码或输入 6 位配对码连接，支持会话与模型控制、拍照/相册/文件上传，任务运行中可排队插话。'
+icon: https://raw.githubusercontent.com/CG-2334/dsh-pec-cg/main/market/icons/dsh-pec-cn.png
