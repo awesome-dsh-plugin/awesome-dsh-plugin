@@ -1,0 +1,6 @@
+url: https://github.com/dengzhiheng666/dsh-contextual-followups
+name: dengzhiheng666/dsh-contextual-followups
+category: ui
+description:
+  en: Adds a follow-up suggestion card below the latest completed answer, with one-click send, ask-all, regenerate and dismiss.
+  zh: 在最新一条已完成的回答下方显示推荐追问卡片，支持单击发送、全都问、换一批和本轮隐藏。
