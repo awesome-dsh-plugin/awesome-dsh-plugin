@@ -1,0 +1,6 @@
+url: https://github.com/ingk888766-cloud/dsh-ondemand-tools
+name: ingk888766-cloud/dsh-ondemand-tools
+category: tools
+description:
+  en: 'Hides selected tool families in a session by default to cut per-turn tool-schema tokens, reveals them when task keywords hit (no model call), and lets the model reveal or re-hide them through the lazy_tools toolbox.'
+  zh: '把会话里选定的工具家族默认隐藏以省下每轮工具定义的 token；任务关键词命中时自动放回（不调用模型），也可用 lazy_tools 工具箱手动开关、查统计与路由预览。'
