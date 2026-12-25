@@ -2,5 +2,5 @@ url: https://github.com/buorobuoromy/dsh-local-model-launcher
 name: buorobuoromy/dsh-local-model-launcher
 category: model
 description:
-  en: Controls a local model service through existing PowerShell start and stop scripts using three slash commands and a local_model_launcher tool for start, status, and stop.
-  zh: 把已有的 PowerShell 启停脚本封装成三个斜杠命令和一个 local_model_launcher 工具，用于启动、查看状态和停止本地模型服务。
+  en: Adds a top-bar power switch to DSH sessions that starts, stops, and checks local LM Studio and optional Ollama services through existing workspace PowerShell scripts, backed by a local HTTP bridge for status, start, and stop.
+  zh: 在 DSH 会话右上角添加电源开关，通过工作区内已有的 PowerShell 脚本启停并检查本地 LM Studio 与可选 Ollama 服务，并由本机 HTTP 桥接提供状态、启动和停止操作。
