@@ -1,0 +1,6 @@
+url: https://github.com/rainbow1061/c-drive-monitor
+name: rainbow1061/c-drive-monitor
+category: ui
+description:
+  en: Monitors the Windows C: drive inside DeepSeek Harness with local capacity snapshots, historical growth charts, per-process write-activity candidates, and configurable low-space and rapid-growth alerts.
+  zh: 在 DeepSeek Harness 中监控 Windows C 盘：保存容量历史快照、查看增长曲线与进程写入活跃线索，并支持可配置的低空间与快速增长预警。
