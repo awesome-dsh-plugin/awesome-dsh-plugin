@@ -1,0 +1,6 @@
+url: https://github.com/tom143tc/dsh-conversation-mindmap
+name: tom143tc/dsh-conversation-mindmap
+category: session
+description:
+  en: "Conversation mind map in a session tab with turn nodes, drag-to-link parent relationships, islands, manual and AI grouping, zoom, and automatic links for subagent returns."
+  zh: "在会话页签里把对话轮次整理成脑图：可拖线改父子关系、保留孤岛、自动收束与 AI 归纳，并把子智能体回执自动续接到发起轮次。"
