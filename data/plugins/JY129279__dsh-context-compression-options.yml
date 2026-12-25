@@ -2,6 +2,6 @@ url: https://github.com/JY129279/dsh-context-compression-options
 name: JY129279/dsh-context-compression-options
 category: session
 description:
-  en: Rebuilds compacted DSH context from a retention-priority board with per-input grading, notes and locate, plus hover previews of the redacted content each S/A/B/C/D grade would actually retain. Freezes independent pre-compression snapshots and supports same-session rollback to a restored card. Checksum-verified official updates are hot-loaded by DSH HMR with visible status results, legible primary actions and accurate per-update completion times.
-  zh: 在 DSH 会话中按保留优先级榜重建压缩后上下文：可信用户输入可逐条定级、备注和定位；悬停或聚焦榜头 S/A/B/C/D 即可查看该级实际保留的脱敏内容、预算省略与回退排除。压缩前独立存档；支持同会话回退到重建恢复卡（非原生逐消息无损还原）。核对摘要、包身份与 GitHub 资产摘要后由 HMR 热加载官方稳定更新，检查结果清晰可见，主操作高对比可读，每次热更新记录自己的接管与完成时间。
+  en: Rebuilds compacted DSH context from a retention-priority board with per-input grading, notes and locate, plus hover previews of the redacted content each S/A/B/C/D grade would actually retain. Hover labels have a locally persisted opacity slider (20-100%). Freezes independent pre-compression snapshots and supports same-session rollback to a restored card. Checksum-verified official updates are hot-loaded by DSH HMR with visible status results, legible primary actions and accurate per-update completion times.
+  zh: 在 DSH 会话中按保留优先级榜重建压缩后上下文：可信用户输入可逐条定级、备注和定位；悬停或聚焦榜头 S/A/B/C/D 即可查看该级实际保留的脱敏内容、预算省略与回退排除，并可用标签顶部的滑杆实时调整整张悬停标签的不透明度（20%–100%，本机记忆，可恢复默认）。压缩前独立存档；支持同会话回退到重建恢复卡（非原生逐消息无损还原）。核对摘要、包身份与 GitHub 资产摘要后由 HMR 热加载官方稳定更新，检查结果清晰可见，主操作高对比可读，每次热更新记录自己的接管与完成时间。
 tarball: https://github.com/JY129279/dsh-context-compression-options/releases/latest/download/dsh-context-compression-options-latest.tgz
