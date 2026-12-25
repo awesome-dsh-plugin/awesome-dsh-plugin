@@ -1,0 +1,7 @@
+url: https://github.com/Raysnows/dsh-agent-pro
+name: Raysnows/dsh-agent-pro
+category: workflow
+icon: https://raw.githubusercontent.com/Raysnows/dsh-agent-pro/main/assets/icons/L-team-nodes-256.png
+description:
+  en: 'Multi-agent team orchestration, task boards, group chat, experience memory, and two PTC-optimized agent presets (Qianyu and Yuansheng).'
+  zh: 'DeepSeek Harness 多 Agent 协作与记忆插件：团队编队派活、任务板与群聊、经验库记忆，以及按 PTC 程序化调用优化的渊声与浅语预设。'
