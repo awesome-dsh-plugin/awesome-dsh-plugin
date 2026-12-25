@@ -1,0 +1,7 @@
+url: https://github.com/narutokz101/dsh-peak-hours-timeline
+name: narutokz101/dsh-peak-hours-timeline
+category: usage
+description:
+  en: 'Adds a billing-clock strip under the message composer: the current DeepSeek rate window, the deepseek-flash output price right now, a 24-hour timeline with the peak windows shaded and a marker at the current time, and a countdown to the next switch. Opening it gives a one-line verdict on whether waiting pays off, a seven-day outlook of mini timelines where each day''s peak hours are labelled and clickable, and the full peak and off-peak price table for deepseek-flash and deepseek-v4-pro. Peak is Beijing time 09:00-12:00 and 14:00-18:00 Monday to Friday, excluding Chinese public holidays; holidays are covered through 2027 and the panel warns once that data runs out. Client-only, no network requests, no session data.'
+  zh: '在消息输入框下方加一条计费时钟：当前 DeepSeek 计费时段、deepseek-flash 的实时输出单价、把高峰区间着色的 24 小时时间轴与当前时刻游标，以及距下次切换的倒计时。点开有一条「要不要等到非高峰」的结论、七列迷你时间轴组成的未来七天视图（每列标出当天高峰时长，可点选切换详情），以及 deepseek-flash 与 deepseek-v4-pro 的完整峰谷价目表。高峰为北京时间周一至周五 9:00–12:00、14:00–18:00，不含中国法定节假日；节假日覆盖到 2027 年，覆盖期结束后面板会提示。纯客户端，不发网络请求、不读会话数据。'
+icon: https://raw.githubusercontent.com/narutokz101/dsh-peak-hours-timeline/main/assets/icon-180.png
