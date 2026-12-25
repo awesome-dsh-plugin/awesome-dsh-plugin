@@ -1,0 +1,8 @@
+url: https://github.com/bigbigtooth/DSH-Skill-Tracer
+name: bigbigtooth/DSH-Skill-Tracer
+category: ui
+description:
+  en: Adds a read-only Skill Tracer tab that reconstructs each skill run from existing session events and shows its status, stages, tool steps, timings, inputs, outputs and artifacts, including PTC sub-calls.
+  zh: 在会话标签栏增加只读的 Skill 追踪页，从现有会话事件还原每次 skill 运行，展示状态、阶段、工具步骤、耗时、输入输出与产物，包含 PTC 子调用。
+icon: https://raw.githubusercontent.com/bigbigtooth/DSH-Skill-Tracer/main/assets/icon-512.png
+tarball: https://github.com/bigbigtooth/DSH-Skill-Tracer/releases/download/v0.7.2/dsh-skill-tracer-0.7.2.tgz
