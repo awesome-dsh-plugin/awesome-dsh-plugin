@@ -1,0 +1,7 @@
+url: https://github.com/604750619-arch/dsh-recent-work-sort
+name: 604750619-arch/dsh-recent-work-sort
+category: ui
+description:
+  en: Adds first-step Recent work sorting to the macOS Apple Silicon workspace sidebar in DSH 0.3.0-rc.5.
+  zh: 为 macOS Apple Silicon 上的 DSH 0.3.0-rc.5 侧栏增加按会话首步时间排列的「最近工作」排序。
+tarball: https://github.com/604750619-arch/dsh-recent-work-sort/releases/download/v0.1.0/dsh-recent-work-sort-0.1.0.tgz
