@@ -1,0 +1,7 @@
+url: https://github.com/Twofruitsgrape/dsh-omnia
+name: Twofruitsgrape/dsh-omnia
+category: agi
+icon: https://raw.githubusercontent.com/Twofruitsgrape/dsh-omnia/main/assets/icon-180.png
+description:
+  en: Orchestrates 21 local coding agents (DSH, Claude Code, Codex, Pi, OpenCode, Gemini CLI, Antigravity, CodeBuddy, Qoder, Kimi, Qwen, Copilot, Cursor, Kiro, Goose, Cline, Factory Droid, Junie, OpenClaw, Hermes, Aider) and custom ACP/CLI agents with parallel team workflows, isolated Git worktrees, delta context handoff, global updates, and a local token usage heatmap.
+  zh: 统一接入并调度 21 个本地 AI Coding Agent 及自定义 ACP/CLI Agent，支持团队并行协作、分工确认门控、Git 工作树写隔离、增量上下文交接、全局安装更新与纯本地 Token 用量热力图。
