@@ -2,5 +2,5 @@ url: https://github.com/exoticknight/dsh-system1
 name: exoticknight/dsh-system1
 category: tools
 description:
-  en: 'Connect multiple decision providers and models through one interface: Jev via TypeSafe, Clef via Cloudflare, Drex via Nace, Decider via meraGPT, self-hosted Laya, and compatible custom providers. Agents and plugins can classify content, filter candidates, score against criteria, or locate objects in images, then use structured results in their workflows.'
-  zh: '用同一接口接入多种决策提供商与模型：在线可选 TypeSafe 提供的 Jev、Cloudflare 提供的 Clef、Nace 提供的 Drex、meraGPT 提供的 Decider 1；本地可连接 Laya，也支持兼容的自定义 provider。Agent 和插件可用它进行内容分类、候选筛选、按标准评分或图片定位，再用结构化结果继续自己的流程。'
+  en: 'Structured model decisions, evidence localization and typed text extraction; supported inputs and local or hosted inference depend on the operation and model.'
+  zh: '提供结构化模型决策、证据定位和类型化文本字段提取；输入类型及本地或云端推理由操作与模型决定。'
