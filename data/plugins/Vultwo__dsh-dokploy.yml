@@ -1,0 +1,6 @@
+url: https://github.com/Vultwo/dsh-dokploy
+name: Vultwo/dsh-dokploy
+category: dev
+description:
+  en: 'Unofficial Dokploy integration for DeepSeek Harness: one tool for fleet health, deployment status, TLS checks, and confirmed deploys.'
+  zh: 'DeepSeek Harness 的非官方 Dokploy 集成：用一个工具提供整体应用健康检查、部署状态、TLS 证书检查和需显式确认的部署。'
