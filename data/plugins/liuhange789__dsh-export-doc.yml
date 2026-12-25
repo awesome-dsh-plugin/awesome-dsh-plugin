@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-export-doc
+name: liuhange789/dsh-export-doc
+category: tools
+description:
+  en: 'Export a conversation to a real Word (.docx), Markdown or plain-text file with headings, lists, tables and fenced code blocks kept — one button in the session header.'
+  zh: '把对话导出为真正的 Word（.docx）、Markdown 或纯文本，标题、列表、表格与代码块全部保留；会话头一个按钮即可完成。'
