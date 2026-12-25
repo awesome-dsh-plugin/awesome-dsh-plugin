@@ -1,0 +1,8 @@
+url: https://github.com/Wong-SiuMing/dsh-context-router
+name: Wong-SiuMing/dsh-context-router
+category: tools
+description:
+  en: Selects third-party tools, MCP tools and skill summaries for each request, carries relevant tools across follow-ups and shows estimated input token savings in Standard and PTC modes.
+  zh: 按每轮任务筛选第三方插件工具、MCP 工具和技能摘要，追问时保留相关能力，并在标准和 PTC 模式下显示预计节省的输入 token。
+icon: https://raw.githubusercontent.com/Wong-SiuMing/dsh-context-router/main/docs/icon.png
+tarball: https://github.com/Wong-SiuMing/dsh-context-router/releases/download/v0.14.0/dsh-context-router-0.14.0.tgz
