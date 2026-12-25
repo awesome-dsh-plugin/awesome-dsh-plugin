@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/aigc-check-ai-detector-aigccheck/tree/main/packages/harness
-name: gifts1912/aigc-check-ai-detector-aigccheck#论文AI率-AIGC检测-论文改写
-category: docs
-description:
-  en: 'AIGC Check & AI Detector · AigcCheck: checks a Chinese thesis or paper (.docx, Markdown) for AI-written text on your computer, paragraph by paragraph, marks the reasons in the text, and has your own model rewrite the risky paragraphs while citation marks, numbers, equations and terms are verified. Exports Word with its formatting kept. A local estimate, not an official detection report.'
-  zh: '论文AI率自查与论文改写 · AigcCheck：毕业论文交稿前自查AI率，在本机逐段做AIGC检测，标出像AI写的段落和具体原因；高风险段落交给你正在用的模型做学术改写、去AI味，引用标号、数字、公式和术语逐项核对，改完再做一次AI率检测；导出保留原格式的 Word、修订版和自查报告。结果是本机估算，不是知网、维普等平台的检测结果，论文不上传。'
-icon: https://raw.githubusercontent.com/gifts1912/aigc-check-ai-detector-aigccheck/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/aigc-check-ai-detector-aigccheck/releases/download/v0.1.4/dsh-aigc-check-ai-detector-aigccheck-0.1.4.tgz
