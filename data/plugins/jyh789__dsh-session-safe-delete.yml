@@ -1,0 +1,7 @@
+url: https://github.com/jyh789/dsh-session-safe-delete
+name: jyh789/dsh-session-safe-delete
+category: session
+description:
+  en: 'Adds a Delete session action with a 10-day recycle bin: running work is cancelled and loaded sessions are gated before files move to the bin, and entries can be restored with their workspace position and archive or pin state.'
+  zh: '为会话行加入“删除会话”和 10 天回收站：运行中的回合先取消、已加载会话先门控，再移入回收站；可在回收站恢复会话及其原工作区位置、归档或置顶状态。'
+tarball: https://github.com/jyh789/dsh-session-safe-delete/releases/download/v1.2.0/dsh-session-safe-delete-1.2.0.tgz
