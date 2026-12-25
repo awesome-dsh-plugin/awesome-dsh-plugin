@@ -1,0 +1,6 @@
+url: https://github.com/chendefan/dsh-conversation-typography
+name: chendefan/dsh-conversation-typography
+category: ui
+description:
+  en: 'Refines assistant reply typography and adds a setting to adjust conversation content width in DeepSeek Harness.'
+  zh: '优化助手回复的排版，并提供一个调节对话内容宽度的设置。'
