@@ -1,0 +1,7 @@
+url: https://github.com/vector4wang/dsh-multirole-kanban
+name: vector4wang/dsh-multirole-kanban
+category: ui
+icon: https://raw.githubusercontent.com/vector4wang/dsh-multirole-kanban/main/docs/images/icon-180.png
+description:
+  en: 'Dual-mode (Round-Robin parallel board & @mention serial group chat) multi-role AI panel in the DSH sidebar: customize roles and prompts, assign per-role DSH models, stream Markdown with collapsible reasoning and token stats, run moderator synthesis, export Markdown, load preset role packs, and persist state on Host. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 侧边栏双模式（轮流回答并行看板 & @ 点名串行群聊）多角色 AI 协作面板：支持自定义角色与引导词、按角色绑定 DSH 可用模型、流式 Markdown 与可折叠思考过程及用量统计、主持人综合总结、导出 Markdown、预设角色包与 Host 端持久化。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-circuit-doctor
+name: MeliodasYa/dsh-circuit-doctor
+category: dev
+description:
+  en: 'Zero-token circuit breaker, bulkhead and load-shedding auditor flagging unbounded 5xx retry loops, missing short-circuit breakers, unthrottled concurrency fan-outs, missing degraded fallbacks, and half-open probe stampedes, with a state-machine Circuit Breaker generator.'
+  zh: '零 Token 熔断器、舱壁隔离与限流降级审计器：揪出对 5xx 无限死重试的雪崩循环、远端调用缺失熔断快失败、无并发信号量舱壁控制、降级路径缺失以及半开试探放量风暴，并生成 CLOSED/OPEN/HALF_OPEN 状态机熔断器。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-circuit-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-circuit-doctor/releases/download/v0.1.0/dsh-circuit-doctor-0.1.0.tgz

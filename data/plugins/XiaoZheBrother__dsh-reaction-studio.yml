@@ -1,0 +1,6 @@
+url: https://github.com/XiaoZheBrother/dsh-reaction-studio
+name: XiaoZheBrother/dsh-reaction-studio
+category: vision
+description:
+  en: Follow video scenes, choose when to speak or pause, and render an offline reaction video with voice, subtitles, and Live2D.
+  zh: 让智能体跟随剧情，自主决定何时开口或暂停，离线合成带配音、字幕和 Live2D 的陪看视频。

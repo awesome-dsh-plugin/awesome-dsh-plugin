@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-cpp-mem-shield
+name: MeliodasYa/dsh-cpp-mem-shield
+category: security
+description:
+  en: 'Zero-token C and C++ memory-safety auditor flagging gets/strcpy/sprintf buffer overflows, system()/popen() injection, format-string printf(buf), weak rand() security randomness, and unchecked memcpy, with hardened CMake/GCC/Clang sanitizer flags.'
+  zh: '零 Token C/C++ 内存安全与编译加固审计器：揪出 gets/strcpy/strcat/sprintf 无界缓冲区溢出、system()/popen() 命令注入、格式化字符串 printf(buf) 漏洞、用弱随机 rand() 生成安全凭据及高危编译选项缺失，并生成 CMake 加固标志。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cpp-mem-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-cpp-mem-shield/releases/download/v0.1.0/dsh-cpp-mem-shield-0.1.0.tgz

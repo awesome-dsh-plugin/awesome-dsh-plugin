@@ -1,0 +1,8 @@
+url: https://github.com/CMD128/dsh-super-assistant
+name: CMD128/dsh-super-assistant
+category: workflow
+description:
+  en: Delegate tasks across DSH Web workspaces, track progress and receive results in the original conversation, with searchable Markdown notes.
+  zh: 在 DSH Web 主会话中跨工作区交办任务、跟踪进度、接收结果，并检索本地 Markdown 笔记。
+icon: https://raw.githubusercontent.com/CMD128/dsh-super-assistant/main/assets/icon.png
+tarball: https://github.com/CMD128/dsh-super-assistant/releases/download/v0.8.0-alpha.6.1/dsh-gw-assistant-0.8.0-alpha.6.1.tgz

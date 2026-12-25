@@ -1,0 +1,7 @@
+url: https://github.com/Kathris612/dsh-translateConveniently
+name: Kathris612/dsh-translateConveniently
+category: ui
+tarball: https://github.com/Kathris612/dsh-translateConveniently/releases/download/v1.0.0/dsh-translateconveniently-1.0.0.tgz
+description:
+  en: A Chinese-English translation page in the DSH sidebar with side-by-side results, numbered senses for single words, Enter to translate, clear, history and read-aloud for English.
+  zh: 在 DSH 左侧栏提供中英互译页面，原文与译文并排显示，单词列出主要义项，支持回车翻译、一键清空、翻译记录与英文朗读。

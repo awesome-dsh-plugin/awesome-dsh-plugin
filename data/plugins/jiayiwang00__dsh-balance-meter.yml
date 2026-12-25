@@ -1,0 +1,7 @@
+url: https://github.com/jiayiwang00/dsh-balance-meter
+name: jiayiwang00/dsh-balance-meter
+category: usage
+description:
+  en: Displays DeepSeek account balance, estimated per-turn model cost, session usage history, and a top-up shortcut below the chat input.
+  zh: 在对话输入框下方显示 DeepSeek 账户余额、单轮模型费用估算、会话用量历史和快捷充值入口。
+tarball: https://github.com/jiayiwang00/dsh-balance-meter/releases/download/v0.1.2/dsh-balance-meter-0.1.2.tgz

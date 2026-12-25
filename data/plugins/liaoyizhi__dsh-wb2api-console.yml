@@ -1,0 +1,7 @@
+url: https://github.com/liaoyizhi/dsh-wb2api-console
+name: liaoyizhi/dsh-wb2api-console
+category: model
+icon: https://raw.githubusercontent.com/liaoyizhi/dsh-wb2api-console/main/assets/icon-180.png
+description:
+  en: Shows a local WorkBuddy gateway status dot and account usage overview in DSH, with actionable disabled-account reasons, and registers a WorkBuddy model provider with selectable, sortable models and custom display names.
+  zh: 在 DSH 中显示本机 WorkBuddy 网关状态圆点与账号用量概览，账号禁用时显示可操作的原因，并注册 WorkBuddy 模型 provider，支持勾选、排序和自定义模型显示名。

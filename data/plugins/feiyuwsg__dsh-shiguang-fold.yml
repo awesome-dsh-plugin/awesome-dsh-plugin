@@ -1,0 +1,6 @@
+url: https://github.com/feiyuwsg/dsh-shiguang-fold
+name: feiyuwsg/dsh-shiguang-fold
+category: session
+description:
+  en: Folds finished conversations into model-written summary blocks, with reminders, expiry by age, and renewal when a block is mentioned again.
+  zh: 把已经结束的旧对话压成模型自己写的摘要块，带提醒、到期遗忘和提及续期。

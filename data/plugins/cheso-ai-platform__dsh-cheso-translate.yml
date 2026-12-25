@@ -2,6 +2,6 @@ url: https://github.com/cheso-ai-platform/dsh-cheso-translate
 name: cheso-ai-platform/dsh-cheso-translate
 category: tools
 description:
-  en: Translate PDF files, images, HTML and Markdown with Cheso in DeepSeek Harness chat, then preview or download the results.
-  zh: 在 DeepSeek Harness 对话中使用 Cheso 翻译 PDF、图片、HTML 和 Markdown，并预览或下载译文。
+  en: Cheso File Translator supports research papers, PDFs, images, HTML, Markdown, and other formats. Once the translation is ready, you can preview it in the right sidebar and download the translated file.
+  zh: Cheso 文件翻译工具，支持论文翻译、pdf翻译、图片翻译 和 HTML、Markdown 等文件翻译。完成后可在右侧栏预览，下载译文。
 icon: https://raw.githubusercontent.com/cheso-ai-platform/dsh-cheso-translate/main/assets/icon-512.png
