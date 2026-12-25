@@ -1,0 +1,5 @@
+url: https://github.com/AchatesRay/dsh-workspace-auto-sort
+name: AchatesRay/dsh-workspace-auto-sort
+category: ui
+description:
+  en: Keeps the workspace sidebar ordered by the newest activity under each workspace, pinning manually dragged workspaces until they receive fresh activity.
