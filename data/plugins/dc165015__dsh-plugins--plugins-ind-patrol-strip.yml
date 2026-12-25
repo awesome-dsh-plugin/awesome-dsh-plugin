@@ -1,0 +1,6 @@
+url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/ind-patrol-strip
+name: dc165015/dsh-plugins#ind-patrol-strip
+category: ui
+description:
+  en: Adds a live A-share sector patrol status strip to the top of DSH sessions, reading local sector patrol data.
+  zh: 在 DSH 会话顶部显示中观板块巡查状态条，读取本地板块巡检数据并自动刷新。
