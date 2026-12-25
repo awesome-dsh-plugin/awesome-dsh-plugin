@@ -1,0 +1,6 @@
+url: https://github.com/KratosLee-6/dsh-plugin-jithub
+name: KratosLee-6/dsh-plugin-jithub
+category: ui
+description:
+  en: 'Adds a sidebar storefront for browsing a bundled snapshot of 404 open-source desktop apps by category, searching that catalog or public GitHub repositories, viewing live release metadata, opening official GitHub download links, and keeping local favorites. An optional AI picking board sends your stated need to the configured DSH default model, which streams a 1–3 app shortlist from catalog candidates.'
+  zh: '在侧栏加入开源应用商店：内置 404 款桌面应用快照，可按分类浏览、搜索目录或公开 GitHub 仓库、查看实时 Release 信息并跳转 GitHub 官方下载链接；收藏保存在浏览器本地。另有可选的 AI 选品台，把你的需求交给已配置的 DSH 默认模型，从目录候选中流式生成 1–3 款应用的选品单。'

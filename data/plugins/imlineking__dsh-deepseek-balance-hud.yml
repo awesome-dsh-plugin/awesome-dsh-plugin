@@ -1,0 +1,8 @@
+url: https://github.com/imlineking/dsh-deepseek-balance-hud
+name: imlineking/dsh-deepseek-balance-hud
+category: usage
+tarball: https://github.com/imlineking/dsh-deepseek-balance-hud/releases/download/v1.0.0/dsh-deepseek-balance-hud-1.0.0.tgz
+icon: https://raw.githubusercontent.com/imlineking/dsh-deepseek-balance-hud/main/assets/icon-180.png
+description:
+  en: Floating HUD widget that shows the DeepSeek API balance from the key already stored in DSH, with refresh interval, low-balance warning, currency and language settings.
+  zh: 悬浮 HUD 组件，使用 DSH 中已保存的 DeepSeek 密钥显示 API 余额，可设置刷新间隔、低余额预警、货币和界面语言。

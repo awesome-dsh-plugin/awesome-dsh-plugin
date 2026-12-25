@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-supabase
+name: Stijnus/dsh-supabase
+category: tools
+description:
+  en: "Connects DeepSeek Harness to Supabase's hosted MCP server with OAuth sign-in (no personal access token), the official supabase and supabase-postgres-best-practices agent skills, and a live settings form for project scope, read-only mode, feature groups, tool loading and skills."
+  zh: "把 DeepSeek Harness 连接到 Supabase 托管的 MCP 服务器：支持 OAuth 登录（无需个人访问令牌），附带官方 supabase 与 supabase-postgres-best-practices 智能体技能，并提供可设置项目范围、只读模式、功能组、工具加载和技能开关的实时设置表单。"

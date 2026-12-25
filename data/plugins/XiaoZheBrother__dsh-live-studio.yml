@@ -1,0 +1,6 @@
+url: https://github.com/XiaoZheBrother/dsh-live-studio
+name: XiaoZheBrother/dsh-live-studio
+category: vision
+description:
+  en: Run a Live2D stage with spoken replies to Bilibili live chat and a running tally of model usage and gifts.
+  zh: 在 Live2D 舞台上用语音回复 B 站直播弹幕，查看模型消耗和收到的礼物。

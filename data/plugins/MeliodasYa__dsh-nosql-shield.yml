@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-nosql-shield
+name: MeliodasYa/dsh-nosql-shield
+category: security
+description:
+  en: 'Zero-token NoSQL, Redis Lua and LDAP filter injection auditor for JS/TS and Python flagging uncoerced MongoDB operator objects, $where JavaScript execution, concatenated Redis EVAL scripts, unescaped RFC 4515 LDAP filters, and raw regex queries, with a sanitizer generator.'
+  zh: '零 Token NoSQL / Redis Lua / LDAP 注入审计器（JS/TS、Python）：揪出未转字符串直传 MongoDB 的 $ne/$gt 操作符对象、$where 服务端脚本、字符串拼接的 Redis EVAL Lua、未按 RFC 4515 转义的 LDAP 过滤器与裸正则查询，并生成安全清洗工具函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-nosql-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-nosql-shield/releases/download/v0.1.0/dsh-nosql-shield-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/Mng12345/reporter/tree/main/dsh-plugin
+name: Mng12345/reporter
+category: workflow
+description:
+  en: 'Adds visible three-line checkpoint reminders to every DSH session, including main chats, side conversations and subagents. Each session counts independently: after every N tool-using assistant replies, a reminder is inserted before the next model step. The default interval is 5 and can be changed in Settings → Reporter reminder. It only reminds; it does not block tools or verify compliance.'
+  zh: '对所有 DSH 会话生效（包括主对话、侧边对话与各级子 Agent）：每个会话独立计数，每满 N 轮带工具调用的助手回复，就在下一次模型回复前插入一条可见的三行检查点提醒，默认每 5 轮，可在「设置 → 汇报提醒」修改间隔。只提醒，不拦截工具，也不校验模型是否照做。'

@@ -1,0 +1,6 @@
+url: https://github.com/jiejie-only/dsh-test-progress
+name: jiejie-only/dsh-test-progress
+category: ui
+description:
+  en: Task Progress sidebar plugin for DSH that lets any multi-step task stream its target, steps, current step, findings and evidence through the test_progress tool into an auto-opening sidebar tab.
+  zh: DSH 右侧边栏「任务进度」插件：任意多步骤任务可通过 test_progress 工具实时写入目标、步骤、当前步骤、收获与证据，标签页自动打开并刷新。

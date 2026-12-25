@@ -1,0 +1,6 @@
+url: https://github.com/UncertaintyDeterminesYou4ndMe/dsh-reading-room
+name: UncertaintyDeterminesYou4ndMe/dsh-reading-room
+category: docs
+description:
+  en: 'Native-language reading panel for EPUB, PDF, TXT, Markdown and web articles: translates chapters with the configured host model and per-book glossaries, shows original text on tap or side by side, and imports PDFs in background worker threads with progress and cancel.'
+  zh: '用母语读原版书的面板：导入 EPUB、PDF、TXT、Markdown 和网页文章，用宿主已配好的模型按章精译并附译注与术语表，点击或双语对照看原文；PDF 在独立 worker 线程后台解析，带进度和取消。'

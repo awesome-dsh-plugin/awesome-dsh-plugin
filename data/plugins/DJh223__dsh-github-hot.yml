@@ -1,0 +1,6 @@
+url: https://github.com/DJh223/dsh-github-hot
+name: DJh223/dsh-github-hot
+category: ui
+description:
+  en: 'Right-sidebar GitHub hot panel for DeepSeek Harness: daily, weekly and monthly star-gain lists plus an all-time top list, with an AI-written Chinese intro on each card. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 右侧栏的 GitHub 热门面板：今日/本周/本月新增星榜与总榜，每张卡片可附 AI 生成的中文简介。注：注册了未接入 DSH 路由准入的 HTTP 路由。

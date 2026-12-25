@@ -1,0 +1,6 @@
+url: https://github.com/2221988052/dsh-launch-claude
+name: 2221988052/dsh-launch-claude
+category: usage
+description:
+  en: 'Adds a crab button that launches Claude Code sessions in the current workspace directory, with a pixel-aligned 16px-grid icon, bilingual locale metadata, and state display for running sessions. Note: registers HTTP routes without DSH route admission.'
+  zh: 添加一个螃蟹按钮，在当前工作目录启动 Claude Code 会话，带 16px 像素对齐蟹形图标、双语元数据与运行状态显示。注：注册了未接入 DSH 路由准入的 HTTP 路由。

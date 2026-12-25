@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-instructions
+name: sparkjokerben/dsh-instructions
+category: ui
+description:
+  en: Adds an Instructions tab to the conversation view that lists, previews and edits the AGENTS.md, CLAUDE.md and *.local.md files DSH loads for the current session, creates missing AGENTS.md files at allowed scopes, and shows the current session's committed system prompt read-only.
+  zh: 在对话视图增加「指令」页签，列出、预览并编辑当前会话加载的 AGENTS.md、CLAUDE.md 及 *.local.md 文件，在允许范围内创建缺失的 AGENTS.md，并只读查看当前会话已提交的系统提示词。

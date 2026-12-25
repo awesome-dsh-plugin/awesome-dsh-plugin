@@ -1,0 +1,8 @@
+url: https://github.com/liang-xinzi/dsh-prompt-nav
+name: liang-xinzi/dsh-prompt-nav
+category: ui
+description:
+  en: 'Lists every prompt you sent in the current DSH session in a floating panel; click to scroll to and highlight that message, with metadata, fork, history loading and Excel export.'
+  zh: '在悬浮面板里按顺序列出当前 DSH 会话的全部提示词，点击即可滚动定位并高亮该消息，附带元数据、Fork 派生、历史加载和 Excel 导出。'
+icon: https://raw.githubusercontent.com/liang-xinzi/dsh-prompt-nav/main/assets/icon-180.png
+tarball: https://github.com/liang-xinzi/dsh-prompt-nav/releases/download/v0.2.0/dsh-prompt-nav.tgz

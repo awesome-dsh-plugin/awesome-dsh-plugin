@@ -1,0 +1,7 @@
+url: https://github.com/Hefeizhang-doc/dsh-workspace-doctor
+name: Hefeizhang-doc/dsh-workspace-doctor
+category: ui
+description:
+  en: Detects moved, missing, or recycled DSH workspace folders and repairs or removes their registrations from a sidebar panel.
+  zh: 检测 DSH 工作区文件夹的移动、改名、进入回收站或路径失效，并在侧栏面板中更新原登记或清理失效记录。
+icon: https://raw.githubusercontent.com/Hefeizhang-doc/dsh-workspace-doctor/main/assets/icon-180.png

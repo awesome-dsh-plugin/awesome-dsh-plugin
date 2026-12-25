@@ -1,0 +1,6 @@
+url: https://github.com/222Cube/videokit
+name: 222Cube/videokit
+category: vision
+description:
+  en: Video inspection bundle for DSH with dHash keyframes, object tracking, OCR, 50 ms audio features, and a budget-aware adaptive scan mode.
+  zh: DSH 的视频巡检插件包：dHash 关键帧、目标跟踪、OCR、50ms 音频特征，并支持按预算分配的自适应抽帧。

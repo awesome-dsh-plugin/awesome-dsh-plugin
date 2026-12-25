@@ -1,0 +1,7 @@
+url: https://github.com/lzx6133-cloud-all/dsh-skydive-win
+name: lzx6133-cloud-all/dsh-skydive-win
+category: ui
+description:
+  en: 'Windows floating panel for DSH sessions: an independent conversation window with in-panel approvals and real-time voice control. Speak while a turn runs to steer it, or say stop for an instant halt. Cloud ASR (DeepSeek) first, local SenseVoice fallback, voice pack downloads on demand.'
+  zh: 'Windows 悬浮窗：独立会话窗口 + 卡片内授权 + 实时语音控制。任务执行中直接插话改方向，说停就立刻停；云端识别（DeepSeek）优先、本地 SenseVoice 兜底，语音包按需自动下载。'
+icon: https://raw.githubusercontent.com/lzx6133-cloud-all/dsh-skydive-win/main/whale-256.png

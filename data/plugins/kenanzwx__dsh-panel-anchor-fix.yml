@@ -3,5 +3,5 @@ name: kenanzwx/dsh-panel-anchor-fix
 category: ui
 tarball: https://github.com/kenanzwx/dsh-panel-anchor-fix/releases/download/v1.0.0/dsh-panel-anchor-fix-1.0.0.tgz
 description:
-  en: 'Composer panel anchor fix: keeps the session stats, token usage and context occupancy popovers above the input bar instead of drifting with the conversation scroll.'
-  zh: '底部参数窗口定位修复：把输入区下方「会话统计 / Token 用量 / 上下文已用」三个参数弹窗固定在输入栏上方，不再随对话滚动漂移。'
+  en: 'Composer panel anchor fix: keeps the session stats, token usage and context occupancy popovers above the input bar instead of drifting with the conversation scroll. Only needed before DSH 0.2.3-alpha.3; from that release the host anchors these panels natively.'
+  zh: '底部参数窗口定位修复：把输入区下方「会话统计 / Token 用量 / 上下文已用」三个参数弹窗固定在输入栏上方，不再随对话滚动漂移。仅 DSH 0.2.3-alpha.3 之前需要；该版本起宿主已原生修复。'

@@ -1,0 +1,7 @@
+url: https://github.com/gainflow-ai/gainflow-plugin/tree/main/dsh
+name: gainflow-ai/gainflow-plugin#dsh
+category: browser
+icon: https://raw.githubusercontent.com/gainflow-ai/gainflow-plugin/main/assets/logo.png
+description:
+  en: 'Connects the hosted Gainflow MCP server (https://mcp.gainflow.ai/mcp): tools that read pages and PDFs as Markdown or JSON, monitor pages for changes, look up brand kits, search, map and crawl. Signs in from the Plugins page or with GAINFLOW_API_KEY, and adds seven skills.'
+  zh: 接入托管的 Gainflow MCP 服务器（https://mcp.gainflow.ai/mcp）：将网页和 PDF 读取为 Markdown 或 JSON、监控网页变化、查询品牌资料、搜索、站点地图和爬取。可在插件页面登录或使用 GAINFLOW_API_KEY，并附带七个技能。

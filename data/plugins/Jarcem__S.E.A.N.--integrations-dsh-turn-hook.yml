@@ -1,0 +1,6 @@
+url: https://github.com/Jarcem/S.E.A.N./tree/main/integrations/dsh-turn-hook
+name: Jarcem/S.E.A.N.#dsh-turn-hook
+category: memory
+description:
+  en: Host plugin that posts each completed DSH turn to a self-hosted SEAN shared-memory server, where the answer can be distilled into evidence-backed knowledge for other agents; the API key is read from an environment variable.
+  zh: 宿主插件：把每个已完成的 DSH 轮次提交到自托管的 SEAN 共享记忆服务，由服务提炼为带证据的知识供其他 Agent 复用；API Key 从环境变量读取。

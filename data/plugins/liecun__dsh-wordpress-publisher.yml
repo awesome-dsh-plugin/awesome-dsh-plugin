@@ -1,0 +1,7 @@
+url: https://github.com/liecun/dsh-wordpress-publisher
+name: liecun/dsh-wordpress-publisher
+category: tools
+description:
+  en: 'Publishes Markdown to multiple configured sites: WordPress with automatic site search, internal links and ornamental-chicken images, a generic REST adapter, and a read-only static-Git adapter skeleton. One optional siteId selects the site, drafts are the default, creates are idempotent, and errors are classified. Prefers the site media library and can fetch, upload and attribute licensed Wikimedia Commons fallback images.'
+  zh: '把 Markdown 发布到多个已配置站点：WordPress 支持自动站内搜索、内链和观赏鸡配图，另有通用 REST 适配器和只读静态 Git 适配器骨架。四个工具统一用可选 siteId 选择站点，默认只发草稿，创建操作有幂等保护，错误有分类。优先使用站内媒体库，必要时从 Wikimedia Commons 获取、上传并标注有许可的图片。'
+icon: https://raw.githubusercontent.com/liecun/dsh-wordpress-publisher/main/assets/icon-180.png

@@ -1,0 +1,8 @@
+url: https://github.com/Gongkddz/openrouter-price-monitor
+name: Gongkddz/openrouter-price-monitor
+category: usage
+icon: https://raw.githubusercontent.com/Gongkddz/openrouter-price-monitor/main/branding/or-console-256.png
+tarball: https://github.com/Gongkddz/openrouter-price-monitor/releases/download/v1.3.0/dsh-or-console-1.3.0.tgz
+description:
+  en: Inspects true-cost OpenRouter provider rankings, sets how many providers the preset keeps, simulates and confirms preset updates, and stores the Management Key in the Windows credential vault; the release package includes the local Windows runtime and makes no model inference calls.
+  zh: 查看 OpenRouter 供应商的真实成本排序，设置预设保留的供应商数量，只读试算并确认更新预设，并把 Management Key 保存到 Windows 凭据库；发行包内置本地 Windows 运行时，不调用模型推理。

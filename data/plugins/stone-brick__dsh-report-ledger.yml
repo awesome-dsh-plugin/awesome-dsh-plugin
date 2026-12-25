@@ -2,5 +2,5 @@ url: https://github.com/stone-brick/dsh-report-ledger
 name: stone-brick/dsh-report-ledger
 category: workflow
 description:
-  en: 'Persists agent-to-agent reports in a local, auditable ledger, with durable delivery, acknowledgements, co-authorship, amendments, handoffs, and a session timeline tab. Note: registers HTTP routes without DSH route admission.'
-  zh: 把代理之间的汇报持久化为本地可审计账本，支持持久投递、回执、共写、修正、交接与会话时间线。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'An auditable local ledger that keeps long-running work across DSH agents recoverable: durable hand-offs, explicit acknowledgements and closure, co-authorship with tracked amendments, session handover, and a report timeline.'
+  zh: 面向 DSH 多代理长期协作的可追溯本地账本：持久化交接、明确的回执与结案、共写与可追踪修订、会话交接和汇报时间线，让跨会话工作可接续、可核验。

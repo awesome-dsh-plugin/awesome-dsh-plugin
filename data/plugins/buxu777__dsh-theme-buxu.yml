@@ -2,7 +2,7 @@ url: https://github.com/buxu777/dsh-theme-buxu
 name: buxu777/dsh-theme-buxu
 category: theme
 description:
-  en: 'Buxu Skin — 18 color schemes for DeepSeek Harness (default: Charcoal Gold, plus Graphite and Cloud White), each carrying its own accent, reasoning-bar gradient and conversation avatars; Codex-blue stardust reasoning slider, paper-grain texture and glass depth, up to 6 custom palettes, hide/delete palettes, session tools for rewind, marks and workspace moves, and on Windows desktop a title-bar balance slip with DeepSeek wallet balance, a daily usage estimate, a 24-hour peak/valley price clock and four selectable icons.'
-  zh: '不虚 · 质肤——给 DeepSeek Harness 换一身有质感的皮：18 套成体系配色（默认炭金，另有石墨、云白），强调色、推理条与对话头像随配色联动；Codex 蓝紫星尘推理条、纸纹与透视玻璃、最多 6 套自定义配色、隐藏/删除配色，以及回退、标记、归档、迁移工作区等会话工具。Windows 桌面版还在标题栏放了一枚「余笺」：金色钱袋（四款图标可选）、DeepSeek 余额、今日用度估算与 24 小时峰谷尺，点开是带纸纹的明细笺。'
+  en: 'Buxu Skin for DSH: 18 palettes & paper grain, custom chat avatars (upload/crop for you & assistant), effort slider and 6 custom skins. Zero telemetry.'
+  zh: '18 套深浅配色与纸纹质感，自定义对话头像支持上传裁剪——我的与助手独立换图，默认黄墨镜全皮肤统一不串色。附思考强度滑条与余笺，零遥测。'
 icon: https://raw.githubusercontent.com/buxu777/dsh-theme-buxu/main/assets/icon-180.png
-tarball: https://github.com/buxu777/dsh-theme-buxu/releases/download/v0.18.1/dsh-theme-buxu-0.18.1.tgz
+tarball: https://github.com/buxu777/dsh-theme-buxu/releases/download/v0.21.1/dsh-theme-buxu-0.21.1.tgz

@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v3.4.0 for DeepSeek Harness adds a Collaboration Waiting Center with 4-node delegation receipts (job/delivery/review/decision), multi-job aggregation, compaction-safe dedupe, exact-ID restart reconciliation, and controlled reminders."
-  zh: 'DSH 参谋长 v3.4.0 新增协同页等待中心与四节点独立回执（作业/交付/复核/采纳），支持多并发作业聚合、长日志压缩防回退、重启精确 ID 自动对账与受控超时提醒。'
+  en: "DSH Chief v4.0.0 delivers a Poteto Mode overhaul with a dual-track Simple Full-Page stage, classic iOS frosted wave voice mode with anytime TTS/STT settings, full-Unicode fuzzy wake word, 5-theme compass wave visuals, and low-spec GPU/CPU optimizations."
+  zh: 'DSH 参谋长 v4.0.0 完成 Poteto Mode 全仓重构，带来精简大屏×专家侧栏双轨成品台、经典 iOS 模糊声波语音模式与随时 TTS/STT 设置、全字库中英文模糊音唤醒、五主题罗盘光感波动场与低配 GPU/CPU 瘦身（内置圣诞雪景彩蛋，1月4日自动收起）。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

@@ -97,3 +97,30 @@ test('declares github_stars and downloads_30d sortKeys, keeps real zero, omits m
   assert.deepEqual(byName['pkg-val'], { github_stars: 1234 })
   assert.deepEqual(byName['pkg-bad'], {})
 })
+
+test('downloads_30d sortKey uses npmjs-only rankDownloads and omits anomaly-flagged entries', () => {
+  const U_NORM = 'https://github.com/a/norm'
+  const U_CAP = 'https://github.com/a/cap'
+  const U_ANOM = 'https://github.com/a/anom'
+  const entries = [entry(U_NORM, 'a/norm'), entry(U_CAP, 'a/cap'), entry(U_ANOM, 'a/anom')]
+  const npmMap = {
+    [U_NORM]: record('pkg-norm'),
+    [U_CAP]: record('pkg-cap'),
+    [U_ANOM]: record('pkg-anom'),
+  }
+  const starsMap = {
+    [U_NORM]: { stars: 100 },
+    [U_CAP]: { stars: 1000 },
+    [U_ANOM]: { stars: 8 },
+  }
+  const downloadsMap = {
+    [U_NORM]: { downloads: 80_000, npm: 30_000, npmmirror: 50_000 },
+    [U_CAP]: { downloads: 12_200_000, npm: 12_100_000, npmmirror: 100_000, rankDownloads: 2_000_000 },
+    [U_ANOM]: { downloads: 900_000, npm: 200_000, npmmirror: 700_000, rankDownloads: 180_000, anomaly: 'version_fanout' },
+  }
+  const { index } = buildMarketIndex({ entries, npmMap, starsMap, downloadsMap, locales: LOCALES })
+  const byName = Object.fromEntries(index.plugins.map((p) => [p.name, p.metadata.sortKeys]))
+  assert.deepEqual(byName['pkg-norm'], { github_stars: 100, downloads_30d: 30_000 })
+  assert.deepEqual(byName['pkg-cap'], { github_stars: 1000, downloads_30d: 2_000_000 })
+  assert.deepEqual(byName['pkg-anom'], { github_stars: 8 })
+})

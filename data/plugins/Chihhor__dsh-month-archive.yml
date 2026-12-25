@@ -1,0 +1,6 @@
+url: https://github.com/Chihhor/dsh-month-archive
+name: Chihhor/dsh-month-archive
+category: ui
+description:
+  en: 'Adds year-month archive folders (YYYY-MM) to the workspace session list in the DSH sidebar, organizing conversations into a strict workspace, month, session hierarchy with per-workspace fold state and an unknown-month bucket, and stamps a month badge on every session row.'
+  zh: '在 DSH 侧栏的工作区会话列表中按年月（YYYY-MM）建立归档文件夹，将会话组织为工作区、月份、会话的严格层级，按工作区记忆折叠状态，判定不出月份的会话归入未知月份兜底文件夹，并在每条会话行显示月份徽标。'

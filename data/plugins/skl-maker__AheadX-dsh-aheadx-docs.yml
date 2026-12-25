@@ -1,0 +1,6 @@
+url: https://github.com/skl-maker/AheadX-dsh-aheadx-docs
+name: skl-maker/AheadX-dsh-aheadx-docs
+category: docs
+description:
+  en: "DeepSeek Harness plugin that signs in to AheadX online documentation, browses docs by category, and answers questions from indexed passages with section-level citations and related images."
+  zh: "DeepSeek Harness 的 AheadX 在线文档助手：账号密码登录并按分类浏览文档，基于本地索引检索文档回答问题，回答带直达具体小节的引用和相关图片。"

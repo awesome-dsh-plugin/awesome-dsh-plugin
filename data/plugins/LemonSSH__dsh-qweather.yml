@@ -1,0 +1,7 @@
+url: https://github.com/LemonSSH/dsh-qweather
+name: LemonSSH/dsh-qweather
+category: tools
+icon: https://raw.githubusercontent.com/LemonSSH/dsh-qweather/main/assets/icon-180.png
+description:
+  en: 'QWeather (和风天气) integration for DSH with QWeather JWT authentication: a qweather agent tool with 12 actions (summary, current, hourly, daily, alerts, air, indices, minutely, astro, solar, lookup, history), plus a composer weather chip and a draggable weather/settings window.'
+  zh: 把和风天气（QWeather）接入 DSH，使用官方 JWT 认证：提供含 12 种 action（summary、current、hourly、daily、alerts、air、indices、minutely、astro、solar、lookup、history）的 qweather 工具，以及输入框下方的天气胶囊和可拖拽的天气 / 设置浮窗。

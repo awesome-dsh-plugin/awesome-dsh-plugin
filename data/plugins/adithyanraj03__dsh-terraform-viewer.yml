@@ -1,0 +1,7 @@
+url: https://github.com/adithyanraj03/dsh-terraform-viewer
+name: adithyanraj03/dsh-terraform-viewer
+category: ui
+tarball: https://github.com/adithyanraj03/dsh-terraform-viewer/releases/latest/download/plugin.tgz
+description:
+  en: "Adds formatted, editable Terraform HCL previews (.tf, .tofu, .tfvars) and .tfplan overview and code views to the Files tab, with Terraform and OpenTofu runtimes downloaded on demand."
+  zh: "在文件标签页中提供格式化、可编辑的 Terraform HCL 预览（.tf、.tofu、.tfvars），以及 .tfplan 概览和代码视图，并按需下载 Terraform 和 OpenTofu 运行时。"

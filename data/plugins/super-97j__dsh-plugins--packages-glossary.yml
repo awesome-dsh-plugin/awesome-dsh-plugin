@@ -1,0 +1,6 @@
+url: https://github.com/super-97j/dsh-plugins/tree/main/packages/glossary
+name: super-97j/dsh-plugins#glossary
+category: memory
+description:
+  en: 'A private industry-term glossary: record terms and names with explanations, aliases and notes, organise them by category in a floating dictionary window with search and category management. Select text in a conversation and let the assistant propose candidate terms for you to edit and confirm before they are saved.'
+  zh: '词典：记录行业术语和名称，每条带说明、别名与补充，按分类整理在悬浮词典窗里，可搜索、编辑、管理分类；圈选对话文字后，助手自动挑出候选术语，你改好、勾选并确认后才入库。'

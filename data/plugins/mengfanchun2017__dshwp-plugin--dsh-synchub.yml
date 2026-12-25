@@ -1,0 +1,6 @@
+url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-synchub
+name: mengfanchun2017/dshwp-plugin#dsh-synchub
+category: workflow
+description:
+  en: 'Sync center for DSH: mirrors sessions, workspaces, attachments, skills and the global AGENTS.md to private Git repositories, with per-surface levels, dangerous-directory guards, environment-change detection and one-click sync. Also manages multiple code repositories and repairs session groups that cannot be opened. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 同步中心：把会话、工作区、附件、技能与全局 AGENTS.md 同步到各自的私有 Git 仓库，提供同步面分级、危险目录守卫、环境切换检测与一键同步；同时管理多个代码仓库，并修复无法打开的会话分组。注：注册了未接入 DSH 路由准入的 HTTP 路由。

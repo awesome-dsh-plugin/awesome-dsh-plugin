@@ -1,0 +1,8 @@
+url: https://github.com/Aragami0917/dsh-skill-butler
+name: Aragami0917/dsh-skill-butler
+category: skill
+description:
+  en: Discovers local DSH skills and checks, updates, and synchronizes dependencies for qualifying sources from a sidebar. Uses bounded parallel upstream checks, checksum-verified incremental downloads, adaptive transfer routes, and never retains old versions.
+  zh: 在侧栏自动发现本地 DSH 技能，为符合条件的来源并行检查更新并同步依赖；支持校验和验证的增量下载、传输线路自适应，不保留旧版本备份。
+icon: https://raw.githubusercontent.com/Aragami0917/dsh-skill-butler/main/assets/icon-180.png
+tarball: https://github.com/Aragami0917/dsh-skill-butler/releases/download/v1.3.0/dsh-skill-butler-1.3.0.tgz

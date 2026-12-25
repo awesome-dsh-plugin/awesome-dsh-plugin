@@ -1,0 +1,6 @@
+url: https://github.com/lidaiyue/dsh-ai-news
+name: lidaiyue/dsh-ai-news
+category: ui
+description:
+  en: Rotating AI headline chip in the DSH conversation header backed by Today for AI, with a hover panel listing the top 5 hot topics and recent news items.
+  zh: 在 DSH 会话标题栏展示 Today for AI 轮播快讯，悬浮面板列出前 5 条热点与最新 AI 动态。
