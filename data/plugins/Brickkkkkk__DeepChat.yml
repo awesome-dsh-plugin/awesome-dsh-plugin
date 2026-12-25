@@ -1,0 +1,7 @@
+url: https://github.com/Brickkkkkk/DeepChat
+name: Brickkkkkk/DeepChat
+category: ui
+icon: https://raw.githubusercontent.com/Brickkkkkk/DeepChat/main/mobile/public/logo.png
+description:
+  en: Adds direct messages, group chats and unread counts to the DSH sidebar, with support for Codex, WorkBuddy and Android contacts and optional account-free P2P pairing between desktops.
+  zh: 在 DSH 侧栏与使用 Codex、WorkBuddy 或安卓的好友私聊、群聊并查看未读数，两台电脑也可免注册配对进行 P2P 文字聊天。
