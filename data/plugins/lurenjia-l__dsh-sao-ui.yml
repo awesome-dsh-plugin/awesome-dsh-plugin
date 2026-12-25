@@ -2,7 +2,7 @@ url: https://github.com/lurenjia-l/dsh-sao-ui
 name: lurenjia-l/dsh-sao-ui
 category: theme
 description:
-  en: SAO-themed DeepSeek Harness UI skin that replaces the sidebar with an SAO main button and cascade menu, adds HUD, a Link Start startup animation and real-time Wallpaper Engine backgrounds, with textures, sounds and font bundled.
-  zh: 《刀剑神域》风格的 DeepSeek Harness 界面皮肤：把左侧边栏接管为 SAO 主钮与级联菜单，带 HUD、Link Start 启动画面和 Wallpaper Engine 壁纸实时渲染；贴图、音效与字体随包内置。
+  en: 'SAO-themed DeepSeek Harness UI skin that replaces the sidebar with an SAO main button and cascade menu, adds HUD, a Link Start startup animation and real-time Wallpaper Engine backgrounds, with textures, sounds and font bundled. The HUD balance slot reads your DEEPSEEK_API_KEY only to query the official DeepSeek balance API (https://api.deepseek.com/user/balance) and sends the key only to that endpoint; without a key it uses the DSH account service instead.'
+  zh: 《刀剑神域》风格的 DeepSeek Harness 界面皮肤：把左侧边栏接管为 SAO 主钮与级联菜单，带 HUD、Link Start 启动画面和 Wallpaper Engine 壁纸实时渲染；贴图、音效与字体随包内置。HUD 余额槽会读取你的 DEEPSEEK_API_KEY，仅用于向 DeepSeek 官方余额接口（https://api.deepseek.com/user/balance）查询余额，密钥只发送到该接口；未配置密钥时改用 DSH 账号服务。
 icon: https://raw.githubusercontent.com/lurenjia-l/dsh-sao-ui/main/icon.png
 tarball: https://github.com/lurenjia-l/dsh-sao-ui/releases/download/v0.1.3/dsh-sao-ui-0.1.3.tgz
