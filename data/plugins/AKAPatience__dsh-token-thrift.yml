@@ -1,0 +1,6 @@
+url: https://github.com/AKAPatience/dsh-token-thrift
+name: AKAPatience/dsh-token-thrift
+category: memory
+description:
+  en: Host-only DeepSeek Harness plugin that slims, deduplicates, and recoverably trims tool results before they enter the session, with deterministic savings accounting.
+  zh: 本地优先的 DeepSeek Harness 插件：在工具输出进入上下文前瘦身、去重并落盘保留全文，同时给出可核对的 Token 节省估算。
