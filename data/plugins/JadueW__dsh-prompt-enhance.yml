@@ -1,0 +1,7 @@
+url: https://github.com/JadueW/dsh-prompt-enhance
+name: JadueW/dsh-prompt-enhance
+category: ui
+description:
+  en: "Adds an Optimize button before the composer model selector that rewrites the current draft with the session model in Enhance, Concise, or Structured mode, streams an editable preview before applying it to the draft with one-click restore, and conservatively disables drafts containing @ references, commands, or quotes; its host route uses DSH's default required authentication."
+  zh: "在输入框模型选择器左侧添加「优化」按钮，用当前会话模型按增强、简洁或结构化方式改写草稿；流式结果可编辑，确认后才应用到草稿并支持一键还原；含 @ 引用、命令或引用的草稿会被保守禁用，Host 路由使用 DSH 默认的 required 鉴权。"
+icon: https://raw.githubusercontent.com/JadueW/dsh-prompt-enhance/main/assets/icon-180.png
