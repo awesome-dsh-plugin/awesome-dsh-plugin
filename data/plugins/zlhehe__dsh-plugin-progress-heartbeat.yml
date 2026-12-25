@@ -1,0 +1,6 @@
+url: https://github.com/zlhehe/dsh-plugin-progress-heartbeat
+name: zlhehe/dsh-plugin-progress-heartbeat
+category: ui
+description:
+  en: Adds an independent progress panel that reports in plain language what a long-running DSH task is thinking or doing, backing off from 1 to 2 minutes while the task stays unchanged.
+  zh: 为 DSH 增加独立的进度汇报面板，用自然语言说明长任务正在思考或执行什么，并在任务未变时将汇报间隔从 1 分钟自动延长到 2 分钟。
