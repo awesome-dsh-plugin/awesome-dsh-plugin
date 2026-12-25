@@ -1,0 +1,6 @@
+url: https://github.com/LigeLoveRosita/lizi-clean
+name: LigeLoveRosita/lizi-clean
+category: session
+description:
+  en: Adds a Delete action to the DSH Desktop session menu and right-click menu that permanently removes the selected local conversation log after confirmation.
+  zh: 在 DSH Desktop 会话的三点菜单和右键菜单中添加「删除」，确认后永久删除所选会话的本地日志。
