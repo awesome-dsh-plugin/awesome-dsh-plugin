@@ -4,5 +4,5 @@ category: usage
 icon: https://raw.githubusercontent.com/zzl0244/dsh-vercel-tokenpass-usage/main/assets/icon-180.png
 tarball: https://github.com/zzl0244/dsh-vercel-tokenpass-usage/releases/download/v0.2.2/dsh-vercel-tokenpass-usage-0.2.2.tgz
 description:
-  en: 'Shows the Vercel Token Pass 5-hour window and monthly credit usage in the DSH Web UI model selector: inline remaining-percentage bars, hover details, click-to-refresh, and host-side caching with automatic refresh; on the host it can also probe AI Gateway egress health and maintain a managed hosts block on Windows and Linux.'
-  zh: '在 DSH Web UI 的模型选择器旁显示 Vercel Token Pass 的 5 小时窗口与月度额度用量：按剩余百分比画进度条、悬停看明细、点击刷新，Host 侧缓存并自动刷新；另可在宿主侧（Windows/Linux）探测 AI Gateway 出口健康并维护 hosts 托管块。'
+  en: 'Shows the Vercel Token Pass 5-hour window and monthly credit usage in the DSH Web UI model selector: inline remaining-percentage bars, hover details, click-to-refresh, and host-side caching with automatic refresh; on the host it can also probe AI Gateway egress health and maintain a managed hosts block on Windows and Linux. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH Web UI 的模型选择器旁显示 Vercel Token Pass 的 5 小时窗口与月度额度用量：按剩余百分比画进度条、悬停看明细、点击刷新，Host 侧缓存并自动刷新；另可在宿主侧（Windows/Linux）探测 AI Gateway 出口健康并维护 hosts 托管块。注：注册了未接入 DSH 路由准入的 HTTP 路由。

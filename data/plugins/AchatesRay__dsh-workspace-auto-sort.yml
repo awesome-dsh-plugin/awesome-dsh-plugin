@@ -3,3 +3,4 @@ name: AchatesRay/dsh-workspace-auto-sort
 category: ui
 description:
   en: Keeps the workspace sidebar ordered by the newest activity under each workspace, pinning manually dragged workspaces until they receive fresh activity.
+  zh: 按各工作区下的最新活跃时间自动排列侧边栏工作区顺序，并保留手动拖拽固定的工作区位置，直到其产生新的活动。

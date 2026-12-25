@@ -2,5 +2,5 @@ url: https://github.com/Yven/dsh-run-monitor
 name: Yven/dsh-run-monitor
 category: ui
 description:
-  en: 'Adds a sidebar run monitor for DSH sessions: a monitor view and floating panel group sessions as followed, awaiting reply, unread, or running, with one-click jump, mark-as-unread and follow actions, status-change notifications via an in-page bubble or system notification, and a completion heatmap.'
-  zh: '在侧边栏提供会话运行监控：工作区「监控中」视图与浮窗把会话分为关注中、待回复、未读、执行中，支持点击跳转、标为未读与关注会话，在状态变化时发送页内气泡或系统通知，并附完成热力图。'
+  en: 'Adds a sidebar run monitor for DSH sessions: a monitor view and floating panel group sessions as followed, awaiting reply, unread, or running, with one-click jump, mark-as-unread and follow actions, status-change notifications via an in-page bubble or system notification, and a completion heatmap. Note: registers HTTP routes without DSH route admission.'
+  zh: 在侧边栏提供会话运行监控：工作区「监控中」视图与浮窗把会话分为关注中、待回复、未读、执行中，支持点击跳转、标为未读与关注会话，在状态变化时发送页内气泡或系统通知，并附完成热力图。注：注册了未接入 DSH 路由准入的 HTTP 路由。

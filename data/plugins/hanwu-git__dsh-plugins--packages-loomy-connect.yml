@@ -1,0 +1,6 @@
+url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/loomy-connect
+name: hanwu-git/dsh-plugins#loomy-connect
+category: model
+description:
+  en: 'Brings the models bundled with the Loomy desktop app into DSH with no configuration, showing a credit pill and a model-rate popover in the composer plus a settings card for credits and the model list. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 Loomy 桌面 App 包含的模型直接接入 DSH，开箱即用；输入框显示 Loomy 积分胶囊与模型倍率弹层，设置卡片可查看积分与模型清单。注：注册了未接入 DSH 路由准入的 HTTP 路由。
