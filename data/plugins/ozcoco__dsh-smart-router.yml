@@ -1,0 +1,6 @@
+﻿url: https://github.com/ozcoco/dsh-smart-router
+name: ozcoco/dsh-smart-router
+category: model
+description:
+  en: Automatic LLM failover routing for DeepSeek Harness that discovers every configured provider from the live catalog and picks routes by policy (pin, availability, modality, context window, health).
+  zh: 面向 DeepSeek Harness 的模型故障自动切换路由：从实时目录自动发现所有已配置 provider，无需硬编码候选链，按策略（手动置顶、可用性、模态、上下文、健康度）选择路由并在可降级失败时自动切到下一个。
