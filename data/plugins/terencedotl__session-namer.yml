@@ -1,0 +1,6 @@
+url: https://github.com/terencedotl/session-namer
+name: terencedotl/session-namer
+category: session
+description:
+  en: Automatically sets or suggests session titles for Pi, Pi Roam, Codex, DeepSeek Harness, Claude Code, and Antigravity at configurable turn checkpoints using templates and the current model by default.
+  zh: 在可配置的回合检查点使用模板并默认沿用当前模型，为 Pi、Pi Roam、Codex、DeepSeek Harness、Claude Code 和 Antigravity 自动设置或建议会话标题。
