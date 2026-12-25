@@ -1,0 +1,391 @@
+{
+  "name": "Awesome DSH Plugin",
+  "description": "A curated list of DeepSeek Harness (dsh) plugins, split into one Markdown file per category.",
+  "homepage": "https://awesome-dsh-plugin.com",
+  "schemaVersion": 1,
+  "entries": 17375,
+  "categories": 23,
+  "source": "data/plugins/<owner>__<repo>.yml",
+  "locales": [
+    {
+      "code": "en",
+      "readme": "README.md",
+      "categories": [
+        {
+          "id": "agi",
+          "name": "AGI Architecture Exploration",
+          "count": 155,
+          "file": "catalog/en/agi.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/agi.md",
+          "site": "https://awesome-dsh-plugin.com/agi/"
+        },
+        {
+          "id": "ui",
+          "name": "UI Enhancements",
+          "count": 3468,
+          "file": "catalog/en/ui.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/ui.md",
+          "site": "https://awesome-dsh-plugin.com/ui/"
+        },
+        {
+          "id": "usage",
+          "name": "Usage & Billing",
+          "count": 905,
+          "file": "catalog/en/usage.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/usage.md",
+          "site": "https://awesome-dsh-plugin.com/usage/"
+        },
+        {
+          "id": "theme",
+          "name": "Themes & Appearance",
+          "count": 614,
+          "file": "catalog/en/theme.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/theme.md",
+          "site": "https://awesome-dsh-plugin.com/theme/"
+        },
+        {
+          "id": "model",
+          "name": "Models & Providers",
+          "count": 876,
+          "file": "catalog/en/model.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/model.md",
+          "site": "https://awesome-dsh-plugin.com/model/"
+        },
+        {
+          "id": "identity",
+          "name": "Identity & Communication",
+          "count": 209,
+          "file": "catalog/en/identity.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/identity.md",
+          "site": "https://awesome-dsh-plugin.com/identity/"
+        },
+        {
+          "id": "session",
+          "name": "Sessions & Messages",
+          "count": 1374,
+          "file": "catalog/en/session.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/session.md",
+          "site": "https://awesome-dsh-plugin.com/session/"
+        },
+        {
+          "id": "memory",
+          "name": "Memory",
+          "count": 717,
+          "file": "catalog/en/memory.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/memory.md",
+          "site": "https://awesome-dsh-plugin.com/memory/"
+        },
+        {
+          "id": "tools",
+          "name": "Tools & Capabilities",
+          "count": 2521,
+          "file": "catalog/en/tools.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/tools.md",
+          "site": "https://awesome-dsh-plugin.com/tools/"
+        },
+        {
+          "id": "wsl",
+          "name": "WSL & Windows Interop",
+          "count": 91,
+          "file": "catalog/en/wsl.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/wsl.md",
+          "site": "https://awesome-dsh-plugin.com/wsl/"
+        },
+        {
+          "id": "browser",
+          "name": "Browser & Web",
+          "count": 307,
+          "file": "catalog/en/browser.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/browser.md",
+          "site": "https://awesome-dsh-plugin.com/browser/"
+        },
+        {
+          "id": "vision",
+          "name": "Vision & Multimodal",
+          "count": 294,
+          "file": "catalog/en/vision.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/vision.md",
+          "site": "https://awesome-dsh-plugin.com/vision/"
+        },
+        {
+          "id": "voice",
+          "name": "Voice & Audio",
+          "count": 253,
+          "file": "catalog/en/voice.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/voice.md",
+          "site": "https://awesome-dsh-plugin.com/voice/"
+        },
+        {
+          "id": "docs",
+          "name": "Docs & Rendering",
+          "count": 371,
+          "file": "catalog/en/docs.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/docs.md",
+          "site": "https://awesome-dsh-plugin.com/docs/"
+        },
+        {
+          "id": "skill",
+          "name": "Skills",
+          "count": 635,
+          "file": "catalog/en/skill.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/skill.md",
+          "site": "https://awesome-dsh-plugin.com/skill/"
+        },
+        {
+          "id": "workflow",
+          "name": "Workflow & Automation",
+          "count": 1164,
+          "file": "catalog/en/workflow.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/workflow.md",
+          "site": "https://awesome-dsh-plugin.com/workflow/"
+        },
+        {
+          "id": "git",
+          "name": "Git & Code Review",
+          "count": 254,
+          "file": "catalog/en/git.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/git.md",
+          "site": "https://awesome-dsh-plugin.com/git/"
+        },
+        {
+          "id": "notify",
+          "name": "Notifications & Integrations",
+          "count": 520,
+          "file": "catalog/en/notify.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/notify.md",
+          "site": "https://awesome-dsh-plugin.com/notify/"
+        },
+        {
+          "id": "dev",
+          "name": "Development & Runtime",
+          "count": 941,
+          "file": "catalog/en/dev.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/dev.md",
+          "site": "https://awesome-dsh-plugin.com/dev/"
+        },
+        {
+          "id": "security",
+          "name": "Security & Permissions",
+          "count": 498,
+          "file": "catalog/en/security.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/security.md",
+          "site": "https://awesome-dsh-plugin.com/security/"
+        },
+        {
+          "id": "remote",
+          "name": "Remote & Mobile",
+          "count": 455,
+          "file": "catalog/en/remote.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/remote.md",
+          "site": "https://awesome-dsh-plugin.com/remote/"
+        },
+        {
+          "id": "market",
+          "name": "Plugin Markets & Managers",
+          "count": 196,
+          "file": "catalog/en/market.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/market.md",
+          "site": "https://awesome-dsh-plugin.com/market/"
+        },
+        {
+          "id": "fun",
+          "name": "Just for Fun",
+          "count": 557,
+          "file": "catalog/en/fun.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/en/fun.md",
+          "site": "https://awesome-dsh-plugin.com/fun/"
+        }
+      ]
+    },
+    {
+      "code": "zh",
+      "readme": "README.zh.md",
+      "categories": [
+        {
+          "id": "agi",
+          "name": "AGI 架构探索",
+          "count": 155,
+          "file": "catalog/zh/agi.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/agi.md",
+          "site": "https://awesome-dsh-plugin.com/zh/agi/"
+        },
+        {
+          "id": "ui",
+          "name": "UI 增强",
+          "count": 3468,
+          "file": "catalog/zh/ui.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/ui.md",
+          "site": "https://awesome-dsh-plugin.com/zh/ui/"
+        },
+        {
+          "id": "usage",
+          "name": "用量与计费",
+          "count": 905,
+          "file": "catalog/zh/usage.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/usage.md",
+          "site": "https://awesome-dsh-plugin.com/zh/usage/"
+        },
+        {
+          "id": "theme",
+          "name": "主题与外观",
+          "count": 614,
+          "file": "catalog/zh/theme.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/theme.md",
+          "site": "https://awesome-dsh-plugin.com/zh/theme/"
+        },
+        {
+          "id": "model",
+          "name": "模型与账号接入",
+          "count": 876,
+          "file": "catalog/zh/model.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/model.md",
+          "site": "https://awesome-dsh-plugin.com/zh/model/"
+        },
+        {
+          "id": "identity",
+          "name": "身份与通信",
+          "count": 209,
+          "file": "catalog/zh/identity.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/identity.md",
+          "site": "https://awesome-dsh-plugin.com/zh/identity/"
+        },
+        {
+          "id": "session",
+          "name": "会话与消息",
+          "count": 1374,
+          "file": "catalog/zh/session.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/session.md",
+          "site": "https://awesome-dsh-plugin.com/zh/session/"
+        },
+        {
+          "id": "memory",
+          "name": "记忆",
+          "count": 717,
+          "file": "catalog/zh/memory.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/memory.md",
+          "site": "https://awesome-dsh-plugin.com/zh/memory/"
+        },
+        {
+          "id": "tools",
+          "name": "工具与能力",
+          "count": 2521,
+          "file": "catalog/zh/tools.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/tools.md",
+          "site": "https://awesome-dsh-plugin.com/zh/tools/"
+        },
+        {
+          "id": "wsl",
+          "name": "WSL 与 Windows 互操作",
+          "count": 91,
+          "file": "catalog/zh/wsl.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/wsl.md",
+          "site": "https://awesome-dsh-plugin.com/zh/wsl/"
+        },
+        {
+          "id": "browser",
+          "name": "浏览器与网页",
+          "count": 307,
+          "file": "catalog/zh/browser.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/browser.md",
+          "site": "https://awesome-dsh-plugin.com/zh/browser/"
+        },
+        {
+          "id": "vision",
+          "name": "视觉与多模态",
+          "count": 294,
+          "file": "catalog/zh/vision.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/vision.md",
+          "site": "https://awesome-dsh-plugin.com/zh/vision/"
+        },
+        {
+          "id": "voice",
+          "name": "语音与音频",
+          "count": 253,
+          "file": "catalog/zh/voice.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/voice.md",
+          "site": "https://awesome-dsh-plugin.com/zh/voice/"
+        },
+        {
+          "id": "docs",
+          "name": "文档与渲染",
+          "count": 371,
+          "file": "catalog/zh/docs.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/docs.md",
+          "site": "https://awesome-dsh-plugin.com/zh/docs/"
+        },
+        {
+          "id": "skill",
+          "name": "技能包",
+          "count": 635,
+          "file": "catalog/zh/skill.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/skill.md",
+          "site": "https://awesome-dsh-plugin.com/zh/skill/"
+        },
+        {
+          "id": "workflow",
+          "name": "工作流与自动化",
+          "count": 1164,
+          "file": "catalog/zh/workflow.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/workflow.md",
+          "site": "https://awesome-dsh-plugin.com/zh/workflow/"
+        },
+        {
+          "id": "git",
+          "name": "Git 与代码评审",
+          "count": 254,
+          "file": "catalog/zh/git.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/git.md",
+          "site": "https://awesome-dsh-plugin.com/zh/git/"
+        },
+        {
+          "id": "notify",
+          "name": "通知与集成",
+          "count": 520,
+          "file": "catalog/zh/notify.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/notify.md",
+          "site": "https://awesome-dsh-plugin.com/zh/notify/"
+        },
+        {
+          "id": "dev",
+          "name": "开发与运行时",
+          "count": 941,
+          "file": "catalog/zh/dev.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/dev.md",
+          "site": "https://awesome-dsh-plugin.com/zh/dev/"
+        },
+        {
+          "id": "security",
+          "name": "安全与权限",
+          "count": 498,
+          "file": "catalog/zh/security.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/security.md",
+          "site": "https://awesome-dsh-plugin.com/zh/security/"
+        },
+        {
+          "id": "remote",
+          "name": "远程与移动端",
+          "count": 455,
+          "file": "catalog/zh/remote.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/remote.md",
+          "site": "https://awesome-dsh-plugin.com/zh/remote/"
+        },
+        {
+          "id": "market",
+          "name": "插件市场与管理",
+          "count": 196,
+          "file": "catalog/zh/market.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/market.md",
+          "site": "https://awesome-dsh-plugin.com/zh/market/"
+        },
+        {
+          "id": "fun",
+          "name": "娱乐",
+          "count": 557,
+          "file": "catalog/zh/fun.md",
+          "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/catalog/zh/fun.md",
+          "site": "https://awesome-dsh-plugin.com/zh/fun/"
+        }
+      ]
+    }
+  ]
+}
