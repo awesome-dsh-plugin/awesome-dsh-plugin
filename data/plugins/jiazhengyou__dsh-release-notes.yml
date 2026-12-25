@@ -1,0 +1,6 @@
+url: https://github.com/jiazhengyou/dsh-release-notes
+name: jiazhengyou/dsh-release-notes
+category: ui
+description:
+  en: Adds a Release Notes page to DeepSeek Harness Settings listing all official releases, their full notes, and the running version.
+  zh: 在 DeepSeek Harness 的设置中查看所有官方历史版本和完整更新内容，并标出正在使用的版本。
