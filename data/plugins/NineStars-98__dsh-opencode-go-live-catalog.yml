@@ -1,0 +1,6 @@
+url: https://github.com/NineStars-98/dsh-opencode-go-live-catalog
+name: NineStars-98/dsh-opencode-go-live-catalog
+category: model
+description:
+  en: "Refreshes the existing OpenCode Go chat-model selector from OpenCode's public live catalogue every 30 minutes and keeps the last valid list when a refresh fails."
+  zh: "每 30 分钟从 OpenCode 公开实时目录刷新现有的 OpenCode Go 聊天模型选择器，刷新失败时保留上一次有效列表。"
