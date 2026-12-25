@@ -1327,6 +1327,7 @@ dsh plugin --profile web add dshmarket
 - [hawkongz/dsh-chat-locator](https://github.com/hawkongz/dsh-chat-locator) — DSH 对话定位条的轮次轨道设置：刻度粗细、轨道在左还是在右、锚在悬停那根的曲线长度渐变，以及行数、字号、宽度都可调的纯文本悬停预览。
 - [HaydenSmith1121/dsh-wallhaven-wallpaper](https://github.com/HaydenSmith1121/dsh-wallhaven-wallpaper) — 在设置页搜索 wallhaven.cc,把任意壁纸铺成 DSH Web GUI 背景,支持透明度、模糊与遮罩调节,侧边栏一键换图,可下载原图;图片全部由宿主进程取回,浏览器无需能访问 wallhaven。
 - [hbhz-zcy/dsh-workspace-tree-extended](https://github.com/hbhz-zcy/dsh-workspace-tree-extended) — 在侧边栏增加一种分组模式，把所有已注册工作区归入同一个虚拟根文件夹。
+- [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) — 把 AI 悄悄替你做掉的隐性决策摆到面前：回答后给出带原文依据的选择卡、替代方案，发送一次修改并在下一轮核验。纯问答保持安静。
 - [Hce2006/dsh-3dppt](https://github.com/Hce2006/dsh-3dppt) — 给 DeepSeek Harness 做三维拆解演示页：总装、拆解、聚焦是同一个 3D 场景的三种看法，每个硬件模块在自己的位置上单独讲；附带一套 skill、13 条模板和五个工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [He2way/dsh-task-console](https://github.com/He2way/dsh-task-console) — 把 DSH 页面翻到背面变成玻璃任务台（会话 / 后台任务 / 子代理 / 工作区卡片），并提供无限画布：能把卡片拆成可拖动的控件、内嵌网页应用，还能用对话框直接改画布。
 - [heartacker/dsh-geek-workbench-ui](https://github.com/heartacker/dsh-geek-workbench-ui) — DSH 桌面极客 UI 工作台：三区会话 Tab（运行/完成/已读+折叠）、可点击跳转唤窗的任务通知、实时监控面板、聊天宽度五档与紧凑标题栏控件。
