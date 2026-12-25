@@ -2,6 +2,6 @@ url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/group-chat
 name: dc165015/dsh-plugins#group-chat
 category: session
 description:
-  en: Cross-session group chat for DeepSeek Harness. Routes messages to existing sessions by @alias, #role or *, with group speaking rules, three-level priority, receipts and a reply deadline, one-to-one relays, notes and decisions, optional credential scanning, retention caps and a full-area web panel.
-  zh: DeepSeek Harness 的跨会话群聊：用 @别名、#角色 或 * 把消息发给已有会话，支持群发言规范、三档优先级、回执与最晚回复时间、一对一传话、笔记与决议、可选的凭据扫描、保留上限和整屏网页面板。
+  en: "Cross-session group chat for DeepSeek Harness. Routes messages to existing sessions by @alias, #role or *, with group speaking rules, three-level priority, receipts and a reply deadline, one-to-one relays, notes and decisions, optional credential scanning, retention caps and a full-area web panel."
+  zh: "DeepSeek Harness 的跨会话群聊：用 @别名、#角色 或 * 把消息发给已有会话，支持群发言规范、三档优先级、回执与最晚回复时间、一对一传话、笔记与决议、可选的凭据扫描、保留上限和整屏网页面板。"
 icon: https://raw.githubusercontent.com/dc165015/dsh-plugins/main/plugins/group-chat/assets/icon-180.png
