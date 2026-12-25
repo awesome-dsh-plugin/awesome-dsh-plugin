@@ -1,0 +1,6 @@
+url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/vis-env-strip
+name: dc165015/dsh-plugins#vis-env-strip
+category: ui
+description:
+  en: Adds a live A-share intraday environment strip to the top of DSH sessions, reading local market snapshot files.
+  zh: 宏观环境巡查条：在 DSH 会话顶部显示 A 股盘中环境快照，从本地文件读取数据并自动刷新。

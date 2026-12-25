@@ -1,0 +1,6 @@
+url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/topic-card
+name: dc165015/dsh-plugins#topic-card
+category: ui
+description:
+  en: Shows an in-page approval-card dialog with the proposer, matter, background, and options (recommended preselected), a 10-minute countdown, and a timeout instruction to ask sec to relay.
+  zh: 在 DSH 页面内弹出选题卡签批对话框，显示出题者、批签事项、来龙去脉和选项（默认选中推荐项），自动计时 10 分钟，超时未答则请 sec 转告。
