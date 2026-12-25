@@ -1,0 +1,7 @@
+url: https://github.com/tuoyanzhengzhuanzhi/meme3d-studio/tree/main/packages/dsh-meme3d-studio
+name: tuoyanzhengzhuanzhi/meme3d-studio#dsh-meme3d-studio
+category: skill
+icon: https://raw.githubusercontent.com/tuoyanzhengzhuanzhi/meme3d-studio/main/assets/icon-180.png
+description:
+  en: Adds the meme3d Studio skill for turning photos and memes into multi-color 3D-printable fridge magnets, keychains and pendants with Bambu Studio / OrcaSlicer 3MF export.
+  zh: 添加 meme3d Studio 技能，把照片和表情包做成立体多彩的 3D 打印冰箱贴、钥匙扣和挂件，支持导出 Bambu Studio / OrcaSlicer 多色 3MF。
