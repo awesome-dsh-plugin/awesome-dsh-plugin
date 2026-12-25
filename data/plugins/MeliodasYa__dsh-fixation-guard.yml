@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-fixation-guard
+name: MeliodasYa/dsh-fixation-guard
+category: security
+description:
+  en: 'Zero-token session fixation and lifecycle security auditor for JS/TS and Python flagging login handlers omitting session.regenerate(), MemoryStore usage, logout skipping server-side session.destroy(), weak session ID generators, and missing absolute session lifetime limits, with a lifecycle helper.'
+  zh: '零 Token 会话固定与生命周期安全审计器（JS/TS、Python）：揪出登录赋值前忘记 session.regenerate() 的会话固定漏洞、生产环境残留 MemoryStore、登出仅清 Cookie 却不销毁服务端会话、弱随机生成 Session ID 与缺失绝对过期上限，并生成轮换生命周期管理器。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-fixation-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-fixation-guard/releases/download/v0.1.0/dsh-fixation-guard-0.1.0.tgz
