@@ -1,0 +1,8 @@
+url: https://github.com/lzzut/handy-voice
+name: lzzut/handy-voice
+category: voice
+description:
+  en: 'Voice input through the local Handy desktop speech-to-text app: a DeepSeek Harness speech provider plus Claude Code, Codex and Gemini CLI adapters, with an MCP server and CLI included.'
+  zh: '通过本地 Handy 桌面语音识别应用提供语音输入：含 DeepSeek Harness 语音 provider、Claude Code、Codex 与 Gemini CLI 适配，以及 MCP server 和 CLI。'
+icon: https://raw.githubusercontent.com/lzzut/handy-voice/main/icon.png
+tarball: https://github.com/lzzut/handy-voice/releases/download/v2.0.0/dsh-handy-voice-2.0.0.tgz
