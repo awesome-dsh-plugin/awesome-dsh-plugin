@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-android-manifest-shield
+name: MeliodasYa/dsh-android-manifest-shield
+category: security
+description:
+  en: 'Zero-token AndroidManifest.xml and Kotlin auditor flagging unprotected android:exported=''true'' components, android:debuggable=''true'', android:allowBackup=''true'', usesCleartextTraffic=''true'', and dangerous WebView file-access flags, with a hardened manifest & network config.'
+  zh: '零 Token Android AndroidManifest.xml 与 Kotlin 安全审计器：揪出暴露给外部应用的 android:exported=''true'' 缺权限保护、发布包含 debuggable=''true''、allowBackup=''true'' 致 ADB 导出数据库、明文流量及 WebView 本地文件访问。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-android-manifest-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-android-manifest-shield/releases/download/v0.1.0/dsh-android-manifest-shield-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/21y625/dsh-zhipu-free-task
+name: 21y625/dsh-zhipu-free-task
+category: tools
+description:
+  en: 'Delegates small, self-contained text tasks to Zhipu''s free GLM models to reduce main-model token use, with fallback models, an inputFile option, and a global auto-delegation switch. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '把小型、独立的文字任务交给智谱免费 GLM 模型，以减少主模型 token 消耗；支持模型回退、inputFile 和全局自动分配开关。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

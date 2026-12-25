@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/figma-to-code-design-qa-mockmend/tree/main/packages/harness
+name: gifts1912/figma-to-code-design-qa-mockmend#Figma转代码-设计稿还原-UI走查
+category: dev
+description:
+  en: 'Figma to code and design QA: build a page from a Figma or MasterGo frame or a design image, compare the running page with the design, list spacing, size, color and font differences, and fix them. Runs locally.'
+  zh: '设计稿还原度检查与Figma转代码：按 Figma、MasterGo 画板或设计稿图片写页面，再打开运行中的页面逐处比对间距、尺寸、颜色和字号，修正差异并导出报告，在本机比对。'
+icon: https://raw.githubusercontent.com/gifts1912/figma-to-code-design-qa-mockmend/main/assets/icon.png
+tarball: https://github.com/gifts1912/figma-to-code-design-qa-mockmend/releases/download/v0.1.4/dsh-figma-to-code-design-qa-mockmend-0.1.4.tgz

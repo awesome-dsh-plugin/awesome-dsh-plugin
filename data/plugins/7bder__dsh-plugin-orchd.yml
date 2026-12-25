@@ -3,5 +3,5 @@ name: 7bder/dsh-plugin-orchd
 category: workflow
 icon: https://raw.githubusercontent.com/7bder/dsh-plugin-orchd/main/assets/icon-256.png
 description:
-  en: 'Keep the current orchd project in view beside your DSH chat: a read-only task board, dependency graph, ideas and review timeline that follow the session. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 在 DSH 右侧栏查看当前 orchd 项目：任务看板、依赖图、想法与审查时间线，只读、自动跟随会话。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+  en: 'See multi-agent task orchestration for the current orchd project in the DSH right sidebar: a six-state task board, DAG dependencies and blocking chains, critical path, file conflicts, acceptance criteria, verification commands, a two-stage (spec → code) review timeline, ideas board and design fields — read-only and session-bound. Its HTTP routes have no DSH access check, so a web page open in your browser could call them. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 右侧栏查看 orchd 的多智能体（多 agent）任务编排：六状态任务看板、DAG 依赖与阻塞链、关键路径、文件冲突、验收标准、验证命令、两阶段审查时间线、想法看板与设计字段；只读、自动跟随会话。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。注：注册了未接入 DSH 路由准入的 HTTP 路由。
