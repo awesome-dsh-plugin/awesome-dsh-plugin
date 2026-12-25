@@ -2,6 +2,6 @@ url: https://github.com/JY129279/dsh-generic-workflow
 name: JY129279/dsh-generic-workflow
 category: workflow
 description:
-  en: Runs trusted workspace-defined workflows locally with command guardrails, optional bounded subagents and provider usage observation.
-  zh: 在本机运行受信任的工作区通用工作流，提供命令护栏、可选的受控子代理和 provider token 用量观测。
-tarball: https://github.com/JY129279/dsh-generic-workflow/releases/download/v0.3.0/dsh-generic-workflow-0.3.0.tgz
+  en: Runs trusted workspace workflows locally with a single-line console with Run and Cancel buttons, hover guidance, isolated native-agent execution, live step progress, product notifications, command guardrails, optional bounded subagents and usage observation.
+  zh: 在本机运行受信任的工作区工作流，新增带运行/取消按钮与悬停使用提示的单行控制台、隔离原生子智能体执行、实时步骤进度与产品完成提示，并提供命令护栏、可选受控子代理和用量观测。
+tarball: https://github.com/JY129279/dsh-generic-workflow/releases/latest/download/dsh-generic-workflow.tgz

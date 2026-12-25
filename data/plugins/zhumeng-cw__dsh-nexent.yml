@@ -1,0 +1,6 @@
+url: https://github.com/zhumeng-cw/dsh-nexent
+name: zhumeng-cw/dsh-nexent
+category: tools
+description:
+  en: 'Third-party DeepSeek Harness plugin for Nexent: browse and reference its agents, skills, knowledge bases and MCP servers in Harness chat; search referenced knowledge bases, route tasks to agents, and keep multi-run live history. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '第三方 DeepSeek Harness 插件：在 Harness 对话中引用 Nexent 的智能体、技能、知识库与 MCP，可按引用检索知识库、自动路由智能体，并保留多会话实时运行记录。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

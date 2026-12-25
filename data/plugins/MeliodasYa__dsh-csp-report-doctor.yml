@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-csp-report-doctor
+name: MeliodasYa/dsh-csp-report-doctor
+category: security
+description:
+  en: 'Zero-token security reporting (Reporting-Endpoints/report-to/NEL) auditor flagging legacy report-uri without report-to, plaintext http:// collectors, uncapped /csp-report DoS endpoints, raw untrusted report ingestion, and missing Report-Only rollout, with header and collector helpers.'
+  zh: '零 Token 安全上报（Reporting-Endpoints / report-to / NEL）审计器：揪出只写过时 report-uri 缺现代 report-to、明文 http:// 上报地址、开放上报接口无大小上限遭刷爆、未清洗上报 JSON 直接落库以及缺 Report-Only 灰度策略。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-csp-report-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-csp-report-doctor/releases/download/v0.1.0/dsh-csp-report-doctor-0.1.0.tgz

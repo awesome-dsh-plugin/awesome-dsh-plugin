@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-codeowners-doctor
+name: MeliodasYa/dsh-codeowners-doctor
+category: dev
+description:
+  en: 'Zero-token GitHub CODEOWNERS governance auditor flagging late catch-all ''*'' overrides, unowned .github/workflows or auth paths, malformed owner tokens without ''@'', single-person bus-factor rules, and duplicate conflicting paths, with a structured CODEOWNERS generator.'
+  zh: '零 Token GitHub CODEOWNERS 评审治理审计器：揪出末尾通配符 * 覆盖前面安全路径规则、漏保护 .github/workflows 与鉴权/迁移目录、缺少 @ 前缀的非法评审人、单人审批总线风险及重复冲突路径，并生成分层 CODEOWNERS 模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-codeowners-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-codeowners-doctor/releases/download/v0.1.0/dsh-codeowners-doctor-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/lidaiyue/dsh-market-indices
+name: lidaiyue/dsh-market-indices
+category: ui
+description:
+  en: Compact auto-rotating market quote chip in the DSH conversation header for Shanghai, ChiNext, Hang Seng, Nasdaq, and S&P 500 indices, with a hover panel to reorder or add custom symbols.
+  zh: 在 DSH 会话标题栏轮播上证、创业板指、恒生、纳斯达克与标普 500 行情，悬浮面板支持排序、增删自定义品种与手动刷新。
