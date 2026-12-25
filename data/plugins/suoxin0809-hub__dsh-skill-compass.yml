@@ -1,0 +1,7 @@
+url: https://github.com/suoxin0809-hub/dsh-skill-compass
+name: suoxin0809-hub/dsh-skill-compass
+category: ui
+icon: https://raw.githubusercontent.com/suoxin0809-hub/dsh-skill-compass/main/assets/icon-180.png
+description:
+  en: Automatically discovers, analyzes and groups installed skills, translates the interface and skill summaries into the computer language, and switches individual skills or whole bundles on and off.
+  zh: 自动发现、分析并归类已安装技能，按电脑当前语言翻译界面与技能摘要，并支持单个及整组技能开关。
