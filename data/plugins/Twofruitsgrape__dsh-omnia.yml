@@ -1,0 +1,7 @@
+url: https://github.com/Twofruitsgrape/dsh-omnia
+name: Twofruitsgrape/dsh-omnia
+category: agi
+icon: https://raw.githubusercontent.com/Twofruitsgrape/dsh-omnia/main/assets/icon-180.png
+description:
+  en: Orchestrates Claude Code, Codex, OpenCode, Pi, and 17 more local coding agents (plus custom ACP/CLI) with parallel team workflows, isolated Git worktrees, delta handoff, global updates, and a local token usage heatmap.
+  zh: 一站式协同 Claude Code、Codex、OpenCode、Pi 等 21 个本地 Agent（含 ACP）：支持多 Agent 团队并行与分工确认、Git 工作树写隔离、增量上下文交接、全局更新与纯本地 Token 热力图。
