@@ -1,0 +1,6 @@
+url: https://github.com/yoyomm33/dsh-apple-sidebar
+name: yoyomm33/dsh-apple-sidebar
+category: usage
+description:
+  en: Shows per-session token usage and estimated cost, account balance, a top-up link, and the current task inside the DeepSeek Harness session panel.
+  zh: 在 DeepSeek Harness 会话面板内显示本会话的 Token 用量与估算费用、账户余额、充值入口，以及当前正在执行的任务。
