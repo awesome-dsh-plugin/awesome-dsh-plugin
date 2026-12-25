@@ -1,0 +1,7 @@
+url: https://github.com/QIYChen3020/dsh-streaming-voice-input
+name: QIYChen3020/dsh-streaming-voice-input
+category: voice
+description:
+  en: Streaming voice input for the DeepSeek Harness composer with shortcut controls, live draft updates and a voice-reactive ring.
+  zh: 在 DeepSeek Harness 输入栏中提供流式语音输入，支持快捷键控制、草稿实时更新和随声音变化的圆环。
+tarball: https://github.com/QIYChen3020/dsh-streaming-voice-input/releases/download/v0.1.0/dsh-streaming-voice-input-0.1.0.tgz
