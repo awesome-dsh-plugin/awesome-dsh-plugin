@@ -1,0 +1,8 @@
+url: https://github.com/Austrust/dsh-performance
+name: Austrust/dsh-performance
+category: ui
+description:
+  en: Reduces repeated layout in chats, the sidebar and the terminal on DSH Web 0.3.0-rc.2 and shows per-tab performance statistics.
+  zh: DSH性能优化，减少 DSH Web 0.3.0-rc.2 中会话、侧栏和终端的重复排版，并提供当前标签页的性能统计。
+icon: https://raw.githubusercontent.com/Austrust/dsh-performance/main/assets/icon-180.png
+tarball: https://github.com/Austrust/dsh-performance/releases/download/v2.1.0/dsh-performance-2.1.0.tgz

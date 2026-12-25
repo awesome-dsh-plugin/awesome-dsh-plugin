@@ -1,0 +1,6 @@
+url: https://github.com/h27109/dsh-hermes-adapter/tree/main/plugin
+name: h27109/dsh-hermes-adapter#plugin
+category: remote
+description:
+  en: Connects Hermes Android to DSH Web sessions, approvals, and workspaces over LAN, Tailscale, or an HTTPS proxy.
+  zh: 通过局域网、Tailscale 或 HTTPS 代理，将 Hermes Android 接入 DSH Web 的会话、审批和工作区。
