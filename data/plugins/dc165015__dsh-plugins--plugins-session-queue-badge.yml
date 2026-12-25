@@ -1,0 +1,6 @@
+url: https://github.com/dc165015/dsh-plugins/tree/main/plugins/session-queue-badge
+name: dc165015/dsh-plugins#session-queue-badge
+category: session
+description:
+  en: Shows queued message counts in the sidebar, batches queued messages at the next turn, and adds a Quote entire message action to chat messages.
+  zh: 在侧栏显示会话排队消息条数，下一轮开始时批量排序处理排队消息，并在每条消息操作栏提供“引用整条消息”。
