@@ -1,7 +1,0 @@
-url: https://github.com/subairong11-afk/dsh-deepseek-web
-name: subairong11-afk/dsh-deepseek-web
-category: ui
-description:
-  en: 'Adds a sidebar entry that opens chat.deepseek.com in a standalone Chrome/Edge app window with a persistent login profile.'
-  zh: '在 DSH 左侧栏添加鲸鱼图标，点击后用系统 Chrome/Edge 的独立窗口打开 chat.deepseek.com，登录态持久保存。'
-icon: https://raw.githubusercontent.com/subairong11-afk/dsh-deepseek-web/main/icon.png
