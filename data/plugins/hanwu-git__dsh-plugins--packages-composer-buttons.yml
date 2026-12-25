@@ -1,0 +1,6 @@
+url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/composer-buttons
+name: hanwu-git/dsh-plugins#composer-buttons
+category: ui
+description:
+  en: "One configurable row of composer buttons: prompt polish, continue, retry, page refresh and app restart, each with its own switch and editable note in the plugin settings."
+  zh: "输入框下方一行可配置按钮：润色提示词、继续、重试、刷新页面、重启应用，每个按钮可单独开关并在设置里改说明。"
