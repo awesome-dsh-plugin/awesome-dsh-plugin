@@ -91,10 +91,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # added-date derivation walks the README's history
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           # Needed by the catalog publish below; harmless for the site build.
@@ -121,7 +121,7 @@ jobs:
       # (#1673). data/stars.json is committed now so a miss costs staleness
       # rather than the data itself; before changing this list again, expect a
       # full re-probe and check the quota first.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             data/npm-map.json
@@ -152,7 +152,7 @@ jobs:
       # it had restored under a newer key; prefix restores order by creation
       # time, so that stale copy masked the nightly's fresher one and the site
       # sat a day behind until the next nightly (#14322).
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v6
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
@@ -161,7 +161,7 @@ jobs:
       # list above — same reasoning as downloads below: adding a path to the
       # shared list derives a new cache version and forces every other probe
       # into the cold start that spent a whole quota mid-run (#1673).
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: data/updates.json
           key: updates-v1-${{ github.run_id }}
@@ -171,7 +171,7 @@ jobs:
       # restore/save cache, a targeted PROBE_TARGET_REPO dispatch that skips
       # probe-screenshots.mjs builds docs/plugins.json with zero author-declared
       # screenshots and publishes that stripped catalog to npm (#22117).
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v6
         with:
           path: |
             data/screenshots-declared.json
@@ -285,19 +285,19 @@ jobs:
       # Only a build that ran the probes has anything newer to remember.
       - name: Save downloads cache
         if: steps.build.outputs.probed == '1'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: data/downloads.json
           key: downloads-v1-${{ github.run_id }}
       - name: Save screenshots cache
         if: steps.build.outputs.screenshots_probed == '1'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: |
             data/screenshots-declared.json
             data/screenshots-live.json
           key: screenshots-v1-${{ github.run_id }}
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       # A ~455 MB Pages artifact can take several seconds to replicate across
@@ -327,7 +327,7 @@ jobs:
           done
           echo "artifact still not stably visible after 90s; proceeding to deploy-pages"
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         # The concurrency split above means a push build and the nightly can now
         # be in flight together, and Pages accepts one deployment at a time.
         # Losing that race must not abort the nightly before the two publish
