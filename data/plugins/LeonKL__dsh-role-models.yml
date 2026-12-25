@@ -1,0 +1,7 @@
+url: https://github.com/LeonKL/dsh-role-models
+name: LeonKL/dsh-role-models
+category: model
+description:
+  en: Role model settings page and per-session daily/coding mode switch with configurable main, daily, executor, and reviewer routes.
+  zh: 角色模型设置页与会话内日常/编码模式切换，可分别配置主控、日常、执行与复核模型。
+tarball: https://github.com/LeonKL/dsh-role-models/releases/download/v1.0.0/dsh-role-models-1.0.0.tgz
