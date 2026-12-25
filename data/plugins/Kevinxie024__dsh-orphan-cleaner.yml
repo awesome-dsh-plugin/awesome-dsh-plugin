@@ -1,0 +1,7 @@
+url: https://github.com/Kevinxie024/dsh-orphan-cleaner
+name: Kevinxie024/dsh-orphan-cleaner
+category: tools
+description:
+  en: 'Finds orphaned DSH chat attachments (images and files such as PDF, Office documents, and archives), lets you quarantine, restore, or purge them, and adds read-only workspace inspection that sends explicitly marked and confirmed items to the Windows Recycle Bin.'
+  zh: '找出 DSH 聊天附件里没人再引用的孤儿图片和文件（PDF、Office 文档、压缩包等），可隔离、还原或彻底清理；另带只读的工作区巡检，把标为可删除并再次确认的临时、缓存、构建残留送进 Windows 回收站。'
+icon: https://raw.githubusercontent.com/Kevinxie024/dsh-orphan-cleaner/main/assets/icon-180.png

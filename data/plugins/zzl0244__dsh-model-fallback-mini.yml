@@ -1,0 +1,8 @@
+url: https://github.com/zzl0244/dsh-model-fallback-mini
+name: zzl0244/dsh-model-fallback-mini
+category: model
+icon: https://raw.githubusercontent.com/zzl0244/dsh-model-fallback-mini/main/assets/icon-180.png
+tarball: https://github.com/zzl0244/dsh-model-fallback-mini/releases/download/v0.2.2/dsh-model-fallback-mini-0.2.2.tgz
+description:
+  en: 'Switches to a fallback route in the same turn when the primary model reports a quota limit, rate limit, authentication failure or provider outage, instead of letting that turn fail; up to three fallback routes are tried in order.'
+  zh: '主模型额度耗尽、被限流、鉴权失败或服务不可用时，在同一轮内切换到备用模型继续，而不是让这一轮直接失败；最多按顺序尝试三条备用路由。'

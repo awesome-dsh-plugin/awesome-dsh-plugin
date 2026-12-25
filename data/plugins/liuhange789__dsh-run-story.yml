@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-run-story
+name: liuhange789/dsh-run-story
+category: session
+description:
+  en: 'Exports one DSH session as a single offline HTML page with prompts, tool calls paired with their results, files touched and duration, stripping keys, tokens, emails, IPs and absolute paths before the file is written, plus a preview of what would be removed.'
+  zh: '把一次 DSH 会话导出成单个离线 HTML，包含提示词、工具调用及其结果、碰过的文件与耗时；写文件之前先抹掉密钥、token、邮箱、IP 与绝对路径，并可先预览会被删掉的内容。'

@@ -1,0 +1,7 @@
+url: https://github.com/kincorn/dsh-tinychat
+name: kincorn/dsh-tinychat
+category: agi
+icon: https://raw.githubusercontent.com/kincorn/dsh-tinychat/main/assets/icon-180.png
+description:
+  en: 'Agent preset that keeps tool schemas, environment context and AGENTS.md out of the request unless enabled; web, files, shell and environment are switched per session, and built-in personas can be edited or restored and custom personas added.'
+  zh: '微聊模式 Agent 预设：默认不注入工具 Schema、环境上下文或 AGENTS.md，联网、文件、命令与环境信息按会话按需开启；内置人设可编辑与还原，也能新增自定义人设。'

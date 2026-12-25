@@ -1,0 +1,7 @@
+url: https://github.com/icehomegre/re-dsh-memory
+name: icehomegre/re-dsh-memory
+category: memory
+description:
+  en: Fork of dsh-memory adding DSH 0.3 compatibility, cross-process write locks, crash recovery, Windows path fixes, index compression, and Workspace memory filtering.
+  zh: dsh-memory 的个人分支，增加 DSH 0.3 兼容、跨进程写锁、崩溃恢复、Windows 路径修复、索引压缩和工作区记忆筛选。
+icon: https://raw.githubusercontent.com/icehomegre/re-dsh-memory/re-dsh-memory/docs/assets/dsh-memory-logo.png

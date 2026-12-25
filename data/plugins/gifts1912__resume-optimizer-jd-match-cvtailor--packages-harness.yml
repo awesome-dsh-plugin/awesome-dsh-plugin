@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor/tree/main/packages/harness
+name: gifts1912/resume-optimizer-jd-match-cvtailor#简历优化-改简历-JD岗位匹配
+category: docs
+description:
+  en: 'Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file.'
+  zh: '简历优化与JD岗位匹配：把简历和岗位描述逐条对照，标出每项要求的证据句和缺失项；改简历时退回原文没有的数字、技能和公司名，修改以修订形式写回你的 Word 简历，模板里的文本框和表格也能改。'
+icon: https://raw.githubusercontent.com/gifts1912/resume-optimizer-jd-match-cvtailor/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor/releases/download/v0.1.10/dsh-resume-optimizer-jd-match-cvtailor-0.1.10.tgz

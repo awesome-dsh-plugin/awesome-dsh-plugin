@@ -1,0 +1,6 @@
+url: https://github.com/super-97j/dsh-plugins/tree/main/packages/proterm
+name: super-97j/dsh-plugins#proterm
+category: tools
+description:
+  en: 'Turns vague everyday wording into precise, actionable, and verifiable professional language with term explanations, acceptance metrics, and alternatives.'
+  zh: '把含糊的大白话翻成准确、可执行、可验收的专业表达，给出术语解释、验收指标和换对象说的版本，可结合当前对话与词典。'

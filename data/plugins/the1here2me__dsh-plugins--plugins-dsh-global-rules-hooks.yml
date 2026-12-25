@@ -1,0 +1,7 @@
+url: https://github.com/the1here2me/dsh-plugins/tree/main/plugins/dsh-global-rules-hooks
+name: the1here2me/dsh-plugins#dsh-global-rules-hooks
+category: workflow
+tarball: https://github.com/the1here2me/dsh-plugins/releases/download/dsh-global-rules-hooks%401.2.0/dsh-global-rules-hooks-1.2.0.tgz
+description:
+  en: Manages the global AGENTS.md and Markdown rule library, assigning rule files to the DSH pre-step, system-prompt, and post-tool hooks.
+  zh: 管理全局 AGENTS.md 与 Markdown 规则库，并为 DSH 的消息前、系统提示组装和工具后钩子分别选择规则文件。

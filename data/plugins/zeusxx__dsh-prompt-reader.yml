@@ -2,6 +2,6 @@ url: https://github.com/zeusxx/dsh-prompt-reader
 name: zeusxx/dsh-prompt-reader
 category: ui
 description:
-  en: "Read sent messages as Markdown, check one prompt’s source and switch individual text blocks to monospace."
-  zh: "在已发消息中阅读 Markdown，按条查看提示词源码，单独把原文块切换为等宽字体。"
+  en: "Prompt Reader renders Markdown tables, lists and code blocks in sent messages. Read long prompts in full, check the source of individual user messages or switch one text block to monospace."
+  zh: "Prompt Reader 在用户消息气泡里按 Markdown 渲染表格、列表和代码块。回看已发消息时，长提示词全文展开，可按条查看提示词源码，原文块能单独切换为等宽字体。"
 icon: https://raw.githubusercontent.com/zeusxx/dsh-prompt-reader/main/assets/icon-180.png

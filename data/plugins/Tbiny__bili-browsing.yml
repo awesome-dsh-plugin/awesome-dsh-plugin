@@ -1,0 +1,7 @@
+url: https://github.com/Tbiny/bili-browsing
+name: Tbiny/bili-browsing
+category: skill
+description:
+  en: 'A Bilibili browsing plugin for DeepSeek Harness that bundles a bili-browsing skill and an MCP server for searching videos, extracting frame contact sheets with audio transcription, and summarizing.'
+  zh: 'DeepSeek Harness 的 B 站浏览插件：打包 bili-browsing skill 和 MCP 服务器，支持搜索视频、抽帧加语音转写观看并写小结。'
+tarball: https://github.com/Tbiny/bili-browsing/releases/download/v0.2.0/dsh-bili-0.2.0.tgz

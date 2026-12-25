@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/wechat-markdown-article-format-welayout/tree/main/packages/harness
+name: gifts1912/wechat-markdown-article-format-welayout#公众号排版-Markdown转公众号-Word转公众号
+category: docs
+description:
+  en: 'WeChat article formatter for Markdown and Word: code, math, tables and lists the WeChat editor keeps, links as notes, preview, one-click copy. Runs locally.'
+  zh: '公众号排版与Markdown转公众号：Word稿和 Markdown 一键排版成微信公众号格式，代码高亮、数学公式、列表、表格不易走样，脚注和外链转参考链接，预览后一键复制；公众号排版工具，本机处理。'
+icon: https://raw.githubusercontent.com/gifts1912/wechat-markdown-article-format-welayout/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/wechat-markdown-article-format-welayout/releases/download/v0.1.11/dsh-wechat-markdown-article-format-welayout-0.1.11.tgz

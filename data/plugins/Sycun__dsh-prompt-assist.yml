@@ -1,0 +1,8 @@
+url: https://github.com/Sycun/dsh-prompt-assist
+name: Sycun/dsh-prompt-assist
+category: ui
+description:
+  en: Preview prompt rewrites with checks for numbers and protected terms, optionally use user and project memory, and press Tab to accept a suggested follow-up or completion without sending.
+  zh: 预览提示词改写并核对数字和保护术语，可选用用户和项目记忆，按 Tab 采纳下一句建议或灰字续写，只填入草稿，不自动发送。
+icon: https://raw.githubusercontent.com/Sycun/dsh-prompt-assist/main/assets/icon-180.png
+tarball: https://github.com/Sycun/dsh-prompt-assist/releases/download/v0.7.3/dsh-prompt-assist-0.7.3.tgz
