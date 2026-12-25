@@ -1,0 +1,6 @@
+url: https://github.com/yinghuo-czy/dsh-qoder-pku
+name: yinghuo-czy/dsh-qoder-pku
+category: model
+description:
+  en: Connects Qoder desktop accounts to DSH through the local desktop login or a manual PAT, registering Qoder CN and Global models with per-model context budgets, thinking effort, and credit readouts.
+  zh: 通过 Qoder 桌面端登录态或手动 PAT 将 Qoder 国内版与国际版模型接入 DSH，支持逐模型上下文预算、思考强度设置与积分显示。
