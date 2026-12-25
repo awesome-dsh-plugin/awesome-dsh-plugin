@@ -2,7 +2,7 @@ url: https://github.com/GYC-TT/dsh-engineering-manager
 name: GYC-TT/dsh-engineering-manager
 category: dev
 description:
-  en: Manages per-session project folders and a local engineering registry, with a left-sidebar dashboard that opens each project folder in the file manager and shows Git/GitHub assessments, guarded Git operations, and verified GitHub downloads in DeepSeek Harness.
-  zh: 为 DeepSeek Harness 管理会话工程文件夹与本地工程登记库，并在左侧栏提供管理台：可从每张工程卡片进入工程文件夹，查看 Git/GitHub 评判、受保护 Git 操作和经校验的 GitHub 资源下载。
+  en: Manages per-session project folders and a local registry in a left-sidebar dashboard with curated project briefs, core outcome links, a project entry, and Git/GitHub assessments in DeepSeek Harness.
+  zh: 为 DeepSeek Harness 管理会话工程文件夹与本地工程登记库，并在左侧栏提供管理台：工程卡片展示核心简介，工程详情提供核心成果链接与工程入口，另有 Git/GitHub 评判和经校验的资源下载。
 icon: https://raw.githubusercontent.com/GYC-TT/dsh-engineering-manager/main/assets/icon-512.png
-tarball: https://github.com/GYC-TT/dsh-engineering-manager/releases/download/v1.2.0/dsh-engineering-manager-gyc-1.2.0.tgz
+tarball: https://github.com/GYC-TT/dsh-engineering-manager/releases/download/v1.3.0/dsh-engineering-manager-gyc-1.3.0.tgz
