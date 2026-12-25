@@ -1,0 +1,7 @@
+url: https://github.com/sandyhery/dsh-plugin-winkit
+name: sandyhery/dsh-plugin-winkit
+category: remote
+description:
+  en: 'Control Windows hosts over SSH from DSH: run PowerShell scripts, run scripts in the interactive desktop session (session 1), list windows, and deploy a plain .ps1 kit.'
+  zh: '通过 SSH 控制 Windows 主机：跑 PowerShell、在交互桌面会话（session 1）执行脚本、枚举窗口，并可部署纯 .ps1 套件。'
+icon: https://raw.githubusercontent.com/sandyhery/dsh-plugin-winkit/main/assets/icon-180.png
