@@ -1,0 +1,8 @@
+url: https://github.com/Jian-Sparrow/dsh-eval-kit
+name: Jian-Sparrow/dsh-eval-kit
+category: dev
+description:
+  en: Run multi-turn Agent sessions or Playwright desktop tests in DeepSeek Harness and compare responses, tool calls, latency and token usage across versions.
+  zh: 在 DeepSeek Harness 中运行多轮 Agent 集成评测或 Playwright 桌面端测试，对比不同版本的回答、工具调用、耗时和 Token 用量。
+icon: https://raw.githubusercontent.com/Jian-Sparrow/dsh-eval-kit/main/assets/icon.png
+tarball: https://github.com/Jian-Sparrow/dsh-eval-kit/releases/download/v0.1.0/dsh-eval-kit-0.1.0.tgz
