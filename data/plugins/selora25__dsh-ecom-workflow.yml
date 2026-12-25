@@ -1,0 +1,6 @@
+url: https://github.com/selora25/dsh-ecom-workflow
+name: selora25/dsh-ecom-workflow
+category: workflow
+description:
+  en: TikTok Shop product content workflow for DeepSeek Harness with product parsing, host LLM copywriting, fact checks, field-level diff, and eight-dimension scoring.
+  zh: 跨境电商商品内容工作流：1688 与手动商品解析、宿主模型文案生成、事实规则、字段级审核与八维评分。
