@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-clock
+name: camik86/dsh-astra-clock
+category: ui
+description:
+  en: Shows configurable IANA time zones above New Session, defaulting to Shanghai and Los Angeles, with daylight saving and day-offset badges.
+  zh: 在新会话上方显示可配置的 IANA 时区时钟，默认上海与洛杉矶，自动处理夏令时并标记跨日。
