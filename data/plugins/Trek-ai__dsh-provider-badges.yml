@@ -1,0 +1,7 @@
+url: https://github.com/Trek-ai/dsh-provider-badges
+name: Trek-ai/dsh-provider-badges
+category: ui
+description:
+  en: Displays each provider group heading in the DSH model picker as a black pill, leaving the models beneath it unchanged.
+  zh: 把 DSH 模型选择列表里的供应商分组标题显示为黑色标签，下面的模型列表保持不变。
+tarball: https://github.com/Trek-ai/dsh-provider-badges/releases/download/v0.1.0/dsh-provider-badges-0.1.0.tgz
