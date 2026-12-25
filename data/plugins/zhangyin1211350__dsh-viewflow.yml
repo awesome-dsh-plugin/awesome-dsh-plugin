@@ -1,0 +1,6 @@
+url: https://github.com/zhangyin1211350/dsh-viewflow
+name: zhangyin1211350/dsh-viewflow
+category: workflow
+description:
+  en: Visualizes DeepSeek Harness agent trees as workflow blueprint cards with token and cost accounting, task and model editing, templates and automation schedules.
+  zh: 将 DeepSeek Harness 的 Agent 树可视化为工作流蓝图卡片，支持 Token 和费用统计、任务与模型编辑、模板与自动化调度。
