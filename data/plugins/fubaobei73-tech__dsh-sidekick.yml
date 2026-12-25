@@ -1,5 +1,5 @@
-url: https://github.com/fubaobei73-tech/dsh-advisor
-name: fubaobei73-tech/dsh-advisor
+url: https://github.com/fubaobei73-tech/dsh-sidekick
+name: fubaobei73-tech/dsh-sidekick
 category: agi
 description:
   en: Adds a read-only observer subagent and a panel above the composer. On first use it starts a separate subagent whose only tool returns a bounded digest of the session (goal, recent turns, tool calls, failures, todos, touched files, usage), and the panel asks it for short answers about where the work stands, what looks wrong and what to do next. It never joins the task, and the main conversation spends no model tokens.
