@@ -4,3 +4,4 @@ category: model
 description:
   en: 'Route DSH Gemini API upstream requests through a local HTTP/HTTPS proxy by syncing the billion-context upstream route table, with status, verification and configuration tools.'
   zh: '通过同步 billion-context 上游路由表，让 DSH 的 Gemini API 请求走本地 HTTP/HTTPS 代理，并提供状态查看、连通性验证与配置工具。'
+icon: https://raw.githubusercontent.com/1187406416gao-lab/dsh-gemini-proxy/main/icon.svg
