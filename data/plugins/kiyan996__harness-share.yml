@@ -1,0 +1,7 @@
+url: https://github.com/kiyan996/harness-share
+name: kiyan996/harness-share
+category: session
+description:
+  en: Share files from macOS to DeepSeek Harness as unsent conversation drafts.
+  zh: 将 macOS 文件通过系统分享菜单发送到 DeepSeek Harness，作为未发送的对话草稿。
+tarball: https://github.com/kiyan996/harness-share/releases/download/v1.0.12/dsh-harness-share-1.0.12.tgz
