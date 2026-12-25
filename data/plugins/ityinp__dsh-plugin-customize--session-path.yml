@@ -1,0 +1,6 @@
+url: https://github.com/ityinp/dsh-plugin-customize/tree/main/session-path
+name: ityinp/dsh-plugin-customize#session-path
+category: ui
+description:
+  en: Shows each session's working directory in small text beneath its title in the DSH sidebar.
+  zh: 在 DSH 左侧会话列表中，将每个会话的工作目录以小字显示在标题下方。
