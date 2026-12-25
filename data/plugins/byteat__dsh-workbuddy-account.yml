@@ -2,7 +2,7 @@ url: https://github.com/byteat/dsh-workbuddy-account
 name: byteat/dsh-workbuddy-account
 category: model
 icon: https://raw.githubusercontent.com/byteat/dsh-workbuddy-account/main/icons/dsh-workbuddy-account-128.png
-tarball: https://github.com/byteat/dsh-workbuddy-account/releases/download/v1.0.2/dsh-workbuddy-account-1.0.2.tgz
+tarball: https://github.com/byteat/dsh-workbuddy-account/releases/download/v1.0.3/dsh-workbuddy-account-1.0.3.tgz
 description:
   en: Fork of dingminhua/dsh-connect-workbuddy 5.43.1 with international all-accounts daily check-in merged in. Connects locally signed-in WorkBuddy models (CN and international) to DeepSeek Harness with live credit multipliers, account pools, a unified daily automatic check-in engine for plugin OAuth accounts in both regions, a single check-in-style settings panel, full account and settings import/export, an agent tool and a CLI.
   zh: 基于 dingminhua/dsh-connect-workbuddy 5.43.1 fork，合并国际版全账号每日签到。将本机登录的 WorkBuddy 模型（国内版与国际版）接入 DeepSeek Harness：实时积分倍率、账号池、国内版与国际版共用同一套引擎的插件 OAuth 账号每日自动签到、统一签到风格设置页、全量账户与设置导入导出，以及 Agent 工具与 CLI。
