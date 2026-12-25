@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v4.0.0 delivers a Poteto Mode overhaul with a dual-track Simple Full-Page stage, classic iOS frosted wave voice mode with anytime TTS/STT settings, full-Unicode fuzzy wake word, 5-theme compass wave visuals, and low-spec GPU/CPU optimizations."
-  zh: 'DSH 参谋长 v4.0.0 完成 Poteto Mode 全仓重构，带来精简大屏×专家侧栏双轨成品台、经典 iOS 模糊声波语音模式与随时 TTS/STT 设置、全字库中英文模糊音唤醒、五主题罗盘光感波动场与低配 GPU/CPU 瘦身（内置圣诞雪景彩蛋，1月4日自动收起）。'
+  en: "DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving."
+  zh: 'DSH 参谋长 v4.0.2 精修精简大屏×专家侧栏双轨成品台，带来定锚成品菜单与制作中/成品分离、独立顾问看图与防循环把关、GUI 高信号减法、贴合形状拓扑聚焦环、经典 iOS 声波语音与模糊音唤醒，以及状态文件紧凑冷归档防膨胀。'
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png
