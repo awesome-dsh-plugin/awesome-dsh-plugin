@@ -2,7 +2,7 @@ url: https://github.com/buxu777/dsh-theme-buxu
 name: buxu777/dsh-theme-buxu
 category: theme
 description:
-  en: 'Buxu Skin — handy, comfortable and easy on the eyes: a DSH theme and personalization plugin for long-term daily use. 18 coordinated dark and light schemes (Charcoal Gold default, first in the dark group) pair matching accents with fine paper grain, optional soft glass in dark schemes and a Doubao-style thinking-effort slider overlay in the model menu (Chinese effort labels, snap-to-step drag, no flicker while switching). Text contrast stays at readable floors, paper grain sits low-contrast behind text, and tabular numerals, mixed CJK/Latin typography and comfortable conversation line height are on by default; theme switches are instant and settings persist through DSH. Stardust/sweep, bar material, glass, avatars and the read-only Yujian slip each have a toggle; theme visuals make no network calls or telemetry. Also up to 6 custom palettes, segmented todo progress (a real completed count, not a misleading percentage), always-visible message actions, one-click rewind, session marks, archive and workspace moves.'
-  zh: '不虚 · 质肤——好用、舒适、耐看，为长期日常使用打磨的 DSH 主题与界面个性化插件。18 套成体系配色（默认炭金、深色组第一）配细密纸纹、深色下可选柔和透视与豆包风「思考强度」浮层滑条（中文档位、拖动吸附、切档不闪不晃）；文字对比度守住可读下限，纸纹低对比垫在文字下方，等宽数字、中西文混合字体与会话行高默认开启，换肤直接切换无过渡动画，设置随 DSH 持久保存；星尘与扫光、条材质刻度、玻璃、头像、余笺各有开关，主题视觉不联网、无遥测；另附最多 6 套自定义配色、任务条三态进度「已完成 x/n」、消息操作栏常显、一键回退、会话标记、归档与迁移工作区。'
+  en: 'Buxu Skin for DSH: 18 palettes & paper grain, custom chat avatars (upload/crop for you & assistant), effort slider and 6 custom skins. Zero telemetry.'
+  zh: '18 套深浅配色与纸纹质感，自定义对话头像支持上传裁剪——我的与助手独立换图，默认黄墨镜全皮肤统一不串色。附思考强度滑条与余笺，零遥测。'
 icon: https://raw.githubusercontent.com/buxu777/dsh-theme-buxu/main/assets/icon-180.png
-tarball: https://github.com/buxu777/dsh-theme-buxu/releases/download/v0.19.1/dsh-theme-buxu-0.19.1.tgz
+tarball: https://github.com/buxu777/dsh-theme-buxu/releases/download/v0.21.1/dsh-theme-buxu-0.21.1.tgz
