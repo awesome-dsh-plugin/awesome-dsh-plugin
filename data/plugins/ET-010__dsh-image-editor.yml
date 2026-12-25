@@ -1,0 +1,6 @@
+url: https://github.com/ET-010/dsh-image-editor
+name: ET-010/dsh-image-editor
+category: vision
+description:
+  en: 'Right-click an image in a DeepSeek Harness conversation, or a pending image attachment in the composer, to edit it with a drag tool, brush, lines, arrows, rectangles, ellipses, text, numbered markers, crop, undo and redo, and zoom with Ctrl+wheel or toolbar buttons. Done puts the edited copy into the composer as a pending attachment without sending or overwriting the original.'
+  zh: '在 DeepSeek Harness 对话中右键图片，或直接点击输入框里待发送图片缩略图上的小铅笔，即可用画笔、直线、箭头、矩形、椭圆、文字、序号、裁剪、撤销/重做以及缩放（Ctrl+滚轮或工具栏按钮）编辑图片。点「完成」后，改好的图片会放进输入框的待发送附件区，补充文字后再发送，不自动发送，也不覆盖原图。'
