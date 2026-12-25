@@ -4,5 +4,5 @@ category: ui
 description:
   en: Adds restart and full-exit buttons to the Windows desktop titlebar of DeepSeek Harness, each guarded by a configurable hover delay to prevent accidental clicks.
   zh: 在 DeepSeek Harness Windows 桌面端标题栏添加重启与完全退出按钮，每个按钮都带可配置的悬停保护，避免误触。
-icon: https://raw.githubusercontent.com/codelearnerlu/dsh-close-restart/main/assets/icon-180.png
+icon: https://raw.githubusercontent.com/codelearnerlu/dsh-close-restart/main/assets/storefront-icon.png
 tarball: https://github.com/codelearnerlu/dsh-close-restart/releases/latest/download/dsh-close-restart.tgz
