@@ -1,0 +1,5 @@
+url: https://github.com/maers1789-beep/dsh-spend-meter
+name: maers1789-beep/dsh-spend-meter
+category: usage
+description:
+  en: Shows today's DeepSeek and Polza AI spend in RUB (CNY for DeepSeek) in the composer, with per-service and per-model totals for today, the current week and the current month, actual Polza charges, the CBR rate and the current DeepSeek peak/off-peak tariff.
