@@ -1,0 +1,7 @@
+url: https://github.com/FuLuTang/dsh-task-discovery
+name: FuLuTang/dsh-task-discovery
+category: workflow
+description:
+  en: 'Suggests the next few things worth doing above the chat input: scheduled checks watch your mail, chats, repos and other sources, and a main conversation turns their reports into reminders and verified discoveries.'
+  zh: 在输入框上方推荐接下来值得做的几件事：定时检查替你巡视邮件、群聊、代码仓库等来源，主对话把这些报告整理成提醒和经核实的发现。
+icon: https://raw.githubusercontent.com/FuLuTang/dsh-task-discovery/main/assets/icon-180.png
