@@ -1,0 +1,7 @@
+url: https://github.com/ColinCNC/dsh-ask-around
+name: ColinCNC/dsh-ask-around
+category: tools
+icon: https://raw.githubusercontent.com/ColinCNC/dsh-ask-around/main/images/icon.png
+description:
+  en: Ask Codex, Claude Code or Google Antigravity for a read-only second opinion from a conversation, using your own CLI sign-ins, with a settings page for each one's default model.
+  zh: 在对话里问问 Codex、Claude Code 或 ANTI（Google Antigravity）的意见，只读，使用你自己的命令行登录，并可在设置页为每家选择默认型号。
