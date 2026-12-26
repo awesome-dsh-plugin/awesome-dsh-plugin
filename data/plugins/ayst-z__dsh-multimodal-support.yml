@@ -1,0 +1,7 @@
+url: https://github.com/ayst-z/dsh-multimodal-support
+name: ayst-z/dsh-multimodal-support
+category: vision
+description:
+  en: 'Configurable native video and audio bridge with size and duration limits, view_video and listen_audio tools, and OpenCode session headers.'
+  zh: '可配置的原生音视频桥接（支持体积与时长上限）、view_video 与 listen_audio 工具及 OpenCode 每会话请求头。'
+tarball: https://github.com/ayst-z/dsh-multimodal-support/releases/download/v1.0.0/dsh-multimodal-support-1.0.0.tgz
