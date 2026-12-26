@@ -1,0 +1,17 @@
+url: https://github.com/luodenghua327/dsh-whaleLive2D
+name: luodenghua327/dsh-whaleLive2D
+category: fun
+icon: https://raw.githubusercontent.com/luodenghua327/dsh-whaleLive2D/main/assets/icon.png
+description:
+  en: >-
+    DeepSeek whale-girl chibi mascot for DSH: a layered puppet with front-view breathing,
+    12 expressions, 11 views (large-angle and turnaround), single-image pose sequences and
+    live transform control. Registers a tool so the model can drive expression, view, mouth,
+    motion, position and rotation; the character is viewed in the bundled zero-dependency
+    offline demo page or an optional Windows Electron overlay (the plugin does not inject a
+    DSH Web UI panel). Zero npm dependencies, no build scripts; MIT; non-official fan work.
+  zh: >-
+    DeepSeek 鲸鱼娘 Q 版桌面角色（DSH 插件）：正面分层木偶与呼吸形变、12 个表情、11 个视角
+    （大角度与整体转身）、单图姿态动画与整体位移/旋转控制。注册工具让模型驱动表情、视角、
+    嘴型、动作与位置；角色显示在自带的零依赖离线演示页或可选的 Windows 桌面悬浮窗里
+    （不向 DSH 网页注入界面）。零 npm 依赖、无构建脚本；MIT；非官方同人。
