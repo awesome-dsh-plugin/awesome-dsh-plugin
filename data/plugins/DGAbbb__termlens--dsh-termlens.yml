@@ -1,0 +1,6 @@
+url: https://github.com/DGAbbb/termlens/tree/main/dsh-termlens
+name: DGAbbb/termlens#dsh-termlens
+category: ui
+description:
+  en: Highlights technical terms in DSH chat messages using a bundled AI and engineering glossary, opens detailed local explanations when clicked, and offers optional selection-based AI explanations using your own DeepSeek API key; the glossary can update automatically.
+  zh: 在 DSH 对话中高亮 AI 与工程技术术语，点击后显示详细的本地解释，并可选用自己的 DeepSeek API Key 对选中文本进行 AI 解释；词表支持自动更新。
