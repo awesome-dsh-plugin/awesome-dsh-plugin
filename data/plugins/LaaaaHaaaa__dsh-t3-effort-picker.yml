@@ -1,0 +1,6 @@
+url: https://github.com/LaaaaHaaaa/dsh-t3-effort-picker
+name: LaaaHaaaa/dsh-t3-effort-picker
+category: ui
+description:
+  en: 'Takes over the composer model picker with a two-pane layout: a provider rail listing each provider with its live model count, a searchable model list with favorites saved to localStorage and Cmd/Ctrl+1-9 quick picks, and an inline reasoning-effort slider that appears only for models whose catalog metadata advertises effort levels.'
+  zh: 把输入框的模型选择器换成双栏布局：左栏按当前会话目录列出各渠道商及其模型数量，右栏可搜索、支持收藏（存 localStorage）与 ⌘/Ctrl+1–9 快捷选择；内嵌的推理强度滑条只在目录元数据提供档位时出现。
