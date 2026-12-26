@@ -1,5 +1,5 @@
-url: https://github.com/ikunops/dsh-sidebar-suite
-name: ikunops/dsh-sidebar-suite
+url: https://github.com/ikunops/dsh-sidebar-browser-suite
+name: ikunops/dsh-sidebar-browser-suite
 category: browser
 description:
   en: 'Extends the right sidebar with a real browser tab: per-tab history stacks, a persisted global history page, and a start page with URL/file search plus recent-page tiles, and gives Markdown document tabs a clickable heading outline.'
