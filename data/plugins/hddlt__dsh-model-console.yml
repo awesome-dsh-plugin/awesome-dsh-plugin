@@ -1,0 +1,6 @@
+url: https://github.com/hddlt/dsh-model-console
+name: hddlt/dsh-model-console
+category: model
+description:
+  en: 'Adds a local-models section to DSH settings: one switch per configured local model or service, cold start on first use through llm/stream, and idle unload after 900 s by default, plus a queue watchdog for services such as ComfyUI.'
+  zh: '给 DSH 设置加一个「本机模型」分区：每个配置的本机模型或服务一个开关，LLM 请求经 llm/stream 首次调用自动拉起，默认空闲 900 秒后自动停止；带 /queue 的服务（如 ComfyUI）由队列看门狗启停。'
