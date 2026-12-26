@@ -1,0 +1,6 @@
+url: https://github.com/xjunrao-ux/dsh-rhine-opening
+name: xjunrao-ux/dsh-rhine-opening
+category: ui
+description:
+  en: 'Plays an SVG fan recreation of the Rhine Lab: Access opening from Arknights as a full-screen splash when the DSH web UI loads, with an audio clip cut from the film; the roughly 22-second sequence can be skipped with Esc or a button that appears when the mouse moves, and starts muted with an unmute button if autoplay is blocked.'
+  zh: '在 DSH 网页界面加载时播放《明日方舟》特别映像《莱茵生命：访问》的 SVG 同人开屏动画，配原片剪接的音频，全长约 22 秒；可按 Esc 或移动鼠标后出现的按钮跳过，浏览器拦截自动播放时会静音播放并显示「开启声音」按钮。'
