@@ -1,0 +1,6 @@
+url: https://github.com/moonbeauty/dsh-simple-talk
+name: moonbeauty/dsh-simple-talk
+category: notify
+description:
+  en: 'Exposes a local HTTP bridge (127.0.0.1:3099) that lets Doubao Work or local scripts message pinned DeepSeek Harness sessions per project and forward tool approval requests.'
+  zh: '提供本地 HTTP 桥（127.0.0.1:3099），让豆包工作或本地脚本按项目给固定的 DSH 会话发消息，并转发工具审批请求。'
