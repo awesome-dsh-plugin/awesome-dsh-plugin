@@ -5,4 +5,4 @@ description:
   en: Recalls governed Elefante project memory before new DSH user or agent input, shows a setup notice when the daemon or workspace is unavailable, and writes only explicitly requested decisions, constraints, preferences, or lessons through a local daemon with verification and rollback.
   zh: 在 DeepSeek Harness 接收新的用户或智能体输入前召回受治理的 Elefante 项目记忆，在守护进程或工作区不可用时显示设置提示，并仅对明确请求的决策、约束、偏好或经验，通过本地守护进程以验证和回滚机制写入。
 icon: https://raw.githubusercontent.com/ElefanteAI/elefante/main/packages/dsh-plugin/assets/icon-256.png
-tarball: https://github.com/ElefanteAI/elefante/releases/download/dsh-plugin-v0.2.2/elefante-dsh-memory-0.2.2.tgz
+tarball: https://github.com/ElefanteAI/elefante/releases/download/dsh-plugin-v0.2.8/elefante-dsh-memory-0.2.8.tgz
