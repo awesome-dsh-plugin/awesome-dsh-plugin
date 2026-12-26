@@ -1,0 +1,6 @@
+url: https://github.com/jiazhengyou/dsh-approval-popup
+name: jiazhengyou/dsh-approval-popup
+category: notify
+description:
+  en: 'Windows popup alerts for DeepSeek Harness: pending tool approvals appear as always-on-top confirmation cards in the bottom-right corner, naming the conversation and offering Allow once or Deny even while the Harness window is hidden; it also shows notices for pending questions and finished tasks.'
+  zh: 'Windows 确认弹窗提醒：需要确认的工具调用（审批 / 授权请求）会在屏幕右下角弹出始终置顶的卡片，显示来源对话，并可当场点「允许一次」或「拒绝」，窗口隐藏时也会弹出；还会提醒待回答的问题和已完成的任务。'
