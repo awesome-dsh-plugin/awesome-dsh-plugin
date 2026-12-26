@@ -1,0 +1,7 @@
+url: https://github.com/songrui111/TokenDNA
+name: songrui111/TokenDNA
+category: tools
+icon: https://raw.githubusercontent.com/songrui111/TokenDNA/main/icon.png
+description:
+  en: Estimates shell output savings in shadow mode and offers opt-in symbol indexes and numeric excerpts with agent-scoped recall.
+  zh: 默认以影子模式估算命令输出可节省的字符数，可选启用函数索引、数值摘要和智能体隔离的原文回取。
