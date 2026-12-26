@@ -1,0 +1,7 @@
+url: https://github.com/bqtree/dsh-recording-studio
+name: bqtree/dsh-recording-studio
+category: voice
+icon: https://raw.githubusercontent.com/bqtree/dsh-recording-studio/main/assets/icon-180.png
+description:
+  en: 'A local-first recording and simple multitrack studio for DeepSeek Harness with a media library, timeline, microphone recording, basic audio effects and 24-bit WAV export.'
+  zh: '面向 DeepSeek Harness 的本地录音与简易多轨工作台，提供素材库、时间线、麦克风录音、基础音频效果和 24-bit WAV 导出。'

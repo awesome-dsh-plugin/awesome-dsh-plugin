@@ -1,0 +1,7 @@
+url: https://github.com/anfreshman/dsh-skydive
+name: anfreshman/dsh-skydive
+category: tools
+icon: https://raw.githubusercontent.com/anfreshman/dsh-skydive/main/assets/pet/pet-happy.png
+description:
+  en: 'Windows desktop computer-use plugin for DeepSeek Harness: 4 tools drive screen observation and native Win32 mouse/keyboard execution with reasoning disabled, streaming line commands, layered desktop pet and HUD overlays excluded from screen capture, voice barge-in steering, and local safety brakes. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向 DSH 的 Windows 原生电脑操控插件：4 个工具复用宿主已登录模型（关闭思考链降低首字延迟），提供流式键鼠指令执行、截屏隐形的透明桌宠与屏幕标注 HUD、自然语音插话改向及本地高危动作急停刹车。注：注册了未接入 DSH 路由准入的 HTTP 路由。

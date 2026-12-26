@@ -1,0 +1,7 @@
+url: https://github.com/mm-lm180/douyin-lens
+name: mm-lm180/douyin-lens
+category: vision
+icon: https://raw.githubusercontent.com/mm-lm180/douyin-lens/main/assets/icon-180.png
+description:
+  en: 'Temporarily reads a public Douyin video, runs OCR and transcription locally, optionally analyzes keyframes with a configured multimodal model, and returns a report whose claims are verified against timestamped sources.'
+  zh: '临时读取公开抖音视频，本地 OCR 与语音转写，可选调用已配置多模态模型分析关键帧，并输出每条结论都经过本地出处回查的报告。'

@@ -1,0 +1,6 @@
+url: https://github.com/YOUNG-FELIX/dsh-go-usage-meter
+name: YOUNG-FELIX/dsh-go-usage-meter
+category: usage
+description:
+  en: 'Shows provider balances, token usage and spend for dsh-go, with a native strip and a full usage panel. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 dsh-go 显示各供应商余额、Token 用量与花费，带原生胶囊条和完整用量面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。

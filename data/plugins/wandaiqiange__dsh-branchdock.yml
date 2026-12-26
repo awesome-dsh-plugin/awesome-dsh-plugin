@@ -1,0 +1,6 @@
+url: https://github.com/wandaiqiange/dsh-branchdock
+name: wandaiqiange/dsh-branchdock
+category: git
+description:
+  en: Adds a Git dock to the DSH New Session screen for viewing branch and change status, switching branches, reading change diffs, and creating worktrees.
+  zh: 在 DSH 新建会话页添加 Git 小坞，用于查看分支与改动状态、切换分支、只读查看改动 diff 以及新建工作树。

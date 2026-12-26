@@ -1,0 +1,6 @@
+url: https://github.com/interrice/dsh-handoff-card
+name: interrice/dsh-handoff-card
+category: session
+description:
+  en: 'One-click handoff card: distills the current session log into HANDOFF.md (pending todos, recent requests, changed files, token cost summary) so a new session can continue from the card instead of switching models mid-session.'
+  zh: 一键交接卡：把当前会话日志提炼成 HANDOFF.md（待办、最近诉求、改动文件、成本概况），新会话读卡即可续接，避免会话中途切模型带来的缓存冷启动浪费。

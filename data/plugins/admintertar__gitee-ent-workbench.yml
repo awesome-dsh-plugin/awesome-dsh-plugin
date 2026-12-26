@@ -1,0 +1,6 @@
+url: https://github.com/admintertar/gitee-ent-workbench
+name: admintertar/gitee-ent-workbench
+category: workflow
+description:
+  en: Start or resume a DSH agent session from a Gitee Enterprise work item with its details and the project's local workspace.
+  zh: 从 Gitee 企业版工作项启动或恢复 DSH Agent 会话，自动带入工作项详情并关联项目的本地工作区。

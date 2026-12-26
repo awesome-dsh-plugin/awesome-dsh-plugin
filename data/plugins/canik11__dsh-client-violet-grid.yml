@@ -1,0 +1,6 @@
+url: https://github.com/canik11/dsh-client-violet-grid
+name: canik11/dsh-client-violet-grid
+category: theme
+description:
+  en: A deep-violet backdrop theme featuring a draggable pixel whale desk pet and adjustable sliders for ratio and flow speed. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 深紫色背景主题，带有可拖拽的像素鲸鱼桌宠，以及可调节的比率和流速滑块。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

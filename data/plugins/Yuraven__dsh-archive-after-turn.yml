@@ -1,0 +1,6 @@
+url: https://github.com/Yuraven/dsh-archive-after-turn
+name: Yuraven/dsh-archive-after-turn
+category: session
+description:
+  en: "Adds an agent tool and a Settings page that let a scheduled task archive its own session after a turn ends when there is nothing to report, with an on/off switch for each task."
+  zh: 提供 Agent 工具与设置页，让定时任务在无更新、无异常时于本轮结束后归档自己的会话，并可按任务逐个开关。

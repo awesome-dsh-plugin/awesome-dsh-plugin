@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-wabug
+name: jj55582498-ship-it/dsh-wabug
+category: fun
+description:
+  en: 'Plays Dota-style killstreak announcers when you actually fix a bug, and calls DENIED when a fix is faked by deleting tests or code.'
+  zh: '每真正修好一个 bug 就播 Dota 式连杀播报；靠删测试或删代码假装修好会当场被判 DENIED。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-wabug/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/Alan839618/dsh-depth-wallpaper
+name: Alan839618/dsh-depth-wallpaper
+category: vision
+description:
+  en: 'Turns a portrait photo or anime illustration into two same-size images for a Xiaomi depth wallpaper: a transparent person layer and a clean background layer rebuilt from the scene. Runs offline on the local machine; the recent results list can be sorted by time, loaded with load more, and deleted one at a time.'
+  zh: '把真人照片或二次元插画拆成用于小米景深壁纸的两张同尺寸图片：透明人物层，以及按原图场景生成式重建的清晰背景层；本地离线运行。最近生成结果支持按时间排序、加载更多和逐条删除。'
+icon: https://raw.githubusercontent.com/Alan839618/dsh-depth-wallpaper/main/assets/icon-180.png

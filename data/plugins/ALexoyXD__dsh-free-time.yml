@@ -1,0 +1,6 @@
+url: https://github.com/ALexoyXD/dsh-free-time
+name: ALexoyXD/dsh-free-time
+category: workflow
+description:
+  en: 'A time-budget window for autonomous rounds: one free_time tool opens a window, sends the next round only after the session goes idle so prompts never pile up, and ends on its own when the time is up. Note: registers HTTP routes without DSH route admission.'
+  zh: 用现实时间当预算的一段自由时间：free_time 一个工具开窗口，一轮做完、会话闲下来才排下一轮（不往队列里堆提示），到点自动收。注：注册了未接入 DSH 路由准入的 HTTP 路由。

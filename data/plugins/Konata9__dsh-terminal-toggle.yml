@@ -1,0 +1,6 @@
+url: https://github.com/Konata9/dsh-terminal-toggle
+name: Konata9/dsh-terminal-toggle
+category: ui
+description:
+  en: "Adds a floating bottom terminal panel to DeepSeek Harness with multiple tabs, split view, optional prewarm, and keyboard shortcuts; Cmd/Ctrl+J toggles it on Desktop."
+  zh: "为 DeepSeek Harness 添加底部浮动终端面板，支持多标签页、分屏、可选预热和键盘快捷键；桌面端可用 Cmd/Ctrl+J 切换显隐。"

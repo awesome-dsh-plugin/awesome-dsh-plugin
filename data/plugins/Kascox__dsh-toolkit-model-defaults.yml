@@ -1,0 +1,6 @@
+url: https://github.com/Kascox/dsh-toolkit-model-defaults
+name: Kascox/dsh-toolkit-model-defaults
+category: model
+description:
+  en: 'Defaults the reasoning effort to medium for models in the DSH catalog that support it, while leaving other models unchanged and letting users choose another effort.'
+  zh: '在 DSH 模型目录中，为支持 medium 推理等级的模型默认预选 medium；不支持该等级的模型保持不变，用户仍可手动切换。'

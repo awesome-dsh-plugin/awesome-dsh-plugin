@@ -1,0 +1,7 @@
+url: https://github.com/yuzhoufw86/dsh-skill-evolve
+name: yuzhoufw86/dsh-skill-evolve
+category: skill
+description:
+  en: "Turns tool failures, user corrections and repeated workflows into reviewed SKILL.md updates, with opt-in automatic reviews, backups, rollback, token budgets, post-write regression watch and reversible archival of stale skills."
+  zh: "把工具失败、用户纠正与重复工作流复盘为经审查的 SKILL.md 更新，支持可选自动复盘、备份、回滚、token 预算、写后回归监控，以及对过期技能的可逆归档。"
+tarball: https://github.com/yuzhoufw86/dsh-skill-evolve/releases/download/v0.6.4/dsh-skill-evolve-plugin-0.6.4.tgz

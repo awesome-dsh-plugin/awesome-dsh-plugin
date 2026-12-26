@@ -1,0 +1,6 @@
+url: https://github.com/LarryE135/dsh-flash-presets
+name: LarryE135/dsh-flash-presets
+category: workflow
+description:
+  en: Efficiency suite for DeepSeek V4.1 Flash with two adaptive hybrid PTC presets (lean v3.5 at 0.25 and v3.5 balance at 0.40, with R2b recovery and two-track aliases for 9 legacy preset IDs), configurable compaction, prompt-cache stabilization, read-only glob/grep concurrency, assess plan mode with a zero-token efficiency/acceptance panel and Flash Settings Hub, and a bundled Windows x64 Bash tool (fl_bash via open-source flash-sh.exe with DSH sandbox, sandboxed standby pool, and pwsh isolation).
+  zh: 面向 DeepSeek V4.1 Flash 的效率套件：提供两张自适应混合 PTC 预设（lean v3.5 默认 0.25 与 v3.5 balance 默认 0.40，附 R2b 纠错与 9 个旧预设 ID 双轨无感承接）、三档可配自动压缩与前缀缓存零变动稳定、glob/grep 只读并发、研判计划模式与零 Token 效率/验收面板、Flash 预设设置工作台，并在 Windows x64 内置单文件 Bash 工具 fl_bash（开源 flash-sh.exe，默认进 DSH 系统沙箱、沙箱待命池加速并隔离 pwsh）。

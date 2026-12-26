@@ -1,0 +1,6 @@
+url: https://github.com/Fansal/dsh-find-project
+name: Fansal/dsh-find-project
+category: tools
+description:
+  en: An opt-in agent tool that identifies the current project and searches GitHub for similar repositories, returning a comparison brief with README excerpts and top issues plus a four-part improvement report.
+  zh: 一句话让 agent 为当前项目找 GitHub 同类项目：识别项目目录、梯度检索、反垃圾排序，返回候选对比材料（README 摘要与高频 issue）并按四节模板给出改进报告。

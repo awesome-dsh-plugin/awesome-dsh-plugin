@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-office-annotate
+name: DDNdles/dsh-office-annotate
+category: docs
+description:
+  en: Visual region selection and inline change-request annotations directly on Office and PDF document previews.
+  zh: 在 Office 与 PDF 文档预览中框选区域并直接发起修改批注请求。

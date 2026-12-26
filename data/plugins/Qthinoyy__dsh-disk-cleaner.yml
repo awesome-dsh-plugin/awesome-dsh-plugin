@@ -1,0 +1,8 @@
+url: https://github.com/Qthinoyy/dsh-disk-cleaner
+name: Qthinoyy/dsh-disk-cleaner
+category: tools
+description:
+  en: Scan and clean known Windows caches, temporary files, logs and update leftovers, moving deletions into an undoable quarantine and re-validating every file before anything is removed.
+  zh: 扫描并清理 Windows 上已知的缓存、临时文件、日志与更新残留，删除前逐文件复核，默认移入可一键撤销的隔离区。
+icon: https://raw.githubusercontent.com/Qthinoyy/dsh-disk-cleaner/main/assets/icon-180.png
+tarball: https://github.com/Qthinoyy/dsh-disk-cleaner/releases/download/v1.4.1/ouyangqiusheng-dsh-disk-cleaner-1.4.1.tgz

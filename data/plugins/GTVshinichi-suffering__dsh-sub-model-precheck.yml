@@ -1,0 +1,6 @@
+url: https://github.com/GTVshinichi-suffering/dsh-sub-model-precheck
+name: GTVshinichi-suffering/dsh-sub-model-precheck
+category: model
+description:
+  en: Checks whether subscription-backed models can be called before spending a real request, and blocks a request that a fresh verdict already proved will fail.
+  zh: 在真正调用前查明订阅型模型能否调用，并把已被新鲜结论证明会失败的请求直接拦下。

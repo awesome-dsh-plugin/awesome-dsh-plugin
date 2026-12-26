@@ -1,0 +1,7 @@
+url: https://github.com/1360690/dsh-philosophical-annals
+name: 1360690/dsh-philosophical-annals
+category: ui
+description:
+  en: 'An interactive philosophy dictionary and philosopher-dialogue page for DeepSeek Harness, adding the /annals page and an entry pill. An optional 哲学年鉴 agent preset is published separately. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向 DeepSeek Harness 的交互式哲学词典与哲学家对话页面，提供 /annals 页面与入口按钮；“哲学年鉴”智能体预设另行作为可选插件发布。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/1360690/dsh-philosophical-annals/main/assets/icon.png

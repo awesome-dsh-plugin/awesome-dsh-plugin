@@ -1,0 +1,7 @@
+url: https://github.com/yisiqi/llm-aliyun-model-router
+name: yisiqi/llm-aliyun-model-router
+category: model
+description:
+  en: 'Alibaba Cloud Model Router provider for DeepSeek Harness: OpenAI Responses streaming, an editable model list with catalog discovery, per-model reasoning levels, OSS or inline image attachments, retry policy and a stream idle timeout.'
+  zh: '阿里云 Model Router 模型提供商：支持 OpenAI Responses 流式对话、可编辑的模型列表与目录发现、按模型配置推理等级、OSS 或内联图片附件、请求重试策略和流空闲超时。'
+icon: https://raw.githubusercontent.com/yisiqi/llm-aliyun-model-router/main/assets/icon-180.png

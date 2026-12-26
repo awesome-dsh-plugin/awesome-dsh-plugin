@@ -1,0 +1,7 @@
+url: https://github.com/3410708040/dsh-thinking-dial
+name: 3410708040/dsh-thinking-dial
+category: ui
+description:
+  en: Shows a whale-girl mascot beside the composer that switches between four poses and looping animations as the session reasoning level changes.
+  zh: 在输入框右侧显示鲸鱼娘立绘，随会话推理等级在四种姿态与循环动效之间切换。
+icon: https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/main/assets/plugin-icon.png

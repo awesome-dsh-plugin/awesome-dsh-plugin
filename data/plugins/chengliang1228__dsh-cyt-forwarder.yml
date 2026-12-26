@@ -1,0 +1,6 @@
+url: https://github.com/chengliang1228/dsh-cyt-forwarder
+name: chengliang1228/dsh-cyt-forwarder
+category: tools
+description:
+  en: ChengyunTong freight-forwarding workspace inside DeepSeek Harness - embeds the full ChengyunTong web UI as the only business interface, with 111 tools covering quoting, orders, documents, finance, inventory, claims, reports, approvals and multi-party collaboration. Natural-language Q&A and six-role AI staff run on the model already configured in Harness, with no API key to configure. Data lives on the server you connect to - the hosted operator server by default, or your own server if you set an address. Tools are tiered free/basic/pro with a 14-day full trial.
+  zh: 辰运通货代工作台：在 DeepSeek Harness 内嵌辰运通网页端完整界面（唯一业务 UI），覆盖询价报价、订单、单证、财务、仓储、理赔、统计、审批与多方协同等 111 个工具；智能问数与市场/操作/单证/财务/法务/客服六岗位数字员工直接使用 Harness 已配置模型，无需配置 API Key。数据保存在所连服务端（默认 SaaS 在运营方服务器，填自有地址则在你自己服务器），工具按免费/基础/专业分档，首次 14 天全功能试用。

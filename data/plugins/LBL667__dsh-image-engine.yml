@@ -1,0 +1,7 @@
+url: https://github.com/LBL667/dsh-image-engine
+name: LBL667/dsh-image-engine
+category: vision
+description:
+  en: 'Image generation engine for DSH with a per-session image switch, gallery cards backed by the attachment store, a settings page, and protocol auto-detection for Hunyuan messages endpoints. Note: registers HTTP routes without DSH route admission.'
+  zh: 图像生成引擎：按会话的图片开关、附件库图廊卡片、设置页，以及混元 messages 端点的协议自动识别。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/LBL667/dsh-image-engine/main/assets/icon.png

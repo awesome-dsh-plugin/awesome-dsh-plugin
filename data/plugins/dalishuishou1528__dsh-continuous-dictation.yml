@@ -1,0 +1,6 @@
+url: https://github.com/dalishuishou1528/dsh-continuous-dictation
+name: dalishuishou1528/dsh-continuous-dictation
+category: voice
+description:
+  en: "Global always-on voice control for DSH: local voiceprint gating, streaming Mandarin dictation, pinyin glossary correction, voice session and panel commands, with automatic sending."
+  zh: "DSH 全局常驻语音控制：本地声纹门禁、普通话流式听写与拼音术语校正，可用语音新建或切换会话、打开插件市场与自动化任务并自动发送。"

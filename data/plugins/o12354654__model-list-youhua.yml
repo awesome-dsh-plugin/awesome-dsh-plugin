@@ -1,0 +1,7 @@
+url: https://github.com/o12354654/model-list-youhua
+name: o12354654/model-list-youhua
+category: ui
+description:
+  en: Turns the composer model menu into a two-level provider and model picker, keeps the stock options row (agent team collaboration, reasoning effort), and adds a root-menu toggle that is on by default — turn it off and you get the stock flat list back, search box included.
+  zh: 把输入框的模型菜单改成「供应商 → 模型」两级选择，保留官方选项行（智能体团队协作、推理等级）；根菜单开关默认开启，关掉就退回官方平铺列表，搜索框也在。
+icon: https://raw.githubusercontent.com/o12354654/model-list-youhua/main/icon.png

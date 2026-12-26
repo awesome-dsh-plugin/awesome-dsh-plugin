@@ -1,0 +1,7 @@
+url: https://github.com/microlight619/dsh-artifact-studio
+name: microlight619/dsh-artifact-studio
+category: ui
+description:
+  en: 'Preview, directly edit, annotate, and save HTML artifact files in a right-sidebar studio with live style controls, selective undo, and annotations appended to the conversation draft.'
+  zh: '在右侧栏工作台中预览、直接编辑、标注并保存 HTML 结果文件，支持实时样式调整、选择性撤销，以及把标注追加到对话草稿。'
+tarball: https://github.com/microlight619/dsh-artifact-studio/releases/download/v0.2.0/dsh-artifact-studio-0.2.0.tgz

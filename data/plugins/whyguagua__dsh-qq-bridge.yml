@@ -1,0 +1,6 @@
+url: https://github.com/whyguagua/dsh-qq-bridge
+name: whyguagua/dsh-qq-bridge
+category: notify
+description:
+  en: 'Personal QQ account bridge for DeepSeek Harness via NapCat / OneBot 11: private and group chats, persona and per-chat memory, image generation and sending, host-side web fetching, and a local settings panel. Access defaults to OPEN (anyone who can message the account can trigger it) and is fail-closed until the first-run confirmation in the panel; set allowUsers / mutedGroups there to restrict it.'
+  zh: '把个人 QQ 号通过 NapCat / OneBot 11 接进 DeepSeek Harness：私聊与群聊、人格与按群/按人记忆、生图与发图、联网抓取，以及本地设置面板。访问默认开放（任何能给该号发消息的人都能触发），首次使用需在面板确认后才开始收发；可在面板填 allowUsers / 逐群静音来限制。'

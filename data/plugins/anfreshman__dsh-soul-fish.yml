@@ -1,0 +1,7 @@
+url: https://github.com/anfreshman/dsh-soul-fish
+name: anfreshman/dsh-soul-fish
+category: memory
+tarball: https://github.com/anfreshman/dsh-soul-fish/releases/download/v1.4.0/dsh-soul-fish-1.4.0.tgz
+description:
+  en: 'Local-first cross-platform bookmark persona analyzer, virtual fish companion, 5-tool personal MCP memory server, and Agent Autoloop Kanban board. Note: registers HTTP routes without DSH route admission.'
+  zh: 本地优先的跨平台收藏夹画像分析器、桌面进化电子鱼伴侣、5 工具个人 MCP 记忆服务与 Agent Autoloop 并发任务看板。注：注册了未接入 DSH 路由准入的 HTTP 路由。

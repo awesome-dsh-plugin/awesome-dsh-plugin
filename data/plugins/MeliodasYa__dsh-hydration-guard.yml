@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-hydration-guard
+name: MeliodasYa/dsh-hydration-guard
+category: dev
+description:
+  en: 'Zero-token SSR hydration mismatch and RSC boundary scanner catching non-deterministic renders, unguarded browser globals, async Client Components, server-only leaks, missing directives, and illegal DOM nesting.'
+  zh: '零 Token SSR 水合不一致与服务端/客户端边界扫描器：精准拦截渲染期随机值或时间、裸用浏览器全局变量、异步客户端组件、服务端包泄露及非法标签嵌套。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-hydration-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-hydration-guard/releases/download/v0.1.0/dsh-hydration-guard-0.1.0.tgz

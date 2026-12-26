@@ -1,0 +1,6 @@
+url: https://github.com/Haoming0311/dsh-deferred-approvals
+name: Haoming0311/dsh-deferred-approvals
+category: security
+description:
+  en: 'Non-blocking approvals and timed questions: permission requests park as pending items while the model keeps working and the approved call can be retried; ask_user_question runs in timed mode with its wait locked to 20 seconds by default (lockAskTimeout / askTimeoutSeconds configurable), so a question does not block the turn indefinitely.'
+  zh: '非阻塞审批与定时提问：需要授权的调用挂起为待办、模型继续干活、批准后重试；ask_user_question 切到 timed 模式并把等待时长默认锁定为 20 秒（可用 lockAskTimeout / askTimeoutSeconds 配置），提问超时不再阻塞回合。'

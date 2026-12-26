@@ -1,0 +1,6 @@
+url: https://github.com/pangh0928/dsh-turn-price
+name: pangh0928/dsh-turn-price
+category: usage
+description:
+  en: Shows each finished Turn's cost and the running conversation total in CNY under the turn, with peak/off-peak bands, holiday dates, separate cache-write rates and custom per-model rates; click the row for a per-model and per-band breakdown with CSV export, with optional daily or per-session budget alerts; fully local, no third-party calls.
+  zh: 每轮对话结束后在回合下方显示本轮花费与本次对话累计花费，人民币计价；支持峰谷分时、法定节假日、缓存写入独立单价与自定义模型单价，点击金额行可展开按模型、按峰谷的明细并导出 CSV，可开启每日或每会话预算告警；全部在本机计算，不请求第三方接口。

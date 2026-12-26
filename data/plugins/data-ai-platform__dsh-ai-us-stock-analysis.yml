@@ -1,0 +1,8 @@
+url: https://github.com/data-ai-platform/dsh-ai-us-stock-analysis
+name: data-ai-platform/dsh-ai-us-stock-analysis
+category: tools
+description:
+  en: Compare US stocks such as Alphabet (GOOGL), Nvidia (NVDA) and Apple (AAPL) using adjusted daily prices. Explore returns, volatility, maximum drawdown and a correlation heatmap in an interactive report. Requires a cloud account.
+  zh: 美股分析：用复权日线比较谷歌（GOOGL）、英伟达（NVDA）、苹果（AAPL）等股票的收益率、波动率和最大回撤，在交互报告中查看股价走势和相关性热力图。需登录云端账号。
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-us-stock-analysis/main/assets/us-stock.png
+tarball: https://github.com/data-ai-platform/dsh-ai-us-stock-analysis/releases/latest/download/dsh-ai-us-stock-analysis.tgz

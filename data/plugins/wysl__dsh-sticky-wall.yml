@@ -1,0 +1,6 @@
+url: https://github.com/wysl/dsh-sticky-wall
+name: wysl/dsh-sticky-wall
+category: ui
+description:
+  en: 'Sticky-note TODO wall in the right sidebar with schedule view, canvas zoom/pin, dependency links, Crontab recurring tasks, session handoff, SSE live sync, multi-machine Server/Client sync, and 18 optional LLM tools. Note: registers HTTP routes without DSH route admission.'
+  zh: 右侧栏便签墙 TODO：支持排期视图、画布缩放置顶、前置依赖连线、Crontab 周期循环、会话联动与快速执行、SSE 实时推送、多机 Server/Client 同步及 18 个可选 LLM 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

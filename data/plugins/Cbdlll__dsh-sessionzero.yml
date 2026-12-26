@@ -1,0 +1,6 @@
+url: https://github.com/Cbdlll/dsh-sessionzero
+name: Cbdlll/dsh-sessionzero
+category: session
+description:
+  en: 'Adds a Delete session action to the DSH sidebar session menu that permanently removes local JSONL records, projection cache, workspace accounting, archive and pin flags, and cascades to subagent descendants while preserving ordinary forks. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 侧栏会话菜单中加入“删除会话”操作，永久移除本地 JSONL 记录、投影缓存、工作区账本、归档与置顶标记，并级联清理子代理后代，同时保留普通 fork。注：注册了未接入 DSH 路由准入的 HTTP 路由。

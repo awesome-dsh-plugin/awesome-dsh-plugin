@@ -1,0 +1,8 @@
+url: https://github.com/52huangyechao/ai-video-studio
+name: 52huangyechao/ai-video-studio
+category: ui
+icon: https://raw.githubusercontent.com/52huangyechao/ai-video-studio/main/assets/icon-512.png
+tarball: https://github.com/52huangyechao/ai-video-studio/releases/download/v1.0.0/ai-video-studio-1.0.0.tgz
+description:
+  en: "Sidebar workbench that turns a video idea into a shot-by-shot storyboard with shot prompts ready for a video model, optional voice-over or caption lines, and a brief that fills a new agent session's prompt. Offers narrative-short styles plus 44 knowledge-explainer visual styles across 8 families; it produces the plan and prompts only, not the rendered video, and makes no network requests."
+  zh: "侧栏工作台：把视频创意拆成逐镜头分镜与可直接投喂视频模型的镜头提示词，可选生成旁白或字幕稿，并把完整创作 brief 填入新建会话的输入框交给智能体接手。提供叙事短片风格与 44 套知识讲解风格（8 个家族）；只产出分镜与提示词，不生成或渲染视频，也不发起网络请求。"

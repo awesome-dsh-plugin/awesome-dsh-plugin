@@ -1,0 +1,6 @@
+url: https://github.com/WLXB-GC7/fisharium
+name: WLXB-GC7/fisharium
+category: ui
+description:
+  en: 'A digital-life Room HUD for DeepSeek Harness with read-only state adapters, captions, and optional voice, microphone and camera bridges. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '装在 DeepSeek Harness 里的数字生命房间 HUD：只读状态适配器、字幕，并可选接入语音、麦克风和摄像头桥。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

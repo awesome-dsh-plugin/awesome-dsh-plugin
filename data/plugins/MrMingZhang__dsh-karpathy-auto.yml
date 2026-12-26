@@ -1,0 +1,6 @@
+url: https://github.com/MrMingZhang/dsh-karpathy-auto
+name: MrMingZhang/dsh-karpathy-auto
+category: skill
+description:
+  en: Registers the Karpathy coding-guidelines skill for DeepSeek Harness and, once a session shows coding intent, keeps the guidelines in the resident system prompt so conversation-history compression cannot drop them.
+  zh: 为 DeepSeek Harness 注册 Karpathy 编码准则技能；会话出现编码意图后，准则常驻系统提示词，对话历史被上下文压缩也不会丢失。

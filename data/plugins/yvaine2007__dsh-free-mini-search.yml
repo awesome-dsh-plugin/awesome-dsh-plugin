@@ -1,0 +1,6 @@
+url: https://github.com/yvaine2007/dsh-free-mini-search
+name: yvaine2007/dsh-free-mini-search
+category: browser
+description:
+  en: 'Minimal web search and fetch for DSH: 5 keyless engines (Bing, DuckDuckGo HTML, SearXNG, AnySearch, Bluesky) plus optional keyed Tavily/Firecrawl/Exa engines, failure-classified fallback with per-engine cooldown, a direct fetch provider with SSRF-safe DNS, and FxEmbed-powered tools for reading X/Twitter posts and profiles, searching Bluesky, and fetching X/Bluesky trends. No API keys required for basic use.'
+  zh: 'DSH 轻量网页搜索与抓取插件：5 个免密钥引擎（Bing、DuckDuckGo HTML、SearXNG、AnySearch、Bluesky），可选 Tavily/Firecrawl/Exa 密钥引擎，按故障分类的回退与逐引擎冷却，带 SSRF 安全 DNS 的直连抓取提供方；另含基于 FxEmbed 的工具，可读取 X/Twitter 帖子与主页、搜索 Bluesky、获取 X/Bluesky 趋势。基本使用无需 API 密钥。'

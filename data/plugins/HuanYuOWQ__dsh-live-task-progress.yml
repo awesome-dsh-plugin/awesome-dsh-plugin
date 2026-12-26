@@ -1,0 +1,7 @@
+url: https://github.com/HuanYuOWQ/dsh-live-task-progress
+name: HuanYuOWQ/dsh-live-task-progress
+category: ui
+icon: https://raw.githubusercontent.com/HuanYuOWQ/dsh-live-task-progress/main/assets/icon-180.png
+description:
+  en: 'Shows task progress, estimated time remaining and live logs above the DSH composer, with controls to skip waits, stop tasks and pause or resume downloads from saved checkpoints.'
+  zh: '在 DSH 输入框上方查看任务进度、预计剩余时间和实时日志。可跳过等待或停止任务，内置下载工具支持暂停、继续和断点续传。'

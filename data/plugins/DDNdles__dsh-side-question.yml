@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-side-question
+name: DDNdles/dsh-side-question
+category: ui
+description:
+  en: Selection-driven right-sidebar side-question drawer that answers quick questions with bounded local context.
+  zh: 划词触发的原生右侧栏侧问插件，基于有界局部上下文快速解答追问而不打断主线。

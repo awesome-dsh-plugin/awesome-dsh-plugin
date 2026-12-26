@@ -1,0 +1,7 @@
+url: https://github.com/hakunemetata/dsh-session-record-recycle
+name: hakunemetata/dsh-session-record-recycle
+category: session
+description:
+  en: 'Session recycle bin for DSH: the context menu moves a session and its recursive subagent descendants into a recoverable bin after confirmation, and a second confirmation permanently deletes them with their projection cache, workspace records, and exclusively referenced image copies.'
+  zh: 'DSH 会话回收站：通过右键菜单确认后将会话及其递归 subagent 后代移入可恢复的回收站，二次确认后彻底删除，并清理投影缓存、工作区记录和仅由这些会话引用的图片副本。'
+icon: https://raw.githubusercontent.com/hakunemetata/dsh-session-record-recycle/master/assets/icon-512.png

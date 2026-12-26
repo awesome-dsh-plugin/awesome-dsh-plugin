@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-model-hub
+name: DDNdles/dsh-model-hub
+category: model
+description:
+  en: Redesigned Models settings hub with automatic thinking and multimodal config detection plus 11 Magpie reverse-proxy adapters.
+  zh: 重构的模型设置中心，支持思考模式与多模态能力自动识别，并内置 11 个 Magpie 本地反代适配器。

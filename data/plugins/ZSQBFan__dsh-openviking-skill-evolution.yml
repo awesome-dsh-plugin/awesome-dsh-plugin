@@ -1,0 +1,7 @@
+url: https://github.com/ZSQBFan/dsh-openviking-skill-evolution
+name: ZSQBFan/dsh-openviking-skill-evolution
+category: memory
+tarball: https://github.com/ZSQBFan/dsh-openviking-skill-evolution/releases/download/v0.3.5/dsh-openviking-skill-evolution-0.3.5.tgz
+description:
+  en: 'Reviews verified OpenViking-backed workflows and proposes, applies, archives, and rolls back reusable skills through DSH with automatic review and durable evidence.'
+  zh: '在 DSH 中审查基于 OpenViking 的已验证工作流，通过自动审查和持久证据提议、应用、归档与回滚可复用技能。'

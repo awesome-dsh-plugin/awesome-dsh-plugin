@@ -1,0 +1,6 @@
+url: https://github.com/yurin7/dsh-fastsh
+name: yurin7/dsh-fastsh
+category: tools
+description:
+  en: 'Installs the latest fastsh release as DSH''s default Windows shell tools in every session; native pwsh returns when the plugin is unloaded.'
+  zh: '在 Windows 上自动安装 fastsh 最新正式版，作为 DSH 所有会话默认的原生 shell 工具；停用插件后恢复原生 pwsh。'

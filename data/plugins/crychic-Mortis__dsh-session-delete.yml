@@ -1,0 +1,6 @@
+url: https://github.com/crychic-Mortis/dsh-session-delete
+name: crychic-Mortis/dsh-session-delete
+category: session
+description:
+  en: Adds a Delete conversation action to the sidebar session menu that permanently removes the session logs, projection cache and the memory entries written by that conversation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧栏会话行的「...」菜单中加入「删除对话」，永久删除会话日志、投影缓存与该对话写入的记忆条目。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

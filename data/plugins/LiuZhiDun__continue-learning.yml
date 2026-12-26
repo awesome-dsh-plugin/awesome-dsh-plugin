@@ -1,0 +1,7 @@
+url: https://github.com/LiuZhiDun/continue-learning
+name: LiuZhiDun/continue-learning
+category: memory
+icon: https://raw.githubusercontent.com/LiuZhiDun/continue-learning/main/icon-180.png
+description:
+  en: Your AI learning partner, right inside DSH. The agent explains and demonstrates, then has you recall actively and check gaps against sources. FSRS schedules spaced review, and what you understand becomes a portable Markdown knowledge base. Runs locally. No comparisons, no rushing, no anxiety. People first; we learn at your pace.
+  zh: 你的 AI 学习伙伴，在 DSH里陪你学。Agent 会讲清、示范，带你主动回忆、对照来源查漏补缺；FSRS 间隔重复安排复习，学懂的内容沉淀为可带走的 Markdown知识库。本地运行。不比较、不催促、不焦虑，以人为本，陪你慢慢学。

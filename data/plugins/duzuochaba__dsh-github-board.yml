@@ -1,0 +1,6 @@
+url: https://github.com/duzuochaba/dsh-github-board
+name: duzuochaba/dsh-github-board
+category: git
+description:
+  en: 'GitHub repository board in the DSH main panel showing stars, forks and 14-day views/clones, with an editable release draft that is published only after explicit confirmation.'
+  zh: 'DSH 主界面的 GitHub 仓库看板：显示 Star、Fork 与 14 天浏览/克隆；发布前先出可编辑草稿，只有明确确认后才创建 Release。'

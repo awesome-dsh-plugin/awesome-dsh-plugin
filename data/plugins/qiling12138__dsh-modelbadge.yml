@@ -1,0 +1,7 @@
+url: https://github.com/qiling12138/dsh-modelbadge
+name: qiling12138/dsh-modelbadge
+category: ui
+description:
+  en: 'Displays the current session model as a badge and an input status bar, with an empty-input global history, four feature toggles, and / and /k quick-input entries.'
+  zh: 在会话中显示当前模型标识与输入状态栏，提供空输入全局历史、四个功能开关，以及 / 和 /k 双入口快捷输入。
+icon: https://raw.githubusercontent.com/qiling12138/dsh-modelbadge/release/icon.png

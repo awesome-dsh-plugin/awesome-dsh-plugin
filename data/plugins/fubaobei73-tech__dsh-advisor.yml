@@ -1,0 +1,6 @@
+url: https://github.com/fubaobei73-tech/dsh-advisor
+name: fubaobei73-tech/dsh-advisor
+category: agi
+description:
+  en: Adds a read-only observer subagent and a panel above the composer. On first use it starts a separate subagent whose only tool returns a bounded digest of the session (goal, recent turns, tool calls, failures, todos, touched files, usage), and the panel asks it for short answers about where the work stands, what looks wrong and what to do next. It never joins the task, and the main conversation spends no model tokens.
+  zh: 在输入框上方加一个只读观察子代理面板：按需启动独立子代理，只通过一份有界的会话摘要（目标、最近几轮、工具调用、失败、待办、改动文件、用量）回答问题——现在到哪了、哪里有问题、下一步做什么；不参与主任务，不占主会话 token。

@@ -1,0 +1,7 @@
+url: https://github.com/Digital96/dsh-glass-theme
+name: Digital96/dsh-glass-theme
+category: theme
+description:
+  en: 'Liquid glass theme for DeepSeek Harness: translucent token overrides and frosted sidebar, cards, composer and menus over a slowly drifting blue, cyan and violet field, with light/dark variants, Bloom-aware surfaces and reduced-motion, reduced-transparency and forced-colors fallbacks.'
+  zh: '为 DeepSeek Harness 原生实现的液态玻璃主题：半透明 token 覆盖与磨砂侧栏、卡片、输入框和菜单，叠在缓慢漂移的蓝、青、紫色场上；明暗双变体，兼容 Bloom，并支持降低动效、降低透明度与系统强制颜色回退。'
+icon: https://raw.githubusercontent.com/Digital96/dsh-glass-theme/main/icon.png

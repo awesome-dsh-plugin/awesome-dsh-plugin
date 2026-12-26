@@ -21,16 +21,21 @@
  * request; the packument is already fetched.
  *
  * Published package *names* stay cached. Version freshness in CI comes from
- * the nightly `PROBE_ALL` full pass. Rows that predate the `version` field
+ * the nightly `PROBE_ALL` full pass or a targeted repository refresh. Rows
+ * that predate the `version` field
  * get a one-shot registry-only backfill (key absent → fetch once, write the
  * key). Network failures leave the existing entry untouched. A packument
  * missing `dist-tags.latest` does not wipe a previously recorded string.
  *
  * Usage: node scripts/probe-npm.mjs
+ *        PROBE_TARGET_REPO=owner/repo node scripts/probe-npm.mjs
+ *        PROBE_TARGET_REPO=https://github.com/owner/repo/tree/main/packages/plugin node scripts/probe-npm.mjs
  */
 import fs from 'node:fs'
 import LOCALES from '../site/locales.mjs'
+import { resolveDshCompat } from './lib/dsh-compat.mjs'
 import { publishedNpmName } from './lib/npm-name.mjs'
+import { listedProbeUrls, selectProbeUrls } from './lib/probe-target.mjs'
 
 const MAP_FILE = 'data/npm-map.json'
 // Unpublished verdicts expire after a day, not a month: authors publish to npm
@@ -42,10 +47,10 @@ const RECHECK_DAYS = Number(process.env.PROBE_RECHECK_DAYS ?? 1)
 const PROBE_ALL = process.env.PROBE_ALL === '1'
 const CONCURRENCY = 8
 
-const map = fs.existsSync(MAP_FILE) ? JSON.parse(fs.readFileSync(MAP_FILE, 'utf8')) : {}
-
 const readme = fs.readFileSync(LOCALES[0].readme, 'utf8')
-const urls = [...readme.matchAll(/^- \[.+?\]\((https:\/\/github\.com\/[^)]+)\) [—-] /gm)].map((m) => m[1])
+const { targeted, urls } = selectProbeUrls(listedProbeUrls(readme), process.env.PROBE_TARGET_REPO ?? '')
+if (targeted && !fs.existsSync(MAP_FILE)) throw new Error('targeted refresh requires the restored npm-map.json cache')
+const map = fs.existsSync(MAP_FILE) ? JSON.parse(fs.readFileSync(MAP_FILE, 'utf8')) : {}
 
 const today = new Date().toISOString().slice(0, 10)
 const ageDays = (entry) =>
@@ -60,7 +65,8 @@ const hasVersionKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {
 
 // Full probe: unknown, forced, or an expired "not on npm" verdict.
 const needsFullProbe = (entry) =>
-  PROBE_ALL
+  targeted
+  || PROBE_ALL
   || entry === undefined
   || (entry.npm === null && ageDays(entry) > RECHECK_DAYS)
 
@@ -76,10 +82,29 @@ const needsVersionBackfill = (entry) => Boolean(entry?.npm) && !hasVersionKey(en
 const hasPublishKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'publishedAt')
 const needsPublishBackfill = (entry) => Boolean(entry?.npm) && hasVersionKey(entry) && !hasPublishKey(entry)
 
+// One-shot backfill for cached rows recorded before peerDependencies-derived
+// enginesDsh existed. Rows that already have a non-empty enginesDsh need
+// nothing (DSH ignores peerDependencies whenever engines.dsh is present);
+// rows with publishedAt === null have no latest manifest to inspect.
+const hasEnginesSourceKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'enginesSource')
+const needsCompatBackfill = (entry) =>
+  Boolean(entry?.npm)
+  && hasVersionKey(entry)
+  && hasPublishKey(entry)
+  && entry.publishedAt !== null
+  && !entry.enginesDsh
+  && !hasEnginesSourceKey(entry)
+
 const pendingFull = urls.filter((url) => needsFullProbe(map[url]))
 const pendingVersion = urls.filter((url) => !needsFullProbe(map[url]) && needsVersionBackfill(map[url]))
 const pendingPublish = urls.filter((url) => !needsFullProbe(map[url]) && !needsVersionBackfill(map[url]) && needsPublishBackfill(map[url]))
-console.log(`${urls.length} listed, ${pendingFull.length} full probe(s), ${pendingVersion.length} version backfill(s), ${pendingPublish.length} publish-time backfill(s)`)
+const pendingCompat = urls.filter((url) =>
+  !needsFullProbe(map[url])
+  && !needsVersionBackfill(map[url])
+  && !needsPublishBackfill(map[url])
+  && needsCompatBackfill(map[url]),
+)
+console.log(`${urls.length} listed, ${pendingFull.length} full probe(s), ${pendingVersion.length} version backfill(s), ${pendingPublish.length} publish-time backfill(s), ${pendingCompat.length} compat backfill(s)`)
 
 async function fetchJson(url) {
   const res = await fetch(url, {
@@ -98,15 +123,15 @@ async function fetchJson(url) {
  * pass can tell "known absent" from "not backfilled yet".
  */
 function publishFields(meta, latest) {
-  if (latest === null) return { publishedAt: null, enginesDsh: null }
+  if (latest === null) return { publishedAt: null, enginesDsh: null, enginesSource: null }
   const iso = meta.time?.[latest]
   const seconds = typeof iso === 'string' ? Math.floor(Date.parse(iso) / 1000) : NaN
   const manifest = meta.versions?.[latest]
-  const engines = manifest?.engines
-  const dsh = typeof engines === 'object' && engines !== null && typeof engines.dsh === 'string' ? engines.dsh : null
+  const { enginesDsh, enginesSource } = resolveDshCompat(manifest)
   return {
     publishedAt: Number.isInteger(seconds) && seconds > 0 ? seconds : null,
-    enginesDsh: dsh,
+    enginesDsh,
+    enginesSource,
   }
 }
 
@@ -172,9 +197,12 @@ async function runBatch(label, pending, worker) {
 await runBatch('full', pendingFull, probe)
 await runBatch('version-backfill', pendingVersion, backfillVersion)
 await runBatch('publish-backfill', pendingPublish, backfillVersion)
+await runBatch('compat-backfill', pendingCompat, backfillVersion)
 
-const listed = new Set(urls)
-for (const k of Object.keys(map)) if (!listed.has(k)) delete map[k]
+if (!targeted) {
+  const listed = new Set(urls)
+  for (const k of Object.keys(map)) if (!listed.has(k)) delete map[k]
+}
 
 const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)))
 fs.writeFileSync(MAP_FILE, JSON.stringify(sorted, null, 1) + '\n')

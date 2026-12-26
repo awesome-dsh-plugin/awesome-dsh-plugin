@@ -3,8 +3,8 @@
   "name": "OakcoderX/solopup-memory",
   "category": "memory",
   "description": {
-    "en": "Global and project text memory with original-message citations, revision history and managed source withdrawal. Public beta.",
-    "zh": "保留原话引用、修改历史并支持受管来源撤回的全局与项目文字记忆。公开测试版。"
+    "en": "Recalls current workspace instructions with links to the original text and preserves applicable exceptions.",
+    "zh": "按工作区找回带原话出处的现行约定，并保留仍适用的例外。"
   },
-  "tarball": "https://github.com/OakcoderX/solopup-memory/releases/download/v0.21.0-beta.3/solopup-memory-0.21.0-beta.3.tgz"
+  "tarball": "https://github.com/OakcoderX/solopup-memory/releases/download/v0.32.0/solopup-memory-0.32.0.tgz"
 }

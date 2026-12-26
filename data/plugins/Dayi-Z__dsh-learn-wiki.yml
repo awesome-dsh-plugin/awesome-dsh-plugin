@@ -2,5 +2,5 @@ url: https://github.com/Dayi-Z/dsh-learn-wiki
 name: Dayi-Z/dsh-learn-wiki
 category: memory
 description:
-  en: 'Knowledge base with a corrective acquisition loop for DeepSeek Harness: when the agent keeps hitting the same failure, a background worker fetches the web under a rate limit, distills the result into a staging area, and only a two-stage commit makes it recallable — pages without sources are refused.'
-  zh: 'DSH 的纠错式补料知识库：agent 反复撞同一堵墙时，后台 worker 在限流下联网抓取、蒸馏结果先落暂存区，只有两段式 commit 才能进入召回——无来源的页面一律拒绝。'
+  en: 'Local vault and knowledge base for DeepSeek Harness: stores original files in a folder tree, retrieves them with hybrid semantic (local embeddings), full-text, and structure search, records access counts so frequently used items rank higher, labels images by content with a vision model, and archives L1 knowledge pages plus conversation experience into Markdown documents. No daemon or database service required. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的本地资料库与知识库：以文件夹树存放原始文件，用语义（本地向量）、全文与结构三路混合检索，记录取用次数让常用资料浮现，用视觉模型给图片打内容标签，并把 L1 知识页与会话经验归档为 Markdown 文档。无需守护进程或数据库服务。注：注册了未接入 DSH 路由准入的 HTTP 路由。

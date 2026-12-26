@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-dns-zone-doctor
+name: MeliodasYa/dsh-dns-zone-doctor
+category: security
+description:
+  en: 'Zero-token DNS zonefile and Route53/Cloudflare auditor flagging dangling SaaS CNAME subdomain-takeover risks, missing CAA records, permissive SPF +all/?all, unenforced DMARC p=none, and wildcard *.domain records, with a hardened DNS zone template.'
+  zh: '零 Token DNS 区域文件与 Route53 / Cloudflare 解析安全审计器：揪出指向云托管服务的悬空 CNAME 子域接管隐患、缺失 CAA 证书签发锁定、放任伪造的 SPF +all/?all、未强制执行的 DMARC p=none 及通配符 *.domain 解析风险。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dns-zone-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-dns-zone-doctor/releases/download/v0.1.0/dsh-dns-zone-doctor-0.1.0.tgz

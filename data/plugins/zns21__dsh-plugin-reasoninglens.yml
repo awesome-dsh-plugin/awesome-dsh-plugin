@@ -1,0 +1,7 @@
+url: https://github.com/zns21/dsh-plugin-reasoninglens
+name: zns21/dsh-plugin-reasoninglens
+category: ui
+description:
+  en: Adds a "Reasoning Lens" tab to the right sidebar that shows the model's full reasoning stream grouped by turn, live as it is written, with folding, tool-call rows, a statistics overview and automatic translation into Chinese.
+  zh: 在右栏新增「思考流」标签页，按轮分组展示模型的完整思考正文，随模型书写实时更新，支持折叠、工具调用行、统计总览与自动翻译成中文。
+icon: https://raw.githubusercontent.com/zns21/dsh-plugin-reasoninglens/main/assets/icon-180.png

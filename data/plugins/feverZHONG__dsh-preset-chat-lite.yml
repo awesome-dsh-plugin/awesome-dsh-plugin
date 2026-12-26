@@ -1,0 +1,6 @@
+url: https://github.com/feverZHONG/dsh-preset-chat-lite
+name: feverZHONG/dsh-preset-chat-lite
+category: session
+description:
+  en: 'Adds separate Chinese and English Chat lite agent presets for DeepSeek Harness, keeping conversation and context compaction with no web tools or model-callable tools.'
+  zh: '为 DeepSeek Harness 添加中英文两个独立的精简版聊天 Agent 预设：只保留对话与上下文压缩，不加载联网工具，也不向模型提供任何可调用工具。'

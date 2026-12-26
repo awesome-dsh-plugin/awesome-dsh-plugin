@@ -1,0 +1,8 @@
+url: https://github.com/Shimoxi2008/dsh-whale-welcome-splash
+name: Shimoxi2008/dsh-whale-welcome-splash
+category: ui
+icon: https://raw.githubusercontent.com/Shimoxi2008/dsh-whale-welcome-splash/main/assets/icon-256.png
+tarball: https://github.com/Shimoxi2008/dsh-whale-welcome-splash/releases/latest/download/dsh-whale-welcome-splash.tgz
+description:
+  en: 'Plays a DeepSeek blue-whale neon handwritten welcome animation at startup, with a settings panel for customizing the welcome text, font, size, playback timing, speed and skip behavior.'
+  zh: '启动时播放 DeepSeek 蓝鲸版霓虹手写欢迎动画，可在设置页定制欢迎文字、字体、字号、播放时机、倍速与跳过行为。'

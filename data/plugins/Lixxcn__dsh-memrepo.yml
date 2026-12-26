@@ -1,0 +1,7 @@
+url: https://github.com/Lixxcn/dsh-memrepo
+name: Lixxcn/dsh-memrepo
+category: memory
+description:
+  en: 'Git-synced shared long-term memory for DSH agents, with budgeted core memory, an on-demand skill, and a memory browser.'
+  zh: '给 DSH 智能体用的 Git 同步共享长期记忆，带字符预算的核心记忆、按需技能和记忆查看页。'
+icon: https://raw.githubusercontent.com/Lixxcn/dsh-memrepo/main/assets/icon-180.png

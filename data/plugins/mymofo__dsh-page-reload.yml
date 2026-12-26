@@ -1,0 +1,7 @@
+url: https://github.com/mymofo/dsh-page-reload
+name: mymofo/dsh-page-reload
+category: ui
+description:
+  en: Adds a refresh button to the session header that reloads the current UI and reconnects to the Host, fetching front-end state such as sessions, workspaces and settings again. It does not restart the Host or reload host-side plugins; unsent input and unpersisted attachments may be lost.
+  zh: 在会话标题栏图标组里加一个「↻ 刷新」按钮：重新加载当前界面并重新连接 Host，重新拉取会话列表、工作区与设置等前端状态。不会重启 Host，也不会重新加载 Host 侧插件；未提交的输入或未持久化的附件可能丢失。
+icon: https://raw.githubusercontent.com/mymofo/dsh-page-reload/main/assets/icon-180.png

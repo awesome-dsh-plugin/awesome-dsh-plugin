@@ -1,0 +1,8 @@
+url: https://github.com/wangmengjian/next-ai-drawio-sessions
+name: wangmengjian/next-ai-drawio-sessions
+category: ui
+description:
+  en: >-
+    Draw.io diagram library in the right sidebar: lists the sessions saved by the Next AI Draw.io plugin, opens one in Chrome (reusing its tab), renames or deletes it, and starts a new blank canvas.
+  zh: >-
+    右侧栏 Draw.io 图表库：列出 Next AI Draw.io 插件保存的所有会话，一键在 Chrome 中打开（复用已有标签页）、重命名或删除，也能新建空白画布。

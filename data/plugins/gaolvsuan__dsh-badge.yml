@@ -3,5 +3,5 @@ name: gaolvsuan/dsh-badge
 category: notify
 icon: https://raw.githubusercontent.com/gaolvsuan/dsh-badge/main/assets/icon-dot-180.png
 description:
-  en: Unread count on the browser tab icon and the Windows taskbar button, with a chime when a turn finishes.
-  zh: 回合结束时在浏览器标签页图标和 Windows 任务栏图标上显示未读数，并播放提示音。
+  en: 'Shows unread turns and pending questions on the browser tab and Windows taskbar, with timed mute and shared completion chimes across same-origin tabs. Note: registers HTTP routes without DSH route admission.'
+  zh: 在浏览器标签页和 Windows 任务栏显示未读数和待回答问题，支持定时静音，同源标签页会合并同一回合的提示音。注：注册了未接入 DSH 路由准入的 HTTP 路由。

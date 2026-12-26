@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-repo-atelier
+name: miorin-chan/dsh-repo-atelier
+category: git
+description:
+  en: 'Git and Jujutsu VCS tab and full-width workbench: working changes, syntax-highlighted diffs, lane graph, upstream sync, and branch, tag, and stash actions.'
+  zh: 支持 Git 与 Jujutsu 的右侧栏版本工作台与全宽视图：查看工作区改动、语法高亮差异、提交轨道图、上游同步，以及分支、标签、暂存与提交操作。

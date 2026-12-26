@@ -1,0 +1,6 @@
+url: https://github.com/elrondliu/dsh-esp32-buddy
+name: elrondliu/dsh-esp32-buddy
+category: notify
+description:
+  en: Connects DeepSeek Harness to an ESP32-S3 desktop screen over BLE to display session status, token usage, and context estimates, with touch approval synced to the official approval card, time sync, and Folder Push V2 role-pack transfer.
+  zh: 通过蓝牙低功耗（BLE）连接 ESP32-S3 桌面小屏，显示会话状态、Token 用量与上下文估算，支持与官方卡片同步的触摸审批、电脑校时及 Folder Push V2 角色包传输。

@@ -1,0 +1,6 @@
+url: https://github.com/linyiyun/dsh-yunqi
+name: linyiyun/dsh-yunqi
+category: fun
+description:
+  en: 'Plays poetry recitation audio files from a local music library, organized by source folder, with sequential, shuffle, play-once and repeat-one modes in a floating panel. Note: registers HTTP routes without DSH route admission.'
+  zh: 从本地音乐库按音源文件夹播放诗词朗诵音频，悬浮面板提供顺序、随机、单首和单首循环播放。注：注册了未接入 DSH 路由准入的 HTTP 路由。

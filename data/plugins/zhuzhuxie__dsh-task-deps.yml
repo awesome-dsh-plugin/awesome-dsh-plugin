@@ -1,0 +1,6 @@
+name: zhuzhuxie/dsh-task-deps
+url: https://github.com/zhuzhuxie/dsh-task-deps
+category: workflow
+description:
+  en: Registers dependency-gated tasks in DeepSeek Harness. A task is recorded now and fires only after the sessions, the workspace, or the other tasks it waits on have finished, then wakes the target session with the prompt. Ships six taskgraph_* tools and session, cwd, task and time conditions.
+  zh: 在 DeepSeek Harness 里登记依赖任务：现在只登记，等前置会话、同目录会话或其它任务跑完后自动开始，并把提示词投递给目标会话。含六个 taskgraph_* 工具，前置条件支持 session、cwd、task、time 四种。

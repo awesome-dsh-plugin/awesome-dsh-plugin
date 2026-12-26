@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-opencode-ai
+name: maxisoft-git/dsh-opencode-ai
+category: model
+description:
+  en: 'OpenCode model provider with its own provider route, services and right-sidebar panel, independent of dsh-opencode-go.'
+  zh: 'OpenCode 模型提供商，自带提供商路由、服务与右侧边栏面板，不依赖 dsh-opencode-go。'
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-opencode-ai/main/assets/icon-180.png

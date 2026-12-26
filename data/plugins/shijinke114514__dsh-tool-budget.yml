@@ -1,0 +1,7 @@
+url: https://github.com/shijinke114514/dsh-tool-budget
+name: shijinke114514/dsh-tool-budget
+category: usage
+description:
+  en: 'Small-model judge for DeepSeek Harness: it thinks first, then decides the session mode, reasoning effort and visible tool groups for each message before send. A 2x3 composer shelf holds the auto-reasoning switch, a separate chat-mode switch (chat is blocked by default) and a judge chip whose floating panel shows the model reasoning text, its choice and the judge priority order. Falls back to local rules when the model misses the hint; fails open. Controlled A/B on the same task: 58% fewer prompt tokens and about 90% lower cost.'
+  zh: '小模型先推理再决定：每条消息的会话模式、推理等级和可见工具组，发送前就生效。输入框左栏是 2×3 按钮格：自动推理开关、聊天模式独立开关（默认屏蔽 chat）、判定标签（点开浮层显示模型思考原文 / 选择 / 判定优先级）。模型没赶上时退回本地规则兜底，失败开放。同一任务对照实测：省 58% prompt token、约 90% 费用。'
+tarball: https://github.com/shijinke114514/dsh-tool-budget/releases/download/v0.8.0/dsh-tool-budget-0.8.0.tgz

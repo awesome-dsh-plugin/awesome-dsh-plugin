@@ -1,0 +1,6 @@
+url: https://github.com/t4ngk1ng-droid/dsh-write-guard
+name: t4ngk1ng-droid/dsh-write-guard
+category: security
+description:
+  en: Checks what an agent is about to write and reads back supported files to verify the result.
+  zh: 在 Agent 写文件前检查内容，写完后读回可核验的文件，确认实际写入结果。

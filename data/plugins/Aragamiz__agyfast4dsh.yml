@@ -1,0 +1,6 @@
+url: https://github.com/Aragamiz/agyfast4dsh
+name: Aragamiz/agyfast4dsh
+category: tools
+description:
+  en: 'Brings and adapts agy-fast for DeepSeek Harness (dsh). Combines multi-file edits, searches, and shell/outline calls into single local invocations and injects a <50 ms workspace snapshot on session start, significantly reducing task latency, token quota usage, and upload traffic — runs strictly via official extension APIs without patching the client or altering conversation context. Note: registers HTTP routes without DSH route admission.'
+  zh: 把agyfast引入并适配dsh。通过合并多种编辑搜索和调用为单次本地调用，并在会话启动时一次性注入 <50 ms 的工作区快照，显著降低任务耗时、Token 折算额度与上传流量——仅基于官方扩展接口运行，不修改客户端程序，不影响上下文。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-go-codegraph
+name: wangtianyi00001-pixel/dsh-go-codegraph
+category: ui
+description:
+  en: Adds a composer status strip and a searchable panel over a local code graph built by codegraph, plus four agent tools (explore, node, impact, status) that return verbatim source, call paths and blast radius. The first tool call indexes the session's project automatically.
+  zh: 用本地代码图谱撑起 agent 的四个工具（explore / node / impact / status），一次拿到真实源码、调用链与改动影响面；输入框上方一条状态条，点开面板能搜符号、复制源码、同步索引，首次调用自动建索引。

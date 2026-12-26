@@ -1,0 +1,7 @@
+url: https://github.com/mwell3671/dsh-brand-holo
+name: mwell3671/dsh-brand-holo
+category: ui
+description:
+  en: 'Replaces the DeepSeek Harness sidebar logo and wordmark with a Holo (Spice and Wolf) portrait and a 赫萝 / 狼与香辛料 / Spice and Wolf lockup; on Windows its plugin page also has a button that re-applies the Holo icon to the DSH executable, tray icon, window icon and shortcuts after an update.'
+  zh: '把 DeepSeek Harness 左侧栏的品牌图标与标题换成赫萝头像和「赫萝 / 狼与香辛料 / Spice and Wolf」三行排版；Windows 上插件页还提供一个按钮，可在 DSH 升级后把赫萝图标重新写回程序、托盘、窗口图标和快捷方式。'
+icon: https://raw.githubusercontent.com/mwell3671/dsh-brand-holo/main/assets/brand-avatar.png

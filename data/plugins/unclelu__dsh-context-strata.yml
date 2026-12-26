@@ -1,0 +1,6 @@
+url: https://github.com/unclelu/dsh-context-strata
+name: unclelu/dsh-context-strata
+category: session
+description:
+  zh: "长对话里上下文越攒越大，每轮请求的开销随之攀升：本插件在增长达到阈值时出声提醒，压不压、何时压、压哪一段、摘要怎么写，都由模型自主决定；原文完整保留，随时可逐字取回——这一切都是为了让后续请求携带的上下文少起来，省下上下文，也就省下了 token 开销。"
+  en: "Long DSH conversations keep growing, and each request gets more expensive: this plugin nudges the model when growth reaches the threshold — whether, when and what to compress, and how to write the summary, is entirely up to the model itself; originals remain fully retained and retrievable verbatim — all so that later requests carry less context: context saved is token cost saved."

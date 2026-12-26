@@ -1,0 +1,6 @@
+url: https://github.com/DLgit-cell/dsh-zh-brief
+name: DLgit-cell/dsh-zh-brief
+category: ui
+description:
+  en: 'Adds a short Chinese line to every plugin card in the DSH market and the installed list, keeping the original English text behind it. The index ships inside the plugin, so it works offline and never sends a query out.'
+  zh: '在插件市场和已安装列表里，给每个插件加一句中文用途说明，英文原文保留在后面；索引随插件打包，离线可用。'

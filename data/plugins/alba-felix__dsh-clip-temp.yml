@@ -1,0 +1,6 @@
+url: https://github.com/alba-felix/dsh-clip-temp
+name: alba-felix/dsh-clip-temp
+category: ui
+description:
+  en: Turns long pasted plain text above a configurable threshold into a temporary TXT snapshot shown as a compact capsule in the composer; hover to preview, click to edit, remove the capsule without deleting the file, and send as a pinned native DSH file mention. Unpinned snapshots are pruned to the newest configurable count, and the plugin makes no external network requests.
+  zh: 把超过可配置阈值的纯文本长粘贴保存为临时 TXT 快照，在输入框中显示为紧凑胶囊；悬停可预览、点击可编辑、移除胶囊不会删除文件，发送时会先固定快照再转为 DSH 原生文件提及。插件不发起外部网络请求，未固定快照按可配置数量保留最新的若干份并自动清理。

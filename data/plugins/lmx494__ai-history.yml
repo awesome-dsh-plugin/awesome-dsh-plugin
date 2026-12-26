@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/ai-history
+name: lmx494/ai-history
+category: workflow
+description:
+  en: "Workflow-engine history slot for DeepSeek Harness: turns run traces into step-by-step records and knowledge-card drafts, without writing to the official memory store. Standalone it provides the /h command and ai_history tool; when workflow-engine is installed it registers a history slot that only the *h commands (/srh, /wsrh) invoke after the gate, so plain /sr and /wsr never trigger history just because this plugin is installed. Generation uses the configured historyModel (deepseek-account/deepseek-flash by default) and can be overridden in settings."
+  zh: 面向 DeepSeek Harness 的工作流 history 槽位零件：把运行轨迹生成分步实录与知识卡草稿，不写正式记忆库。单独使用时提供 /h 命令与 ai_history 工具；装上 workflow-engine 后注册 history 槽位，只有带 h 的命令（/srh、/wsrh）会在门禁之后调用它，/sr 与 /wsr 不会因为装了本插件就触发历史实录。生成使用配置的 historyModel（默认 deepseek-account/deepseek-flash），可在设置中覆盖。

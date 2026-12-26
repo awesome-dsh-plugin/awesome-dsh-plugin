@@ -1,0 +1,6 @@
+url: https://github.com/pavloniym/dsh-balance-bar
+name: pavloniym/dsh-balance-bar
+category: usage
+description:
+  en: Shows the DeepSeek account balance in the DSH sidebar with a configurable progress target and currency selector.
+  zh: 在 DSH 侧边栏展示 DeepSeek 账号余额，支持自定义进度条目标与币种切换。

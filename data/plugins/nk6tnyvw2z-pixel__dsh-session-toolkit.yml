@@ -1,0 +1,6 @@
+url: https://github.com/nk6tnyvw2z-pixel/dsh-session-toolkit
+name: nk6tnyvw2z-pixel/dsh-session-toolkit
+category: session
+description:
+  en: 'Adds a sidebar recycle bin for sessions and drag-and-drop ordering and pin/unpin controls for sidebar plugins in DeepSeek Harness, with persistent layout preferences and session recovery.'
+  zh: '为 DeepSeek Harness 增加侧边栏会话回收站，以及侧边栏插件的拖动排序、固定与收起管理，支持布局偏好持久化和会话恢复。'

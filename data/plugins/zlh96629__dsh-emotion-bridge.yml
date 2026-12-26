@@ -1,0 +1,6 @@
+url: https://github.com/zlh96629/dsh-emotion-bridge
+name: zlh96629/dsh-emotion-bridge
+category: usage
+description:
+  en: Scores nine emotion dimensions and hands the host one action with a reason, so behaviour follows mood instead of a timer. The plugin performs nothing itself, hosts register the actions they can do and unregistered ones are skipped gracefully; ships a small built-in book source so the read action works out of the box.
+  zh: 九个情绪维度算分，挑一个动作交给宿主并说明理由，让行为跟着情绪走而不是跟着定时器走。插件本身不表演，宿主注册自己会做的活，没注册的自动跳过；内置一个小书源，装上就能跑通「去看书」这条链路。

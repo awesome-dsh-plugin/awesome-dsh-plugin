@@ -1,0 +1,7 @@
+url: https://github.com/DvaMecha/dsh-crew
+name: DvaMecha/dsh-crew
+category: ui
+icon: https://github.com/DvaMecha/dsh-crew/blob/master/assets/logo.png
+description:
+  en: 'An AI employee workspace for DeepSeek Harness with a shared employee library, temporary group chats, project knowledge in .project/, and persistent agent sessions.'
+  zh: 'DeepSeek Harness 的「一人公司」工作台：共享员工库、任务小组、写入 .project/ 的项目知识与持久化的真实 DSH 员工会话。'

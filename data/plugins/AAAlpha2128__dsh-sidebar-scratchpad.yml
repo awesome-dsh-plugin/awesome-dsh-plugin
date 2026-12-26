@@ -1,0 +1,7 @@
+url: https://github.com/AAAlpha2128/dsh-sidebar-scratchpad
+name: AAAlpha2128/dsh-sidebar-scratchpad
+category: ui
+icon: https://raw.githubusercontent.com/AAAlpha2128/dsh-sidebar-scratchpad/main/assets/icon-180.png
+description:
+  en: A lightweight per-session scratchpad in the right sidebar that autosaves notes locally, and copies them or inserts them into the composer draft in one click.
+  zh: 右侧栏里的轻量每会话草稿纸：随手记想法、提纲或待办，自动保存在本机，可一键复制或追加到输入框。

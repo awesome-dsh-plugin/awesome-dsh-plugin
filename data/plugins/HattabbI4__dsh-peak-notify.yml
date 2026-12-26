@@ -1,0 +1,6 @@
+url: https://github.com/HattabbI4/dsh-peak-notify
+name: HattabbI4/dsh-peak-notify
+category: notify
+description:
+  en: Warns before a user request runs during DeepSeek peak hours and can postpone it until the peak ends, resume it automatically, or stop it; settings cover schedule, holidays, time zone, warnings, and post-peak behavior.
+  zh: 在 DeepSeek 高峰时段发出请求前提醒，支持推迟至高峰结束后自动恢复或中止；设置涵盖时段、节假日、时区、提醒方式及高峰后动作。

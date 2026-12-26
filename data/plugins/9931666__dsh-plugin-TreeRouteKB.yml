@@ -1,0 +1,6 @@
+url: https://github.com/9931666/dsh-plugin-TreeRouteKB
+name: 9931666/dsh-plugin-TreeRouteKB
+category: tools
+description:
+  en: 'Database maps for DeepSeek Harness: a navigable tree over your SQL schema, so AI knows which table to query and how to join. Works with MySQL, PostgreSQL and SQLite; structure-only, never runs your SQL or reads data rows. Note: registers HTTP routes without DSH route admission.'
+  zh: 把数据库结构变成 AI 可逐层导航的地图：先看业务域与表的关系，再问表和表怎么连。支持 MySQL / PostgreSQL / SQLite，只读结构，不执行你的 SQL、不读数据行。注：注册了未接入 DSH 路由准入的 HTTP 路由。

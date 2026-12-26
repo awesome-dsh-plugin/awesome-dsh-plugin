@@ -1,0 +1,6 @@
+url: https://github.com/LMKcn/dsh-opencode-go-credit
+name: LMKcn/dsh-opencode-go-credit
+category: usage
+description:
+  en: 'Converts OpenCode Go / Go Plus 5-hour, weekly and monthly quota into remaining equivalent USD or CNY, and forecasts usable tokens from the selected model''s own historical token mix (or the included models'' mix as fallback), current Go rates, peak multipliers and long-context tiers; includes per-model token statistics controls. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 OpenCode Go / Go Plus 五小时、周、月额度换算为剩余等效美元或人民币，并按所选模型自身历史 token 构成（无历史时回退到纳入合计模型的构成）、当前 Go 费率、峰时倍率与长上下文档位预测可用 token；支持逐模型统计的排除与手动删除。注：注册了未接入 DSH 路由准入的 HTTP 路由。

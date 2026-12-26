@@ -1,0 +1,6 @@
+url: https://github.com/setoya/dsh-panel-updater
+name: setoya/dsh-panel-updater
+category: tools
+description:
+  en: Sidebar updater that checks plugin versions, dependencies, and extension health; updates installed plugins and itself, holds or rolls back versions, repairs extensions, and manages plugin sources and profile sync.
+  zh: '侧边栏更新器：检查插件版本、依赖与扩展健康，更新已安装插件和自身，支持单版本暂缓、历史回滚、扩展修复、插件源管理与配置同步。'

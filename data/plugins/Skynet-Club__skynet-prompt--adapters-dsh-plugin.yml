@@ -1,0 +1,7 @@
+url: https://github.com/Skynet-Club/skynet-prompt/tree/main/adapters/dsh-plugin
+name: Skynet-Club/skynet-prompt#dsh-plugin
+category: ui
+description:
+  en: 'Adds a prompt picker to the DSH composer with 106 sourced prompts in 10 scenes, inserts the Chinese or English text at the cursor, and opens the local prompt admin with Manage prompts. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 输入框加入提示词选择器，按 10 个场景浏览 106 条带出处的提示词，把中文或英文正文补到光标处，并可从「管理提示词」打开本地后台。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Skynet-Club/skynet-prompt/main/assets/icon.png

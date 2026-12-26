@@ -1,0 +1,7 @@
+url: https://github.com/zhishi7u7/dsh-bible/tree/main/dsh-bible
+name: zhishi7u7/dsh-bible#dsh-bible
+category: docs
+description:
+  en: 'A Bible assistant for DSH: a sidebar panel with reference lookup (约3:16, 诗23:1-6, John 3:16) and whole-corpus search, plus daily reading, context, chapter, catalogue, theme and person views, cross-references, and the 80 verses the Chinese Union Version prints as merged or footnoted, each marked in the chapter view instead of silently renumbered. The corpus ships with the plugin (CUV, 66 books / 1189 chapters / 31021 verses, public domain) and never goes online. Eleven bible_* tools serve the model, and two skills answer from a Biblical perspective or draft a sermon outline.'
+  zh: 'DSH 圣经助手：侧栏面板支持按经文引用检索（约3:16、诗23:1-6、John 3:16）与全本检索，另有每日读经、上下文、整章、目录、主题、人物视图、串珠交叉引用；和合本有 80 个节号是合并印刷或收在脚注里的，查这些节会说明它去了哪里，整章视图在对应位置画标记而不是让节号跳号。语料随插件分发（和合本，66 卷 / 1189 章 / 31021 节，公有领域），不联网。11 个 bible_* 工具供模型调用，2 个技能按圣经视角作答或生成讲章提纲。'
+icon: https://raw.githubusercontent.com/zhishi7u7/dsh-bible/main/build/screenshot-search.png

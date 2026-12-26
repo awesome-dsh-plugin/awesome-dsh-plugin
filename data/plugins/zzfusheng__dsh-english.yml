@@ -1,0 +1,6 @@
+url: https://github.com/zzfusheng/dsh-english
+name: zzfusheng/dsh-english
+category: voice
+description:
+  en: 'Read English aloud in DeepSeek Harness with the browser built-in speech engine: a speaker and a sentence list sit in each finished reply action row (the speaker reads the whole reply, the list replays any single sentence), and selecting English inside a user message offers a read-aloud pill. English quoted inside Chinese is read; fenced code and table rows are skipped. Nothing is uploaded and no network request is made.'
+  zh: '用浏览器自带语音引擎朗读 DSH 里的英文：每条已定稿回复的操作条里有喇叭与句子清单（喇叭整条朗读，清单点哪句读哪句），用户消息里选中英文还有浮条朗读。中文句子里夹着的英文也会读，代码块与表格跳过。全程本机合成，不联网、不上传。'

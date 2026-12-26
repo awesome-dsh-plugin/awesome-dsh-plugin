@@ -1,0 +1,6 @@
+url: https://github.com/soapwong/dsh-douyin-agent
+name: soapwong/dsh-douyin-agent
+category: browser
+description:
+  en: 'Controlled local Edge/Chrome Douyin assistant with storyboard vision, optional audio ASR, evidence-based interest memory, structured notes, daily digests, and human-in-the-loop draft studio.'
+  zh: '在独立本地浏览器中受控浏览抖音，支持多帧分镜识图与细节放大、可选视频音轨转写、证据型兴趣记忆、结构化笔记、每日简报与人工确认草稿工坊。'

@@ -1,0 +1,6 @@
+url: https://github.com/BlueSkyMicha/dsh-pure-chat
+name: BlueSkyMicha/dsh-pure-chat
+category: agi
+description:
+  en: 'Adds a tool-less pure-chat agent preset with a sidebar panel for per-session persona, temperature and opt-in attachment-reading or web capabilities, plus one-click hand-off of the conversation into a new standard-mode session.'
+  zh: '为 DSH 增加不带任何工具的纯聊天 preset：侧栏可按会话设置人设与温度，并按需开启读附件或联网，还能把当前对话一键导入新的标准模式会话。'

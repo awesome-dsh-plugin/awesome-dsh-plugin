@@ -1,0 +1,6 @@
+url: https://github.com/Remiiil1a/dsh-shutdown-scheduler
+name: Remiiil1a/dsh-shutdown-scheduler
+category: ui
+description:
+  en: 'Adds a sidebar page to DeepSeek Harness for choosing shutdown, restart, or logout and starting it with a cancellable countdown, after a delay, at a set time, or when the task ends; includes a dry-run mode. Developed and tested on Windows; not tested on real macOS or Linux machines. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 侧边栏增加「电源与会话」页面：可选择关机、重启或注销登录，立即进入倒计时、延时执行、定时执行，或在任务结束后触发，并可在未执行前取消；提供安全演练模式。在 Windows 上开发并通过自动化测试，尚未在 macOS 和 Linux 上实机测试。注：注册了未接入 DSH 路由准入的 HTTP 路由。

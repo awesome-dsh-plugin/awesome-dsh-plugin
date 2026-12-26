@@ -1,0 +1,7 @@
+url: https://github.com/liang040602/dsh-usage-query
+name: liang040602/dsh-usage-query
+category: usage
+description:
+  en: Auto-detects official providers, relays (New API/One API/Sub2API/OpenRouter) and Magpie custom upstreams to show account balance or quota above the DSH composer.
+  zh: 自动识别官方接口、各类中转站（New API/One API/Sub2API/OpenRouter）与 Magpie 自定义上游，在 DSH 输入框上方显示余额或套餐额度。
+tarball: https://github.com/liang040602/dsh-usage-query/releases/download/v0.4.0/dsh-usage-query-0.4.0.tgz

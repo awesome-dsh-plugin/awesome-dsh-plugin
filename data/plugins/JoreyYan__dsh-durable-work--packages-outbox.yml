@@ -1,0 +1,6 @@
+url: https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/outbox
+name: JoreyYan/dsh-durable-work#outbox
+category: notify
+description:
+  en: 'SQLite-backed outgoing messages for channel plugins: retries sends that certainly failed, does not resend ones that may have gone out unless the channel can deduplicate or look them up, and supports quiet hours and per-recipient order.'
+  zh: '给消息渠道插件用的 SQLite 发件箱：确定没发出的会重试，可能已发出的不重发（除非渠道能去重或查询），支持夜间免打扰，同一收件人按顺序发。'

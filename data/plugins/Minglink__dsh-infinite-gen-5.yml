@@ -1,0 +1,6 @@
+url: https://github.com/Minglink/dsh-infinite-gen-5
+name: Minglink/dsh-infinite-gen-5
+category: tools
+description:
+  en: 'IG5 (Infinite Gen-5): open-source AI reverse-engineering workbench and MCP server for DeepSeek Harness, Claude Code, Antigravity and Codex, integrating Ghidra, built-in xdec, headless x64dbg debugging, Unicorn emulation/unpacking, PyInstaller/ASAR unpacking and a sidebar RE workbench.'
+  zh: 无限五代（IG5）：面向 DeepSeek Harness、Claude Code、Antigravity 与 Codex 的开源 AI 逆向工程工作台与 MCP 服务，集成 Ghidra、内置 xdec、x64dbg 无头调试、Unicorn 仿真脱壳、PyInstaller/ASAR 解包与侧边栏逆向工作台。

@@ -1,0 +1,6 @@
+url: https://github.com/iibyteCoder/dsh-plugins/tree/main/packages/control-hub
+name: iibyteCoder/dsh-plugins#control-hub
+category: session
+description:
+  en: 'Nineteen tools for DeepSeek Harness: ten cross-session tools to list, read, search, create, update, archive, restore, message, wake and wait on sessions, plus nine workspace management tools — workspace_list, workspace_create, workspace_rename, workspace_move, workspace_delete, workspace_move_session, workspace_pin_session, workspace_unpin_session and workspace_archive_sessions. They list, register, rename, reorder and delete workspace registrations, reorder and pin sessions, and batch-archive the sessions in a workspace; delete and batch archive have confirmation gates. Each tool has its own policy, plus a Chinese configuration console on the plugin page.'
+  zh: 'DeepSeek Harness 的 19 个工具：10 个跨会话工具——列出、查看、搜索、创建、修改、归档、恢复会话，以及投递消息、唤醒、等待；9 个工作区管理工具——workspace_list、workspace_create、workspace_rename、workspace_move、workspace_delete、workspace_move_session、workspace_pin_session、workspace_unpin_session、workspace_archive_sessions。它们用于列出、登记、改名、排序、删除工作区登记，调整工作区内会话顺序、置顶或取消置顶会话，以及按工作区批量归档会话；删除登记与批量归档带确认闸门。每个工具都有独立策略，并在插件详情页提供中文配置台。'

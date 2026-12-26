@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-browser-gate
+name: ZZR-rui-997/dsh-browser-gate
+category: skill
+description:
+  en: "Two gates before any browser automation: HTTP-first (fetch static pages, APIs and file links without launching a browser) and least-privilege sessions (isolated scope, never the user profile), so real-browser control stays the exception."
+  zh: "浏览器自动化前的两道闸门：HTTP-first（静态页、API、文件直链一律不开浏览器）与最小权限会话（隔离作用域、不碰用户 profile），真浏览器只留给 JS 渲染和登录态。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-browser-gate/main/icon.png

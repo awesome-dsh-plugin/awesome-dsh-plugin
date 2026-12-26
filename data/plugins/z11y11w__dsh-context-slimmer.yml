@@ -1,0 +1,6 @@
+url: https://github.com/z11y11w/dsh-context-slimmer
+name: z11y11w/dsh-context-slimmer
+category: memory
+description:
+  en: Groups a DSH main agent's less-used global tools and keeps their definitions out of the prompt until the model opens the group.
+  zh: 把 DSH 主代理不常用的全局工具按组折叠，模型需要时再展开，减少每轮工具说明书的 token。

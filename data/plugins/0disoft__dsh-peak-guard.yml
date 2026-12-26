@@ -1,0 +1,6 @@
+url: https://github.com/0disoft/dsh-peak-guard
+name: 0disoft/dsh-peak-guard
+category: usage
+description:
+  en: 'Warns about DeepSeek peak rates and can block official model calls before dispatch, with single-call or timed approvals per session and a shared call limit per peak period.'
+  zh: '在 DeepSeek 高峰时段提醒费率变化，可在发送前拦截官方模型调用，支持按会话单次或限时放行，并可为每个高峰时段设置共享调用上限。'

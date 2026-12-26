@@ -1,0 +1,6 @@
+url: https://github.com/qijin-3/dsh-opencode-go-insight
+name: qijin-3/dsh-opencode-go-insight
+category: usage
+description:
+  en: 'Shows the OpenCode Go five-hour remaining quota in a green ring below the DSH composer, with five-hour, weekly, and monthly details on hover; adds a searchable model list with AA and FrontierCode ranks, estimated tiny-task uses, and switching to configured models. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 输入框下方用绿色圆环显示 OpenCode Go 的 5 小时剩余额度，悬停可看 5 小时、本周和本月明细；模型列表支持按名称搜索，并显示 AA 和 FrontierCode 排名、预计小任务可用次数，以及已配置模型的切换。注：注册了未接入 DSH 路由准入的 HTTP 路由。

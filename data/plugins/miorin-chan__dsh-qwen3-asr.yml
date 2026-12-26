@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-qwen3-asr
+name: miorin-chan/dsh-qwen3-asr
+category: voice
+description:
+  en: Local Qwen3-ASR speech-to-text provider for the DSH recorder using MLX on Apple Silicon or sherpa-onnx on CPU (macOS, Windows, Linux), with model UI.
+  zh: 为 DSH 录音器提供本地 Qwen3-ASR 语音转写，在 Apple Silicon 用 MLX、其余 macOS/Windows/Linux 用 sherpa-onnx 推理，支持模型管理。

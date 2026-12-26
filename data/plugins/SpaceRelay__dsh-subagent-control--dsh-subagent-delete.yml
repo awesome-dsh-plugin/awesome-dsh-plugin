@@ -1,0 +1,6 @@
+url: https://github.com/SpaceRelay/dsh-subagent-control/tree/main/dsh-subagent-delete
+name: SpaceRelay/dsh-subagent-control#dsh-subagent-delete
+category: session
+description:
+  en: Delete one subagent at a time. Its session files move into a local trash you can restore from, and the header count drops to match. Official components untouched.
+  zh: 逐个删除子代理：会话文件移进本机回收站，误删能恢复，头部计数跟着降。官方组件原样不动。

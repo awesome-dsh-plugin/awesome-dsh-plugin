@@ -1,6 +1,6 @@
 url: https://github.com/yxqfg/phone-lens/tree/main/packages/phone-lens
 name: yxqfg/phone-lens#phone-lens
-category: vision
+category: remote
 tarball: https://github.com/yxqfg/phone-lens/releases/latest/download/phone-lens.tgz
 description:
   en: 'Turn your phone into a full-featured camera and portable session terminal for dsh (requires the open-source Android companion app — install the plugin and scan the QR code it shows to download the APK): 1. Live viewfinder over LAN or USB, injectable into the chat or savable to a folder. 2. Callable tools let the dsh model take photos, zoom, and switch lenses on demand mid-conversation, so in fully automated workflows the model can actively "see" the physical world. 3. Full zoom/flash, crop, and annotation. 4. Work (Beta): the phone joins dsh sessions directly — live conversation with Markdown/LaTeX rendering, approval & question cards, slash commands, @ references, session fork/archive, and artifact downloads; multiple phones can collaborate at once. 5. Rich settings.'

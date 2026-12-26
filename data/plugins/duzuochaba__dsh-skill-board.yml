@@ -1,0 +1,6 @@
+url: https://github.com/duzuochaba/dsh-skill-board
+name: duzuochaba/dsh-skill-board
+category: skill
+description:
+  en: 'Analyses DSH session logs to show which installed skills are loaded, read or executed in which projects and modes, and which skill docs were never read.'
+  zh: '分析 DSH 会话日志，看已装技能在哪些项目与模式下被载入、读取或执行，以及哪些技能文档从未被读过。'

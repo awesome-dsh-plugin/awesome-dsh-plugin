@@ -1,0 +1,7 @@
+url: https://github.com/niltavi/niltavi-dsh-theme
+name: niltavi/niltavi-dsh-theme
+category: theme
+description:
+  en: Repaints DSH in the Niltavi palette through the official theme token API, with warm paper and ink in light mode, night blue in dark mode, and a solid sidebar on macOS. It follows the system appearance.
+  zh: 通过官方主题 token 接口把 DSH 换成 Niltavi 配色：浅色为暖纸色与墨绿，深色为夜蓝，macOS 侧边栏改为实色，跟随系统明暗切换。
+icon: https://raw.githubusercontent.com/niltavi/niltavi-dsh-theme/main/docs/assets/icon/icon-512.png

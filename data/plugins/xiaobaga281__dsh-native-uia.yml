@@ -1,0 +1,7 @@
+url: https://github.com/xiaobaga281/dsh-native-uia
+name: xiaobaga281/dsh-native-uia
+category: tools
+icon: https://raw.githubusercontent.com/xiaobaga281/dsh-native-uia/main/assets/icon-180.png
+description:
+  en: 'Windows computer-use enhancements built on the official CUA kernel: parallel virtual pointers, parallel text entry across applications, window and screen capture, OCR and labeling, condition waits, popups, and local app notes and recipes.'
+  zh: '以官方 CUA 为内核的 Windows 通用操控增强：多路虚拟鼠标、跨应用并行填字、窗口与整屏截图、OCR 与标注、等待定位、独立弹窗，以及本地应用笔记与配方。'

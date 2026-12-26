@@ -1,0 +1,7 @@
+url: https://github.com/wujiwuxing/dsh-plugin-font-studio
+name: wujiwuxing/dsh-plugin-font-studio
+category: ui
+icon: https://raw.githubusercontent.com/wujiwuxing/dsh-plugin-font-studio/main/assets/icon-180.png
+description:
+  en: 'A typography studio for the Web UI (Settings → Font Studio): choose font families and sizes for body, code and terminal text, set five text-colour roles for light and dark themes separately, or derive a Monet-style palette from the current wallpaper when the wallpaper-engine plugin is installed; includes a live preview and reset to defaults.'
+  zh: '给 Web 界面的排版工作室（设置 → 字体工作室）：可为正文、代码、终端分别选择字体族与字号，设置五级文字颜色（浅色 / 深色主题可分开），装了壁纸引擎插件时还能从当前壁纸按莫奈取色生成整套文字配色；带实时预览与一键恢复默认。'

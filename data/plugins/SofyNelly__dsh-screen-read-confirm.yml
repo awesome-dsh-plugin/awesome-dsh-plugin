@@ -1,0 +1,6 @@
+url: https://github.com/SofyNelly/dsh-screen-read-confirm
+name: SofyNelly/dsh-screen-read-confirm
+category: security
+description:
+  en: Shows an approval card before DSH reads the phone screen, then requires confirmation each time an app is opened or data is deleted or cleared.
+  zh: DSH 发起手机读屏前先弹授权确认卡；读屏窗口内放行纯读屏与普通操作，打开应用与删除/清空类操作每次确认。

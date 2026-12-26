@@ -1,0 +1,7 @@
+url: https://github.com/q35888/dsh-lx-music-z
+name: q35888/dsh-lx-music-z
+category: fun
+description:
+  en: Connect local LX Music desktop via its open API for an inline now-playing lyrics bar above the composer, QQ track search, and read-only favorites.
+  zh: 连接本机 LX Music 桌面版开放 API，提供输入框上方单行实时歌词、QQ 曲目搜索点播与只读收藏浮层。
+icon: https://raw.githubusercontent.com/q35888/dsh-lx-music-z/main/assets/icon-180.png

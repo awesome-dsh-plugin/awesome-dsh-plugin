@@ -1,0 +1,6 @@
+url: https://github.com/Kathris612/dsh-View-balance
+name: Kathris612/dsh-View-balance
+category: usage
+description:
+  en: 'Shows your DeepSeek account balance and estimated lifetime spend in the composer dock. Hover to see the date range, session count, and pricing notes; click to open the usage page.'
+  zh: '在输入框底部信息栏显示 DeepSeek 账户余额与按本地会话投影缓存估算的累计花费，悬停查看统计范围与计价说明，点击打开官方用量页。'

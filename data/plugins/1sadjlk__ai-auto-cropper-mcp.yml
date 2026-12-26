@@ -1,0 +1,6 @@
+url: https://github.com/1sadjlk/ai-auto-cropper-mcp
+name: 1sadjlk/ai-auto-cropper-mcp
+category: vision
+description:
+  en: 'Split multi-photo flatbed scans, photo album pages, and scanned PDFs into separate full-resolution photos locally in the browser via a zero-upload remote MCP workflow.'
+  zh: '通过免登录远程 MCP 与本地浏览器工作流，把多图平板扫描件、相册整页和扫描 PDF 自动拆分为独立全分辨率照片，照片不上传服务器。'

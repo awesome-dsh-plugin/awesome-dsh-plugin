@@ -1,0 +1,7 @@
+url: https://github.com/dragonoveI/dsh-warm-paper
+name: dragonoveI/dsh-warm-paper
+category: ui
+icon: https://raw.githubusercontent.com/dragonoveI/dsh-warm-paper/main/assets/icon-180.png
+description:
+  en: 'Prompt inspector for DeepSeek Harness — inspect what each request actually sends: prompt sections, context blocks and tool schemas; hide unused tools with a staged apply, and optionally switch between paper-light and brown-dark warm themes.'
+  zh: DeepSeek Harness 的提示词体检抽屉：查看每轮实际送入模型的内容——提示词分段、上下文块与工具 schema；可暂存并隐藏不用的工具，另可选暖纸浅色或暖褐深色主题。

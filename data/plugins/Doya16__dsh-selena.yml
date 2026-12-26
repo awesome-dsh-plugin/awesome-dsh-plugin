@@ -1,0 +1,7 @@
+url: https://github.com/Doya16/dsh-selena
+name: Doya16/dsh-selena
+category: fun
+description:
+  en: 'Selena from Punishing: Gray Raven as a Windows desktop pet whose expressions and voice lines follow your DeepSeek Harness task (running, needs you, error, paused); the plugin downloads, starts and connects the desktop program, Windows 10/11 x64 only.'
+  zh: '《战双帕弥什》赛琳娜 Windows 桌宠，表情和语音跟随 DeepSeek Harness 任务状态（进行中、需要你、出错、暂停）；插件负责下载、启动并连接桌面程序，仅支持 Windows 10/11 x64。'
+icon: https://raw.githubusercontent.com/Doya16/dsh-selena/main/icon.png

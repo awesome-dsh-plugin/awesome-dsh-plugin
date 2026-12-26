@@ -1,0 +1,7 @@
+url: https://github.com/CilaWaller/dsh-opencodego-buddy
+name: CilaWaller/dsh-opencodego-buddy
+category: model
+description:
+  en: 'DeepSeek Harness (DSH) plugin that keeps your OpenCode Go, Command Code and NVIDIA model catalogs fresh and honest: it sends one minimal chat request per subscribed model, writes back the ones that answer, keeps already-listed models through a transient failure, and can refresh on a schedule. One settings card covers all three routes: per-route refresh, a model table with verdict, latency and measured decode speed, a keep-checkbox that decides what stays in the catalog, subscription balance and account info, the session header (every Command Code probe pass carries one CommandCode-Session-Id), and a local usage page for the real conversation sent through each route.'
+  zh: 'DeepSeek Harness（DSH）插件：让你的 OpenCode Go、Command Code 与 NVIDIA 可用模型列表保持最新而诚实——给每个订阅模型探活一次（一次最小对话请求），把真正能对话的写回 llm-pi-ai 路由，已在目录里的模型遇到暂时失败也会保留，也可以按计划自动刷新。一张设置卡管三条路由：逐路由刷新、模型表显示可用性与延迟及实测速度、勾选列决定哪些模型留在目录、订阅余额与账户信息、会话头（Command Code 每轮探活共用一个 CommandCode-Session-Id），用量页统计本机经各路由发出的真实对话与逐模型实测速度。'
+icon: https://raw.githubusercontent.com/CilaWaller/dsh-opencodego-buddy/main/assets/icon-512.png

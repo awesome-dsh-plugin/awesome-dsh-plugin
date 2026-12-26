@@ -1,0 +1,8 @@
+url: https://github.com/liuziddd/dsh-clean-sessions
+name: liuziddd/dsh-clean-sessions
+category: session
+description:
+  en: Archive and restore sessions from a settings page, and permanently delete them along with subagent transcripts, rewind snapshots, attachments and read records.
+  zh: 在设置页归档与恢复会话，并彻底删除会话及其子代理记录、回溯快照、附件与已读记录。
+icon: https://raw.githubusercontent.com/liuziddd/dsh-clean-sessions/main/assets/icon.png
+tarball: https://github.com/liuziddd/dsh-clean-sessions/releases/download/v1.6.0/dsh-clean-sessions-1.6.0.tgz

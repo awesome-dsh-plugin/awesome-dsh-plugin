@@ -1,0 +1,8 @@
+url: https://github.com/zzl0244/dsh-session-handoff-lite
+name: zzl0244/dsh-session-handoff-lite
+category: session
+icon: https://raw.githubusercontent.com/zzl0244/dsh-session-handoff-lite/main/assets/icon-180.png
+tarball: https://github.com/zzl0244/dsh-session-handoff-lite/releases/download/v0.1.1/dsh-session-handoff-lite-0.1.1.tgz
+description:
+  en: 'Creates one sibling session in the current workspace and delivers a fixed-format handoff summary (background, findings, next steps); the new session only receives the background and waits for the user, so a handoff never turns into continuously issued instructions.'
+  zh: '在当前工作区新建一个同级会话，投递一次格式固定的交接摘要（背景 / 已知结论 / 接下来要做）；新会话只承接背景、静待用户指令，交接不会变成持续下达指令。'

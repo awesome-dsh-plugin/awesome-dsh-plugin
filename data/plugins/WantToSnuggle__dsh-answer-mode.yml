@@ -1,0 +1,6 @@
+url: https://github.com/WantToSnuggle/dsh-answer-mode
+name: WantToSnuggle/dsh-answer-mode
+category: ui
+description:
+  en: "Answer-mode selector in the composer tool row that switches a session between five output styles and four guided conversation methods, plus a configurable default that every new session starts on."
+  zh: "输入框工具行的回答方式选择器，可在五种表达风格与四种思考引导之间切换，并能设置新建会话启动时使用的默认选项。"

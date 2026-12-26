@@ -1,0 +1,6 @@
+url: https://github.com/PretttyC/dsh-session-share
+name: PretttyC/dsh-session-share
+category: session
+description:
+  en: 'Share the current DSH session as Markdown, a self-contained single-file HTML page, or a PNG long image, with per-turn selection and optional tool-call and reasoning export.'
+  zh: '把当前 DSH 会话分享为 Markdown、自包含的单文件 HTML 网页或 PNG 长图，可按轮次选择导出范围，并可选择导出工具调用与思考过程。'

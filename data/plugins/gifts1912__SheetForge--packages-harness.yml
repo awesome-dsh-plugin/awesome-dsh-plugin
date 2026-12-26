@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/SheetForge/tree/main/packages/harness
+name: gifts1912/SheetForge#Excel数据清洗-数据透视表-多表关联-表格清洗
+category: tools
+description:
+  en: 'Excel data cleaning and pivot table: dedupe, fill, filter and join CSV or .xlsx with row and sum checks, export live formulas and SVG charts. Runs locally.'
+  zh: 'Excel表格数据清洗与数据透视表：打开 Excel、CSV（含 GBK）就能去重、补空值、筛选、分类汇总；多表关联（类似 VLOOKUP）前先查重复键和金额合计，导出带公式的 .xlsx 和图表，数据不出本机。'
+icon: https://raw.githubusercontent.com/gifts1912/SheetForge/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/SheetForge/releases/download/v0.1.10/dsh-sheetforge-0.1.10.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/yrrjjj/dsh-side-question
+name: yrrjjj/dsh-side-question
+category: ui
+description:
+  en: Select assistant reply text to start a read-only side question or an explicit executable side task, then hand the final answer back to the main conversation.
+  zh: 选中助手回复中的文字，在右侧发起只读旁问或显式旁支任务，并把最终结论结构化带回主对话。

@@ -1,0 +1,7 @@
+url: https://github.com/sssjjy/dsh-agent-cockpit
+name: sssjjy/dsh-agent-cockpit
+category: workflow
+icon: https://raw.githubusercontent.com/sssjjy/dsh-agent-cockpit/main/docs/images/icon-180.png
+description:
+  en: All-in-one DSH Agent Cockpit combining a 3D Jarvis/mind-map workbench, multi-workspace task hub, layered memory, scoped skills, and built-in Obsidian panel.
+  zh: 一体化 DSH 中枢驾驶舱：融合 3D 贾维斯与双圈脑图工作台、多工作区任务调度中枢、分层项目记忆、作用域技能与内置 Obsidian 面板。

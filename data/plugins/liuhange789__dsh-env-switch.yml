@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-env-switch
+name: liuhange789/dsh-env-switch
+category: tools
+description:
+  en: 'Named multi-environment profiles (provider, base URL, default model, system prompt, API-key env var name): one-call switch, reorder, delete, JSON export/import; secrets are rejected and never stored.'
+  zh: '多环境配置切换：保存命名配置（服务商、接口地址、默认模型、系统提示词、存放 API Key 的环境变量名），一键切换、排序、删除、JSON 导入导出；拒绝保存密钥值，只存变量名。'

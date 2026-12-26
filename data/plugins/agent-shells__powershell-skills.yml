@@ -1,0 +1,6 @@
+url: https://github.com/agent-shells/powershell-skills
+name: agent-shells/powershell-skills
+category: skill
+description:
+  en: PowerShell skills and guardrails for reliable Windows command execution by AI agents.
+  zh: 面向 AI agent 的 PowerShell 技能与护栏，让 Windows 上的命令执行更可靠。

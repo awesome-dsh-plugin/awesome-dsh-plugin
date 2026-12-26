@@ -1,0 +1,6 @@
+url: https://github.com/ryanmovie/dsh-mobile-selection-quote
+name: ryanmovie/dsh-mobile-selection-quote
+category: ui
+description:
+  en: Mobile-only selection dock above the composer that shows the selected chat text and inserts it as an official quote.
+  zh: 手机端选区引用条：在输入框上方显示选中的聊天文字，一键插入为官方引用。

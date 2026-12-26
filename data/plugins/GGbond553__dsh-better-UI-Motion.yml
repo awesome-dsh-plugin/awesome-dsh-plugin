@@ -1,0 +1,8 @@
+url: https://github.com/GGbond553/dsh-better-UI-Motion
+name: GGBond553/dsh-better-UI-Motion
+category: ui
+icon: https://raw.githubusercontent.com/GGbond553/dsh-better-UI-Motion/main/assets/icon-256.png
+description:
+  en: 'A motion and glass-material layer for DeepSeek Harness: smooth motion for messages, streamed replies, sending, menus, and collapsible sections, with damped spring feedback on controls and translucent glass on the composer and your question bubbles.'
+  zh: '给 DeepSeek Harness 的动效与玻璃材质层：为消息、流式回复、发送、菜单和折叠内容加上平滑动画，控件带阻尼回弹，输入框和你的提问气泡是半透明的玻璃卡片。'
+tarball: https://github.com/GGbond553/dsh-better-UI-Motion/releases/latest/download/dsh-better-ui-motion.tgz

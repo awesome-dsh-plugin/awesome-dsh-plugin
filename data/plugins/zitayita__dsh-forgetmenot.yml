@@ -1,0 +1,7 @@
+url: https://github.com/zitayita/dsh-forgetmenot
+name: zitayita/dsh-forgetmenot
+category: memory
+description:
+  en: 'Gives any DSH session a long-term memory that survives restarts: remember, recall, forget — with recall injected through the system prompt, daily snapshots, and export/import, so memories do not silently disappear.'
+  zh: '给任何 DSH 会话一个跨会话的长期记忆：记住、想起、忘掉；自动召回走系统提示动态上下文，每天自动备份，可导出导入，记忆不会悄悄消失。'
+icon: https://raw.githubusercontent.com/zitayita/dsh-forgetmenot/main/icon.png

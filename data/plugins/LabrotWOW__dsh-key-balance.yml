@@ -1,0 +1,7 @@
+url: https://github.com/LabrotWOW/dsh-key-balance
+name: LabrotWOW/dsh-key-balance
+category: usage
+description:
+  en: "Shows the configured DeepSeek API account balance in the DSH message composer, fetched host-side from the official endpoint."
+  zh: "在 DSH 输入框中显示已配置的 DeepSeek API 账户余额，由宿主端从官方接口获取。"
+icon: https://raw.githubusercontent.com/LabrotWOW/dsh-key-balance/main/assets/icon-180.png

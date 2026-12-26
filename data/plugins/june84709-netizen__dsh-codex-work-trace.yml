@@ -1,0 +1,6 @@
+url: https://github.com/june84709-netizen/dsh-codex-work-trace
+name: june84709-netizen/dsh-codex-work-trace
+category: ui
+description:
+  en: 'Prompt-only guidance that asks DSH agents to write brief visible progress messages — what they are doing, why, and what comes next — before and after meaningful steps, then finish with a self-contained final answer.'
+  zh: '纯提示词插件：让 DSH 的 agent 在执行任务时用普通助手消息持续说明正在做什么、为什么做、下一步做什么，验证完成后给出独立完整的最终回答。'

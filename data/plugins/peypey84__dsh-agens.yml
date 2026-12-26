@@ -1,0 +1,6 @@
+url: https://github.com/peypey84/dsh-agens
+name: peypey84/dsh-agens
+category: tools
+description:
+  en: Generates images and videos in DeepSeek Harness through the Agnes API, with configurable output directories.
+  zh: 通过 Agnes API 在 DeepSeek Harness 中生成图片和视频，可配置输出目录。

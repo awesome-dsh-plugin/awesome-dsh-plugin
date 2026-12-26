@@ -1,0 +1,6 @@
+url: https://github.com/Sukaman/dsh-discipline-gate
+name: Sukaman/dsh-discipline-gate
+category: workflow
+description:
+  en: "Configurable process guardrails for DeepSeek Harness: hit-only rules, pitfalls and skill notices; preflight work orders ask why and alternatives, with value, scope, success criteria and stop conditions for new features or large changes; postflight verification; field-scoped rule matching with negation filtering and domain-pair gating for fewer false positives; and user-defined document routes."
+  zh: "可配置的流程守卫：按命中注入规则、已知问题与技能提示；动工前登记施工单并回答为什么做、更轻/现成替代，新功能或大改另填价值、范围、成功标准与停止条件；收尾前登记验证；规则支持字段作用域、否定过滤与领域配对，降低误报；支持自定义文档路由把自己的文档与子领域映射为必读参考。"

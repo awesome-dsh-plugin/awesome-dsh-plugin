@@ -1,0 +1,6 @@
+url: https://github.com/Raysnows/dsh-live-compact-x
+name: Raysnows/dsh-live-compact-x
+category: session
+description:
+  en: "Context compression for DeepSeek Harness: compresses older conversation history into a summary card while keeping recent turns and the cached prefix intact; choose the current model or a local summarizer. Includes a context and cache-usage view, per-session and all-sessions savings, searchable and recallable compressed history, a bilingual panel, and a language toggle that affects only this plugin."
+  zh: "DeepSeek Harness 的上下文压缩：把较早的对话收成一张摘要卡，同时保留最近几轮和已缓存的前缀；可选当前模型或本地摘要。提供上下文与缓存占用视图、单会话和全部会话统计、可检索找回的压缩历史、中英文面板，以及只切换本插件文字的语言开关。"

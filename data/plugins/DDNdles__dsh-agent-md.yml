@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-agent-md
+name: DDNdles/dsh-agent-md
+category: dev
+description:
+  en: Native General Settings editor for managing injected AGENTS.md and CLAUDE.md workspace instruction files.
+  zh: 原生通用设置编辑器，用于直接管理注入会话的 AGENTS.md 与 CLAUDE.md 指令文件。

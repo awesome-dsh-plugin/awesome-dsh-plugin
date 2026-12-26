@@ -1,0 +1,6 @@
+url: https://github.com/shkelqiusa-hub/dsh-protocol-theme
+name: shkelqiusa-hub/dsh-protocol-theme
+category: theme
+description:
+  en: 'Calm dark theme for DeepSeek Harness: animated silk wave, hairlines, Inter, an opaque composer, a hide-the-dolphin switch, and styling for a prompt button row that other plugins mark up with data attributes.'
+  zh: '用于 DeepSeek Harness 的安静深色主题：会动的丝绸波纹、细线、Inter 字体、不透明的输入框、隐藏首页海豚的开关，并为其他插件用 data 属性标记的提示词按钮行提供样式。'

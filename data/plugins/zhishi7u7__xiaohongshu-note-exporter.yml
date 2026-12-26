@@ -1,0 +1,6 @@
+url: https://github.com/zhishi7u7/xiaohongshu-note-exporter
+name: zhishi7u7/xiaohongshu-note-exporter
+category: skill
+description:
+  en: 'Two parts in one repository. A userscript (Tampermonkey or ScriptCat) opens a panel on any Xiaohongshu note page and collects the title, author, timestamp, IP region, engagement counts, hashtags and body, every original image built from the page''s own imageList.fileId rather than the expiring thumbnail host, and the whole comment tree including replies — it keeps clicking "show N more replies" until the tree is exhausted — then writes Markdown with YAML frontmatter and JSON into a folder the user picks, with a browsing timer and a 15-minute rest reminder. A DSH skill then reads that exported folder as a full, countable, citable summary report: it is forbidden from sampling, must state how many of how many items it covered, and quotes carry author and time.'
+  zh: '一个仓库里的两部分。油猴脚本（Tampermonkey 或 ScriptCat）在任意小红书笔记页打开左下面板，采集标题、作者、发布时间、IP 属地、互动数据、话题标签与正文，全部原图按页面自带的 imageList.fileId 构造而不走会失效的压缩图地址，以及包含楼中楼的完整评论树——它会一直点「展开 N 条回复」直到评论全部加载完——然后把带 YAML frontmatter 的 Markdown 与 JSON 写进用户自选的文件夹，并带浏览计时与 15 分钟休息提醒。DSH 技能再把这个导出目录读成全量、可计数、可引用的总结报告：禁止抽样，必须给出「N/M 条」的计数，引用要带作者与时间。'

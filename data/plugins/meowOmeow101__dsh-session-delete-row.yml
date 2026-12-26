@@ -1,0 +1,6 @@
+url: https://github.com/meowOmeow101/dsh-session-delete-row
+name: meowOmeow101/dsh-session-delete-row
+category: session
+description:
+  en: Adds a sidebar session-row delete button with a confirmation preview of subagent sessions, log size and running work before permanently removing the session and its logs and caches.
+  zh: 在 DSH Web 侧边栏会话行末尾添加删除按钮，确认前预览子智能体会话数量、日志大小与运行中的工作，确认后永久删除会话及其日志和缓存。

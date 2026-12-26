@@ -1,0 +1,7 @@
+url: https://github.com/murua233/dsh-plugins/tree/main/deepseek-balance
+name: murua233/dsh-plugins#deepseek-balance
+category: usage
+description:
+  en: 'Shows the DeepSeek account balance, today''s usage and peak/off-peak billing periods next to the usage pill, with a current-session total spend row in the details card, per-reply estimated spend and per-turn duration chips on assistant messages.'
+  zh: 在用量旁显示 DeepSeek 账号余额、今日已用与峰谷计费时段；详情卡片含「当前会话总消耗」行，每条助手消息行内联本条回复的消费与用时芯片。
+tarball: https://github.com/murua233/dsh-plugins/releases/download/v1.3.6/deepseek-balance-1.3.6.tgz

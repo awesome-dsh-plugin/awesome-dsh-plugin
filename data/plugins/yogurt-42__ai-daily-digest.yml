@@ -1,0 +1,7 @@
+url: https://github.com/yogurt-42/ai-daily-digest
+name: yogurt-42/ai-daily-digest
+category: workflow
+description:
+  en: Guided first-run setup confirms environment, interests, volume, backfills and evaluation voice. It searches news and GitHub projects, dedupes and backfills within limits, and writes each item as a neutral fact followed by an evaluation in the target agent's persona or an optional report-only voice.
+  zh: 首次设置引导确认环境、倾向、数量、补抓和评价口吻；按倾向搜索新闻与 GitHub 项目，自动去重并有限补抓；每条先写中性事实再紧跟评价，默认沿用当前 Agent 人设，也可设日报专用口吻并投递到指定对话。
+icon: https://raw.githubusercontent.com/yogurt-42/ai-daily-digest/main/assets/icon-180.png

@@ -1,0 +1,8 @@
+url: https://github.com/z3377097916-web/toolslim
+name: z3377097916-web/toolslim
+category: tools
+icon: https://raw.githubusercontent.com/z3377097916-web/toolslim/main/docs/assets/icon-180.png
+tarball: https://github.com/z3377097916-web/toolslim/releases/download/v1.0.0/toolslim-1.0.0.tgz
+description:
+  en: 'Zero-dependency MCP context-diet proxy and dynamic tool router registering 4 native tools (slim_search_tools, slim_inspect_tool, slim_call_tool, slim_budget_stats) with local BM25 discovery, schema compaction, read-only/destructive policy firewall, and secret redaction.'
+  zh: '零运行时依赖的 MCP 上下文瘦身代理与按需动态工具路由器，注册 4 个原生工具（slim_search_tools、slim_inspect_tool、slim_call_tool、slim_budget_stats），提供本地 BM25 工具检索、Schema 压缩、破坏性操作策略防火墙与密钥脱敏。'

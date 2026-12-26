@@ -1,0 +1,6 @@
+url: https://github.com/TheStreamCode/dsh-translator
+name: TheStreamCode/dsh-translator
+category: tools
+description:
+  en: Adds a Translator sidebar page that translates between 187 languages with the active default chat model, streaming output and bounded rolling history.
+  zh: 新增翻译侧栏页面，使用当前默认聊天模型在 187 种语言间流式互译，并保留有上限的滚动历史记录。

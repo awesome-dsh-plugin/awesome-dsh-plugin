@@ -1,0 +1,7 @@
+url: https://github.com/huiyaoxingkong/dsh-privacy-mode/tree/main/dsh-privacy-mode
+name: huiyaoxingkong/dsh-privacy-mode#dsh-privacy-mode
+category: security
+description:
+  en: 'Privacy and normal visibility modes for DSH: plugins, workspaces and chats marked private are uninstalled or archived in normal mode and restored in private mode behind a PIN, Windows Hello / Touch ID, or an authenticator app (MFA), with a loading overlay while switching modes.'
+  zh: '为 DSH 提供隐私与常规两种可见性模式：标记为隐私的插件、工作区和对话在常规模式下卸载或归档，进入隐私模式并通过 PIN、Windows Hello / Touch ID 或验证器 App（MFA 动态验证码）验证后恢复，模式切换时显示加载遮罩。'
+tarball: https://github.com/huiyaoxingkong/dsh-privacy-mode/releases/download/v1.0.0/dsh-privacy-mode-1.0.0.tgz

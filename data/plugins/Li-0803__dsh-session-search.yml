@@ -1,0 +1,6 @@
+url: https://github.com/Li-0803/dsh-session-search
+name: Li-0803/dsh-session-search
+category: session
+description:
+  en: 'Session full-text search overlay for DSH: searches all local session logs by keyword with All / DeepSeek / User filters, and clicking a hit opens that session, pages back through older messages and highlights the matched message line.'
+  zh: DSH 会话全文搜索浮窗：按关键词搜索全部本地会话日志，支持 全部 / DeepSeek / User 筛选；点击命中会打开对应会话、逐页回载更早消息，并高亮定位到匹配的消息行。

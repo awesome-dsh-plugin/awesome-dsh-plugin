@@ -1,0 +1,17 @@
+# awesome-dsh-plugin entry (format: one YAML file per plugin)
+#
+# Where it goes:
+#   data/plugins/hibobzz__dsh-prompt-launchpad.yml
+#
+# The owner is hibobzz. Change it only if the repository moves.
+# `name` must be <owner>/<repo> and `url` must be the public repository.
+#
+# Category is one of the registry's category ids. `ui` fits a sidebar page;
+# switch to `tools` if the maintainers ask for it.
+
+url: https://github.com/hibobzz/dsh-prompt-launchpad
+name: hibobzz/dsh-prompt-launchpad
+category: ui
+description:
+  en: Writes the first-turn prompt once, copies it, and opens a web or native AI entry in one click; keeps a local ledger of the time, target, status, and tags of each launch.
+  zh: 首轮提示词只写一次，点一下复制并打开网页或本机 AI 入口；本地记录每次发射的时间、入口、状态和标签。

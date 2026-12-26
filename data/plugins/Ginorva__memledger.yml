@@ -1,0 +1,6 @@
+url: https://github.com/Ginorva/memledger
+name: Ginorva/memledger
+category: memory
+description:
+  en: 'Decision ledger and regression guard for AI coding that complements memory plugins: git history autopsy, AST repo map, pre-edit duplicate/rollback checks, failure-to-recall, and executable contract suites. Note: registers HTTP routes without DSH route admission.'
+  zh: 与记忆插件互补的 AI 编程决策台账与防倒车护栏：提供 Git 历史体检、AST 代码骨架、改前重复/回退预检、报错秒召回与可执行契约套件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

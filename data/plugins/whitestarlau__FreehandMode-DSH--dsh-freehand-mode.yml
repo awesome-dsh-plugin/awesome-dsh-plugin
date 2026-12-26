@@ -1,0 +1,6 @@
+url: https://github.com/whitestarlau/FreehandMode-DSH/tree/main/dsh-freehand-mode
+name: whitestarlau/FreehandMode-DSH#dsh-freehand-mode
+category: agi
+description:
+  en: 'Agent preset that turns a session into Freehand mode: one running description, one shell tool, one <context> block written on the first step, and one [harness] meter line per step; other presets are unaffected.'
+  zh: '把会话变成 Freehand 模式的 agent 预设：一段运行说明、一个 shell 工具、首步写入一次 <context>，之后每步一行 [harness] 度量；其它预设不受影响。'

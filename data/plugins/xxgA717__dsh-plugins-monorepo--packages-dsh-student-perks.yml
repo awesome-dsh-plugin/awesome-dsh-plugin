@@ -1,0 +1,6 @@
+url: https://github.com/xxgA717/dsh-plugins-monorepo/tree/main/packages/dsh-student-perks
+name: xxgA717/dsh-plugins-monorepo#dsh-student-perks
+category: usage
+description:
+  en: Adds bottom status-bar widgets that show Alibaba Cloud student coupon and account balances, DeepSeek API or desktop-account balances, Ant Mass Token Plan credits, and the current DeepSeek peak/off-peak pricing window.
+  zh: 在窗口底部状态栏显示阿里云学生券与账户余额、DeepSeek API 或桌面账号余额、蚂蚁 mass Token Plan 积分，以及当前 DeepSeek 高峰/空闲计价时段。

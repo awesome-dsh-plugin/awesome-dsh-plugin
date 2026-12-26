@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/gongwen-official-document-format-redmast/tree/main/packages/harness
+name: gifts1912/gongwen-official-document-format-redmast#公文排版-公文格式-红头文件
+category: docs
+description:
+  en: 'Official document format and gongwen check: lay out a Word or Markdown draft as a GB/T 9704 red-header document, or check a .docx clause by clause. Local.'
+  zh: '公文排版与公文格式检查：把 Word 或 Markdown 草稿排成 GB/T 9704 国标公文，红头文件版头、联合行文、发文字号、版记、页码自动到位；也能按条款逐项检查已有 docx。文件在本机处理，结果仅供参考、需人工复核。'
+icon: https://raw.githubusercontent.com/gifts1912/gongwen-official-document-format-redmast/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/gongwen-official-document-format-redmast/releases/download/v0.1.10/dsh-gongwen-official-document-format-redmast-0.1.10.tgz

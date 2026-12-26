@@ -1,0 +1,7 @@
+url: https://github.com/Rheasilvia/dsh-swarmbeat
+name: Rheasilvia/dsh-swarmbeat
+category: workflow
+icon: https://raw.githubusercontent.com/Rheasilvia/dsh-swarmbeat/main/docs/brand/market.png
+description:
+  en: Give /swarmit a goal. Agents work in parallel while you steer in chat. Replay handoffs, track milestones and compare token use on the board.
+  zh: 把目标交给 /swarmit，多个智能体分头协作。你可以随时在对话里调整需求，在看板上回放任务交接、跟踪里程碑、对比各成员的 Token 用量。

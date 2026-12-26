@@ -1,0 +1,7 @@
+url: https://github.com/felves-GC/dsh-account-balance
+name: felves-GC/dsh-account-balance
+category: ui
+description:
+  en: Shows the signed-in DeepSeek account balance in the composer statistics row.
+  zh: 在输入框下方的统计行显示已登录的 DeepSeek 账户余额。
+icon: https://raw.githubusercontent.com/felves-GC/dsh-account-balance/main/assets/icon-180.png

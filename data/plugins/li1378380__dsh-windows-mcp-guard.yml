@@ -1,0 +1,6 @@
+url: https://github.com/li1378380/dsh-windows-mcp-guard
+name: li1378380/dsh-windows-mcp-guard
+category: tools
+description:
+  en: 'Windows-MCP watchdog: probes the Windows-MCP HTTP endpoint on a timer, restarts the service from a configured or auto-detected start command when it goes down (cooldown/backoff and log rotation included), and exposes a windows_mcp_guard status/probe/start tool.'
+  zh: 'Windows-MCP 守护：定时探测 Windows-MCP 的 HTTP 端点，掉线时按配置或自动探测到的启动命令拉起（带冷却、退避与日志轮转），并提供 windows_mcp_guard 状态/探活/拉起工具。'

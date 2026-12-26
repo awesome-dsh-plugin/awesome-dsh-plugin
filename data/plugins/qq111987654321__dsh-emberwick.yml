@@ -1,0 +1,6 @@
+url: https://github.com/qq111987654321/dsh-emberwick
+name: qq111987654321/dsh-emberwick
+category: session
+description:
+  en: 'At around 65% context it asks the main model to rewrite the entire old conversation before the latest three original turns into a new old-history summary; previous summaries are folded in. The latest three original turns are kept.'
+  zh: '上下文到 65% 左右时，提醒主模型把最近三条原对话之前的全部旧会话重写成一张新的《旧账摘要卡》；旧摘要一并合入，只保留最近三条原对话。'

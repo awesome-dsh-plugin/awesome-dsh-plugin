@@ -1,0 +1,6 @@
+url: https://github.com/simba1949/dsh-model-info
+name: simba1949/dsh-model-info
+category: ui
+description:
+  en: Provides a searchable provider and model picker, reasoning effort selection, and agent teamwork status in the DeepSeek Harness conversation input.
+  zh: 在 DeepSeek Harness 会话输入框提供供应商与模型搜索选择、推理等级切换和智能体团队协作状态展示。

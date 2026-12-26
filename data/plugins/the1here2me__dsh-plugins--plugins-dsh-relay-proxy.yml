@@ -1,0 +1,7 @@
+url: https://github.com/the1here2me/dsh-plugins/tree/main/plugins/dsh-relay-proxy
+name: the1here2me/dsh-plugins#dsh-relay-proxy
+category: usage
+tarball: https://github.com/the1here2me/dsh-plugins/releases/download/dsh-relay-proxy%402.2.1/dsh-relay-proxy-2.2.1.tgz
+description:
+  en: Runs a plugin-owned local HTTP relay that normalizes cache-inclusive API usage before DSH and pi-ai account for it, with configurable Anthropic (Messages) and OpenAI (Chat Completions) forwarding adapters and a loopback port locked while running.
+  zh: 在插件内运行本地 HTTP 中转服务，在 DSH 与 pi-ai 计量前归一化重复计入缓存的 usage，支持可配置的 Anthropic（Messages）与 OpenAI（Chat Completions）转发适配，端口仅监听回环且运行中锁定。

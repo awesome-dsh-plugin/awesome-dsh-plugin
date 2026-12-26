@@ -1,0 +1,7 @@
+url: https://github.com/LONGSASASASASA/dsh-model-pools
+name: LONGSASASASASA/dsh-model-pools
+category: model
+description:
+  en: Configure ordered model pools per session, switch to a fallback after consecutive failures, and try to continue the task.
+  zh: 为会话配置有序模型池，模型连续失败后切换到备用模型并尝试继续任务。
+tarball: https://github.com/LONGSASASASASA/dsh-model-pools/releases/download/v0.4.0/dsh-model-pools-0.4.0.tgz

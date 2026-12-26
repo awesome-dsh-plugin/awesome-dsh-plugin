@@ -1,0 +1,7 @@
+url: https://github.com/ZhangjiaxinGZS/dsh-role-team
+name: ZhangjiaxinGZS/dsh-role-team
+category: workflow
+description:
+  en: Federated multi-root agent team workbench and plain-text Markdown role library for DeepSeek Harness, with arbitrary-depth org trees, 1-hop department encapsulation, diff-reviewed scenario-triggered memory, temporary seats, Team Charter and Scoped Briefs, and a shared task board with schedules.
+  zh: DeepSeek Harness 的联邦多根多智能体团队工作台与纯文本 Markdown 角色库，支持任意深度组织树、1 跳部门封装、带差异审阅的按场景触发长期经验、临时席位与原地沉淀、团队宪章与分域简报，以及集成任务板与定时任务的协作面板。
+icon: https://raw.githubusercontent.com/ZhangjiaxinGZS/dsh-role-team/main/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/flygalle/dsh-agents-quickload
+name: flygalle/dsh-agents-quickload
+category: session
+description:
+  en: Adds a right-side session panel section that saves Markdown AGENTS presets and loads selected ones into the current conversation.
+  zh: 在右侧会话面板新增「AGENTS 预设」分区：保存 Markdown AGENTS 规则并一键载入当前对话。

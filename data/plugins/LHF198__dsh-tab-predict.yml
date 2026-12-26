@@ -1,0 +1,6 @@
+url: https://github.com/LHF198/dsh-tab-predict
+name: LHF198/dsh-tab-predict
+category: ui
+description:
+  en: 'Codex-style dual-layer Tab intent predictor and prompt autocomplete for DeepSeek Harness: zero-latency local history prefix completion, fast context-aware next-prompt and draft continuation (reasoningEffort omitted, optional dedicated model), Ghost Prediction Bar in the composer dock, plus Alt+O on-demand prompt optimization. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向 DeepSeek Harness 的 Codex 风格双层 Tab 意图预测与提示词补全：本地历史零延迟前缀补全，结合最近对话与工具错误摘要的快速下一句预测与输入续写（默认关闭思考、可配独立快模型），Dock 幽灵提示条安全 Tab 采纳，保留 Alt+O 按需优化。注：注册了未接入 DSH 路由准入的 HTTP 路由。

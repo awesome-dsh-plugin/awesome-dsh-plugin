@@ -1,0 +1,7 @@
+url: https://github.com/yes-this-app/dsh-plugin-tongkuan
+name: yes-this-app/dsh-plugin-tongkuan
+category: tools
+description:
+  en: Search the YesThis catalog for AI tools, skills and creative examples in English or Chinese, then adapt an example into a project brief in DSH.
+  zh: 在 DSH 里用中英文查找同款收录的 AI 工具、技能和创作案例，选择参考作品后生成符合自己主题的制作说明。
+icon: https://raw.githubusercontent.com/yes-this-app/dsh-plugin-tongkuan/main/icon.png

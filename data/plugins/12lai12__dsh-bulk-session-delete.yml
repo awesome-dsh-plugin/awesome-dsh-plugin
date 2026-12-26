@@ -1,0 +1,6 @@
+url: https://github.com/12lai12/dsh-bulk-session-delete
+name: 12lai12/dsh-bulk-session-delete
+category: session
+description:
+  en: 'Real session deletion for DSH desktop on Windows: delete one session from its menu or bulk-clean from a native-style panel; removed sessions land in the system Recycle Bin for one-click restore, child sessions cascade with their parent, and running sessions stay protected.'
+  zh: DSH 桌面端（Windows）会话真删除：右键菜单单条直删或面板批量清理，删除即入系统回收站、一键还原；父子对话级联清除，运行中的对话受保护，界面与官方组件同风格。

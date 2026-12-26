@@ -1,0 +1,6 @@
+url: https://github.com/Camelia163/dsh-aliyun-credit
+name: Camelia163/dsh-aliyun-credit
+category: usage
+description:
+  en: 'Shows Aliyun balance, vouchers, daily bills and budget alerts in a DSH panel, plus local token and cache usage with session cost estimates from an editable models.dev price catalog. Uses read-only BSS queries and exports CSV/XLSX. Note: registers HTTP routes without DSH route admission.'
+  zh: 在侧栏显示阿里云余额，整页查看代金券、每日账单与预算提醒，并统计本机会话的 token / 缓存用量、按可编辑的 models.dev 价目估算成本；只读调用 BSS，支持 CSV / XLSX 导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。

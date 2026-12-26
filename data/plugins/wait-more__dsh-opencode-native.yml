@@ -1,0 +1,6 @@
+url: https://github.com/wait-more/dsh-opencode-native
+name: wait-more/dsh-opencode-native
+category: session
+description:
+  en: Use OpenCode sessions as native DeepSeek Harness sessions with history mirroring, OpenCode-backed session creation, and uninstall cleanup.
+  zh: 将 OpenCode 会话接入为 DSH 原生会话，支持历史镜像、从 DSH 新建 OpenCode 会话，以及卸载时清理 DSH 派生数据。

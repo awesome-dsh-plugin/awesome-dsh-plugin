@@ -1,0 +1,7 @@
+url: https://github.com/1581691211/dsh-glide
+name: 1581691211/dsh-glide
+category: tools
+icon: https://raw.githubusercontent.com/1581691211/dsh-glide/master/docs/assets/icon-180.png
+description:
+  en: Skydive-inspired Windows desktop collaboration for DSH with screen observation, UIA targeting, transparent canvas annotations, glowing target borders, live voice subtitles, and guarded batch control.
+  zh: 受 Skydive 启发的 Windows 桌面协同插件：支持实时看屏、UIA 语义定位、透明画布标注、目标窗口高亮边框、语音实时字幕与可急停安全代操。

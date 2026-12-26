@@ -1,0 +1,7 @@
+url: https://github.com/ZzimaR/cete
+name: ZzimaR/cete
+category: agi
+description:
+  en: Build a team of agents in DeepSeek Harness that works like a human team, with a coordinator who breaks down tasks and teammates who hand off work in a shared workspace.
+  zh: 在 DeepSeek Harness 里组建像人类团队一样分工协作的智能体团队，由协调者拆分任务，成员在共享工作区接力执行。
+icon: https://raw.githubusercontent.com/ZzimaR/cete/main/docs/screenshots/market-icon.png

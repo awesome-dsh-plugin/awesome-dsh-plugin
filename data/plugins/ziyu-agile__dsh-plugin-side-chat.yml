@@ -1,0 +1,7 @@
+url: https://github.com/ziyu-agile/dsh-plugin-side-chat
+name: ziyu-agile/dsh-plugin-side-chat
+category: ui
+description:
+  en: 'SideChat (Side Chat) for DSH: spin up independent Agent chats in the right sidebar with read-only main session context, multi-tab support, and one-click Ask in Side Chat.'
+  zh: 'DSH 右侧边栏 SideChat（侧边对话）插件：开启多个独立 Agent 侧边对话，自动带入主会话只读上下文，支持主会话划词一键 Ask in Side Chat，不污染主会话。'
+icon: https://raw.githubusercontent.com/ziyu-agile/dsh-plugin-side-chat/main/docs/assets/icon-180.png

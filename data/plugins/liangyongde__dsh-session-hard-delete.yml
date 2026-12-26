@@ -1,0 +1,7 @@
+url: https://github.com/liangyongde/dsh-session-hard-delete
+name: liangyongde/dsh-session-hard-delete
+category: session
+description:
+  en: 'Adds a “Delete permanently” item to the session row menu that removes the session log from disk and drops the row from the sidebar, without reloading the page.'
+  zh: '在会话行菜单中加入“永久删除”，把会话日志从磁盘移除并让该行当场从侧栏消失，全程不刷新页面。'
+icon: https://raw.githubusercontent.com/liangyongde/dsh-session-hard-delete/main/assets/icon-512.png
