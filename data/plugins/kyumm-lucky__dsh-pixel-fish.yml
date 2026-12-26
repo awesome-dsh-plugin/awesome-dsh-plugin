@@ -1,0 +1,8 @@
+url: https://github.com/kyumm-lucky/dsh-pixel-fish
+name: kyumm-lucky/dsh-pixel-fish
+category: ui
+description:
+  en: Configurable pixel whale-maid desktop pet for DeepSeek Harness with 61 transparent PNG sprites, live settings, mini-games, and custom dialogue.
+  zh: 面向 DeepSeek Harness 的可配置像素鲸娘桌宠，内置 61 张透明 PNG 精灵，支持实时设置、互动小游戏与自定义对白。
+icon: https://raw.githubusercontent.com/kyumm-lucky/dsh-pixel-fish/main/assets/sprites/typing_f1.png
+tarball: https://github.com/kyumm-lucky/dsh-pixel-fish/releases/download/v2.17.0/local-dsh-pixel-fish-2.17.0.tgz
