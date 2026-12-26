@@ -1,0 +1,7 @@
+url: https://github.com/hiwujie/dsh-flash-mail
+name: hiwujie/dsh-flash-mail
+category: tools
+description:
+  en: 'Mail workspace in the DSH sidebar for Exchange (EWS) and IMAP/SMTP accounts: multi-account switching, composing with per-mailbox signatures, ZIP download of attachments, a local calendar with .ics import/export, and native mail and calendar tools for the assistant.'
+  zh: '在 DSH 侧边栏管理 Exchange（EWS）与 IMAP/SMTP 邮箱：多账号切换、按邮箱配置签名的写信、附件打包 ZIP 下载、本地日历与 .ics 导入导出，并为助手提供原生邮件和日历工具。'
+icon: https://raw.githubusercontent.com/hiwujie/dsh-flash-mail/main/assets/icon-180.png
