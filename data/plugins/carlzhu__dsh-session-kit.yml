@@ -1,0 +1,7 @@
+url: https://github.com/carlzhu/dsh-session-kit
+name: carlzhu/dsh-session-kit
+category: session
+icon: https://raw.githubusercontent.com/carlzhu/dsh-session-kit/main/assets/icon-180.png
+description:
+  en: 'Bilingual (EN/ZH) session toolkit for DeepSeek Harness: in-place reply rewind, prompt recall to composer, cross-workspace multi-session merge with file path mapping, Markdown/JSON export and import, workspace move, session info inspector, archive & cleanup center, and permanent deletion.'
+  zh: '中英双语 DeepSeek Harness 会话工具箱：支持回复原地回退、提问撤回编辑、跨工作区多会话合并（自动生成绝对路径映射）、Markdown/JSON 导出与导入、移动工作区、会话详情查看、归档与清理中心及永久删除。'
