@@ -1,0 +1,6 @@
+url: https://github.com/anhaoyang/dsh-remote-browser
+name: anhaoyang/dsh-remote-browser
+category: browser
+description:
+  en: Drives the user's real Chrome through a WebSocket relay to a companion extension, exposing rb_* CDP tools for the agent: tab listing and navigation, accessibility-tree snapshots with clickable element refs, real mouse/keyboard input, screenshots, full-page PDF export, console and network log capture, cookie handling, viewport emulation, and arbitrary CDP passthrough. Snapshots fall back to a DOM scan when the AX tree is unavailable, and read-only log tools avoid attaching the debugger so no banner appears on the user's pages.
+  zh: 通过 WebSocket 中继与配套 Chrome 扩展驱动用户真实浏览器，向 Agent 暴露 rb_* 系列 CDP 工具：标签页列表与导航、无障碍树快照（含可点击元素 ref）、真实鼠标键盘输入、截图、整页 PDF 导出、Console 与网络日志抓取、Cookie 读取、视口模拟以及任意 CDP 命令透传。AX 树不可用时自动回退 DOM 扫描，日志类只读工具不主动 attach 调试器，避免在用户页面上弹出调试横幅。
