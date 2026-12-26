@@ -1,0 +1,6 @@
+url: https://github.com/wlgszxl/dsh-handoff-work-plugin
+name: wlgszxl/dsh-handoff-work-plugin
+category: session
+description:
+  en: "Handoff work plugin: lets an AI create a new ordinary session in the caller workspace, inherit its model selection, name it by the numbered handoff convention, and deliver the handoff as its first message."
+  zh: "交接工作插件：让 AI 在原会话所在工作区新建普通会话，继承原会话的模型参数，按「原名-序号」规范命名，并投递交接内容。"
