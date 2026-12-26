@@ -1,0 +1,6 @@
+url: https://github.com/mrdear/agent-toolkit/tree/main/plugins/deepseek/dsh-video-download
+name: mrdear/agent-toolkit#dsh-video-download
+category: tools
+description:
+  en: Use yt-dlp and FFmpeg to download videos up to a chosen resolution, extract MP3 audio or save SRT subtitles, then retrieve the files in chat.
+  zh: 用 yt-dlp 和 FFmpeg 按清晰度下载视频、提取 MP3 音频或保存 SRT 字幕，完成后可在对话中取回文件。

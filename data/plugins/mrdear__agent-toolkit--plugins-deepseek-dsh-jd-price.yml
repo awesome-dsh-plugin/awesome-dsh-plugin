@@ -1,0 +1,6 @@
+url: https://github.com/mrdear/agent-toolkit/tree/main/plugins/deepseek/dsh-jd-price
+name: mrdear/agent-toolkit#dsh-jd-price
+category: tools
+description:
+  en: Look up historical lows and 90-day price trends for products and variants on JD.com, Taobao and Tmall using a Manmanbuy login cookie.
+  zh: 用慢慢买登录 Cookie 查询京东、淘宝和天猫商品的历史低价和近 90 天走势，支持按规格查价。
