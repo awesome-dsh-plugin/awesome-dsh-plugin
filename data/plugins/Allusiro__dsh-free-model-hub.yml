@@ -1,0 +1,7 @@
+url: https://github.com/Allusiro/dsh-free-model-hub
+name: Allusiro/dsh-free-model-hub
+category: model
+tarball: https://github.com/Allusiro/dsh-free-model-hub/releases/download/v0.5.1/dsh-free-model-hub-0.5.1.tgz
+description:
+  en: 'Use free AI models directly inside DeepSeek Harness: keyless free lanes, platform account logins, 7 daily check-in free-credit providers, model multipliers and one-click check-in, token saving, and a local OpenAI-compatible gateway. Install one plugin and go—no extra setup.'
+  zh: '在 DeepSeek Harness 内直接使用免费 AI 模型：免密免费线路、平台账号登录、7 个每日签到免费额度渠道、模型倍率与一键签到、Token 压缩，以及本地 OpenAI 兼容网关；装一个插件即可用，无需额外配置。'
