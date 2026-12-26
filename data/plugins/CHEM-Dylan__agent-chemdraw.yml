@@ -1,0 +1,6 @@
+url: https://github.com/CHEM-Dylan/agent-chemdraw
+name: CHEM-Dylan/agent-chemdraw
+category: ui
+description:
+  en: 'Ketcher chemical drawing board for DeepSeek Harness on Windows: draw structures, reactions, peptides and nucleic acids, send SMILES or HELM into the conversation, and convert small molecules to rotatable 3D models with RDKit.'
+  zh: '为 DeepSeek Harness 提供 Ketcher 化学画板（Windows）：绘制结构式、反应式、多肽与核酸，把 SMILES 或 HELM 送进对话，并用 RDKit 把小分子转换为可旋转的 3D 模型。'
