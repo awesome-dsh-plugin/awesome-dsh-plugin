@@ -1,0 +1,6 @@
+url: https://github.com/Liuary/OpenFeel/tree/master/dsh
+name: Liuary/OpenFeel#dsh
+category: workflow
+description:
+  en: Integrates OpenFeel with DeepSeek Harness so the AI can resume project progress across sessions and optionally enforce a requirement-based workflow.
+  zh: 将 OpenFeel 接入 DeepSeek Harness，让 AI 能跨会话读取项目进度，并可选择启用按需求推进的流程模式。
