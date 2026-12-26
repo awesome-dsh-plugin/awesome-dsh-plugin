@@ -1,0 +1,8 @@
+url: https://github.com/physicsuniverse/dsh-sidebar-close-all
+name: physicsuniverse/dsh-sidebar-close-all
+category: ui
+description:
+  en: 'Adds a close-all button to the DSH Web right sidebar: closes the open pages of the on-screen session, docked or floating, then folds the sidebar.'
+  zh: '在 DSH Web 右侧栏加入一个「关闭全部」按钮：一键关闭当前会话在右侧栏打开的页面（含浮动面板），然后收起右侧栏。'
+icon: https://raw.githubusercontent.com/physicsuniverse/dsh-sidebar-close-all/main/assets/icon.png
+tarball: https://github.com/physicsuniverse/dsh-sidebar-close-all/releases/download/v1.0.0/dsh-sidebar-close-all-1.0.0.tgz
