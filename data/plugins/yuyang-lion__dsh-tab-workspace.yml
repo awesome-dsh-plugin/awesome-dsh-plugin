@@ -1,0 +1,7 @@
+url: https://github.com/yuyang-lion/dsh-tab-workspace
+name: yuyang-lion/dsh-tab-workspace
+category: ui
+description:
+  en: 'Browser-style tabs for DSH global panels with switching, closing, a + picker, drag reorder, local persistence, and a running indicator on the Chat tab while its conversation is running.'
+  zh: '为 DSH 全局面板提供浏览器式标签栏，支持切换、关闭、+ 选择、拖拽排序和本地持久化，并在当前对话运行时显示运行指示。'
+icon: https://raw.githubusercontent.com/yuyang-lion/dsh-tab-workspace/main/assets/icon-180.png
