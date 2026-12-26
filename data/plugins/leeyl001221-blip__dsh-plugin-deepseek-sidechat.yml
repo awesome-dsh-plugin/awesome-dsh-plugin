@@ -1,0 +1,6 @@
+url: https://github.com/leeyl001221-blip/dsh-plugin-deepseek-sidechat
+name: leeyl001221-blip/dsh-plugin-deepseek-sidechat
+category: browser
+description:
+  en: 'Adds an Ask in sidebar button beside Quote text that opens chat.deepseek.com in a right-sidebar tab prefilled with the selection, with an optional auto-send switch that submits up to 800 characters directly; questions stay out of the current DSH conversation. Desktop app only.'
+  zh: '在「引用文本」旁新增「侧边提问」按钮，把选中文字预填到右侧栏的 DeepSeek 网页版；可选自动发送开关直接提交（上限 800 字），提问不进入当前 DSH 对话。仅桌面版可用。'
