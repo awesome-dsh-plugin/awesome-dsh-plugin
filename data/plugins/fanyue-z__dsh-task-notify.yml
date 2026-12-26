@@ -1,0 +1,7 @@
+url: https://github.com/fanyue-z/dsh-task-notify
+name: fanyue-z/dsh-task-notify
+category: notify
+description:
+  en: 'Shows native Windows desktop reminder cards when a DSH turn finishes, needs confirmation or fails, with read-state sync and 60-second folding.'
+  zh: '在 DSH 对话结束、需要确认或运行出错时弹出 Windows 原生桌面提醒卡，支持已读同步与 60 秒自动折叠。'
+icon: https://raw.githubusercontent.com/fanyue-z/dsh-task-notify/main/docs/icon-preview.png
