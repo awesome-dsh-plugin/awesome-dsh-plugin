@@ -1,0 +1,7 @@
+url: https://github.com/qformat/dsh-tela-h3-director
+name: qformat/dsh-tela-h3-director
+category: workflow
+description:
+  en: Local AI short-drama studio for DeepSeek Harness. Writes scripts and storyboards, generates local video with Tela and MiniMax H3, generates images and music, and assembles the final cut.
+  zh: 面向 DeepSeek Harness 的本地 AI 短剧导演台。完成剧本、分镜、图片与音乐生成、成片合成，并用 Tela 与 MiniMax H3 在本机生成视频。
+icon: https://raw.githubusercontent.com/qformat/dsh-tela-h3-director/main/assets/icon-180.png
