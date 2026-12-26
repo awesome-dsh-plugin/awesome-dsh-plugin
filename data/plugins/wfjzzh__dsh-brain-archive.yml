@@ -1,0 +1,6 @@
+url: https://github.com/wfjzzh/dsh-brain-archive
+name: wfjzzh/dsh-brain-archive
+category: memory
+description:
+  en: Cross-session external-brain archive for DeepSeek Harness: incremental session records, keyword search, startup briefs, profile candidates, todo rollups, file index and backups, all running locally without calling a model.
+  zh: DeepSeek Harness 的跨会话外置大脑：增量归档会话、检索历史记录与文件、启动简报、画像候选、待办汇总、文件索引与备份；全部本地运行，不调用模型。
