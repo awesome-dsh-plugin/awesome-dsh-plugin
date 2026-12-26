@@ -1,0 +1,6 @@
+url: https://github.com/hui23-debug/dsh-background-progress
+name: hui23-debug/dsh-background-progress
+category: ui
+description:
+  en: Adds a persistent background-job progress card above the composer with per-task details, account balance, conversation-spend estimate, and an opt-in auto-resume Host plugin for successful jobs.
+  zh: 在输入框上方常驻后台任务进度小窗，显示总进度、单项详情、账户余额和本对话消耗估算，并附带一个默认关闭、仅在任务成功后自动续做的 Host 插件。
