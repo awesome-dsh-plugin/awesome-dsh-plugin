@@ -1,0 +1,6 @@
+url: https://github.com/woshizhoufengxiang/dsh-ask-before-send
+name: woshizhoufengxiang/dsh-ask-before-send
+category: workflow
+description:
+  en: 'Holds each ordinary message before sending and builds a tree of clarifying follow-up questions, with optional read-only session context and local file access for the follow-up model; running agents can ask through the same tree.'
+  zh: '在普通消息发送前将其拦下并生成可逐层展开的澄清追问树，可选择让追问 AI 只读访问会话上下文与本地文件；运行中的 Agent 也能通过同一棵树提问。'
