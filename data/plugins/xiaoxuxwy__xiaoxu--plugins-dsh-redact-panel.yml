@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-redact-panel
+name: xiaoxuxwy/xiaoxu#dsh-redact-panel
+category: security
+description:
+  en: Local document redaction sidebar panel with pending and redacted lists, custom terms, and batch masking for docx, xlsx, pdf, and text files.
+  zh: 本地文档脱敏面板：待处理与已脱敏清单、自定义脱敏词，以及 docx、xlsx、pdf 和文本文件的批量脱敏。

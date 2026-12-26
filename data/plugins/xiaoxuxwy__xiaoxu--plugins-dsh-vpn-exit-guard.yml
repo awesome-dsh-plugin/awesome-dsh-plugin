@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-vpn-exit-guard
+name: xiaoxuxwy/xiaoxu#dsh-vpn-exit-guard
+category: security
+description:
+  en: Watches the VPN exit on a chosen Wi-Fi and disconnects that Wi-Fi when the exit stops matching the selected region, node, or exact IP.
+  zh: 盯住所选 Wi-Fi 上的 VPN 出口，不符合所选地区、节点或精确 IP 时断开该 Wi-Fi 并停下。
