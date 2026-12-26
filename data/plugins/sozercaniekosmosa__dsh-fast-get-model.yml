@@ -1,0 +1,6 @@
+url: https://github.com/sozercaniekosmosa/dsh-fast-get-model
+name: sozercaniekosmosa/dsh-fast-get-model
+category: model
+description:
+  en: Hovering the composer's model selector shows the three most recently used models (excluding the current one) as a horizontal quick-switch tooltip.
+  zh: 悬停输入框的模型选择器时，以横向提示条显示最近使用的三个模型（不含当前模型），点击即可快速切换。
