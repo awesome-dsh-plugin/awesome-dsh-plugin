@@ -1,0 +1,7 @@
+url: https://github.com/fengxiao868/dsh-oidebug
+name: fengxiao868/dsh-oidebug
+category: dev
+description:
+  en: 'Windows OI debugging workbench: inspect problem workspaces, compile and judge with bounded execution, stress-test with seeded generators, and save reproducible counterexamples. Adds oi_inspect, oi_judge and oi_stress tools, a native DSH debug page with compiler, C++ standard, model, web-search and stress-test controls, and a local dashboard.'
+  zh: Windows 本地 OI 调试台：只读盘点题目工作区，在限额内编译判题，用显式种子生成器对拍并保存可复现反例。提供 oi_inspect、oi_judge、oi_stress 三个工具、可选择编译器、C++ 标准、模型、联网搜索与对拍的 DSH 原生调试页面，以及本地可视化工作台。
+tarball: https://github.com/fengxiao868/dsh-oidebug/releases/download/v0.1.10/dsh-oi-debug-ai-0.1.10.tgz
