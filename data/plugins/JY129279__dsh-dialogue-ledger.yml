@@ -1,0 +1,7 @@
+url: https://github.com/JY129279/dsh-dialogue-ledger
+name: JY129279/dsh-dialogue-ledger
+category: memory
+description:
+  en: 'Local-first DSH dialogue archive and knowledge ledger with draggable virtual folders, multiple SQLite databases, per-session AI access controls, layered reading of saved dialogue and tool events, human-reviewed writes with database backups, search, backup restore, and unified session retention and storage maintenance. AI can organize saved turns in bounded parallel model calls, screen selected conversations turn by turn, and propose only chosen turns for knowledge entry under the same confirmation and backup rules.'
+  zh: '本地优先的 DSH 对话档案与知识台账：支持可拖拽虚拟目录、多个独立 SQLite 数据库、按会话控制 AI 访问、分层读取已保存的对话与工具事件、写入前预览确认与整库备份、搜索与备份恢复，以及统一管理会话留存提醒、安全清理、归档置顶、存储压缩迁移与重启。AI 整理使用有界并行的模型调用；也可由用户选取对话，让 AI 逐轮筛选，仅把选中的轮次按同一确认与备份规则整理入库。'
+tarball: https://github.com/JY129279/dsh-dialogue-ledger/releases/latest/download/dsh-dialogue-ledger.tgz
