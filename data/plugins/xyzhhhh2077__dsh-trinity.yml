@@ -1,0 +1,7 @@
+url: https://github.com/xyzhhhh2077/dsh-trinity
+name: xyzhhhh2077/dsh-trinity
+category: workflow
+tarball: https://github.com/xyzhhhh2077/dsh-trinity/releases/download/v0.8.0/xyzhhhh2077-dsh-trinity-0.8.0.tgz
+description:
+  en: 'Trinity dispatches a single role or runs a staged model team with optional read-only helpers, live activity, session checkpoints and a DSH Go panel.'
+  zh: 'Trinity 支持岗位单派和多模型分阶段协作，可选只读助手，在会话中查看实时进度、从断点继续，并提供 DSH Go 操作面板。'
