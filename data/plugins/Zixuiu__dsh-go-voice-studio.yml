@@ -1,0 +1,6 @@
+url: https://github.com/Zixuiu/dsh-go-voice-studio
+name: Zixuiu/dsh-go-voice-studio
+category: voice
+description:
+  en: Turns txt, md and docx files into MP3 audio from the dsh-go phone app, saving each result to a folder you can replay with any player.
+  zh: 在 dsh-go 手机 App 里把 txt、md、docx 文件合成 MP3 音频，结果存到文件夹，用任意播放器随时重听。

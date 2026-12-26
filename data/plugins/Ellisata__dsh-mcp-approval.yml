@@ -1,0 +1,6 @@
+url: https://github.com/Ellisata/dsh-mcp-approval
+name: Ellisata/dsh-mcp-approval
+category: security
+description:
+  en: "MCP tool approval gate for DeepSeek Harness: asks for confirmation before every matching MCP tool call and gates all mcp__* tools by default, so there is no tool list to maintain. Supports wildcard confirm and exempt patterns, per-tool overrides, and a settings page that shows live MCP server status with per-tool toggles and rule editing."
+  zh: "DeepSeek Harness 的 MCP 工具审批插件：在匹配规则的 MCP 工具调用前请求确认，默认拦截所有 mcp__* 工具、无需维护工具名单；支持通配确认/豁免模式与逐工具覆盖，附带显示 MCP 服务器实时状态、逐工具开关与规则编辑的设置页。"

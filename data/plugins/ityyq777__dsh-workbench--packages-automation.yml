@@ -2,5 +2,5 @@ url: https://github.com/ityyq777/dsh-workbench/tree/main/packages/automation
 name: ityyq777/dsh-workbench#automation
 category: workflow
 description:
-  en: 'Automation for DSH: run whitelisted actions on a schedule, on domain events or manually, with templates, conditions, rate limits and run history.'
-  zh: 'DSH 自动化：按定时、域事件或手动触发白名单 action，含模板、条件、限频与运行记录。'
+  en: 'Compatibility placeholder for the DSH automation plugin. Since dsh-workbench-host 0.17.0 the rule engine, its three tables (host_automation_*), the 19 host.automation.* actions and the automation page live in the host; this package installs no plugin row of its own, so it adds nothing and can be removed at any time. The host must already be installed. The host and the standalone plugin (0.4.12) now coexist: each keeps its own actions and tables, so nobody needs to uninstall one to avoid double runs.'
+  zh: 'DSH 自动化兼容保留包：自 dsh-workbench-host 0.17.0 起已内置于宿主——规则引擎、三张 host_automation_* 表、19 个 host.automation.* action 与自动化页都在宿主里；本包不插入任何插件行、不含独立能力，装与不装行为一致，可随时卸载（宿主需已安装）。宿主与独立插件（0.4.12）现在可以共存：各用各的 action 与表，不会互相执行对方的规则，也就不必为了避开双跑而卸载其中一个。'

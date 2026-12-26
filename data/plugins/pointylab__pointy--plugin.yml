@@ -1,0 +1,7 @@
+url: https://github.com/pointylab/pointy/tree/main/plugin
+name: pointylab/pointy#plugin
+category: ui
+icon: https://raw.githubusercontent.com/pointylab/pointy/main/plugin/icon.png
+description:
+  en: 'Desktop companion for Windows and macOS: shake the mouse, point at text, a control or a window anywhere on screen, and ask DSH about it in a card beside it.'
+  zh: Windows / macOS 桌面工具：晃一下鼠标，指住屏幕上任意位置的文字、控件或窗口，在旁边弹出的卡片里直接问 DSH。

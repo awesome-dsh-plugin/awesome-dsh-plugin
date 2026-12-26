@@ -1,0 +1,7 @@
+url: https://github.com/online0618/dsh-plugin-balance-titlebar
+name: online0618/dsh-plugin-balance-titlebar
+category: usage
+description:
+  en: Shows DeepSeek account balance, today's estimated account-wide API spend, and the current peak or off-peak period in the Windows title bar of DSH Desktop.
+  zh: 在 Windows 版 DSH Desktop 标题栏显示 DeepSeek 现余额、今日全账号 API 消耗估算与当前峰谷期。
+icon: https://raw.githubusercontent.com/online0618/dsh-plugin-balance-titlebar/main/assets/icon-180.png

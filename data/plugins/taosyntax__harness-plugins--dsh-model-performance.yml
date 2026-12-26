@@ -1,0 +1,6 @@
+url: https://github.com/taosyntax/harness-plugins/tree/main/dsh-model-performance
+name: taosyntax/harness-plugins#dsh-model-performance
+category: usage
+description:
+  en: 'Cross-session, per-model and per-turn performance analytics for DeepSeek Harness: TTFT, TPOT, E2E, throughput, cache hit rate, activity trends, latency percentiles and period-over-period comparisons from local session logs.'
+  zh: '跨会话、按模型与逐轮/逐步骤的 DeepSeek Harness 性能分析面板：基于本地会话日志统计 TTFT、TPOT、E2E、吞吐、缓存命中率、趋势图、延迟分位与环比。'

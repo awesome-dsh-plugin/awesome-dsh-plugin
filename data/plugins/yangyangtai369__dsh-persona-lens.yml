@@ -1,0 +1,8 @@
+url: https://github.com/yangyangtai369/dsh-persona-lens
+name: yangyangtai369/dsh-persona-lens
+category: memory
+description:
+  en: "Local-first persona memory that separates confirmed preferences from evidence-backed hypotheses and compiles them into task prompts."
+  zh: "本地优先的人物画像插件：区分已确认偏好与证据化假设，并把相关画像编译成任务提示词。"
+icon: https://raw.githubusercontent.com/yangyangtai369/dsh-persona-lens/main/assets/icon-180.png
+tarball: https://github.com/yangyangtai369/dsh-persona-lens/releases/latest/download/dsh-persona-lens.tgz

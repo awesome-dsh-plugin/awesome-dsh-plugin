@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/WireDag/tree/main/packages/harness
+name: gifts1912/WireDag#harness
+category: dev
+description:
+  en: 'Visual Data Pipeline & DAG Workflow · WireDag: wires SQL, Python, C++, Rust, Go and Shell scripts into one pipeline on a canvas, reruns only the steps a change affects through an Apache Arrow cache, compares A/B variants of a step, and checks cross-language contracts and data leakage; runs on your computer.'
+  zh: '可视化工作流与数据管道增量重跑 · WireDag：把 SQL、Python、Rust 等脚本在画布上连成 DAG 数据流水线，报错后只重跑受影响的步骤，单步 A/B 对比，检查跨语言契约与数据穿越；在本机运行。'
+icon: https://raw.githubusercontent.com/gifts1912/WireDag/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/WireDag/releases/download/v0.2.8/dsh-wiredag-0.2.8.tgz

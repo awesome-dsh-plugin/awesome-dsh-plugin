@@ -1,0 +1,7 @@
+url: https://github.com/yisiqi/dsh-theme-chatgpt
+name: yisiqi/dsh-theme-chatgpt
+category: theme
+description:
+  en: 'ChatGPT-style two-tier sidebar for DeepSeek Harness: a 56px primary icon rail beside the workspace and session list, translucent macOS glass header bands, hover icon labels, window-drag regions, and a remembered sidebar width that defaults to 280px.'
+  zh: 'ChatGPT 风格的双层左侧栏主题：56px 一级图标导航紧邻工作区与会话列表，macOS 下采用更通透的毛玻璃顶部透明带，带图标悬浮名称提示、窗口拖拽区，并会记住拖拽后的会话列表宽度（默认 280px）。'
+icon: https://raw.githubusercontent.com/yisiqi/dsh-theme-chatgpt/main/assets/icon-180.png

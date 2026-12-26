@@ -1,0 +1,6 @@
+url: https://github.com/freelearner666/dsh-preset-switch
+name: freelearner666/dsh-preset-switch
+category: session
+description:
+  en: "Switch a session's agent preset after the conversation has started from the session header; the next turn runs under the chosen preset."
+  zh: "会话开始后可在标题栏切换智能体预设，下一轮按新选的预设运行。"

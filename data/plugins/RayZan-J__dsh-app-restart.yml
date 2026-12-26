@@ -1,0 +1,7 @@
+url: https://github.com/RayZan-J/dsh-app-restart
+name: RayZan-J/dsh-app-restart
+category: dev
+description:
+  en: Adds a restart button to the Session header, so a plugin change no longer needs the tray menu in the bottom-right corner of the screen.
+  zh: 在会话头部加一个重启按钮，换完插件直接点它重启桌面端，不用再去右下角托盘菜单。
+icon: https://raw.githubusercontent.com/RayZan-J/dsh-app-restart/main/assets/icon-180.png

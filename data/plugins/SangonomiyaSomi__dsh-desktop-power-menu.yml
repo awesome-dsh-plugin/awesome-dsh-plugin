@@ -1,0 +1,6 @@
+url: https://github.com/SangonomiyaSomi/dsh-desktop-power-menu
+name: SangonomiyaSomi/dsh-desktop-power-menu
+category: ui
+description:
+  en: Adds a power menu below the account row in the lower-left sidebar of DSH Desktop on Windows for reloading the interface, closing DSH, or restarting DSH.
+  zh: 在 Windows 版 DSH 桌面端左下角账号下方添加电源菜单，可刷新界面、关闭 DSH 或重启 DSH。

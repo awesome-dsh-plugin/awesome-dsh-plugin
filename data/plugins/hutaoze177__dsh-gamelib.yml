@@ -1,0 +1,6 @@
+url: https://github.com/hutaoze177/dsh-gamelib
+name: hutaoze177/dsh-gamelib
+category: tools
+description:
+  en: 'Browses a local PC game library in a DSH sidebar panel and gives the agent three tools to search, inspect and open game folders, all reading one CSV index whose rebuild after the first full scan is incremental and takes about a second. Note that its HTTP routes have no DSH access check. The page and the routes are served from a separate loopback port, because the desktop shell blocks its own port inside the sidebar webview, and that port is why the host''s request gate cannot cover them. The routes do check that a request comes from DSH''s own origins, and every writing endpoint requires POST, but anything running on this machine that connects to the port directly is not stopped.'
+  zh: '在 DSH 侧栏里浏览本地 PC 游戏库，并给 agent 三个工具去搜索、查看和打开游戏文件夹；三者读同一份 CSV 索引，首次全量扫描之后的增量重建约一秒。注意：其 HTTP 路由未做 DSH 权限校验。页面与路由由独立的回环端口提供——桌面版侧栏的 webview 会拦截宿主自己的端口，所以必须有这个端口；也正是这个端口让它无法被宿主的请求闸门覆盖。这些路由确实会校验请求来自 DSH 自己的来源，写端点也一律要求 POST，但本机上其他进程直接连接该端口时拦不住。'

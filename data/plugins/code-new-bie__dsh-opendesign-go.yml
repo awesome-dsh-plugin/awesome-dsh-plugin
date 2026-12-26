@@ -1,0 +1,6 @@
+url: https://github.com/code-new-bie/dsh-opendesign-go
+name: code-new-bie/dsh-opendesign-go
+category: model
+description:
+  en: OpenDesign subscription bridge with native DSH provider configuration, browser device authorization, model entitlement synchronization, manual model selection and quota display.
+  zh: OpenDesign 订阅桥接插件，支持 DSH 原生厂商自动配置、浏览器设备授权、模型权益同步、手动模型选择及订阅额度展示。

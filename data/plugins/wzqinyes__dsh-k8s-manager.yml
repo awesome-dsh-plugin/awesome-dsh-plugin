@@ -1,0 +1,7 @@
+url: https://github.com/wzqinyes/dsh-k8s-manager
+name: wzqinyes/dsh-k8s-manager
+category: tools
+icon: https://raw.githubusercontent.com/wzqinyes/dsh-k8s-manager/main/assets/icon-180.png
+description:
+  en: 'Kubeconfig-based Kubernetes operations for DeepSeek Harness: 14 kubectl-backed agent tools and the K8s Manager sidebar page for cluster overview, logs, connection settings, and safety limits.'
+  zh: '基于 kubeconfig 的 DeepSeek Harness Kubernetes 运维插件：14 个 kubectl 智能体工具，以及用于集群概览、日志、连接设置和安全开关的 K8s 管理器侧栏页面。'

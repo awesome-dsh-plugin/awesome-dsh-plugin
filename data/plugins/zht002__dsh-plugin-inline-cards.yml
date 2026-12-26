@@ -1,0 +1,7 @@
+url: https://github.com/zht002/dsh-plugin-inline-cards
+name: zht002/dsh-plugin-inline-cards
+category: ui
+description:
+  en: Renders Markdown fences as interactive cards, charts, flowcharts, trees, tabs, timelines, callouts, and tables in DeepSeek Harness.
+  zh: 将 DeepSeek Harness 回复中的 Markdown 围栏渲染为交互卡片、图表、流程图、折叠树、标签页、时间线、提示框和表格。
+tarball: https://github.com/zht002/dsh-plugin-inline-cards/releases/download/v0.2.1/dsh-plugin-inline-cards-0.2.1.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/hermes-labs-ai/lintlang/tree/main/integrations/deepseek-harness
+name: hermes-labs-ai/lintlang#deepseek-harness
+category: dev
+description:
+  en: Ask the lintlang skill to flag ambiguous MCP tool descriptions and required fields missing from input schemas. Runs locally with LintLang 0.10.0 or uvx.
+  zh: 用 lintlang 技能检查 MCP 工具描述是否容易混淆，并找出标为必填却未定义的输入参数。需在本地安装 LintLang 0.10.0 或使用 uvx。

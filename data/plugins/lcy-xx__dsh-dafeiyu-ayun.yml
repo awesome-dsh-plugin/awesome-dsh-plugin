@@ -1,0 +1,6 @@
+url: https://github.com/lcy-xx/dsh-dafeiyu-ayun
+name: lcy-xx/dsh-dafeiyu-ayun
+category: identity
+description:
+  en: "Gives a DSH AI character a live sense of the present — the time of day, what she is doing, her mood and how close she is to you — injected as a short context block on every turn. Context only, no persona."
+  zh: 给 DSH 上的 AI 角色装一层「此刻」：每轮开口前先知道现在几点、在干什么、什么心情、跟你熟到哪一步，只给处境不给人设。

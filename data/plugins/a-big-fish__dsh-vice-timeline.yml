@@ -1,0 +1,7 @@
+url: https://github.com/a-big-fish/dsh-vice-timeline
+name: a-big-fish/dsh-vice-timeline
+category: ui
+description:
+  en: 'Adds a second sidebar column that lists recent conversations across every workspace in reverse chronological order, with Today and All chats views, workspace labels, native right-click session actions, collapse controls, confirmed Add to Today / Remove actions, and an Unread section whose conversations always stay in Today.'
+  zh: '在原生侧栏旁增加第二列，跨工作区按时间倒序列出最近会话，提供「今日对话 / 所有对话」、工作区标签、原生会话右键菜单、折叠控制、带二次确认的「添加到今日对话 / 移出今日对话」侧键，以及始终留在今日对话里的「未读」分组。'
+icon: https://raw.githubusercontent.com/a-big-fish/dsh-vice-timeline/main/assets/icon-180.png

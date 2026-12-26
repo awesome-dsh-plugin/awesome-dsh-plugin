@@ -1,0 +1,6 @@
+url: https://github.com/Lone-Jade/dsh-command-output
+name: Lone-Jade/dsh-command-output
+category: ui
+description:
+  en: "Adds a right-sidebar panel that lists the current session's shell commands with status, duration, and expandable output, including background jobs."
+  zh: "在右侧栏添加命令输出面板，列出当前会话运行过的 shell 命令及其状态、耗时与可展开的输出，并跟踪后台任务。"

@@ -1,0 +1,7 @@
+url: https://github.com/Applepinea/dsh-wechat-assistant
+name: Applepinea/dsh-wechat-assistant
+category: identity
+tarball: https://github.com/Applepinea/dsh-wechat-assistant/releases/download/v0.1.1/dsh-wechat-assistant-0.1.1.tgz
+description:
+  en: 'Digital twin for personal WeChat: drafts replies in the owner''s own tone, routes money, contract and commitment questions to the File Transfer Assistant for approval, yields the moment the owner replies by hand, and can be configured per conversation with its own relationship tier and speaking style. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 个人微信的数字分身：按主人自己的语气起草回复，涉及钱、合同与时间承诺的问题转到文件传输助手等主人决定，主人亲自接手时立刻停手；每个会话可单独设置关系、语气与是否自动回复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

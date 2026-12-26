@@ -1,0 +1,6 @@
+url: https://github.com/Watermelcn/dsh-long-term-memory
+name: Watermelcn/dsh-long-term-memory
+category: memory
+description:
+  zh: 本地 bge-m3 ONNX embedding + SQLite 的跨会话记忆插件。写入侧五分类 LLM judge 处理重复、融合、不同、矛盾与过时，支持双向 hits 衰减、memory_used 回执、永久上限告警与快照回滚；LLM 默认复用宿主桥接，需自备 bge-m3 模型或配置 Ollama。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Cross-session memory plugin with local bge-m3 ONNX embeddings and SQLite storage. A five-way LLM judge handles duplicate, merge, conflict, and outdated writes, with bidirectional hits decay, memory_used receipts, and snapshot rollback. Reuses the host LLM bridge by default; requires a local bge-m3 model or Ollama. Note: registers HTTP routes without DSH route admission.'

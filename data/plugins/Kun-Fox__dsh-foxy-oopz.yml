@@ -1,0 +1,6 @@
+url: https://github.com/Kun-Fox/dsh-foxy-oopz
+name: Kun-Fox/dsh-foxy-oopz
+category: fun
+description:
+  en: 'Connects Foxy to the OOPZ voice app: joins voice channels, speaks replies with TTS, and exposes a debug panel. Early self-use build, not fully tested. Requires dsh-foxy.'
+  zh: '把 Foxy 接进 OOPZ 语音频道：自动加入房间、用 TTS 开口说话，并提供调试面板。未完全测试的自用测试版。需先安装 dsh-foxy。'

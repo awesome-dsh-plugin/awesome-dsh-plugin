@@ -1,0 +1,6 @@
+url: https://github.com/Yuzu482/freedive
+name: Yuzu482/freedive
+category: tools
+description:
+  en: Open a desktop assistant with a hotkey in DSH NEXT to inspect the active window and approve clicks, checkbox changes and text input one step at a time.
+  zh: 在 DSH NEXT 中用快捷键唤起桌面助手，查询当前窗口的控件状态，逐项确认点击、勾选和文本输入。

@@ -1,0 +1,7 @@
+url: https://github.com/theWoodlc/dsh-xmind-viewer
+name: theWoodlc/dsh-xmind-viewer
+category: ui
+description:
+  en: Click any .xmind file in the dsh-better-sidebar file tree to render it as an interactive XMind-style mind map with priority badges, folding, zoom and sheets.
+  zh: 在 dsh-better-sidebar 文件树点击 .xmind 文件，直接渲染为可交互的 XMind 风格脑图，支持优先级徽章、折叠、缩放与多画布。
+icon: https://raw.githubusercontent.com/theWoodlc/dsh-xmind-viewer/main/assets/icon-512.png

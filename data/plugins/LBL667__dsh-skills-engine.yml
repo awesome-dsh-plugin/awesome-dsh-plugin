@@ -1,0 +1,7 @@
+url: https://github.com/LBL667/dsh-skills-engine
+name: LBL667/dsh-skills-engine
+category: skill
+description:
+  en: 'Managed skills for DSH with a composer Skill button, searchable dropdown, folder/zip/markdown import, a My Skills manager, and agent install/create/list tools. Note: registers HTTP routes without DSH route admission.'
+  zh: 受管技能插件：输入框「技能」按钮与下拉选择、从文件夹/ZIP/Markdown 导入、我的技能管理，以及 Agent 安装/创建/列出工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/LBL667/dsh-skills-engine/main/assets/icon.png

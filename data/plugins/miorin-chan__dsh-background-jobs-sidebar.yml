@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-background-jobs-sidebar
+name: miorin-chan/dsh-background-jobs-sidebar
+category: ui
+description:
+  en: 'Lists live background jobs across all sessions above the account control in the expanded left sidebar, with click-through to the owning conversation.'
+  zh: '在展开的左侧栏底部账号控件上方列出所有会话正在运行的后台任务，点击即可跳转到所属会话。'

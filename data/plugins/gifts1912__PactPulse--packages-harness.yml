@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/PactPulse/tree/main/packages/harness
+name: gifts1912/PactPulse#接口调试-契约检查-接口Mock
+category: dev
+description:
+  en: 'Compare backend routes, OpenAPI/Swagger docs and frontend calls for 7 kinds of API mismatch; send .http, cURL and SSE requests; run a local mock server.'
+  zh: '接口调试与前后端联调：本机对比后端路由（Express、Spring、Gin 等）、OpenAPI 接口文档与前端调用，标出字段不一致、漏传参数等 7 类问题；可发 .http、cURL、SSE 请求，一键起接口Mock服务，数据不出本机。'
+icon: https://raw.githubusercontent.com/gifts1912/PactPulse/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/PactPulse/releases/download/v0.1.10/dsh-pactpulse-0.1.10.tgz

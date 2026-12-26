@@ -1,0 +1,8 @@
+url: https://github.com/Smyshnikof/dsh-kit-pulse
+name: Smyshnikof/dsh-kit-pulse
+category: ui
+icon: https://raw.githubusercontent.com/Smyshnikof/dsh-kit-pulse/main/assets/icon-180.png
+tarball: https://github.com/Smyshnikof/dsh-kit-pulse/releases/download/v1.1.1/dsh-kit-pulse-1.1.1.tgz
+description:
+  en: 'A small animated whale aquarium under the composer shows whether the current DeepSeek Harness session is running, waiting for input, idle, or has failed; it can also detach into a draggable in-window pet with hover-only pin controls.'
+  zh: '输入框下方的动态小鲸鱼水族箱显示当前 DeepSeek Harness 会话正在运行、等待交互、空闲还是已失败；它还可以分离成可在窗口内拖动的漂浮宠物，悬停时显示图钉按钮。'

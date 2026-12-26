@@ -1,0 +1,6 @@
+url: https://github.com/Venpor/dsh-session-workspace-manager
+name: Venpor/dsh-session-workspace-manager
+category: session
+description:
+  en: 'Archive persisted DSH sessions, assign ungrouped ones to workspaces by their saved working directory, and delete archived sessions into a restorable trash. Note: registers HTTP routes without DSH route admission.'
+  zh: 归档已持久化的 DSH 会话，按保存的工作目录把未分组会话移入工作区，并把已归档会话删进可恢复的回收站。注：注册了未接入 DSH 路由准入的 HTTP 路由。

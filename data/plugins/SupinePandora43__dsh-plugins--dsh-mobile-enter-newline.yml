@@ -1,0 +1,6 @@
+url: https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-mobile-enter-newline
+name: SupinePandora43/dsh-plugins#dsh-mobile-enter-newline
+category: ui
+description:
+  en: "On mobile browsers (Android, iPhone, iPad), Enter in the message composer inserts a line break instead of sending the message, so long prompts survive editing on touch keyboards; Ctrl+Enter/Cmd+Enter and the send button still send, IME composition is left to the app, and desktop behavior is unchanged."
+  zh: "在移动浏览器（Android、iPhone、iPad）上，消息输入框中的 Enter 插入换行而不是发送消息，长提示在触摸键盘上也能安心编辑；Ctrl+Enter/Cmd+Enter 与发送按钮仍可发送，输入法组合状态交给应用处理，桌面端行为不变。"

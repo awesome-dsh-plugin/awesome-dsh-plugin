@@ -1,0 +1,6 @@
+url: https://github.com/super-97j/dsh-plugins/tree/main/packages/model-provider-label
+name: super-97j/dsh-plugins#model-provider-label
+category: ui
+description:
+  en: 'Shows the provider name before each model in the model selector button and menu, with soft chips for third-party routes and plain text for DeepSeek routes.'
+  zh: '在模型选择按钮和菜单里把供应商名显示在模型名前，第三方供应商用柔和的小标签，DeepSeek 官方路由用灰色文字。'

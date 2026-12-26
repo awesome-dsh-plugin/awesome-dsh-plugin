@@ -1,0 +1,6 @@
+url: https://github.com/ruikom/dsh-install-queue
+name: ruikom/dsh-install-queue
+category: market
+description:
+  en: 'Queue multiple DSH plugin installs in the background with progress logs, cancellation, retry and a clear-finished control. Note: registers HTTP routes without DSH route admission.'
+  zh: 在后台按顺序排队安装多个 DSH 插件，支持进度日志、取消、失败重试与清除已结束任务。注：注册了未接入 DSH 路由准入的 HTTP 路由。

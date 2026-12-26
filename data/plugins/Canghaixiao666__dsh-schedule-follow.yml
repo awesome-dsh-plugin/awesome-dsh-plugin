@@ -1,0 +1,7 @@
+url: https://github.com/Canghaixiao666/dsh-schedule-follow
+name: Canghaixiao666/dsh-schedule-follow
+category: session
+description:
+  en: Retargets scheduled tasks that deliver into an existing session after dsh-session-rotate rotates that conversation so they follow the successor session; requires dsh-session-rotate with deferArchiveMinutes of at least 1 (or archiveOnRotate disabled), because an immediate archive in DSH 0.3.0-rc.4 deletes active tasks bound to the old session. Leaves new and new_once tasks unchanged.
+  zh: 在 dsh-session-rotate 把会话换新后，把投递到已有旧会话的定时任务改投到新会话；须把 deferArchiveMinutes 设为至少 1（或关闭 archiveOnRotate），因为 DSH 0.3.0-rc.4 的立即归档会删掉指向旧会话的 active 任务；不改 new 和 new_once 目标。
+icon: https://raw.githubusercontent.com/Canghaixiao666/dsh-schedule-follow/main/assets/icon-180.png

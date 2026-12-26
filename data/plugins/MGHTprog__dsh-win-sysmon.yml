@@ -1,0 +1,7 @@
+url: https://github.com/MGHTprog/dsh-win-sysmon
+name: MGHTprog/dsh-win-sysmon
+category: ui
+description:
+  en: Shows the Windows host's CPU, memory, system drive free space, network transfer rates, and GPU activity in the DeepSeek Harness sidebar.
+  zh: 在 DeepSeek Harness 侧栏显示 Windows 主机的 CPU、内存、系统盘剩余空间、网络收发速率和 GPU 活动。
+tarball: https://github.com/MGHTprog/dsh-win-sysmon/releases/download/v0.4.0/dsh-win-sysmon-0.4.0.tgz

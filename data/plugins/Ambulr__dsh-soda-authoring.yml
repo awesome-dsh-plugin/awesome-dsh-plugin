@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-authoring
+name: Ambulr/dsh-soda-authoring
+category: skill
+description:
+  en: 'A handbook skill for building DSH plugins and skills - bundle layout, profile install steps, and twelve documented pitfalls.'
+  zh: 'DSH 插件与 skill 制作手册：bundle 结构、装进 profile 的步骤、十二个实测坑。'

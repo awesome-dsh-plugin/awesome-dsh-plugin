@@ -1,0 +1,6 @@
+url: https://github.com/Saoutax/dsh-full-access
+name: Saoutax/dsh-full-access
+category: security
+description:
+  en: 'Starts every new session in Full access (danger-full-access) and replaces the composer permission chip with a control that switches the session permission mode immediately instead of opening the shipped risk confirmation; resumed, compacted and seeded sessions keep the permission they inherited, and the /permission panel and the settings default stay as shipped. The preset pinned into new sessions is set by defaultPreset on the plugin row.'
+  zh: '让每个新会话默认进入完全权限（danger-full-access），并把输入框的权限选择器换成切换即生效、不再弹风险确认的控件；恢复、压缩与会话分叉沿用继承来的权限；/permission 面板与设置里的默认权限保持原样。新会话固定的预设由插件行的 defaultPreset 决定。'

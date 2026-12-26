@@ -1,0 +1,6 @@
+url: https://github.com/Wuzke05/dsh-workspace-organizer
+name: Wuzke05/dsh-workspace-organizer
+category: dev
+description:
+  en: "Keeps a DSH workspace tidy: projects live in category folders, one topic maps to one big folder shared by all its sessions, and loose files are auto-filed at the start of every turn."
+  zh: "把 DSH 工作区整理成「类别 → 项目 → 功能子目录」：一个主题一个大文件夹，散件自动归位，文件夹名随对话演进。"

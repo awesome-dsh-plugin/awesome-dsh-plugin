@@ -1,7 +1,7 @@
 url: https://github.com/azkbzxf/dsh-account-balance-pill
 name: azkbzxf/dsh-account-balance-pill
-category: ui
-tarball: https://github.com/azkbzxf/dsh-account-balance-pill/releases/download/v1.0.0/dsh-account-balance-pill-1.0.0.tgz
+category: usage
+tarball: https://github.com/azkbzxf/dsh-account-balance-pill/releases/latest/download/dsh-account-balance-pill.tgz
 description:
-  en: "Shows the signed-in DeepSeek account's remaining balance in the DSH composer bottom bar, next to the shipped turn/step and token-usage pills, and refreshes it periodically and after each turn."
-  zh: "在 DSH 对话底栏（输入框下方的统计行）显示当前 DeepSeek 账户的剩余余额，定时刷新，并在每轮对话结束后立即更新。"
+  en: 'Two readouts in the composer bottom bar: the signed-in DeepSeek account''s spendable balance, and an estimate of the current session''s token cost that prices only models the harness ships — the two official DeepSeek routes in CNY at the published peak/off-peak rates, and the built-in third-party providers in USD from their published catalog — while a route you declared in your own profile is left unpriced instead of being shown as zero. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 在对话底栏加两个读数：DeepSeek 账户的可用余额，以及本次会话的 Token 费用估算。费用只统计 harness 自带的模型——两条官方 DeepSeek 路由按官方公布的峰谷价以人民币计价，内置第三方提供商按其公布价目以美元计价；你自己在 profile 里声明的路由一律不计价，也不会显示成 0。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

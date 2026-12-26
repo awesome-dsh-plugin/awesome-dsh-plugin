@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-hr
+name: baihui3311/dsh-hr
+category: workflow
+description:
+  en: 'M10 AI HR personal edition as a DeepSeek Harness sidebar panel: embeds a local HR app (org structure, employees, change bills, contracts, pre-entry, resume screening, reports) via a same-origin /dsh-hr reverse proxy to a companion HR service on localhost. Requires that HR service running locally on port 8120; its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 'M10 AI HR·个人版侧栏面板：经同源 /dsh-hr 反向代理内嵌本机 HR 个人版应用（组织/员工/变动单/合同/预入职/简历筛选/报表），代理目标为本机配套 HR 服务。需本机预先运行该服务（端口 8120）；其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

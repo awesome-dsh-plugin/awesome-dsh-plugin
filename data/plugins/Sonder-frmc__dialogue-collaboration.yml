@@ -1,0 +1,6 @@
+url: https://github.com/Sonder-frmc/dialogue-collaboration
+name: Sonder-frmc/dialogue-collaboration
+category: session
+description:
+  en: 'Work groups for DeepSeek Harness: explicitly add sessions from one workspace to a collaborative group with a right-sidebar panel, member management, name-addressed direct messages, meetings, automatic meeting reply capture and archived meeting records; disabled workspaces stay inert and isolated. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 的「工作群」：把一个工作区里被显式拉入的会话组成协作群，提供右侧栏面板、成员管理、按名字私信、开会与会议记录自动收集、归档会议记录；未开启的工作区完全隔离不起作用。注：注册了未接入 DSH 路由准入的 HTTP 路由。

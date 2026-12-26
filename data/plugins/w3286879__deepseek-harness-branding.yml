@@ -1,0 +1,6 @@
+url: https://github.com/w3286879/deepseek-harness-branding
+name: w3286879/deepseek-harness-branding
+category: ui
+description:
+  en: Replaces the sidebar brand with the Chinese text "智能体" using native DSH brand slots.
+  zh: 智能体品牌插件，使用 DSH 原生品牌扩展入口将侧栏标识替换为「智能体」。

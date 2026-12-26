@@ -1,0 +1,7 @@
+url: https://github.com/Chsw-CC/dsh-media-tools
+name: Chsw-CC/dsh-media-tools
+category: tools
+description:
+  en: Adds read_video and read_audio tools to DeepSeek Harness, sampling video frames as durable PNG attachments and returning audio metadata with an optional configured transcript.
+  zh: 为 DeepSeek Harness 添加 read_video 与 read_audio 工具：把视频采样帧作为持久 PNG 附件返回，并返回音频元数据与可选的配置化转写文本。
+tarball: https://github.com/Chsw-CC/dsh-media-tools/releases/download/v0.1.0/dsh-media-tools-0.1.0.tgz

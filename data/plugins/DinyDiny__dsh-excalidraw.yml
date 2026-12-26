@@ -1,0 +1,6 @@
+url: https://github.com/DinyDiny/dsh-excalidraw
+name: DinyDiny/dsh-excalidraw
+category: ui
+description:
+  en: A real Excalidraw editor in DSH's right sidebar that saves scenes as workspace files, so the agent reads exactly what you draw.
+  zh: 在 DSH 右侧边栏里提供真正的 Excalidraw 编辑器，场景以工作区文件保存，智能体读到的就是你画的图。

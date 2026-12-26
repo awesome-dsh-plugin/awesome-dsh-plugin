@@ -1,0 +1,7 @@
+url: https://github.com/toolsetlink/dsh-hive-link
+name: toolsetlink/dsh-hive-link
+category: ui
+icon: https://raw.githubusercontent.com/toolsetlink/dsh-hive-link/main/docs/icon.png
+description:
+  en: Hive Link visualizes multi-agent activity in DeepSeek Harness as a live 3D bee garden, showing tool calls, task progress, context insights and session replay in the conversation view, right sidebar and colony overview.
+  zh: 蜂群把 DSH 里的多智能体（多 Agent）会话画成 3D 蜂园，可在会话页、右侧栏和蜂群总览查看工具调用、任务进度、上下文和历史回放。

@@ -1,0 +1,6 @@
+url: https://github.com/ayu-node/dsh-plugin-antigravity-acp
+name: ayu-node/dsh-plugin-antigravity-acp
+category: model
+description:
+  en: 'Lightweight Google Antigravity integration for DeepSeek Harness via the official Antigravity CLI (ACP), with zero runtime npm dependencies. Features one-click CLI installation, graphical multi-account management with optional rate-limit failover, model and thinking-level selection, image input, quota monitoring, token and cache metrics, context optimization, session reuse and recovery across restarts, and five built-in agy-fast batch tools.'
+  zh: '通过官方 Antigravity CLI（ACP）将 Google Antigravity 模型原生接入 DeepSeek Harness。轻量化设计，零运行时 npm 依赖，支持图形化一键安装 CLI、多账号管理与可选限流自动切换、模型及思考强度选择、多模态图片输入、云端额度查询、Token 用量与缓存统计。提供上下文精简、多会话复用与重启恢复，并内置 5 个 agy-fast 批量工具。'

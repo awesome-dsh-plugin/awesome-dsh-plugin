@@ -1,0 +1,7 @@
+url: https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact
+name: Thetaio-Technology/thetaio-dsh-nav-compact
+category: ui
+description:
+  en: Temporarily hide workspaces from the active sidebar and restore them from a dedicated view.
+  zh: 在 DSH 侧栏暂时隐藏工作区，并从「暂时隐藏」分组恢复。
+tarball: https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact/releases/download/v0.1.1/thetaio-dsh-nav-compact-0.1.1.tgz

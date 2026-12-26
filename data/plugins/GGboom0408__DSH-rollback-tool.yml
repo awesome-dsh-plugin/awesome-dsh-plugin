@@ -1,0 +1,6 @@
+url: https://github.com/GGboom0408/DSH-rollback-tool
+name: GGboom0408/DSH-rollback-tool
+category: tools
+description:
+  en: 'Backs up the running DeepSeek Harness install, lists and downloads official versions, unpacks them with a built-in pure-JavaScript 7z/LZMA decoder, and rolls back after DSH quits, restoring the original on any failure.'
+  zh: '备份当前 DeepSeek Harness 安装，列出并下载官方版本，用内置纯 JS 7z/LZMA 解码器解包，退出 DSH 后自动回退，失败时恢复原版本。'

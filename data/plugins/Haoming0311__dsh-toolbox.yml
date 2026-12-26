@@ -1,0 +1,6 @@
+url: https://github.com/Haoming0311/dsh-toolbox
+name: Haoming0311/dsh-toolbox
+category: dev
+description:
+  en: 'Toolbox panel for the DeepSeek Harness Web GUI: a right-side drawer (full screen on phones) with connection information (Wi-Fi details and gateway ping need a Windows host), one-click diagnostics, a speed test with server-side timing, a quality monitor, history, auto patrol, and a page-freeze probe written to ~/.dsh/toolbox-freeze.jsonl; the host registers the /api/toolbox routes.'
+  zh: 'DSH Web GUI 工具箱：右侧抽屉（手机全屏），含连接情况（Wi-Fi 详情与网关 ping 需 Windows 宿主）、一键体检、测速（服务端计时）、质量监控、历史、自动巡检，以及写入 ~/.dsh/toolbox-freeze.jsonl 的页面卡顿探针；宿主注册 /api/toolbox 路由。'

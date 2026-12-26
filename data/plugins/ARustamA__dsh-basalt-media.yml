@@ -1,0 +1,6 @@
+url: https://github.com/ARustamA/dsh-basalt-media
+name: ARustamA/dsh-basalt-media
+category: vision
+description:
+  en: 'Adds a basalt_media_ask tool that sends a video or image file to a local OpenAI-compatible vision server and returns the answer as text.'
+  zh: '新增 basalt_media_ask 工具，把视频或图片文件发给本地 OpenAI 兼容的视觉服务器并返回文本回答。'

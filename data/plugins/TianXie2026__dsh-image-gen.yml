@@ -1,0 +1,7 @@
+url: https://github.com/TianXie2026/dsh-image-gen
+name: TianXie2026/dsh-image-gen
+category: tools
+description:
+  en: 'Draw images in a sidebar canvas: text-to-image, image-to-image from up to four reference images, a gallery grouped by date with batch delete, multiple API sources with DPAPI-sealed keys, and an image_gen chat tool. Its HTTP routes check origin and host but not the DSH session cookie, so a page open in the browser could call them.'
+  zh: '侧栏画图：文生图、最多 4 张参考图的图生图、按日期分组的图库与批量删除、多 API 来源（密钥用 Windows DPAPI 加密）、对话工具 image_gen。其 HTTP 路由只做来源与主机校验，不校验 DSH 会话 Cookie，浏览器中打开的任意网页都可能直接调用。'
+tarball: https://github.com/TianXie2026/dsh-image-gen/releases/latest/download/dsh-image-gen.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/xiaoyangren6514/dsh-cleanup
+name: xiaoyangren6514/dsh-cleanup
+category: session
+icon: https://raw.githubusercontent.com/xiaoyangren6514/dsh-cleanup/main/assets/icon-180.png
+description:
+  en: Deletes a registered workspace folder from disk and Session logs (including subagent Sessions) through a plan and review step, with a recoverable trash by default, plus a storage overview of workspace and Session disk use.
+  zh: 通过计划与确认步骤删除已注册工作区文件夹和会话日志（含子智能体会话），默认移入可恢复的回收站，并提供工作区与会话磁盘占用的存储概览。

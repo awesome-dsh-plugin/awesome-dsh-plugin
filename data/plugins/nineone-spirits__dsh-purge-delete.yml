@@ -1,0 +1,6 @@
+url: https://github.com/nineone-spirits/dsh-purge-delete
+name: nineone-spirits/dsh-purge-delete
+category: session
+description:
+  en: 'Adds a Purge action to DSH session and workspace menus that moves session logs into a recoverable seven-day plugin trash, removes workspaces through the host registry, and optionally sends workspace folders to the Windows Recycle Bin. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 会话和工作区菜单中新增「彻底删除」操作：会话日志移入可恢复的 7 天插件暂存区，工作区经宿主注册表移除，并可选将工作区文件夹移入 Windows 回收站。注：注册了未接入 DSH 路由准入的 HTTP 路由。

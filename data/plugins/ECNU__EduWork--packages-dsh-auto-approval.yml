@@ -1,0 +1,6 @@
+url: https://github.com/ECNU/EduWork/tree/main/packages/dsh-auto-approval
+name: ECNU/EduWork#dsh-auto-approval
+category: security
+description:
+  en: "Opt-in review of shell and file-tool sandbox-escalation requests using rules and a user-configured SystemOne-compatible service; uncertain or failed reviews retain manual confirmation."
+  zh: "按需启用规则和用户配置的 SystemOne 兼容服务，审查命令及文件工具的沙箱越界申请；不确定或失败时保留人工确认。"

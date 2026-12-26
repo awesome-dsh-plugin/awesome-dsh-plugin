@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-airflow-dag-doctor
+name: MeliodasYa/dsh-airflow-dag-doctor
+category: dev
+description:
+  en: 'Zero-token Apache Airflow DAG auditor flagging top-level Variable.get() scheduler storms, catchup=True accidental backfills, BashOperator dag_run.conf shell injection, omitted execution_timeout, and missing retries, with a hardened TaskFlow DAG template.'
+  zh: '零 Token Apache Airflow DAG 性能与安全审计器：揪出顶层解析阶段调用 Variable.get() 每 30 秒打爆元数据库、catchup=True 触发海量历史补数、BashOperator 拼接 dag_run.conf 命令注入及任务缺执行超时与重试策略。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-airflow-dag-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-airflow-dag-doctor/releases/download/v0.1.0/dsh-airflow-dag-doctor-0.1.0.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-capacitor-ionic-shield
+name: MeliodasYa/dsh-capacitor-ionic-shield
+category: security
+description:
+  en: 'Zero-token Capacitor and Cordova hybrid-mobile auditor flagging server.cleartext:true or live server.url in capacitor.config, wildcard <access origin=''*''/>, allowMixedContent:true, webContentsDebuggingEnabled:true, and localStorage tokens, with a hardened capacitor.config.ts.'
+  zh: '零 Token Capacitor / Cordova 混合移动端安全审计器：揪出生产残留 server.cleartext: true 或远程 server.url、通配 <access origin=''*''/> 导航放行、allowMixedContent: true、开启远程调试 webContentsDebuggingEnabled 及明文 localStorage 令牌。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-capacitor-ionic-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-capacitor-ionic-shield/releases/download/v0.1.0/dsh-capacitor-ionic-shield-0.1.0.tgz

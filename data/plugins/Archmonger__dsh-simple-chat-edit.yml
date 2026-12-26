@@ -1,0 +1,6 @@
+url: https://github.com/Archmonger/dsh-simple-chat-edit
+name: Archmonger/dsh-simple-chat-edit
+category: workflow
+description:
+  en: Edit any chat message in place with pencil and version-ring controls, delete messages, and edit replies — write-safe in-conversation versioning that keeps the transcript consistent while the model sees a clean surface. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 就地编辑任意聊天消息（铅笔图标 + 版本环），删除消息，编辑回复——写入安全的会话内版本控制，保持记录一致的同时让模型看到干净的上下文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

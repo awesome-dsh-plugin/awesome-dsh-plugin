@@ -1,0 +1,7 @@
+url: https://github.com/constare/dsh-model-deck
+name: constare/dsh-model-deck
+category: model
+description:
+  en: Replaces the reasoning-level control with a draggable rail that ships 24 built-in skins; the settings page imports your own CSS skins and can roll a random one at startup, with extra switches such as restarting DSH.
+  zh: 把推理等级控件换成一根可拖动的滑轨，内置 24 款皮肤；设置页可导入自定义 CSS 皮肤，并支持每次启动随机换一款，另有重启 DSH 等开关。
+icon: https://raw.githubusercontent.com/constare/dsh-model-deck/main/assets/icon-180.png

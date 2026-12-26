@@ -1,0 +1,8 @@
+url: https://github.com/Vyranka/dsh-approval-overlay/tree/main/dsh-approval-overlay
+name: Vyranka/dsh-approval-overlay#dsh-approval-overlay
+category: security
+description:
+  en: Native Windows approval overlays and completion reminders for DSH Desktop, with approval handling modes.
+  zh: 面向 Windows 的 DSH Desktop 权限审批浮窗、任务完成提醒与审批处理模式插件。
+icon: https://raw.githubusercontent.com/Vyranka/dsh-approval-overlay/main/dsh-approval-overlay/icon-180.png
+tarball: https://github.com/Vyranka/dsh-approval-overlay/releases/latest/download/dsh-approval-overlay.tgz

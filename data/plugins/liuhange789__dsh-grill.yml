@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-grill
+name: liuhange789/dsh-grill
+category: workflow
+description:
+  en: 'Asks 7 hard questions about a plan before coding, with an 80-question bank across 8 dimensions, a 0-100 readiness score and a one-page plan hardening sheet with kill criteria.'
+  zh: '在动手写代码前围绕假设、未知与止损线追问 7 个尖锐问题，内置 8 个维度 80 题题库，给出 0–100 可开工度评分和一页《方案加固表》。'

@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-dfy-voice
+name: changjiang91/dsh-dfy-voice
+category: tools
+description:
+  en: 'Shell plugin that turns any voice clip into the yu01 (Big Fat Fish) RVC v2 40k voice through a local YuVoice Studio HTTP API, with async job polling and an optional QQ voice delivery tool; no torch or faiss needed inside DSH.'
+  zh: '把任意人声转成大肥鱼 yu01（RVC v2 40k）音色的 DSH 外壳插件：调用本机 YuVoice Studio 的本地 HTTP 接口，异步任务带进度，可选直接发 QQ 语音；DS 侧不装 torch/faiss。'

@@ -1,0 +1,6 @@
+url: https://github.com/Octopustank/dsh-scratch-space
+name: Octopustank/dsh-scratch-space
+category: session
+description:
+  en: Gives every session its own scratch directory on real disk, by default under the DSH cache root, exposed as $DSH_WORK in one-shot bash/pwsh commands and as an absolute path in runtime context; cleans a directory after its session has been idle past a configurable limit, with .keep exemptions, a read-only workdir_status tool and a settings page for retention and sweep interval.
+  zh: 为每个会话在 DSH 缓存目录下分配独立的真实磁盘临时目录，一次性 bash/pwsh 命令里以 $DSH_WORK 暴露、运行时上下文给出绝对路径；会话空闲超过可配置时长后自动清理，支持 .keep 豁免、只读的 workdir_status 工具，以及设置页调整保留时长与扫描间隔。

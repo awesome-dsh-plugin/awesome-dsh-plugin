@@ -1,0 +1,6 @@
+url: https://github.com/zrrrrrrr77/dsh-destroyer
+name: zrrrrrrr77/dsh-destroyer
+category: session
+description:
+  en: 'DSH session manager: searchable 7-day recycle bin (usable chats); per-session folders; workspace moves; daily/manual backups; turn ignore/restore; image repair.'
+  zh: 多功能的“会话管理”插件：1.删除会话加入回收站，7天后删除会话文件夹。回收站会话点开能聊，可被搜索。2.每个会话建立独立文件夹。3.会话可移动到其他工作区。4.每天一次全量备份，默认存三份，可硬链接。可修改、关闭。可单独备份会话当前快照。5.可忽略会话中单独一轮，可恢复。6.可修复会话图片被删除无法使用会话的问题。

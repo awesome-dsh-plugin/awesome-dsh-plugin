@@ -1,0 +1,7 @@
+url: https://github.com/ada87/dsh-tag
+name: ada87/dsh-tag
+category: ui
+description:
+  en: Tag conversations/workspaces, display the corresponding tag colors, and support quick filtering by tag..
+  zh: 给 会话/工作区 打上标签，显示对对应标签色彩，并支持快速以标签进行过滤。
+icon: https://raw.githubusercontent.com/ada87/dsh-tag/main/docs/images/icon-180.png

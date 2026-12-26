@@ -1,0 +1,7 @@
+url: https://github.com/shito666/dsh-fusion360-bridge
+name: shito666/dsh-fusion360-bridge
+category: tools
+description:
+  en: 'Drives Autodesk Fusion 360 from DeepSeek Harness: provisions the bridge add-in, then lets agents sketch, model, query and export STEP/STL through the running Fusion session.'
+  zh: '让 DeepSeek Harness 直接驱动 Autodesk Fusion 360：自动部署桥接加载项，让 agent 通过运行中的 Fusion 会话草图、建模、查询并导出 STEP/STL。'
+icon: https://raw.githubusercontent.com/shito666/dsh-fusion360-bridge/main/icon-180.png

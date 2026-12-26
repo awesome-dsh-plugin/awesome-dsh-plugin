@@ -1,0 +1,7 @@
+url: https://github.com/aliangAI-Lab/jingsao
+name: aliangAI-Lab/jingsao
+category: tools
+icon: https://raw.githubusercontent.com/aliangAI-Lab/jingsao/main/assets/logo.png
+description:
+  en: 'Jingsao adds a Windows C drive cleanup panel to dsh-pet for reviewing junk files, WeChat and QQ data, duplicates, and moving large files and apps. Users confirm permanent deletion in the panel. Cleaning system folders may request administrator privileges. Note: registers HTTP routes without DSH route admission.'
+  zh: 鲸扫在 dsh-pet 桌宠上增加 Windows C 盘清理面板，可筛选垃圾文件、微信和 QQ 数据、查找重复文件，或迁移大文件和软件。用户在面板确认后直接删除文件，不经过回收站。清理系统目录时可能请求管理员权限。注：注册了未接入 DSH 路由准入的 HTTP 路由。

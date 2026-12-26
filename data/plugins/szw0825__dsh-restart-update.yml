@@ -1,0 +1,7 @@
+url: https://github.com/szw0825/dsh-restart-update
+name: szw0825/dsh-restart-update
+category: ui
+description:
+  en: "Adds Check for updates and Restart rows to the dsh web sidebar footer: polls npm hourly for a newer @deepseek-ai/dsh release, shows its release notes, installs it and restarts dsh web, and confirms first while a task is running."
+  zh: 在 dsh web 侧边栏底部增加「检查更新」与「重启」两行：每小时检查 npm 上是否有更新版本的 @deepseek-ai/dsh，可查看中英双语更新说明并一键更新重启，有任务运行时会先确认。
+icon: https://raw.githubusercontent.com/szw0825/dsh-restart-update/main/icon-180.png

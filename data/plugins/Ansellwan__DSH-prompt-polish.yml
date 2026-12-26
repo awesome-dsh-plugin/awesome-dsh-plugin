@@ -1,0 +1,6 @@
+url: https://github.com/Ansellwan/DSH-prompt-polish
+name: Ansellwan/DSH-prompt-polish
+category: session
+description:
+  en: 'One-click composer-draft polish: rewrites your input-box draft into a clear prompt using the model currently selected in the conversation, lists every assumption, restores the original anytime.'
+  zh: 一键打磨输入框草稿：用当前对话选中的模型重写成清晰可发送的提示词，假设逐条可见，不满意一键还原。

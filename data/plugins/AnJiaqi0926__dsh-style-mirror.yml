@@ -1,0 +1,6 @@
+url: https://github.com/AnJiaqi0926/dsh-style-mirror
+name: AnJiaqi0926/dsh-style-mirror
+category: ui
+description:
+  en: 'Reads a PDF/Word/text corpus library, picks the matching scene (paper, official document, fiction, chat) from each message, and writes the reply in that corpus style while removing common AI mannerisms.'
+  zh: '读入 PDF/Word/文本参考库，按消息自动选择场景（论文、公文、小说、对话），用该素材的文风作答并压掉常见 AI 腔。'

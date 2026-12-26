@@ -1,0 +1,6 @@
+url: https://github.com/121212165/dsh-plugin-tool-trace
+name: 121212165/dsh-plugin-tool-trace
+category: dev
+description:
+  en: "Records completed tool-call durations and argument/result sizes (not contents) in monthly JSONL, then ranks slow, large and failing tools with /tools-stats; concurrent sibling calls are keyed separately."
+  zh: "将已完成的工具调用耗时、参数/结果大小（不记录内容）写入月度 JSONL，并用 /tools-stats 排查耗时长、结果大或失败的工具；并行子调用分别计时。"

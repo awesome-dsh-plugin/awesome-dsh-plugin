@@ -1,0 +1,7 @@
+url: https://github.com/Wyh-4/dsh-workspace-groups
+name: Wyh-4/dsh-workspace-groups
+category: ui
+description:
+  en: Groups the DeepSeek Harness workspace list into one level of virtual folders, with drag-to-regroup and two-level folding; project paths are never changed.
+  zh: 把 DeepSeek Harness 的工作区列表按一层虚拟分组归类，支持拖动换组与两级折叠；不改变任何项目的路径。
+  

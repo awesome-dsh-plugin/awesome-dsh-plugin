@@ -1,0 +1,6 @@
+url: https://github.com/veteranSalute/dsh-sidebar-workspace-filter
+name: veteranSalute/dsh-sidebar-workspace-filter
+category: ui
+description:
+  en: 'Adds a filter button beside New session in the DSH left sidebar. Tick the workspaces it should list; unticked ones are hidden with their sessions until ticked again.'
+  zh: '在 DSH 左侧栏“新建会话”旁加一个筛选按钮，勾选要让侧栏列出的工作区，其余的连同会话一起隐藏，直到重新勾选。'

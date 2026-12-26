@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-test-gap
+name: liuhange789/dsh-test-gap
+category: dev
+description:
+  en: 'Finds functions changed since a base ref that no test mentions, writes skeleton tests into tests/generated/ without touching source and runs only the generated tests (node:test, vitest or jest).'
+  zh: '对比基线找出改动过却没有测试的函数，在 tests/generated/ 生成骨架测试且不改源码，并只运行生成的测试，支持 node:test、vitest 和 jest。'

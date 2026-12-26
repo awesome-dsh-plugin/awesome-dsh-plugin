@@ -1,0 +1,6 @@
+url: https://github.com/ChenAnci/RuiC-2D/tree/main/dsh
+name: ChenAnci/RuiC-2D#dsh
+category: ui
+description:
+  en: Adds a RuiC-2D tab to the right sidebar. The pane is an iframe on a RuiC-2D instance already running on 127.0.0.1:8796, kept mounted across tab switches, with a retry hint when the service is down. It lives in the dsh/ subdirectory of a fork of RuiC-2D (MIT, by HRuiCcc) that also carries a Windows build, so installing it pulls that repository.
+  zh: 在右侧栏加一个 RuiC-2D 标签页。面板是 iframe，指向本机 127.0.0.1:8796 上已跑起来的编辑器，切走标签不卸载，服务没起时给提示和重试。它位于 RuiC-2D 分叉仓库的 dsh/ 子目录（上游 MIT，作者 HRuiCcc），那个仓库同时带着修好 Windows 导出的版本，安装时会拉取整个仓库。

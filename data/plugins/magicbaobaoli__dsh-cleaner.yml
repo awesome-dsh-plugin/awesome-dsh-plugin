@@ -1,0 +1,7 @@
+url: https://github.com/magicbaobaoli/dsh-cleaner
+name: magicbaobaoli/dsh-cleaner
+category: tools
+icon: https://raw.githubusercontent.com/magicbaobaoli/dsh-cleaner/main/assets/icon-180.png
+description:
+  en: 'A draggable trash-can button that stays wherever you put it in DSH and cleans 13 kinds of rebuildable caches on one click (uv/npm/pnpm/pip, DSH search, thumbnails, Electron render cache, session index, plus opt-in HuggingFace models and stale plugin toolchains) to free C: space. It runs in the background if you close the panel, and always tells you what it is about to delete first. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 一个可以拖到 DSH 任意位置的小垃圾桶按钮，一键清理 13 类可安全重建的缓存（uv/npm/pnpm/pip、DSH 搜索索引、缩略图、界面渲染缓存、会话索引，另有可选的 HuggingFace 模型与插件旧版工具链）来释放 C 盘空间。关掉面板也会在后台清完，删之前会告诉你具体要删什么。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

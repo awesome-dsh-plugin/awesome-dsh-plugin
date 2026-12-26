@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-pagination-doctor
+name: MeliodasYa/dsh-pagination-doctor
+category: dev
+description:
+  en: 'Zero-token API pagination and DoS auditor for JS/TS, Python and SQL flagging unclamped limit/take parameters, deep OFFSET scans, non-deterministic timestamp ordering without tie-breakers, unbounded batch fan-outs, and uncapped password hashing inputs, with an HMAC keyset cursor generator.'
+  zh: '零 Token 接口分页与批量 DoS 防护审计器（JS/TS、Python、SQL）：揪出未封顶的用户传入 limit/take 参数、深分页 OFFSET 慢扫描、缺唯一 tie-breaker 的时间戳乱序分页、无上限数组批量循环扇出以及未限制字节长度的密码哈希 DoS 隐患，并生成签名游标与限流助手。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-pagination-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-pagination-doctor/releases/download/v0.1.0/dsh-pagination-doctor-0.1.0.tgz

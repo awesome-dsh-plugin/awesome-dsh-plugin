@@ -1,0 +1,6 @@
+url: https://github.com/iTanzhao/dsh-d365-agent
+name: iTanzhao/dsh-d365-agent
+category: tools
+description:
+  en: Works with Dynamics 365 and Dataverse directly in your assistant — reads and edits records, metadata, permissions and solutions through one gated path, shows a plan before every write, and keeps an audit trail you can review later.
+  zh: 在助手里直接操作 Dynamics 365 与 Dataverse：查改业务数据、元数据、权限和解决方案，所有改动先给出计划再执行，并留下可查的审计记录。

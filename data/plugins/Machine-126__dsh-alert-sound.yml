@@ -5,5 +5,6 @@ url: https://github.com/Machine-126/dsh-alert-sound
 name: Machine-126/dsh-alert-sound
 category: notify
 description:
-  en: 'Tone or voice alerts for DSH approvals, questions, completions, errors and stalls; reads out what is waiting and repeats until handled; no network requests.'
-  zh: 'DSH 提醒音：审批、提问、完成、错误、卡住各有音色；选「语音」会念出工具名、原因或问题原文；未处理会重复提醒，全程不联网。'
+  en: 'Tone, custom audio, or voice alerts for DSH approvals, questions, completions and errors; supports only-when-unfocused gating, temporary mute, subagent noise filtering, repeat reminders and browser notifications; no network requests.'
+  zh: 'DSH 提醒音与系统通知：审批、提问、完成、错误各有合成音、自定义音频或语音朗读；支持切后台才响、临时静音、过滤子 Agent 噪音与未处理重播，全程不联网。'
+  

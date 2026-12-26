@@ -1,0 +1,6 @@
+url: https://github.com/conple/dsh-plugins/tree/main/plugins/dsh-sky-tint
+name: conple/dsh-plugins#dsh-sky-tint
+category: theme
+description:
+  en: Recolors the DSH workspace surfaces to follow the time of day and the local weather.
+  zh: 让 DSH 工作区的表面色跟着一天的天色和实时天气变化。

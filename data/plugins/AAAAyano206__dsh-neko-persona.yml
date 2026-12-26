@@ -1,0 +1,7 @@
+url: https://github.com/AAAAyano206/dsh-neko-persona
+name: AAAAyano206/dsh-neko-persona
+category: identity
+description:
+  en: Adds a configurable catgirl persona to every DSH session through one global system-prompt section; names default to 好朋友 and 阿喵 and are editable in Settings.
+  zh: 给所有 DSH 会话注入一段可配置称呼的猫娘人设（全局 system prompt section），默认称呼「好朋友」与「阿喵」，可在设置页修改。
+tarball: https://github.com/AAAAyano206/dsh-neko-persona/releases/download/v1.2.0/dsh-neko-persona-1.2.0.tgz

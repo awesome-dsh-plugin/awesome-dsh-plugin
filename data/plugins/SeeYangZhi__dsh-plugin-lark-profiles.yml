@@ -1,0 +1,6 @@
+url: https://github.com/SeeYangZhi/dsh-plugin-lark-profiles
+name: SeeYangZhi/dsh-plugin-lark-profiles
+category: notify
+description:
+  en: Adds a Settings page that lists every lark-cli profile on the machine with its brand (Lark or Feishu), App ID and signed-in user, and lets the owner choose the default profile. Runs lark-cli locally and adds no agent tools.
+  zh: 在“设置”中添加一个页面，列出本机 lark-cli 的全部 profile 及其品牌（飞书或 Lark）、App ID 和已登录用户，并可选择默认 profile。仅在本地调用 lark-cli，不提供 Agent 工具。

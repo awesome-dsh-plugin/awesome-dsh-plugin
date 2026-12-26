@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-security-audit
+name: maxisoft-git/dsh-security-audit
+category: security
+description:
+  en: 'Read-only security auditor agent preset plus the subagent_security tool, with no write, edit or shell tools: it maps the attack surface and proves findings from the code.'
+  zh: '只读安全审计智能体预设与 subagent_security 工具，不含写入、编辑与 shell 工具：梳理攻击面，并从代码中证明问题。'
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-security-audit/main/assets/icon-180.png

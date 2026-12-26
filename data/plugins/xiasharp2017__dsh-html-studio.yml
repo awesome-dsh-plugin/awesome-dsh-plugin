@@ -1,0 +1,7 @@
+url: https://github.com/xiasharp2017/dsh-html-studio
+name: xiasharp2017/dsh-html-studio
+category: ui
+description:
+  en: Single-page HTML design workbench for DeepSeek Harness that previews pages in an embedded browser, supports in-place element annotation, switches design styles with automatic CSS variable mapping, and exports HTML or PNG.
+  zh: 单页 HTML 设计工作台：内嵌预览页面，点选元素就地批注，切换设计风格并自动映射硬编码样式，可导出 HTML 或 PNG。
+icon: https://raw.githubusercontent.com/xiasharp2017/dsh-html-studio/main/assets/icon-512.png

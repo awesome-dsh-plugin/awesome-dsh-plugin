@@ -1,0 +1,7 @@
+url: https://github.com/shy786484/dsh-ui-zh
+name: shy786484/dsh-ui-zh
+category: ui
+description:
+  en: 'Reversible Simplified Chinese localization for installed DSH plugin names, descriptions, READMEs, and slash commands and skills, using a DSH-connected model with local caching, manual editing, and optional Chinese-thinking prompt injection. Note: registers HTTP routes without DSH route admission.'
+  zh: 可逆的 DSH 界面汉化插件：通过 DSH 已接入的模型汉化已安装插件名称、描述、README 与 / 指令和技能，支持本地翻译缓存、手动微调与中文思考提示词注入。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/shy786484/dsh-ui-zh/releases/download/v1.0.0/dsh-ui-zh-1.0.0.tgz

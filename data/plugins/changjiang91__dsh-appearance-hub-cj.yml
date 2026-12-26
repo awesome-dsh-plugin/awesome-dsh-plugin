@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-appearance-hub-cj
+name: changjiang91/dsh-appearance-hub-cj
+category: theme
+description:
+  en: 'One settings panel that gathers the appearance plugins — theme, sidebar, desktop pet, balance widget, boot animation, generative UI, personas and chat wallpaper — with an overview, light and dark switching, and a one-click DS restart. Note: registers HTTP routes without DSH route admission.'
+  zh: 把外观类插件（主题、侧边栏、桌宠、余额挂件、启动动画、生成式 UI、角色、聊天壁纸）收进一个设置面板，带总览、明暗切换和一键重启 DS。注：注册了未接入 DSH 路由准入的 HTTP 路由。

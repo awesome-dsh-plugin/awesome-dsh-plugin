@@ -1,0 +1,7 @@
+url: https://github.com/crazy3water/dsh-prompt-brain
+name: crazy3water/dsh-prompt-brain
+category: session
+icon: https://raw.githubusercontent.com/crazy3water/dsh-prompt-brain/main/assets/icon-180.png
+description:
+  en: 'Binds a prompt to a session so it stays visible and editable in the composer on every turn, comes back after a context compaction, can be handed to subagents, and is stored locally in SQLite with an audit log.'
+  zh: '把提示词绑定到会话后，它每一轮都常驻在输入框上方、随时可编辑，上下文压缩后自动复现，还能交给子代理；数据存在本地 SQLite，并留有审计日志。'

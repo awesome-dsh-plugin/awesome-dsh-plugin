@@ -1,0 +1,8 @@
+url: https://github.com/GYC-TT/dsh-engineering-manager
+name: GYC-TT/dsh-engineering-manager
+category: dev
+description:
+  en: Manages per-session project folders in DeepSeek Harness with a workspace-grouped dashboard and a semantic naming editor that reads actual core content to propose faithful, clear and elegant project names, with curated briefs, outcome links and Git/GitHub assessments.
+  zh: 为 DeepSeek Harness 管理会话工程文件夹与本地工程登记库，左侧栏按工作区分组展示工程卡片；首次完整回合后按「信、达、雅」从实际核心内容为会话与工程润色名称并同步目录，另有核心简介、成果链接、工程入口与 Git/GitHub 评判。
+icon: https://raw.githubusercontent.com/GYC-TT/dsh-engineering-manager/main/assets/icon-512.png
+tarball: https://github.com/GYC-TT/dsh-engineering-manager/releases/download/v1.6.0/dsh-engineering-manager-gyc-1.6.0.tgz

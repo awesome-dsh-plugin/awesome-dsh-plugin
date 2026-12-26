@@ -1,0 +1,8 @@
+url: https://github.com/hZsFN/dsh-swarm
+name: hZsFN/dsh-swarm
+category: workflow
+icon: https://raw.githubusercontent.com/hZsFN/dsh-swarm/main/assets/icon-240.png
+tarball: https://github.com/hZsFN/dsh-swarm/releases/download/v0.1.0/hzs1-dsh-swarm-0.1.0.tgz
+description:
+  en: 'Multi-agent swarm orchestration with five tools (swarm, post_message, read_board, swarm_wait, swarm_plan), a /swarm command, a shared JSONL message board with @mention/#channel/@all wakeups, git worktree and local-clone workspace isolation, live provider-grouped model hot-switching, a stall watchdog, and a Chinese-first sidebar and conversation-view Web UI with pixel-art bee sprites, Hive Map and Mention Graph views, replay scrubbing, and a screenshot timeline.'
+  zh: '多智能体蜂群协作插件：提供 5 个工具（swarm、post_message、read_board、swarm_wait、swarm_plan）与 /swarm 命令、支持 @mention/@#channel/@all 唤醒的共享 JSONL 留言板、git worktree 与本地克隆工作区隔离、按供应商分组的模型热切换、停滞监控看门狗，以及右侧边栏和会话顶部「蜂群」视图的中文 Web UI（像素蜜蜂、蜂巢图/提及关系图、回放时间线与截图时间线）。'

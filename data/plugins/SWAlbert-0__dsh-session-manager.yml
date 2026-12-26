@@ -1,0 +1,7 @@
+url: https://github.com/SWAlbert-0/dsh-session-manager
+name: SWAlbert-0/dsh-session-manager
+category: session
+tarball: https://github.com/SWAlbert-0/dsh-session-manager/releases/download/v0.3.0/albert-wu-dsh-session-manager-0.3.0.tgz
+description:
+  en: Search and export DSH sessions by project, inspect token usage, restore JSONL sessions from local trash and review empty folders before cleanup.
+  zh: 按项目检索与导出会话，查看 Token 用量，从本地回收站恢复 JSONL 会话，确认后清理未索引的空目录。

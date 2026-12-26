@@ -1,0 +1,6 @@
+url: https://github.com/sinogate-admin/dsh-plugin-sinogate
+name: sinogate-admin/dsh-plugin-sinogate
+category: model
+description:
+  en: Adds a SinoGate provider for Chinese LLMs, plus tools to list models, generate images, and compare models.
+  zh: 为 DeepSeek Harness 增加 SinoGate 国产模型提供商，以及列出模型、生图和对比模型的工具。

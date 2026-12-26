@@ -1,0 +1,6 @@
+url: https://github.com/flyyly/dsh-codexUI-style
+name: flyyly/dsh-codexUI-style
+category: ui
+description:
+  en: Codex-style DSH interface with built-in SSH remote projects, workspace picker, archived chat management, and a balance indicator.
+  zh: 为 DSH 提供 Codex 风格界面，内置 SSH 远程项目、工作区选择、归档聊天管理与余额入口。

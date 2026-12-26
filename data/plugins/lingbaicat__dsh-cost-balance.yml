@@ -1,0 +1,7 @@
+url: https://github.com/lingbaicat/dsh-cost-balance
+name: lingbaicat/dsh-cost-balance
+category: usage
+icon: https://raw.githubusercontent.com/lingbaicat/dsh-cost-balance/main/assets/icon-180.png
+description:
+  en: 'Companion for dsh-cost-meter: shows model prices and auto-synced BenchGecko capability scores in the model selector, adds a sortable price and score panel, and turns recorded account balances into balances that decrease with estimated spend. Note: registers HTTP routes without DSH route admission.'
+  zh: dsh-cost-meter 的配套插件：在模型选择器中显示模型价格与自动同步的 BenchGecko 能力评分，提供可排序的价格/评分面板，并把记录的账户余额变成随估算花费递减的余额。注：注册了未接入 DSH 路由准入的 HTTP 路由。

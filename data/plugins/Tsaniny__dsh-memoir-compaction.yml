@@ -1,0 +1,6 @@
+url: https://github.com/Tsaniny/dsh-memoir-compaction
+name: Tsaniny/dsh-memoir-compaction
+category: memory
+description:
+  en: 'At context compaction, writes a few user and assistant excerpts from the DSH session into a local Markdown memoir continuation page; after ten compactions with new excerpts it asks the selected model to curate them into the memoir body.'
+  zh: '在 DSH 压缩上下文时，从会话里挑选几句用户和助手消息写进本地 Markdown 回忆录续页；累计 10 次有新摘句的压缩后，请所选模型把重要摘句整理进回忆录正文。'

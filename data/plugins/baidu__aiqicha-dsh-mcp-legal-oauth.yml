@@ -1,0 +1,6 @@
+url: https://github.com/baidu/aiqicha-dsh-mcp-legal-oauth
+name: baidu/aiqicha-dsh-mcp-legal-oauth
+category: tools
+description:
+  en: 'Connect an Aiqicha account to DeepSeek Harness over OAuth 2.1 (PKCE) to search statutes, regulations and court cases, draft case analyses and legal documents, and verify cited case numbers and articles through the official Aiqicha remote MCP server.'
+  zh: '通过 OAuth 2.1（PKCE）授权爱企查账号，在 DeepSeek Harness 中检索法律法规与裁判案例、生成案情分析与法律文书草稿，并核验引用的案号、法规和法条，服务来自爱企查官方远程 MCP Server。'

@@ -1,0 +1,7 @@
+url: https://github.com/tao-legend/dsh-notes-workbench
+name: tao-legend/dsh-notes-workbench
+category: ui
+description:
+  en: 'A local Markdown notes workbench in the DSH right sidebar: create, search, sort and pin notes with tags and images, edit in a split Markdown and preview view, paste rich text as Markdown, recover deletions from a recycle bin, import ordinary Markdown files, save a conversation selection as an excerpt with a link back to its source session, tune display appearance, and annotate images with shapes that can be baked into a new PNG.'
+  zh: 'DSH 右侧栏里的本地 Markdown 笔记工作台：新建、搜索、排序、置顶，用标签和图片整理笔记，分屏编辑与预览，把富文本粘贴成 Markdown，删除进回收站可恢复，可导入普通 Markdown，把会话选区存成摘录并跳回来源会话，支持外观设置与图片标注（可烘焙成新 PNG）。'
+icon: https://raw.githubusercontent.com/tao-legend/dsh-notes-workbench/main/assets/icon-180.png

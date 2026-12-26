@@ -1,0 +1,7 @@
+url: https://github.com/metal-huang/dsh-prompt-wit/tree/main/packages/dsh-prompt-wit
+name: metal-huang/dsh-prompt-wit#dsh-prompt-wit
+category: ui
+icon: https://raw.githubusercontent.com/metal-huang/dsh-prompt-wit/main/packages/dsh-prompt-wit/assets/icon-180.png
+description:
+  en: 'Context-aware prompt completion in the composer (two-step or one-step) with four styles, verbatim fact fidelity, bilingual EN/ZH templates, editable preview bar, session-switch persistence, and one-click revert without dirtying the main session.'
+  zh: '输入框里的上下文提示词补全（默认两步理解→补全，可切一步），内置四档风格、硬事实逐字保真、中英双轨模板、可编辑预览条、切会话结果保留与一键回退，不污染主会话。'

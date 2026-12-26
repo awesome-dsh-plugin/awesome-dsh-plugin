@@ -1,0 +1,7 @@
+url: https://github.com/gjunyoung/dsh-tela
+name: gjunyoung/dsh-tela
+category: model
+icon: https://raw.githubusercontent.com/gjunyoung/dsh-tela/main/assets/icon-512.png
+description:
+  en: A Windows DSH workbench for the local tela (MiniMax-H3 / H3-Image) engine, covering first/last-frame and reference clips, long videos, person swaps with an AI prompt harness, scene changes, image generation/editing, upscaling, and media libraries.
+  zh: 面向本机 tela（MiniMax-H3 / H3-Image）引擎的 Windows DSH 工作台，支持首尾帧与参考图片段、长视频、带 AI 读图提示词的换人、换场景、图片生成/改图、超分和媒体库。

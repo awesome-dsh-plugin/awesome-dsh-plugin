@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/events
+name: ITC-cloud-soft/biz-ai#events
+category: workflow
+description:
+  en: 'Reads the event stream of each Bridge v1 business system with its own saved cursor (at least once; failing events back off and end as dead letters) and hands every event to its receiver inside DSH: approvals, chat notifications for the events the system''s manifest marks as notified, identity changes, and automated tasks; the event-triggered playbooks declared in the manifest are deployed as automated tasks, new ones disabled until an operator turns them on; needs a Bridge v1 business system, and the dsh-auto-tasks fork from the same repository for playbooks.'
+  zh: 为每个 Bridge v1 业务系统按各自保存的游标读取事件流（至少一次；失败的事件退避重试，最后记为死信），把每个事件交给 DSH 里对应的接收方：审批、业务系统 manifest 里标为要通知的事件的聊天通知、身份变化，以及自动任务；manifest 里声明的事件触发 playbook 会部署成自动任务，新建的默认停用，由运营者打开；需要实现 Bridge v1 的业务系统，用 playbook 还需要同一仓库里的 dsh-auto-tasks 分支。

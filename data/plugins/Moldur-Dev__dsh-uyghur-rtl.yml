@@ -1,0 +1,8 @@
+url: https://github.com/Moldur-Dev/dsh-uyghur-rtl
+name: Moldur-Dev/dsh-uyghur-rtl
+category: ui
+description:
+  en: 'Adds an RTL/LTR toggle for DeepSeek Harness conversation and composer text and renders message text with the UKIJ CJK font for Uyghur readers; code blocks, terminal output, diffs and formulas stay left to right. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 的对话与输入框文字加入 RTL/LTR 切换，并用 UKIJ CJK 字体显示消息文字，方便维吾尔族用户阅读；代码块、终端输出、diff 与公式保持从左到右。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Moldur-Dev/dsh-uyghur-rtl/main/assets/icon-180.png
+tarball: https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz

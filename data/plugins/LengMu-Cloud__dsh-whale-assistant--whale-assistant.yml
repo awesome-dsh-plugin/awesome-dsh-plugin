@@ -1,0 +1,7 @@
+url: https://github.com/LengMu-Cloud/dsh-whale-assistant/tree/main/whale-assistant
+name: LengMu-Cloud/dsh-whale-assistant#whale-assistant
+category: notify
+description:
+  en: Whale companion for DeepSeek Harness. Notifications for started, done, review-or-answer, failed, aborted and truncated tasks carry an unread badge and keep arriving while DSH runs in the background; double-clicking one reopens the main window and jumps to the conversation. Per-turn token and context-pressure reports, weekly report, searchable history with export, reminders, and a Windows desktop pet with three forms. Read-only; all data stays local. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 的小鲸鱼助手：开工/完成/需要审核或回答/失败/中止/截断六类任务通知带未读红标，DSH 挂在后台时照常送达，双击通知拉回主窗口、直达对话；含每轮 token 用量与上下文压力报告、周报、可搜索的历史记录与导出、定时提醒，以及 Windows 桌面小鲸鱼（三种形态）。只读，数据全在本机。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/LengMu-Cloud/dsh-whale-assistant/main/docs/whale-logo-official.png

@@ -1,0 +1,8 @@
+url: https://github.com/loglixiaobu/exam-revision-skill
+name: loglixiaobu/exam-revision-skill
+category: skill
+description:
+  en: 'The /exam-revision skill uses PDF, DOCX and PPTX course materials to create Markdown study notes with source references, practice papers and separate answers. Local checkpoints let you resume by chapter.'
+  zh: '在对话里用 /exam-revision 将 PDF、DOCX 和 PPTX 课件整理成带出处的 Markdown 讲义、考前速查和练习卷，答案单独保存，可按章节续做。'
+icon: https://raw.githubusercontent.com/loglixiaobu/exam-revision-skill/main/dsh/icon.png
+tarball: https://github.com/loglixiaobu/exam-revision-skill/releases/download/v1.0.1/dsh-exam-revision-1.0.1.tgz

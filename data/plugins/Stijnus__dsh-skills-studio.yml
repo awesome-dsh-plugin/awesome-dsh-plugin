@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-skills-studio
+name: Stijnus/dsh-skills-studio
+category: skill
+description:
+  en: 'A Skills page for DeepSeek Harness Settings: every installed agent skill per discovery root with its rank and shadowing, what the registry actually serves to agents, installs from skill libraries, and an editor that writes real SKILL.md files on disk. Conflicting saves are blocked before they touch the filesystem, writes stay inside one configured root, and the page makes no model calls, needs no shell, and uses no network.'
+  zh: 'DeepSeek Harness 设置中的「技能」页面：按发现根目录列出所有已安装的智能体技能及其排序与遮蔽关系、注册表实际提供给智能体的内容、从技能库安装，以及一个会真正写入磁盘 SKILL.md 文件的编辑器。冲突的保存会在接触文件系统前被拦截，写入仅限一个已配置的根目录，页面本身不做模型调用、不需要 Shell、也不使用网络。'

@@ -1,0 +1,6 @@
+url: https://github.com/KillIsLeakedLove/smoother-dsh
+name: KillIsLeakedLove/smoother-dsh
+category: ui
+description:
+  en: Adds model search and favorites, context window and max output controls, compaction ratio and reasoning effort settings, and an Agent Teams toggle remembered for new regular sessions to the DSH composer; also adds annotation and cropping for unsent images and a drag-resizable input height.
+  zh: 为 DSH 输入框加入模型搜索与收藏、上下文窗口与最大输出调节、压缩比例与推理强度设置；会记住智能体团队协作开关的选择，供新开的普通会话沿用；还可标注或裁剪待发送图片，并拖动调整输入框高度。

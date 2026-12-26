@@ -1,0 +1,7 @@
+url: https://github.com/lazboy4/dsh-message-search
+name: lazboy4/dsh-message-search
+category: ui
+description:
+  en: In-conversation search with role filtering, result list, inline highlighting, and full-text search across sessions.
+  zh: 会话内查找栏，支持按用户/助手筛选、结果列表、正文高亮，并可跨会话全文检索。
+tarball: https://github.com/lazboy4/dsh-message-search/releases/download/v0.1.0/dsh-message-search-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/MakeMeHero/dsh-video-pipeline/tree/main/plugin
+name: MakeMeHero/dsh-video-pipeline#plugin
+category: workflow
+description:
+  en: 'Local AI video production workbench for DSH: seven stages from script to final cut with model-drafted prompts, per-stage sign-off, local media organization, and previews in three skins.'
+  zh: '面向 DSH 的本地 AI 视频制作工作台：覆盖剧本到成片的七个环节，支持用当前模型生成提示词、逐环节定稿、整理本地素材与预览，内置三款皮肤。'

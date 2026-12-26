@@ -1,0 +1,6 @@
+url: https://github.com/wzn16/dsh-session-baton
+name: wzn16/dsh-session-baton
+category: session
+description:
+  en: 'Session Baton — feel-calibrated session-health pill for the DSH conversation header: decompressed log size, durable event count and context-window occupancy on a three-zone gauge (strictest wins), "still smooth / a bit laggy" feedback that overrides static thresholds, plus one-click local handoff (no model call) that creates and opens a fresh session in the same workspace.'
+  zh: '会话接力：体感校准的会话健康度胶囊——解压后体量、持久化事件数、上下文窗口占比三维三档（取最严），灰色区支持「仍流畅 / 有点卡」校准；本地提炼交接包（零模型调用）一键新建并打开带上下文的新会话。'

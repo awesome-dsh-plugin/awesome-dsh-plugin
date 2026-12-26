@@ -1,0 +1,6 @@
+url: https://github.com/deepestevan/dsh-subagent-rescue
+name: deepestevan/dsh-subagent-rescue
+category: model
+description:
+  en: 'Rescue a subagent that died mid-task by continuing it in its own session on another provider/model, and switch that subagent''s model from its composer.'
+  zh: 子代理跑到一半因额度耗尽或上游中断停下时，在原会话里换 provider/model 继续跑；也能在子代理输入框旁切换它自己的模型。

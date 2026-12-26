@@ -1,0 +1,7 @@
+url: https://github.com/lili-luo/dsh-plugin-bundle/tree/main/dsh-llm-devin-acp
+name: lili-luo/dsh-plugin-bundle#dsh-llm-devin-acp
+category: model
+description:
+  en: Select Devin models and switch between native CLI execution and a direct API mode that delegates tool calls to DSH.
+  zh: 在 DSH 中选择 Devin 模型，在原生 CLI 与由 DSH 执行工具的直连 API 模式间切换。
+icon: https://raw.githubusercontent.com/lili-luo/dsh-plugin-bundle/82a686354e65479808cde02a2c62281d5fa4de26/market/icons/dsh-llm-devin-acp.png

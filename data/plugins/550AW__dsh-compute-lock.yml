@@ -1,0 +1,7 @@
+url: https://github.com/550AW/dsh-compute-lock
+name: 550AW/dsh-compute-lock
+category: ui
+description:
+  en: A full-screen compute-load overlay that blocks mouse and keyboard input until you unlock it with Ctrl+Alt+B, by typing letmeout, or with a page reload.
+  zh: 全屏运算负载画面：真实拦截鼠标与键盘输入，可用 Ctrl+Alt+B、输入 letmeout 或刷新页面解除。
+icon: https://raw.githubusercontent.com/550AW/dsh-compute-lock/main/docs/icon.png

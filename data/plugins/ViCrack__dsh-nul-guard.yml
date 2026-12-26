@@ -1,0 +1,7 @@
+url: https://github.com/ViCrack/dsh-nul-guard
+name: ViCrack/dsh-nul-guard
+category: security
+description:
+  en: "Windows NUL file guard for DeepSeek Harness: block common shell output mistakes and remove verified bare nul files from the execution directory after workspace idle, without directory scans or polling."
+  zh: "Windows NUL 文件防护：拦截常见 shell 输出错误，工作区空闲后安全清理执行目录中的裸 nul，不枚举目录、不轮询。"
+icon: https://raw.githubusercontent.com/ViCrack/dsh-nul-guard/main/assets/icon-180.png

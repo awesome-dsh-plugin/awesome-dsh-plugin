@@ -1,0 +1,6 @@
+url: https://github.com/chliny/dsh-workspace-order
+name: chliny/dsh-workspace-order
+category: ui
+description:
+  en: Sorts the sidebar's workspace groups by each group's newest session activity, and pins chosen groups to the top.
+  zh: 按每个工作区分组下最新会话的活跃时间排序侧边栏分组，并可把指定分组置顶。

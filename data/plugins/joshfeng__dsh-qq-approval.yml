@@ -1,0 +1,6 @@
+url: https://github.com/joshfeng/dsh-qq-approval
+name: joshfeng/dsh-qq-approval
+category: notify
+description:
+  en: 'Mirrors DeepSeek Harness desktop approval prompts to a configured QQ private chat while keeping the desktop dialog, and sends a QQ report with the task summary and final answer when a task completes normally.'
+  zh: '将 DeepSeek Harness 桌面会话的审批请求同步到桌面弹框和已配置的 QQ 私聊，并在任务正常完成后把任务摘要与最终答复作为报告发送到 QQ。'

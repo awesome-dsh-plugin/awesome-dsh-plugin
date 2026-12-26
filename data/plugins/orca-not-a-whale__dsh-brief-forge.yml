@@ -1,0 +1,6 @@
+url: https://github.com/orca-not-a-whale/dsh-brief-forge
+name: orca-not-a-whale/dsh-brief-forge
+category: tools
+description:
+  en: Turns a one-line request into three ready-to-use image-generation prompt packs, or a table specification card.
+  zh: 需求锻词坊：一句话需求 → 三套可直接用的生图提示词包，或一张表格规格卡。

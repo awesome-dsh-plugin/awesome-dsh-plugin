@@ -1,0 +1,7 @@
+url: https://github.com/YQinglin/dsh-team-forge
+name: YQinglin/dsh-team-forge
+category: workflow
+icon: https://raw.githubusercontent.com/YQinglin/dsh-team-forge/main/assets/icon.png
+description:
+  en: TeamForge plans AI teams, task dependencies and quality gates from a request and workspace scan. Preview works independently. Creating and running teams requires @nanmicoder/dsh-agent-teams.
+  zh: TeamForge 根据需求和工作区扫描结果规划 AI 团队、任务依赖和质量门禁。可独立预览，创建和运行团队需安装并启用 @nanmicoder/dsh-agent-teams。

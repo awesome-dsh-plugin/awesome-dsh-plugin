@@ -1,0 +1,7 @@
+url: https://github.com/42586152/dsh-task-sweep
+name: 42586152/dsh-task-sweep
+category: session
+description:
+  en: 'Shrinks context between steps: a finished item''s tool results and code are folded into one line per request, originals spilled to disk and re-readable. Optional auto-fold on Deep PTC task progress/complete actions reuses the recorded evidence or summary; default mode is observe.'
+  zh: '在步骤之间压缩上下文：把已完成步骤的工具结果与代码各折成一行，原文落盘可回取；可选在 Deep PTC 任务 progress/complete 成功时自动折，复用已写好的证据或摘要。默认 observe 只统计、不改请求。'
+icon: https://raw.githubusercontent.com/42586152/dsh-task-sweep/master/icon.png

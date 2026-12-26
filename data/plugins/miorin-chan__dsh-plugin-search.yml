@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-plugin-search
+name: miorin-chan/dsh-plugin-search
+category: market
+description:
+  en: Adds a local Plugins → Search tab to find bundles and members by name, ID, or description across translations, filter by state, and toggle them inline.
+  zh: 在「插件 → 搜索」提供本地跨语言搜索，按名称、包名、标识或描述查找插件与包内成员，支持按状态筛选并直接启停。

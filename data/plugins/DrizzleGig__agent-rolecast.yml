@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/agent-rolecast
+name: DrizzleGig/agent-rolecast
+category: workflow
+description:
+  en: Break work into tasks in the DSH sidebar and see suggested roles, models and reasoning levels for each. Use the local panel to review budgets, approve and start tasks, check results and choose which outputs to share with later tasks.
+  zh: 在 DSH 侧栏拆分任务，查看每项任务的角色、模型和思考档位建议。在本机面板核对预算，逐项批准、启动和验收任务，并指定哪些成果可以交给后续任务。

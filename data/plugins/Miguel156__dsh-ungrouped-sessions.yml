@@ -1,0 +1,6 @@
+url: https://github.com/Miguel156/dsh-ungrouped-sessions
+name: Miguel156/dsh-ungrouped-sessions
+category: session
+description:
+  en: Opens new sessions under Ungrouped when no workspace is chosen explicitly and links or moves sessions between workspaces from the context menu, making the destination workspace folder the working directory unless the user chose another directory explicitly.
+  zh: 未显式选择工作区时将新会话归入「未分组」，并可在右键菜单中将任意会话关联或移动到其他工作区；除非用户显式指定其他目录，否则自动把目标工作区目录设为工作目录。

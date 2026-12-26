@@ -1,0 +1,8 @@
+url: https://github.com/king78big/dsh-clash-online
+name: king78big/dsh-clash-online
+category: dev
+description:
+  en: 'Clash and Mihomo console for DeepSeek Harness: attaches to a running Clash-family client or starts a built-in Mihomo kernel, imports and switches profiles and subscriptions, and routes both the harness itself (Node/undici plus the proxy environment variables) and its built-in browser (Windows system proxy) through the proxy, with a probe that reports the exit IP. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 给 DeepSeek Harness 用的 Clash / Mihomo 控制台：可接入正在运行的 Clash 系客户端，也可直接启动内置 Mihomo 内核，导入与切换配置和订阅，并让 Harness 本身（Node/undici 与代理环境变量）和内置浏览器（Windows 系统代理）都走这个代理，附带一个显示出口 IP 的探测。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/king78big/dsh-clash-online/main/docs/icon.png
+tarball: https://github.com/king78big/dsh-clash-online/releases/latest/download/dsh-clash-online.tgz

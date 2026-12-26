@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-dazongguan
+name: tanson515/dsh-dazongguan
+category: workflow
+description:
+  en: Turns DeepSeek Harness into a Jarvis-style autonomous agent by bringing your machine's agents (DSH, opencode, Hermes, and more) under one butler that learns your working habits, interests, and each agent's role, proactively checks and advances their tasks, and recommends or starts new work according to how you work and how proactive you want it to be.
+  zh: 把 DeepSeek Harness 变成贾维斯式自主代理：统一管理本机的 DSH / opencode / Hermes 等 agent，了解你的工作习惯、兴趣与每个 agent 的分工，按分工自动巡检并推进各项任务，还能按你的做事风格和主动程度推荐乃至自主开展新工作。

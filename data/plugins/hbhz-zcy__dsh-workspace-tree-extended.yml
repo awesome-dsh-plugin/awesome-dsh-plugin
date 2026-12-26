@@ -1,0 +1,7 @@
+url: https://github.com/hbhz-zcy/dsh-workspace-tree-extended
+name: hbhz-zcy/dsh-workspace-tree-extended
+category: ui
+icon: https://raw.githubusercontent.com/hbhz-zcy/dsh-workspace-tree-extended/main/assets/icon-180.png
+description:
+  en: Adds a sidebar grouping mode that places all registered workspaces under one virtual root folder.
+  zh: 在侧边栏增加一种分组模式，把所有已注册工作区归入同一个虚拟根文件夹。

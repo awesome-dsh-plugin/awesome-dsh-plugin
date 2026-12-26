@@ -1,0 +1,6 @@
+url: https://github.com/fuleiwww-ctrl/dsh-agent-quota
+name: fuleiwww-ctrl/dsh-agent-quota
+category: usage
+description:
+  en: Standalone multi-provider balance and quota dock for DeepSeek Harness with provider detection, an independent local usage ledger, and model-aware healthy character portraits. Includes OpenCode Go/Zen quota support, a fee statistics window, and session cost badges.
+  zh: 独立的多来源余额与额度监控 Dock，自动识别已接入的供应商与 OpenRouter 实际模型，并用独立本地账本记录用量，按模型厂商显示健康档角色头像。已支持 OpenCode Go / Zen 额度识别、费用统计窗口与会话费用徽标。

@@ -1,0 +1,6 @@
+url: https://github.com/kadaliao/dsh-images
+name: kadaliao/dsh-images
+category: vision
+description:
+  en: 'A generate_image tool backed by the provider image model you configure: up to four pictures per call, reference images routed through /images/edits, model, size and estimated cost shown beside each result, GIFs built by slicing a generated sprite sheet, and an Images panel that collects every picture across sessions alongside reusable recipes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 用你配置的生图模型出图的 `generate_image` 工具：单次最多 4 张，带参考图时改走 `/images/edits`，每张图旁标注模型、尺寸与费用估算；可把生成的精灵图切帧编成循环 GIF；另有「图片」面板汇总所有会话的图，并支持可复用的玩法模板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

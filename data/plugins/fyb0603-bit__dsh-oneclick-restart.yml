@@ -1,0 +1,6 @@
+url: https://github.com/fyb0603-bit/dsh-oneclick-restart
+name: fyb0603-bit/dsh-oneclick-restart
+category: ui
+description:
+  en: 'Adds a Restart section to DSH Settings that checks for running conversations and requires a second confirmation before restarting the Windows desktop app. A visible state flow reports progress and errors, and completion is shown only after the new app instance is observed.'
+  zh: '在 DSH 设置页新增「重启」分区，重启 Windows 桌面应用前会检查正在运行的对话，并要求二次确认。页面展示各阶段进度与错误状态，只有观察到新的应用实例后才显示重启完成。'

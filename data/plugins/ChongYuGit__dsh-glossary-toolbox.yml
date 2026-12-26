@@ -1,0 +1,7 @@
+url: https://github.com/ChongYuGit/dsh-glossary-toolbox
+name: ChongYuGit/dsh-glossary-toolbox
+category: ui
+tarball: https://github.com/ChongYuGit/dsh-glossary-toolbox/releases/download/v0.1.0/dsh-glossary-toolbox-0.1.0.tgz
+description:
+  en: 'Searchable glossary of 612 UI, AI, backend, product, engineering, game development, Git and design terms for the DSH composer, with pinyin search, highlighting, favorites, hiding, per-category toggles and custom terms.'
+  zh: '在 DSH 输入框旁提供 612 条可检索术语卡片，覆盖前端、AI、后端、产品、工程、游戏开发、Git 与设计；支持全拼与首字母拼音检索、命中高亮、收藏与隐藏、分类开关，并可导入自己的术语。'

@@ -1,0 +1,6 @@
+url: https://github.com/ichuifeng/guanzhao-mode-ask/tree/main/dsh-plugin
+name: ichuifeng/guanzhao-mode-ask#dsh-plugin
+category: skill
+description:
+  en: A reflection skill that surfaces a text's implicit value stance, unstated assumptions, and who benefits — it asks, never judges.
+  zh: 一个反思技能，照出文本隐含的价值立场、未言明前提与受益方——只追问，不评判。

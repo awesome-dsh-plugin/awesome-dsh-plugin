@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-boundary-fuzzer
+name: MeliodasYa/dsh-boundary-fuzzer
+category: tools
+description:
+  en: 'Zero-token worker-isolated boundary fuzzer for exported JS/ESM functions with 36 adversarial vectors, Object.prototype pollution detection, silent NaN verification, and a 250ms infinite-loop watchdog.'
+  zh: '零 Token Worker 隔离边界爆破测试器：用 36 组极端对抗输入压测导出函数，捕获原型链污染、静默 NaN 溢出与死循环卡死并一键生成 node:test 回归用例。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-boundary-fuzzer/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-boundary-fuzzer/releases/download/v0.1.0/dsh-boundary-fuzzer-0.1.0.tgz

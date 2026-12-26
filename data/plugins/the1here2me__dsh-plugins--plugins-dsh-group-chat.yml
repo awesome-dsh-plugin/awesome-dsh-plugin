@@ -1,0 +1,6 @@
+url: https://github.com/the1here2me/dsh-plugins/tree/main/plugins/dsh-group-chat
+name: the1here2me/dsh-plugins#dsh-group-chat
+category: workflow
+description:
+  en: Turns real DSH sessions into local agent group chats with roles and @mentions, routing tasks through a user-confirmed SQLite task board and collecting replies back into each group.
+  zh: 把真实 DSH 会话组织成本地 Agent 群聊，支持成员角色与 @ 提及，通过用户确认后派发的 SQLite 任务板流转任务，并把回复收回到对应群聊。

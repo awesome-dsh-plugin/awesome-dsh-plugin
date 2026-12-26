@@ -1,0 +1,7 @@
+url: https://github.com/MikhailY447/dsh-bili-audio
+name: MikhailY447/dsh-bili-audio
+category: tools
+description:
+  en: Extracts audio or the whole video from Bilibili links locally through a DSH sidebar page.
+  zh: 在 DSH 侧栏页面中把 B 站视频的音轨或整段视频保存到本机。
+icon: https://raw.githubusercontent.com/MikhailY447/dsh-bili-audio/main/assets/icon.png

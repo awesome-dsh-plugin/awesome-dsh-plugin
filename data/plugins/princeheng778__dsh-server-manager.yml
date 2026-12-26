@@ -1,0 +1,7 @@
+url: https://github.com/princeheng778/dsh-server-manager
+name: princeheng778/dsh-server-manager
+category: remote
+description:
+  en: 'Manage remote servers over SSH from DeepSeek Harness: health checks, application inspection, confirm-then-run actions, an audit trail, AI operations chat, and a guarded server-ops subagent.'
+  zh: '在 DeepSeek Harness 中通过 SSH 管理远程服务器：健康巡检、应用分类看板、确认后执行的应用与命令操作、操作留痕、AI 运维对话，以及受工具白名单约束的服务器运维子 Agent。'
+icon: https://raw.githubusercontent.com/princeheng778/dsh-server-manager/main/docs/assets/icon-180.png

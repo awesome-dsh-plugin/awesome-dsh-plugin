@@ -1,0 +1,6 @@
+url: https://github.com/xinhailaopo/dsh-dl-router-go
+name: xinhailaopo/dsh-dl-router-go
+category: tools
+description:
+  en: 'Probes GitHub, npm, PyPI and Hugging Face mirrors plus your local proxy port before a download, then fetches with segmented concurrency, resume and checksum verification.'
+  zh: '下载前先并发实测 GitHub 官方、npm/PyPI/HuggingFace 镜像与本机代理口，再按选出的通路分段并发下载，支持断点续传与摘要校验。'

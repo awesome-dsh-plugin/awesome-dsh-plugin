@@ -1,6 +1,7 @@
 url: https://github.com/big-head-pigeon/dsh-session-menu
 name: big-head-pigeon/dsh-session-menu
 category: ui
+icon: https://raw.githubusercontent.com/big-head-pigeon/dsh-session-menu/main/assets/icon-180.png
 description:
-  en: Adds mark-unread, copy session info, reveal in Finder or open with your IDE, and permanent delete (with child sessions) to the DSH sidebar session menu, plus error and unread status dots, hover-card details, one-click delete for archived rows, and a settings panel that switches each menu item on or off; the interface is available in English and Chinese.
-  zh: 给 DSH 侧边栏的会话右键菜单补上标记未读、复制会话信息、在访达中显示或换 IDE 打开、永久删除（连子会话一起删），并给会话行加上报错与未读状态点、悬浮卡信息、归档行的一键删除，以及一个可逐项开关菜单的设置面板；界面提供中英文两套文案。
+  en: Adds several folders to one project with any of them selectable as the primary folder, so a local session can edit files in every authorized directory under workspace-write mode. Also adds copy working directory, reveal in the file manager, "Open with another app" for installed IDEs and terminals the system does not list, permanent deletion (one session or every archived one), a hover card with the working directory and last error, and relink for sessions stranded in Ungrouped.
+  zh: 给一个项目添加多个文件夹并任选主文件夹，让同一个本机会话在「工作区内修改」模式下修改每个已授权目录里的文件；此外还有复制工作目录、在文件管理器中显示、「其他应用打开」（补上系统列表里没有的 IDE / 终端）、永久删除（单条或全部已归档）、悬浮卡（工作目录与上次报错），以及未分组会话重链。

@@ -1,0 +1,7 @@
+url: https://github.com/Altermoe/dsh-gacha-hub
+name: Altermoe/dsh-gacha-hub
+category: fun
+description:
+  en: 'Import and export UIGF files, search pulls across accounts, and chart featured 5-star results in Genshin Impact and Honkai: Star Rail.'
+  zh: '导入和导出 UIGF 文件，跨账号查询《原神》和《崩坏：星穹铁道》的抽卡记录，查看活动池五星出货统计。'
+icon: https://raw.githubusercontent.com/Altermoe/dsh-gacha-hub/main/assets/icon-180.png

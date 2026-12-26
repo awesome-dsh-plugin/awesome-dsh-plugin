@@ -1,0 +1,6 @@
+url: https://github.com/dxy1397/dsh-server-control
+name: dxy1397/dsh-server-control
+category: dev
+description:
+  en: 'Restart the DSH web service and pin its login token from the settings page for self-hosted deployments.'
+  zh: '在设置页一键重启 DSH 服务，并可选固定登录 Token，面向自托管部署。'

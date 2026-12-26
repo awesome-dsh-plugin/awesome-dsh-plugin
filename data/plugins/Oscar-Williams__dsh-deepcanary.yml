@@ -2,5 +2,5 @@ url: https://github.com/Oscar-Williams/dsh-deepcanary
 name: Oscar-Williams/dsh-deepcanary
 category: notify
 description:
-  en: "Evidence-first attention supervision for DeepSeek Harness with C0–C3 policy, deduplicated Inbox alerts, quiet hours, and redacted outcome records."
-  zh: "面向 DeepSeek Harness 的证据优先注意力监督，提供 C0–C3 策略、去重 Inbox 提醒、静默时段和脱敏结果记录。"
+  en: "Native task inbox, real-time SSE alerts, time-zone quiet hours, and metadata-only away-from-desk webhooks for DeepSeek Harness."
+  zh: "面向 DeepSeek Harness 的原生任务收件箱、实时 SSE 通知、时区静默时段与纯元数据离席 Webhook 提醒。"

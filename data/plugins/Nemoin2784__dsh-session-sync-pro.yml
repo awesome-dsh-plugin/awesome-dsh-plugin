@@ -1,0 +1,7 @@
+url: https://github.com/Nemoin2784/dsh-session-sync-pro
+name: Nemoin2784/dsh-session-sync-pro
+category: session
+description:
+  en: 'Session sync with a Settings setup workbench and workspace-scoped Git push and pull, plus opt-in syncing of deliverable files in selected workspaces. The workbench HTTP route uses DSH host route admission with an authenticated desktop session.'
+  zh: 在 DeepSeek Harness 设置中引导完成会话同步配置，按工作区选择 Git 推送与拉取范围，并可选同步所选工作区的交付文件。工作台 HTTP 路由已接入 DSH 路由准入，需要已认证的桌面会话。
+tarball: https://github.com/Nemoin2784/dsh-session-sync-pro/releases/download/v0.4.3/dsh-session-sync-0.4.3.tgz

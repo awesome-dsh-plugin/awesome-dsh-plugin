@@ -1,0 +1,6 @@
+url: https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/offpeak-pomodoro
+name: maburykh-gif/dsh-plugins#offpeak-pomodoro
+category: ui
+description:
+  en: A compact bar under the chat shows whether DeepSeek off-peak prices are active, counts down to the next tariff change, runs Pomodoro work and break phases, and can pause the agent during peak hours until prices drop again.
+  zh: 聊天栏下方的紧凑状态条：显示 DeepSeek 当前是否处于错峰低价时段并倒计时下一次调价，内置番茄工作/休息计时器，并可在高峰时段暂停智能体直至恢复低价。

@@ -1,0 +1,6 @@
+url: https://github.com/sdf143/dsh-picker-nest
+name: sdf143/dsh-picker-nest
+category: ui
+description:
+  en: 'Custom model picker for the DSH composer with collapsible provider groups, a pinned favourites group, drag and keyboard reordering, and three switchable group-heading treatments.'
+  zh: 'DSH 输入框的自定义模型选择器：支持模型分组折叠、收藏置顶、拖拽与键盘排序，以及三种可切换的分组标题样式。'

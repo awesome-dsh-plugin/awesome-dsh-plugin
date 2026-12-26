@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-exam-coach
+name: liuhange789/dsh-exam-coach
+category: tools
+description:
+  en: 'Keeps a local wrong-answer book in the workspace with spaced repetition: adds questions and infers subject and error type, explains how to correct the error, quizzes without showing answers, grades answers to double or reset the interval, and lists what is due today.'
+  zh: '在工作区维护本地错题本并做间隔复习：收录错题并推断科目与错因，按错因给出纠正步骤，隐藏答案出题，判分后答对间隔翻倍、答错重置，并列出今日待复习与统计。'

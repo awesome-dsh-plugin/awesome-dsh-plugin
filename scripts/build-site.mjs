@@ -16,11 +16,14 @@ import { execSync } from 'node:child_process'
 import { Marked } from 'marked'
 import LOCALES from '../site/locales.mjs'
 import COMMENTS from '../site/comments.mjs'
+import { CAPABILITY_LABELS, CATEGORY_INTROS, FLAGSHIP_CATS, GUIDES, GUIDE_FAQS } from '../site/guides-content.mjs'
 import { CAT_IDS as ENTRY_CAT_IDS, readEntries } from './lib/entries.mjs'
 import { buildMarketIndex } from './lib/market-index.mjs'
-import { firstAddedDate } from './lib/added-dates.mjs'
+import { fillMissingAddedDates, firstAddedDate } from './lib/added-dates.mjs'
 import { slugOf, slugHref, termOf } from './lib/terms.mjs'
+import { versionShots } from './lib/screenshot-bust.mjs'
 import { releaseMetadataFor } from './lib/release-manifest.mjs'
+import { catalogRepo, HISTORY_CACHE_KEY, publishReleaseHistory } from './lib/release-history.mjs'
 
 const ORIGIN = 'https://awesome-dsh-plugin.com'
 const DATES_FILE = 'data/added-dates.json'
@@ -67,25 +70,6 @@ const CAT_IDS = ENTRY_CAT_IDS
 
 const ldSafe = (s) => s.replaceAll('<', '\\u003c')
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-
-// ── advertising ─────────────────────────────────────────────────────────────
-// One AdSense head tag, gated behind a build variable. Unset — the default —
-// emits nothing at all, so an unconfigured build is byte-identical to an
-// ad-free one and no third-party script is requested.
-//
-// Auto ads decide placement from this tag alone, so there is no slot markup to
-// write and no reserved height to get wrong. The publisher id is a `vars`
-// entry rather than a secret because it ships in the HTML either way.
-const ADSENSE_CLIENT = process.env.ADSENSE_CLIENT || ''
-const adHead = () =>
-  ADSENSE_CLIENT
-    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>\n`
-    : ''
-// The token sits on its own line in every template, so the match takes the
-// newline with it. Otherwise an unconfigured build leaves a blank line behind
-// and "identical to an ad-free build" stops being literally true — which is
-// the one claim about this feature worth being able to check by diffing.
-const AD_HEAD_TOKEN = '__AD_HEAD__\n'
 
 // Comments are deliberately opt-in. A half-configured widget would otherwise
 // turn every detail page into a broken third-party request, so fail loudly only
@@ -179,13 +163,21 @@ const N = ordered.length
 // ever written back; git history is the ledger.
 const dates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {}
 const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
+const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
+const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
+// Missing (not yet bootstrapped, or an entry with no npm package) is a
+// normal, permanent state for most entries — unlike stars.json, absence
+// here needs no publish-blocking floor of its own: probe-downloads.mjs
+// already refuses to WRITE the file on a bad run, so whatever is on disk is
+// the last known-good result, or nothing yet.
+const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 
 // The plugin market index (format 1) that hosts read as a market source.
 // Built here rather than in a second pass so the page can tell whether THIS
 // deploy actually carries one: a push build restores the probe cache, and a
 // cache from before the publish-time field existed lists nothing — in that
 // case the panel is left out instead of advertising a URL that 404s.
-const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, locales: LOCALES, origin: ORIGIN })
+const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, starsMap, downloadsMap, locales: LOCALES, origin: ORIGIN })
 const indexBuilt = builtIndex.index.plugins.length > 0
 // Minified, not pretty: the host that reads this has a fixed 15 s fetch
 // timeout (dsh 0.2.1 `fetchTimeoutMs`), and one-space indentation added 25%
@@ -196,14 +188,6 @@ if (indexBuilt) fs.writeFileSync('docs/index.json', JSON.stringify(builtIndex.in
   const unpublished = skipped.noNpm + skipped.noVersion
   console.log(`index: ${index.plugins.length} listed (${unpublished} entries have no npm package or version yet${skipped.noPublishTime > 0 ? `, ${skipped.noPublishTime} await a publish-time probe` : ''})`)
 }
-const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
-const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
-// Missing (not yet bootstrapped, or an entry with no npm package) is a
-// normal, permanent state for most entries — unlike stars.json, absence
-// here needs no publish-blocking floor of its own: probe-downloads.mjs
-// already refuses to WRITE the file on a bad run, so whatever is on disk is
-// the last known-good result, or nothing yet.
-const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
 // Capability disclosure (#401), from probe-capabilities.mjs. An entry absent
 // here was NOT scanned — the surfaces print that as 未检出, never as clean.
 const capabilitiesMap = fs.existsSync('data/capabilities.json') ? JSON.parse(fs.readFileSync('data/capabilities.json', 'utf8')) : {}
@@ -240,121 +224,94 @@ if (process.env.SKIP_PUBLISH_CHECKS !== '1' && ordered.length && starsHave / ord
   )
 }
 if (ordered.some((e) => !dates[e.url])) {
-  const log = execSync(`git log --reverse --date-order --format=%x01%cI -p -- ${LOCALES[0].readme}`,
-    { encoding: 'utf8', maxBuffer: 1 << 28 })
-  // A `+` line is not by itself evidence of an addition. Editing an entry's
-  // description rewrites its README line, and the regeneration that follows
-  // shows the same URL as a removal AND a re-addition in one commit. When that
-  // rewritten line happens to be the first one the log ever shows, the entry
-  // gets dated to its last wording change.
-  //
-  // It happens whenever the original line arrived in a merge commit, whose diff
-  // `git log -p` does not emit — so the next REWRITE is the first visible `+`.
-  // Which means the bug fires precisely when a maintainer is working: merging a
-  // description update re-dates the entry it just touched. Measured on
-  // 2026-09-15, two entries moved to that day within one session
-  // (siyuan-codex-bridge 09-11 → 09-15, thinking-token-stat 09-06 → 09-15).
-  //
-  // So a commit that both removes and re-adds a URL is a MODIFICATION and may
-  // not claim the date; the entry is left for the yml ledger below, which knows
-  // when the entry's own file first appeared. Deliberately narrow: entries whose
-  // first visible `+` is a plain addition keep the value they already had
-  // published, even where the yml ledger would say something earlier.
-  const LINE = /^(-|\+)- \[[^\]]+\]\((https:\/\/github\.com\/[^)]+)\)\s*[-—]\s/
-  let cur = null
-  // Within one commit's diff the `-` and its `+` can appear in either order, so
-  // both sides are collected first and judged once the commit ends.
-  let addedHere = new Set()
-  let removedHere = new Set()
-  const rewritten = new Set() // urls whose assigned commit was a rewrite
-  const flush = () => {
-    for (const url of addedHere) {
-      if (dates[url]) continue
-      dates[url] = cur
-      // Only when THIS commit supplied the date does its being a rewrite
-      // matter. A rewrite that lands after a genuine addition changes nothing,
-      // and flagging it would drag correct dates backwards.
-      if (removedHere.has(url)) rewritten.add(url)
+  const deriveFullHistory = () => {
+    const log = execSync(`git log --reverse --date-order --format=%x01%cI -p -- ${LOCALES[0].readme}`,
+      { encoding: 'utf8', maxBuffer: 1 << 28 })
+    // A `+` line is not by itself evidence of an addition. Editing an entry's
+    // description rewrites its README line, and the regeneration that follows
+    // shows the same URL as a removal AND a re-addition in one commit. When that
+    // rewritten line happens to be the first one the log ever shows, the entry
+    // gets dated to its last wording change.
+    //
+    // It happens whenever the original line arrived in a merge commit, whose diff
+    // `git log -p` does not emit — so the next REWRITE is the first visible `+`.
+    // Which means the bug fires precisely when a maintainer is working: merging a
+    // description update re-dates the entry it just touched. Measured on
+    // 2026-09-15, two entries moved to that day within one session
+    // (siyuan-codex-bridge 09-11 → 09-15, thinking-token-stat 09-06 → 09-15).
+    //
+    // So a commit that both removes and re-adds a URL is a MODIFICATION and may
+    // not claim the date; the entry is left for the yml ledger below, which knows
+    // when the entry's own file first appeared. Deliberately narrow: entries whose
+    // first visible `+` is a plain addition keep the value they already had
+    // published, even where the yml ledger would say something earlier.
+    const LINE = /^(-|\+)- \[[^\]]+\]\((https:\/\/github\.com\/[^)]+)\)\s*[-—]\s/
+    let cur = null
+    // Within one commit's diff the `-` and its `+` can appear in either order, so
+    // both sides are collected first and judged once the commit ends.
+    let addedHere = new Set()
+    let removedHere = new Set()
+    const rewritten = new Set() // urls whose assigned commit was a rewrite
+    const flush = () => {
+      for (const url of addedHere) {
+        if (dates[url]) continue
+        dates[url] = cur
+        // Only when THIS commit supplied the date does its being a rewrite
+        // matter. A rewrite that lands after a genuine addition changes nothing,
+        // and flagging it would drag correct dates backwards.
+        if (removedHere.has(url)) rewritten.add(url)
+      }
+      addedHere = new Set()
+      removedHere = new Set()
     }
-    addedHere = new Set()
-    removedHere = new Set()
-  }
-  for (const line of log.split('\n')) {
-    if (line.startsWith('\x01')) {
-      flush()
-      cur = new Date(line.slice(1).trim()).toISOString()
-      continue
+    for (const line of log.split('\n')) {
+      if (line.startsWith('\x01')) {
+        flush()
+        cur = new Date(line.slice(1).trim()).toISOString()
+        continue
+      }
+      const m = line.match(LINE)
+      if (!m) continue
+      if (m[1] === '-') removedHere.add(m[2])
+      else addedHere.add(m[2])
     }
-    const m = line.match(LINE)
-    if (!m) continue
-    if (m[1] === '-') removedHere.add(m[2])
-    else addedHere.add(m[2])
-  }
-  flush()
-  // One `--name-only` pass builds the whole yml ledger, rather than a `git log`
-  // per entry, so the fallback below costs ~1.4s instead of minutes.
-  const ymlLog = execSync(
-    'git log --diff-merges=first-parent --diff-filter=A --format=%x01%cI --name-only -- data/plugins/',
-    { encoding: 'utf8', maxBuffer: 1 << 28 },
-  )
-  const ymlAdded = new Map()
-  let ymlCur = null
-  for (const line of ymlLog.split('\n')) {
-    if (line.startsWith('\x01')) { ymlCur = new Date(line.slice(1).trim()).toISOString(); continue }
-    // Newest → oldest, so later assignments overwrite earlier ones and the map
-    // settles on each file's oldest addition.
-    if (line.startsWith('data/plugins/')) ymlAdded.set(line, ymlCur)
-  }
-  // Only the rewritten ones consult it here — the rest keep whatever the README
-  // pass gave them, including the ~120 entries where the yml ledger would say
-  // something a day or two earlier. Those dates are already published, and
-  // re-dating them is a decision about published data, not a bug fix. This pass
-  // repairs the regression; it does not re-adjudicate the back catalogue.
-  for (const url of rewritten) {
-    const y = ymlAdded.get(entryFiles[url])
-    if (y && y < dates[url]) dates[url] = y
-  }
-  // Second source: the entry's own file under data/plugins/. The README line
-  // used to be the only ledger because the README was the only thing a
-  // submission touched. Since sync-readme.yml took over generation, a PR
-  // carries just the yml and the README line is written by a bot commit
-  // seconds after the merge — so during pr-check the line has no history at
-  // all, and after the merge its history is the bot's, not the author's.
-  //
-  // The yml is the better ledger anyway: one file per entry, added exactly
-  // once, never rewritten by a neighbour's regeneration. README history stays
-  // FIRST so that every date published before this change keeps the value it
-  // already had; this only fills in what that pass could not.
-  let stillUndated = ordered.filter((e) => !dates[e.url])
-  if (stillUndated.length) {
-    for (const e of stillUndated) {
-      const file = entryFiles[e.url]
-      if (!file) continue
-      try {
-        // Oldest "added" commit for that path. Not `-1`, which git applies
-        // before --reverse and would hand back the newest instead.
-        // A canonical filename can first appear in a merge, whose diff the
-        // default log hides: `--diff-filter=A` cannot match a merge because
-        // git computes no diff for one unless asked. Merging #2662 renamed its
-        // three entry files to match their urls and regenerated their README
-        // lines inside the merge, so the files exist under those names in
-        // neither parent and the README pass above is blind to them too. Both
-        // ledgers came up empty and the build refused to run — correctly,
-        // since stamping "now" would make dates flap — which took main's site
-        // build down for four days and turned 130 unrelated pull requests red
-        // on a step no author controls.
-        //
-        // Diagnosed independently, before the maintainer got to it, in #4708,
-        // #4709, #4786, #4821 and #4871; #4821 named the cause down to the
-        // three renamed entries. The lookup itself now lives in
-        // lib/added-dates.mjs so #4756's regression tests can drive it —
-        // this path had no test at all when it took the site down.
-        const iso = firstAddedDate(file)
-        if (iso) dates[e.url] = iso
-      } catch { /* not committed yet — falls through to the error below */ }
+    flush()
+    // One `--name-only` pass builds the whole yml ledger, rather than a `git log`
+    // per entry, so the fallback below costs ~1.4s instead of minutes.
+    const ymlLog = execSync(
+      'git log --diff-merges=first-parent --diff-filter=A --format=%x01%cI --name-only -- data/plugins/',
+      { encoding: 'utf8', maxBuffer: 1 << 28 },
+    )
+    const ymlAdded = new Map()
+    let ymlCur = null
+    for (const line of ymlLog.split('\n')) {
+      if (line.startsWith('\x01')) { ymlCur = new Date(line.slice(1).trim()).toISOString(); continue }
+      // Newest → oldest, so later assignments overwrite earlier ones and the map
+      // settles on each file's oldest addition.
+      if (line.startsWith('data/plugins/')) ymlAdded.set(line, ymlCur)
     }
-    stillUndated = ordered.filter((e) => !dates[e.url])
+    // Only the rewritten ones consult it here — the rest keep whatever the README
+    // pass gave them, including the ~120 entries where the yml ledger would say
+    // something a day or two earlier. Those dates are already published, and
+    // re-dating them is a decision about published data, not a bug fix. This pass
+    // repairs the regression; it does not re-adjudicate the back catalogue.
+    for (const url of rewritten) {
+      const y = ymlAdded.get(entryFiles[url])
+      if (y && y < dates[url]) dates[url] = y
+    }
   }
+  // Second source: the entry's own file under data/plugins/. When
+  // data/added-dates.json already pins the published catalogue, a PR or
+  // post-merge build only has a handful of new entries and jumps straight to
+  // per-file firstAddedDate() instead of walking the full README/plugins git
+  // history (which otherwise takes 40–68 min on CI runners).
+  const stillUndated = fillMissingAddedDates({
+    ordered,
+    dates,
+    entryFiles,
+    deriveFullHistory,
+    lookupFile: firstAddedDate,
+  })
   if (stillUndated.length) {
     // reachable only from a shallow clone or a genuinely uncommitted entry —
     // stamping "now" here would make the output flap between runs
@@ -412,6 +369,11 @@ const shotsMap = fs.existsSync(SCREENSHOTS_FILE) ? JSON.parse(fs.readFileSync(SC
 // `ok: false` — which the probe writes for 404/410 alone — removes an image.
 // An entry whose shots all die loses the field entirely rather than shipping an
 // empty array, which is the state every entry had before screenshots existed.
+//
+// Declared outside the block because publishing needs the same map: it carries
+// the ETag each image answered with, which becomes the URL's `v` parameter.
+const LIVE_FILE = 'data/screenshots-live.json'
+const verdicts = fs.existsSync(LIVE_FILE) ? JSON.parse(fs.readFileSync(LIVE_FILE, 'utf8')) : {}
 {
   // The author's own repository wins. probe-screenshots.mjs reads
   // `screenshots.json` from beside the plugin's package.json and resolves it to
@@ -432,8 +394,6 @@ const shotsMap = fs.existsSync(SCREENSHOTS_FILE) ? JSON.parse(fs.readFileSync(SC
     console.log(`screenshots: ${Object.keys(declaredMap).length} entry/entries declare their own (${adopted} superseding ${SCREENSHOTS_FILE})`)
   }
 
-  const LIVE_FILE = 'data/screenshots-live.json'
-  const verdicts = fs.existsSync(LIVE_FILE) ? JSON.parse(fs.readFileSync(LIVE_FILE, 'utf8')) : {}
   let dropped = 0
   for (const [key, list] of Object.entries(shotsMap)) {
     if (!Array.isArray(list)) continue
@@ -443,6 +403,11 @@ const shotsMap = fs.existsSync(SCREENSHOTS_FILE) ? JSON.parse(fs.readFileSync(SC
     else delete shotsMap[key]
   }
   if (dropped) console.log(`screenshots: dropped ${dropped} image(s) confirmed 404/410 by probe-screenshots.mjs`)
+}
+
+function releaseTarballCmd(tarball) {
+  // The DSH profile is itself a pnpm workspace root.
+  return tarball ? `dsh plugin --profile web add -w "${tarball}"` : null
 }
 
 // derive repo/subdir install specs and the detail-page slug once
@@ -458,7 +423,7 @@ for (const e of ordered) {
   // Some plugins ship only a built tarball and are not installable from
   // source at all, so `github:owner/repo` would hand users a broken command.
   e.tarball = tarballMap[e.url] ?? null
-  e.cmdTarball = e.tarball ? `dsh plugin --profile web add "${e.tarball}"` : null
+  e.cmdTarball = releaseTarballCmd(e.tarball)
   e.stars = starsMap[e.url]?.stars ?? null
   e.releaseMetadata = releaseMetadataFor(e, releasesMap[e.url])
   // Last-30-days npm downloads (probe-downloads.mjs), null for the ~60% of
@@ -488,14 +453,35 @@ const hreflangs = [
   `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}">`,
 ].join('\n')
 
-const jsonld = (url) => JSON.stringify({
+// Cap ItemList JSON-LD to the top 50 download-ranked entries while keeping the
+// true total in numberOfItems. Serializing all 15,000+ plugins inline inflated
+// homepage HTML to >2.1 MB and pushed the AdSense <script> tag past Google's
+// verification scan budget.
+const JSONLD_TOP = 50
+const snapshotDate = [...ordered].map((e) => e.added).sort().pop()
+const datasetJsonld = (url) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Awesome DSH Plugin — Audited DeepSeek Harness Plugin Catalog',
+  description: `Open, continuously audited catalog of ${N} DeepSeek Harness (dsh) plugins with verified npm mappings, 30-day downloads, GitHub stars, and static capability scan metadata.`,
+  url,
+  dateModified: snapshotDate,
+  license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  creator: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${ORIGIN}/plugins.json`,
+  },
+})
+const jsonld = (url) => JSON.stringify([{
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Awesome DSH Plugin',
   url,
   numberOfItems: N,
-  itemListElement: ordered.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+  itemListElement: ranked(null).slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+}, datasetJsonld(url)])
 
 // Thousands separators, en-US in both locales on purpose: the number is a
 // count, not prose, and letting it follow the locale would make the two
@@ -551,6 +537,7 @@ function buildRows(loc, only, limit) {
     // and `data-dl="0"` would rank them alongside a published package nobody
     // installs. The client reads presence, so omitting is the encoding.
     const attrs = [
+      `data-slug="${esc(e.slug)}"`,
       `data-cat="${e.cat}"`,
       e.downloads != null ? `data-dl="${e.downloads}"` : '',
       e.stars != null ? `data-stars="${e.stars}"` : '',
@@ -567,6 +554,7 @@ function buildRows(loc, only, limit) {
       <a class="desc-link" href="${loc.urlPath}p/${slugHref(e.slug)}/" tabindex="-1"><p>${esc(e.descs[loc.code])}</p></a>
       <div class="foot">
         <a class="tag" href="${loc.urlPath}${e.cat}/">${loc.categories[e.cat]}</a>
+        <button type="button" class="stack-btn" data-stack="${esc(e.slug)}" aria-pressed="false">${loc.strings.STACK_ADD}</button>
         <details class="inst">
           <summary aria-haspopup="menu">${loc.strings.INSTALL_BTN} ▾</summary>
           <div class="menu" role="menu">
@@ -685,6 +673,168 @@ const INDEX_LINE = `    <div class="indexline">
     </div>`
 
 
+const FEATURED_GUIDE_SLUGS = [
+  'best-dsh-plugins-2026',
+  'dsh-route-admission-and-023-migration',
+  'dsh-plugin-security-model',
+  'curated-starter-stacks',
+]
+
+// Live audited GEO data blocks injected into editorial guides at build time so
+// third-party structured tables, methodology, and timestamps never go stale.
+const pct = (part, whole) => (whole > 0 ? `${((part * 100) / whole).toFixed(1)}%` : '0.0%')
+function buildLiveEcosystemStatsTable(loc) {
+  const npmCnt = ordered.filter((e) => e.npm).length
+  const tgzCnt = ordered.filter((e) => !e.npm && e.tarball).length
+  const ghCnt = N - npmCnt - tgzCnt
+  const scannedEntries = ordered.filter((e) => capabilitiesMap[e.url] !== undefined)
+  const scannedCnt = scannedEntries.length
+  const capCount = (cap) => scannedEntries.filter((e) => capabilitiesMap[e.url].capabilities.includes(cap)).length
+  const isZh = loc.code === 'zh'
+  const rows = [
+    [isZh ? '目录总收录插件' : 'Total audited plugins', fmtNum(N), '100%'],
+    [isZh ? '已校验 npm 预构建包' : 'Verified npm packages', fmtNum(npmCnt), pct(npmCnt, N)],
+    [isZh ? 'Release 预构建压缩包（无 npm）' : 'Prebuilt Release tarballs (no npm)', fmtNum(tgzCnt), pct(tgzCnt, N)],
+    [isZh ? 'GitHub 仓库源码安装' : 'GitHub repository source', fmtNum(ghCnt), pct(ghCnt, N)],
+    [isZh ? '已完成静态能力扫描' : 'Statically scanned for capabilities', fmtNum(scannedCnt), pct(scannedCnt, N)],
+    [isZh ? '已扫描中含网络访问（network）' : 'Scanned plugins with network access', fmtNum(capCount('network')), pct(capCount('network'), scannedCnt)],
+    [isZh ? '已扫描中含文件写入（fs-write）' : 'Scanned plugins with file writes', fmtNum(capCount('fs-write')), pct(capCount('fs-write'), scannedCnt)],
+    [isZh ? '已扫描中含命令执行（shell）' : 'Scanned plugins with shell commands', fmtNum(capCount('shell')), pct(capCount('shell'), scannedCnt)],
+    [isZh ? '已扫描中涉及凭据/密钥路径（credentials）' : 'Scanned plugins referencing credentials', fmtNum(capCount('credentials')), pct(capCount('credentials'), scannedCnt)],
+  ]
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '审计维度' : 'Audited metric'}</th><th>${isZh ? '插件数量' : 'Plugins'}</th><th>${isZh ? '占比' : 'Share'}</th></tr></thead>
+  <tbody>
+${rows.map(([k, v, p]) => `    <tr><td>${k}</td><td><strong>${v}</strong></td><td>${p}</td></tr>`).join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveCategoryBenchmarkTable(loc) {
+  const isZh = loc.code === 'zh'
+  const rows = CAT_IDS.map((id) => {
+    const list = ranked(id)
+    if (!list.length) return ''
+    const npmCnt = list.filter((e) => e.npm).length
+    const top = list[0]
+    const catHref = `${loc.urlPath}${id}/`
+    const topHref = `${loc.urlPath}p/${slugHref(top.slug)}/`
+    return `    <tr><td><a href="${catHref}">${esc(loc.categories[id])}</a></td><td><strong>${fmtNum(list.length)}</strong></td><td>${pct(npmCnt, list.length)}</td><td><a href="${topHref}" translate="no">${esc(top.name)}</a></td></tr>`
+  }).filter(Boolean)
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '分类' : 'Category'}</th><th>${isZh ? '收录数' : 'Listed'}</th><th>${isZh ? 'npm 覆盖率' : 'npm share'}</th><th>${isZh ? '代表高活跃条目' : 'Top audited entry'}</th></tr></thead>
+  <tbody>
+${rows.join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveTopPlugins2026Table(loc) {
+  const isZh = loc.code === 'zh'
+  const flagships = [...FLAGSHIP_CATS]
+  const rows = []
+  for (const id of flagships) {
+    const picks = ranked(id).slice(0, 3)
+    for (const e of picks) {
+      const dist = e.npm ? (isZh ? 'npm 预构建' : 'npm verified') : (e.tarball ? 'Release .tgz' : 'GitHub')
+      const dl = e.downloads != null ? fmtNum(e.downloads) : '—'
+      const st = e.stars != null ? `★ ${fmtNum(e.stars)}` : '—'
+      rows.push(`    <tr><td><a href="${loc.urlPath}${id}/">${esc(loc.categories[id])}</a></td><td><a href="${loc.urlPath}p/${slugHref(e.slug)}/" translate="no"><strong>${esc(e.name)}</strong></a></td><td>${dist}</td><td>${dl}</td><td>${st}</td></tr>`)
+    }
+  }
+  const stamp = esc(loc.strings.GUIDE_DATA_NOTE.replace('{DATE}', snapshotDate).replace('{N}', fmtNum(N)))
+  return `<div class="data-table-wrap"><table>
+  <thead><tr><th>${isZh ? '核心场景' : 'Workflow'}</th><th>${isZh ? '插件' : 'Plugin'}</th><th>${isZh ? '安装源' : 'Source'}</th><th>${isZh ? '30天下载' : '30d downloads'}</th><th>GitHub</th></tr></thead>
+  <tbody>
+${rows.join('\n')}
+  </tbody>
+</table></div>
+<p class="data-stamp">${stamp}</p>`
+}
+
+function buildLiveStarterStackCtas(loc) {
+  const isZh = loc.code === 'zh'
+  const topSlug = (cat) => ranked(cat).find((e) => e.npm)?.slug ?? ranked(cat)[0]?.slug
+  const stacks = [
+    {
+      label: isZh ? '打开「代码开发与评审」装机单 →' : 'Open Engineering & Code Review Stack →',
+      cats: ['market', 'session', 'dev', 'memory'],
+    },
+    {
+      label: isZh ? '打开「研究阅读与长文写作」装机单 →' : 'Open Research & Writing Stack →',
+      cats: ['tools', 'docs', 'theme', 'session'],
+    },
+    {
+      label: isZh ? '打开「后台自动化与通知」装机单 →' : 'Open Automation & Remote Stack →',
+      cats: ['workflow', 'notify', 'ui'],
+    },
+  ]
+  return `<p>${stacks.map((s) => {
+    const slugs = [...new Set(s.cats.map(topSlug).filter(Boolean))]
+    const href = `${loc.urlPath}?stack=${encodeURIComponent(slugs.join(','))}&stackOnly=1`
+    return `<a class="stack-cta" href="${href}">${esc(s.label)}</a>`
+  }).join('\n')}</p>`
+}
+
+function expandGuideBody(body, loc) {
+  return body
+    .replaceAll('{{LIVE_ECOSYSTEM_STATS_TABLE}}', () => buildLiveEcosystemStatsTable(loc))
+    .replaceAll('{{LIVE_CATEGORY_BENCHMARK_TABLE}}', () => buildLiveCategoryBenchmarkTable(loc))
+    .replaceAll('{{LIVE_TOP_PLUGINS_2026_TABLE}}', () => buildLiveTopPlugins2026Table(loc))
+    .replaceAll('{{LIVE_STARTER_STACK_CTAS}}', () => buildLiveStarterStackCtas(loc))
+}
+
+function renderFaqSection(faqs, loc) {
+  if (!faqs || !faqs.length) return ''
+  return `<section class="faq-box" aria-labelledby="guide-faq-title">
+  <h2 id="guide-faq-title">${esc(loc.strings.GUIDE_FAQ_TITLE)}</h2>
+  <div class="faq-list">
+${faqs.map((item) => `    <details class="faq-item"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join('\n')}
+  </div>
+</section>`
+}
+
+function buildHomeEditorialBand(loc) {
+  const featured = FEATURED_GUIDE_SLUGS
+    .map((slug) => GUIDES.find((g) => g.slug === slug))
+    .filter(Boolean)
+  const cards = featured.map((g) => {
+    const copy = g[loc.code]
+    const href = `${loc.guidesPath}${g.slug}/`
+    return `      <li>
+        <span class="etag">${esc(g.tag[loc.code])}</span>
+        <h3><a href="${href}">${esc(copy.title)}</a></h3>
+        <p>${esc(copy.desc)}</p>
+      </li>`
+  }).join('\n')
+  return `  <section class="editorial" aria-labelledby="editorial-home-title">
+    <div class="editorial-head">
+      <h2 id="editorial-home-title">${esc(loc.strings.HOME_GUIDES_TITLE)}</h2>
+      <a class="all-link" href="${loc.guidesPath}">${esc(loc.strings.HOME_GUIDES_ALL)}</a>
+    </div>
+    <p>${esc(loc.strings.HOME_GUIDES_SUB)}</p>
+    <ul class="editorial-grid">
+${cards}
+    </ul>
+  </section>\n`
+}
+
+function buildCategoryEditorialBand(loc, id) {
+  const intro = CATEGORY_INTROS[id]?.[loc.code]
+  if (!intro) return ''
+  return `  <section class="editorial" aria-labelledby="editorial-cat-title">
+    <div class="editorial-head">
+      <h2 id="editorial-cat-title">${esc(intro.heading)}</h2>
+      <a class="all-link" href="${loc.guidesPath}">${esc(loc.strings.HOME_GUIDES_ALL)}</a>
+    </div>
+    ${intro.body}
+  </section>\n`
+}
+
 const master = fs.readFileSync('site/template.html', 'utf8')
 
 for (const loc of LOCALES) {
@@ -699,13 +849,19 @@ for (const loc of LOCALES) {
     .replaceAll('__LANG__', () => loc.htmlLang)
     .replaceAll('__TITLE__', () => loc.TITLE)
     .replaceAll('__DESC__', () => loc.DESC.replace('{N}', N))
+    .replaceAll('__ROBOTS__', () => '')
     .replaceAll('__URL__', () => ORIGIN + loc.urlPath)
     .replaceAll('__HREFLANGS__', () => hreflangs)
     .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
     .replaceAll('__LOCALE_LINKS__', () => localeLinks(loc))
     .replaceAll('__SEARCH_PH__', () => loc.SEARCH_PH)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__GUIDES__', () => loc.guidesPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
     .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
+    .replaceAll('__EDITORIAL_BAND__', () => buildHomeEditorialBand(loc))
     .replaceAll('__LANG_REDIRECT__', () => langRedirect(loc))
     .replaceAll('__FEED__', () => loc.feed)
     .replaceAll('__CATALOG__', () => catalogUrl)
@@ -719,7 +875,6 @@ for (const loc of LOCALES) {
     .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
     .replaceAll('__CARD_COUNT__', () => String(N))
     .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, N)))
-    .replaceAll(AD_HEAD_TOKEN, () => adHead())
   for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
   fs.mkdirSync(loc.out.split('/').slice(0, -1).join('/'), { recursive: true })
   fs.writeFileSync(loc.out, page)
@@ -728,19 +883,23 @@ for (const loc of LOCALES) {
 }
 
 // Category pages: /{cat}/ per locale
-const catJsonld = (url, id) => JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'ItemList',
-  name: 'Awesome DSH Plugin',
-  url,
-  numberOfItems: ordered.filter((e) => e.cat === id).length,
-  itemListElement: ordered.filter((e) => e.cat === id).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
-})
+const catJsonld = (url, id) => {
+  const list = ranked(id)
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Awesome DSH Plugin',
+    url,
+    numberOfItems: list.length,
+    itemListElement: list.slice(0, JSONLD_TOP).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, url: e.url })),
+  })
+}
 for (const loc of LOCALES) {
   const catBytes = []
   for (const id of CAT_IDS) {
     const n = ordered.filter((e) => e.cat === id).length
     if (!n) continue
+    const flagship = FLAGSHIP_CATS.has(id)
     const catCatalog = catalogPayload(loc, id)
     const catCatalogJson = JSON.stringify(catCatalog)
     const catCatalogUrl = catalogHref(`${loc.urlPath}${id}/catalog.json`, catCatalogJson)
@@ -761,22 +920,28 @@ for (const loc of LOCALES) {
         .replace('{CAT}', loc.categories[id])
         .replaceAll('{N}', n)
         .replace('{TOP}', catTop(id, loc))))
+      .replaceAll('__ROBOTS__', () => (flagship ? '' : '<meta name="robots" content="noindex, follow">\n'))
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => catHreflangs)
       .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}${id}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__SEARCH_PH__', () => loc.SEARCH_PH)
-    .replaceAll('__HOME__', () => loc.urlPath)
-    .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__GUIDES__', () => loc.guidesPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
+      .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
+      .replaceAll('__EDITORIAL_BAND__', () => (flagship ? buildCategoryEditorialBand(loc, id) : ''))
       .replaceAll('__LANG_REDIRECT__', () => '')
       .replaceAll('__FEED__', () => loc.feed)
       .replaceAll('__CATALOG__', () => catCatalogUrl)
       // A category page renders only its own rows, so its counters start from
       // that number, not the site total. See the index block for why these are
       // server-rendered. The search counter starts at the baked slice.
+      .replaceAll('__INDEX_LINE__', () => indexBuilt ? INDEX_LINE : '')
       .replaceAll('__CARD_COUNT__', () => String(n))
       .replaceAll('__FALLBACK_COUNT__', () => String(Math.min(FALLBACK_CARDS, n)))
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
     for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
     const outDir = loc.out.replace(/index\.html$/, '') + id
     fs.mkdirSync(outDir, { recursive: true })
@@ -791,36 +956,218 @@ for (const loc of LOCALES) {
   }
 }
 
-// Privacy page: /privacy/ per locale. The body is prose, not UI strings, so it
-// lives in its own per-locale file (site/privacy.<code>.html) rather than in
-// the locale registry — but the registry still declares it, so a new language
-// fails loudly here instead of silently shipping an English privacy notice.
+// Prose pages: /privacy/ and /about/ per locale. The bodies are prose, not UI
+// strings, so each lives in its own per-locale file (site/{privacy,about}.<code>.html)
+// referenced from site/locales.mjs.
 const privacyMaster = fs.readFileSync('site/privacy-template.html', 'utf8')
-for (const loc of LOCALES) {
-  if (!fs.existsSync(loc.privacyBody)) {
-    console.error(`${loc.readme}'s locale declares privacyBody ${loc.privacyBody}, which does not exist`)
+function renderProsePage(loc, { bodyFile, pagePath, title, desc, pathFor }) {
+  if (!fs.existsSync(bodyFile)) {
+    console.error(`${loc.readme}'s locale declares ${bodyFile}, which does not exist`)
     process.exit(1)
   }
-  const url = ORIGIN + loc.privacyPath
+  const url = ORIGIN + pagePath
   const pHreflangs = [
-    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.privacyPath}">`),
-    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}">`,
+    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${pathFor(l)}">`),
+    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${pathFor(LOCALES[0])}">`,
   ].join('\n')
   let page = privacyMaster
     .replaceAll('__LANG__', () => loc.htmlLang)
-    .replaceAll('__TITLE__', () => esc(loc.PRIVACY_TITLE))
-    .replaceAll('__DESC__', () => esc(loc.PRIVACY_DESC))
+    .replaceAll('__TITLE__', () => esc(title))
+    .replaceAll('__DESC__', () => esc(desc))
     .replaceAll('__URL__', () => url)
     .replaceAll('__HREFLANGS__', () => pHreflangs)
     .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
     .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__GUIDES__', () => loc.guidesPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
+    .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
     .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
-      .map((l) => `<a class="lang-btn" href="${l.privacyPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
-    .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(loc.privacyBody, 'utf8').trimEnd())
+      .map((l) => `<a class="lang-btn" href="${pathFor(l)}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n  '))
+    .replaceAll('__PRIVACY_BODY__', () => fs.readFileSync(bodyFile, 'utf8').trimEnd())
   for (const [k, v] of Object.entries(loc.strings)) page = page.replaceAll(`__T_${k}__`, () => v)
-  const outDir = 'docs' + loc.privacyPath.replace(/\/$/, '')
+  const outDir = 'docs' + pagePath.replace(/\/$/, '')
   fs.mkdirSync(outDir, { recursive: true })
   fs.writeFileSync(`${outDir}/index.html`, page)
+}
+for (const loc of LOCALES) {
+  renderProsePage(loc, {
+    bodyFile: loc.privacyBody,
+    pagePath: loc.privacyPath,
+    title: loc.PRIVACY_TITLE,
+    desc: loc.PRIVACY_DESC,
+    pathFor: (l) => l.privacyPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.aboutBody,
+    pagePath: loc.aboutPath,
+    title: loc.ABOUT_TITLE,
+    desc: loc.ABOUT_DESC,
+    pathFor: (l) => l.aboutPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.termsBody,
+    pagePath: loc.termsPath,
+    title: loc.TERMS_TITLE,
+    desc: loc.TERMS_DESC,
+    pathFor: (l) => l.termsPath,
+  })
+  renderProsePage(loc, {
+    bodyFile: loc.contactBody,
+    pagePath: loc.contactPath,
+    title: loc.CONTACT_TITLE,
+    desc: loc.CONTACT_DESC,
+    pathFor: (l) => l.contactPath,
+  })
+}
+
+// Editorial Guides hub (/guides/) and individual long-form guide articles (/guides/{slug}/)
+const guideMaster = fs.readFileSync('site/guide-template.html', 'utf8')
+for (const loc of LOCALES) {
+  const indexUrl = `${ORIGIN}${loc.guidesPath}`
+  const indexHreflangs = [
+    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.guidesPath}">`),
+    `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}">`,
+  ].join('\n')
+  const indexJsonld = JSON.stringify([{
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: loc.GUIDES_H1,
+    description: loc.GUIDES_DESC,
+    url: indexUrl,
+    inLanguage: loc.htmlLang,
+  }, datasetJsonld(indexUrl), {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: loc.strings.CRUMB_ALL, item: `${ORIGIN}${loc.urlPath}` },
+      { '@type': 'ListItem', position: 2, name: loc.strings.NAV_GUIDES, item: indexUrl },
+    ],
+  }])
+  const guideCards = `<ul class="guide-grid">\n${GUIDES.map((g) => {
+    const copy = g[loc.code]
+    const href = `${loc.guidesPath}${g.slug}/`
+    return `  <li class="guide-card">
+    <span class="tag">${esc(g.tag[loc.code])}</span>
+    <h2><a href="${href}">${esc(copy.title)}</a></h2>
+    <p>${esc(copy.desc)}</p>
+    <div class="meta"><span>${esc(g.readMin[loc.code])}</span><span>${esc(g.updated)}</span></div>
+  </li>`
+  }).join('\n')}\n</ul>`
+  let indexPage = guideMaster
+    .replaceAll('__LANG__', () => loc.htmlLang)
+    .replaceAll('__TITLE__', () => esc(loc.GUIDES_TITLE))
+    .replaceAll('__DESC__', () => esc(loc.GUIDES_DESC))
+    .replaceAll('__URL__', () => indexUrl)
+    .replaceAll('__HREFLANGS__', () => indexHreflangs)
+    .replaceAll('__OG_TYPE__', () => 'website')
+    .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
+    .replaceAll('__JSONLD__', () => ldSafe(indexJsonld))
+    .replaceAll('__HOME__', () => loc.urlPath)
+    .replaceAll('__GUIDES__', () => loc.guidesPath)
+    .replaceAll('__ABOUT__', () => loc.aboutPath)
+    .replaceAll('__PRIVACY__', () => loc.privacyPath)
+    .replaceAll('__TERMS__', () => loc.termsPath)
+    .replaceAll('__CONTACT__', () => loc.contactPath)
+    .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
+      .map((l) => `<a class="lang-btn" href="${l.guidesPath}" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
+    .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><span>${loc.strings.NAV_GUIDES}</span>`)
+    .replaceAll('__KICKER__', () => esc(loc.GUIDES_KICKER))
+    .replaceAll('__H1__', () => esc(loc.GUIDES_H1))
+    .replaceAll('__LEAD__', () => esc(loc.GUIDES_LEAD))
+    .replaceAll('__META_ROW__', () => '')
+    .replaceAll('__BODY__', () => guideCards)
+    .replaceAll('__FAQ__', () => '')
+    .replaceAll('__RELATED__', () => '')
+  for (const [k, v] of Object.entries(loc.strings)) indexPage = indexPage.replaceAll(`__T_${k}__`, () => v)
+  const indexDir = 'docs' + loc.guidesPath.replace(/\/$/, '')
+  fs.mkdirSync(indexDir, { recursive: true })
+  fs.writeFileSync(`${indexDir}/index.html`, indexPage)
+
+  for (let i = 0; i < GUIDES.length; i++) {
+    const g = GUIDES[i]
+    const copy = g[loc.code]
+    const pagePath = `${loc.guidesPath}${g.slug}/`
+    const url = `${ORIGIN}${pagePath}`
+    const gHreflangs = [
+      ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.guidesPath}${g.slug}/">`),
+      `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}${g.slug}/">`,
+    ].join('\n')
+    const faqs = GUIDE_FAQS[g.slug]?.[loc.code] ?? []
+    const articleSchemas = [{
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: copy.title,
+      description: copy.desc,
+      datePublished: g.updated,
+      dateModified: g.updated,
+      inLanguage: loc.htmlLang,
+      mainEntityOfPage: url,
+      author: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+      publisher: { '@type': 'Organization', name: 'Awesome DSH Plugin', url: ORIGIN },
+    }, {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: loc.strings.CRUMB_ALL, item: `${ORIGIN}${loc.urlPath}` },
+        { '@type': 'ListItem', position: 2, name: loc.strings.NAV_GUIDES, item: indexUrl },
+        { '@type': 'ListItem', position: 3, name: copy.title, item: url },
+      ],
+    }]
+    if (faqs.length) {
+      articleSchemas.push({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      })
+    }
+    const articleJsonld = JSON.stringify(articleSchemas)
+    const relatedGuides = [
+      GUIDES[(i + 1) % GUIDES.length],
+      GUIDES[(i + 2) % GUIDES.length],
+      GUIDES[(i + 3) % GUIDES.length],
+    ]
+    const relatedHtml = `<section class="related-box" aria-labelledby="related-guides-title">
+  <h2 id="related-guides-title">${esc(loc.strings.GUIDE_RELATED)}</h2>
+  <ul class="related-list">
+${relatedGuides.map((r) => `    <li><a href="${loc.guidesPath}${r.slug}/">${esc(r[loc.code].title)}</a><p>${esc(r[loc.code].desc)}</p></li>`).join('\n')}
+  </ul>
+</section>`
+    let articlePage = guideMaster
+      .replaceAll('__LANG__', () => loc.htmlLang)
+      .replaceAll('__TITLE__', () => esc(`${copy.title} — Awesome DSH Plugin`))
+      .replaceAll('__DESC__', () => esc(copy.desc))
+      .replaceAll('__URL__', () => url)
+      .replaceAll('__HREFLANGS__', () => gHreflangs)
+      .replaceAll('__OG_TYPE__', () => 'article')
+      .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
+      .replaceAll('__JSONLD__', () => ldSafe(articleJsonld))
+      .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__GUIDES__', () => loc.guidesPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
+      .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
+      .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code)
+        .map((l) => `<a class="lang-btn" href="${l.guidesPath}${g.slug}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n    '))
+      .replaceAll('__CRUMBS__', () => `<a href="${loc.urlPath}">${loc.strings.CRUMB_ALL}</a><span class="sep">/</span><a href="${loc.guidesPath}">${loc.strings.NAV_GUIDES}</a><span class="sep">/</span><span>${esc(g.tag[loc.code])}</span>`)
+      .replaceAll('__KICKER__', () => esc(g.tag[loc.code]))
+      .replaceAll('__H1__', () => esc(copy.title))
+      .replaceAll('__LEAD__', () => esc(copy.lead))
+      .replaceAll('__META_ROW__', () => `<div class="meta-row"><span>${esc(g.readMin[loc.code])}</span><span>${esc(g.updated)}</span></div>`)
+      .replaceAll('__BODY__', () => expandGuideBody(copy.body, loc))
+      .replaceAll('__FAQ__', () => renderFaqSection(faqs, loc))
+      .replaceAll('__RELATED__', () => relatedHtml)
+    for (const [k, v] of Object.entries(loc.strings)) articlePage = articlePage.replaceAll(`__T_${k}__`, () => v)
+    const outDir = 'docs' + pagePath.replace(/\/$/, '')
+    fs.mkdirSync(outDir, { recursive: true })
+    fs.writeFileSync(`${outDir}/index.html`, articlePage)
+  }
 }
 
 // Plugin detail pages: /p/{owner}/{repo}[--subdir]/ per locale
@@ -895,8 +1242,24 @@ function renderReadme(rm) {
     return null
   }
 }
+// Index-quality gate: keep every plugin page live and reachable through direct
+// links and in-site search, but only submit high-signal entries to search
+// engines and ads. Measured against the live catalog (2026-12-11), even 0-star
+// npm packages get a median ~1,100 monthly downloads (p95 ~3,248) from mirror
+// and scanner bots, so a low download floor admits thousands of thin entries.
+// Requiring >= 15 GitHub stars or >= 5,000 30-day downloads keeps ~1,500
+// genuinely active plugins indexable (~90% sitemap reduction) while leaving
+// every other plugin live and browsable with noindex, follow.
+const MARKET_ORIGIN = 'https://dshmarket.com'
+function isIndexablePlugin(e) {
+  return (e.stars ?? 0) >= 15 || (e.downloads ?? 0) >= 5000
+}
+const indexableEntries = ordered.filter(isIndexablePlugin)
+
 for (const loc of LOCALES) {
+  const marketBase = `${MARKET_ORIGIN}${loc.urlPath}`
   for (const e of ordered) {
+    const indexable = isIndexablePlugin(e)
     const url = `${ORIGIN}${loc.urlPath}p/${slugHref(e.slug)}/`
     const catUrl = `${loc.urlPath}${e.cat}/`
     const dHreflangs = [
@@ -950,7 +1313,10 @@ for (const loc of LOCALES) {
     const links = [
       `<a href="${e.url}" rel="noopener">${loc.strings.P_GH}</a>`,
       e.npm ? `<a href="https://www.npmjs.com/package/${e.npm}" rel="noopener">${loc.strings.P_NPM}</a>` : '',
-      `<a href="https://github.com/dsh-market/dsh-market" rel="noopener">${loc.strings.P_MARKET} ↗</a>`,
+      `<a href="${marketBase}" rel="noopener">${loc.strings.P_MARKET} ↗</a>`,
+      `<a href="${marketBase}install/" rel="noopener">${loc.strings.P_INSTALL_GUIDE}</a>`,
+      `<a href="${marketBase}guides/permission-labels/" rel="noopener">${loc.strings.P_PERM_GUIDE}</a>`,
+      `<a href="${marketBase}categories/${e.cat}/" rel="noopener">${loc.strings.P_CAT_STATS}</a>`,
     ].filter(Boolean).join('\n      ')
 
     const related = ordered
@@ -1031,8 +1397,59 @@ ${readmeHtml}
     <p class="note"><a href="${rm.htmlUrl}" rel="noopener">${loc.strings.P_README_SRC}</a></p>
   </section>` : ''
 
+    const capRecord = capabilitiesMap[e.url]
+    const distLine = e.npm
+      ? `${esc(loc.strings.P_AUDIT_NPM_VERIFIED)}${e.version ? ` (<code translate="no">v${esc(e.version)}</code>)` : ''}`
+      : e.tarball
+        ? esc(loc.strings.P_AUDIT_TARBALL)
+        : esc(loc.strings.P_AUDIT_GH_ONLY)
+    const capHtml = capRecord === undefined
+      ? esc(loc.strings.P_AUDIT_CAPS_UNSCANNED)
+      : capRecord.capabilities.length === 0
+        ? esc(loc.strings.P_AUDIT_CAPS_NONE)
+        : `<ul class="cap-chips">${capRecord.capabilities.map((cap) => {
+            const meta = CAPABILITY_LABELS[cap]?.[loc.code]
+            const label = meta ? meta.name : cap
+            const tip = meta ? ` title="${esc(meta.desc)}"` : ''
+            return `<li${tip}>${esc(label)}</li>`
+          }).join('')}</ul>`
+    const redlines = (capRecord?.redLines ?? []).filter((r) => !/reads credentials\/secrets AND has network access/i.test(r))
+    const redlinesRow = redlines.length > 0
+      ? `\n      <dt>${esc(loc.strings.P_AUDIT_REDLINES)}</dt>\n      <dd><ul class="audit-redlines">${redlines.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></dd>`
+      : ''
+    const scannedRow = capRecord?.scannedAt
+      ? `\n      <dt>${esc(loc.strings.P_AUDIT_SCANNED_AT)}</dt>\n      <dd>${esc(String(capRecord.scannedAt).slice(0, 10))}</dd>`
+      : ''
+    const distPlain = e.npm
+      ? `${loc.strings.P_AUDIT_NPM_VERIFIED}${e.version ? ` (v${e.version})` : ''}`
+      : e.tarball
+        ? loc.strings.P_AUDIT_TARBALL
+        : loc.strings.P_AUDIT_GH_ONLY
+    const capsPlain = capRecord === undefined
+      ? loc.strings.P_AUDIT_CAPS_UNSCANNED
+      : capRecord.capabilities.length === 0
+        ? loc.strings.P_AUDIT_CAPS_NONE
+        : capRecord.capabilities.map((cap) => CAPABILITY_LABELS[cap]?.[loc.code]?.name ?? cap).join(', ')
+    const shareAuditText = `${e.name} — ${distPlain} | ${loc.strings.P_AUDIT_CAPS}: ${capsPlain} | ${url}`
+    const stackAddHref = `${loc.urlPath}?stack=${encodeURIComponent(e.slug)}&stackOnly=1`
+    const auditSection = `<section class="panel" aria-labelledby="audit-heading">
+    <h2 id="audit-heading">${esc(loc.strings.P_AUDIT)}</h2>
+    <dl class="audit-dl">
+      <dt>${esc(loc.strings.P_AUDIT_SOURCE)}</dt>
+      <dd>${distLine}</dd>
+      <dt>${esc(loc.strings.P_AUDIT_CAPS)}</dt>
+      <dd>${capHtml}</dd>${redlinesRow}${scannedRow}
+    </dl>
+    <div class="audit-actions">
+      <button type="button" data-copy-text="${esc(shareAuditText)}">${esc(loc.strings.P_AUDIT_COPY)}</button>
+      <a href="${stackAddHref}">${esc(loc.strings.P_AUDIT_STACK)}</a>
+    </div>
+    <p class="audit-note">${esc(loc.strings.P_AUDIT_DISCLAIMER)} <a href="${loc.guidesPath}dsh-plugin-security-model/">${esc(loc.strings.NAV_GUIDES)} →</a></p>
+  </section>`
+
     let page = detailMaster
     page = page
+      .replaceAll('__P_AUDIT_SECTION__', () => auditSection)
       .replaceAll('__P_README_SECTION__', () => readmeSection)
       .replaceAll('__P_COMMENTS_SECTION__', () => commentsSection)
       .replaceAll('__LANG__', () => loc.htmlLang)
@@ -1048,15 +1465,19 @@ ${readmeHtml}
         return esc(render(candidates.find((n) => render(n).length <= 65) ?? candidates[candidates.length - 1]))
       })
       .replaceAll('__DESC__', () => esc(metaDesc))
+      .replaceAll('__ROBOTS__', () => (indexable ? '' : '<meta name="robots" content="noindex, follow">\n'))
       .replaceAll('__URL__', () => url)
       .replaceAll('__HREFLANGS__', () => dHreflangs)
       .replaceAll('__OG_IMAGE__', () => ORIGIN + loc.og)
       .replaceAll('__JSONLD__', () => ldSafe(jsonldDetail))
       .replaceAll('__HOME__', () => loc.urlPath)
+      .replaceAll('__GUIDES__', () => loc.guidesPath)
+      .replaceAll('__ABOUT__', () => loc.aboutPath)
       .replaceAll('__PRIVACY__', () => loc.privacyPath)
+      .replaceAll('__TERMS__', () => loc.termsPath)
+      .replaceAll('__CONTACT__', () => loc.contactPath)
       .replaceAll('__LOCALE_LINKS__', () => LOCALES.filter((l) => l.code !== loc.code).map((l) => `<a class="lang-btn" href="${l.urlPath}p/${slugHref(e.slug)}/" hreflang="${l.code}" rel="alternate">${l.label}</a>`).join('\n        '))
       .replaceAll('__CAT_URL__', () => catUrl)
-      .replaceAll(AD_HEAD_TOKEN, () => adHead())
       .replaceAll('__CAT_NAME__', () => loc.categories[e.cat])
       .replaceAll('__P_SHORT__', () => esc(short))
       .replaceAll('__P_H1__', () => h1)
@@ -1156,6 +1577,12 @@ const registry = {
       starsCheckedAt: starsMap[e.url]?.checkedAt ?? null,
       ...e.releaseMetadata,
       downloads: e.downloads,
+      ...(Number.isSafeInteger(downloadsMap[e.url]?.npm) && Number.isSafeInteger(downloadsMap[e.url]?.npmmirror)
+        ? {
+            downloadsNpm: downloadsMap[e.url].npm,
+            downloadsNpmmirror: downloadsMap[e.url].npmmirror,
+          }
+        : {}),
       downloadsStart: downloadsMap[e.url]?.start ?? null,
       downloadsEnd: downloadsMap[e.url]?.end ?? null,
       downloadsCheckedAt: downloadsMap[e.url]?.checkedAt ?? null,
@@ -1167,15 +1594,19 @@ const registry = {
         capabilityRedLines: capabilitiesMap[e.url].redLines,
         capabilityCheckedAt: capabilitiesMap[e.url].scannedAt,
       }),
-      install: e.npm ? `dsh plugin --profile web add ${e.npm}` : (e.cmdTarball ?? e.cmdGit),
+      install: cardCmd(e),
       added: e.added,
       // Optional, author-declared storefront tile; omitted when absent so the
       // payload stays lean and a consumer falls back to the owner avatar.
       ...(iconMap[e.url] === undefined ? {} : { icon: iconMap[e.url] }),
       // Optional, author-maintained (data/screenshots.json); omitted when
       // absent so the payload stays lean. Storefronts fall back to their own
-      // README extraction (dsh-market #61).
-      screenshots: shotsMap[e.url],
+      // README extraction (dsh-market #61). Each URL carries a `v` parameter
+      // derived from the image's ETag so a replaced picture gets a new URL —
+      // without it the resize cache and the visitor's browser both keep serving
+      // the old bytes for a year, because the URL never moved. See
+      // lib/screenshot-bust.mjs.
+      screenshots: versionShots(shotsMap[e.url], verdicts),
     }
   }),
 }
@@ -1222,6 +1653,13 @@ fs.writeFileSync('docs/plugins.json', JSON.stringify(registry, null, 1) + '\n')
 // removes everything else about a plugin.
 {
   const listed = new Set(ordered.map((e) => e.url))
+  const history = updates[HISTORY_CACHE_KEY] ?? {}
+  // Pages limits the whole site to 1 GB. Keep space for the update manifest,
+  // sitemap and artifact metadata as well as the existing catalog pages.
+  const currentBytes = Object.keys(history).length === 0 ? 0
+    : fs.readdirSync('docs', { recursive: true, withFileTypes: true })
+      .reduce((bytes, file) => file.isFile() ? bytes + fs.statSync(`${file.parentPath}/${file.name}`).size : bytes, 0)
+  const { repositories: publishedHistory, publishedBytes, skipped } = publishReleaseHistory(ordered, history, 'docs', 900_000_000 - currentBytes)
   const payload = {
     name: 'awesome-dsh-plugin',
     url: ORIGIN,
@@ -1231,11 +1669,19 @@ fs.writeFileSync('docs/plugins.json', JSON.stringify(registry, null, 1) + '\n')
   }
   for (const [url, entry] of Object.entries(updates)) {
     if (!listed.has(url)) continue
-    payload.updates[url] = entry
+    payload.updates[url] = publishedHistory.has(catalogRepo(url))
+      ? { ...entry, releaseHistory: true }
+      : entry
+    payload.count++
+  }
+  for (const url of [...listed].sort()) {
+    if (payload.updates[url] || !publishedHistory.has(catalogRepo(url))) continue
+    payload.updates[url] = { releaseHistory: true }
     payload.count++
   }
   fs.writeFileSync('docs/updates.json', JSON.stringify(payload) + '\n')
   console.log(`updates.json: ${payload.count} entries, ${(fs.statSync('docs/updates.json').size / 1024).toFixed(0)} KB`)
+  console.log(`release history: ${publishedHistory.size} repository fragments, ${publishedBytes} bytes, ${skipped} over the Pages budget`)
 }
 
 const lastAdded = [...ordered].map((e) => e.added).sort().pop()
@@ -1250,11 +1696,18 @@ const PRIVACY_LASTMOD = (() => {
   const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
   return out || new Date().toISOString().slice(0, 10)
 })()
+const ABOUT_LASTMOD = (() => {
+  const sources = ['site/privacy-template.html', ...LOCALES.map((l) => l.aboutBody)]
+  const out = execSync(`git log -1 --format=%cs -- ${sources.join(' ')}`, { encoding: 'utf8' }).trim()
+  return out || new Date().toISOString().slice(0, 10)
+})()
+const GUIDES_LASTMOD = GUIDES.map((g) => g.updated).sort().pop() || lastAdded
+const FLAGSHIP_CAT_LIST = CAT_IDS.filter((id) => FLAGSHIP_CATS.has(id))
 const alternates = [
   ...LOCALES.map((l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${l.urlPath}"/>`),
   `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}"/>`,
 ].join('\n')
-fs.writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+const coreSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${LOCALES.map((l) => `  <url>
     <loc>${ORIGIN}${l.urlPath}</loc>
@@ -1262,25 +1715,61 @@ ${LOCALES.map((l) => `  <url>
     <changefreq>daily</changefreq>
 ${alternates}
   </url>`).join('\n')}
-${LOCALES.flatMap((l) => CAT_IDS.map((id) => `  <url>
+${LOCALES.map((l) => `  <url>
+    <loc>${ORIGIN}${l.guidesPath}</loc>
+    <lastmod>${GUIDES_LASTMOD}</lastmod>
+    <changefreq>weekly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.guidesPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}"/>`].join('\n')}
+  </url>`).join('\n')}
+${LOCALES.flatMap((l) => GUIDES.map((g) => `  <url>
+    <loc>${ORIGIN}${l.guidesPath}${g.slug}/</loc>
+    <lastmod>${g.updated}</lastmod>
+    <changefreq>monthly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.guidesPath}${g.slug}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].guidesPath}${g.slug}/"/>`].join('\n')}
+  </url>`)).join('\n')}
+${LOCALES.flatMap((l) => FLAGSHIP_CAT_LIST.map((id) => `  <url>
     <loc>${ORIGIN}${l.urlPath}${id}/</loc>
     <lastmod>${lastAdded}</lastmod>
     <changefreq>daily</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.urlPath}${id}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}${id}/"/>`].join('\n')}
   </url>`)).join('\n')}
 ${LOCALES.map((l) => `  <url>
+    <loc>${ORIGIN}${l.aboutPath}</loc>
+    <lastmod>${ABOUT_LASTMOD}</lastmod>
+    <changefreq>yearly</changefreq>
+${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.aboutPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].aboutPath}"/>`].join('\n')}
+  </url>`).join('\n')}
+${LOCALES.map((l) => `  <url>
     <loc>${ORIGIN}${l.privacyPath}</loc>
     <lastmod>${PRIVACY_LASTMOD}</lastmod>
     <changefreq>yearly</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.privacyPath}"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].privacyPath}"/>`].join('\n')}
   </url>`).join('\n')}
-${LOCALES.flatMap((l) => ordered.map((e) => `  <url>
+</urlset>
+`
+const pluginsSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${LOCALES.flatMap((l) => indexableEntries.map((e) => `  <url>
     <loc>${ORIGIN}${l.urlPath}p/${slugHref(e.slug)}/</loc>
     <lastmod>${e.added}</lastmod>
     <changefreq>weekly</changefreq>
 ${[...LOCALES.map((l2) => `      <xhtml:link rel="alternate" hreflang="${l2.code}" href="${ORIGIN}${l2.urlPath}p/${slugHref(e.slug)}/"/>`), `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${LOCALES[0].urlPath}p/${slugHref(e.slug)}/"/>`].join('\n')}
   </url>`)).join('\n')}
 </urlset>
+`
+fs.writeFileSync('docs/sitemap-core.xml', coreSitemapXml)
+fs.writeFileSync('docs/sitemap-plugins.xml', pluginsSitemapXml)
+fs.writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${ORIGIN}/sitemap-core.xml</loc>
+    <lastmod>${lastAdded}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>${ORIGIN}/sitemap-plugins.xml</loc>
+    <lastmod>${lastAdded}</lastmod>
+  </sitemap>
+</sitemapindex>
 `)
 
 // shields.io endpoint badge — the READMEs embed this instead of a hand-written
@@ -1293,4 +1782,4 @@ fs.writeFileSync('docs/count.json', JSON.stringify({
   schemaVersion: 1, label: 'plugins', message: String(N), color: 'c0392b', cacheSeconds: 300,
 }) + '\n')
 
-console.log(`site built: ${N} rows × ${LOCALES.length} locales + sitemap + count badge`)
+console.log(`site built: ${N} rows (${indexableEntries.length} indexable in sitemap) × ${LOCALES.length} locales + sitemap + count badge`)

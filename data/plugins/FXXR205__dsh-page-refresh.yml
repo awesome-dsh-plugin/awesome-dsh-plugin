@@ -1,0 +1,6 @@
+url: https://github.com/FXXR205/dsh-page-refresh
+name: FXXR205/dsh-page-refresh
+category: ui
+description:
+  en: 'Adds four quick "refresh page" entry points (shortcut, header button, more actions menu, and body right-click) to the DSH Web conversation page, reloading it without restarting DSH and restoring the conversation scroll position.'
+  zh: '给 DSH Web 对话页加四个「刷新页面」入口（快捷键、头部按钮、更多操作菜单、正文右键），不重启 DSH 即可重载页面并恢复对话滚动位置。'

@@ -1,0 +1,8 @@
+url: https://github.com/TNJ2026/dsh-plugin-vc
+name: TNJ2026/dsh-plugin-vc
+category: voice
+description:
+  en: 'Reads assistant replies and selected text aloud and adds real-time voice conversations to DeepSeek Harness. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 提供助手回复朗读、选区朗读和实时语音对话。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/TNJ2026/dsh-plugin-vc/main/assets/marketplace-icon.png
+tarball: https://github.com/TNJ2026/dsh-plugin-vc/releases/latest/download/dsh-plugin-vc.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-clickhouse-doctor
+name: MeliodasYa/dsh-clickhouse-doctor
+category: dev
+description:
+  en: 'Zero-token ClickHouse OLAP auditor flagging interpolated query() SQLi, heavy ALTER TABLE UPDATE/DELETE mutations, unbounded columnar SELECT * scans, unpruned FINAL reads without WHERE, and MergeTree tables lacking ORDER BY/TTL, with a hardened DDL generator.'
+  zh: '零 Token ClickHouse OLAP 建表与查询诊断器：揪出拼接查询字符串 SQL 注入、高频执行高开销 ALTER TABLE UPDATE/DELETE 异步变更、宽表裸查 SELECT * 拖垮 I/O、无过滤条件滥用 FINAL 全扫及 MergeTree 缺 ORDER BY/TTL。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-clickhouse-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-clickhouse-doctor/releases/download/v0.1.0/dsh-clickhouse-doctor-0.1.0.tgz

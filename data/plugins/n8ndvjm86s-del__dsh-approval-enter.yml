@@ -1,0 +1,7 @@
+url: https://github.com/n8ndvjm86s-del/dsh-approval-enter
+name: n8ndvjm86s-del/dsh-approval-enter
+category: ui
+description:
+  en: Pressing Enter on an approval prompt chooses Allow once even when the approval card has no focus.
+  zh: 在审批询问中直接按 Enter 即选择「允许一次」，即使焦点不在审批卡片上。
+icon: https://raw.githubusercontent.com/n8ndvjm86s-del/dsh-approval-enter/main/assets/icon-180.png

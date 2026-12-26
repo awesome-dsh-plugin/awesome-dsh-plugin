@@ -1,0 +1,6 @@
+url: https://github.com/sinogate-admin/dsh-plugin-shenkongdu
+name: sinogate-admin/dsh-plugin-shenkongdu
+category: model
+description:
+  en: Adds a Shenkongdu provider for Chinese LLMs, plus tools to list models, generate images, and compare models.
+  zh: 为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。

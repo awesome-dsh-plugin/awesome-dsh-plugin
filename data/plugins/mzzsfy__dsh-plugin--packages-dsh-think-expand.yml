@@ -2,6 +2,6 @@ url: https://github.com/mzzsfy/dsh-plugin/tree/main/packages/dsh-think-expand
 name: mzzsfy/dsh-plugin#dsh-think-expand
 category: ui
 description:
-  en: 'Auto-expands streaming thinking: always keeps the latest thinking block expanded, manual actions take priority, only the last block expands when opening a session, and nothing remains after uninstall.'
-  zh: '流式思考自动展开：始终显示最新一条思考，手动操作优先，打开会话仅展开最后一条，卸载无残留。'
+  en: 'Auto-expands streaming thinking: always keeps the latest thinking row expanded while streaming; an optional expand mode adds a separate tool-row state machine that auto-expands the latest tool call or command card. The two state machines do not take over each other, manual actions always win, at most one plugin-expanded row is kept per machine, and uninstalling leaves nothing behind.'
+  zh: '流式思考自动展开:流式输出时始终展开最新一条思考行;可选「展开全部消息」模式追加一条独立的工具行展开机,自动展开最新一条工具调用或命令卡。思考与工具两台状态机互不接管,手动操作优先,各自最多保留一条由插件展开的行,卸载无残留。'
 icon: https://raw.githubusercontent.com/mzzsfy/dsh-plugin/main/assets/icons/png/dsh-think-expand.png

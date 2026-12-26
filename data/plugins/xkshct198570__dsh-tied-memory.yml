@@ -1,0 +1,7 @@
+url: https://github.com/xkshct198570/dsh-tied-memory
+name: xkshct198570/dsh-tied-memory
+category: memory
+description:
+  en: 'DSH Tied Memory (Whale Memory): local long-term memory and rule source for DeepSeek Harness. SQLite recall injection (keyword + optional semantic), write auditing, six-tab panel, and rules kept in a local git Markdown repository with proposals, plan/apply, tombstone numbering and a health check. Offline by default; semantic recall off by default. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 'DSH Tied Memory（鲸忆记忆中枢）：DeepSeek Harness 的本地长期记忆与规则真源：SQLite 召回注入（关键词 + 可选语义）、写入审计、六页签面板；规则以本地 git Markdown 仓为真源，带提案/plan/apply、墓碑编号与健康检查。默认不联网、语义召回默认关。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+tarball: https://github.com/xkshct198570/dsh-tied-memory/releases/latest/download/dsh-whale-memory.tgz

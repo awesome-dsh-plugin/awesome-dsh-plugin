@@ -1,0 +1,7 @@
+url: https://github.com/AI4Alpha/ai2e/tree/develop/plugins/ai2e
+name: AI4Alpha/ai2e
+category: model
+tarball: https://github.com/AI4Alpha/ai2e/releases/download/v0.1.9/ai2e-0.1.9.tgz
+description:
+  en: 'Sign in to the AI2E API gateway (https://ai2e.ai4a.dev, free trial) with an AI4A account instead of pasting keys: create an API key on the AI2E account page and the plugin adds it as a model route with its model catalog, so Claude, GPT/Codex and Gemini models are ready to pick; balance, plan usage and top-up share one page, and the composer shows the balance. The ai2e bundle also includes an agent action review gate, Linear issue delegation, architecture maps, agent skills, image size limits, prompt rewriting and environment transfer, each switchable in the plugin details. Supports DSH 0.2.1-rc.4 to 0.3.x.'
+  zh: '用 AI4A 账号登录 AI2E 中转站（https://ai2e.ai4a.dev，可免费试用），不用手动粘贴密钥：在「AI2E 账户」页创建 API 密钥，插件自动写入模型线路并同步模型目录，Claude、GPT/Codex、Gemini 模型直接可选；余额、套餐用量与充值放在同一个页面，输入框下方显示余额。插件集还包含 Agent 操作审核、Linear issue 委托、架构图、Agent 技能、图片尺寸上限、提示词改写与环境迁移，可在插件详情里逐个开关。支持 DSH 0.2.1-rc.4 到 0.3.x。'

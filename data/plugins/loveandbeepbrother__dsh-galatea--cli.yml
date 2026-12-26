@@ -1,0 +1,6 @@
+url: https://github.com/loveandbeepbrother/dsh-galatea/tree/main/cli
+name: loveandbeepbrother/dsh-galatea#cli
+category: model
+description:
+  en: 'Run DSH sessions through Google''s Antigravity CLI (agy). Pick an agy entry in the model menu and each turn runs in a fresh agy process, with Galatea''s context, memory and tools still in effect; the Gemini API key stays in DSH and reaches the model through a local forwarder. Requires the Galatea framework.'
+  zh: '经 Google 的 Antigravity CLI（agy）跑 DSH 会话。在模型菜单里选 agy 的条目，每一轮起一个 agy 进程跑完就退出，Galatea 的上下文、记忆和工具照常起作用；Gemini API key 只留在 DSH 里，经本机转发发给模型。需要先装 Galatea 框架。'

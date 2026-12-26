@@ -1,0 +1,7 @@
+url: https://github.com/TaoLe-si/dsh-perf-guard
+name: TaoLe-si/dsh-perf-guard
+category: ui
+description:
+  en: 'Reduces rendering work in long DSH conversations, preserves native scrolling, and adds bounded retries and local diagnostics. Note: registers HTTP routes with auth: ''anonymous'' (bypassing DSH route admission).'
+  zh: '减少 DSH 长会话的渲染开销，保留原生滚动，并提供有上限的重试和本地诊断。注：注册了 auth: ''anonymous'' 的匿名 HTTP 路由（绕过 DSH 路由准入）。'
+tarball: https://github.com/TaoLe-si/dsh-perf-guard/releases/download/v1.12.1/dsh-perf-guard-1.12.1.tgz

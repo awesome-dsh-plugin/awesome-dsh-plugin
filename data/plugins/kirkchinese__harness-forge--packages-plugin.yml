@@ -1,0 +1,7 @@
+url: https://github.com/kirkchinese/harness-forge/tree/main/packages/plugin
+name: kirkchinese/harness-forge#plugin
+category: dev
+icon: https://raw.githubusercontent.com/kirkchinese/harness-forge/main/docs/assets/logo.png
+description:
+  en: "Install it and the entire plugin ecosystem of Claude Code, Codex and OpenCode opens up to you: what you already have moves in with one click, what's in their marketplaces installs directly without the original tools, and what DSH can't handle goes to DSH's built-in creation mode, which writes the adapter and verifies it."
+  zh: 装上它，Claude Code、Codex、OpenCode 的整个插件生态都将为你敞开：已经装着的，一键搬进来；市场里的，不装原工具也能直接装；接不住的，交给 DSH 自带的创造模式，写好适配器、自己验证。

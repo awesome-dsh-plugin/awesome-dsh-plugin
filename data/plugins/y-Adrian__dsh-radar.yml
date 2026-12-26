@@ -1,0 +1,7 @@
+url: https://github.com/y-Adrian/dsh-radar
+name: y-Adrian/dsh-radar
+category: session
+description:
+  en: 'Right-sidebar dispatch board for every session: queues running, waiting and finished conversations by priority, shows per-session summaries and an outline index, and lets you approve pending requests and answer questions in place.'
+  zh: 右侧栏的跨会话调度台：按优先级为运行中/待处理/已完成的会话排队，展示每条会话的摘要与提纲索引，并可就地批准待处理请求、回答会话中的提问。
+icon: https://raw.githubusercontent.com/y-Adrian/dsh-radar/main/assets/icon-180.png

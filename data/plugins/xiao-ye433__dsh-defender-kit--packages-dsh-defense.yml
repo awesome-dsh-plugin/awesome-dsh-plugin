@@ -1,0 +1,6 @@
+url: https://github.com/xiao-ye433/dsh-defender-kit/tree/main/packages/dsh-defense
+name: xiao-ye433/dsh-defender-kit#dsh-defense
+category: security
+description:
+  en: Audits the workspace for leftover temporary or debug files and still-running commands, and holds a risky tool call for a self-review with a one-time pass before it runs.
+  zh: 审计工作区里的遗留临时/调试文件和仍在执行的命令，并在高风险工具调用执行前打回一次、要求自检后凭一次性通行证放行。

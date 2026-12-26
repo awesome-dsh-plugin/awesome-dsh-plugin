@@ -1,0 +1,6 @@
+url: https://github.com/yujiashancheshen/dsh-runstat
+name: yujiashancheshen/dsh-runstat
+category: dev
+description:
+  en: Adds a live status capsule under the composer that shows the agent's current phase, a one-line summary of each tool call and a model/tool/approval timing breakdown, then hands the run log to the current model for a retrospective with concrete improvement suggestions.
+  zh: 在输入框下方用胶囊实时显示 Agent 的阶段、每次工具调用的一句话摘要和模型/工具/审批耗时分解；任务结束后把执行日志交给当前模型，生成带具体改法的复盘建议。

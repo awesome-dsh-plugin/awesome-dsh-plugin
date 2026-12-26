@@ -1,0 +1,7 @@
+url: https://github.com/Krishnna2725/dsh-notes-panel
+name: Krishnna2725/dsh-notes-panel
+category: ui
+description:
+  en: 'Right-sidebar Markdown notebook with rich-text editing, tables, Mermaid diagrams and inline image annotation, plus tags, trash, and on-demand AI tools that read or edit notes in the shared default-workspace notes folder.'
+  zh: '右侧栏 Markdown 笔记：富文本编辑、表格、Mermaid 图表与图片标注，支持标签、回收站，并提供按需读写默认工作区共享笔记的 AI 工具。'
+icon: https://raw.githubusercontent.com/Krishnna2725/dsh-notes-panel/main/icon.png

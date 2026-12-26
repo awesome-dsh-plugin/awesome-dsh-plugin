@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-log-redactor
+name: MeliodasYa/dsh-log-redactor
+category: security
+description:
+  en: 'Zero-token log credential/PII leak and empty JSON.stringify(Error) bug scanner with a recursive key-redacting and stack-preserving logger generator for JS/TS and Python.'
+  zh: '零 Token 日志脱敏与异常可观测性守卫：排查密码/令牌/PII 明文打日志、整包转储请求头及 JSON.stringify(err) 静默变成空对象，并生成递归脱敏日志器。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-log-redactor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-log-redactor/releases/download/v0.1.0/dsh-log-redactor-0.1.0.tgz

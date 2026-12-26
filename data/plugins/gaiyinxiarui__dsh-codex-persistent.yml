@@ -1,0 +1,6 @@
+url: https://github.com/gaiyinxiarui/dsh-codex-persistent
+name: gaiyinxiarui/dsh-codex-persistent
+category: workflow
+description:
+  en: 'Adds a Codex-style mode with full file access, a persistent operating protocol, automatic goal runs with a wall-clock budget, a context guard, and a 3D art-direction playbook.'
+  zh: '新增 Codex 风格模式：完全文件访问、持续作业协议、带墙钟预算的自动目标运行、上下文守卫，以及 3D 美术指导。'

@@ -1,0 +1,6 @@
+url: https://github.com/WU079/whalebridge
+name: WU079/whalebridge
+category: workflow
+description:
+  en: 'Local-first multi-agent workbench for DeepSeek Harness: starts a loopback web console and registers 15 MCP tools so DSH, Codex and Antigravity share projects, tasks, inbox, channels, progress, peer review and optional @wake; dispatch, cancellation and final acceptance stay user-only.'
+  zh: 'DSH 本地多 Agent 协作工作台：启动本机回环网页控制台并注册 15 个 MCP 工具，让 DSH、Codex、Antigravity 共用项目、任务、收件箱、频道、进度、同行评审与可选 @ 唤醒；派活、撤回和最终验收只由用户操作。'

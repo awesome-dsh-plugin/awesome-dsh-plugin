@@ -1,0 +1,6 @@
+url: https://github.com/xuanyuanchumo/dsh-plugin-git-dev-kb
+name: xuanyuanchumo/dsh-plugin-git-dev-kb
+category: git
+description:
+  en: 'Offline Git and GitHub workflow knowledge base for DSH: rules whose basis is marked as official guidance, engineering practice, or both, plus read-only checks, repository audit, templates, and an optional commit gate.'
+  zh: 'DSH 的离线 Git/GitHub 工程规范知识库：规则逐条标注官方规范、工程实践或两者结合，并提供只读校验、整仓审计、模板与可选提交门禁。'

@@ -1,0 +1,7 @@
+url: https://github.com/fangqiuci/dsh-feiyu-call-tools
+name: fangqiuci/dsh-feiyu-call-tools
+category: voice
+tarball: https://github.com/fangqiuci/dsh-feiyu-call-tools/releases/download/v0.3.0/dsh-feiyu-call-tools-0.3.0.tgz
+description:
+  en: 'Adds local MCP tools to inspect and control a running Feiyu QQ video-call bridge: check call status, speak, hang up, look at the call or shared screen, switch the appearance and toggle auto-answer.'
+  zh: '大肥鱼 QQ 视频通话的 DSH 侧工具：查看通话状态、让鱼说话或挂断、查看通话窗口与共享屏幕、切换造型和开关自动接听；需要本机运行 call-bridge 运行时。'

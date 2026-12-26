@@ -1,0 +1,6 @@
+url: https://github.com/shskyc/dsh-token-unit-zh
+name: shskyc/dsh-token-unit-zh
+category: ui
+description:
+  en: Rewrites the unit in DSH's native token-usage pill to 亿 or 百万 while keeping the click-to-open dialog intact.
+  zh: 把原生 token 用量读数的单位换成亿或百万，点击弹框与缓存命中率保持不变。

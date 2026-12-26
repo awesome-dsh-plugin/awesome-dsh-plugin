@@ -1,0 +1,6 @@
+url: https://github.com/yfwu2020/dsh-gpt-web
+name: yfwu2020/dsh-gpt-web
+category: ui
+description:
+  en: Desktop only. Embeds ChatGPT web (chatgpt.com) in DSH as a right-sidebar tab, a main-area panel and a floating window; page links open in the DSH browser, and images generated in the page can be dragged into the chat as attachments.
+  zh: 仅 Desktop。把 ChatGPT 网页版（chatgpt.com）内嵌进 DSH：右侧栏标签页、主区面板、独立浮窗三种入口；网页链接开在 DSH 浏览器内，页面里生成的图片可直接拖进会话作为附件。

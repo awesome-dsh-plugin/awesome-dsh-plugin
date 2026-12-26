@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-ledger
+name: lingda-ai/dsh-plugin-ledger
+category: usage
+description:
+  en: Per-session and per-turn cost ledger in the right sidebar with tokens, spend and cache-hit rate, an optional budget guard, and a ledger_query tool the agent can call itself.
+  zh: 右侧栏会话成本账本，按轮显示 token、费用与缓存命中率，带可选预算守卫，并提供 agent 可自行调用的 ledger_query 工具。

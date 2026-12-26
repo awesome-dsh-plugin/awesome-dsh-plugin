@@ -1,0 +1,8 @@
+url: https://github.com/w3170700600-lang/dsh-workspace-move
+name: w3170700600-lang/dsh-workspace-move
+category: session
+description:
+  en: Move a conversation to another workspace from its sidebar menu while preserving its full history; workspace files stay in place. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在侧栏会话菜单中把对话迁移到另一个工作区，保留完整历史；工作区文件留在原处。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/w3170700600-lang/dsh-workspace-move/main/assets/icon-180.png
+tarball: https://github.com/w3170700600-lang/dsh-workspace-move/releases/latest/download/dsh-workspace-move.tgz

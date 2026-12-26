@@ -1,0 +1,6 @@
+url: https://github.com/chick-soups/dsh-unreal-mcp
+name: chick-soups/dsh-unreal-mcp
+category: tools
+description:
+  en: 'Connects a local Unreal Engine editor''s built-in MCP service to DSH, exposing the editor, blueprint, sequencer and Python toolsets as mcp__unreal-mcp__* tools. Note: registers HTTP routes without DSH route admission.'
+  zh: 将本地虚幻引擎编辑器内置的 MCP 服务接入 DSH，把编辑器、蓝图、Sequencer 与 Python 工具集暴露为 mcp__unreal-mcp__* 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

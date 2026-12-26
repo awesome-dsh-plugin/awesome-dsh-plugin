@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-dmarc-doctor
+name: MeliodasYa/dsh-dmarc-doctor
+category: security
+description:
+  en: 'Zero-token email authentication auditor flagging permissive SPF +all rules, >10 SPF DNS lookups, DMARC p=none/pct<100 policies, insecure SMTP TLS or missing DKIM, and weak/test DKIM records, with an RFC-compliant SPF and DMARC DNS record generator.'
+  zh: '零 Token 邮件防伪造与传输安全审计器：揪出允许全网冒名发信的 SPF +all、超过 RFC 7208 10 次查询上限的 SPF 失效配置、仅观察不拦截的 DMARC p=none/pct<100、SMTP 关闭 TLS 校验与测试模式 DKIM，并生成严格 DNS 记录。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dmarc-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-dmarc-doctor/releases/download/v0.1.0/dsh-dmarc-doctor-0.1.0.tgz

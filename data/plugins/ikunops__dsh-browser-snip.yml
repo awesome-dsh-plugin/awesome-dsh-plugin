@@ -1,0 +1,6 @@
+url: https://github.com/ikunops/dsh-browser-snip
+name: ikunops/dsh-browser-snip
+category: browser
+description:
+  en: 'Screenshot and annotate the right-sidebar browser page: capture the visible page, select a region, draw boxes, ellipses, arrows, lines, freehand, text and mosaic, then copy, save or insert the PNG into the DSH composer.'
+  zh: '右侧栏浏览器网页截图与标注：截取当前可见页面，框选区域后用方框、椭圆、箭头、直线、手写、文字和马赛克标注，再把 PNG 复制、保存或插入 DSH 对话输入框。'

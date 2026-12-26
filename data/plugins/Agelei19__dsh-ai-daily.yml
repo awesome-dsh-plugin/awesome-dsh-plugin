@@ -1,0 +1,8 @@
+url: https://github.com/Agelei19/dsh-ai-daily
+name: Agelei19/dsh-ai-daily
+category: ui
+icon: https://raw.githubusercontent.com/Agelei19/dsh-ai-daily/main/docs/icon-180.png
+tarball: https://github.com/Agelei19/dsh-ai-daily/releases/download/v2.0.0/dsh-ai-daily-2.0.0.tgz
+description:
+  en: 'AI 日报 in the DSH sidebar, generated fresh every day: the plugin searches the web on its own, dedupes and ranks what it finds, writes a dated briefing into your local profile, and refreshes it a few times a day. An 8-topic focus radar boosts or mutes subjects, and the "For you" ranking follows the session titles, prompts and web search terms of your last 14 days, read locally and never uploaded. Search, an unread-only filter and saved reading progress are included; bundled sample data fills the panel before the first generation finishes.'
+  zh: '把 AI 日报搬进 DSH 侧边栏，并且每天自己生成：插件主动搜索网页、去重排序，把当日简报写进本机缓存，一天里还会自动更新几次。关注雷达覆盖 8 个主题，可置顶或忽略；「为你优先」会参考你近 14 天的会话与网络搜索调整排序，全部在本机读取、不会上传。支持搜索、只看未读和阅读进度保存，首次打开先用内置示例数据填满面板。'

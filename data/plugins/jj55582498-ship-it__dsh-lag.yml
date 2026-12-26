@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-lag
+name: jj55582498-ship-it/dsh-lag
+category: fun
+description:
+  en: 'Releases the reply in bursts of 1, 2, 4, 8 characters and fakes three network-reconnect warnings between bursts.'
+  zh: '按 1、2、4、8 个字翻倍吐字，每吐一口就假装断网重连三次，纯靠前端演技拖时间。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-lag/main/assets/icon-180.png

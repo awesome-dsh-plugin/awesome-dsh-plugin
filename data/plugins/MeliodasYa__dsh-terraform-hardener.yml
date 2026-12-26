@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-terraform-hardener
+name: MeliodasYa/dsh-terraform-hardener
+category: security
+description:
+  en: 'Zero-token Terraform and HCL security auditor flagging 0.0.0.0/0 admin/database ingress rules, IAM wildcard privileges, public S3/RDS exposure, unencrypted storage, and hardcoded secrets or non-sensitive secret variables, with a hardened .tf module generator.'
+  zh: '零 Token Terraform / HCL 云基础设施安全审计器：揪出向 0.0.0.0/0 暴露 22/3389/3306/5432 端口的安全组、IAM 通配 * 权限、公开读 S3 存储桶与公网暴露数据库、未开启静态加密以及硬编码密钥或缺少 sensitive=true 的变量，并生成安全加固模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-terraform-hardener/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-terraform-hardener/releases/download/v0.1.0/dsh-terraform-hardener-0.1.0.tgz

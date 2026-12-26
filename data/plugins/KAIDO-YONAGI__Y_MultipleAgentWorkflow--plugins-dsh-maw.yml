@@ -1,0 +1,7 @@
+url: https://github.com/KAIDO-YONAGI/Y_MultipleAgentWorkflow/tree/main/plugins/dsh-maw
+name: KAIDO-YONAGI/Y_MultipleAgentWorkflow#dsh-maw
+category: workflow
+description:
+  en: 'Coordinates multi-session edits on one DSH host with per-file leases, fair waiting, task handoff, isolated Git worktrees and per-turn cleanup, and ships the multiple-agent-workflow-config skill.'
+  zh: '在一个 DSH 主机上协调多会话编辑：按文件排队租约、公平等待、任务转交、Git 工作树独立交付与每轮收尾，并内置 multiple-agent-workflow-config 技能。'
+icon: https://raw.githubusercontent.com/KAIDO-YONAGI/Y_MultipleAgentWorkflow/main/plugins/dsh-maw/assets/icon-180.png

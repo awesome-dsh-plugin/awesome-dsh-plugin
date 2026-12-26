@@ -1,0 +1,7 @@
+url: https://github.com/mowtech-ex/dsh-bookmark-library
+name: mowtech-ex/dsh-bookmark-library
+category: tools
+description:
+  en: Turn browser bookmarks into a searchable, clustered knowledge library in DSH, with writing-time recall and an agent tool.
+  zh: 把浏览器收藏夹变成可检索、可聚类的知识库，写作时自动召回旧链接，并提供 Agent 检索工具。
+icon: https://raw.githubusercontent.com/mowtech-ex/dsh-bookmark-library/main/assets/icon-180.png

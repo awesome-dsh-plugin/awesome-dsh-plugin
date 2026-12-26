@@ -1,0 +1,7 @@
+url: https://github.com/write31bug/dsh-token-usage-board
+name: write31bug/dsh-token-usage-board
+category: usage
+description:
+  en: 'Token usage dashboard for DSH: cached vs uncached tokens, CNY cost estimate, heatmap, per-account/per-model breakdown, all local.'
+  zh: 'DSH 的 Token 用量看板：缓存/非缓存拆分、人民币费用估算、热力图与按账号/按模型统计，全部本地读取。'
+icon: https://raw.githubusercontent.com/write31bug/dsh-token-usage-board/master/assets/icon-180.png

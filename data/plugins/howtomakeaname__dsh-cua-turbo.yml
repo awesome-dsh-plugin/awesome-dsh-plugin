@@ -1,0 +1,6 @@
+url: https://github.com/howtomakeaname/dsh-cua-turbo
+name: howtomakeaname/dsh-cua-turbo
+category: tools
+description:
+  en: A macOS computer-use plugin for DeepSeek Harness that validates commands streamed from model output, batches window input actions, and gates protected steps behind approval.
+  zh: DeepSeek Harness 的 macOS 电脑操控插件：在模型输出命令时流式校验，批量执行窗口输入操作，并为受保护步骤设置审批关口。

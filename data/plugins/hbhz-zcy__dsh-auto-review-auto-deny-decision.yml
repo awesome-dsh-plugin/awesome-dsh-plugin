@@ -1,0 +1,7 @@
+url: https://github.com/hbhz-zcy/dsh-auto-review-auto-deny-decision
+name: hbhz-zcy/dsh-auto-review-auto-deny-decision
+category: security
+icon: https://raw.githubusercontent.com/hbhz-zcy/dsh-auto-review-auto-deny-decision/main/assets/icon-180.png
+description:
+  en: Denies unanswered permission requests after a timeout, settles unanswered user questions with a conservative answer, and withdraws their pending cards.
+  zh: 未回应的权限申请超时后默认拒绝，未回应的用户提问给出保守回答，并撤销待决卡片。

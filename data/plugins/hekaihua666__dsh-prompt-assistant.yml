@@ -1,0 +1,8 @@
+url: https://github.com/hekaihua666/dsh-prompt-assistant
+name: hekaihua666/dsh-prompt-assistant
+category: ui
+description:
+  en: 'Composer autocomplete for DeepSeek Harness: after each assistant reply it predicts the next prompt as ghost text (Tab or Ctrl+Right accepts all, Right accepts word by word, Down/Up switch candidates, Esc dismisses); while typing it matches recent user messages from the current session, and after a pause it can optionally continue the draft. Providers and models come from the current Harness configuration. Model-backed suggestions send recent Q&A fragments or the unsent draft to that provider and may incur charges; history matching is local.'
+  zh: 'DeepSeek Harness 输入框补全插件：助手回复结束后预测下一句（Tab 或 Ctrl+→ 整句采纳、→ 逐词采纳、↓/↑ 换一条回看、Esc 忽略）；输入时按当前会话历史做前缀匹配；停顿后可选让模型续写草稿。提供方和模型从当前 Harness 配置读取。整句预测、换一条和停顿续写会把近期问答或未发送草稿发给模型提供方，可能产生费用；历史匹配在本地完成。'
+tarball: https://github.com/hekaihua666/dsh-prompt-assistant/releases/latest/download/dsh-prompt-assistant.tgz
+icon: https://raw.githubusercontent.com/hekaihua666/dsh-prompt-assistant/main/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/YangZhouDL/dsh-video-compress
+name: YangZhouDL/dsh-video-compress
+category: skill
+description:
+  en: Compress videos in place with a four-step workflow and bundled FFmpeg; proposes quality tiers, re-encodes with HEVC, verifies every file, and produces before/after comparison images.
+  zh: 原地压缩视频目录：先给出多档方案与体积预估，再并行重压、逐文件校验并生成前后对比图，插件自带 FFmpeg。

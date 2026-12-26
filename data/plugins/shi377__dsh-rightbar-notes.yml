@@ -1,0 +1,6 @@
+url: https://github.com/shi377/dsh-rightbar-notes
+name: shi377/dsh-rightbar-notes
+category: tools
+description:
+  en: A notes panel for the DSH right sidebar in the web GUI and DSH Desktop — one scratchpad per session saved as you type, export to a txt file plus the clipboard, import by pasting, and a two-tap clear.
+  zh: 给 DSH 网页版与 DSH Desktop 的右侧栏便签：每个会话一份草稿，输入即保存，可导出为 txt 并复制到剪贴板，也可粘贴导入，清空需连点两次。

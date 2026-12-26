@@ -1,0 +1,6 @@
+url: https://github.com/Dawncoral/wallaby-memory/tree/main/extras/memory-cli/npm
+name: Dawncoral/wallaby-memory#npm
+category: memory
+description:
+  en: 'Plain-Markdown project memory: 482/500 (96.4%) on LongMemEval-S with Claude Opus 5.5 as the reader, and a single command configures any of 13 agent clients. Run npx wallaby-memory init once. Your agents then work inside the repo with no database, and each write through its CLI or MCP server logs which agent made it. Splits human/AI reading (MEMORY.md/NOW.md for agents, INDEX.md for you), splits logs and project domains (rollbackable), flags code to reuse via CAPABILITIES.md/route, and ships a 10-tool MCP server plus 10 offline clutter/drift checks and 2 reconcile checks.'
+  zh: 'LongMemEval-S 达 482/500（96.4%，作答模型 Claude Opus 5.5）的纯 Markdown 项目记忆：人机分读（INDEX.md 一行定位文档），npx wallaby-memory init 一键适配 13 款 Agent，进项目文件夹就能用，不用装数据库，服务本身也不调用任何模型。支持按月分卷与按项目域拆分（可回滚）、记录每次经命令行或 MCP 写入的是哪个 Agent 并防 ID 冲突；CAPABILITIES.md 配 route 改前提示复用、少让 AI 重复造轮子；自带 10 工具 MCP 服务、health_check.py 10 项体检（保持项目区整洁）与 reconcile.py 2 项对账，AI 用 memory_propose 提的新事实先进 PROPOSALS.md，等你批准。'

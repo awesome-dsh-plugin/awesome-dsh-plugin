@@ -1,0 +1,7 @@
+url: https://github.com/yzhhhzy-ops/dsh-go
+name: yzhhhzy-ops/dsh-go
+category: fun
+tarball: https://github.com/yzhhhzy-ops/dsh-go/releases/download/v0.1.2/dsh-go-0.1.2.tgz
+description:
+  en: 'Play Go or Gomoku on a sidebar board against the KataGo engine or a human, with move hints, undo, scored finish, and review of the worst moves; the engine is downloaded separately.'
+  zh: '在侧边栏棋盘上下围棋或五子棋，可以和 KataGo 引擎下也可以和人对下，带猜先、着点提示、悔棋、收局数子和复盘挑掉分最狠的几手；KataGo 引擎照 README 自己下载。'

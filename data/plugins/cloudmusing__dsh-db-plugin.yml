@@ -1,0 +1,6 @@
+url: https://github.com/cloudmusing/dsh-db-plugin
+name: cloudmusing/dsh-db-plugin
+category: tools
+description:
+  en: 'Multi-database SQL workbench for DeepSeek Harness with 12 engine entries (SQL Server, Azure SQL, MySQL, MariaDB, TiDB, OceanBase, PostgreSQL, KingbaseES, SQLite, ClickHouse, Oracle, Trino): connection profiles, object tree, catalog-aware editor completion, result grid, execution plans, and read-only db_query plus approval-gated db_execute tools for agents.'
+  zh: '面向 DeepSeek Harness 的多数据库 SQL 工作台，12 个引擎入口（SQL Server、Azure SQL、MySQL、MariaDB、TiDB、OceanBase、PostgreSQL、KingbaseES、SQLite、ClickHouse、Oracle、Trino）：连接配置、对象树、目录感知补全编辑器、结果网格、执行计划，以及只读 db_query 与需审批的 db_execute 两类 Agent 工具。'

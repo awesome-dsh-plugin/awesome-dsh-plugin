@@ -1,0 +1,6 @@
+url: https://github.com/undsh/dsh-unified-model
+name: undsh/dsh-unified-model
+category: model
+description:
+  en: Choose a model first, then select a provider and adjust reasoning effort with a slider.
+  zh: 先选模型，再选渠道，并可通过滑块调整思考强度。

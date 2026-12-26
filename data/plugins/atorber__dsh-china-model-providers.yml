@@ -1,0 +1,6 @@
+url: https://github.com/atorber/dsh-china-model-providers
+name: atorber/dsh-china-model-providers
+category: model
+description:
+  en: 'Settings directory for adding 15 Chinese LLM providers (DashScope, Volcengine Ark, Baidu Qianfan, Tencent TokenHub, Zhipu, Kimi, DeepSeek, MiniMax, StepFun, SiliconFlow, Gongji, Qiniu, China Telecom Cloud, China Mobile Cloud, and Ciyuan) plus custom OpenAI-compatible endpoints as standard llm-pi-ai profiles in Settings -> Models. Supports multiple accounts per vendor, plan/protocol presets, live model discovery, per-model parameter editing, and temporarily disabling a provider while preserving its config and API key reference; requires DSH ^0.2.3-alpha.3.'
+  zh: '在设置页提供 15 家中国大模型服务商（阿里云百炼、火山方舟、百度千帆、腾讯云 TokenHub、智谱、Kimi、DeepSeek、MiniMax、阶跃星辰、硅基流动、共绩算力、七牛云、天翼云、移动云、词元所）及自定义 OpenAI 兼容入口的接入目录，直接写入标准 llm-pi-ai 提供商配置与派生密钥。支持同厂商多账号、套餐与协议预设、在线拉取模型、模型参数编辑及保留配置与密钥引用的停用/启用切换；需要 DSH ^0.2.3-alpha.3。'

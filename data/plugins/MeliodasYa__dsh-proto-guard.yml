@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-proto-guard
+name: MeliodasYa/dsh-proto-guard
+category: security
+description:
+  en: 'Zero-token JavaScript/TypeScript prototype pollution auditor flagging unguarded recursive merge loops, user-controlled obj[req.body.key] paths, lodash merge/set/defaultsDeep on request data, qs allowPrototypes:true, and plain {} dictionaries, with a safeDeepMerge/safeSet generator.'
+  zh: '零 Token JavaScript/TypeScript 原型链污染审计器：揪出未屏蔽 __proto__/constructor 的递归合并与拷贝循环、obj[req.body.key] 用户可控属性路径、对请求数据调用 lodash merge/set/defaultsDeep、qs allowPrototypes:true 以及把普通 {} 当字典用，并生成 safeDeepMerge/safeSet 安全工具函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-proto-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-proto-guard/releases/download/v0.1.0/dsh-proto-guard-0.1.0.tgz

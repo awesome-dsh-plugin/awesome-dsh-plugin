@@ -1,0 +1,6 @@
+url: https://github.com/xieshzai233/dsh-focus-break
+name: xieshzai233/dsh-focus-break
+category: workflow
+description:
+  en: 'Windows companion for DeepSeek Harness that opens a configurable break page while agents work and requests focus for DSH when work finishes or approval is needed.'
+  zh: '在 Windows 上，当 DeepSeek Harness 的 Agent 工作时打开可配置的休息网页，在工作结束或等待授权时尝试切回 DSH。'

@@ -1,0 +1,8 @@
+url: https://github.com/alei37/dsh-lectero
+name: alei37/dsh-lectero
+category: docs
+description:
+  en: 'A local literature library in the DSH right sidebar: collections and tags, full-text search over extracted pages, a PDF.js reader with annotations, notes and page thumbnails, an exportable evidence matrix, one-way Zotero migration, and a cached AI reading guide.'
+  zh: DSH 右侧栏里的本地文献库：集合与标签分类、按页抽取的全文检索、带标注/笔记和页面缩略图的 PDF.js 阅读器、可导出的证据矩阵、单向 Zotero 迁移，以及带缓存的 AI 带读。
+icon: https://raw.githubusercontent.com/alei37/dsh-lectero/main/assets/icon-180.png
+tarball: https://github.com/alei37/dsh-lectero/releases/latest/download/dsh-lectero.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-bola-guard
+name: MeliodasYa/dsh-bola-guard
+category: security
+description:
+  en: 'Zero-token IDOR and Broken Object-Level Authorization (BOLA) auditor for Express, Next.js, Prisma, Django, FastAPI and SQLAlchemy flagging unscoped primary-key reads/writes without userId/tenantId ownership checks and client-trusted tenantId inputs, with a scoped repository query generator.'
+  zh: '零 Token 对象级越权（IDOR / BOLA）审计器（Express/Next.js/Prisma/Django/FastAPI/SQLAlchemy）：揪出仅按 URL 主键 id 查库或删改却不校验 userId/tenantId 归属的接口、以及轻信请求体传来的 tenantId 的跨租户越权，并生成带归属约束的查询模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-bola-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-bola-guard/releases/download/v0.1.0/dsh-bola-guard-0.1.0.tgz

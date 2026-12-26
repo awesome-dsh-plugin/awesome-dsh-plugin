@@ -1,0 +1,8 @@
+url: https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-dual-mode
+name: MaxFantastic/dsh-plugins#dsh-dual-mode
+category: model
+icon: https://raw.githubusercontent.com/MaxFantastic/dsh-plugins/main/packages/dsh-dual-mode/assets/icon.png
+tarball: https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.0/dsh-dual-mode-0.2.0.tgz
+description:
+  en: Virtual Dual-Mode model routing between configurable Planner and Worker models via Plan Mode or auto-orchestrator handoff tools.
+  zh: 虚拟 Dual-Mode 模型，支持在设置页分配思考与工人模型，并按 Plan Mode 或自动交接工具分阶段路由。

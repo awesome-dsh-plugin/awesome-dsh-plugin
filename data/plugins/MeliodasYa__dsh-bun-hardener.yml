@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-bun-hardener
+name: MeliodasYa/dsh-bun-hardener
+category: security
+description:
+  en: 'Zero-token Bun runtime auditor flagging Bun.spawn shell injection, Bun.serve missing maxRequestBodySize, Bun.file(req.url) path traversal, fetch tls rejectUnauthorized:false, and unconfigured bun:sqlite, with a hardened Bun.serve bootstrap.'
+  zh: '零 Token Bun 运行时安全审计器：揪出 Bun.spawn 调用 sh -c 拼接命令注入、Bun.serve 缺 maxRequestBodySize 上限、Bun.file 直接拼 req.url 路径穿越、fetch 关闭 TLS 校验以及 bun:sqlite 未开 WAL 与外键，并生成安全启动模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-bun-hardener/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-bun-hardener/releases/download/v0.1.0/dsh-bun-hardener-0.1.0.tgz

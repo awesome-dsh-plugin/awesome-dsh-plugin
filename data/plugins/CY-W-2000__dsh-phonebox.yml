@@ -1,0 +1,7 @@
+url: https://github.com/CY-W-2000/dsh-phonebox
+name: CY-W-2000/dsh-phonebox
+category: ui
+description:
+  en: "PhoneBox tablet dashboard for DSH: balance, today's spend, token usage, session status and synchronized question prompts."
+  zh: "DSH 的 PhoneBox 平板面板：余额、今日花费、token 用量、会话状态与同步选项弹窗。"
+icon: https://raw.githubusercontent.com/CY-W-2000/dsh-phonebox/main/assets/icon-180.png

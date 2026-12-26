@@ -1,0 +1,7 @@
+url: https://github.com/ananke2077/dsh-office-desk
+name: ananke2077/dsh-office-desk
+category: ui
+description:
+  en: 'Office Desk (dsh-office-desk): a draggable floating Office toolbar for the right sidebar with zoom, find, clipboard history, an inline dictionary popover, and Word/PDF tools that act on the file already open, including in fullscreen.'
+  zh: 'Office 悬浮工具栏（dsh-office-desk）：右侧栏悬浮球，拖动定位、单击展开；放大缩小、适应宽度、查找、超级剪贴板、词句旁词典小窗，以及转 PDF、导出页面、提取文字、拆分/合并 PDF，全部作用在已打开的预览上，全屏仍可用。'
+icon: https://raw.githubusercontent.com/ananke2077/dsh-office-desk/main/docs/icon.png

@@ -1,0 +1,6 @@
+url: 'https://github.com/oneclickvirt/oneclickvirt'
+name: 'oneclickvirt/oneclickvirt'
+category: 'remote'
+description:
+  en: 'Manage OneClickVirt virtual machines, containers and provider nodes from a DSH session: list and inspect instances across Proxmox VE, LXD, Incus, Docker, Podman, Containerd, QEMU and KubeVirt, then run lifecycle actions on them.'
+  zh: '在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt 列出并查看实例，并对其执行生命周期操作。'

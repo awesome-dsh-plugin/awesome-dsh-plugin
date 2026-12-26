@@ -1,0 +1,7 @@
+url: https://github.com/lingxiao-daniel/dsh-env-proxy
+name: lingxiao-daniel/dsh-env-proxy
+category: dev
+icon: https://raw.githubusercontent.com/lingxiao-daniel/dsh-env-proxy/main/assets-icon-180.png
+description:
+  en: Local reverse proxy for intranet test environments inside the DSH host process, handling untrusted self-signed certificates, strict Origin allowlists and Secure cookies rejected over http.
+  zh: 在 DSH 宿主进程内为内网测试环境提供本地反向代理，统一解决自签名证书不被浏览器信任、后端限制 Origin、Secure Cookie 在 http 下被拒收三个问题。

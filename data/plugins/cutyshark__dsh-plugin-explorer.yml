@@ -1,0 +1,6 @@
+url: https://github.com/cutyshark/dsh-plugin-explorer
+name: cutyshark/dsh-plugin-explorer
+category: market
+description:
+  en: "Adds a searchable community catalog, a pre-install safety scan, and update badges to the Plugins page."
+  zh: "在插件页加入可搜索的社区插件目录、安装前安全扫描和已安装插件的更新提醒。"

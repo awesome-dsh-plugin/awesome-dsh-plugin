@@ -1,0 +1,7 @@
+url: https://github.com/Kyle-li-marshall/dsh-figma-arkui
+name: Kyle-li-marshall/dsh-figma-arkui
+category: skill
+description:
+  en: 'Figma-to-ArkUI workflow for HarmonyOS: fetches Figma designs, JSX and reference screenshots via anchor-d2c-mcp, scaffolds an ArkUI project, builds and installs it on a real device, captures screenshots and component trees, and iterates against fidelity scores. Collects the Figma token on first use and stores it in the local DSH credential store, exposing 9 figma_* tools, one figma-arkui agent preset, and 4 skills.'
+  zh: 'Figma 设计稿转 ArkUI（HarmonyOS）工作流：通过 anchor-d2c-mcp 抓取设计稿、JSX 与参考截图，生成 ArkUI 壳工程，在真机上构建安装并采集截图与组件树，再按还原度评分迭代修复。首次使用时弹窗收集 Figma 令牌并存入本机 DSH 凭据库，提供 9 个 figma_* 工具、1 个 figma-arkui 预设与 4 个技能。'
+icon: https://raw.githubusercontent.com/Kyle-li-marshall/dsh-figma-arkui/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/HuanTian3365/dsh-ht-session-archive
+name: HuanTian3365/dsh-ht-session-archive
+category: tools
+description:
+  en: Read-only tools that let a DSH agent search, read, outline, export and flatten past sessions on this machine across workspaces, with a two-axis time filter, a derived full-text index and a bundled timeline-review skill.
+  zh: 让 DSH agent 只读地检索、阅读、概要和导出本机历史会话，支持跨工作区、双轴时间过滤与派生全文索引，并附带一个跨会话时间线回溯 skill。
+icon: https://raw.githubusercontent.com/HuanTian3365/dsh-ht-session-archive/main/assets/icon-180.png

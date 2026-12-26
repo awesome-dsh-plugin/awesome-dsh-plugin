@@ -1,0 +1,7 @@
+url: https://github.com/StriveCode/dsh-xiaobai
+name: StriveCode/dsh-xiaobai
+category: skill
+description:
+  en: 'Plain-language mode for non-technical readers. Adds a 14-rule system-prompt section (outcome first, explain or drop jargon, do the work instead of handing over commands), a /xiaobai skill that re-explains the last answer, and a rule-based xiaobai_check tool that scores jargon from 0 to 100 without calling a model.'
+  zh: '小白模式：让 AI 用不懂技术的人也听得懂的话回答。往系统提示词里加 14 条要求（先说结果、行话要么不用要么解释、能替读者做的自己做完），提供 /xiaobai 把上一条回答用大白话重讲一遍，以及不调用模型、按规则给一段话打 0–100 分的 xiaobai_check 工具。'
+icon: https://raw.githubusercontent.com/StriveCode/dsh-xiaobai/main/assets/icon.png

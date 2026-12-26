@@ -1,0 +1,6 @@
+url: https://github.com/Mswangzi/dsh-shangban-guliqu
+name: Mswangzi/dsh-shangban-guliqu
+category: ui
+description:
+  en: "Shows today's cumulative earnings to two decimal places, refreshed once per second while accruing, the time left until work ends, the next Chinese public holiday and today's date in the Windows DSH title bar. Lets you set your monthly salary, days off (two days, one day, or alternating five- and six-day weeks), work hours and lunch break; includes the State Council 2026–2027 holiday and make-up workday schedules. An eye button hides the entire today's earnings block and remembers the state."
+  zh: "在 Windows 版 DSH 顶部标题栏显示今日累计收入（保留两位小数，计薪时每秒刷新）、距离下班的时间、下一个法定节假日和当天日期。可设置月薪、双休/单休/大小周、上下班与午休时间，内置国务院 2026–2027 年放假与调休安排；眼睛按钮可隐藏整个「今日已赚」区块并记住状态。"

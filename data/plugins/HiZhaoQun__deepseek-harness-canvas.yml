@@ -1,0 +1,7 @@
+url: https://github.com/HiZhaoQun/deepseek-harness-canvas
+name: HiZhaoQun/deepseek-harness-canvas
+category: ui
+icon: https://raw.githubusercontent.com/HiZhaoQun/deepseek-harness-canvas/main/docs/icon-180.png
+description:
+  en: 'Turns each DeepSeek Harness conversation turn into a card on an infinite canvas, with parent-child branches, card search, note cards and conversation import. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 DeepSeek Harness 每一轮对话变成无限画布上的一张卡片，支持父子分支、卡片搜索、笔记卡片与对话导入。注：注册了未接入 DSH 路由准入的 HTTP 路由。

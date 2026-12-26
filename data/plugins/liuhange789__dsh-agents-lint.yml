@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-agents-lint
+name: liuhange789/dsh-agents-lint
+category: skill
+description:
+  en: 'Lints AGENTS.md and CLAUDE.md for token size, rule count, duplicate or vague rules, dead file references and tabs-vs-spaces issues, and proposes a compacted version that keeps every unique rule, writing a .bak backup first.'
+  zh: '体检 AGENTS.md 与 CLAUDE.md 的字符数、token 估算、规则条数、重复或空话规则、失效引用与缩进问题，给出 0–100 分，并生成保留全部唯一规则的压缩版，写入前先做 .bak 备份。'

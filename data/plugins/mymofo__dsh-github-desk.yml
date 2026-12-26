@@ -1,0 +1,7 @@
+url: https://github.com/mymofo/dsh-github-desk
+name: mymofo/dsh-github-desk
+category: git
+description:
+  en: 'Pushes a local folder to a GitHub repository through api.github.com from an avatar button in the composer, no local Git needed; adapts to dark mode. Note: registers HTTP routes without DSH route admission.'
+  zh: 在输入框工具栏用一枚头像把本地目录通过 api.github.com 上传到 GitHub 仓库，不需要本地 Git；适配深色模式。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/mymofo/dsh-github-desk/main/assets/icon-180.png

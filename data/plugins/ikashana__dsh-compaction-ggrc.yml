@@ -1,0 +1,6 @@
+url: https://github.com/ikashana/dsh-compaction-ggrc
+name: ikashana/dsh-compaction-ggrc
+category: session
+description:
+  en: 'Gauge-guided reversible compaction: a token gauge steers context_fold and context_recall (batch folding that leaves a seq-pointer receipt), so folded tool output stays recallable instead of being replaced by an unrecoverable summary.'
+  zh: '仪表引导的可逆压缩：token 仪表引导 context_fold 与 context_recall（批量折叠时留下序列号回执），被折叠的工具输出仍可原样回查，而不是换成无法追溯的摘要。'

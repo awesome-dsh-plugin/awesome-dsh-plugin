@@ -1,0 +1,9 @@
+url: https://github.com/ld1486/dsh-auto-installer
+name: ld1486/dsh-auto-installer
+category: market
+description:
+  en: >-
+    Lets the agent notice a missing capability and install the right community plugin on its own: exposes dsh_auto_install, which takes a natural-language need (e.g. web search, speech-to-text, read PDF), searches the awesome-dsh-plugin catalog by name, npm package, description and category with bilingual concept expansion, and returns ranked candidates; the agent then installs the chosen plugin by name or npm package. Installation follows the session approval policy, optionally installs dependencies and hot-reloads so the tool works without restarting. When autoInstall is enabled it also falls back on UNKNOWN_TOOL errors, and it ships a dsh_auto_reload tool plus a settings page for sources and security. Disabled by default.
+  zh: >-
+    让 AI 自己发现能力缺口并装对社区插件：提供 dsh_auto_install 工具，用自然语言描述需求（如「网页搜索」「语音转文字」「read pdf」）即可在 awesome-dsh-plugin 目录中按名称、npm 包、中英文描述和分类召回候选（带中英文概念扩展），AI 选中后再按插件名或 npm 包名安装。安装按会话审批策略处理，可选自动补齐依赖并热重载，工具无需重启即可使用。开启 autoInstall 后还会在工具调用报 UNKNOWN_TOOL 时兜底自动安装；另提供 dsh_auto_reload 工具和插件源 / 安全设置页。默认关闭。
+icon: https://raw.githubusercontent.com/ld1486/dsh-auto-installer/master/docs/icon-preview.png

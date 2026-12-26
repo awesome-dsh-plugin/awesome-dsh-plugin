@@ -1,0 +1,6 @@
+url: https://github.com/PersistentJZH/dsh-memory-bond
+name: PersistentJZH/dsh-memory-bond
+category: memory
+description:
+  zh: 看得见的记忆，守得住的上下文——Memory Bond 为 DeepSeek Harness 提供本地优先的分层记忆，在新会话中按上下文预算带回相关偏好和项目约定。你可以查看每轮模型收到了哪些记忆，也能点开回答里的引用，回到当时那句原话。
+  en: A local-first, layered memory plugin for DeepSeek Harness. It recalls relevant preferences and project conventions across chats within a context budget, shows which memories the model received each turn, and links citations in replies to the original messages.

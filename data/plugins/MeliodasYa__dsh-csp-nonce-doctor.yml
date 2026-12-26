@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-csp-nonce-doctor
+name: MeliodasYa/dsh-csp-nonce-doctor
+category: security
+description:
+  en: 'Zero-token CSP Nonce auditor flagging static hardcoded nonces, weak Math.random() nonces, missing base-uri ''none'', missing object-src ''none'', and publicly cached HTML leaking nonces, with a CSPRNG nonce middleware generator.'
+  zh: '零 Token CSP Nonce 策略审计器：揪出写死的静态 Nonce、Math.random 弱熵 Nonce、带 nonce 却漏配 base-uri ''none''（易被 base 标签劫持）、漏配 object-src ''none'' 以及 HTML 被 public 缓存导致 Nonce 复用，并生成每次请求独立 CSPRNG 守卫。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-csp-nonce-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-csp-nonce-doctor/releases/download/v0.1.0/dsh-csp-nonce-doctor-0.1.0.tgz

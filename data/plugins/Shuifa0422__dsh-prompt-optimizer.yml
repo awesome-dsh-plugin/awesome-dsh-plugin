@@ -1,0 +1,6 @@
+url: https://github.com/Shuifa0422/dsh-prompt-optimizer
+name: Shuifa0422/dsh-prompt-optimizer
+category: ui
+description:
+  en: 'Adds an "Improve prompt" chip beside the composer''s model selector: one click sends the current draft plus the session-selected model route to the plugin route and replaces the draft with a structured task prompt (task / context / current state / requirements / constraints / acceptance criteria), preserving every supplied fact, path, number, identifier and error text without inventing detail; it also registers an optimize_prompt tool, never sends the message, supports cancel, and outputs in the input language. Its HTTP route has no DSH access check, so a web page open in your browser could call it.'
+  zh: '在输入框模型选择器旁加入「优化提示词」按钮：点一下就把当前草稿连同会话所选模型路由发给插件路由，用结构化任务提示词（任务 / 上下文 / 现状 / 要求 / 约束 / 验收标准）替换草稿，完整保留用户给出的事实、路径、数字、标识符和报错原文，不臆造内容；同时注册 optimize_prompt 工具，不发送消息、可随时取消、按输入语言输出。其 HTTP 路由没有 DSH 访问检查，浏览器中打开的网页可以调用它。'

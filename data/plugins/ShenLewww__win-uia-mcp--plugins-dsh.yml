@@ -1,0 +1,7 @@
+url: https://github.com/ShenLewww/win-uia-mcp/tree/main/plugins/dsh
+name: ShenLewww/win-uia-mcp#dsh
+category: tools
+tarball: https://github.com/ShenLewww/win-uia-mcp/releases/download/v0.1.0/dsh-win-uia-0.1.0.tgz
+description:
+  en: 'SudoWin: Windows desktop authorization and automation hub for DSH with 3-layer UIA/WinRT-OCR token telemetry, per-workspace permissions, and zero-focus global-hotkey approval popup. Note: registers HTTP routes without DSH route admission.'
+  zh: SudoWin：Windows 桌面授权与自动化中枢，提供三层 UIA/原生 WinRT OCR 省 Token 看板、按工作区差异化授权、全局急停与不抢焦点全局热键底部审批浮卡。注：注册了未接入 DSH 路由准入的 HTTP 路由。

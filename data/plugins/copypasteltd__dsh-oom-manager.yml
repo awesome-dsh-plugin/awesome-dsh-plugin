@@ -1,0 +1,7 @@
+url: https://github.com/copypasteltd/dsh-oom-manager
+name: copypasteltd/dsh-oom-manager
+category: dev
+description:
+  en: 'DSH Host runtime and memory diagnostics, pressure monitoring and bounded crash evidence, with desktop-confirmed next-launch settings via an optional Windows adapter.'
+  zh: 'DSH Host 运行时与内存诊断、压力监测和有界崩溃证据，支持通过可选 Windows 适配器及桌面确认保存下次启动设置。'
+tarball: https://github.com/copypasteltd/dsh-oom-manager/releases/download/v0.1.0/dsh-oom-manager-0.1.0.tgz

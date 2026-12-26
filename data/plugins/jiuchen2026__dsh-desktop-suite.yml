@@ -1,0 +1,7 @@
+url: https://github.com/jiuchen2026/dsh-desktop-suite
+name: jiuchen2026/dsh-desktop-suite
+category: tools
+description:
+  en: 'Windows desktop control suite for DSH: one desktop_suite tool for window and desktop enumeration, UIA tree and text reading, control invocation, click, type, key, scroll, screenshot, launch and close, with execution-location confirmation (background, takeover or hidden desktop) before any hands-on action.'
+  zh: 'DSH 的 Windows 桌面控制套件：一个 desktop_suite 工具，覆盖窗口与桌面枚举、UIA 控件树与文字读取、控件调用、点击、输入、按键、滚轮、截图、启动与关闭；动鼠标键盘前先确认执行位置（后台、接管或隐藏桌面）。'
+icon: https://raw.githubusercontent.com/jiuchen2026/dsh-desktop-suite/main/assets/icon.png

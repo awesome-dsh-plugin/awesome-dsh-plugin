@@ -1,0 +1,7 @@
+url: https://github.com/Ethereal-Space-one/code2kb-agent-toolkit
+name: Ethereal-Space-one/code2kb-agent-toolkit
+category: docs
+description:
+  en: Guides agents in extracting business rules and engineering notes from pinned code revisions, then checks their source references before publication.
+  zh: 引导智能体从指定的代码提交中提取业务规则与研发笔记，并在发布前检查源码引用。
+tarball: https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/download/v2.5.1/code2kb-dsh-2.5.1.tgz

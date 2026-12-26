@@ -1,0 +1,7 @@
+url: https://github.com/no-drool-cat/dsh-wechat-analysis
+name: no-drool-cat/dsh-wechat-analysis
+category: tools
+description:
+  en: Distills WeChat group chat history into Chinese HTML reports and PNG long images.
+  zh: ???????????? HTML ??? PNG ???
+tarball: https://github.com/no-drool-cat/dsh-wechat-analysis/releases/download/v1.1.1/dsh-wechat-analysis-1.1.1.tgz

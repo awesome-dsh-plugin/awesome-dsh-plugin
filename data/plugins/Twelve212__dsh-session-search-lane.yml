@@ -1,0 +1,6 @@
+url: https://github.com/Twelve212/dsh-session-search-lane
+name: Twelve212/dsh-session-search-lane
+category: session
+description:
+  en: In-sidebar session search that reuses the native sidebar magnifier button and renders results over the session list, with separate tabs for session titles and message bodies.
+  zh: 把会话搜索做进左栏：复用侧边栏原生放大镜按钮，结果直接铺在会话列表的位置上，提供「会话标题 / 聊天记录」两档页签。

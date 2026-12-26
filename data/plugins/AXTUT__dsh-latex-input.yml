@@ -1,0 +1,7 @@
+url: https://github.com/AXTUT/dsh-latex-input
+name: AXTUT/dsh-latex-input
+category: ui
+tarball: https://github.com/AXTUT/dsh-latex-input/releases/download/v0.1.3/dsh-latex-input-0.1.3.tgz
+description:
+  en: 'Recognizes typed fractions and square roots in the DSH composer, previews them in place, lets you choose how to interpret ambiguous input before converting it to LaTeX, and inserts math symbols from a palette.'
+  zh: '公式输入助手在 DSH 输入框里识别并原位预览键入的分数、根号等公式，有歧义时可选定写法再转成 LaTeX，也可从符号库插入数学符号。'

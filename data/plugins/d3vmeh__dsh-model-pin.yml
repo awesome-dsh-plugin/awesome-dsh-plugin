@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-model-pin
+name: d3vmeh/dsh-model-pin
+category: model
+description:
+  en: Keeps every model request inside an allowed set of models per provider, redirects or refuses the rest, and warns when a request would make a llama.cpp router reload models.
+  zh: 将每次模型请求限制在各服务商允许的模型集合内，对其余请求重定向或拒绝，并在请求会触发 llama.cpp router 重载模型时发出警告。

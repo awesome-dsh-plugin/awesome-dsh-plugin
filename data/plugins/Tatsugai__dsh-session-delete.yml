@@ -1,0 +1,6 @@
+url: https://github.com/Tatsugai/dsh-session-delete
+name: Tatsugai/dsh-session-delete
+category: session
+description:
+  en: 'Adds a Delete session action with a confirmation dialog; archives and removes the session log, cleans its projection cache, and checks other stored sessions before deleting exclusive attachment copies and tool spill files, keeping shared files and workspace originals. Note: registers HTTP routes without DSH route admission.'
+  zh: 在侧栏会话菜单中新增带确认对话框的「删除会话」，归档后移除会话日志并清理投影缓存；先核对其他已存会话的引用，再删除独占的附件副本和工具临时输出，共享文件与工作区原件保留。注：注册了未接入 DSH 路由准入的 HTTP 路由。

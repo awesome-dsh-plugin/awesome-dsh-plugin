@@ -1,0 +1,6 @@
+url: https://github.com/hu-p/hp-dsh-agent/tree/main/packages/dsh-knowledge-base
+name: hu-p/hp-dsh-agent#dsh-knowledge-base
+category: memory
+description:
+  en: 'Knowledge base plugin: turns daily DeepSeek Harness conversations into knowledge candidates for per-item review, then writes approved entries to a GitHub repository and provides search, editing, change history, health checks and a user profile document.'
+  zh: '知识库插件：把每天的 DeepSeek Harness 对话整理成知识候选，逐条审批后写入 GitHub 仓库，并提供知识检索、编辑、修改历史、体检与用户画像文档。'

@@ -1,0 +1,6 @@
+url: https://github.com/damein-w/dsh-gemini-image
+name: damein-w/dsh-gemini-image
+category: vision
+description:
+  en: "Generate and edit images with a free Gemini account and no API key. generate_image starts a new chat; edit_image continues the same conversation so style and composition stay consistent. Images appear inline and are saved to generated-images/."
+  zh: "用免费的 Gemini 账号生图、改图，无需 API key。generate_image 开新对话出图，edit_image 回到原对话继续改，风格和构图保持一致；图片直接显示在对话里并保存到 generated-images/。"

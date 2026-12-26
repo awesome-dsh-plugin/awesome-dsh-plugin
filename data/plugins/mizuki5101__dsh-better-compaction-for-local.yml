@@ -1,0 +1,7 @@
+url: https://github.com/mizuki5101/dsh-better-compaction-for-local
+name: mizuki5101/dsh-better-compaction-for-local
+category: session
+description:
+  en: 'Compaction control for local small-window models: four interception tiers, an occupancy gauge, auto-resume, context awareness, a final defense line, and experimental compaction-intent injection (off by default). Formerly dsh-refuse-compaction.'
+  zh: '为本地小窗口模型准备的压缩控制：四档拦截自动压缩 + 占用仪表 + 截断自动恢复 + 上下文感知 + 最终防线 + 实验性的「压缩意图注入」（默认关）。原名 dsh-refuse-compaction。'
+tarball: https://github.com/mizuki5101/dsh-better-compaction-for-local/releases/download/v0.4.1/dsh-better-compaction-for-local-0.4.1.tgz

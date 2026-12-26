@@ -1,0 +1,6 @@
+url: https://github.com/Turroise/dsh-longer-turn/tree/main/plugin-package/dsh-longer-turn
+name: Turroise/dsh-longer-turn#dsh-longer-turn
+category: workflow
+description:
+  en: Keeps a long task in one DSH turn by nesting externally triggered rounds as internal rounds, with brief phase reports, an explicit finish or user-gate step, and a final summary that collapses the process.
+  zh: 把长任务的外部事件触发轮次收纳为同一 DSH turn 的内部轮次，提供简要阶段报告、显式结束/用户闸门与可展开的最终总结收纳。

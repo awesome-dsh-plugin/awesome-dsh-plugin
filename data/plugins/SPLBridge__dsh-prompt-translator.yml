@@ -1,0 +1,6 @@
+url: https://github.com/SPLBridge/dsh-prompt-translator
+name: SPLBridge/dsh-prompt-translator
+category: ui
+description:
+  en: Rewrites draft prompts in DSH Desktop with a separately selected model and lets users review or edit the result before sending.
+  zh: 在 DSH Desktop 中使用单独选择的模型改写提示词草稿，并在发送前确认或编辑结果。

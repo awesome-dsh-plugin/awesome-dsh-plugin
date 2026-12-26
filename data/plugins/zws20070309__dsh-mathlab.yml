@@ -1,0 +1,6 @@
+url: https://github.com/zws20070309/dsh-mathlab
+name: zws20070309/dsh-mathlab
+category: skill
+description:
+  en: 'A mathematical-modeling competition workbench: an agent preset with ready-made LaTeX paper templates, quality-check scripts and criteria documents covering problem analysis, modeling, figures, paper writing and simulated review.'
+  zh: '数学建模竞赛工作台：一个 agent 预设，内置成套 LaTeX 论文模板、质检脚本与判据文档，覆盖赛题分析、建模求解、图表、论文写作与模拟评审。'

@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-orch-keeper
+name: orphiczhou/dsh-mroute#plugin-orch-keeper
+category: workflow
+description:
+  en: 'Orchestration keeper for DSH: composes a validated flow DSL from an objective, solidifies successful flow runs into reusable playbooks, and enforces deterministic tool-call guard rules.'
+  zh: 'DSH 编排看守：把目标组装成经校验的流程 DSL，把跑通的流程固化成可复用模板，并提供确定性的工具调用 guard。'

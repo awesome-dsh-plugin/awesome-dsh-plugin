@@ -1,0 +1,6 @@
+url: https://github.com/xiaozhuHunter/dsh-local-browser-web
+name: xiaozhuHunter/dsh-local-browser-web
+category: browser
+description:
+  en: Provides local-browser-backed web_search and web_fetch providers for the ctx.web seam, with an extensible search-engine registry, a four-stage fetch-cleaning pipeline, quality filtering, and a graphical settings page.
+  zh: 用本机浏览器为 ctx.web 接缝提供 web_search 与 web_fetch provider，含可扩展搜索引擎注册表、四阶段抓取清洗管线、质量过滤层与图形化设置页。

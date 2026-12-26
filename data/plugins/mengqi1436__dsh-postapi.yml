@@ -1,0 +1,6 @@
+url: https://github.com/mengqi1436/dsh-postapi
+name: mengqi1436/dsh-postapi
+category: tools
+description:
+  en: "Apifox-style API workspace in the official right sidebar: endpoint docs, request debugging over HTTP, WebSocket, gRPC and Dubbo, a local mock server, JSON Schema data models, environments and variables, request history, automated test cases and scenarios, import/export for OpenAPI, Postman, Apifox, YApi, HAR and cURL, sequence-flow diagrams, global search, and agent tools that let the model create projects and endpoints, import OpenAPI and send requests; data stays in local JSON files."
+  zh: "DeepSeek Harness 社区插件：在官方右侧栏内提供 Apifox 式接口工作区——接口文档、HTTP/WebSocket/gRPC/Dubbo 调试发送、本地 Mock 服务、JSON Schema 数据模型、环境变量、请求历史、自动化用例与场景编排、OpenAPI/Postman/Apifox/YApi/HAR/cURL 导入导出、时序流程图与全局搜索，并提供让模型建项目、建接口、导入 OpenAPI、发送请求的 agent 工具；数据本地 JSON 落盘，无需云端账号。"

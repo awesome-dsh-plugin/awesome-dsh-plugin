@@ -1,0 +1,7 @@
+url: https://github.com/VitaminC603/dsh-tree-session/tree/main/plugins/dsh-tree-session
+name: VitaminC603/dsh-tree-session#dsh-tree-session
+category: session
+description:
+  en: 'Turns each DSH conversation into an idea tree grown by user UI actions: create cards, branch, diverge, link and distill; the host answers and deep questions go to an analyst consult. Tree data stays local in the workspace.'
+  zh: '把 DSH 的每个对话变成一棵由用户 UI 动作生长的想法树：建卡、分叉、发散、链接与提炼；主持作答，深度难点转交 analyst 咨询。树数据留在工作区本地。'
+icon: https://raw.githubusercontent.com/VitaminC603/dsh-tree-session/main/plugins/dsh-tree-session/assets/icon.png

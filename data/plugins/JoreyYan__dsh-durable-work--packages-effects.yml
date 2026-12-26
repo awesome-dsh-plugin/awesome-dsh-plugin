@@ -1,0 +1,6 @@
+url: https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/effects
+name: JoreyYan/dsh-durable-work#effects
+category: tools
+description:
+  en: 'Stores a receipt before each call to the write tools you list; when the outcome is unknown, it runs the read-only check you registered, holds back later writes in the same group, and returns the first result instead of writing again.'
+  zh: '对你列出的写入类工具，调用前先存一条回执；结果不明时执行你注册的只读核对，扣住同组的后续写入，确认已写成就返回第一次的结果，不再重写。'

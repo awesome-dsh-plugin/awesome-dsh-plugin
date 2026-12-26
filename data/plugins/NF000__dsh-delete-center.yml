@@ -1,0 +1,6 @@
+url: https://github.com/NF000/dsh-delete-center
+name: NF000/dsh-delete-center
+category: session
+description:
+  en: "Permanently delete DeepSeek Harness sessions and workspaces after explicit confirmation, without touching workspace folders."
+  zh: "经用户明确确认后永久删除 DeepSeek Harness 会话和工作区登记，不改动工作区文件夹。"

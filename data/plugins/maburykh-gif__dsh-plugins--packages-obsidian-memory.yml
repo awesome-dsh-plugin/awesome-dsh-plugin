@@ -1,0 +1,6 @@
+url: https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/obsidian-memory
+name: maburykh-gif/dsh-plugins#obsidian-memory
+category: memory
+description:
+  en: 'Memory from an Obsidian vault: retrieves the few notes relevant to each turn, injects them inside a hard character budget with a multilingual index and rerank, and archives sessions back into the vault.'
+  zh: 基于 Obsidian 笔记库的记忆插件：通过多语种索引与重排为每轮对话检索相关笔记并在严格字符预算内注入上下文，同时将历史会话归档回笔记库。

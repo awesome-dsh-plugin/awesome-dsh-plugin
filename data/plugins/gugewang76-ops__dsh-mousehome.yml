@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-mousehome
+name: gugewang76-ops/dsh-mousehome
+category: tools
+description:
+  en: 'Compare laboratory mouse strains, review references, check public supplier prices and estimate routine colony needs in DeepSeek Harness.'
+  zh: '实验小鼠之家可对比品系和文献，核对供应商官网报价，导出核价单，估算常规繁育需求。'
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-mousehome/main/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-mousehome/releases/download/v0.1.13/dsh-mousehome-0.1.13.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/cjh235142-svg/dsh-trigger
+name: cjh235142-svg/dsh-trigger
+category: workflow
+description:
+  en: 'Task-style trigger engine: time, cron, event, variable and shell/web probe triggers with filters, action chains, scoped variables, prompt pools and run records.'
+  zh: '任务式触发器引擎：时间、cron、事件、变量与 shell/web 探针触发，配过滤表达式、动作链、作用域变量、提示词池与执行记录。'

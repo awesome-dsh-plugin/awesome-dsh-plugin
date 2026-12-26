@@ -1,0 +1,6 @@
+url: https://github.com/sukuangllp/dsh-life-workbench-custom
+name: sukuangllp/dsh-life-workbench-custom
+category: ui
+description:
+  en: 'A DSH workbench for research projects, teaching plans, schedules, and daily tasks, with a local attachment library. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 中管理研究项目、教学计划、日程和每日任务，并在本地资料库关联附件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

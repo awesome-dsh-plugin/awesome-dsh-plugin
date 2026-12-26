@@ -1,0 +1,6 @@
+url: https://github.com/379858263/dsh-sticky-notes-lite
+name: 379858263/dsh-sticky-notes-lite
+category: ui
+description:
+  en: Adds a local sticky-note wall to the DSH left sidebar with Enter-to-add capture, saved drafts, editing, copying, undoable deletion, and browser-local storage.
+  zh: 在 DSH 左侧栏加入一面本地便签墙，支持按 Enter 快速新增、自动保留草稿、编辑、复制、可撤销的删除，以及浏览器本地存储。

@@ -1,0 +1,7 @@
+url: https://github.com/haiyun008/dsh-branch-conversation
+name: haiyun008/dsh-branch-conversation
+category: session
+description:
+  en: Folds a long DSH session into topic branches, summarizes each branch from the full uncompressed log, shows every turn of a branch, and exports it as Markdown or HTML. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把超长会话按话题切成多个分支，基于未压缩的完整日志为每个分支写摘要，点开即可看该分支的全部对话，并能按分支导出 Markdown 或 HTML。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/haiyun008/dsh-branch-conversation/main/assets/icon-180.png

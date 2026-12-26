@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-title-history
+name: miorin-chan/dsh-session-title-history
+category: session
+description:
+  en: 'Records when each session title was auto-generated or edited, lets you rename the current title in the dialog, and restores any past title in one click.'
+  zh: '记录会话标题每次自动生成或手动修改的时间与来源，支持在弹窗内重命名当前标题或一键恢复历史标题。'

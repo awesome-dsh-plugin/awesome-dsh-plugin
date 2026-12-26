@@ -1,0 +1,6 @@
+url: https://github.com/Kun-Fox/dsh-foxy-game
+name: Kun-Fox/dsh-foxy-game
+category: fun
+description:
+  en: 'Screen companion mode for Foxy: watches the game window, reacts in chat and can speak with GPT-SoVITS. Early self-use build, not fully tested. Requires dsh-foxy.'
+  zh: 'Foxy 的屏幕陪伴模式：观察游戏窗口、在聊天里回应，并能用 GPT-SoVITS 出声。未完全测试的自用测试版。需先安装 dsh-foxy。'

@@ -1,0 +1,6 @@
+url: https://github.com/Urbaniron618/dsh-inspiration-wall
+name: Urbaniron618/dsh-inspiration-wall
+category: ui
+description:
+  en: 'A local sticky-note wall for DeepSeek Harness: capture notes on colored cards, then turn a note into a complete prompt after a short clarification dialog; adds prompt version history, JSON import/export and a right-Alt quick-capture overlay. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 里的本地便签墙：用彩色便签记录灵感，追问几个问题后一键整理成完整提示词；支持提示词版本记录、JSON 导入导出和右 Alt 速记浮层。注：注册了未接入 DSH 路由准入的 HTTP 路由。

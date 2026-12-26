@@ -1,0 +1,7 @@
+url: https://github.com/lishibin/dsh-modelops
+name: lishibin/dsh-modelops
+category: model
+description:
+  en: Tracks usage for explicitly bound sessions and offers a CLI to compare routing policies by cost per accepted task and preview model choices.
+  zh: 统计显式绑定的 DSH 会话用量，配套 CLI 比较单模型和多种路由策略的每成功任务成本，并预览新任务的选模结果。
+icon: https://raw.githubusercontent.com/lishibin/dsh-modelops/main/market/icon.png

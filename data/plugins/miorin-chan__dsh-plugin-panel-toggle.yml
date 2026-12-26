@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-plugin-panel-toggle
+name: miorin-chan/dsh-plugin-panel-toggle
+category: ui
+description:
+  en: 'Adds a rebindable Mod+Shift+, keyboard shortcut that opens the Plugins panel and returns to the previously active page on the next press.'
+  zh: '新增可在快捷键设置中改键的 Mod+Shift+, 快捷键，一键切换到插件面板，再次按下即回到离开前的页面。'

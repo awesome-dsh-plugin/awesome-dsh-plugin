@@ -1,0 +1,7 @@
+url: https://github.com/zhangmuchangqing/api-detect
+name: zhangmuchangqing/api-detect
+category: dev
+description:
+  en: Discover models, test API connectivity and latency, diagnose failures, and add verified models to DeepSeek Harness.
+  zh: 发现模型、检测 API 可用性与响应速度、诊断故障，并将已验证模型添加到 DeepSeek Harness。
+icon: https://raw.githubusercontent.com/zhangmuchangqing/api-detect/32a206d6f11be7f647e81a9bbe76cf26d992b87e/assets/icon-180.png

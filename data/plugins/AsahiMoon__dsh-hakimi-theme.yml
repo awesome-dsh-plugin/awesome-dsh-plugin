@@ -1,0 +1,7 @@
+url: https://github.com/AsahiMoon/dsh-hakimi-theme
+name: AsahiMoon/dsh-hakimi-theme
+category: theme
+description:
+  en: 'Replaces the DSH Web GUI background with a dark velvet star-orbit skin: a HiDPI starfield (milky-way dust, diamond trellis, cat constellation, crescent), a slowly turning celestial chart and astrolabe, a floating hourglass, a swaying pendant, a sleeping cat with a warm lantern, and the character halo at the lower right. The sidebar session list is restyled with the same palette. It starts enabled and remembers the choice. The Settings page Star orbit theme holds both the skin switch and a three-step motion setting that defaults to Full (the original look); Balanced and Off reduce GPU cost. The skin is designed for dark; light themes have their main surfaces forced dark. Turning it off restores the original look token by token.'
+  zh: 给 DSH Web GUI 换上暗黑丝绒星轨皮肤：HiDPI 星空舞台（银河星尘、菱格纹、猫猫星座、弯月）、缓慢自转的星图与占星表、悬浮沙漏、轻摆挂坠、暖光提灯睡猫，以及右下角立绘光环；侧栏会话列表也用同一套配色重绘。皮肤默认开启并记住选择，开关与动效档位都在设置页「星轨皮肤」里：动效默认全动效（原版观感），可切到均衡或关闭以降低 GPU 占用。皮肤按暗色设计，浅色主题下也会把主要表面压成深色；关闭后界面逐条还原。
+icon: https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/main/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/ADgirmy/dsh-chatlike
+name: ADgirmy/dsh-chatlike
+category: session
+description:
+  en: Edit prompt and reply versions within one conversation, switch, hide, or delete versions, regenerate or continue replies, and share replies as images; image insertion into replies is available as an experimental setting, off by default.
+  zh: 在同一会话内编辑提问和回答版本，切换、隐藏或删除版本，重新生成或续写回答，并把回答分享为图片；回答内插入图片是默认关闭的实验性设置。

@@ -1,0 +1,8 @@
+url: https://github.com/shuhe-ya/dsh-turn-compaction
+name: shuhe-ya/dsh-turn-compaction
+category: session
+description:
+  en: Compacts DSH context with per-route reply thresholds, native sidebar controls, and ordered recovery of unsent input on failure.
+  zh: 按渠道设置回复次数阈值，提供原生侧栏开关，调用 DSH 原生压缩并在失败时按序恢复未发送输入。
+icon: https://raw.githubusercontent.com/shuhe-ya/dsh-turn-compaction/main/docs/icon-180.png
+tarball: https://github.com/shuhe-ya/dsh-turn-compaction/releases/download/v0.5.5/local-dsh-turn-compaction-0.5.5.tgz

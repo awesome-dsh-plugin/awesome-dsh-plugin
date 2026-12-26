@@ -1,0 +1,6 @@
+url: https://github.com/fooying/dsh-market-hub
+name: fooying/dsh-market-hub
+category: market
+description:
+  en: 'Merges every configured plugin index into one deduplicated list with per-plugin details, and installs through a floating dock that does not cover the workspace.'
+  zh: '把已配置的多个插件索引汇总去重成一个列表（含来源、分类、标签与全部版本），安装走右下角浮窗，不遮挡工作区。'

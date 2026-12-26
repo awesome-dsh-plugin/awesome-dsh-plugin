@@ -1,0 +1,6 @@
+url: https://github.com/C1ouDreamW/dsh-mcp-fleet
+name: C1ouDreamW/dsh-mcp-fleet
+category: tools
+description:
+  en: 'MCP server console for DeepSeek Harness 0.3.x: a Settings page to list, add, edit, enable, disable, restart, probe and remove MCP servers, parse mcpServers JSON into the add form, and keep untouched environment variables, headers and hidden options when editing. Removal covers rows added from this page; bundle-layer rows are refused. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '面向 DeepSeek Harness 0.3.x 的 MCP 服务器控制台：在设置页列出、添加、编辑、启停、重启、探活和删除 MCP 服务器，把 mcpServers JSON 解析进添加表单，编辑时保留未改动的环境变量、请求头与隐藏配置。删除只覆盖本页添加的行，bundle 层的行会被拒绝。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

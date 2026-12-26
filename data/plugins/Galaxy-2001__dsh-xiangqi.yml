@@ -1,0 +1,7 @@
+url: https://github.com/Galaxy-2001/dsh-xiangqi
+name: Galaxy-2001/dsh-xiangqi
+category: fun
+description:
+  en: 'Shanhe Xiangqi lets you play Chinese chess against the current chat model in the conversation sidebar, review moves in Chinese notation, and switch between three board themes. Note: registers HTTP routes without DSH route admission.'
+  zh: 《山河棋局》让你在对话侧栏与当前模型下中国象棋，支持悔棋、逐手回看、复制中文棋谱和切换青山、月夜、檀木三款棋盘。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/Galaxy-2001/dsh-xiangqi/releases/download/v0.2.0/dsh-xiangqi-0.2.0.tgz

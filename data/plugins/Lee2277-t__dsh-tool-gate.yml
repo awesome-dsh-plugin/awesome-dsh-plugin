@@ -1,0 +1,6 @@
+url: https://github.com/Lee2277-t/dsh-tool-gate
+name: Lee2277-t/dsh-tool-gate
+category: tools
+description:
+  en: Hides tools a session is not using and reveals them when the conversation needs them, cutting the per-turn tool-schema token cost while keeping resolution, lookup and execution aligned.
+  zh: 会话级工具门控：用原生 restrict 隐藏当前会话用不到的工具，意图出现时再放行，按真实请求实测每轮省约 8.6k tokens。

@@ -1,0 +1,7 @@
+url: https://github.com/Qthinoyy/dsh-dispatch
+name: Qthinoyy/dsh-dispatch
+category: agi
+description:
+  en: "Queues a task batch across independent top-level DeepSeek Harness conversations with depends_on scheduling, button-card approvals with Windows toasts, auditable gap-reporting results, failure diagnostics, token usage, subagent accounting, and a sidebar task board."
+  zh: "把一个任务分发给多个独立顶层对话并行执行：并发队列、depends_on 依赖、按钮卡片审批与系统 Toast、可核对的缺口汇总、失败诊断、Token 用量、子代理可见计数与侧边栏「贪心包工头任务看板」；权限只继承收窄、写范围预检。"
+tarball: https://github.com/Qthinoyy/dsh-dispatch/releases/download/v0.7.4/ouyangqiusheng-dsh-dispatch-0.7.4.tgz

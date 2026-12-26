@@ -1,0 +1,6 @@
+url: https://github.com/kortix-ai/dsh-platinum
+name: kortix-ai/dsh-platinum
+category: tools
+description:
+  en: Runs the agent's bash, read, write, edit and apply_patch tools in a Platinum microVM sandbox through the Platinum API by replacing the shell, filesystem and spill providers; the sandbox is created on first use and deleted when dsh exits.
+  zh: 通过 Platinum API 在 Platinum microVM 沙箱中运行智能体的 bash、read、write、edit 与 apply_patch 工具（替换 shell、文件系统与 spill 提供者）；沙箱在首次使用时创建并在退出 DSH 时销毁。

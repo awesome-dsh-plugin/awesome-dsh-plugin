@@ -1,0 +1,8 @@
+url: https://github.com/Usey95/dsh-plugin-code-city
+name: Usey95/dsh-plugin-code-city
+category: dev
+description:
+  en: Visualize Git repositories as 3D cities with live updates, commit playback, custom palettes and offline HTML exports.
+  zh: 将 Git 工作区绘制为三维城市，支持实时演化、提交回放、自定义配色、中英文切换和离线 HTML 导出。
+icon: https://raw.githubusercontent.com/Usey95/dsh-plugin-code-city/main/assets/icon-180.png
+tarball: https://github.com/Usey95/dsh-plugin-code-city/releases/download/v0.2.0/dsh-plugin-code-city-0.2.0.tgz

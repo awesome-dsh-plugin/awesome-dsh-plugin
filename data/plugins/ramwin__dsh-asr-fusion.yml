@@ -1,0 +1,6 @@
+url: https://github.com/ramwin/dsh-asr-fusion
+name: ramwin/dsh-asr-fusion
+category: voice
+description:
+  en: Runs two or more speech-recognition engines on the same recording and merges them into one transcript, with a per-engine confidence and an overall agreement score.
+  zh: 同一段录音同时交给两个以上识别引擎，融合成一条转写，并给出每个引擎的置信度与整体一致性。

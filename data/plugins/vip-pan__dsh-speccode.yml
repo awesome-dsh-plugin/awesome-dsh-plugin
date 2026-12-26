@@ -1,0 +1,6 @@
+url: https://github.com/vip-pan/dsh-speccode
+name: vip-pan/dsh-speccode
+category: workflow
+description:
+  en: 'Speccode workflow orchestration for DSH: registers ten speccode engine tools (config read/write/backup, default-branch, branch parsing, new branch ids, PR query, lifecycle hooks, merge readiness, contract version) plus a playbook tool that serves the 23 command guides (init, proposing, creating-feature, executing-plans, finishing-feature and more), resolving the repository from each session''s working directory over a pooled speccode-mcp stdio client.'
+  zh: 'DSH 的 speccode 工作流编排插件：注册十个 speccode 引擎工具（配置读写备份、默认分支、分支解析、新分支号、PR 查询、生命周期 hook、合并就绪、合约版本）和一个手册工具（投递 init、proposing、creating-feature、executing-plans、finishing-feature 等 23 个命令指南），按会话工作目录定位仓库，经池化的 speccode-mcp stdio 客户端代理。'

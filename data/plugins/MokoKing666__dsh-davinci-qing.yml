@@ -1,0 +1,6 @@
+url: https://github.com/MokoKing666/dsh-davinci-qing
+name: MokoKing666/dsh-davinci-qing
+category: workflow
+description:
+  en: "Connects DeepSeek Harness to DaVinci Resolve Studio with 62 qing_* tools for media bin archiving, timeline editing, node-based color grading, Fusion compositing and render delivery."
+  zh: "连接 DeepSeek Harness 与 DaVinci Resolve Studio，提供 62 个 qing_* 工具，覆盖素材归档、时间线剪辑、节点调色、Fusion 合成与交付渲染。"

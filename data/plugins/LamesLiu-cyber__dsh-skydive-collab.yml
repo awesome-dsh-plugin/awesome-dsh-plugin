@@ -1,0 +1,6 @@
+url: https://github.com/LamesLiu-cyber/dsh-skydive-collab
+name: LamesLiu-cyber/dsh-skydive-collab
+category: workflow
+description:
+  en: Adds a guided desktop-collaboration workflow with short observe-act-verify loops and temporary, non-interactive annotations over authorized live window previews.
+  zh: 提供引导式桌面协作流程，通过“观察—操作—验证”的短循环，在已授权的实时窗口预览上添加临时且不可交互的框选、圈注、箭头和文字标注。

@@ -1,0 +1,6 @@
+url: https://github.com/ityyq777/dsh-workbench/tree/main/packages/devtools
+name: ityyq777/dsh-workbench#devtools
+category: tools
+description:
+  en: 'Dev tools for DSH: a Monaco-free JSON formatter with strict/JSONC/lenient modes, tree and table views, plus encoding and timestamp converters.'
+  zh: 'DSH 开发者工具：JSON 校验与格式化（严格/JSONC/宽容三种模式、树形与表格视图），以及编码转换与时间戳换算。'

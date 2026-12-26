@@ -1,0 +1,7 @@
+url: https://github.com/m1tsake/ds-waits
+name: m1tsake/ds-waits
+category: session
+description:
+  en: Groups consecutive text messages before DeepSeek Harness replies and lets you end the wait at any time.
+  zh: 在回复前合并连续发送的文字，显示已等待的秒数，支持点击「立即回答」提前结束等待。
+icon: https://raw.githubusercontent.com/m1tsake/ds-waits/main/assets/icon-180.png

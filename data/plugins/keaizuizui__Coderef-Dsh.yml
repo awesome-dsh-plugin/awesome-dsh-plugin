@@ -1,0 +1,6 @@
+url: https://github.com/keaizuizui/Coderef-Dsh
+name: keaizuizui/Coderef-Dsh
+category: dev
+description:
+  en: 'Resident code-governance bundle for DeepSeek Harness: deterministic code audit, change guards, and a sidebar panel with human-readable reports. Note: registers HTTP routes without DSH route admission.'
+  zh: 常驻代码治理组合包：确定性的代码审计、变更守卫，以及带人话报告的侧栏面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。

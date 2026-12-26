@@ -1,0 +1,6 @@
+url: https://github.com/fan56/dsh-orchestrator
+name: fan56/dsh-orchestrator
+category: workflow
+description:
+  en: 'Planner-executor-review loop inside one session: a planner model writes the plan and reviews, an executor model does the work, and the planner is denied shell, file writes and agent dispatch at the tool layer.'
+  zh: '在同一会话内运行的 planner → executor → review 循环：planner 模型写计划并审查，executor 模型执行；planner 在工具层被禁止跑 shell、写文件和派发子代理。'

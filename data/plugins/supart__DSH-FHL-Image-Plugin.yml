@@ -2,6 +2,6 @@ url: https://github.com/supart/DSH-FHL-Image-Plugin
 name: supart/DSH-FHL-Image-Plugin
 category: tools
 description:
-  en: FHL Images generation and multi-reference editing for DeepSeek Harness, with three agent tools, a pool of up to ten API-key workers, and chat-based key configuration.
-  zh: 为 DeepSeek Harness 提供 FHL Images 生图与多参考图编辑，含三个 Agent 工具、最多十个 API Key Worker 的池，以及聊天内配置 Key。
-tarball: https://github.com/supart/DSH-FHL-Image-Plugin/releases/download/v0.2.2/fhl-plugins-dsh-fhl-image-0.2.2.tgz
+  en: FHL Images generation, multi-reference editing and transparent PNG for DeepSeek Harness, with four agent tools, a pool of up to ten API-key workers, chat-based key configuration, and a provider model catalog from which one image model is fixed globally.
+  zh: 为 DeepSeek Harness 提供 FHL Images 生图、多参考图编辑与透明 PNG，含四个 Agent 工具、最多十个 API Key Worker 的池、聊天内配置 Key，以及可固定单一模型的图像模型目录。
+tarball: https://github.com/supart/DSH-FHL-Image-Plugin/releases/download/v0.3.0/fhl-plugins-dsh-fhl-image-0.3.0.tgz

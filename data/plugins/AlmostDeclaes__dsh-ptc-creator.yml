@@ -1,0 +1,6 @@
+url: https://github.com/AlmostDeclaes/dsh-ptc-creator
+name: AlmostDeclaes/dsh-ptc-creator
+category: workflow
+description:
+  en: "Agent preset that mirrors the official Creator preset's plugin list plus the official PTC root registry, making run_code the only direct tool and exposing creator tools as TypeScript SDK bindings inside it."
+  zh: Agent 预设：镜像官方创造模式的插件清单并加入官方 PTC 根注册表，使 run_code 成为唯一直接工具，创造工具则在程序内以 TypeScript SDK 绑定调用。

@@ -1,0 +1,6 @@
+url: https://github.com/JWL66610/dsh-prompt-forge
+name: JWL66610/dsh-prompt-forge
+category: ui
+description:
+  en: 'DeepSeek Harness composer prompt enhancement: a sparkle button or /enhance rewrites the current draft in place with original, expand, concise, or structured presets, stacked undo, cancellation, configurable custom styles, and a model that follows the session or uses a selected provider and model. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 输入框提示词增强：点击星芒按钮或运行 /enhance，使用原版、扩充、精简或结构化预设原地改写当前草稿，支持多步撤销、取消、自定义风格，并可跟随会话模型或指定供应商与模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。

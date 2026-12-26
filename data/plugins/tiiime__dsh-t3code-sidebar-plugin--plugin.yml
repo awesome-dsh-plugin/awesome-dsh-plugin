@@ -1,0 +1,7 @@
+url: https://github.com/tiiime/dsh-t3code-sidebar-plugin/tree/main/plugin
+name: tiiime/dsh-t3code-sidebar-plugin#plugin
+category: ui
+description:
+  en: Adds a T3 Code-style sidebar with status groups, search, drag ordering, Git branch/worktree labels, and one-click switching to the native sidebar.
+  zh: 为 DeepSeek Harness 增加 T3 Code 风格侧边栏，支持状态分组、搜索、拖拽排序、Git 分支与 worktree 标记，并可一键切回原生侧边栏。
+icon: https://raw.githubusercontent.com/tiiime/dsh-t3code-sidebar-plugin/main/assets/icon-180.png

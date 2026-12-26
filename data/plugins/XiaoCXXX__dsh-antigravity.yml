@@ -1,0 +1,6 @@
+url: https://github.com/XiaoCXXX/dsh-antigravity
+name: XiaoCXXX/dsh-antigravity
+category: workflow
+description:
+  en: Integrates the unmodified local official Google Antigravity CLI (agy) with 4-tier per-session routing (off/collab/work/full), code-enforced supervised dual-agent collaboration (kickoff gate, watchdog, consensus discussion, dual sign-off), live stream-json/SSE progress monitor, and native Settings UI. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 合规集成官方本地 Google Antigravity CLI（agy），提供四档单会话路由（off/collab/work/full）、代码级强监督双 Agent 协作（开局门禁、监视纠偏、双端讨论共识、双签验收）、stream-json/SSE 实时进度监控与原生设置页。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

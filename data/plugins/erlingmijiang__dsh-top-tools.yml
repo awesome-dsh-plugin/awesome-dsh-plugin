@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-top-tools
+name: erlingmijiang/dsh-top-tools
+category: ui
+description:
+  en: 'Adds a persistent tab bar at the top of the DSH window with a registry for full-page tool pages, keeping each page mounted while you switch tabs.'
+  zh: '在 DSH 窗口顶部加常驻页签栏与全屏工具页注册表，切换页签时页面保持挂载。'

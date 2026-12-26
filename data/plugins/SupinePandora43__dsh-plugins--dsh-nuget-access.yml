@@ -1,0 +1,6 @@
+url: https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-nuget-access
+name: SupinePandora43/dsh-plugins#dsh-nuget-access
+category: tools
+description:
+  en: "Wraps the sandbox runner command to grant every sandboxed agent command read-write access to the user's NuGet cache directories (~/.nuget, the XDG NuGet data dir, NUGET_PACKAGES), so dotnet restore, build and pack can use and populate the cache under any confinement mode; chains into dsh-nvrun when that plugin is installed."
+  zh: "包装沙箱 runner 命令，为沙箱内的每条 agent 命令授予用户 NuGet 缓存目录（~/.nuget、XDG NuGet 数据目录、NUGET_PACKAGES）的读写访问，使 dotnet restore、build、pack 在任何约束模式下都能使用并填充缓存；安装 dsh-nvrun 时自动衔接其 runner。"

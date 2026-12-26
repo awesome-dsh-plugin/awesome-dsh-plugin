@@ -1,0 +1,6 @@
+url: https://github.com/abckfc4/dsh-memory-tracks
+name: abckfc4/dsh-memory-tracks
+category: memory
+description:
+  en: "Local-first multi-track memory for DeepSeek Harness: raw transcripts, facts with references, reflection reports, diary, and optional semantic search."
+  zh: "本地多轨记忆：原话轨、带引用的事实、反思报告、日记与可选语义检索。"

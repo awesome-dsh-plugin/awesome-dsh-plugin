@@ -1,0 +1,8 @@
+url: https://github.com/KevinZhangNothing/dsh-pm-mode
+name: KevinZhangNothing/dsh-pm-mode
+category: workflow
+icon: https://raw.githubusercontent.com/KevinZhangNothing/dsh-pm-mode/main/assets/icon-180.png
+tarball: https://github.com/KevinZhangNothing/dsh-pm-mode/releases/download/v0.1.0/dsh-pm-mode.tgz
+description:
+  en: 'Product manager agent preset (产品经理) with 101 skills adapted from deanpeters/Product-Manager-Skills (CC BY-NC-SA 4.0): a coaching persona shell plus 6 end-to-end pm- flows covering discovery, PRDs, prioritization, roadmaps and strategy. Of the 101 bundled skills, 24 are slash-invocable and 77 are model-only helpers loaded in the background without cluttering the slash menu. Installs as a declarative bundle with no runtime npm dependencies.'
+  zh: '产品经理模式（PM Mode）Agent 预设，内嵌 101 个改编自 Product-Manager-Skills 的技能（CC BY-NC-SA 4.0）：产品教练人设外壳加 6 条 pm- 端到端流程，覆盖需求洞察、PRD、优先级、路线图与产品战略。内嵌技能中 24 个支持 / 调用，其余 77 个仅由模型在后台按需加载、不占斜杠菜单。纯声明式 bundle，无运行时 npm 依赖。'

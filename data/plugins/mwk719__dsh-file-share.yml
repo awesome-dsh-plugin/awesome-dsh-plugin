@@ -1,0 +1,6 @@
+url: https://github.com/mwk719/dsh-file-share
+name: mwk719/dsh-file-share
+category: tools
+description:
+  en: 'In Windows DSH Desktop, on a file card, right-click (or open the “…” more menu) → choose Share → choose an app (currently WeChat, Feishu, or DingTalk) → select a contact in the opened app and press Ctrl+V to paste and send. Only the local file is copied to the clipboard; nothing is uploaded, no chats are read, and nothing is sent automatically. If the app cannot be opened automatically, open it manually from the system tray or taskbar and try again. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 Windows 桌面版 DSH 的文件卡片上右键（或点「…」更多菜单）→ 选择「分享」→ 选择应用（目前支持微信、飞书、钉钉）→ 在打开的应用中选择联系人并 Ctrl+V 粘贴发送。只把本地文件复制到剪贴板，不上传、不读取聊天、不自动发送。若应用未能自动打开，请从系统托盘或任务栏手动打开后重试。注：注册了未接入 DSH 路由准入的 HTTP 路由。

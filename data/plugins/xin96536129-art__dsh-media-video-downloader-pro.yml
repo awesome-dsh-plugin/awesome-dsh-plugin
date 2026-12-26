@@ -1,0 +1,7 @@
+url: https://github.com/xin96536129-art/dsh-media-video-downloader-pro
+name: xin96536129-art/dsh-media-video-downloader-pro
+category: tools
+description:
+  en: 'Video Downloader Pro: Download Bilibili, Douyin and Xiaohongshu videos at your chosen quality, pick individual photos and covers, or save a Bilibili lecture as an MP3. Ask AI in DSH to walk you through a tutorial using timestamped frames. Other sites via yt-dlp. The panel requires DSH owner sign-in.'
+  zh: 视频下载器pro：在 DSH 里选画质下载 B站、抖音和小红书视频，挑选图集原图和封面，或把 B站课程存成 MP3。看教程时，还能让 AI 对照带时间戳的画面，一步步讲清操作。其他站点可用 yt-dlp 解析。面板需 DSH 所有者登录。
+tarball: https://github.com/xin96536129-art/dsh-media-video-downloader-pro/releases/download/v2.1.2/dsh-media-video-downloader-pro-2.1.2.tgz

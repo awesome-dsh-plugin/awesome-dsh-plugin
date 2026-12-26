@@ -1,0 +1,7 @@
+url: https://github.com/B3DDD/dsh-project-workbench
+name: B3DDD/dsh-project-workbench
+category: workflow
+description:
+  en: "Too many code projects to remember? Project Workbench scans DSH conversations, helps you register projects, and keeps their dossiers, stages, versions, status summaries, and content works in one place."
+  zh: "代码项目太多，全靠自己记忆会管不过来：项目工作台自动自检 DSH 对话，经你确认后登记项目并归纳档案、阶段、版本、近况与内容作品，让每个项目都有迹可循。"
+icon: https://raw.githubusercontent.com/B3DDD/dsh-project-workbench/main/assets/icon-180.png

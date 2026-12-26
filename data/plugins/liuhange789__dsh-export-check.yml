@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-export-check
+name: liuhange789/dsh-export-check
+category: docs
+description:
+  en: 'Checks .docx, .pptx, .xlsx and .pdf packages before sending for fonts used but not declared, cached table-of-contents fields, dangling or zero-byte media, split table rows, margins wider than the page and broken formulas. Reports only and never rewrites the file, and refuses a corrupt archive instead of half-parsing it.'
+  zh: '发送前检查 .docx、.pptx、.xlsx 与 .pdf，找出使用了却没声明的字体、未更新的目录域、丢失或 0 字节的图片、断裂的表格行、超出页面的页边距与损坏的公式。只报告、不改写文件，压缩包损坏时直接拒绝而不是半解析。'

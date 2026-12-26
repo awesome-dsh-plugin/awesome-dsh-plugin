@@ -1,0 +1,7 @@
+url: https://github.com/Vikrant-Aleph/dsh-exa-tools
+name: Vikrant-Aleph/dsh-exa-tools
+category: tools
+description:
+  en: Exa-backed search and page-fetch tools for DSH agents, keyless by default, with an optional API key for higher limits and more tools.
+  zh: 为 DSH agent 提供 Exa 搜索与网页抓取工具，默认无需 API Key，填入 Key 后额度更高、可用更多工具。
+icon: https://raw.githubusercontent.com/Vikrant-Aleph/dsh-exa-tools/main/assets/icon-180.png

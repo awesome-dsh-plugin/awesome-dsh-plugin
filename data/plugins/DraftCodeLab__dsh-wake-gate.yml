@@ -1,0 +1,7 @@
+url: https://github.com/DraftCodeLab/dsh-wake-gate
+name: DraftCodeLab/dsh-wake-gate
+category: workflow
+tarball: https://github.com/DraftCodeLab/dsh-wake-gate/releases/download/v1.0.0/dsh-wake-gate.tgz
+description:
+  en: Auto-backgrounds long shell commands after a configurable timeout and wakes an idle DSH session with a compact notice when a background job or subagent finishes.
+  zh: 超过可配超时后自动将长耗时 Shell 命令转入后台运行，并在后台任务或子 Agent 完成时以精简提示唤醒空闲中的 DSH 会话。

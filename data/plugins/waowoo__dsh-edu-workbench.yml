@@ -1,0 +1,8 @@
+url: https://github.com/waowoo/dsh-edu-workbench
+name: waowoo/dsh-edu-workbench
+category: ui
+description:
+  en: Adds a teaching workbench panel to DeepSeek Harness with a class database, a class-scoped daily dashboard, classroom records and lesson-preparation skills.
+  zh: 为 DeepSeek Harness 增加教学工作台面板，提供班级库、按班级筛选的今日看板、课堂记录与备课技能。
+icon: https://raw.githubusercontent.com/waowoo/dsh-edu-workbench/main/assets/icon-180.png
+tarball: https://github.com/waowoo/dsh-edu-workbench/releases/download/v0.24.0/dsh-edu-workbench-0.24.0.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-decompression-shield
+name: MeliodasYa/dsh-decompression-shield
+category: security
+description:
+  en: 'Zero-token decompression bomb and amplification DoS auditor for JS/TS and Python flagging unbounded zlib decompress calls, uncapped gunzip/brotli streams, zip extractors ignoring uncompressed ratios, unbounded HTTP auto-decompression, and image pixel flood decoders, with bounded stream helpers.'
+  zh: '零 Token 解压炸弹与放大型 DoS 审计器（JS/TS、Python）：揪出缺 maxOutputLength 的同步解压、未统计字节上限的流式解压、忽略压缩比与条目上限的 Zip 解包、HTTP 客户端无上限自动解压与像素洪水图片解码，并生成带字节/压缩比熔断的流式和同步解压函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-decompression-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-decompression-shield/releases/download/v0.1.0/dsh-decompression-shield-0.1.0.tgz

@@ -1,6 +1,7 @@
 url: https://github.com/kleinklein0824/dsh-official-skin
 name: kleinklein0824/dsh-official-skin
 category: theme
+tarball: https://github.com/kleinklein0824/dsh-official-skin/releases/download/v1.3.5/dsh-official-skin-1.3.5.tgz
 description:
-  en: 'DeepSeek-site-inspired skin for DSH Web and Desktop with dark aurora, particle whale and constellation backgrounds, a light glass theme, one host-synced theme toggle, and theme-aware titlebar colors; version 1.1.8 was checked against DSH 0.2.2-rc.3 using source review, host compatibility checks, and isolated React/DOM tests.'
-  zh: '灵感来源于 DeepSeek 官网的 DSH Web 与 Desktop 皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.8 版已完成 DSH 0.2.2-rc.3 的源码、宿主兼容检查及隔离 React/DOM 验证。'
+  en: "DeepSeek-site-inspired skin for DSH Web and Desktop: dark aurora, particle whale and constellation backgrounds, a light glass theme, and one button that syncs host appearance settings and title-bar colors. The official-atlas animation is officially named Whale over Cloud Waves (鲸跃云澜): the light home screen keeps the official native automatic playback and real click trigger, while light conversations draw the whale from the same official atlas beneath the content on send, reply completion and preview, with dark, reduced-motion and other guards. Settings are draft-based since 1.3.4: values are validated before Save settings applies them, and closing the panel discards unsaved changes. Declared support for DSH ^0.3.0-rc.1 is preserved; published to npm and GitHub Release v1.3.5 with a prebuilt tarball."
+  zh: "DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色。官方同源动效正式命名为「鲸跃云澜」（Whale over Cloud Waves）：浅色首页保留官方原生自动播放与真实点击触发；浅色会话在内容下方使用同源图集，支持发送后、回复结束与预览触发，并遵循深色、减少动态等保护。1.3.4 起设置采用草稿并先校验，点击“保存设置”才生效，关闭面板会放弃未保存修改。继续声明支持 DSH ^0.3.0-rc.1，已发布到 npm 与 GitHub Release（v1.3.5）。"

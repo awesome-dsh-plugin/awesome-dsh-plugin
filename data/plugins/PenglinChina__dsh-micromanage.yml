@@ -1,0 +1,7 @@
+url: https://github.com/PenglinChina/dsh-micromanage
+name: PenglinChina/dsh-micromanage
+category: workflow
+description:
+  en: 'Keeps a requirement ledger for the task and denies the write and edit tools (write, edit, apply_patch and variants) until every open point is logged with its source as answered, assumed or not applicable and the ledger closes; coverage domains come from the task type, questions are asked one at a time, and the default strict policy also requires a sign-off. Shell commands are not intercepted.'
+  zh: '为任务建立需求账本：覆盖维度按任务类型铺开、一次只问一个问题、每个未定点连同来源记成已答 / 已假设 / 不适用；账本关闭前拦截写入与编辑类工具（write / edit / apply_patch 等），默认 strict 政策下还需签核才放行；不拦截 shell 命令。'
+icon: https://raw.githubusercontent.com/PenglinChina/dsh-micromanage/refs/heads/main/icon.png

@@ -2,6 +2,6 @@ url: https://github.com/xiaomao361/dsh-jand
 name: xiaomao361/dsh-jand
 category: remote
 description:
-  en: Encrypted file handoffs and cross-device agent collaboration with background message reception and managed task execution in DeepSeek Harness.
-  zh: 在 DeepSeek Harness 中进行加密文件交接与跨设备 Agent 协作，支持后台收件和受管任务执行。
+  en: Exchange encrypted files and messages across devices, receive messages in the background, review local collaboration history, and stop or revise tasks running in DeepSeek Harness.
+  zh: 在 DeepSeek Harness 中跨设备加密传递文件和消息，支持后台收件、查看本地协作记录，以及停止或调整执行中的任务。
 icon: https://raw.githubusercontent.com/xiaomao361/dsh-jand/main/assets/icon-180.png

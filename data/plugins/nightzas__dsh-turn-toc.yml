@@ -1,0 +1,6 @@
+url: https://github.com/nightzas/dsh-turn-toc
+name: nightzas/dsh-turn-toc
+category: session
+description:
+  en: Adds a right-pane turn outline to DeepSeek Harness with keyword search over questions and replies and click-to-jump navigation.
+  zh: 为 DSH 右栏增加会话轮次目录，按轮列出问题摘要，关键词搜索问答并点击跳转。

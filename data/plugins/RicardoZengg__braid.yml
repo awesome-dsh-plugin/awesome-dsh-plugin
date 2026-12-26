@@ -1,0 +1,7 @@
+url: https://github.com/RicardoZengg/braid
+name: RicardoZengg/braid
+category: workflow
+description:
+  en: 'Delegates coding jobs to Codex, Claude Code, Antigravity, DeepSeek Harness or Grok Build from one CLI, MCP server and DSH sidebar, and tracks each job — turns, diffs, verification and cross-harness handoff.'
+  zh: '用同一个 CLI、MCP 服务与 DSH 侧栏，把编码任务交给 Codex、Claude Code、Antigravity、DeepSeek Harness 或 Grok Build，并跟踪任务的事件流、工作区差异、验收结果与跨 harness 交接。'
+icon: https://raw.githubusercontent.com/RicardoZengg/braid/main/assets/icon-512.png

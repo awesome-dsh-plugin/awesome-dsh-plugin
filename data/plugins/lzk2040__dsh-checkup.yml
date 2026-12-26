@@ -1,0 +1,7 @@
+url: https://github.com/lzk2040/dsh-checkup
+name: lzk2040/dsh-checkup
+category: security
+icon: https://raw.githubusercontent.com/lzk2040/dsh-checkup/main/docs/assets/icon-180.png
+description:
+  en: 'Plugin doctor and offline CLI bisect for DeepSeek Harness: 4-dimension static audit (security, conflicts, budget, hygiene), snapshot-backed reversible fixes, and redacted Markdown reports. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 插件体检医生与离线二分排障工具：安全/冲突/体积/残骸四维静态审计、写前快照可逆修复与脱敏 Markdown 报告。注：注册了未接入 DSH 路由准入的 HTTP 路由。

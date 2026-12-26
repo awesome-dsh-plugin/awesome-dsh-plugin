@@ -1,0 +1,6 @@
+url: https://github.com/sgzxs/dsh-device-fleet
+name: sgzxs/dsh-device-fleet
+category: remote
+description:
+  en: Connects DSH installations on multiple devices into a fleet for remote tool calls, shared Rooms with lazy-woken agents, and task delegation across devices.
+  zh: 把多台设备上登录同一账号的 DSH 组成设备 Fleet，支持跨设备直调工具、共享 Room 与延迟唤醒 Agent，以及跨设备任务委派。

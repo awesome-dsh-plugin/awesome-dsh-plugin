@@ -1,0 +1,6 @@
+url: https://github.com/LanS10t/dsh-full-freehand
+name: LanS10t/dsh-full-freehand
+category: agi
+description:
+  en: Runs a pinned version of Microsoft’s FreeHand Python agent directly in DSH, with an editable transcript and Bash as its only tool under DSH sandbox and approval policies.
+  zh: 在 DSH 中直接运行固定版本的微软 FreeHand Python 智能体，保留可编辑的对话记录，仅提供受 DSH 沙箱和审批策略管控的 Bash 工具。

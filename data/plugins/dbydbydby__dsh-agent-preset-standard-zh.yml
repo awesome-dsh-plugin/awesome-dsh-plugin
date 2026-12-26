@@ -1,0 +1,6 @@
+url: https://github.com/dbydbydby/dsh-agent-preset-standard-zh
+name: dbydbydby/dsh-agent-preset-standard-zh
+category: workflow
+description:
+  en: 'Simplified-Chinese variant of the built-in Standard agent preset: the persona prompt is rewritten in Chinese and six Chinese-output requirements are appended; all other preset lines stay identical to the upstream Standard preset.'
+  zh: '内置 Standard 预设的简体中文版：人设提示词改写为中文，并追加六条中文输出要求；其余预设行与上游 Standard 完全一致。'

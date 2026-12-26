@@ -1,0 +1,7 @@
+url: https://github.com/not-average-joe/dsh-mindwrite
+name: not-average-joe/dsh-mindwrite
+category: docs
+tarball: https://github.com/not-average-joe/dsh-mindwrite/releases/download/v0.8.13/dsh-mindwrite-0.8.13.tgz
+description:
+  en: Structured long-form writing workspace with mind map, outline, and full-text views, scoped AI text and structure edits with inline review, and Word/Markdown import and round-trip export.
+  zh: 面向长文的结构化写作插件，提供导图、大纲与全文三视图，支持按选区授权 AI 改写正文与调整结构、原位审阅及 Word/Markdown 原稿导入与写回导出。

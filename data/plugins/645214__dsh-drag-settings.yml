@@ -1,0 +1,7 @@
+url: https://github.com/645214/dsh-drag-settings
+name: 645214/dsh-drag-settings
+category: ui
+description:
+  en: Drag the settings panel by holding its top edge while the rest of the app stays clickable and scrollable.
+  zh: 长按设置面板顶部边缘即可拖动它，面板打开时主界面仍可点击、可滚动。
+icon: https://raw.githubusercontent.com/645214/dsh-drag-settings/main/assets/icon-180.png

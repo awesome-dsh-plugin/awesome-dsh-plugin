@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-clamp
+name: baihui3311/dsh-clamp
+category: workflow
+description:
+  en: 'Local SQLite mould-clamp (tooling fixture) lifecycle management with archive, inspection, maintenance, repair and scrap workflows, push-down to downstream bills and reports; zero external dependencies, offline-ready, LAN multi-device access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '本地 SQLite 工装夹具全生命周期管理，覆盖夹具档案、点检、保养、报修与报废闭环、下推下游单据及报表，零外部依赖、断网可用、局域网多端。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

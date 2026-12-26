@@ -1,0 +1,7 @@
+url: https://github.com/0disoft/dsh-breeder
+name: 0disoft/dsh-breeder
+category: workflow
+description:
+  en: Compare AI workflows on the same tasks and evaluate success rates, token usage, and execution time.
+  zh: 在相同任务上对比 AI 工作流，评估成功率、令牌用量和执行时间。
+icon: https://raw.githubusercontent.com/0disoft/dsh-breeder/main/icon.png

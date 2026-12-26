@@ -1,0 +1,6 @@
+url: https://github.com/xxyloker/DSH-local-ocr-plus
+name: xxyloker/DSH-local-ocr-plus
+category: vision
+description:
+  en: Adds offline OCR to DeepSeek Harness using the Windows OCR engine, reading text from local image files and images pasted into chat.
+  zh: 基于 Windows 本地 OCR 为 DeepSeek Harness 提供离线文字识别，支持识别本地图片文件和聊天框中粘贴的图片。

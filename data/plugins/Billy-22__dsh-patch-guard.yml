@@ -1,0 +1,6 @@
+url: https://github.com/Billy-22/dsh-patch-guard
+name: Billy-22/dsh-patch-guard
+category: dev
+description:
+  en: 'Restores local patches on third-party plugins from a manifest you write yourself, re-checking every listed file after a plugin remounts and on a timer; when the installed version no longer matches the patch baseline it only reports what needs porting instead of pasting old-build code over the new build.'
+  zh: '按你自己写的清单守住打在第三方插件上的本地补丁：插件重挂载和定时扫描时逐文件核对标记，缺了就从备份整份还原；插件版本已经变了则只列出需要人工移植的地方，不盲贴旧构建的代码。'

@@ -1,0 +1,6 @@
+url: https://github.com/TwinsEarth/TimeMachine-dsh-plugin
+name: TwinsEarth/TimeMachine-dsh-plugin
+category: dev
+description:
+  en: Creates manual and scheduled restore points for a DSH profile, covering sessions, workspaces, configuration and plugin manifests, then restores them in place with optional plugin reinstall and restore-guide repair.
+  zh: 为 DSH profile 创建手动与定时还原点，覆盖会话、工作区、配置和插件清单，并支持原地还原、可选插件重装和还原引导修复。

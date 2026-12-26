@@ -2,5 +2,5 @@ url: https://github.com/yoza10635/dsh-argp
 name: yoza10635/dsh-argp
 category: session
 description:
-  en: 'Guarded context compaction for DeepSeek Harness (dsh): the LLM proposes, deterministic guards dispose — eager per-atom shrink (extract/summary/false under verbatim guards) + lazy reference-graph eviction (0-LLM) + byte-exact recall from an append-only log.'
-  zh: 'DeepSeek Harness 守卫式上下文压缩——LLM 提议、确定性守卫裁决：逐原子缩放（verbatim 守卫下 extract/summary/false）+ 引用图延迟剪枝（0-LLM）+ append-only 日志逐字节精确召回。'
+  en: 'Context window compaction / compression for DeepSeek Harness (dsh): deterministic pruning of stale tool results (0 LLM calls) cuts token usage and keeps the prefix cache intact; conversation prose is condensed only inside compaction transactions, an egress gate stops any request that would overflow the window, and evicted content stays in an append-only log for verbatim recall by label or keyword.'
+  zh: 'DeepSeek Harness 长会话上下文压缩/剪枝插件——按实体标签确定性剪除过时工具结果（0 LLM 调用、省 token、不打碎前缀缓存），对话正文仅在压缩事务内做 LLM 摘要，出口闸门保证请求永不撑爆上下文窗口；剪下与摘要掉的内容逐字留在 append-only 日志，可按标签或关键词召回——剪枝确定，遗忘可撤销。'

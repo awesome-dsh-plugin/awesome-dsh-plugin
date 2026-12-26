@@ -1,0 +1,6 @@
+url: https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect
+name: nk6tnyvw2z-pixel/dsh-raccoon-connect
+category: model
+description:
+  en: 'Brings 商汤小浣熊 (xiaohuanxiong.com) Token credits into DeepSeek Harness as an LLM provider, with QR-code login, a live model catalog and a settings card.'
+  zh: '把商汤小浣熊（xiaohuanxiong.com）的 Token 积分接入 DeepSeek Harness 作为 LLM 供应商，提供扫码登录、实时模型目录和设置卡片。'

@@ -1,0 +1,6 @@
+url: https://github.com/Delthin/dsh-plugins/tree/main/packages/playground
+name: Delthin/dsh-plugins#playground
+category: model
+description:
+  en: 'Check model fingerprints across DSH routes with three number prompts, compare models on 12 built-in tasks or your own Harbor tasks, and regrade saved results without another model call.'
+  zh: '用三次数字采样核对不同渠道的模型指纹，再用 12 道预设题或自选任务比较交付结果，找出换模型后退步的题目。'

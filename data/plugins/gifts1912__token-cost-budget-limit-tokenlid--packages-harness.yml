@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/token-cost-budget-limit-tokenlid/tree/main/packages/harness
+name: gifts1912/token-cost-budget-limit-tokenlid#Token费用-预算止损-成本控制
+category: usage
+description:
+  en: 'Token cost estimate and budget limit: price DeepSeek peak, off-peak and cache tokens, count subagents, warn at 80%, block tool calls at 100%. Runs locally.'
+  zh: 'Token费用预估与预算止损：开跑前按本机历史估算花费区间，按DeepSeek峰谷价和缓存价逐步累计，子代理也算在内；80%提醒，到100%拦下后续工具调用。支持DeepSeek、Claude计价，日志只在本机读取。'
+icon: https://raw.githubusercontent.com/gifts1912/token-cost-budget-limit-tokenlid/main/packages/claude-plugin/.claude-plugin/icon.png
+tarball: https://github.com/gifts1912/token-cost-budget-limit-tokenlid/releases/download/v0.1.11/dsh-token-cost-budget-limit-tokenlid-0.1.11.tgz

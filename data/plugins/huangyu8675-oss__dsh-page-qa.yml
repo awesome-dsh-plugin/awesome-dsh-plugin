@@ -1,0 +1,7 @@
+url: https://github.com/huangyu8675-oss/dsh-page-qa
+name: huangyu8675-oss/dsh-page-qa
+category: browser
+description:
+  en: 'DSH page Q&A plugin: a Chrome MV3 side panel reads the current page text or screenshot read-only and sends it to the DSH session; the Host-side bridge (:7210) and TLS proxy (:3083) forward it and show the answer in the DSH sidebar. Both halves ship in one repo and are required. Self-signed cert and env-overridable ports.'
+  zh: 'DSH 页面问答插件：Chrome MV3 侧边栏只读采集当前页正文或截图并发给 DSH 会话；Host 侧桥服务(:7210)与 TLS 反代(:3083)负责转发并把回答显示回 DSH 侧栏。浏览器扩展与 Host 两半都在本仓库、缺一不可；自签证书、端口均可用环境变量覆盖。'
+icon: https://raw.githubusercontent.com/huangyu8675-oss/dsh-page-qa/main/icon.png

@@ -1,0 +1,7 @@
+url: https://github.com/wtwang1998/dsh-handle-affordance
+name: wtwang1998/dsh-handle-affordance
+category: ui
+description:
+  en: Always-visible resize handles for DeepSeek Harness with a short segment that follows the pointer.
+  zh: 为 DeepSeek Harness 提供常显的拖拽边框手柄，短段跟随指针。
+icon: https://raw.githubusercontent.com/wtwang1998/dsh-handle-affordance/main/assets/icon-180.png

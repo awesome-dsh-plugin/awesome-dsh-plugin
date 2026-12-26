@@ -1,0 +1,7 @@
+url: https://github.com/liuziddd/dsh-theme-Simpleline
+name: liuziddd/dsh-theme-Simpleline
+category: theme
+description:
+  en: 'Industrial editorial theme for DeepSeek Harness with paper and ink tones, signal-yellow accents, contour background, watermark, and a balance, usage and peak/off-peak capsule. Note: registers HTTP routes without DSH route admission.'
+  zh: 工业编辑风格主题，提供纸墨色调、信号黄强调色、等高线背景、水印，以及余额、用量与峰谷时段胶囊。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/liuziddd/dsh-theme-Simpleline/releases/download/v2.3.0/dsh-theme-Simpleline-2.3.0.tgz

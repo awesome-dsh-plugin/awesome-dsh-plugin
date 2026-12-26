@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-sqlite-backup
+name: baihui3311/dsh-sqlite-backup
+category: workflow
+description:
+  en: 'Scan all local drives for SQLite databases and run scheduled backups with consistency snapshots (SQLite Online Backup API), integrity check + sha256 verification, gzip, count-based retention and two-phase restore with pre-overwrite safety copy; ships a web panel (same-origin + capability token), the /backup command family and 20 MCP tools that can read and overwrite local database/backup files.'
+  zh: '扫描本机全部磁盘的 SQLite 库并定时备份：一致性快照（Online Backup API）、完整性校验 + sha256、gzip 压缩、按份数保留、两段式恢复（覆盖前自动留底）；提供 Web 面板（同源 + 令牌校验）、/backup 命令族与 20 个 MCP 工具，工具可读取并覆盖本机数据库与备份文件。'

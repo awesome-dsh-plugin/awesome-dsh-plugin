@@ -1,0 +1,6 @@
+url: https://github.com/moyuer233/dsh-ui-enhance
+name: moyuer233/dsh-ui-enhance
+category: ui
+description:
+  en: A DeepSeek Harness interface enhancement plugin that adds draggable workspace groups, tree guides for sessions, icon-only navigation when scrolling or collapsed, a floating session panel, ambient dot-matrix whale backgrounds, streaming text fade-in, and built-in DeepSeek balance and usage monitoring.
+  zh: 面向 DeepSeek Harness 的界面增强插件，提供可拖拽的工作区分组、树形会话层级、图标折叠导航、悬浮会话面板、随机点阵鲸鱼背景、流式文字渐入，以及内置的 DeepSeek 余额与用量监控。

@@ -1,0 +1,7 @@
+url: https://github.com/flufy3d/MemKernel/tree/main/integrations/dsh
+name: flufy3d/MemKernel#dsh
+category: memory
+description:
+  en: 'Long-term memory per project in a fixed 128 KB store: recalls matching facts on each message, adds lasting user facts to the system prompt and offers a memory_recall tool. Only text the user typed is stored as said by the user. Requires a local MemKernel service (Python) and two GGUF models.'
+  zh: '按项目分开的长期记忆，每个项目固定 128 KB：每条消息自动召回相关事实，把用户的长期事实写入系统提示，并提供 memory_recall 工具。只有用户亲手输入的内容才记为用户所说。需要在本机运行 MemKernel 服务（Python）并下载两个 GGUF 模型。'
+icon: https://raw.githubusercontent.com/flufy3d/MemKernel/main/integrations/dsh/icon.png

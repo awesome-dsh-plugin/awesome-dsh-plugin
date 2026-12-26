@@ -1,0 +1,6 @@
+url: https://github.com/him-steve/dsh-rem
+name: him-steve/dsh-rem
+category: memory
+description:
+  en: 'Layered memory for DSH: a size-capped L1 note rides in context on every turn (about 1.4 KB in the file edition), L2 keeps reusable conclusions, and L3 keeps original transcripts for on-demand recall. Six tools plus a Memory page let you digest a session into candidate conclusions and decide what gets merged or dropped.'
+  zh: '给 DSH 的分层记忆：L1 常驻文档每轮只注入约 1.4 KB，L2 存可复用结论，L3 存原话按需检索；六个工具加一个「记忆」页签，把一个会话消化成候选结论后由你决定合并还是丢弃。'

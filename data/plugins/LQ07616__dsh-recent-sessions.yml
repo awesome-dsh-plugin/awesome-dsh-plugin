@@ -1,0 +1,6 @@
+url: https://github.com/LQ07616/dsh-recent-sessions
+name: LQ07616/dsh-recent-sessions
+category: session
+description:
+  en: 'A slim recent-sessions rail for the DSH client: it mounts in shell.overlay, stays a quiet vertical strip at the left edge, and expands on hover into the most recently active sessions across every workspace; the shipped sidebar is never replaced.'
+  zh: '一条轻量的最近会话栏：挂在 shell.overlay，默认是左缘的一条安静竖条，悬停展开成跨所有工作区、按最近活动排序的会话列表；自带侧栏不受影响。'

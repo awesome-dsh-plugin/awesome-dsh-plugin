@@ -1,0 +1,6 @@
+url: 'https://github.com/qingyuanzhi-0411/yos-memory/tree/main/plugin/handover-nudge'
+name: 'qingyuanzhi-0411/yos-memory#handover-nudge'
+category: 'memory'
+description:
+  en: 'Reminds the agent once before a turn closes to update handover notes after a file edit, and to propose reusable domain-doc candidates. Reminds only; writes nothing.'
+  zh: '成功写文件后，在回合收尾时提醒检查交接文档与可复用的领域文档；只提醒，不写盘。'

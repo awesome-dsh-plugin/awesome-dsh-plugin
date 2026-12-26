@@ -1,0 +1,7 @@
+url: https://github.com/secwsstest/dsh-calendar-lite
+name: secwsstest/dsh-calendar-lite
+category: ui
+icon: https://raw.githubusercontent.com/secwsstest/dsh-calendar-lite/main/docs/icon-180.png
+description:
+  en: A lightweight TickTick-style month-view calendar and task list for DeepSeek Harness. Tap a day to add a task, tick to complete, drag to reschedule; supports tag filtering, full-text search, recycle bin, summary view, natural-language capture via /cltask, and in-app import from TickTick/Dida365.
+  zh: 为 DeepSeek Harness 提供的轻量滴答式月历与任务清单，点格新建、打钩完成、拖拽改期，支持标签筛选、全文搜索、回收站、摘要视图、/cltask 自然语言记任务，并可从滴答清单导入历史任务。

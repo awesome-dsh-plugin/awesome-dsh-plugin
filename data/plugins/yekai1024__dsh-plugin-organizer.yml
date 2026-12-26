@@ -1,0 +1,6 @@
+url: https://github.com/yekai1024/dsh-plugin-organizer
+name: yekai1024/dsh-plugin-organizer
+category: ui
+description:
+  en: Organize DeepSeek Harness plugins into custom groups and open settings directly from plugin cards.
+  zh: 为 DeepSeek Harness 提供卡片式插件管理，支持按用途分组，并从卡片一键打开配置。

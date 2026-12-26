@@ -1,0 +1,7 @@
+url: https://github.com/TomContral/dsh-plugin-crypto-ticker
+name: TomContral/dsh-plugin-crypto-ticker
+category: ui
+description:
+  en: Live crypto price ticker for the DSH right sidebar with Binance WebSocket, REST fallbacks and carousel float windows.
+  zh: DSH 右侧栏实时币价插件，币安 WebSocket 加 REST 降级，支持多选轮播浮窗。
+icon: https://raw.githubusercontent.com/TomContral/dsh-plugin-crypto-ticker/main/assets/icon.png

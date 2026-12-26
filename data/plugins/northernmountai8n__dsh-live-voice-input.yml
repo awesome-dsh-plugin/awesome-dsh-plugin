@@ -1,0 +1,8 @@
+url: https://github.com/northernmountai8n/dsh-live-voice-input
+name: northernmountai8n/dsh-live-voice-input
+category: voice
+description:
+  en: 'Live voice dictation in the DSH composer with local SenseVoice updates while you speak and cost-aware, non-overlapping DeepSeek API phrase transcription.'
+  zh: '在 DSH 输入框中边说边出字的实时语音听写：本地 SenseVoice 增量刷新当前句，API 模式在停顿或约 4 秒后按不重叠的语音段识别，避免重复发送同一段音频。'
+icon: https://raw.githubusercontent.com/northernmountai8n/dsh-live-voice-input/main/assets/icon-256.png
+tarball: https://github.com/northernmountai8n/dsh-live-voice-input/releases/latest/download/dsh-live-voice-input.tgz

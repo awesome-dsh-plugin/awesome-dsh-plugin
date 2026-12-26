@@ -1,0 +1,6 @@
+url: https://github.com/dreanzy/dsh-plg/tree/main/packages/dsh-space-pack
+name: dreanzy/dsh-plg#dsh-space-pack
+category: workflow
+description:
+  en: Binds model routing, skills, MCP servers and plugins to named packs per workspace, with one settings page, one chip and four /sp-* bind commands.
+  zh: 按工作区把模型路由、技能、MCP 服务器与插件绑定到具名 pack：一个设置页、一枚 chip、四条 /sp-* 绑定命令。

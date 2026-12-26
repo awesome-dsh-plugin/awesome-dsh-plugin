@@ -1,0 +1,6 @@
+url: https://github.com/Jinliyun-Hub/dsh-zh-server
+name: Jinliyun-Hub/dsh-zh-server
+category: tools
+description:
+  en: Converts Minecraft modpacks in a folder, .zip or .mrpack into a runnable server by detecting the Minecraft version and loader, classifying mods with a custom removal library, installing the server core, and writing launch scripts, server configuration and a conversion report. Pure Node.js with no executable or native binary.
+  zh: 把文件夹、.zip 或 .mrpack 形式的 Minecraft 整合包转换成可运行服务端：识别 Minecraft 版本与加载器，按自制移除库分类 Mod，安装服务端核心，并生成启动脚本、服务器配置和转换报告。纯 Node.js，不包含可执行文件或原生二进制。

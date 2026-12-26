@@ -1,0 +1,6 @@
+url: https://github.com/yishang1234/dsh-frostfall
+name: yishang1234/dsh-frostfall
+category: ui
+description:
+  en: Adds animated snowdrift, falling snow and corner frost to the DSH composer; the snow and frost react to context usage and typing.
+  zh: 给 DSH 输入框加上会随上下文占用和输入变化的积雪、飘雪、雪粉与两角霜花。

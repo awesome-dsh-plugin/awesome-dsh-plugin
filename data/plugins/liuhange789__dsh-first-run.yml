@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-first-run
+name: liuhange789/dsh-first-run
+category: tools
+description:
+  en: 'Guided first run in six resumable steps that check the runtime, profile and provider, run a demo which writes a real file into the workspace and reads it back, then unlock six version-pinned plugins. The early steps need no API key, and step state is kept on disk.'
+  zh: '首次上手引导，六个可断点续做的步骤：自检运行时、profile 与模型接入，跑一个真正向 workspace 写入并读回的示例，再解锁六个版本钉死的插件。前几步不需要 API key，每步状态保存在磁盘上。'

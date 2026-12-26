@@ -1,0 +1,6 @@
+url: https://github.com/YuanweiWu911/dsh-remote-model
+name: YuanweiWu911/dsh-remote-model
+category: model
+description:
+  en: 'Registers remote vLLM servers (Anthropic-compatible) from the Settings page — SSH password tunnels or direct HTTP — and exposes every model on each server as its own DSH provider, several at once.'
+  zh: 在设置页登记远程 vLLM（Anthropic 兼容）服务器：SSH 密码隧道或直连 HTTP，每台服务器的每个模型各自成为一个 DSH provider，可同时使用。

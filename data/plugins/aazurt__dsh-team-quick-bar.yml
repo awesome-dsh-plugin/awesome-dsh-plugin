@@ -1,0 +1,8 @@
+url: https://github.com/aazurt/dsh-team-quick-bar
+name: aazurt/dsh-team-quick-bar
+category: ui
+description:
+  en: 'Adds leader model, teammate default model and subagent concurrency controls to the DSH composer dock and New Session options row while Agent Teams is enabled.'
+  zh: '在 Agent Teams 模式下，为输入框下方和新会话选项行加入领队模型、队友默认模型与子代理并发上限的快捷控制。'
+icon: https://raw.githubusercontent.com/aazurt/dsh-team-quick-bar/main/assets/icon-512.png
+tarball: https://github.com/aazurt/dsh-team-quick-bar/releases/download/v1.1.0/dsh-team-quick-bar-1.1.0.tgz

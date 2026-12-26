@@ -1,0 +1,8 @@
+url: https://github.com/rui93989663-arch/Codex-MCP-Center/tree/main/packages/dsh-plugin
+name: rui93989663-arch/Codex-MCP-Center#dsh-plugin
+category: ui
+icon: https://raw.githubusercontent.com/rui93989663-arch/Codex-MCP-Center/main/packages/dsh-plugin/icon.png
+tarball: https://github.com/rui93989663-arch/Codex-MCP-Center/releases/download/v2.3.2/dsh-mcp-ecosystem-hub-2.3.2.tgz
+description:
+  en: 'Multi-agent MCP, Skills, rules, hooks and context ledger workbench inside DSH Settings for DSH, Codex, Antigravity and Claude Code.'
+  zh: 在 DSH 设置中嵌入多 Agent 生态工作台，统一查看与管理 DSH、Codex、Antigravity 与 Claude Code 的 MCP、Skills、规则、Hooks 与上下文总账。

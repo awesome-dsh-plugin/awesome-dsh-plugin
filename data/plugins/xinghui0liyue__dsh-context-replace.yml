@@ -1,0 +1,6 @@
+url: https://github.com/xinghui0liyue/dsh-context-replace
+name: xinghui0liyue/dsh-context-replace
+category: session
+description:
+  en: Replaces the oldest part of a session's context with an editable base file, so each request sends only the base plus recent messages, with tools to process, append, inspect and slim the base.
+  zh: 把会话最早的一段上下文换成一个可编辑的 base 文件，每轮只发 base 加最近消息；长会话更省，附带处理、追加、排障读取与日志瘦身工具。

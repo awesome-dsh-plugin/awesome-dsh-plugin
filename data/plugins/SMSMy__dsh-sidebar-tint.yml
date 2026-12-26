@@ -1,0 +1,7 @@
+url: https://github.com/SMSMy/dsh-sidebar-tint
+name: SMSMy/dsh-sidebar-tint
+category: ui
+description:
+  en: 'Sidebar status for DeepSeek Harness: workspace rows with an aggregate state colour (idle/running/waiting), one left edge per session state, a count badge with waiting count and goal progress, four themes with tint and motion sliders, hide-empty folder toggle, quick pinning at the row edge, and an Arabic/English/Chinese UI. CSS/JS only, no network, no permissions, no dependencies.'
+  zh: 'DeepSeek Harness 侧栏状态：工作区行显示聚合状态色（空闲/运行/等待），每个会话用一条左侧色边表示状态，徽标显示等待数和目标进度，四套主题与着色/光效滑杆，可隐藏空文件夹、在行边缘快速置顶，并提供阿拉伯语/英语/中文界面。纯 CSS/JS，无网络、无权限、无依赖。'
+icon: https://raw.githubusercontent.com/SMSMy/dsh-sidebar-tint/main/assets/icon-180.png

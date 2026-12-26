@@ -1,0 +1,7 @@
+url: https://github.com/Rice00/dsh-slips
+name: Rice00/dsh-slips
+category: ui
+description:
+  en: 'Sticky notes for the DSH web interface: drag a note out from the circular corner button, it stays where you drop it, and deleted notes can be restored from the recent-deleted list.'
+  zh: 'DSH 网页界面的便签插件：从角落的圆形按钮拖出一张便签，放在哪里就留在哪里，撕掉后还能从「最近删除」列表恢复。'
+icon: https://raw.githubusercontent.com/Rice00/dsh-slips/main/assets/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/bwfabw/dsh-desktop-tray-restart
+name: bwfabw/dsh-desktop-tray-restart
+category: ui
+description:
+  en: Adds a Restart DeepSeek Harness item to the Windows system-tray menu of Desktop 0.3.0-rc.3 and re-applies the patch for that version if app.asar is restored.
+  zh: 为 DeepSeek Harness Desktop 0.3.0-rc.3 的 Windows 系统托盘菜单增加“重启 DeepSeek Harness”，并在 app.asar 被还原时自动重打该版本的补丁。

@@ -1,0 +1,6 @@
+url: https://github.com/wangzhongyang/dsh-plugin-ddz
+name: wangzhongyang/dsh-plugin-ddz
+category: fun
+description:
+  en: Let the AI join online Doudizhu tables and play by turns, bidding for landlord, doubling and passing cards, with a spectator mode that only shows public information.
+  zh: 让 AI 直接入座联网斗地主，按轮次叫地主、加倍、出牌；观战不占座位，只看公开信息。

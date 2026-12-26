@@ -1,0 +1,8 @@
+url: https://github.com/k19810703/dsh-gold
+name: k19810703/dsh-gold
+category: tools
+description:
+  en: 'Gold spot quote tool that fetches SGE Au99.99 (CNY/gram), London spot gold (USD/ounce), and the onshore USDCNY rate in a single Sina Finance request, converts the London price to CNY/gram, and returns both a rendered snapshot and structured JSON. Zero runtime dependencies.'
+  zh: '黄金现货行情工具：一次请求从新浪财经取回上金所沪金99（元/克）、伦敦金现货（美元/盎司）与在岸美元兑人民币汇率，把伦敦金折算成人民币/克，返回渲染快照与结构化 JSON。零运行时依赖。'
+icon: https://raw.githubusercontent.com/k19810703/dsh-gold/main/icon-180.png
+tarball: https://github.com/k19810703/dsh-gold/releases/download/v0.1.1/dsh-gold-0.1.1.tgz

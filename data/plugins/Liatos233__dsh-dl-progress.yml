@@ -2,5 +2,6 @@ url: https://github.com/Liatos233/dsh-dl-progress
 name: Liatos233/dsh-dl-progress
 category: tools
 description:
-  en: 'Download task panel for the DSH Web UI: a bundled download_file tool streams the file itself and reports exact byte counts, shell downloads (curl -o, Invoke-WebRequest -OutFile, pip install, git clone) are recognised from host job events, and every task shows its name, real percentage, transfer rate and remaining ETA in the bottom-right corner.'
-  zh: 'DSH Web UI 的下载任务面板：插件自带 download_file 工具直接流式下载并统计真实字节数，同时从 host job 事件识别 shell 下载（curl -o、Invoke-WebRequest -OutFile、pip install、git clone）；每个任务在右下角显示名称、真实百分比、下载速率与剩余时间。'
+  en: 'Download progress panel for the DeepSeek Harness Web UI. Call the bundled download_file(url, path?) tool to stream a file with accurate progress, speed and ETA; writes are atomic, verify content length, never overwrite existing files and clean up on failure. Also recognises shell download commands (curl -o/-O, wget, Invoke-WebRequest -OutFile, git clone, pip/npm/pnpm install, npx, ollama pull) and convention progress JSON files. A collapsible themed panel shows running, done and failed states with error details. Supports DSH 0.3.x.'
+  zh: 'DeepSeek Harness Web UI 的下载进度面板。调用自带的 download_file(url, path?) 工具流式下载文件，实时显示进度、速率和剩余时间；原子写入、校验长度、不覆盖已有文件、失败自动清理。也兜底识别 shell 下载命令（curl -o/-O、wget、Invoke-WebRequest -OutFile、git clone、pip/npm/pnpm install、npx、ollama pull）和约定的进度 JSON 文件。可收起的主题化面板显示进行中、已完成、失败状态及失败原因。支持 DSH 0.3.x。'
+icon: https://raw.githubusercontent.com/Liatos233/dsh-dl-progress/main/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/JianxiangChan/dsh-prompt-vault
+name: JianxiangChan/dsh-prompt-vault
+category: ui
+icon: https://raw.githubusercontent.com/JianxiangChan/dsh-prompt-vault/main/assets/icon-512.png
+description:
+  en: A local prompt template library for the DSH composer with search, preview, caret insertion, AI cleanup and filing for prompts copied from the web, plus version-validated JSON backup import/export with merge preview and confirmation.
+  zh: 输入框里的本地提示词模板库，支持分类、搜索、预览、光标处插入；AI 可整理并归类从网页复制的提示词，还支持带版本与格式校验、合并预览和确认步骤的 JSON 备份导入导出。

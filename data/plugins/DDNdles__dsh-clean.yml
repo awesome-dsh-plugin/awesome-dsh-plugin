@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-clean
+name: DDNdles/dsh-clean
+category: tools
+description:
+  en: Local storage usage analyzer and safe disk cleaner for DeepSeek Harness profiles, caches, and logs.
+  zh: 面向 DeepSeek Harness 配置、缓存与日志的本地磁盘占用分析与安全清理工具。

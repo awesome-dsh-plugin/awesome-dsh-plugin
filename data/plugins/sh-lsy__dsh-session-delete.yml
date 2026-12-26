@@ -1,0 +1,6 @@
+url: https://github.com/sh-lsy/dsh-session-delete
+name: sh-lsy/dsh-session-delete
+category: session
+description:
+  en: 'Session cleanup and in-conversation rewind: delete sessions individually or in bulk with artifact and attachment cleanup, and rewind a session to an earlier user message with conflict-aware file restore. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 会话清理与会话内回退：可单条或批量删除会话并清理产物与附件，也可回退到会话中更早的用户消息，文件恢复带冲突检测。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

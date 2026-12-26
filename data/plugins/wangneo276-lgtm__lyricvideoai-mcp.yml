@@ -1,0 +1,7 @@
+url: https://github.com/wangneo276-lgtm/lyricvideoai-mcp
+name: wangneo276-lgtm/lyricvideoai-mcp
+category: tools
+description:
+  en: 'Zero-auth remote MCP plugin for LyricVideo AI: convert .LRC/.SRT/.VTT/.ASS synced lyrics, clean Suno/Udio tags, and configure 16:9, 9:16, or 8s Spotify Canvas presets.'
+  zh: 'LyricVideo AI 免鉴权远程 MCP 插件：支持 .LRC/.SRT/.VTT/.ASS 歌词字幕互转偏移、Suno/Udio 歌词清洗与 16:9/9:16/Spotify Canvas 预设推荐。'
+icon: https://raw.githubusercontent.com/wangneo276-lgtm/lyricvideoai-mcp/main/assets/icon.png

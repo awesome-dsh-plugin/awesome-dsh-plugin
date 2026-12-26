@@ -1,0 +1,7 @@
+url: https://github.com/ZacardFang/dsh-ecom-suite
+name: ZacardFang/dsh-ecom-suite
+category: vision
+description:
+  en: 'E-commerce product image suite for DeepSeek Harness: from one product photo it produces white-background, selling-point, scene, close-up, size-chart, detail and A+ images, checks each result against the target platform rules, and ships a workbench page plus 14 agent tools. Supports 15 marketplaces (Amazon, TikTok Shop, Mercado, Temu, Shopee, Lazada, Ozon, Wildberries, AliExpress, Walmart, eBay, Pinduoduo, Douyin, Taobao and a custom one) with per-platform canvas ratios and visual styles, brand and compliance libraries, and MiniMax, Tongyi Wanxiang, Doubao Seedream and Hunyuan image models.'
+  zh: 'DeepSeek Harness 电商套图插件：一张商品图生成白底图、卖点图、场景图、特写图、尺寸图、详情图与 A+ 图，并按目标平台规范校验每张成品；提供工作台页面与 14 个 Agent 工具。支持 Amazon、TikTok Shop、Mercado、Temu、Shopee、Lazada、Ozon、Wildberries、AliExpress、Walmart、eBay、拼多多、抖音电商、淘宝及自定义共 15 个平台，内置各平台画布比例与视觉风格、品牌基因、合规词库，并可选择 MiniMax、通义万相、豆包 Seedream、腾讯混元等图像模型。'
+icon: https://raw.githubusercontent.com/ZacardFang/dsh-ecom-suite/main/assets/icon-180.png

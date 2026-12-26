@@ -4,5 +4,5 @@ category: model
 icon: https://raw.githubusercontent.com/sirnple/dsh-provider-hub/main/assets/icon-180.png
 tarball: https://github.com/sirnple/dsh-provider-hub/releases/latest/download/dsh-provider-hub.tgz
 description:
-  en: 'Provider and account hub for DeepSeek Harness: several API-key accounts per provider with one-click switching and failover when a call dies on quota or credential errors, a per-account usage and quota panel in the conversation header, and built-in Grok Build device-code OAuth.'
-  zh: 'DeepSeek Harness 的提供商与账号中心：同一提供商保存多个 API Key 账号并一键切换，请求因额度或凭据失败时自动换号；会话头部按账号显示用量与配额进度条；内置 Grok Build 设备码 OAuth。'
+  en: 'Manage multiple model providers and accounts in DeepSeek Harness: keep several API keys with automatic failover, sign in with ChatGPT or Grok Build subscriptions, inspect per-account quotas, balances and daily usage, and tune automatic compaction thresholds.'
+  zh: '统一管理多个模型提供商与账号：保存多把 API Key 并自动换号，支持 ChatGPT、Grok Build 订阅登录，分账号查看配额、余额和今日用量，并可调整自动压缩阈值。'

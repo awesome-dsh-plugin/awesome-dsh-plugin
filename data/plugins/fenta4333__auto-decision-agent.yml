@@ -1,0 +1,7 @@
+url: https://github.com/fenta4333/auto-decision-agent
+name: fenta4333/auto-decision-agent
+category: workflow
+icon: https://raw.githubusercontent.com/fenta4333/auto-decision-agent/main/assets/icon-180.png
+description:
+  en: 'Spawns a one-shot judge agent at each turn end to decide continue, stop or adopt a plan on your behalf, then feeds the decision back to the requesting agent as a user instruction without asking you.'
+  zh: '每轮结束时派生一个一次性判断智能体，替你决定继续、停止或采用方案，并把决策作为用户指令回注给发起请求的智能体，全程不询问用户。'

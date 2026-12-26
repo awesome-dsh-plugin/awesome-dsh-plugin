@@ -1,0 +1,6 @@
+url: https://github.com/wutao-coder/dsh-git-auth
+name: wutao-coder/dsh-git-auth
+category: git
+description:
+  en: Auto-discovers <NAME>_HOST / <NAME>_TOKEN credential groups from DSH's credential seam and wires Git authentication; secrets stay inside the Host process.
+  zh: 从 DSH 凭据缝自动发现多组 Git 凭据并接线 Git 认证，密钥只在 Host 进程内，不落盘、不暴露给模型。

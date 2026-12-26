@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/dsh-omni-find
+name: yangdw2024/dsh-omni-find
+category: ui
+description:
+  en: 'Non-destructive Ctrl+F / Cmd+F Spotlight search bar for DSH conversations using the CSS Custom Highlight API: draggable bar with recent queries, case-sensitive, whole-word, and regex modes, conversation/page scope toggle, expandable match context list, live streaming sync, and right-edge minimap markers.'
+  zh: 基于 CSS Custom Highlight API 的无损会话内 Ctrl+F / Cmd+F 聚光灯搜索栏：支持拖拽与最近搜索历史、区分大小写/全词/正则模式、会话与全页范围切换、可展开命中上下文列表、流式输出实时同步及右侧迷你进度刻度条。

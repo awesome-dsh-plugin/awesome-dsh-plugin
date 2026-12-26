@@ -1,0 +1,6 @@
+url: https://github.com/JiuXiangZ/dsh-folder-grant
+name: JiuXiangZ/dsh-folder-grant
+category: security
+description:
+  en: 'Grants extra writable directories to a DSH session through the sandbox''s per-session API, remembered per workspace; agent requests need approval, and a sidebar page lists, adds, and revokes them. Note: registers HTTP routes without DSH route admission.'
+  zh: 通过沙箱的按会话接口给 DSH 会话增加额外可写目录，按工作区记住；agent 发起要审批，侧栏页面可查看、添加和撤销。注：注册了未接入 DSH 路由准入的 HTTP 路由。

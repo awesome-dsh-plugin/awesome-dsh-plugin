@@ -2,6 +2,6 @@ url: https://github.com/mzzsfy/dsh-plugin/tree/main/packages/dsh-usage-panel
 name: mzzsfy/dsh-plugin#dsh-usage-panel
 category: usage
 description:
-  en: 'Multi-platform LLM balance and quota panel: configure DeepSeek, OpenRouter, Kimi, Zhipu GLM, MiniMax, NewApi or custom endpoints, poll on a schedule, draw balance and quota trend charts, and push threshold and window-reset notices through multiple channels.'
-  zh: '多平台 LLM 账号余额与额度面板：配置 DeepSeek、OpenRouter、Kimi、智谱、MiniMax、NewApi 或自定义端点，定时自动查询并绘制趋势图，余额/额度阈值与窗口重置经多通道推送通知。'
+  en: 'Multi-platform LLM balance and quota panel: configure DeepSeek, OpenRouter, Kimi, Zhipu GLM, MiniMax, NewApi or custom endpoints (up to 20 accounts), poll on a schedule, keep history snapshots, draw balance and quota trend charts, and push usage-threshold, balance-threshold and window-reset notices through webhook, IM and in-page toast channels.'
+  zh: '多平台 LLM 账号余额与额度面板:配置 DeepSeek、OpenRouter、Kimi、智谱、MiniMax、NewApi 或自定义端点(最多 20 个账号),定时自动查询并保留历史快照,绘制余额与额度趋势图,用量/余额阈值与窗口重置经 webhook、IM、页内 toast 通道推送通知。'
 icon: https://raw.githubusercontent.com/mzzsfy/dsh-plugin/main/assets/icons/png/dsh-usage-panel.png

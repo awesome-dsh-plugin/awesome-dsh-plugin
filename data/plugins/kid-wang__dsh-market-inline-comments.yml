@@ -1,0 +1,7 @@
+url: https://github.com/kid-wang/dsh-market-inline-comments
+name: kid-wang/dsh-market-inline-comments
+category: ui
+tarball: https://github.com/kid-wang/dsh-market-inline-comments/releases/download/v0.1.2/dsh-market-inline-comments-0.1.2.tgz
+description:
+  en: Read and post dsh-market plugin comments inline in DSH without opening GitHub in a browser.
+  zh: 在 DSH 内直接阅读和发表 dsh-market 插件评论，无需跳转到浏览器 GitHub。

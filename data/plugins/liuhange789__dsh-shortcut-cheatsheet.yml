@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-shortcut-cheatsheet
+name: liuhange789/dsh-shortcut-cheatsheet
+category: ui
+description:
+  en: 'Shortcut cheatsheet inside the chat: 37 shortcuts in 5 categories with both Windows/Linux and macOS key layouts, English/Chinese function search, search by key combination and category filters. Install with npm package dsh-shortcut-sheet.'
+  zh: '快捷键速查面板：5 个分类共 37 个快捷键，同时给出 Windows/Linux 与 macOS 键位，支持中英文功能搜索、按键位搜索与分类筛选，输出可直接粘贴的 Markdown 表格。npm 包名为 dsh-shortcut-sheet。'

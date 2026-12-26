@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-migration-guard
+name: MeliodasYa/dsh-migration-guard
+category: workflow
+description:
+  en: 'Zero-token zero-downtime SQL and Alembic migration auditor and Expand-Contract rewriter: flags locking CREATE INDEX, NOT NULL without DEFAULT, ALTER COLUMN TYPE, locking FKs, and missing SET lock_timeout.'
+  zh: '零 Token 零停机数据库迁移守卫与 Expand-Contract 自动改写器：排查锁表索引、无默认值非空字段、全表重写改类型、阻塞外键及缺失 lock_timeout。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-migration-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-migration-guard/releases/download/v0.1.0/dsh-migration-guard-0.1.0.tgz

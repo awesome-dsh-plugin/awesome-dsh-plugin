@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-td-tweak
+name: orphiczhou/dsh-td-tweak
+category: theme
+description:
+  en: Compact CSS-only restyle of the dsh-thoughtdag chat/map toggle pill, pinned beside the app menu, always visible, and auto-inverted over the open canvas.
+  zh: dsh-thoughtdag「对话|思维图」切换胶囊的纯 CSS 微调：压缩尺寸、钉在应用菜单旁、双视图常显、画布打开时自动反色。

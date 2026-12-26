@@ -1,0 +1,6 @@
+url: https://github.com/Archmonger/dsh-antigravity-native
+name: Archmonger/dsh-antigravity-native
+category: model
+description:
+  en: Adds an antigravity-native model provider that drives the installed Google Antigravity CLI (agy) through ACP or stream-json with the existing login.
+  zh: 添加 antigravity-native 模型提供程序，通过 ACP 或 stream-json 驱动本机已安装的 Google Antigravity CLI（agy），直接复用现有登录态。

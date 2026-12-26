@@ -1,0 +1,6 @@
+url: https://github.com/LaaaaHaaaa/dsh-auto-router
+name: LaaaaHaaaa/dsh-auto-router
+category: model
+description:
+  en: 'Adds an Auto group to the model selector where you hand-pick a model''s channels and their priority order, then routes each request down that list, switches immediately on quota, auth or rate-limit errors, retries a failing channel three times before moving on, and shows the serving channel in a pill below the composer. Note: registers HTTP routes without DSH route admission.'
+  zh: 在模型选择器里新增 Auto 分组——你手动挑选同一模型的渠道并排好优先级，请求按顺序逐个尝试，遇到配额、鉴权或限流失败立刻切到下一个，瞬时错误同渠道重试 3 次仍失败才切换；输入框下方的胶囊会显示本次实际服务的渠道。注：注册了未接入 DSH 路由准入的 HTTP 路由。

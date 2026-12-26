@@ -1,0 +1,6 @@
+url: https://github.com/MegaPandas/dsh-freehand
+name: MegaPandas/dsh-freehand
+category: agi
+description:
+  en: Adds a minimal agent preset that lets the model choose its own steps using a shell, an image reader, and per-step resource usage feedback.
+  zh: 提供极简智能体预设，模型自主安排执行步骤，可使用 Shell、读取图片并获得每步资源用量反馈。

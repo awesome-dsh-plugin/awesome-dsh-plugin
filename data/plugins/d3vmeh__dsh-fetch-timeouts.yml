@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-fetch-timeouts
+name: d3vmeh/dsh-fetch-timeouts
+category: model
+description:
+  en: Raises Node's 5-minute HTTP timeouts so slow local models such as Ollama and LM Studio are not cut off, and shows which routes still have dsh's 300 s stream idle limit and how to raise it.
+  zh: 提高 Node 默认的 5 分钟 HTTP 超时限制，避免 Ollama、LM Studio 等较慢的本地模型中途断连，并列出仍受 dsh 300 秒流式空闲超时限制的线路及调大方式。

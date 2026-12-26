@@ -1,0 +1,6 @@
+url: https://github.com/chanvging/dsh-session-orchestrator
+name: chanvging/dsh-session-orchestrator
+category: workflow
+description:
+  en: Adds an Orchestrator agent preset and tools that delegate work to subagents and track matters until the user declares them complete.
+  zh: 增加 Orchestrator 智能体预设和工具，把工作委派给子智能体，并跟踪事项直到用户确认完成。

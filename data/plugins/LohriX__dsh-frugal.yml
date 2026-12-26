@@ -1,0 +1,6 @@
+url: https://github.com/LohriX/dsh-frugal
+name: LohriX/dsh-frugal
+category: usage
+description:
+  en: Cost discipline for DSH with twelve toggleable cost rules, line-aware folding and optional deduplication of oversized tool output, error-line preservation, full-text spill files and persistent savings.
+  zh: DSH 成本纪律：十二条可勾选规则，超长工具输出按行折叠、可选重复输出去重，保留错误行并把原文落盘，累计节省在重启后保留。

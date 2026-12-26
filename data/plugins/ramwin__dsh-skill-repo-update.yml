@@ -1,0 +1,6 @@
+url: https://github.com/ramwin/dsh-skill-repo-update
+name: ramwin/dsh-skill-repo-update
+category: skill
+description:
+  en: 'Registers a repo-update skill that batch-maintains a git super-repo and its submodules — fetch, fast-forward or rebase every submodule, commit the pointer bump, push, and resume after an interruption — reporting one line on success and a structured error envelope with a code on failure.'
+  zh: '把「主仓 + 子模块」的批量维护注册成 repo-update 技能：逐个 fetch、快进或 rebase 子仓、提交指针、推送、断点续跑，成功只回一行 ok，失败给一个带 code 的结构化信封。'

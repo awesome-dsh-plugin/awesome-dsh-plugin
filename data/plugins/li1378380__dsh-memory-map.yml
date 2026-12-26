@@ -1,0 +1,6 @@
+url: https://github.com/li1378380/dsh-memory-map
+name: li1378380/dsh-memory-map
+category: memory
+description:
+  en: 'Memory library health check: page count, type and salience breakdown, long-dormant pages, and an optional single-file HTML dashboard. Read-only.'
+  zh: '记忆库体检：统计页面数、类型与 salience 分布、久未翻开的休眠页，可选生成单文件 HTML 看板。只读。'

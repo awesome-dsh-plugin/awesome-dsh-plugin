@@ -1,0 +1,6 @@
+url: https://github.com/HighgoSoftware/dsh-hgdb-workbench
+name: HighgoSoftware/dsh-hgdb-workbench
+category: dev
+description:
+  en: HGDB database workbench for data source management, monitoring, inspection and SQL rewriting.
+  zh: HGDB 数据库工作台，提供数据源管理、监控、巡检与 SQL 改写。

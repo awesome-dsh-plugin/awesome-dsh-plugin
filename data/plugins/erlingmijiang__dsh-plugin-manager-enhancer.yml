@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-plugin-manager-enhancer
+name: erlingmijiang/dsh-plugin-manager-enhancer
+category: ui
+description:
+  en: 'Adds collapsible sections to the built-in and experimental plugin groups, a search box for installed plugins that matches names, keywords, and tools, and scripts to back up, patch, and restore the native Plugin Manager page.'
+  zh: '为插件页的内置与实验性插件分组加入折叠开关，为已安装插件加入按名称、关键词和子工具检索的搜索框，并附带原生插件页的备份、替换与一键复原脚本。'

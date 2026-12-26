@@ -1,0 +1,6 @@
+url: https://github.com/TAOQILA/dsh-filepath-drop
+name: TAOQILA/dsh-filepath-drop
+category: ui
+description:
+  en: Inserts the local path of a dropped or pasted file at the composer caret instead of uploading it, with per-source switches, an exclude list and expiry cleanup for clipboard bitmaps saved to disk. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把拖入与粘贴的文件改为在输入框光标处插入本地路径而不是上传：三个分项开关、排除格式、以及已保存位图的过期清理。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,7 @@
+url: https://github.com/liyake3-cell/dsh-narrative-paper-reading
+name: liyake3-cell/dsh-narrative-paper-reading
+category: skill
+description:
+  en: Adds the narrative-paper-reading skill, which turns one paper into an 8-12 section Chinese deep-read with the paper's own figures embedded at the matching positions of the text.
+  zh: 提供 narrative-paper-reading 技能，把一篇论文写成 8-12 节的中文精读笔记，并在正文对应位置嵌入论文自身的结果图。
+icon: https://raw.githubusercontent.com/liyake3-cell/dsh-narrative-paper-reading/main/assets/icon.png

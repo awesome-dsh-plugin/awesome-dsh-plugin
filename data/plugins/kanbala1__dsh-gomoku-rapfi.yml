@@ -1,0 +1,6 @@
+url: https://github.com/kanbala1/dsh-gomoku-rapfi
+name: kanbala1/dsh-gomoku-rapfi
+category: fun
+description:
+  en: Right-sidebar Gomoku against the current DeepSeek Harness session model, with an optional local Rapfi reference engine on Windows.
+  zh: 在右侧栏与当前会话模型下五子棋，可选本地 Rapfi 引擎作参考（Windows）。

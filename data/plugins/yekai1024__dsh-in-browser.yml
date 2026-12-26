@@ -1,0 +1,6 @@
+url: https://github.com/yekai1024/dsh-in-browser
+name: yekai1024/dsh-in-browser
+category: browser
+description:
+  en: Opens the current DeepSeek Harness session in the default browser with one click. Reads the runtime web port and short-lived authentication URL automatically, so there is no need to look up the port or enter the token by hand.
+  zh: 一键在浏览器中打开当前 DeepSeek Harness。自动获取运行时 Web 端口与短期认证链接，免去手动查端口、输入密钥的步骤；两侧共用同一份数据，改动实时同步。

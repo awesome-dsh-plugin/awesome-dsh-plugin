@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-wechat-deal-logger
+name: liuhange789/dsh-wechat-deal-logger
+category: tools
+description:
+  zh: "把粘贴的微信聊天片段整理成结构化交易备忘，存入本地 SQLite，并支持按关键词检索。"
+  en: "Turns pasted WeChat chat excerpts into structured deal notes stored in local SQLite, searchable by keyword."

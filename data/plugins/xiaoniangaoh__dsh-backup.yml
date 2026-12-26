@@ -1,0 +1,6 @@
+url: https://github.com/xiaoniangaoh/dsh-backup
+name: xiaoniangaoh/dsh-backup
+category: dev
+description:
+  en: Backs up and restores DSH memory, plugin configuration, installed plugins and settings to a local directory by default, with optional archive export, WebDAV, S3, OneDrive, OpenList and GitHub upload targets, plus cron scheduling, retention, secret redaction and a rescue CLI.
+  zh: 备份与恢复 DSH 的记忆、插件配置、已安装插件与设置，默认写入本地目录，可选导出归档、WebDAV、S3、OneDrive、OpenList 与 GitHub 上传；内置定时备份、保留策略、敏感信息脱敏与救援 CLI。

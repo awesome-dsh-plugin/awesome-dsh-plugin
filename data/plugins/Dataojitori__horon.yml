@@ -1,0 +1,6 @@
+url: https://github.com/Dataojitori/horon
+name: Dataojitori/horon
+category: memory
+description:
+  en: "Long-term memory for the agent as a local knowledge graph it reads and writes through a horon tool, plus hooks that inject reminders or block tool calls when a recorded situation comes up; sets up its own Python environment with uv on first load and adds a settings page for an optional cloud key."
+  zh: "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。"

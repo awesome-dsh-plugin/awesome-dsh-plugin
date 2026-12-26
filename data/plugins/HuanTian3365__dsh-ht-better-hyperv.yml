@@ -1,0 +1,7 @@
+url: https://github.com/HuanTian3365/dsh-ht-better-hyperv
+name: HuanTian3365/dsh-ht-better-hyperv
+category: tools
+description:
+  en: Operate Hyper-V virtual machines from a DSH agent — list power state and guest heartbeat, control lifecycle, and run elevated PowerShell on the host or inside a live guest.
+  zh: 让 DSH agent 操作 Hyper-V 虚拟机：列出电源状态与客机心跳、控制开关机、在宿主机上或活着的客机内以管理员身份执行 PowerShell。
+icon: https://raw.githubusercontent.com/HuanTian3365/dsh-ht-better-hyperv/main/assets/icon-180.png

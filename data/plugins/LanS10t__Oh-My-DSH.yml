@@ -1,0 +1,6 @@
+url: https://github.com/LanS10t/Oh-My-DSH
+name: LanS10t/Oh-My-DSH
+category: agi
+description:
+  en: Runs the main agent session with the Oh My Pi SDK in a DSH-managed Bun process and routes tool calls through DSH permission checks and configured approvals.
+  zh: 在 DSH 托管的 Bun 子进程中用 Oh My Pi SDK 运行主会话，工具调用经 DSH 权限检查并按配置审批。

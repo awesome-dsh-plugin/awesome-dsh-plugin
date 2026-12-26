@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-debug-loop
+name: ZZR-rui-997/dsh-debug-loop
+category: skill
+description:
+  en: "Universal debugging discipline: build the right feedback loop before touching anything, refuse to proceed without a minimal reproduction, and suspect the architecture after three failed fixes rather than patching a tenth symptom."
+  zh: "通用调试规程：先造对的反馈回路再动手改，造不出最小重现就禁入下一阶段，三次修不好怀疑架构而不是修第十个症状。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-debug-loop/main/icon.png

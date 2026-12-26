@@ -1,0 +1,7 @@
+url: https://github.com/JYXxXYXxX/dsh-connect-trae-bili
+name: JYXxXYXxX/dsh-connect-trae-bili
+category: model
+description:
+  en: Fork of the MIT-licensed dsh-connect-trae-models by DragonHorizon-xtihc that keeps the local Trae credential pool with per-account failover, manual and automated daily check-in, credit and expiry monitoring and the model selection panel, and tunnels only the outbound Trae chat request through the local bili proxy so it is attributed to the current DeepSeek Harness session and becomes eligible for context compression; auth, check-in, credit and catalog requests stay direct, globalThis.fetch is never patched, and it registers the separate trae-bili and trae-bili-global providers so it can be installed next to the original plugin. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DragonHorizon-xtihc 的 MIT 插件 dsh-connect-trae-models 的 fork：保留本机 Trae 凭据池与账号级容错换号、手动与自动签到、积分与到期监控、模型选择设置，只把出站的 Trae chat 请求经本机 bili 代理转发，使其归属到当前 DSH 会话并可用上下文压缩；鉴权、签到、用量与目录请求保持直连，不改写 globalThis.fetch，并以独立的 trae-bili / trae-bili-global provider 与原插件并存。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/JYXxXYXxX/dsh-connect-trae-bili/main/icons/dsh-connect-trae-models-128.png

@@ -1,0 +1,6 @@
+url: https://github.com/Chihhor/dsh-prompt-studio
+name: Chihhor/dsh-prompt-studio
+category: ui
+description:
+  en: 'Adds a polish seat beside the DSH composer that rewrites the typed draft in place into a structured prompt (role, goal, constraints, output format) through nine templates in three families (system prompt / user prompt / iterate), with consent-gated local version history, side-by-side comparison, one-click variable extraction and per-run model, time and token reporting; a maintained derivative of dsh-prompt-polish that adds pinned default templates, a persistent undo chip, free window geometry and an independent polish-model selector.'
+  zh: '在 DSH 输入框旁添加润色按钮，把草稿就地改写为带角色、目标、约束与输出格式的结构化提示词：三族九模板（系统提示词 / 用户提示词 / 迭代优化），带许可制本地版本历史、版本链并排对比、一键变量提取与逐次模型、用时、token 报告；为 dsh-prompt-polish 的维护性衍生版，新增固定默认模板、常驻撤销浮标、自由窗口几何与独立润色模型选择。'

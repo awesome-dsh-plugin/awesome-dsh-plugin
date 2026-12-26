@@ -1,0 +1,6 @@
+url: https://github.com/Phoeky/dsh-legacy-plugin-trial
+name: Phoeky/dsh-legacy-plugin-trial
+category: dev
+description:
+  en: Reviews third-party plugins blocked by DSH version checks, finds compatible npm releases, and manages exact-version trial exemptions.
+  zh: 查看被 DSH 版本检查拦截的第三方插件、查找兼容的 npm 版本，并管理精确版本试运行豁免。

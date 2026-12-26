@@ -1,0 +1,6 @@
+url: https://github.com/wangxihe951/dsh-operation-review
+name: wangxihe951/dsh-operation-review
+category: session
+description:
+  en: "Read-only operation journal: records the tool calls in a Session, scores them on five weighted axes with an S-E grade, and presents a radar chart in a sidebar panel and a draggable floating widget."
+  zh: 只读操作复盘：记录会话中的工具调用，按五维加权评分并给出 S-E 等级，在侧边栏面板与可拖动浮动挂件中展示雷达图。

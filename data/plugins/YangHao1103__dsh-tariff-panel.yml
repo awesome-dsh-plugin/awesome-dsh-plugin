@@ -1,0 +1,7 @@
+url: https://github.com/YangHao1103/dsh-tariff-panel
+name: YangHao1103/dsh-tariff-panel
+category: ui
+icon: https://raw.githubusercontent.com/YangHao1103/dsh-tariff-panel/main/assets/icon-180.png
+description:
+  en: 'DeepSeek API peak/off-peak tariff panel for DSH: live peak/off-peak status, countdown, 24-hour price bars, cost estimation, edge snap and customizable colors.'
+  zh: 'DSH 页内 DeepSeek API 峰谷时段与价格面板：实时峰/谷状态、切换倒计时、24 小时价格柱、成本估算、贴边吸附与自定义配色。'

@@ -1,0 +1,6 @@
+url: https://github.com/yangdw2024/dsh-net-hub
+name: yangdw2024/dsh-net-hub
+category: tools
+description:
+  en: 'Cross-platform network diagnostics and local port sharing in the sidebar and via the net_hub tool: multi-DNS and direct-vs-proxy X-Ray, listening port radar, built-in Bearer-token L7 reverse proxy with offline SVG QR, Cloudflare Quick Tunnel, Caddy v2 config/reload, SSH tunnel snippets, AI endpoint TTFT benchmarking, Git/npm/pnpm/pip proxy sync, and auto-discovered Mihomo/Clash and Tailscale controls. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 跨平台网络诊断与本地端口共享面板及 net_hub 工具：多 DNS 与直连/代理对比 X-Ray、监听端口雷达、内置 Bearer 令牌 L7 反向代理与离线 SVG 二维码、Cloudflare Quick Tunnel、Caddy v2 配置与重载、SSH 隧道片段、AI 端点 TTFT 压测、Git/npm/pnpm/pip 代理同步，以及自动发现的 Mihomo/Clash 与 Tailscale 控制。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

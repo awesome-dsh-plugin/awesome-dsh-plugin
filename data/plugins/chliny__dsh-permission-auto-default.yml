@@ -1,0 +1,7 @@
+url: https://github.com/chliny/dsh-permission-auto-default
+name: chliny/dsh-permission-auto-default
+category: security
+tarball: https://github.com/chliny/dsh-permission-auto-default/releases/latest/download/dsh-permission-auto-default.tgz
+description:
+  en: 'Adds Auto review to the permission default in Settings when the Auto review plugin is enabled, and starts new sessions in it only while that default is selected.'
+  zh: '当自动审查插件已启用时，在设置的权限默认项里增加「自动审查」选项；只有把它选为默认时，新会话才以自动审查启动。'

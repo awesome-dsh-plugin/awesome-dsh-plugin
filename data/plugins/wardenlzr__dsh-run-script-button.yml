@@ -1,0 +1,7 @@
+url: https://github.com/wardenlzr/dsh-run-script-button
+name: wardenlzr/dsh-run-script-button
+category: ui
+description:
+  en: Adds a session-header button that runs a configured local .bat, .cmd, or .ps1 script on Windows; right-click opens a native file picker to choose and save the script, and results appear as a command result card in the conversation.
+  zh: 在会话头部添加一个运行脚本的按钮，用于执行配置好的本地 .bat、.cmd 或 .ps1 文件（Windows）；右键可打开系统文件选择框来选择和保存脚本，运行结果以命令结果卡片显示在会话中。
+icon: https://raw.githubusercontent.com/wardenlzr/dsh-run-script-button/main/assets/icon-180.png

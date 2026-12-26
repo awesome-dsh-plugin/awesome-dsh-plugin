@@ -1,0 +1,7 @@
+url: https://github.com/nickevin/dsh-recursive-skills
+name: nickevin/dsh-recursive-skills
+category: skill
+description:
+  en: Companion ctx.skills provider that recursively discovers nested SKILL.md files at directory depth 2 or greater with prune rules and native fs.watch invalidation.
+  zh: 递归发现深度 2 及以上嵌套目录中 SKILL.md 的 ctx.skills 提供器，支持目录裁剪、软链去重与原生 fs.watch 缓存失效。
+tarball: https://github.com/nickevin/dsh-recursive-skills/releases/download/v0.1.0/dsh-recursive-skills-0.1.0.tgz

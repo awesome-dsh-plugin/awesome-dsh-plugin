@@ -1,0 +1,8 @@
+url: https://github.com/yang987654/dsh-wallpaper-curator
+name: yang987654/dsh-wallpaper-curator
+category: ui
+icon: https://raw.githubusercontent.com/yang987654/dsh-wallpaper-curator/main/assets/icon-180.png
+description:
+  en: Windows wallpaper rotation manager with local photo preparation, AI-assisted wallpaper recommendations and reversible 30-minute desktop trials.
+  zh: Windows 壁纸轮播管理，支持本地照片处理、AI 辅助推荐和可撤销的 30 分钟桌面试用。
+tarball: https://github.com/yang987654/dsh-wallpaper-curator/releases/latest/download/dsh-wallpaper-curator.tgz

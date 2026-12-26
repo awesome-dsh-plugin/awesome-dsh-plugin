@@ -1,0 +1,6 @@
+url: https://github.com/xxgA717/dsh-plugins-monorepo/tree/main/packages/dsh-workspace-model-defaults
+name: xxgA717/dsh-plugins-monorepo#dsh-workspace-model-defaults
+category: model
+description:
+  en: 'Adds per-workspace default model and reasoning-effort settings for new sessions, plus an editable global default in Settings; existing sessions stay unchanged. Note: registers HTTP routes without DSH route admission.'
+  zh: 在设置页新增工作区模型配置：可按工作区为新会话保存默认模型与推理等级，也可修改全局默认；已有会话保持不变。注：注册了未接入 DSH 路由准入的 HTTP 路由。

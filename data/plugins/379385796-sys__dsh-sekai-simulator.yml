@@ -1,0 +1,7 @@
+url: https://github.com/379385796-sys/dsh-sekai-simulator
+name: 379385796-sys/dsh-sekai-simulator
+category: fun
+description:
+  en: Runs character and story simulation for fanfiction, roleplay and original fiction in DeepSeek Harness, with independent character knowledge, world facts, a story ledger, native session integration, creation-locked Formal/Pure modes and optional Billion Context coordination. v1.0.3 is a minimal compatibility-maintenance release targeting Windows DSH Desktop 0.3.0-rc.4 (0.2.2-rc.5 uses v1.0.2); existing story data is not migrated or rewritten, and no model provider or API credentials are included.
+  zh: 在 DeepSeek Harness 中运行面向同人二创、角色扮演与原创叙事的人物与故事推演，具备独立人物认知、世界事实、故事账本、原生会话集成、创建后不可变的 Formal/Pure 模式及可选的 Billion Context 协同。v1.0.3 是针对 Windows DSH Desktop 0.3.0-rc.4 的最小兼容维护版本（0.2.2-rc.5 请使用 v1.0.2），不迁移、不改写既有故事数据；不随包提供模型 Provider 或 API 凭据。
+tarball: https://github.com/379385796-sys/dsh-sekai-simulator/releases/download/v1.0.3/local-dsh-sekai-simulator-1.0.3.tgz

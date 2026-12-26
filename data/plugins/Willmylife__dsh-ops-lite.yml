@@ -1,0 +1,6 @@
+url: https://github.com/Willmylife/dsh-ops-lite
+name: Willmylife/dsh-ops-lite
+category: tools
+description:
+  en: Windows coding preset that uses Harness-native PowerShell, file editing and ripgrep, adds Git Bash in full-access sessions when installed, and hides ChatCut tools from the preset.
+  zh: Windows 编码预设，使用 Harness 原生 PowerShell、文件编辑和 ripgrep，在已安装 Git Bash 的完全访问会话中提供 Bash，并隐藏预设中的 ChatCut 工具。

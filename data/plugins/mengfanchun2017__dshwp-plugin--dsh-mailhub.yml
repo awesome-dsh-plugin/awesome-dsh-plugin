@@ -1,0 +1,6 @@
+url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-mailhub
+name: mengfanchun2017/dshwp-plugin#dsh-mailhub
+category: identity
+description:
+  en: 'Multi-mailbox local IMAP/SMTP client for Windows: common-provider presets (163/126/Yeah/QQ/Gmail/iCloud/Yahoo/Alibaba Enterprise) plus custom servers; multiple accounts with a default; authorization codes or app passwords stored only in the Windows Credential Manager; a settings panel with stats, add/verify/default/remove and authorization guidance; sending requires a preview and explicit confirmation. Password-based IMAP/SMTP only (no OAuth2).'
+  zh: '多邮箱本地收发（Windows）：内置 163/126/Yeah/QQ/Gmail/iCloud/Yahoo/阿里企业邮箱预设并支持自定义服务器；支持多账号与默认邮箱；授权码或应用专用密码只存 Windows 凭据管理器；设置面板提供统计、添加、验证、设为默认、删除与各服务商授权说明；发信须预览并经用户确认。仅 IMAP/SMTP 密码认证，不含 OAuth2。'

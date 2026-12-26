@@ -1,0 +1,6 @@
+url: https://github.com/jokemanfire/context-engine/tree/main/dsh-plugin
+name: jokemanfire/context-engine#dsh-plugin
+category: memory
+description:
+  en: Mounts a locally installed Context Engine through DSH's MCP client, exposing its token-budgeted context search, assembly and compression tools to agents.
+  zh: 把本地安装的 Context Engine 接入 DSH 的 MCP client，让 agent 使用其带 token 预算的上下文检索、装配与压缩工具。

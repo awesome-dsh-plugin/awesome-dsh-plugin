@@ -1,0 +1,7 @@
+url: https://github.com/Kelsonz/dsh-status-pet
+name: Kelsonz/dsh-status-pet
+category: fun
+description:
+  en: 'Adds a 16×16 pixel pet after the "Deep diving ..." running-status row, a done-state image after the usage/time row of a completed turn, and a Settings → Status pet page with previews, selectable pet packs and per-state custom image uploads.'
+  zh: '在「深度求索中，用时 …」状态行末尾和回合完成后的用量/时间行末尾显示 16×16 像素桌宠；设置中有独立的「状态桌宠」页，可预览、选择形象包或按状态上传自定义图片。'
+icon: https://raw.githubusercontent.com/Kelsonz/dsh-status-pet/main/assets/icon-180.png

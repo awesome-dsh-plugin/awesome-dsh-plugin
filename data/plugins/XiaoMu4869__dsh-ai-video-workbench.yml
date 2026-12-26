@@ -1,0 +1,8 @@
+url: https://github.com/XiaoMu4869/dsh-ai-video-workbench
+name: XiaoMu4869/dsh-ai-video-workbench
+category: workflow
+description:
+  en: AI video pre-production workbench in the DSH right sidebar for script breakdown, visual asset prompts, optional image generation, storyboard editing, and Word export.
+  zh: 在 DSH 右侧栏完成剧本解析、视觉资产与提示词、可选生图、分镜编辑和 Word 导出的 AI 视频创作工作台。
+icon: https://raw.githubusercontent.com/XiaoMu4869/dsh-ai-video-workbench/main/assets/icon-180.png
+tarball: https://github.com/XiaoMu4869/dsh-ai-video-workbench/releases/latest/download/dsh-ai-video-workbench.tgz

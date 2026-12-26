@@ -1,0 +1,6 @@
+url: https://github.com/moretoil/dsh_freehand
+name: moretoil/dsh_freehand
+category: agi
+description:
+  en: Port of Microsoft FreeHand for DSH adding a freehand preset with minimal prompt, single foreground shell (pwsh/bash) with strict tool isolation, self-managed transcript.json with protected sources and summary_of folding, transaction rollback, 95% compaction fallback, and per-step usage notices.
+  zh: 基于微软 FreeHand 移植的 DSH 插件，新增 freehand 预设，提供极简提示词、严格隔离的单前台 Shell（pwsh/bash）、带来源保护与 summary_of 折叠的可编辑 transcript.json、事务回滚、95% 兜底压缩及每步用量反馈。

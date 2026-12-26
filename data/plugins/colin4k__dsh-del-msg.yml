@@ -1,0 +1,6 @@
+url: https://github.com/colin4k/dsh-del-msg
+name: colin4k/dsh-del-msg
+category: session
+description:
+  en: Delete any contiguous range of conversation from the model-visible context through a dedicated Conversation View, without rewriting the persisted log.
+  zh: 任意区间删除：在专用视图里选择一段对话，从模型可见上下文中移除，且不重写持久化日志。

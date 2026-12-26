@@ -1,0 +1,7 @@
+url: https://github.com/Voilin-Yang/dsh-project-color-labels
+name: Voilin-Yang/dsh-project-color-labels
+category: ui
+description:
+  en: Labels sidebar workspaces with a color, and each project row and its sessions share that background color.
+  zh: 给侧边栏工作区项目打颜色标签，项目行与其下全部对话行共用同一底色。
+icon: https://raw.githubusercontent.com/Voilin-Yang/dsh-project-color-labels/main/assets/icon-180.png

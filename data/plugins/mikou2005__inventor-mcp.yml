@@ -1,0 +1,7 @@
+url: https://github.com/mikou2005/inventor-mcp
+name: mikou2005/inventor-mcp
+category: tools
+description:
+  en: 'Connects a local Autodesk Inventor installation to DSH agents: 66 MCP tools for parametric parts, sketches and constraints, patterns, sheet metal with flat-pattern DXF, assemblies, drawings and STEP export, plus execute_python for custom COM automation. Zero-config: finds a Python 3.12+, builds its own venv and mounts on first start. Requires Windows and an installed, activated Inventor (2019 or later; 2024 and 2025 verified).'
+  zh: '把本机已安装并激活的 Autodesk Inventor 接入 DSH：66 个 MCP 工具覆盖参数化零件、草图与约束、阵列、钣金展开 DXF、装配、工程图与 STEP 导出，并可用 execute_python 执行自定义 COM 脚本。零配置：首次启动自动寻找 Python 3.12+、创建私有 venv 并挂载。需要 Windows 与 Inventor（2019 及以上，实测 2024/2025）。'
+icon: https://raw.githubusercontent.com/mikou2005/inventor-mcp/main/icon.png

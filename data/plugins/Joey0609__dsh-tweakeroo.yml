@@ -1,0 +1,7 @@
+url: https://github.com/Joey0609/dsh-tweakeroo
+name: Joey0609/dsh-tweakeroo
+category: ui
+description:
+  en: 'Modular opt-in QoL tweaks for DSH under one settings panel: workspace recency sort and folder pinning, quick attach button, attachment card styles, no-workspace temp chats, LAN access with QR code and cross-origin sync, Paste Dock, 24 Prompt Presets, Prompt Polish, reasoning effort slider, smooth streaming, desktop notifications and sound manager, context injection rules, auto archive cleaner, and About DSH. Note: registers HTTP routes without DSH route admission.'
+  zh: 一站式按需开启的 DSH 体验增强设置面板：工作区按最新会话排序与置顶、回形针快捷上传、附件卡片样式切换、无工作区临时对话、带二维码与跨端同步的局域网访问、大段粘贴转附件、24 条提示词预设、提示词润色、推理等级滑块、丝滑流式输出、桌面通知与提示音管理、上下文注入规则、归档自动清理与关于 DSH。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Joey0609/dsh-tweakeroo/main/assets/icon-180.png

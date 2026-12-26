@@ -1,0 +1,7 @@
+url: https://github.com/Litinex/dsh-ui-motion
+name: Litinex/dsh-ui-motion
+category: ui
+description:
+  en: 'A dependency-free motion layer for DeepSeek Harness with spring feedback on controls, a titlebar day/night Pixel Dial and radial theme transition, frosted-glass light effects, and optional local micro-sounds.'
+  zh: '面向 DeepSeek Harness 的零依赖界面动效插件：为控件提供弹簧反馈，内置标题栏像素昼夜拨盘、径向换肤、磨砂光感效果及可选的本地轻触音效。'
+tarball: https://github.com/Litinex/dsh-ui-motion/releases/download/v0.14.1/dsh-ui-motion-0.14.1.tgz

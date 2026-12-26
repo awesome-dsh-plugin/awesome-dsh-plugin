@@ -1,0 +1,8 @@
+url: https://github.com/Hy-ou/dsh-theme-levitate
+name: Hy-ou/dsh-theme-levitate
+category: theme
+description:
+  en: 'A deep-space glass theme for DSH with a breathing WebGL background, drifting halftone particles, frosted-glass chrome, light and dark palettes, and a live tuning panel.'
+  zh: '为 DSH 打造的深空毛玻璃主题：呼吸式 WebGL 背景配全屏漂移半调粒子、烟色毛玻璃外壳、明暗双主题，以及实时调校面板。'
+icon: https://raw.githubusercontent.com/Hy-ou/dsh-theme-levitate/main/assets/icon-180.png
+tarball: https://github.com/Hy-ou/dsh-theme-levitate/releases/download/v0.2.0/dsh-theme-levitate-0.2.0.tgz

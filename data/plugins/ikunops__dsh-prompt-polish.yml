@@ -1,0 +1,6 @@
+url: https://github.com/ikunops/dsh-prompt-polish
+name: ikunops/dsh-prompt-polish
+category: ui
+description:
+  en: 'Adds a Polish prompt button beside the composer memory-mode badge: one click sends the draft to a model that fills a fixed task-brief outline, and the rewritten brief is written back with undo. Note: registers HTTP routes without DSH route admission.'
+  zh: 在输入框工具栏的「记忆接管」旁增加「优化提示词」按钮：点一下让模型把草稿按固定结构（目标 / 背景 / 约束 / 交付物 / 验收标准 / 合理补全）扩写并写回输入框，可撤销。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,6 @@
+url: https://github.com/TanHonN/dsh-session-auto-switch
+name: TanHonN/dsh-session-auto-switch
+category: session
+description:
+  en: "Switch to DeepSeek Harness sessions waiting for an answer or approval, or with unread completions, automatically or from the composer."
+  zh: '自动或手动切换到等待用户回答或审批的会话，以及有未读完成内容的会话。'

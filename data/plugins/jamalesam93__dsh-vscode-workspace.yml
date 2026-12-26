@@ -1,0 +1,8 @@
+url: https://github.com/jamalesam93/dsh-vscode-workspace
+name: jamalesam93/dsh-vscode-workspace
+category: ui
+description:
+  en: 'Multi-root .code-workspace and .workspace support: round-trip JSONC editor, per-session sandbox grants, cross-root search tools, and Better Sidebar Multi-Root Explorer.'
+  zh: 多根 .code-workspace / .workspace 工作区支持：无损 JSONC 编辑器、会话级多根沙箱授权、跨根目录检索工具与 Better Sidebar 多根资源管理器。
+icon: https://raw.githubusercontent.com/jamalesam93/dsh-vscode-workspace/main/assets/icon-180.png
+tarball: https://github.com/jamalesam93/dsh-vscode-workspace/releases/download/v0.1.1/dsh-vscode-workspace-0.1.1.tgz

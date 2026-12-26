@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-tree-harness/tree/master/packages/dsh-agent-introspect
+name: orphiczhou/dsh-tree-harness#dsh-agent-introspect
+category: dev
+description:
+  en: "Session self-introspection plugin for DSH: one self_spec tool lets a running session read back its own model, permissions, sandbox mode, working directory and token usage, with anything unreadable honestly marked unavailable."
+  zh: "DSH 会话自省插件：提供一个 self_spec 工具，让运行中的会话读回自己的模型、权限、沙箱模式、工作目录与 token 用量；读不到的字段如实标注为不可用。"

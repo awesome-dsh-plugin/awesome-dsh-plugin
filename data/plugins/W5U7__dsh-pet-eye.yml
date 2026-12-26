@@ -1,0 +1,7 @@
+url: https://github.com/W5U7/dsh-pet-eye
+name: W5U7/dsh-pet-eye
+category: vision
+icon: https://raw.githubusercontent.com/W5U7/dsh-pet-eye/701de046a36fd0166dcf5b3a5abdff0e0ac42106/preview/assets/whale-glasses.png
+description:
+  en: 'On Windows, dsh-pet can react in a style you choose. Preview a snapshot before sending it to your vision model, or let the plugin follow you between selected windows and send screenshots when the scene changes.'
+  zh: '让 Windows 上的 dsh-pet 陪你看视频、写代码，用你设定的口吻接上一句。可预览后手动发图给视觉模型，也可跟随选中的前台窗口，在画面明显变化时自动发图。'

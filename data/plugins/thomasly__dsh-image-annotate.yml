@@ -1,0 +1,7 @@
+url: https://github.com/thomasly/dsh-image-annotate
+name: thomasly/dsh-image-annotate
+category: ui
+description:
+  en: 'Draw on an image in the sidebar preview, then attach the annotated copy to your next message.'
+  zh: '在侧边栏预览图片时直接涂写、画箭头、加文字，点「加入对话」把标注版图片加入下一轮对话。'
+icon: https://raw.githubusercontent.com/thomasly/dsh-image-annotate/main/docs/icon-180.png

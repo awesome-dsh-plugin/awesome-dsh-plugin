@@ -1,0 +1,7 @@
+url: https://github.com/XinXin3140/dsh-session-purge
+name: XinXin3140/dsh-session-purge
+category: session
+description:
+  en: Permanently delete sessions from the sidebar, one at a time or in bulk, removing the log, the projection cache and the manifest entry instead of only archiving them.
+  zh: 在侧栏彻底删除会话（单条或批量），把会话记录、投影缓存和清单条目一起从磁盘移除，而不是只做归档。
+tarball: https://github.com/XinXin3140/dsh-session-purge/releases/download/v0.4.1/dsh-session-purge-0.4.1.tgz

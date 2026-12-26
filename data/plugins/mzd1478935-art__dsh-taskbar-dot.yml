@@ -1,0 +1,7 @@
+url: https://github.com/mzd1478935-art/dsh-taskbar-dot
+name: mzd1478935-art/dsh-taskbar-dot
+category: notify
+description:
+  en: Draws a small blue dot on the DSH taskbar button when a turn finishes in the background, with five dot sizes and five short tones, and clears it when the window regains focus.
+  zh: 回合在后台结束时，在 DSH 任务栏按钮右上角点一个小蓝点，可选五档点大小与五种短促提示音，窗口回到前台后自动清除。
+tarball: https://github.com/mzd1478935-art/dsh-taskbar-dot/releases/download/v0.2.3/dsh-taskbar-dot-0.2.3.tgz

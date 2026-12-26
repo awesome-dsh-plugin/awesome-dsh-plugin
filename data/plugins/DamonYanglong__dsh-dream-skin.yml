@@ -1,0 +1,7 @@
+url: https://github.com/DamonYanglong/dsh-dream-skin
+name: DamonYanglong/dsh-dream-skin
+category: theme
+icon: https://raw.githubusercontent.com/DamonYanglong/dsh-dream-skin/main/assets/market-tile-512.png
+description:
+  en: 'Background-art skins for the DSH web GUI with a built-in DreamSkin.cc gallery browser (one-click import with sha256 verification), ZIP import, frosted-glass sidebar and light/dark-aware scrims.'
+  zh: '给 DSH Web GUI 换上背景图皮肤：内置 DreamSkin.cc 皮肤市场一键导入（sha256 校验）、ZIP 导入、毛玻璃侧栏与明暗双壳 scrim。'

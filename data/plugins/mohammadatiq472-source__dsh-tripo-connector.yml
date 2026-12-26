@@ -1,0 +1,7 @@
+url: https://github.com/mohammadatiq472-source/dsh-tripo-connector
+name: mohammadatiq472-source/dsh-tripo-connector
+category: tools
+description:
+  en: Connect Tripo Studio's remote MCP server to DSH with on-demand mcp__tripo__* tools for image/text-to-3D, PBR textures, rigging and animation, billed to your Studio subscription (MCP channel, not the Tripo API).
+  zh: 接入 Tripo Studio 的远程 MCP 服务，按需加载兼容 DSH 的 mcp__tripo__* 工具（图生/文生 3D、PBR 贴图、绑骨、动画），走 Studio 订阅积分（MCP 通道，不是 Tripo API）。
+icon: https://raw.githubusercontent.com/mohammadatiq472-source/dsh-tripo-connector/main/docs/icon.png

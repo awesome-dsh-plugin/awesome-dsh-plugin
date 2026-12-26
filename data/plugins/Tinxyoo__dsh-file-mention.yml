@@ -1,0 +1,6 @@
+url: https://github.com/Tinxyoo/dsh-file-mention
+name: Tinxyoo/dsh-file-mention
+category: ui
+description:
+  en: 'DSH Web/Desktop plugin that adds a right-click action in the workspace file tree to insert a file as an atomic @ reference chip in the composer, plus a floating action to quote selected text from a file preview into the composer as an atomic quote card.'
+  zh: 'DSH Web/桌面插件：在右侧文件树右键文件即可向输入框插入原子 @ 文件引用 chip；在文件预览中选中文本后，可用浮动按钮把选区作为原子引用卡片插入输入框。'

@@ -1,0 +1,7 @@
+url: https://github.com/songdongze/dsh-liquid-glass
+name: songdongze/dsh-liquid-glass
+category: ui
+icon: https://raw.githubusercontent.com/songdongze/dsh-liquid-glass/master/assets/icon-180.png
+description:
+  en: "Liquid-glass surfaces and serif typography for DeepSeek Harness: five theme packs, a color-driven custom pack, local wallpaper backgrounds and a real-weight serif ladder, all written through official theme tokens with no DOM or stylesheet changes, so uninstalling restores the native look completely."
+  zh: "为 DeepSeek Harness 换上液态玻璃表面与衬线正文：5 套主题包、按一个颜色自动生成整套外观的自定义主题、本地图片底图与真实字重的衬线阶梯；全部通过官方主题令牌实现，不改宿主样式与结构，卸载即完全还原。"

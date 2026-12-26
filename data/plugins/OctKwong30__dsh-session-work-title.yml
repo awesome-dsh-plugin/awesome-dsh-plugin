@@ -1,0 +1,6 @@
+url: https://github.com/OctKwong30/dsh-session-work-title
+name: OctKwong30/dsh-session-work-title
+category: session
+description:
+  en: 'Summarizes the full arc of a live session (original request, later requests, assistant progress, tool-call counts, latest todos) into one sidebar title, with a Retitle button in the session header, a /title command and a summarize_session_title agent tool; prefers non-reasoning routes and escalates the output-token budget when a thinking model spends it on reasoning.'
+  zh: '按整段会话工作（原始请求、后续请求、助手进展、工具调用统计、最新待办）总结侧边栏标题，提供会话头部 Retitle 按钮、/title 命令与 summarize_session_title 智能体工具；优先非推理路由，推理模型把输出预算烧在思考上时自动升档重试。'

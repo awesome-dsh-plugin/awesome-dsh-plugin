@@ -1,0 +1,6 @@
+url: https://github.com/sheny5954-wq/dsh-theme-bikini-bottom
+name: sheny5954-wq/dsh-theme-bikini-bottom
+category: theme
+description:
+  en: Recolors the DSH Web GUI with a Bikini Bottom palette in both light and dark schemes, adds rising bubbles and a small school of fish that trail the pointer, and puts a clickable SpongeBob companion under the message composer whose eyes follow the mouse. A pill beside the companion stops the moving artwork, and a reduced-motion system setting disables it automatically.
+  zh: 把 DSH Web 界面换成比奇堡配色（浅色与深色同时生效），加入上升的气泡和跟随鼠标的小鱼群，并在消息输入框下方放一个可点击的海绵宝宝，眼珠会跟着鼠标转。旁边的开关可关闭动态装饰，系统开启「减少动态效果」时自动停止。

@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-grill-me
+name: DDNdles/dsh-grill-me
+category: workflow
+description:
+  en: Interactive /grill-me design-interview workflow with structured multi-choice questions to align requirements before coding.
+  zh: 交互式 /grill-me 需求访谈工作流，通过结构化选择题在编码前逐项对齐设计决策。

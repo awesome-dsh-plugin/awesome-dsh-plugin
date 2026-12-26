@@ -1,0 +1,6 @@
+url: https://github.com/zduo777/dsh-session-manager
+name: zduo777/dsh-session-manager
+category: session
+description:
+  en: Cross-workspace session panel for searching, tagging, bulk-archiving, exporting to Markdown, and restoring deleted sessions from a recycle bin, plus optional WebDAV sync between machines.
+  zh: 跨工作区的会话面板：检索、标签备注、批量归档、导出 Markdown、回收站恢复，以及可选的机器间 WebDAV 同步。

@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-message-translate
+name: miorin-chan/dsh-message-translate
+category: session
+description:
+  en: 'Adds a Translate action under each message that streams Markdown-preserving translations through the LLM already configured in DSH.'
+  zh: '在每条消息下方添加翻译按钮，调用 DSH 已配置的模型流式译出译文并保留 Markdown 格式。'

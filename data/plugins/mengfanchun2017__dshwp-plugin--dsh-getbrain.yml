@@ -1,0 +1,6 @@
+url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-getbrain
+name: mengfanchun2017/dshwp-plugin#dsh-getbrain
+category: memory
+description:
+  en: 'Note organizer for Get Note / Dedao Brain: downloads note text to a local data directory outside the repository, rebuilds a knowledge-base to topic to book to lecture tree locally, offers full-text and sparse-vector search, and applies merges and category changes through plan, dry-run, confirmation, apply and undo. Read-only by default. Note: registers HTTP routes without DSH route admission.'
+  zh: 得到大脑（原 Get 笔记）整理插件：把笔记全文下载到仓库外的本地数据目录，在本地重建知识库到目录到书到讲的层级树，提供全文检索与稀疏向量检索；合并与分类调整走计划、干跑、确认、执行与撤销流程，默认只读。注：注册了未接入 DSH 路由准入的 HTTP 路由。

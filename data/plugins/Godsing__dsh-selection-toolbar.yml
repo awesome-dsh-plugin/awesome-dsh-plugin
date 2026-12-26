@@ -1,0 +1,8 @@
+url: https://github.com/Godsing/dsh-selection-toolbar
+name: Godsing/dsh-selection-toolbar
+category: ui
+description:
+  en: 'Floating AI toolbar next to text selected in any macOS app, with configurable translate, lookup, explain, and copy actions. Note: registers HTTP routes without DSH route admission.'
+  zh: 在任意 macOS 应用中划词后于选区旁弹出 AI 工具栏，提供可配置的翻译、查词、解释和复制操作。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Godsing/dsh-selection-toolbar/main/assets/icon-180.png
+tarball: https://github.com/Godsing/dsh-selection-toolbar/releases/download/v0.1.1/dsh-selection-toolbar-macos-0.1.1.tgz

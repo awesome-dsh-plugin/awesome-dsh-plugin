@@ -1,0 +1,6 @@
+url: https://github.com/GYL521/dsh-idea-shell
+name: GYL521/dsh-idea-shell
+category: ui
+description:
+  en: An IDE-style shell with a file tree, editable file preview, Markdown rendering, Git status, and session tabs.
+  zh: 类 IDEA 的三栏工作台，提供文件树、可编辑文件预览、Markdown 渲染、Git 状态与会话标签。

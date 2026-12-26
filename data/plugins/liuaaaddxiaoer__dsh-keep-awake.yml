@@ -1,0 +1,6 @@
+url: https://github.com/liuaaaddxiaoer/dsh-keep-awake
+name: liuaaaddxiaoer/dsh-keep-awake
+category: tools
+description:
+  en: "Keeps a Mac awake during DSH sessions or for a timed interval, with a sidebar panel and an administrator-authorized closed-lid option."
+  zh: "在 DSH 会话运行期间或指定时段保持 Mac 唤醒，提供侧栏控制面板与需管理员授权的合盖选项。"

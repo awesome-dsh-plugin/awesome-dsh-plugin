@@ -1,0 +1,6 @@
+url: https://github.com/ATimoDo/dsh-taskbar-badge
+name: ATimoDo/dsh-taskbar-badge
+category: notify
+description:
+  en: Shows unread completed sessions as a counter on the Windows taskbar icon, and clears it when the window is opened or clicked.
+  zh: 在 Windows 任务栏图标上显示后台完成会话的未读数，打开或点击窗口后清除。

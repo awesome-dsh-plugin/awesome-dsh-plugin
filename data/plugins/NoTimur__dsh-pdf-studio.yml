@@ -1,0 +1,6 @@
+url: https://github.com/NoTimur/dsh-pdf-studio
+name: NoTimur/dsh-pdf-studio
+category: docs
+description:
+  en: 'Local-first PDF workspace inside DeepSeek Harness: edit existing text with a background-matched overlay, annotate, strike through, underline, add sticky notes, sign, organize and merge pages, run local OCR for English and Russian, fill AcroForm fields, search pages, apply page-flattening redactions, and export through seven pdf_studio_* agent tools. MIT licensed; English, Russian, and Simplified Chinese interface. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '在 DeepSeek Harness 中运行的本地优先 PDF 工作区：用带背景匹配的覆盖层编辑现有文字，支持标注、删除线、下划线、便签、签名、页面整理与合并，运行英语和俄语本地 OCR、填写 AcroForm 表单字段、搜索页面、应用页面扁平化的涂黑删除，并通过七个 pdf_studio_* 智能体工具导出。MIT 许可；界面支持英语、俄语和简体中文。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

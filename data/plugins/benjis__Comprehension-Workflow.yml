@@ -1,0 +1,6 @@
+url: https://github.com/benjis/Comprehension-Workflow
+name: benjis/Comprehension-Workflow
+category: workflow
+description:
+  en: "A structured, self-improving AI coding workflow built for human comprehension with design-first slices, layered TDD, independent verification, and walkthroughs."
+  zh: "为人类理解而设计的自进化 AI 编程工作流，提供设计先行切片、分层 TDD、独立验证与源码导读。"

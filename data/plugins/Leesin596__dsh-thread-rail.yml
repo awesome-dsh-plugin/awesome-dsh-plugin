@@ -1,0 +1,8 @@
+url: https://github.com/Leesin596/dsh-thread-rail
+name: Leesin596/dsh-thread-rail
+category: ui
+description:
+  en: A compact, searchable turn rail for DeepSeek Harness conversations.
+  zh: 为 DeepSeek Harness 对话提供紧凑、可搜索的轮次导航栏。
+icon: https://raw.githubusercontent.com/Leesin596/dsh-thread-rail/main/icon.png
+tarball: https://github.com/Leesin596/dsh-thread-rail/releases/latest/download/dsh-thread-rail.tgz

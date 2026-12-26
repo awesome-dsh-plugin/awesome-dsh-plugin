@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/agent-beat
+name: DrizzleGig/agent-beat
+category: workflow
+description:
+  en: 'Under current capability limits, an AI cannot guarantee that every choice it makes on its own will be correct, appropriate, or aligned with your needs — yet those choices often determine the outcome. agent-beat gives those decisions back to you: each recorded choice becomes a reviewable decision point with alternatives and evidence, kept in a decision tree whether it is adopted automatically within user-granted limits or decided by you through critical or item-by-item review; if the result falls short, return to that decision point, preview the impact, and roll back or fork from there. It does not rebuild the model; it lets AI work better for people.'
+  zh: '在现有能力制约下，AI 大模型无法保证每一次自主取舍都正确、恰当并符合你的需求，而这些取舍往往决定最终成果。agent-beat 把决策权交还给你：每个已登记的选择都会成为带备选和依据的决策点，无论是在用户授权范围内自动采用，还是经过关键处询问、逐项确认由你决定，都保存在决策树中；结果不满意时，回到对应决策点，预览影响后回退或改选分支。它不改造模型，而是让 AI 更好地为人工作。'

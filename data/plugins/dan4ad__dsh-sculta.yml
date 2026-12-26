@@ -1,0 +1,6 @@
+url: https://github.com/dan4ad/dsh-sculta
+name: dan4ad/dsh-sculta
+category: tools
+description:
+  en: 'Sculta 3D modeling and right-sidebar GLB viewer for DeepSeek Harness: bundled sculta skill, sculta-mcp tools, model selection, auto-refresh and keyboard camera controls.'
+  zh: 'Sculta 3D 建模与右侧栏 GLB 查看器：内置 sculta 技能、sculta-mcp 工具、模型选择、自动刷新和键盘相机控制。'

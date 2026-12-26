@@ -1,0 +1,6 @@
+url: https://github.com/SummerTea/oh-my-opencode-slim-dsh
+name: SummerTea/oh-my-opencode-slim-dsh
+category: workflow
+description:
+  en: One orchestrator delegates to five specialist subagents (oracle, designer, fixer, explorer, fast-generic), with per-role model, reasoning effort, tool and MCP settings, nine bundled skills and a native settings card.
+  zh: 一个编排器把任务分派给五个专职子代理（oracle、designer、fixer、explorer、fast-generic），支持按角色配置模型、思考强度、工具与 MCP，内置九个技能包并提供原生设置卡片。

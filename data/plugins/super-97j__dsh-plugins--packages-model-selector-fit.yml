@@ -1,0 +1,6 @@
+url: https://github.com/super-97j/dsh-plugins/tree/main/packages/model-selector-fit
+name: super-97j/dsh-plugins#model-selector-fit
+category: ui
+description:
+  en: 'Lets the composer model selector button grow to fit the provider chip, full model name, and selected reasoning effort without ellipsis truncation.'
+  zh: '让输入框的模型选择按钮按内容完整显示供应商标签、模型名和当前推理等级，不再被省略号截断。'

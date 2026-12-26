@@ -1,0 +1,6 @@
+url: https://github.com/AngelCloudflare/dsh-global-proxy-router
+name: AngelCloudflare/dsh-global-proxy-router
+category: dev
+description:
+  en: 'Route outbound requests by domain, IP, CIDR, or regex to a SOCKS5/HTTP/HTTPS proxy or direct, at the network layer.'
+  zh: '在网络层按域名、IP、网段或正则规则，把请求分流到 SOCKS5/HTTP/HTTPS 代理或直连。'

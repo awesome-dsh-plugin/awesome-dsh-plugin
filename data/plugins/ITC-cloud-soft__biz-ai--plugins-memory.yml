@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/memory
+name: ITC-cloud-soft/biz-ai#memory
+category: memory
+description:
+  en: 'Long-term memory for an AI employee that a whole company shares through one bot: personal memory per linked employee (only its owner can read it), shared organization memory (procedures, reasons for decisions) and conversation recall, kept in DSH storage with retention per category; text is checked for personal data before saving and nothing is saved on a hit, and it is never used in group chats; needs bridge-identity from the same repository to know who the employee is.'
+  zh: 给全公司共用一个机器人的 AI 员工的长期记忆：每个已连携员工的个人记忆（只有本人能读）、共享的组织记忆（流程、决定的理由）和对话回顾，存在 DSH 存储里，按类别设保留期限；保存前检查个人信息，查到就不保存，群聊里不使用；需要同一仓库里的 bridge-identity 来确认员工是谁。

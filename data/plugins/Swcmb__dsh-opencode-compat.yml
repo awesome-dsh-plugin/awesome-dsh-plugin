@@ -1,0 +1,6 @@
+url: https://github.com/Swcmb/dsh-opencode-compat
+name: Swcmb/dsh-opencode-compat
+category: tools
+description:
+  en: 'Registers OpenCode-style tool aliases (shell, todowrite, webfetch, websearch and read/glob/grep/bash/ls) that normalize arguments and delegate to native DSH tools.'
+  zh: '注册 OpenCode 风格的工具别名（shell、todowrite、webfetch、websearch 以及 read/glob/grep/bash/ls），归一化参数后委托给 DSH 原生工具。'

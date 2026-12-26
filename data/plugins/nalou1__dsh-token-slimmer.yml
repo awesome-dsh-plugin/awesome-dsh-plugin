@@ -1,0 +1,6 @@
+url: https://github.com/nalou1/dsh-token-slimmer
+name: nalou1/dsh-token-slimmer
+category: usage
+description:
+  en: 'Reversibly slims oversized tool outputs (compress + dedupe + expand + stats) to cut token spend without losing information. Long plain-text results are elided toward a clean head/tail/stride window and restored byte-for-byte via a save_token_expand tool.'
+  zh: '可逆地为 DeepSeek Harness 的巨型工具输出瘦身（压缩 + 去重 + 展开 + 统计），在不丢失信息的前提下节约 token。长文本结果被收敛成保留首部/尾部/等距采样窗口的精简预览，通过 save_token_expand 工具逐字节还原原文。'

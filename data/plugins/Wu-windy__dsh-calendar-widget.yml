@@ -1,0 +1,9 @@
+# Copy this file to awesome-dsh-plugin/awesome-dsh-plugin
+#   data/plugins/Wu-windy__dsh-calendar-widget.yml
+# then open the PR. Do not edit that repository's README by hand.
+url: https://github.com/Wu-windy/dsh-calendar-widget
+name: Wu-windy/dsh-calendar-widget
+category: ui
+description:
+  en: "Resident calendar in the DSH session header: today's or the nearest important event with its time and a count badge, a seven-day agenda, and quick add, complete, and delete. State is one JSON document in the browser's localStorage."
+  zh: '在 DSH 会话标题栏常驻日历：显示今天或最近一条重要事项及时间，带数量角标；展开可查看未来 7 天、添加、勾选完成与删除。数据仅以 JSON 文档保存在浏览器 localStorage。'

@@ -2,5 +2,5 @@ url: https://github.com/Meltllsy/dsh-session-attention
 name: Meltllsy/dsh-session-attention
 category: notify
 description:
-  en: 'Desktop notification and sound when a turn completes, the agent asks a question, or an approval is requested, each independently toggleable, plus an activity ball that lists live sessions and jumps back to one.'
-  zh: '跑完 / 提问 / 需要审批时弹桌面通知与提示音（三类可分别开关），另附活动悬浮球，点会话行直接跳回该会话。'
+  en: 'Notifies you when a turn finishes, the agent asks a question, or an approval is requested: the three kinds toggle independently, an in-page toast that turns into a system notification while the tab is in the background, a custom alert sound, plus an activity ball that lists live sessions and jumps back to the one you pick.'
+  zh: '跑完一轮 / 向你提问 / 需要审批时提醒：三类可分别开关；页面内弹提示，标签页切到后台时自动转成系统通知；支持自定义提示音；另附活跃会话悬浮球，点某一行直接跳回那条会话。'

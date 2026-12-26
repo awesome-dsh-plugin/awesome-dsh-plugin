@@ -1,0 +1,6 @@
+url: https://github.com/yupaoa/dsh-workspace-hide
+name: yupaoa/dsh-workspace-hide
+category: ui
+description:
+  en: 'Hides rarely used workspaces; hiding only affects display, and the workspaces and their sessions still load. The sidebar panel switches how workspaces are shown and can batch-hide them.'
+  zh: '隐藏不常用的工作区，只影响显示：工作区与其中的会话仍照常载入。可在侧栏面板页切换工作区显示范围和批量隐藏工作区。'

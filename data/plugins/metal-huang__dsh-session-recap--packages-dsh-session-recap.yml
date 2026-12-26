@@ -1,0 +1,7 @@
+url: https://github.com/metal-huang/dsh-session-recap/tree/main/packages/dsh-session-recap
+name: metal-huang/dsh-session-recap#dsh-session-recap
+category: session
+icon: https://raw.githubusercontent.com/metal-huang/dsh-session-recap/main/packages/dsh-session-recap/assets/icon-180.png
+description:
+  en: 'Pure Node.js fork-aware session recap, native DSH 0.3+ SessionPanel section (with an identical standalone right-margin dock fallback for DSH 0.2.2), sidebar fork tree nesting with elbow connectors, and branch auto-naming that preserves manually pinned titles.'
+  zh: '纯 Node.js 零外部依赖的分叉感知会话回顾插件：原生接入 DSH 0.3+ 右侧 SessionPanel 分区（DSH 0.2.2 或关闭面板时同位折叠展示），支持侧栏分叉树嵌套、父子兄弟血缘跳转与保护手动标题的分支自动起名。'

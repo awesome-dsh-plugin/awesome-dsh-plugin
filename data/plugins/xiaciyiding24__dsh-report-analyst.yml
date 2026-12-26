@@ -1,0 +1,8 @@
+url: https://github.com/xiaciyiding24/dsh-report-analyst
+name: xiaciyiding24/dsh-report-analyst
+category: skill
+description:
+  en: 'Fetches listed-company periodic reports by stock code and period, runs vertical and peer comparisons with five-dimension scoring, and exports the analysis in six document formats.'
+  zh: '按股票代码与报告期获取上市公司定期报告，做纵向与同业对比、五维评分，并导出六种格式的分析报告。'
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-report-analyst/main/assets/icon-180.png
+tarball: https://github.com/xiaciyiding24/dsh-report-analyst/releases/download/v0.1.0/dsh-report-analyst-0.1.0.tgz

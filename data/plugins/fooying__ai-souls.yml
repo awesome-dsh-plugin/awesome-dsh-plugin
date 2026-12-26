@@ -1,0 +1,6 @@
+url: https://github.com/fooying/ai-souls
+name: fooying/ai-souls
+category: identity
+description:
+  en: A browser panel and `soul` tool for loading portable AI souls from AISoulHub.io or ZIP packages, creating souls locally, and applying them to a DSH session, all sessions, or a new-session preset.
+  zh: 提供浏览器面板与 `soul` 工具：从 AISoulHub.io 或 ZIP 包加载可携带的 AI 灵魂、本地创造灵魂，并赋予当前会话、全部会话或注册为新会话预设。

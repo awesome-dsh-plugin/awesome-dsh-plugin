@@ -2,6 +2,6 @@ url: https://github.com/Mastiff-No/dsh-tone
 name: Mastiff-No/dsh-tone
 category: identity
 description:
-  en: 'A 0-10 tone dial for DeepSeek Harness that writes the selected level into the system prompt on every turn, with four editable levels and a master on/off switch.'
-  zh: '给 DeepSeek Harness 加一个 0-10 的语气档位旋钮，每轮把所选档位写进系统提示；四档文案可自行编辑，另有总开关。'
+  en: 'A 0-10 tone dial for DeepSeek Harness with three switchable tone sets whose per-level texts you can edit; it writes the selected level into the system prompt every turn, can follow it with sampling temperature, and includes five favorite slots and a master switch.'
+  zh: '给 DeepSeek Harness 加一个 0-10 的语气档位旋钮：三套可切换的口吻模板、档位文案可自行编辑，每轮把所选档位写进系统提示，并可选让采样温度跟随档位；另有五个收藏位与总开关。'
 icon: https://raw.githubusercontent.com/Mastiff-No/dsh-tone/main/icon.png

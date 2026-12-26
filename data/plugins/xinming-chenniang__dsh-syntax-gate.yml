@@ -1,0 +1,6 @@
+url: https://github.com/xinming-chenniang/dsh-syntax-gate
+name: xinming-chenniang/dsh-syntax-gate
+category: dev
+description:
+  en: 'After each write or edit of a .js, .mjs, .cjs, .py or .json file, runs the real parser (node --check, Python compile, JSON.parse) and injects the parse error into the next step so the model fixes it immediately. Observes only: never blocks a tool call and never changes the tool result.'
+  zh: '每次 write/edit 落盘 .js/.mjs/.cjs/.py/.json 后，用真解析器（node --check、Python compile、JSON.parse）查一遍，解析失败就在模型下一步注入「文件 + 错误」，当步修掉。只观察：不拦截工具调用、不改工具结果。'

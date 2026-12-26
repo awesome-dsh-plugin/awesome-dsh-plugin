@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/GlotGrid/tree/main/packages/harness
+name: gifts1912/GlotGrid#harness
+category: dev
+description:
+  en: 'i18n Missing Keys & Locale Sync · GlotGrid: finds missing translations, broken placeholders and hardcoded strings in local JSON, YAML, Flutter ARB, .xcstrings and strings.xml files, then splits the gaps into batches for your agent to translate with a glossary.'
+  zh: '国际化漏翻检查与硬编码扫描 · GlotGrid：本机检查 i18n 多语言语言包的漏翻、占位符和复数错误，扫描 React、Vue 代码里的硬编码文案，支持 JSON、YAML、ARB、xcstrings 等格式，按术语表分批交给智能体翻译。'
+icon: https://raw.githubusercontent.com/gifts1912/GlotGrid/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/GlotGrid/releases/download/v0.1.6/dsh-glotgrid-0.1.6.tgz

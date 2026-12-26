@@ -1,0 +1,7 @@
+url: https://github.com/xiaciyiding24/dsh-fin-marketing
+name: xiaciyiding24/dsh-fin-marketing
+category: workflow
+description:
+  en: "Collects, archives, analyzes and delivers marketing materials from 95 built-in Chinese financial institutions through 15 MCP tools."
+  zh: 采集、归档、分析 95 家内置中国金融机构的营销素材，生成图文 Word 报告与 zip 交付包并同步知识库，15 个 MCP 工具。
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-fin-marketing/main/assets/icon-180.png

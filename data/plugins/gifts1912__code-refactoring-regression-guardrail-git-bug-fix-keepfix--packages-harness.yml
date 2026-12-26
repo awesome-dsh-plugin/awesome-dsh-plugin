@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/tree/main/packages/harness
+name: gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix#harness
+category: git
+description:
+  en: 'AI Refactor & Regression Guard · KeepFix: code review guardrail that mines bugfix commits from Git history, checks the git diff when refactoring, and flags a deleted or reordered bug fix. Prevents regression bugs with a pre-commit check, and can warn a coding agent before edits (Claude Code, Cursor hooks). Runs locally.'
+  zh: 'AI代码重构防回归与Bug修复保护 · KeepFix：代码重构时的代码审查护栏，从 Git 历史提交找出仍然生效的 Bug 修复，核对 git diff，修复被误删或顺序颠倒时标出，防止修bug后老 Bug 复发、代码回归；支持提交前代码检查，也可给 Claude Code、Cursor 等智能体开启改代码前提醒，本机运行。'
+icon: https://raw.githubusercontent.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/main/packages/vscode/images/icon-512.png
+tarball: https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/releases/download/v0.1.11/dsh-keepfix-0.1.11.tgz

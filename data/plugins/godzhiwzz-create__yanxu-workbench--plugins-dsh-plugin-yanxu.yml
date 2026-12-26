@@ -1,0 +1,8 @@
+url: https://github.com/godzhiwzz-create/yanxu-workbench/tree/main/plugins/dsh-plugin-yanxu
+name: godzhiwzz-create/yanxu-workbench#dsh-plugin-yanxu
+category: workflow
+description:
+  en: Yanxu creates four resumable research sessions, indexes PDF evidence by page, and tracks versioned assignments and reviews from the lead session.
+  zh: 研序为科研负责人建立四个可接续的主管会话，按页索引论文证据，在原对话中跟踪工单、修订与验收。
+icon: https://raw.githubusercontent.com/godzhiwzz-create/yanxu-workbench/main/plugins/dsh-plugin-yanxu/assets/icon.png
+tarball: https://github.com/godzhiwzz-create/yanxu-workbench/releases/download/dsh-plugin-yanxu@0.1.1/dsh-plugin-yanxu-0.1.1.tgz

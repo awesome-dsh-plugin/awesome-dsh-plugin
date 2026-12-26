@@ -1,0 +1,7 @@
+url: https://github.com/FISHPOND777/fish-pond
+name: FISHPOND777/fish-pond
+category: workflow
+description:
+  en: Turn DSH chat windows into a team with a shared task board, per-window identities, meeting minutes, and a lead panel; members claim orders and write receipts, and the board auto-archives as plain files under a wall folder with no external network.
+  zh: 把 DSH 聊天窗口变成一支队伍：共享任务板、每窗身份卡、带纪要的会议、队长派单面板；成员认领工单、写回执，任务板自动滚行归档，数据全是墙根文件夹下的纯文件，无外部网络。
+icon: https://raw.githubusercontent.com/FISHPOND777/fish-pond/main/icon.png

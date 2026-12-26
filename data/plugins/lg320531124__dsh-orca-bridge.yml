@@ -1,0 +1,7 @@
+url: https://github.com/lg320531124/dsh-orca-bridge
+name: lg320531124/dsh-orca-bridge
+category: dev
+description:
+  en: 'Maintained fork of the loopback ACP door with DSH 0.3 support and an Orca adapter: connects Orca chats to a running DSH kernel so they share its models, tools, memory and sessions, puts new chats in one configurable workspace, and keeps background probes on the isolated CLI.'
+  zh: 'Loopback ACP 接入点的维护版 fork，适配 DSH 0.3 并提供 Orca 适配层：让 Orca 聊天接进正在运行的 DSH 内核，共用模型、工具、记忆和会话，新聊天统一落在一个可配置工作区，后台探测走隔离的 CLI。'
+tarball: https://github.com/lg320531124/dsh-orca-bridge/releases/download/v0.2.0/dsh-orca-bridge-0.2.0.tgz

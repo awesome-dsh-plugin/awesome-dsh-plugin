@@ -1,0 +1,7 @@
+url: https://github.com/JY129279/dsh-generic-workflow
+name: JY129279/dsh-generic-workflow
+category: workflow
+description:
+  en: Runs trusted workspace workflows locally with a single-line Run/Cancel console, hover guidance, isolated native-agent execution, live step progress and product notifications. v0.5.1 fixes native child-session startup so configured models can execute workflow steps, and reports startup or interruption failures accurately. Hot updates leave workspace recipes, run artifacts and published products untouched. Also includes command guardrails, optional bounded subagents and usage observation.
+  zh: 在本机运行受信任的工作区工作流：输入框上方提供带悬停提示的单行运行/取消控制台、隔离原生子智能体执行、实时步骤进度与产品完成通知。0.5.1 修复原生隔离子会话启动，让配置的模型可以执行工作流步骤，并如实报告启动失败或中断；热更新不会改写工作区配方、运行产物或已发布产品。另含命令护栏、可选受控子代理与用量观测。
+tarball: https://github.com/JY129279/dsh-generic-workflow/releases/latest/download/dsh-generic-workflow.tgz

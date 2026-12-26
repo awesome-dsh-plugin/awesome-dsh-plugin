@@ -1,0 +1,7 @@
+url: https://github.com/ziyingzhishang/dsh-codex-style
+name: ziyingzhishang/dsh-codex-style
+category: theme
+description:
+  en: "Codex-style theme and appearance settings for DeepSeek Harness: eight paired light/dark palettes, an icon rail, a custom sidebar logo, and live controls for fonts, sizes, content width, and contrast."
+  zh: "为 DeepSeek Harness 提供 Codex 风格主题与外观设置：8 套浅深双生色板、图标侧栏、自定义侧栏 Logo，以及字体、字号、内容宽度和对比度的实时调节。"
+icon: https://raw.githubusercontent.com/ziyingzhishang/dsh-codex-style/main/assets/icon-512.png

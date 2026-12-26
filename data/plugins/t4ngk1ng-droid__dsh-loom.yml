@@ -1,0 +1,6 @@
+url: https://github.com/t4ngk1ng-droid/dsh-loom
+name: t4ngk1ng-droid/dsh-loom
+category: session
+description:
+  en: Flags unintended edits in consecutive Chinese drafts and shows the original and revised text in the DSH sidebar.
+  zh: 对照同一会话里的两版中文稿，提醒你哪些地方本该保留却被改了。

@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-share
+name: DDNdles/dsh-share
+category: session
+description:
+  en: Selective session log export by turn range with custom titles plus native session import.
+  zh: 支持按轮次范围与自定义标题选择性导出会话记录，并提供原生会话导入。

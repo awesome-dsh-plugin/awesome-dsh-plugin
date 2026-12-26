@@ -1,0 +1,6 @@
+url: https://github.com/godky/dsh-plugin-workspace-recency
+name: godky/dsh-plugin-workspace-recency
+category: ui
+description:
+  en: Move the workspace of your most recently active session to the top of the sidebar workspace list, and pin workspaces so they stay at the top.
+  zh: 把最近活跃会话所在的工作区自动移到侧边栏工作区列表顶部，并支持将工作区置顶。

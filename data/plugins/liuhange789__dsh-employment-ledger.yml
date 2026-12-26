@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-employment-ledger
+name: liuhange789/dsh-employment-ledger
+category: tools
+description:
+  zh: "按员工归集劳动合同、考勤、工资和社保记录，提示合同到期与社保断缴，并导出带来源标注的证据包。"
+  en: "Groups employment contracts, attendance, payroll and social-insurance records by employee, flags contract expiry and contribution gaps, and exports a source-annotated evidence pack."

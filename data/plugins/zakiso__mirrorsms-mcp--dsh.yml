@@ -1,0 +1,7 @@
+url: https://github.com/zakiso/mirrorsms-mcp/tree/main/dsh
+name: zakiso/mirrorsms-mcp#dsh
+category: tools
+icon: https://raw.githubusercontent.com/zakiso/mirrorsms-mcp/main/assets/icon-512.png
+description:
+  en: Connects the hosted MirrorSMS MCP server so the agent can read SMS verification codes and recent texts from your own phone, signed in with OAuth on the Plugins page (or an API key on DSH 0.2.2), plus a skill for fetching fresh one-time codes.
+  zh: 接入托管的 MirrorSMS MCP 服务，让 agent 读取你自己手机收到的短信验证码和最近短信；在插件页用 OAuth 登录（DSH 0.2.2 用 API key），并附带一个获取最新一次性验证码的技能。

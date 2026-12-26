@@ -1,0 +1,6 @@
+url: https://github.com/BlueSkyMicha/dsh-workspace-relocator
+name: BlueSkyMicha/dsh-workspace-relocator
+category: session
+description:
+  en: 'Reconnects a DSH workspace after its folder is renamed or moved by locating the new path through a .dsh-workspace.json marker, re-registering the workspace and re-attaching its sessions, and leaving a Windows directory junction at the old path so existing sessions can still use their working directory.'
+  zh: 'DSH 工作区文件夹被改名或移动后自动重新接回：通过 .dsh-workspace.json 标记找到新位置，重新登记工作区并把旧会话挂接过去，同时在 Windows 旧路径留下目录联接，让现有会话的工作目录继续可用。'

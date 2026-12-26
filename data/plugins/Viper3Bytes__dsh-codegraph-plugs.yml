@@ -1,0 +1,6 @@
+url: https://github.com/Viper3Bytes/dsh-codegraph-plugs
+name: Viper3Bytes/dsh-codegraph-plugs
+category: dev
+description:
+  en: 'Adds the CodeGraph MCP server (explore, search, node, callers, callees, impact, files, status) and tells the agent, per workspace, to look code up through the CodeGraph index when one exists and to fall back to read, grep and glob when it does not.'
+  zh: '接入 CodeGraph MCP 服务（explore、search、node、callers、callees、impact、files、status），并按工作区告知 agent：有 CodeGraph 索引就优先用它查代码，没有则退回 read、grep、glob。'

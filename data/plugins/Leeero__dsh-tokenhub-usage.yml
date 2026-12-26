@@ -1,0 +1,7 @@
+url: https://github.com/Leeero/dsh-tokenhub-usage
+name: Leeero/dsh-tokenhub-usage
+category: usage
+description:
+  en: Tencent Cloud TokenHub plan usage and per-model credit prices — a quota meter under the composer, a credit price on every model in the model selector, and a price list in the model menu.
+  zh: 腾讯云 TokenHub 套餐用量与模型积分价——输入框下方的额度横条、模型选择器里每个模型的单价，以及模型菜单中的价目表。
+icon: https://raw.githubusercontent.com/Leeero/dsh-tokenhub-usage/main/assets/icon-180.png

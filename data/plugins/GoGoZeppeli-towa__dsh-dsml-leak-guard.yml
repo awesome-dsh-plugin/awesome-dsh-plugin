@@ -2,5 +2,5 @@ url: https://github.com/GoGoZeppeli-towa/dsh-dsml-leak-guard
 name: GoGoZeppeli-towa/dsh-dsml-leak-guard
 category: session
 description:
-  en: Drops text blocks that carry nothing but leaked DSML tool-call tags, then rewrites the resulting empty turn into a retryable error so the host's built-in retry re-issues the request; prose that merely contains tags passes through untouched.
-  zh: 丢弃只含泄漏 DSML 工具调用标签的整段文本；若整轮没有产生任何可见内容，把结尾改写成可重试错误，交给宿主内置重试重新请求；正文夹带标签的输出原样放行。
+  en: Strips leaked DSML tool-call tags out of assistant text — dropping a block that is nothing but tags, and taking them off a block that starts with prose — then, when no tool call survived, turns the broken turn into a retryable error so the host re-issues the request; a tool call that did follow the tags still runs.
+  zh: 从助手正文里剥掉泄漏的 DSML 工具调用标签：整块只有标签的直接丢，正文后面跟着标签的就把标签剥掉；剥完若整轮没有工具调用，就把结尾改写成可重试错误交给宿主重试，重新发一次请求；标签后面确实有工具调用时照常执行。

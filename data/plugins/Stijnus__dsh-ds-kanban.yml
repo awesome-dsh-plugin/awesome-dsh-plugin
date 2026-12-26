@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-ds-kanban
+name: Stijnus/dsh-ds-kanban
+category: workflow
+description:
+  en: 'Turns DeepSeek Harness sessions into a live operations board: seven columns from Inbox to Goal complete, projecting the sessions, workspaces, goals, and subagents Harness already owns, with no second task database and no extra server. Adds full-text search, workspace and status filters, a catch-up rail naming every finished agent you have not opened, an attention count on the sidebar icon, and JSON or CSV export.'
+  zh: '把 DeepSeek Harness 的会话变成实时操作看板：从「收件箱」到「目标完成」共七列，直接投影 Harness 已有的会话、工作区、目标与子代理，不需要第二个任务数据库，也不需要额外的服务器。另有全文搜索、工作区与状态筛选、列出所有已完成但尚未打开的智能体的待办栏、侧边栏图标上的待处理计数，以及 JSON 或 CSV 导出。'

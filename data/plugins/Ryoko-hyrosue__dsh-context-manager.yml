@@ -1,0 +1,6 @@
+url: https://github.com/Ryoko-hyrosue/dsh-context-manager
+name: Ryoko-hyrosue/dsh-context-manager
+category: model
+description:
+  en: Previews, applies, and restores context budgets for models by provider, with output caps on supported native routes.
+  zh: 按提供商预览、应用和恢复模型上下文预算，并可在支持的直连路由调整输出 token 上限。

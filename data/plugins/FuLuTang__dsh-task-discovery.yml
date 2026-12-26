@@ -1,0 +1,7 @@
+url: https://github.com/FuLuTang/dsh-task-discovery
+name: FuLuTang/dsh-task-discovery
+category: workflow
+description:
+  en: 'Surfaces next-step suggestions above the chat input (click to fill the prompt): scheduled check scripts and channel agents watch your DSH conversations and sources reachable via DSH tools, MCP servers or local CLIs, while a main conversation turns reports and daily lead reviews into reminders and discoveries.'
+  zh: 在输入框上方展示下一步建议（点击填入提示词）：定时检查脚本与渠道 Agent 巡视你的 DSH 对话，以及通过 DSH 工具、MCP 服务或本机 CLI 可访问的来源，由主对话结合汇报与每日线索回顾整理成提醒与发现。
+icon: https://raw.githubusercontent.com/FuLuTang/dsh-task-discovery/main/assets/icon-180.png

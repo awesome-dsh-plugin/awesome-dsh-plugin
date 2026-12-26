@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-capability-index
+name: fubai-fenzhi/dsh-capability-index
+category: tools
+description:
+  en: 'Capability index for DSH: one tool plus one on-demand skill that lists installed plugin tools and skills by suite, so you pick an existing suite instead of rebuilding it.'
+  zh: 给 DSH 用户查清已装插件有哪些工具和技能，按套件选型、不再重复造轮子。

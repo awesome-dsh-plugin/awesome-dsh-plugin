@@ -1,0 +1,6 @@
+url: https://github.com/Aily-DSH/dsh-autostart
+name: Aily-DSH/dsh-autostart
+category: tools
+description:
+  en: 'Adds a Windows logon autostart toggle with configurable startup delay to DSH Settings, using a resilient HKCU Run launcher.'
+  zh: '在 DSH 设置里新增 Windows 开机自启动开关与可调启动延迟，通过当前用户 HKCU 启动器稳定拉起客户端。'

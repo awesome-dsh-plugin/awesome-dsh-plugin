@@ -2,5 +2,6 @@ url: https://github.com/Aeroscis/dsh-temptask
 name: Aeroscis/dsh-temptask
 category: session
 description:
-  en: One-click temporary tasks for DeepSeek Harness — each task is a disposable timestamped workspace plus its own session, shown as a native sidebar workspace node.
-  zh: DeepSeek Harness 的临时任务模式：一键创建一次性的时间戳工作区并开会话，直接成为侧边栏原生工作区节点。
+  en: One-click temporary tasks for DeepSeek Harness — each task is a disposable timestamped workspace plus its own session, shown as a native sidebar workspace node. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 的临时任务模式：一键创建一次性的时间戳工作区并开会话，直接成为侧边栏原生工作区节点。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/Aeroscis/dsh-temptask/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/ShihaoYin-ui/dsh-welcome-antigravity/tree/main/dsh-welcome-antigravity-plugin
+name: 'ShihaoYin-ui/dsh-welcome-antigravity#dsh-welcome-antigravity-plugin'
+category: ui
+icon: https://raw.githubusercontent.com/ShihaoYin-ui/dsh-welcome-antigravity/main/dsh-welcome-antigravity-plugin/icon.png
+description:
+  en: 'Plays a hand-written "Welcome to DeepSeek Harness" startup animation in Alex Brush calligraphy, with flowing particles gathering into a whale before revealing the app.'
+  zh: '启动时以 Alex Brush 逐笔手写 “Welcome to DeepSeek Harness”，随后粒子汇聚成鲸鱼并揭幕应用界面。'

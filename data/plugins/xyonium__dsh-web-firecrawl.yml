@@ -1,0 +1,6 @@
+url: https://github.com/xyonium/dsh-web-firecrawl
+name: xyonium/dsh-web-firecrawl
+category: browser
+description:
+  en: 'Replaces the DeepSeek Harness web_search and web_fetch backends with Firecrawl, adding query routing, adaptive result enrichment, credit budgets and failure memory with no DSH peer dependencies.'
+  zh: '用 Firecrawl 替换 DeepSeek Harness 的 web_search 与 web_fetch 后端，提供查询路由、按需结果增强、额度控制与失败记忆，且不依赖 DSH peer。'

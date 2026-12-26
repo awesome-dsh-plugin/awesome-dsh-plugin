@@ -1,0 +1,6 @@
+url: https://github.com/awecsfgvs/dsh-zanao-market
+name: awecsfgvs/dsh-zanao-market
+category: notify
+description:
+  en: 'Zanao campus market duty plugin: reads the feed, writes a Markdown daily digest, signs in and likes posts, and keeps replies as drafts for human review before posting. Note: registers HTTP routes without DSH route admission.'
+  zh: 刷赞噢校园集市值班插件：翻帖挑重点写 Markdown 日报、签到点赞；回帖默认只落草稿，人工确认后再发。注：注册了未接入 DSH 路由准入的 HTTP 路由。

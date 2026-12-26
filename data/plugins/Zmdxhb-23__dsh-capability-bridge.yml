@@ -1,0 +1,6 @@
+url: https://github.com/Zmdxhb-23/dsh-capability-bridge
+name: Zmdxhb-23/dsh-capability-bridge
+category: vision
+description:
+  en: Bridges missing capabilities such as vision by calling a configured OpenAI-compatible model with an optional fallback.
+  zh: 通过调用配置好的 OpenAI 兼容模型（可选兜底），补足识图等缺失能力。
