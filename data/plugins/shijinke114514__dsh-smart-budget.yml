@@ -1,0 +1,8 @@
+# Category must be one of the fixed enum used by awesome-dsh-plugin.
+category: usage
+name: shijinke114514/dsh-smart-budget
+url: https://github.com/shijinke114514/dsh-smart-budget
+description:
+  en: 'Small-model judge for DeepSeek Harness: it thinks first, then decides each message''s session mode, reasoning effort and visible tool groups before send. Session mode is chosen by the model only, never by a keyword table; chat is a separate opt-in branch switch (ON immediately switches the session to chat and pauses auto reasoning; OFF restores the previous preset). The 2x3 composer shelf holds the 自动推理 switch, the 聊天模式 switch and a 判定 chip whose floating panel shows the model''s reasoning text, its choice and the judge''s priority order. Effort and tool groups fall back to local rules and fail open. Controlled A/B on the same task: 58% fewer prompt tokens and ~90% lower cost.'
+  zh: '小模型先推理再决定：每条消息的会话模式、推理等级和可见工具组，发送前就生效。会话模式只由模型判定、不靠关键词；模型没赶上时保持当前模式不乱切。聊天模式是独立分支开关：打开立即把本会话切到聊天模式并暂停自动推理，关闭恢复进聊天前的预设。输入框左栏是 2×3 按钮格：自动推理开关、聊天模式开关、判定标签（点开浮层显示模型思考原文 / 选择 / 判定优先级）。同一任务对照实测：省 58% prompt token、约 90% 费用。'
+tarball: https://github.com/shijinke114514/dsh-smart-budget/releases/download/v0.9.0/dsh-smart-budget-0.9.0.tgz
