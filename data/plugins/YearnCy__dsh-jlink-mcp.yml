@@ -1,0 +1,6 @@
+url: https://github.com/YearnCy/dsh-jlink-mcp
+name: YearnCy/dsh-jlink-mcp
+category: dev
+description:
+  en: 'Connects DSH sessions to J-Link probes: each session picks a project profile, leases one probe and gets an on-demand jlink-mcp instance with GDB, flash, memory, RTT and SVD tools; a host-side RTT Hub streams target logs to the MCP tools and to a per-session live log drawer. Requires the SEGGER J-Link Software Pack, a J-Link probe and GDB.'
+  zh: '把 DSH 会话接到 J-Link 探针：每个会话选择项目配置、租用一个探针，并获得一个按需加载的 jlink-mcp 实例，提供 GDB、烧录、内存、RTT 与 SVD 工具；宿主机 RTT Hub 将目标日志同时分发给 MCP 工具和每个会话的实时日志抽屉。需安装 SEGGER J-Link 软件包、J-Link 探针和 GDB。'
