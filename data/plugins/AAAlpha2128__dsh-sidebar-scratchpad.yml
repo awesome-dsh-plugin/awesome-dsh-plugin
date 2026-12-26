@@ -3,5 +3,5 @@ name: AAAlpha2128/dsh-sidebar-scratchpad
 category: ui
 icon: https://raw.githubusercontent.com/AAAlpha2128/dsh-sidebar-scratchpad/main/assets/icon-180.png
 description:
-  en: A lightweight per-session scratchpad in the right sidebar that autosaves notes locally, and copies them or inserts them into the composer draft in one click.
-  zh: 右侧栏里的轻量每会话草稿纸：随手记想法、提纲或待办，自动保存在本机，可一键复制或追加到输入框。
+  en: Right-sidebar per-session scratchpad with notes, tickable to-dos and DSH-readable drafts. A header capsule shows live progress and opens a popover; a work slip after each run logs files, commands and errors to the note. Auto-pastes page errors.
+  zh: 右侧栏里的每会话草稿纸：随手记想法、提纲或待办并勾选完成，自动保存在本机，可一键复制或追加到输入框，还能让 DSH 按需读取草稿继续帮忙；任务运行时标题栏右侧的小胶囊可点开、可拖动的进度浮层（用时、步数、工具调用、输出字数），收工后草稿纸顶部留一张「收工小票」，记下读了改了哪些文件、跑了什么命令、报错几次，可一键记到便签或撤销。页面报错也可自动贴进输入框。
