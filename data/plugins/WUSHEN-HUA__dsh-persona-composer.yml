@@ -1,0 +1,8 @@
+url: https://github.com/WUSHEN-HUA/dsh-persona-composer
+name: WUSHEN-HUA/dsh-persona-composer
+category: identity
+description:
+  en: 'Composes one DSH persona from reusable blocks and clauses across global, project and session scopes, with modes, preset bindings and a live prompt preview.'
+  zh: 把人格拆成板块与条例，按全局、项目、会话三层编排注入系统提示词，支持模式与预设绑定，并实时预览最终提示词。
+icon: https://raw.githubusercontent.com/WUSHEN-HUA/dsh-persona-composer/main/assets/icon-180.png
+tarball: https://github.com/WUSHEN-HUA/dsh-persona-composer/releases/download/v0.3.0/dsh-persona-composer-0.3.0.tgz
