@@ -2,5 +2,5 @@ url: https://github.com/screaming12138-commits/dsh-changelog
 name: screaming12138-commits/dsh-changelog
 category: ui
 description:
-  en: 'Adds a changelog panel to the left sidebar showing release notes for each DSH client version, switchable between the npm registry and GitHub Releases. Note: registers HTTP routes without DSH route admission.'
-  zh: 在左侧栏添加「更新日志」面板，显示 DSH 客户端各版本的变更内容，可在 npm 仓库与 GitHub Releases 两个渠道间切换查看。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: Adds a changelog panel to the left sidebar showing release notes for each DSH client version, switchable between the npm registry and GitHub Releases.
+  zh: 在左侧栏添加「更新日志」面板，显示 DSH 客户端各版本的变更内容，可在 npm 仓库与 GitHub Releases 两个渠道间切换查看。

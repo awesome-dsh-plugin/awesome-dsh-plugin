@@ -1,0 +1,7 @@
+url: https://github.com/NgSiuKei/dsh-md-page
+name: NgSiuKei/dsh-md-page
+category: docs
+description:
+  en: Edit Markdown in the DeepSeek Harness right sidebar with inline formatting, media drag and drop, comments, and version history.
+  zh: 在 DeepSeek Harness 右侧栏编辑 Markdown，支持即时排版、图片与视频拖入、批注和版本历史。
+icon: https://raw.githubusercontent.com/NgSiuKei/dsh-md-page/main/assets/icon-512.png

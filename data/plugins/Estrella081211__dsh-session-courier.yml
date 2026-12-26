@@ -1,0 +1,6 @@
+url: https://github.com/Estrella081211/dsh-session-courier
+name: Estrella081211/dsh-session-courier
+category: session
+description:
+  en: 'Cross-session collaboration for DeepSeek Harness: a lead assigns tasks to other conversations in one window, workers report results, and wake-ups can wait for your approval (with an optional no-approval mode). Includes a sidebar panel and seven collab_* tools.'
+  zh: 'DeepSeek Harness 跨会话协作：组长给同一窗口中的其他对话派任务，组员回报结果，唤醒可要求你批准（也可切换为无需批准）。带侧边栏面板与七个 collab_* 工具。'
