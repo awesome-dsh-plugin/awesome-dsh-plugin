@@ -1,0 +1,8 @@
+url: https://github.com/fengxiao868/dsh-plan-divergence
+name: fengxiao868/dsh-plan-divergence
+category: workflow
+description:
+  en: 'Adds a multi-mode design workbench to the DSH sidebar for game, product, brand, content, course and custom topics, with Direct, Creative four-stage or game dual-track generation and an optional two-reviewer AI evaluation using default or user-defined criteria; also provides a plan_divergence tool for context freezing, divergence, review and human-gated plan proposals.'
+  zh: '在 DSH 侧边栏加入多模式设计工作台，支持游戏玩法、产品/服务、品牌/营销、内容/故事、课程/学习及自定义主题，可用 Creative 四阶段、Direct 单次直出或游戏双轨生成，并可选两位 AI 评审按默认或自定义标准打分；另提供 plan_divergence 工具，用于冻结上下文、发散候选、独立评审与生成待人工确认的建议计划增量。'
+icon: https://raw.githubusercontent.com/fengxiao868/dsh-plan-divergence/main/assets/icon-512.png
+tarball: https://github.com/fengxiao868/dsh-plan-divergence/releases/download/v0.1.0/dsh-plan-divergence-0.1.0.tgz
