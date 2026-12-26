@@ -1,0 +1,6 @@
+url: https://github.com/and1lou/dsh-basalt-monitor
+name: and1lou/dsh-basalt-monitor
+category: ui
+description:
+  en: 'Shows live Basalt LLM serving metrics in the DeepSeek Harness right sidebar, with configurable Basalt address and API key.'
+  zh: '在 DeepSeek Harness 右侧边栏显示 Basalt 大模型推理服务的实时运行指标，可配置服务地址与 API Key。'
