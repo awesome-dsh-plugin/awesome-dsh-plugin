@@ -1,0 +1,6 @@
+url: https://github.com/Yidien/dsh-session-sight
+name: Yidien/dsh-session-sight
+category: session
+description:
+  en: Preview sessions read-only before archiving or deleting them to the Windows Recycle Bin, and reclaim ungrouped sessions when their workspace is registered again at the same path.
+  zh: 在归档或彻底删除会话（移入 Windows 回收站）前只读预览内容，并在同一路径的工作区重新注册后自动认领其未分组的历史会话。
