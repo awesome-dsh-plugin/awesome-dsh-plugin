@@ -306,3 +306,19 @@ For GitHub-only entries with a fixed Release tarball, `version` and `releaseMani
 仅 GitHub 发布且声明固定发行包的条目，从对应标签、对应子目录的 `package.json` 读取版本与宿主声明，消费方必须核对 `releaseManifest.tarball` 与当前安装地址完全相同。不会自动换成仓库的 latest，也不执行包代码。新标签随构建读取，统计量通过独立缓存每日刷新；无法核实的清单保持未知。
 
 PRs fixing descriptions, moving entries between categories, or removing dead projects are equally welcome. / 修正描述、调整分类、移除失效项目的 PR 同样欢迎。
+
+### npm package rename / npm 包改名
+
+For an existing listing whose npm package changes, keep one entry and declare
+`previousNpm` as an array of old package names. Rename its file when its GitHub
+repository URL changes. The old names must belong to the same plugin. Include
+the old npm repository metadata, the GitHub redirect (when applicable), and the
+new package metadata as review evidence. Do not claim unrelated packages.
+
+已有插件改 npm 包名时，保留一个目录条目，通过 previousNpm 数组声明旧包名。
+仓库地址改变时同步重命名条目文件。提交时提供旧 npm 仓库元数据、必要的 GitHub
+跳转以及新包元数据，供维护者核对同一插件的归属。不得声明无关包名。
+
+The legacy plugins.json includes the hint only after the current npm target is
+resolved by the existing repository-ownership probe. Clients still require the
+user to confirm a source migration. Entries without previousNpm are unchanged.
