@@ -2,5 +2,5 @@ url: https://github.com/Yidien/dsh-webdesk
 name: Yidien/dsh-webdesk
 category: ui
 description:
-  en: Opens a standalone multi-site workspace window for DSH Desktop on Windows x64 with a separately installed Electron runtime, providing switchable split layouts and local Markdown export of web chats.
-  zh: 为 Windows x64 上的 DSH 桌面版打开独立的多网站工作台窗口（需另行安装 Electron 运行时），支持切换分屏布局并在本地将网页聊天导出为 Markdown。
+  en: Opens a standalone multi-site workspace for DSH Desktop on Windows x64 with a separately installed Electron runtime, providing switchable split layouts for ChatGPT, Gemini, DeepSeek, GitHub Issues and Gmail, plus local Markdown export of web chats for cross-model research and writing workflows.
+  zh: 为 Windows x64 上的 DSH 桌面版打开独立的多网站工作台（需另行安装 Electron 运行时），可在可切换的分屏布局中并排使用 ChatGPT、Gemini、DeepSeek、GitHub Issues 和 Gmail，并在本地将网页聊天导出为 Markdown，用于跨模型研究与写作协作。
