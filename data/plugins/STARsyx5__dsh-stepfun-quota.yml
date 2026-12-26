@@ -1,0 +1,7 @@
+url: https://github.com/STARsyx5/dsh-stepfun-quota
+name: STARsyx5/dsh-stepfun-quota
+category: usage
+tarball: https://github.com/STARsyx5/dsh-stepfun-quota/releases/latest/download/dsh-stepfun-quota.tgz
+description:
+  en: 'StepFun Step Plan quota sidebar widget for DSH: total remaining quota, the DeepSeek V4.1 Flash 10% monthly allowance with peak/off-peak schedules, a Step 5 legacy-plan switch, a local usage ledger, manual DeepSeek quota calibration, and model connection sync.'
+  zh: 'DSH 的 StepFun Step Plan 额度侧栏挂件：显示套餐总剩余和 DeepSeek V4.1 Flash 10% 月度额度、峰谷时段、Step 5 老套餐开关、本机用量账本，支持 DeepSeek 剩余额度预校对和模型连接同步。'
