@@ -1,0 +1,6 @@
+url: https://github.com/12lai12/dsh-doc-write-gate
+name: 12lai12/dsh-doc-write-gate
+category: docs
+description:
+  en: 'Write gate for long-lived docs maintained across sessions. It blocks only mechanically provable damage on structural additions: a new H1 or a heading outside h2-h4, a table row not closed with a pipe or a table block whose column counts disagree, custom spec whitelist violations, or exceeding a hard line budget. Prose is never touched. Stylistic drift and dangling path references do not block the write; they accumulate in a per-file cleanup list you work through during periodic consolidation, and rationale lines are no longer required. The model can only tighten bindings, never loosen; new docs are never pre-bound, re-asks are capped at two and an explicit decline stops them permanently.'
+  zh: '跨会话长期维护文档的写入闸：对结构性新增只拦可机械证明的坏——再现 H1 或标题越出 h2–h4、表格行未以竖线收口、同一表格块列数自相不一致、自定义 spec 白名单越界、超行数预算；正文一字不管。风格漂移与悬空路径不拦写，而是按文档累积成待清洗清单，供定期淘汰合并时照单处理；理由行不再强制。模型只能加绑不能放宽；新文档不预绑，同一文档最多问两次，拒绝即永久停问。'
