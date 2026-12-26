@@ -2,6 +2,6 @@ url: https://github.com/lingxiaoyi666-svg/dsh-sayhand
 name: lingxiaoyi666-svg/dsh-sayhand
 category: voice
 description:
-  en: Sayhand voice control for Windows inside DSH, with a toolbar start/stop toggle, a settings panel for models, API keys, context, screenshots and hotkeys, and a session transcript viewer.
-  zh: 把 sayhand 语音控电脑接进 DSH：输入框一键开关（运行中绿色常亮），在设置里刷新并选择模型、配置 API Key、上下文与截图选项、自定义快捷键，并查看会话记录。
+  en: 'Unofficial DSH plugin re-created (二创) based on sayhand by Lenfaa (https://github.com/Lenfaa/sayhand): Windows voice control with a toolbar start/stop toggle, a settings panel for models, API keys, context, screenshots and hotkeys, and a session transcript viewer.'
+  zh: '本项目基于 Lenfaa 的 sayhand 二创（非官方 DSH 插件，原作者：Lenfaa，https://github.com/Lenfaa/sayhand）：把 sayhand 语音控电脑接进 DSH，输入框一键开关（运行中绿色常亮），在设置里刷新并选择模型、配置 API Key、上下文与截图选项、自定义快捷键，并查看会话记录。'
 icon: https://raw.githubusercontent.com/lingxiaoyi666-svg/dsh-sayhand/main/assets/icon-180.png
