@@ -1,6 +1,6 @@
 url: https://github.com/yurfo/dsh-tidy-reply
 name: yurfo/dsh-tidy-reply
-category: ui
+category: skill
 description:
   en: Configurable reply formatting, source attribution guidance, and optional local sound alerts for DeepSeek Harness.
   zh: 为 DeepSeek Harness 提供可配置的回答排版、信息溯源引导和可选本地提示音。
