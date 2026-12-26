@@ -2,6 +2,6 @@ url: https://github.com/lihaoze13323-art/dsh-mission-control
 name: lihaoze13323-art/dsh-mission-control
 category: workflow
 description:
-  en: A Mission Control preset for DeepSeek Harness whose main session only supervises: it keeps a persistent mission ledger, dispatches and automatically reuses same-role worker and verifier subagents, requires independent verification before completion, and includes a host-wide NUL guard.
-  zh: 面向 DeepSeek Harness 的总控模式：主会话只负责管理，以持久账本派发并自动复用同角色 worker 与 verifier 子代理，独立验收通过后才允许结束，并附带 Host 级 NUL 防护。
+  en: 'A Mission Control preset for DeepSeek Harness whose main session only supervises: it keeps a persistent mission ledger, dispatches and automatically reuses same-role worker and verifier subagents, requires independent verification before completion, and includes a host-wide NUL guard.'
+  zh: '面向 DeepSeek Harness 的总控模式：主会话只负责管理，以持久账本派发并自动复用同角色 worker 与 verifier 子代理，独立验收通过后才允许结束，并附带 Host 级 NUL 防护。'
 tarball: https://github.com/lihaoze13323-art/dsh-mission-control/releases/download/v0.4.0/dsh-mission-control-0.4.0.tgz
