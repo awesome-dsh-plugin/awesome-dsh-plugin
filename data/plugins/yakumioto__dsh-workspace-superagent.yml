@@ -2,5 +2,5 @@ url: https://github.com/yakumioto/dsh-workspace-superagent
 name: yakumioto/dsh-workspace-superagent
 category: workflow
 description:
-  en: 'A persistent AI development assistant for your projects. Submit tasks through WeChat, DingTalk, GitHub, GitLab, or Gitea. AI works on multiple tasks in parallel, writes code, runs tests, opens pull requests, and follows up on reviews and CI results. Note: registers HTTP routes without DSH route admission.'
-  zh: 让 AI 成为项目的常驻开发助手。通过微信、钉钉或 GitHub、GitLab、Gitea 提交需求，AI 自动并行处理任务、修改代码、运行测试并创建 PR，持续跟进评审意见和 CI 结果，直到交付。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'A persistent AI development assistant for your projects. Submit tasks through WeChat, DingTalk, GitHub, GitLab, or Gitea. AI works on multiple tasks in parallel, writes code, runs tests, opens pull requests, and follows up on reviews and CI results.'
+  zh: 让 AI 成为项目的常驻开发助手。通过微信、钉钉或 GitHub、GitLab、Gitea 提交需求，AI 自动并行处理任务、修改代码、运行测试并创建 PR，持续跟进评审意见和 CI 结果，直到交付。
