@@ -3,5 +3,5 @@ name: geyonder/dsh-superagent-fleet#package
 category: session
 icon: https://raw.githubusercontent.com/geyonder/dsh-superagent-fleet/main/docs/assets/icon-180.png
 description:
-  en: "Multi-project console & portable .memory/ (DSH 0.3.0 ready): smart routing, model profiles, 4-layer personal assistant, readonly delegation & @Bots."
-  zh: "面向个人多工作线的总控台与跨工具 .memory/ 记忆协议（支持 DSH 0.3.0）：一屏聚合会话动态与待办，一句话路由与模型档案选型，4 层活记忆个人助理、后台静默整理、只读跨项目委托与 @Bot 按需借脑。"
+  en: "Add a personal assistant, smart workspace routing, and cross-tool plain-Markdown .memory/ to DeepSeek Harness (zero deps, DSH 0.3.0 ready): 4-layer forgettable personal memory, 0-token desktop/Webhook alerts, readonly cross-project delegation, per-task model profiles, and mobile one-hand triage."
+  zh: "给 DeepSeek Harness 装上个人助理、智能调度和跨工具记忆——一个入口管完你所有的 AI 工作（零依赖纯本地 · 支持 DSH 0.3.0）：4 层可遗忘纯 Markdown 个人记忆、0-Token 桌面提醒与可选 Webhook、只读跨项目委托、一句话路由选模型与手机单手控场。"
