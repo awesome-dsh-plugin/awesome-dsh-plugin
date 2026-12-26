@@ -1,0 +1,7 @@
+url: https://github.com/ytb9s2t2zw-dot/dsh-chemo-regimen
+name: ytb9s2t2zw-dot/dsh-chemo-regimen
+category: tools
+tarball: https://github.com/ytb9s2t2zw-dot/dsh-chemo-regimen/releases/download/v1.0.1/dsh-chemo-regimen-1.0.1.tgz
+description:
+  en: 'Dose calculation, toxicity grading and cycle records for digestive system cancer chemotherapy: TC/CROSS, FOLFOX, SOX, XLOX, AG and mFOLFIRINOX; for dose verification reference only.'
+  zh: '食管癌 TC/CROSS、结肠癌 FOLFOX、胃癌 SOX/XLOX、胰腺癌 AG/mFOLFIRINOX 的剂量估算、毒性分级提示与周期记录参考。结果仅供核对参考。'
