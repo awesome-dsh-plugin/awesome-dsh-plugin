@@ -3,5 +3,5 @@ name: Raysnows/dsh-ondemand-tools
 category: tools
 icon: https://raw.githubusercontent.com/Raysnows/dsh-ondemand-tools/main/icon-256.png
 description:
-  en: 'Tool on-demand loading plugin that keeps core tools resident and groups the rest by source package behind tool_search and direct PTC calls.'
-  zh: 'DeepSeek Harness 工具按需加载插件：核心工具常驻，其余工具按来源包分组合并到 tool_search 后按需检索，支持在 run_code 中 PTC 直调并即时并入新装插件。'
+  en: 'Tool on-demand loading plugin for DeepSeek Harness: keeps core tools resident, groups the rest by source package behind tool_search and direct PTC calls, supports DSH 0.2-0.4, and keeps the tool declarations in the system prompt minimal and stable.'
+  zh: 'DeepSeek Harness 工具按需加载插件：核心工具常驻，其余按来源包分组合并到 tool_search 后按需检索，支持在 run_code 中 PTC 直调与 DSH 0.2-0.4，并让系统提示词里的工具声明保持最小且稳定。'
