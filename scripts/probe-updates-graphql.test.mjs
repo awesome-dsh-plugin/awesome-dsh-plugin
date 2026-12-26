@@ -71,6 +71,14 @@ test('neither a release nor a commit is reported, so the caller decides', () => 
   assert.deepEqual(readEntries({ data: { r0: repo({}) } }, [A], LIMITS).get(0), { release: null, commits: [] })
 })
 
+test('caps release notes at a UTF-8 boundary without splitting emoji', () => {
+  const prefix = '中'.repeat(1365) // 4095 bytes
+  for (const [description, expected] of [[prefix + 'a', prefix + 'a'], [prefix + '🚀', prefix + '\n\n…']]) {
+    const payload = { data: { r0: repo({ release: release({ description }) }) } }
+    assert.equal(readEntries(payload, [A], LIMITS).get(0).release.body, expected)
+  }
+})
+
 test('applies the same release-body and message caps as the REST path', () => {
   const long = 'x'.repeat(LIMITS.maxBodyBytes + 10)
   const entries = readEntries(

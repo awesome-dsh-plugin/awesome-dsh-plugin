@@ -21,6 +21,16 @@
  *  what probe-readmes.mjs settled on, and far below any node-count ceiling. */
 export const REPOS_PER_QUERY = 50
 
+export function boundedBody(description, maxBytes) {
+  const body = typeof description === 'string' ? description : ''
+  if (Buffer.byteLength(body) <= maxBytes) return body
+  const bytes = Buffer.from(body)
+  // Back up to the start of the first excluded UTF-8 character.
+  let end = maxBytes
+  while ((bytes[end] & 0xc0) === 0x80) end--
+  return bytes.subarray(0, end).toString('utf8') + '\n\n…'
+}
+
 /**
  * The repository a listed URL points at: `owner/name`.
  *
@@ -102,8 +112,7 @@ export function readEntries(payload, repos, { maxBodyBytes, maxMessageChars }) {
     const latest = repo.latestRelease
     if (latest !== null && typeof latest === 'object') {
       if (latest.isDraft === true || latest.isPrerelease === true) return
-      let body = typeof latest.description === 'string' ? latest.description : ''
-      if (body.length > maxBodyBytes) body = body.slice(0, maxBodyBytes) + '\n\n…'
+      const body = boundedBody(latest.description, maxBodyBytes)
       const tag = latest.tagName ?? null
       // Mirrors the REST path: `/releases/latest` answering 404 is the ordinary
       // case for a plugin without releases, and an entry with neither a tag nor

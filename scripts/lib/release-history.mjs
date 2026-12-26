@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import { join } from 'node:path'
-import { repoOf } from './probe-updates-graphql.mjs'
+import { boundedBody, repoOf } from './probe-updates-graphql.mjs'
 
 // Internal entry in the existing runner cache. The site strips it from the
 // market's aggregate notes and publishes only the individual fragments.
@@ -32,16 +32,6 @@ export function historyQuery(batch) {
   return `query {\n${fields.join('\n')}\n}`
 }
 
-function boundedBody(description) {
-  const bytes = Buffer.from(typeof description === 'string' ? description : '')
-  if (bytes.length <= MAX_BODY_BYTES) return bytes.toString('utf8')
-  // Trim at a UTF-8 boundary before appending the same truncation marker used
-  // in the latest-release snapshot.
-  let end = MAX_BODY_BYTES
-  while ((bytes[end] & 0xc0) === 0x80) end--
-  return bytes.subarray(0, end).toString('utf8') + '\n\n…'
-}
-
 export function readHistoryPages(payload, batch) {
   const failed = new Set((payload.errors ?? []).map(error => error.path?.[0]))
   const pages = new Map()
@@ -55,7 +45,7 @@ export function readHistoryPages(payload, batch) {
       && typeof item.tagName === 'string' && item.tagName.length <= 256)
       .map(item => ({
         tag: item.tagName, name: item.name ?? null, publishedAt: item.publishedAt ?? null,
-        url: item.url ?? null, body: boundedBody(item.description), commit: item.tagCommit?.oid ?? null,
+        url: item.url ?? null, body: boundedBody(item.description, MAX_BODY_BYTES), commit: item.tagCommit?.oid ?? null,
       }))
     pages.set(repo, { releases, next: hasNextPage ? endCursor : null })
   }
