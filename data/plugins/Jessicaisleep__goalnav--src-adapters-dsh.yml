@@ -1,0 +1,6 @@
+url: https://github.com/Jessicaisleep/goalnav/tree/main/src/adapters/dsh
+name: Jessicaisleep/goalnav#dsh
+category: workflow
+description:
+  en: GoalNav adds goal-anchored DAG plans, evidence-bound progress, approval and per-stage acceptance with backward traceback, reviewed route handoff, and an editable sidebar topology with clickable mascot fish to DeepSeek Harness, plus 10 agent tools and a settings progress panel.
+  zh: GoalNav 为 DeepSeek Harness 提供目标锚定的 DAG 计划、证据绑定进度、审批与阶段验收（失败沿拓扑倒查）、审查式路线交接，以及可编辑的侧栏拓扑与可点击的大肥鱼桌宠，并注册 10 个 Agent 工具和设置页进度面板。
