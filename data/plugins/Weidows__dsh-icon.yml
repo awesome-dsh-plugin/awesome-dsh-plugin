@@ -1,0 +1,6 @@
+url: https://github.com/Weidows/dsh-icon
+name: Weidows/dsh-icon
+category: ui
+description:
+  en: 'Shows file-type icons before file paths in tool-call rows, Markdown links, file cards, search and diff results and workspace directories, with a theme picker per location in Settings.'
+  zh: '在工具调用行、Markdown 链接、文件卡片、搜索与差异结果、工作区目录的路径前显示文件类型图标，设置页可按位置分别选择主题。'

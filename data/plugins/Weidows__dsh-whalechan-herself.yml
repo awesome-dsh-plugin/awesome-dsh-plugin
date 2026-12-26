@@ -1,0 +1,6 @@
+url: https://github.com/Weidows/dsh-whalechan-herself
+name: Weidows/dsh-whalechan-herself
+category: identity
+description:
+  en: 'An Agent preset for DeepSeek Harness: a whale-girl persona that runs through the whole reply, a sticker tool that picks images by scene and mood, and background skill curation after each turn.'
+  zh: '给 DeepSeek Harness 的 Agent 预设：贯穿整条回复的鲸鱼娘人设、按场景与心情配图的表情包工具，以及每回合结束后沉淀 skill 的自进化。'

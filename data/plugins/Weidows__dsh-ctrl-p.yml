@@ -1,0 +1,6 @@
+url: https://github.com/Weidows/dsh-ctrl-p
+name: Weidows/dsh-ctrl-p
+category: ui
+description:
+  en: 'Ctrl+P quick open for the Web client: fuzzy-searches projects and sessions by keyword in a centered palette, then opens the chosen one.'
+  zh: 'Web 端的 Ctrl+P 快速打开：在居中面板里按关键词模糊搜索项目和会话，并打开选中项。'
