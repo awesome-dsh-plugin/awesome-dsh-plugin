@@ -1,0 +1,7 @@
+url: https://github.com/oldHan2423/dsh-daily-usage
+name: oldHan2423/dsh-daily-usage
+category: usage
+tarball: https://github.com/oldHan2423/dsh-daily-usage/releases/download/v0.1.0/dsh-daily-usage-0.1.0.tgz
+description:
+  en: 'DeepSeek Harness token-usage dashboard: reads every local session log (root and subagent sessions, retried calls and summaries included) and shows a sidebar today card plus a yearly activity heatmap, daily trend and history.'
+  zh: 'DeepSeek Harness 的 Token 用量面板：读取本机全部会话日志（含子代理、重试调用与摘要），提供侧栏今日用量卡、一年活跃热力图、每日趋势与按日历史。'
