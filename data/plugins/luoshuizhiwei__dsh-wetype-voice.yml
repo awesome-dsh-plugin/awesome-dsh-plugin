@@ -1,0 +1,6 @@
+url: https://github.com/luoshuizhiwei/dsh-wetype-voice
+name: luoshuizhiwei/dsh-wetype-voice
+category: voice
+description:
+  en: "Windows-only voice input for the DSH composer: the mic button triggers WeChat Input Method (WeType) dictation, which types the recognized text straight into the draft; adds a Ctrl+Shift+D shortcut, optional auto-send that fires only when DSH's own 完成 button is clicked, and a microphone in ask-user question answer fields."
+  zh: "把 DSH 输入框旁的麦克风接到微信输入法语音听写（仅 Windows）：点一下触发微信输入法的语音输入，识别出的文字直接写进草稿；另有 Ctrl+Shift+D 快捷键、可选的「说完自动发送」（只在点 DSH 自己的「完成」按钮时发送），以及提问卡片回答框里的小麦克风。"
