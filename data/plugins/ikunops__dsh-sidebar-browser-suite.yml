@@ -1,0 +1,6 @@
+url: https://github.com/ikunops/dsh-sidebar-browser-suite
+name: ikunops/dsh-sidebar-browser-suite
+category: browser
+description:
+  en: 'Extends the right sidebar with a real browser tab: per-tab history stacks, a persisted global history page, and a start page with URL/file search plus recent-page tiles, and gives Markdown document tabs a clickable heading outline.'
+  zh: '把右侧栏扩展成一个真正的浏览器标签页：每个标签独立历史栈、可持久化的全局历史记录页、带 URL/文件搜索与最近打开磁贴的起始页，并给 Markdown 文档标签加可点击跳转的标题目录。'
