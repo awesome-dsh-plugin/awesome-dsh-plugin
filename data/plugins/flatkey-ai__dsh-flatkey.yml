@@ -1,0 +1,6 @@
+url: https://github.com/flatkey-ai/dsh-flatkey
+name: flatkey-ai/dsh-flatkey
+category: model
+description:
+  en: Adds Flatkey as a model provider, with 11 DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models behind one API key; configuration only, no code.
+icon: https://raw.githubusercontent.com/flatkey-ai/dsh-flatkey/main/icon.png
