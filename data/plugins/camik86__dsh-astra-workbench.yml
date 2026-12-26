@@ -1,5 +1,5 @@
-url: https://github.com/camik86/dsh-workbench
-name: camik86/dsh-workbench
+url: https://github.com/camik86/dsh-astra-workbench
+name: camik86/dsh-astra-workbench
 category: ui
 description:
   en: Full-page personal workbench for the DSH Web GUI with session and workspace overview, quick actions, a pomodoro timer, notes, a daily quote, and saved quick prompts; with the matching companion plugins, its cards also show account balance, system statistics, and skin switching.
