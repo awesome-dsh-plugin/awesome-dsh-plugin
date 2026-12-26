@@ -1,0 +1,6 @@
+url: https://github.com/Iwen-source/mock-reality-check
+name: Iwen-source/mock-reality-check
+category: skill
+description:
+  en: DSH skill that checks Python and supported TypeScript/JavaScript test patterns for mock contract drift and weak assertions, with source evidence and optional working-copy mutation checks.
+  zh: 检查 Python 与可识别的 TypeScript/JavaScript 测试写法中的 Mock 契约漂移和弱断言，提供源码证据并可按授权执行工作副本微变异。
