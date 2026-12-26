@@ -1,0 +1,6 @@
+url: https://github.com/ichuifeng/guanzhao-mode-ask-pro/tree/main/dsh-plugin
+name: ichuifeng/guanzhao-mode-ask-pro#dsh-plugin
+category: skill
+description:
+  en: A one-tap reflection command. /guanzhao reflects on a passage or the last AI reply, surfacing its implicit value stance, unstated assumptions, and who benefits. It asks, never judges.
+  zh: 一个「按一下」的反思命令。/guanzhao 观照一段文本或上一条 AI 回复，照出隐含价值立场、未言明前提与受益方。只追问，不评判。
