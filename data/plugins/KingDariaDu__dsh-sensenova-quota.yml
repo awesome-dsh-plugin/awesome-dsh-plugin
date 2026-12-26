@@ -1,0 +1,8 @@
+﻿url: https://github.com/KingDariaDu/dsh-sensenova-quota
+name: KingDariaDu/dsh-sensenova-quota
+category: usage
+icon: https://raw.githubusercontent.com/KingDariaDu/dsh-sensenova-quota/main/assets/icon-180.png
+tarball: https://github.com/KingDariaDu/dsh-sensenova-quota/releases/latest/download/dsh-sensenova-quota.tgz
+description:
+  en: 'SenseNova Token Plan quota in DSH: a composer pill, a sidebar entry and a plugin page that show the remaining share of the 5-hour and weekly allowance for the selected model, with sign-in from the panel and a check-for-updates card.'
+  zh: '在 DSH 中显示商汤 Token Plan 余量：会话输入框旁的药丸、侧栏入口与插件页展示当前所选模型在 5 小时窗口与每周额度的剩余占比，面板内直接登录，并带检查更新卡片。'
