@@ -1,0 +1,6 @@
+url: https://github.com/bslab-cn/dsh-omni-link-bslab
+name: bslab-cn/dsh-omni-link-bslab
+category: model
+description:
+  en: 'Native OpenAI Codex & Claude Code multimodal bridge for DeepSeek Harness (DSH) and DSH Go (BSLab Suite): direct image input, raw audio without ASR loss, short-video frame sampling with full audio track, deterministic safety approval gate, session attach, and dual-ring quota registry.'
+  zh: 'DSH 与 DSH Go 原生 Codex & Claude Code 全模态桥接插件（BSLab）：直传图片、原声语音（免 ASR 损耗）与短视频（抽帧+完整音轨），内置高危审批红线、历史会话接管与双环余量统计。'
