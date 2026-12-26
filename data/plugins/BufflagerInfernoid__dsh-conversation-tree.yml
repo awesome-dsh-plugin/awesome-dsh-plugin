@@ -1,0 +1,8 @@
+url: https://github.com/BufflagerInfernoid/dsh-conversation-tree
+name: BufflagerInfernoid/dsh-conversation-tree
+category: ui
+description:
+  en: 'Organizes the DeepSeek Harness sidebar conversation list into tree views inside native workspace groups, with parent-child indentation and guide lines, drag-and-drop sibling ordering and reparenting, folding with descendant counts, search, and JSON backup and restore.'
+  zh: '在原生工作区分组内把 DeepSeek Harness 侧栏对话列表组织为树状：父子缩进与引导线、拖拽调整顺序和归属、折叠与后代计数、搜索，以及 JSON 备份和恢复。'
+icon: https://raw.githubusercontent.com/BufflagerInfernoid/dsh-conversation-tree/main/assets/icon-180.png
+tarball: https://github.com/BufflagerInfernoid/dsh-conversation-tree/releases/download/v0.2.0/bufflager-dsh-conversation-tree-0.2.0.tgz
