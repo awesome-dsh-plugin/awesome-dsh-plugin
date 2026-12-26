@@ -1,0 +1,6 @@
+url: https://github.com/hnaymyh123-henry/claude-recap-skill
+name: hnaymyh123-henry/claude-recap-skill
+category: session
+description:
+  en: Pairs short replies with earlier options in the current session and helps check project decisions against code before a handoff.
+  zh: 将当前会话里的简短回复与前文选项配对，交接前对照代码核实项目决策的落实情况。
