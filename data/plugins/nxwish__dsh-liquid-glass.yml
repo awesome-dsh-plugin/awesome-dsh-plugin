@@ -2,6 +2,6 @@ url: https://github.com/nxwish/dsh-liquid-glass
 name: nxwish/dsh-liquid-glass
 category: theme
 description:
-  en: 'Liquid Glass appearance studio for DeepSeek Harness: glass surfaces for the composer, menus and settings, with adjustable surface, tint, blur, accent color, and light/dark themes.'
-  zh: 'DeepSeek Harness 的液态玻璃外观控制台：为输入区、菜单和设置提供玻璃表面，可调表面、着色、模糊、强调色，并支持浅色/深色主题。'
+  en: 'Liquid Glass UI for DeepSeek Harness: glass buttons, menus, dialogs and the composer card, plus an appearance studio for surface, tint, blur, accent color, and light/dark themes.'
+  zh: 'DeepSeek Harness 的液态玻璃界面：玻璃按钮、菜单、弹窗与输入卡片，并提供可调表面、着色、模糊、强调色及浅色/深色主题的外观控制台。'
 icon: https://raw.githubusercontent.com/nxwish/dsh-liquid-glass/main/assets/icon-512.png
