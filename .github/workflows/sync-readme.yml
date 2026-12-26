@@ -57,11 +57,11 @@ jobs:
       # these runs but does not move their checkouts: a queued run still holds
       # the sha it was triggered on, which by then is an ancestor of main
       # rather than its tip, and every push from one is rejected.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 50
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - run: npm ci

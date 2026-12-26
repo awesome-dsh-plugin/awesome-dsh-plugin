@@ -47,7 +47,7 @@ jobs:
     if: github.repository_owner == 'awesome-dsh-plugin' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@v9
         env:
           # The marker that identifies this job's issue, so it can find and
           # update the same one every day instead of opening a new one.
