@@ -1,0 +1,7 @@
+url: https://github.com/Nexlvi/DSH-SM-NV
+name: Nexlvi/DSH-SM-NV
+category: tools
+description:
+  en: Windows desktop control for DeepSeek Harness with window-bound screenshots and accessibility trees, observation-bound input, background pointer injection, screenshot verification and per-app authorization.
+  zh: 面向 DeepSeek Harness 的 Windows 桌面控制插件，提供窗口截图与无障碍树、观察编号绑定输入、默认后台指针注入、截图验证和按应用授权。
+tarball: https://github.com/Nexlvi/DSH-SM-NV/releases/download/v0.2.0/dsh-sm-nv-0.2.0.tgz
