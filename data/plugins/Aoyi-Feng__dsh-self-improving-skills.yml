@@ -1,0 +1,7 @@
+url: https://github.com/Aoyi-Feng/dsh-self-improving-skills
+name: Aoyi-Feng/dsh-self-improving-skills
+category: skill
+tarball: https://github.com/Aoyi-Feng/dsh-self-improving-skills/releases/download/v0.3.3/dsh-self-improving-skills-0.3.3.tgz
+description:
+  en: 'Hermes-parity self-improving skills for DSH: a guarded skill_manage tool (atomic operations, 10-strategy fuzzy patch, 100k SKILL.md limit, path and secret guards), skill-first prompt guidance, curator state with lock/pin/archive, and a background review that forks the session after every 10 tool-calling steps to record procedures and pitfalls into ~/.dsh/skills.'
+  zh: '对齐 Hermes 的 DSH 自我改进技能插件：带守卫的 skill_manage 工具（原子操作、10 级模糊补丁、SKILL.md 100k 上限、路径与密钥守卫）、skill-first 提示词指引、带 lock/pin/归档的 curator 状态，以及每 10 个工具调用步后 fork 会话的后台复盘，把流程与坑写进 ~/.dsh/skills。'

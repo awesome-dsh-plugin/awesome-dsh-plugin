@@ -12441,6 +12441,7 @@ dsh plugin --profile web add dshmarket
 - [AmethystLuna/embedded-workbench](https://github.com/AmethystLuna/embedded-workbench) — 嵌入式 C/C++ 固件开发工具箱：代理与技能覆盖 FreeRTOS、中断、NVM 存储、Keil MDK、ARMCLANG、HardFault 分析、状态机、架构原则与 LVGL 陷阱。
 - [AmethystLuna/logicprobe](https://github.com/AmethystLuna/logicprobe) — 声称核查技能：将设计文档与计划中的每条声称对照代码库事实核验，行为类声称升级为状态机/数据模型逻辑原语验证，支持前后回归、领域约束与并发风险挖掘。
 - [Andiii208/dsh-ultramath](https://github.com/Andiii208/dsh-ultramath) — 数学建模竞赛多 Agent 求解工作流：「UltraMath」主控预设一个预设跑通 读题→框架→推导→编码→验算→论文→审稿 全流程，另有 数学家/工程师/作家/审稿人 4 个单阶段角色预设与 33 篇模型库技能文档。
+- [Aoyi-Feng/dsh-self-improving-skills](https://github.com/Aoyi-Feng/dsh-self-improving-skills) — 对齐 Hermes 的 DSH 自我改进技能插件：带守卫的 skill_manage 工具（原子操作、10 级模糊补丁、SKILL.md 100k 上限、路径与密钥守卫）、skill-first 提示词指引、带 lock/pin/归档的 curator 状态，以及每 10 个工具调用步后 fork 会话的后台复盘，把流程与坑写进 ~/.dsh/skills。
 - [appthin/dsh-skills-manager-plus](https://github.com/appthin/dsh-skills-manager-plus) — 在 DSH 设置中管理技能与命令：跨全局与项目作用域查看、启用/停用、编辑、删除与添加技能，并把常用提示词保存为斜杠命令。
 - [Apq/dsh-skill-author](https://github.com/Apq/dsh-skill-author) — 模型侧的 skill_manage 工具，可在用户级或项目级保存、替换、删除 Harness 技能，并常驻一段系统提示督促模型在收尾时评估技能沉淀。
 - [Aragami0917/dsh-skill-butler](https://github.com/Aragami0917/dsh-skill-butler) — 在侧栏自动发现本地 DSH 技能，为符合条件的来源并行检查更新并同步依赖；支持校验和验证的增量下载、传输线路自适应，不保留旧版本备份。
