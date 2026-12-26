@@ -1,0 +1,7 @@
+url: https://github.com/JY129279/dsh-context-compression-options
+name: JY129279/dsh-context-compression-options
+category: session
+description:
+  en: 'Rebuilds compacted DSH context from an editable S/A/B/C/D retention-priority board of trusted user inputs, with per-input grading, redacted hover previews, pre-compression snapshots, and same-session rollback to a plugin-reconstructed restore card (not lossless per-message restore). v1.3.2 limits A to verbatim excerpts and user-authored notes instead of guessing status fields, budgets reconstruction with the DSH token estimator when available, and makes checksum-verified hot-update checks opt-in with automatic installation off by default.'
+  zh: '根据可信用户输入的可编辑 S/A/B/C/D 保留优先级榜重建 DSH 压缩后的上下文，支持逐条定级、脱敏悬停预览、压缩前存档，以及同会话回退到插件重建的恢复卡（不是逐消息无损还原）。1.3.2 让 A 级只保留原文摘录与用户手写备注，不再猜测状态字段；可用时使用 DSH 的 token 估算器规划重建预算，并将校验后的热更新检查改为显式开启，自动安装默认关闭。'
+tarball: https://github.com/JY129279/dsh-context-compression-options/releases/latest/download/dsh-context-compression-options-latest.tgz
