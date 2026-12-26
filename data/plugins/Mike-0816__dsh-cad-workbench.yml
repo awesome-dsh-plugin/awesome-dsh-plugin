@@ -1,0 +1,7 @@
+url: https://github.com/Mike-0816/dsh-cad-workbench
+name: Mike-0816/dsh-cad-workbench
+category: tools
+tarball: https://github.com/Mike-0816/dsh-cad-workbench/releases/download/v0.1.0/dsh-cad-workbench-0.1.0.tgz
+description:
+  en: 'CAD workbench for DeepSeek Harness agents: probe the local Python/trimesh stack, QA an STL without dependencies (bbox, volume, watertightness, cross-section diameters), render a 2x2 preview sheet with section outlines, and open the part in SolidWorks on Windows. Also ships a cad-workbench skill that captures the measure, parameterise, build, check, render, deliver workflow and the traps learned in a real 3D-printing session.'
+  zh: '给 DeepSeek Harness 智能体用的 CAD 工作台：探测本机 Python/trimesh 环境；零依赖检查 STL（包围盒、体积、水密性、截面直径）；渲染四视图预览并叠加截面线；在 Windows 上通过 COM 把零件交给 SolidWorks 打开。另附 cad-workbench 技能，把「量测 → 参数化 → 建模 → 自检 → 看图 → 交付」的流程和真实 3D 打印建模中踩过的坑固化下来。纯本地运行，不调用模型、不联网。'
