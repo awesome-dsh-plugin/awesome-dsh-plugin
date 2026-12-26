@@ -1,0 +1,6 @@
+url: https://github.com/gmx369x/dsh-tidecheck
+name: gmx369x/dsh-tidecheck
+category: dev
+description:
+  en: "Runs a project's own tests, lint, type check and build when a coding task ends, sends failures back to the agent for up to two fixes by default, and shows the result in a card. It also checks the tests by putting small mistakes into a temporary copy, compares the code's answers with a second AI request, and pauses tasks at time, step and cost limits."
+icon: https://raw.githubusercontent.com/gmx369x/dsh-tidecheck/main/assets/icon.png
