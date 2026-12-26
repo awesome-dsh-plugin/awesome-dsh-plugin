@@ -1,0 +1,6 @@
+url: https://github.com/likli66/dsh-session-isolation
+name: likli66/dsh-session-isolation
+category: session
+description:
+  en: Gives every new top-level conversation its own isolated working folder and renames it to follow the conversation title.
+  zh: 为每个新建的顶层对话创建独立工作文件夹，并让文件夹自动跟随对话标题改名。
