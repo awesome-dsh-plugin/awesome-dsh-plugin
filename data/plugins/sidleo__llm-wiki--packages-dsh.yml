@@ -2,5 +2,5 @@ url: https://github.com/sidleo/llm-wiki/tree/main/packages/dsh
 name: sidleo/llm-wiki#dsh-wiki
 category: memory
 description:
-  en: 'DSH wiki: Open Knowledge Format v0.2, Karpathy''s llm-wiki pattern; progressive disclosure; per-category rules; global + project wikis; agent reads & records.'
-  zh: 'DSH 本地 Markdown 知识库：遵循 Open Knowledge Format v0.2，沿用 Karpathy 的 llm-wiki 范式；多分类可分别设规则，存下约定、踩坑和流程，按渐进披露（list → search → get）查阅、补充；支持全局库与项目/工作区库，Obsidian/Git 可用。'
+  en: 'DSH wiki: Open Knowledge Format v0.2, Karpathy''s llm-wiki pattern; progressive disclosure; per-category rules; auto-maintained index/log; global/project wikis.'
+  zh: 'DSH 本地 Markdown 知识库：遵循 Open Knowledge Format v0.2，沿用 Karpathy 的 llm-wiki 范式；多分类可分别设规则，存下约定、踩坑和流程，按渐进披露（list → search → get）查阅、补充，自动维护索引和日志；支持全局库与项目/工作区库。'
