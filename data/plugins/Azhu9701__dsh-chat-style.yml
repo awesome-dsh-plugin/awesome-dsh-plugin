@@ -1,0 +1,7 @@
+url: https://github.com/Azhu9701/dsh-chat-style
+name: Azhu9701/dsh-chat-style
+category: ui
+description:
+  en: Adds 15 reading styles, 21 offline fonts, plain-language preferences for new chats, quick session switching and optional AI completion to DeepSeek Harness.
+  zh: 为 DeepSeek Harness 提供 15 套阅读排版、21 款离线字体、新会话默认讲人话、快速切换会话和可关闭的 AI 补全。
+icon: https://raw.githubusercontent.com/Azhu9701/dsh-chat-style/main/assets/icon-180.png
