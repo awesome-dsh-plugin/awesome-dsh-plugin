@@ -158,7 +158,7 @@ async function scanEntry(entry) {
     // directory; a subdirectory entry starts one level further in.
     const top = fs.readdirSync(extracted).filter(name => !name.startsWith('.'))[0]
     if (top === undefined) throw new Error('empty archive')
-    const sub = subdirOf(entry.url)
+    const sub = source.kind === 'npm' ? null : subdirOf(entry.url)
     const packageDir = sub === null ? join(extracted, top) : join(extracted, top, sub)
     if (!fs.existsSync(packageDir)) throw new Error(`no such subdirectory: ${sub}`)
     const { stdout: raw } = await run(scannerCommand(), scannerArgs(packageDir, source.spec),
