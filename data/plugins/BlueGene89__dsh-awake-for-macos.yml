@@ -2,7 +2,7 @@ url: https://github.com/BlueGene89/dsh-awake-for-macos
 name: BlueGene89/dsh-awake-for-macos
 category: ui
 description:
-  en: Keeps a Mac awake while DSH runs or while agents and background jobs are active, with optional display sleep and lock and a grace period after tasks finish; adds a top-right sun, a Settings page, and global Reload page and Restart app account-menu actions. macOS only.
+  en: Keeps a Mac awake while DSH runs or while agents and background jobs are active, with optional display sleep and lock and a grace period after tasks finish; adds a top-right sun, a Settings page, and global Reload page and Restart app account-menu actions. macOS Desktop only.
   zh: 按需防止 Mac 休眠：关、一直常开或仅在有 agent / 后台任务时保持唤醒，支持任务结束宽限期与熄屏锁屏后继续运行；提供右上角太阳、设置页，以及账号菜单中的「刷新页面 / 重启应用」全局操作。仅支持 macOS。
 icon: https://raw.githubusercontent.com/BlueGene89/dsh-awake-for-macos/main/assets/icon-256.png
 tarball: https://github.com/BlueGene89/dsh-awake-for-macos/releases/download/v0.5.0/dsh-awake-for-macos-0.5.0.tgz
