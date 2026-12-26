@@ -1,0 +1,6 @@
+url: https://github.com/ST-Kdream/dsh-better-task
+name: ST-Kdream/dsh-better-task
+category: workflow
+description:
+  en: 'Optional task-execution patches for DSH: Quick Input drafts, an environment handbook, a context-use reminder, a task center with shared material and per-conversation workspace permissions, and detached background tasks.'
+  zh: '为 DSH 提供可选的任务执行补丁：快捷输入草稿、环境手册、上下文利用提醒、带共享资料与会话工作区权限的任务中心，以及可脱离 DSH 运行的后台长任务。'
