@@ -3,5 +3,5 @@ name: sozercaniekosmosa/dsh-pi-agent
 category: dev
 icon: https://raw.githubusercontent.com/sozercaniekosmosa/dsh-pi-agent/main/assets/icon-180.png
 description:
-  en: "Try Pi coding agent inside DeepSeek Harness. Choose «PI Mode» for a new task to run it on Pi with its own compact prompt and tools, while Standard, PTC and other modes stay on DSH's native engine. Switch modes from task to task and keep DSH sessions and history. Requires the Pi CLI (`pi`). Runs DeepSeek Harness sessions on the Pi coding agent loop through a headless `pi --mode rpc` child, registering a \"Режим PI\" preset while every other mode keeps DSH's own loop, and delegates subagents to `pi -p`."
-  zh: "在 DeepSeek Harness 里使用 Pi 编程代理。新建任务时选择「PI 模式」，任务将由 Pi 及其精简提示词和工具完成；标准、PTC 等模式仍使用 DSH 原生引擎。可以按任务切换模式，并保留 DSH 的会话和历史记录。需要先安装 Pi CLI（`pi`）。让 DeepSeek Harness 会话通过无头 `pi --mode rpc` 子进程运行在 Pi 编码代理循环上，注册「Режим PI」预设，其余模式仍使用 DSH 自身的循环，并可将子代理交给 `pi -p`。"
+  en: "Try Pi coding agent inside DeepSeek Harness. Choose «PI Mode» for a new task to run it on Pi with its own compact prompt and tools, while Standard, PTC and other modes stay on DSH's native engine. Switch modes from task to task, keep DSH sessions and history, and invoke project skills from `.agents/skills` in the DSH `/` menu. Requires the Pi CLI (`pi`)."
+  zh: "在 DeepSeek Harness 里使用 Pi 编程代理。新建任务时选择「PI 模式」，任务将由 Pi 及其精简提示词和工具完成；标准、PTC 等模式仍使用 DSH 原生引擎。可以按任务切换模式，保留 DSH 的会话和历史记录，并在 DSH 的 `/` 菜单中调用 `.agents/skills` 里的项目技能。需要先安装 Pi CLI（`pi`）。"
