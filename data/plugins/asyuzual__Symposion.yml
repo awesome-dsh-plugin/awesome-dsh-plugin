@@ -1,0 +1,6 @@
+url: https://github.com/asyuzual/Symposion
+name: asyuzual/Symposion
+category: workflow
+description:
+  en: Ask Codex, Claude Code and Google Antigravity to review a question independently in DeepSeek Harness and save the discussion in Markdown.
+  zh: 在 DeepSeek Harness 里请 Codex、Claude Code 和 Google Antigravity 各自回答同一个问题，把讨论存成 Markdown。
