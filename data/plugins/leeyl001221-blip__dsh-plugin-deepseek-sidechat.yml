@@ -1,0 +1,6 @@
+url: https://github.com/leeyl001221-blip/dsh-plugin-deepseek-sidechat
+name: leeyl001221-blip/dsh-plugin-deepseek-sidechat
+category: browser
+description:
+  en: 'Adds an Ask in sidebar button to the selection pill and main composer that opens a right-sidebar chat tab, using either chat.deepseek.com in the desktop app or models configured in DSH; native DSH answers stream live reasoning first and then the answer, recent main-conversation text can be included as bounded context, and an auto-send toggle in settings chooses between prefilled or direct submission without writing questions into the main session.'
+  zh: '在划词浮层和主会话输入区新增「侧边提问」按钮，点击后在右侧栏打开聊天标签页，可用桌面端的 chat.deepseek.com 网页，也可用 DSH 已配置的模型；DSH 模型会先流式显示思考过程再流式输出回答，可把主会话最近的用户和助手文本按上限作为上下文，设置页的自动发送开关决定预填还是直接提交，提问不会写入主会话。'
