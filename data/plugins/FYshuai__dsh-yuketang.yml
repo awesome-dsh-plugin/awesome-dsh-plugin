@@ -1,0 +1,6 @@
+url: https://github.com/FYshuai/dsh-yuketang
+name: FYshuai/dsh-yuketang
+category: workflow
+description:
+  en: Chaoxing Yuketang homework assistant for DSH that lists courses and pending assignments, drafts answers, submits them, watches lecture videos, and supports QR login and in-app self-update.
+  zh: DSH 上的超星雨课堂作业助手：自动检查未完成作业并生成、提交答案，支持网课视频、扫码登录和页内自更新。
