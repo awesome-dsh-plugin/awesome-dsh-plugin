@@ -1,0 +1,8 @@
+url: https://github.com/tiantian-hhl/paper_audit_for_latex_layout
+name: tiantian-hhl/paper_audit_for_latex_layout
+category: tools
+description:
+  en: "DeepSeek Harness plugin for local LaTeX manuscript QA, PDF layout inspection, and guarded layout repair."
+  zh: "面向 LaTeX 论文的本机质检与 PDF 版面检查插件，支持受控且可回滚的排版修复。"
+icon: https://raw.githubusercontent.com/tiantian-hhl/paper_audit_for_latex_layout/main/assets/icon-256.png
+tarball: https://github.com/tiantian-hhl/paper_audit_for_latex_layout/releases/download/v1.1.0/dsh-paper-qa-1.1.0.tgz
