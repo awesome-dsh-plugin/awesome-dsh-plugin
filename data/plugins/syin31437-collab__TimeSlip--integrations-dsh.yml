@@ -1,0 +1,6 @@
+url: https://github.com/syin31437-collab/TimeSlip/tree/main/integrations/dsh
+name: syin31437-collab/TimeSlip#dsh
+category: session
+description:
+  en: Fork a DSH Web chat before a selected turn with its managed files and notes. Only the TimeSlip tool is available while protection is on.
+  zh: 在 DSH Web 中从选定消息发送前另开对话，保留原会话，插件内的文本文件与记忆一起回档。保护期间只提供 TimeSlip 工具。
