@@ -1,0 +1,7 @@
+url: https://github.com/lidan-bot/dsh-conversation-dock
+name: lidan-bot/dsh-conversation-dock
+category: ui
+description:
+  en: 'Pins a conversation dock below New session in the sidebar: one card continues the last conversation (or returns to the previous one while inside a chat), and a list shows other running conversations with workspace, elapsed time and current activity, each opening in one click; when the sidebar is collapsed a dock entry with the running count remains (a top-bar capsule on macOS desktop). All colors follow the host theme and no theme tokens are registered or overridden.'
+  zh: '在侧栏「新会话」下方常驻对话坞：一张卡片继续刚才的对话（已在对话中时返回上一个对话），下方列出其他运行中的会话（工作区、已运行时间、当前动作），点击即达；收起侧栏后保留带运行数的对话坞入口（macOS 桌面为顶栏胶囊）。外观全部跟随宿主主题，不注册、不覆盖任何主题变量。'
+icon: https://raw.githubusercontent.com/lidan-bot/dsh-conversation-dock/main/assets/icon-180.png
