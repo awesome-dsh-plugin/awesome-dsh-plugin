@@ -284,7 +284,8 @@ Publishing your plugin to npm lets storefronts show and sort by download count. 
 把插件发布到 npm，可以让市场展示并按下载量排序。这与收录无关——**发不发布都不影响收录**，插件照样能从 GitHub 安装。
 
 - The published package's `repository` field must point back at the repository listed here, or the two are not linked. This is deliberate: it stops a package from attaching itself to a repository that has not claimed it. / 已发布包的 `repository` 字段必须指回本列表收录的那个仓库，否则两者不会关联。这是刻意的——防止某个包把自己挂到一个并未认领它的仓库上。
-- You do not need to tell us. The mapping is picked up automatically from the registry; there is no field to add to your entry, and a hand-written `npm:` key in your yml is rejected. / **不需要通知我们。** 映射会从 registry 自动采集，条目里没有任何字段需要填；在 yml 里手写 `npm:` 会被校验拒绝。
+- You do not need to tell us. The mapping is picked up automatically from the registry; no npm name field is needed, and a hand-written `npm:` key in your yml is rejected. / **不需要通知我们。** 映射会从 registry 自动采集，条目里无需填写 npm 包名；在 yml 里手写 `npm:` 会被校验拒绝。
+- Retiring npm distribution? Keep the old published package available and add `preferTarball: true` alongside a same-repository fixed-name `releases/latest/download/*.tgz` URL. The catalog then omits the npm mapping and stale npm download counts even if probing still discovers the old registry package. This makes GitHub Release the default in dsh-market, but excludes the entry from the current npm-only native format-1 index. Existing npm installations must change source explicitly. / 停止 npm 发行时，可以保留旧包，在同仓库固定文件名的 latest Release 下载地址旁添加 `preferTarball: true`。目录不再输出旧 npm 映射及旧 npm 下载统计，重新探测也不会覆盖；dsh-market 改用 GitHub Release，但目前仅支持 npm 的社区 format-1 原生索引不会收录此条目，已经从 npm 安装的用户须明确切换来源。
 - No npm package? Your entry works the same, just without a download figure. / 没有 npm 包也一样：条目照常工作，只是没有下载量数字。
 
 ### Themes & skins / 主题与皮肤

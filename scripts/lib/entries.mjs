@@ -163,7 +163,26 @@ export function tarballProblem(value) {
 // but a reader could not have known that, and neither could the reviewer
 // without going to look. Refusing the key is how the file stays honest about
 // what it does.
-const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'file'])
+const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'preferTarball', 'file'])
+
+// An author may retire registry distribution without unpublishing the old
+// package. Only a fixed-name latest asset in the listed repository qualifies.
+export function prefersReleaseTarball(entry) {
+  if (entry.preferTarball !== true || typeof entry.url !== 'string' || tarballProblem(entry.tarball)) return false
+  const url = new URL(entry.tarball)
+  const repo = entry.url.replace(/^https:\/\/github\.com\//, '').split('/').slice(0, 2).join('/')
+  const match = /^\/([^/]+\/[^/]+)\/releases\/latest\/download\/[A-Za-z0-9._-]+\.(?:tgz|tar\.gz)$/.exec(url.pathname)
+  return url.host === 'github.com' && !url.username && !url.password && !url.search && !url.hash
+    && match !== null && match[1].toLowerCase() === repo.toLowerCase()
+}
+
+// Keep the raw npm probe cache factual; suppress retired mappings at every
+// consumer. Restoring an older cache or refreshing npm cannot undo the choice.
+export function activeNpmData(entries, data) {
+  const active = { ...data }
+  for (const entry of entries) if (prefersReleaseTarball(entry)) delete active[entry.url]
+  return active
+}
 
 /** Validate shape. Returns an array of human-readable problems (empty = ok). */
 export function validateEntries(entries) {
@@ -244,6 +263,13 @@ export function validateEntries(entries) {
       if (bad) problems.push(`${at}: "tarball" ${bad}`)
     }
 
+    if (e.preferTarball !== undefined) {
+      if (typeof e.preferTarball !== 'boolean') problems.push(`${at}: "preferTarball" must be a boolean`)
+      else if (e.preferTarball && !prefersReleaseTarball(e)) {
+        problems.push(`${at}: "preferTarball" requires a same-repository GitHub releases/latest/download fixed-name tarball`)
+      }
+    }
+
     // Optional storefront tile. Storefronts draw it at ~96px and fall back to
     // the owner avatar, so a broken or foreign-host URL is refused here rather
     // than becoming an <img> request on every visitor's machine.
@@ -270,6 +296,7 @@ export function dumpEntry(e) {
   )
   const doc = { url: e.url, name: e.name, category: e.category, description }
   if (e.tarball) doc.tarball = e.tarball
+  if (e.preferTarball !== undefined) doc.preferTarball = e.preferTarball
   return yamlDump(doc, { lineWidth: -1, noRefs: true, quotingType: '"', forceQuotes: false })
 }
 

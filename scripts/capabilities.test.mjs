@@ -190,3 +190,17 @@ test('cannot read a shape it does not understand, and says so by returning nothi
   assert.equal(factsFromScan(null, fallback), null)
   assert.equal(factsFromScan('scan failed', fallback), null)
 })
+
+
+test('explicit Release preference scans the selected archive instead of stale npm distribution', () => {
+  const url = 'https://github.com/owner/repo'
+  const tarball = url + '/releases/latest/download/plugin.tgz'
+  const entry = { url, tarball, preferTarball: true }
+  const npmMap = { [url]: { npm: 'old-package', version: '0.11.1' } }
+  const source = scanSourceFor(entry, npmMap)
+  assert.equal(source.kind, 'tarball')
+  assert.equal(source.url, tarball)
+  assert.equal(shouldRescan({ spec: 'npm:old-package@0.11.1', scannedAt: new Date().toISOString() }, source, Date.now(), 7), true)
+  assert.equal(scanSourceFor({ ...entry, preferTarball: false }, npmMap).kind, 'npm')
+  assert.equal(scanSourceFor(entry, npmMap, { [url]: { tarball, ok: false } }).kind, 'github')
+})
