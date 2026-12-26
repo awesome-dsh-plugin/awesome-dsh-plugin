@@ -4,4 +4,4 @@ category: memory
 description:
   en: Steno searches local Markdown notes across sessions with keyword and vector retrieval and shows sources in a read-only sidebar.
   zh: Steno 结合关键词和向量检索，跨会话查找本地 Markdown 笔记，在只读侧栏查看来源。
-tarball: https://github.com/YueNing0327/dsh-yn-steno/releases/download/v3.1.0/yuening0327-dsh-steno-plugin-3.1.0.tgz
+tarball: https://github.com/YueNing0327/dsh-yn-steno/releases/download/v3.2.1/yuening0327-dsh-steno-plugin-3.2.1.tgz
