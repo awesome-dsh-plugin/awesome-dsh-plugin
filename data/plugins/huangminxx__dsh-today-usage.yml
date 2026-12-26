@@ -1,0 +1,6 @@
+url: https://github.com/huangminxx/dsh-today-usage
+name: huangminxx/dsh-today-usage
+category: usage
+description:
+  en: Shows today's LLM token usage in the DSH Web sidebar in Chinese magnitude units (万/亿), with a per-model breakdown.
+  zh: 在 DSH Web 侧边栏以万/亿单位展示今日大模型 token 用量，并可展开查看按模型明细。
