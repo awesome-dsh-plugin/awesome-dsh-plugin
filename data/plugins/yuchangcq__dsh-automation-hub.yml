@@ -1,7 +1,0 @@
-url: https://github.com/yuchangcq/dsh-automation-hub
-name: yuchangcq/dsh-automation-hub
-category: workflow
-description:
-  en: Adds a sidebar workspace for native DSH scheduled tasks with filters, local labels, bulk actions, a monthly plan preview, and delivery receipts.
-  zh: 为 DSH 原生定时任务增加侧栏管理工作台，支持筛选、本地分组标签、批量操作、月历预览和投递记录查看。
-tarball: https://github.com/yuchangcq/dsh-automation-hub/releases/download/v1.0.0/dsh-automation-hub-1.0.0.tgz

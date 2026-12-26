@@ -1,6 +1,0 @@
-url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/unified-model-center
-name: hanwu-git/dsh-plugins#unified-model-center
-category: model
-description:
-  en: 'One popup listing every connected provider''s models: horizontal provider tabs, frequency-pinned favorites, cross-provider search and one-click switching of the current session''s model, independent of the connector plugins. Note: registers HTTP routes without DSH route admission.'
-  zh: 一个宽弹窗集中所有已连接平台的模型：横排标签切换、按使用频率置顶常用、跨连接搜索、点击即切换会话模型；界面独立于各连接器插件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,6 +1,0 @@
-url: https://github.com/fyb0603-bit/dsh-quick-screenshot
-name: fyb0603-bit/dsh-quick-screenshot
-category: vision
-description:
-  en: 'Floating screenshot control over every DSH page and in the composer tool row: region capture with window snapping, a window picker, and whole-desktop capture. Shots land directly in the composer draft as PNG attachments, or go to the clipboard when no composer is mounted. An annotation editor is reachable from the image preview; a screenshot settings page and rebindable shortcuts are included. OCR, always-on-top pinning and the optional global hotkey are Windows-only, and macOS and Linux capture the display only.'
-  zh: '悬浮在任意 DSH 页面和输入框工具行的截图控件，支持带窗口边缘吸附的区域截取、窗口选择和整桌面截取。截图直接作为 PNG 附件进入输入框草稿，没有输入框时写入剪贴板。需要标注时从对话图片预览进入标注编辑器，另有截图设置页和可改键的快捷键。OCR、置顶钉图和可选的全局热键仅支持 Windows；macOS 和 Linux 只提供整屏截取。'

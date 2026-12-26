@@ -1,6 +1,0 @@
-url: https://github.com/Miint-Sunny/dsh-desks/tree/main/packages/dsh-usage-desk
-name: Miint-Sunny/dsh-desks#dsh-usage-desk
-category: usage
-description:
-  en: Replaces Settings → Models and adds a Usage page with tokens, request status and estimated cost from session logs, the DeepSeek balance, and OpenCode Go, GLM Coding Plan and MiniMax quotas. Also shows what fills the context, offers to compact before a costly model switch, and can compact idle sessions.
-  zh: 替换「设置 → 模型」页，并增加用量页，按会话日志统计 Token、请求状态和估算费用，查询 DeepSeek 余额以及 OpenCode Go、GLM Coding Plan、MiniMax 额度。另可查看上下文构成，换模型需要重新读取较多内容时提示先压缩，也可在会话空闲时自动压缩。

@@ -1,6 +1,0 @@
-url: https://github.com/18477514055/dsh-ledger-memory
-name: 18477514055/dsh-ledger-memory
-category: memory
-description:
-  en: 'Project-level memory built around a ledger whose structure the AI designs per project; the plugin only handles detection, injection, write-back, archiving and git. 23 tools, 12 subcommands and 44 settings, native multi-layer compaction that keeps a verbatim capsule of user quotes and raw errors, and V4 cross-agent protocol support.'
-  zh: '项目级记忆，核心是台账：结构由 AI 按项目类型自行决定，插件只负责检测、注入、回写、归档与 Git 配合。23 个工具、12 个子命令、44 项设置，原生多层压缩并在压缩前留存用户原话与报错原文的逐字胶囊，兼容跨 agent 的 V4 中立协议。'

@@ -1,6 +1,0 @@
-url: https://github.com/ikunops/dsh-live-build
-name: ikunops/dsh-live-build
-category: browser
-description:
-  en: 'Watch an HTML file while it is being built and play every save as a step in a sidebar page: each write renders immediately and frames the added or changed blocks with labels, with pause, step, and replay controls. Note: registers HTTP routes with auth: ''anonymous'' (bypassing DSH route admission).'
-  zh: '在右侧栏实时看一个 HTML 页面被一步步搭出来：每次保存立即刷新并用标签框出本次新增或修改的块，支持暂停跟随、逐版查看与从头重播。注：注册了 auth: ''anonymous'' 的匿名 HTTP 路由（绕过 DSH 路由准入）。'

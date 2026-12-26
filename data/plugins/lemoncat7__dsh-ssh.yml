@@ -1,6 +1,0 @@
-url: https://github.com/lemoncat7/dsh-ssh
-name: lemoncat7/dsh-ssh
-category: remote
-description:
-  en: Choose command-only or interactive SSH access for each AI session, grant temporary access for one task, and use split terminals and SFTP, FTP or FTPS transfers.
-  zh: 为每个会话指定 AI 可访问的 SSH 主机，选择「仅命令」或「终端控制」，在侧栏实时查看并操作 AI 终端。会话可继承项目挂载，也可单独配置主机，或只为本次任务临时授权。另支持执行前确认、分屏终端、SFTP/FTP/FTPS 跨主机拖放传输、代理、跳板机和端口转发。

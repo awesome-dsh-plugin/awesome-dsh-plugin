@@ -1,6 +1,0 @@
-url: https://github.com/Moo-YY/dsh-tokenplus-balance
-name: Moo-YY/dsh-tokenplus-balance
-category: usage
-description:
-  en: 'Shows the remaining quota of the current TokenPlus API key as a floating widget, with key name, peak/off-peak pricing status and adjustable background opacity. Note: registers HTTP routes without DSH route admission.'
-  zh: 悬浮显示当前 TokenPlus API Key 的限额余量，并显示 Key 名称、计价时段（忙/闲）与可调背景不透明度。注：注册了未接入 DSH 路由准入的 HTTP 路由。

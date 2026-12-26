@@ -1,6 +1,0 @@
-url: https://github.com/xx529/dsh-team-group/tree/main/plugins/dsh-group-chat
-name: xx529/dsh-team-group#dsh-group-chat
-category: session
-description:
-  en: "Group chat view for DSH Agent Teams: merges the lead session, all teammate sessions and all subagent sessions into one message timeline, with @mentions for multi-target sending, member join cards, task cards and a per-member trajectory side panel."
-  zh: "DSH Agent Teams 的群聊视图：把 lead 主会话、全部 teammate 会话与全部 subagent 子会话合并成一条消息时间线，支持 @ 多成员同发、成员入群卡、任务卡与成员轮次轨迹侧栏。"

@@ -1,6 +1,0 @@
-url: https://github.com/lidaiyue/dsh-database
-name: lidaiyue/dsh-database
-category: dev
-description:
-  en: Database explorer for the DSH Web right column supporting PostgreSQL, MySQL, Oracle (via optional oracledb peer driver), and Redis, with workspace db/connection.json detection, table grids, and db/*.sql query tabs.
-  zh: 右栏的数据库浏览器，支持 PostgreSQL、MySQL、Oracle（可选 oracledb 驱动）与 Redis，提供工作区 db/connection.json 检测、表数据网格与 db/*.sql 查询标签页。

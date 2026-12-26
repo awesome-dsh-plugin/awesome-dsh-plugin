@@ -1,6 +1,0 @@
-url: https://github.com/tanson515/dsh-shared-memory
-name: tanson515/dsh-shared-memory
-category: memory
-description:
-  en: 'Shared memory across agents and machines: one lightweight store for multiple agents on the same machine, or a remote team server over HTTP. Holds experience, project progress, user preferences and custom entry types; provides kb_search / kb_get / kb_upsert tools and a Settings -> Memory page with stats, graph, entry browser, team-server setup and wiki export.'
-  zh: '跨 agent、跨机器的共享记忆：同一台机器的多个 agent 共用一份轻量级库，或连接 HTTP 团队服务端跨机器共享。可存经验、项目进度、用户偏好及自定义类型；提供 kb_search / kb_get / kb_upsert 工具，以及包含统计、项目图谱、条目浏览、团队库配置与一键导出 wiki 的 设置 → 记忆 页面。'

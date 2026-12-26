@@ -1,6 +1,0 @@
-url: https://github.com/zongmanqiu/dsh-plugins/tree/main/plugins/dsh-git-sync
-name: zongmanqiu/dsh-plugins#dsh-git-sync
-category: git
-description:
-  en: 'Periodically backs up DSH settings, plugin manifests and optional sessions to a private Git repository, with snapshot-protected restore.'
-  zh: '定期把 DSH 设置、插件清单与可选会话备份到私有 Git 仓库，并提供带快照保护的覆盖恢复。'

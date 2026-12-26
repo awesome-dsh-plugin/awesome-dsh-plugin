@@ -1,6 +1,0 @@
-url: https://github.com/Gaudi-XIX/dsh-pocket-glide
-name: Gaudi-XIX/dsh-pocket-glide
-category: remote
-description:
-  zh: DSH 的手机接入插件：宿主按窄屏直接产页面，不搬桌面像素。微信提醒点开进工作区，会话就在最上面；发送乐观上屏、流式不拽滚动、审批与排队都在手机上完成，换模型、传图片、管 DS Bot 团队也都有。纯 Web 链接免安装，局域网扫码或出站隧道直连；零构建，壳字节预算写进测试。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-  en: 'DSH phone remote: the host renders narrow-screen pages directly, no desktop pixels streamed. A WeChat push opens the workspace with the session on top; sends appear optimistically, streaming never steals your scroll, approvals and queued prompts happen on the phone, plus model switching, image uploads and DS Bot team management. A pure web link needs no install; pair over LAN by QR or through an outbound tunnel. Zero build; a shell byte budget is asserted in tests. Note: registers HTTP routes without DSH route admission.'

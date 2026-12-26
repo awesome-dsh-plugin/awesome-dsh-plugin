@@ -1,6 +1,0 @@
-url: https://github.com/justinjcode/dsh-session-new-window
-name: justinjcode/dsh-session-new-window
-category: ui
-description:
-  en: 'Open individual DeepSeek Harness sessions in separate macOS system windows, with Cmd+C/V, Cmd+W to close, and the other standard editing shortcuts.'
-  zh: '把单个 DeepSeek Harness 会话放到独立的 macOS 系统窗口，并支持复制、粘贴、Cmd+W 关闭等标准快捷键。'

@@ -1,6 +1,0 @@
-url: https://github.com/Ellisata/dsh-database-studio
-name: Ellisata/dsh-database-studio
-category: tools
-description:
-  en: "Time-series database workbench for DeepSeek Harness: connect TDengine 3.x and InfluxDB 3, query data with read-only SQL through 11 agent tools and 2 built-in advisor skills, save reports in 19 hand-written SVG chart types, and arrange them on a 12-column drag-and-drop dashboard; includes thing-model OpenAPI sync and a code dictionary."
-  zh: "DeepSeek Harness 的时序数据库工作台：连接 TDengine 3.x / InfluxDB 3，通过 11 个只读 SQL 工具与 2 个内置顾问技能让 AI 查数，保存含 19 种手写 SVG 图表的报表并拖拽组成 12 列看板；另含物模型 OpenAPI 同步与编码字典（代码列显示中文名）。"

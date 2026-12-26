@@ -1,6 +1,0 @@
-url: https://github.com/publora-team/dsh-publora
-name: publora-team/dsh-publora
-category: tools
-description:
-  en: Draft, schedule and publish social media posts through Publora on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram. Adds the Publora MCP server and nine skills with each network's rules; needs a Publora API key, since DSH's MCP client has no OAuth sign-in. The free Starter plan works; posting to X needs a paid plan.
-  zh: 通过 Publora 在 LinkedIn、X、Instagram、Threads、TikTok、YouTube、Facebook、Bluesky、Mastodon 和 Telegram 起草、排期和发布社交媒体帖子。提供 Publora MCP 服务和九个包含各平台规则的技能；需要 Publora API 密钥，因为 DSH 的 MCP 客户端不支持 OAuth 登录。免费 Starter 套餐即可使用，发布到 X 需付费套餐。

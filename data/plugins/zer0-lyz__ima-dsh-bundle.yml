@@ -1,7 +1,0 @@
-url: https://github.com/zer0-lyz/ima-dsh-bundle
-name: zer0-lyz/ima-dsh-bundle
-category: tools
-description:
-  en: Connect IMA knowledge bases in DSH, select knowledge bases per conversation, and let AI set up the connection.
-  zh: 在 DSH 中连接 IMA 知识库，按对话勾选要查询的知识库，并支持 AI 一键完成配置。
-tarball: https://github.com/zer0-lyz/ima-dsh-bundle/releases/download/v0.4.2/local-ima-dsh-bundle-0.4.2.tgz

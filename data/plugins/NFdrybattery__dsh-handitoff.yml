@@ -1,6 +1,0 @@
-url: https://github.com/NFdrybattery/dsh-handitoff
-name: NFdrybattery/dsh-handitoff
-category: session
-description:
-  en: Long-session handoff plugin that writes HANDOFF.md, opens a fresh session from it, and lets blank sessions load an existing workspace handoff document through native question cards.
-  zh: 长会话交接插件，可生成 HANDOFF.md 并在新会话中接续，也可在空白会话中通过原生提问卡载入工作区已有交接文档。

@@ -1,7 +1,0 @@
-url: https://github.com/Lzzdyyy/dsh-collab
-name: Lzzdyyy/dsh-collab
-category: workflow
-description:
-  en: Coordinate selected sessions across DSH instances on the same computer with a shared task board, threaded discussions, explicit acknowledgements and advisory file locks.
-  zh: 让同一台电脑上不同 DSH 实例中选定的会话共享任务看板和讨论串，支持明确回执与文件建议锁。
-icon: https://raw.githubusercontent.com/Lzzdyyy/dsh-collab/main/assets/icon-180.png

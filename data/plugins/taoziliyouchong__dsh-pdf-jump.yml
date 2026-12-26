@@ -1,7 +1,0 @@
-url: https://github.com/taoziliyouchong/dsh-pdf-jump
-name: taoziliyouchong/dsh-pdf-jump
-category: docs
-description:
-  en: 'Reads PDFs in the DSH sidebar — local files, public http(s) PDF links, or public web pages embedding a PDF (network files are fetched and parsed in memory, never saved as a PDF, and auto-open in the sidebar): jump to any page, browse the whole document, search the full text, quote a selection — and ask about it in a panel that uses the whole document and keeps follow-ups. The model can also search the whole book with pdf-text (multiple candidate terms, any/all matching, paged snippets and section labels) or read body text by page or by bookmark section, with both the PDF page number and the printed footer page label shown. A PDF opened by the model lands in the sidebar automatically (document preview for local files, a browser tab running this viewer for network PDFs). Its HTTP routes have no DSH access check, so a web page open in your browser could call them. Note: registers HTTP routes without DSH route admission.'
-  zh: 在 DSH 侧栏里看 PDF（本地文件、公共 http(s) 直链或内嵌 PDF 的公开网页，网络件在内存里解析、不落盘并自动在右侧栏打开）：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内直接问答，回答基于整本手册、可以接着追问。模型可用 pdf-text 搜全书（多候选词、any/all、分页摘要与所属章节）或按页、按书签章节读正文，同时标出 PDF 页序与页脚印刷页码；模型打开的 PDF 会自动落到侧栏（本地件进文档预览，网络件进右侧栏 browser 标签）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-icon: https://raw.githubusercontent.com/taoziliyouchong/dsh-pdf-jump/main/assets/icon-180.png

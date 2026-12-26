@@ -1,6 +1,0 @@
-url: https://github.com/cardinfo/dsh-custom-tools
-name: cardinfo/dsh-custom-tools
-category: ui
-description:
-  en: Adds checkable switches for DeepSeek Harness composer toolbar buttons so toggled-off buttons are hidden and the toolbar collapses into a single line.
-  zh: 为 DeepSeek Harness 输入框工具栏按钮提供可勾选开关，取消勾选即隐藏，并可将工具栏一键精简为单行。

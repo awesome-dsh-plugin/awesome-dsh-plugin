@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo/tree/main/packages/harness
-name: gifts1912/product-demo-video-maker-screen-recorder-demoredo#harness
-category: tools
-description:
-  en: 'Demo Video Maker & Screen Recorder · DemoRedo: say what to show and AI operates your web or desktop app, does the screen recording and adds zoom, captions and voiceover. For product demo, promo and tutorial videos. Redo one scene, keep the rest.'
-  zh: '产品演示视频制作与自动录屏 · DemoRedo：做软件演示视频、产品宣传视频、操作教程视频时，说清想展示什么，AI就操作网页或桌面软件，录屏、剪辑、加字幕和配音，导出MP4。哪段不满意只重录哪段，录制和导出在本机完成。'
-icon: https://raw.githubusercontent.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo/main/assets/icon.png
-tarball: https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo/releases/download/v0.1.2/dsh-product-demo-video-maker-screen-recorder-demoredo-0.1.2.tgz

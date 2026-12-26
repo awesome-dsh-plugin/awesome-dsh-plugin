@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/scientific-figure-three-line-table-paperplot/tree/main/packages/harness
-name: gifts1912/scientific-figure-three-line-table-paperplot#科研绘图-论文图表-三线表
-category: docs
-description:
-  en: 'Journal Figure & Three-Line Table · PaperPlot: draws bar, line, scatter, box and heatmap figures from Excel or CSV at the sizes, fonts and line widths of thesis, Chinese journal, IEEE, Nature and Elsevier guidelines, and makes three-line (booktabs) tables with significance stars. Exports vector PDF and SVG, 300-1200 dpi PNG and TIFF, native Word tables and LaTeX. Data stays on your computer.'
-  zh: '论文作图与三线表 · PaperPlot：科研绘图和论文图表——把 Excel、CSV 数据画成柱状图、折线图、散点图、箱线图、热力图，按学位论文、中文期刊、IEEE、Nature、Elsevier 的规范定尺寸、字体和线宽，导出矢量 PDF、SVG 和 300～1200 dpi 的 PNG、TIFF；论文三线表一键生成，均值±标准差、显著性标注、小数位统一，复制进 Word 或导出 Word 表格、LaTeX。数据在本机处理。'
-icon: https://raw.githubusercontent.com/gifts1912/scientific-figure-three-line-table-paperplot/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/scientific-figure-three-line-table-paperplot/releases/download/v0.1.4/dsh-scientific-figure-three-line-table-paperplot-0.1.4.tgz

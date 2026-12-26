@@ -1,8 +1,0 @@
-url: https://github.com/zhouzhaoming/dsh-omo
-name: zhouzhaoming/dsh-omo
-category: workflow
-description:
-  en: Adapts oh-my-openagent for DSH. Assign models by role or category and use native subagents for research, writing and parallel code changes.
-  zh: 将 oh-my-openagent 移植到 DSH，按角色或分类选择模型，用原生子代理分工检索、合并文稿和并行开发。
-icon: https://raw.githubusercontent.com/zhouzhaoming/dsh-omo/main/assets/icon-180.png
-tarball: https://github.com/zhouzhaoming/dsh-omo/releases/download/v0.8.2/dsh-omo-0.8.2.tgz

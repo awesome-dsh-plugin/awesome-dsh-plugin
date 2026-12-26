@@ -1,7 +1,0 @@
-url: https://github.com/hapi666/dsh-forge-gitlab-compat
-name: hapi666/dsh-forge-gitlab-compat
-category: git
-description:
-  en: 'Self-managed GitLab (17.6+) compatible fork of @deepseek-ai/dsh-forge-gitlab that omits newer GraphQL MergeRequest fields and proxies private project uploaded images so the built-in Code review page and Change requests panel work seamlessly (disable built-in forge-gitlab first).'
-  zh: '适配自建旧版 GitLab（17.6+）的 @deepseek-ai/dsh-forge-gitlab 兼容分支，移除新版才有的 GraphQL 字段并支持私有项目 MR 上传图片本地代理预览（需先禁用内置 forge-gitlab）。'
-tarball: https://github.com/hapi666/dsh-forge-gitlab-compat/releases/download/v0.1.2/dsh-forge-gitlab-compat-0.1.2.tgz

@@ -1,6 +1,0 @@
-url: https://github.com/m8f1m8f1/dsh-host-selfresume
-name: m8f1m8f1/dsh-host-selfresume
-category: session
-description:
-  en: "Post-restart resume plugin for DeepSeek Harness: after the host is killed and relaunched, consumes a continue-contract and injects the resume prompt into the target session, so in-flight sessions survive self-relaunch restarts."
-  zh: "宿主重启后的会话还魂插件：DeepSeek Harness 被杀重启后，消费续命契约并把还魂提示词注入目标会话，让在途会话在自杀式重启中存活。"

@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-dlq-doctor
-name: MeliodasYa/dsh-dlq-doctor
-category: dev
-description:
-  en: 'Zero-token Kafka, RabbitMQ and SQS consumer auditor flagging autoCommit/noAck data loss, pre-processing offset acks, swallowed errors skipping DLQ routing, unbounded prefetch(0) OOMs, and Kafka batch heartbeat starvation, with a DLQ retry router generator.'
-  zh: '零 Token Kafka / RabbitMQ / SQS 消费与死信队列可靠性审计器：揪出开启 autoCommit/noAck 导致崩溃丢消息、业务尚未完成就先确认位点、异常被吞掉既不重试也不转入死信队列（DLQ）、prefetch(0) 内存拉爆与批量消费阻塞心跳，并生成 DLQ 路由封装。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dlq-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-dlq-doctor/releases/download/v0.1.0/dsh-dlq-doctor-0.1.0.tgz

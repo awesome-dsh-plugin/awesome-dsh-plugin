@@ -1,6 +1,0 @@
-url: https://github.com/XiaoZheBrother/dsh-game-agent
-name: XiaoZheBrother/dsh-game-agent
-category: fun
-description:
-  en: Coordinate game agents, follow viewer commands, and review actions against game results using a Red Alert 2 web adapter.
-  zh: 通过红警 2 网页适配器让多个智能体协作操作、响应观众指令，并对照执行结果复盘。

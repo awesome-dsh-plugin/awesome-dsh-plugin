@@ -1,7 +1,0 @@
-url: https://github.com/Nioyastra/dsh-rewind-chat
-name: Nioyastra/dsh-rewind-chat
-category: session
-tarball: https://github.com/Nioyastra/dsh-rewind-chat/releases/latest/download/dsh-rewind-chat.tgz
-description:
-  en: Edit and resend your latest message while DSH is replying. Rewind the main chat and its subagents together. Keep the original attachments by default, or remove, replace or add files and images. Rewind a follow-up separately if DSH read it in a later step.
-  zh: 对话回溯让你在 DSH 生成回复时也能修改并重发最近一条消息，主聊天和相关子助手一起回溯。附件回溯默认保留原文件，也可移除、替换或追加文档和图片。若 DSH 在下一步才读到追问，还能单独回溯这条追问。

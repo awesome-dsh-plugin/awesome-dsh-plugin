@@ -1,7 +1,0 @@
-url: https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/deepseek-harness
-name: CrewBeeLab/CrewBee#deepseek-harness
-category: workflow
-description:
-  en: 'Agent Team definition and task execution bundle that runs reusable multi-agent collaboration topologies across parallel isolated contexts for build, research, and independent review.'
-  zh: 'Agent Team 定义与任务执行插件包，将多智能体协作拓扑与角色边界定义为可复用 Team 资产，在并行隔离上下文中推进构建、研究与独立多维审查。'
-tarball: https://github.com/CrewBeeLab/CrewBee/releases/download/deepseek-harness-v0.1.0-preview.1/crewbee-deepseek-harness-0.1.0-preview.1.tgz

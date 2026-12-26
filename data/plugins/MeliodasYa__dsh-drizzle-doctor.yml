@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-drizzle-doctor
-name: MeliodasYa/dsh-drizzle-doctor
-category: dev
-description:
-  en: 'Zero-token Drizzle ORM auditor flagging sql.raw() SQL injection, db.update()/delete() missing .where() wipes, unbounded select().from() missing .limit(), full user table over-fetching, and N+1 queries in loops, with a bounded Drizzle query helper.'
-  zh: '零 Token Drizzle ORM 安全与查询审计器：揪出拼接参数的 sql.raw() SQL 注入、漏写 .where() 导致全表误删误改、无 .limit() 的全表查询、db.select() 整行查用户表泄露密码哈希以及循环内 N+1 查库，并生成安全查询与投影助手。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-drizzle-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-drizzle-doctor/releases/download/v0.1.0/dsh-drizzle-doctor-0.1.0.tgz

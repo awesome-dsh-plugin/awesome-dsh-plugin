@@ -1,6 +1,0 @@
-url: https://github.com/Cpt-Ryo/dsh-gemlatch
-name: Cpt-Ryo/dsh-gemlatch
-category: tools
-description:
-  en: 'Delegates tasks to Gemini through a managed browser and authenticated gateway with controlled workspace tools, Tailscale or optional Cloudflare access, an in-app settings and health page, and an embedded setup guide. Note: registers HTTP routes without DSH route admission.'
-  zh: 通过受管浏览器和鉴权网关把任务交给 Gemini，提供受控工作区工具、Tailscale 或可选的 Cloudflare 接入、应用内设置与健康页以及内嵌的首次配置向导。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace/tree/main/packages/harness
-name: gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace#网课笔记-视频转讲义-视频总结
-category: docs
-description:
-  en: 'Video to Notes · LectureTrace: Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course. Speech is recognized on your computer; the notes are written by the model you already have in DSH.'
-  zh: '网课笔记与视频转讲义 · LectureTrace：把网课、录播课、慕课和YouTube课程的视频转笔记，配当时的PPT截图。B站视频总结、视频转文字、课程笔记逐段跳回原视频，可对整门课提问；考研复习、整理听课笔记和学习笔记时用，语音在本机识别。讲义用你在 DSH 里正在用的模型写。'
-icon: https://raw.githubusercontent.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace/main/assets/icon.png
-tarball: https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace/releases/download/v0.1.1/dsh-video-to-notes-lecture-notes-course-summary-lecturetrace-0.1.1.tgz

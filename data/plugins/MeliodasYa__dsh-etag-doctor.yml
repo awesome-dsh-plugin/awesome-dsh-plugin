@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-etag-doctor
-name: MeliodasYa/dsh-etag-doctor
-category: dev
-description:
-  en: 'Zero-token HTTP ETag and RFC 9110 conditional request auditor flagging PUT/PATCH mutations missing If-Match, weak tags on byte ranges, coarse mtime ETags, encoding-unaware strong tags, and 304 responses with bodies, with a precondition middleware generator.'
-  zh: '零 Token HTTP ETag 与条件请求（RFC 9110）审计器：揪出 PUT/PATCH 更新漏验 If-Match 引发覆盖丢失、强范围请求用弱 ETag、秒级时间戳碰撞、压缩变体共用强 ETag 及 304 响应带非空响应体，并生成并发乐观锁校验助手。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-etag-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-etag-doctor/releases/download/v0.1.0/dsh-etag-doctor-0.1.0.tgz

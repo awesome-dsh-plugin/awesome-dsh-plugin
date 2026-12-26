@@ -1,7 +1,0 @@
-url: https://github.com/brightbear2026/no-ai-style-writing
-name: brightbear2026/no-ai-style-writing
-category: skill
-description:
-  en: "Registers the no-ai-style-writing skill for drafting and revising Chinese: 18 writing red lines, a standard-library lint script that flags banned words and punctuation, and a human review checklist. Ask for a draft or a review and the agent reads the rules, runs the lint gate on the file, then checks the context-dependent items by hand."
-  zh: "注册 no-ai-style-writing 技能：十八条中文写作红线、只依赖标准库的门禁脚本和人工核对清单。让 agent 起草或审校中文时先读规则，写完跑脚本，再逐条核对脚本判断不了的语境问题。"
-icon: https://raw.githubusercontent.com/brightbear2026/no-ai-style-writing/main/assets/icon-180.png

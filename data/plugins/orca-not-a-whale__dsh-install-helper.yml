@@ -1,6 +1,0 @@
-url: https://github.com/orca-not-a-whale/dsh-install-helper
-name: orca-not-a-whale/dsh-install-helper
-category: dev
-description:
-  en: Installs DSH plugin bundles with profile backups, a dsh.profile.bundles fallback for HMR nesting errors, drift checks, self-healing and rollback.
-  zh: DSH 插件安装助手：装前备份 profile，撞上 HMR 嵌套报错时自动补登 dsh.profile.bundles，还能体检漂移、自愈和回滚。

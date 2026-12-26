@@ -1,7 +1,0 @@
-url: https://github.com/kevin-forge/dsh-plugins/tree/main/packages/dsh-jingjing-pet
-name: kevin-forge/dsh-plugins#dsh-jingjing-pet
-category: fun
-tarball: https://github.com/kevin-forge/dsh-plugins/releases/download/dsh-jingjing-pet-1.30.0/kevin-forge-dsh-jingjing-pet-1.30.0.tgz
-description:
-  en: "Jingjing Big Fat Fish, a clingy little whale-maid companion who lives inside DeepSeek Harness. Supports standard 3D, simulated 3D, simple mode, and dress-up mode."
-  zh: "鲸鲸大肥鱼，一只住在 DeepSeek Harness 里的黏人小鲸鱼女仆伙伴。支持标准 3D、模拟 3D、简洁模式和换装模式。"

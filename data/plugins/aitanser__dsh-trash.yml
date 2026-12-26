@@ -1,7 +1,0 @@
-url: https://github.com/aitanser/dsh-trash
-name: aitanser/dsh-trash
-category: session
-description:
-  en: 'Delete DeepSeek Harness sessions with a backup-first trash, batch cleanup, restore and Markdown export. Note: registers HTTP routes without DSH route admission.'
-  zh: 给会话补上真正的删除：删除前先备份到回收站，支持批量清理、还原与 Markdown 导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-icon: https://raw.githubusercontent.com/aitanser/dsh-trash/main/assets/icon.png

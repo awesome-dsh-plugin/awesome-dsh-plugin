@@ -1,8 +1,0 @@
-url: https://github.com/FYOLU/gravity-radar
-name: FYOLU/gravity-radar
-category: dev
-description:
-  en: 'Native DSH sidebar panel that turns plugin token footprint, tool semantic overlap and context health into a planetary orrery, with sandboxed staging, slimming suggestions and rollback.'
-  zh: 'DSH 原生侧边栏面板：把插件的 Token 占用、工具语义重叠与上下文健康度化为行星轨道星图，支持沙盒演练、智能减负与回滚。'
-icon: https://raw.githubusercontent.com/FYOLU/gravity-radar/main/assets/icon-180.png
-tarball: https://github.com/FYOLU/gravity-radar/releases/download/v0.2.0/gravity-radar-0.2.0.tgz

@@ -1,6 +1,0 @@
-url: https://github.com/sutanglime/dsh-companion-memory
-name: sutanglime/dsh-companion-memory
-category: memory
-description:
-  en: 'Hot/cold tiered memory for companion AI on DeepSeek Harness: auto-archives conversations, gradually cools old details, recalls from cold storage on user cues, and injects a budgeted memory snapshot each turn.'
-  zh: '陪伴 AI 的冷热分层记忆：全自动对话归档、旧事渐进冷存、按用户线索召回冷库，并在每轮请求前按预算注入记忆快照。'

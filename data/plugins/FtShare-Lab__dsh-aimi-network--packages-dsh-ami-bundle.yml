@@ -1,6 +1,0 @@
-url: https://github.com/FtShare-Lab/dsh-aimi-network/tree/main/packages/dsh-ami-bundle
-name: FtShare-Lab/dsh-aimi-network#dsh-ami-bundle
-category: identity
-description:
-  en: Connects DSH assistants through users' own email accounts to exchange tasks, results, attachments, and delivery receipts, with local contact permissions, groups, and group-specific workspace routing.
-  zh: 让 dsh 助手通过用户自己的邮箱收发任务、结果、附件和投递回执，并管理本地联系人权限、群组和群组工作目录。

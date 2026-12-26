@@ -1,7 +1,0 @@
-url: https://github.com/pyyxzi/dsh-deepmoyu
-name: pyyxzi/dsh-deepmoyu
-category: fun
-description:
-  en: 'Read Bilibili subtitles with a DSH pet whale: browse videos, keep local notes and excerpts, and post comments, replies, moments and DMs only through the channels you enable. Maintained fork of c1overzz/dsh-bili-scroll (MIT) with per-action permissions, memories, stickers, a separately selectable learning model and optional local video production added; it registers the same bili_* tool names as the upstream, so the two cannot be installed together. Sending channels are off by default; video production needs Python 3.11-3.13 (or uv) and installs its media dependencies on first use. Note: registers HTTP routes without DSH route admission.'
-  zh: 和 DSH 桌宠鲸鱼一起读 B 站字幕：刷片、留题回看，按通道开关决定是否发评论、回复、动态与私信。c1overzz/dsh-bili-scroll（MIT）的维护分支，新增逐项授权、记忆、表情、可单独选择的学习模型与可选本地视频制作；与上游注册同名的 bili_* 工具，不能与 dsh-bili-scroll 同装。发送通道默认关闭；视频制作需要 Python 3.11–3.13（或 uv），首次使用时自动安装媒体依赖。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-icon: https://raw.githubusercontent.com/pyyxzi/dsh-deepmoyu/main/assets/pet/pet.png

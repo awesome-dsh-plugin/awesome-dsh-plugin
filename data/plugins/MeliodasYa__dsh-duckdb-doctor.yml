@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-duckdb-doctor
-name: MeliodasYa/dsh-duckdb-doctor
-category: security
-description:
-  en: 'Zero-token DuckDB embedded SQL security auditor flagging enabled enable_external_access file-read risks, interpolated conn.execute() SQLi, untrusted read_csv/parquet paths, missing memory_limit/threads caps, and hardcoded S3 keys, with a locked-down init script.'
-  zh: '零 Token DuckDB 嵌入式分析引擎安全审计器：揪出执行不可信 SQL 未关闭 enable_external_access 导致任意本地文件读取、conn.execute 拼接注入、未校验 read_parquet/csv 路径 SSRF/LFI、缺 memory_limit/threads 防 OOM 及硬编码 S3 密钥。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-duckdb-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-duckdb-doctor/releases/download/v0.1.0/dsh-duckdb-doctor-0.1.0.tgz

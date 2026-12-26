@@ -1,6 +1,0 @@
-url: https://github.com/KKL08/dsh-plastic-memory
-name: KKL08/dsh-plastic-memory
-category: memory
-description:
-  en: Long-term memory for DeepSeek Harness that saves and maintains important information from everyday conversations. Both the saved memories and the original text of past conversations can be searched. What gets remembered, how it is searched and how it is maintained can all be configured and combined to suit your needs. Checkups and Brewing Dreams (experimental, off by default) keep memories in order by finding and handling duplicate, conflicting or outdated ones, and by continuing to refine and consolidate them.
-  zh: 面向 DeepSeek Harness 的长期记忆插件，能从日常对话中自动沉淀并维护重要信息，提炼出的记忆和历史对话原文都能检索。记什么、怎么检索、怎么维护，都可以按需配置、灵活组合。记忆内容通过体检和记忆梦境（实验性功能，默认关闭）进行治理，识别并处理重复、矛盾、过时等问题，并持续优化整合。

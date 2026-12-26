@@ -1,6 +1,0 @@
-url: https://github.com/jolenwood/dsh-skill-menu-refresh
-name: jolenwood/dsh-skill-menu-refresh
-category: skill
-description:
-  en: Refreshes the DeepSeek Harness Web slash skill menu when local skills are added, changed, or removed; a host-only bridge clears the client per-session skill cache so new skills appear without reloading the page or restarting DSH. Verified on DSH 0.3.0-rc.4.
-  zh: 本地技能新增、修改或删除后，自动刷新 DeepSeek Harness Web 端的 / 技能菜单：纯 Host 桥接会清除客户端按会话缓存的技能列表，新技能不用刷新页面或重启 DSH 就会出现在补全中。已在 DSH 0.3.0-rc.4 上验证。

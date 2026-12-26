@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-azure-bicep-doctor
-name: MeliodasYa/dsh-azure-bicep-doctor
-category: security
-description:
-  en: 'Zero-token Azure Bicep and ARM security auditor flagging allowBlobPublicAccess:true, supportsHttpsTrafficOnly:false, weak minTlsVersion TLS1_0/1_1, NSG 22/3389 exposure to ''*'', and Key Vaults missing purge protection, with a hardened Bicep storage & KV module.'
-  zh: '零 Token Azure Bicep / ARM 模板安全审计器：揪出 allowBlobPublicAccess: true 公开存储、关闭 supportsHttpsTrafficOnly、弱 minTlsVersion（TLS1_0/1_1）、NSG 对 ''*'' 开放 22/3389 端口及 Key Vault 漏开防清除保护。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-azure-bicep-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-azure-bicep-doctor/releases/download/v0.1.0/dsh-azure-bicep-doctor-0.1.0.tgz

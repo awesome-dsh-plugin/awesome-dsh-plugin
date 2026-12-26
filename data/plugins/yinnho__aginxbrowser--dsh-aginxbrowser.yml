@@ -1,6 +1,0 @@
-url: https://github.com/yinnho/aginxbrowser/tree/main/dsh-aginxbrowser
-name: yinnho/aginxbrowser#dsh-aginxbrowser
-category: browser
-description:
-  en: 'Web access for DSH agents powered by Diting (formerly AginxBrowser, github.com/yinnho/diting): fetch JS-rendered pages as clean markdown, 21-engine aggregated search, and stateful interactive sessions (click, type, scroll, eval, screenshot) against a single-binary Rust + V8 browser engine (zero Chromium).'
-  zh: '给 DSH agent 的网页访问层（底层引擎已更名为 Diting / github.com/yinnho/diting）：把 JS 渲染页面抓成干净 markdown，21 引擎聚合搜索，并提供有状态交互会话（点击、输入、滚动、eval、截图），基于零 Chromium 单二进制 Rust + V8 引擎自托管运行。'

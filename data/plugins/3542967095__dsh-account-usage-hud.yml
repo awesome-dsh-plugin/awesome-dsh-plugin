@@ -1,6 +1,0 @@
-url: https://github.com/3542967095/dsh-account-usage-hud
-name: 3542967095/dsh-account-usage-hud
-category: usage
-description:
-  en: Shows the balance of the signed-in DeepSeek account and a peak/off-peak label in the sidebar, plus per-conversation token counts, a locally estimated cost and a breakdown in the conversation header.
-  zh: 在侧边栏显示已登录 DeepSeek 账户的余额与峰谷时段标签，并在每个对话顶部显示本对话的 token 数量、本地估算费用和明细。

@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-chrome-ext-shield
-name: MeliodasYa/dsh-chrome-ext-shield
-category: security
-description:
-  en: 'Zero-token Chrome Manifest V3 extension auditor flagging broad <all_urls> host_permissions, web_accessible_resources exposed to all sites, unsafe-eval CSP, onMessage handlers missing sender.id/origin checks, and content-script innerHTML XSS, with a sender guard.'
-  zh: '零 Token Chrome / WebExtension Manifest V3 扩展安全审计器：揪出过宽 <all_urls> 主机权限、web_accessible_resources 向全网暴露遭指纹探测、放宽 unsafe-eval CSP、消息监听漏验 sender.id/origin 及内容脚本 innerHTML XSS。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-chrome-ext-shield/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-chrome-ext-shield/releases/download/v0.1.0/dsh-chrome-ext-shield-0.1.0.tgz

@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-ansible-hardener
-name: MeliodasYa/dsh-ansible-hardener
-category: security
-description:
-  en: 'Zero-token Ansible playbook security auditor flagging unquoted {{ var }} shell injection, credential tasks omitting no_log: true, validate_certs: false TLS bypasses, mode 0777 world-writable files, and state: latest drift, with a hardened ansible.cfg generator.'
-  zh: '零 Token Ansible Playbook 安全与幂等性审计器：揪出 shell/command 任务中未加 | quote 过滤的 {{ var }} 命令注入、涉及凭证任务漏设 no_log: true 致日志明文泄密、validate_certs: false 关证书校验、0777 权限与 state: latest 漂移。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-ansible-hardener/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-ansible-hardener/releases/download/v0.1.0/dsh-ansible-hardener-0.1.0.tgz

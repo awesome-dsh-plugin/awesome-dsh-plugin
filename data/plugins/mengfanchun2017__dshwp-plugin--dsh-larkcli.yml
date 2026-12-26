@@ -1,6 +1,0 @@
-url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-larkcli
-name: mengfanchun2017/dshwp-plugin#dsh-larkcli
-category: notify
-description:
-  en: 'Native Feishu/Lark driver for DSH on Windows: installs and updates the official lark-cli binary, supports multiple Lark accounts with separate app credentials and user authorization, shows application and user identity and permission scopes, reads linked documents, and exposes lark_* tools plus a settings panel. Note: registers HTTP routes without DSH route admission.'
-  zh: 飞书/Lark 原生驱动（Windows）：一键安装升级官方 lark-cli，多账户（每账户独立应用凭据与 user 授权），展示应用与用户身份及权限清单，给链接即可读取文档，提供 lark_* 工具与设置面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,6 +1,0 @@
-url: https://github.com/fanyingnie2163663/dsh-skill-slim
-name: fanyingnie2163663/dsh-skill-slim
-category: skill
-description:
-  en: "Skill footprint inspector and lossless hibernation panel for DeepSeek Harness: separates per-turn <available_skills> catalog overhead from on-demand SKILL.md body and resource size, diagnoses trigger/description overlap, truncation, and eight-tier name shadowing, inspects on-demand 30-day trigger metadata (whitelisted fields only, never inspects or returns chat body) and AGENTS.md/CLAUDE.md rule references, locks protected local skills, and toggles disable-model-invocation with atomic writes, hash checks, and snapshot undo without restarting. Registers 0 Agent tools, makes no network requests during scans, and auto-merges into the Plugin Slim sidebar tab when both are installed."
-  zh: "轻装 · 技能：DSH 技能双体积体检与无损常驻休眠面板，拆解每轮 <available_skills> 常驻目录与按需 SKILL.md 正文/资源体积，诊断触发描述重合、截断与八档来源同名遮蔽；支持按需查看近 30 天结构化触发记录（宿主日志加载后立即按白名单裁剪，不检查、不回传正文）与官方规则静态引用、本地保护锁，以及原子改写 disable-model-invocation 免重启休眠（带哈希校验与快照撤销）。0 Agent 工具、常规体检不联网，与轻装插件版（dsh-plugin-slim）同装时自动合体。"

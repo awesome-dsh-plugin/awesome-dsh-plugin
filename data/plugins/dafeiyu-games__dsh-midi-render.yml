@@ -1,6 +1,0 @@
-url: https://github.com/dafeiyu-games/dsh-midi-render
-name: dafeiyu-games/dsh-midi-render
-category: tools
-description:
-  en: 'Offline MIDI renderer for DeepSeek Harness: renders .mid files to MP3, WAV, or OGG in single or batch mode, forces piano/drum handling, applies EBU R128 loudness normalization and fades, and composes a single MIDI with an image or video into MP4. FluidSynth and a SoundFont are bundled; FFmpeg must be installed separately.'
-  zh: '离线 MIDI 渲染插件：把 .mid 渲染为 MP3、WAV 或 OGG，支持单文件与目录批量、强制钢琴/鼓处理、EBU R128 响度归一与淡入淡出，并可把单段 MIDI 配到图片或视频上合成 MP4；内置 FluidSynth 与音色库，FFmpeg 需另行安装。'

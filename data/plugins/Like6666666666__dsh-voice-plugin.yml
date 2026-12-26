@@ -1,6 +1,0 @@
-url: https://github.com/Like6666666666/dsh-voice-plugin
-name: Like6666666666/dsh-voice-plugin
-category: voice
-description:
-  en: 'Reads streamed assistant replies aloud sentence by sentence and plays seven replaceable event sound effects, with a self-contained voice workbench.'
-  zh: '把 AI 流式输出分句朗读，并提供 7 组可替换事件音效（含 MOSS 风格启动序列）与自包含语音工作台。'

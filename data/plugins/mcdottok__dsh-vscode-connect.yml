@@ -1,7 +1,0 @@
-url: https://github.com/mcdottok/dsh-vscode-connect
-name: mcdottok/dsh-vscode-connect
-category: remote
-description:
-  en: "Connects DSH Desktop to the DSH Coding For Vscode extension so you can continue the same conversation in the same workspace. On Windows, both apps connect automatically on the same PC. On other platforms, paste the connection address into VS Code to connect manually."
-  zh: 配合 VS Code 扩展 DSH Coding For Vscode，在编辑器里继续 DSH Desktop 中同一工作区的对话。Windows 同机可自动连接，其他平台可将连接地址粘贴到 VS Code 中手动连接。
-icon: https://raw.githubusercontent.com/mcdottok/dsh-vscode-connect/main/assets/vscode.png

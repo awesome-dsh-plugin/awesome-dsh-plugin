@@ -1,6 +1,0 @@
-url: https://github.com/mxchen-xyz/dsh-ym-mindmap
-name: mxchen-xyz/dsh-ym-mindmap
-category: ui
-description:
-  en: 'Workspace-level mind map stored as Markdown in `.dsh/mindmap.md`, with nodes that can hold local or online documents, sessions with live status, and child mind maps; 15 `mindmap_*` tools. Note: registers HTTP routes without DSH route admission.'
-  zh: 工作区级思维导图，数据即 `.dsh/mindmap.md` 的 Markdown；节点可挂本地或在线文档、带实时状态的会话、子思维导图；提供 15 个 `mindmap_*` 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,6 +1,0 @@
-url: https://github.com/Miint-Sunny/dsh-desks/tree/main/packages/dsh-guard-desk
-name: Miint-Sunny/dsh-desks#dsh-guard-desk
-category: security
-description:
-  en: Controls what the model may do. Saves approval rules for simple bash commands, asks before the model changes DSH data or moves or deletes a workspace folder, sets which folders a workspace can write to, hides MCP tools per project or session, keeps project memory, and adds Code and Full mode presets.
-  zh: 管理模型可以做什么。为简单的 bash 命令保存审批规则，改动 DSH 数据、移动或删除工作区文件夹前要求审批，设置工作区中哪些文件夹可写，按项目或会话隐藏 MCP 工具，提供项目记忆，并增加代码模式和全开模式两个预设。

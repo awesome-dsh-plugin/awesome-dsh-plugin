@@ -1,6 +1,0 @@
-url: https://github.com/unera/dsh-assistants
-name: unera/dsh-assistants
-category: identity
-description:
-  en: Assign an assistant persona and a virtual user to DSH sessions by transport and channel rules, with per-pair memory, shared prompts, role presets and an admin page; CLI sessions get their own transport.
-  zh: 按传输渠道与频道规则为 DSH 会话分配助手人格与虚拟用户，支持成对独立记忆、共享提示词、角色预设与管理页面；CLI 会话拥有独立传输渠道。

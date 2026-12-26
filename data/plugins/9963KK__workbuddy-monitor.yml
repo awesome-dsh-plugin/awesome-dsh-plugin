@@ -1,6 +1,0 @@
-url: https://github.com/9963KK/workbuddy-monitor
-name: 9963KK/workbuddy-monitor
-category: usage
-description:
-  en: 'Shows the selected WorkBuddy account’s official credit balance and plan in DeepSeek Harness, with fixed-account selection and automatic rotation. Note: registers HTTP routes without DSH route admission.'
-  zh: 在 DeepSeek Harness 中查看所选 WorkBuddy 账号的官方剩余积分与套餐，支持固定账号和自动轮询。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,7 +1,0 @@
-url: https://github.com/anise0x7c/dsh-git-sidepanel
-name: anise0x7c/dsh-git-sidepanel
-category: git
-description:
-  en: "A Git sidebar in the style of VS Code-family editors; Manage multiple repositories, workspaces, inspect Commit Graph, execute Git commands in menus with the workflow you already know 😉."
-  zh: "一个类 VSCode 系编辑器风格的 Git 侧栏；管理多个仓库，工作区，查看 Commit Graph，在菜单中执行 Git 操作，提供你熟悉的工作流 😉。"
-icon: https://raw.githubusercontent.com/anise0x7c/dsh-git-sidepanel/main/assets/icon-180.png

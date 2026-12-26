@@ -1,6 +1,0 @@
-url: https://github.com/baihui3311/dsh-crm
-name: baihui3311/dsh-crm
-category: workflow
-description:
-  en: 'Local-first CRM panel for DeepSeek Harness covering lead-to-payment: public-pool rules engine (overdue reclaim, claim protection, holding cap), lead conversion, opportunity stage kanban, contract-to-order push-down, shipment/receipt tracking, payment reconciliation with contract payback linkage, dashboard metrics with sales funnel and ranking, global search, and an AI assistant that degrades to built-in rule replies when no model key is set. Runs fully offline on a single-file SQLite database (node:sqlite, zero dependencies); bilingual UI, data under ~/.dsh-m10-crm. Installs ready-to-use, no external backend. The single-user edition has no login session and its HTTP routes have no DSH access check, so a web page open in your browser could read or write all CRM data.'
-  zh: 本地单机 CRM 面板：公海规则引擎（超期回收/认领保护/在持上限）、线索转化、商机阶段看板、合同下推订单、发货签收、回款核销与合同回清联动、工作台指标/销售漏斗/业绩排行、全局搜索（FTS 中文分词）、AI 助手（未配置模型 Key 时自动降级为内置规则应答）。基于 node:sqlite 单文件库完全离线运行，零外部依赖；中英双语界面，数据落 ~/.dsh-m10-crm，装上即用、无外部后端。单用户版接口免登录且 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能读取或改写全部 CRM 数据。

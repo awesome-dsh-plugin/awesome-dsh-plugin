@@ -1,7 +1,0 @@
-url: https://github.com/Kleon-KL/dsh-sc-telemetry
-name: Kleon-KL/dsh-sc-telemetry
-category: tools
-description:
-  en: 'Read-only Star Citizen local telemetry: tools for connection status, live ship readouts, alerts, opt-in local recording and flight recaps, plus a live sidebar panel; connects only to 127.0.0.1.'
-  zh: 只读的 Star Citizen 本机遥测：连接状态、实时飞船读数、告警、可选本地录制与飞行复盘工具，外加实时侧边栏面板；只连接 127.0.0.1。
-tarball: https://github.com/Kleon-KL/dsh-sc-telemetry/releases/download/v0.3.0/dsh-sc-telemetry-0.3.0.tgz

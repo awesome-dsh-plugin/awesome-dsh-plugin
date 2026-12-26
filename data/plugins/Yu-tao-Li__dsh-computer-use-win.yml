@@ -1,7 +1,0 @@
-url: https://github.com/Yu-tao-Li/dsh-computer-use-win
-name: Yu-tao-Li/dsh-computer-use-win
-category: tools
-description:
-  en: 'AI takes action; you never have to stop. Let DSH operate Windows desktop apps and web pages quietly in the background, with a live progress overlay and Esc-to-stop takeover control; includes a companion extension for signed-in Edge, Chrome, and Firefox tabs, plus shared support for multiple Windows AI clients including Antigravity, Cursor, and OpenClaw. Website: https://computeruse.win.'
-  zh: 'AI 在动手，你不必停手。让 DSH 优雅地操控 Windows 桌面应用与网页，后台安静执行、进度浮窗实时同步，接管键鼠时按 Esc 随时中止；配套浏览器扩展直连已登录的 Edge、Chrome 与 Firefox，同一引擎还可独立接入 Antigravity、Cursor、OpenClaw 等多款 AI 客户端。官网：https://computeruse.win。'
-icon: https://raw.githubusercontent.com/Yu-tao-Li/dsh-computer-use-win/main/assets/market/icon-180.png

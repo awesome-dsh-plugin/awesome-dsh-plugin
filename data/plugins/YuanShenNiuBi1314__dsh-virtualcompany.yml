@@ -1,6 +1,0 @@
-url: https://github.com/YuanShenNiuBi1314/dsh-virtualcompany
-name: YuanShenNiuBi1314/dsh-virtualcompany
-category: workflow
-description:
-  en: "Virtual company v2: a Rust workflow interpreter (.vcwf) runs each node as a real DSH subagent, with an editable node-graph panel, owner chat, clarification choice boxes, quota and provider intelligence."
-  zh: '虚拟公司 v2：Rust 工作流解释器（.vcwf）把每个节点跑成真实的 DSH 子代理，带可编辑节点图面板、负责人对话、澄清选择框、周配额与 Provider 情报。'

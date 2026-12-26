@@ -1,7 +1,0 @@
-url: https://github.com/donglingyu12/dsh-plugin-ai-office-wechat
-name: donglingyu12/dsh-plugin-ai-office-wechat
-category: workflow
-description:
-  en: AI-office WeChat Official Account workbench for DSH with a bundled publishing skill, issue status, in-app credential setup, and an explicit review-before-publish flow.
-  zh: 面向 DSH 的 AI 办公公众号工作台：内置 ai-office-wechat 发刊技能，展示发刊日程与各期状态，可在工作台配置微信凭据，并在审核通过后发布。
-icon: https://raw.githubusercontent.com/donglingyu12/dsh-plugin-ai-office-wechat/main/assets/icon-180.png

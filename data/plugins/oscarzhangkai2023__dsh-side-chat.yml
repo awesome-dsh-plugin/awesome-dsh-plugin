@@ -1,6 +1,0 @@
-url: https://github.com/oscarzhangkai2023/dsh-side-chat
-name: oscarzhangkai2023/dsh-side-chat
-category: ui
-description:
-  en: 'Open a parallel chat panel in the right sidebar beside the main conversation: full composer with model and memory controls, and a dropdown to start or switch workspace conversations. The main conversation is never reused.'
-  zh: '在右侧栏打开与主对话并行的聊天面板：输入框、模型与记忆工具栏与主界面一致，可新建对话或切换当前工作区已有对话；永不复用主对话，关闭插件后页签消失。'

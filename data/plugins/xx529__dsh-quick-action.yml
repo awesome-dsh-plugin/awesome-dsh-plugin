@@ -1,7 +1,0 @@
-url: https://github.com/xx529/dsh-quick-action
-name: xx529/dsh-quick-action
-category: ui
-tarball: https://github.com/xx529/dsh-quick-action/releases/download/v0.7.1/dsh-quick-action-0.7.1.tgz
-description:
-  en: "Quick-action toolkit for the DSH web GUI: a session tab strip with keyboard switching, a centered fuzzy session switcher, workspace tags with filtering and batch expand/collapse, a Shift+Tab permission-mode cycle, and keyboard shortcuts. Also includes the optional /cmd shell command and interactive terminal merged from dsh-shell-cmd."
-  zh: "DSH Web GUI 的快捷操作插件：会话标签条与键盘切换、居中的模糊会话切换器、工作区标签/筛选/批量开合、Shift+Tab 权限模式循环及快捷键；并包含从 dsh-shell-cmd 并入的可选 /cmd 终端命令与交互终端。"

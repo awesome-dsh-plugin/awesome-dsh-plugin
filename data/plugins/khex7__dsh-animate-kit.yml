@@ -1,6 +1,0 @@
-url: https://github.com/khex7/dsh-animate-kit
-name: khex7/dsh-animate-kit
-category: tools
-description:
-  en: 'Animate 2020 workflow toolkit for DeepSeek Harness: inspect XFL bone chains, rotate a joint subtree into a new XFL, build labeled frame contact sheets, compare reference and current frames pixel by pixel, plus a bundled animate-xfl-workflow skill.'
-  zh: '面向 DeepSeek Harness 的 Animate 2020 工作流工具：检查 XFL 骨骼链、把关节子树旋转写入新的 XFL、生成带标签的抽帧总览、逐像素对比参考帧与当前帧，并内置 animate-xfl-workflow 技能。'

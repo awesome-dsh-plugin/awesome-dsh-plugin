@@ -1,8 +1,0 @@
-url: https://github.com/hxu605082-del/dsh-session-lifeboat
-name: hxu605082-del/dsh-session-lifeboat
-category: session
-description:
-  en: DeepSeek Harness session and workspace plugin with recoverable quarantine cleanup, session archiving, one-click relay of old sessions into registered category workspaces, and automatic or manual memory-pack handoff, with automatic triggers at a configurable context threshold.
-  zh: DeepSeek Harness 会话与工作区管理插件，提供可恢复的隔离区清理、会话归档、把旧会话一键归类接续到已注册分类工作区，以及自动或手动记忆包交接，自动触发阈值可配置，生成文档带“不可商用”水印。
-icon: https://raw.githubusercontent.com/hxu605082-del/dsh-session-lifeboat/main/assets/icon-180.png
-tarball: https://github.com/hxu605082-del/dsh-session-lifeboat/releases/download/v0.2.1/dsh-session-lifeboat.tgz

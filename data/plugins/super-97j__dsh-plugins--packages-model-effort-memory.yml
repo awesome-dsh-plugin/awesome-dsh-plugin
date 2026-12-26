@@ -1,6 +1,0 @@
-url: https://github.com/super-97j/dsh-plugins/tree/main/packages/model-effort-memory
-name: super-97j/dsh-plugins#model-effort-memory
-category: model
-description:
-  en: 'Remembers the reasoning effort last chosen for each model and automatically restores it when switching back to that model.'
-  zh: '按模型记住上次手动选择的推理等级，切回该模型时自动恢复，未选过的模型沿用默认等级。'

@@ -1,7 +1,0 @@
-url: https://github.com/chenhongbo01/dsh-chatgpt-theme
-name: chenhongbo01/dsh-chatgpt-theme
-category: theme
-description:
-  en: ChatGPT desktop-inspired theme for the DeepSeek Harness Web GUI with matching light and dark palettes.
-  zh: 把 DSH Web GUI 改成 ChatGPT 桌面端风格的主题插件，包含明暗配色。
-icon: https://raw.githubusercontent.com/chenhongbo01/dsh-chatgpt-theme/main/assets/icon-180.png

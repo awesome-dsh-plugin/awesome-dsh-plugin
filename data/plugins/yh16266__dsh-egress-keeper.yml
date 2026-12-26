@@ -1,7 +1,0 @@
-url: https://github.com/yh16266/dsh-egress-keeper
-name: yh16266/dsh-egress-keeper
-category: tools
-icon: https://raw.githubusercontent.com/yh16266/dsh-egress-keeper/main/icon.png
-description:
-  en: Keeps a loopback egress proxy alive inside the DSH host so plugins that expect a local proxy URL keep working without a separate proxy or LaunchAgent.
-  zh: 在 DSH 宿主内保持本地回环出口代理存活，让依赖本地代理地址的插件无需单独代理或 LaunchAgent 即可工作。

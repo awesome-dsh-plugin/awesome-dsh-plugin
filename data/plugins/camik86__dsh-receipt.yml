@@ -1,6 +1,0 @@
-url: https://github.com/camik86/dsh-receipt
-name: camik86/dsh-receipt
-category: usage
-description:
-  en: 'Displays an in-session receipt for DeepSeek Harness that totals token usage by model and subagent and estimates costs from configurable local rates. Note: registers HTTP routes without DSH route admission.'
-  zh: 在 DeepSeek Harness 会话中显示用量小票，按模型和子代理汇总 Token 用量，并按可配置的本机单价估算费用。注：注册了未接入 DSH 路由准入的 HTTP 路由。

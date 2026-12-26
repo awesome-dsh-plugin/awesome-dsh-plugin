@@ -1,7 +1,0 @@
-url: https://github.com/Vikrant-Aleph/dsh-opencode-bridge
-name: Vikrant-Aleph/dsh-opencode-bridge
-category: model
-description:
-  en: 'Use free OpenCode models in DeepSeek Harness without an API key by emulating the official client protocol.'
-  zh: '通过伪装官方客户端协议，无需 API Key 在 DeepSeek Harness 中使用 OpenCode 免费模型。'
-tarball: https://github.com/Vikrant-Aleph/dsh-opencode-bridge/releases/download/v0.5.1/dsh-opencode-bridge-0.5.1.tgz

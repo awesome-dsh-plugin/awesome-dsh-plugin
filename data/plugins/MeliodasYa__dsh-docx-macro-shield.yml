@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-docx-macro-shield
-name: MeliodasYa/dsh-docx-macro-shield
-category: security
-description:
-  en: 'Zero-token Office OOXML (DOCX/XLSX/PPTX) security auditor flagging macro-enabled .docm/.xlsm/.pptm uploads, OOXML XXE parsing, external attachedTemplate SSRF in .rels, uncapped zip inflation, and inline Office serving, with a strict OOXML upload inspector.'
-  zh: '零 Token Office OOXML（DOCX/XLSX/PPTX）宏与 XML 安全审计器：揪出允许上传带宏的 .docm/.xlsm/.pptm、解析 OOXML 未禁用外部实体（XXE）、.rels 外链模板 SSRF 探测、未限制解压炸弹及内联下发 Office 文件，并生成安全上传检查器。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-docx-macro-shield/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-docx-macro-shield/releases/download/v0.1.0/dsh-docx-macro-shield-0.1.0.tgz

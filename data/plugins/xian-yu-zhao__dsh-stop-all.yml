@@ -1,7 +1,0 @@
-url: https://github.com/xian-yu-zhao/dsh-stop-all
-name: xian-yu-zhao/dsh-stop-all
-category: session
-description:
-  en: 'Stop an entire conversation tree in one click, or preview and selectively stop subagents, background jobs, or the current branch. Includes status feedback, safe retries, and smart visibility while preserving queued input and schedules.'
-  zh: '一键停止整棵对话树，支持右键预览运行任务，按需停止子代理、后台任务或当前分支。提供停止结果反馈、安全重试及智能显示，保留排队输入和定时任务。'
-icon: https://raw.githubusercontent.com/xian-yu-zhao/dsh-stop-all/main/assets/icon-180.png

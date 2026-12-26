@@ -1,7 +1,0 @@
-url: https://github.com/Lyh2129696051-arch/dsh-fusion360
-name: Lyh2129696051-arch/dsh-fusion360
-category: tools
-description:
-  en: 'Drives Autodesk Fusion 360 from DeepSeek Harness through 13 MCP tools: inspect a live design, edit parameters, export CAD files and run Fusion API Python.'
-  zh: '通过 13 个 MCP 工具从 DeepSeek Harness 驱动 Autodesk Fusion 360：查看实时设计、修改参数、导出 CAD 文件并执行 Fusion API Python。'
-icon: https://raw.githubusercontent.com/Lyh2129696051-arch/dsh-fusion360/main/icon-180.png

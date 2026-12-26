@@ -1,8 +1,0 @@
-url: https://github.com/The-five-stooges/dsh-tencent-model-sync
-name: The-five-stooges/dsh-tencent-model-sync
-category: model
-description:
-  en: Auto-syncs the Tencent TokenHub model catalog into DeepSeek Harness Desktop's tencent provider every six hours.
-  zh: 每六小时把腾讯 TokenHub 的模型目录自动同步到 DSH 桌面版的腾讯渠道配置。
-icon: https://raw.githubusercontent.com/The-five-stooges/dsh-tencent-model-sync/main/assets/icon-180.png
-tarball: https://github.com/The-five-stooges/dsh-tencent-model-sync/releases/download/v0.1.0/dsh-tencent-model-sync-0.1.0.tgz

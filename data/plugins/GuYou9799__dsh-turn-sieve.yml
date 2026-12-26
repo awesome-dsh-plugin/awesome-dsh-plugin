@@ -1,6 +1,0 @@
-url: https://github.com/GuYou9799/dsh-turn-sieve
-name: GuYou9799/dsh-turn-sieve
-category: session
-description:
-  en: 'DeepSeek Harness 0.3.0-rc.4 上下文清理插件：在对话里原位筛除整段问答、单条消息或工具输出，省 token、可一键撤销，支持搜索与 turn_sieve Agent 工具。 A context-cleaning plugin for DeepSeek Harness 0.3.0-rc.4: prune exchanges, messages or tool output in place, save tokens, undo in one click, and use search or the turn_sieve agent tool.'
-  zh: 'DeepSeek Harness 0.3.0-rc.4 上下文清理插件：在对话里原位筛除整段问答、单条消息或工具输出，省 token、可一键撤销，支持搜索与 turn_sieve Agent 工具。 A context-cleaning plugin for DeepSeek Harness 0.3.0-rc.4: prune exchanges, messages or tool output in place, save tokens, undo in one click, and use search or the turn_sieve agent tool.'

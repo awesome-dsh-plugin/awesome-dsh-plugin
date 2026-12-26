@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/thesis-defense-ppt-defensedeck/tree/main/packages/harness
-name: gifts1912/thesis-defense-ppt-defensedeck#论文答辩PPT-开题报告PPT-学术PPT
-category: docs
-description:
-  en: 'Thesis Defense PPT & Slides · DefenseDeck: turns a thesis (.docx) or a Markdown outline into defense slides planned from the speaking time, with the thesis''s own figures, tables and equations, numbers checked against the thesis, your school''s PowerPoint template or a built-in theme, speaker notes and likely committee questions. Exports an editable PPTX. Files stay on your computer.'
-  zh: '论文答辩PPT与开题报告PPT · DefenseDeck：论文转PPT——读毕业论文（Word）或 Markdown 大纲，按答辩时长排好毕业答辩PPT、硕士答辩、博士答辩、中期检查和组会汇报PPT；论文里的图、表和公式放进对应页，要点里的数字和论文核对；套用学校PPT模板或内置学术主题，导出文字、表格、公式都能改的 PPTX，附答辩讲稿和可能被问的答辩问题。文件在本机处理。'
-icon: https://raw.githubusercontent.com/gifts1912/thesis-defense-ppt-defensedeck/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/thesis-defense-ppt-defensedeck/releases/download/v0.1.5/dsh-thesis-defense-ppt-defensedeck-0.1.5.tgz

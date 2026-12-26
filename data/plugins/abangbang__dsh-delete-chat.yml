@@ -1,7 +1,0 @@
-url: https://github.com/abangbang/dsh-delete-chat
-name: abangbang/dsh-delete-chat
-category: session
-icon: https://raw.githubusercontent.com/abangbang/dsh-delete-chat/main/assets/icon-180.png
-description:
-  en: 'Real session deletion for DSH: Delete chat in a session row moves the session directory into ~/.dsh/session-trash, and a Trash page in the sidebar lets you filter, restore, or permanently delete it.'
-  zh: '给 DSH 补上真正可恢复的会话删除：「⋯」里的 Delete chat 把会话目录移入 ~/.dsh/session-trash，侧栏的回收站页面可以筛选、恢复或永久删除。'

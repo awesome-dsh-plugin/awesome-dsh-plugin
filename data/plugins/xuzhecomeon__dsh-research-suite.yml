@@ -1,6 +1,0 @@
-url: https://github.com/xuzhecomeon/dsh-research-suite
-name: xuzhecomeon/dsh-research-suite
-category: skill
-description:
-  en: "Research workflow suite for DSH that registers 12 skills and 16 tools for literature search, statistics, writing, figures, document formatting, review, slides, and NSFC grant workflows. It organizes 577 bundled research skills into 117 capability cards across 11 domains, with a per-skill ledger and automatic research-request routing through a system-prompt section. v4.3.1 fixes capability and stage routing, empty reference listings, false-positive DOCX audit results, and symlink or junction escape in execution and export paths; the paper workshop gates accept only single-use evidence tickets minted by the checker that ran, and file-reading tools stay inside the workspace. Tools cover opt-in, two-phase R/Python execution, data checks, figure and DOCX auditing, Chinese-journal-style .docx generation, PubMed search, field-level DOI verification, and cross-session project memory."
-  zh: "面向 DSH 的科研流程插件：注册 12 个技能与 16 个工具，覆盖文献检索、统计、写作、图表、文档排版、审稿、幻灯与国自然基金标书流程；将随包 577 个科研技能整理为 11 个领域的 117 张能力卡，附逐技能判定账本，并通过系统提示段自动识别科研需求与导航流程步骤。v4.3.1 修复能力与阶段路由、规范清单恒为空、DOCX 审计误判及执行与导出路径的符号链接或联接点逃逸；论文工坊门禁只接受实际运行的检查器签发的一次性证据凭证，读文件工具限定在工作区内。工具覆盖默认关闭、先预览再确认的 R/Python 执行、数据闸门、图片与 DOCX 核验、中文期刊体例 .docx 生成、PubMed 检索、DOI 逐字段核对与跨会话项目记忆。"

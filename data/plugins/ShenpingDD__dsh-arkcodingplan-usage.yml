@@ -1,6 +1,0 @@
-url: https://github.com/ShenpingDD/dsh-arkcodingplan-usage
-name: ShenpingDD/dsh-arkcodingplan-usage
-category: usage
-description:
-  en: 'Shows Volcengine Ark Coding Plan remaining quota beside the DeepSeek Harness composer for arkcoding and arkcli-coding-plan sessions, with a compact 5-hour bar and a detail panel for the 5-hour, weekly and monthly windows.'
-  zh: '在 DeepSeek Harness 输入框旁显示火山方舟 Coding Plan 的剩余额度（arkcoding / arkcli-coding-plan 会话）：一条紧凑的近 5 小时用量条，点开可看近 5 小时、每周、每月与重置倒计时。'

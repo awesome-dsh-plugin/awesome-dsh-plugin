@@ -1,6 +1,0 @@
-url: https://github.com/exoticknight/dsh-system1
-name: exoticknight/dsh-system1
-category: tools
-description:
-  en: 'Structured model decisions, evidence localization and typed text extraction; supported inputs and local or hosted inference depend on the operation and model.'
-  zh: '提供结构化模型决策、证据定位和类型化文本字段提取；输入类型及本地或云端推理由操作与模型决定。'

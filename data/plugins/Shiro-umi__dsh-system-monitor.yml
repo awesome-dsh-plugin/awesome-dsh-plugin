@@ -1,7 +1,0 @@
-url: https://github.com/Shiro-umi/dsh-system-monitor
-name: Shiro-umi/dsh-system-monitor
-category: ui
-description:
-  en: 'Six drag-reorderable monitor pills in the DSH composer dock: context usage, native token totals, current-model token speed, and 200 ms macOS CPU, GPU, and memory charts. The native sampler compiles with clang on first start; without it, the charts fall back to 1-second samples.'
-  zh: '在 DSH 输入框底栏提供六枚可拖拽重排的监控胶囊：上下文占用、原生 Token 用量、当前模型吐字速度，以及 200ms 采样的 macOS CPU、GPU 和内存图表。原生采样器首次启动时用 clang 现场编译，缺少 clang 时图表退回每秒一次的采样。'
-tarball: https://github.com/Shiro-umi/dsh-system-monitor/releases/download/v0.2.0/dsh-system-monitor.tgz

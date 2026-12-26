@@ -1,8 +1,0 @@
-url: https://github.com/cxv117793-blip/dsh-sidebar-overflow
-name: cxv117793-blip/dsh-sidebar-overflow
-category: ui
-description:
-  en: "Extends the sidebar's More menu with persistent visibility choices written to the profile config and replayed after restart. You can collect pinned panels into More, restore them with separate plugin-only or full restore actions, search the plugin's list of panels still in the sidebar, hide footer actions by rendered position, clean stale config keys, and recover failed native config writes with automatic retry. On DSH 0.3.0-rc.4 it coexists with the built-in pin controls: unpinned rows are left to the native menu, and native pin or unpin actions are synced back to config."
-  zh: "扩展侧边栏「更多」菜单：把入口的显示或收起选择写入 profile 配置，DSH 重启后自动回放。可把仍在侧栏的面板收进「更多」，用「仅恢复插件收起项」或「全部恢复」分级还原，搜索插件列出的仍在侧栏面板，按渲染顺序隐藏底部工具区按钮，清理失效配置键，并在原生配置写回失败时自动重试。在 DSH 0.3.0-rc.4 上与内置固定控件协同：未固定行交给原生菜单渲染，原生固定或取消固定都会同步回配置。"
-tarball: https://github.com/cxv117793-blip/dsh-sidebar-overflow/releases/latest/download/dsh-sidebar-overflow.tgz
-icon: https://raw.githubusercontent.com/cxv117793-blip/dsh-sidebar-overflow/main/assets/icon-180.png

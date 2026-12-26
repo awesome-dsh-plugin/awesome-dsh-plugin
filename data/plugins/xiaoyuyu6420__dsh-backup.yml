@@ -1,6 +1,0 @@
-url: https://github.com/xiaoyuyu6420/dsh-backup
-name: xiaoyuyu6420/dsh-backup
-category: dev
-description:
-  en: 'Back up, verify, restore and migrate DSH sessions, settings and skills. Includes a visual settings panel, scheduled backups with tiered retention, restore previews and a standalone rescue tool for when DSH will not start. For DSH 0.3 release candidates, start with dsh-backup 0.15.0 and consult the project compatibility notes for tested host versions. Note: registers HTTP routes without DSH route admission.'
-  zh: 备份、校验、恢复和迁移 DSH 会话、设置与技能。支持中文可视化设置面板、定时备份与分级保留、恢复预览，以及 DSH 无法启动时可独立使用的救援工具。使用 DSH 0.3 候选版时请从 dsh-backup 0.15.0 装起，已测试的宿主版本以项目兼容性说明为准。注：注册了未接入 DSH 路由准入的 HTTP 路由。

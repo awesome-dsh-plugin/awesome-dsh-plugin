@@ -1,8 +1,0 @@
-url: https://github.com/tataCrayon/dsh-rampart
-name: tataCrayon/dsh-rampart
-category: dev
-tarball: https://github.com/tataCrayon/dsh-rampart/releases/download/v0.5.1/dsh-rampart.tgz
-description:
-  en: 'Fixes the problem where DSH fans out tool calls and subagents without checking how much memory or CPU is left, dragging the machine into swap thrash, a frozen window, or a lost session. Rampart guards DSH by watching its memory budget, free physical/commit memory and CPU, narrowing concurrency and throttling the rate, and refusing the next batch of heavy calls (shell, workflow, subagent) while headroom is short - read/write and other lifeline tools always pass. A readout beside the composer shows machine and DSH usage; the panel lets you set the stop line or temporarily allow one heavy call.'
-  zh: '解决 DSH 扇出工具和子代理时不看机器还剩多少内存，容易把整机拖到换页、卡死甚至会话丢失的问题。资源护栏按 DSH 内存预算、可用物理/提交内存和 CPU 占用动态收窄并发、限速，余量不足时拦下重活（shell、workflow、subagent），read/write 等保命工具始终放行。输入框旁可看整机和 DSH 的占用读数；面板里能调停手线、临时放行一次。'
-icon: https://raw.githubusercontent.com/tataCrayon/dsh-rampart/master/assets/icon-180.png

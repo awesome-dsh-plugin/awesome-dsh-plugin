@@ -1,7 +1,0 @@
-url: https://github.com/chenweihan02/dsh-toc
-name: chenweihan02/dsh-toc
-category: ui
-icon: https://raw.githubusercontent.com/chenweihan02/dsh-toc/main/icon.png
-description:
-  en: Groups Markdown headings in assistant replies by turn in a resizable sidebar. Search loaded sections of the current conversation by title or body, preview and copy sections, and jump back to previous reading positions.
-  zh: 在可调宽度的侧栏中按轮次列出 AI 回答的 Markdown 标题。可搜索当前会话已加载章节的标题或正文，预览和复制章节，并返回上次阅读的位置。

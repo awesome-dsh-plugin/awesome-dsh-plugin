@@ -1,6 +1,0 @@
-url: https://github.com/CilaWaller/dsh-cuda-monitor
-name: CilaWaller/dsh-cuda-monitor
-category: ui
-description:
-  en: 'Multi-host NVIDIA GPU monitor for DSH: local and SSH devices, per-GPU utilization, VRAM, temperature, power and clock curves, a sidebar dock, a settings page, CSV export and NVML clock-throttle diagnosis.'
-  zh: 'DSH 多主机 NVIDIA 显卡监控：本机与 SSH 远程设备，逐卡利用率、显存、温度、功耗与频率曲线，侧栏监控坞、设置页、CSV 导出与 NVML 降频诊断。'

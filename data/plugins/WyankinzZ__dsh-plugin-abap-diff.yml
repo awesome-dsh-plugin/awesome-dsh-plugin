@@ -1,8 +1,0 @@
-url: https://github.com/WyankinzZ/dsh-plugin-abap-diff
-name: WyankinzZ/dsh-plugin-abap-diff
-category: dev
-icon: https://raw.githubusercontent.com/WyankinzZ/dsh-plugin-abap-diff/main/assets/icon.png
-tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.4.2/dsh-plugin-abap-diff-0.4.2.tgz
-description:
-  en: 'SAP Lens (formerly ABAP Diff): Integrated SAP development and business workbench for DSH featuring ABAP shadow Git diff, SE80 explorer, Web SE16N query with grouped join headers and adaptive ER relation canvas, DDIC ALPHA/DD07T/TCURX decoding, 360 document panorama, reverse table search, custom Z* glossary, CRUD favorites, cross-system compare, SM37/Spool diagnostics, guarded BAPI sandbox, and visual SAP MCP connection manager.'
-  zh: SAP Lens（原 ABAP Diff）：面向 DSH 的 SAP 开发与业务一体化工作台，提供 ABAP 影子 Git Diff、SE80 速查、Web SE16N 中文查数（支持表头分组拼表、管道栏与自适应可视化 ER 关系画布、DDIC 补零/域值/币别解码、反向搜表、自定义状态词典与收藏夹管理）、单据 360° 全景诊断、跨端对数、SM37/Spool 自诊、受控造数沙盒与可视化 SAP MCP 权限连接管理。

@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-cors-preflight-doctor
-name: MeliodasYa/dsh-cors-preflight-doctor
-category: security
-description:
-  en: 'Zero-token CORS reflection and preflight auditor flagging raw req.headers.origin reflection, dynamic CORS omitting Vary: Origin cache poisoning, Origin: ''null'' acceptance, wildcard methods with credentials, and omitted Access-Control-Max-Age, with a strict CORS handler.'
-  zh: '零 Token CORS 动态反射、Vary 与预检缓存审计器：揪出把 req.headers.origin 原样反射回响应头、动态源漏设 Vary: Origin 导致 CDN 缓存投毒、放行沙箱 Origin: ''null''、通配方法搭配 Credentials 及缺少预检缓存 Access-Control-Max-Age。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cors-preflight-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-cors-preflight-doctor/releases/download/v0.1.0/dsh-cors-preflight-doctor-0.1.0.tgz

@@ -1,6 +1,0 @@
-url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/skill-manager
-name: hanwu-git/dsh-plugins#skill-manager
-category: skill
-description:
-  en: 'Lists every skill the running DSH can invoke, with name, category and purpose, in Settings, and deletes the ones you installed. Note: registers HTTP routes without DSH route admission.'
-  zh: 在设置里查看当前 DSH 能调用的全部技能（名称、类别、功能说明），并删除自己安装的技能。注：注册了未接入 DSH 路由准入的 HTTP 路由。

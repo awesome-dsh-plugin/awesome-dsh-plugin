@@ -1,6 +1,0 @@
-url: https://github.com/sherconan/dsh-task-mascot
-name: sherconan/dsh-task-mascot
-category: fun
-description:
-  en: 'Mascot that acts out each live tool call (read, write, edit, run, search, plan, sub-agent, ask, approval, error and more) with matching step cards in chat; 47 animations at 30fps, a 41-card collection that lights up as actions first occur, and two swappable character packs.'
-  zh: '跟随 Agent 每一次工具调用（读、写、改、运行、搜索、规划、子代理、提问、审批、出错等）实时切换动作的桌宠，并在对话中显示对应步骤卡片；内置 47 段 30fps 动画和 41 张随动作首次出现而点亮的图鉴，以及两套可切换角色包。'

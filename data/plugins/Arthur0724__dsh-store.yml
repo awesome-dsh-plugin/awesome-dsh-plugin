@@ -1,7 +1,0 @@
-url: https://github.com/Arthur0724/dsh-store
-name: Arthur0724/dsh-store
-category: market
-description:
-  en: "A Plugin Store and marketplace for DeepSeek Harness (plugin-store): browse and search plugins, preview READMEs, inspect details, and install in the background with progress and registry fallback."
-  zh: "DeepSeek Harness 的插件商店（plugin-store）：支持插件浏览与搜索、README 预览、详情查看、后台安装进度与镜像回退。"
-tarball: https://github.com/Arthur0724/dsh-store/releases/download/v0.6.0/plugin-store-0.6.0.tgz

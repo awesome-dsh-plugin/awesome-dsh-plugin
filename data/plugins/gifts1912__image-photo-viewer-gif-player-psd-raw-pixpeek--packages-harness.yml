@@ -1,8 +1,0 @@
-url: https://github.com/gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek/tree/main/packages/harness
-name: gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek#图片查看器-看图软件-GIF动图播放-PSD查看
-category: ui
-description:
-  en: 'Image viewer and GIF player: image preview for PSD, TIFF, AVIF, JPEG XL, camera RAW, PNG, JPG and WebP in the sidebar. A photo viewer, PSD viewer and RAW viewer. Step GIF and APNG frame by frame. Zoom, rotate, EXIF. Free; decoded locally.'
-  zh: '图片查看器与动图播放：看图软件式的图片预览与照片查看，支持PSD查看、TIFF、AVIF、JPEG XL、相机RAW照片和PNG、JPG、WebP。GIF逐帧播放、暂停、调速，可缩放、旋转、EXIF查看。免费，本机解码不上传。'
-icon: https://raw.githubusercontent.com/gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek/main/assets/icon.png
-tarball: https://github.com/gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek/releases/download/v0.1.0/dsh-image-photo-viewer-gif-player-psd-raw-pixpeek-0.1.0.tgz

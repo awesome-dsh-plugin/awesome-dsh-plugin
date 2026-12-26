@@ -1,6 +1,0 @@
-url: https://github.com/Maris-X/dsh-shell-floatingball
-name: Maris-X/dsh-shell-floatingball
-category: ui
-description:
-  en: A Windows desktop companion for DeepSeek Harness that shows task status and progress with a glowing pearl and a progress ring. It tucks against the screen edge when idle and slides out when task status changes. Sound alerts and the desktop widget can be enabled independently.
-  zh: Windows 桌面上的珍珠贝悬浮球，用珍珠颜色和进度环显示 DeepSeek Harness 的任务状态与进度。贴边静置后自动收起，任务状态切换时弹出提醒。提示音和悬浮球可独立开关。

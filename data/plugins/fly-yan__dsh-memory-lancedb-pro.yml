@@ -1,6 +1,0 @@
-url: https://github.com/fly-yan/dsh-memory-lancedb-pro
-name: fly-yan/dsh-memory-lancedb-pro
-category: memory
-description:
-  en: 'LanceDB-backed long-term memory for DeepSeek Harness, ported from the OpenClaw memory-lancedb-pro core: auto-capture and auto-recall, hybrid vector and BM25 retrieval, six memory tools, a /memory-pro maintenance command, and a sidebar settings page.'
-  zh: '把 OpenClaw 的 memory-lancedb-pro 核心迁移到 DeepSeek Harness 的 LanceDB 长期记忆插件：自动捕获与自动召回、向量与 BM25 混合检索、6 个记忆工具、/memory-pro 维护命令和侧边栏配置页。'

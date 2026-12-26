@@ -1,7 +1,0 @@
-url: https://github.com/xx529/dsh-trace-inspect
-name: xx529/dsh-trace-inspect
-category: ui
-tarball: https://github.com/xx529/dsh-trace-inspect/releases/download/v0.12.27/dsh-trace-inspect-0.12.27.tgz
-description:
-  en: 'Enhanced fork of Andor-Z/dsh-turn-outline: a trace-inspector sidebar tab for dsh-better-sidebar that folds a session into user turns, expands any tool step in place to show full arguments (JSON tree), Markdown-rendered results with a raw fallback, session-authorized image thumbnails and errors, groups parallel tool calls, and jumps back to the message in the conversation. Requires dsh-better-sidebar 0.17.0 or later; also has an optional per-session tool-description audit. Note: registers HTTP routes without DSH route admission.'
-  zh: Andor-Z/dsh-turn-outline 的增强分支：dsh-better-sidebar 的轮次轨迹侧栏，把会话按用户轮次折叠，可就地展开任一步查看完整参数（JSON 树）、Markdown 渲染或原文结果、会话授权图片缩略图与错误，分组展示并行工具调用，并可跳回对话原位。需 dsh-better-sidebar 0.17.0 及以上；另有可选的逐会话工具描述审计。注：注册了未接入 DSH 路由准入的 HTTP 路由。

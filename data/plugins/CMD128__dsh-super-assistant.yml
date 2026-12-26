@@ -1,8 +1,0 @@
-url: https://github.com/CMD128/dsh-super-assistant
-name: CMD128/dsh-super-assistant
-category: workflow
-description:
-  en: Delegate tasks with text and images across workspaces from one DSH Web chat. For tracked tasks, the assistant adds prompts for progress updates, blockers and evidence, then reports results back to the original chat. Monitor tasks on a board, send follow-ups, pause work, schedule runs, flag stalled tasks and get daily or weekly briefings. Keep project notes in local Markdown files.
-  zh: 在 DSH Web 主会话里跨工作区交办图文任务。跟踪任务时，助理自动补充提示词，要求执行方汇报进展、说明卡点、附上测试结果或产物，并将结果带回原会话。可在看板查看进度，随时追加要求或暂停执行。支持定时任务、主动巡查、每日或每周简报和本地 Markdown 记忆。
-icon: https://raw.githubusercontent.com/CMD128/dsh-super-assistant/main/assets/icon.png
-tarball: https://github.com/CMD128/dsh-super-assistant/releases/download/v0.8.0-alpha.8/dsh-gw-assistant-0.8.0-alpha.8.tgz

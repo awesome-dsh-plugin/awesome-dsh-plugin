@@ -1,6 +1,0 @@
-url: https://github.com/a958946359/dsh-wujie-canvas
-name: a958946359/dsh-wujie-canvas
-category: ui
-description:
-  en: 'Community adaptation of dsh-wujie-canvas that embeds the local Wujie Canvas workbench in the DSH sidebar and adds a DSH-themed chat dock with collapsible tool-call, system-reminder and memory-snapshot groups, a voice-input button backed by the official DSH speech service when available, and wujie_* tools that forward execution to the local canvas-agent gateway plugin. Requires a local Wujie Canvas workbench with the canvas-agent plugin installed and enabled; no canvas front-end, models or API keys are bundled.'
-  zh: 'dsh-wujie-canvas 的社区适配版：在 DSH 侧栏嵌入本机无界画布工作台，提供跟随 DSH 主题的右侧对话面板，可折叠工具调用、系统提醒与记忆快照分组，在 DSH 官方语音服务可用时提供语音输入按钮，并把 wujie_* 工具薄转发给本机 canvas-agent 网关插件执行。需本机安装并启用无界画布及 canvas-agent 插件；不打包画布前端、模型或 API 密钥。'

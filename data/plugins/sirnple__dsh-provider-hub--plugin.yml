@@ -1,8 +1,0 @@
-url: https://github.com/sirnple/dsh-provider-hub/tree/main/plugin
-name: sirnple/dsh-provider-hub#plugin
-category: model
-icon: https://raw.githubusercontent.com/sirnple/dsh-provider-hub/main/assets/icon-180.png
-tarball: https://github.com/sirnple/dsh-provider-hub/releases/latest/download/dsh-provider-hub.tgz
-description:
-  en: 'Manage multiple model providers and accounts in DeepSeek Harness: keep several API keys with automatic failover, sign in with ChatGPT or Grok Build subscriptions, inspect per-account quotas, balances and daily usage, and tune automatic compaction thresholds.'
-  zh: '统一管理多个模型提供商与账号：保存多把 API Key 并自动换号，支持 ChatGPT、Grok Build 订阅登录，分账号查看配额、余额和今日用量，并可调整自动压缩阈值。'

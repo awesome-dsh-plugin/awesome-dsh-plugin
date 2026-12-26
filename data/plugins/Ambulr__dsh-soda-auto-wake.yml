@@ -1,6 +1,0 @@
-url: https://github.com/Ambulr/dsh-soda-auto-wake
-name: Ambulr/dsh-soda-auto-wake
-category: notify
-description:
-  en: 'Archived — merged into dsh-soda-session-keeper (install that instead). Formerly: per-session idle auto-wake for DeepSeek Harness; the toggle, state and parameters now live in session-keeper.'
-  zh: '已归档——功能并入 dsh-soda-session-keeper（请改装它）。原为按会话开关的空闲自动唤醒；开关、状态与参数现在都归 session-keeper。'

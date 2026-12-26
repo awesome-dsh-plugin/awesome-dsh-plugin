@@ -1,7 +1,0 @@
-url: https://github.com/Kooboo/kooboo-plugin/tree/main/adapters/dsh
-name: Kooboo/kooboo-plugin#dsh
-category: tools
-description:
-  en: Connects DeepSeek Harness to Kooboo Remote MCP with OAuth 2.1, a native Plugins-page account panel, and bundled site-dev, CMS/i18n, and kb CLI skills.
-  zh: 通过 OAuth 2.1 将 DeepSeek Harness 连接到 Kooboo 远程 MCP，提供插件页原生账号授权面板，并内置建站、CMS 多语言和 kb CLI 技能。
-icon: https://raw.githubusercontent.com/Kooboo/kooboo-plugin/main/assets/logo.png

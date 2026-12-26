@@ -1,7 +1,0 @@
-url: https://github.com/Fleey/dsh-machine-manager
-name: Fleey/dsh-machine-manager
-category: remote
-description:
-  en: 'List, add and edit hosts in ~/.ssh/config on the machine running DSH through a Chinese/English panel opened from the sidebar or an agent tool, with conflict checks and backups before overwriting existing configuration; supported DSH Desktop clients can select private key paths without reading file contents.'
-  zh: '通过侧栏入口打开的中英双语面板或 Agent 工具，查看、新增和修改运行 DSH 的机器上 ~/.ssh/config 中的 SSH 主机，写入前检查冲突并备份已有配置；支持的 DSH 桌面端可选择私钥路径，不读取文件内容。'
-icon: https://raw.githubusercontent.com/Fleey/dsh-machine-manager/main/assets/icon-256.png

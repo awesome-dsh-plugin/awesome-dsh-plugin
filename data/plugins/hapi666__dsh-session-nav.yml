@@ -1,7 +1,0 @@
-url: https://github.com/hapi666/dsh-session-nav
-name: hapi666/dsh-session-nav
-category: session
-description:
-  en: 'Keyboard-first session navigation (prev/next in workspace-grouped sidebar order, cross-workspace jump, MRU back, 1-9 jump, next pending/unread), workspace picker for new sessions, pin toggle, composer focus, copy last reply, and conversation/right-sidebar tab switching.'
-  zh: '纯键盘会话导航与零鼠标操作插件：支持按工作区分组顺序上下切换会话、跨工作区跳转、MRU 回退、1-9 直达、跳转待处理/未读会话、工作区选择器新建会话、置顶切换、聚焦输入框、复制末条回复以及顶栏/右侧栏标签页切换。'
-tarball: https://github.com/hapi666/dsh-session-nav/releases/download/v0.5.1/dsh-session-nav-0.5.1.tgz

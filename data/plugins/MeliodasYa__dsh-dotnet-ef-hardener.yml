@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-dotnet-ef-hardener
-name: MeliodasYa/dsh-dotnet-ef-hardener
-category: security
-description:
-  en: 'Zero-token ASP.NET Core and EF Core auditor flagging FromSqlRaw($"...") SQLi, BinaryFormatter.Deserialize RCE, TLS cert-validation bypasses, AllowAnyOrigin().AllowCredentials() CORS, and [AllowAnonymous] write actions, with a hardened Program.cs snippet.'
-  zh: '零 Token C# ASP.NET Core 与 EF Core 安全审计器：揪出 FromSqlRaw 字符串插值 SQL 注入、已废弃高危 BinaryFormatter 反序列化 RCE、全局跳过 TLS 证书校验、CORS 通配凭据错误及写接口误标 [AllowAnonymous]。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dotnet-ef-hardener/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-dotnet-ef-hardener/releases/download/v0.1.0/dsh-dotnet-ef-hardener-0.1.0.tgz

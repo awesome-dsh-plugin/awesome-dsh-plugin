@@ -1,7 +1,0 @@
-url: https://github.com/gjcmj/dsh-jenkins-release
-name: gjcmj/dsh-jenkins-release
-category: dev
-description:
-  en: 'Triggers and monitors Jenkins builds from project-bound conversations, with a live build sidebar, bounded console-log reads, and gated single-job or two-stage releases. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
-  zh: '在按项目绑定的对话中触发并监控 Jenkins 构建，提供右侧栏实时构建面板、控制台日志尾部读取，以及带成功闸门的单 Job 或两段式发布。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'
-icon: https://raw.githubusercontent.com/gjcmj/dsh-jenkins-release/main/assets/icon-180.png

@@ -1,6 +1,0 @@
-url: https://github.com/wanderer-yk/dsh-xueqiu
-name: wanderer-yk/dsh-xueqiu
-category: ui
-description:
-  en: 'A login-free stock market panel for DeepSeek Harness: live A-share/HK/US quotes and indices, candlestick and minute charts with volume and moving averages, watchlist, hot lists, search and 7x24 news — powered by Xueqiu (Snowball), docking above the composer with a draggable mini index badge. No account, no API keys; the model gets the same data through six agent tools.'
-  zh: 免登录的雪球股票行情面板：A股/港股/美股实时行情与指数、K线蜡烛图与分时图（成交量/均线/十字光标）、自选股、热榜、财经快讯与个股热议用户，面板停靠在输入框上方，另配可拖拽迷你行情徽标——无需账号与 API Key，对话内还能通过 6 个 Agent 工具直接看盘。

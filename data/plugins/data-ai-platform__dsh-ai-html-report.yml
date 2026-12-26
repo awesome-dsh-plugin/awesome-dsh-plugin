@@ -1,6 +1,0 @@
-url: https://github.com/data-ai-platform/dsh-ai-html-report
-name: data-ai-platform/dsh-ai-html-report
-category: tools
-description:
-  en: 'Turn an existing data report conclusion into an HTML report, web page, or visualization dashboard: generate the HTML report, wait for completion, locate the artifact, preview the page in DeepSeek Harness, and open or edit the report on the data platform.'
-  zh: '把已有的数据报告、报表或分析结论生成 HTML 报告、网页或数据看板：在 DeepSeek Harness 中发起 HTML 报告生成、等待完成、定位产物、预览网页，并到数据平台查看或编辑报告。'

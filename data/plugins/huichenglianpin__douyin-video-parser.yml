@@ -1,7 +1,0 @@
-url: https://github.com/huichenglianpin/douyin-video-parser
-name: huichenglianpin/douyin-video-parser
-category: tools
-description:
-  en: 'Parse a Douyin video share link into metadata, a watermark-free video download, speech transcript with SRT, scene keyframes and a Markdown report.'
-  zh: '解析抖音视频分享链接：元数据、无水印视频、带时间戳的语音转写字幕、场景关键帧与 Markdown 报告。'
-icon: https://raw.githubusercontent.com/huichenglianpin/douyin-video-parser/main/assets/icon-180.png

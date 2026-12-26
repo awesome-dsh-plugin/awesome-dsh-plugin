@@ -1,7 +1,0 @@
-url: https://github.com/csc021/dsh-code-workbench
-name: csc021/dsh-code-workbench
-category: dev
-description:
-  en: A code workbench in the DSH sidebar with a workspace file tree, split editors, local symbol navigation, inline AI edits, a terminal, Markdown/HTML previews, and Git status and history.
-  zh: 集成在 DSH 侧栏的代码工作台，提供工作区文件树、分栏编辑器、本地符号导航、AI 行内编辑、终端、Markdown/HTML 预览，以及 Git 状态与提交历史。
-tarball: https://github.com/csc021/dsh-code-workbench/releases/download/v0.4.18/local-workbench-dsh-code-workbench-0.4.18.tgz

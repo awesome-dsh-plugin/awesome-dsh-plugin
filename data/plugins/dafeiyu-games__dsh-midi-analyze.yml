@@ -1,6 +1,0 @@
-url: https://github.com/dafeiyu-games/dsh-midi-analyze
-name: dafeiyu-games/dsh-midi-analyze
-category: tools
-description:
-  en: 'MIDI engineering-health analyzer for DeepSeek Harness: analyzes a .mid file or a directory, groups results by batch manifest, ranks candidates by a 1-10 engineering score with risk flags, and writes full per-file JSON/Markdown reports plus summary files.'
-  zh: 'MIDI 工程体检插件：分析单个 .mid 文件或整个目录，按 manifest/批次分组，用 1–10 的工程健康分和风险标记给候选排序，并把每首完整 JSON/Markdown 报告与摘要写到磁盘。'

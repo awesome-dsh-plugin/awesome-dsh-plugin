@@ -1,7 +1,0 @@
-url: https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x
-name: xiaobaijiadepugongyingpai-coder/dsh-crew-x
-category: workflow
-description:
-  en: 'Dispatch read/write coding tasks (Git-worktree parallel), audits & debugging to DSH workers with summary offload or full inline return. Binds DSH-registered model routes (built-in or provider plugins, flash/pro + up to 64 custom_tiers, per-row probe), managed headless Web Hub, 5 fail-fast guards & Windows ACL worktree fallback. Fork of ZSeven-W/dsh-crew. Note: registers HTTP routes without DSH route admission.'
-  zh: 向 DSH Worker 派发具体读写改码（可搭配 Git Worktree 并发）、审计与排查，支持摘要落档或全量直回。可绑定 DSH 已注册模型路由（内置或扩展 Provider 插件，flash/pro + 最多 64 个自定义档位，逐行探针），内置托管无头 Web Hub、5 组快断守卫与 Windows Worktree 降级。基于 ZSeven-W/dsh-crew 增强。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-icon: https://raw.githubusercontent.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x/main/docs/assets/icon-180.png

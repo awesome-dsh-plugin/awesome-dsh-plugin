@@ -1,6 +1,0 @@
-url: https://github.com/FzqxDedafeiyu/dsh-workspace-sync
-name: FzqxDedafeiyu/dsh-workspace-sync
-category: session
-description:
-  en: "Syncs workspace memberships written by another DSH process into the live host registry and announces new sessions without a page reload."
-  zh: "把其他 DSH 进程写入 workspace.json 的工作区成员关系补进当前宿主内存，并向 GUI 补发新会话通知，无需刷新页面即可归位到正确的工作区。"

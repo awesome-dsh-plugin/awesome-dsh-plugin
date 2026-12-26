@@ -1,6 +1,0 @@
-url: https://github.com/xinghui0liyue/dsh-request-gateway
-name: xinghui0liyue/dsh-request-gateway
-category: model
-description:
-  en: "A local request gateway between DeepSeek Harness and model upstreams: routes each provider's requests to its own upstream and runs processor hooks supplied by other plugins to rewrite messages/tools/system before the request is sent."
-  zh: "DSH 与模型上游之间的本地请求网关：把每个 provider 的请求转发到各自上游，并在发出前运行其它插件提供的处理器钩子（改写 messages、tools、system）。"

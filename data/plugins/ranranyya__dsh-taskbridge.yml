@@ -1,7 +1,0 @@
-url: https://github.com/ranranyya/dsh-taskbridge
-name: ranranyya/dsh-taskbridge
-category: workflow
-icon: https://raw.githubusercontent.com/ranranyya/dsh-taskbridge/master/docs/assets/icon-256.png
-description:
-  en: 'Safe, isolated AI delegation for Codex, Antigravity, and Claude Code: DeepSeek Harness codes and tests in reusable isolated workspaces (zero source-repo pollution until you review the sealed diff and three-way merge), cutting host model costs by 76%–85% on medium-to-large projects with zero-polling waits and per-host private authenticated ports.'
-  zh: '面向 Codex、Antigravity 与 Claude Code 的安全隔离派工插件：DeepSeek Harness 在可复用隔离工作区中放手编码与测试（未验收前源仓零污染，审完封存 diff 再经 Git 三方并入），大中型项目实测节省 76%–85% 宿主模型费用，支持后台零轮询静默长等与三宿主独立认证回环通道。'

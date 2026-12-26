@@ -1,6 +1,0 @@
-url: https://github.com/Ryoko-hyrosue/dsh-subagent-model-info
-name: Ryoko-hyrosue/dsh-subagent-model-info
-category: ui
-description:
-  en: Shows the recorded model and reasoning effort of each DeepSeek Harness subagent above the message box.
-  zh: 在输入框上方显示每个 DeepSeek Harness 子代理最近记录的模型与思考强度。

@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-envoy-proxy-doctor
-name: MeliodasYa/dsh-envoy-proxy-doctor
-category: security
-description:
-  en: 'Zero-token Envoy and Istio proxy config auditor flagging 0.0.0.0 admin interface exposure, use_remote_address:false XFF spoofing, merge_slashes:false RBAC bypasses, missing per_connection_buffer_limit_bytes DoS caps, and untrusted upstream TLS, with a hardened listener config.'
-  zh: '零 Token Envoy / Istio 代理配置安全审计器：揪出管理端口绑定 0.0.0.0 暴露 /quitquitquit 与 /config_dump、关闭 use_remote_address 遭伪造来源 IP、关闭 merge_slashes 致双斜杠绕过鉴权、缺连接缓冲上限内存打爆及放行不可信上游证书。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-envoy-proxy-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-envoy-proxy-doctor/releases/download/v0.1.0/dsh-envoy-proxy-doctor-0.1.0.tgz

@@ -1,6 +1,0 @@
-url: https://github.com/Konata9/dsh-mode-cycle
-name: Konata9/dsh-mode-cycle
-category: ui
-description:
-  en: "Shift+Tab cycles the session on screen through action, plan, ask and goal modes; it adds a read-only Ask mode (/ask) whose tool guard denies a fixed list of write tools, and creates a new goal from an objective typed straight into the composer."
-  zh: "按 Shift+Tab 在当前会话的行动 / 计划 / 问答 / 目标模式间循环切换；新增只读问答模式（/ask），工具守卫会拒绝固定的写类工具列表；新目标可以直接在输入框里写下后回车创建。"

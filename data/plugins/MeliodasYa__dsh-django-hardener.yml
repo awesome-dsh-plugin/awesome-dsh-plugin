@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-django-hardener
-name: MeliodasYa/dsh-django-hardener
-category: security
-description:
-  en: 'Zero-token Django settings and views security auditor flagging DEBUG=True, ALLOWED_HOSTS=[''*''], @csrf_exempt mutations, mark_safe() f-string XSS, and disabled HTTPS/cookie flags, with a production Django security settings generator.'
-  zh: '零 Token Django 配置与视图安全审计器：揪出生产开启 DEBUG = True、通配 ALLOWED_HOSTS = [''*'']、变更接口滥用 @csrf_exempt、mark_safe(f''...'') 注入 XSS 以及关闭 HTTPS 与 Cookie 安全标志，并生成生产安全配置模板。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-django-hardener/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-django-hardener/releases/download/v0.1.0/dsh-django-hardener-0.1.0.tgz

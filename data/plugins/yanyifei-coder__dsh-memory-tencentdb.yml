@@ -1,6 +1,0 @@
-url: https://github.com/yanyifei-coder/dsh-memory-tencentdb
-name: yanyifei-coder/dsh-memory-tencentdb
-category: memory
-description:
-  en: Ports TencentDB Agent Memory four-layer long-term memory to DeepSeek Harness, auto-capturing each finished turn into L0, auto-recalling L1 memories before each request, injecting the L3 persona on session start and exposing four memory tools over a local or remote Memory Gateway.
-  zh: 把腾讯云 TencentDB Agent Memory 四层长期记忆接入 DeepSeek Harness：每轮自动写入 L0 并由 Memory Gateway 异步抽取 L1/L2/L3，请求前自动召回记忆、会话建立注入画像，并提供四个记忆工具（检索/对话搜索/保存/画像）。
