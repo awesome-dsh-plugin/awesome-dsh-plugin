@@ -1,0 +1,8 @@
+url: https://github.com/2676368593/dsh-harmony-docs
+name: 2676368593/dsh-harmony-docs
+category: docs
+description:
+  en: "A persistent HarmonyOS documentation search panel and Agent tools for official Huawei Developer docs, backed by the Developer Knowledge MCP."
+  zh: "在左侧插件栏常驻鸿蒙文档检索入口，并为 Agent 提供官方文档搜索与分段阅读工具，内容来自华为开发者官网开发者知识 MCP。"
+icon: https://raw.githubusercontent.com/2676368593/dsh-harmony-docs/main/assets/icon-180.png
+tarball: https://github.com/2676368593/dsh-harmony-docs/releases/download/v1.1.0/dsh-harmony-docs-1.1.0.tgz
