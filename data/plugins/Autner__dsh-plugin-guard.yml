@@ -1,0 +1,7 @@
+url: https://github.com/Autner/dsh-plugin-guard
+name: Autner/dsh-plugin-guard
+category: market
+icon: https://raw.githubusercontent.com/Autner/dsh-plugin-guard/main/assets/icon-256.png
+description:
+  en: 'Plugin compatibility guard for DSH: fail-closed startup self-check, static and runtime Cordis fiber inspection with three-color status indicators, automatic cross-version compatibility.json exemptions, auto-quarantine and manual pause/resume with auto-revive on update, cross-version updates with one-click rollback, 24h release-age skip, and private GitHub plugins.md sync and restore.'
+  zh: 'DeepSeek Harness 插件兼容守护：启动自检、静态与运行态 Cordis 依赖体检与三色状态标记、跨版自动写入 compatibility.json 放行、故障隔离与手动暂停（发新版自动复活）、跨版更新与一键回退、跳过 24 小时新版观察期安装，以及私有 GitHub 仓库 plugins.md 同步与换机一键恢复。'
