@@ -1,0 +1,8 @@
+url: https://github.com/2676368593/dsh-xiaxia-motion
+name: 2676368593/dsh-xiaxia-motion
+category: ui
+description:
+  en: "Xiaxia motion library browser for DeepSeek Harness: a sidebar panel to search a local clone of the open-source motion library, with an optional Agent skill for adapting effects and a manual update button."
+  zh: "为 DeepSeek Harness 增加「夏夏动效库」侧栏面板，可搜索本机克隆的开源 UI 动效库并查看提示词与接入说明；提供按需使用的 Agent 技能来改编动效，以及手动下载 / 更新按钮。"
+icon: https://raw.githubusercontent.com/2676368593/dsh-xiaxia-motion/main/assets/icon-180.png
+tarball: https://github.com/2676368593/dsh-xiaxia-motion/releases/download/v1.0.0/dsh-xiaxia-motion-1.0.0.tgz
