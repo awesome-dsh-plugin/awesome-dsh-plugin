@@ -1,6 +1,6 @@
-url: https://github.com/camik86/dsh-minimal-balance
-tarball: https://github.com/camik86/dsh-minimal-balance/releases/latest/download/dsh-minimal-balance.tgz
-name: camik86/dsh-minimal-balance
+url: https://github.com/camik86/dsh-astra-minimal-balance
+tarball: https://github.com/camik86/dsh-astra-minimal-balance/releases/latest/download/dsh-astra-minimal-balance.tgz
+name: camik86/dsh-astra-minimal-balance
 category: usage
 description:
   en: Minimal DeepSeek balance badge in the DSH Web sidebar footer, with a peak/off-peak pricing line, low-balance warning and manual refresh. The API key stays in the host process and the balance route is limited to private-network clients by default.
