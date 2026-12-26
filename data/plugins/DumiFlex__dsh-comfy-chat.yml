@@ -1,0 +1,5 @@
+url: https://github.com/DumiFlex/dsh-comfy-chat
+name: DumiFlex/dsh-comfy-chat
+category: vision
+description:
+  en: Generates, varies, upscales and edits images with your own ComfyUI, shown under the reply and picked by clicking.
