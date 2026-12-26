@@ -1,0 +1,8 @@
+url: https://github.com/hnaymyh123-henry/still-stands/tree/main/deepseek-harness
+name: hnaymyh123-henry/still-stands#deepseek-harness
+category: session
+description:
+  en: Keep original user instructions, quote-checked rules and working notes across manual and automatic context compaction.
+  zh: 在手动和自动压缩上下文时保留用户原话、带原文引用的规则和工作笔记。
+icon: https://raw.githubusercontent.com/hnaymyh123-henry/still-stands/main/claude-code/.claude-plugin/icon.png
+tarball: https://github.com/hnaymyh123-henry/still-stands/releases/download/dsh-v0.1.0-beta.1/dsh-plugin-still-stands-0.1.0-beta.1.tgz
