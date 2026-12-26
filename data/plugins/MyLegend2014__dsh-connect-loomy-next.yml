@@ -1,0 +1,7 @@
+url: https://github.com/MyLegend2014/dsh-connect-loomy-next
+name: MyLegend2014/dsh-connect-loomy-next
+category: model
+description:
+  en: Connects locally signed-in Loomy desktop chat models to DeepSeek Harness, with multi-account failover, credit balance and ledger views, and per-model multipliers.
+  zh: 将本机已登录的 Loomy 桌面客户端聊天模型接入 DeepSeek Harness，提供多账号自动切换、积分余额与流水概览及模型倍率显示。
+icon: https://raw.githubusercontent.com/MyLegend2014/dsh-connect-loomy-next/main/icons/dsh-connect-loomy-next-128.png
