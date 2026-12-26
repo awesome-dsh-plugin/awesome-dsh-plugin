@@ -1,0 +1,6 @@
+url: https://github.com/sozercaniekosmosa/dsh-fast-get-model
+name: sozercaniekosmosa/dsh-fast-get-model
+category: ui
+description:
+  en: Adds a hover tooltip to the composer model selector showing the three most recent models for one-click switching.
+  zh: 为输入框的模型选择器添加悬停浮层，显示最近使用的三个模型并支持一键切换。
