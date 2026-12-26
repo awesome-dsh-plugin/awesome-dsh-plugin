@@ -1,0 +1,8 @@
+# Category must be one of the fixed enum used by awesome-dsh-plugin.
+category: usage
+name: shijinke114514/dsh-smart-budget
+url: https://github.com/shijinke114514/dsh-smart-budget
+description:
+  en: 'A cache-first tool budget for DeepSeek Harness: hides the tool groups whose schemas the current task does not need, and a small model judge can suggest reasoning effort, visible tool groups and session preset before send. Default cachePolicy safe locks the tool schema and preset after the first real turn, so later messages do not switch by topic; only explicit actions, a new session or cachePolicy dynamic can re-evaluate, never inside a turn. Switching back is gated by a cache-cost payback threshold (minSavingsTokens auto, paybackTurns 8, estimated net saving must be positive). Judge calls are limited to 1 per turn and deduplicated by text; hint and effort judges share one 40-call per-session cap (cache hits do not consume it); their usage cost is recorded and counted in net savings. smart_budget reveals groups on demand; /smartbudget stats shows counters, judge cost and switch state. Install from the GitHub Release tarball (private package, not published to npm).'
+  zh: '面向 DeepSeek Harness 的缓存优先工具预算：隐藏当前任务用不到的整组工具 schema；小模型可在发送前建议推理等级、可见工具组与会话预设。默认 cachePolicy safe：首次真实 turn 后锁定工具 schema 与会话预设，后续消息不按话题自动切换，只有显式操作、新会话或 cachePolicy dynamic 才重评，同一 turn 内不切。切回按缓存成本设门槛（minSavingsTokens auto、paybackTurns 8，预计净收益必须为正）。judge 每轮最多 1 次、按文本去重，hint 与 effort judge 共用每会话 40 次上限（缓存命中不占预算），usage 费用入账并计入净省钱口径。smart_budget 可按需放出工具组，/smartbudget stats 看计数、judge 费用与开关状态。仅通过 GitHub Release 的 tgz 安装（私有包，不发布 npm）。'
+tarball: https://github.com/shijinke114514/dsh-smart-budget/releases/download/v0.10.0/dsh-smart-budget-0.10.0.tgz
