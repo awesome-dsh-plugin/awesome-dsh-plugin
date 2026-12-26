@@ -4,3 +4,4 @@ category: session
 description:
   en: 'Rerun a sent message, rewind the conversation to before it, or edit its text inside the bubble with or without rerunning; also edits the replies and thinking of the model in a Markdown editor. Rerun and rewind continue in a new session and archive the original; files changed by the model are not restored. Requires DSH 0.4.'
   zh: '重新运行已发送的消息、将对话回退到该消息之前，或在气泡内直接编辑其文本（可选择是否重新运行）；还可用 Markdown 编辑器修改模型的回复与思考内容。重新运行和回退会在新会话中继续，并归档原会话；模型改动过的文件不会恢复。需要 DSH 0.4。'
+icon: https://raw.githubusercontent.com/ldblckrs-258/dsh-message-tools/master/assets/icon-180.png
