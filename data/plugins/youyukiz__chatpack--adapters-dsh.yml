@@ -5,3 +5,4 @@ icon: https://raw.githubusercontent.com/youyukiz/chatpack/main/adapters/doubao/c
 description:
   en: 'Adds an "Export chat pack" item to the DSH sidebar session menu that saves the conversation, artifacts, and user screenshots as a Markdown folder with manifest.json in a directory you choose, redacting API keys, local paths, emails, and phone numbers by default.'
   zh: '在 DSH 侧边栏会话菜单中增加「导出对话包（Markdown）」入口，选择保存位置后把对话全文、产物文件和用户截图导出为包含 conversation.md、manifest.json 与 artifacts/ 的文件夹，默认对密钥、本地路径、邮箱和手机号脱敏。'
+# Re-check after repository age requirement is met.
