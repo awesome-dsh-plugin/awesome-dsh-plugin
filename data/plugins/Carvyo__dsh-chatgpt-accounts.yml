@@ -1,0 +1,8 @@
+url: https://github.com/Carvyo/dsh-chatgpt-accounts
+name: Carvyo/dsh-chatgpt-accounts
+category: model
+description:
+  en: "Connect ChatGPT subscriptions to DSH via Codex, switch accounts, sync models, check remaining usage, and choose a separate account for image generation and editing."
+  zh: "通过 Codex 在 DSH 中使用 ChatGPT 订阅，支持多账号切换、模型同步、额度查询，可单独选择生成和编辑图片的账号。"
+icon: https://raw.githubusercontent.com/Carvyo/dsh-chatgpt-accounts/c77af5c9cf2bcf7053d681b12743f96a72633f3d/docs/market-icon.png
+tarball: https://github.com/Carvyo/dsh-chatgpt-accounts/releases/download/v0.14.4/dsh-chatgpt-accounts-0.14.4.tgz
