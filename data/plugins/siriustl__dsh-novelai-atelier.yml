@@ -1,0 +1,7 @@
+url: https://github.com/siriustl/dsh-novelai-atelier
+name: siriustl/dsh-novelai-atelier
+category: vision
+description:
+  en: Generate and edit images with NovelAI in DSH chat, with reusable characters, artist mixes, scheduled generation, and an optional sidebar.
+  zh: 在 DSH 对话中用 NovelAI 生图、改图和设置定时任务，可复用角色与画师组合，也可以在右侧工作台手动调整。
+tarball: https://github.com/siriustl/dsh-novelai-atelier/releases/download/v0.21.0/dsh-novelai-atelier-0.21.0.tgz
