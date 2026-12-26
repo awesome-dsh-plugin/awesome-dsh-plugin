@@ -1,0 +1,7 @@
+url: https://github.com/xyzhhhh2077/dsh-relay
+name: xyzhhhh2077/dsh-relay
+category: remote
+tarball: https://github.com/xyzhhhh2077/dsh-relay/releases/download/v0.3.2/xyzhhhh2077-dsh-relay-0.3.2.tgz
+description:
+  en: 'Transfer an idle DSH chat and selected project files over OpenSSH SFTP into a separate workspace on another host, with optional signed auto-import on Linux.'
+  zh: '远端接力通过 OpenSSH SFTP 将空闲会话的文字和勾选文件传到另一台主机，在独立工作区续聊，Linux Web 端可选验签后自动导入。'
