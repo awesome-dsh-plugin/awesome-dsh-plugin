@@ -1,0 +1,6 @@
+url: https://github.com/egou1469/dsh-plugin-literature
+name: egou1469/dsh-plugin-literature
+category: tools
+description:
+  en: 'Literature search workbench for DeepSeek Harness that queries Crossref, Europe PMC and optionally OpenAlex or Google Scholar, merges records by DOI, screens candidates with local rules or an AI model, and exports results to Excel.'
+  zh: '科研文献检索工作台：检索 Crossref、Europe PMC 及可选的 OpenAlex 或 Google Scholar，按 DOI 合并题录，用本地规则或 AI 模型筛选候选并导出 Excel。'
