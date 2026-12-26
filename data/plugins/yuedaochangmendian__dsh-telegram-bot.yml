@@ -1,0 +1,6 @@
+url: https://github.com/yuedaochangmendian/dsh-telegram-bot
+name: yuedaochangmendian/dsh-telegram-bot
+category: remote
+description:
+  en: Adds a Telegram sidebar console for allowlisted private chats and bridges selected DSH workspaces and conversations to Telegram with inline selection buttons, a bot command menu, message themes, and task continuation.
+  zh: 在 DSH 左侧栏添加 Telegram 消息台，支持白名单私聊查看与回复、消息主题，并通过按钮或快捷指令选择工作区与对话，继续任务并接收回复。
