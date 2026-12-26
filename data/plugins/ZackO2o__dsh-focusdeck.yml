@@ -2,7 +2,7 @@ url: https://github.com/ZackO2o/dsh-focusdeck
 name: ZackO2o/dsh-focusdeck
 category: workflow
 icon: https://raw.githubusercontent.com/ZackO2o/dsh-focusdeck/main/assets/icon-180.png
-tarball: https://github.com/ZackO2o/dsh-focusdeck/releases/download/v1.0.0/dsh-focusdeck-1.0.0.tgz
+tarball: https://github.com/ZackO2o/dsh-focusdeck/releases/download/v1.1.0/dsh-focusdeck-1.1.0.tgz
 description:
-  en: 'Multi-session focus cockpit for DeepSeek Harness: 1-hop dispatch and batch queue, loose session adoption, zero-token Git precheck, independent read-only verifier, 0.60E soft compaction, 14 profession packs with 70 curated skills, and 14-channel notifications with Telegram/QQ remote approval.'
-  zh: '面向人类注意力的 DeepSeek Harness 多会话专注驾驶台：单层派发与批量排队、散落会话一键纳管、零 Token Git 预检、独立只读验真、0.60E 热缓软压、14 种职业场景与 70 个安审技能，以及含系统桌面弹窗在内的 14 渠道提醒与 Telegram/QQ 双向远程审批。'
+  en: 'Multi-session focus cockpit for DeepSeek Harness: 1-hop dispatch and batch queue, loose session adoption, Git worktree isolation, Dead-End negative-sample pruning, verification watchdog, Space-level atomic model routing, per-task token fuse, live steer and rollback, 14 professions with 70 skills, and 14-channel remote approval.'
+  zh: '面向人类注意力的 DeepSeek Harness 多会话专注驾驶台：单层派发与批量排队、散落会话一键纳管、同仓 Git Worktree 物理隔离、负样本实验墓碑自动剪枝、全阶段验收看门狗、事项级原子配模与三档 Effort 路由、单任务 Token 保险丝、不停机中途纠偏与一键回滚、14 职业 70 技能，以及 14 渠道远程审批。'
