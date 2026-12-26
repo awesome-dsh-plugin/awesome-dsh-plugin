@@ -1,0 +1,6 @@
+url: https://github.com/haosizheng/dsh-port-master
+name: haosizheng/dsh-port-master
+category: dev
+description:
+  en: Shows local development services on macOS and lets you confirm before stopping them or reopening them on the original or another port.
+  zh: 在 macOS 上查看本机开发服务，并在确认后结束服务，或在原端口或其他端口重新开启。
