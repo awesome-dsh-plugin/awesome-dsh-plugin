@@ -1,0 +1,7 @@
+url: https://github.com/Kevin661-end/dsh-liquid-glass
+name: Kevin661-end/dsh-liquid-glass
+category: theme
+description:
+  en: 'Optional liquid-glass theme for DeepSeek Harness: night-sea and morning-mist palettes, custom accent colors, and live blur, radius, ambient-light, and per-region opacity controls.'
+  zh: '可选的 Harness 液态玻璃主题：夜海 / 晨雾双氛围、自定义主色，并可实时调节模糊、圆角、环境光和分区域不透明度。'
+tarball: https://github.com/Kevin661-end/dsh-liquid-glass/releases/download/v1.1.0/dsh-liquid-glass-theme.tgz
