@@ -1,0 +1,8 @@
+url: https://github.com/desertmoon/dsh-system-monitor
+name: desertmoon/dsh-system-monitor
+category: ui
+description:
+  en: 'Live CPU / memory / disk / network / GPU usage row pinned at the foot of the Harness sidebar: one snapshot per second from the Host, rendered with theme tokens and bilingual labels.'
+  zh: '左侧栏底部实时系统占用一行：CPU、内存、磁盘读写、网络上下行速率与 NVIDIA GPU/显存，Host 每秒采样一次，主题 token 渲染，中英双语。'
+icon: https://raw.githubusercontent.com/desertmoon/dsh-system-monitor/main/icon.png
+tarball: https://github.com/desertmoon/dsh-system-monitor/releases/download/v0.2.1/dsh-harness-system-monitor-0.2.1.tgz
