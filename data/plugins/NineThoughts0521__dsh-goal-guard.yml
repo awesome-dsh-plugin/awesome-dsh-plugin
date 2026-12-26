@@ -1,0 +1,7 @@
+url: https://github.com/NineThoughts0521/dsh-goal-guard
+name: NineThoughts0521/dsh-goal-guard
+category: session
+icon: https://raw.githubusercontent.com/NineThoughts0521/dsh-goal-guard/main/assets/icon-512.png
+description:
+  en: Suspends automatic goal continuation with a semantic handoff classifier when the agent ends a turn waiting for the user, falling back to wording cues when the classifier is unavailable.
+  zh: 当模型结束回合、把控制权交还用户时，用语义分类器挂起 goal 的自动续跑，待用户回复后再恢复；语义模型不可用时退回措辞线索兜底。
