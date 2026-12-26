@@ -1,0 +1,6 @@
+url: https://github.com/Weidows/dsh-openin
+name: Weidows/dsh-openin
+category: tools
+description:
+  en: 'Opens a session or project directory in the local file manager, terminal or editor from the web UI, and opens the project git remote in the browser.'
+  zh: '从 Web 界面把会话或项目目录交给本机的文件管理器、终端或编辑器打开，并在浏览器里打开项目的远程仓库。'
