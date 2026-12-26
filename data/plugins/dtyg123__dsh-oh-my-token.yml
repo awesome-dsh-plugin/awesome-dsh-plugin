@@ -1,0 +1,6 @@
+url: https://github.com/dtyg123/dsh-oh-my-token
+name: dtyg123/dsh-oh-my-token
+category: usage
+description:
+  en: 'Rewrites tool results before they are logged: filters command output for pytest, git, tsc and package managers, cleans ANSI codes and progress bars from other commands, compacts git, build, search and log output by shape, turns large un-ranged reads into symbol outlines and caps oversized grep results. Optionally deletes or replaces configured words and tidies punctuation in prose lines of tool output and chat text. Its settings page toggles each transform, adjusts budgets and reports estimated characters and tokens saved.'
+  zh: 在工具结果写入日志前改写：过滤 pytest、git、tsc 和包管理器的命令输出，清理其他命令中的 ANSI 控制符与进度条，按输出形状压缩 git、构建、搜索与日志结果，把未带范围的大 read 转成符号大纲并限制过大的 grep 结果；可选地按词表删除或替换散文行中的词语并整理标点，作用于工具输出与聊天文本；设置页可逐个开关变换、调整预算并显示估算节省的字符与 Token 数。
