@@ -1,0 +1,7 @@
+url: https://github.com/H-LOVE-C/hds-teacher-workbench
+name: H-LOVE-C/hds-teacher-workbench
+category: workflow
+description:
+  en: "A local all-in-one workbench for teachers: timetables, student records, score analysis, subject-specific error banks and targeted practice, electronic textbooks and lesson prep, lesson plans and question walkthroughs. Student and score data stay encrypted on the local device; activation with a license key is required after installation."
+  zh: "面向中小学教师的本地教学工作台：课程表、学生信息、成绩分析、学科错题库与提分训练、电子教材与一键备课、教案与说题。学生与成绩数据本地加密保存，安装后需授权密钥激活。"
+tarball: https://github.com/H-LOVE-C/hds-teacher-workbench/releases/latest/download/hds-teacher-workbench.tgz
