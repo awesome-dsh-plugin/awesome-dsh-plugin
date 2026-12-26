@@ -1,0 +1,6 @@
+url: https://github.com/Feather1118/dsh-next-prompt
+name: Feather1118/dsh-next-prompt
+category: ui
+description:
+  en: 'After an assistant turn completes normally, predicts one likely next user message and shows it as Tab-completable ghost text in the DeepSeek Harness composer.'
+  zh: '助手回复正常完成后，预测下一条可能的用户消息，并以可按 Tab 补全的淡色提示文字显示在 DeepSeek Harness 输入框中。'
