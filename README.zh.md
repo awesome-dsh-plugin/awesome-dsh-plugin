@@ -750,7 +750,7 @@ dsh plugin --profile web add dshmarket
 - [charrywhite/dsh-sticky-notes](https://github.com/charrywhite/dsh-sticky-notes) — 可拖动的便签纸,9 款皮肤与图片便签,AI 模型可读取并追加待办条目。
 - [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) — 把六只像素鲸鱼办公室搬到 DSH 窗口外的无边框桌宠：实时显示各会话运行、待审批和完工状态，还有小跟班、专属帽子、休闲动作和滑动玻璃门。
 - [CheeseFox259/dsh-better-composer](https://github.com/CheeseFox259/dsh-better-composer) — DSH Web Composer 视觉增强与会话工作台：实时 Markdown 呈现与光标行源码还原（非焦点行语法标记可完全隐藏或淡化显示）、确定性本地补全、列表与引用的换行自动续行及有序列表重编号；超长粘贴自动收纳为持久化引用 chip，支持直接内联或文件送达（支持 50+ 种扩展名），并在右栏抽屉提供大模型智能改写（支持中止、预览对比、应用与撤销重做）；集成实时上下文地图，包含 Token 仪表盘、构成穿透钻取、逐轮增长图与锚定刻线、一键 /compact 及会话分叉，并内置 Context Doctor 工作区（概览、诊断、分析、反馈）。
-- [CHEM-Dylan/dsh-agent-chemdraw](https://github.com/CHEM-Dylan/dsh-agent-chemdraw) — 为 DeepSeek Harness 提供 Ketcher 化学画板（Windows）：绘制结构式、反应式、多肽与核酸，把 SMILES 或 HELM 送进对话，并用 RDKit 把小分子转换为可旋转的 3D 模型。
+- [CHEM-Dylan/dsh-agent-chemdraw](https://github.com/CHEM-Dylan/dsh-agent-chemdraw) — 为 DeepSeek Harness 提供 Ketcher 化学画板（Windows）：绘制结构式、反应式、多肽与核酸，把 SMILES 或 HELM 送进对话，并用 RDKit 把小分子转换为可旋转的 3D 模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [chen731215-dev/dsh-muv-engine](https://github.com/chen731215-dev/dsh-muv-engine) — MUV 引擎：执行角色卡的 regex_scripts 实时替换模型输出，追踪变量、渲染状态栏、展开宏与 LaTeX、为标签代码块（信纸／终端／报纸／手机）套样式。需同时安装伴生插件 dsh-muv-table。
 - [chen731215-dev/dsh-muv-table](https://github.com/chen731215-dev/dsh-muv-table) — MUV 变量表格编辑器：树形变量面板、宏测试浮窗（random／pick／roll）、骰子快捷栏与 pick 缓存管理。dsh-muv-engine 的伴生插件。
 - [chen8923/dsh-task-progress](https://github.com/chen8923/dsh-task-progress) — DSH 长任务的实时进度：脚本往该会话自己的进度文件追加 JSON 行，不能自报进度的命令可用 `dsh-progress run -- <cmd>` 包装，Web 界面用悬浮窗与右侧栏 tab 展示，未上报的后台任务也会列成任务行。
@@ -4615,7 +4615,7 @@ dsh plugin --profile web add dshmarket
 - [yijiezhong/dsh-output-setting](https://github.com/yijiezhong/dsh-output-setting) — 自动展开思考与工具卡片，调整代码块字号与行距，并可选择模型输出语言（自动、中文或 English）。
 - [Yinxe/deepseek-harness-plugins#archive/token-meter](https://github.com/Yinxe/deepseek-harness-plugins/tree/main/archive/token-meter) — DSH 额度与用量统计统一视图：多供应商滚动/按量额度（侧边栏卡片 + 供应商运维），外加会话日志 token 聚合（趋势、热力图、按模型拆分）。已归档并冻结在固定版本：作者不再为它适配新版 DSH。
 - [yishan/dsh-burn](https://github.com/yishan/dsh-burn) — 在回复操作栏显示单次 token 费用、会话顶部显示累计消费与 DeepSeek 账号余额，并支持可自定义的峰谷分时模型计价设置。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
-- [ymtao0908-lgtm/dsh-codearts-board](https://github.com/ymtao0908-lgtm/dsh-codearts-board) — DSH 里的华为云 CodeArts（码道）积分看板：余额与每日签到、账号池按余额选号（耗尽自动标 0 换下一个，同一轮重发）、每次请求的用量账本（入/出/缓存命中/思考 token、耗时、TTFT、排队时长）、模型开关、按实测自动校准并在样本不再支撑时自动回落的输入预算闸门、上游报超窗时当场裁小重发一次。只读 HMAC 签名直连 snap-access 网关，不复制任何 CodeArts 业务逻辑；凭据只从环境变量或 $DSH_HOME 下的文件读，不进日志、不进响应、不落盘，界面只有 AK 前 4 位加星号。
+- [ymtao0908-lgtm/dsh-codearts-board](https://github.com/ymtao0908-lgtm/dsh-codearts-board) — DSH 里的华为云 CodeArts（码道）积分看板：余额与每日签到、账号池按余额选号（耗尽自动标 0 换下一个，同一轮重发）、每次请求的用量账本（入/出/缓存命中/思考 token、耗时、TTFT、排队时长）、模型开关、按实测自动校准并在样本不再支撑时自动回落的输入预算闸门、上游报超窗时当场裁小重发一次。只读 HMAC 签名直连 snap-access 网关，不复制任何 CodeArts 业务逻辑；凭据只从环境变量或 $DSH_HOME 下的文件读，不进日志、不进响应、不落盘，界面只有 AK 前 4 位加星号。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [Yochor-Debug/dsh-float](https://github.com/Yochor-Debug/dsh-float) — DSH Web GUI 的 DeepSeek API 余额浮窗：角落胶囊显示余额，点击展开总额、赠金与充值明细，双击立即刷新且每 5 秒轮询一次；宿主侧代理 /user/balance，密钥不下发到浏览器。
 - [yoiizesdev-crypto/DSH-Balance-display](https://github.com/yoiizesdev-crypto/DSH-Balance-display) — 侧边栏底部实时显示 DeepSeek 账户余额徽章：数字滚轮动画、多币种支持、余额趋势图、按 Key 用量统计（含安装前历史回填），并支持 GitHub 版本自动检查。
 - [yokesky/dsh-usage-lens](https://github.com/yokesky/dsh-usage-lens) — DSH Web UI 用量统计面板：信息卡、280 天活跃热力图、按天 Token 趋势与模型用量双环饼图。
@@ -5578,7 +5578,7 @@ dsh plugin --profile web add dshmarket
 - [FishBottle7/opencode2dsh](https://github.com/FishBottle7/opencode2dsh/tree/master/packages/plugin) — 将 OpenCode Zen 免费模型接入 DeepSeek Harness，无需 API Key。
 - [FitBBC/dsh-plugin-tokenmarket](https://github.com/FitBBC/dsh-plugin-tokenmarket) — 将 Token Market 添加为 OpenAI 兼容模型供应商，并提供 DeepSeek V4 Pro、Kimi K3 和 GLM-5.3。
 - [FJCPC-EDU/dsh-magpie-connector](https://github.com/FJCPC-EDU/dsh-magpie-connector) — 把 magpie 网关接到 DeepSeek Harness：模型目录注入、供应商额度、资源库技能、Artifact、MCP 工具与共享记忆。需要 DSH 0.2.3+，全部 HTTP 路由使用宿主原生鉴权。
-- [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) — Adds Flatkey as a model provider, with 11 DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models behind one API key; configuration only, no code.
+- [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) — 将 Flatkey 接入为模型提供商，一个 API Key 即可调用 11 款 DeepSeek、GLM、Kimi、Qwen、MiniMax 与 Gemini 模型；纯配置包，无执行代码。
 - [Fleey/deepseek-harness-acp](https://github.com/Fleey/deepseek-harness-acp) — 把 Codex、Claude Code、Gemini CLI 等外部 ACP（Agent Client Protocol）Agent 注册为 DSH 模型提供方：Agent 的 thought_level 选项映射为推理等级菜单，Agent 声明 promptCapabilities.image 时转发图片，权限请求走 DSH 原生审批框；附带 ACP Agents 设置页，可导入 Zed 的 agent_servers JSON 并发现模型。
 - [Fleey/deepseek-harness-trae](https://github.com/Fleey/deepseek-harness-trae) — 仅凭一个个人访问令牌（PAT）把 Trae 企业版模型接入 DeepSeek Harness，直连 llm_raw_chat，不需要 trae2api 或 traecli 进程；启动时从上游拉取模型目录，并显示个人额度包与企业席位的剩余额度。
 - [fortran2005/dsh-baipiao-shigege](https://github.com/fortran2005/dsh-baipiao-shigege) — 把白嫖渠道模型按倍率分成三条 1M 降级链，另加自定义链；按实测吞吐排序，低于吞吐线或错误率过高的模型不进链，账号到期优先并轮流。需 OpenAI 兼容网关（默认 :8326）。
@@ -8667,7 +8667,7 @@ dsh plugin --profile web add dshmarket
 - [ADkun/dk#package](https://github.com/ADkun/dk/tree/main/package) — 给 DSH 的本地代码索引：把仓库整理成逐文件的卡片，让 agent 用六个 dk_* 工具直接找到该读的文件，不必全文搜索。
 - [adwhispr/dsh-plugin-adwhispr](https://github.com/adwhispr/dsh-plugin-adwhispr) — 通过 mcp-remote 加浏览器 OAuth 登录，把 DeepSeek Harness 接到 AdWhispr 的远程 MCP 服务：竞品广告调研、广告创意克隆，以及 Meta／Google／TikTok 广告的投放与管理。需要 AdWhispr 账号。
 - [AeolusJack/dsh-computer-pro](https://github.com/AeolusJack/dsh-computer-pro) — 为 DeepSeek Harness 0.2.2-rc.5 提供桌面控制、办公文件编辑、本地 OCR、应用启动和独立 Chromium DOM 工具；Windows x64 已测试，macOS 为实验性适配。
-- [Aeroscis/dsh-machine-context](https://github.com/Aeroscis/dsh-machine-context) — DeepSeek Harness 的机器上下文：在侧栏面板登记机器与服务，会话首步只注入机器名与服务名索引，按需通过 machine_context 工具逐字段读取；支持本机与远程 SSH 初始化/更新、全量导出/导入、DSH 实例间局域网加密共享，以及凭据引用/私钥路径/SSH 别名三种不保存明文秘密的登录凭据方式。
+- [Aeroscis/dsh-machine-context](https://github.com/Aeroscis/dsh-machine-context) — DeepSeek Harness 的机器上下文：在侧栏面板登记机器与服务，会话首步只注入机器名与服务名索引，按需通过 machine_context 工具逐字段读取；支持本机与远程 SSH 初始化/更新、全量导出/导入、DSH 实例间局域网加密共享，以及凭据引用/私钥路径/SSH 别名三种不保存明文秘密的登录凭据方式。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [aftres/logideal-verify-dsh](https://github.com/aftres/logideal-verify-dsh) — ?????? LogiDeal Deal Receipt v1 ? Deal Proof v1 JSON ??? DSH ?????????????????
 - [agentearth-ai/agentearth-integrations#agentearth](https://github.com/agentearth-ai/agentearth-integrations/tree/main/dsh/agentearth) — 2800+ 工具一站调用：AI 生图生视频、电商选品分析、社媒内容与舆情、股票金融数据，注册一次全打通。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [agentmail-to/dsh-agentmail](https://github.com/agentmail-to/dsh-agentmail) — 用 AgentMail 给 agent 配一个自己的收件箱：发信、读信、搜索与打标签共十一个工具；收到的邮件按邮件线程分派，每个线程对应一个独立会话；所有外发邮件都要过审批与收件人白名单。
@@ -13568,7 +13568,7 @@ dsh plugin --profile web add dshmarket
 - [jerryjiao/dsh-wewrite](https://github.com/jerryjiao/dsh-wewrite) — 公众号 AI 写作管线：六步成文（选题、大纲、成稿、门禁、渲染、配图）+ 启动 brief 合同、热榜逐条 AI 速览、RRULE 定时推草稿箱、写作台与对话工具（/wewrite 命令与 @ 引用），推送草稿箱前经宿主审批 fail-closed 确认。
 - [Jesse-njx/dsh-routines](https://github.com/Jesse-njx/dsh-routines) — 定时 Agent：按 cron 计划运行 prompt，把摘要送到你已有的地方，内置重叠/漏跑/超时安全策略。
 - [JessenReinhart/dsh-poke-todo](https://github.com/JessenReinhart/dsh-poke-todo) — 把 jcode 的自动催办搬了过来：会话里还有未完成待办时，空闲的 agent 会被推着继续做。
-- [Jessicaisleep/goalnav#dsh](https://github.com/Jessicaisleep/goalnav/tree/main/src/adapters/dsh) — GoalNav 为 DeepSeek Harness 提供目标锚定的 DAG 计划、证据绑定进度、审批与阶段验收（失败沿拓扑倒查）、审查式路线交接，以及可编辑的侧栏拓扑与可点击的大肥鱼桌宠，并注册 10 个 Agent 工具和设置页进度面板。
+- [Jessicaisleep/goalnav#dsh](https://github.com/Jessicaisleep/goalnav/tree/main/src/adapters/dsh) — GoalNav 为 DeepSeek Harness 提供目标锚定的 DAG 计划、证据绑定进度、审批与阶段验收（失败沿拓扑倒查）、审查式路线交接，以及可编辑的侧栏拓扑与可点击的大肥鱼桌宠，并注册 10 个 Agent 工具和设置页进度面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [Jettlin927/dsh-safe-swarm](https://github.com/Jettlin927/dsh-safe-swarm) — 面向多 Worker 并发蜂群的无锁 MVCC/OCC 事务引擎、跨文件 AST/配置契约校验、因果最小局部回滚与战情大盘。
 - [jf143757-max/dsh-tech-companion](https://github.com/jf143757-max/dsh-tech-companion) — 为对话添加上下文指导，以简短方式解释技术误解。
 - [JfanLiu/dsh-orch-mode#dsh-orch-mode](https://github.com/JfanLiu/dsh-orch-mode/tree/main/packages/dsh-orch-mode) — 编排者预设：编排与执行分离（最多 12 名持久执行者）、编排者只读策略门控、事件驱动非阻塞交付、执行者看板与独立私聊，以及 Freehand 式工作集上下文管理。
