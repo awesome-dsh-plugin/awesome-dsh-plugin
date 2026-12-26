@@ -1,0 +1,6 @@
+url: https://github.com/doincyberspace/existing-first
+name: doincyberspace/existing-first
+category: workflow
+description:
+  en: Adds a host-only research workflow that makes DSH first check for existing open-source, no-cost solutions before choosing or building a reusable tool, exposes a read-only DSH market lookup, and reports a short ranked brief in chat without installing or implementing anything.
+  zh: 纯 Host 的调研工作流：在选型或实现可复用工具前，先查现成的开源免费方案，提供只读的 DSH 插件市场查询，随后在对话里给出简短的排序简报；不接管安装，也不自动开始实现。
