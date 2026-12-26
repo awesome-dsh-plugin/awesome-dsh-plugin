@@ -4,4 +4,3 @@ category: skill
 description:
   en: DSH skill that statically audits timeout and retry configuration in Spring Cloud and axios projects, producing source-anchored budget reports and Git diffs with explicit analysis gaps.
   zh: 静态审查 Spring Cloud 与 axios 项目的超时和重试配置，生成带源码证据的预算报告与 Git 差异，并明确未解析项与分析边界。
-tarball: https://github.com/Iwen-source/deadline-debt-auditor/releases/download/v1.2.0/deadline-debt-auditor-1.2.0.tgz
