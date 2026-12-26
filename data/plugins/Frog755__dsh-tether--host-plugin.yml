@@ -1,0 +1,8 @@
+url: https://github.com/Frog755/dsh-tether/tree/main/host-plugin
+name: Frog755/dsh-tether#host-plugin
+category: remote
+description:
+  en: Dedicated TLS mobile bridge and loopback Web pairing console (/tether) for the Tether Android client, supporting SSE chat streaming, tool approvals, workspace files, Git diffs, and remote PTY terminals across LAN, EasyTier, WSS relay, or Cloudflare Tunnel.
+  zh: 面向 Tether 安卓客户端的独立 TLS 手机桥接插件与本机 Web 配对控制台（/tether），支持局域网、EasyTier、WSS 中转与 Cloudflare 隧道下的 SSE 对话、工具审批、文件与 Git Diff 浏览及远程 PTY 终端。
+icon: https://raw.githubusercontent.com/Frog755/dsh-tether/main/app/assets/icon.png
+tarball: https://github.com/Frog755/dsh-tether/releases/download/v0.1.0/dsh-native-bridge-0.1.0.tgz
