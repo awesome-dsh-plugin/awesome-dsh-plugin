@@ -1,0 +1,6 @@
+url: https://github.com/GuangyuZhu04/agent-world
+name: GuangyuZhu04/agent-world
+category: ui
+description:
+  en: Agent World adds a pixel-art office to DSH Web where you can click a desk to inspect a DSH or Codex session’s status, tool activity, reported token usage and manually attached snapshots.
+  zh: Agent World 在 DSH Web 侧边栏加入像素办公室，点击工位即可查看 DSH 或 Codex 会话的状态、工具活动、已报告的 token 用量和手动附加的快照。

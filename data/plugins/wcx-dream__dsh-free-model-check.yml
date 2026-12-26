@@ -1,0 +1,6 @@
+url: https://github.com/wcx-dream/dsh-free-model-check
+name: wcx-dream/dsh-free-model-check
+category: model
+description:
+  en: Adds a floating panel that calls each free and channel model once to check availability, ranks the usable ones, and switches the current session to a clicked model.
+  zh: 在页面右下角添加免费模型检测面板，逐个真实调用免费与渠道模型判断当前是否可用，按强度排行，点模型行可把当前会话切到该模型。

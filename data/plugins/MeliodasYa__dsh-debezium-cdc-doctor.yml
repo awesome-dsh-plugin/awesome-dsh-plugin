@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-debezium-cdc-doctor
+name: MeliodasYa/dsh-debezium-cdc-doctor
+category: dev
+description:
+  en: 'Zero-token Debezium and Kafka Connect CDC auditor flagging plaintext DB credentials in connector JSON, snapshot.mode:''always'' prod dumps, omitted heartbeat.interval.ms WAL bloat, errors.tolerance:''all'' without a DLQ, and unbounded max.batch.size, with a hardened connector config.'
+  zh: '零 Token Debezium / Kafka Connect 变更数据捕获（CDC）审计器：揪出连接器 JSON 明文写数据库密码、snapshot.mode: ''always'' 每次重启全量导库、漏配 heartbeat.interval.ms 致 Postgres WAL 写爆磁盘、errors.tolerance: ''all'' 无死信静默丢行及批大小失控。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-debezium-cdc-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-debezium-cdc-doctor/releases/download/v0.1.0/dsh-debezium-cdc-doctor-0.1.0.tgz

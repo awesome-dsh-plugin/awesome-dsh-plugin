@@ -1,0 +1,7 @@
+url: https://github.com/xsnj-9527/plugins/tree/main/dsh-swarm
+name: xsnj-9527/plugins#dsh-swarm
+category: workflow
+icon: https://raw.githubusercontent.com/xsnj-9527/plugins/main/dsh-swarm/assets/icon-180.png
+description:
+  en: Native multi-agent Swarm plugin built on ctx.subagents with event-driven @mention wakeup, context fork, git worktree/clone isolation, live trace sidebar, and zero-token /swarm-ctl.
+  zh: 基于官方 ctx.subagents 的原生多智能体蜂群协作插件，支持纯事件驱动 @mention 唤醒、上下文 fork、git worktree/clone 隔离、实时思考追踪侧栏与零 token 的 /swarm-ctl。

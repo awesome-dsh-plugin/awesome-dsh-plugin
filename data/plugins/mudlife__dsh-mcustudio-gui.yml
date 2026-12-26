@@ -1,0 +1,7 @@
+url: https://github.com/mudlife/dsh-mcustudio-gui
+name: mudlife/dsh-mcustudio-gui
+category: ui
+icon: https://raw.githubusercontent.com/mudlife/dsh-mcustudio-gui/main/icon-180.png
+description:
+  en: 'McuStudio workbench for DeepSeek Harness: a sidebar panel showing a .mcustudio project''s peripheral tree, pin matrix and clock tree, with generate and build entry points. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 里提供 McuStudio 工作台：侧边栏面板展示 .mcustudio 工程的外设树、引脚矩阵与时钟树，并提供生成、编译入口。注：注册了未接入 DSH 路由准入的 HTTP 路由。

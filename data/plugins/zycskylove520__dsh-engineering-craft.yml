@@ -1,6 +1,0 @@
-url: https://github.com/zycskylove520/dsh-engineering-craft
-name: zycskylove520/dsh-engineering-craft
-category: workflow
-description:
-  en: 'Drives AI through a two-tier Front Desk and Controller workflow over six execution roles, with controller-held stage gates and recorded decision basis, sole-writer project memory, binary gate-compliance checks, and an embedded self-contained DSH skill; project memory persists locally or on remote servers over SSH/ADB. Note: registers HTTP routes without DSH route admission.'
-  zh: 以前台→主控→六执行岗的两层流程驱动工程开发：主控代行阶段门拍板并落盘依据、作为唯一记忆写者并做收尾门合规判定，内置自包含 DSH 专用 skill；工程记忆支持本机与远端服务器（SSH/ADB）。注：注册了未接入 DSH 路由准入的 HTTP 路由。

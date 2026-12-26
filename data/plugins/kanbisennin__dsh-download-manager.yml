@@ -1,0 +1,6 @@
+url: https://github.com/kanbisennin/dsh-download-manager
+name: kanbisennin/dsh-download-manager
+category: tools
+description:
+  en: 'Adds the download_manager tool and a sidebar Downloads panel for background HTTP(S) downloads in DeepSeek Harness: live progress, speed and ETA; downloads it starts support pause, HTTP Range resume and cancel, while matching DSH background jobs are auto-detected and can be viewed or cancelled.'
+  zh: '为 DeepSeek Harness 增加 download_manager 工具和侧栏「下载」面板：后台 HTTP(S) 下载实时显示进度、速度和剩余时间；它启动的下载支持暂停、HTTP Range 断点续传和取消，匹配的 DSH 后台下载任务会被自动识别并可查看或取消。'

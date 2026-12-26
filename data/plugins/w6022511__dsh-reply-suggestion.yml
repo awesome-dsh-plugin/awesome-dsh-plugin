@@ -3,5 +3,6 @@ name: w6022511/dsh-reply-suggestion
 category: ui
 description:
   en: 'Shows a model-generated next reply as the composer placeholder after each assistant turn in DeepSeek Harness; press Tab to fill an editable draft without auto-sending. Note: registers HTTP routes without DSH route admission.'
-  zh: 助手回复完成后，在 DeepSeek Harness 输入框以占位提示展示模型生成的下一句推荐回复；按 Tab 填入可编辑草稿，不会自动发送。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  zh: 助手回复完成后，在 DeepSeek Harness 输入框以占位提示展示模型生成的下一句推荐回复；按 Tab 填入可编辑草稿，不会自动发送。也可称作「回复推荐」或「回复建议」：模型结合上下文给出下一句候选回复。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/w6022511/dsh-reply-suggestion/main/assets/icon-180.png
+tarball: https://github.com/w6022511/dsh-reply-suggestion/releases/download/v0.3.0/dsh-reply-suggestion-0.3.0.tgz

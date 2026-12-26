@@ -1,0 +1,6 @@
+url: https://github.com/yangstarkone/dsh-plugin-project-log
+name: yangstarkone/dsh-plugin-project-log
+category: memory
+description:
+  en: 'Packages the PROJECT_LOG.md project-memory convention for DSH: injects the log rules into the system prompt and provides a project_log tool to initialize, check, and archive Markdown logs into topic files.'
+  zh: '把 PROJECT_LOG.md 项目记忆约定打包为 DSH 插件：向系统提示注入日志规则，并提供一个 project_log 工具，用于初始化、检查项目日志以及按主题归档为 Markdown 文件。'
