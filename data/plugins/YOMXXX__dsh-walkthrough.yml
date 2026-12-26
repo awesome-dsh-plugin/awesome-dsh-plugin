@@ -1,0 +1,6 @@
+url: https://github.com/YOMXXX/dsh-walkthrough
+name: YOMXXX/dsh-walkthrough
+category: workflow
+description:
+  en: 'Acceptance walkthroughs for DeepSeek Harness: walk_plan declares acceptance items with deterministic checks, the host folds tool evidence with zero LLM, walk_render writes a self-contained HTML receipt per version, and the native sidebar tab sends review notes back to the agent.'
+  zh: '给 DSH 的交付走查：walk_plan 立验收项与确定性检查，宿主零模型折叠工具证据，walk_render 生成按版本存档的自包含 HTML 走查页，原生侧栏标签页把审阅批注一步退回给 Agent。'
