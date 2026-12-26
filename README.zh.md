@@ -6633,7 +6633,7 @@ dsh plugin --profile web add dshmarket
 - [czr-chu/dsh-session-kit](https://github.com/czr-chu/dsh-session-kit) — DSH 会话管理：全量/精简/压缩导出，工作区打包备份与整体归档/恢复，回收站恢复误删会话，迁移到已有/新建工作区，把会话压缩为更小的新 id 副本，检查附件引用是否可解析，以及不移动文件地归档/恢复整个工作区。
 - [d-mails/dsh-chat-export](https://github.com/d-mails/dsh-chat-export) — 把 DSH 会话导出为 Markdown、HTML 或 PDF，dsh-ui 组件按文档元素排版，PDF 带封面与页码，内嵌图片附件，并默认脱敏敏感信息。
 - [d0ublecl1ck/dsh-session-radar](https://github.com/d0ublecl1ck/dsh-session-radar) — DSH Web 侧边栏的未读、待办与状态读数中枢：铃铛按顺序定位未读会话，快捷键依次走到正在等你输入的会话，⌘⇧, / ⌘⇧. 在访问过的对话之间前后切换；另有总览把未读与待决策会话分两区铺开；底部一行六项会话状态读数，每个图标都能点，点了跳到下一个同类会话；账本落在 host 半边，重启也不丢——未读会话重启后仍然显示行内绿色小标，启动时还会把上次被切断的会话列成清单，一键重发续跑消息。
-- [d17962369-ctrl/dsh-redo-ledger](https://github.com/d17962369-ctrl/dsh-redo-ledger) — 为 DeepSeek Harness 会话记录阶段验收要求、被否尝试的反馈与显式重做提示；可把已验收旧阶段按较早废案压缩为对齐归档并原样重申约束，支持按需只读回查原文以及从压缩前 fork 恢复分支。
+- [d17962369-ctrl/dsh-redo-ledger](https://github.com/d17962369-ctrl/dsh-redo-ledger) — 给 DeepSeek Harness 自动记一本「重做台账」：记录每个阶段要做成什么样、哪些方案被你打回以及你的反馈；你要求重做时，它会提醒模型别再用被否掉的做法。旧阶段可以压成更短的摘要，需要原话时还能回查原始对话；方案地图能看到每一版方案是怎么一步步改到最终版的。装好后自动启用。
 - [d3vmeh/dsh-context-budget](https://github.com/d3vmeh/dsh-context-budget) — 根据实测 prefill 速度与硬性上限将本地模型上下文控制在 GPU 流畅处理的范围内，超限前及时告警或提前压缩。
 - [Da0Mine/dsh-talk-map](https://github.com/Da0Mine/dsh-talk-map) — 会话地图：每个对话都是白板上的一张卡片——工作区是会自动折叠溢出的框，点开是抽屉；卡片位置摆好就不会被打乱；卡片之间的连线承载上下文（拉一条就能带摘要分叉），每张卡还有运行中 / 等你回复 / 待查看 / 已中断的状态灯。
 - [dafeiyu-dev-coder/dsh-auto-archive-cleaner](https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner) — 定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。面板 HTTP 路由已接入宿主的 connection 准入校验（connection.requestRejection），宿主没有该服务时只放行回环地址。
