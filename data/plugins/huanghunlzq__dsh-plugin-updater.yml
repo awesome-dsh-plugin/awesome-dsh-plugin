@@ -1,0 +1,7 @@
+url: https://github.com/huanghunlzq/dsh-plugin-updater
+name: huanghunlzq/dsh-plugin-updater
+category: market
+description:
+  en: 'Native dsh-go plugin updater panel: scans installed plugins, checks multiple fast npm mirrors against your current model, and updates with one tap.'
+  zh: 'dsh-go 原生插件更新面板：扫描已安装插件，对比多个高速 npm 镜像找出最新版，一键更新。'
+tarball: https://github.com/huanghunlzq/dsh-plugin-updater/releases/download/v1.0.0/local-plugin-updater-1.0.0.tgz
