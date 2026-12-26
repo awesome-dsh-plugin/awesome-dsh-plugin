@@ -2,6 +2,6 @@ url: https://github.com/qformat/dsh-tela-h3-director
 name: qformat/dsh-tela-h3-director
 category: workflow
 description:
-  en: H3 Director (一条过 · H3 导演台) is a local AI short-drama studio for DeepSeek Harness. It writes scripts and storyboards, generates images, music and video with Tela and MiniMax H3 on the local GPU, manages generated results, and assembles the final cut.
-  zh: 一条过 · H3 导演台（H3 Director）是 DeepSeek Harness 的本地 AI 短剧导演台。支持用对话完成剧本、分镜与角色音色库，在本机生成图片、音乐和视频（Tela × MiniMax H3），管理最近作品，并合成成片。
+  en: H3 Director (一条过 · H3 导演台) is a local AI short-drama studio for DeepSeek Harness. It writes scripts and storyboards, generates images, music and video with Tela and MiniMax H3 on the local GPU, keeps recent results on-device, and assembles the final cut.
+  zh: 一条过 · H3 导演台（H3 Director）是 DeepSeek Harness 的本地 AI 短剧导演台。支持用对话完成剧本、分镜与角色音色库，在本机生成图片、音乐和视频（Tela × MiniMax H3），最近作品保存在本机，并可合成成片。
 icon: https://raw.githubusercontent.com/qformat/dsh-tela-h3-director/main/assets/icon-180.png
