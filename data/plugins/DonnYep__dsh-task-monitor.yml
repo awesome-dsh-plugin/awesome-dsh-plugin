@@ -1,0 +1,6 @@
+url: https://github.com/DonnYep/dsh-task-monitor
+name: DonnYep/dsh-task-monitor
+category: ui
+description:
+  en: Adds a resizable task monitor to the DSH right sidebar that lists running sessions by workspace and opens the selected session.
+  zh: 在 DSH 右侧栏增加可缩放的实时任务监视区，按工作区分组列出正在执行的会话，并可点击跳转到对应会话。
