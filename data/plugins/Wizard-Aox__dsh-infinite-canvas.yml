@@ -1,0 +1,6 @@
+url: https://github.com/Wizard-Aox/dsh-infinite-canvas
+name: Wizard-Aox/dsh-infinite-canvas
+category: vision
+description:
+  en: 'Community-modified, canvas-first fork of dsh-imagegen for DeepSeek Harness: infinite canvas with node-based AI image generation, nested image management, channel and model settings, and nine canvas_* Agent tools.'
+  zh: 'dsh-imagegen 的社区魔改分支：以无限画布为核心的 DeepSeek Harness 图像创作工作台，支持节点式 AI 图像生成、嵌套图片管理、渠道与模型配置，以及 9 个 canvas_* Agent 工具。'
