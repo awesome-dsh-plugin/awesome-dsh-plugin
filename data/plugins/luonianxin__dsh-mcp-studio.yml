@@ -2,7 +2,7 @@ url: https://github.com/luonianxin/dsh-mcp-studio
 name: luonianxin/dsh-mcp-studio
 category: tools
 description:
-  en: 'Manage MCP connections, inspect and debug tools, browse resources, set per-tool Agent permissions, and view native MCP sources in DSH Settings.'
-  zh: '在 DSH 设置中管理 MCP 连接、查看与调试工具、浏览资源、配置逐工具 Agent 权限，并只读浏览原生 MCP 来源。'
+  en: 'Manage MCP connections, batch-select Agent tool permissions, view read-only tool schemas, debug tools, browse resources, and edit or toggle native MCP sources in DSH Settings.'
+  zh: '在 DSH 设置中管理 MCP 连接、批量选择 Agent 工具授权、只读查看工具 Schema、调试工具与浏览资源，并编辑或启停原生 MCP 来源。'
 icon: https://raw.githubusercontent.com/luonianxin/dsh-mcp-studio/main/assets/icon-180.png
-tarball: https://github.com/luonianxin/dsh-mcp-studio/releases/download/v0.2.5/local-dsh-mcp-studio-0.2.5.tgz
+tarball: https://github.com/luonianxin/dsh-mcp-studio/releases/download/v0.2.8/local-dsh-mcp-studio-0.2.8.tgz

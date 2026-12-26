@@ -1,5 +1,5 @@
-url: https://github.com/chameleonn4/lab-study
-name: chameleonn4/lab-study
+url: https://github.com/IIN-EC-Lab-of-BUPT/lab-study
+name: IIN-EC-Lab-of-BUPT/lab-study
 category: tools
 description:
   en: 'Helps you understand a codebase, including code an AI wrote for you: a study skill asks for your own explanation first, teaches from the code, then gives a Feynman-style check at one of three levels (what it is, how it works, why it is designed that way) with up to two hints. A local MCP server keeps a mastery ledger across sessions, flags concepts for review when their code changes, and suggests a reading route. Four questioning styles include a pressure interviewer. Requires uv; symbol-level parsing covers Python only, other languages are handled by line.'

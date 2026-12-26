@@ -1,0 +1,6 @@
+url: https://github.com/zhishi7u7/dsh-session-status-title
+name: zhishi7u7/dsh-session-status-title
+category: session
+description:
+  en: 'Gives every DSH session a title that keeps updating: the title is regenerated from the whole conversation, not only the first message, and is rendered as a type emoji plus the content (💻, 🔍, 📝, 🔬, 💬, ⚙️), where the emoji comes from an editable name-to-emoji table so the model never picks the emoji itself. Settings control the switch, the table, the title length and when a title is recalculated; titles can be locked by keyword, scoped to a workspace, and a session can be renamed by hand. Since 0.8.0 the plugin passes the other titles already in use in the same workspace to the model and falls back deterministically when a title still repeats (（2）, （3） for regular sessions, （分支） for branched ones), keeping the suffix inside the width budget. Note: registers HTTP routes without DSH route admission.'
+  zh: 让每条 DSH 会话的标题随整段对话持续更新：标题按整段对话重新生成，而不是只看第一条消息；形式为「类型表情 + 内容」（💻 🔍 📝 🔬 💬 ⚙️），表情取自可编辑的「名称:表情」词表，模型只挑名称、表情由插件拼，模型不会写错表情。设置页可调开关、词表、标题长度与重算时机，支持关键词锁定标题、按工作区限定范围、手动重命名。0.8.0 起命名请求会带上同工作区已在使用的其他标题，重复时确定性兜底追加「（2）」「（3）」「（分支）」，后缀计入宽度预算，不会超长。注：注册了未接入 DSH 路由准入的 HTTP 路由。
