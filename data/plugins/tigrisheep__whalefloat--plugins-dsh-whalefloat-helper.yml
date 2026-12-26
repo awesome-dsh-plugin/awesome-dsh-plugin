@@ -1,0 +1,7 @@
+url: https://github.com/tigrisheep/whalefloat/tree/main/plugins/dsh-whalefloat-helper
+name: tigrisheep/whalefloat#dsh-whalefloat-helper
+category: ui
+description:
+  en: DSH-side helper for WhaleFloat, the desktop whale companion that watches your DeepSeek balance, relays waiting prompts, per-turn cost and background-task notifications over files in ~/.dsh, starts new conversations from its floating input box on the macOS menu bar or Windows tray, and offers a one-click install of the WhaleFloat app on macOS.
+  zh: 鲸鱼浮窗 WhaleFloat 的 DSH 侧中介：桌面小鲸鱼盯着 DeepSeek 余额，经 ~/.dsh 下的文件接收等待提示、每轮消耗、后台任务通知，并从 macOS 菜单栏或 Windows 托盘的胶囊悬浮输入框发起新对话；macOS 上还在插件详情页提供一键安装 WhaleFloat.app。
+icon: https://raw.githubusercontent.com/tigrisheep/whalefloat/main/docs/images/icon.png
