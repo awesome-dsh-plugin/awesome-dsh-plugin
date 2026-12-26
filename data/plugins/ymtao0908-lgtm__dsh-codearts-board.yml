@@ -1,0 +1,6 @@
+url: https://github.com/ymtao0908-lgtm/dsh-codearts-board
+name: ymtao0908-lgtm/dsh-codearts-board
+category: usage
+description:
+  en: 'Board for Huawei Cloud CodeArts credits inside DSH: balance and daily check-in, an account pool that switches to the next account when one runs dry, a per-request usage ledger (input, output, cache-hit and thinking tokens, latency, TTFT, queue time), a model toggle store, an input-budget gate that trims history by an estimate factor calibrated against measurements, and one in-place resend when the upstream reports an over-limit input. Signing is read-only HMAC straight to the snap-access gateway; credentials come from environment variables or files under $DSH_HOME and never reach logs, responses or any written artifact, and the UI shows only the first four characters of an access key.'
+  zh: 'DSH 里的华为云 CodeArts（码道）积分看板：余额与每日签到、账号池按余额选号（耗尽自动标 0 换下一个，同一轮重发）、每次请求的用量账本（入/出/缓存命中/思考 token、耗时、TTFT、排队时长）、模型开关、按实测自动校准并在样本不再支撑时自动回落的输入预算闸门、上游报超窗时当场裁小重发一次。只读 HMAC 签名直连 snap-access 网关，不复制任何 CodeArts 业务逻辑；凭据只从环境变量或 $DSH_HOME 下的文件读，不进日志、不进响应、不落盘，界面只有 AK 前 4 位加星号。'
