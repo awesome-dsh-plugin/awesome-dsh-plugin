@@ -1,0 +1,6 @@
+url: https://github.com/hddlt/dsh-restart-widget
+name: hddlt/dsh-restart-widget
+category: ui
+description:
+  en: 'Adds a restart_dsh model tool, a global countdown card and a separate PowerShell watcher that quits and relaunches the DSH desktop app; the tool returns busy without scheduling while another session, queued message, armed reminder or background job is active.'
+  zh: '给 DSH 桌面端加一个 restart_dsh 模型工具、全局倒计时卡片和独立的 PowerShell 重启 watcher：调用时先判空闲，有别的会话、排队消息、定时提醒或后台任务在忙就返回 busy 不排程；空闲时倒计时结束后退出并重新拉起，卡片可取消。'
