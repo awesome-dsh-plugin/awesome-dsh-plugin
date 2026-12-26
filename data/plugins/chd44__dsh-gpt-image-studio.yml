@@ -1,0 +1,8 @@
+url: https://github.com/chd44/dsh-gpt-image-studio
+name: chd44/dsh-gpt-image-studio
+category: vision
+icon: https://raw.githubusercontent.com/chd44/dsh-gpt-image-studio/main/assets/icon-180.png
+tarball: https://github.com/chd44/dsh-gpt-image-studio/releases/download/v0.1.0-beta.4/dsh-gpt-image-studio-0.1.0-beta.4.tgz
+description:
+  en: Generate and edit images with GPT Image 2.6 in DSH chat or the sidebar, with masked edits and a local gallery. Requires your own OpenAI API key and incurs usage charges.
+  zh: 在 DSH 对话或侧栏使用 GPT Image 2.6 生图和编辑，支持局部蒙版与本地图库，需自备 OpenAI API Key，按用量计费。
