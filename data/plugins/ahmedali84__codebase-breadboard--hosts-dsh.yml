@@ -1,0 +1,7 @@
+url: https://github.com/ahmedali84/codebase-breadboard/tree/main/hosts/dsh
+name: ahmedali84/codebase-breadboard#dsh
+category: dev
+description:
+  en: Visualizes workspace codebases in the right sidebar as vertical folder rails, file and symbol pins, on-demand dependency wires, Git diff overlays, and Leiden or agent-authored communities powered by codebase-memory-mcp.
+  zh: 在右侧边栏基于 codebase-memory-mcp 以纵向目录轨道、文件与符号引脚、按需依赖连线、Git Diff 叠加及 Leiden/Agent 自定义社区可视化代码库。
+icon: https://raw.githubusercontent.com/ahmedali84/codebase-breadboard/media/icon-180.png
