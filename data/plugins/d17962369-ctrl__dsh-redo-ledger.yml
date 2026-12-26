@@ -2,5 +2,5 @@ url: https://github.com/d17962369-ctrl/dsh-redo-ledger
 name: d17962369-ctrl/dsh-redo-ledger
 category: session
 description:
-  en: Adds a default-on redo ledger to DeepSeek Harness sessions that records per-stage acceptance criteria, rejected attempts and feedback, and explicit redo prompts; it compacts accepted stages into alignment archives, recalls original log excerpts, restores pre-compaction forks, and renders plans as a trajectory-numbered map with step details.
-  zh: 为 DeepSeek Harness 会话默认开启重做台账：记录每阶段的验收项、被否尝试及反馈，把显式重做请求转为后续重做，把已验收阶段压缩为对齐归档，按需回查原文日志、从压缩前 fork 恢复，并在方案地图中按轨迹编号展示各阶段方案和详情。
+  en: Keeps a simple "redo ledger" for DeepSeek Harness. It records what each stage needs to achieve, which plans you rejected and what feedback you gave, and reminds the model of that feedback when you ask for a redo. Old stages can be shortened while the original text stays searchable, and a plan map shows how each version led to the final one. On by default.
+  zh: 给 DeepSeek Harness 自动记一本「重做台账」：记录每个阶段要做成什么样、哪些方案被你打回以及你的反馈；你要求重做时，它会提醒模型别再用被否掉的做法。旧阶段可以压成更短的摘要，需要原话时还能回查原始对话；方案地图能看到每一版方案是怎么一步步改到最终版的。装好后自动启用。
