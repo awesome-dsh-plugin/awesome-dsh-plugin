@@ -2,7 +2,7 @@ url: https://github.com/mlongm/dsh-sysmon-widget/tree/main/plugins/dsh-sysmon-wi
 name: mlongm/dsh-sysmon-widget#dsh-sysmon-widget
 category: tools
 description:
-  en: Native Windows system monitor overlay for DeepSeek Harness showing CPU and GPU temperatures and usage, memory usage, 60-second hover history charts, and optional CPU sensor authorization.
-  zh: 面向 DeepSeek Harness 的 Windows 原生系统监视器悬浮窗，显示 CPU 与显卡温度及占用率、内存占用率，支持悬停查看最近 60 秒历史曲线与可选的 CPU 温度传感器授权。
+  en: Native Windows system monitor overlay for DeepSeek Harness showing CPU and GPU temperatures and usage, memory, current-session token throughput, DeepSeek account balance, and all-session background task progress.
+  zh: 面向 DeepSeek Harness 的 Windows 原生系统监视器悬浮窗，显示 CPU 与显卡温度及占用率、内存占用率、当前会话 Token 吞吐量、DeepSeek 账户余额，以及全部会话的后台任务数，悬停可查看吞吐曲线、余额明细和每个任务的当前进度。
 icon: https://raw.githubusercontent.com/mlongm/dsh-sysmon-widget/main/docs/icon-180.png
-tarball: https://github.com/mlongm/dsh-sysmon-widget/releases/download/v2.0.1/dsh-sysmon-widget-2.0.1.tgz
+tarball: https://github.com/mlongm/dsh-sysmon-widget/releases/download/v2.1.0/dsh-sysmon-widget-2.1.0.tgz
