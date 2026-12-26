@@ -1,0 +1,7 @@
+url: https://github.com/burnfallon-design/dsh-muse-sidechat
+name: burnfallon-design/dsh-muse-sidechat
+category: ui
+description:
+  en: 'Adds a global side-chat drawer and right-sidebar tabs for side conversations with separate history: start blank or fork the current conversation, with search, pin, rename and archive.'
+  zh: '增加全局旁聊抽屉和右侧边栏旁聊标签：旁聊保留独立历史，可新建空白旁聊或从当前对话分叉，并支持搜索、置顶、重命名和归档。'
+icon: https://raw.githubusercontent.com/burnfallon-design/dsh-muse-sidechat/main/assets/icon-180.png
