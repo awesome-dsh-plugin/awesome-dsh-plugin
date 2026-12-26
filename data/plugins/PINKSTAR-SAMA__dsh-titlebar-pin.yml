@@ -1,0 +1,6 @@
+url: https://github.com/PINKSTAR-SAMA/dsh-titlebar-pin
+name: PINKSTAR-SAMA/dsh-titlebar-pin
+category: ui
+description:
+  en: 'Adds a pin button beside the Windows title-bar controls to keep the DSH main window on top; the pin fills white while pinned.'
+  zh: '在 Windows 标题栏窗口按钮旁添加图钉，用于让 DSH 主窗口保持置顶；置顶时图钉填充为白色。'
