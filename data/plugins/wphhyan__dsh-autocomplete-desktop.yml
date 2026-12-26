@@ -1,0 +1,7 @@
+url: https://github.com/wphhyan/dsh-autocomplete-desktop
+name: wphhyan/dsh-autocomplete-desktop
+category: ui
+description:
+  en: 'Predicts your next message in the DSH composer as gray ghost text after a reply; Tab fills an editable draft and Esc dismisses it.'
+  zh: '在 DSH 输入框里用一行灰字预测你的下一句；Tab 填入可编辑草稿，Esc 忽略。'
+icon: https://raw.githubusercontent.com/wphhyan/dsh-autocomplete-desktop/main/assets/icon-180.png
