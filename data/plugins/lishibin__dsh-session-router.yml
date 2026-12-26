@@ -1,0 +1,7 @@
+url: https://github.com/lishibin/dsh-session-router
+name: lishibin/dsh-session-router
+category: session
+description:
+  en: Routes tasks from one DSH Web conversation to native project sessions and previews multiple tasks for confirmation before resuming them.
+  zh: 在一个 DSH Web 对话框中把任务发到原生项目会话，继续多个任务前先预览确认。
+icon: https://raw.githubusercontent.com/lishibin/dsh-session-router/main/.github/images/one-chat.png
