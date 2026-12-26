@@ -3,5 +3,5 @@ name: skillpie/dsh-plugins#dsh-tokenbank-provider
 category: model
 icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-tokenbank-provider/assets/icon-180.png
 description:
-  en: 'DSH free shared models, SKILL creation & monetization, and a coupon assistant — install SkillPie''s TokenBank, SKILL marketplace, and WeCoup in one click. Note: registers HTTP routes without DSH route admission.'
-  zh: 'DSH免费共享模型、SKILL创作变现、查券助手，SkillPie 旗下TokenBank、技能市场、微小券一键装机。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
+  en: 'DSH free models, SKILL creation & monetization, and a coupon assistant — install SkillPie''s TokenBank, SKILL marketplace, and WeCoup in one click. Note: registers HTTP routes without DSH route admission.'
+  zh: 'DSH免费模型、SKILL创作变现、查券助手，SkillPie 旗下TokenBank、技能市场、微小券一键装机。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
