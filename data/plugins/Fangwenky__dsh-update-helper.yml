@@ -1,0 +1,7 @@
+url: https://github.com/Fangwenky/dsh-update-helper
+name: Fangwenky/dsh-update-helper
+category: dev
+tarball: https://github.com/Fangwenky/dsh-update-helper/releases/download/v0.1.0/dsh-update-helper-0.1.0.tgz
+description:
+  en: Pre-upgrade 4-tier compatibility check, static breaking-API scanner, co-update quarantine orchestrator, and offline rollback CLI for DeepSeek Harness Desktop and Web.
+  zh: DeepSeek Harness 升级前 4 级兼容性体检、静态破坏性 API 扫描、安全隔离协同升级与局外快照回滚助手，原生适配 Desktop 与 Web 双端。
