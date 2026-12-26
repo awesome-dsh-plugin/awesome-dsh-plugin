@@ -27,3 +27,15 @@ test('the classic root listing keeps its scoped npm package after main becomes D
 test('the independent Dot MCP subpackage resolves its own unscoped npm identity', () => {
   assert.equal(publishedNpmName('Tests4gptplay/dsh-dots/tree/main/packages/dsh-dot-mcp', 'dsh-dot-mcp'), 'dsh-dot-mcp')
 })
+
+test('the legacy K-Line row retains its old npm identity after the repository rename', () => {
+  assert.equal(publishedNpmName('FTShare-Lab/dsh_kline', 'superkline'), '@ftshare-lab/dsh-kline')
+  assert.equal(publishedNpmName('ftshare-lab/dsh_kline', '@ftshare-lab/dsh-kline'), '@ftshare-lab/dsh-kline')
+})
+
+test('the new K-Line listing and unrelated repositories keep their declared identities', () => {
+  assert.equal(publishedNpmName('FtShare-Lab/SuperKLine', 'superkline'), 'superkline')
+  assert.equal(publishedNpmName('other/dsh_kline', 'superkline'), 'superkline')
+  assert.equal(publishedNpmName('FTShare-Lab/dsh_kline/tree/main/packages/other', 'superkline'), 'superkline')
+  assert.equal(publishedNpmName('FTShare-Lab/dsh_kline', 'future-unrelated-name'), 'future-unrelated-name')
+})
