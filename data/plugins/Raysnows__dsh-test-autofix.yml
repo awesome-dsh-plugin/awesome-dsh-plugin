@@ -1,5 +1,5 @@
-url: https://github.com/1250589385/dsh-test-autofix
-name: 1250589385/dsh-test-autofix
+url: https://github.com/Raysnows/dsh-test-autofix
+name: Raysnows/dsh-test-autofix
 category: dev
 description:
   en: 'A run_tests tool that turns a failing test run into precise context instead of a raw dump. It detects the runner (pytest, jest, vitest, cargo, go, npm), extracts the file, line and assertion of each failure, and stops the loop when failures with an identical signature repeat. Output is decoded so Windows-encoded and non-Latin assertion text stays readable.'

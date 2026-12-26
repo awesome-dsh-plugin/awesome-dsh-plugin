@@ -1,5 +1,5 @@
-url: https://github.com/1250589385/dsh-vendor-quick-switch
-name: 1250589385/dsh-vendor-quick-switch
+url: https://github.com/Raysnows/dsh-vendor-quick-switch
+name: Raysnows/dsh-vendor-quick-switch
 category: ui
 description:
   en: 'A vendor index beside the shipped model menu: click a vendor to jump to its models, with optional remaining-credit badges. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'

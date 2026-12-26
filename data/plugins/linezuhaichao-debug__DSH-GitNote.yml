@@ -1,0 +1,7 @@
+url: https://github.com/linezuhaichao-debug/DSH-GitNote
+name: linezuhaichao-debug/DSH-GitNote
+category: docs
+description:
+  en: Local Markdown notes workspace for DeepSeek Harness with type filters, rich reading, source editing, and automatic Git/GitHub sync.
+  zh: DeepSeek Harness 的本地 Markdown 笔记工作台，支持类型筛选、富文本阅读、源码编辑和自动 Git/GitHub 同步。
+icon: https://raw.githubusercontent.com/linezuhaichao-debug/DSH-GitNote/main/assets/icon.png

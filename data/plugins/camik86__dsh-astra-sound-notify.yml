@@ -1,5 +1,5 @@
-url: https://github.com/camik86/dsh-sound-notify
-name: camik86/dsh-sound-notify
+url: https://github.com/camik86/dsh-astra-sound-notify
+name: camik86/dsh-astra-sound-notify
 category: notify
 description:
   en: Plays a short chime on the Host machine when a DeepSeek Harness agent finishes a turn, with a subagent sound switch and configurable sound source.

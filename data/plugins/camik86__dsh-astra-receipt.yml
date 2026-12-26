@@ -1,5 +1,5 @@
-url: https://github.com/camik86/dsh-receipt
-name: camik86/dsh-receipt
+url: https://github.com/camik86/dsh-astra-receipt
+name: camik86/dsh-astra-receipt
 category: usage
 description:
   en: 'Displays an in-session receipt for DeepSeek Harness that totals token usage by model and subagent and estimates costs from configurable local rates. Note: registers HTTP routes without DSH route admission.'

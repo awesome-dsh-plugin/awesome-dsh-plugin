@@ -1,5 +1,5 @@
-url: https://github.com/1250589385/dsh-stall-guard
-name: 1250589385/dsh-stall-guard
+url: https://github.com/Raysnows/dsh-stall-guard
+name: Raysnows/dsh-stall-guard
 category: dev
 description:
   en: 'Watches download commands (git clone, package-manager installs, curl) and, when one overruns its budget, aborts it and writes a switch-source advisory into the tool result, so the agent retries from another mirror instead of waiting on a dead one. Timeouts are set per kind of work, and acting versus only reporting is switched per scene. A supervisor indicator reacts while something is stalled.'
