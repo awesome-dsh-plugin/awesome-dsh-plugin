@@ -1,0 +1,7 @@
+url: https://github.com/xx529/dsh-commander/tree/master/packages/dsh-commander
+name: xx529/dsh-commander#dsh-commander
+category: workflow
+tarball: https://github.com/xx529/dsh-commander/releases/download/v0.5.18/dsh-commander-0.5.18-release.tgz
+description:
+  en: 'Commander for DeepSeek Harness: a floating panel turns a request into a task, dispatches it to a chosen workspace session after confirmation, tracks its rounds, dependencies and reports on a five-column board, and collects the work session''s output for acceptance. Adds commander_* task and workspace tools; every dispatch is confirmed by the user by default. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的指挥官插件：用悬浮球/面板把一句需求变成任务，经确认后派发到选定的工作区会话，在五列看板上跟踪轮次、依赖与报告，并接收工作会话的产出用于验收。提供 commander_* 任务与工作区工具；默认每次派发都需人工确认。注：注册了未接入 DSH 路由准入的 HTTP 路由。
