@@ -1,5 +1,5 @@
-url: https://github.com/1250589385/dsh-quick-send
-name: 1250589385/dsh-quick-send
+url: https://github.com/Raysnows/dsh-quick-send
+name: Raysnows/dsh-quick-send
 category: ui
 description:
   en: 'Shortcut buttons in the composer row that send preset text into the current conversation in one click. Button label, size, opacity, shape and payload are editable in place, and the whole group moves left or right of the context meter by right-click dragging, persisted in localStorage. The group takes only the width it needs, so the context meter and the usage area stay clickable.'
