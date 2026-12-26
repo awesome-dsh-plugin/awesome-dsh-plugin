@@ -1,0 +1,7 @@
+url: https://github.com/3shisan3/dsh-agy-sessions
+name: 3shisan3/dsh-agy-sessions
+category: tools
+description:
+  en: Start and resume named Antigravity CLI conversations from DSH using a signed-in local CLI.
+  zh: 在 DSH 中通过本机已登录的 Antigravity CLI 创建命名会话并继续追问。
+tarball: https://github.com/3shisan3/dsh-agy-sessions/releases/download/v0.1.0/dsh-agy-sessions-0.1.0.tgz
