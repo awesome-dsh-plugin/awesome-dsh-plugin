@@ -1,0 +1,6 @@
+url: https://github.com/macnversion/dsh-drawnix
+name: macnversion/dsh-drawnix
+category: ui
+description:
+  en: 'Embeds the Drawnix whiteboard (unmodified, MIT) in a DSH right-sidebar tab with workspace autosave under .dsh/drawnix and a drawnix_board agent tool that reads and writes boards, including from Markdown and Mermaid.'
+  zh: '在 DSH 右侧栏嵌入原版 Drawnix 白板（MIT，未修改），自动保存到工作区 .dsh/drawnix，并提供 drawnix_board 工具供智能体读写白板，支持从 Markdown 和 Mermaid 生成。'
