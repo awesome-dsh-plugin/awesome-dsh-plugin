@@ -1,0 +1,6 @@
+url: https://github.com/rgdsgz/eda-gateway
+name: rgdsgz/eda-gateway
+category: tools
+description:
+  en: 'Windows plugin for JLCEDA/EasyEDA Pro via the local Run API Gateway: registers 13 EDA MCP tools and a DSH skill for projects, schematics and PCBs, auto-discovers or starts the bundled gateway, and adds an eda_gateway_status connection diagnostic. Requires the Run API Gateway extension enabled in JLCEDA Pro.'
+  zh: 'Windows 下通过本地 Run API Gateway 操作嘉立创EDA（EasyEDA Pro）的 DSH 插件：注册 13 个 EDA MCP 工具和 easyeda-gateway 技能，可处理工程、原理图和 PCB；自动发现或按需启动内置网关，并提供 eda_gateway_status 连接诊断。需在嘉立创EDA专业版中启用 Run API Gateway 扩展。'
