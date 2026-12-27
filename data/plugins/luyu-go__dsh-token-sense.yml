@@ -1,0 +1,6 @@
+url: https://github.com/luyu-go/dsh-token-sense
+name: luyu-go/dsh-token-sense
+category: usage
+description:
+  en: Gives the main Agent a short per-task time requirement, injects plain user-role countdowns, adds Web time controls, and optionally estimates remaining time with a model that sees recent tool context.
+  zh: 为主 Agent 的每个任务设置简短时间要求，注入普通用户角色的倒计时，提供 Web 时间调整控件，并可选让模型结合最近工具上下文估算剩余时间。
