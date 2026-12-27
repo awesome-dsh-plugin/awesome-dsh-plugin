@@ -1,0 +1,5 @@
+url: https://github.com/kormoran/dsh-locale-it/tree/main/packages/dsh-mnemon-locale-it
+name: kormoran/dsh-locale-it#dsh-mnemon-locale-it
+category: ui
+description:
+  en: Italian translation for the dsh-mnemon interface, installed as a companion to the original plugin.

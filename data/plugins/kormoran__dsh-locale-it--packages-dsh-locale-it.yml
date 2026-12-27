@@ -1,0 +1,5 @@
+url: https://github.com/kormoran/dsh-locale-it/tree/main/packages/dsh-locale-it
+name: kormoran/dsh-locale-it#dsh-locale-it
+category: ui
+description:
+  en: Italian translation for the DeepSeek Harness web UI, registering the Italian locale with an English fallback.
