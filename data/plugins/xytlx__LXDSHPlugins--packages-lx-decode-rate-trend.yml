@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-decode-rate-trend
+name: xytlx/LXDSHPlugins#lx-decode-rate-trend
+category: usage
+description:
+  en: Chart recorded output rates across session steps with a weighted aggregate, missing timing data and retries shown separately.
+  zh: 按会话步骤展示输出速率趋势和加权均值，缺失计时与重试样本单独列出。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-decode-rate-trend-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-decode-rate-trend/assets/market.png
