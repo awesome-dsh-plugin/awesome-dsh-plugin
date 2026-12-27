@@ -3,3 +3,4 @@ name: kormoran/dsh-locale-it#dsh-mnemon-locale-it
 category: ui
 description:
   en: Italian translation for the dsh-mnemon interface, installed as a companion to the original plugin.
+  zh: dsh-mnemon 界面的意大利语翻译配套插件，配合原插件安装使用。
