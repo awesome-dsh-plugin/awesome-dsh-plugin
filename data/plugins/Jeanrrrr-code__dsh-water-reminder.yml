@@ -1,0 +1,7 @@
+url: https://github.com/Jeanrrrr-code/dsh-water-reminder
+name: Jeanrrrr-code/dsh-water-reminder
+category: ui
+description:
+  en: A calm water-glass reminder in the DSH header with guideline-based hydration estimates and market-common cup sizes.
+  zh: 在 DSH 会话标题栏右上角显示水杯图标，按指南估算饮水量并以到点变色和轻提示提醒喝水。
+icon: https://raw.githubusercontent.com/Jeanrrrr-code/dsh-water-reminder/main/docs/icon-180.png
