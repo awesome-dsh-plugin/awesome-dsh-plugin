@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-stage-edges
+name: xytlx/LXDSHPlugins#lx-stage-edges
+category: git
+description:
+  en: Separate partially staged paths, unresolved conflicts and untracked files in a saved Git status list.
+  zh: 解析 git status --porcelain=v1 的文本快照，标记半暂存、冲突、未跟踪与纯暂存文件。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-stage-edges-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-stage-edges/assets/market.png
