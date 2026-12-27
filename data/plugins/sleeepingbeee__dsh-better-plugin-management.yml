@@ -1,0 +1,6 @@
+url: https://github.com/sleeepingbeee/dsh-better-plugin-management
+name: sleeepingbeee/dsh-better-plugin-management
+category: ui
+description:
+  en: 'Adds a Batch Update Plugins button to the native Plugins page, checks installed third-party npm plugins and independently updatable official plugins with a ten-minute cache, shows available versions and release notes, and updates the selected plugins one by one.'
+  zh: '在原生插件页添加“批量更新插件”按钮，复用十分钟内的检查结果，同时检查第三方 npm 插件和可独立升级的官方插件，展示可选版本与更新说明，并按所选顺序逐个更新。'
