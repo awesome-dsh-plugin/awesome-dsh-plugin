@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/cyberstory-ai-mcp
+name: PeacekeeperMCP/cyberstory-ai-mcp
+category: fun
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/cyberstory-ai-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the CyberStory AI remote MCP server (Streamable HTTP + OAuth 2.1) with 8 tools to browse published interactive stories, inspect reading adventures, create and revise drafts, pick art styles, and submit stories for review.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 将 DeepSeek Harness 接入 CyberStory AI 远程 MCP 服务，提供 8 个工具用于浏览已发布互动故事、查看阅读记录、创建与修订草稿、选择画风及提交审核。
