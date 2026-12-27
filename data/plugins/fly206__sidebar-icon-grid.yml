@@ -1,0 +1,6 @@
+url: https://github.com/fly206/sidebar-icon-grid
+name: fly206/sidebar-icon-grid
+category: ui
+description:
+  en: Turns the expanded left sidebar's global panel entries into a width-driven icon grid with corner status badges and hover or keyboard-focus tooltips.
+  zh: 把展开态左侧边栏的全局面板入口改成随宽度自适应的图标网格，在角标显示待处理计数与取消固定控制，悬停或键盘聚焦时显示标题提示。

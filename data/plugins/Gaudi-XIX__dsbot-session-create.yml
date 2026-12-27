@@ -2,5 +2,5 @@ url: https://github.com/Gaudi-XIX/dsbot-session-create
 name: Gaudi-XIX/dsbot-session-create
 category: session
 description:
-  en: "Four host-level session tools: create, message, read, list dispatches. Dispatched sessions follow the host default model or a model you name; idle sessions resume in place; receipts persist to disk and survive restarts."
-  zh: "给 DSH 加四个会话工具的宿主插件。放弃界面与云端中转，直接调用宿主会话控制器；派会话默认跟随宿主全局模型、全权限档，停下的会话一律续投同一条不另开。终态回执落盘必达；终态标记只管回执，不拦续投。"
+  en: "[Discontinued] The old dsbot-session-create package is no longer updated, and its GitHub repository has been renamed to dsh-worksession-create. Use the new Gaudi-XIX/dsh-worksession-create entry (npm package dsh-worksession-create) instead; only a deprecation notice remains on the old package."
+  zh: "【已停用】旧包 dsbot-session-create 不再更新，原 GitHub 仓已更名为 dsh-worksession-create。请改用新条目 Gaudi-XIX/dsh-worksession-create（npm 包 dsh-worksession-create）；旧包各版本只保留停用公告。"

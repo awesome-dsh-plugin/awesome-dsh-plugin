@@ -1,0 +1,7 @@
+url: https://github.com/wwlswj/dsh-scidraw-ai
+name: wwlswj/dsh-scidraw-ai
+category: tools
+description:
+  en: Adds SciDraw AI tools and four skills to DeepSeek Harness for generating and editing scientific figures, plotting charts from data, and exporting SVG, PPTX, PNG, PDF, or TIFF files.
+  zh: 为 DeepSeek Harness 接入 SciDraw AI：通过 OAuth 连接的 MCP 工具和四个内置技能生成、编辑科研插图与数据图表，并导出为 SVG、PPTX、PNG、PDF 或 TIFF。
+icon: https://raw.githubusercontent.com/wwlswj/dsh-scidraw-ai/main/assets/icon.png

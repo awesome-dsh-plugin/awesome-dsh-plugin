@@ -1,0 +1,6 @@
+url: https://github.com/DumiFlex/dsh-clean-paste
+name: DumiFlex/dsh-clean-paste
+category: ui
+description:
+  en: Saves large pastes as workspace files, gives the model a short description with the error lines, and limits how much one read of them returns.
+  zh: 将大段粘贴内容自动存为工作区文件，只向模型提供精简摘要与报错行，并限制单次读取量，避免大日志撑爆上下文。

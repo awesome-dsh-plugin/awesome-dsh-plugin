@@ -1,0 +1,6 @@
+url: https://github.com/mpinaev/dsh-docs-guard
+name: mpinaev/dsh-docs-guard
+category: docs
+description:
+  en: 'Checks project documentation against the code, lists findings with file and line evidence in a panel, and hands the agent an evidence bundle and rules to update the docs; interface labels and task text are available in English, Chinese and Russian.'
+  zh: '检查项目文档与代码是否一致，在面板中按文件和行列出发现，并把证据包和更新规则交给代理；界面标签和任务文本支持英语、中文和俄语。'

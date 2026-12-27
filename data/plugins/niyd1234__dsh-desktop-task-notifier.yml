@@ -1,0 +1,7 @@
+url: https://github.com/niyd1234/dsh-desktop-task-notifier
+name: niyd1234/dsh-desktop-task-notifier
+category: notify
+description:
+  en: 'Shows custom dark cards in the bottom-right corner of Windows when a DSH task finishes or a running session needs confirmation, with an optional Windows system sound; clicking a card brings DSH forward and opens the matching session.'
+  zh: '当 DSH 在后台完成任务或运行中的会话需要确认时，在 Windows 屏幕右下角显示深色自绘提示卡，并可按需播放 Windows 系统提示音；点击提示卡会把 DSH 切到前台并打开对应会话。'
+tarball: https://github.com/niyd1234/dsh-desktop-task-notifier/releases/download/v1.3.0/dsh-desktop-task-notifier-1.3.0.tgz

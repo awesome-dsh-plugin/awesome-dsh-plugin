@@ -1,0 +1,6 @@
+url: https://github.com/vrvtvy/dsh-tool-policy-manager
+name: vrvtvy/dsh-tool-policy-manager
+category: tools
+description:
+  en: Manages tool policies per preset with always-on, on-demand lazy loading via load_tools, off and global blacklist modes.
+  zh: 按预设管理工具开放方式，支持常驻、基于 load_tools 的按需懒加载、关闭与全局黑名单，减少上下文占用。
