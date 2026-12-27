@@ -1,0 +1,6 @@
+url: https://github.com/limingle1203/dsh-intent-refiner
+name: limingle1203/dsh-intent-refiner
+category: ui
+description:
+  en: Manual dock panel that rewrites a casual message into one clear instruction to copy and paste yourself.
+  zh: 输入框上方的手动改写面板：贴一段口语化的话，改成 AI 好懂的完整指令，复制后自己粘贴发送。
