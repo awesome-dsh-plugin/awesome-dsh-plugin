@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-branch-edit-overlap
+name: xytlx/LXDSHPlugins#lx-branch-edit-overlap
+category: git
+description:
+  en: Compare two patches against a common base for overlapping original lines and insertions at the same point.
+  zh: 在同一基准的两份 Git 补丁中找出重叠原行和同位插入，区分仅同文件与真正交叠。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-branch-edit-overlap-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-branch-edit-overlap/assets/market.png
