@@ -1,0 +1,8 @@
+url: https://github.com/iewiewiew/extensions/tree/master/dsh-extensions/stock-market
+name: iewiewiew/extensions#stock-market
+category: tools
+icon: https://raw.githubusercontent.com/iewiewiew/extensions/master/dsh-extensions/stock-market/assets/icon-180.png
+tarball: https://github.com/iewiewiew/extensions/releases/download/dsh-stock-market-v0.0.1/dsh-stock-market-0.0.1.tgz
+description:
+  en: Stock watchlist for A-shares, Hong Kong, US and precious metals in the right sidebar, with hover quotes and agent tools.
+  zh: 右侧栏盯 A 股、港股、美股与贵金属自选，悬停看报价，并提供 Agent 工具。
