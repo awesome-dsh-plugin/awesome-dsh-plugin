@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-smooth
+name: camik86/dsh-astra-smooth
+category: ui
+description:
+  en: Opt-in, reversible reduction of the decorative shimmer on running text in the DSH Web client. Off by default; hides only the moving highlight, not the text, running status or controls.
+  zh: 可选、可逆地减少 DSH Web 客户端中运行文字的装饰性闪动；默认关闭，只隐藏移动高光，不影响文字、运行状态和控件。
