@@ -1,0 +1,6 @@
+url: https://github.com/Jessicaisleep/dsh-strata-local
+name: Jessicaisleep/dsh-strata-local
+category: model
+description:
+  en: 'Runs a local STRATA engine inside DeepSeek Harness: environment checks, engine downloads, model-folder scanning, per-model parameters, an LLM provider, and optional llama-server custom model API support. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 中运行本机 STRATA 引擎：环境检查、引擎下载、模型文件夹扫描、每模型独立参数、LLM provider，并可选接入 llama-server 自定义模型 API。注：注册了未接入 DSH 路由准入的 HTTP 路由。

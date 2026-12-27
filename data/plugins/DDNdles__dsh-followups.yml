@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-followups
+name: DDNdles/dsh-followups
+category: ui
+description:
+  en: Contextual follow-up prompt suggestions rendered below completed assistant replies.
+  zh: 在每条完成回复下方生成上下文相关的追问建议按钮。

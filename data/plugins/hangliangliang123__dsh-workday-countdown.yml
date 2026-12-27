@@ -1,0 +1,8 @@
+url: https://github.com/hangliangliang123/dsh-workday-countdown
+name: hangliangliang123/dsh-workday-countdown
+category: ui
+description:
+  en: Shows configurable work-hour countdowns, progress, weekend and China statutory-holiday countdowns, a year-editable lunar calendar and almanac, per-date weather forecasts where available, and a draggable always-on-top desktop HUD in DeepSeek Harness.
+  zh: 在 DeepSeek Harness 全局右上角显示上下班时间可调的倒计时、工作进度、周末与法定节假日倒数，并提供可编辑年份的农历黄历、可用的逐日天气和可拖到桌面的置顶挂件。
+icon: https://raw.githubusercontent.com/hangliangliang123/dsh-workday-countdown/main/assets/icon-180.png
+tarball: https://github.com/hangliangliang123/dsh-workday-countdown/releases/download/v1.6.0/dsh-workday-countdown-1.6.0.tgz

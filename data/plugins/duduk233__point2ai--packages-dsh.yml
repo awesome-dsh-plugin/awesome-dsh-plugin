@@ -1,0 +1,6 @@
+url: https://github.com/duduk233/point2ai/tree/main/packages/dsh
+name: duduk233/point2ai#dsh
+category: ui
+description:
+  en: 'Solves ambiguous text-only UI feedback by letting you pick web elements or annotate images directly in the lightbox, with a sidebar history panel for pinpointing exact UI changes to agents. Note: registers HTTP routes without DSH route admission.'
+  zh: 解决纯文字向 AI 描述界面修改位置不精准的问题，支持网页元素拾取、看图灯箱原地批注及左侧批注记录面板，精准传达 UI 修改需求。注：注册了未接入 DSH 路由准入的 HTTP 路由。

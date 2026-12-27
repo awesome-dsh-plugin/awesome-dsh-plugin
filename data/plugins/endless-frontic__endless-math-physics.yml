@@ -1,0 +1,7 @@
+url: https://github.com/endless-frontic/endless-math-physics
+name: endless-frontic/endless-math-physics
+category: skill
+description:
+  en: 'Self-organizing math, physics, Lean, and research skill library for DSH with 34 authored cards, a session-start router, metadata search, and usage audit. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向 DSH 的自组织数理技能库：34 张原创技能卡、会话起始路由、元数据搜索与使用审计。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/endless-frontic/endless-math-physics/main/assets/icon-512.png

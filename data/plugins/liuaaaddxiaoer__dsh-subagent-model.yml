@@ -1,0 +1,6 @@
+url: https://github.com/liuaaaddxiaoer/dsh-subagent-model
+name: liuaaaddxiaoer/dsh-subagent-model
+category: model
+description:
+  en: 'Adds model and reasoning choices for subagents to the composer model menu, and shows the reported model in each subagent session. Note: registers HTTP routes without DSH route admission.'
+  zh: 在输入框的模型菜单中为子智能体单独设置模型和推理等级，并在子智能体会话中显示已报告的模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。

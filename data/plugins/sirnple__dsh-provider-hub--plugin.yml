@@ -4,5 +4,5 @@ category: model
 icon: https://raw.githubusercontent.com/sirnple/dsh-provider-hub/main/assets/icon-180.png
 tarball: https://github.com/sirnple/dsh-provider-hub/releases/latest/download/dsh-provider-hub.tgz
 description:
-  en: 'Provider and account hub for DeepSeek Harness: several API-key accounts per provider with one-click switching and failover when a call dies on quota or credential errors, a per-account usage and quota panel in the conversation header, and built-in Grok Build device-code OAuth.'
-  zh: 'DeepSeek Harness 的提供商与账号中心：同一提供商保存多个 API Key 账号并一键切换，请求因额度或凭据失败时自动换号；会话头部按账号显示用量与配额进度条；内置 Grok Build 设备码 OAuth。'
+  en: 'Manage Model Providers and Agent Providers in DeepSeek Harness: track per-account quotas, balances and usage, switch keys on failure, set per-provider compaction thresholds for native DSH providers, and optionally override Antigravity or Grok Build compaction thresholds (off by default to keep vendor defaults). Mounts the required ACP adapter so non-proxyable official Agents run as main Agents without reverse proxies.'
+  zh: '统一管理模型提供商与 Agent 提供商：查看各账号配额、余额与用量，支持多账号自动换号与 DSH 原生按提供商百分比压缩；Antigravity 与 Grok Build 各自可选覆盖外部默认压缩阈值，默认关闭并遵循厂商默认值，开启后提供商百分比优先、全局兜底。通过必需依赖自动挂载 ACP 适配器，让不允许反代的官方 Agent 无需反代即可接入 DSH 主会话。'

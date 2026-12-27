@@ -1,0 +1,7 @@
+url: https://github.com/sylvanxiao2/dsh-plugin-codex-review
+name: sylvanxiao2/dsh-plugin-codex-review
+category: git
+description:
+  en: 'Embeds a code review panel in the PR detail rail of DeepSeek Harness Forge, with read-only review by Codex CLI or a DSH model, opt-in auto-fix for blocking findings, repair of failing checks, pause and resume controls, and review logs.'
+  zh: '在 DeepSeek Harness Forge 的 PR 详情右栏内嵌代码审查面板，支持使用 Codex CLI 或 DSH 模型进行只读审查、显式开启的阻塞问题自动修复、检查失败修复、暂停与继续控制以及审查日志。'
+tarball: https://github.com/sylvanxiao2/dsh-plugin-codex-review/releases/download/v1.0.0/dsh-plugin-codex-review-1.0.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/hlupwancheng/dsh-sidebar-tasks
+name: hlupwancheng/dsh-sidebar-tasks
+category: ui
+description:
+  en: Adds a browser-local to-do list to the DSH left sidebar with completion filters and 8-second undo for deletions.
+  zh: 在 DSH 左侧栏添加仅保存在浏览器中的待办清单，支持完成状态筛选及删除后 8 秒内撤销。

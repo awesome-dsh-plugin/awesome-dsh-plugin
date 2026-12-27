@@ -1,0 +1,6 @@
+url: https://github.com/anwesc/dsh-qqbot-guard
+name: anwesc/dsh-qqbot-guard
+category: session
+description:
+  en: 'A keyword-based group chat gate for the official QQ bot plugin @tencent-connect/dsh-qqbot. Group members can wake the bot without an @ mention, keep it in the conversation until the topic cools down, and have bursts of messages filtered for the ones worth answering; follow-up replies can be merged. The settings page exposes wake keywords, follow-up timing, flood protection, judge model settings and recent decisions. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 官方 QQ 机器人插件（@tencent-connect/dsh-qqbot）提供群聊闸门：群里用关键词代替 @ 唤醒机器人，随后不 @ 也能接着当前话题聊到冷却；对一批消息集中判定该回哪条，并支持合并追问回复。设置页可调整唤醒词、续聊时间、刷屏保护和判定模型，并查看、纠正最近的判定。注：注册了未接入 DSH 路由准入的 HTTP 路由。

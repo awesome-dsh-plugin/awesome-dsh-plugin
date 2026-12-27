@@ -1,0 +1,6 @@
+url: https://github.com/wiikener/dsh-sensguard
+name: wiikener/dsh-sensguard
+category: security
+description:
+  en: 'Local sensitive-data masking for DSH: masks sensitive values in local files into shape-preserving placeholders, then restores them locally from an encrypted mapping without sending data to a model, provider, or network; also exposes send-before/after-receive tools and an optional chat adapter.'
+  zh: 'DSH 的敏感信息本地脱敏插件：把本地文件中的敏感值替换为保形占位符，再按本机加密映射还原为真实值，全程不经过模型、provider 或网络；另提供发送前/返回后两个工具节点与可选的 chat adapter。'

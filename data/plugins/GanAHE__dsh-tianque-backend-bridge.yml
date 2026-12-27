@@ -4,4 +4,4 @@ category: model
 description:
   en: 'Runs DSH sessions on external agent backends such as Oh My Pi and OpenCode/ACP, bridging model, thinking level, plan mode and permission requests while the interface stays in DSH.'
   zh: '把 DSH 会话接到外部 agent 后端（Oh My Pi、OpenCode/ACP），模型、思考档位、计划模式与权限请求都在两侧互通，界面仍是 DSH 原生界面。'
-tarball: https://github.com/GanAHE/dsh-tianque-backend-bridge/releases/download/v0.0.10/dsh-tianque-backend-bridge-0.0.10.tgz
+tarball: https://github.com/GanAHE/dsh-tianque-backend-bridge/releases/download/v0.0.11/dsh-tianque-backend-bridge-0.0.11.tgz

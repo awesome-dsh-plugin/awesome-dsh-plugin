@@ -1,0 +1,6 @@
+url: https://github.com/2321295580/dsh-today-taskboard
+name: 2321295580/dsh-today-taskboard
+category: ui
+description:
+  en: 'A draggable, resizable task board for DeepSeek Harness with calendar, subtasks, reminders delivered to responsible sessions, token-cost estimates, completion reports, and an AI-facing todo tool. Note: registers HTTP routes without DSH route admission.'
+  zh: 可在 DeepSeek Harness 中拖动和缩放的今日任务栏，带日历、大任务与子任务、到点提醒并投递到负责会话、按任务估算 token 花费、完成报告和给 AI 用的任务工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

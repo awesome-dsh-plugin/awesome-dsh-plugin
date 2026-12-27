@@ -1,0 +1,7 @@
+url: https://github.com/Steven-Cn-w/dsh-sync-folder
+name: Steven-Cn-w/dsh-sync-folder
+category: session
+description:
+  en: 'Packs selected workspace sessions, their referenced attachments, and optionally their presented deliverable files into one ZIP in a local sync folder (the upload dialog has a "Sync deliverables" checkbox), then imports them on another computer: fast-forwards overwrite, identical histories are skipped, and diverged histories merge into the same session while preserving compaction summaries and validated lifecycle events. Its HTTP routes are restricted to the local DSH owner. Note: registers HTTP routes without DSH route admission.'
+  zh: 把当前工作区所选会话、其引用的附件以及上传时可选打包的成果文件打成单个 ZIP 放进本机同步文件夹（上传弹窗有“同步成果文件”勾选项）；在另一台电脑导入时，按历史快进覆盖、跳过已一致会话，分叉历史合并回同一会话并保留压缩摘要与校验生命周期。HTTP 路由仅允许本机 DSH owner 操作。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Steven-Cn-w/dsh-sync-folder/main/assets/icon-180.png

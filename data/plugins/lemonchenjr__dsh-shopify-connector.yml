@@ -1,0 +1,6 @@
+url: https://github.com/lemonchenjr/dsh-shopify-connector
+name: lemonchenjr/dsh-shopify-connector
+category: tools
+description:
+  en: 'Shopify store operations console: sync local product catalogs, export orders to Excel, and manage inventory, theme backups, SEO/GEO audits, daily reports and a lightweight ERP. Note: registers HTTP routes without DSH route admission.'
+  zh: Shopify 独立站运营控制台：同步本地商品目录、导出订单到 Excel，并提供库存、主题备份、SEO/GEO 审计、日报与轻量 ERP。注：注册了未接入 DSH 路由准入的 HTTP 路由。

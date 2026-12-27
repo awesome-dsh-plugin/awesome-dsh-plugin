@@ -3,5 +3,5 @@ name: apotordioere/dsh-ivangelion
 category: fun
 icon: https://raw.githubusercontent.com/apotordioere/dsh-ivangelion/main/assets/icon-180.png
 description:
-  en: Windows desktop companion — 16 pixel sprite frames in their own always-on-top transparent window follow the session state, idle activities are picked by time of day, and a life loop occasionally reports the real weather or a Hacker News story; the same plugin injects Ivan's persona, keeps long-term memory and sends proactive messages. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
-  zh: 像素小正太桌宠：独立透明置顶窗口，16 帧动作跟着会话状态换，闲时按时辰自己做点事，还有个生活循环偶尔看了看天气或 Hacker News 再回来跟你说；同一插件里带 Ivan 人设注入、长期记忆与主动消息。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Windows desktop companion — a pixel Ivan in an always-on-top transparent window changes pose with the session state, does time-of-day idle activities, shows DeepSeek and relay balances, and a life loop occasionally reports real weather or a Hacker News story; the same plugin injects Ivan''s persona, exposes explicit long-term memory tools, runs a daily memory loop that distills conversations into a memory book and small persona traits, and sends proactive messages. Pet and memory-book routes require a local token. Note: registers HTTP routes without DSH route admission.'
+  zh: 像素小正太桌宠：独立透明置顶窗口里的 Ivan 跟着会话状态换动作，按时辰自己翻东西、看天、打哈欠，脚下一块余额牌，还有个生活循环偶尔看看天气或 Hacker News 再回来跟你说；同一插件里带 Ivan 人设注入、显式长期记忆工具、每日记忆闭环（把对话整理成记忆册和小性格）与主动消息。桌宠和记忆册路由用本机令牌保护。注：注册了未接入 DSH 路由准入的 HTTP 路由。

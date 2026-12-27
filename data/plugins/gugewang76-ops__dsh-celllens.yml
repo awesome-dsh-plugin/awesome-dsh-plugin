@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-celllens
+name: gugewang76-ops/dsh-celllens
+category: tools
+description:
+  en: Compare RNA expression for 277 genes across 1,206 human cell lines, inspect Human Protein Atlas localization images for 40 cell lines, and export evidence tables.
+  zh: 「蛋白在哪里」精简版可比较 277 个基因在 1,206 株人源细胞系中的 RNA 表达，核对 40 株细胞系的 HPA 显微原图与亚细胞定位证据，并导出表格。
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-celllens/v0.1.4/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-celllens/releases/download/v0.1.4/dsh-celllens-0.1.4.tgz

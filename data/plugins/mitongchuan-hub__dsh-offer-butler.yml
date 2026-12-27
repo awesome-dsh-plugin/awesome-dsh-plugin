@@ -1,0 +1,8 @@
+url: https://github.com/mitongchuan-hub/dsh-offer-butler
+name: mitongchuan-hub/dsh-offer-butler
+category: workflow
+description:
+  en: 'A job-search companion with handbook templates, spaced-repetition learning cards, application follow-ups, local reminders, a dashboard, and ZIP backups.'
+  zh: '求职陪伴插件：提供手账模板、学习卡抽问、投递跟进提示、本地提醒、看板和 ZIP 备份。'
+icon: https://raw.githubusercontent.com/mitongchuan-hub/dsh-offer-butler/main/assets/icon-180.png
+tarball: https://github.com/mitongchuan-hub/dsh-offer-butler/releases/download/v0.7.0/dsh-offer-butler-0.7.0.tgz

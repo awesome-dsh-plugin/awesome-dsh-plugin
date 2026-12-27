@@ -1,0 +1,7 @@
+url: https://github.com/xiedou9/dsh-loomy-connect
+name: xiedou9/dsh-loomy-connect
+category: model
+description:
+  en: 'Connects Loomy 2.x models to DeepSeek Harness with an account pool, per-account credit readings, model multipliers, and separate account+model 429 cooldowns that can fail over once to another pooled account. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 Loomy 2.x 模型接入 DeepSeek Harness，支持账号池、逐账号积分、模型倍率，以及按账号和模型独立冷却的 429 保护与池内一次自动接替。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/xiedou9/dsh-loomy-connect/releases/download/v0.4.18/dsh-loomy-connect-0.4.18.tgz

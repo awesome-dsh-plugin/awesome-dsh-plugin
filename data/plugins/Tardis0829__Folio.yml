@@ -1,0 +1,8 @@
+url: https://github.com/Tardis0829/Folio
+name: Tardis0829/Folio
+category: theme
+description:
+  en: Folio helps you revisit prompts, compare file changes by turn, track pending approvals, estimate model costs and customize the DeepSeek Harness interface.
+  zh: Folio 为 DeepSeek Harness 提供提问导航、逐轮文件对比、待确认任务提醒、模型费用估算和个性化外观。
+icon: https://github.com/Tardis0829/Folio/releases/download/v1.0.1/icon.png
+tarball: https://github.com/Tardis0829/Folio/releases/download/v1.0.1/Folio-1.0.1.tgz

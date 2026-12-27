@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-clickjack-shield
+name: MeliodasYa/dsh-clickjack-shield
+category: security
+description:
+  en: 'Zero-token Clickjacking and UI redressing auditor flagging ALLOWALL/ALLOW-FROM X-Frame-Options, wildcard frame-ancestors, disabled frameguard, bypassable JS-only framebusters, and unguarded sensitive consent routes, with a framing guard middleware.'
+  zh: '零 Token 点击劫持（Clickjacking）与 UI 覆盖审计器：揪出过时或放开的 X-Frame-Options、通配符 frame-ancestors *、关闭 Helmet frameguard、可被 iframe sandbox 绕过的纯前端防嵌套脚本及高敏页面缺失防嵌套头，并生成响应头守卫。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-clickjack-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-clickjack-shield/releases/download/v0.1.0/dsh-clickjack-shield-0.1.0.tgz

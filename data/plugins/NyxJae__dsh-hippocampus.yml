@@ -1,0 +1,7 @@
+url: https://github.com/NyxJae/dsh-hippocampus
+name: NyxJae/dsh-hippocampus
+category: memory
+icon: https://raw.githubusercontent.com/NyxJae/dsh-hippocampus/main/docs/icon-180.png
+description:
+  en: Cross-session memory with built-in offline vector search, asynchronous semantic recall, automatic extraction and scheduled consolidation using configured language models, plus a visual editor for managing memories, links and revision history.
+  zh: 跨会话长期记忆插件，内置离线向量检索，复用已配置的语言模型进行异步语义召回、自动提取和定时整理，支持可视化编辑、关联与历史回溯。

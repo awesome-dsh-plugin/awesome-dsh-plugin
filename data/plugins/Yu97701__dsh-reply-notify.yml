@@ -1,0 +1,7 @@
+url: https://github.com/Yu97701/dsh-reply-notify
+name: Yu97701/dsh-reply-notify
+category: notify
+description:
+  en: Session reminders for completed turns, errors, questions, and permission requests, with system and in-window alert styles, per-event sound and custom audio controls, turn cost via dsh-cost-meter, webhook delivery, follow-up reminders, quiet hours, per-session mute, and opt-in in-window approval actions.
+  zh: 会话完成、出错、提问和权限申请提醒，支持系统通知与应用内样式、逐类提示音和自定义音频，支持与 dsh-cost-meter 联动显示本轮费用、Webhook 推送、待处理催办、静音时段、按会话静音，以及可选的应用内直接审批。
+icon: https://raw.githubusercontent.com/Yu97701/dsh-reply-notify/main/docs/images/icon-180.png

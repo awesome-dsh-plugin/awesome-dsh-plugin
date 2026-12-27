@@ -1,0 +1,7 @@
+url: https://github.com/justemu/dsh-superagent-plus
+name: justemu/dsh-superagent-plus
+category: workflow
+description:
+  en: 'Proactive coding agent for one GitHub repository as a DeepSeek Harness bundle: it listens to GitHub issues, pull requests, comments and CI, with optional Feishu and DingTalk sources, gates each request through an allow-list policy, runs each request in an isolated session and worktree, opens a pull request, and replies in the original thread only when a person must act. Runs natively on Windows and POSIX. Note: registers HTTP routes without DSH route admission.'
+  zh: 把一个 GitHub 仓库交给 DeepSeek Harness 的主动式编码智能体：监听 issue、PR、评论与 CI（可选飞书与钉钉来源），经白名单策略准入后为每个请求开独立会话与 worktree 干活、产出 PR，只在需要人行动时回到原线程回复；支持 Windows 与 POSIX 原生运行。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/justemu/dsh-superagent-plus/releases/download/v0.1.0/dsh-superagent-plus-0.1.0.tgz

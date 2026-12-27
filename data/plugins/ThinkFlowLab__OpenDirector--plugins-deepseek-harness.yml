@@ -1,0 +1,7 @@
+url: https://github.com/ThinkFlowLab/OpenDirector/tree/main/plugins/deepseek-harness
+name: ThinkFlowLab/OpenDirector#deepseek-harness
+category: vision
+description:
+  en: OpenDirector is an open-source AI video creation and editing application. Use DeepSeek Harness to write scripts, storyboard scenes, generate videos and edit footage. Supports character replacement, multi-shot editing, timeline editing, cloud video models and self-hosted models.
+  zh: OpenDirector 是一款开源 AI 视频创作与剪辑工具。让 DeepSeek Harness 帮你写剧本、拆分镜、生成视频、编辑素材。支持角色替换、多镜头编辑、时间线剪辑，以及 HappyWan、可灵、Seedance 等商业模型和开源模型本地部署。
+icon: https://raw.githubusercontent.com/ThinkFlowLab/OpenDirector/main/plugins/deepseek-harness/icon.png

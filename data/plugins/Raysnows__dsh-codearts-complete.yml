@@ -1,0 +1,6 @@
+url: https://github.com/Raysnows/dsh-codearts-complete
+name: Raysnows/dsh-codearts-complete
+category: tools
+description:
+  en: "Adds a code_complete tool that fills a block of code at a cursor position in an existing file through Huawei Cloud CodeArts. It reads the text on both sides of the cursor, returns the insertion or applies it to the file, and includes a settings page for the model, output budget, credential file and enablement. Requires a signed-in CodeArts account."
+  zh: "新增 code_complete 工具，通过华为云 CodeArts 在现有文件的指定行、列补写一段代码：读取光标前后的文本，只返回补写内容，也可直接写入文件；附设置页，可调整模型、输出预算、凭据文件与开关。需要已登录的 CodeArts 账号。"

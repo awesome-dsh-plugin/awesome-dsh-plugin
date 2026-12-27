@@ -1,0 +1,6 @@
+url: https://github.com/SDL-sys/qimu-workbench
+name: SDL-sys/qimu-workbench
+category: ui
+description:
+  en: 'Qimu Workbench is a local-first personal AI workbench for daily planning, tasks, schedules, goals, and a searchable knowledge base, with built-in WeChat and NextTodo integration. Note: registers HTTP routes without DSH route admission.'
+  zh: 栖木（Qimu）是一个本地优先的个人 AI 工作台，集成今日计划、待办、日程、目标、知识库检索与预览，以及微信和 NextTodo 连接。注：注册了未接入 DSH 路由准入的 HTTP 路由。

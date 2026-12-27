@@ -1,0 +1,6 @@
+url: https://github.com/ZHAOPENGqin/dsh-context-cleaner
+name: ZHAOPENGqin/dsh-context-cleaner
+category: session
+description:
+  en: Clean selected messages from one DSH session's model context by turn, and fork a clean session from a completed turn.
+  zh: 按轮次清理单个 DSH 会话的模型上下文，并从任意已完成轮次分叉出一个干净的新会话。

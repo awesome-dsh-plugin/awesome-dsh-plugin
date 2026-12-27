@@ -1,0 +1,7 @@
+url: https://github.com/RayW999/dsh-my-prompt
+name: RayW999/dsh-my-prompt
+category: session
+description:
+  en: 'Archives the human prompts you sent across sessions in the current DeepSeek Harness profile into a local, read-only index with search, one-click copy, favorites, tags, notes, filters and Markdown/JSON export, plus a personal prompt library and bundled Chinese prompt packs. Note: registers HTTP routes without DSH route admission.'
+  zh: 把当前 DeepSeek Harness profile 里各个会话发过的人工提示词收进本地只读档案，支持搜索、一键复制、收藏、标签、备注、筛选以及 Markdown / JSON 导出；还有独立的个人提示词库和内置中文精选提示词包。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/RayW999/dsh-my-prompt/main/assets/icon.png

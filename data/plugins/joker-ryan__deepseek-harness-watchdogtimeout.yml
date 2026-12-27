@@ -1,0 +1,6 @@
+url: https://github.com/joker-ryan/deepseek-harness-watchdogtimeout
+name: joker-ryan/deepseek-harness-watchdogtimeout
+category: model
+description:
+  en: 'Per-model first-token and stream-idle deadlines for DSH model requests, edited on a sidebar page that lists each override and the budget every model ends up using.'
+  zh: '为 DSH 模型请求设置首 token 与流空闲期限，可按模型覆盖；设置页集中列出所有覆盖，并显示每个模型最终使用的期限。'

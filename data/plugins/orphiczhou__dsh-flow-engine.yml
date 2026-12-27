@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-flow-engine
+name: orphiczhou/dsh-flow-engine
+category: workflow
+description:
+  en: "Declarative DAG flow engine for DSH: a flow runs real DSH sub-sessions as nodes, with deterministic scheduling, injection, output extraction, variable passing, a JSONL journal, crash resume and node-led nested subplans."
+  zh: '把声明式 DAG 流程接进 DSH：流程里每个 session 节点都是真实 DSH 子会话，由确定性代码做调度、注入、输出抽取、变量传递、JSONL 账本与恢复，并支持节点主导的嵌套子计划。'

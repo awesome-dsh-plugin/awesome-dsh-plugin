@@ -1,0 +1,8 @@
+url: https://github.com/TNJ2026/dsh-plugin-agent-plus
+name: TNJ2026/dsh-plugin-agent-plus
+category: workflow
+icon: https://raw.githubusercontent.com/TNJ2026/dsh-plugin-agent-plus/main/assets/icon.png
+description:
+  en: Delegates Kanban tasks to persistent agents and supports per-task result delivery, long-term memory, and reusable skills.
+  zh: 将看板任务委派给长期智能体，支持按定时任务设置结果投递、管理长期记忆和复用技能。
+tarball: https://github.com/TNJ2026/dsh-plugin-agent-plus/releases/latest/download/dsh-plugin-agent-plus.tgz

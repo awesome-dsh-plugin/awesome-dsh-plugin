@@ -1,0 +1,6 @@
+url: https://github.com/joshfeng/dsh-keep-awake
+name: joshfeng/dsh-keep-awake
+category: tools
+description:
+  en: 'Prevents idle sleep on Windows while DeepSeek Harness agents are running, and releases the sleep request when they stop.'
+  zh: '在 DeepSeek Harness 的 Agent 运行期间阻止 Windows 空闲自动睡眠，并在 Agent 停止后释放防睡眠请求。'

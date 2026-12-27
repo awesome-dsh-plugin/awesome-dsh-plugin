@@ -1,0 +1,7 @@
+url: https://github.com/flyx1412/dsh-watermark-ai
+name: flyx1412/dsh-watermark-ai
+category: vision
+description:
+  en: Image watermark repair panel with editable stroke masks and a local LaMa backend; supports PNG, JPEG and WebP up to 4096 pixels and original-size PNG export.
+  zh: 图片水印修复面板：自动生成可编辑的笔画蒙版，支持本地 LaMa 后端修复、自动返工和原尺寸 PNG 导出；支持单边不超过 4096 像素的 PNG、JPEG 和 WebP 图片。
+icon: https://raw.githubusercontent.com/flyx1412/dsh-watermark-ai/main/extension/icons/icon128.png

@@ -1,0 +1,6 @@
+url: https://github.com/hyx-cn/dsh-plugin-garmin-dashboard
+name: hyx-cn/dsh-plugin-garmin-dashboard
+category: tools
+description:
+  en: Read-only Garmin Connect plugin for China and international accounts that shows steps, sleep, heart rate, stress, and recent activities, and lets the model query the same data.
+  zh: 只读查询佳明中国区和国际区手表数据，显示步数、睡眠、心率、压力和近期活动，并允许模型查询同一批数据。

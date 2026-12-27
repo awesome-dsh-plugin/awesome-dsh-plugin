@@ -1,0 +1,7 @@
+url: https://github.com/HoppoChan0721/dsh-chibi-studio
+name: HoppoChan0721/dsh-chibi-studio
+category: ui
+description:
+  en: Adds an illustrated multi-agent studio for DeepSeek Harness, with eight animated model characters, live work status, and a read-only crew chat ledger.
+  zh: 把 DeepSeek Harness 的多智能体会话显示成一间插画工作室：八套动态模型角色入座、工作、庆祝，并在右侧整理只读群聊记录。
+icon: https://raw.githubusercontent.com/HoppoChan0721/dsh-chibi-studio/main/icon.png

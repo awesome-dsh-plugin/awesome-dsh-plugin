@@ -1,0 +1,6 @@
+url: https://github.com/jtt0001/dsh-plugins/tree/main/packages/session-summary
+name: jtt0001/dsh-plugins#session-summary
+category: session
+description:
+  en: 'A right-sidebar conversation summary pane listing deliverables, resources, skills and recently touched files, with one-click expand from the session header.'
+  zh: '右侧栏对话摘要面板：产物、资源、技能、最近文件四组，会话头部一键展开。'

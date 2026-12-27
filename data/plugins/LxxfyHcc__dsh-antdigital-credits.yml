@@ -1,0 +1,8 @@
+url: https://github.com/LxxfyHcc/dsh-antdigital-credits
+name: LxxfyHcc/dsh-antdigital-credits
+category: usage
+icon: https://raw.githubusercontent.com/LxxfyHcc/dsh-antdigital-credits/main/assets/icon-180.png
+description:
+  en: 'Shows AntDigital MaaS Token Plan remaining credits, earliest expiry and pay-as-you-go balance inside DeepSeek Harness, with one-click console login. Registers local HTTP routes; access is limited to the DSH owner and cross-origin requests are rejected.'
+  zh: '在 DeepSeek Harness 中显示蚂蚁数科 MaaS 的 Token Plan 剩余积分、最早到期日期与按量余额，并支持一键登录控制台。插件注册本地 HTTP 路由，仅 DSH owner 可访问，跨源请求被拒绝。'
+tarball: https://github.com/LxxfyHcc/dsh-antdigital-credits/releases/download/v1.4.3/dsh-antdigital-credits-1.4.3.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/liuaaaddxiaoer/dsh-composer-capture
+name: liuaaaddxiaoer/dsh-composer-capture
+category: ui
+description:
+  en: "Capture a macOS screen region or window into a DSH composer draft, with an optional global keyboard shortcut for region selection."
+  zh: "将 macOS 屏幕区域或窗口截图附加到 DSH 输入框草稿，并支持用全局快捷键选取区域。"

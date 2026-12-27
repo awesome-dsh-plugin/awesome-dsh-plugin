@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-skill-manager
+name: DDNdles/dsh-skill-manager
+category: skill
+description:
+  en: Skills and MCP server manager with per-workspace toggles, community discovery, and live connectivity probing.
+  zh: Skill 与 MCP 服务器管理插件，支持按工作区独立开关、社区发现与实时连通性探测。

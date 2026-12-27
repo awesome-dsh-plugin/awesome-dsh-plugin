@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-session-import
+name: DDNdles/dsh-session-import
+category: session
+description:
+  en: Multi-harness local session and project importer supporting Codex, Claude Code, Cursor, Antigravity, OpenCode, Kiro, Kimi Code, and more.
+  zh: 多端本地会话与项目导入插件，支持从 Codex、Claude Code、Cursor、Antigravity、OpenCode、Kiro、Kimi Code 等迁移记录。

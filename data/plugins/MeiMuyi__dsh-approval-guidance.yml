@@ -1,0 +1,6 @@
+url: https://github.com/MeiMuyi/dsh-approval-guidance
+name: MeiMuyi/dsh-approval-guidance
+category: ui
+description:
+  en: 'Adds an optional note box below DSH tool approval prompts; the note is sent to the agent as the next user message with either Allow or Reject and applies from the next step without changing the pending tool call.'
+  zh: '在 DSH 工具审批卡片下方增加可选说明框；无论允许还是拒绝，说明都会作为下一条用户消息发给 Agent，从下一步生效，且不会改变正在等待审批的这次工具调用。'

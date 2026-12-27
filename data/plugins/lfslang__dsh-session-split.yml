@@ -1,0 +1,8 @@
+url: https://github.com/lfslang/dsh-session-split
+name: lfslang/dsh-session-split
+category: ui
+description:
+  en: Splits the DSH conversation area into up to 6 columns × 6 rows (36) live session panes sharing one composer, with focus mode, per-pane session controls, history navigation, a close-pane button, and status alerts.
+  zh: 将 DSH 会话区域分割为最多 6 列 × 6 行共 36 个实时会话窗格并共用一个输入框，支持聚焦模式、逐格会话切换/新建/重命名、历史进退、关闭窗格和状态提醒。
+icon: https://raw.githubusercontent.com/lfslang/dsh-session-split/main/assets/icon-180.png
+tarball: https://github.com/lfslang/dsh-session-split/releases/download/v0.5.0/dsh-session-split-0.5.0.tgz

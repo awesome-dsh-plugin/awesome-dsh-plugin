@@ -1,0 +1,7 @@
+url: https://github.com/iskrantxusa/dsh-client-ui-session-cost
+name: iskrantxusa/dsh-client-ui-session-cost
+category: usage
+description:
+  en: Shows session cost and the signed-in DeepSeek account balance in the DeepSeek Harness composer dock, priced with DeepSeek list rates.
+  zh: 在 DeepSeek Harness 输入框下方显示会话费用估算与 DeepSeek 账户余额，按 DeepSeek 官方价格计算。
+icon: https://raw.githubusercontent.com/iskrantxusa/dsh-client-ui-session-cost/main/preview.png

@@ -1,0 +1,6 @@
+url: https://github.com/wiwo-wuming/dsh-wuwo
+name: wiwo-wuming/dsh-wuwo
+category: workflow
+description:
+  en: Adds persistent task controls, progress checkpoints, interruption handling, and quiet waiting to DeepSeek Harness.
+  zh: 为 DeepSeek Harness 添加持续任务控制、进度检查点、途中插话与安静等待。

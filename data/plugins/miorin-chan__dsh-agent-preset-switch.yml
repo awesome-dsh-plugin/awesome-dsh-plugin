@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-agent-preset-switch
+name: miorin-chan/dsh-agent-preset-switch
+category: session
+description:
+  en: Switches an idle session's agent preset from the header or /agent-preset-switch, asking for confirmation only when the new preset removes or disables plugins.
+  zh: 在会话空闲时通过标题栏或 /agent-preset-switch 切换智能体预设，仅当目标预设会移除或停用已启用插件时弹出确认提示。

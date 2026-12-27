@@ -1,0 +1,6 @@
+url: https://github.com/rhinewg/dsh-music-box
+name: rhinewg/dsh-music-box
+category: ui
+description:
+  en: 'Music Box (音乐盒子): listen to music while you work — a local library for MP3, FLAC, WAV, OGG, Opus and M4A with a sidebar player, playlists, and a music_box agent tool that manages tracks and controls playback.'
+  zh: 音乐盒子（Music Box）——一边听歌，一边工作。支持 MP3 / FLAC / WAV / OGG / Opus / M4A 的本地音乐库，侧栏播放器与播放列表管理；内置 music_box 智能体工具，可直接管理曲库、排歌并控制播放。

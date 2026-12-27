@@ -1,0 +1,7 @@
+url: https://github.com/data-ai-platform/dsh-ai-video-generator
+name: data-ai-platform/dsh-ai-video-generator
+category: vision
+description:
+  en: Generate AI videos from text, preview clips in chat and open the full video to edit or download. Requires a cloud account.
+  zh: 通过文字生成 AI 视频，在对话中预览短片，打开完整视频编辑或下载。需登录云端账号。
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-video-generator/main/assets/video.png

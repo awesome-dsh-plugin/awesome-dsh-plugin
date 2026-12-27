@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-toolsearch
+name: DDNdles/dsh-toolsearch
+category: tools
+description:
+  en: On-demand deferred tool search and lazy JSON schema loading to reduce prompt overhead across large toolsets.
+  zh: 按需延迟工具检索与懒加载 Schema 插件，降低海量工具场景下的上下文开销。

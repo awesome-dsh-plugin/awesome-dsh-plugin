@@ -2,6 +2,6 @@ url: https://github.com/silverwolf2me/dsh-memo
 name: silverwolf2me/dsh-memo
 category: memory
 description:
-  en: 'Token-efficient MEMO navigator for DSH: outline, sections, multi-term search, project cards, quick tables and safe append, without loading the whole file. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 按需查 MEMO.md：目录、按节、多词搜索、项目卡、速查表、追加；右上角面板显示每次查询省了多少 token。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+  en: 'Token-efficient MEMO navigator for DSH: outline, sections, multi-term search, project cards, quick tables and safe append without loading the whole file. Includes a Self-memo neon widget: click to review the current conversation and auto-file reusable lessons into the right MEMO (global §1 for cross-workspace lessons, the workspace MEMO for workspace-specific ones), then ask where to save the project/task record (this workspace, global MEMO, or not at all). Its HTTP routes have no DSH access check, so a web page open in your browser could call them. Note: registers HTTP routes without DSH route admission.'
+  zh: 按需查 MEMO.md：目录、按节、多词搜索、项目卡、速查表、追加；右上角面板显示每次查询省了多少 token。自带 Self-memo 霓虹挂件：点一下复盘当前对话，按归属把可复用经验自动写进 MEMO（跨工作区通用 → 全局 §1，本工作区专用 → 工作区 MEMO），并询问项目/任务记录记到哪里（本工作区 MEMO / 全局 MEMO / 不记）。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/silverwolf2me/dsh-memo/main/assets/icon-180.png

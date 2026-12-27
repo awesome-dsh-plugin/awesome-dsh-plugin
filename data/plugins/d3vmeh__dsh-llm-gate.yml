@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-llm-gate
+name: d3vmeh/dsh-llm-gate
+category: model
+description:
+  en: Limits how many model requests DeepSeek Harness sends to each provider at once and queues the rest, so a local server with one or two slots is not overloaded.
+  zh: 按服务商限制 DeepSeek Harness 同时发出的模型请求并发数并将多余请求排队，避免只有一两个并发槽位的本地模型服务过载。

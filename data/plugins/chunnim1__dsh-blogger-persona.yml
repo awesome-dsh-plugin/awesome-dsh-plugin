@@ -1,0 +1,6 @@
+url: https://github.com/chunnim1/dsh-blogger-persona
+name: chunnim1/dsh-blogger-persona
+category: skill
+description:
+  en: Scrape a blogger profile's posts from X/Twitter, Weibo, Xiaohongshu and Facebook, transcribe audio and video locally, and generate a persona character card.
+  zh: 抓取博主在 X、微博、小红书、Facebook 等平台的帖文，本地转写音视频，生成博主性格与说话方式的角色卡。

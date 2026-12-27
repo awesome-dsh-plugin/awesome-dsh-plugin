@@ -2,5 +2,5 @@ url: https://github.com/alwayXXX/dsh-market-radar
 name: alwayXXX/dsh-market-radar
 category: ui
 description:
-  en: 'Bottom ticker and watchlist for gold, A-share and US quotes, with price charts, in-app alerts and snapshots for chat drafts.'
-  zh: '底部行情条与自选看板，展示黄金、A 股和美股报价，支持价格走势、应用内提醒和行情快照放入对话草稿。'
+  en: 'Bottom ticker and watchlist panel for gold (with Au99.99/XAU spread), CN/HK/US quotes, RMB FX, and DXY/US10Y indicators, with price charts, benchmark comparison, multi-currency holdings summary, alerts, chat draft snapshots, and the read-only market_radar_query tool.'
+  zh: '底部行情条与自选看板：支持黄金（含沪金内外盘价差）、A 股、港股、美股、人民币汇率及 DXY/US10Y 报价，提供多周期走势与基准对比、多币种持仓汇总、价格提醒、对话草稿快照及只读查询工具 market_radar_query。'

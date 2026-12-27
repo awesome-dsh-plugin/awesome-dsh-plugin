@@ -1,0 +1,7 @@
+url: https://github.com/lg320531124/dsh-session-files
+name: lg320531124/dsh-session-files
+category: session
+description:
+  en: 'Adds a per-session Files row to the DSH Session panel Environment section that lists files explicitly delivered with present in that session, opens a horizontally scrollable file window resizable by dragging its left edge, follows relocated documents, and opens files in the native right-Sidebar preview. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 会话面板的环境栏增加按会话统计的「文件」入口：只列出当前会话通过 present 明确交付且仍存在的文件，打开可左右滑动、可拖拽左边缘拉伸宽度的文件窗口，可追踪被移动的文档，并直接在右侧原生预览中打开。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/lg320531124/dsh-session-files/releases/download/v0.2.4/dsh-session-files-0.2.4.tgz

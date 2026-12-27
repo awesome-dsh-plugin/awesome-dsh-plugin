@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-sri-shield
+name: MeliodasYa/dsh-sri-shield
+category: security
+description:
+  en: 'Zero-token frontend supply-chain and cross-origin messaging auditor flagging CDN scripts/styles missing SRI integrity hashes, wildcard postMessage(''*''), unverified message event origins, window.open tabnabbing, and dynamic script.src sinks, with a sha384 SRI and origin guard generator.'
+  zh: '零 Token 前端供应链与跨域消息审计器：揪出未配置 SRI integrity 哈希的第三方 CDN 脚本/样式、使用 ''*'' 泛通配的 postMessage、未校对 event.origin 的消息监听器、window.open 缺 noopener 与来自 URL 查询串的动态 script.src，并直接计算 sha384 哈希与生成同源守卫代码。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-sri-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-sri-shield/releases/download/v0.1.0/dsh-sri-shield-0.1.0.tgz

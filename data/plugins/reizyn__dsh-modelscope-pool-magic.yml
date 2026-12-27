@@ -1,0 +1,7 @@
+url: https://github.com/reizyn/dsh-modelscope-pool-magic
+name: reizyn/dsh-modelscope-pool-magic
+category: model
+description:
+  en: 'A ModelScope gateway that rotates multiple API keys, tracks per-key quota and cool-downs, and shows the remaining balance as a status badge. Note: registers HTTP routes without DSH route admission.'
+  zh: 魔搭（ModelScope）多 Key 聚合网关：轮换 Key、跟踪每把 Key 的额度与冷却，并在状态条上显示剩余魔粒。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/reizyn/dsh-modelscope-pool-magic/main/assets/icon-180.png

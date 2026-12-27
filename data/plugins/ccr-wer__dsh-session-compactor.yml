@@ -1,0 +1,6 @@
+url: https://github.com/ccr-wer/dsh-session-compactor
+name: ccr-wer/dsh-session-compactor
+category: session
+description:
+  en: Compacts long DSH sessions by splitting history into token-budgeted chunks, summarizing each with the configured model, and keeping an unsplittable segment on its own, so oversized imported contexts can be compacted without manual parameter tuning.
+  zh: 按 token 预算把长会话切段并逐段摘要，单段不可拆时独占一段，让超大上下文也能自动压缩，无需手动调参。

@@ -1,0 +1,7 @@
+url: https://github.com/FF-KTA-RW/dsh-session-excerpt
+name: FF-KTA-RW/dsh-session-excerpt
+category: session
+description:
+  en: Moves older conversation content out of the model-visible context to save tokens while keeping the full session history, with on-demand recall.
+  zh: 把较早的对话内容移出模型可见上下文以节省 token，会话历史完整保留，被移出的内容可由模型按需查回。
+icon: https://raw.githubusercontent.com/FF-KTA-RW/dsh-session-excerpt/main/assets/icon-180.png

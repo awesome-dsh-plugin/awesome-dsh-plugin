@@ -22,12 +22,17 @@ import { readEntries } from './lib/entries.mjs'
 import { buildMarketIndex } from './lib/market-index.mjs'
 
 const NPM_MAP_FILE = 'data/npm-map.json'
+const STARS_FILE = 'data/stars.json'
+const DOWNLOADS_FILE = 'data/downloads.json'
 const OUT_FILE = 'docs/index.json'
 const checkOnly = process.argv.includes('--check')
 
-const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
+const readJson = (file) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {})
+const npmMap = readJson(NPM_MAP_FILE)
+const starsMap = readJson(STARS_FILE)
+const downloadsMap = readJson(DOWNLOADS_FILE)
 const entries = readEntries()
-const { index, skipped, refused } = buildMarketIndex({ entries, npmMap, locales: LOCALES })
+const { index, skipped, refused } = buildMarketIndex({ entries, npmMap, starsMap, downloadsMap, locales: LOCALES })
 
 const listable = entries.length - skipped.noNpm - skipped.noVersion - skipped.noPublishTime - skipped.refused
 console.log(`index: ${index.plugins.length} of ${entries.length} entries listed`)

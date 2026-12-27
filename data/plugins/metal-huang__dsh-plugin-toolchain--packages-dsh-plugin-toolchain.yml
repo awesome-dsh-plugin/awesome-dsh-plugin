@@ -1,0 +1,7 @@
+url: https://github.com/metal-huang/dsh-plugin-toolchain/tree/master/packages/dsh-plugin-toolchain
+name: metal-huang/dsh-plugin-toolchain#dsh-plugin-toolchain
+category: dev
+icon: https://raw.githubusercontent.com/metal-huang/dsh-plugin-toolchain/master/packages/dsh-plugin-toolchain/assets/icon-180.png
+description:
+  en: 'Unified pure-JS DSH plugin author toolchain and zero-execution package auditor: bundles a native SkillProvider, 5 read-only Agent tools (offline npm tarball & transitive install-script audit, publish check, compat, preflight, diagnose), tiered minimal/e2e workspace bootstrapper, and CLI.'
+  zh: '纯 JS 零重型依赖的 DSH 插件开发套件与装前离线验包插件：内置原生 SkillProvider 与 5 个只读 Agent 工具（零安装查二进制魔数与传递依赖安装钩子、发版校验、兼容探测、跨 OS 预检、环境诊断），支持 minimal/e2e 两档工作区初始化与统一 CLI。'

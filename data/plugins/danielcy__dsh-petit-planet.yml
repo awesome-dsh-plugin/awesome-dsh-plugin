@@ -1,0 +1,7 @@
+url: https://github.com/danielcy/dsh-petit-planet
+name: danielcy/dsh-petit-planet
+category: fun
+description:
+  en: 'Adds a Star Valley (星布谷地) companion for DSH: a 谷地助理 workspace where the agent answers questions and edits maps through 12 planet_* tools, plus a sidebar panel with profile archive, a 3051-entry codex, guides, online market data and a map workshop.'
+  zh: '《星布谷地》DSH 游戏伴侣：内置「谷地助理」工作区，Agent 可通过 12 个 planet_* 工具查询图鉴、攻略、联机行情并编辑工坊地图；右侧边栏提供档案、3051 条图鉴、攻略、联机与工坊五大功能。'
+icon: https://raw.githubusercontent.com/danielcy/dsh-petit-planet/main/assets/app-icon.png

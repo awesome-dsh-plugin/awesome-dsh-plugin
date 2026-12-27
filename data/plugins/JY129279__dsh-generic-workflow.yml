@@ -1,0 +1,7 @@
+url: https://github.com/JY129279/dsh-generic-workflow
+name: JY129279/dsh-generic-workflow
+category: workflow
+description:
+  en: Runs local serial workspace workflows with a single-line Run/Cancel console, hover guidance, isolated native-agent steps, live progress and product notifications. Commands ask for human approval by default; they run directly only when a trusted recipe explicitly allows them, or one at a time after you click Run and choose Approve once or Reject in the console. Ordinary DSH tool calls have no interactive approval and fail closed. Each new run freezes normalized recipes and engine-managed templates, verifies digests on submit and retry, and discloses that external scripts and dependencies remain unfrozen. Hot updates leave workspace recipes, run artifacts and published products untouched.
+  zh: 在本机串行运行工作区工作流：输入框上方提供带悬停提示的单行运行/取消控制台，支持隔离原生子智能体步骤、实时进度与产品完成通知。命令默认需人工批准 ask；只有可信配方显式 allow 才直接执行，或由你在运行控制台点运行后逐条选择“批准一次”或“拒绝”，每次运行/重试都不继承批准。普通 DSH 工具调用没有交互审批，未获批准的 ask 会安全停下。每次新运行冻结规范化配方与引擎托管模板，在提交和重试前校验摘要，并披露外部脚本与依赖未被冻结。热更新不会改写工作区配方、运行产物或已发布产品。
+tarball: https://github.com/JY129279/dsh-generic-workflow/releases/latest/download/dsh-generic-workflow.tgz

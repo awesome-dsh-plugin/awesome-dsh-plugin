@@ -1,0 +1,7 @@
+url: https://github.com/snowy-nightlegend/dsh-schedule-assistant
+name: snowy-nightlegend/dsh-schedule-assistant
+category: ui
+description:
+  en: Personal calendar for DeepSeek Harness with week, month, and day views, custom categories, conflict confirmation, local JSON storage, AI scheduling suggestions, and seven calendar_* tools.
+  zh: DeepSeek Harness 个人日程插件：周 / 月 / 日视图、自定义分类、时间冲突确认、本地 JSON 存储、AI 日程建议，以及 7 个 calendar_* 工具。
+icon: https://raw.githubusercontent.com/snowy-nightlegend/dsh-schedule-assistant/main/assets/icon-180.png

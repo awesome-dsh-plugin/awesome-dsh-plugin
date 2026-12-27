@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-workspace-after-archive
+name: miorin-chan/dsh-workspace-after-archive
+category: session
+description:
+  en: Opens a new conversation in the same workspace after archiving the current session in this window, reusing that workspace's existing new-session draft.
+  zh: 在本窗口归档当前会话后，自动在同一工作区打开新对话并复用该工作区已有的新会话草稿。

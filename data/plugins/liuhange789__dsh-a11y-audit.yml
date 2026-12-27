@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-a11y-audit
+name: liuhange789/dsh-a11y-audit
+category: dev
+description:
+  en: 'Statically audits HTML, JSX, TSX, Vue and Svelte files for accessibility issues such as missing img alt, unnamed buttons, inputs without labels, skipped heading levels, tabindex greater than 0 and iframes without a title, citing the WCAG criterion and file:line, with a .bak-backed fix command.'
+  zh: '静态扫描 HTML、JSX、TSX、Vue、Svelte 的无障碍问题：img 缺 alt、按钮无名称、input 无 label、标题跳级、tabindex>0、iframe 无 title 等，每条给出 WCAG 条款号与 file:line，修复命令写入前先做 .bak 备份。'

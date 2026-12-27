@@ -1,0 +1,6 @@
+url: https://github.com/VoyagerZhou/dsh-whale-aliyun-bridge
+name: VoyagerZhou/dsh-whale-aliyun-bridge
+category: usage
+description:
+  en: Aliyun balance bridge for dsh-whale-widget that serves voucher plus cash balance as /balance.json, with an AK/SK setup page, automatic baseline reset when switching accounts, and a guarded backup plus auto-restore of the widget registry file.
+  zh: '给小鲸鱼挂件（dsh-whale-widget）用的阿里云余额桥：把代金券和现金合成 /balance.json，提供 /setup 网页填写 AK/SK，换账号时自动重置今日基线，并带小鲸鱼注册表文件的备份与自动恢复守护。'

@@ -1,0 +1,7 @@
+url: https://github.com/chinazph666/dsh-opencode-TUI
+name: chinazph666/dsh-opencode-TUI
+category: ui
+description:
+  en: OpenCode-style terminal UI for DeepSeek Harness, forked from dsh-TUI with a searchable command palette, sessions, agents, model switching, and approvals.
+  zh: 基于 dsh-TUI 的 DeepSeek Harness 终端界面 fork，提供 OpenCode 风格的可搜索命令面板、会话管理、智能体、模型切换与审批交互。
+icon: https://raw.githubusercontent.com/chinazph666/dsh-opencode-TUI/main/assets/plugin-icon.png
