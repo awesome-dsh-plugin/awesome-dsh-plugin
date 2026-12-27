@@ -5,4 +5,4 @@ description:
   en: 'PhaseLens predicts intrinsic disorder (IDR) and LLPS propensity with metapredict and catGRANULE, displays human PSAP reference scores and searches membraneless organelle records.'
   zh: '凝聚镜 PhaseLens 用 metapredict 和 catGRANULE 在本地预测蛋白质固有无序区与相分离倾向，提供人类 PSAP 参考值、LLPS 和无膜细胞器检索及批量图谱比较。'
 icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-phaselens/main/assets/icon.png
-tarball: https://github.com/gugewang76-ops/dsh-phaselens/releases/download/v0.1.0/dsh-phaselens-0.1.0.tgz
+tarball: https://github.com/gugewang76-ops/dsh-phaselens/releases/download/v0.1.1/dsh-phaselens-0.1.1.tgz
