@@ -3,5 +3,5 @@ name: YaoYe129/dsh-valley-queue
 category: workflow
 icon: https://raw.githubusercontent.com/YaoYe129/dsh-valley-queue/v0.15.0/docs/market-icon.png
 description:
-  en: Valley Queue staggers off-peak tasks in separate sessions, tracks their status and lets you choose a workspace, model and thinking mode for each task.
-  zh: 谷价队列在谷价时段错开启动任务，每项使用独立会话，可分别选择工作区、模型和思考模式，支持预算检查和状态自动刷新。
+  en: Valley Queue plans staggered starts for off-peak hours, tracks sessions and lets you choose a workspace, model and thinking mode for each task.
+  zh: 谷价队列按谷价时段错开安排任务，可逐项选择工作区、模型和思考模式，并在侧栏查看预算和会话进度。
