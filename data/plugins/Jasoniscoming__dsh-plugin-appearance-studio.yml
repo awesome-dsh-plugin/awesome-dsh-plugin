@@ -1,0 +1,8 @@
+url: https://github.com/Jasoniscoming/dsh-plugin-appearance-studio
+name: Jasoniscoming/dsh-plugin-appearance-studio
+category: theme
+description:
+  en: 'Adds an Appearance Studio to DeepSeek Harness with 24 presentation-matched color palettes, 11 font choices and 6 cover-pattern backgrounds plus a plain option; selections preview instantly, persist locally and can be reset to the native appearance.'
+  zh: '为 DeepSeek Harness 增加外观工坊：提供 24 套演示文稿同源配色、11 种字体选项、6 种封面纹样和素色背景，支持即时预览、本地保存以及一键恢复原生外观。'
+icon: https://raw.githubusercontent.com/Jasoniscoming/dsh-plugin-appearance-studio/main/assets/icon-180.png
+tarball: https://github.com/Jasoniscoming/dsh-plugin-appearance-studio/releases/download/v1.2.1/dsh-plugin-appearance-studio-1.2.1.tgz
