@@ -1,0 +1,6 @@
+url: https://github.com/flippy-cloud/dsh-alert-notify
+name: flippy-cloud/dsh-alert-notify
+category: notify
+description:
+  en: "Question and completion reminders for DeepSeek Harness on Windows: system toast banners, sound, taskbar unread badge, in-page reminder bar and a history drawer. Click a toast to return to the app."
+  zh: 给 DeepSeek Harness 的 Windows 提问与完成提醒：系统通知横幅、提示音、任务栏未读红点、页内提醒条与历史抽屉，点通知切回应用。

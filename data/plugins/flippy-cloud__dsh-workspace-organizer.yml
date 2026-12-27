@@ -1,0 +1,6 @@
+url: https://github.com/flippy-cloud/dsh-workspace-organizer
+name: flippy-cloud/dsh-workspace-organizer
+category: ui
+description:
+  en: "Auto-group the DeepSeek Harness sidebar sessions by topic into six categories, with pinning, collapsing, search, manual sorting by dragging, running-status indicators and a customizable settings page."
+  zh: 把 DeepSeek Harness 左侧栏的工作区会话按主题自动分成六类，带置顶、折叠、搜索、手动归类、拖动排序、运行状态提示与可自定义设置页。
