@@ -1,0 +1,6 @@
+url: https://github.com/Phoeky/dsh-freecode-connect
+name: PhoeKy/dsh-freecode-connect
+category: model
+description:
+  en: Registers FreeCode models as a native freecode provider in DeepSeek Harness through the local desktop relay or an optional browser sign-in, with multiple accounts selectable from a status panel.
+  zh: 将 FreeCode 模型原生接入 DeepSeek Harness，支持复用本机桌面中继或通过浏览器登录直连，并可在状态面板中切换多个账号。
