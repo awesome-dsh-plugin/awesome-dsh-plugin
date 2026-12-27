@@ -1,0 +1,6 @@
+url: https://github.com/Peruere666/dsh-tok-speed
+name: Peruere666/dsh-tok-speed
+category: ui
+description:
+  en: 'Show a per-message decode speed (tok/s) badge reconstructed from stream-chunk arrival timelines.'
+  zh: '按流帧绝对时间线还原每条回复的真实解码速度（tok/s），在消息操作栏展示徽标。'
