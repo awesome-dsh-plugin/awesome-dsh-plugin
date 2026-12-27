@@ -1,0 +1,6 @@
+url: https://github.com/Tsaniny/dsh-session-ask
+name: Tsaniny/dsh-session-ask
+category: session
+description:
+  en: 'Ask another idle ordinary DSH Web/Desktop session a question and wait in the same turn for its final answer; busy targets are refused and replies with competing user or relayed input are withheld.'
+  zh: '向同一个 DSH 里的另一个空闲普通会话提问，并在同一轮里等它给出最终回答；目标正忙时拒绝发送，同一轮混入其他用户或转交输入时不返回正文。'
