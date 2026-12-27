@@ -1,0 +1,6 @@
+url: https://github.com/LXtonxu/dsh-plugin-intent-arbiter
+name: LXtonxu/dsh-plugin-intent-arbiter
+category: dev
+description:
+  en: Read-only intent-layer observer for DeepSeek Harness that reports possible conflicts where multiple plugins act on the same message field with opposing inferred intent labels, such as expand versus compress, via /intent-conflicts; it never disables plugins or changes their output.
+  zh: 只读的 DeepSeek Harness 插件意图层观察器：当多个插件在同一消息字段上呈现扩写与压缩、过滤与注入等互斥意图时，通过 /intent-conflicts 报告组合风险，不会自动禁用插件或改写其输出。
