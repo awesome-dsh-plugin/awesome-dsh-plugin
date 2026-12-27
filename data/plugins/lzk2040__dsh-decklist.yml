@@ -1,0 +1,8 @@
+url: https://github.com/lzk2040/dsh-decklist
+name: lzk2040/dsh-decklist
+category: market
+icon: https://raw.githubusercontent.com/lzk2040/dsh-decklist/main/docs/assets/icon-180.png
+tarball: https://github.com/lzk2040/dsh-decklist/releases/download/v0.1.0/qingfeng155-dsh-decklist-0.1.0.tgz
+description:
+  en: 'Scene loadout hot-switcher and redacted decklist manager for DeepSeek Harness: 1-second HMR scene switching, DSHDECK1 share codes, additive plan/apply with conflict preflight, and snapshot rollback.'
+  zh: 'DeepSeek Harness 场景卡组热切换与脱敏配方管理器：1 秒 HMR 免重启场景热切、DSHDECK1 分享短码、Plan 冲突预演增量套用与写前快照回滚。'
