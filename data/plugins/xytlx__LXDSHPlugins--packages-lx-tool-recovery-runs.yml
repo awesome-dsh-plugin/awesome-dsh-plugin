@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-tool-recovery-runs
+name: xytlx/LXDSHPlugins#lx-tool-recovery-runs
+category: tools
+description:
+  en: Trace repeated tool failures and the next recorded success by tool, with event numbers for follow-up in the active session.
+  zh: 按工具梳理连续失败、后续首次成功和仍未见成功的区间，给出可回查的事件号。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-tool-recovery-runs-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-tool-recovery-runs/assets/market.png
