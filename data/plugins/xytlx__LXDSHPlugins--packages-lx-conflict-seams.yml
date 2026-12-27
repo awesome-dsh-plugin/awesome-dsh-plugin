@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-conflict-seams
+name: xytlx/LXDSHPlugins#lx-conflict-seams
+category: git
+description:
+  en: Locate conflict markers, both sides and the optional common base in a local merge file.
+  zh: 定位普通及 diff3 冲突块，列出两侧和共同基线的行号，提示宽度不一致或未闭合的标记。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-conflict-seams-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-conflict-seams/assets/market.png
