@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-sheet-epoch-lens
+name: xytlx/LXDSHPlugins#lx-sheet-epoch-lens
+category: docs
+description:
+  en: Show both Excel date systems side by side for cells with calendar formats in an XLSX workbook.
+  zh: 识别工作簿 1900 或 1904 日期基准，对显式日期样式的数值列出两套解释。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-sheet-epoch-lens-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-sheet-epoch-lens/assets/market.png
