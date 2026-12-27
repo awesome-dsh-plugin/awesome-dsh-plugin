@@ -1,0 +1,6 @@
+url: https://github.com/qazplmzoom/dsh-our-free-model-check
+name: qazplmzoom/dsh-our-free-model-check
+category: model
+description:
+  en: Tests every model advertised by the Our Free Model plugin with a minimal request and reports which ones are currently usable, with reasons for those that are not.
+  zh: 检测 Our Free Model 插件当前公布的全部模型，逐个发送极小测试请求，列出当前时段可用的模型及不可用原因。
