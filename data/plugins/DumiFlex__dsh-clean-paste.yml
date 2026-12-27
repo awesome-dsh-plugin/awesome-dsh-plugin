@@ -1,0 +1,5 @@
+url: https://github.com/DumiFlex/dsh-clean-paste
+name: DumiFlex/dsh-clean-paste
+category: ui
+description:
+  en: Saves large pastes as workspace files, gives the model a short description with the error lines, and limits how much one read of them returns.
