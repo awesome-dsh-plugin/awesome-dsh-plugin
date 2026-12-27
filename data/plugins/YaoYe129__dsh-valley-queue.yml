@@ -1,7 +1,7 @@
 url: https://github.com/YaoYe129/dsh-valley-queue
 name: YaoYe129/dsh-valley-queue
 category: workflow
-icon: https://raw.githubusercontent.com/YaoYe129/dsh-valley-queue/v0.14.1/docs/market-icon.png
+icon: https://raw.githubusercontent.com/YaoYe129/dsh-valley-queue/v0.15.0/docs/market-icon.png
 description:
-  en: Valley Queue previews and staggers off-peak task starts in separate sessions, with per-task workspace, model and permission choices and an optional daily budget check.
-  zh: 谷价队列可预览排期，在谷价时段错开启动任务，每项使用独立会话，可分别设置工作区、模型和权限，并在入队前检查每日预算。
+  en: Valley Queue staggers off-peak tasks in separate sessions, tracks their status and lets you choose a workspace, model and thinking mode for each task.
+  zh: 谷价队列在谷价时段错开启动任务，每项使用独立会话，可分别选择工作区、模型和思考模式，支持预算检查和状态自动刷新。
