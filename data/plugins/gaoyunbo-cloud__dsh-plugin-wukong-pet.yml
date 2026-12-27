@@ -1,0 +1,8 @@
+url: https://github.com/gaoyunbo-cloud/dsh-plugin-wukong-pet
+name: gaoyunbo-cloud/dsh-plugin-wukong-pet
+category: fun
+description:
+  en: 'Native macOS floating Sun Wukong desktop pet for DSH: 5s wild somersault-cloud intro flight, 60fps spinning golden staff while working, mid-air horizontal-leg strike & voice announcement on task completion.'
+  zh: 'macOS 原生齐天大圣悬浮桌宠与任务播报插件：开机夹着筋斗云全屏乱飞 5 秒，后台干活时 60fps 经典旋转金箍棒，任务完成时腾空双腿平举朝前一打并语音报喜，支持自定义语音与立绘热替换。'
+icon: https://raw.githubusercontent.com/gaoyunbo-cloud/dsh-plugin-wukong-pet/main/assets/icon-180.png
+tarball: https://github.com/gaoyunbo-cloud/dsh-plugin-wukong-pet/releases/download/v1.0.0/dsh-plugin-wukong-pet-1.0.0.tgz
