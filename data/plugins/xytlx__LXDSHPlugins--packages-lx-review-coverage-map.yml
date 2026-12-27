@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-review-coverage-map
+name: xytlx/LXDSHPlugins#lx-review-coverage-map
+category: git
+description:
+  en: Map changed files to supported local CODEOWNERS rules and flag uncovered paths and patterns that need manual review.
+  zh: 用本地 CODEOWNERS 的受支持规则映射本次差异，给出最后命中规则、未覆盖文件与需人工判断的模式。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-review-coverage-map-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-review-coverage-map/assets/market.png
