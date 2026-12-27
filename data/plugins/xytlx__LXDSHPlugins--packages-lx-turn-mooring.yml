@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-turn-mooring
+name: xytlx/LXDSHPlugins#lx-turn-mooring
+category: session
+description:
+  en: Review interrupted turns, missing end events and turns with no recorded assistant text in the current session.
+  zh: 按回合核对起止事件和助手文本块，找出中断、缺少结束记录或没有文字回复的回合。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-turn-mooring-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-turn-mooring/assets/market.png
