@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-slide-concordance
+name: xytlx/LXDSHPlugins#lx-slide-concordance
+category: docs
+description:
+  en: Compare explicit shape positions, sizes and text styles in two PPTX files by slide and shape.
+  zh: 按页和形状核对两份 PPTX 的显式位置、尺寸和文字样式，标出对应的版式变化。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-slide-concordance-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-slide-concordance/assets/market.png
