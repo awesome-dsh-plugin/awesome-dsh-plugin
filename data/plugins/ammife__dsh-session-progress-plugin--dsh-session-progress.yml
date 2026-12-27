@@ -2,5 +2,5 @@ url: https://github.com/ammife/dsh-session-progress-plugin/tree/main/dsh-session
 name: ammife/dsh-session-progress-plugin#dsh-session-progress
 category: ui
 description:
-  en: A live progress dock above the composer that shows the current turn, plan stages, ETA, subagent activity and task health, and can take over the native task panel.
-  zh: 在输入框上方实时显示当前会话进度：本轮阶段、计划节点、预计完成时间、子智能体动态与任务健康信号，并可接管原生任务面板。
+  en: Shows live session progress, ETA, telemetry, health signals, and subagent status above the DSH composer, with pause, stop, resume, error diagnostics, 11 built-in themes, and global font size and weight settings.
+  zh: 在 DSH 对话输入框上方实时显示会话进度、预计完成时间、遥测、健康信号与子智能体状态，支持暂停、终止、继续和错误诊断，并内置 11 套主题与全局字号、字重设置。
