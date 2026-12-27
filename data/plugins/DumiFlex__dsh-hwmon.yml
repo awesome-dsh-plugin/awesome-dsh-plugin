@@ -1,0 +1,5 @@
+url: https://github.com/DumiFlex/dsh-hwmon
+name: DumiFlex/dsh-hwmon
+category: ui
+description:
+  en: Shows live GPU, CPU and memory load in the session header, with details in a popover and the right sidebar, for NVIDIA, AMD and Intel GPUs.
