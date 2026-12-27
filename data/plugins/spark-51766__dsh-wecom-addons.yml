@@ -1,0 +1,7 @@
+url: https://github.com/spark-51766/dsh-wecom-addons
+name: spark-51766/dsh-wecom-addons
+category: remote
+icon: https://raw.githubusercontent.com/spark-51766/dsh-wecom-addons/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to WeCom bots via QR sign-in, streams one live card with implicit status, splits long replies, and adds file push and task commands.
+  zh: 让 DeepSeek Harness 扫码接入企业微信机器人，以单张流式卡片隐式显示执行状态并镜像正文，支持长回复分片、/push 文件推送与 /task 任务命令。
