@@ -1,0 +1,7 @@
+url: https://github.com/WilShi/dsh-cloud-voice
+name: WilShi/dsh-cloud-voice
+category: voice
+tarball: https://github.com/WilShi/dsh-cloud-voice/releases/download/v0.1.0/dsh-cloud-voice-0.1.0.tgz
+description:
+  en: "Hands-free cloud voice chat for DeepSeek Harness with configurable STT/TTS providers (OpenAI-compatible, Xiaomi MiMo, MiniMax, ElevenLabs), auto-send, sentence-level spoken replies and voice barge-in."
+  zh: "给 DeepSeek Harness 的免手云语音对话：可配置云端 STT/TTS 服务商与模型，支持自动发送、逐句朗读、执行中插话与语音打断。"
