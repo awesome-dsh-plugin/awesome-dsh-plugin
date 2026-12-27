@@ -1,0 +1,7 @@
+url: https://github.com/Jinli66/dsh-download-monitor
+name: Jinli66/dsh-download-monitor
+category: tools
+tarball: https://github.com/Jinli66/dsh-download-monitor/releases/download/v1.1.0/dsh-download-monitor-1.1.0.tgz
+description:
+  en: Live HTTP(S) download progress in the DSH sidebar and composer, with received and total size, percentage, speed, ETA, cancellation, and a monitored download_file tool for agents.
+  zh: 在 DSH 右侧栏和输入框实时显示 HTTP(S) 下载的已接收与总大小、百分比、速度、ETA，支持取消，并提供供助手使用的 download_file 工具。
