@@ -1,0 +1,6 @@
+url: https://github.com/iaendi/dsh-session-delete
+name: iaendi/dsh-session-delete
+category: session
+description:
+  en: 'Adds sidebar actions to permanently delete a session together with its subagent sessions, or an entire workspace subtree and all sessions beneath it, after activity checks and confirmation.'
+  zh: '在 DSH Web 侧栏增加会话与工作区删除操作：经过活动检查与确认后，永久删除一个会话及其子代理会话，或删除整个工作区子树及其全部会话。'
