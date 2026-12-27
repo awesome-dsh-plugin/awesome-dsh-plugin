@@ -1,5 +1,5 @@
-url: https://github.com/Casval-Law/dsh-git-branch-spec/tree/main/plugin
-name: Casval-Law/dsh-git-branch-spec#plugin
+url: https://github.com/Casval-Law/dsh-git-branch-policy/tree/main/plugin
+name: Casval-Law/dsh-git-branch-policy#plugin
 category: git
 description:
   en: 'Task-driven Git branch management for DeepSeek Harness: selects a branching model (Git Flow, GitHub Flow, GitLab Flow or Trunk-Based), audits branch names and health, and creates, switches, renames, merges or deletes local branches after confirmation for risky operations. Note: registers HTTP routes without DSH route admission.'
