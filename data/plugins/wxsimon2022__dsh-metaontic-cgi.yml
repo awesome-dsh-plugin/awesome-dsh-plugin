@@ -1,0 +1,6 @@
+url: https://github.com/wxsimon2022/dsh-metaontic-cgi
+name: wxsimon2022/dsh-metaontic-cgi
+category: workflow
+description:
+  en: Turns product briefs into CGI ad storyboards, checks product claims against supplied evidence, and prepares shot prompts for Seedance.
+  zh: 将商品简报转为 CGI 广告分镜，核对商品描述与所提供的依据，并生成 Seedance 逐镜提示词。
