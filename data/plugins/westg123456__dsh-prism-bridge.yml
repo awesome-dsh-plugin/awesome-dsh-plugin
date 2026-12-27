@@ -1,0 +1,7 @@
+url: https://github.com/westg123456/dsh-prism-bridge
+name: westg123456/dsh-prism-bridge
+category: tools
+description:
+  en: Review GraphPad Prism objects embedded in Excel, write back recalculated graphs and results on Windows, and assemble multi-panel figures with an optional Python renderer.
+  zh: 在 Windows 上复核 Excel 内嵌的 GraphPad Prism 对象，回填重算后的图表和结果，并可通过可选的 Python 绘图环境排版多面板论文图。
+tarball: https://github.com/westg123456/dsh-prism-bridge/releases/download/v2.5.0/dsh-prism-bridge-2.5.0.tgz
