@@ -1,0 +1,6 @@
+url: https://github.com/ningqi24/dsh-free-balance-display
+name: ningqi24/dsh-free-balance-display
+category: usage
+description:
+  en: Shows a Balance capsule above the dsh-go composer with Our Free Model channel balances, DeepSeek account and API balances, and one-tap daily check-in.
+  zh: 在 dsh-go 输入框上方显示「余额」胶囊，一页看 Our Free Model 各渠道、DeepSeek 账号与 API 余额，并支持一键签到领积分。
