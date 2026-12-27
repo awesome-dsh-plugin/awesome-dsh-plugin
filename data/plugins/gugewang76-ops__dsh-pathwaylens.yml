@@ -1,0 +1,7 @@
+url: https://github.com/gugewang76-ops/dsh-pathwaylens
+name: gugewang76-ops/dsh-pathwaylens
+category: tools
+description:
+  en: 'Run offline gene set enrichment with ORA or preranked GSEA, inspect shared genes and export plots and Excel reports.'
+  zh: 'PathwayLens 基因富集分析支持人、小鼠和自定义基因集，可离线运行 ORA 和预排序 GSEA，查看共享基因并导出图表与 Excel 报告。'
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-pathwaylens/main/assets/icon.png
