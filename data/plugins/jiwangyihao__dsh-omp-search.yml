@@ -1,0 +1,6 @@
+url: https://github.com/jiwangyihao/dsh-omp-search
+name: jiwangyihao/dsh-omp-search
+category: tools
+description:
+  en: Search the public web with automatic provider fallback, per-engine cooldowns and source attribution.
+  zh: 搜索公开网页，支持多源自动回退、逐引擎冷却和结果来源追踪。
