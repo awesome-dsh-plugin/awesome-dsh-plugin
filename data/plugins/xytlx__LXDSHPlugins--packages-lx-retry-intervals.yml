@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-retry-intervals
+name: xytlx/LXDSHPlugins#lx-retry-intervals
+category: usage
+description:
+  en: Compare planned model retry delays with observed starts, matched by retry ID.
+  zh: 匹配模型重试计划和实际开始事件，对比计划延迟与实测间隔，列出缺失对应记录的重试。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-retry-intervals-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-retry-intervals/assets/market.png
