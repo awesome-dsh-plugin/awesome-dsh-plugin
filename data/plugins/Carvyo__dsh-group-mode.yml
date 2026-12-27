@@ -2,6 +2,6 @@ url: https://github.com/Carvyo/dsh-group-mode
 name: Carvyo/dsh-group-mode
 category: workflow
 description:
-  en: "Create a shared DSH channel where a lead turns requests into tasks, assigns them to agents, and summarizes the results."
-  zh: "在 DSH 里开一个多会话协作频道，让组长把需求拆成任务、分派给成员，再汇总结果。"
-tarball: https://github.com/Carvyo/dsh-group-mode/releases/download/v0.3.5/dsh-group-mode-0.3.5.tgz
+  en: "Coordinate multiple DSH sessions in one channel, assign tasks to members, track results, and switch between structured discussions and open chat."
+  zh: "把多个 DSH 会话组成小组，在同一频道派发任务、跟进交付，也可以让成员轮流研讨或自由聊天。"
+tarball: https://github.com/Carvyo/dsh-group-mode/releases/download/v0.3.7-rc.22/dsh-group-mode-0.3.7-rc.22.tgz
