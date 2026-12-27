@@ -1,0 +1,6 @@
+url: https://github.com/TIANDINGWEIFA/dsh-bilingual-plus
+name: TIANDINGWEIFA/dsh-bilingual-plus
+category: ui
+description:
+  en: 'Paragraph-by-paragraph bilingual replies: a folded translation under every paragraph, heading, list, quote and table, five display modes, expandable scope, optional question translation, model-route translation with free Bing/Google fallback, redaction and caching.'
+  zh: '逐段双语回复：在每段、标题、列表、引用与表格下方折叠译文，支持五种显示模式、可选范围的展开全部、可选的提问翻译、模型路由加免费 Bing/Google 回退、脱敏与缓存。'

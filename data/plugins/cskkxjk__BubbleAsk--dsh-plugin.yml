@@ -1,0 +1,7 @@
+url: https://github.com/cskkxjk/BubbleAsk/tree/main/dsh-plugin
+name: cskkxjk/BubbleAsk#dsh-plugin
+category: ui
+description:
+  en: 'Select text in a DSH session to ask a web-based AI (DeepSeek, Qwen, Doubao, ChatGPT, Gemini or Grok) about it using condensed conversation context. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 会话中选中文字，带精简会话上下文向网页版 AI（DeepSeek、千问、豆包、ChatGPT、Gemini 或 Grok）提问。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/cskkxjk/BubbleAsk/main/dsh-plugin/icon.png

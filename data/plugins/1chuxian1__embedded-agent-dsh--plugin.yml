@@ -1,0 +1,6 @@
+url: https://github.com/1chuxian1/embedded-agent-dsh/tree/main/plugin
+name: 1chuxian1/embedded-agent-dsh#plugin
+category: skill
+description:
+  en: Embedded development and debugging skills for DSH, covering schematic reading, circuit checks, pin mapping, power and clock review, layered code generation and validation, GCC/Keil/EIDE/AW313 builds, J-Link/OpenOCD/probe-rs/Jieli flashing, and build-flash-debug-observe workflow orchestration.
+  zh: 面向 DSH 的嵌入式开发调试技能集，涵盖原理图读取、电路核验、引脚映射、电源与时钟检查、分层代码生成与校验、GCC/Keil/EIDE/AW313 构建、J-Link/OpenOCD/probe-rs/杰理烧录，以及 build-flash-debug-observe 流程编排。

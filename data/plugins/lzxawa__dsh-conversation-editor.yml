@@ -1,0 +1,6 @@
+url: https://github.com/lzxawa/dsh-conversation-editor
+name: lzxawa/dsh-conversation-editor
+category: session
+description:
+  en: In-place message and reasoning editing with in-window conversation rewind, composer text and image refill, and a configurable rewind engine.
+  zh: 就地编辑消息与思考内容，同窗口回退对话并回填输入框文本与图片，回退引擎可配置。

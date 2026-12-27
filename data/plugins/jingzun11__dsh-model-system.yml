@@ -1,0 +1,6 @@
+url: https://github.com/jingzun11/dsh-model-system
+name: jingzun11/dsh-model-system
+category: ui
+description:
+  en: Displays the DSH model list in collapsible affiliation groups with persistent star favorites and a synchronized favorites list.
+  zh: 按归属分组折叠展示 DSH 模型列表，并提供持久化星标收藏与同步收藏列表。

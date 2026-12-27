@@ -1,0 +1,6 @@
+url: https://github.com/WujingQiandui/dsh-guanliu-skill
+name: WujingQiandui/dsh-guanliu-skill
+category: skill
+description:
+  en: DeepSeek Harness skill pack for observing public feeds, searches, profiles, and comments, judging matrix-account signals, and estimating the real-person share of a comment section.
+  zh: 面向 DeepSeek Harness 的方法技能包：在公开页面上观察推荐、搜索、主页与评论，识别矩阵号信号，并估计评论区的真人比例。

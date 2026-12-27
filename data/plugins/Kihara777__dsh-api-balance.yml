@@ -1,0 +1,7 @@
+url: https://github.com/Kihara777/dsh-api-balance
+name: Kihara777/dsh-api-balance
+category: usage
+description:
+  en: Adds a usage ring and popover that shows DeepSeek account balance, usage breakdown, cost charts, and service status, with local Breeze voice alerts and model/cloned-voice settings.
+  zh: 在 WebUI 用量圆环弹出面板显示 DeepSeek 账户余额、用量明细、消耗图表与服务状态，支持本地 Breeze 语音提醒及模型/克隆音色设置。
+icon: https://raw.githubusercontent.com/Kihara777/dsh-api-balance/main/assets/icon-180.png

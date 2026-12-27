@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-dazongguan
+name: tanson515/dsh-dazongguan
+category: workflow
+description:
+  en: DSH Butler — a Jarvis-style autonomous butler and multi-agent manager for DSH. It unifies and coordinates DSH, opencode, Hermes, and more on your machine, learns your working habits, interests, and each agent's role, proactively inspects, dispatches, resumes, follows up on, and verifies tasks, keeps progress visible with a task board, project timeline, and task dossiers, and recommends or starts new work based on your style and preferred level of proactivity.
+  zh: 大总管（管家）——把 DSH 变成贾维斯式自主代理：统一管理、调度本机的 DSH、opencode、Hermes 等多 agent（智能体），了解你的工作习惯、兴趣和每个 agent 的分工；按分工自动巡检、主动派活、续接、跟进并验收任务，用任务看板、项目进度与任务档案随时掌握进展；还能按你的做事风格和主动程度推荐新工作，乃至自主开展。

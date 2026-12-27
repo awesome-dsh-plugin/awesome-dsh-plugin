@@ -1,0 +1,8 @@
+url: https://github.com/zzl0244/dsh-session-mytrash
+name: zzl0244/dsh-session-mytrash
+category: session
+icon: https://raw.githubusercontent.com/zzl0244/dsh-session-mytrash/main/assets/icon-180.png
+tarball: https://github.com/zzl0244/dsh-session-mytrash/releases/download/v0.2.2/dsh-session-mytrash-0.2.2.tgz
+description:
+  en: 'Session trash bin with a configurable retention period (14 days by default), a grace window before permanent deletion, automatic adoption of the old session after a handoff, and manual restore; a session un-archived by hand is never deleted automatically.'
+  zh: '会话回收站：保留期可自定义（默认 14 天），到期先进入反悔窗口再永久清理；交接完成后旧会话自动入站；支持手动还原；用户在原生归档视图里取消归档的会话绝不自动真删。'

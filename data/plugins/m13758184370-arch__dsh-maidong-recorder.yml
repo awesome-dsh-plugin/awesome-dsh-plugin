@@ -1,0 +1,8 @@
+url: https://github.com/m13758184370-arch/dsh-maidong-recorder
+name: m13758184370-arch/dsh-maidong-recorder
+category: voice
+description:
+  en: Launches a local Windows recorder that mixes headset microphone vocals with KTV accompaniment and saves them as MP3.
+  zh: 在 Windows 上打开本地录音棚，把耳机麦克风歌声与 KTV 伴奏实时混音并保存为 MP3。
+icon: https://raw.githubusercontent.com/m13758184370-arch/dsh-maidong-recorder/main/assets/icon-180.png
+tarball: https://github.com/m13758184370-arch/dsh-maidong-recorder/releases/download/v1.0.0/dsh-maidong-recorder-1.0.0.tgz

@@ -2,6 +2,6 @@ url: https://github.com/shalockcurry-sketch/dsh-floating-board
 name: shalockcurry-sketch/dsh-floating-board
 category: ui
 description:
-  en: An always-on-top Windows board that shows DSH session counts, live conversations, the study workbench, task counts and installed plugins, opened from a right-sidebar panel or the /deskboard command.
-  zh: Windows 置顶悬浮看板，汇总 DSH 会话统计、实时对话、学习工作台、任务数与已装插件，可从右侧栏面板或 /deskboard 命令打开。
+  en: 'A read-only, always-on-top Windows status board for a DSH profile: an at-a-glance overview, live conversation summaries, tasks and installed plugins, plus an optional local study/workbench module; opened from a right-sidebar panel or the /deskboard command.'
+  zh: Windows 只读置顶状态看板：汇总一个 DSH profile 的总览、实时对话摘要、任务与已装插件，并可选挂载本地学习/工作台模块；可从右侧栏面板或 /deskboard 命令打开。
 

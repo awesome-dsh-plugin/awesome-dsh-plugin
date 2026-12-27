@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-celery-doctor
+name: MeliodasYa/dsh-celery-doctor
+category: dev
+description:
+  en: 'Zero-token Python Celery task-queue auditor flagging pickle serializer RCE, acks_late=False task drops, missing soft_time_limit/time_limit hangs, unbounded result_backend without result_expires, and high prefetch starvation, with a hardened Celery config generator.'
+  zh: '零 Token Python Celery 分布式任务队列审计器：揪出危险 pickle 序列化导致 RCE、未开 acks_late 在 Worker 被杀时丢任务、漏设 soft_time_limit/time_limit 卡死、result_backend 漏设 result_expires 爆内存及高 prefetch 饿死长任务。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-celery-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-celery-doctor/releases/download/v0.1.0/dsh-celery-doctor-0.1.0.tgz

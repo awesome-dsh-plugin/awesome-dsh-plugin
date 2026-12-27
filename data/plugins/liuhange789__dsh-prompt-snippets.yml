@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-prompt-snippets
+name: liuhange789/dsh-prompt-snippets
+category: workflow
+description:
+  en: 'Searchable prompt snippet manager with 10 built-in templates (summary table, translate, code review, weekly report, meeting notes, JSON extract, polish, proofread, explain, commit message), {{placeholder}} fill, categories/tags and JSON import/export.'
+  zh: '可搜索的提示词片段管理器：内置 10 个常用模板（表格总结、翻译、代码审查、周报、会议纪要、JSON 抽取、润色、校对、通俗解释、提交信息），支持 {{占位符}} 填充、分类标签与 JSON 导入导出。'

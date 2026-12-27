@@ -1,0 +1,6 @@
+url: https://github.com/hjkl950217/dsh-ck-mode
+name: hjkl950217/dsh-ck-mode
+category: workflow
+description:
+  en: 'CK mode agent preset for DeepSeek Harness that injects progress reminders when the model goes silent during tool calls, repeats them at a configurable interval, and can deny tool calls after a configurable threshold.'
+  zh: 'DeepSeek Harness 的 CK 模式会话预设：模型连续调用工具不汇报时注入进度提醒，按间隔重复提醒，并在连续沉默达到阈值时拒绝工具调用。'

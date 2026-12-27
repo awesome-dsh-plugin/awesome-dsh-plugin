@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-markdown-preview
+name: liuhange789/dsh-markdown-preview
+category: docs
+description:
+  en: 'Markdown preview inside the chat: renders headings, emphasis, code blocks, tables, lists, quotes, links and images to escaped HTML (or a standalone styled document), extracts the outline with matching anchor ids and lints unclosed fences and broken tables.'
+  zh: '对话内 Markdown 实时预览：标题、粗斜体、代码块、表格、列表、引用、链接图片渲染为转义后的 HTML（或带样式的独立文档），提取与锚点一致的标题大纲，并检查未闭合代码块与列数不齐的表格。'

@@ -2,5 +2,5 @@ url: https://github.com/pangh0928/dsh-model-balances
 name: pangh0928/dsh-model-balances
 category: usage
 description:
-  en: Show each configured provider's available balance and today's spend in a card floating left of the DSH composer; drag the card anywhere in the window and double-click to dock it back.
-  zh: 在 DSH 输入框左侧常驻余额卡片，按钱包显示可用余额与今日花费；卡片可拖到窗口任意位置，双击回到输入框左侧。
+  en: 'Shows provider balances, subscription and relay quotas, estimated usage costs, and days remaining in a composer card or sidebar panel, with position switching, refresh, summary copying, low-balance highlights, and top-up detection. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '在输入框卡片或侧边栏中显示服务商余额、订阅与中转额度、估算用量费用及可用天数，支持切换位置、刷新、复制摘要、低余额高亮和充值检测。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

@@ -1,0 +1,6 @@
+url: https://github.com/sgzxs/dsh-harness-port
+name: sgzxs/dsh-harness-port
+category: tools
+description:
+  en: Analyzes tools from other agent harnesses, creates a DSH migration plan, and assigns it to a real Agent in a chosen workspace with pause, resume, cancel, and review controls.
+  zh: 分析其他 Agent Harness 的工具并生成 DSH 移植计划，把任务交给所选工作区中的真实 Agent，支持暂停、恢复、取消与验收。

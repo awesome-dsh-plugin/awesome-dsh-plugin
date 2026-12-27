@@ -2,5 +2,5 @@ url: https://github.com/chen1pengvincent/dsh-archived-manager
 name: chen1pengvincent/dsh-archived-manager
 category: session
 description:
-  en: 'Searches archived DSH sessions, restores them to the sidebar, and supports bulk cleanup with a recoverable Recently Deleted area, configurable retention, and a preview before permanent deletion. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: '检索 DSH 已归档会话、还原到侧边栏，并支持批量清理、可恢复的「最近删除」、可配置的保留期限和彻底删除前预览。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'
+  en: 'Searches and unarchives archived DSH sessions, with search/sort, a recoverable Recently Deleted bin, configurable retention, and verified permanent cleanup. Supports DSH 0.3.x and 0.4.x via npm dsh-archived-manager; local HTTP routes enforce loopback, same-origin, and custom-header checks.'
+  zh: '检索 DSH 已归档会话并还原到侧边栏，支持搜索排序、可恢复的「最近删除」、可配置保留期限与彻底删除前校验；本地接口有回环、同源与自定义请求头校验。支持 DSH 0.3.x 与 0.4.x（npm 包 dsh-archived-manager）。'

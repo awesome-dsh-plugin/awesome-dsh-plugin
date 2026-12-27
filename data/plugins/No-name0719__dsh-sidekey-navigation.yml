@@ -1,0 +1,6 @@
+url: https://github.com/No-name0719/dsh-sidekey-navigation
+name: No-name0719/dsh-sidekey-navigation
+category: ui
+description:
+  en: 'Mouse side-button Back and Forward navigation for DSH Desktop across panels, sessions, conversation views, and plugin tab rows; history stays in memory per window.'
+  zh: '为 DSH Desktop 提供鼠标侧键前进、后退导航，可在主面板、会话、会话视图和插件标签行之间移动，历史仅保存在当前窗口内存中。'
