@@ -1,0 +1,7 @@
+url: https://github.com/relaxtons/dsh-memory-organ
+name: relaxtons/dsh-memory-organ
+category: memory
+description:
+  en: 'Budgeted long-term memory for DSH: injects a state card, long-term facts and recent journal before each turn, checks citations against session logs, and keeps superseded facts auditable.'
+  zh: 给 DSH 的预算制长期记忆：每轮注入状态卡、长期事实与最近日志，结论可回溯会话原文，被取代的旧事实仍可查。
+icon: https://raw.githubusercontent.com/relaxtons/dsh-memory-organ/main/assets/icon-180.png

@@ -2,5 +2,5 @@ url: https://github.com/dixieWithHeart/dsh-comfort
 name: dixieWithHeart/dsh-comfort
 category: ui
 description:
-  en: Right-click a delivered file or change card to open it in the system app, find inside the conversation with Ctrl+F and a role-filtered result list, rewind user messages with attachments restored, and order or pin workspaces by recent activity.
-  zh: 右键交付卡片或改动卡用系统默认程序打开文件；Ctrl+F 在会话内查找，带角色过滤的结果列表；撤回用户消息并回填附件；工作区按最近互动排序与置顶。
+  en: 'Adds a Comfort settings page whose home screen groups 13 feature cards in two columns: right-click a delivered file or change card to open it in the system app, view historical turn changes, search the current conversation with Ctrl+F, rewind user messages with optional file restore, auto-order and pin workspaces, auto-continue after transient turn failures, configure the plan-mode entry prompt and sidebar guard, suggest follow-up prompts, optimize prompt drafts, provide agent context-compaction tools, play notification chimes, manage session title rules, and inject conditional prompt rules.'
+  zh: '设置页首页以两列网格展示 13 项功能卡片：右键交付卡片或改动卡用系统默认程序打开、历史轮改动文件、Ctrl+F 会话内查找、用户消息撤回与文件恢复、工作区自动排序与置顶、临时故障后自动继续、自动进入计划模式提示词与侧栏守卫、推荐继续提示词、优化输入提示词、上下文自压缩工具、提示音与系统通知、会话标题规则、条件规则。'
