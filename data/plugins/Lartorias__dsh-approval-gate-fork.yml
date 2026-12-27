@@ -1,0 +1,6 @@
+url: https://github.com/Lartorias/dsh-approval-gate-fork
+name: Lartorias/dsh-approval-gate-fork
+category: security
+description:
+  en: 'A maintained fork of dsh-approval-gate for DeepSeek Harness: a Flash risk judge auto-approves safe tool calls and escalates risky or dangerous ones to a human, with approval history, per-turn approval controls, built-in pre-execution guards for shell and file tools, and optional cc-safety-net engine management.'
+  zh: 'dsh-approval-gate 的持续维护分支：在 DeepSeek Harness 中由 Flash 风险判定自动放行安全工具调用、将风险或危险操作转人工，并提供审批记录、本轮全批准开关、shell 与文件工具的内置调用前守卫，以及可选的 cc-safety-net 解析引擎管理。'
