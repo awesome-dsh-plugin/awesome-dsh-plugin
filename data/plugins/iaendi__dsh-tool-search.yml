@@ -1,0 +1,6 @@
+url: https://github.com/iaendi/dsh-tool-search
+name: iaendi/dsh-tool-search
+category: tools
+description:
+  en: 'Threshold-gated deferred tool disclosure for DeepSeek Harness: registers a static names-only catalog and BM25 tool_search, then reveals matching hidden tools on the next model step.'
+  zh: '为 DeepSeek Harness 提供按阈值触发的工具延迟披露：注册静态名称目录与 BM25 tool_search，并在下一个模型步骤开放命中的隐藏工具。'

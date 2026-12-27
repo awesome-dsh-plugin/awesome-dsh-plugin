@@ -1,0 +1,6 @@
+url: https://github.com/iaendi/dsh-step-budget
+name: iaendi/dsh-step-budget
+category: workflow
+description:
+  en: 'Per-turn model-step budget for DeepSeek Harness that warns near the limit, blocks tool calls at the limit, and rejects further steps after a configurable grace period.'
+  zh: '按用户回合限制 DeepSeek Harness 的模型步数：接近上限时提醒，到达上限后拦截工具调用，并在可配置的宽限步后拒绝继续执行。'
