@@ -1,0 +1,6 @@
+url: https://github.com/Ratrme/dsh-session-manager
+name: Ratrme/dsh-session-manager
+category: session
+description:
+  en: Group sessions by workspace, archive or unarchive them, and delete archived sessions from Settings, the workspace sidebar, or search results.
+  zh: 按工作区分组展示会话，支持归档与取消归档，并可从设置页、工作区侧栏或搜索结果删除已归档会话。
