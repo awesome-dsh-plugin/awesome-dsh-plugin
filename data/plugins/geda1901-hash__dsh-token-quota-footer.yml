@@ -1,0 +1,7 @@
+url: https://github.com/geda1901-hash/dsh-token-quota-footer
+name: geda1901-hash/dsh-token-quota-footer
+category: usage
+description:
+  en: "Adds a slim footer to DSH showing the current conversation's token usage, the local all-session token total, and the DeepSeek account balance."
+  zh: "在 DSH 窗口底部显示本次对话的 Token 用量、本机所有会话的 Token 总用量和 DeepSeek 账户余额。"
+icon: https://raw.githubusercontent.com/geda1901-hash/dsh-token-quota-footer/main/assets/icon-180.png
