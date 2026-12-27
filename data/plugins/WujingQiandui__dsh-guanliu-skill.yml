@@ -2,5 +2,5 @@ url: https://github.com/WujingQiandui/dsh-guanliu-skill
 name: WujingQiandui/dsh-guanliu-skill
 category: skill
 description:
-  en: DeepSeek Harness skill pack for observing public feeds, searches, profiles, and comments, judging matrix-account signals, and estimating the real-person share of a comment section.
-  zh: 面向 DeepSeek Harness 的方法技能包：在公开页面上观察推荐、搜索、主页与评论，识别矩阵号信号，并估计评论区的真人比例。
+  en: Method skill pack for building your own Bilibili/Douyin video scraping, filtering and push platform (with matrix-account detection); no Guanliu app, scraper SDK or push features.
+  zh: 用来组建自己的 B 站/抖音视频刷取、筛选、推送平台的方法技能包（含矩阵号识别）；不含观流本体、爬虫 SDK 与推送功能。
