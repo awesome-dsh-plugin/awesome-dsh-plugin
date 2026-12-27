@@ -1,0 +1,6 @@
+url: https://github.com/TBssjq/dsh-refraction-loupe
+name: TBssjq/dsh-refraction-loupe
+category: ui
+description:
+  en: 'Applies a DeepSeek-blue liquid-glass theme with real Chromium SVG refraction, pointer light, water-drop click feedback, rounded corners and a draggable refraction loupe to DeepSeek Harness Web.'
+  zh: '为 DeepSeek Harness Web 添加 DeepSeek 蓝调液态玻璃主题：Chromium 真实 SVG 折射、指针柔光、水滴点击回弹、全圆角与可拖动折射放大镜。'
