@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-skill-packing-list
+name: xytlx/LXDSHPlugins#lx-skill-packing-list
+category: skill
+description:
+  en: Check a SKILL.md file for missing metadata and local resources before installation.
+  zh: 安装技能前检查指定 SKILL.md 的名称、描述、本地引用和缺失脚本。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-skill-packing-list-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-skill-packing-list/assets/market.png
