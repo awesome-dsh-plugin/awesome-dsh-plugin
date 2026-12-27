@@ -1,0 +1,7 @@
+url: https://github.com/mzjr123/dsh-self-loop
+name: mzjr123/dsh-self-loop
+category: session
+tarball: https://github.com/mzjr123/dsh-self-loop/releases/download/v1.1.0/dsh-self-loop-1.1.0.tgz
+description:
+  en: Injects the current contents of a local Markdown file into every DeepSeek Harness agent step, so edits apply on the next step without restarting DSH.
+  zh: 每一步都从本地 Markdown 文件读取并注入当前指令；修改文件后下一步生效，无需重启 DSH。
