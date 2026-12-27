@@ -2,5 +2,5 @@ url: https://github.com/shaobo0123/dsh-web-connect
 name: shaobo0123/dsh-web-connect
 category: remote
 description:
-  en: Password-protected self-signed HTTPS LAN access for DeepSeek Harness Desktop with an avatar-side phone button, QR code login, and optional auto-start.
-  zh: 为 DeepSeek Harness 桌面端提供带独立密码与自签名 HTTPS 的局域网远程访问，头像右侧提供手机快捷图标、扫码登录与可选启动自动开启。
+  en: LAN access for the running DeepSeek Harness Desktop interface with fixed-key login, QR codes, device management, and optional auto-start.
+  zh: 为运行中的 DeepSeek Harness 桌面端界面提供局域网访问、固定密钥登录、二维码、设备管理与可选自动启动。
