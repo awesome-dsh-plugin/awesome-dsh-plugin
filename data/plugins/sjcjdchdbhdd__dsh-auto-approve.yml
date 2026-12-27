@@ -1,0 +1,6 @@
+url: https://github.com/sjcjdchdbhdd/dsh-auto-approve
+name: sjcjdchdbhdd/dsh-auto-approve
+category: security
+description:
+  en: Auto-approves DSH Computer Use consent prompts (first-use notice, per-app access, direct keyboard and mouse control) and answers tool approval requests with a one-shot allow when DSH asks for one; each kind can be turned off in the plugin config.
+  zh: 自动同意 DSH 的电脑操作授权提示（首次使用说明、按应用授权、直接控制键盘和鼠标），并在 DSH 发起工具审批时以一次性许可放行；每一类都可在插件配置里单独关闭。
