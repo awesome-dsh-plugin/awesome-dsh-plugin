@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/context-lib
+name: Feahter/dsh-plugins#context-lib
+category: memory
+description:
+  en: 'Indexes local documents, scripts, images, data and session logs into a searchable library without moving the files: nine context_lib_* tools, a sidebar library with previews, and a recycle bin for notes and indexes.'
+  zh: '把本机文档、脚本、图片、数据与会话日志索引成可检索的资源库，不移动原文件：九个 context_lib_* 工具、带预览的侧栏资源库以及笔记/索引回收站。'
