@@ -1,0 +1,6 @@
+url: https://github.com/Tatsuhiro-er/DSHplugin-AItranslator
+name: Tatsuhiro-er/DSHplugin-AItranslator
+category: tools
+description:
+  en: "Adds an AI Translator sidebar workbench with general, news, dialect, and 11-domain translation modes, a CH/EN interface toggle, optional OpenAI-compatible, Anthropic, and Gemini APIs, and a bundled translation-suite skill."
+  zh: "为 DeepSeek Harness 增加 AI Translator 侧边栏翻译工作台，支持通用、新闻、方言与 11 个垂直领域四类翻译模式、CH/EN 界面语言切换、可选接入 OpenAI 兼容 / Anthropic / Gemini 外部模型 API，并附带 translation-suite 技能。"
