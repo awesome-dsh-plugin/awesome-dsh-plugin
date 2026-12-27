@@ -2,5 +2,5 @@ url: https://github.com/WujingQiandui/dsh-guanliu-skill
 name: WujingQiandui/dsh-guanliu-skill
 category: skill
 description:
-    en: A method skill pack for building your own Bilibili and Douyin video scraping, filtering, and push platform, with matrix-account detection and more.
-    zh: 用来组建自己的 B 站和抖音视频刷取、筛选、推送平台的方法技能包，附带矩阵号识别等功能。
+  en: A method skill pack for building your own Bilibili and Douyin video scraping, filtering, and push platform, with matrix-account detection and more.
+  zh: 用来组建自己的 B 站和抖音视频刷取、筛选、推送平台的方法技能包，附带矩阵号识别等功能。
