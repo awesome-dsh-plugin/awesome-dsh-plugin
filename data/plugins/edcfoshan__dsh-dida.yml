@@ -4,3 +4,4 @@ category: tools
 description:
   en: Community fork of dsh-dida, the TickTick / Dida365 task bridge for DeepSeek Harness, with a wider session-header task panel, inline task rename, date controls removed, and project-task fixes.
   zh: dsh-dida 的社区分支（滴答清单任务桥）：更宽的会话顶栏任务面板、行内任务重命名、移除日期控件，并修复项目任务更新。
+tarball: https://github.com/edcfoshan/dsh-dida/releases/download/v0.2.20/dsh-dida-plus-0.2.20.tgz
