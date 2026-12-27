@@ -1,0 +1,7 @@
+url: https://github.com/baifagg/dsh-workspace-manager
+name: baifagg/dsh-workspace-manager
+category: ui
+description:
+  en: 'Find workspaces by name, hide idle projects after a configurable number of days, and reopen a workspace or session from one panel. Visibility preferences stay in your browser.'
+  zh: '按名称筛选工作区，自动收起超过指定天数未活动的项目。在管理面板里可以恢复隐藏的工作区、展开会话并直接跳转。隐藏偏好仅保存在本地。'
+tarball: https://github.com/baifagg/dsh-workspace-manager/releases/latest/download/dsh-workspace-manager.tgz
