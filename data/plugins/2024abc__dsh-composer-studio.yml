@@ -1,0 +1,6 @@
+url: https://github.com/2024abc/dsh-composer-studio
+name: 2024abc/dsh-composer-studio
+category: ui
+description:
+  en: 'Markdown formatting with heading levels 1–6, right-click editing, a resizable composer, prompt library export/import, and a local prompt-summary flow for DeepSeek Harness.'
+  zh: '为 DSH 输入框提供 1–6 级标题、右键编辑、可调高度、提示词导入导出与提示词总结的格式化工具。'
