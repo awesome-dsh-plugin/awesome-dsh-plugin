@@ -1,0 +1,8 @@
+url: https://github.com/Dysfunctional-And-Arrogant/LitStack
+name: Dysfunctional-And-Arrogant/LitStack
+category: docs
+icon: https://raw.githubusercontent.com/Dysfunctional-And-Arrogant/LitStack/main/assets/icon-512-transparent.png
+description:
+  en: 'LitStack (文献栈): local literature library inside DeepSeek Harness for PDFs, Markdown notes, citations, article summaries and annotations, with PubMed metadata, clickable source citations, method-discovery search and document tools. Note: registers HTTP routes without DSH route admission.'
+  zh: LitStack（文献栈）：在 DeepSeek Harness 里阅读、批注、总结和管理本地 PDF、Markdown 笔记与引文的文献知识库；支持 PubMed 信息补全、可返回原文页码的引用问答、方法发现检索与文档工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/Dysfunctional-And-Arrogant/LitStack/releases/download/v0.12.2/LitStack-0.12.2.tgz
