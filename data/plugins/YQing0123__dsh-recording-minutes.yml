@@ -1,6 +1,7 @@
 url: https://github.com/YQing0123/dsh-recording-minutes
 name: YQing0123/dsh-recording-minutes
 category: voice
+icon: https://raw.githubusercontent.com/YQing0123/dsh-recording-minutes/main/docs/icon.png
 description:
-  en: 'A local-first alternative to Doubao Work recording minutes: records system audio and microphone in DeepSeek Harness, transcribes speech live with speaker labels and optional AI correction, keeps Markdown notes, and generates detailed AI HTML meeting summaries. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
-  zh: '豆包工作录音纪要的平替：在 DeepSeek Harness 中录制系统音频与麦克风，用本地模型实时转写并区分、命名讲话人，可选 AI 纠错和 Markdown 笔记，并生成详细的 AI 图文会议纪要总结。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'
+  en: 'Local-first meeting minutes for DeepSeek Harness: record system audio and microphone, transcribe live with speaker labels, optional AI correction and voiceprint matching, take Markdown notes, edit transcripts inline, import existing audio, export Word or Markdown, and generate an offline illustrated AI summary. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: 'DeepSeek Harness 本地优先的会议纪要插件：支持系统音频与麦克风录制、实时转写与说话人区分、声纹匹配与命名、可选 AI 纠错、Markdown 会议笔记、逐字稿原位编辑、音频导入，以及 Word / Markdown 导出和可离线打开的单文件 AI 图文纪要。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

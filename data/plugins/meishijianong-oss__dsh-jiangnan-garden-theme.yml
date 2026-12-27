@@ -1,0 +1,8 @@
+url: https://github.com/meishijianong-oss/dsh-jiangnan-garden-theme
+name: meishijianong-oss/dsh-jiangnan-garden-theme
+category: theme
+description:
+  en: 'Dual-mode Jiangnan garden theme for DeepSeek Harness with scene-aware animated home and chat wallpapers, 160 theme token pairs, a matching syntax palette, and frosted-glass composer cards.'
+  zh: '双模式江南园林主题：新会话首页与对话页分别使用动态园林壁纸，覆盖 160 个主题 token（含 DSH 语义色板、代码高亮与毛玻璃样式），输入卡片与消息气泡呈毛玻璃质感。'
+icon: https://raw.githubusercontent.com/meishijianong-oss/dsh-jiangnan-garden-theme/main/assets/icon.png
+tarball: https://github.com/meishijianong-oss/dsh-jiangnan-garden-theme/releases/download/v2.0.0/dsh-jiangnan-garden-theme-2.0.0.tgz

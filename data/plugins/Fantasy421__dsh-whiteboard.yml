@@ -2,6 +2,6 @@ url: https://github.com/Fantasy421/dsh-whiteboard
 name: Fantasy421/dsh-whiteboard
 category: ui
 description:
-  en: Shared editable Excalidraw whiteboards with per-session multi-board management, quick navigation, incremental AI edits, curves, polylines, and image exports.
-  zh: 人机共享的可编辑 Excalidraw 白板，支持同会话多白板管理、快速跳转、AI 增量编辑、曲线折线和图片导出。
-tarball: https://github.com/Fantasy421/dsh-whiteboard/releases/download/v0.3.0/dsh-whiteboard-0.3.0.tgz
+  en: Edit Excalidraw whiteboards with AI in the DSH sidebar, with multiple boards per session, automatic connector routing, line bridges, and image export.
+  zh: DSH 协作白板让你和 AI 在侧栏共同编辑 Excalidraw 流程图，支持同一会话多张白板、自动绕线、跨线桥和图片导出。
+tarball: https://github.com/Fantasy421/dsh-whiteboard/releases/download/v0.4.0/dsh-whiteboard-0.4.0.tgz

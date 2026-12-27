@@ -1,0 +1,6 @@
+url: https://github.com/linkpain/dsh-desktop-pilot
+name: linkpain/dsh-desktop-pilot
+category: tools
+description:
+  en: 'Windows desktop control for DeepSeek Harness: give a spoken or typed instruction, and it sends screen captures to the configured vision model, performs one mouse or keyboard action per step, shows progress in a HUD, and stops on F9. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向 DeepSeek Harness 的 Windows 桌面操控：用语音或文字下达指令，把截图交给已配置的视觉模型，由模型逐步执行鼠标或键盘动作，在悬浮 HUD 显示进度，按 F9 急停。注：注册了未接入 DSH 路由准入的 HTTP 路由。

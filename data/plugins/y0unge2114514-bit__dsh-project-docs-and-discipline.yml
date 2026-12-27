@@ -1,6 +1,6 @@
 url: https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline
 name: y0unge2114514-bit/dsh-project-docs-and-discipline
-category: docs
+category: workflow
 description:
-  en: 'Provides project documentation, claim coordination, evidence checks, and a versioned knowledge base for multi-agent work in DeepSeek Harness, with code-level guards for writes, delivery, waiting, and retries. Note: registers HTTP routes without DSH route admission.'
-  zh: 为 DeepSeek Harness 的多 Agent 协作提供项目文档、认领协调、证据核验与带版本控制的统一信息库，并在写入、交付、等待和重试等环节施加代码级门禁。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Project documentation hub and collaboration discipline gates for DeepSeek Harness, with a versioned source of truth for shared resources.'
+  zh: '面向 DeepSeek Harness 的项目文档中心与协作纪律门禁，并用带版本留痕的统一信息库管理共享资源。'

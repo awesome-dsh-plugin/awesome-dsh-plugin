@@ -1,0 +1,6 @@
+url: https://github.com/Turroise/dsh-agent-factory
+name: Turroise/dsh-agent-factory
+category: identity
+description:
+  en: Session identity (Main/Sub, Lead/Member) with a dynamic Lead charter, cross-session dsh_bridge messaging, and a policy.json-driven cost gate for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 提供会话身份判定（主代理/子代理）、动态 Lead 章程、跨会话 dsh_bridge 消息与由 policy.json 驱动的成本闸门。
