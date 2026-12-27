@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-tool-spelling
+name: xytlx/LXDSHPlugins#lx-tool-spelling
+category: tools
+description:
+  en: Suggest close spellings for a tool name using only the current direct tool list.
+  zh: 与当前会话可见工具做近似拼写匹配，展示替代名称与编辑距离，不执行调用。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-spelling-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-tool-spelling/assets/market.png

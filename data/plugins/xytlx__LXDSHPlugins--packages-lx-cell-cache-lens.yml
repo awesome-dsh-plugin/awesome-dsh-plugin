@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-cell-cache-lens
+name: xytlx/LXDSHPlugins#lx-cell-cache-lens
+category: docs
+description:
+  en: Locate missing, blank and error results for spreadsheet formulas without recalculating the workbook.
+  zh: 在 XLSX 中定位无缓存、错误值与空结果的公式单元格，提示工作簿是否标记为手动计算。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-cell-cache-lens-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-cell-cache-lens/assets/market.png

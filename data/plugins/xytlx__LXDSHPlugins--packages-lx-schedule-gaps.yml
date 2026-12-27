@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-schedule-gaps
+name: xytlx/LXDSHPlugins#lx-schedule-gaps
+category: workflow
+description:
+  en: Match expected and recorded delivery times once each to locate missed and extra events.
+  zh: 在指定时间容差内逐一配对计划与投递记录，列出时间差、缺失和额外投递。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-schedule-gaps-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-schedule-gaps/assets/market.png

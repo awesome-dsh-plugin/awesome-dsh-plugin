@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-schema-type-check
+name: xytlx/LXDSHPlugins#lx-schema-type-check
+category: tools
+description:
+  en: Check saved MCP tool schemas for PTC type compatibility and locate affected constraints by tool name and JSON pointer.
+  zh: 检查本地 MCP 工具清单中容易触发 PTC 类型丢失的字段，给出工具名、JSON 指针和影响范围。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-schema-type-check-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-schema-type-check/assets/market.png

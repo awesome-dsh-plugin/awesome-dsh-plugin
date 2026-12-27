@@ -1,0 +1,6 @@
+url: https://github.com/yueyanyu/dsh-bili-live
+name: yueyanyu/dsh-bili-live
+category: tools
+description:
+  en: Watches a Bilibili live room in DeepSeek Harness with a visual settings page, local faster-whisper transcription, ffmpeg screenshots, per-room memories, and agent tools for live status, context, and control.
+  zh: 在 DeepSeek Harness 中观看 B 站直播间，提供可视化设置页、本地 faster-whisper 转写、ffmpeg 截图、按直播间保存的记忆，以及读取直播上下文和控制直播的 Agent 工具。

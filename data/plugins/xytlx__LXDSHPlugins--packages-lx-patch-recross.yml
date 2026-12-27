@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-patch-recross
+name: xytlx/LXDSHPlugins#lx-patch-recross
+category: git
+description:
+  en: Compare two patch revisions by changed lines and separate moved edits from additions and withdrawals.
+  zh: 按文件和增删内容比较两份统一差异，区分新增、撤回、只变位置与实质变动。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-patch-recross-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-patch-recross/assets/market.png

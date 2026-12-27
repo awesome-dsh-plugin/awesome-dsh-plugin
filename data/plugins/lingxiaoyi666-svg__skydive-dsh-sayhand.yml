@@ -1,0 +1,7 @@
+url: https://github.com/lingxiaoyi666-svg/skydive-dsh-sayhand
+name: lingxiaoyi666-svg/skydive-dsh-sayhand
+category: voice
+description:
+  en: 'Skydive DSH Sayhand — unofficial DSH plugin re-created (二创) based on sayhand by Lenfaa (https://github.com/Lenfaa/sayhand): Windows voice control with a top input bar, image attachments, draggable replies, persistent context, a settings console, and date-specific run logs. Note: registers HTTP routes without DSH route admission.'
+  zh: Skydive DSH Sayhand：基于 Lenfaa 的 sayhand 二创（原作者：Lenfaa，https://github.com/Lenfaa/sayhand）的 DSH 语音控电脑插件。顶部输入框可打字、发图，回复文字可拖动，上下文重启后保留，在设置里选模型、填 API Key、调快捷键，并按日期查看运行日志与费用。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/lingxiaoyi666-svg/skydive-dsh-sayhand/main/assets/icon-180.png

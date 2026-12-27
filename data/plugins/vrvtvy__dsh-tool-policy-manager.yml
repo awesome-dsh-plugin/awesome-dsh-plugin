@@ -1,0 +1,6 @@
+url: https://github.com/vrvtvy/dsh-tool-policy-manager
+name: vrvtvy/dsh-tool-policy-manager
+category: tools
+description:
+  en: Loads tools on demand for the model to save tokens, with four states (always-on, on-demand lazy loading, off, and blacklist) configured per preset. The blacklist blocks plugin-injected tools that cannot be disabled in plugin settings.
+  zh: 按需给模型加载工具，能省点token，每个工具有四个状态：常驻、按需懒加载、关闭、黑名单，按预设配置。黑名单功能用来封禁插件设置中无法关闭的注入工具。

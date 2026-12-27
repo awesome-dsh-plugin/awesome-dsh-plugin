@@ -1,0 +1,7 @@
+url: https://github.com/Koicik/dsh-auto-effort-think
+name: Koicik/dsh-auto-effort-think
+category: model
+description:
+  en: "Local-first rule-based automatic reasoning-effort selection for DeepSeek Harness, clamps each call to the model's declared vocabulary, learns locally from past retried turns to conservatively nudge a level up, and lowers cheap host calls such as session title and context compaction to a configurable cheap level (off by default)."
+  zh: "本地规则自动判定 DeepSeek Harness 的思考强度档位，按模型声明的档位词表钳位，依据本机历史被重发记录保守上调至多一档，并把会话标题、上下文压缩等廉价宿主调用降到可配置的廉价档（默认 off）。"
+icon: https://raw.githubusercontent.com/Koicik/dsh-auto-effort-think/main/assets/icon-180.png

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-model-route-pair
+name: xytlx/LXDSHPlugins#lx-model-route-pair
+category: model
+description:
+  en: Compare the active session model and provider with the current DSH defaults.
+  zh: 并列比对当前与默认的提供方、模型及差异。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-model-route-pair-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-model-route-pair/assets/market.png

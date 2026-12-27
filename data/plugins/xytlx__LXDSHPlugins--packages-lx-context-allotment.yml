@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-context-allotment
+name: xytlx/LXDSHPlugins#lx-context-allotment
+category: usage
+description:
+  en: Break down the Host estimate of current context pressure by message and tool category.
+  zh: 按消息与工具类别拆分宿主对当前上下文占用的估算，并列出未归类部分。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-context-allotment-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-context-allotment/assets/market.png

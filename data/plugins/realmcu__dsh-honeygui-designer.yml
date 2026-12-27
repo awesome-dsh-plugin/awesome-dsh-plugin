@@ -1,0 +1,6 @@
+url: https://github.com/realmcu/dsh-honeygui-designer
+name: realmcu/dsh-honeygui-designer
+category: ui
+description:
+  en: 'Opens the HoneyGUI browser designer in the DSH sidebar and edits local HoneyGUI projects in place. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '在 DSH 右侧栏打开 HoneyGUI 浏览器设计器，直接编辑本机 HoneyGUI 工程。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'

@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/gridrocket-relay-mcp
+name: PeacekeeperMCP/gridrocket-relay-mcp
+category: dev
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the GridRocket Relay remote MCP server (Streamable HTTP + OAuth 2.1 or Bearer token) with 6 tools to inspect paired local Windows Delphi and Free Pascal compilers, upload source archives, run remote builds, and retrieve artifacts.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 或 Bearer 令牌将 DeepSeek Harness 接入 GridRocket Relay 远程 MCP 服务，提供 6 个工具用于查看已配对的本地 Windows Delphi/Free Pascal 编译器、上传源码压缩包、触发远程编译及获取构建产物。

@@ -1,6 +1,0 @@
-url: https://github.com/camik86/dsh-workbench
-name: camik86/dsh-workbench
-category: ui
-description:
-  en: Full-page personal workbench for the DSH Web GUI with session and workspace overview, quick actions, a pomodoro timer, notes, a daily quote, and saved quick prompts; with the matching companion plugins, its cards also show account balance, system statistics, and skin switching.
-  zh: DSH Web GUI 的整页个人工作台：提供会话与工作区概览、快捷操作、番茄钟、便签、每日一言和快捷提示词，安装相应配套插件后还可显示账户余额、系统状态与主题皮肤切换。
