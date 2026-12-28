@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-graph-mail
+name: dearbld/dsh-graph-mail
+category: notify
+description:
+  en: 'Microsoft Graph mail tools for DSH with 20 tools for reading, sending, drafts and sent read-back.'
+  zh: 'DSH 的 Microsoft Graph 邮件工具，20 件覆盖读取、发送、草稿与已发回读。'

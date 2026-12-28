@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/semantic-search
+name: dearbld/semantic-search
+category: tools
+description:
+  en: 'Local semantic code search plugin for DSH.'
+  zh: 'DSH 的本地语义代码检索插件。'

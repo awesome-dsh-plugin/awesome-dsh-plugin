@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-ziliao
+name: dearbld/dsh-ziliao
+category: memory
+description:
+  en: 'Versioned, source-cited knowledge store with entity profiles, a status machine, advisory locks and a 21-item health check.'
+  zh: '版本化、带出处的知识库，含实体档案、状态机、咨询锁与 21 项体检。'

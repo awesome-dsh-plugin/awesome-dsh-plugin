@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-history-lookup
+name: dearbld/dsh-history-lookup
+category: session
+description:
+  en: 'Session-scoped lookup that finds earlier wording, paths, IDs and numbers by literal search after compaction.'
+  zh: '本窗回查，压缩后按字面找回早先的原话、路径、编号与数值。'

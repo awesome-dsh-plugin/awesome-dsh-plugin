@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-glob-hint
+name: dearbld/dsh-glob-hint
+category: tools
+description:
+  en: 'Appends one hint sentence when a multi-segment glob pattern returns no files for a path outside the working directory.'
+  zh: '跨目录多级 glob 回空时在结果后补一句提示。'

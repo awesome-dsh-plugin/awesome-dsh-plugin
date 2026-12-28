@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-stream-loop-guard
+name: dearbld/dsh-stream-loop-guard
+category: tools
+description:
+  en: 'Host-level gate that detects repetitive text loops in the stream output of an agent and cancels the attempt.'
+  zh: '宿主层闸门，检出 agent 流式输出中的文本循环并中止该次尝试。'

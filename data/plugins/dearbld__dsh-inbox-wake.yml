@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-inbox-wake
+name: dearbld/dsh-inbox-wake
+category: notify
+description:
+  en: 'Scans watched inbox directories on an interval and wakes the matching agent with a follow-up message for new items.'
+  zh: '按周期扫描收件目录，对新件用 follow-up 消息叫醒对应 agent。'
