@@ -1,0 +1,6 @@
+url: https://github.com/chb2060/dsh-qwen-search
+name: chb2060/dsh-qwen-search
+category: browser
+description:
+  en: Qwen Token Plan web search with structured sources and web_extractor page fetch for DSH, dispatched by model route, with quota fallback to the official DeepSeek Search API.
+  zh: 千问 Token Plan 联网搜索与网页抓取，按模型路由自动分派，额度耗尽时回退 DeepSeek 官方搜索。
