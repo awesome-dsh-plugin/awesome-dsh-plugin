@@ -1,0 +1,6 @@
+url: https://github.com/dad-world/dsh-hard-delete
+name: dad-world/dsh-hard-delete
+category: session
+description:
+  en: Adds a permanent-delete action to session and workspace menus that removes conversation logs and workspace directories from local disk after an explicit confirmation.
+  zh: 在会话与工作区菜单中添加「永久删除」：确认后从本地磁盘删除对话记录与工作区目录，列表即时刷新。
