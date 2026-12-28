@@ -1,0 +1,6 @@
+url: https://github.com/Ainxin-1/dsh-local-models
+name: Ainxin-1/dsh-local-models
+category: model
+description:
+  en: Download, manage and run local GGUF models in DeepSeek Harness and start a chat with a selected model without changing the default.
+  zh: 在 DeepSeek Harness 中下载、管理和运行本地 GGUF 模型，可用指定模型开启新对话，保留全局默认模型。
