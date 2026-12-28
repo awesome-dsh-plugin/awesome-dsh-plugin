@@ -1,0 +1,7 @@
+url: https://github.com/toyamacoder25/dsh-poteto-native-workflows
+name: toyamacoder25/dsh-poteto-native-workflows
+category: skill
+description:
+  en: "Browse pstack's 36 workflow skills and 24 engineering principles in a staged, searchable Chinese/English library inside DeepSeek Harness."
+  zh: "在 DeepSeek Harness 侧栏按阶段阅读 pstack 的 36 个流程技能与 24 条原则，支持全文搜索与中英对照精译。"
+icon: https://raw.githubusercontent.com/toyamacoder25/dsh-poteto-native-workflows/main/assets/icon-180.png
