@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxiaoyu27/dsh-memory-governance
+name: xiaoxiaoyu27/dsh-memory-governance
+category: memory
+description:
+  en: 'Project memory governance for DeepSeek Harness: persistent rules, decision records, handoff checkpoints, and opt-in lifecycle, archival, and derived-index controls.'
+  zh: '为 DeepSeek Harness 提供项目记忆治理：持久规则、决策记录、交接摘要，以及可选的生命周期、归档和派生索引控制。'
