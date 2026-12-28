@@ -1,0 +1,6 @@
+url: https://github.com/zqian5275-eng/dsh-agnes-media
+name: zqian5275-eng/dsh-agnes-media
+category: tools
+description:
+  en: 'Generate images and short videos through the Agnes API from DSH and return the results in desktop or IM chats.'
+  zh: '在 DSH 中通过 Agnes 接口生成图片和短视频，并将成品返回桌面或 IM 会话。'
