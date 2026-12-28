@@ -1,0 +1,6 @@
+url: https://github.com/beatzip/dsh-agent-suite
+name: beatzip/dsh-agent-suite
+category: workflow
+description:
+  en: Orchestrator and nine specialist agent presets for research, architecture, implementation, review, verification, security, performance and documentation, with Russian prompts.
+  zh: 一个协调者和九个专家代理预设（研究、架构、实现、评审、验证、安全、性能、文档），提示词为俄语。
