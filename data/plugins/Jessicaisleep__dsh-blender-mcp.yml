@@ -1,0 +1,6 @@
+url: https://github.com/Jessicaisleep/dsh-blender-mcp
+name: Jessicaisleep/dsh-blender-mcp
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to a running Blender session through the Blender Lab MCP add-on and server, exposing tools for scene inspection, Blender Python execution, API documentation lookup, screenshots and thumbnail rendering.'
+  zh: '通过 Blender Lab 官方 MCP 扩展与服务端，把正在运行的 Blender 接入 DeepSeek Harness，提供场景查看、Blender Python 执行、API 文档查询、截图与缩略图渲染等工具。'
