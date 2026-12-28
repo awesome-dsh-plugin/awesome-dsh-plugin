@@ -1,0 +1,7 @@
+url: https://github.com/wangneo276-lgtm/omnicreator-mcp
+name: wangneo276-lgtm/omnicreator-mcp
+category: vision
+description:
+  en: 'Omni Creator remote MCP server (OAuth 2.1): edit photos by typing (replace backgrounds, remove objects, product shots, relight, upscale, virtual try-on) and generate images from text.'
+  zh: 'Omni Creator 远程 MCP（OAuth 2.1）：一句话自然语言修图（换背景、去杂物、商品棚拍图、重打光、超清放大、虚拟试穿）与文生图。'
+icon: https://raw.githubusercontent.com/wangneo276-lgtm/omnicreator-mcp/main/assets/icon.png
