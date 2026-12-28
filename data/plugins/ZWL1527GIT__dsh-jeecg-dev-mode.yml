@@ -1,0 +1,7 @@
+url: https://github.com/ZWL1527GIT/dsh-jeecg-dev-mode
+name: ZWL1527GIT/dsh-jeecg-dev-mode
+category: dev
+description:
+  en: 'A DeepSeek Harness agent preset for Java 8 and JeecgBoot 3.4.4 backend development: bundles a repository-first playbook covering CRUD, MyBatis XML, pagination, permissions, transactions and import/export, plus a read-only module scanner for Java 9+ syntax, mapper/XML parameter mismatches, ${} SQL substitution and logical-delete candidates.'
+  zh: '面向 Java 8 与 JeecgBoot 3.4.4 后端开发的 DeepSeek Harness 代理预设：随包一份以仓库实现为准的开发手册，覆盖 CRUD、MyBatis XML、分页、权限、事务与导入导出，并附带只读模块体检脚本，可提示 Java 9+ 写法、Mapper/XML 参数不一致、${} SQL 替换与逻辑删除字段候选。'
+tarball: https://github.com/ZWL1527GIT/dsh-jeecg-dev-mode/releases/download/v0.1.0/dsh-jeecg-dev-mode-0.1.0.tgz
