@@ -1,0 +1,7 @@
+url: https://github.com/Heartfilia/dsh-wecom-bothub
+name: Heartfilia/dsh-wecom-bothub
+category: identity
+description:
+  en: Connects WeCom, Feishu and DingTalk bots to DSH with one shared inbox, multiple bot accounts per platform, per-conversation roles and models, and WeCom remote approvals.
+  zh: 把企业微信、飞书、钉钉机器人接入 DSH，统一收件箱按平台区分，支持同平台多个机器人、每会话独立的角色与模型，以及企微远程审批。
+icon: https://raw.githubusercontent.com/Heartfilia/dsh-wecom-bothub/main/assets/icon-180.png
