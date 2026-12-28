@@ -2,5 +2,5 @@ url: https://github.com/wwweeerrr123/scidata-pipeline/tree/main/dsh-plugin
 name: wwweeerrr123/scidata-pipeline#dsh-plugin
 category: tools
 description:
-  en: 'Read-only SciData-Pipeline DSH plugin: video-only embedded dashboard, floating audit window with confirm-gated cleaning rules, quality gates and live audit. Never edits data. Python 1.0.4.'
-  zh: 'SciData-Pipeline 的 DSH 只读审计插件：内嵌数据面板专注纯视频展示，系统悬浮窗提供只读审计、质量门禁、实时面板与确认后才执行的清洗规则；只审计不改数。Python 核心 1.0.4。'
+  en: 'Read-only SciData-Pipeline DSH plugin: video-only embedded dashboard; floating rule panel + read-only audit cards/details scoped to the current conversation with no demo fallback, a single time-ordered file list, protected raw inputs and confirm-to-delete derived results. Cleaning runs only after explicit 确认并清洗; rebuildable baselines and live audit. Never edits data. Python 1.0.4.'
+  zh: 'SciData-Pipeline 的 DSH 只读审计插件：内嵌数据面板专注纯视频展示；系统悬浮窗提供规则面板 + 只读审计卡片/详情，仅识别当前对话真实数据（无 demo 回退），单一时间倒序文件列表，支持派生结果确认删除、原始输入只读保护。仍需调规则并点「确认并清洗」才执行；支持可重建基线与实时审计，不改原始文件。Python 核心 1.0.4。'
