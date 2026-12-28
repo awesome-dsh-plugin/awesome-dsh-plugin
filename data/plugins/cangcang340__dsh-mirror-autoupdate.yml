@@ -1,0 +1,6 @@
+url: https://github.com/cangcang340/dsh-mirror-autoupdate
+name: cangcang340/dsh-mirror-autoupdate
+category: tools
+description:
+  en: 'Tracks MirrorChyan app updates inside DSH with reminders, SHA-256 verified downloads and config-preserving installs that back up the install folder and roll back on failure, falling back to resumable GitHub Releases downloads when no subscription CDK is available.'
+  zh: '在 DSH 内追踪 Mirror 酱应用更新：提醒、SHA-256 校验下载、先完整备份安装目录再安装且失败自动回滚，保留配置数据；没有订阅 CDK 时自动回退到 GitHub Releases 断点续传下载。'
