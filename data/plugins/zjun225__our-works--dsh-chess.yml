@@ -1,0 +1,7 @@
+url: https://github.com/zjun225/our-works/tree/main/dsh-chess
+name: zjun225/our-works#dsh-chess
+category: fun
+description:
+  en: Chess board for DSH with 3D pieces, a gold-framed black-and-white board and wooden sound effects; play a three-level AI or a friend, with undo, flip, hints and promotion.
+  zh: 给 DSH 的国际象棋棋盘：3D 棋子、金框黑白棋盘和落子音效；可以跟三档 AI 下，也可以双人对弈，带悔棋、翻转、提示和升变。
+icon: https://raw.githubusercontent.com/zjun225/our-works/main/dsh-chess/icon-180.png
