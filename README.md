@@ -10,6 +10,10 @@ DeepSeek Harness is DeepSeek's open-source agent harness — a runnable coding a
 
 This list collects community plugins that are installable via `dsh plugin add` (each declares a `dsh.bundle` manifest). [PRs welcome](#contributing).
 
+> **Support / 打赏** - If Token Sense is useful to you, you can support its development via WeChat Pay. / 如果 Token Sense 对你有帮助，欢迎通过微信支付打赏支持开发。
+>
+> <img src="wx.jpg" alt="WeChat Pay / 微信打赏码" width="220">
+
 > 📡 **This list is also a plugin market index.** On dsh 0.2.1+, open **Plugins → Discover → Index sources** and add `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json`. That is this list as a format-1 index, served from npm so it loads quickly everywhere: dsh gives a source 15 seconds, and the GitHub Pages copies of the same document — `https://awesome-dsh-plugin.com/index.json` and its mirror `https://dshmarket.com/index.json` — can exceed that from some networks. The Discover tab and the `plugin_market` agent tool then search the same entries. The index covers plugins published on npm with a known version; GitHub-only entries still install with the command beside them.
 
 > 🛒 **Recommended: [dsh-market](https://github.com/dsh-market/dsh-market#readme)** (optional) — the plugin market inside DeepSeek Harness, with every plugin on this list. Simple, friendly UI: one-click plugin install and upgrade, one-click theme switching:
