@@ -1,0 +1,6 @@
+url: https://github.com/kim891888/dsh-plugin-industrial-assets
+name: kim891888/dsh-plugin-industrial-assets
+category: ui
+description:
+  en: Industrial equipment asset management workbench for inbound receiving, an asset ledger, spare-parts stock, repair work orders and rule-based predictive maintenance; data stays in the DSH profile browser storage.
+  zh: 工业设备资产管理工作台，覆盖设备入库、设备台账、备品备件、维修工单与基于规则的预测性维护；数据保存在当前 DSH 配置的浏览器存储中。
