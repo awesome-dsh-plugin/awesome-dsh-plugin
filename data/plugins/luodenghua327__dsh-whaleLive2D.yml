@@ -5,13 +5,23 @@ icon: https://raw.githubusercontent.com/luodenghua327/dsh-whaleLive2D/main/asset
 description:
   en: >-
     DeepSeek whale-girl chibi mascot for DSH: a layered puppet with front-view breathing,
-    12 expressions, 11 views (large-angle and turnaround), single-image pose sequences and
-    live transform control. Registers a tool so the model can drive expression, view, mouth,
-    motion, position and rotation; the character is viewed in the bundled zero-dependency
-    offline demo page or an optional Windows Electron overlay (the plugin does not inject a
-    DSH Web UI panel). Zero npm dependencies, no build scripts; MIT; non-official fan work.
+    12 expressions, 11 views (large-angle and turnaround), pose sequences and live transform
+    control. Adds a floating panel in the DSH UI (bottom-right) to start/stop the Windows
+    desktop pet, view status and open the offline demo; registers the
+    dsh-whale-live2d__invoke tool so the model can drive expression, view, mouth, motion,
+    position/rotation, opacity, size and window docking. Also includes speech bubbles,
+    mouse grip / tail physics, layered inertia, proactive interaction and a window-follow
+    dock (the pet follows the foreground window edge, adjusts its reveal height to the free
+    space above it, hides on maximize/fullscreen and stays clickable after restore). The
+    character is shown in the offline demo page or the optional Windows Electron overlay,
+    not inside the chat page. Zero npm dependencies, no build scripts; published on npm as
+    dsh-whale-live2d; MIT; non-official fan work, not affiliated with DeepSeek.
   zh: >-
     DeepSeek 鲸鱼娘 Q 版桌面角色（DSH 插件）：正面分层木偶与呼吸形变、12 个表情、11 个视角
-    （大角度与整体转身）、单图姿态动画与整体位移/旋转控制。注册工具让模型驱动表情、视角、
-    嘴型、动作与位置；角色显示在自带的零依赖离线演示页或可选的 Windows 桌面悬浮窗里
-    （不向 DSH 网页注入界面）。零 npm 依赖、无构建脚本；MIT；非官方同人。
+    （大角度与整体转身）、姿态动画与整体位移/旋转控制。在 DSH 界面右下角加入浮动面板：启动/停止
+    Windows 桌宠、查看状态、打开离线演示页；注册 dsh-whale-live2d__invoke 工具，让模型驱动表情、
+    视角、嘴型、动作、位置/旋转、透明度、大小与窗口吸附。另有对话气泡、鼠标牵引与尾部物理、
+    分层惯性、主动互动与窗口跟随吸附（桌宠跟随前台窗口窗沿、按上方空隙自动调整露出高度、
+    最大化或全屏时暂时隐藏、还原后可直接左键操作）。角色显示在离线演示页或可选的 Windows
+    桌面悬浮窗里，不显示在聊天页内。零 npm 依赖、无构建脚本；已发布 npm 包
+    dsh-whale-live2d；MIT；非官方同人，与 DeepSeek 官方无关。
