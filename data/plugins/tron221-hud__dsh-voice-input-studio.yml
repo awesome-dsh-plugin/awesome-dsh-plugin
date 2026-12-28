@@ -1,0 +1,6 @@
+url: https://github.com/tron221-hud/dsh-voice-input-studio
+name: tron221-hud/dsh-voice-input-studio
+category: voice
+description:
+  en: 'Black-and-white Minimal Orb voice-input button between the model selector and the send button: click to dictate through DSH speech services (DeepSeek ASR or local SenseVoice), with punctuated text written into the composer while speaking and a final whole-recording pass; spoken text never uses commas.'
+  zh: 模型选择器与发送键之间的黑白极简语音输入圆钮（Minimal Orb）：点击即说，经 DSH 语音服务（DeepSeek ASR 或本地 SenseVoice）边识别边把带标点的文字写进输入框，结束后用整段录音整理成稿；口播文字不出现逗号。
