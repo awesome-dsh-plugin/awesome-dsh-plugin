@@ -3,5 +3,5 @@ name: 2432450223/dsh-muse-media-pro
 category: tools
 description:
   en: 'Local-only Muse media plugin with multi-account management, weekly quota reads, concurrent image and video generation with automatic retries, and local history, CLI and relay API; a noncommercial fork of sizhe03/dsh-muse-media.'
-  zh: 'Muse 媒体本地版插件：支持多账号管理、读取周额度、并发生成图片和视频并自动重试，提供本地记录、CLI 和中转 API；基于 sizhe03/dsh-muse-media 的非商业分支。'
+  zh: 'Muse 媒体本地版插件：多账号管理、读取周额度、并发生成图片和视频并自动重试，提供本地记录、CLI 和中转 API；基于 sizhe03/dsh-muse-media 的非商业分支。'
 icon: https://raw.githubusercontent.com/2432450223/dsh-muse-media-pro/main/assets/icon-180.png
