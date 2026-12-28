@@ -4,4 +4,4 @@ category: fun
 description:
   en: A little pixel-art whale for the DSH composer that acts out the agent's work, follows subagents as mini helpers, floats over the chat above the input, minimizes to a small pill, speaks Portuguese or English, and keeps 23 outfits, 30 accessories and 27 idle tricks.
 icon: https://raw.githubusercontent.com/Miguel156/dsh-blupy/main/assets/icon-180.png
-tarball: https://github.com/Miguel156/dsh-blupy/releases/download/v1.1.0/dsh-blupy-1.1.0.tgz
+tarball: https://github.com/Miguel156/dsh-blupy/releases/download/v1.1.1/dsh-blupy-1.1.1.tgz
