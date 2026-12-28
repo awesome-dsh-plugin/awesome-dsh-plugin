@@ -1,7 +1,0 @@
-url: https://github.com/WilShi/dsh-cloud-voice
-name: WilShi/dsh-cloud-voice
-category: voice
-tarball: https://github.com/WilShi/dsh-cloud-voice/releases/download/v0.2.0/dsh-cloud-voice-0.2.0.tgz
-description:
-  en: "Hands-free voice chat for DeepSeek Harness with cloud or local STT/TTS: configurable cloud providers, optional offline Paraformer/SenseVoice recognition and MeloTTS/VITS speech, custom model directories, auto-send, spoken replies and voice barge-in."
-  zh: "给 DeepSeek Harness 的免手语音对话：支持云端或本地 STT/TTS，可自定义云端服务商，可选下载离线 Paraformer/SenseVoice 识别与 MeloTTS/VITS 朗读，支持自定义模型目录、自动发送、逐句朗读与语音打断。"
