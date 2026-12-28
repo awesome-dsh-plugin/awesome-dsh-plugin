@@ -1,0 +1,8 @@
+url: https://github.com/Anchorck/dsh-default-wide-chat
+name: Anchorck/dsh-default-wide-chat
+category: ui
+description:
+  en: 'Opens DSH main Web conversations at the widest allowed chat width by default and keeps the width following column resizes.'
+  zh: '让 DSH 主 Web 对话默认使用当前布局允许的最宽宽度，并在对话列宽变化时自动跟随。'
+icon: https://raw.githubusercontent.com/Anchorck/dsh-default-wide-chat/main/assets/icon-180.png
+tarball: https://github.com/Anchorck/dsh-default-wide-chat/releases/download/v1.2.1/dsh-default-wide-chat-1.2.1.tgz
