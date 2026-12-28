@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-taskbar-reminder
+name: zhangyukum/dsh-taskbar-reminder
+category: workflow
+description:
+  en: 'Put an end to AI drifting off and forgetting tasks or instructions: persistent task bar and continuous task reminder for DSH. Every conversation gets a bottom task bar; AI auto-registers unfinished commands/requirements/mainlines and you can add tasks manually; unfinished tasks stay pinned by issue time; done gets a checkmark and hides (reviewable/restorable); red-dot tasks are pursued one by one, auto-pausing after 3 no-progress reports and waiting for your call; click a task to switch back, sync the same task across conversations, and finish hides it everywhere — no duplicate work between old and new conversations.'
+  zh: '任务栏挂账 · 任务持续提醒：坚决杜绝AI跑偏、忘记任务和指令，每个对话底部常驻任务条，AI 自动挂账未完成的命令/要求/主线，完成打钩隐藏、没做完一直挂着；红点任务逐个攻坚，连续3次无进展自动暂停等您意见；点击任务切回主线，跨会话同步同一任务、完成全局隐藏，新旧对话绝不重复干活。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-taskbar-reminder/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-taskbar-reminder/releases/download/v1.0.0/dsh-taskbar-reminder-1.0.0.tgz
