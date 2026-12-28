@@ -1,0 +1,6 @@
+url: https://github.com/gmx369x/dsh-tidemind
+name: gmx369x/dsh-tidemind
+category: memory
+description:
+  en: "Keeps preferences, decisions, projects and documents as Markdown notes in a folder on your PC, shows them on an interactive map, and shares them between DeepSeek Harness and Claude Code. It imports PDF and Word files with page numbers, searches old chats, points out contradictions between notes, turns fixes that helped twice into skills with a record per computer, and exports a folder after showing the private details it found."
+icon: https://raw.githubusercontent.com/gmx369x/dsh-tidemind/main/assets/icon.png
