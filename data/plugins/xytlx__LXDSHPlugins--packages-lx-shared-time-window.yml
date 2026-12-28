@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-shared-time-window
+name: xytlx/LXDSHPlugins#lx-shared-time-window
+category: workflow
+description:
+  en: Find overlapping work hours across time zones with overnight shifts and daylight saving changes for a chosen date.
+  zh: 按日期、多个时区和工作时段推算共同空档，跨日和夏令时切换按实际时刻处理，给出本地对照。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-shared-time-window-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-shared-time-window/assets/market.png
