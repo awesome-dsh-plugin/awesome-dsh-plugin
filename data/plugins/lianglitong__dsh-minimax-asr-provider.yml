@@ -1,0 +1,7 @@
+url: https://github.com/lianglitong/dsh-minimax-asr-provider
+name: lianglitong/dsh-minimax-asr-provider
+category: voice
+description:
+  en: 'Adds MiniMax cloud speech recognition (model asr-1.0) as a provider for DeepSeek Harness voice input, reading the MINIMAX_CN_API_KEY credential from the existing DSH credential store; DeepSeek cloud and local SenseVoice remain selectable.'
+  zh: '为 DeepSeek Harness 内置语音输入增加 MiniMax 云端语音识别提供方（模型 asr-1.0），复用 DSH 凭据库中已有的 MINIMAX_CN_API_KEY，仍可切回 DeepSeek 云端或本地 SenseVoice。'
+icon: https://raw.githubusercontent.com/lianglitong/dsh-minimax-asr-provider/main/assets/icon-256.png
