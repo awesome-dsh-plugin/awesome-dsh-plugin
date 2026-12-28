@@ -1,0 +1,7 @@
+url: https://github.com/Johnson-Nie/dsh-kt-rewind/tree/main/plugin
+name: Johnson-Nie/dsh-kt-rewind#plugin
+category: session
+description:
+  en: In-place conversation rewind, message and whole-turn deletion, handoff compaction with evidence recall, conversation handoff, and old-session tidy for DeepSeek Harness.
+  zh: DeepSeek Harness 的对话原地回退、单条/整轮删除、带交接文档的上下文压缩与证据取回、对话交接以及老会话整理插件。
+icon: https://raw.githubusercontent.com/Johnson-Nie/dsh-kt-rewind/main/plugin/assets/icon-180.png
