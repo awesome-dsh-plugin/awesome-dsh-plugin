@@ -1,0 +1,7 @@
+url: https://github.com/zongxinpeng/dsh-term-explain
+name: zongxinpeng/dsh-term-explain
+category: ui
+description:
+  en: Explains selected terms in DeepSeek Harness chat with a contextual, streaming answer in a floating bubble or right sidebar panel, using an independently chosen model.
+  zh: DeepSeek Harness 划词详解插件：选中术语后点「详解」或松手即弹，结合语境在气泡卡片或右侧边栏用独立模型流式讲解。
+icon: https://raw.githubusercontent.com/zongxinpeng/dsh-term-explain/main/assets/icon-180.png

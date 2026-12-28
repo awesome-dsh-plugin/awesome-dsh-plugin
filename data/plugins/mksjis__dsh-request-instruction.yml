@@ -1,0 +1,6 @@
+url: https://github.com/mksjis/dsh-request-instruction
+name: mksjis/dsh-request-instruction
+category: session
+description:
+  en: Adds a per-session fixed instruction to the system prompt and lets you enable, edit, or disable it from the composer.
+  zh: 为每个会话单独添加一段固定指令到系统提示词，并可在输入框中启用、编辑或停用。

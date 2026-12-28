@@ -1,0 +1,6 @@
+url: https://github.com/fadhriza/dsh-plugin/tree/main/dsh-chrome-extension-bridge
+name: fadhriza/dsh-plugin#dsh-chrome-extension-bridge
+category: browser
+description:
+  en: 'Bridges DeepSeek Harness sessions to a local Chrome MV3 extension with a side panel and browser automation MCP server.'
+  zh: '将 DeepSeek Harness 会话连接到本地 Chrome MV3 扩展，提供侧边栏和浏览器自动化 MCP 服务。'

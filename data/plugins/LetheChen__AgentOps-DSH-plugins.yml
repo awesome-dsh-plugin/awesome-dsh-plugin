@@ -1,0 +1,8 @@
+url: https://github.com/LetheChen/AgentOps-DSH-plugins
+name: LetheChen/AgentOps-DSH-plugins
+category: workflow
+description:
+  en: Multi-agent operations workspace for DeepSeek Harness with hierarchical web panels, knowledge spaces, DAG workflows, task and evaluation domains, credential vault, deployment control, and channel gateways.
+  zh: 面向 DeepSeek Harness 的多智能体运维工作台，提供分层 Web 面板、知识库、DAG 工作流、任务与评估域、凭据库、部署控制和频道网关。
+icon: https://raw.githubusercontent.com/LetheChen/AgentOps-DSH-plugins/main/icon.png
+tarball: https://github.com/LetheChen/AgentOps-DSH-plugins/releases/download/v0.2.0/agentops-dsh-bundle-0.2.0.tgz

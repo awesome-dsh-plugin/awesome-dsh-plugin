@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-host-bearing
+name: xytlx/LXDSHPlugins#lx-host-bearing
+category: remote
+description:
+  en: Check whether this session still points to the original project and identify the execution host.
+  zh: 比对会话的原项目和当前工作目录，同时显示执行主机类型。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-host-bearing-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-host-bearing/assets/market.png

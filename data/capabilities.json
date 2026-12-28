@@ -25604,19 +25604,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/Minglink/dsh-infinite-gen-4": {
-    "version": "0.4.0",
-    "spec": "github:Minglink/dsh-infinite-gen-4",
-    "capabilities": [
-      "fs-write",
-      "fs-read",
-      "network",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/MingoZhou/dsh-replay": {
     "version": "0.4.1",
     "spec": "npm:@mingozhou/dsh-replay@0.4.1",

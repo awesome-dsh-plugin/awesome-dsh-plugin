@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-byte-selvedge
+name: xytlx/LXDSHPlugins#lx-byte-selvedge
+category: tools
+description:
+  en: Read long UTF-8 lines in byte ranges and resume at the next complete character from the DSH Web panel.
+  zh: 按字节分段读取项目内 UTF-8 文件，单行超长时从下一个完整字符续读，文件变化后提示重开。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-byte-selvedge-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-byte-selvedge/assets/market.png

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-snapshot-weight
+name: xytlx/LXDSHPlugins#lx-snapshot-weight
+category: git
+description:
+  en: Rank the sizes of listed untracked files and summarize their shares by top-level folder.
+  zh: 按给定未跟踪文件清单在项目内逐个核对大小，按目录汇总体积与占比。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-snapshot-weight-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-snapshot-weight/assets/market.png

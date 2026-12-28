@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-bundle-envelope
+name: xytlx/LXDSHPlugins#lx-bundle-envelope
+category: market
+description:
+  en: Inspect a local plugin archive for missing DSH entries and declared build or install scripts.
+  zh: 在内存中检查本地插件 tgz 的清单、补丁、入口文件及安装或构建脚本声明。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-bundle-envelope-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-bundle-envelope/assets/market.png

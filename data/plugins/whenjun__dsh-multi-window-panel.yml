@@ -1,0 +1,6 @@
+url: https://github.com/whenjun/dsh-multi-window-panel
+name: whenjun/dsh-multi-window-panel
+category: ui
+description:
+  en: 'Windows desktop only (DSH Desktop ^0.3.0-rc.1). Opens any DSH conversation in its own native window and manages the windows it opened from a sidebar panel, with bring-to-front and close. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '仅限 Windows 桌面版（DSH 桌面版 ^0.3.0-rc.1）。把任意 DSH 会话放进独立的原生窗口，并从侧边栏面板统一管理它打开的窗口（提到前面、关闭）。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'

@@ -1,0 +1,8 @@
+url: https://github.com/liang-xinzi/dsh-prompt-nav
+name: liang-xinzi/dsh-prompt-nav
+category: ui
+description:
+  en: 'Floating panel that lists every prompt in the current DSH session in order; click an entry to scroll to and highlight that message. Each entry shows a metadata line (time, duration, time to first token, speed, tokens, model); also offers keyword filter, copy, fork, load earlier or all history, and Excel export.'
+  zh: '悬浮面板按顺序列出当前 DSH 会话的全部提示词，点击即可滚动定位并高亮对应消息；每条带元数据行（时间、用时、首 token、速度、tokens、模型），支持关键词筛选、复制、从该条 Fork 派生会话、加载更早或全部历史，以及导出 Excel。'
+icon: https://raw.githubusercontent.com/liang-xinzi/dsh-prompt-nav/main/assets/icon-180.png
+tarball: https://github.com/liang-xinzi/dsh-prompt-nav/releases/download/v0.2.0/dsh-prompt-nav.tgz

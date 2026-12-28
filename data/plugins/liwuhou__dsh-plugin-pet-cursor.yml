@@ -1,0 +1,8 @@
+url: https://github.com/liwuhou/dsh-plugin-pet-cursor
+name: liwuhou/dsh-plugin-pet-cursor
+category: fun
+description:
+  en: 'Desktop pet companion with 7 rigged animals (black cat, orange cat, dog, pug, dachshund, hamster and rabbit), dual Work/Play modes (click-through idle roaming with live 7-state Agent reaction vs. laser-dot cursor chase), native macOS and Windows x64 overlays, and an in-window canvas fallback.'
+  zh: '桌面萌宠光标插件：内置 7 种骨骼动画角色（黑猫、橘猫、棕小狗、巴哥犬、腊肠犬、金丝熊仓鼠、灰兔子），支持工作模式（鼠标穿透、可拎起拖拽、空闲漫游与 Agent 7 态联动）与玩耍模式（激光红点追逐+毛线球），提供 macOS/Windows x64 原生全屏浮层与客户端窗口内 Canvas 双范围。'
+icon: https://raw.githubusercontent.com/liwuhou/dsh-plugin-pet-cursor/main/Assets/AppIcon.png
+tarball: https://github.com/liwuhou/dsh-plugin-pet-cursor/releases/download/v1.2.0/dsh-plugin-pet-cursor-1.2.0.tgz

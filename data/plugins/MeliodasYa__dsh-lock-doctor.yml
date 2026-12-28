@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-lock-doctor
+name: MeliodasYa/dsh-lock-doctor
+category: dev
+description:
+  en: 'Zero-token distributed lock and database deadlock auditor for JS/TS and Python flagging non-atomic SETNX+EXPIRE pairs, plain DEL unlocks without Lua token checks, external HTTP I/O inside DB transactions, missing lock timeouts, and unsorted multi-ID locks, with a Lua-fenced lock generator.'
+  zh: '零 Token 分布式锁与数据库死锁审计器（JS/TS、Python）：揪出非原子的 Redis SETNX+EXPIRE 漏过期死锁、无归属 Token Lua 校验的直接 DEL 误删锁、在数据库事务内发外网 HTTP 拖垮连接池、缺锁超时与无序多主键加锁，并生成 Token 隔离 Lua 分布式锁模板。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-lock-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-lock-doctor/releases/download/v0.1.0/dsh-lock-doctor-0.1.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/RogerYu/dsh-viaim-connector
+name: RogerYu/dsh-viaim-connector
+category: voice
+description:
+  en: "Brings personal context from viaim into DeepSeek Harness: reads recordings and transcripts through a read-only OAuth MCP connection, so the agent can trace decisions and commitments across conversations."
+  zh: "将 viaim 的个人上下文带进 DeepSeek Harness：通过只读 OAuth MCP 连接读取录音与转写，跨对话追溯决定与承诺。"
+icon: https://raw.githubusercontent.com/RogerYu/dsh-viaim-connector/main/icon-180.png

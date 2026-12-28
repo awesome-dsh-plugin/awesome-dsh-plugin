@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-root-clearance
+name: xytlx/LXDSHPlugins#lx-root-clearance
+category: dev
+description:
+  en: Detect directory overlap between a DSH installation and the active workspace or data folder.
+  zh: 按目录层级核对安装位置和当前工作区、数据目录是否重叠。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-root-clearance-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-root-clearance/assets/market.png

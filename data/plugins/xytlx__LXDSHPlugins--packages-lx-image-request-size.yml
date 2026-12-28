@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-image-request-size
+name: xytlx/LXDSHPlugins#lx-image-request-size
+category: vision
+description:
+  en: Estimate the Base64 payload of local images before attaching them.
+  zh: 对选中的本地图片识别格式和尺寸，计算逐图 Base64 净载荷和合计。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-request-size-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-image-request-size/assets/market.png

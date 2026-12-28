@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-clause-buoy
+name: xytlx/LXDSHPlugins#lx-clause-buoy
+category: memory
+description:
+  en: Check whether exact user phrases survive successive context summaries in the active conversation.
+  zh: 按用户指定的原话回查本会话的压缩摘要，逐次标记字面命中和缺失。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-clause-buoy-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-clause-buoy/assets/market.png

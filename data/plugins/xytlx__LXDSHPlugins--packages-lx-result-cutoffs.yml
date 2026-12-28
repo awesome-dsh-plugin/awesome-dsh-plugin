@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-result-cutoffs
+name: xytlx/LXDSHPlugins#lx-result-cutoffs
+category: tools
+description:
+  en: Find truncated results, remaining pages and possible cutoffs by call in this DSH session without displaying result bodies.
+  zh: 区分结果中的截断标志、分页剩余量和文本提示，定位本会话需要续查的调用，不展示内容。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-result-cutoffs-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-result-cutoffs/assets/market.png

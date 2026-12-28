@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-astro-hardener
+name: MeliodasYa/dsh-astro-hardener
+category: security
+description:
+  en: 'Zero-token Astro SSR and Island security auditor flagging unescaped set:html XSS, disabled security.checkOrigin:false, sensitive PUBLIC_ envs, open Astro.redirect(), and sensitive props serialized into client:* islands, with a security middleware generator.'
+  zh: '零 Token Astro SSR 与孤岛水合安全审计器：揪出未净化 set:html XSS、astro.config 关闭 security.checkOrigin、PUBLIC_ 暴露私密键、开放 Astro.redirect 及把私密字段序列化传给 client:* 孤岛组件，并生成中间件守卫。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-astro-hardener/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-astro-hardener/releases/download/v0.1.0/dsh-astro-hardener-0.1.0.tgz
