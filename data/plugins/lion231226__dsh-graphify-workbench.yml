@@ -1,0 +1,8 @@
+url: https://github.com/lion231226/dsh-graphify-workbench
+name: lion231226/dsh-graphify-workbench
+category: tools
+icon: https://raw.githubusercontent.com/lion231226/dsh-graphify-workbench/main/assets/icon-180.png
+tarball: https://github.com/lion231226/dsh-graphify-workbench/releases/download/v0.1.0/dsh-graphify-workbench-0.1.0.tgz
+description:
+  en: 'Graphify knowledge-graph workbench for DeepSeek Harness: 22 graphify_* tools, a /graphify command, a Web page, graph-gated prompt guidance, a read-first guard, an optional auto-index watcher and a DSH-adapted graphify skill. Code graphs build locally without an API key; full document extraction needs an LLM backend, and the graphify CLI (graphifyy) is required.'
+  zh: '为 DeepSeek Harness 提供 Graphify 知识图谱工作台：22 个 graphify_* 工具、/graphify 命令、Web 页面、按图启用的提示词引导、先查图守卫、可选自动索引监听，以及 DSH 适配的 graphify 技能。代码图谱本地构建无需 API Key；完整文档抽取需要 LLM 后端，且需先安装 graphify CLI（graphifyy）。'
