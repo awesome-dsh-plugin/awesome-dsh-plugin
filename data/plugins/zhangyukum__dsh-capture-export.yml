@@ -1,0 +1,9 @@
+url: https://github.com/zhangyukum/dsh-capture-export
+name: zhangyukum/dsh-capture-export
+category: workflow
+description:
+  en: 'Fast video capture to data export for DSH: scroll-capture screenshots with a synchronized video evidence chain, video multi-frame sharpness selection plus local CLAHE/Lanczos/USM HD enhancement (non-generative), and profile-driven RapidOCR table export with column alignment, dedupe, quality gate and CSV/JSON output.'
+  zh: '快速视频录制→AI增强→高清扫描→数据导出：窗口滚动截图+同步录像证据链，录像多帧清晰度择优+本地高清增强（CLAHE/超分/锐化，非生成式），profile 定义 ROI/列/正则/质量门，RapidOCR 列对齐去重导出 CSV+JSON+quality.json；导出目录可接入 dsh-autonomy-core 数据源接口。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-capture-export/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-capture-export/releases/download/v1.1.0/dsh-capture-export-1.1.0.tgz
+
