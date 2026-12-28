@@ -1,0 +1,9 @@
+id: xqe-bkflda/dshgo-pntview
+name: dshgo-pntview
+owner: xqe-bkflda
+repo: dshgo-pntview
+description: >
+  Lets AI control a PocketNT Windows 11 VM from DSH Go: screen streaming,
+  snapshots, keyboard/mouse, cmd, file transfer, installs and background downloads.
+category: tools
+dshGo: true
