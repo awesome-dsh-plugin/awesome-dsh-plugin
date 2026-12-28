@@ -3,6 +3,6 @@ name: zhangyukum/dsh-capture-export
 category: workflow
 description:
   en: 'Fast video capture to data export for DSH: scroll-capture screenshots with a synchronized video evidence chain, video multi-frame sharpness selection plus local CLAHE/Lanczos/USM HD enhancement (non-generative), and profile-driven RapidOCR table export with column alignment, dedupe, quality gate and CSV/JSON output.'
-  zh: 'dsh-capture-export 是 DeepSeek Harness 的快速视频录制→AI增强→高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。'
+  zh: 'dsh-capture-export 是 量化交易和无法后台静默工作的多软件同时工作出现抢前台拿数据时必备的武器，快速录像-高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。'
 icon: https://raw.githubusercontent.com/zhangyukum/dsh-capture-export/main/assets/icon-180.png
-tarball: https://github.com/zhangyukum/dsh-capture-export/releases/download/v1.1.1/dsh-capture-export-1.1.1.tgz
+tarball: https://github.com/zhangyukum/dsh-capture-export/releases/download/v1.1.2/dsh-capture-export-1.1.2.tgz
