@@ -3,5 +3,5 @@ name: yonezukenish-alt/dsh-whale-skin
 category: theme
 icon: https://raw.githubusercontent.com/yonezukenish-alt/dsh-whale-skin/main/assets/icon-180.png
 description:
-  en: "Custom wallpaper and frosted glass theme with a built-in watercolor whale, local or URL images, opacity/blur controls, and reading mode."
-  zh: "自定义壁纸与毛玻璃主题：内置水彩鲸鱼皮肤，支持本地图片或图片链接做聊天背景，可调透明度和模糊强度，一键切换清晰阅读。"
+  en: "Custom wallpaper and chat composer skin with six presets and separate controls for wallpaper and composer tint, opacity, blur and corner radius."
+  zh: "自定义壁纸与聊天输入框主题：内置水彩鲸鱼插画，支持本地或链接图片，六款预设与独立的色调、透明度、模糊和圆角调节。"
