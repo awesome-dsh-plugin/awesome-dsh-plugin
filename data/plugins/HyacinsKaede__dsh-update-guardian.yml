@@ -1,0 +1,7 @@
+url: https://github.com/HyacinsKaede/dsh-update-guardian
+name: HyacinsKaede/dsh-update-guardian
+category: security
+description:
+  en: Backs up DSH configuration and plugin manifests before updates, creates automatic protection points on plugin or app changes, and checks file, dependency, and app integrity.
+  zh: 在更新前后备份 DSH 配置与插件清单，自动记录插件或本体变更的保护点，并检查文件、依赖与本体完整性。
+icon: https://raw.githubusercontent.com/HyacinsKaede/dsh-update-guardian/main/assets/icon-180.png
