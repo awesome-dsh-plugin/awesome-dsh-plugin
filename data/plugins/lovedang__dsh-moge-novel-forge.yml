@@ -1,0 +1,6 @@
+url: https://github.com/lovedang/dsh-moge-novel-forge
+name: lovedang/dsh-moge-novel-forge
+category: workflow
+description:
+  en: 'Novel-writing workspace for DeepSeek Harness: bookshelf, outlines, chapter planning, drafting, review, revision, finalization, setting cards, maps, export, and live model-output preview.'
+  zh: '为 DeepSeek Harness 增加小说创作工作区：书架、蓝图与章纲、写章、审校、返修、定稿、设定与地图、导出和实时正文预览。'
