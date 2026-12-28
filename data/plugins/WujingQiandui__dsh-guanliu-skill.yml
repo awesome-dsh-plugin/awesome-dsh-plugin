@@ -2,5 +2,5 @@ url: https://github.com/WujingQiandui/dsh-guanliu-skill
 name: WujingQiandui/dsh-guanliu-skill
 category: skill
 description:
-  en: Method skill pack for building your own Bilibili/Douyin video scraping, filtering and push platform (with matrix-account detection); no Guanliu app, scraper SDK or push features.
-  zh: 用来组建自己的 B 站/抖音视频刷取、筛选、推送平台的方法技能包（含矩阵号识别）；不含观流本体、爬虫 SDK 与推送功能。
+  en: "Reclaim the right to choose what you see: a Guanliu method skill pack for DeepSeek Harness that puts recommendation, search, and profile feeds—three regimes of visibility—on one table. Read-only, pick-only, no traffic farming. Includes 14 method notes, matrix-account criteria and one anonymized Douyin case; matrix criteria were developed only on political-related Douyin events; Bilibili had only the ad-density experiment, not matrix judgment; other domains were not tested; they were calibrated on the same sample, not independently validated."
+  zh: "把选择看见什么的权利拿回来：一套面向 DeepSeek Harness 的观流方法技能包，把推荐流、搜索、主页三种可见性放在同一张桌子上比较；只读、只挑、不刷量。含 14 篇参考方法、矩阵判据与一次抖音脱敏案例；矩阵判据只在抖音政治相关事件中试过，B站只做过实验一的广告密度，未做矩阵判定；其他领域未测；同一批样本标定，不是独立验证。"
