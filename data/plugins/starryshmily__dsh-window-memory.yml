@@ -1,0 +1,7 @@
+url: https://github.com/starryshmily/dsh-window-memory
+name: starryshmily/dsh-window-memory
+category: ui
+tarball: https://github.com/starryshmily/dsh-window-memory/releases/download/v1.0.0/dsh-window-memory-plugin-1.0.0.tgz
+description:
+  en: Remember DeepSeek Harness desktop window bounds and make the narrow left sidebar push content instead of covering it.
+  zh: 记住 DeepSeek Harness 桌面窗口的位置与大小，并让窄窗口的左侧栏推挤正文而不是遮挡它。
