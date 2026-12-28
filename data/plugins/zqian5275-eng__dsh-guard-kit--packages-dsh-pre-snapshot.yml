@@ -1,0 +1,6 @@
+url: https://github.com/zqian5275-eng/dsh-guard-kit/tree/main/packages/dsh-pre-snapshot
+name: zqian5275-eng/dsh-guard-kit#dsh-pre-snapshot
+category: security
+description:
+  en: 'Automatically snapshots workspaces, DSH profile configs, and optionally a WeKnora database before high-risk tool calls, with snapshot IDs for audit and rollback.'
+  zh: '在文件写入、PowerShell、插件或 profile 修改等高风险工具调用前自动创建工作区、配置和可选 WeKnora 数据库快照，供审计与回滚。'
