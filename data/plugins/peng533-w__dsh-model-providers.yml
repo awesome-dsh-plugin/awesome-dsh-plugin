@@ -1,0 +1,7 @@
+url: https://github.com/peng533-w/dsh-model-providers
+name: peng533-w/dsh-model-providers
+category: model
+description:
+  en: Manages model providers, API keys, OAuth logins, and channels in DSH settings with a local OpenAI-compatible loopback gateway, cordis.patch.yml sync, Codex import, dual-model orchestration, three-slot vision bridge, usage stats, and daily check-in.
+  zh: 在 DSH 设置里统一管理模型提供商、API Key、OAuth 登录与多渠道账号，内置本机回环 OpenAI 兼容网关、cordis.patch.yml 同步、Codex 导入、双模型编排、三槽位视觉桥接、用量统计与每日签到。
+tarball: https://github.com/peng533-w/dsh-model-providers/releases/download/v1.21.29/dsh-model-providers-1.21.29.tgz
