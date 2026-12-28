@@ -1,0 +1,6 @@
+url: https://github.com/drscrewdriver/dsh-reference-session-collector
+name: drscrewdriver/dsh-reference-session-collector
+category: session
+description:
+  en: 'Read-only session transcript projection and sync backend for DSH: scans ~/.dsh/sessions, decodes it, and projects it into a local SQLite database with segments/replaces/FTS5 for session search and reference reconciliation.'
+  zh: 'DSH 会话原文投影同步器（DRS）：只读扫描 ~/.dsh/sessions 并投影到本地 SQLite（segments/replaces/FTS5），为会话搜索与引用对账提供数据面。'
