@@ -1,0 +1,6 @@
+url: https://github.com/SocratesMing/dsh-plugin-auto-update
+name: SocratesMing/dsh-plugin-auto-update
+category: dev
+description:
+  en: Automatically updates registry-installed plugins in the current DeepSeek Harness profile, including official bundles, without opening each plugin.
+  zh: 自动更新当前 DeepSeek Harness 配置档案中通过注册表安装的插件（包括官方插件），无需逐个打开插件。

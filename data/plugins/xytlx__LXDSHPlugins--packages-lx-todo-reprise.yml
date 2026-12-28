@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-todo-reprise
+name: xytlx/LXDSHPlugins#lx-todo-reprise
+category: workflow
+description:
+  en: Compare the two latest task lists to find missing, reopened and still-active tasks.
+  zh: 比较最近两次待办快照，标出消失、重新打开、仍在进行和同文重复的任务。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-todo-reprise-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-todo-reprise/assets/market.png

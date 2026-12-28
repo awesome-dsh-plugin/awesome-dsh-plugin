@@ -1,0 +1,8 @@
+url: https://github.com/Esa-M-JZ/dsh-task-eta
+name: Esa-M-JZ/dsh-task-eta
+category: ui
+icon: https://raw.githubusercontent.com/Esa-M-JZ/dsh-task-eta/main/assets/icon-180.png
+tarball: https://github.com/Esa-M-JZ/dsh-task-eta/releases/download/v0.1.0/dsh-task-eta-0.1.0.tgz
+description:
+  en: 'Shows an estimated turn duration as soon as a DSH task starts (median of recent finished turns), a live progress bar with elapsed and remaining time and the current step, one-click 10 or 30 minute check-back reminders with a chime and desktop notification, and a completion chime with an elapsed-versus-estimate summary. Requires the dsh-work-status plugin.'
+  zh: '任务一开始就在输入框上方显示预计用时（取近期已完成轮次的中位数）、带已用/剩余时间与当前步数的实时进度条；可一键设置 10 或 30 分钟后回看提醒（响铃加桌面通知），任务结束时再响铃并显示实际用时与预计的对比。需搭配 dsh-work-status 插件使用。'

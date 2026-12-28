@@ -1,0 +1,6 @@
+url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/memory-nodes
+name: hanwu-git/dsh-plugins#memory-nodes
+category: memory
+description:
+  en: "Platform- and project-level long-term memory: two compiled memory nodes are injected into every session, with model tools to read and write memories and a one-click recompile of raw notes into structured memory."
+  zh: "平台级与项目级长期记忆：向每个会话注入两个编译后的记忆节点，提供记忆读写工具，并可一键把原始记录二次编译为结构化记忆。"

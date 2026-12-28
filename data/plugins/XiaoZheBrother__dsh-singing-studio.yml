@@ -1,0 +1,6 @@
+url: https://github.com/XiaoZheBrother/dsh-singing-studio
+name: XiaoZheBrother/dsh-singing-studio
+category: voice
+description:
+  en: Preview a song excerpt with a local RVC model, reuse the selected settings for the full song, and resume interrupted jobs.
+  zh: 用本地 RVC 模型分段试唱，沿用选定参数制作整首歌曲，支持查询进度和断点续跑。

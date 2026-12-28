@@ -1,0 +1,8 @@
+url: https://github.com/BlueGene89/dsh-awake-for-macos
+name: BlueGene89/dsh-awake-for-macos
+category: ui
+description:
+  en: 'Keep this Mac awake as needed: always on, only while tasks run (with a grace period), or after display sleep and lock. Tune modes, grace, and menu-bar reminders in Settings. The menu-bar whale shows idle white, blue sweep while running, solid blue for completed-unread, gold sweep for confirmation, and opens tasks, a new chat, restart, or quit.'
+  zh: '按需保持 Mac 常亮：一直常开、仅任务（含排队消息与后台任务，带宽限期）或熄屏锁屏后继续运行；设置页调整模式、宽限期与菜单栏提醒；顶部菜单栏鲸鱼显示空闲白、运行蓝闪、完成待查看静态蓝、待确认金闪，并可查看任务、新建对话、重启或退出。'
+icon: https://raw.githubusercontent.com/BlueGene89/dsh-awake-for-macos/main/assets/icon-256.png
+tarball: https://github.com/BlueGene89/dsh-awake-for-macos/releases/download/v0.9.4/dsh-awake-for-macos-0.9.4.tgz

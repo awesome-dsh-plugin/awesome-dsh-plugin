@@ -1,0 +1,7 @@
+url: https://github.com/dengzhiheng666/dsh-contextual-followups
+name: dengzhiheng666/dsh-contextual-followups
+category: ui
+icon: https://raw.githubusercontent.com/dengzhiheng666/dsh-contextual-followups/main/assets/icon-180.png
+description:
+  en: Adds two groups of follow-up suggestions below the latest completed answer (learning questions and best next steps), with multi-select, sectioned sending, load more on demand, and optional auto-run of the recommended next step up to three times.
+  zh: 在最新一条已完成的回答下方显示两组推荐追问（学习与确认、最佳下一步），支持多选后分区发送、按需展开更多，也可选择自动执行推荐首选，每次激活最多三次。

@@ -1,0 +1,7 @@
+url: https://github.com/Datus-ai/dosi-plugins
+name: Datus-ai/dosi-plugins
+category: tools
+icon: https://raw.githubusercontent.com/Datus-ai/dosi-plugins/main/.claude-plugin/icon.png
+description:
+  en: 'Dosi data semantic layer: define metrics, semantic models and ontologies in Apache Ossie files, plus decision rules, and a local engine compiles them to SQL and runs it on your warehouse, DuckDB or SQLite. A sidebar page shows metric lineage and decision trees.'
+  zh: Dosi 数据语义层：用 Apache Ossie 文件定义指标、语义模型和本体，并编写决策规则，由本地引擎编译成 SQL，在数仓、DuckDB 或 SQLite 上执行。侧边栏页面展示指标血缘和决策树。

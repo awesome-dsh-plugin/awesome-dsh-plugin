@@ -1,0 +1,6 @@
+url: https://github.com/zyc-joyson/dsh-session-board
+name: zyc-joyson/dsh-session-board
+category: session
+description:
+  en: 'Session whiteboard for DSH. Folds or restores selected turns so the model stops seeing them while the chat still shows them, forks from any turn, exports redacted handoff packs and delivers them to existing or new sessions, plus task summaries and workspace migration. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 会话白板：按轮次折叠/复原模型可见历史（界面照旧显示原文）、从任意轮次分叉、按轮导出脱敏交接包并投递到已有或新建会话，另含任务清单总结与工作区迁移。注：注册了未接入 DSH 路由准入的 HTTP 路由。

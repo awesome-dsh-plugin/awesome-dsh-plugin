@@ -1,0 +1,6 @@
+url: https://github.com/hentai-joshu/dsh-countdown
+name: hentai-joshu/dsh-countdown
+category: ui
+description:
+  en: 'Adds a sidebar Countdowns page for tracking exams and deadlines with upcoming and past groups, local-only storage and 3-day or 14-day color warnings.'
+  zh: '在侧边栏新增倒数日页面，按即将到来与已过期分组管理考试和截止日期，数据仅存本地，支持 3 天或 14 天临期颜色提醒。'

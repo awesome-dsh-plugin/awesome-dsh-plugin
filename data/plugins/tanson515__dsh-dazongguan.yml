@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-dazongguan
+name: tanson515/dsh-dazongguan
+category: workflow
+description:
+  en: DSH Butler — an open-source autonomous butler and multi-agent manager for DSH. It coordinates DSH, opencode, Hermes and other agents on your machine, learns your working habits and each agent's role, patrols, dispatches, resumes, follows up and verifies tasks, and keeps a task board, project timeline and dossiers. Since 0.2.2, nightly maintenance combines incremental insights, shared-memory experience review (private habits stay internal) and worth-doing suggestions; agent-mesh and shared-memory are bundled with automatic version management and graceful missing-tool degradation; includes nightly-maintenance/experience Settings and safe backup/restore.
+  zh: 大总管（DSH Butler）——面向 DSH 的开源自主管家与多 agent 调度器：统一管理 DSH、opencode、Hermes 等 agent，学习工作习惯与分工，自动巡检、派活、续接、跟进与验收，提供任务看板、项目进度与任务档案。0.2.2 起每晚维护统一做增量了解你、shared-memory 经验复盘（用户习惯等隐私只留内部）与主动建议；随包自动管理 agent-mesh 与 shared-memory 版本，缺工具时按能力降级；含每晚维护/经验学习设置页与安全备份还原。

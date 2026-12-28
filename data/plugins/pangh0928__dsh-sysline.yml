@@ -2,5 +2,6 @@ url: https://github.com/pangh0928/dsh-sysline
 name: pangh0928/dsh-sysline
 category: ui
 description:
-  en: Show this machine's live CPU, memory and temperature in the DSH composer status line, one colored dot per metric, and open a detail panel with a three-minute chart when the row is clicked.
-  zh: 在 DSH 输入框状态行实时显示 CPU、内存与温度，每个指标一个色点；点击整行向上弹出含三分钟曲线与详情的面板。
+  en: "Shows this machine's live CPU, memory and temperature in the DSH composer status line, one colored dot per metric; click the row for a detail panel with three-minute curves, or right-click it to move the readings into a ring-gauge dashboard in the session side panel."
+  zh: "在 DSH 输入框下方实时显示本机 CPU、内存与温度，每个指标一个色点；点击整行弹出含近三分钟曲线的详情面板，右键可移到右侧会话面板，以环形仪表盘查看同样的指标。"
+icon: https://raw.githubusercontent.com/pangh0928/dsh-sysline/main/assets/icon-512.png

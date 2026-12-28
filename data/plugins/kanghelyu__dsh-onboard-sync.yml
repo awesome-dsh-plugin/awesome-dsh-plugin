@@ -1,0 +1,8 @@
+url: https://github.com/kanghelyu/dsh-onboard-sync
+name: kanghelyu/dsh-onboard-sync
+category: workflow
+description:
+  en: 'Syncs team engineering standards and read-only Markdown document libraries from private GitHub repositories into DeepSeek Harness, with a shared authoring and review surface, previewable recipe-scoped context injection, DeepSeek Flow workflow bridges, delivery readiness checks, a two-level interface with a refreshed light theme and dark-theme support, and an English/Chinese interface that follows the DSH language automatically.'
+  zh: '把团队开发流程、踩坑守则和只读 Markdown 文档库从私有 GitHub 仓库同步到 DeepSeek Harness，提供共享创作与审阅界面、可预览并按场景注入的上下文、DeepSeek Flow 流程桥、交付前检查，以及支持深色主题的两级界面和中英文自动切换。'
+icon: https://raw.githubusercontent.com/kanghelyu/dsh-onboard-sync/main/assets/icon-180.png
+tarball: https://github.com/kanghelyu/dsh-onboard-sync/releases/download/v11.3.0/dsh-onboard-sync-11.3.0.tgz

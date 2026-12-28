@@ -1,0 +1,7 @@
+url: https://github.com/tetracoralla/oddjob
+name: tetracoralla/oddjob
+category: skill
+icon: https://raw.githubusercontent.com/tetracoralla/oddjob/main/docs/images/icon-180.png
+description:
+  en: 'Registers the oddjob bundled skill for delegating tasks locally or across networks (zero-account E2EE pairing and self-hosted blind relays) across eight headless coding CLIs (claude, codex, dsh, agy, opencode, kimi, mcode, zcode) in isolated Git worktrees with flock barrier waits and --verify auto-repair, paired with the native macOS 14+ (arm64) SwiftUI monitor/CLI and zero-dependency Node 22+ Windows/Linux portable runtime.'
+  zh: '注册 oddjob 内置技能，配合原生 macOS 14+（Apple Silicon）SwiftUI 菜单栏监视器与零依赖 Node 22+ Windows/Linux 跨平台运行时，在独立 Git 工作树中支持本机或零账号端到端加密跨网派发任务（覆盖 claude、codex、dsh、agy、opencode、kimi、mcode、zcode）、flock 零轮询栅栏等待与 --verify 自动验收修复。'

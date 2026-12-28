@@ -1,0 +1,6 @@
+url: https://github.com/zyggood/dsh-boot-meter
+name: zyggood/dsh-boot-meter
+category: dev
+description:
+  en: Records DeepSeek Harness boot total time, per-row plugin timings, and regressions in a sidebar waterfall dashboard.
+  zh: 记录 DeepSeek Harness 每次启动总耗时、插件行耗时与性能回退，并在侧边栏瀑布图仪表盘展示。

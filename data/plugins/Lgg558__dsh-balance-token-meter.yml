@@ -1,0 +1,7 @@
+url: https://github.com/Lgg558/dsh-balance-token-meter
+name: Lgg558/dsh-balance-token-meter
+category: usage
+tarball: https://github.com/Lgg558/dsh-balance-token-meter/releases/download/v1.0.0/dsh-balance-token-meter-1.0.0.tgz
+description:
+  en: Shows DeepSeek account balance and current session token usage as live numbers in a compact bottom-left status bar; click to refresh balance.
+  zh: 在窗口左下角的紧凑状态栏中实时显示 DeepSeek 账户余额和当前会话的 Token 用量，点击余额可刷新。

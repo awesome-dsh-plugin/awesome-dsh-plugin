@@ -1,0 +1,6 @@
+url: https://github.com/atlas-pad/dsh-plugin
+name: atlas-pad/dsh-plugin
+category: ui
+description:
+  en: "AtlasPad integration for DeepSeek Harness: embeds a live AtlasPad visual workspace in the right sidebar via MCP App, connects the local AtlasPad MCP server (streamable-http), and registers the bundled atlas authoring skill."
+  zh: "DeepSeek Harness 的 AtlasPad 集成插件：通过 MCP App 在右侧栏嵌入实时 AtlasPad 可视化工作区，自动接入本地 AtlasPad MCP 服务（streamable-http），并注册内置的 atlas 画板协作 Skill。"

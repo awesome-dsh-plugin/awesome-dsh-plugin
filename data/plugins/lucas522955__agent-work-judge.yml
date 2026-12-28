@@ -1,0 +1,6 @@
+url: https://github.com/lucas522955/agent-work-judge
+name: lucas522955/agent-work-judge
+category: security
+description:
+  en: Real-time security guard, AST algorithm profiler, SPRT/CUSUM drift monitor, and evidence-chain auto-judge with a sidebar panel and local Studio UI.
+  zh: 实时伴随安全护栏、AST 算法画像、SPRT/CUSUM 漂移监测与证据链自动审计插件，提供左侧栏面板与本地 Studio 控制台。

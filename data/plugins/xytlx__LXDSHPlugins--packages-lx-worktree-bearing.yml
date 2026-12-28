@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-worktree-bearing
+name: xytlx/LXDSHPlugins#lx-worktree-bearing
+category: git
+description:
+  en: Map a path to the deepest matching worktree in a saved listing and identify branch, lock and prune flags.
+  zh: 将工作树列表快照与目标路径按目录边界核对，列出命中的分支及锁定、游离或可清理状态。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-worktree-bearing-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-worktree-bearing/assets/market.png

@@ -1,0 +1,6 @@
+url: https://github.com/MakeMeHero/dsh-video-pipeline/tree/main/plugin
+name: MakeMeHero/dsh-video-pipeline#plugin
+category: workflow
+description:
+  en: 'Dream Foundry: one idea, seven stages to a final cut. Draft scripts, characters, keyframes, shot prompts, and sound plans with a DSH model; sign off each stage, keep local media versions intact, and preview the final cut with sound. Three skins.'
+  zh: '造梦工厂：一句灵感，七步成片。用 DSH 模型起草剧本、角色、关键帧、分镜和声音方案，逐环节定稿，素材按镜头归档并保留版本，带声预览成片。三款皮肤。'

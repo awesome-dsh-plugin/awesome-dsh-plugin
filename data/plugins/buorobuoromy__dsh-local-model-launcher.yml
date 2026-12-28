@@ -1,0 +1,6 @@
+url: https://github.com/buorobuoromy/dsh-local-model-launcher
+name: buorobuoromy/dsh-local-model-launcher
+category: model
+description:
+  en: 'Adds a top-bar power switch to DSH sessions that starts, stops, and checks local LM Studio and optional Ollama services through existing workspace PowerShell scripts, backed by a local HTTP bridge for status, start, and stop. Note: registers HTTP routes with auth: ''anonymous'' (bypassing DSH route admission).'
+  zh: '在 DSH 会话右上角添加电源开关，通过工作区内已有的 PowerShell 脚本启停并检查本地 LM Studio 与可选 Ollama 服务，并由本机 HTTP 桥接提供状态、启动和停止操作。注：注册了 auth: ''anonymous'' 的匿名 HTTP 路由（绕过 DSH 路由准入）。'

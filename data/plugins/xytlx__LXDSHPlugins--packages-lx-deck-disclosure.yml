@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-deck-disclosure
+name: xytlx/LXDSHPlugins#lx-deck-disclosure
+category: docs
+description:
+  en: Count hidden slides, notes and comments in presentation order without showing their text.
+  zh: 按幻灯片顺序列出隐藏页、非占位备注与批注计数，不显示文字内容。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-deck-disclosure-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-deck-disclosure/assets/market.png

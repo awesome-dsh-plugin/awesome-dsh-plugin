@@ -1,0 +1,7 @@
+url: https://github.com/xiaohaoxing/dsh-pin-top
+name: xiaohaoxing/dsh-pin-top
+category: ui
+description:
+  en: Gathers the harness's own pinned sessions into a dedicated sidebar section and adds macOS-style colour labels picked from a session's context menu, plus header buttons that locate the current session and collapse or expand every workspace group.
+  zh: 把官方置顶的会话汇总成侧栏独立分区，支持从会话右键菜单选取 macOS 式颜色标签，标题栏另有三按钮用于定位当前会话、全部收起与全部展开。
+icon: https://raw.githubusercontent.com/xiaohaoxing/dsh-pin-top/main/docs/icon-180.png

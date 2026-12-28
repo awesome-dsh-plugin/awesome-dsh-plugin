@@ -1,0 +1,7 @@
+url: https://github.com/yuchangcq/dsh-model-fallback
+name: yuchangcq/dsh-model-fallback
+category: model
+description:
+  en: Continues a failed DSH session turn on configured backup models, with per-model switch limits, default fallback, trigger filters, local policy simulation and owner-scoped session notices.
+  zh: 模型请求失败时，在同一 DSH 会话中改用配置的备用模型继续任务，并支持按模型设置切换次数、默认兜底、触发条件筛选、本地策略模拟和仅所有者可读的会话提示。
+tarball: https://github.com/yuchangcq/dsh-model-fallback/releases/download/v2.0.2/yuchangcq-dsh-model-fallback-2.0.2.tgz

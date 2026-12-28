@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-skill-cue-shelf
+name: xytlx/LXDSHPlugins#lx-skill-cue-shelf
+category: skill
+description:
+  en: Find registered skills by task words and separate user and model entry points.
+  zh: 匹配技能名称、说明与适用情形，支持按模型或用户入口过滤。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-skill-cue-shelf-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-skill-cue-shelf/assets/market.png

@@ -1,0 +1,6 @@
+url: https://github.com/lizhijie429/dsh-plugin-runtime-gate
+name: lizhijie429/dsh-plugin-runtime-gate
+category: dev
+description:
+  en: Installs packed DSH plugins in an isolated headless profile with a local mock LLM, checks hooks, fs intent chains, lifecycle events, tool round-trips and author scenarios, and emits hash-bound receipts and compatibility matrices.
+  zh: 在隔离的 headless profile 中真实安装并运行 DSH 插件，用本地 Mock LLM 校验 Hook、文件系统 intent 链、生命周期事件、工具往返与作者场景，并输出哈希绑定收据与兼容性矩阵。

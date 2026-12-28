@@ -1,0 +1,6 @@
+url: https://github.com/Like6666666666/dsh-project-flow
+name: Like6666666666/dsh-project-flow
+category: workflow
+description:
+  en: 'Splits a project into a project → phase → step mindmap and returns a node tree or Mermaid output for pasting into canvases and docs.'
+  zh: '把项目拆成「项目 → 阶段 → 工序」的思维导图，输出节点树与 Mermaid，可直接粘贴到画布或文档。'

@@ -1,0 +1,7 @@
+url: https://github.com/YaoYe129/dsh-valley-queue
+name: YaoYe129/dsh-valley-queue
+category: workflow
+icon: https://raw.githubusercontent.com/YaoYe129/dsh-valley-queue/v0.15.1/docs/market-icon.png
+description:
+  en: 'Valley Queue plans staggered starts for off-peak hours, tracks sessions and lets you choose a workspace, model and thinking mode for each task. Note: registers HTTP routes without DSH route admission.'
+  zh: 谷价队列按谷价时段错开安排任务，可逐项选择工作区、模型和思考模式，并在侧栏查看预算和会话进度。注：注册了未接入 DSH 路由准入的 HTTP 路由。

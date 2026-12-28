@@ -1,0 +1,8 @@
+# Category must be one of the fixed enum used by awesome-dsh-plugin.
+category: usage
+name: shijinke114514/dsh-smart-budget
+url: https://github.com/shijinke114514/dsh-smart-budget
+description:
+  en: "A friendly spending helper for DeepSeek Harness: before each request it tucks away tool manuals this turn does not need, so the model carries less; once things are arranged it tries to keep them stable and preserve prompt-cache discounts. It works out of the box. The \"Savings Notebook\" under the input box explains in plain words how much was not read, the estimated saving, and what the optional helper model cost. The experimental Thunder switch is off by default: it can offer a thin tool menu and gently warn about repeated calls or spinning in place, but it never hard-stops tools or the model, never compacts chats, rewrites history or switches models. All money figures are static-price estimates, not an official bill. See GUIDE.md for the detailed walkthrough (Chinese)."
+  zh: "省钱小管家：每次请求前，先把这一轮用不到的整组工具说明书收起来，让 DeepSeek Harness 少背一点；摆好一次后尽量不再折腾，保住缓存折扣。装上即用，输入框下的「省钱小账本」用白话显示少读了多少、估算省了多少，以及额外请小帮手花了多少。实验开关「雷霆 Thunder」默认关闭：可以按需领取单个工具、只读提醒重复调用和原地打转，但只会提醒、不会硬停，也不压缩聊天、不改写历史、不切换模型。所有金额都是静态价表估算，不是官方账单。详细小白教程见项目 GUIDE.md。"
+tarball: https://github.com/shijinke114514/dsh-smart-budget/releases/download/v1.0.0-thunder.1/dsh-smart-budget-1.0.0-thunder.1.tgz

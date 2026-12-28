@@ -1,0 +1,8 @@
+url: https://github.com/MengXingXiaoMing/dsh-whale-pet
+name: MengXingXiaoMing/dsh-whale-pet
+category: ui
+icon: https://raw.githubusercontent.com/MengXingXiaoMing/dsh-whale-pet/main/assets/store/icon-512.png
+tarball: https://github.com/MengXingXiaoMing/dsh-whale-pet/releases/download/v1.1.1/dsh-whale-pet-1.1.1.tgz
+description:
+  en: 'A 3D whale-maid desktop companion for DeepSeek Harness with an isolated self-checking first-run installer: animated pet, local companion hub, mini-games, focus modes, diary, growth notes, creator studio, virtual room, voice wake-word/chat and optional mobile PWA; optional local LlamaFactory integration for LLM training / fine-tuning / evaluation / export plus local API/WebUI serving, with a watchman reporting long jobs.'
+  zh: '住在 DeepSeek Harness 里的 3D 蓝发鲸鱼女仆桌宠：会话动画、同桌小书桌、一起玩、专注等模式、日记周报、成长记录、创作工坊、小屋、语音唤醒与可选手机 PWA；还能通过可选的本机 LlamaFactory 集成做模型训练/微调/评测/导出与本地 API/WebUI，值班员盯长任务并汇报。首次运行先自检再在用户目录隔离安装依赖，更新不丢数据。'

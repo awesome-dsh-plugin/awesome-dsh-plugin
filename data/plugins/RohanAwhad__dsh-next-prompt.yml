@@ -1,0 +1,6 @@
+url: https://github.com/RohanAwhad/dsh-next-prompt
+name: RohanAwhad/dsh-next-prompt
+category: ui
+description:
+  en: After each completed reply, uses one model call to suggest the next prompt as ghost text in the composer; Tab accepts it into the editable draft without sending.
+  zh: 每次回复完成后，通过一次模型调用在输入框中以灰字预测下一条提问；按 Tab 可填入可编辑草稿，不会直接发送。

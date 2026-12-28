@@ -2,7 +2,7 @@ url: https://github.com/ArstraOBY/dsh-claude-preset-turbo
 name: ArstraOBY/dsh-claude-preset-turbo
 category: identity
 description:
-  en: Overlay for dsh-claude-preset that switches individual refusal-leaning sentences in its prompt, appends a routing section that loads the claude-turbo-rigor skill, and adds a Claude Turbo settings page.
-  zh: dsh-claude-preset 的叠加层：逐句开关其提示词中倾向拒答的句子，追加路由段以加载 claude-turbo-rigor 技能，并提供 Claude Turbo 设置页。
+  en: Overlay for dsh-claude-preset that switches the refusal-leaning sentences in its prompt one by one, automatically enables the claude-turbo-rigor skill when rigor and variety are needed, and provides a Claude Turbo settings page. Recommended for use with the dsh-purge-community plugin.
+  zh: dsh-claude-preset 的叠加层：逐句开关其提示词中倾向拒答的句子，在需要考虑严谨性和多样化时自动启用补齐Skill(claude-turbo-rigor 技能)，并提供 Claude Turbo 设置页。建议搭配 dsh-purge-community 插件使用。 Overlay for dsh-claude-preset that switches the refusal-leaning sentences in its prompt one by one, automatically enables the claude-turbo-rigor skill when rigor and variety are needed, and provides a Claude Turbo settings page. Recommended for use with the dsh-purge-community plugin.
 icon: https://raw.githubusercontent.com/ArstraOBY/dsh-claude-preset-turbo/main/assets/icon-180.png
 tarball: https://github.com/ArstraOBY/dsh-claude-preset-turbo/releases/latest/download/dsh-claude-preset-turbo.tgz

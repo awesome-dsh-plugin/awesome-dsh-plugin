@@ -2,6 +2,6 @@ url: https://github.com/zl0125/dsh-plugin-relay-room
 name: zl0125/dsh-plugin-relay-room
 category: session
 description:
-  en: Run multi-agent workspace group chats with independent answers, ordinary conversation branch import, editable templates, and native AI tools for launching groups and designing templates.
-  zh: 在同一工作区开展多 AI 群聊与独立回答对比，支持普通对话分支导入、可编辑群聊模板与原生 AI 建群及模板工具。
+  en: 'Compare independent answers and review plans in multi-model group chats with reusable team templates. In a regular chat, try “Create a three-person review group. Join via a branch of this chat to explain our plan. Add two new members, one to find flaws and one to summarize recommendations. Show me the roster and proposed public summary first. Wait for my confirmation before creating the group and starting the discussion.” Reply with the exact confirmation phrase in the same chat. See the project page for more examples.'
+  zh: '让多个 AI 独立回答、讨论方案、互相审核，支持复用团队模板。在普通对话中试试：“帮我建一个三人评审群。请用当前对话的分支入群，介绍刚才的方案。再请两位新成员，一位找漏洞，一位总结建议。先给我看成员名单和准备公开的问题摘要，等我确认后再建群讨论。”核对后，在原对话中单独回复完整确认短语。更多场景和提示词见项目主页。'
 icon: https://raw.githubusercontent.com/zl0125/dsh-plugin-relay-room/master/docs/icon-180.png

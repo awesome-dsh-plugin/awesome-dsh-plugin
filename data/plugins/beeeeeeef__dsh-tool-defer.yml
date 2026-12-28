@@ -1,0 +1,6 @@
+url: https://github.com/beeeeeeef/dsh-tool-defer
+name: beeeeeeef/dsh-tool-defer
+category: tools
+description:
+  en: Keeps only resident tool schemas in the model's tool list and folds the rest into a one-line manifest with parameter signatures, calling folded tools on demand through tool_describe and tool_call.
+  zh: 只把常驻工具的完整 schema 发给模型，其余工具折叠成带参数签名的单行清单，需要时经 tool_describe 和 tool_call 按需调用。

@@ -1,0 +1,6 @@
+url: https://github.com/gengwg/dsh-noca
+name: gengwg/dsh-noca
+category: tools
+description:
+  en: 'Optional NVIDIA NOCA Lite desktop-control adapter for DeepSeek Harness: exposes NOCA controller routes as tools, with live-catalog approval gates and screenshot attachments.'
+  zh: '可选的 NVIDIA NOCA Lite 桌面控制适配器：将 NOCA 控制器路由暴露为 DeepSeek Harness 工具，按实时路由目录做审批门控，并支持截图附件。'

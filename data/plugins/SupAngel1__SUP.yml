@@ -1,6 +1,7 @@
 url: https://github.com/SupAngel1/SUP
 name: SupAngel1/SUP
-category: ui
+icon: https://raw.githubusercontent.com/SupAngel1/SUP/main/assets/icon-256.png
+category: tools
 description:
-  en: 'A pond data workbench for DeepSeek Harness with pond profiles, feed and water-quality records, charts, an AI assistant that analyzes data and answers questions, and Markdown report generation. Note: registers HTTP routes without DSH route admission.'
-  zh: DeepSeek Harness 的养殖数据工作台，支持塘口档案、投喂与水质记录、图表分析，以及能结合数据问答、分析问题并生成 Markdown 文档的 AI 助手。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Aquaculture Work Platform is a DeepSeek Harness plugin for shrimp farming. It manages pond profiles across five culture modes, feed and water-quality records, shrimp sampling and harvest records with size and cumulative yield curves, and crop-cycle archives with full review. A pond yield view shows cumulative output, standing density and standing stock by species, including the white/macro split for polyculture. Archived batches keep editable feed and water records, and the workspace supports Excel, JSON and CSV export. A built-in aquaculture AI assistant offers risk insights and recommendations.'
+  zh: '面向智能化养殖趋势，养殖工作平台基于 DeepSeek Harness 构建，聚焦对虾养殖场景。支持五种养殖模式、塘口档案、饲料投喂与水质检测，以及虾子打样和抓虾记录的规格与累计产量曲线；单塘产量页按虾种显示累计产量、存塘密度和存塘量，沼虾套白虾分白虾和沼虾计算。可按年份和造次封存复盘，修改历史批次的喂料和水质记录，并支持 Excel、JSON、CSV 导出。内置养殖 AI 助手提供风险评估与建议。'

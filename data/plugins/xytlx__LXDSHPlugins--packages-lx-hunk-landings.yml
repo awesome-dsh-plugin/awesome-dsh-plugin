@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-hunk-landings
+name: xytlx/LXDSHPlugins#lx-hunk-landings
+category: git
+description:
+  en: Check where each original patch hunk matches a local file and flag ambiguous or shifted positions.
+  zh: 将单文件统一差异与目标文本逐段比对，区分原位、唯一偏移、多处匹配及不匹配。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-hunk-landings-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-hunk-landings/assets/market.png
