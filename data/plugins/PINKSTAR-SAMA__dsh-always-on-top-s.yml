@@ -1,0 +1,6 @@
+url: https://github.com/PINKSTAR-SAMA/dsh-always-on-top-s
+name: PINKSTAR-SAMA/dsh-always-on-top-s
+category: ui
+description:
+  en: 'Adds a Windows title-bar pin with eight-way snapping; unpinning a snapped window keeps the default startup size on the last snapped boundary.'
+  zh: '在 Windows 标题栏添加图钉和八向贴靠选择器；从贴靠位置取消置顶后，窗口恢复启动默认大小并停在最后贴靠的边界。'
