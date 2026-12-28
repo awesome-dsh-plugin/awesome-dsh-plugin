@@ -1,0 +1,8 @@
+url: https://github.com/mini-yifan/dsh-orb-cordis/tree/main/packages/bundle
+name: mini-yifan/dsh-orb-cordis#bundle
+category: ui
+icon: https://raw.githubusercontent.com/mini-yifan/dsh-orb-cordis/main/packages/helper/assets/deepseek-avatar-square.png
+tarball: https://github.com/mini-yifan/dsh-orb-cordis/releases/download/plugin-v0.3.5/dsh-orb-0.3.5.tgz
+description:
+  en: Floating desktop assistant orb for DeepSeek Harness with Computer Use, background code sessions, voice control, and multi-device interconnect.
+  zh: DeepSeek Harness 桌面悬浮球助手，支持 Computer Use、后台代码会话、语音交互与多设备互联。
