@@ -2,6 +2,6 @@ url: https://github.com/aitanser/dsh-patchkit/tree/main/plugin
 name: aitanser/dsh-patchkit
 category: dev
 description:
-  en: 'Patch installed DSH plugin bundles with data-only edits: idempotent apply, dry-run, backup, and refuses to guess when upstream changes.'
-  zh: '给已安装的插件 bundle 打数据化补丁：幂等应用、干跑预演、写前备份，上游一变就拒绝猜测。'
+  en: 'Keep installed DSH plugins working after a DSH upgrade, and localize their UI to Chinese. Data-only patches with dry-run, backup and idempotent re-apply; refuses to guess when upstream code changed. Ships ready-made patches for DSH 0.4 compatibility (agent-teams, aiignore, notify) and for Chinese localization.'
+  zh: 'DSH 升级后让还没适配的插件继续可用，也能给已装插件做汉化（中文本地化）。只改数据不碰构建产物，支持干跑预演、写前备份、插件更新后自动重打；上游一变就拒绝猜测。附带 DSH 0.4 兼容补丁（agent-teams、aiignore、notify）与中文本地化补丁。'
 icon: https://raw.githubusercontent.com/aitanser/dsh-patchkit/main/plugin/assets/icon.png
