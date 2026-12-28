@@ -1,0 +1,6 @@
+url: https://github.com/PluieM/dsh-loop-escape
+name: PluieM/dsh-loop-escape
+category: workflow
+description:
+  en: Injects a convergence rules prompt and step-level checkpoints into long implementation tasks, requires the model to submit structured self-checks describing its progress, and in enforce mode pauses goal rounds and hands control back to the user when checkpoints are missed or show no real delivery.
+  zh: 为长实现任务注入收敛规则提示词与步骤级检查点，要求模型提交结构化自检报告说明进展；在 enforce 模式下，检查点缺报或无实质交付时暂停 goal 轮并把控制交还用户。
