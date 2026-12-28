@@ -2,7 +2,7 @@ url: https://github.com/lion231226/dsh-graphify-workbench
 name: lion231226/dsh-graphify-workbench
 category: tools
 icon: https://raw.githubusercontent.com/lion231226/dsh-graphify-workbench/main/assets/icon-180.png
-tarball: https://github.com/lion231226/dsh-graphify-workbench/releases/download/v0.2.1/dsh-graphify-workbench-0.2.1.tgz
+tarball: https://github.com/lion231226/dsh-graphify-workbench/releases/download/v0.2.2/dsh-graphify-workbench-0.2.2.tgz
 description:
-  en: 'Graphify knowledge-graph workbench for DSH: 22 tools, /graphify, a sidebar page, read-first guard and optional auto-index; whole-workspace auto scope skips backups, worktrees and bulk assets, and builds run as re-attachable background jobs.'
-  zh: 'Graphify 知识图谱工作台：22 个工具、/graphify、侧栏页面、先查图守卫与可选自动索引；整工作区自动划定范围、跳过备份/工作树/批量素材，建图以后台任务运行、切页可重连。'
+  en: 'Graphify knowledge-graph workbench for DSH: 22 tools, /graphify, a sidebar page with an in-app interactive graph and visible export status, read-first guard and optional auto-index; whole-workspace auto scope skips backups, worktrees and bulk assets, and builds run as re-attachable background jobs.'
+  zh: 'Graphify 知识图谱工作台：22 个工具、/graphify、侧栏页面（站内交互图与可见的导出状态）、先查图守卫与可选自动索引；整工作区自动划定范围、跳过备份/工作树/批量素材，建图以后台任务运行、切页可重连。'
