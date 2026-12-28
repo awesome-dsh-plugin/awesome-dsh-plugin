@@ -1,0 +1,7 @@
+url: https://github.com/zhangyukum/dsh-opening-brief
+name: zhangyukum/dsh-opening-brief
+category: workflow
+description:
+  en: 'AI opening brief for DSH: auto-injects your requirements, commands, rules and discipline into every conversation; reading receipts with sha256; stays in system prompt no matter how long the chat grows.'
+  zh: 'AI对话开篇必读：每次对话自动拉起开篇必读，再长的对话也不怕 AI 忘记你的要求、命令、纪律、规矩；必读文件 sha256 回执，变更自动提醒重读。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-opening-brief/main/assets/preview.svg
