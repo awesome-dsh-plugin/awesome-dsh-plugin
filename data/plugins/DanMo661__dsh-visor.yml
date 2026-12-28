@@ -1,0 +1,8 @@
+url: https://github.com/DanMo661/dsh-visor
+name: DanMo661/dsh-visor
+category: ui
+icon: https://raw.githubusercontent.com/DanMo661/dsh-visor/HEAD/assets/icon-256.png
+tarball: https://github.com/DanMo661/dsh-visor/releases/download/v1.1.0/dsh-visor-1.1.0.tgz
+description:
+  en: 'DSH Visor: Aurora TPS/cost/cache/context telemetry HUD with detail popovers and Visor Settings, ZCode-style saved workflows (/workflow hub, run cards, SSE timeline drawer), two-pane model picker with effort slider, GLM Coding Plan quota rings, subagent status capsules, and colored permission modes.'
+  zh: 'DSH Visor：极光 TPS/多厂商花费/缓存/上下文实时状态条与详情浮层（含 Visor 设置）、ZCode 风格已保存工作流中心与运行卡（/workflow 与 SSE 时间线抽屉）、双栏模型与思考滑杆、GLM 额度双环、子智能体状态胶囊及四色权限。'
