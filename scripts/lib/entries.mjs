@@ -163,7 +163,7 @@ export function tarballProblem(value) {
 // but a reader could not have known that, and neither could the reviewer
 // without going to look. Refusing the key is how the file stays honest about
 // what it does.
-const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'file'])
+const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'install_profile', 'file'])
 
 /** Validate shape. Returns an array of human-readable problems (empty = ok). */
 export function validateEntries(entries) {
@@ -244,6 +244,11 @@ export function validateEntries(entries) {
       if (bad) problems.push(`${at}: "tarball" ${bad}`)
     }
 
+    // Only fixed profile names may be interpolated into shell commands.
+    if (e.install_profile !== undefined && !['web', 'desktop'].includes(e.install_profile)) {
+      problems.push(`${at}: "install_profile" must be web or desktop`)
+    }
+
     // Optional storefront tile. Storefronts draw it at ~96px and fall back to
     // the owner avatar, so a broken or foreign-host URL is refused here rather
     // than becoming an <img> request on every visitor's machine.
@@ -270,6 +275,7 @@ export function dumpEntry(e) {
   )
   const doc = { url: e.url, name: e.name, category: e.category, description }
   if (e.tarball) doc.tarball = e.tarball
+  if (e.install_profile) doc.install_profile = e.install_profile
   return yamlDump(doc, { lineWidth: -1, noRefs: true, quotingType: '"', forceQuotes: false })
 }
 

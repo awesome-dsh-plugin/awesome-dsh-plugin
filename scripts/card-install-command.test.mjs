@@ -13,6 +13,7 @@ function commandHelper(name) {
 }
 const cardCmd = commandHelper('cardCmd')
 const releaseTarballCmd = commandHelper('releaseTarballCmd')
+const gitInstallCmd = commandHelper('gitInstallCmd')
 
 test('cards retain prebuilt Release commands when no npm mapping exists', () => {
   for (const [repo, path, asset] of [
@@ -33,4 +34,23 @@ test('cards preserve verified npm priority and the Git-only fallback', () => {
   assert.equal(cardCmd({ npm: 'example-plugin', cmdTarball: 'release', cmdGit: 'git' }), 'dsh plugin --profile web add example-plugin')
   const cmdGit = 'dsh plugin --profile web add github:example/repo#path:/packages/plugin'
   assert.equal(cardCmd({ npm: null, cmdTarball: releaseTarballCmd(null), cmdGit }), cmdGit)
+})
+
+
+test('Desktop selection applies to tarball, Git, and npm card commands', () => {
+  const repo = 'codelearnerlu/dsh-close-restart'
+  const url = `https://github.com/${repo}/releases/download/v2.0.3/dsh-close-restart.tgz`
+  const installProfile = 'desktop'
+  const cmdTarball = releaseTarballCmd(url, installProfile)
+  const cmdGit = gitInstallCmd(repo, null, installProfile)
+  assert.equal(cmdTarball, `dsh plugin --profile desktop add -w "${url}"`)
+  assert.equal(cmdGit, `dsh plugin --profile desktop add github:${repo}`)
+  assert.equal(cardCmd({ installProfile, cmdTarball, cmdGit }), cmdTarball)
+  assert.equal(cardCmd({ installProfile, cmdGit }), cmdGit)
+  assert.equal(cardCmd({ installProfile, npm: 'example-plugin', cmdTarball, cmdGit }), 'dsh plugin --profile desktop add example-plugin')
+})
+
+test('Git commands retain Web defaults and monorepo path suffixes', () => {
+  assert.equal(gitInstallCmd('example/repo', 'packages/plugin'), 'dsh plugin --profile web add github:example/repo#path:/packages/plugin')
+  assert.equal(gitInstallCmd('example/repo', 'packages/plugin', 'desktop'), 'dsh plugin --profile desktop add github:example/repo#path:/packages/plugin')
 })

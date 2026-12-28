@@ -49,6 +49,10 @@ const tarballVerdicts = fs.existsSync(TARBALLS_FILE) ? JSON.parse(fs.readFileSyn
 // parsed out of the READMEs, which carry no file path; the added-date
 // derivation below needs one to ask git when an entry first appeared.
 const entryFiles = Object.fromEntries(readEntries().map((e) => [e.url, e.file]))
+// Entries can opt into Desktop without changing the default for the catalog.
+const installProfileMap = Object.fromEntries(
+  readEntries().filter((e) => e.install_profile === 'desktop').map((e) => [e.url, 'desktop']),
+)
 const iconMap = Object.fromEntries(
   readEntries()
     .filter((e) => e.icon !== undefined)
@@ -405,9 +409,15 @@ const verdicts = fs.existsSync(LIVE_FILE) ? JSON.parse(fs.readFileSync(LIVE_FILE
   if (dropped) console.log(`screenshots: dropped ${dropped} image(s) confirmed 404/410 by probe-screenshots.mjs`)
 }
 
-function releaseTarballCmd(tarball) {
+function releaseTarballCmd(tarball, profile = 'web') {
   // The DSH profile is itself a pnpm workspace root.
-  return tarball ? `dsh plugin --profile web add -w "${tarball}"` : null
+  return tarball ? `dsh plugin --profile ${profile} add -w "${tarball}"` : null
+}
+
+function gitInstallCmd(repo, sub, profile = 'web') {
+  return sub
+    ? `dsh plugin --profile ${profile} add github:${repo}#path:/${sub}`
+    : `dsh plugin --profile ${profile} add github:${repo}`
 }
 
 // derive repo/subdir install specs and the detail-page slug once
@@ -415,15 +425,14 @@ for (const e of ordered) {
   const repoPath = e.url.replace('https://github.com/', '')
   e.repo = repoPath.split('/').slice(0, 2).join('/')
   e.sub = repoPath.includes('/tree/') ? repoPath.split('/tree/')[1].replace(/^[^/]+\//, '') : null
-  e.cmdGit = e.sub
-    ? `dsh plugin --profile web add github:${e.repo}#path:/${e.sub}`
-    : `dsh plugin --profile web add github:${e.repo}`
+  e.installProfile = installProfileMap[e.url] ?? 'web'
+  e.cmdGit = gitInstallCmd(e.repo, e.sub, e.installProfile)
   e.npm = npmMap[e.url]?.npm ?? null
   // Optional author-declared prebuilt release tarball (data/plugins/*.yml).
   // Some plugins ship only a built tarball and are not installable from
   // source at all, so `github:owner/repo` would hand users a broken command.
   e.tarball = tarballMap[e.url] ?? null
-  e.cmdTarball = releaseTarballCmd(e.tarball)
+  e.cmdTarball = releaseTarballCmd(e.tarball, e.installProfile)
   e.stars = starsMap[e.url]?.stars ?? null
   e.releaseMetadata = releaseMetadataFor(e, releasesMap[e.url])
   // Last-30-days npm downloads (probe-downloads.mjs), null for the ~60% of
@@ -521,7 +530,7 @@ function ranked(only) {
 // prebuilt tarball, and use Git only when neither is available. Both static
 // cards and the virtual catalog use this function.
 function cardCmd(e) {
-  return e.npm ? `dsh plugin --profile web add ${e.npm}` : (e.cmdTarball ?? e.cmdGit)
+  return e.npm ? `dsh plugin --profile ${e.installProfile ?? 'web'} add ${e.npm}` : (e.cmdTarball ?? e.cmdGit)
 }
 
 // download-ranked card grid; `only` limits to one category (category pages).
@@ -1304,7 +1313,7 @@ for (const loc of LOCALES) {
     ].filter(Boolean).join('\n        ')
 
     const cmds = []
-    if (e.npm) cmds.push({ cmd: `dsh plugin --profile web add ${e.npm}`, note: loc.strings.NPM_C })
+    if (e.npm) cmds.push({ cmd: cardCmd(e), note: loc.strings.NPM_C })
     if (e.cmdTarball) cmds.push({ cmd: e.cmdTarball, note: loc.strings.TGZ_C })
     cmds.push({ cmd: e.cmdGit, note: loc.strings.GH_C })
     const install = cmds.map(({ cmd, note }) => `<p class="note" style="margin:.2rem 0 .45rem"># ${note}</p>

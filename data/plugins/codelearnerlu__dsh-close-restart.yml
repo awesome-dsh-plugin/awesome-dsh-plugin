@@ -6,3 +6,4 @@ description:
   zh: 在 DeepSeek Harness Windows 桌面端标题栏添加重启与完全退出按钮，每个按钮都带可配置的悬停保护，避免误触。
 icon: https://raw.githubusercontent.com/codelearnerlu/dsh-close-restart/main/assets/market-icon.png
 tarball: https://github.com/codelearnerlu/dsh-close-restart/releases/download/v2.0.3/dsh-close-restart.tgz
+install_profile: desktop
