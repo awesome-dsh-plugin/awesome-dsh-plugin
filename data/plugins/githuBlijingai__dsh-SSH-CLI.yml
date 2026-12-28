@@ -1,0 +1,6 @@
+url: https://github.com/githuBlijingai/dsh-SSH-CLI
+name: githuBlijingai/dsh-SSH-CLI
+category: remote
+description:
+  en: Orchestrate multiple remote vendor CLIs over SSH from DeepSeek Harness with independent targets and persistent tmux sessions.
+  zh: 在 DeepSeek Harness 中通过 SSH 编排多个远端第三方 CLI，支持独立目标和 tmux 断线保活。
