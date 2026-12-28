@@ -2,6 +2,7 @@ url: https://github.com/loshanvren/dsh-codex-reset-tracker
 name: loshanvren/dsh-codex-reset-tracker
 category: usage
 description:
-  en: Reports Codex reset probabilities and schedules in the DSH composer, with opt-in system notifications for completed resets and a read-only status and history tool.
-  zh: 在 DSH composer 中报道 Codex 重置概率与排期，支持已完成重置的可选系统通知，并提供只读状态与历史记录工具。
+  en: Reset Radar shows public Codex and Antigravity reset forecasts and confirmations in one DSH status bar entry, with bilingual announcements, separate alerts and read-only history tools.
+  zh: 重置雷达在 DSH 状态栏集中显示 Codex 和 Antigravity 的公开重置预测与确认记录，支持双语公告、分平台通知和只读历史查询。
+icon: https://raw.githubusercontent.com/loshanvren/dsh-codex-reset-tracker/master/assets/icon-192.png
 tarball: https://github.com/loshanvren/dsh-codex-reset-tracker/releases/latest/download/dsh-codex-reset-tracker.tgz
