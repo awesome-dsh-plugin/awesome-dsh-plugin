@@ -1,0 +1,6 @@
+url: https://github.com/nightzas/dsh-pin-ask
+name: nightzas/dsh-pin-ask
+category: session
+description:
+  en: 'Pins a passage from a DeepSeek Harness conversation and lets you ask follow-up questions about it in a right-pane thread while the main session stays untouched. Note: registers HTTP routes without DSH route admission.'
+  zh: 钉住 DSH 对话里的任意一段文字，在右栏专属问答里就这段内容继续追问，主会话不受影响。注：注册了未接入 DSH 路由准入的 HTTP 路由。

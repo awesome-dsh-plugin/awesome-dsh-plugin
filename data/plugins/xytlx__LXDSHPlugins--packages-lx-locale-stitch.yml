@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-locale-stitch
+name: xytlx/LXDSHPlugins#lx-locale-stitch
+category: dev
+description:
+  en: Check two JSON translations for missing keys, type mismatches, blank strings and changed placeholders.
+  zh: 对照两个 JSON 语言包，定位缺键、值类型、空串及占位符数量差异。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-locale-stitch-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-locale-stitch/assets/market.png

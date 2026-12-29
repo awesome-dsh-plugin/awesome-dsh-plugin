@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-exemption-shelf
+name: xytlx/LXDSHPlugins#lx-exemption-shelf
+category: market
+description:
+  en: Compare saved plugin version exemptions with the versions found in the current DSH profile.
+  zh: 只读比对当前配置的版本豁免与已安装包，标明精确匹配、版本已变和未见安装。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-exemption-shelf-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-exemption-shelf/assets/market.png

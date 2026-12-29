@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/browser-takeover
+name: Feahter/dsh-plugins#browser-takeover
+category: browser
+description:
+  en: 'Lets the agent drive the Chrome you are already signed into through a local Native Messaging host and MV3 extension: four browser_* tools, background windows, automatic tab cleanup, and a manual takeover capsule for logins or CAPTCHAs. Requires macOS and a one-time unpacked-extension load.'
+  zh: '让 agent 通过本机 Native Messaging 宿主与 MV3 扩展操作你已登录的 Chrome：四个 browser_* 工具、后台窗口、任务结束自动关标签，登录或验证码时把控制权交还给你。需要 macOS 并一次性加载已解压扩展。'

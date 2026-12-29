@@ -1,0 +1,8 @@
+url: https://github.com/yurfo/dsh-tidy-reply
+name: yurfo/dsh-tidy-reply
+category: skill
+description:
+  en: Tidy Reply Pro guides DeepSeek Harness to use headings, compact tables, star ratings and source attribution in replies, with optional custom sound alerts.
+  zh: 清晰回答 Pro 支持自定义回答排版，引导 DeepSeek Harness 使用分层标题、紧凑表格、星级对比和来源标注，并提供可选的自定义提示音。
+icon: https://raw.githubusercontent.com/yurfo/dsh-tidy-reply/main/assets/icon-180.png
+tarball: https://github.com/yurfo/dsh-tidy-reply/releases/download/v1.2.1/dsh-tidy-reply-1.2.1.tgz

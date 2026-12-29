@@ -1,6 +1,0 @@
-url: https://github.com/camik86/dsh-sound-notify
-name: camik86/dsh-sound-notify
-category: notify
-description:
-  en: Plays a short chime on the Host machine when a DeepSeek Harness agent finishes a turn, with a subagent sound switch and configurable sound source.
-  zh: 在运行 DeepSeek Harness Host 的电脑上，于智能体完成一轮工作时播放短提示音，可单独关闭子代理提示音并配置声音来源。

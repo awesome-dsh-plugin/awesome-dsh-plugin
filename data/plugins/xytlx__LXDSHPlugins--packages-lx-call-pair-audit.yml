@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-call-pair-audit
+name: xytlx/LXDSHPlugins#lx-call-pair-audit
+category: tools
+description:
+  en: Pair calls with receipts by turn and ID, flag duplicates or missing matches and distinguish events at the session window edge.
+  zh: 配对当前会话内的调用与回执，指出空标识、重复、缺失和先后顺序异常，区分窗口边缘。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-call-pair-audit-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-call-pair-audit/assets/market.png

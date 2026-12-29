@@ -1,0 +1,6 @@
+url: https://github.com/aazjzkskkw/dsh-subagent-office
+name: aazjzkskkw/dsh-subagent-office
+category: ui
+description:
+  en: 'Adds an Agent office section above the built-in Subagents list in the Session panel: the root session is the lead desk and every subagent or Agent Team member gets a Q-version whale-girl desk with name, state (working, waiting for you, done, interrupted, trouble, idle, external), elapsed time, token usage, shared-task notes and click-to-open navigation. Reads existing local session state only; no model calls, no external requests, no file writes; hidden when the session has no subagents.'
+  zh: '子代理办公室：在会话面板内置 Subagents 列表上方加一间「智能体办公室」——根会话是领班工位，每个子代理 / Agent Team 成员一张 Q 版鲸鱼娘工位卡，显示名称、状态（工作中 / 等你处理 / 已完成 / 已中断 / 出状况 / 空闲 / 外部执行）、实时耗时、token 用量与共享任务便签，点击工位可跳到对应会话。只读取本机会话状态，不调用模型、不向外部发请求、不写文件；没有子代理时区块自动隐藏。'

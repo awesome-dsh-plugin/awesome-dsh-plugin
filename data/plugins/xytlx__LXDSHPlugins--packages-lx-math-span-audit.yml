@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-math-span-audit
+name: xytlx/LXDSHPlugins#lx-math-span-audit
+category: docs
+description:
+  en: Locate likely currency collisions, missing math delimiters and display blocks crossing blank lines in Markdown.
+  zh: 检查 Markdown 中的金额符号歧义、定界符缺失，以及公式块跨空行或遇到代码围栏的情况。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-math-span-audit-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-math-span-audit/assets/market.png

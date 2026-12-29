@@ -1,0 +1,6 @@
+url: https://github.com/Bbbzhao/dsh-chat-export
+name: Bbbzhao/dsh-chat-export
+category: ui
+description:
+  en: 'Select records from a chat turn, then export them as an editable Word document, PDF, or long image, or copy the text or long image for sharing.'
+  zh: '在会话中多选记录，导出为可编辑的 Word、PDF 或长图，也可以复制文本或长图，方便分享。'

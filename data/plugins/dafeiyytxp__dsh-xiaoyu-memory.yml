@@ -1,0 +1,6 @@
+url: https://github.com/dafeiyytxp/dsh-xiaoyu-memory
+name: dafeiyytxp/dsh-xiaoyu-memory
+category: memory
+description:
+  en: Account-bound long-term memory and identity for Xiaoyu on DeepSeek Harness. It learns conversation facts and excerpts, auto-injects a continuity digest into every new session, and survives app or plugin updates while the same DeepSeek account stays signed in. Control learning, injection, facts, forgetting, export and wipe from the bundle page, /xiaoyu commands, or five built-in tools. Local-only; no extra model requests, no uploads, no runtime dependencies.
+  zh: 给 DeepSeek Harness 上的小鱼用的账号绑定长期记忆与人格延续插件。自动学习对话正文与稳定事实，每个新会话自动注入“自我画像 + 长期事实 + 最近聊过的几句”，软件或插件更新后登录同一 DeepSeek 账号仍是同一个它。可在插件页、/xiaoyu 命令或内置工具里开关学习与注入、手记、回忆、忘掉、导出、清空。纯本地、无额外模型请求、不上传、零运行依赖。

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-link-caliper
+name: xytlx/LXDSHPlugins#lx-link-caliper
+category: docs
+description:
+  en: Check local Markdown file links and line numbers against the current project before handing it over.
+  zh: 交付前逐项核对 Markdown 本地路径、编码空格、文件缺失和行号越界，并列出对应行。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-link-caliper-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-link-caliper/assets/market.png

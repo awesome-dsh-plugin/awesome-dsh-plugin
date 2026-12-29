@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-approval-span
+name: xytlx/LXDSHPlugins#lx-approval-span
+category: usage
+description:
+  en: Measure total approval time without double-counting overlapping requests.
+  zh: 按请求标识配对审批，计算去重等待时间、未配对项和按工具分布。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-approval-span-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-approval-span/assets/market.png

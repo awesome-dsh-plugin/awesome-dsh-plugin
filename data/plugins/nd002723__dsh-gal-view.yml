@@ -1,0 +1,6 @@
+url: https://github.com/nd002723/dsh-gal-view
+name: nd002723/dsh-gal-view
+category: ui
+description:
+  en: 'Galgame-style conversation view for the DSH Web session page: typewriter dialogue on a 16:9 visual-novel stage, persona status lines, galgame-styled approval and question cards, snapshot save/load slots, and a visual scene editor.'
+  zh: '把 DSH Web 会话页变成 Galgame 风格视觉小说视窗：16:9 舞台上以打字机逐字显示对话，带拟人化状态台词、Galgame 风格批准/提问卡、快照式存档读档槽位，以及可视化场景编辑器。'

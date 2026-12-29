@@ -1,0 +1,6 @@
+url: https://github.com/taosyntax/harness-plugins/tree/main/dsh-decision-guard
+name: taosyntax/harness-plugins#dsh-decision-guard
+category: memory
+description:
+  en: 'Local-first project decision ledger for DeepSeek Harness: import confirmed decisions from a Markdown handoff, search them locally, and recall relevant ones before model steps with conflict hints.'
+  zh: 'DeepSeek Harness 的本地项目决策账本：从 Markdown handoff 导入已确认决策，支持本地检索，在模型步骤前自动召回相关决策并提示潜在冲突。'

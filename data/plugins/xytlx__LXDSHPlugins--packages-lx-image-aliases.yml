@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-image-aliases
+name: xytlx/LXDSHPlugins#lx-image-aliases
+category: docs
+description:
+  en: Turn unambiguous local Markdown image references into copyable inline syntax and flag missing definitions.
+  zh: 解析 Markdown 的本地引用式图片，生成可复制的行内写法，指出未定义与冲突引用。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-aliases-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-image-aliases/assets/market.png

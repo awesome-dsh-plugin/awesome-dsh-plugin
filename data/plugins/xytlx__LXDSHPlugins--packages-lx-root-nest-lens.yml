@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-root-nest-lens
+name: xytlx/LXDSHPlugins#lx-root-nest-lens
+category: dev
+description:
+  en: Preview duplicate, nested, variable and remote roots in a local VS Code workspace file.
+  zh: 读取 .code-workspace，解析相对目录和路径风格，区分重复、嵌套、未展开变量与远程项。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-root-nest-lens-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-root-nest-lens/assets/market.png

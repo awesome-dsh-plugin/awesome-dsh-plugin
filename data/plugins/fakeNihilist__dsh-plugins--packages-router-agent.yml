@@ -1,0 +1,6 @@
+url: https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/router-agent
+name: "fakeNihilist/dsh-plugins#router-agent"
+category: session
+description:
+  en: Indexes the DeepSeek Harness sessions of a project into a canvas and runs a read-only Router agent that proposes continuing an existing session, forking at a turn boundary, or starting a new session with a handoff pack; the Host dispatches only after confirmation.
+  zh: 为项目的 DeepSeek Harness 会话建立索引并展示在画布上，由只读 Router Agent 提议续发已有会话、在轮次边界分叉或携带交接包新建会话，确认后才由 Host 派发。

@@ -1,0 +1,28 @@
+url: https://github.com/luodenghua327/dsh-whaleLive2D
+name: luodenghua327/dsh-whaleLive2D
+category: fun
+icon: https://raw.githubusercontent.com/luodenghua327/dsh-whaleLive2D/main/assets/icon.png
+description:
+  en: >-
+    DeepSeek whale-girl chibi mascot for DSH: a layered puppet with front-view breathing,
+    12 expressions, 11 views (large-angle and turnaround), pose sequences, live transform
+    control, chat-driven appearance (expression, motion, opacity, size, window docking) and
+    two-way interaction (speech bubbles, mouse grip / tail physics, layered inertia,
+    proactive interaction), plus a Windows Electron desktop pet that follows and docks to
+    the foreground window. Adds a floating panel in the DSH UI (bottom-right) to start/stop
+    the pet, view status and open the offline demo; registers the dsh-whale-live2d__invoke
+    tool; and bundles a usage skill handbook (dsh-whale-live2d-enhance, auto-registered into
+    the session skill catalog via ctx.skills.register, no manual copy needed). The character
+    is shown in the demo page / desktop overlay, not inside the chat page. Zero npm
+    dependencies, no build scripts; published on npm as dsh-whale-live2d; MIT; non-official
+    fan work, not affiliated with DeepSeek.
+  zh: >-
+    DeepSeek 鲸鱼娘 Q 版桌面角色（DSH 插件）：正面分层木偶与呼吸形变、12 个表情、11 个视角
+    （大角度与整体转身）、姿态动画与整体位移/旋转控制；支持聊天 AI 控制表情、动作、透明度、
+    大小与窗口吸附，以及对话气泡、鼠标牵引与尾部物理、分层惯性、主动互动；另有 Windows
+    Electron 桌面悬浮窗（跟随并吸附前台窗口）。DSH 界面右下角提供浮动面板：启动/停止桌宠、
+    查看状态、打开离线演示页；注册 dsh-whale-live2d__invoke 工具；随包内置使用技能手册
+    dsh-whale-live2d-enhance（经 ctx.skills.register 自动注册进会话技能目录，无需手动复制到
+    .agents/skills 或 .dsh/skills）。角色显示在离线演示页或桌面悬浮窗里，不显示在聊天页内。
+    零 npm 依赖、无构建脚本；已发布 npm 包 dsh-whale-live2d；MIT；非官方同人，与 DeepSeek
+    官方无关。

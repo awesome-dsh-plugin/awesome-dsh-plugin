@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-page-gutter-lens
+name: xytlx/LXDSHPlugins#lx-page-gutter-lens
+category: docs
+description:
+  en: Check DOCX page geometry by section and find invalid paper sizes, margins and usable regions.
+  zh: 按节核对 DOCX 的显式纸张尺寸、方向和页边距，标出纸张设置与正文可用区域异常。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-page-gutter-lens-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-page-gutter-lens/assets/market.png

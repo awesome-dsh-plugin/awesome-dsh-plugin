@@ -1,0 +1,6 @@
+url: https://github.com/dirty1234dirty-dev/dsh-fons-mnemosyne
+name: dirty1234dirty-dev/dsh-fons-mnemosyne
+category: memory
+description:
+  en: 'Event-sourced project memory for DeepSeek Harness: mounts the Fons-Mnemosyne MCP server for the current workspace and ships a CLI that writes AGENTS.md session guidance.'
+  zh: 'DeepSeek Harness 的事件溯源项目记忆：为当前工作区挂载 Fons-Mnemosyne MCP 服务器，并提供把会话指引写入 AGENTS.md 的命令。'

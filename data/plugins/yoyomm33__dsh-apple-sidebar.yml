@@ -1,0 +1,6 @@
+url: https://github.com/yoyomm33/dsh-apple-sidebar
+name: yoyomm33/dsh-apple-sidebar
+category: usage
+description:
+  en: Adds a dual-ring usage and wallet capsule beside the chat composer showing session spend and account balance; open it for token counts, task progress, and a top-up link, or let it open automatically when a task runs.
+  zh: 在聊天输入框旁增加双环用量与钱包胶囊，显示本会话花费与账户余额；点击可展开 Token 用量、当前任务和充值入口，任务开始运行时也会自动展开。
