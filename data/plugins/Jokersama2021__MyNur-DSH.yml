@@ -2,7 +2,7 @@ url: https://github.com/Jokersama2021/MyNur-DSH
 name: Jokersama2021/MyNur-DSH
 category: dev
 description:
-  en: Build SSVEP controllers and signal games from templates, rehearse experiments with synthetic data and optionally connect a local LSL stream.
-  zh: 从模板生成 SSVEP 控制应用和信号游戏，用合成数据演练实验和分轮验证，按需接入本机 LSL 数据流。
+  en: Create SSVEP controllers and offline games in Harness, test saved settings with synthetic signals and reuse the tools via MCP.
+  zh: 在 Harness 中生成 SSVEP 翻页器和离线游戏，用合成信号检查改过的参数，也可通过 MCP 调用同一套工具。
 icon: https://raw.githubusercontent.com/Jokersama2021/MyNur-DSH/main/assets/icon.png
-tarball: https://github.com/Jokersama2021/MyNur-DSH/releases/download/v0.2.0/dsh-mynur-0.2.0.tgz
+tarball: https://github.com/Jokersama2021/MyNur-DSH/releases/download/v0.3.0/dsh-mynur-0.3.0.tgz
