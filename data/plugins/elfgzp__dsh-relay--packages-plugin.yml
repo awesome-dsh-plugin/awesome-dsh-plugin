@@ -1,0 +1,8 @@
+url: https://github.com/elfgzp/dsh-relay/tree/main/packages/plugin
+name: elfgzp/dsh-relay#plugin
+category: remote
+description:
+  en: 'Pairs computers through a self-hosted HTTPS relay, groups local and remote sessions in the workspace, and opens conversations side by side with the target computer’s models and Web plugins when native views are enabled.'
+  zh: '通过自建 HTTPS 中继配对多台电脑，在工作区混排或按机器分组显示会话，启用原生视图后可并排续聊并使用目标机的模型和 Web 插件。'
+icon: https://raw.githubusercontent.com/elfgzp/dsh-relay/main/assets/relay.png
+tarball: https://github.com/elfgzp/dsh-relay/releases/download/v0.8.0/dsh-relay-0.8.0.tgz
