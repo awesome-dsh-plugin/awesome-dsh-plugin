@@ -1,0 +1,7 @@
+url: https://github.com/jingk-ustc/dsh-continue-ask
+name: jingk-ustc/dsh-continue-ask
+category: ui
+description:
+  en: 'Adds a Continue Ask action to selected conversation text; it opens a persistent, read-only child session that explains the selection with its position and surrounding context.'
+  zh: '在会话中选中文字后点击「继续问」，打开一个持久化的只读子会话，结合选区位置与局部上下文解释选中的内容。'
+icon: https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/assets/icon-180.png
