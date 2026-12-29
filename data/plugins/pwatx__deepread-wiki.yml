@@ -1,0 +1,7 @@
+url: https://github.com/pwatx/deepread-wiki
+name: pwatx/deepread-wiki
+category: docs
+description:
+  en: 'DeepRead: scans a local project directory, analyzes modules, entry points, dependencies, routes, tests and risks, and generates a structured Chinese Wiki in docs/deepread/ with a sidebar reader and the deepread_wiki agent tool.'
+  zh: 'DeepRead：扫描本地项目目录，分析模块、入口、依赖、路由、测试与风险信号，在 docs/deepread/ 生成结构化中文 Wiki，并提供侧边栏阅读器与 deepread_wiki Agent 工具。'
+tarball: https://github.com/pwatx/deepread-wiki/releases/download/v1.0.0/deepread-wiki-1.0.0.tgz
