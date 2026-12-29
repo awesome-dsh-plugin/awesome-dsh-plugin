@@ -1,0 +1,7 @@
+url: https://github.com/crazy3water/dsh-business-graph
+name: crazy3water/dsh-business-graph
+category: agi
+description:
+  en: Turns a code repository into a graph of business rules, each with the file and line it was read from, and lets the agent look them up and see what is still unrecorded.
+  zh: 把代码仓库变成一张业务规则图：每条规则都记着它来自哪个文件的哪一行，智能体可以查，也能看见还有哪些没记下来。
+icon: https://raw.githubusercontent.com/crazy3water/dsh-business-graph/main/assets/icon-180.png
