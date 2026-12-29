@@ -2,7 +2,7 @@ url: https://github.com/gifts1912/thesis-defense-ppt-defensedeck/tree/main/packa
 name: gifts1912/thesis-defense-ppt-defensedeck#论文答辩PPT-开题报告PPT-学术PPT
 category: docs
 description:
-  en: 'Thesis Defense PPT & Slides · DefenseDeck: turns a thesis (.docx) or a Markdown outline into defense slides planned from the speaking time, with the thesis''s own figures, tables and equations, numbers checked against the thesis, your school''s PowerPoint template or a built-in theme, speaker notes and likely committee questions. Exports an editable PPTX. Files stay on your computer.'
-  zh: '论文答辩PPT与开题报告PPT · DefenseDeck：论文转PPT——读毕业论文（Word）或 Markdown 大纲，按答辩时长排好毕业答辩PPT、硕士答辩、博士答辩、中期检查和组会汇报PPT；论文里的图、表和公式放进对应页，要点里的数字和论文核对；套用学校PPT模板或内置学术主题，导出文字、表格、公式都能改的 PPTX，附答辩讲稿和可能被问的答辩问题。文件在本机处理。'
+  en: 'Thesis Defense PPT & Slides · DefenseDeck: Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally.'
+  zh: '论文答辩PPT与开题报告PPT · DefenseDeck：论文答辩PPT与开题报告PPT：毕业设计与学位论文转PPT，把Word做成可编辑论文PPT与组会PPT；按时长做PPT生成、套学校模板、原样搬图表公式核对数字并附答辩讲稿与答辩问题；本机处理。'
 icon: https://raw.githubusercontent.com/gifts1912/thesis-defense-ppt-defensedeck/main/packages/claude-plugin/.claude-plugin/icon.png
 tarball: https://github.com/gifts1912/thesis-defense-ppt-defensedeck/releases/download/v0.1.10/dsh-thesis-defense-ppt-defensedeck-0.1.10.tgz
