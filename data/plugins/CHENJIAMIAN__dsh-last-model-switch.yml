@@ -1,0 +1,7 @@
+url: https://github.com/CHENJIAMIAN/dsh-last-model-switch
+name: CHENJIAMIAN/dsh-last-model-switch
+category: model
+description:
+  en: 'Adds one button to the composer toolbar that switches back to the previously used model of the current session, toggling between the two most recent models and restoring each model''s last reasoning effort.'
+  zh: '在输入框工具行加一个按钮：点一下切回当前会话上一个使用的模型，在最近两个模型之间来回切换，并恢复各自上次的思考档位。'
+icon: https://raw.githubusercontent.com/CHENJIAMIAN/dsh-last-model-switch/main/assets/icon-180.png
