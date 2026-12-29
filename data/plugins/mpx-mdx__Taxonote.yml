@@ -1,0 +1,6 @@
+url: https://github.com/mpx-mdx/Taxonote
+name: mpx-mdx/Taxonote
+category: docs
+description:
+  en: "Literature manager and PDF reader for DeepSeek Harness: folder-based libraries with flexible tagging, filters, table export, and a searchable reader with figure/table separation."
+  zh: "面向 DeepSeek Harness 的本地文献管理与 PDF 阅读插件：按文件夹建立文献库，支持灵活标签、筛选统计、表格导出，以及可搜索、可复制的阅读和图文分离视图。"
