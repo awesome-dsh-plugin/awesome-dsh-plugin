@@ -2544,6 +2544,7 @@ dsh plugin --profile web add dshmarket
 - [PrismScopes/dsh-aide](https://github.com/PrismScopes/dsh-aide) — 在 DeepSeek Harness 中提供 VS Code 风格的本地 IDE：Monaco 编辑器、资源管理器、搜索、Git、终端与语言服务。用 pnpm 安装时需运行 `pnpm approve-builds --all`，允许 node-pty 的原生构建。
 - [prog656/dsh-one-click-new-session](https://github.com/prog656/dsh-one-click-new-session) — 侧边栏底部新增一键入口，直接打开可输入的空白对话，不需要选择工作区；专用工作区自动创建，已有空白会话自动复用，连点也不会堆出一串空对话。
 - [programmerLikeDirector/dsh-film-premieres](https://github.com/programmerLikeDirector/dsh-film-premieres) — 在侧边栏面板中展示中国大陆、中国香港和北美的当日院线首映，以及 Netflix、HBO Max、Disney+、Apple TV+（美国区）当日新上线的电影。
+- [prosup/dsh-sketch-mode](https://github.com/prosup/dsh-sketch-mode) — DSH 网页端手绘模式：在触摸屏上绘制草图（可叠加本地或对话图片作底图），作为图片附件发送给智能体。
 - [Protonhydrogen/dsh-mol-workspace](https://github.com/Protonhydrogen/dsh-mol-workspace) — 原生 Mol* 分子侧栏，支持 Agent 控制结构查看、表面渲染、几何测量及已有 MD 轨迹播放。
 - [psychiiii/dsh-three-window#personal-web](https://github.com/psychiiii/dsh-three-window/tree/publish/packages/personal-web) — dsh web 的三窗工作台：每个工作区并排显示聊天、施工和只读审核三个窗口，各窗口独立配置 hook；审核窗提供匿名多模型评审，先确认再运行，按同一件事归组，报告为 Markdown。
 - [Pudge1996/dsh-composer-stretch](https://github.com/Pudge1996/dsh-composer-stretch) — 输入框扩展按钮——内容达 3 行以上时出现，点击扩展至随视口自适应、最高 70vh / 720px 的高度，发送后自动折叠；扩展模式下 Enter 与 Shift+Enter 换行，Cmd/Ctrl+Enter 发送。适用于 DSH 0.3.x。
