@@ -3,5 +3,5 @@ name: ILIKESEEMOON/dsh-prism-pets
 category: ui
 icon: https://raw.githubusercontent.com/ILIKESEEMOON/dsh-prism-pets/main/icon.png
 description:
-  en: Displays draggable Prism pixel pets on the session composer with selectable mascots and animated habitat decorations.
-  zh: 在会话输入框上沿显示可拖拽的 Prism 像素桌宠，支持自由组合角色与动态场景装饰。
+  en: Play with draggable pixel pets above the composer, switch the shared roster in the 3D Pixel Tavern, and browse the pet codex and bond levels.
+  zh: 在输入框上方与可拖拽的像素桌宠互动，在 3D 像素酒馆切换同步阵容，浏览角色图鉴与羁绊等级。
