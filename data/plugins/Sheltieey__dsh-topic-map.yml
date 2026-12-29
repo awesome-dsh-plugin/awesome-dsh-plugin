@@ -1,0 +1,6 @@
+url: https://github.com/Sheltieey/dsh-topic-map
+name: Sheltieey/dsh-topic-map
+category: session
+description:
+  en: 'Zhibei Map: records discussion points in a topic hierarchy with pending/ended states, related/reference/answer links, summaries and source jumps, and rebuilds the map from full session history.'
+  zh: 知北地图：按话题层级记录讨论点，标记待回应或已结束，支持相关/引用/回答关系、摘要与回跳原文，并可从完整会话历史重建地图。
