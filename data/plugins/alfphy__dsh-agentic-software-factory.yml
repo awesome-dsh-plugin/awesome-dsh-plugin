@@ -1,0 +1,5 @@
+url: https://github.com/alfphy/dsh-agentic-software-factory
+name: alfphy/dsh-agentic-software-factory
+category: workflow
+description:
+  en: Adds a native Software Factory workspace tab that runs brief-to-delivery agentic workflows in an isolated git worktree.
