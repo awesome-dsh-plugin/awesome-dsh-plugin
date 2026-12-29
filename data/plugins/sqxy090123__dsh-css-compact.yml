@@ -1,0 +1,6 @@
+url: https://github.com/sqxy090123/dsh-css-compact
+name: sqxy090123/dsh-css-compact
+category: session
+description:
+  en: Folds compacted conversation spans into expandable <block> drawers in the DSH chat view, and adds get_all_blocks and find_block_before tools so the model can inspect the original folded messages.
+  zh: 把 DSH 压缩前的对话折叠为可展开的 <block> 抽屉，并提供 get_all_blocks 与 find_block_before 工具，供模型回查被折叠的原始消息。
