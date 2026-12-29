@@ -1,5 +1,5 @@
-url: https://github.com/chb2060/dsh-qwen-search
-name: chb2060/dsh-qwen-search
+url: https://github.com/WalkerFrame/dsh-qwen-search
+name: WalkerFrame/dsh-qwen-search
 category: browser
 description:
   en: "WorkBuddy-first web search router for DSH (fast structured sources with snippets when a WorkBuddy account is available), falling back by model route to Qwen Token Plan or DeepSeek official search, with Qwen web_extractor page fetch, built-in WorkBuddy browser login and multi-account management, plus a mobile-friendly settings UI. Works on DSH Go (Android) and desktop DSH."
