@@ -1,6 +1,7 @@
 url: https://github.com/chunchui546/dsh-xiangqi
 name: chunchui546/dsh-xiangqi
 category: fun
+tarball: https://raw.githubusercontent.com/chunchui546/dsh-xiangqi/main/release/ggboy123-dsh-xiangqi-1.8.0.tgz
 description:
   en: 'A full Chinese chess (xiangqi) game for DSH: alpha-beta AI at three levels, six board skins, 93,000 historical and modern games with per-move commentary, review, hints, and notation export.'
   zh: 'DSH 中国象棋：三档 AI 对弈、六套棋盘皮肤、9.3 万局古谱与现代名局棋谱并带逐手讲解，支持提示、复盘、收藏与记谱导出。'
