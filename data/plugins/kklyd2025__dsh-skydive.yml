@@ -1,0 +1,7 @@
+url: https://github.com/kklyd2025/dsh-skydive
+name: kklyd2025/dsh-skydive
+category: tools
+description:
+  en: Skydive adds a floating control bar for Windows x64 to navigate applications, preview edits and transfer selected text between windows.
+  zh: Skydive 为 Windows x64 提供悬浮控制条，可切换应用、预览修改并在窗口之间传递选中文字。
+icon: https://raw.githubusercontent.com/kklyd2025/dsh-skydive/main/icon.png
