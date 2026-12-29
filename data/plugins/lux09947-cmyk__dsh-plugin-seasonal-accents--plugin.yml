@@ -1,0 +1,7 @@
+url: https://github.com/lux09947-cmyk/dsh-plugin-seasonal-accents/tree/main/plugin
+name: lux09947-cmyk/dsh-plugin-seasonal-accents#plugin
+category: ui
+description:
+  en: Adds configurable multi-season composer accents (spring petals, summer fireflies, autumn leaves, winter snow with organic accumulation) and a bilingual settings panel.
+  zh: 为对话框添加可配置的多季节性点缀（春樱、夏萤、秋叶、带随机动态积雪的冬雪）及双语设置面板。
+tarball: https://github.com/lux09947-cmyk/dsh-plugin-seasonal-accents/releases/download/v0.1.0/dsh-plugin-seasonal-accents-0.1.0.tgz
