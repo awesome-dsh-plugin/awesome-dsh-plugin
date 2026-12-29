@@ -1,7 +1,0 @@
-url: https://github.com/yh16266/dsh-ofm-freepool-patch
-name: yh16266/dsh-ofm-freepool-patch
-category: model
-icon: https://raw.githubusercontent.com/yh16266/dsh-ofm-freepool-patch/main/icon.png
-description:
-  en: 'Keeps the free-pool fixes applied to the installed dsh-our-free-model package: clears the stale flag on successful passive turns, makes the reprobe button cover the whole free pool, temporarily hides failed channel models, and re-applies the patch after upgrades.'
-  zh: 持续为已安装的 dsh-our-free-model 应用免费池修复：成功被动回合后清除陈旧标记，让重新探测按钮覆盖整个免费池，临时隐藏失败的渠道模型，并在升级后自动重新应用补丁。

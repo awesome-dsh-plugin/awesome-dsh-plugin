@@ -1,6 +1,0 @@
-url: https://github.com/wenzhengliu552-spec/dsh-session-delete
-name: wenzhengliu552-spec/dsh-session-delete
-category: session
-description:
-  en: Adds a hover delete action to each sidebar session, with confirmation and permanent local removal of that session's history.
-  zh: 为左侧每个会话添加悬停时显示的删除按钮，经确认后永久移除该会话的本地记录。

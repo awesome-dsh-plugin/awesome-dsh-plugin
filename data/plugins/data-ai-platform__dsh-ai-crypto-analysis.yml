@@ -1,8 +1,0 @@
-url: https://github.com/data-ai-platform/dsh-ai-crypto-analysis
-name: data-ai-platform/dsh-ai-crypto-analysis
-category: tools
-description:
-  en: Compare Bitcoin (BTC), Ethereum (ETH) and other crypto assets using Binance spot daily candles. Explore returns, volatility, drawdowns, turnover and a correlation heatmap in an interactive report. Requires a cloud account.
-  zh: 加密货币分析：用币安现货日线比较比特币（BTC）、以太坊（ETH）等加密资产的收益率、波动率、最大回撤和成交额，在交互报告中查看走势与相关性热力图。需登录云端账号。
-icon: https://raw.githubusercontent.com/data-ai-platform/dsh-ai-crypto-analysis/main/assets/crypto.png
-tarball: https://github.com/data-ai-platform/dsh-ai-crypto-analysis/releases/latest/download/dsh-ai-crypto-analysis.tgz

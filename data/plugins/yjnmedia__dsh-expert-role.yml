@@ -1,6 +1,0 @@
-url: https://github.com/yjnmedia/dsh-expert-role
-name: yjnmedia/dsh-expert-role
-category: skill
-description:
-  en: "Expert Library turns local references into on-demand skills. Agents can look up registered source paths and reuse previous solutions. Version 3.0 removes per-turn lookup reminders and no longer blocks file reads after a weak match. An optional review queue keeps user-confirmed successes and failures out of search until reviewed and added to the library. Research and delegation may start sessions and consume tokens."
-  zh: "专家库把本地资料整理成按需加载的技能，方便会话查找已登记的源码、复用已有方案。3.0 取消逐轮查库提醒，匹配度低时不再拦截文件读取。可选的独立候选区用于提交用户确认的成功做法和失败经验，审核并正式入库后才参与检索。调研与派发可能启动会话并消耗用量。"

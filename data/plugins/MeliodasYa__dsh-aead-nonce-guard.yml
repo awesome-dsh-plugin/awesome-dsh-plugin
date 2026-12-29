@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-aead-nonce-guard
-name: MeliodasYa/dsh-aead-nonce-guard
-category: security
-description:
-  en: 'Zero-token AES-GCM and ChaCha20-Poly1305 AEAD auditor flagging static/zero nonces, decrypt missing setAuthTag(), truncated authTagLength < 16, encrypt omitting getAuthTag(), and missing setAAD() context binding, with a sealAead/openAead helper.'
-  zh: '零 Token AES-GCM 与 ChaCha20-Poly1305 认证加密审计器：揪出静态或归零复用 Nonce（导致密钥 GHASH 直接泄露）、解密漏调 setAuthTag、截短认证标签（<16 字节）、加密漏取 getAuthTag 及未绑定 setAAD 上下文防串改，并生成误用免疫封装。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-aead-nonce-guard/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-aead-nonce-guard/releases/download/v0.1.0/dsh-aead-nonce-guard-0.1.0.tgz

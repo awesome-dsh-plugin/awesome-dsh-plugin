@@ -1,7 +1,0 @@
-url: https://github.com/Chenqiaofou/dsh-crossover
-name: Chenqiaofou/dsh-crossover
-category: session
-description:
-  en: 'An Undo button on the changed-files card takes back what one answer did to your files and can put it back, leaving later edits alone. Also auto-compact at a length you set, a notification when a long task ends, reply language and length, /cost, and the commands, rules and skills written for Claude Code, Codex, Cursor and other tools.'
-  zh: 在改动文件的卡片上加一个撤销按钮：只退回这条回答改的文件，可以再恢复，之后又改过的不动。另有自定长度的自动压缩、长任务做完发通知、回答语言和长短、/cost 估算花费，并能读取为 Claude Code、Codex、Cursor 等工具写的命令、规则和技能。
-icon: https://raw.githubusercontent.com/Chenqiaofou/dsh-crossover/main/docs/icon.png

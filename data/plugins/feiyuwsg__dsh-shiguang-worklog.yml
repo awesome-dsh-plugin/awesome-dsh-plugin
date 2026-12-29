@@ -1,6 +1,0 @@
-url: https://github.com/feiyuwsg/dsh-shiguang-worklog
-name: feiyuwsg/dsh-shiguang-worklog
-category: tools
-description:
-  en: Appends a pointer to the workspace troubleshooting notes when a tool fails, and keeps a per-file ledger of successful edit and write calls.
-  zh: 工具失败时在结果末尾补一行指路，指向工作区的排错文档；edit/write 成功后按文件记一份变动台账。

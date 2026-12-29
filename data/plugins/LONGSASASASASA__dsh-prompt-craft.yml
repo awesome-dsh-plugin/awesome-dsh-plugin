@@ -1,6 +1,0 @@
-url: https://github.com/LONGSASASASASA/dsh-prompt-craft
-name: LONGSASASASASA/dsh-prompt-craft
-category: ui
-description:
-  en: 'Adds a ✨ button to the DeepSeek Harness composer that turns a draft into a goal-and-subgoal prompt outline, asks one clarifying question when a key ambiguity is found, shows a diff for per-hunk acceptance, and writes back only after you apply it. Note: registers HTTP routes without DSH route admission.'
-  zh: 在 DeepSeek Harness 输入框工具行加一个 ✨ 按钮，把草稿整理成「目标 + 二级目标」的提示词大纲，关键歧义先问一个，再以 diff 对比展示改写，支持逐段接受和继续追问，确认应用后才写回输入框。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,8 +1,0 @@
-url: https://github.com/liaoyuqing/model-failover-manager
-name: liaoyuqing/model-failover-manager
-category: model
-tarball: https://github.com/liaoyuqing/model-failover-manager/releases/download/v2.62.0/model-failover-manager-2.62.0.tgz
-icon: https://raw.githubusercontent.com/liaoyuqing/model-failover-manager/main/assets/icon-180.png
-description:
-  en: 'Free models and model routing: the Free channels tab installs six channel plugins in one click and adds free-quota models from 23 platforms to the model list — among them Huawei Cloud CodeArts, Tencent CodeBuddy, Alibaba Qoder (Tongyi Lingma), ByteDance TRAE, MiniMax Code, Zhipu ZCode, Gemini Code Assist, Cline, ModelScope and LobsterAI. Routing groups can hold models from several free platforms: when one runs out of credits or a request fails, the next usable model in the group takes over and continues the same turn without interrupting the session. LAN forwarding publishes a group as an OpenAI-compatible endpoint (/v1/chat/completions and /v1/responses) for other programs on the LAN, with failover still done on the server; it is off by default, can only be enabled manually, listens on 0.0.0.0 when on, requires a locally generated Bearer token on every request except health checks, and sends no CORS headers by default. Its HTTP routes have no DSH access check.'
-  zh: '免费模型＋模型路由：免费渠道页签一键安装六个渠道插件，把华为云 CodeArts、腾讯 CodeBuddy、阿里 Qoder（通义灵码）、字节 TRAE、MiniMax Code、智谱 ZCode、Gemini Code Assist、Cline、魔搭 ModelScope、有道 LobsterAI 等 23 个平台的免费额度模型接进模型列表。模型路由可把多个免费平台的模型放进同一个分组：某个平台积分用完或请求失败时，自动切到组内下一个可用模型并继续本轮，会话不再中断。支持局域网转发：把分组以 OpenAI 兼容接口（/v1/chat/completions、/v1/responses）开放给同网段其它程序，切换仍在服务端静默完成；接口默认关闭、只能手动开启，开启后监听 0.0.0.0，除健康检查外每个请求都要带本机生成的 Bearer 令牌，默认不返回 CORS 头。其 HTTP 路由未做 DSH 权限校验。'

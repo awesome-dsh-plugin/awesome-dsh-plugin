@@ -1,8 +1,0 @@
-url: https://github.com/4Nz/dsh-session-weave
-name: 4Nz/dsh-session-weave
-category: session
-description:
-  en: "No past session sinks out of sight: weaves your DSH conversations, files, Git branches, and cross-agent trails into a local knowledge web — hover for AI takeaways, hit ⌘⇧G / Ctrl+Shift+G or /weave to pull old context right back in. Full support for macOS, Windows, and Linux."
-  zh: 大肥鱼游过的每条会话，不再沉底失联：把历史对话、文件、Git 分支与跨 Agent 脉络织成一张本地关系网，悬停见结论、按 ⌘⇧G / Ctrl+Shift+G 或 /weave 随时织回当前上下文，完整支持 macOS / Windows / Linux，聊得越久记得越清。
-icon: https://raw.githubusercontent.com/4Nz/dsh-session-weave/main/assets/icon.png
-tarball: https://github.com/4Nz/dsh-session-weave/releases/latest/download/4nz-dsh-session-weave.tgz

@@ -1,6 +1,0 @@
-url: https://github.com/liuliuliu0127/DSH_AMD_TokenFactory_Status
-name: liuliuliu0127/DSH_AMD_TokenFactory_Status
-category: ui
-description:
-  en: 'Shows AMD Radeon TokenFactory model load, daily usage and credit tier, and per-model prices in a floating card. Note: registers HTTP routes without DSH route admission.'
-  zh: 在悬浮卡片中显示 AMD Radeon TokenFactory 模型繁忙度、每日用量、积分兑换档位与模型价格。注：注册了未接入 DSH 路由准入的 HTTP 路由。

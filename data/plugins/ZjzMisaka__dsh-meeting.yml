@@ -1,8 +1,0 @@
-url: https://github.com/ZjzMisaka/dsh-meeting
-name: ZjzMisaka/dsh-meeting
-icon: https://raw.githubusercontent.com/ZjzMisaka/dsh-meeting/main/assets/icon-180.png
-tarball: https://github.com/ZjzMisaka/dsh-meeting/releases/latest/download/dsh-meeting-plugin.tgz
-category: tools
-description:
-  en: 'Meeting recorder with live captions and multilingual translations in a floating overlay, separate speaker clustering for microphone and computer-audio tracks, and minutes whose time anchors jump back to the transcript. Supports Windows and macOS; speech recognition and speaker separation run locally.'
-  zh: '会议记录插件：在浮窗中显示实时字幕和多语翻译，按麦克风与电脑音频轨分别区分发言人，并生成可跳回转写原文的会议纪要。支持 Windows 和 macOS；语音识别与说话人区分在本机运行。'

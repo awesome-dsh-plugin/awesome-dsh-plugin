@@ -1,6 +1,0 @@
-url: https://github.com/exoticknight/dsh-just-chat
-name: exoticknight/dsh-just-chat
-category: ui
-description:
-  en: 'Open a native DeepSeek Harness conversation from Home or the sidebar; reuse an unused conversation in a matching workspace when available.'
-  zh: '从首页或侧栏一键进入 DeepSeek Harness 原生对话；匹配工作区有未使用会话时复用。'

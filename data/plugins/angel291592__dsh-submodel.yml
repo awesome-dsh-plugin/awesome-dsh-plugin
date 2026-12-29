@@ -1,7 +1,0 @@
-url: https://github.com/angel291592/dsh-submodel
-name: angel291592/dsh-submodel
-category: workflow
-description:
-  en: 'Automatic model routing for DSH subagents: send everyday work to your cost-effective group and hard problems to your expert group, each in your preferred order, with an optional note per model as guidance for the main model. With failover on, eligible rate-limit, timeout or service errors can try the next authorized entry in the same group after the model''s retries run out; it may use another provider and may be billed. The plugin does not read plan quotas or reset times, rotate on a timer, or change your main conversation''s model.'
-  zh: '给 DSH 子代理自动选模型：日常任务交给性价比组，难题交给专家组，两组可分别排序；每个模型可写用途备注，供主模型参考。开启「失败后换下一位」后，符合条件的限流、超时或服务错误在原模型重试用尽后可尝试同组备用模型；它可能来自其他渠道并产生费用。不读取套餐额度或重置时间，不按时轮换，不改变主会话模型。'
-icon: https://raw.githubusercontent.com/angel291592/dsh-submodel/main/assets/icon-180.png

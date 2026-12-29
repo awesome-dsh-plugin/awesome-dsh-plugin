@@ -1,7 +1,0 @@
-url: https://github.com/mudlife/dsh-mcustudio-mcp
-name: mudlife/dsh-mcustudio-mcp
-category: tools
-icon: https://raw.githubusercontent.com/mudlife/dsh-mcustudio-mcp/main/icon-180.png
-description:
-  en: 'McuStudio MCP server for DeepSeek Harness: read and edit pin, clock-tree and peripheral configuration of a .mcustudio project, then generate, build, flash and analyze the map.'
-  zh: '把 McuStudio 的 MCP server 接入 DeepSeek Harness：读写 .mcustudio 工程的引脚、时钟树与外设配置，并执行生成、编译、烧录与 map 分析。'

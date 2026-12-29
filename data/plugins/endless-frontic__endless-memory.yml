@@ -1,7 +1,0 @@
-url: https://github.com/endless-frontic/endless-memory
-name: endless-frontic/endless-memory
-category: memory
-description:
-  en: 'Session-scoped context manager for DSH: editable Markdown notes, background curation, and reversible pruning with recoverable archives. Note: registers HTTP routes without DSH route admission.'
-  zh: 面向 DSH 的会话级上下文管理器：可编辑 Markdown 笔记、后台整理与可逆上下文剪枝，归档可恢复。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-icon: https://raw.githubusercontent.com/endless-frontic/endless-memory/main/assets/icon-512.png

@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-cache-poison-shield
-name: MeliodasYa/dsh-cache-poison-shield
-category: security
-description:
-  en: 'Zero-token Web cache poisoning and cache deception auditor for JS/TS and Python flagging unkeyed proxy headers reflected in cached responses, public caching on authenticated routes, missing Vary headers, wildcard .css/.js cache deception routes, and weak/MD5 ETags, with a policy generator.'
-  zh: '零 Token Web 缓存投毒与缓存欺骗审计器（JS/TS、Python）：揪出轻信未入缓存键的 x-forwarded-host/x-original-url 头部、认证接口错配 Cache-Control: public、协商响应漏配 Vary、通配路径被伪装 .css/.js 静态后缀触发缓存欺骗与弱 ETag，并生成安全缓存策略中间件。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cache-poison-shield/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-cache-poison-shield/releases/download/v0.1.0/dsh-cache-poison-shield-0.1.0.tgz

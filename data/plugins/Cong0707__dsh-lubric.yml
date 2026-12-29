@@ -1,6 +1,0 @@
-url: https://github.com/Cong0707/dsh-lubric
-name: Cong0707/dsh-lubric
-category: session
-description:
-  en: 'Session store acceleration layer for DeepSeek Harness that caches decoded session events, reads and writes JSONL/SQLite session stores through a native Rust module, and async-compacts JSONL logs while keeping the on-disk format unchanged.'
-  zh: '面向 DeepSeek Harness 的会话存储加速层：缓存已解码的会话事件，通过原生 Rust 模块读写 JSONL/SQLite 会话，并异步合并压缩 JSONL 日志，磁盘存储格式保持不变。'

@@ -1,6 +1,0 @@
-url: https://github.com/qzhengpyuan/dsh-analytics
-name: qzhengpyuan/dsh-analytics
-category: tools
-description:
-  en: Adds an SPSS-style statistics workbench driven by a bundled GNU PSPP engine, with data and syntax editors, an output viewer, charts, and agent tools.
-  zh: 提供由内置 GNU PSPP 引擎驱动的 SPSS 风格统计分析工作台，包含数据与语法编辑器、输出查看器、图表和智能体工具。

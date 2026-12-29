@@ -1,7 +1,0 @@
-url: https://github.com/3281936355/dsh-session-permadelete
-name: 3281936355/dsh-session-permadelete
-category: session
-description:
-  en: 'Permanently delete a local JSONL DSH session from the session menu after a confirmation dialog, removing its hidden subagent and side conversations, logs, projection cache, workspace links, archive and pin state, targeted schedules, and attachments not referenced by other session records.'
-  zh: '在会话行菜单中确认后永久删除本机 JSONL DSH 会话，并清理隐藏的子代理/侧聊会话、日志、投影缓存、工作区关联、归档与置顶状态、针对该会话的定时任务，以及未出现在其他会话记录中的附件。'
-icon: https://raw.githubusercontent.com/3281936355/dsh-session-permadelete/main/assets/icon-180.png

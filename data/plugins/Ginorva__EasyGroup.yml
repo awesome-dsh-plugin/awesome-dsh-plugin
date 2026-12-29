@@ -1,6 +1,0 @@
-url: https://github.com/Ginorva/EasyGroup
-name: Ginorva/EasyGroup
-category: ui
-description:
-  en: Adds collapsible workspace groups to the sidebar with linked group and project accents, per-project color overrides, drag-and-drop ordering, right-side cascading menus, and Show in folder via open-in-app.
-  zh: 在左侧栏提供可折叠工作区分组卡片，支持分组与项目配色联动、单项目独立改色、拖拽排序、右向级联菜单及复用 open-in-app 的「在文件夹显示」。

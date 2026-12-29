@@ -1,7 +1,0 @@
-url: https://github.com/AwenJackson/dsh-image-gen
-name: AwenJackson/dsh-image-gen
-category: tools
-description:
-  en: 'Generate images and videos from the chat: flip the 生图/视频 pill under the composer for text-to-image, image-to-image, text-to-video, image-to-video and video-to-video, with images inlined in the reply and videos saved locally with a link. The 媒体工作台 sidebar page manages assets, folders, an archive box, a recycle bin, a zoomable preview and the video task queue. Note: registers HTTP routes without DSH route admission.'
-  zh: 在对话里出图、出视频：点亮输入框下方的「生图/视频」开关，支持文生图、图生图、文生视频、图生视频、视频生视频，图片内联显示在回复里，视频保存到本地并在回复里给出链接；侧栏「媒体工作台」统一管理素材、文件夹、归档箱、回收站、放大预览与视频任务队列。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-tarball: https://github.com/AwenJackson/dsh-image-gen/releases/latest/download/dsh-image-gen.tgz

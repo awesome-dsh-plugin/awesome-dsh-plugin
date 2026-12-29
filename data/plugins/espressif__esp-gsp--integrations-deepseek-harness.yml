@@ -1,6 +1,0 @@
-url: https://github.com/espressif/esp-gsp/tree/master/integrations/deepseek-harness
-name: espressif/esp-gsp#deepseek-harness
-category: dev
-description:
-  en: Inspect ESP-GSP projects, validate UI scenes with GSPC, and preview ESP-GSP Studio exports in DeepSeek Harness.
-  zh: 在 DeepSeek Harness 中检查 ESP-GSP 工程，使用 GSPC 校验 UI 场景，并预览 ESP-GSP Studio 导出的界面。

@@ -1,6 +1,0 @@
-url: https://github.com/LeafRider058/dsh-wakeup
-name: LeafRider058/dsh-wakeup
-category: workflow
-description:
-  en: 'Autonomous async wakeup, Cron scheduler, zero-token event watchdog (HTTP/PID/log/file/stall/command probes, local webhook), and multi-channel push notifications with ntfy QR onboarding. Note: registers HTTP routes with auth: ''anonymous'' (bypassing DSH route admission).'
-  zh: '异步定时唤醒、Cron 周期调度、零 Token 事件探针（HTTP/进程/日志/文件/卡死/命令与本地 Webhook）及支持 ntfy 扫码即连的多通道离屏推送插件。注：注册了 auth: ''anonymous'' 的匿名 HTTP 路由（绕过 DSH 路由准入）。'

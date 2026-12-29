@@ -1,6 +1,0 @@
-url: https://github.com/xydmax/dsh-gitlab-multi-repo
-name: xydmax/dsh-gitlab-multi-repo
-category: git
-description:
-  en: "Git workbench side panel for DeepSeek Harness: changes, history, branches, GitHub pull requests or GitLab merge requests, issues, pipelines and reviews across a repository and its submodules."
-  zh: "Git 多仓工作台侧边栏：变更、历史、分支，GitHub 拉取请求 / GitLab 合并请求、议题、流水线与评审，支持仓库与子模块切换。"

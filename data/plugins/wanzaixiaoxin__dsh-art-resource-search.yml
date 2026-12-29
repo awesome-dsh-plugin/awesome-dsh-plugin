@@ -1,6 +1,0 @@
-url: https://github.com/wanzaixiaoxin/dsh-art-resource-search
-name: wanzaixiaoxin/dsh-art-resource-search
-category: tools
-description:
-  en: 'Art asset searcher: search and preview 3D models, PBR materials, HDRI environments, icons, fonts and reference images from 16 sources (Poly Haven, ambientCG, Sketchfab, Cleveland Museum of Art, NASA 3D Resources, Poly Pizza, OpenGameArt and more) in a DSH sidebar panel, with license filters and the GResource catalog. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: '美术资源搜索器：在 DSH 侧栏搜索并预览 16 个来源的 3D 模型、PBR 材质、HDRI 环境贴图、图标、字体与艺术参考图（含 Poly Haven、ambientCG、Sketchfab、Cleveland Museum of Art、NASA 3D Resources、Poly Pizza、OpenGameArt 等），支持许可筛选与 GResource 目录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

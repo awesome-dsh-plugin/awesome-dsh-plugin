@@ -1,7 +1,0 @@
-url: https://github.com/nanF009/dsh-session-recycle-panel
-name: nanF009/dsh-session-recycle-panel
-category: session
-description:
-  en: 'Adds a local recycle bin for DSH sessions: delete a cold session with confirmation and undo, or open Bulk delete sessions from the workspace menu to select several cold sessions with checkboxes. The Trash panel supports restoring entries, or permanently deleting them after a second confirmation, and multi-select bulk restore or bulk permanent delete.'
-  zh: '为 DSH 会话加上本地回收站：可确认后删除未打开、未运行的冷会话并撤销，也可从工作区菜单打开「批量删除会话…」用复选框多选冷会话一起移入回收站。回收站面板支持恢复、二次确认后彻底删除，以及多选批量恢复或批量彻底删除。'
-tarball: https://github.com/nanF009/dsh-session-recycle-panel/releases/download/v0.2.0/dsh-session-recycle-panel-0.2.0.tgz

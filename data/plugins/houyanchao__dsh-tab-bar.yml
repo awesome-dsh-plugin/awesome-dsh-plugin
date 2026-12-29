@@ -1,7 +1,0 @@
-url: https://github.com/houyanchao/dsh-tab-bar
-name: houyanchao/dsh-tab-bar
-category: ui
-icon: https://raw.githubusercontent.com/houyanchao/dsh-tab-bar/main/docs/tab-mark-blue-white.png
-description:
-  en: Switch between conversations in one window, create a separate session with the plus button, and reopen a closed tab from the sidebar.
-  zh: 像浏览器一样，每个会话一个标签页，高效切换。

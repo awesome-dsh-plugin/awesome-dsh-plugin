@@ -1,6 +1,0 @@
-url: https://github.com/3542967095/dsh-session-delete
-name: 3542967095/dsh-session-delete
-category: session
-description:
-  en: 'Adds a recycle bin for restoring or permanently deleting DeepSeek Harness conversations, bulk delete and archive actions in the sidebar, multi-select restore and purge in the bin, and optional startup cleanup for expired conversations.'
-  zh: '为 DeepSeek Harness 增加对话回收站，支持恢复与彻底删除，并可在回收站和侧边栏多选；侧边栏可批量删除或归档对话，还可在启动时按设置自动把过期对话移入回收站。'

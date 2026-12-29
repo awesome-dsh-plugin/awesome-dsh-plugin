@@ -1,6 +1,0 @@
-url: https://github.com/Hope2023Dcr/dsh-gallery
-name: Hope2023Dcr/dsh-gallery
-category: ui
-description:
-  en: 'Sidebar gallery of the files a session produces: images, documents, spreadsheets, CAD drawings and audio/video appear as they are written to disk and open in a preview panel, and you can mark a region on an image or capture a frame from a video to send back to the agent. Zero dependencies.'
-  zh: 在 DSH 右侧栏以画廊形式呈现会话产出的文件：图片、文档、表格、CAD 图纸与音视频写入磁盘即出现并可打开预览；可在图上框选一块区域、或从视频截一帧，连同说明回传给 Agent。零依赖。

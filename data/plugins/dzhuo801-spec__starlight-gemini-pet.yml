@@ -1,7 +1,0 @@
-url: https://github.com/dzhuo801-spec/starlight-gemini-pet
-name: dzhuo801-spec/starlight-gemini-pet
-category: ui
-icon: https://raw.githubusercontent.com/dzhuo801-spec/starlight-gemini-pet/main/assets/logo.png
-description:
-  en: 'Interactive anime chibi Gemini-chan companion for DeepSeek Harness and Antigravity with HD original and pixel-voxel styles, 60fps patrol, 8 outfits, shop, jobs, multi-env API chat, live model fetcher, and token cost telemetry. Note: registers HTTP routes without DSH route admission.'
-  zh: 星芒异瞳狐耳 Gemini 娘双平台伴生桌宠（DSH 与 Antigravity 存档互通），支持高清原版/体素双画风、60fps 自主巡游、8 套换装、商店打工、多环境变量 API 聊天与全模型拉取及 Token 费用观测台。注：注册了未接入 DSH 路由准入的 HTTP 路由。

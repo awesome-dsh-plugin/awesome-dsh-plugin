@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor
-name: MeliodasYa/dsh-cloudflare-worker-doctor
-category: security
-description:
-  en: 'Zero-token Cloudflare Workers auditor flagging module-scope mutable state leaks across requests, dropped background promises missing ctx.waitUntil(), open-proxy fetch SSRF, caching private auth responses in caches.default, and unbounded subrequest fan-outs, with an edge wrapper.'
-  zh: '零 Token Cloudflare Workers 边缘运行时审计器：揪出模块顶层可变状态跨请求串租户、后台异步任务漏调 ctx.waitUntil() 被中断、开放代理 fetch SSRF、往边缘 caches.default 误存带鉴权私有响应以及无界并发子请求打爆 50 次配额。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cloudflare-worker-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor/releases/download/v0.1.0/dsh-cloudflare-worker-doctor-0.1.0.tgz

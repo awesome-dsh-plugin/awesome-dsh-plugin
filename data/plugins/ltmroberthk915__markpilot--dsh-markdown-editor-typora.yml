@@ -1,7 +1,0 @@
-url: https://github.com/ltmroberthk915/markpilot/tree/main/dsh-markdown-editor-typora
-name: ltmroberthk915/markpilot#dsh-markdown-editor-typora
-category: docs
-description:
-  en: "MarkPilot lets you edit Markdown alongside chat in DeepSeek Harness. Version 2.2.1 keeps page and text colors paired in full screen. Use native tabs, split panes, floating windows and docking. Switch folders, preview streamed rewrites and review edits by paragraph. Save replies as Markdown and quote selections in chat. Includes KaTeX, offline Mermaid with ELK, editable tables, draft recovery, conflict warnings and PDF export. Older hosts retain the original workspace."
-  zh: "MarkPilot 在 DeepSeek Harness 中并排显示 Markdown 与对话。2.2.1 让全屏、书页和研报的纸色与文字保持匹配，回到相同明暗的工作区会自动恢复透明偏好。支持原生多标签、分栏、浮窗和停靠，可从文件树定位文档，跨目录切换，预览流式改写并逐段接受或拒绝。可从回复新建 Markdown、引用选区、返回来源对话和定位插入位置。内置 KaTeX、离线 Mermaid 与 ELK 布局、表格编辑、草稿恢复、冲突提示和 PDF 导出。旧版宿主仍可使用原工作台。"
-tarball: https://github.com/ltmroberthk915/markpilot/releases/download/dsh-markdown-editor-typora-v2.2.1/dsh-markdown-editor-typora-2.2.1.tgz

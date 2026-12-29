@@ -1,7 +1,0 @@
-url: https://github.com/Chsw-CC/dsh-lazy-tools
-name: Chsw-CC/dsh-lazy-tools
-category: tools
-tarball: https://github.com/Chsw-CC/dsh-lazy-tools/releases/latest/download/dsh-lazy-tools.tgz
-description:
-  en: 'Keeps core tools directly available while tucking the long tail and low-frequency MCP tools into one toolbox for on-demand discovery. A visual access panel manages tools by plugin, category, tool group or Agent preset, with prompt-share estimates, risk notes, Chinese descriptions with on-demand translation, and a hide/show toggle for tools a session never sends to the model. Usage statistics by turn and session surface real call patterns and access advice. Local output compression condenses test, build, Git and search output, including `&&` chains and pipes into `head`, `tail` or `cat`, and recalls the original; each saving is measured. Workspace rules with `projects` and `noDefer` apply per directory, while runtime classification keeps UI, image and context-compression tools eager even for plugins installed later. Native `skill` and `propose_action` paths, MCP loaders and host-routed tools stay protected, with support for DSH 0.2 / 0.3 native and PTC modes.'
-  zh: '核心工具直接可用，长尾工具与低频 MCP 工具收进统一的 toolbox 按需发现。可视化放行面板支持按插件、功能分类、工具分组或 Agent 预设管理放行范围，显示提示词占比估算、风险提醒与中文简介机翻，并可隐藏从未下发给模型的工具。调用统计按轮次与会话呈现真实调用并给出放行或收纳建议。本地输出压缩可精简测试、构建、Git 与搜索输出，支持 && 链式及管道到 head、tail、cat 的命令，并可回看原文，精简量按实际片段计量。工作区规则用 projects 与 noDefer 为目录设置独立规则；运行时识别自动放行 UI、图片与上下文压缩工具，后装插件也能立即生效。原生 skill 与 propose_action 路径、MCP 加载器及宿主路由工具保持保护，支持 DSH 0.2 / 0.3 原生与 PTC 模式。'

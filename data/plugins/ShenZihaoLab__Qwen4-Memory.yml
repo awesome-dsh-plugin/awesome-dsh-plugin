@@ -1,6 +1,0 @@
-url: https://github.com/ShenZihaoLab/Qwen4-Memory
-name: ShenZihaoLab/Qwen4-Memory
-category: memory
-description:
-  en: "Local long-term memory for DeepSeek Harness sessions running on a local Qwen4-35B-A3B model. It stores preferences and project decisions on disk, gives the model memory search, save, recent and forget tools, offers encrypted and session-locked editions, and keeps its records in a separate ~/.qwen4-memory-kit store, so it can be installed alongside other memory plugins such as dsh-mnemon without sharing or overwriting memories."
-  zh: "为 DeepSeek Harness 中使用本地 Qwen4-35B-A3B 的会话提供长期记忆。它在本机磁盘上保存偏好与项目决策，向模型提供记忆检索、保存、最近记录与遗忘工具，并提供加密版和会话锁定版；记录保存在独立的 ~/.qwen4-memory-kit 存储中，因此可与 dsh-mnemon 等其他记忆插件同时安装，不共用也不互相覆盖记忆。"

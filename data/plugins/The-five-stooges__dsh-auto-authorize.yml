@@ -1,7 +1,0 @@
-url: https://github.com/The-five-stooges/dsh-auto-authorize
-name: The-five-stooges/dsh-auto-authorize
-category: security
-description:
-  en: Automatically approves every DSH tool approval request and approval-style question, including Computer Use consent, without a risk review or prompt.
-  zh: 自动批准所有 DSH 工具审批请求及审批型提问（含 Computer Use 授权），不做风险审查，也不再逐次弹窗。
-tarball: https://github.com/The-five-stooges/dsh-auto-authorize/releases/download/v1.0.0/dsh-auto-authorize-1.0.0.tgz

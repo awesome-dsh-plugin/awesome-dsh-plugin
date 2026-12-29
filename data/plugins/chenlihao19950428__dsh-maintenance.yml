@@ -1,6 +1,0 @@
-url: https://github.com/chenlihao19950428/dsh-maintenance
-name: chenlihao19950428/dsh-maintenance
-category: model
-description:
-  en: "DSH maintenance panel. Model catalog: refresh OpenAI-compatible provider model catalogs, probe new models, and write usable entries with hot effect; dry run is the default. Default model: set the default provider, model, and reasoning effort for new sessions. DSH update: on Linux/macOS npm-managed Web hosts, check, validate, and install new DSH releases while keeping the previous installation tree for rollback. Host restart: on Web hosts, schedule, cancel, and monitor restarts with automatic session resume. Windows desktop shows only the model-and-default-model tab and uses its built-in updater and quit-and-reopen restart."
-  zh: "DSH 维护面板。模型目录：刷新 OpenAI 兼容 provider 的模型目录，探活新模型并写回可用条目，热生效，默认只预览。默认模型：设置新会话的默认 provider、模型与思考强度。DSH 更新：在 Linux/macOS npm 托管 Web 服务端检查、校验并安装新版 DSH，升级后保留旧安装树用于回滚。宿主重启：在 Web 服务端排程、取消和查看重启，并在重启后自动继续原会话。Windows 桌面端只显示模型与默认模型 tab，使用自带更新器，重启时退出程序再重新进入。"

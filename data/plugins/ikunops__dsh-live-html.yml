@@ -1,6 +1,0 @@
-url: https://github.com/ikunops/dsh-live-html
-name: ikunops/dsh-live-html
-category: browser
-description:
-  en: 'Serves a workspace HTML file in a sidebar browser tab with live reload on save, plus an optional live-generation mirror and cursor swarm overlay while the page is being written. Note: registers HTTP routes with auth: ''anonymous'' (bypassing DSH route admission).'
-  zh: '把工作区的 HTML 文件开在侧栏浏览器标签页里，保存即自动刷新；在助手逐段写页面时还支持实时生成镜像与光标集群动效。注：注册了 auth: ''anonymous'' 的匿名 HTTP 路由（绕过 DSH 路由准入）。'

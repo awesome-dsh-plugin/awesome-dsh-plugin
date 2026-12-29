@@ -1,6 +1,0 @@
-url: https://github.com/StarSpacePX/dsh-agent-team-roles
-name: StarSpacePX/dsh-agent-team-roles
-category: workflow
-description:
-  en: "A role system for dsh — stay in control of every session: visually define role cards (AGENTS.md, model, tools, skills, MCP); new sessions and team Lead-created members both come from predefined role cards, with a minimal group chat that keeps every message clear."
-  zh: "dsh 的角色系统，自由掌控每一个会话：全方位可视化自定义角色卡片（AGENTS.md / 模型 / 工具 / 技能 / MCP）；新建会话、团队 Lead 创建成员都来自预定义的角色卡片；自带极简群聊，成员消息一目了然。"

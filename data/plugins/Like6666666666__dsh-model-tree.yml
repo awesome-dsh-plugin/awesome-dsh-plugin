@@ -1,6 +1,0 @@
-url: https://github.com/Like6666666666/dsh-model-tree
-name: Like6666666666/dsh-model-tree
-category: ui
-description:
-  en: 'Replaces the model picker with a collapsible menu grouped by platform, with cross-platform search and reasoning-level selection.'
-  zh: '把模型选择器改为按平台折叠的分组菜单，支持跨平台搜索与推理等级选择。'

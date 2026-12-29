@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-docker-compose-doctor
-name: MeliodasYa/dsh-docker-compose-doctor
-category: security
-description:
-  en: 'Zero-token Docker Compose auditor flagging privileged:true/network_mode:host, /var/run/docker.sock mounts, public DB port bindings without 127.0.0.1, missing cap_drop/no-new-privileges, and :latest tags, with a hardened compose service template.'
-  zh: '零 Token Docker Compose 安全与运维审计器：揪出开启 privileged: true 或 host 网络、挂载 /var/run/docker.sock（等价宿主机 root）、数据库端口裸露 0.0.0.0、缺失 cap_drop: [ALL] 与 no-new-privileges 及使用 :latest 镜像标签。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-docker-compose-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-docker-compose-doctor/releases/download/v0.1.0/dsh-docker-compose-doctor-0.1.0.tgz

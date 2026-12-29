@@ -1,8 +1,0 @@
-url: https://github.com/Sycun/dsh-prompt-assist
-name: Sycun/dsh-prompt-assist
-category: ui
-description:
-  en: Rewrite selected text or a full prompt with the current session model. Review changed assignments, accept only the remaining suggestion with Tab, and get fewer prompts after dismissals.
-  zh: 沿用当前会话模型优化选区或整稿，核对分工、数量和时间。灰字随输入缩短，Tab 只补剩余内容，连续忽略后自动减少打扰。
-icon: https://raw.githubusercontent.com/Sycun/dsh-prompt-assist/main/assets/icon-180.png
-tarball: https://github.com/Sycun/dsh-prompt-assist/releases/download/v0.8.1/dsh-prompt-assist-0.8.1.tgz

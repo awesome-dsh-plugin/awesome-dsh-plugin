@@ -1,7 +1,0 @@
-url: https://github.com/spartawhy117/dsh-token-dash
-name: spartawhy117/dsh-token-dash
-category: usage
-description:
-  en: 'Token and cost dashboard for DSH: 9 providers out of the box, with budgets, subscription quotas, balances and usage trends across the Pill, panel, dashboard and sidebar block, all refreshed on one interval. GLM, Kimi Coding, OpenCode Go, Command Code and MiniMax can each show multiple subscription accounts from separate active DSH routes; third-party API pricing and local JSON backup included.'
-  zh: 'DSH Token 与费用看板：9 家供应商开箱即用，预算、订阅配额、余额与用量趋势在 Pill、浮层、看板与侧栏订阅块同步呈现，按同一间隔刷新；GLM、Kimi Coding、OpenCode Go、Command Code、MiniMax 可各配置多个 DSH 活跃路由，分别显示多个订阅账号；支持第三方 API 计价与本地 JSON 备份。'
-icon: https://raw.githubusercontent.com/spartawhy117/dsh-token-dash/main/docs/pic/icon.png

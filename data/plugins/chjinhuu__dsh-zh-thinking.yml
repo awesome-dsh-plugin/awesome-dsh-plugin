@@ -1,6 +1,0 @@
-url: https://github.com/chjinhuu/dsh-zh-thinking
-name: chjinhuu/dsh-zh-thinking
-category: session
-description:
-  en: Injects a Simplified-Chinese reasoning reminder into the system prompt and the per-step runtime snapshot of DeepSeek Harness, forcing the snapshot to refresh each step. This makes Chinese reasoning more likely; very long sessions or English-heavy tool output can still cause drift back to English.
-  zh: 把简体中文思考提醒注入 DeepSeek Harness 的系统提示与每步刷新的运行时快照，并强制快照每步重建，提高模型用简体中文推理的概率；超长会话或英文信息很密时仍可能漂回英文。

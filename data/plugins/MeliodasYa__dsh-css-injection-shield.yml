@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-css-injection-shield
-name: MeliodasYa/dsh-css-injection-shield
-category: security
-description:
-  en: 'Zero-token CSS injection auditor flagging untrusted <style>/insertRule sinks, input[value^=] attribute-exfiltration selectors, expression()/url(javascript:) payloads, external @import leaks, and custom-property url() injections, with an allowlist style sanitizer.'
-  zh: '零 Token CSS 注入与属性外泄审计器：揪出把用户输入直接插进 <style> 或 insertRule、利用 input[value^=] 属性选择器窃取令牌、遗留 expression/url(javascript:) 漏洞、外域 @import 及 CSS 变量 url() 注入，并生成白名单内联样式净化器。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-css-injection-shield/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-css-injection-shield/releases/download/v0.1.0/dsh-css-injection-shield-0.1.0.tgz

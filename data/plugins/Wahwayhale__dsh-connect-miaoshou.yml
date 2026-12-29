@@ -1,7 +1,0 @@
-url: "https://github.com/Wahwayhale/dsh-connect-miaoshou"
-name: "Wahwayhale/dsh-connect-miaoshou"
-category: model
-icon: "https://raw.githubusercontent.com/Wahwayhale/dsh-connect-miaoshou/main/docs/assets/dsh-connect-miaoshou-icon.png"
-description:
-  en: "Adds Miaoshou (Meituan CatPaw) text models to DeepSeek Harness. Select models from the live catalog, review thinking levels and credit multipliers, and check your balance and plan. The offline catalog includes 12 models."
-  zh: '在 DeepSeek Harness 使用妙手（美团 CatPaw）文字模型。可从实时目录选择模型，查看思考档位、积分倍率、可用积分和套餐。离线目录内置 12 个模型。'

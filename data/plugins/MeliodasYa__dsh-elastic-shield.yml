@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-elastic-shield
-name: MeliodasYa/dsh-elastic-shield
-category: security
-description:
-  en: 'Zero-token Elasticsearch and OpenSearch auditor flagging raw req.body DSL injection, concatenated Painless scripts, oversized size >= 10000 queries, leading wildcard *term* DoS, and cleartext http:// cluster URLs, with a safe DSL query builder.'
-  zh: '零 Token Elasticsearch / OpenSearch 查询安全审计器：揪出直传 req.body 进 DSL 查询引发的越权探测、拼接 Painless script.source 注入、size >= 10000 深分页内存打爆、前导通配符 *term* 扫库 DoS 与明文 http:// 连接，并生成白名单安全 DSL 构造器。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-elastic-shield/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-elastic-shield/releases/download/v0.1.0/dsh-elastic-shield-0.1.0.tgz

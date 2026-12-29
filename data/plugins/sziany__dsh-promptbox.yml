@@ -1,7 +1,0 @@
-url: https://github.com/sziany/dsh-promptbox
-name: sziany/dsh-promptbox
-category: ui
-icon: https://raw.githubusercontent.com/sziany/dsh-promptbox/main/assets/icon-180.png
-description:
-  en: 'A local prompt library for the DSH composer with sidebar management, batch add from a numbered list, search and category/tag filters, favorites and recents, a shortcut picker, saving the current draft as a prompt, and JSON backup; it inserts into the draft and never sends automatically.'
-  zh: 'DSH 输入框里的本地提示词库，支持左侧栏管理、粘贴编号清单批量新建、搜索与分类/标签筛选、收藏与最近使用、快捷键唤起选择器、把当前输入保存为提示词和 JSON 导入导出；只填入草稿，绝不自动发送。'

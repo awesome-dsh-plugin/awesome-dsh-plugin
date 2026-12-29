@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-eventstream-doctor
-name: MeliodasYa/dsh-eventstream-doctor
-category: dev
-description:
-  en: 'Zero-token SSE and LLM streaming auditor for JS/TS and Python flagging missing no-buffering headers, client disconnect timer/listener leaks, multi-line data frame injection, unguarded res.write backpressure, and missing heartbeat comments, with a safe SSE session writer generator.'
-  zh: '零 Token SSE 与大模型流式输出可靠性审计器（JS/TS、Python）：揪出缺 X-Accel-Buffering:no 导致 Nginx 攒批卡顿、客户端断开未清理定时器与上游流、多行文本注入 SSE 事件帧、忽略 writableEnded/drain 背压及缺心跳保活注释，并生成安全 SSE 帧写入器。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-eventstream-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-eventstream-doctor/releases/download/v0.1.0/dsh-eventstream-doctor-0.1.0.tgz

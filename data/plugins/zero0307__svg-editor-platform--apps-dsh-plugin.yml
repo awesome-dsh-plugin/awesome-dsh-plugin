@@ -1,7 +1,0 @@
-url: https://github.com/zero0307/svg-editor-platform/tree/dsh-svg-editor-v0.17.0-rc.1/apps/dsh-plugin
-name: zero0307/svg-editor-platform#dsh-plugin
-category: tools
-description:
-  en: Create editable SVG flowcharts, drag and align nodes, reroute connectors, and preview fixes for clipping and low contrast before saving a copy.
-  zh: 生成可编辑的 SVG 流程图，拖动对齐节点、调整连线，预览文字溢出和对比度问题的修复效果后另存副本。
-tarball: https://github.com/zero0307/svg-editor-platform/releases/download/dsh-svg-editor-v0.17.0-rc.1/dsh-svg-editor-0.17.0-rc.1.tgz

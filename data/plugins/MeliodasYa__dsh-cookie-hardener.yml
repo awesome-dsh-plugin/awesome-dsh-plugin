@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-cookie-hardener
-name: MeliodasYa/dsh-cookie-hardener
-category: security
-description:
-  en: 'Zero-token RFC 6265bis cookie security auditor for JS/TS and Python flagging broken Host-prefix rules, SameSite=None without Secure, session cookies missing HttpOnly, broad parent-domain scoping, and Max-Age over 400 days, with a strict cookie serializer.'
-  zh: '零 Token RFC 6265bis Cookie 安全审计器（JS/TS、Python）：揪出破坏 Host 前缀约束、SameSite=None 缺 Secure、会话 Cookie 缺失 HttpOnly、过宽父域名作用域以及超出 400 天上限的超长 Max-Age，并生成合规序列化器。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cookie-hardener/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-cookie-hardener/releases/download/v0.1.0/dsh-cookie-hardener-0.1.0.tgz

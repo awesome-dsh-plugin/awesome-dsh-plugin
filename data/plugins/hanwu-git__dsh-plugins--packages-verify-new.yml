@@ -1,6 +1,0 @@
-url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/verify-new
-name: hanwu-git/dsh-plugins#verify-new
-category: market
-description:
-  en: "Checks the installed DSH plugins for newer versions, diffs the version changes and changelog, gives an upgrade verdict and writes a Markdown verification report."
-  zh: "检查已安装的 DSH 插件是否有新版本，对比版本差异与 CHANGELOG，给出是否建议升级的结论，并生成 Markdown 验新报告。"

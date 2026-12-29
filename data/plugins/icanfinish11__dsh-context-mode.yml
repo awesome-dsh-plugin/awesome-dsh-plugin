@@ -1,6 +1,0 @@
-url: https://github.com/icanfinish11/dsh-context-mode
-name: icanfinish11/dsh-context-mode
-category: session
-description:
-  en: 'DeepSeek Harness adapter for Context Mode with project-isolated in-process ctx_* tools for local code execution and an FTS5 knowledge base, plus DSH-native routing, error handling, and execution timeouts.'
-  zh: '为 DeepSeek Harness 适配 Context Mode：按项目隔离的进程内 ctx_* 工具（本地代码执行与 FTS5 知识库），并提供 DSH 原生路由、错误处理与执行超时。'

@@ -1,6 +1,0 @@
-url: https://github.com/NobodyIdol/nobody-memory
-name: NobodyIdol/nobody-memory
-category: memory
-description:
-  en: "Workspace-scoped memory for DeepSeek Harness that learns vocabulary and topics from real user messages, extracts tentative memories, promotes them by evidence across independent sessions and time, supports corrections and deletion tombstones, consolidates after turns, and provides a workspace_memory tool plus a settings panel, with sanitized episodes kept locally and optional LLM extraction off by default."
-  zh: "面向 DeepSeek Harness 的工作区级记忆插件：从真实用户消息学习词频与主题，自动提取暂定记忆，按证据、独立会话与时间跨度晋升为稳定/核心，支持人工纠正、删除墓碑、睡眠整理，并提供 workspace_memory 工具与设置面板；脱敏片段默认保存在本机，可选模型提炼默认关闭。"
