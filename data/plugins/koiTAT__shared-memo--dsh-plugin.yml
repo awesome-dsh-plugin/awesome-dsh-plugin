@@ -1,0 +1,6 @@
+url: https://github.com/koiTAT/shared-memo/tree/main/dsh-plugin
+name: 'koiTAT/shared-memo#dsh-plugin'
+category: ui
+description:
+  en: 'DSH sidebar page for browsing and editing v3 text memos in a chosen iCloud Drive folder, with records, direct editing, reordering, search, conflict protection, DOCX preview/import, plain-text editing and read-only previews.'
+  zh: 'DSH 左侧栏的共享备忘录页面：直接读写所选 iCloud Drive 文件夹里的 v3 文本备忘录，支持记录新增、追加更新、完成、直接编辑、排序、搜索、冲突保护、DOCX 预览/导入、纯文本编辑与只读预览。'
