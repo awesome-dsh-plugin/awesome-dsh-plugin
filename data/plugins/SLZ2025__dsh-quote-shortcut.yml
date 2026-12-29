@@ -1,0 +1,6 @@
+url: https://github.com/SLZ2025/dsh-quote-shortcut
+name: SLZ2025/dsh-quote-shortcut
+category: ui
+description:
+  en: 'Adds an Alt+R shortcut that quotes selected reply text into the composer and lets users change the binding in Shortcuts settings.'
+  zh: '为 DSH 增加 Alt+R 快捷键，将选中的回复文本以 Markdown 引用插入输入框，并可在设置中搜索“引用选中文本”修改按键。'
