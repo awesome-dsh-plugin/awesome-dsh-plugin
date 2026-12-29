@@ -1,0 +1,7 @@
+url: https://github.com/mm24trg2gy-star/dsh-codex-bridge
+name: mm24trg2gy-star/dsh-codex-bridge
+category: workflow
+tarball: https://github.com/mm24trg2gy-star/dsh-codex-bridge/releases/download/v0.6.0/dsh-codex-bridge-0.6.0.tgz
+description:
+  en: 'Community fork of dsh-codex-bridge adapted to DSH 0.4.0-rc.1: a session-scoped Codex advisor that uses the locally installed Codex CLI for plans, reviews, on-demand consultation and optional image analysis. Pick from the local model catalog and choose the ⚡ reasoning effort per session while DeepSeek remains the executing agent. Based on upstream v0.4.0 (MIT); the official Codex CLI must be installed and signed in separately.'
+  zh: 'dsh-codex-bridge 的社区分支，适配 DSH 0.4.0-rc.1：在会话中输入框旁启用 Codex 协作，由本机已安装并登录的 Codex CLI 读取模型目录并按会话选择模型与 ⚡ 推理强度，提供方案、审查、按需咨询与可选识图，DeepSeek 始终是执行方；基于上游 v0.4.0（MIT），官方 CLI 需另行安装并登录。'

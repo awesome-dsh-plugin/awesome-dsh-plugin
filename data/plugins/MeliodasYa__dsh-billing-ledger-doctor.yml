@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-billing-ledger-doctor
+name: MeliodasYa/dsh-billing-ledger-doctor
+category: security
+description:
+  en: 'Zero-token SaaS billing and credit ledger auditor flagging float money arithmetic, non-atomic read-modify-write balance double-spend races, missing amount > 0 guards, missing charge idempotency keys, and 86400000 DST cycle bugs, with an atomic debit helper.'
+  zh: '零 Token SaaS 计费与额度账本审计器：揪出浮点算钱、先查余额再扣减的非原子双花竞态漏洞、缺金额大于零校验被负数倒刷余额、扣费缺幂等键及硬写 86400000 算订阅周期，并生成原子整数账本扣款助手。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-billing-ledger-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-billing-ledger-doctor/releases/download/v0.1.0/dsh-billing-ledger-doctor-0.1.0.tgz

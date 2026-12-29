@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-encoding-scout
+name: xytlx/LXDSHPlugins#lx-encoding-scout
+category: tools
+description:
+  en: Detect invalid byte sequences, mixed line endings and replacement characters before text import.
+  zh: 核对 UTF-8 和带 BOM 的 UTF-16 字节序列，定位首个异常序列，统计混合换行与替换字符。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-encoding-scout-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-encoding-scout/assets/market.png

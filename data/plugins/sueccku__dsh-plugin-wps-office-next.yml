@@ -1,0 +1,6 @@
+url: https://github.com/sueccku/dsh-plugin-wps-office-next
+name: sueccku/dsh-plugin-wps-office-next
+category: tools
+description:
+  en: 'Drives WPS Spreadsheets, Writer and Presentation on Windows through COM automation: reads and writes documents, applies formatting, formulas, charts and pivot tables, edits slides, and exports to PDF or images. Ships as a DSH bundle with an MCP server, a resident COM host and skill docs.'
+  zh: '在 Windows 上通过 COM 自动化驱动 WPS 表格 / 文字 / 演示：读写文档、设置格式与公式、生成图表与透视表、编辑幻灯片、导出 PDF 或图片。以 DSH bundle 形式自带 MCP server、常驻 COM 宿主与技能文档。'

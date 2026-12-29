@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-quote-bearing
+name: xytlx/LXDSHPlugins#lx-quote-bearing
+category: session
+description:
+  en: Locate a quote by turn, event, text block, line and column in the active conversation.
+  zh: 查找当前会话的用户和助手正文，按轮次列出事件、行列及空白差异。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-quote-bearing-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-quote-bearing/assets/market.png

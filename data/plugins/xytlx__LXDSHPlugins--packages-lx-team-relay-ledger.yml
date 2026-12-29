@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-team-relay-ledger
+name: xytlx/LXDSHPlugins#lx-team-relay-ledger
+category: workflow
+description:
+  en: Match queued team messages to recorded delivery receipts per recipient in the active session.
+  zh: 按收件目标匹配本会话的团队消息和送达记录，区分已送达、有队列无回执及孤立回执。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-team-relay-ledger-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-team-relay-ledger/assets/market.png

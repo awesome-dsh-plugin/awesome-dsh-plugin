@@ -1,0 +1,6 @@
+url: https://github.com/Herobrine-ZXY/dsh-model-family-picker
+name: Herobrine-ZXY/dsh-model-family-picker
+category: ui
+description:
+  en: Replace the built-in model picker with a family-grouped list that unifies model names and ordering, shows provider balances, and synchronizes options with the mixed-model panel.
+  zh: 将内置模型选择器替换为按模型家族分组的列表，统一模型名称与排序，显示各提供商余额，并与混合模型面板同步选项。

@@ -1,0 +1,6 @@
+url: https://github.com/chng/dsh-plugin-ledger
+name: chng/dsh-plugin-ledger
+category: tools
+description:
+  en: Local-first bookkeeping for DSH with CSV ledger, monthly reports, and optional read-only email statement import.
+  zh: 本地记账 DSH 插件：一句话 / 截图记账、月报与查账；可选邮箱账单识别默认关闭（只读 IMAP、逐笔确认）。

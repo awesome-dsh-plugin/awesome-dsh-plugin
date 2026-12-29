@@ -1,0 +1,7 @@
+url: https://github.com/Albretsen/mcpemails-agent-plugins
+name: Albretsen/mcpemails-agent-plugins
+category: tools
+description:
+  en: Connects the hosted MCPEmails server with OAuth, so conversations can search, read, draft and send email from your own Outlook, Gmail, iCloud, QQ Mail, 163 or IMAP mailboxes.
+  zh: 用 OAuth 连接托管的 MCPEmails 服务器，在对话中搜索、阅读、起草和发送你自己的 Outlook、Gmail、iCloud、QQ邮箱、网易163邮箱或其他 IMAP 邮箱里的邮件。
+icon: https://raw.githubusercontent.com/Albretsen/mcpemails-agent-plugins/main/assets/icon-180.png

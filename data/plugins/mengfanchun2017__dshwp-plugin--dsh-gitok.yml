@@ -2,5 +2,5 @@ url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-gitok
 name: mengfanchun2017/dshwp-plugin#dsh-gitok
 category: security
 description:
-  en: 'Git authentication manager for Windows and WSL: nine gitok_* tools inspect, log in, verify, list and revoke git credentials, consolidating them in the Windows Credential Manager (DPAPI). WSL endpoints borrow the Windows credential helper over interop instead of storing plaintext tokens. A settings panel shows status, monitoring checks and WSL guidance.'
-  zh: 'DSH 的 git 认证一站式管理：9 个 gitok_* 工具检查、登录、验证、列出与撤销 git 凭据，把凭据收敛到 Windows 凭据管理器（DPAPI），WSL 通过 interop 借用而不落盘明文 token。设置面板显示状态、监控检查与 WSL 使用说明。'
+  en: 'Git authentication manager for DSH on Windows and WSL: inspect, log in, verify, list and revoke git credentials through the Windows Credential Manager (GCM + DPAPI), with WSL borrowing over interop and storing no plaintext tokens. Does not overlap with official DSH: official handles workspaces, sessions and per-turn changed-file review, but not Git credentials. Use Settings -> Mgitok; the panel shows status, monitoring checks and WSL guidance. Nine gitok_* tools; no build step or runtime dependencies.'
+  zh: 'DSH 的 Git 认证管理（Windows + WSL）：检查、登录、验证、列出与撤销 git 凭据，统一收敛到 Windows 凭据管理器（GCM + DPAPI），WSL 通过 interop 借用而不落盘明文。和官方不重叠：官方管工作区、会话与每轮改动对比，不管理 Git 凭据。在 设置 → Mgitok 打开；面板显示状态、监控检查与 WSL 使用说明。9 个 gitok_* 工具，无构建步骤、无运行时依赖。'

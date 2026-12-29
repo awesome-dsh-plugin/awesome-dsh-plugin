@@ -1,0 +1,6 @@
+url: https://github.com/Herobrine-ZXY/dsh-model-crew
+name: Herobrine-ZXY/dsh-model-crew
+category: model
+description:
+  en: Select a per-conversation group of models and reasoning levels, let the highest-priority chief run the main request, and delegate subtasks through crew_list, crew_ask, and crew_spawn while considering capability, balance, and price.
+  zh: 按会话选择多个模型与推理等级，由优先级最高的总理执行主请求，并通过 crew_list、crew_ask、crew_spawn 分派子任务，同时结合能力、余额和价格选择模型。

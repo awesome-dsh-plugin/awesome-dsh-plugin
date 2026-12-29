@@ -1,0 +1,6 @@
+url: https://github.com/dengzhiheng666/dsh-data-studio
+name: dengzhiheng666/dsh-data-studio
+category: tools
+description:
+  en: 'A native analytics workspace in the DSH side pane with governed SQL, pivots, 20 chart types, drag-and-resize dashboards, a four-theme report editor with HTML/PDF/Word/Markdown/JSON export, a citation-backed knowledge base, and 15 agent tools.'
+  zh: '停靠在 DSH 侧栏的原生分析工作区，提供受控 SQL、透视表、20 种图表、可拖拽仪表板、四套主题的报告编辑与 HTML/PDF/Word/Markdown/JSON 导出、可引用知识库，以及 15 个 Agent 工具。'

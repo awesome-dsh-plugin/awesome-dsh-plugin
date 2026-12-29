@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-export-text-check
+name: xytlx/LXDSHPlugins#lx-export-text-check
+category: docs
+description:
+  en: Compare two UTF-8 text copies and distinguish spacing changes from altered characters after export.
+  zh: 对照原文和从导出件中提取的 UTF-8 文本，区分空白差异和实质改动并定位首处变化。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-export-text-check-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-export-text-check/assets/market.png

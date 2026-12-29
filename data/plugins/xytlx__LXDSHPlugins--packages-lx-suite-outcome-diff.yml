@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-suite-outcome-diff
+name: xytlx/LXDSHPlugins#lx-suite-outcome-diff
+category: dev
+description:
+  en: Compare two JUnit XML reports by suite and case and filter new failures, recoveries, persistent failures, skips and missing cases.
+  zh: 对照两次 JUnit XML，区分新增失败、已恢复、持续失败、跳过及消失的用例，按套件和状态筛查。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-suite-outcome-diff-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-suite-outcome-diff/assets/market.png

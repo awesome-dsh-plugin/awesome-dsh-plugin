@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-tool-latency-log
+name: xytlx/LXDSHPlugins#lx-tool-latency-log
+category: usage
+description:
+  en: Rank completed tool calls by cumulative time and count failures in the current session.
+  zh: 按工具统计启用后在当前会话完成的调用次数、累计耗时和失败数，支持手动清空。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-latency-log-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-tool-latency-log/assets/market.png

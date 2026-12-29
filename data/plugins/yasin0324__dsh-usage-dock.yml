@@ -1,0 +1,6 @@
+url: https://github.com/yasin0324/dsh-usage-dock
+name: yasin0324/dsh-usage-dock
+category: usage
+description:
+  en: "Adds a bottom-right usage dock to DeepSeek Harness showing the account balance, today's and cumulative estimated spend, call counts and token counts; it collapses to a round toggle button when chat space is tight."
+  zh: "在 DeepSeek Harness 右下角常驻显示账号余额、今日与累计估算消费、调用次数和 Token；聊天区留白不足时自动收起为圆形切换按钮。"

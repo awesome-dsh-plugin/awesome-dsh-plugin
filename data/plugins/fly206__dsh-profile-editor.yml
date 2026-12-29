@@ -1,0 +1,6 @@
+url: https://github.com/fly206/dsh-profile-editor
+name: fly206/dsh-profile-editor
+category: dev
+description:
+  en: Adds an in-app Config Editor panel that edits the current DSH profile cordis.patch.yml with YAML validation, atomic save, undo and reset, and a guarded restart action.
+  zh: 在 DSH 内提供配置编辑面板，直接编辑当前 profile 的 cordis.patch.yml，支持 YAML 校验、原子保存、撤销重置和受保护的重启操作。

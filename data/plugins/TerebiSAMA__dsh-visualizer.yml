@@ -1,0 +1,6 @@
+url: https://github.com/TerebiSAMA/dsh-visualizer
+name: TerebiSAMA/dsh-visualizer
+category: ui
+description:
+  en: 'Renders viz fenced code blocks as themed HTML/SVG visualizations inline in chat, inside a sandboxed iframe.'
+  zh: '将 viz 代码围栏渲染为对话内、跟随主题的 HTML/SVG 可视化，使用沙箱 iframe 隔离。'

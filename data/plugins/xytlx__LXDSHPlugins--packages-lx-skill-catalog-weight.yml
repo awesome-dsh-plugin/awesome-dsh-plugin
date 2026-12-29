@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-skill-catalog-weight
+name: xytlx/LXDSHPlugins#lx-skill-catalog-weight
+category: skill
+description:
+  en: Use a skill to review the visible skill catalog by description size, provider and invocation policy without loading skill bodies.
+  zh: 提供目录精简技能，配套统计当前可见技能名和描述的字节量，按提供方给出占比和大项。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-skill-catalog-weight-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-skill-catalog-weight/assets/market.png

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-reply-wait-chart
+name: xytlx/LXDSHPlugins#lx-reply-wait-chart
+category: usage
+description:
+  en: Chart first-token waits against a budget, with P95, consecutive overruns and separate counts for retries and missing data.
+  zh: 对照首个词元等待预算，显示超标时长、连续超标区间与 P95，区分重试和计时缺失。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-reply-wait-chart-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-reply-wait-chart/assets/market.png

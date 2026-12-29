@@ -1,0 +1,7 @@
+url: https://github.com/ciao666/dsh-feature-memo-notes
+name: ciao666/dsh-feature-memo-notes
+category: memory
+description:
+  en: 'Feature memo and quick reference tool: summarizes conversations into shareable feature change notes, with duplicate checks, group and tag filtering, AI-assisted merge, status review and a local-only trash.'
+  zh: 功能速查与开发记忆备忘：一键把对话总结成可转发的功能改动笔记和摘要，支持查重、分组与标签筛选、AI 协助合并、状态复核与本地回收站。
+icon: https://raw.githubusercontent.com/ciao666/dsh-feature-memo-notes/main/assets/icon-180.png

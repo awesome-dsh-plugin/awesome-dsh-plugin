@@ -1,0 +1,6 @@
+url: https://github.com/swordsoul646/dsh-openwolf
+name: swordsoul646/dsh-openwolf
+category: dev
+description:
+  en: 'A compact code-map plugin for DeepSeek Harness: pre-indexed project maps, per-file digests and session digests, plus read/write interception so the agent stops re-reading whole files.'
+  zh: '为 DeepSeek Harness 提供紧凑的代码地图：预索引项目地图、单文件摘要与会话摘要，以及读写拦截，让 agent 不再反复通读整个文件。'

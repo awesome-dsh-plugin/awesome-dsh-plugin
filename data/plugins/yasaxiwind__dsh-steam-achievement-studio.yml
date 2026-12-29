@@ -1,0 +1,6 @@
+url: https://github.com/yasaxiwind/dsh-steam-achievement-studio
+name: yasaxiwind/dsh-steam-achievement-studio
+category: tools
+description:
+  en: 'Manual-only Steam achievement manager: browse and filter achievements, unlock or relock selected items, review guarded bulk actions, and manage local backups with read-back checks and history. No agent tools.'
+  zh: '纯手动 Steam 成就管理器：浏览和筛选成就、解锁或重新锁定所选项目、核对危险区批量操作，并用本地备份、回读校验与操作历史管理结果；不提供 Agent 工具。'

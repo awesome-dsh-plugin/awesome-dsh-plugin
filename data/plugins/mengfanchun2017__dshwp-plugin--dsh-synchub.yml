@@ -2,5 +2,5 @@ url: https://github.com/mengfanchun2017/dshwp-plugin/tree/master/dsh-synchub
 name: mengfanchun2017/dshwp-plugin#dsh-synchub
 category: workflow
 description:
-  en: 'Sync center for DSH: mirrors sessions, workspaces, attachments, skills and the global AGENTS.md to private Git repositories, with per-surface levels, dangerous-directory guards, environment-change detection and one-click sync. Also manages multiple code repositories and repairs session groups that cannot be opened.'
-  zh: 'DSH 同步中心：把会话、工作区、附件、技能与全局 AGENTS.md 同步到各自的私有 Git 仓库，提供同步面分级、危险目录守卫、环境切换检测与一键同步；同时管理多个代码仓库，并修复无法打开的会话分组。'
+  en: 'Repository sync and backup for DSH, not a replacement for official workspaces. Official DSH owns workspaces (name, folders, main folder), session grouping/archiving and per-turn changed-file review. Msynchub only: (1) automatically commits/pushes your workspace Git repos on a schedule (default 60 min); (2) backs up DSH state (session logs, workspace.json, attachments, skills, global AGENTS.md, memory) to a private Git repo on demand. Sidebar keeps Sync now and Recheck; legacy session tools are collapsed; no secrets, no three-way merges.'
+  zh: 'DSH 的仓库同步与备份，不替代官方工作区：官方负责工作区（名称/多目录/主目录）、会话分组与归档、每轮改动文件对比；Msynchub 只做两件事——按计划自动提交/推送工作区 Git 仓库（默认 60 分钟），以及需要时手动备份 DSH 状态（会话日志、workspace.json、附件、技能、全局 AGENTS.md、用户记忆）到私有 Git 仓库。侧栏只留「立即同步」「重新检查」，旧版会话工具收进折叠区；不改工作区登记、不装插件、不碰密钥、不做三方合并。'

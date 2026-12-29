@@ -1,0 +1,8 @@
+url: https://github.com/EpocheRan/DSHCortexCV
+name: EpocheRan/DSHCortexCV
+category: session
+description:
+  en: Graph-based conversation topology navigator with isolated concept branching, node notes, and a fullscreen sector map.
+  zh: 图状会话拓扑导航插件，支持上下文隔离的概念分支深挖、节点笔记与全屏星域总览。
+icon: https://raw.githubusercontent.com/EpocheRan/DSHCortexCV/main/docs/assets/icon.png
+tarball: https://github.com/EpocheRan/DSHCortexCV/releases/latest/download/dsh-cortex-cv.tgz

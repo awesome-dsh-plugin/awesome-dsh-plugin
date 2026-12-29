@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-deliverable-stamp
+name: xytlx/LXDSHPlugins#lx-deliverable-stamp
+category: workflow
+description:
+  en: Compare selected deliverables against a file receipt saved only for this session.
+  zh: 为明确指定的一批文件建立会话内内容摘要，复查缺件和变动。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-deliverable-stamp-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-deliverable-stamp/assets/market.png

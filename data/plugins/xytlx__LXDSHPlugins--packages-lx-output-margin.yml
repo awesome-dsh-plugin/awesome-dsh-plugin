@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-output-margin
+name: xytlx/LXDSHPlugins#lx-output-margin
+category: model
+description:
+  en: Estimate whether a planned reply fits the remaining context and an output cap.
+  zh: 按当前估计占用、上下文窗口、模型上限和目标长度计算回复余量与所需腾空量。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-output-margin-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-output-margin/assets/market.png

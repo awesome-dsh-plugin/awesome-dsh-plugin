@@ -1,0 +1,6 @@
+url: https://github.com/jyz48prsbr-netizen/dsh-installed-zh-labels
+name: jyz48prsbr-netizen/dsh-installed-zh-labels
+category: ui
+description:
+  en: 'Shows Chinese names for installed plugins in the Plugins sidebar and a Chinese badge on detail pages; display only, never modifies or uninstalls plugins.'
+  zh: '在「插件 → 已安装」侧栏为已安装插件显示中文名称，并在详情页补中文标签；只改显示，不修改或卸载插件。'

@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-phaselens
+name: gugewang76-ops/dsh-phaselens
+category: tools
+description:
+  en: 'PhaseLens maps protein disorder (IDR) and LLPS propensity locally with metapredict and catGRANULE 2.0, compares FASTA profiles, and searches MLOsMetaDB for membraneless organelle members.'
+  zh: '凝聚镜 PhaseLens 在本地预测蛋白质固有无序区（IDR）和液液相分离（LLPS）倾向，可批量比较 FASTA 序列、查看人源 PSAP 参考值、检索无膜细胞器和凝聚体成员。'
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-phaselens/main/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-phaselens/releases/download/v0.1.1/dsh-phaselens-0.1.1.tgz

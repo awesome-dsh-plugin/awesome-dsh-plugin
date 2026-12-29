@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-record-batch-cuts
+name: xytlx/LXDSHPlugins#lx-record-batch-cuts
+category: tools
+description:
+  en: Split a UTF-8 JSON Lines file into byte ranges on complete records and flag invalid, empty or oversized lines.
+  zh: 按 UTF-8 字节上限给出 JSONL 的完整记录区间，单列空行、无效 JSON 和超限行，不写出文件。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-record-batch-cuts-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-record-batch-cuts/assets/market.png
