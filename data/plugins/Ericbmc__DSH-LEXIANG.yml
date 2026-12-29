@@ -2,6 +2,6 @@ url: https://github.com/Ericbmc/DSH-LEXIANG
 name: Ericbmc/DSH-LEXIANG
 category: tools
 description:
-  en: Connects DeepSeek Harness to Tencent Lexiang Knowledge Base through its official MCP server with visual setup and secure credential storage.
-  zh: 通过乐享官方 MCP 服务连接腾讯乐享知识库，提供可视化配置、安全凭据存储和连接测试。
+  en: 'Connects DeepSeek Harness to Tencent Lexiang Knowledge Base through its official MCP server with visual setup and secure credential storage. Note: registers HTTP routes without DSH route admission.'
+  zh: 通过乐享官方 MCP 服务连接腾讯乐享知识库，提供可视化配置、安全凭据存储和连接测试。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/Ericbmc/DSH-LEXIANG/main/assets/icon-180.png
