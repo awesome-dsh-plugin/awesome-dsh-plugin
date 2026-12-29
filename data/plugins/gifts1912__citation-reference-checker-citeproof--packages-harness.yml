@@ -2,7 +2,7 @@ url: https://github.com/gifts1912/citation-reference-checker-citeproof/tree/main
 name: gifts1912/citation-reference-checker-citeproof#参考文献核查-虚假引用检查-引用核验
 category: docs
 description:
-  en: 'Citation and reference checker: look up each reference in Crossref, arXiv and OpenAlex, compare DOI, title, authors, year; flag retracted or missing citations.'
-  zh: '参考文献核查与虚假引用检查：论文参考文献逐条到 Crossref、DataCite（arXiv）、OpenAlex 等库检索，比对 DOI、标题、作者、年份，标出未检索到、信息有误和已撤稿的引用，导出核验表和 Word 批注。'
+  en: 'Citation & Reference Checker · CiteProof: Citation and reference checker: verify bibliography entries in Crossref, DataCite (arXiv), OpenAlex and Semantic Scholar by DOI, title and year, flagging hallucinated citations, retractions or errors locally.'
+  zh: '参考文献核查与虚假引用检查 · CiteProof：参考文献核查与虚假引用检查：核查文献真实性与AI编造文献，逐条到Crossref、arXiv、OpenAlex做DOI查询比对标题作者年份，标出未检出、有误或已撤稿引用；文稿本机解析。'
 icon: https://raw.githubusercontent.com/gifts1912/citation-reference-checker-citeproof/main/packages/claude-plugin/.claude-plugin/icon.png
 tarball: https://github.com/gifts1912/citation-reference-checker-citeproof/releases/download/v0.1.21/dsh-citation-reference-checker-citeproof-0.1.21.tgz
