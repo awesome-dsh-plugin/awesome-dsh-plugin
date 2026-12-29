@@ -1,0 +1,8 @@
+url: https://github.com/SherUnlocked-4869/dsh-fyi
+name: SherUnlocked-4869/dsh-fyi
+category: notify
+icon: https://raw.githubusercontent.com/SherUnlocked-4869/dsh-fyi/main/docs/assets/icon-180.png
+tarball: https://github.com/SherUnlocked-4869/dsh-fyi/releases/download/v0.4.0/dsh-fyi-0.4.0.tgz
+description:
+  en: 'Maintained fork of lolipop-1x1/dsh-you-should-know for DeepSeek Harness 0.4: surfaces important facts and trade-offs from the current task, with on-demand explanations, topic history, and optional discussion in the main session.'
+  zh: 'lolipop-1x1/dsh-you-should-know 的维护分支，适配 DeepSeek Harness 0.4：根据当前任务上下文提醒重要事实和方案取舍，支持按需展开解释、主题记录，并可带入主会话讨论。'
