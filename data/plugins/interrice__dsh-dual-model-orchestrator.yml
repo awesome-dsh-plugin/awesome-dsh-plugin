@@ -1,0 +1,8 @@
+url: https://github.com/interrice/dsh-dual-model-orchestrator
+name: interrice/dsh-dual-model-orchestrator
+category: workflow
+description:
+  en: 'Per-session dual-model mode: locks an enabled main session to a chosen commander model and delegates execution to a chosen worker model via subagent.'
+  zh: '按会话独立开启双模型协作：将主会话锁定到指定主导模型，并通过 subagent 委派给指定执行模型。'
+icon: https://raw.githubusercontent.com/interrice/dsh-dual-model-orchestrator/main/assets/icon-256.png
+tarball: https://github.com/interrice/dsh-dual-model-orchestrator/releases/latest/download/dsh-dual-model-orchestrator.tgz
