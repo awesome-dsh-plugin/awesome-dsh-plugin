@@ -2,7 +2,7 @@ url: https://github.com/Jokersama2021/MyNur-DSH
 name: Jokersama2021/MyNur-DSH
 category: dev
 description:
-  en: Create and simulate offline signal games in DeepSeek Harness, with Python examples for connecting local apps to a MyNur LSL stream.
-  zh: 在 DeepSeek Harness 中创建和试跑离线信号游戏，用 Python 示例把 MyNur 的 LSL 数据流接入自己的应用。
+  en: Build SSVEP controllers and signal games from templates, rehearse experiments with synthetic data and optionally connect a local LSL stream.
+  zh: 从模板生成 SSVEP 控制应用和信号游戏，用合成数据演练实验和分轮验证，按需接入本机 LSL 数据流。
 icon: https://raw.githubusercontent.com/Jokersama2021/MyNur-DSH/main/assets/icon.png
-tarball: https://github.com/Jokersama2021/MyNur-DSH/releases/download/v0.1.0/dsh-mynur-0.1.0.tgz
+tarball: https://github.com/Jokersama2021/MyNur-DSH/releases/download/v0.2.0/dsh-mynur-0.2.0.tgz
