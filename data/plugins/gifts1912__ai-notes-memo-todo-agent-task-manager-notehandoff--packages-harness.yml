@@ -1,8 +1,8 @@
 url: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/tree/main/packages/harness
-name: gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff#AI笔记-待办-备忘录
+name: gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff#harness
 category: docs
 description:
-  en: 'AI Notes & To-Do for Focus · NoteHandoff: jot it down, get back to work. Catch ideas and to-dos mid-task and let AI sort them; ask your notes and every answer cites its source. Hand to-dos to DeepSeek, Claude or Antigravity; notes stay local. Memo, to-do list, reading notes, lab notes, knowledge base.'
-  zh: '不打断思路的AI笔记与待办 · NoteHandoff：想到就记，记完接着做。写论文、做实验、读书、办公时，冒出的想法和待办一句话记下，AI 帮你归类整理，不用停下来想放哪；要用时直接问笔记，每句回答都标出处。待办可以交给 DeepSeek、Claude、Antigravity 去做，你专注手头的事。笔记留在本机。备忘录、论文笔记、读书笔记、实验记录、个人知识库、任务管理、效率工具。'
+  en: 'AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, Claude or Antigravity. Local memo & knowledge base.'
+  zh: 'AI笔记·待办·任务交接 · NoteHandoff：你只管记，AI 帮你整理、帮你做。冒出的想法和待办随手记下，AI 自动归类；要用时直接问笔记，每句回答都标出处；与 AI 讨论敲定的方案结论，在对话框说一句话就能简明扼要沉淀为清晰文档，支持二次修改与归档；待办还能交给 DeepSeek、Claude、Antigravity 去做。支持 DeepSeek Harness、VS Code、Cursor、Claude Code、TRAE CN（MCP/Skill）与 Antigravity。笔记留在本机 ~/NoteHandoff，一键导出 Markdown。备忘录、论文笔记、读书笔记、实验记录、个人知识库、任务管理。'
 icon: https://raw.githubusercontent.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/main/assets/icon.png
-tarball: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/releases/download/v0.2.210/dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-0.2.210.tgz
+tarball: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/releases/download/v0.2.217/dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-0.2.217.tgz
