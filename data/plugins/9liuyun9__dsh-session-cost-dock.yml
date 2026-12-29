@@ -1,6 +1,0 @@
-url: https://github.com/9liuyun9/dsh-session-cost-dock
-name: 9liuyun9/dsh-session-cost-dock
-category: usage
-description:
-  en: Displays session token usage and estimated model costs in the composer dock with a clickable bill, tiered multi-provider pricing, and a background-refreshed DeepSeek balance.
-  zh: 在输入区底栏显示本次会话的 Token 用量与估算费用，点击可查看明细，支持多模型分档计价与后台刷新的 DeepSeek 余额。
