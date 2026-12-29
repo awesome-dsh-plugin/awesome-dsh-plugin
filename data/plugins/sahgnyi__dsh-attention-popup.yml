@@ -1,0 +1,7 @@
+url: https://github.com/sahgnyi/dsh-attention-popup
+name: sahgnyi/dsh-attention-popup
+category: notify
+description:
+  en: 'Shows a monochrome interactive popup on Windows when DeepSeek Harness is waiting for an approval, plan review, or answer while the DSH window is in the background, and submits your explicit choice or text back to the existing DSH request without switching windows.'
+  zh: '当 DeepSeek Harness 因等待工具授权、计划审批或问题回答而暂停且窗口不在前台时，在 Windows 桌面弹出黑白极简交互卡片，直接展示问题与选项，并把你的明确选择或文本提交回 DSH 原请求，无需切回窗口。'
+icon: https://raw.githubusercontent.com/sahgnyi/dsh-attention-popup/main/assets/icon.png
