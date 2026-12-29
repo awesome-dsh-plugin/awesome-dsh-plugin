@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-fastapi-hardener
-name: MeliodasYa/dsh-fastapi-hardener
-category: security
-description:
-  en: 'Zero-token Python FastAPI auditor flagging wildcard credentials CORS, HTMLResponse f-string XSS, missing response_model over-fetching, blocking requests/time.sleep inside async def, and unauthenticated write routes, with a hardened FastAPI bootstrap.'
-  zh: '零 Token Python FastAPI 生产安全审计器：揪出 CORSMiddleware 通配源配 allow_credentials=True、HTMLResponse 拼接 XSS、接口直返 ORM 漏配 response_model 泄露字段、async def 里同步阻塞事件循环以及写路由缺鉴权依赖。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-fastapi-hardener/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-fastapi-hardener/releases/download/v0.1.0/dsh-fastapi-hardener-0.1.0.tgz

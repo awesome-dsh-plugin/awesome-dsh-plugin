@@ -1,6 +1,0 @@
-url: https://github.com/xinghui0liyue/dsh-capability-control
-name: xinghui0liyue/dsh-capability-control
-category: tools
-description:
-  en: "Hides rarely used tools and UI components from model requests (tools array and the genui:cards system section) while keeping them callable, and provides find_capability to look up their descriptions and schemas on demand. Runs as a dsh-request-gateway processor."
-  zh: "把低频工具和卡片组件从请求里隐藏（tools 数组与 genui:cards 段），隐藏后仍可调用；提供 find_capability 按类别、标签、关键词查询并注入说明书。作为 dsh-request-gateway 的处理器运行。"

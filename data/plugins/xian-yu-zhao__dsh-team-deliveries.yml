@@ -1,7 +1,0 @@
-url: https://github.com/xian-yu-zhao/dsh-team-deliveries
-name: xian-yu-zhao/dsh-team-deliveries
-category: tools
-description:
-  en: 'Recovers native subagent completion notices already received by the current session, even after context compaction. Read-only, with child-session filtering, source event references and bounded excerpts.'
-  zh: '从当前会话的原生日志找回已收到的子代理完成通知，即使上下文已经压缩。只读召回，可按子会话筛选并引用原始事件编号，不归档、不验证任务成功。'
-tarball: https://github.com/xian-yu-zhao/dsh-team-deliveries/releases/download/v4.0.1/xian-yu-zhao-dsh-team-deliveries-4.0.1.tgz

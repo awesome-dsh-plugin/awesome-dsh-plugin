@@ -1,7 +1,0 @@
-url: https://github.com/winlin926/dsh-carry
-name: winlin926/dsh-carry
-category: remote
-description:
-  en: "Control DeepSeek Harness on your computer from a mobile app or browser—continue sessions, approve actions, and preview files over LAN or remote access."
-  zh: "用手机 App 或浏览器远程控制电脑上的 DeepSeek Harness，随时继续会话、审批操作与预览文件，支持局域网和外网接入。"
-icon: https://raw.githubusercontent.com/winlin926/dsh-carry/main/assets/logo.png

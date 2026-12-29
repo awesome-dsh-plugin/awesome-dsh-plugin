@@ -1,7 +1,0 @@
-url: https://github.com/zcr1169/prompt-optimizer-dsh
-name: zcr1169/prompt-optimizer-dsh
-category: ui
-description:
-  en: 'Rewrites eligible user messages with one separate model call before they reach the main model; adds a per-session switch in the composer, learns from explicit rewrite corrections in the conversation, and falls back to the original message on failure or timeout.'
-  zh: '在符合条件用户消息进入主模型前，用一次独立的模型调用优化提示词；输入框内提供按会话开关，可从对话中的明确纠正里自动学习改写偏好，失败或超时回退原消息。'
-icon: https://raw.githubusercontent.com/zcr1169/prompt-optimizer-dsh/main/assets/icon-180.png

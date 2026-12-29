@@ -1,6 +1,0 @@
-url: https://github.com/SheepofSheep/dsh-doyourweb
-name: SheepofSheep/dsh-doyourweb
-category: browser
-description:
-  en: 'DoYourWeb 0.3.2 lets DSH control Chrome and Edge tabs, annotate page elements and show live click feedback. Optional session access covers existing and new web pages across connected windows or one selected window. It reuses matching URLs and checks for repeated clicks and form submissions. Requires Chrome or Edge 125+ and pairing with the bundled extension.'
-  zh: 'DoYourWeb 0.3.2 支持在 DSH 操控 Chrome 和 Edge 标签页、批注元素并查看实时点击反馈。开启会话授权后可直接访问已有和新开的普通网页，也可限定单个窗口。优先复用相同网址，检查重复点击和表单提交。需 Chrome 或 Edge 125 及以上版本，并配对随包提供的扩展。'

@@ -1,6 +1,0 @@
-url: https://github.com/laurence8023/dsh-infinite-genx-ui-hider
-name: laurence8023/dsh-infinite-genx-ui-hider
-category: ui
-description:
-  en: 'Hides UI that Infinite Gen (IG) series plugins add to DeepSeek Harness: the IG badge above the input area, the IG global panel entry in the sidebar and IG View tabs in conversations, each with its own switch on the plugin page (all three on by default).'
-  zh: '隐藏 Infinite Gen（IG）系列插件在 DeepSeek Harness 里贡献的界面：输入区上方的 IG 徽标、侧边栏的 IG 全局面板入口和会话里的 IG View 标签，三项开关直接显示在本插件页内（默认全部开启），可分别关闭以恢复对应界面。'

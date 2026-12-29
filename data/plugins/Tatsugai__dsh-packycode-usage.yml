@@ -1,6 +1,0 @@
-url: https://github.com/Tatsugai/dsh-packycode-usage
-name: Tatsugai/dsh-packycode-usage
-category: usage
-description:
-  en: Adds a PackyCode usage dashboard to the DSH sidebar with account balance, spend, request and token metrics, model charts, and a five-minute cache.
-  zh: 在 DSH 左侧栏加入 PackyCode 用量仪表盘，展示账户余额、消耗、请求与 Token 指标、模型图表，并支持五分钟缓存。

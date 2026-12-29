@@ -1,6 +1,0 @@
-url: https://github.com/ZixinYZX/dsh-yunxiao-appstack
-name: ZixinYZX/dsh-yunxiao-appstack
-category: dev
-description:
-  en: 'Yunxiao (Alibaba Cloud DevOps) workbench in the DSH sidebar: batch-triggers AppStack releases, tracks pipelines and auto-creates deploy orders, pulls build logs, and runs two scheduled workitem jobs (start; complete with worklog) with a today list and run history. Registers 10 yunxiao_* agent tools and the ctx.yunxiaoAppstack host service.'
-  zh: '云效（阿里云 DevOps）工作台：在 DSH 侧边栏批量触发 AppStack 应用发布、跟踪流水线并自动创建部署单、拉取构建日志，另提供两个定时工作项流转任务（开始处理；完成并登记工时）、今日任务列表与运行记录，并注册 10 个 yunxiao_* AI 工具和 ctx.yunxiaoAppstack 宿主服务。'

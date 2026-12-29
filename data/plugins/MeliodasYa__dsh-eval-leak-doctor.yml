@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-eval-leak-doctor
-name: MeliodasYa/dsh-eval-leak-doctor
-category: dev
-description:
-  en: 'Zero-token ML evaluation leakage and PyTorch safety auditor flagging fit_transform before train_test_split, shuffled time-series splits, missing random_state seeds, torch.load() without weights_only=True RCE, and eval loops missing torch.no_grad(), with a leak-free template.'
-  zh: '零 Token 机器学习与模型评测数据泄露审计器：揪出先全量 fit_transform 再切分测试集致指标虚高、时间序列误用随机打乱切分、漏设固定随机种子、torch.load 未开 weights_only=True 反序列化 RCE 及评测函数漏关梯度与 eval() 模式。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-eval-leak-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-eval-leak-doctor/releases/download/v0.1.0/dsh-eval-leak-doctor-0.1.0.tgz

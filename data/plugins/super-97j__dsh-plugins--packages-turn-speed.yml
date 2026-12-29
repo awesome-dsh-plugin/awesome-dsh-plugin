@@ -1,6 +1,0 @@
-url: https://github.com/super-97j/dsh-plugins/tree/main/packages/turn-speed
-name: super-97j/dsh-plugins#turn-speed
-category: usage
-description:
-  en: 'Shows whole-turn model output speed (tok/s) beside the running status line, the final turn average, and each reasoning step time to first token before its thinking row.'
-  zh: '在运行状态行旁实时显示本轮模型输出速度（tok/s）、完成后的本轮均速，并在每条思考行前显示该步首字等待时间（TTFT）。'

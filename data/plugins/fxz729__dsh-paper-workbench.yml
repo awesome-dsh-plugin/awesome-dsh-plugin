@@ -1,7 +1,0 @@
-url: https://github.com/fxz729/dsh-paper-workbench
-name: fxz729/dsh-paper-workbench
-category: tools
-description:
-  en: 'Translate PDFs in batches, compare the original and translated text side by side, annotate papers and keep conversations by paper. Connect local Zotero. Optional Windows popouts require setup. Derived from GGboya/dsh-paper-reader. Back up the shared library and use only one reader in a profile.'
-  zh: '批量翻译 PDF，分屏核对原文与译文，按篇保存批注、摘录和对话，联动本机 Zotero。Windows 独立窗口需另行配置。基于 GGboya/dsh-paper-reader 扩展，使用共用文献库时请先备份，同一配置只启用一个阅读器。'
-icon: https://raw.githubusercontent.com/fxz729/dsh-paper-workbench/main/lib/workbench.png

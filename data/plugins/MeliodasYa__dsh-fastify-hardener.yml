@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-fastify-hardener
-name: MeliodasYa/dsh-fastify-hardener
-category: security
-description:
-  en: 'Zero-token Fastify security auditor flagging blind trustProxy:true, mutation routes missing JSON schema validation, oversized bodyLimit DoS, ignoreTrailingSlash hook bypasses, and stack leaks in setErrorHandler, with a hardened Fastify bootstrap generator.'
-  zh: '零 Token Fastify 生产安全审计器：揪出盲开 trustProxy: true、写接口漏配 JSON Schema 校验、缺少或过大的 bodyLimit 导致内存 DoS、ignoreTrailingSlash 造成鉴权路径不匹配以及 setErrorHandler 泄露错误栈，并生成加固启动模板。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-fastify-hardener/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-fastify-hardener/releases/download/v0.1.0/dsh-fastify-hardener-0.1.0.tgz

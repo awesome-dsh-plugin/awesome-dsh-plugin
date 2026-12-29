@@ -1,6 +1,0 @@
-url: https://github.com/ganglier/dsh-brigade/tree/main/packages/dsh-brigade
-name: ganglier/dsh-brigade#dsh-brigade
-category: workflow
-description:
-  en: 'Coordinates DSH subagents through a shared plan: each node works in its own git worktree behind a write-domain guard, and its acceptance checks are re-run on the candidate commit before the main tree is fast-forwarded. Note: registers HTTP routes without DSH route admission.'
-  zh: 用共享计划协调多个 DSH 子代理：每个节点在独立 git worktree 中按写域守卫工作，验收命令在候选提交上重新执行，通过后才快进主线。注：注册了未接入 DSH 路由准入的 HTTP 路由。

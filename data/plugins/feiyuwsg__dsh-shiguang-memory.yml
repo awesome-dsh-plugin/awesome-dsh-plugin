@@ -1,6 +1,0 @@
-url: https://github.com/feiyuwsg/dsh-shiguang-memory
-name: feiyuwsg/dsh-shiguang-memory
-category: memory
-description:
-  en: Stores user speech in a vault, adds keyword recall and hybrid search tools, injects scene-card and old-dialogue recall into each turn, and schedules scene-card ticks through workspace Python scripts.
-  zh: 把用户原话写进记忆舱，提供关键词召回与混合检索工具，每轮注入场景卡与旧对话联想，并通过工作区的 Python 脚本定时运行场景卡。

@@ -1,7 +1,0 @@
-url: https://github.com/wioaa/dsh-tps-footer
-name: wioaa/dsh-tps-footer
-category: ui
-description:
-  en: Displays estimated live TPS and configurable completed-response average TPS in the DeepSeek Harness composer footer. Choose all output tokens or a recent token range in native Settings.
-  zh: 在 DeepSeek Harness 输入框底部显示估算的实时 TPS 与已完成回复的平均 TPS，可在原生设置中选择统计全部输出 Token 或最近一段 Token。
-tarball: https://github.com/wioaa/dsh-tps-footer/releases/download/v0.2.0/dsh-tps-footer-0.2.0.tgz

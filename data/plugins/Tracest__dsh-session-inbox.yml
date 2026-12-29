@@ -1,6 +1,0 @@
-url: https://github.com/Tracest/dsh-session-inbox
-name: Tracest/dsh-session-inbox
-category: ui
-description:
-  en: 'A compact Chinese-language session sidebar with search, native menus, reversible organization, list backups and a switch to the original layout. Version 0.6.1 restores the workbench on DSH 0.3 and was tested on Windows x64 and macOS Desktop 0.3.0-rc.2.'
-  zh: '紧凑的中文会话侧栏，支持搜索、原生菜单、可撤销整理、列表备份和原布局切换。0.6.1 修复了 DSH 0.3 的侧栏兼容问题，已在 Windows x64 和 macOS 桌面版 0.3.0-rc.2 上验证。'

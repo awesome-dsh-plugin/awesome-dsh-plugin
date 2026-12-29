@@ -1,8 +1,0 @@
-url: https://github.com/EverMind-AI/EverOS/tree/main/plugins/dsh
-name: EverMind-AI/EverOS#dsh
-category: memory
-tarball: https://github.com/EverMind-AI/EverOS/releases/download/dsh-plugin-v0.2.0/everos-ai-dsh-plugin-0.2.0.tgz
-icon: https://raw.githubusercontent.com/EverMind-AI/EverOS/main/plugins/codex-directory/assets/everos-icon-512-square.png
-description:
-  en: Automatic cross-session memory for DeepSeek Harness backed by local Markdown storage and hybrid search in EverOS.
-  zh: 为 DeepSeek Harness 提供基于本地 Markdown 存储与混合检索的自动跨会话长期记忆插件。

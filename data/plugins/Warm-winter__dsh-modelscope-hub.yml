@@ -1,6 +1,0 @@
-url: https://github.com/Warm-winter/dsh-modelscope-hub
-name: Warm-winter/dsh-modelscope-hub
-category: market
-description:
-  en: Adds one ModelScope tab to the DSH Plugins page for MCP servers, skills and agents, including cloud MCP sync over Streamable HTTP and SSE and Agent conversion to DSH modes.
-  zh: 在 DSH 插件页提供一个魔搭社区页签，用于导入 MCP、Skills 与 Agents，支持通过 Streamable HTTP 和 SSE 同步云 MCP，并将 Agent 转换为 DSH 模式。

@@ -1,7 +1,0 @@
-url: https://github.com/WonderInventions/roam-plugins/tree/main/dsh
-name: WonderInventions/roam-plugins#dsh
-category: tools
-description:
-  en: "Connects DeepSeek Harness to the Roam virtual office through Roam's hosted MCP server, with browser sign-in (OAuth) from the Plugins page, so agents can use its chat, meetings, transcripts, recordings, calendar, events and people. By default a Roam admin approves a new connection before its tools return data."
-  zh: "通过 Roam 官方托管的 MCP 服务器，将 DeepSeek Harness 连接到 Roam 虚拟办公室；在插件页面打开浏览器登录（OAuth）后，智能体可以使用其中的聊天、会议、会议转写、录制内容、日历、活动和人员信息。默认情况下，Roam 管理员批准新连接后，工具才会返回数据。"
-icon: https://raw.githubusercontent.com/WonderInventions/roam-plugins/main/assets/logo.png

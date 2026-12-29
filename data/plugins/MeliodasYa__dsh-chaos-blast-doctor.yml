@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-chaos-blast-doctor
-name: MeliodasYa/dsh-chaos-blast-doctor
-category: security
-description:
-  en: 'Zero-token Chaos Engineering blast-radius auditor flagging experiments missing duration timeouts, empty/kube-system selectors, mode:''all'' 100%-replica kills, missing steady-state abort probes, and unguarded prod manifests, with a bounded ChaosMesh template.'
-  zh: '零 Token 混沌工程（ChaosMesh / Litmus）爆炸半径安全审计器：揪出缺少 duration 超时致永久故障、空选择器波及 kube-system、mode: all 一次性干掉全部副本、缺少稳态自动中止探针及生产无保护运行。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-chaos-blast-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-chaos-blast-doctor/releases/download/v0.1.0/dsh-chaos-blast-doctor-0.1.0.tgz

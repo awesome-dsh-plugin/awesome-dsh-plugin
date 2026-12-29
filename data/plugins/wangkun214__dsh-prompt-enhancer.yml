@@ -1,7 +1,0 @@
-url: https://github.com/wangkun214/dsh-prompt-enhancer
-name: wangkun214/dsh-prompt-enhancer
-category: ui
-description:
-  en: 'Adds an Enhance button beside the composer model selector: one click rewrites the current draft with the session model into a clearer prompt, writes it back into the composer, and offers one-click undo.'
-  zh: '在输入框的模型选择器旁加一个「增强」按钮：用当前会话的模型把草稿改写成更清晰的提示词并写回输入框，可一键撤销。'
-icon: https://raw.githubusercontent.com/wangkun214/dsh-prompt-enhancer/main/assets/icon.png

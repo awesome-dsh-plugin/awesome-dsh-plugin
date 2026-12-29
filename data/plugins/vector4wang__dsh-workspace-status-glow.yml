@@ -1,6 +1,0 @@
-url: https://github.com/vector4wang/dsh-workspace-status-glow
-name: vector4wang/dsh-workspace-status-glow
-category: ui
-description:
-  en: 'Neon activity lights for the DSH sidebar: active workspace directories glow cyan in turn, and session rows glow blue, amber, emerald, or rose by state.'
-  zh: '给 DSH 侧边栏加霓虹活动指示灯：活跃目录按顺序轮流亮起赛博青，会话行按状态发出蓝、琥珀、翠绿或玫红的光。'

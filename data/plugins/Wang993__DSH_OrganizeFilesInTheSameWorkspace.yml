@@ -1,6 +1,0 @@
-url: https://github.com/Wang993/DSH_OrganizeFilesInTheSameWorkspace
-name: Wang993/DSH_OrganizeFilesInTheSameWorkspace
-category: session
-description:
-  en: 'Tag-based session organizer for the DSH Web sidebar: a diamond button opens a panel that groups sessions by custom tags, archives or restores them in one click, and lists archived sessions. Archive state reuses the built-in workspaceRegistry so the native sidebar stays in sync; no third-party dependencies. Note: registers HTTP routes without DSH route admission.'
-  zh: 会话标签分类与归档面板：侧边栏菱形按钮唤出整理面板，按自定义标签分组会话、一键归档或恢复、集中浏览已归档会话；归档状态复用内置 workspaceRegistry，原生侧边栏同步更新，无第三方依赖。注：注册了未接入 DSH 路由准入的 HTTP 路由。

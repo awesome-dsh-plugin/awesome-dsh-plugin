@@ -1,6 +1,0 @@
-url: https://github.com/super-97j/dsh-plugins/tree/main/packages/channel-manager
-name: super-97j/dsh-plugins#channel-manager
-category: tools
-description:
-  en: 'Channel manager for DSH: a sidebar page with a quick channel list and detail cards, showing quotas, balances and today''s usage, plus speed probes, default-model switching, custom channel editing and drag-to-reorder.'
-  zh: '渠道管家：左侧渠道列表 + 右侧全部渠道卡片，查看余额、额度与今日用量，测速、切换默认模型、增删改渠道，并支持自定义排序。'

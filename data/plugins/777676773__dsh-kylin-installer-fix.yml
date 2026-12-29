@@ -1,8 +1,0 @@
-url: https://github.com/777676773/dsh-kylin-installer-fix
-name: 777676773/dsh-kylin-installer-fix
-category: tools
-description:
-  en: 'Checks and fixes the Kylin Desktop V10 (arm64) graphical installer hanging at "Installing" by upgrading kylin-installer and its libkysdk dependencies to the bundled 2.0.2.2 set, with administrator authorization.'
-  zh: '检查并修复银河麒麟桌面 V10（arm64）图形安装器卡在「安装中」的问题：经管理员授权，用内置的 2.0.2.2 修复包升级 kylin-installer 及其 libkysdk 依赖。'
-icon: https://raw.githubusercontent.com/777676773/dsh-kylin-installer-fix/main/assets/icon-512.png
-tarball: https://github.com/777676773/dsh-kylin-installer-fix/releases/download/v1.0.0/dsh-kylin-installer-fix-1.0.0.tgz

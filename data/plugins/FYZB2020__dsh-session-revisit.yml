@@ -1,8 +1,0 @@
-url: https://github.com/FYZB2020/dsh-session-revisit
-name: FYZB2020/dsh-session-revisit
-category: session
-description:
-  en: Adds Recent, Back, and Forward controls to the DSH conversation header, with a searchable recent-sessions panel ordered by real user activity and a one-click jump to the earliest session.
-  zh: 在 DSH 会话标题栏加入「最近 / 返回 / 前进」控件，提供按真实用户活动排序、可按标题或工作区搜索的最近会话面板，并可一键打开最早的会话。
-icon: https://raw.githubusercontent.com/FYZB2020/dsh-session-revisit/main/assets/icon-180.png
-tarball: https://github.com/FYZB2020/dsh-session-revisit/releases/download/v0.1.0/dsh-session-revisit-0.1.0.tgz

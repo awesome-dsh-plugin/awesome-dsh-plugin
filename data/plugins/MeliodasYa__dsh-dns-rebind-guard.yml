@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-dns-rebind-guard
-name: MeliodasYa/dsh-dns-rebind-guard
-category: security
-description:
-  en: 'Zero-token DNS rebinding auditor flagging wildcard allowedHosts:''all'', 0.0.0.0 local binds, missing HTTP Host header allowlists, double-DNS TOCTOU fetches, and wildcard localhost CORS, with a loopback Host/Origin validator.'
-  zh: '零 Token DNS 重绑定与本地守护进程劫持审计器：揪出放开 allowedHosts: ''all''、本地服务监听 0.0.0.0、未校验 HTTP Host 头白名单、二次解析 DNS TOCTOU 漏洞与本地端口开启 CORS 通配符，并生成环回主机守卫。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dns-rebind-guard/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-dns-rebind-guard/releases/download/v0.1.0/dsh-dns-rebind-guard-0.1.0.tgz

@@ -1,6 +1,0 @@
-url: https://github.com/Daoguang-Polimi/dsh-ski-pet
-name: Daoguang-Polimi/dsh-ski-pet
-category: ui
-description:
-  en: 'Standalone Q-version alpine skiing desktop pet (雪宝小双板) for DeepSeek Harness with 19 zero-ghosting VP9-Alpha animations, uphill lifts, aerial tricks, and ski-chatter bubbles. Note: registers HTTP routes without DSH route admission.'
-  zh: 独立运行的 DeepSeek Harness Q 版双板滑雪桌宠「雪宝小双板」，零前置依赖，内置 19 支零重影 VP9-Alpha 透明动画（含魔毯/吊椅/T型拖牵上山、急停喷雪、空中特技）与滑雪碎碎念气泡。注：注册了未接入 DSH 路由准入的 HTTP 路由。

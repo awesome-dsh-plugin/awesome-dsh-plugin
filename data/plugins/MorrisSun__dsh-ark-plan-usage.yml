@@ -1,6 +1,0 @@
-url: https://github.com/MorrisSun/dsh-ark-plan-usage
-name: MorrisSun/dsh-ark-plan-usage
-category: usage
-description:
-  en: Shows Volcengine Ark plan remaining quota, account balance, and reset pacing below the composer when using Ark models.
-  zh: 火山方舟助手：在火山方舟模型下于输入框下方显示套餐剩余额度、账户余额与重置节奏。

@@ -1,6 +1,0 @@
-url: https://github.com/Ethereal-ljq/dsh-qqbot-buddy
-name: Ethereal-ljq/dsh-qqbot-buddy
-category: identity
-description:
-  en: 'QQ bot channel for DeepSeek Harness (currently supports the QQ Official Bot platform only) with a built-in admin console on 127.0.0.1:6198 and native DSH Go mobile panels: several bots in one process with separate workspaces and credentials; default-deny allowlist access (empty by default, hot-reloaded per group/DM); layered profile configs bound per group scope; per-profile allow and deny lists for host tools and skills; SQLite FTS5 long-term memory and text/URL knowledge base; scheduled per-group daily reports; native imagegen; and TTS/ASR voice. An alternative to @tencent-connect/dsh-qqbot, so do not enable both on the same AppID.'
-  zh: '让 DeepSeek Harness 接入 QQ 机器人（目前仅支持 QQ 官方 Bot 平台），自带 Web 管理控制台（127.0.0.1:6198）与 DSH Go 移动端原生界面：单进程多机器人隔离、独立工作目录与凭据；私聊与群聊默认空白名单拒绝陌生人访问（控制台支持一键热放行）；多层配置档按群作用域绑定；宿主工具与技能按配置档放行/屏蔽；SQLite FTS5 长期记忆与文本/URL 知识库；群日报、原生生图与双向语音（TTS/ASR）。与 @tencent-connect/dsh-qqbot 为同类插件，请勿对同一 AppID 同时启用。'

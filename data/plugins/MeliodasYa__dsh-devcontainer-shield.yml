@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-devcontainer-shield
-name: MeliodasYa/dsh-devcontainer-shield
-category: security
-description:
-  en: 'Zero-token DevContainer and Codespaces security auditor flagging --privileged/docker.sock mounts, remoteUser:''root'', curl|sh postCreateCommand scripts, read-write host SSH and AWS credential mounts, and public port forwarding, with a hardened devcontainer.json.'
-  zh: '零 Token VS Code DevContainer / Codespaces 开发容器安全审计器：揪出 devcontainer.json 开启 --privileged 或挂载宿主机 docker.sock、使用 root 运行、postCreateCommand 执行 curl|sh、读写挂载 ~/.ssh/~/.aws 及公开端口转发。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-devcontainer-shield/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-devcontainer-shield/releases/download/v0.1.0/dsh-devcontainer-shield-0.1.0.tgz

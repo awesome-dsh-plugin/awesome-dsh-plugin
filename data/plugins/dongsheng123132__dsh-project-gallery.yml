@@ -1,6 +1,0 @@
-url: https://github.com/dongsheng123132/dsh-project-gallery
-name: dongsheng123132/dsh-project-gallery
-category: ui
-description:
-  en: Per-project sidebar gallery of images from session attachments, generated or delivered outputs, and project folders, with the conversation and prompt behind each image shown beside it in the lightbox.
-  zh: "按项目汇总会话附件、生成或交付产物以及项目目录里的图片，侧栏相册的灯箱会在图片旁展示它出自哪次对话、当时让 AI 做了什么。"

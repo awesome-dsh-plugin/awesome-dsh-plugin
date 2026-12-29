@@ -1,6 +1,0 @@
-url: https://github.com/hs-yuan/zaikan-deepseek-harness
-name: hs-yuan/zaikan-deepseek-harness
-category: vision
-description:
-  en: Generates and edits images in chat with upfront credit quotes, approval modes, an interactive versioned canvas, and asset return to the composer.
-  zh: 在对话中生图改图，支持先询价确认、会话授权模式、可保留历史版本的交互画布，以及将选定版本加入当前会话继续编辑。

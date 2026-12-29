@@ -1,7 +1,0 @@
-url: https://github.com/kenaut/dsh-easybf
-name: kenaut/dsh-easybf
-category: theme
-description:
-  en: iOS 26-style liquid glass theme for DSH with a local image wallpaper picker and adjustable wallpaper blur, wallpaper opacity, and glass panel opacity.
-  zh: 为 DeepSeek Harness 提供 iOS 26 液态玻璃风格主题，支持选择本地图片作为壁纸，并可调节壁纸模糊度、壁纸不透明度和玻璃面板不透明度。
-icon: https://raw.githubusercontent.com/kenaut/dsh-easybf/main/assets/icon-256.png

@@ -1,6 +1,0 @@
-url: https://github.com/Miint-Sunny/dsh-desks/tree/main/packages/dsh-review-desk
-name: Miint-Sunny/dsh-desks#dsh-review-desk
-category: git
-description:
-  en: Reviews code changes in the right sidebar. Stage, roll back, commit and push, and send line comments to the model. Also shows full plans in the conversation, adds /commit, /push, /pr and /fix-ci, saves workspace HTML as versioned local pages and sets the sidebar browser's viewport size.
-  zh: 在右侧栏评审代码改动，可暂存、回退、提交和推送，并按行评论发给模型。另外在对话中显示计划全文，提供 /commit、/push、/pr、/fix-ci 命令，把工作区中的 HTML 保存为带版本的本机页面，并可设置侧栏浏览器的视口尺寸。

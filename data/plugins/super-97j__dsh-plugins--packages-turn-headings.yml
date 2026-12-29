@@ -1,6 +1,0 @@
-url: https://github.com/super-97j/dsh-plugins/tree/main/packages/turn-headings
-name: super-97j/dsh-plugins#turn-headings
-category: ui
-description:
-  en: 'Shows the current reply''s Markdown headings as a compact floating table of contents, with click-to-jump links and active-section highlighting while scrolling.'
-  zh: '把当前这一轮回复的 Markdown 标题做成浮动目录：点击跳转，滚动时高亮当前标题。'

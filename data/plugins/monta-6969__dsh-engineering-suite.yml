@@ -1,7 +1,0 @@
-url: https://github.com/monta-6969/dsh-engineering-suite
-name: monta-6969/dsh-engineering-suite
-category: tools
-description:
-  en: 'An engineering automation suite for DSH 0.3.0 / 0.4.0: a FreeCAD concept-draft board with functional probes and assembly/travel checks, two SOLIDWORKS 2026 background presets (sw-native for part modeling and sw-assembly for assemblies) with a 170k T3 Code compaction strategy over the shared spec.json workflow engine, plus the engineering dispatch module (main/lead/worker roles, capability tags and on-demand tools, enabled per profile); the EPLAN module remains in source but is disabled by default.'
-  zh: '面向 DSH 0.3.0 / 0.4.0 的工程自动化套件：FreeCAD 概念草稿板（功能探针与装拆/行程验证）、两个 SOLIDWORKS 2026 后台预设（sw-native 零件建模、sw-assembly 装配体自动化，挂 170k T3 Code 压缩策略）与共享 spec.json 工作流引擎，并附工程派发模块（主控/组长/执行者、能力标签与按需工具，按个人 profile 启用）；EPLAN 模块保留源码但默认停用。'
-tarball: https://github.com/monta-6969/dsh-engineering-suite/releases/latest/download/dsh-engineering-suite.tgz

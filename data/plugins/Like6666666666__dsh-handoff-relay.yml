@@ -1,6 +1,0 @@
-url: https://github.com/Like6666666666/dsh-handoff-relay
-name: Like6666666666/dsh-handoff-relay
-category: workflow
-description:
-  en: 'Captures project progress, decisions and next steps into a portable relay package so DSH, Claude Code, Cursor, Codex and ChatGPT can continue the work.'
-  zh: '把项目进度、关键决策与下一步整理成可移植接力包，让 DeepSeek Harness、Claude Code、Cursor、Codex、ChatGPT 等 AI 接着干活。'

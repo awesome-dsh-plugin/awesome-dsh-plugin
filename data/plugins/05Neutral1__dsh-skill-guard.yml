@@ -1,6 +1,0 @@
-url: https://github.com/05Neutral1/dsh-skill-guard
-name: 05Neutral1/dsh-skill-guard
-category: security
-description:
-  en: 'Read-only static security inspection for skills loaded by DeepSeek Harness, with a panel and an agent tool.'
-  zh: '对 DSH 加载的技能进行只读静态安全巡检，识别 LeaderboardCoup 投毒特征、可疑安装指令和隐藏加载器，并在技能防护面板和工具中展示结果。'

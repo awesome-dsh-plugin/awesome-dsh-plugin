@@ -1,6 +1,0 @@
-url: https://github.com/222Cube/dsh-brain-route
-name: 222Cube/dsh-brain-route
-category: memory
-description:
-  en: 'Context preprocessing for DSH: local region routing and ranked memory snippets before each user message.'
-  zh: 'DSH 上下文预处理：本地脑区路由与旧记忆片段排序，在用户消息前插入简短快照。'

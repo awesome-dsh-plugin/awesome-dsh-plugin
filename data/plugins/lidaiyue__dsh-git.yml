@@ -1,6 +1,0 @@
-url: https://github.com/lidaiyue/dsh-git
-name: lidaiyue/dsh-git
-category: git
-description:
-  en: 'Git panel for the DSH Web right column: workspace repository discovery, branches, tags, commit history, diffs, staging, commit with optional AI message generation, pull, push, merge, cherry-pick, and rollback.'
-  zh: 右栏的 Git 面板：工作区仓库发现、分支、标签、提交历史、Diff、暂存、提交（支持可选 AI 生成提交信息）、拉取、推送、合并、Cherry-pick 与回滚。

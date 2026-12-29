@@ -1,6 +1,0 @@
-url: https://github.com/renruhaocd/dsh-variable
-name: renruhaocd/dsh-variable
-category: tools
-description:
-  en: Adds a Variables page to Settings for persistent variables that are injected into the system prompt before every model request; saved changes apply without a restart, while Minimal and Chat presets do not receive them.
-  zh: 在设置中新增「变量配置」页面，可新增、编辑、删除并持久化变量；已启用的变量会在每次模型请求前写入系统提示，保存后无需重启即可生效，极简模式和对话模式不注入变量。

@@ -1,6 +1,0 @@
-url: https://github.com/feiyuwsg/dsh-shiguang-qq
-name: feiyuwsg/dsh-shiguang-qq
-category: notify
-description:
-  en: Adds QQ group chat tools and a QQ group session guard that keeps the session to a read-only workspace allow-list, blocking writes, edits, execution and other tools.
-  zh: 让 DSH 智能体接入 QQ 群聊，注册 qq_group_* 群工具，并把群会话限制为只读访问工作区：禁止写入、编辑、执行和其他工具。

@@ -1,8 +1,0 @@
-url: https://github.com/ltmroberthk915/dsh-computer-use
-name: ltmroberthk915/dsh-computer-use
-category: tools
-tarball: https://github.com/ltmroberthk915/dsh-computer-use/releases/download/v5.0.1/dsh-codex-style-computer-use-5.0.1.tgz
-icon: https://raw.githubusercontent.com/ltmroberthk915/dsh-computer-use/main/docs/images/icon-180.png
-description:
-  en: 'DSH community preview. Read Chrome or VS Code with @. Fill WinForms in the background. Requires DSH 0.3.0-rc.4 with route auth, Windows x64 and Node.js 22+.'
-  zh: '独立社区维护的 DSH 电脑操作增强版。紧跟官方更新，先行提供逐窗只读与后台填单。用 @ 核对 Chrome 或 VS Code 文档，在后台填写小型 WinForms 表单。逐次审批，可接手、查回执。仅支持强制路由认证的 DSH Desktop 0.3.0-rc.4、Windows x64、Node.js 22+。'

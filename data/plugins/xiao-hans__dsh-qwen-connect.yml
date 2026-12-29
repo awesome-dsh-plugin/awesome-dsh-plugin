@@ -1,6 +1,0 @@
-url: https://github.com/xiao-hans/dsh-qwen-connect
-name: xiao-hans/dsh-qwen-connect
-category: model
-description:
-  en: 'Reuses the QwenWorkCN desktop app login or plugin sign-in (browser PKCE, enterprise domain, PAT) as a QwenWork model provider, with dual CN and international sites, multi-identity switching, four-protocol native streaming, dynamic model catalog and live usage display. Windows only.'
-  zh: '复用千问办公桌面 App 登录态或插件内登录（浏览器 PKCE、企业域名、PAT）的千问模型提供方，支持国内与国际双站点、多身份切换、四协议原生流式输出、动态模型目录与实时积分用量显示；仅支持 Windows。'

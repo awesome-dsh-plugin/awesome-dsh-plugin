@@ -1,9 +1,0 @@
-# 提交到 awesome-dsh-plugin 的 data/plugins/ 目录，文件名必须是 BlueOcean3214__dsh-handoff-session.yml
-# 生成命令：node market/prep-catalog-entry.mjs --owner BlueOcean3214 --repo dsh-handoff-session
-url: https://github.com/BlueOcean3214/dsh-handoff-session
-name: BlueOcean3214/dsh-handoff-session
-category: session
-description:
-  en: 'Pressure-aware session handoff for DeepSeek Harness: /handoff for one-click switching, token-adaptive thresholds with cold-cache boosting, choose or inherit the next model and preset, subagents migrated with unfinished tasks, and a searchable transcript sidecar. The panel edits the handoff prompt and shows a context-usage ring.'
-  zh: '为 DeepSeek Harness 提供会话交接：长会话降智前自动写交接文档，并在同一工作目录开新会话继续；支持 /handoff 一键切换、token 自适应阈值与冷缓存降档；新会话可选或继承模型与模式（专家）；子智能体随交接迁移，转录可按需检索；面板可改交接提示词并显示上下文用量环。'
-icon: https://raw.githubusercontent.com/BlueOcean3214/dsh-handoff-session/main/assets/icon-180.png

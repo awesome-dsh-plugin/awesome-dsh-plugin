@@ -1,6 +1,0 @@
-url: https://github.com/Miint-Sunny/dsh-desks/tree/main/packages/dsh-session-desk
-name: Miint-Sunny/dsh-desks#dsh-session-desk
-category: session
-description:
-  en: Session tools for the desktop app. Shows the task list and next-step options at the end of a turn, adds color labels, a Sessions page and find in conversation, saves a checkpoint before every turn, regenerates or edits a message in a forked session, and adds a command palette and system notifications.
-  zh: 桌面端的会话工具。一轮结束时显示任务清单和下一步选项，提供颜色标签、「会话」页和会话内查找，每轮开始前保存检查点，在分叉会话中重新生成或编辑消息，另有命令面板和系统通知。

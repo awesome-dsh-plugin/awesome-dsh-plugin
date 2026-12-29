@@ -1,8 +1,0 @@
-url: https://github.com/MeliodasYa/dsh-amqp-doctor
-name: MeliodasYa/dsh-amqp-doctor
-category: dev
-description:
-  en: 'Zero-token AMQP and RabbitMQ reliability auditor for JS/TS and Python flagging noAck:true data loss, unbounded prefetch OOM, non-durable queues, per-publish channel leaks, and infinite nack(requeue:true) poison loops, with a hardened consumer helper.'
-  zh: '零 Token AMQP / RabbitMQ 可靠性审计器（JS/TS、Python）：揪出开启 noAck 宕机丢消息、未设 prefetch 导致消费者 OOM、队列或消息非持久化、每次发消息新建通道泄露以及无条件 nack(requeue=true) 死信死循环，并生成稳健消费封装。'
-icon: https://raw.githubusercontent.com/MeliodasYa/dsh-amqp-doctor/main/assets/icon-180.png
-tarball: https://github.com/MeliodasYa/dsh-amqp-doctor/releases/download/v0.1.0/dsh-amqp-doctor-0.1.0.tgz

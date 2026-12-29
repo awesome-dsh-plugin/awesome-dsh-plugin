@@ -1,6 +1,0 @@
-url: https://github.com/Stijnus/dsh-prompt-rewrite
-name: Stijnus/dsh-prompt-rewrite
-category: ui
-description:
-  en: "Rewrite the composer draft into a structured prompt in one click, streamed from the session's own model with preview and undo."
-  zh: '一键把输入框草稿改写为结构化提示词，用当前会话模型流式生成，支持预览与撤销。'

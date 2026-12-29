@@ -1,6 +1,0 @@
-url: https://github.com/TheThirdCup/cup-relay
-name: TheThirdCup/cup-relay
-category: workflow
-description:
-  en: Shares encrypted personal-work handoffs between DeepSeek Harness desktops through a user-selected private GitHub repository.
-  zh: 通过用户指定的 GitHub 私有仓库，在 DeepSeek Harness 桌面端之间加密交接个人工作。
