@@ -1,0 +1,7 @@
+url: https://github.com/fanyingnie2163663/dsh-whale-doodle
+name: fanyingnie2163663/dsh-whale-doodle
+category: fun
+icon: https://raw.githubusercontent.com/fanyingnie2163663/dsh-whale-doodle/main/assets/whale-happy.png
+description:
+  en: "Read-only doodle gallery for DSH computer-use and browser trajectories: turns CUA and ego_* trails into crayon, chalk, charcoal, or watercolor drawings with animated playback, 4 original whale sprites plus local/community skin switching, optional on-demand 5-persona local LLM critique, and 1080x1350 PNG battle card export. Registers 0 Agent tools, requests zero disk-write permissions, and never reads desktop screenshots or typed plaintext."
+  zh: "肥鱼涂鸦本：把大肥鱼（AI）操控电脑（CUA）和浏览器（ego_*）的操作轨迹变成蜡笔/粉笔/牛皮纸/水彩涂鸦画展、现场作画回放、4 表情原创立绘与本地/社区换装、按需手动触发的 5 人设本地模型锐评及 1080×1350 战报卡；0 Agent 工具、零写盘权限、不读桌面截图与打字明文。"
