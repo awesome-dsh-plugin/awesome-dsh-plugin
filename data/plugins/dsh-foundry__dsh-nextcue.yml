@@ -2,6 +2,7 @@ url: https://github.com/dsh-foundry/dsh-nextcue
 name: dsh-foundry/dsh-nextcue
 category: ui
 description:
-  en: Drafts the next message using the current session model. Press Tab to insert and edit the draft or Esc to dismiss it.
-  zh: 用当前会话的模型起草下一条消息。按 Tab 插入后可编辑，按 Esc 忽略。
+  en: Suggests up to three follow-up messages based on your conversation and task progress. Review sources, set custom rules and press Tab to insert a draft.
+  zh: 根据对话和任务进度，最多推荐三条下一句草稿。可查看建议依据、自定义规则，按 Tab 填入草稿。
+icon: https://raw.githubusercontent.com/dsh-foundry/dsh-nextcue/5fbfd700e9b5c8452080c150bb05a9ea22f988da/assets/icon-216.png
 tarball: https://github.com/dsh-foundry/dsh-nextcue/releases/download/v0.1.1/dsh-nextcue-0.1.1.tgz
