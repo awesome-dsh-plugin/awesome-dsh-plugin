@@ -1,0 +1,7 @@
+url: https://github.com/shuaibi448/dsh-archived-purge
+name: shuaibi448/dsh-archived-purge
+category: session
+description:
+  en: Adds a Delete permanently action to archived sessions that removes their local log, projection cache, workspace records, and search-index rows.
+  zh: 给已归档会话的菜单加上「彻底删除」，清掉该会话的本地日志、投影缓存、工作区记录和搜索索引记录。
+tarball: https://github.com/shuaibi448/dsh-archived-purge/releases/latest/download/dsh-archived-purge.tgz
