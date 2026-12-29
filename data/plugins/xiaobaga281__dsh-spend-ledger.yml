@@ -3,5 +3,5 @@ name: xiaobaga281/dsh-spend-ledger
 category: usage
 tarball: https://github.com/xiaobaga281/dsh-spend-ledger/releases/download/v1.6.1/dsh-spend-ledger-1.6.1.tgz
 description:
-  en: 'Token spend ledger for DSH: the sidebar shows account balance, peak/off-peak state, a 24-hour strip and prices; settings add usage heatmaps, cache efficiency, trends and session detail. The latest version is available on GitHub: in DSH Desktop, open the Plugins page, click Add plugin, enter `https://github.com/xiaobaga281/dsh-spend-ledger`, and click Install.'
-  zh: 'Token 用量账本：侧栏显示账户余额、官方峰谷状态、24 小时条和价目表；设置页有热力图、缓存效率、趋势和会话明细。 最新版可在 GitHub 获取：桌面端打开「插件」页 →「添加插件」，填入仓库地址 `https://github.com/xiaobaga281/dsh-spend-ledger`，点「安装」即可。'
+  en: 'Token spend ledger for DSH: the sidebar shows account balance, peak/off-peak state, a 24-hour strip and prices; settings add usage heatmaps, cache efficiency, trends and session detail. The author''s npm account currently has an issue, so the latest version is available on GitHub: in DSH Desktop, open the Plugins page, click Add plugin, enter `https://github.com/xiaobaga281/dsh-spend-ledger`, and click Install.'
+  zh: 'Token 用量账本：侧栏显示账户余额、官方峰谷状态、24 小时条和价目表；设置页有热力图、缓存效率、趋势和会话明细。 因作者 npm 账户目前有问题，最新版可在 GitHub 获取：桌面端打开「插件」页 →「添加插件」，填入仓库地址 `https://github.com/xiaobaga281/dsh-spend-ledger`，点「安装」即可。'
