@@ -1,0 +1,6 @@
+url: https://github.com/Raynon/dsh-plan-guard
+name: Raynon/dsh-plan-guard
+category: workflow
+description:
+  en: 'DeepSeek Harness host plugin that blocks confirmation cards for standard sessions in a configured workspace unless the same assistant message or question detail carries visible plan text.'
+  zh: 'DeepSeek Harness 宿主插件：在配置的目标工作区的 standard 会话中，若同一条助手消息和问题详情都没有可见方案正文，就在弹卡前拦截确认请求。'
