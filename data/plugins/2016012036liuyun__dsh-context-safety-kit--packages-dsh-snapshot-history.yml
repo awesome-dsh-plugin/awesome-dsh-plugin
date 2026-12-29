@@ -1,0 +1,6 @@
+url: https://github.com/2016012036liuyun/dsh-context-safety-kit/tree/main/packages/dsh-snapshot-history
+name: 2016012036liuyun/dsh-context-safety-kit#dsh-snapshot-history
+category: dev
+description:
+  en: Adds a Snapshot history page to DSH for browsing full-data backups, inspecting the conversations inside them, creating named snapshots, and restoring one with confirmation.
+  zh: 在 DSH 中加入“快照历史”页面，可浏览整份数据备份、查看其中保存的对话、创建带备注的快照并确认回滚。
