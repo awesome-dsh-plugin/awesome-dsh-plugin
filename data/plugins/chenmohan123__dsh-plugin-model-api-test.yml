@@ -1,0 +1,6 @@
+url: https://github.com/chenmohan123/dsh-plugin-model-api-test
+name: chenmohan123/dsh-plugin-model-api-test
+category: model
+description:
+  en: 'Model API testing workbench: send the same prompt to 2-4 models or a custom OpenAI Chat Completions, OpenAI Responses, Anthropic Messages or DashScope endpoint and compare answers, latency and token usage; batch runs report success rate, average duration and P95, with raw request, stream event and import/export of saved connections and prompt templates.'
+  zh: '模型 API 测试工作台：用同一条提示词测试 2–4 个模型，或任意 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages、百炼 DashScope 接口，对比回答、耗时与 Token 用量；批量测试给出成功率、平均耗时和 P95，可查看原始请求与流式事件，并导入导出已保存的连接和提示词模板。'
