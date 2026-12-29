@@ -1,0 +1,7 @@
+url: https://github.com/setLylToxlx/dsh-idea-check
+name: setLylToxlx/dsh-idea-check
+category: dev
+description:
+  en: Compares DSH plugin ideas against two public catalogs and optional GitHub README excerpts to suggest reuse, contribution, a small test or deferral.
+  zh: 别重复造轮子。开发前查两个 DSH 目录，按需核对 GitHub 说明，评估复用、贡献、试做或暂缓。
+icon: https://raw.githubusercontent.com/setLylToxlx/dsh-idea-check/main/assets/icon-180.png

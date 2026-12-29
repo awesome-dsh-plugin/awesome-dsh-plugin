@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-reasoning-share
+name: xytlx/LXDSHPlugins#lx-reasoning-share
+category: usage
+description:
+  en: Chart reported reasoning tokens as a share of output by step, separating zero, missing and inconsistent counts.
+  zh: 显示每步已报告的思考与其他输出用量，区分明确为零、未报告和数据矛盾，不查看思考正文。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-reasoning-share-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-reasoning-share/assets/market.png

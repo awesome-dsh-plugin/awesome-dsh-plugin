@@ -1,0 +1,7 @@
+url: https://github.com/JSH-BITSAE/dsh-skill-manager
+name: JSH-BITSAE/dsh-skill-manager
+category: skill
+icon: https://raw.githubusercontent.com/JSH-BITSAE/dsh-skill-manager/main/assets/icon-180.png
+description:
+  en: 'A skill management panel in the DSH Web sidebar that browses local skills grouped by editable categories, archives and restores them, previews and edits skill files, and shows per-skill usage statistics from session logs.'
+  zh: 'DSH Web 侧栏里的技能管理面板：按可编辑的类别浏览本机技能，支持归档与恢复、全文预览与编辑，并按技能统计会话日志中的加载使用次数。'

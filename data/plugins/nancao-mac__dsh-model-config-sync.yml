@@ -1,0 +1,8 @@
+url: https://github.com/nancao-mac/dsh-model-config-sync
+name: nancao-mac/dsh-model-config-sync
+category: model
+icon: https://raw.githubusercontent.com/nancao-mac/dsh-model-config-sync/main/assets/icon-180.png
+tarball: https://github.com/nancao-mac/dsh-model-config-sync/releases/download/v1.0.0/dsh-model-config-sync-1.0.0.tgz
+description:
+  en: Syncs model providers, API keys, pi-ai sign-in records, and the default model between DeepSeek Harness computers using a config code with optional encryption.
+  zh: 通过配置码在 DeepSeek Harness 电脑之间同步模型供应商、API Key、pi-ai 登录记录和默认模型，支持可选口令加密。

@@ -1,0 +1,6 @@
+url: https://github.com/xqe-bkflda/dshgo-proot-clean
+name: xqe-bkflda/dshgo-proot-clean
+category: tools
+description:
+  en: Adds a DSH Go panel and agent tools that scan and clean proot environment caches such as .cache, .npm, Gradle caches and /tmp, and delete selected workspace junk directories.
+  zh: 给 DSH Go 加原生面板和 AI 工具，扫描并清理 proot 环境缓存（.cache、.npm、Gradle、/tmp 等），并删除工作区里选中的垃圾目录。

@@ -1,0 +1,6 @@
+url: https://github.com/gengwg/dsh-outage-handoff
+name: gengwg/dsh-outage-handoff
+category: session
+description:
+  en: 'Continues a session in Claude Code, Cursor, Codex or a command of your own when the model provider is down, rate limited or out of budget, from the session menu, a notice, or by itself after a 15-second countdown (off by default). The other tool runs under your own login in a sidebar terminal, and DSH gets its log with your next message.'
+  zh: '模型提供方故障、限流或额度用完时，在 Claude Code、Cursor、Codex 或你自定的命令中继续当前会话：可从会话菜单或提示中手动开始，也可在 15 秒倒计时后自动开始（默认关闭）。其他工具以你自己的登录身份在侧栏终端中运行，它的工作记录会随你的下一条消息交给 DSH。'

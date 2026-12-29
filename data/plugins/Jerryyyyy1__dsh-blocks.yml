@@ -1,0 +1,6 @@
+url: https://github.com/Jerryyyyy1/dsh-blocks
+name: Jerryyyyy1/dsh-blocks
+category: ui
+description:
+  en: Renders dsh-block fences in chat replies as theme-aware visual blocks such as callouts, metrics, charts, comparisons, timelines, steps, progress, facts, matrices, and tables.
+  zh: 把对话回复中的 dsh-block 围栏渲染成跟随主题的十种图文块，包括提示、指标、图表、对照、时间线、步骤、进度、事实、四象限与表格。

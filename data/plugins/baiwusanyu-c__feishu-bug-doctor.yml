@@ -1,0 +1,11 @@
+# Source of truth for the awesome-dsh-plugin / dsh-market listing.
+# `pnpm run dsh:market:submit` copies this file to
+# data/plugins/baiwusanyu-c__feishu-bug-doctor.yml in awesome-dsh-plugin/awesome-dsh-plugin.
+# Only these keys are allowed there: url, name, category, description, icon, tarball.
+url: https://github.com/baiwusanyu-c/feishu-bug-doctor
+name: baiwusanyu-c/feishu-bug-doctor
+category: workflow
+icon: https://raw.githubusercontent.com/baiwusanyu-c/feishu-bug-doctor/main/assets/icon-180.png
+description:
+  en: 'Overnight triage and next-morning acceptance for Feishu Project defects: pulls pending bugs, runs isolated DSH fix sessions in worktrees, self-checks and opens MR/PRs.'
+  zh: '飞书项目缺陷的夜间自动诊治与次日验收：拉取待处理缺陷，在隔离 worktree 中驱动 DSH 修复会话，自检并创建 MR/PR。'
