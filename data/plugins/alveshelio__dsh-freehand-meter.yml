@@ -1,0 +1,5 @@
+url: https://github.com/alveshelio/dsh-freehand-meter
+name: alveshelio/dsh-freehand-meter
+category: agi
+description:
+  en: Adds a minimal Freehand agent preset with one persistent bash shell, skills, and a FreeHand-style status line after each model call showing turn, context size, total tokens, and elapsed time.
