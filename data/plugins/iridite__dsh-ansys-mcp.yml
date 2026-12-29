@@ -3,5 +3,5 @@ name: iridite/dsh-ansys-mcp
 category: tools
 icon: https://raw.githubusercontent.com/iridite/dsh-ansys-mcp/main/assets/icon-180.png
 description:
-  en: 'Ansys PyMAPDL and PyMechanical MCP bridge with auto-detection, layered FEA engineering skills, and Windows solver diagnostics.'
-  zh: '接入官方 Ansys PyMAPDL 与 PyMechanical MCP 服务，支持本机环境自动探测、分层有限元校验技能与 Windows 求解器诊断。'
+  en: 'Connects DeepSeek Harness to official Ansys PyMAPDL (16 tools) and PyMechanical (28 tools) MCP servers with auto-detection, FEA verification skills, and Windows solver diagnostics.'
+  zh: '在 DeepSeek Harness 中接入官方 Ansys PyMAPDL（16 工具）与 PyMechanical（28 工具）MCP 服务，自动探测本机环境并内置有限元校验技能与 Windows 求解器体检脚本。'
