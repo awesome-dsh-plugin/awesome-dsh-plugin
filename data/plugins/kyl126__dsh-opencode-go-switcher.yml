@@ -2,5 +2,5 @@ url: https://github.com/kyl126/dsh-opencode-go-switcher
 name: kyl126/dsh-opencode-go-switcher
 category: usage
 description:
-  en: 'Switches the active OpenCode Go API key in the DSH composer dock, adds or deletes up to six keys with display labels, and shows live 5-hour, weekly, and monthly remaining quotas for all configured keys together.'
-  zh: 'DSH 对话页底部的 OpenCode Go 密钥管理器：切换当前生效的 API Key，一次添加或删除最多六个 Key、重命名显示标签，并同时查看所有 Key 的五小时滚动、每周和每月剩余额度。'
+  en: 'Switches the active OpenCode Go API key from the DSH composer dock, adds or deletes up to six keys with display labels, and shows live 5-hour, weekly, and monthly remaining quotas for all configured keys together. The panel opens as a compact active-key summary and expands into a list that shows at most two keys at a time, snapping smoothly between two-row pages; supports DSH 0.2.1-rc.3 and 0.3.0-rc.5+.'
+  zh: 'DSH 对话页底部的 OpenCode Go 密钥管理器：切换当前生效的 API Key，一次添加或删除最多六个带显示名的 Key，同时查看所有已配置 Key 的五小时滚动、每周和每月剩余额度。面板默认收起显示当前 Key 摘要，展开后列表一次最多显示两行，滚动结束平滑吸附到最近的两个 Key；兼容 DSH 0.2.1-rc.3 与 0.3.0-rc.5+。'
