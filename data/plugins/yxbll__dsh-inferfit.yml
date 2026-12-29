@@ -1,0 +1,7 @@
+url: https://github.com/yxbll/dsh-inferfit
+name: yxbll/dsh-inferfit
+category: model
+description:
+  en: Compare throughput and latency in saved InferFit reports and estimate electricity costs from measured energy in a local Web tab.
+  zh: 在本地 Web 标签页对比 InferFit 报告中的吞吐与延迟，并按输入的电量试算电费。
+tarball: https://github.com/yxbll/dsh-inferfit/releases/download/v0.1.0/dsh-inferfit-0.1.0.tgz
