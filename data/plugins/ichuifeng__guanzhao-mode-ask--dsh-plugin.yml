@@ -1,0 +1,6 @@
+url: https://github.com/ichuifeng/guanzhao-mode-ask/tree/main/dsh-plugin
+name: ichuifeng/guanzhao-mode-ask#dsh-plugin
+category: skill
+description:
+  en: One plugin, two entry points. /guanzhao surfaces a text's implicit value stance, unstated assumptions, and who benefits (three questions); /shenzhao runs the Wu V9.0 framework (short ≤300 chars, full seven layers on explicit request). It asks, never judges.
+  zh: 一个插件、两个入口。/guanzhao 观照三问（隐含价值立场、未言明前提、受益方）；/shenzhao 用悟V9.0 框架深照（短版≤300字，显式「完整/逐层/展开全部」才输出七层）。只追问，不评判。
