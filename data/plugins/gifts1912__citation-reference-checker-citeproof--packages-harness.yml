@@ -1,8 +1,8 @@
 url: https://github.com/gifts1912/citation-reference-checker-citeproof/tree/main/packages/harness
-name: gifts1912/citation-reference-checker-citeproof#参考文献核查-虚假引用检查-引用核验
+name: gifts1912/citation-reference-checker-citeproof#harness
 category: docs
 description:
-  en: 'Citation & Reference Checker · CiteProof: Citation and reference checker: verify bibliography entries in Crossref, DataCite (arXiv), OpenAlex and Semantic Scholar by DOI, title and year, flagging hallucinated citations, retractions or errors locally.'
-  zh: '参考文献核查与虚假引用检查 · CiteProof：参考文献核查与虚假引用检查：核查文献真实性与AI编造文献，逐条到Crossref、arXiv、OpenAlex做DOI查询比对标题作者年份，标出未检出、有误或已撤稿引用；文稿本机解析。'
+  en: 'Citation & Reference Checker · CiteProof: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally.'
+  zh: '参考文献核查与虚假引用检查 · CiteProof：逐条到 Crossref、DataCite（arXiv）、OpenAlex、Semantic Scholar 检索参考文献，比对 DOI、标题、作者、年份，标出未检索到、信息有误和已撤稿的引用；文稿在本机解析。'
 icon: https://raw.githubusercontent.com/gifts1912/citation-reference-checker-citeproof/main/packages/claude-plugin/.claude-plugin/icon.png
 tarball: https://github.com/gifts1912/citation-reference-checker-citeproof/releases/download/v0.1.21/dsh-citation-reference-checker-citeproof-0.1.21.tgz
