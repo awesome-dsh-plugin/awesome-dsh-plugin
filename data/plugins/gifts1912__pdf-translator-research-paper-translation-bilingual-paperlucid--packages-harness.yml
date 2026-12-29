@@ -2,7 +2,7 @@ url: https://github.com/gifts1912/pdf-translator-research-paper-translation-bili
 name: gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid#harness
 category: docs
 description:
-  en: 'Research paper and PDF translator: turn a whole English paper into Chinese with layout, formulas, figures and tables kept in place, read both side by side, have the method section explained paragraph by paragraph, and save a bilingual PDF. Uses the model you already have in DSH.'
-  zh: '英文论文翻译与PDF文献翻译：读英文论文、看英文文献时，把整篇PDF翻译成中文，保留排版、公式和图表，左右对照阅读，方法部分逐段讲解，可存双语对照PDF。论文翻译用你在 DSH 里正在用的模型。'
+  en: 'Research Paper & PDF Translator · PaperLucid: Research paper and PDF translator: translate English papers and SCI literature PDFs into bilingual or Chinese PDFs with layout, formulas, figures, tables and terms kept consistent. Layout parsed locally.'
+  zh: '英文论文翻译与PDF文献翻译 · PaperLucid：英文论文翻译与PDF文献翻译：做英文文献翻译、读外文文献与SCI论文时，把整篇PDF译成双语对照PDF辅助论文阅读与论文精读，保留排版公式图表且术语统一；本机解析版面。'
 icon: https://raw.githubusercontent.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid/main/assets/icon.png
 tarball: https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid/releases/download/v0.1.8/dsh-pdf-translator-research-paper-translation-bilingual-paperlucid-0.1.8.tgz
