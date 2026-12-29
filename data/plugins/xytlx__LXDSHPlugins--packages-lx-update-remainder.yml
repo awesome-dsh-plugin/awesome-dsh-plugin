@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-update-remainder
+name: xytlx/LXDSHPlugins#lx-update-remainder
+category: market
+description:
+  en: Resume a failed batch review with loaded versions, install outcomes and rollback sources.
+  zh: 核实批量升级后的实际加载版本，整理未生效项与回退来源。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-update-remainder-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-update-remainder/assets/market.png
