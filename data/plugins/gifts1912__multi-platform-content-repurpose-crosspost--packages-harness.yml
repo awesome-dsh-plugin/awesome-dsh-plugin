@@ -5,4 +5,4 @@ description:
   en: 'CrossPost turns a draft into versions for Xiaohongshu, WeChat, Zhihu, Toutiao and Douyin. It checks quotes, names, numbers and title length locally and leaves publishing to the user.'
   zh: 'CrossPost 将一篇稿件改写成小红书、公众号、知乎、头条和抖音口播稿，在本机核对引语、名称、数字和标题长度，由用户自行发布。'
 icon: https://raw.githubusercontent.com/gifts1912/multi-platform-content-repurpose-crosspost/main/assets/icon.png
-tarball: https://github.com/gifts1912/multi-platform-content-repurpose-crosspost/releases/download/v0.1.1/dsh-multi-platform-content-repurpose-crosspost-0.1.1.tgz
+tarball: https://github.com/gifts1912/multi-platform-content-repurpose-crosspost/releases/download/v0.1.2/dsh-multi-platform-content-repurpose-crosspost-0.1.2.tgz
