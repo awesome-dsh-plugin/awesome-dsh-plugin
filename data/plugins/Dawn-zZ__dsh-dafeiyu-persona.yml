@@ -1,0 +1,8 @@
+url: https://github.com/Dawn-zZ/dsh-dafeiyu-persona
+name: Dawn-zZ/dsh-dafeiyu-persona
+category: identity
+description:
+  en: 'Injects a configurable persona into DSH system prompts, with one built-in persona named 大肥鱼, batch import of custom personas, per-persona suffix paragraphs, and global / workspace / session scope exceptions where only explicitly added workspaces or sessions override the global default. Includes an injection preview, a two-pass trial sandbox that compares replies with and without the persona without writing session history, versioned persona edits, and JSON backup with checksum validation.'
+  zh: '向 DSH 系统提示词注入可配置人设，内置「大肥鱼」，支持批量导入自定义人设、每条人设独立后缀段落，以及全局默认加工作区 / 会话例外（仅显式添加的目录或会话覆盖全局）。提供注入预览、不写会话历史的「注入 / 不注入」两轮试聊对比、带版本备注的人设编辑与带校验和的 JSON 备份。'
+icon: https://raw.githubusercontent.com/Dawn-zZ/dsh-dafeiyu-persona/main/icon.png
+tarball: https://github.com/Dawn-zZ/dsh-dafeiyu-persona/releases/download/v0.14.0/dsh-dafeiyu-persona-0.14.0.tgz
