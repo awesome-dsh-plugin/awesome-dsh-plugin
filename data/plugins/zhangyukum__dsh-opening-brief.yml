@@ -5,4 +5,4 @@ description:
   en: 'Per-conversation opening brief for DSH: a shared global baseline plus an isolated card for each conversation (mainline, tasks, requirements, reading receipts); one-click editor above the composer; saves take effect on the next model step.'
   zh: 'AI对话开篇必读·分对话专属：每个对话只看到「全局底座 + 本对话专属卡」（主线/挂机任务/专属要求/必读回执），互不串话；输入框上方一键编辑本对话卡/全局底座/增补要求/绑定解绑，保存下一轮即生效。'
 icon: https://raw.githubusercontent.com/zhangyukum/dsh-opening-brief/main/assets/icon-180.png
-tarball: https://github.com/zhangyukum/dsh-opening-brief/releases/download/v1.1.0/dsh-opening-brief-1.1.0.tgz
+tarball: https://github.com/zhangyukum/dsh-opening-brief/releases/download/v1.1.1/dsh-opening-brief-1.1.1.tgz
