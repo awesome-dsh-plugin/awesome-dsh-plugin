@@ -1,0 +1,7 @@
+url: https://github.com/xubai3214/dsh-mailkit
+name: xubai3214/dsh-mailkit
+category: tools
+description:
+  en: "Lightweight multi-account IMAP/SMTP email tools for the Agent: list, read, and send only after approval."
+  zh: "轻量多账号 IMAP/SMTP 邮件工具：让 Agent 查信、读信，并在用户批准后发信。"
+tarball: https://github.com/xubai3214/dsh-mailkit/releases/download/v0.1.0/dsh-mailkit-0.1.0.tgz
