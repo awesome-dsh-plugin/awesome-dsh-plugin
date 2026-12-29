@@ -1,0 +1,8 @@
+url: https://github.com/zhuqichen506-lab/dsh-multi-key/tree/main/plugins/dsh-multi-key
+name: zhuqichen506-lab/dsh-multi-key#dsh-multi-key
+category: model
+icon: https://raw.githubusercontent.com/zhuqichen506-lab/dsh-multi-key/main/plugins/dsh-multi-key/assets/icon-256.png
+tarball: https://github.com/zhuqichen506-lab/dsh-multi-key/releases/latest/download/dsh-multi-key.tgz
+description:
+  en: 'Manage multiple API keys per provider with priority or round-robin rotation, automatic failover on key or quota errors, per-key concurrency caps and parallel scheduling, per-model health isolation, connection probing, duration or daily-time cooldowns, secure credential storage, and an optional fallback model.'
+  zh: '为同一供应商配置多把 API 密钥，支持优先级与逐次轮换、密钥或额度故障自动切换、单钥并发上限与多钥并发调度、按模型隔离失效状态、连接测试、按时长或每日时刻冷却、安全凭据存储和可选兜底模型。'
