@@ -2,6 +2,6 @@ url: https://github.com/EvenLRs/dsh-chat-sidebar
 name: EvenLRs/dsh-chat-sidebar
 category: ui
 description:
-  en: Adds a separate sidebar section for chat-mode sessions and searches titles and content across modes and workspaces.
-  zh: 在侧边栏上方单独展示聊天模式会话，并支持跨模式、跨工作区的标题与内容搜索。
-tarball: https://github.com/EvenLRs/dsh-chat-sidebar/releases/download/v0.2.5/dsh-chat-sidebar-0.2.5.tgz
+  en: Adds a collapsible sidebar section for chat-mode sessions and searches titles and content across modes and workspaces.
+  zh: 在侧边栏上方以可折叠分区展示聊天模式会话，并支持跨模式、跨工作区的标题与内容搜索。
+tarball: https://github.com/EvenLRs/dsh-chat-sidebar/releases/download/v0.2.6/dsh-chat-sidebar-0.2.6.tgz
