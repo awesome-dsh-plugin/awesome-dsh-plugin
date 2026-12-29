@@ -1,0 +1,6 @@
+url: https://github.com/wengyirong/dsh-session-rewind
+name: wengyirong/dsh-session-rewind
+category: session
+description:
+  en: Edit a user message and resend it by branching the session at its previous reply and sending the edited text again.
+  zh: 编辑用户消息并重发：从该输入的上一个回复处拉分支，重发修改后的文本并切换到新分支。
