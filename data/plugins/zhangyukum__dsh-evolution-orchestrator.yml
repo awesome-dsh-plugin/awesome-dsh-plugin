@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-evolution-orchestrator
+name: zhangyukum/dsh-evolution-orchestrator
+category: workflow
+description:
+  en: 'Self-evolution orchestrator bridge for DSH: scans configurable system health reports (foundation / selfcheck / daily-board / alerts / decision) for red items, auto-creates or updates red-dot [self-evolution] tasks in the taskbar ledger with dedupe, and auto-closes them once re-verification shows the red items are gone. Pure local: reads reports only, writes taskbar only, never changes thresholds, never places orders.'
+  zh: '自进化总控桥：扫描可配置的体系体检/自检/验收/自治告警/自主决策报告红项，自动在任务栏生成/更新 [自进化] 标红任务（去重），红项消除后自动打钩销项；纯本地，只读报告 + 写任务栏，不改阈值、不自动下单。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-evolution-orchestrator/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-evolution-orchestrator/releases/download/v1.0.0/dsh-evolution-orchestrator-1.0.0.tgz
