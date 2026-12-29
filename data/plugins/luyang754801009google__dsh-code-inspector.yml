@@ -1,0 +1,6 @@
+url: https://github.com/luyang754801009google/dsh-code-inspector
+name: luyang754801009google/dsh-code-inspector
+category: git
+description:
+  en: 'Code inspection and Git sidebar panel: scan source files with the configured model, grade findings by risk, apply one-click fixes, schedule inspections with saved records, and use commit history, diffs, branches, pull, rebase and push.'
+  zh: '侧栏代码巡检与 Git 面板：用默认模型巡检源码并按风险分级，支持一键优化、定时巡检和巡检记录，并提供提交历史、逐文件 diff、分支切换、拉取、变基和推送。'
