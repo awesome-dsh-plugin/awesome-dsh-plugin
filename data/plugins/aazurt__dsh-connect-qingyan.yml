@@ -1,0 +1,7 @@
+url: https://github.com/aazurt/dsh-connect-qingyan
+name: aazurt/dsh-connect-qingyan
+category: model
+icon: https://raw.githubusercontent.com/aazurt/dsh-connect-qingyan/main/icons/dsh-connect-qingyan-180.png
+description:
+  en: Reverses the locally installed Zhipu Qingyan (ChatGLM) desktop app and its sign-in into an OpenAI-compatible provider for DeepSeek Harness, with cookie-vault sync and background token refresh, a dynamic GLM model catalog, deep-thinking streaming, tool-call bridging, multi-account management, and daily check-in.
+  zh: 把本机安装的智谱清言（ChatGLM）桌面端与账号登录态反代为 OpenAI 兼容接口接入 DeepSeek Harness，支持 Cookies 登录态同步与后台续期、动态 GLM 模型目录、深度思考流式透传、工具调用桥接、多账号管理与每日签到。
