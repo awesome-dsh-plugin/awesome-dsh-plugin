@@ -4,5 +4,5 @@ category: workflow
 description:
   en: Review replies, failures and interruptions after reminders in this session without repeating any scheduled work.
   zh: 追踪本会话收到提醒后的回复、失败与中断，生成待人工核查的补办清单，避免重复执行。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-reminder-outcome-trace-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-reminder-outcome-trace-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-reminder-outcome-trace/assets/market.png

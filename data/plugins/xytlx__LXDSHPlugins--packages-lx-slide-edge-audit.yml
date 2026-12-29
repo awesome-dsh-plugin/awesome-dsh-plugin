@@ -4,5 +4,5 @@ category: docs
 description:
   en: Flag objects partly or fully outside the slide using saved PPTX bounds and separate geometry that cannot be measured reliably.
   zh: 按页面尺寸与对象坐标定位越界及完全离开画布的对象，对无法可靠推断的变换单独计数。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-slide-edge-audit-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-slide-edge-audit-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-slide-edge-audit/assets/market.png
