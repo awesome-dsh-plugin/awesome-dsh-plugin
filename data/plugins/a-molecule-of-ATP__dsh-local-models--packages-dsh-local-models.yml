@@ -1,0 +1,7 @@
+url: https://github.com/a-molecule-of-ATP/dsh-local-models/tree/main/packages/dsh-local-models
+name: a-molecule-of-ATP/dsh-local-models#dsh-local-models
+category: model
+description:
+  en: 'Hosts local GGUF models inside DSH: manages llama.cpp engines and model libraries, runs llama-server, and connects them through an OpenAI-compatible adapter, with per-model slim profiles and seven tuning tools.'
+  zh: '在 DSH 中托管本地 GGUF 模型：管理 llama.cpp 引擎与模型库、启停 llama-server，并通过 OpenAI 兼容适配器接入对话；附带按模型裁剪的精简层与七个调优工具。'
+tarball: https://github.com/a-molecule-of-ATP/dsh-local-models/releases/download/v0.1.0/dsh-local-models-0.1.0.tgz
