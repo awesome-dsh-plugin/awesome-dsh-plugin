@@ -1,5 +1,5 @@
-url: "https://github.com/XiaoleC05/dsh-harness-engines"
-name: "XiaoleC05/dsh-harness-engines"
+url: "https://github.com/XiaoleC05/dsh-harness-engines/tree/main/harness-bundle"
+name: "XiaoleC05/dsh-harness-engines#harness-bundle"
 category: "model"
 description:
   en: "Per-session engine binding and model lock for DeepSeek Harness: run native DeepSeek, Claude Code, Codex, Pi, or ACP agent CLIs (Kimi Code, Antigravity, Grok Build, OpenCode, Oh My Pi, MiniMax Code, ZCode) with a global engine console and model/effort controls."
