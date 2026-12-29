@@ -4,5 +4,5 @@ category: tools
 description:
   en: Compare two JSON record sets for nested field, type, null and presence changes without exposing the original values.
   zh: 对照两份 JSON 记录的嵌套字段类型、可选性和空值，列出变化位置，不显示原始值。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-json-field-shifts-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-json-field-shifts-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-json-field-shifts/assets/market.png

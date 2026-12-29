@@ -4,5 +4,5 @@ category: skill
 description:
   en: Use a reproduction skill and trial table to identify inconsistent outcomes under identical conditions and one-factor comparisons.
   zh: 提供故障复现技能，按环境条件比较多次测试，定位相同条件下结果不一的记录与仅改变单项的对照组。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-repro-case-kit-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-repro-case-kit-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-repro-case-kit/assets/market.png

@@ -4,5 +4,5 @@ category: docs
 description:
   en: Build a nested Markdown table of contents, check same-page links and flag duplicate headings and broken anchors.
   zh: 从 Markdown 井号标题生成分级目录，按近似 GitHub 的锚点规则查找重名标题和失效的页内链接。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-heading-link-map-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-heading-link-map-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-heading-link-map/assets/market.png
