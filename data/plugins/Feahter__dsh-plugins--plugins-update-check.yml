@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/update-check
+name: Feahter/dsh-plugins#update-check
+category: dev
+description:
+  en: 'Version update check for DSH Desktop: shows the installed version and the latest version from the update feed, hands it to the in-app updater with one click, and can also build from GitHub source locally while streaming download, dependency-install and build progress before a standalone script verifies and swaps the app after exit.'
+  zh: 'DSH Desktop 版本更新检查：显示已安装版本与更新源的最新版本，一键交给应用内更新器；也可从 GitHub 下载源码在本机编译打包，实时显示下载、依赖安装与编译进度，退出应用后由独立脚本校验替换。'

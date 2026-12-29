@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-copy-frontier
+name: xytlx/LXDSHPlugins#lx-copy-frontier
+category: tools
+description:
+  en: Compare UTF-8 text with a saved paste, distinguish line ending changes and locate the first mismatch by byte, line and column.
+  zh: 比较源文本与保存的粘贴副本，识别完整、仅换行变化、前缀截断与中间改动，给出续接位置。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-copy-frontier-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-copy-frontier/assets/market.png

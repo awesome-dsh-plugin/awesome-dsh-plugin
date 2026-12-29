@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-table-intake
+name: xytlx/LXDSHPlugins#lx-table-intake
+category: docs
+description:
+  en: Find malformed CSV and TSV records, header issues and formula-like cells before importing.
+  zh: 检查 CSV 和 TSV 的表头、引号、异常行与空值，标出疑似公式的单元格。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-table-intake-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-table-intake/assets/market.png

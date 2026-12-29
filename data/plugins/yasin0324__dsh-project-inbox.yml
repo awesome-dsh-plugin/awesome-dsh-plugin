@@ -1,0 +1,6 @@
+url: https://github.com/yasin0324/dsh-project-inbox
+name: yasin0324/dsh-project-inbox
+category: ui
+description:
+  en: "Regroups the DeepSeek Harness sidebar session list into collapsible per-workspace project folders, with pinned sessions above, Snoozed and Settled shelves below, workspace filtering, title and message search, undo, and browser-local settle/snooze state."
+  zh: "把 DeepSeek Harness 侧栏的会话列表改成按工作区归组的项目收件箱：置顶会话在上，活跃会话收进可折叠的项目文件夹，「稍后提醒」与「已收尾」货架在下；支持工作区筛选、标题与消息搜索、撤销，以及浏览器本地的收尾/贪睡状态。"

@@ -1,0 +1,7 @@
+url: https://github.com/liubang-68/dsh-resume-workbench
+name: liubang-68/dsh-resume-workbench
+category: workflow
+description:
+  en: Windows-only resume workbench inside DSH for confirmed career facts and job-specific one-page PDF resumes.
+  zh: 在 DSH 内维护已确认的职业事实，并按岗位生成可追溯的单页 PDF 简历；目前仅支持 Windows 桌面。
+tarball: https://github.com/liubang-68/dsh-resume-workbench/releases/download/v0.6.3/local-dsh-resume-workbench-0.6.3.tgz

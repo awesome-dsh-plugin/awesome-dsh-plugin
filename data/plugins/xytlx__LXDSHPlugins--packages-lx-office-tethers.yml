@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-office-tethers
+name: xytlx/LXDSHPlugins#lx-office-tethers
+category: docs
+description:
+  en: Separate missing Office parts, linked media and ordinary hyperlinks without opening any external target.
+  zh: 检查 DOCX、PPTX、XLSX 内部关系，区分缺失部件、外链媒体及普通超链接。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-office-tethers-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-office-tethers/assets/market.png

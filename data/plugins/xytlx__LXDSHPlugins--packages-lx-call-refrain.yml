@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-call-refrain
+name: xytlx/LXDSHPlugins#lx-call-refrain
+category: tools
+description:
+  en: Find repeated tool-name sequences within a single turn and count failed or missing results.
+  zh: 在同一回合识别连续重复的工具名称序列，列出周期、重复轮数和失败数。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-call-refrain-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-call-refrain/assets/market.png

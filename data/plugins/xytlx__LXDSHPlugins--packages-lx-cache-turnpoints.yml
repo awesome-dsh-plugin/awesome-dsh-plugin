@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-cache-turnpoints
+name: xytlx/LXDSHPlugins#lx-cache-turnpoints
+category: usage
+description:
+  en: Find the largest drop in cache-read share between successive recorded replies on the same model route.
+  zh: 对同一路由相邻且有用量记录的回复计算缓存读取比例，定位降幅最大的一步。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-cache-turnpoints-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-cache-turnpoints/assets/market.png

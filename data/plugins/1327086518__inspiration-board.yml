@@ -1,0 +1,8 @@
+url: https://github.com/1327086518/inspiration-board
+name: 1327086518/inspiration-board
+category: ui
+description:
+  en: 'Adds an inspiration mode beside the main composer: while the AI is working, Enter records a new idea into a structured task card and timeline without stopping the current output, and the AI receives the update at its next step or after turn stopping.'
+  zh: '在主对话输入框旁加入灵感模式：AI 持续输出或调用工具时，Enter 只把新想法写入结构化任务卡与灵感时间线，不打断当前生成；AI 在下一步或轮末自动接续并按最新任务调整。'
+icon: https://raw.githubusercontent.com/1327086518/inspiration-board/main/chatgpt-extension/icons/icon128.png
+tarball: https://github.com/1327086518/inspiration-board/releases/download/v1.0.0/dsh-inspiration-board-1.0.0.tgz

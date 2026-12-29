@@ -1,0 +1,6 @@
+url: https://github.com/Yukipedio/dsh-font-picker
+name: Yukipedio/dsh-font-picker
+category: ui
+description:
+  en: 'Font Center for DeepSeek Harness with cards for text, interface and code fonts, including Claude Style''s three font lists when detected; adjust text and code sizes and save reusable typography presets. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的字体中心：以卡片管理正文、界面与代码字体（检测到 Claude Style 时直接管理其三套字体），调节正文与代码字号，并保存可复用的排版方案。注：注册了未接入 DSH 路由准入的 HTTP 路由。

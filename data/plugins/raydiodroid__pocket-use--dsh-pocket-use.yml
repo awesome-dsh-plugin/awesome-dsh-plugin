@@ -1,0 +1,7 @@
+url: https://github.com/raydiodroid/pocket-use/tree/main/dsh-pocket-use
+name: raydiodroid/pocket-use#dsh-pocket-use
+category: vision
+tarball: https://github.com/raydiodroid/pocket-use/releases/download/v0.1.0/dsh-pocket-use-0.1.0.tgz
+description:
+  en: 'Connects DJI Pocket gimbal cameras (tested on Osmo Pocket 3) to DeepSeek Harness over Wi-Fi STA/AP, USB Webcam, or USB RNDIS, with zero runtime npm dependencies and single-file macOS Swift / Windows C++17 native bridges. Exposes 15 DSH tools (16 via MCP with pocket_console) for live frames, frame diffs, mic audio, 3-axis gimbal control, A-F presets, ActiveTrack 6.0, zoom/exposure/WB/ISO controls, read-only SD photo fetch, and privacy pause, plus a right-sidebar and local web cockpit.'
+  zh: '让 DeepSeek Harness 连接并操控大疆 Pocket 系列云台相机（已在 Osmo Pocket 3 实测），支持 Wi-Fi 局域网/热点、USB 摄像头与 USB RNDIS，零第三方 npm 运行时依赖，内置 macOS Swift 与 Windows C++17 单文件原生硬件桥。在 DSH 提供 15 项工具（MCP 含 pocket_console 共 16 项），支持实时取景与画面比对、机身麦收音、三轴云台控制、A-F 机位巡航、ActiveTrack 6.0 跟随、变焦/曝光/色温/ISO 控参、只读 SD 卡取图与隐私暂停，并附带右侧栏及本机网页控制台。'

@@ -1,0 +1,7 @@
+url: https://github.com/Monet-87/dsh-quality-loop
+name: Monet-87/dsh-quality-loop
+category: tools
+icon: https://raw.githubusercontent.com/Monet-87/dsh-quality-loop/main/icon.png
+description:
+  en: Silbao AI Quality Assistant tests SQL and JavaScript against examples, recomputes spreadsheet metrics and isolates failing steps for revision.
+  zh: Silbao AI Quality Assistant 用样例验证 SQL 和 JavaScript，复算表格指标，定位需要修订的步骤。

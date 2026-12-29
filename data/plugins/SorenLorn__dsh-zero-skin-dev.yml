@@ -1,0 +1,6 @@
+url: https://github.com/SorenLorn/dsh-zero-skin-dev
+name: SorenLorn/dsh-zero-skin-dev
+category: theme
+description:
+  en: 'Rei Ayanami EVA-armor HUD skin for DeepSeek Harness that recolors the UI with CSS variables and pseudo-elements, with background art and staggered entrance animations. Note: registers HTTP routes without DSH route admission.'
+  zh: 绫波丽主题 EVA 装甲 HUD 风格的 DSH 皮肤，通过 CSS 变量与伪元素整体换色，附带背景插画与分层顺序入场动画。注：注册了未接入 DSH 路由准入的 HTTP 路由。

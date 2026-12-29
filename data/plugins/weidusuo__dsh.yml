@@ -1,0 +1,7 @@
+url: https://github.com/weidusuo/dsh
+name: weidusuo/dsh
+category: ui
+description:
+  en: 'Adds a mind map page to the DSH sidebar that turns text, PDF, Word, Markdown, and web links into expandable knowledge trees, using local rules or the current DSH model.'
+  zh: '在 DSH 侧栏新增「墨图」页面，把文字、PDF、Word、Markdown 和网页链接整理成可逐层展开的知识树，支持本地规则与 DSH 当前模型。'
+icon: https://raw.githubusercontent.com/weidusuo/dsh/main/assets/icon-180.png

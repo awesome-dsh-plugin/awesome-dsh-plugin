@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-compact-yield
+name: xytlx/LXDSHPlugins#lx-compact-yield
+category: memory
+description:
+  en: Review completed, failed and unfinished context compactions and locate repeated coverage of recorded events.
+  zh: 配对上下文压缩的起止事件、摘要和错误，核对重复覆盖、耗时与估算量。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-compact-yield-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-compact-yield/assets/market.png

@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/task-ledger
+name: Feahter/dsh-plugins#task-ledger
+category: session
+description:
+  en: 'Task-centric ledger for the DeepSeek Harness: an external, canonical task ledger with resume leases, evidence-gated closeout, agent tools, and a management panel, so work can be handed off or resumed across sessions.'
+  zh: '面向 DeepSeek Harness 的任务账本：外部持久化的规范任务账本，带续跑租约、证据门禁的收尾、agent 工具与管理面板，任务可跨会话交接与继续。'

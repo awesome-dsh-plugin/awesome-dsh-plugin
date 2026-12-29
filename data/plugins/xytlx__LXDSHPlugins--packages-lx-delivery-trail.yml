@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-delivery-trail
+name: xytlx/LXDSHPlugins#lx-delivery-trail
+category: session
+description:
+  en: Group recorded file deliveries and flag repeated and same-name paths.
+  zh: 按会话中的文件呈交事件统计重复交付次数，并标出同名但路径不同的文件。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-delivery-trail-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-delivery-trail/assets/market.png

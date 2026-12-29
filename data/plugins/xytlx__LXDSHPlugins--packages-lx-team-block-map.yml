@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-team-block-map
+name: xytlx/LXDSHPlugins#lx-team-block-map
+category: workflow
+description:
+  en: Check team task prerequisites for open chains, missing tasks and cycles.
+  zh: 从最新团队任务快照提取依赖，列出可启动项、阻塞链、缺失引用与循环。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-team-block-map-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-team-block-map/assets/market.png

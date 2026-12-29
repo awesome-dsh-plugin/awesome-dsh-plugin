@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-usage-sources
+name: xytlx/LXDSHPlugins#lx-usage-sources
+category: usage
+description:
+  en: Reconcile known input and output counts across replies, summaries and other recorded requests.
+  zh: 按回复、压缩摘要及其他已记录请求列出输入和输出用量，并标记计数缺失的项目。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-usage-sources-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-usage-sources/assets/market.png

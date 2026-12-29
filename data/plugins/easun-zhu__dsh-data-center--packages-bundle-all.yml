@@ -1,0 +1,6 @@
+url: https://github.com/easun-zhu/dsh-data-center/tree/main/packages/bundle-all
+name: easun-zhu/dsh-data-center#bundle-all
+category: tools
+description:
+  en: 'Database workbench for DeepSeek Harness: MySQL / OceanBase, PostgreSQL, SQLite and Oracle driver packs plus local JDBC JARs, with a SQL editor, result grid, object browser, transactions, table editing, export tasks and an AI DBA preset with approval-gated db_* tools.'
+  zh: 'DeepSeek Harness 的数据库工作台：MySQL / OceanBase、PostgreSQL、SQLite、Oracle 驱动包与本地 JDBC jar，带 SQL 编辑器、结果网格、对象浏览、事务、表数据编辑、导出任务，以及带审批门的 AI DBA 工具（db_*）。'

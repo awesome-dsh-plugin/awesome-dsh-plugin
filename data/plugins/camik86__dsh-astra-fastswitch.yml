@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-fastswitch
+name: camik86/dsh-astra-fastswitch
+category: ui
+description:
+  en: Lowers the first-page history floor requested when opening a DSH session (minMessages from 50 to 20) to reduce the first load when switching sessions; on by default and reversible from plugin settings.
+  zh: 打开 DSH 会话时把首屏历史消息请求的下限（minMessages）从 50 降到 20，减少切换会话时的首屏加载量；默认开启，可在插件设置中随时关闭还原。

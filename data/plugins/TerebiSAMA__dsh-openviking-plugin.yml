@@ -1,0 +1,6 @@
+url: https://github.com/TerebiSAMA/dsh-openviking-plugin
+name: TerebiSAMA/dsh-openviking-plugin
+category: memory
+description:
+  en: 'Unified OpenViking DSH plugin combining a settings status page and the /ov command: connection and component health, auto-capture and memory stats, background task monitoring and failed-task repair, plus session upload and archive commands. Note: registers HTTP routes without DSH route admission.'
+  zh: 统一的 OpenViking DSH 插件，合并设置页与 /ov 命令：连接与组件健康、自动记忆与记忆统计、后台任务监控与失败任务修复，以及会话上传与归档命令。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-bundle-ruler
+name: xytlx/LXDSHPlugins#lx-bundle-ruler
+category: market
+description:
+  en: Compare installed plugin versions and enabled states with a baseline you save.
+  zh: 保存当前插件名、版本和启用状态，经明确操作与现况比对。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-bundle-ruler-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-bundle-ruler/assets/market.png

@@ -3,5 +3,5 @@ name: wzqinyes/dsh-k8s-manager
 category: tools
 icon: https://raw.githubusercontent.com/wzqinyes/dsh-k8s-manager/main/assets/icon-180.png
 description:
-  en: 'Kubeconfig-based Kubernetes operations for DeepSeek Harness: 14 kubectl-backed agent tools and the K8s Manager sidebar page for cluster overview, logs, connection settings, and safety limits.'
-  zh: '基于 kubeconfig 的 DeepSeek Harness Kubernetes 运维插件：14 个 kubectl 智能体工具，以及用于集群概览、日志、连接设置和安全开关的 K8s 管理器侧栏页面。'
+  en: 'Kubeconfig-based Kubernetes operations for DeepSeek Harness: 14 kubectl-backed k8s_* tools for connection status, nodes, Deployments, Pods, events, metrics, bounded Pod logs, read-only API GETs, and safety-gated apply, patch, delete, scale, rollout, wait, and opt-in exec; plus the K8s Manager sidebar page with a refreshable cluster overview, in-page logs, named connections that each keep their own kubectl, context, namespace, switches, and limits, and a Show in sidebar switch in the page header and plugin detail page. Requires kubectl on the DSH host.'
+  zh: '基于 kubeconfig 的 DeepSeek Harness Kubernetes 运维插件：14 个 kubectl 智能体工具，可查看连接状态、节点、Deployment、Pod、事件、指标、有界 Pod 日志和只读 API GET，并在显式安全开关约束下执行 apply、patch、delete、scale、rollout、wait 和默认关闭的 exec；另有 K8s 管理器侧栏页面，提供可刷新的集群概览、页内 Pod 日志、各自保存 kubectl/上下文/命名空间/安全开关/限额的命名连接，以及页面头部和插件详情页右上角的“在侧边栏显示”开关。DSH 宿主机需安装 kubectl。'

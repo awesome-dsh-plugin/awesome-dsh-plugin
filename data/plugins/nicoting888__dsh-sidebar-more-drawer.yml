@@ -1,0 +1,7 @@
+url: https://github.com/nicoting888/dsh-sidebar-more-drawer
+name: nicoting888/dsh-sidebar-more-drawer
+category: ui
+icon: https://raw.githubusercontent.com/nicoting888/dsh-sidebar-more-drawer/main/assets/icon-180.png
+description:
+  en: Moves pinned plugin entries from the DSH sidebar into the built-in More drawer so the workspace and session list get more room.
+  zh: 将侧边栏中固定的插件入口收进内置「更多」抽屉，为工作区和会话列表腾出空间。

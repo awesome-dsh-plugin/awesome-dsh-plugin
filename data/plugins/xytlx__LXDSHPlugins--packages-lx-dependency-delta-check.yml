@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-dependency-delta-check
+name: xytlx/LXDSHPlugins#lx-dependency-delta-check
+category: git
+description:
+  en: Compare direct dependencies, source types, group changes and scripts in two package.json files without printing commands or URLs.
+  zh: 对照两版 package.json，分辨依赖增删、分组迁移、来源类型和脚本变动，隐藏命令与地址。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-dependency-delta-check-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-dependency-delta-check/assets/market.png

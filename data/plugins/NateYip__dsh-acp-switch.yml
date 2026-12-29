@@ -1,0 +1,7 @@
+url: https://github.com/NateYip/dsh-acp-switch
+name: NateYip/dsh-acp-switch
+category: ui
+icon: https://raw.githubusercontent.com/NateYip/dsh-acp-switch/390ecdc79efdb113fb622682f4e226d2411f8331/docs/icons/dsh-acp-switch.png
+description:
+  en: Adds a menu to switch between the native DSH agent and local ACP agents in one conversation. By default, the next agent receives missed messages and can access recorded tool output. Both sharing options can be disabled in Preferences.
+  zh: 在输入框中切换 DSH 原生 Agent 与本机 ACP Agent，沿用同一对话。默认向接手的 Agent 同步遗漏的消息，并允许其读取已记录的工具输出。两项共享设置均可在通用偏好中关闭。

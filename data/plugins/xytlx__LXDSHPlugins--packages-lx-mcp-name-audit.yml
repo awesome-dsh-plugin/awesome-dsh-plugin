@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-mcp-name-audit
+name: xytlx/LXDSHPlugins#lx-mcp-name-audit
+category: tools
+description:
+  en: Find duplicate MCP tool names across a names-only JSON inventory before connecting servers.
+  zh: 从仅含服务名与工具名的 JSON 清单推导 MCP 工具入口，标出重名、歧义和无效项。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-mcp-name-audit-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-mcp-name-audit/assets/market.png

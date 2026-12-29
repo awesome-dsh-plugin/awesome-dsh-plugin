@@ -1,6 +1,0 @@
-url: https://github.com/camik86/dsh-theme-pack
-name: camik86/dsh-theme-pack
-category: theme
-description:
-  en: Adds ten color skins to the DSH Web GUI, four with wallpaper artwork and six palette-only, each with light and dark values, plus an optional slow-drifting ambient glow; skins are switched from the companion dsh-workbench and the choice is remembered across reloads.
-  zh: 为 DSH Web GUI 添加十套配色皮肤（四套带壁纸、六套纯配色，均含明暗两套配色）以及可选的缓慢漂移氛围光效；皮肤在配套的 dsh-workbench 工作台中切换，选择会跨刷新保留。

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-item-pressure
+name: xytlx/LXDSHPlugins#lx-item-pressure
+category: model
+description:
+  en: Count active messages and content blocks separately against a chosen item limit.
+  zh: 按当前可见请求消息及内容块分别计数，对照自定条目预算标出贡献最大的类型。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-item-pressure-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-item-pressure/assets/market.png

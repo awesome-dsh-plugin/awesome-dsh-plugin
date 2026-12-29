@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-markup-loss-check
+name: xytlx/LXDSHPlugins#lx-markup-loss-check
+category: docs
+description:
+  en: Find possible unintended tags, hard breaks and emphasis in Markdown source with line and column locations.
+  zh: 按行列标出 Markdown 里可能误渲染的标签、硬换行和强调等标记，供逐项核对转义。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-markup-loss-check-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-markup-loss-check/assets/market.png

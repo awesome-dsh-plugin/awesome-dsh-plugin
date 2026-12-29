@@ -1,0 +1,7 @@
+url: https://github.com/lianglitong/dsh-minimax-read-aloud
+name: lianglitong/dsh-minimax-read-aloud
+category: voice
+description:
+  en: 'Adds MiniMax cloud speech synthesis as a provider for DeepSeek Harness Read aloud, with 64 Chinese voices, per-voice preview and switching; the MINIMAX_CN_API_KEY credential is read from the existing DSH credential store.'
+  zh: '为 DeepSeek Harness 内置朗读增加 MiniMax 云端语音合成提供方，预置 64 个中文音色并支持逐个试听与切换，复用 DSH 凭据库中已有的 MINIMAX_CN_API_KEY。'
+icon: https://raw.githubusercontent.com/lianglitong/dsh-minimax-read-aloud/main/assets/icon-256.png

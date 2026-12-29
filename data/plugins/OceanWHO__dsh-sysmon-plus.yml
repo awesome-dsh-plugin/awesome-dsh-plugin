@@ -1,0 +1,7 @@
+url: https://github.com/OceanWHO/dsh-sysmon-plus
+name: OceanWHO/dsh-sysmon-plus
+category: ui
+description:
+  en: 'DSH monitoring dashboard with session activity tiles, per-model throughput (TPS), LibreHardwareMonitor system sensors (CPU, GPU, memory, fans, disks, network), and a session-header temperature chip. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 系统与项目监测页：会话活动磁贴、按模型的吞吐（TPS）统计、LibreHardwareMonitor 系统传感器（CPU、GPU、内存、风扇、硬盘、网络）以及会话标题栏温度条。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/OceanWHO/dsh-sysmon-plus/releases/download/v1.3.1/dsh-sysmon-plus-1.3.1.tgz

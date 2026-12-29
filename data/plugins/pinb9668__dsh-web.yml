@@ -1,0 +1,6 @@
+url: https://github.com/pinb9668/dsh-web
+name: pinb9668/dsh-web
+category: remote
+description:
+  en: 'Reverse tunnel service for DeepSeek Harness: exposes local services through a self-hosted relay, SSH or Cpolar, adds tunnel_status and tunnel_manage agent tools, and provides a settings page.'
+  zh: '为 DeepSeek Harness 提供反向隧道：通过自建 relay、SSH 或 Cpolar 远程发布本地服务，提供 tunnel_status、tunnel_manage 智能体工具和设置页。'

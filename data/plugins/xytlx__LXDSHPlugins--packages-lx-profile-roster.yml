@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-profile-roster
+name: xytlx/LXDSHPlugins#lx-profile-roster
+category: market
+description:
+  en: Compare plugin selections, duplicate entries and relative order in sanitized profile copies.
+  zh: 离线读取脱敏 profile 清单副本，核对启用项和依赖、重复选择及两版顺序变化。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-profile-roster-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-profile-roster/assets/market.png
