@@ -1,0 +1,7 @@
+url: https://github.com/shuaibi448/dsh-archived-delete-button
+name: shuaibi448/dsh-archived-delete-button
+category: session
+description:
+  en: Adds a single red Delete permanently action to archived session menus that removes that session's local log, projection cache, workspace records, and search-index rows without touching other sessions.
+  zh: 只给已归档会话的「…」菜单加一行红色「彻底删除」，点一下自动识别该会话，清掉它的本地日志、投影缓存、工作区记录和搜索索引，不碰其他会话。
+tarball: https://github.com/shuaibi448/dsh-archived-delete-button/releases/latest/download/dsh-archived-delete-button.tgz
