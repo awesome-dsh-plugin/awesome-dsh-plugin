@@ -4,4 +4,4 @@ category: usage
 description:
   en: 'Quota cards at the sidebar foot for signed-in subscriptions reported by dsh-plugin-subscriptions (Codex, Claude, Grok, Copilot, Google AI Ultra, Kimi, GLM, and Qwen) and/or @mars-sea/dsh-commandcode-provider (Command Code), with used-percentage bars, reset countdowns, and per-provider on/off switches in a dashboard.'
   zh: '固定在侧边栏底部的订阅额度卡片，读取 dsh-plugin-subscriptions（Codex、Claude、Grok、Copilot、Google AI Ultra、Kimi、GLM、Qwen）和/或 @mars-sea/dsh-commandcode-provider（Command Code）上报的数据：仅显示已登录服务的已用百分比进度条与重置倒计时，并在仪表盘中提供按服务开关。'
-tarball: https://github.com/brianmoney/dsh-subscription-usage/releases/download/v0.2.0/dsh-subscription-usage-0.2.0.tgz
+tarball: https://github.com/brianmoney/dsh-subscription-usage/releases/download/v0.2.1/dsh-subscription-usage-0.2.1.tgz
