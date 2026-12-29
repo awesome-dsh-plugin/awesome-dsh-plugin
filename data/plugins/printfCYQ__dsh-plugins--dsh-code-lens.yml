@@ -1,0 +1,7 @@
+url: https://github.com/printfCYQ/dsh-plugins/tree/main/dsh-code-lens
+name: printfCYQ/dsh-plugins#dsh-code-lens
+category: ui
+description:
+  en: Folds long chat code blocks behind an expand control, and adds fence meta chips and on-demand line numbers; the host's own code rendering stays untouched.
+  zh: 折叠会话中的超长代码块并附展开按钮，支持 fence meta 信息条与按需行号；宿主的代码渲染保持原样。
+icon: https://raw.githubusercontent.com/printfCYQ/dsh-plugins/main/dsh-code-lens/icon.png
