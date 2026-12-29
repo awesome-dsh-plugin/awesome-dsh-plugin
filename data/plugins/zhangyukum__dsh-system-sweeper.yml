@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-system-sweeper
+name: zhangyukum/dsh-system-sweeper
+category: workflow
+description:
+  en: 'System sweeper for DSH: a self-cleaning janitor for your workspace. Audits cross-conversation task leaks, unowned/duplicate/stalled tasks, stale temp files, stale heartbeats and likely plaintext secrets (P1-P3 report); auto-fixes reversible items by renaming stale temp files to *.sweeper_archived_<ts> (never deletes), re-scans to verify, and writes before/after reports plus a ledger. Red lines built in: never delete, never change thresholds, never place orders, never steal focus.'
+  zh: '清道夫插件：给 AI 体系请个自动保洁——按你定下的规矩巡检跨会话任务串话、无归属/重复/卡住的任务、过期临时文件、停摆心跳、疑似明文凭据，P1-P3 出报告；能自己解决的立刻动手（过期临时文件只改名归档，绝不删除），处置后复扫验证、前后对比写进台账。红线内置：不删除、不改阈值、不自动下单、不抢前台。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-system-sweeper/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-system-sweeper/releases/download/v1.1.0/dsh-system-sweeper-1.1.0.tgz
