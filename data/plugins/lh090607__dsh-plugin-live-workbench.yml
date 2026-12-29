@@ -1,0 +1,7 @@
+url: https://github.com/lh090607/dsh-plugin-live-workbench
+name: lh090607/dsh-plugin-live-workbench
+category: ui
+description:
+  en: Adds a live workbench to the current conversation header with file content and diffs, foreground terminal output, and a live screen feed from the DSH host (X11 capture, or a virtual display when headless).
+  zh: 在当前对话头部加入实时工作台，展示文件内容与改动、前台命令输出，以及运行 DSH 的主机屏幕（X11 抓屏；无物理桌面时使用虚拟显示器）。
+icon: https://raw.githubusercontent.com/lh090607/dsh-plugin-live-workbench/main/assets/icon-180.png
