@@ -1,0 +1,7 @@
+url: https://github.com/OrphBladean/dsh-think-chinese
+name: OrphBladean/dsh-think-chinese
+category: session
+icon: https://raw.githubusercontent.com/OrphBladean/dsh-think-chinese/main/assets/icon-180.png
+description:
+  en: Adds a configurable system-prompt section that makes the model's internal reasoning run in Chinese while the final answer follows the user's language.
+  zh: 添加一条可配置的系统提示词段落，让模型的内部推理使用中文思考，最终回答仍跟随用户语言。
