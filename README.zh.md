@@ -17762,6 +17762,7 @@ dsh plugin --profile web add dshmarket
 - [chinosk6/dsh-roleplay](https://github.com/chinosk6/dsh-roleplay) — 角色扮演插件：支持角色卡对话、在对话中创作与编辑角色卡，可接入生图后端生成插图。
 - [chow651/dsh-hackertube](https://github.com/chow651/dsh-hackertube) — 在 DSH 面板里浏览并播放 Hacker News 二十年推荐的 6454 个技术视频，带播放器、每个视频背后的 HN 讨论、基于字幕的 AI 问答，以及随包发布的 6454 条中文标题。
 - [CHristianREEVEE/dsh-xiuxian-world](https://github.com/CHristianREEVEE/dsh-xiuxian-world) — 修仙世界插件。agent 通过 16 个 xiuxian_* 工具创角修行：修炼、游历 22 处地点、探索 8 座秘境、与 4 位内置修士传音；收工时导出自包含 HTML 回放与 Markdown 修炼日记，全程离线零服务器。
+- [chunchui546/dsh-xiangqi](https://github.com/chunchui546/dsh-xiangqi) — DSH 中国象棋：三档 AI 对弈、六套棋盘皮肤、9.3 万局古谱与现代名局棋谱并带逐手讲解，支持提示、复盘、收藏与记谱导出。
 - [chxiank/kairo-ai](https://github.com/chxiank/kairo-ai) — 开罗AI（Kairo AI）是 DeepSeek Harness 的像素风子Agent（subagent）监控与多智能体（multi-agent）看板 / AI 智能体办公室插件：用团队树查看主Agent和各级子Agent在忙什么，用气泡展示当前委托、工具调用、动作意义与实时状态；双击员工即可打开工作手账，翻看历史与每条命令的趣味解读。派工、汇报和同事聊天会变成慢节奏跑腿动画；支持跟随当前对话或固定一个项目。内置七个完整像素世界：暖木画室、赛博雨巷、珊瑚海底、星环轨道、金銮朝堂、古罗马庄园和暗夜魔堡。员工保留姓名、职务与标志配色，并随世界换上专属造型、座位和工作动作：赛博义体、人鱼、宇航员、朝堂大臣与皇帝、古罗马奴隶主与奴隶，以及提着灯笼的死神管家和小鬼、幽灵、骷髅、蝙蝠小怪。
 - [chy1021653908/want-to-type](https://github.com/chy1021653908/want-to-type) — 为 DSH 打字过程添加主题特效、萌宠或蓝鲸陪伴、连击动画、全屏光晕与可选打字音效。
 - [cipher2026/dsh-idle-deepcompute](https://github.com/cipher2026/dsh-idle-deepcompute) — 终端风 AI 实验室挂机游戏：攒算力、训练升级模型、发论文，一路转生到 AGI/ASI。
