@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-hd-scan
+name: zhangyukum/dsh-hd-scan
+category: workflow
+description:
+  en: 'High-definition quick scan for DSH: offline OCR turns screenshots/screen tables into quality-gated CSV. Scroll-capture with synced video evidence chain (targetWindow configurable), template-driven column alignment (ROI / column centers / headers / validators; built-in compass_fundflow example + custom template JSON), de-dup by serial, quality gate; plus single-image text OCR with optional upscale. Fully local, no API cost (needs Python + rapidocr + Pillow).'
+  zh: '高清快速扫描插件（dsh-hd-scan）——离线 OCR 把截图/屏幕上的表格扫成可验收的 CSV：滚动截图+同步录像证据链、模板化列对齐（ROI/列中心/表头/校验规则，可自定义模板 JSON）、按序号去重、质量门校验；另支持单图文本识别（可选放大）。纯本地、零 API 费用（需本机 Python + rapidocr + Pillow）；窗口、目录、Python 路径、模板均可配置。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-hd-scan/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-hd-scan/releases/download/v1.1.0/dsh-hd-scan-1.1.0.tgz
