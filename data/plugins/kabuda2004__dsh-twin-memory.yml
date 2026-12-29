@@ -1,0 +1,6 @@
+url: https://github.com/kabuda2004/dsh-twin-memory
+name: kabuda2004/dsh-twin-memory
+category: memory
+description:
+  en: 'A local-first layered long-term memory plugin: immutable original events, temporal facts, versioned profiles, nightly consolidation and rebuildable indexes, designed to run on your own machine for decades.'
+  zh: '本地优先的分层长期记忆插件：不可变原件、时序事实、版本化画像、夜班整理与可重建索引，为在自己机器上陪伴几十年而设计。'
