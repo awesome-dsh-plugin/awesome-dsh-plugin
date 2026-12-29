@@ -1,0 +1,6 @@
+url: https://github.com/feverZHONG/dsh-plugin-persona-call
+name: feverZHONG/dsh-plugin-persona-call
+category: identity
+description:
+  en: 'DSH persona voice-call plugin with optional character openings, quick-confirm keypad, T9 dialing, and local records.'
+  zh: 'DSH 角色语音通话插件：可选角色开场白、快捷确认键、T9 拨号与本机记录。'

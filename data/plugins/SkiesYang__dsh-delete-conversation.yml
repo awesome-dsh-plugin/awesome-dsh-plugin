@@ -1,0 +1,6 @@
+url: https://github.com/SkiesYang/dsh-delete-conversation
+name: SkiesYang/dsh-delete-conversation
+category: session
+description:
+  en: 'Adds a Delete conversation action to the session context menu with a menu item and confirmation dialog styled after the built-in Delete workspace. Confirming permanently deletes the session. Note: registers HTTP routes without DSH route admission.'
+  zh: 在会话右键菜单中添加与内置“删除工作区”同款菜单项和确认对话框的“删除对话”，确认后永久删除该会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

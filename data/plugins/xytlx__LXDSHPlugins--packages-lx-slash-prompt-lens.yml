@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-slash-prompt-lens
+name: xytlx/LXDSHPlugins#lx-slash-prompt-lens
+category: skill
+description:
+  en: Preview stand-alone slash tokens in a draft against visible skill names.
+  zh: 对照可见的技能名称，预览手动输入的单行文本中可能触发技能的斜杠词和位置。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-slash-prompt-lens-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-slash-prompt-lens/assets/market.png

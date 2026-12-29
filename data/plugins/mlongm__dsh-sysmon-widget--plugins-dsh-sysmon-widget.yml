@@ -1,0 +1,8 @@
+url: https://github.com/mlongm/dsh-sysmon-widget/tree/main/plugins/dsh-sysmon-widget
+name: mlongm/dsh-sysmon-widget#dsh-sysmon-widget
+category: tools
+description:
+  en: Native Windows system monitor overlay for DeepSeek Harness showing CPU/GPU/memory, instantaneous token speed, and DeepSeek balance, with daily, monthly, and yearly token-consumption bar charts and adjustable opacity, size, and background color.
+  zh: 面向 DeepSeek Harness 的 Windows 原生系统监视器悬浮窗，显示 CPU/GPU/内存、瞬时 Token/s 与 DeepSeek 余额，提供日/月/年 Token 消耗柱形图，并可从菜单调整透明度、大小和背景色。
+icon: https://raw.githubusercontent.com/mlongm/dsh-sysmon-widget/main/docs/icon-180.png
+tarball: https://github.com/mlongm/dsh-sysmon-widget/releases/download/v2.3.0/dsh-sysmon-widget-2.3.0.tgz

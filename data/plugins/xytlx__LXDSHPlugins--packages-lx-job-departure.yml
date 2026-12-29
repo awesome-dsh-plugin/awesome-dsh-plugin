@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-job-departure
+name: xytlx/LXDSHPlugins#lx-job-departure
+category: workflow
+description:
+  en: Review background jobs owned by this session before you leave.
+  zh: 按会话检查运行中和已结束作业、持续时间与未知状态。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-job-departure-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-job-departure/assets/market.png

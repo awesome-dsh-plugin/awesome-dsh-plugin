@@ -1,0 +1,6 @@
+url: https://github.com/G0rd0nLau/dsh-opencode-style-notification
+name: G0rd0nLau/dsh-opencode-style-notification
+category: notify
+description:
+  en: 'Plays notification sounds in DeepSeek Harness for answer complete, permission request, question, error, subagent finished and UI click, with deep-sea and Opencode presets plus custom sound import. Note: registers explicitly anonymous HTTP routes (auth: ''anonymous'', using a custom loopback/Origin/connection.admit guard), bypassing DSH route admission.'
+  zh: '在 DeepSeek Harness 中为回答完成、请求权限、提出问题、发生错误、子智能体完成和界面点击播放提示音，内置深海原创与 Opencode 两套预设，并支持导入自定义音效。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''，使用自定义回环/Origin/connection.admit 校验），绕过 DSH 路由准入。'

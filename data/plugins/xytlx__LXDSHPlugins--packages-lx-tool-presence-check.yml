@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-tool-presence-check
+name: xytlx/LXDSHPlugins#lx-tool-presence-check
+category: tools
+description:
+  en: Check the tool entries exposed to the current agent without invoking a tool.
+  zh: 在当前会话的工具目录核对指定名称及可见入口，不试运行工具。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-presence-check-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-tool-presence-check/assets/market.png

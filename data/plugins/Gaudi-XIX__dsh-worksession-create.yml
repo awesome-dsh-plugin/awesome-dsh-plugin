@@ -1,0 +1,6 @@
+url: https://github.com/Gaudi-XIX/dsh-worksession-create
+name: Gaudi-XIX/dsh-worksession-create
+category: session
+description:
+  en: 'A minimal personal-agent seed for DeepSeek Harness: four session tools let an ordinary conversation hand work to context-isolated work sessions, continue them, read them back and list its dispatch ledger. When work finishes, receipts bring the outcome back, delivered best-effort and possibly not at all. It ships no preset organization, persona, memory, schedules or workflows, is not a complete super-agent, and does not require DSBot. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: 'DSH 里的极简个人 Agent 种子：给普通会话四个工具——派发、续投、读回、看台账，把活交给上下文隔离的工作会话；工作收尾时由回执把结局送回，尽力送达、可能无法补投。不预装组织、人格、记忆、日程或工作流，也不是完整 Super-agent 的实现，不要求 DSBot。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'

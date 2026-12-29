@@ -1,0 +1,6 @@
+url: https://github.com/xuanxiaoyu394955924/dsh-brain-memory
+name: xuanxiaoyu394955924/dsh-brain-memory
+category: memory
+description:
+  en: "Layered local memory for DeepSeek Harness: stores identity rules, user profile, workspace facts, principles and error patterns, progress and handoffs in local files, with 9 memory_* tools, retrieval injection and optional dream/reflection."
+  zh: "分层本地记忆：把身份准则、用户档案、工作区事实、方法论与错误模式、进度及交接单存到本机文件，提供 9 个 memory_* 工具、检索注入与可选的 dream 与自省整理。"

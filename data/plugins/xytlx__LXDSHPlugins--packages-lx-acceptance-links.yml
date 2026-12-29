@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-acceptance-links
+name: xytlx/LXDSHPlugins#lx-acceptance-links
+category: skill
+description:
+  en: Trace requirements to test results with a guided skill that identifies orphan cases, uncovered requirements and missing outcomes.
+  zh: 提供需求到测试的追溯技能，配套检查验收表的孤立需求、无主用例与缺失结果。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-acceptance-links-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-acceptance-links/assets/market.png

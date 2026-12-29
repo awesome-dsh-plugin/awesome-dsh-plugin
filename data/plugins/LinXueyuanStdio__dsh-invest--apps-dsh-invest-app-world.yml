@@ -1,0 +1,7 @@
+url: https://github.com/LinXueyuanStdio/dsh-invest/tree/main/apps/dsh-invest-app-world
+name: LinXueyuanStdio/dsh-invest#dsh-invest-app-world
+category: tools
+description:
+  en: Please install dsh-invest-workbench first. Compare World Bank indicators and annual changes on an interactive globe, then explore country profiles, stock indices and exchange rates.
+  zh: 请先安装 dsh-invest-workbench。在交互地球上比较各国的世界银行发展指标和年度变化，查看国家档案、股指与汇率。
+icon: https://raw.githubusercontent.com/LinXueyuanStdio/dsh-invest/main/assets/brand/world-180.png

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-image-eviction
+name: xytlx/LXDSHPlugins#lx-image-eviction
+category: vision
+description:
+  en: Trace recorded image offloads to the original event, turn and image index.
+  zh: 关联图片卸载事件与原消息序号，按轮次和图片序号给出需复核的位置。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-eviction-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-image-eviction/assets/market.png

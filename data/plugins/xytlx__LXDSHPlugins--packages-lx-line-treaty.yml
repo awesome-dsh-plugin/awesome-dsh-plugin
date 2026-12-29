@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-line-treaty
+name: xytlx/LXDSHPlugins#lx-line-treaty
+category: git
+description:
+  en: Compare root EditorConfig and Git line-ending rules against the actual line breaks of one UTF-8 file.
+  zh: 对指定文件匹配根目录 EditorConfig 与 Git 属性中的换行规则，列出来源行和实测差异。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-line-treaty-0.3.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-line-treaty/assets/market.png

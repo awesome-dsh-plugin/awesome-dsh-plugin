@@ -1,0 +1,6 @@
+url: https://github.com/yugegezhenshuaia/dsh-plugin-desktop-control
+name: yugegezhenshuaia/dsh-plugin-desktop-control
+category: tools
+description:
+  en: 'Windows-only desktop control plugin for DSH: screenshots, system OCR, mouse and keyboard input, window management, UI Automation, clipboard access, and waiting for window titles or screen text.'
+  zh: '仅支持 Windows 的 DSH 桌面操控插件：支持截图、系统 OCR、鼠标键盘输入、窗口管理、UI Automation、剪贴板，以及等待窗口标题或屏幕文字。'

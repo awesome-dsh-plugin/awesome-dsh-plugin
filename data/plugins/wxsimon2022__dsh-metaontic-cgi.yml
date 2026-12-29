@@ -1,0 +1,7 @@
+url: https://github.com/wxsimon2022/dsh-metaontic-cgi
+name: wxsimon2022/dsh-metaontic-cgi
+category: workflow
+description:
+  en: Creates CGI ad storyboards and Seedance shot prompts from product briefs and checks product claims against evidence (requires DSH ≥ 0.2.0 and Node.js ≥ 22.12.0).
+  zh: 根据商品简报设计 CGI 广告分镜、核对商品声明依据并生成 Seedance 逐镜提示词（需 DSH ≥ 0.2.0、Node.js ≥ 22.12.0）。
+icon: https://raw.githubusercontent.com/wxsimon2022/dsh-metaontic-cgi/d43650c4e9807447a0cf3f9bdae9d0df4fb3dbd9/assets/branding/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/7ryt/dsh-usage-capsule
+name: 7ryt/dsh-usage-capsule
+category: usage
+description:
+  en: A chat action-bar capsule showing your DeepSeek balance, estimated spend today and over the last 7 days, plus token usage and cache-hit rate for sessions active today.
+  zh: 在聊天操作栏显示 DeepSeek 账户余额、今日与近 7 天估算消耗，以及今日活跃会话的 Token 用量与缓存命中率。

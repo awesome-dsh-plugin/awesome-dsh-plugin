@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-quote-evidence-kit
+name: xytlx/LXDSHPlugins#lx-quote-evidence-kit
+category: skill
+description:
+  en: Check quotes against source line ranges with a skill that distinguishes exact matches, whitespace changes and mismatches.
+  zh: 提供引文核实技能，按给定行范围逐条比对原文与引句，区分逐字相同、空白差异与不匹配。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-quote-evidence-kit-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-quote-evidence-kit/assets/market.png

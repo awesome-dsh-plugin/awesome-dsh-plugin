@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-start-window-clashes
+name: xytlx/LXDSHPlugins#lx-start-window-clashes
+category: workflow
+description:
+  en: Estimate overlapping starts and peak concurrency from the next scheduled times in DSH and an assumed duration.
+  zh: 读取 DSH 活动计划的下一次启动时间，按假设占用时长计算冲突组和并发峰值，不展示提示正文。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-start-window-clashes-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-start-window-clashes/assets/market.png

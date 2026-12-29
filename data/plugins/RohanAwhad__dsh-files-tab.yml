@@ -1,0 +1,6 @@
+url: https://github.com/RohanAwhad/dsh-files-tab
+name: RohanAwhad/dsh-files-tab
+category: ui
+description:
+  en: Adds a Files tab to the DSH Web session header that lists the files presented in the viewed session, with sidebar preview and download.
+  zh: 在 DSH Web 会话顶部增加“文件”标签，列出当前会话中通过 present 工具提供的文件，支持侧边栏预览与下载。

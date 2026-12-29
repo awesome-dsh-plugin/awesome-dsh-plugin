@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-footnote-sequence-map
+name: xytlx/LXDSHPlugins#lx-footnote-sequence-map
+category: docs
+description:
+  en: Preview Markdown footnotes renumbered by first use, with missing, duplicate or unused definitions called out.
+  zh: 沿正文首次引用排序脚注并生成预览，检查缺项、重名和未用脚注，不改代码示例。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-footnote-sequence-map-0.4.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-footnote-sequence-map/assets/market.png

@@ -1,0 +1,7 @@
+url: https://github.com/gbm777/dsh-freemodels-router
+name: gbm777/dsh-freemodels-router
+category: model
+description:
+  en: Registers the virtual freemodels/auto provider whose model routes through a free-first, quota-aware candidate chain with failover.
+  zh: 注册虚拟 freemodels/auto 供应商，按免费优先、额度感知的候选链自动路由并故障切换。
+icon: https://raw.githubusercontent.com/gbm777/dsh-freemodels-router/main/assets/icon-360.png
