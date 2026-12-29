@@ -1,0 +1,6 @@
+url: https://github.com/Lendo527/dsh-sidebar-pin-keeper
+name: Lendo527/dsh-sidebar-pin-keeper
+category: ui
+description:
+  en: Remembers which DSH sidebar panels you unpinned and restores that layout after reloads or desktop restarts using the native pin controls.
+  zh: 记住你在 DSH 侧栏中取消固定的面板，并通过原生固定控件在刷新或重启后恢复该布局。
