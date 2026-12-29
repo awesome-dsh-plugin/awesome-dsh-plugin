@@ -1,0 +1,6 @@
+url: https://github.com/vim5-c/dsh-plugin-oneclick-update
+name: vim5-c/dsh-plugin-oneclick-update
+category: dev
+description:
+  en: One-click checks and updates for installed DeepSeek Harness plugins, covering npm registry bundles and safe GitHub-sourced updates with clear local-source guidance.
+  zh: 一键检查并更新已安装的 DeepSeek Harness 插件，支持 npm 与 GitHub 来源，并对本地插件给出清晰指引。
