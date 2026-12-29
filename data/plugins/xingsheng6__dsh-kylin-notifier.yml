@@ -1,0 +1,7 @@
+url: https://github.com/xingsheng6/dsh-kylin-notifier
+name: xingsheng6/dsh-kylin-notifier
+category: notify
+description:
+  en: 'Kylin Linux desktop notifier for DSH: raises a macOS-style card or a system notification when a conversation completes, needs approval, or asks a question, and clicking one jumps straight back to that session; 17 selectable sounds, live preview, and one-click diagnostics export.'
+  zh: '银河麒麟桌面消息提醒：对话完成、需要你批准或确认时弹出仿 macOS 卡片或系统通知，点击通知直接定位回对应对话；内置 17 种可选提示音与实时预览，设置页一键导出诊断日志。'
+icon: https://raw.githubusercontent.com/xingsheng6/dsh-kylin-notifier/main/assets/icon-128.png
