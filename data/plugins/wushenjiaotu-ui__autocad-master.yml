@@ -1,0 +1,7 @@
+url: https://github.com/wushenjiaotu-ui/autocad-master
+name: wushenjiaotu-ui/autocad-master
+category: skill
+description:
+  en: Deterministic AutoCAD/DXF GB drafting, GB 50017 verification, STRtree collision auditing, and editable Word OMML calculation-book skill bundle.
+  zh: 高精度 AutoCAD/DXF 国标工程制图、GB 50017 结构验算、STRtree 避线审计与原生可编辑 Word OMML 公式计算书技能包。
+tarball: https://github.com/wushenjiaotu-ui/autocad-master/releases/download/v3.0.0/dsh-autocad-master-3.0.0.tgz
