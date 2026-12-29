@@ -2,7 +2,7 @@ url: https://github.com/sunyonghuan/saynextor/tree/main/plugins/dsh-lingyou
 name: sunyonghuan/saynextor#dsh-lingyou
 category: fun
 icon: https://raw.githubusercontent.com/sunyonghuan/saynextor/main/plugins/dsh-lingyou/icon.png
-tarball: https://github.com/sunyonghuan/saynextor/releases/download/dsh-lingyou-v1.0.0/dsh-lingyou-1.0.0.tgz
+tarball: https://github.com/sunyonghuan/saynextor/releases/download/dsh-lingyou-v1.0.1/dsh-lingyou-1.0.1.tgz
 description:
-  en: Bundles the LeanYou Windows desktop pet with its executable and model assets, checks for or launches it on startup, plays a greeting when it is already running, and exposes its CLI as a model-callable tool with the command reference injected into context.
-  zh: 内置灵悠（LeanYou）Windows 桌面宠物程序和模型：启动时检查并拉起桌宠，已运行时播放问候动画，并把全部 CLI 命令注入上下文，作为模型可调用工具。
+  en: Bundles a native Windows desktop pet with two model packs and a standalone CLI that any agent able to run commands can drive. The DSH plugin launches or greets the pet at startup and exposes its commands as a model-callable tool. No browser or Electron shell, low memory use, and animation actions are data-configured.
+  zh: 内置原生 Windows 桌宠、两套模型与独立 CLI：任何能执行命令的 Agent 都可以控制。DSH 插件在启动时检查并拉起桌宠、已运行时播放问候动画，并把命令注入上下文作为模型工具。无需浏览器或 Electron 套壳，默认软件渲染、内存占用低，动作扩展只需修改配置。
