@@ -3,5 +3,5 @@ name: uumit-ai/dsh-uumit-remote
 category: remote
 icon: https://raw.githubusercontent.com/uumit-ai/dsh-uumit-remote/main/assets/icon-180.png
 description:
-  en: 'Connect to the DeepSeek Harness (DSH) on this computer remotely from your phone, tablet or another computer! Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
-  zh: '用手机、平板或其他电脑，远程连接你这台电脑上的 DeepSeek Harness（DSH）！注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
+  en: 'Remotely control the DeepSeek Harness (DSH) on your computer from your phone, tablet or another computer. Connect by scanning a WeChat QR code, then keep the conversation going in your mobile browser. Supports cross-device remote access, and you can invite colleagues to collaborate remotely and revoke access at any time.'
+  zh: '用手机、平板和其他电脑上远程控制电脑上的 DeepSeek Harness（DSH）。微信扫码连接后，在手机浏览器里继续对话。支持跨设备远程访问，也可邀请同事远程协作，随时撤销授权。'
