@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-shortcut-swap
+name: miorin-chan/dsh-shortcut-swap
+category: ui
+description:
+  en: 'Saves pairs of editable commands and swaps their current keyboard shortcuts when you click Swap.'
+  zh: '保存多组可编辑命令配对，点击「交换」即可互换该组命令当前的快捷键。'
