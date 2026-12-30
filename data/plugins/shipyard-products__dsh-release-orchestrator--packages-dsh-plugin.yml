@@ -1,0 +1,6 @@
+url: https://github.com/shipyard-products/dsh-release-orchestrator/tree/main/packages/dsh-plugin
+tarball: https://github.com/shipyard-products/dsh-release-orchestrator/releases/download/dsh-release-orchestrator-v0.1.1/ai-workspace-lab-dsh-release-orchestrator-0.1.1.tgz
+name: shipyard-products/dsh-release-orchestrator#dsh-plugin
+category: dev
+description:
+  en: Orchestrates DSH plugin releases across five platforms through a Cordis host and client plugin.
