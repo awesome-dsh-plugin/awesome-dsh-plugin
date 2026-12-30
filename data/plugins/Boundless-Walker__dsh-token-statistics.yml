@@ -1,5 +1,5 @@
-url: https://github.com/linyufan2382628481/dsh-token-statistics
-name: linyufan2382628481/dsh-token-statistics
+url: https://github.com/Boundless-Walker/dsh-token-statistics
+name: Boundless-Walker/dsh-token-statistics
 category: usage
 description:
   en: Display official DeepSeek Platform API token usage, cost, average cost, and daily trends inside DSH NEXT, with filters for time, model, API key, and token type.
