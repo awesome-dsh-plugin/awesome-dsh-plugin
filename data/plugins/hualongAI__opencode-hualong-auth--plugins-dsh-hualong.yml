@@ -4,4 +4,5 @@ category: model
 description:
   en: Connects a HuaLong API key to DeepSeek Harness and lists available text models for streaming chat and function tools.
   zh: 在 DeepSeek Harness 中连接华龙 API Key，自动发现可用文本模型，并支持流式对话和函数工具调用。
-icon: https://raw.githubusercontent.com/hualongAI/opencode-hualong-auth/main/assets/hualong.png
+icon: https://raw.githubusercontent.com/hualongAI/opencode-hualong-auth/dsh-hualong-v0.1.1/plugins/dsh-hualong/assets/hualong-dark.png
+tarball: https://github.com/hualongAI/opencode-hualong-auth/releases/download/dsh-hualong-v0.1.1/dsh-hualong-0.1.1.tgz
