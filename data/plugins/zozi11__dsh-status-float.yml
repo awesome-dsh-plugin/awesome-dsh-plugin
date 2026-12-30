@@ -1,0 +1,7 @@
+url: https://github.com/zozi11/dsh-status-float
+name: zozi11/dsh-status-float
+category: ui
+icon: https://raw.githubusercontent.com/zozi11/dsh-status-float/main/assets/icon-180.png
+description:
+  en: Always-on-top desktop float for the active DeepSeek Harness conversation, with live progress, account balance, and idle, working, and completed states.
+  zh: 为当前 DeepSeek Harness 对话提供始终置顶的桌面状态浮窗，实时显示执行进展与账户余额，并呈现空闲、工作中和已完成状态。
