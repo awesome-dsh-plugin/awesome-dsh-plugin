@@ -4,3 +4,4 @@ name: shipyard-products/dsh-subagent-antigravity
 category: agi
 description:
   en: Runs one-shot Google Antigravity subagents through the official Antigravity CLI headless mode.
+  zh: 通过官方 Antigravity CLI 无头模式运行一次性 Google Antigravity 子智能体。

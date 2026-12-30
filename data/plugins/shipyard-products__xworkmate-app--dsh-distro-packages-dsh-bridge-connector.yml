@@ -4,3 +4,4 @@ name: shipyard-products/xworkmate-app#dsh-bridge-connector
 category: remote
 description:
   en: Connects ACP clients to XWorkmate through the unified /acp/rpc bridge and XWorkmate account credentials.
+  zh: 通过统一 /acp/rpc 桥接与 XWorkmate 账号凭据，将 ACP 客户端连接至 XWorkmate。

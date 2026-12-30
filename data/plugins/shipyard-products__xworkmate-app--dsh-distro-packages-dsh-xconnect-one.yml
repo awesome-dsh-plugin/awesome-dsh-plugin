@@ -4,3 +4,4 @@ name: shipyard-products/xworkmate-app#dsh-xconnect-one
 category: remote
 description:
   en: Adds the built-in XConnect-One zero-trust overlay remote connection plugin to the XWorkmate DSH distro.
+  zh: 为 XWorkmate DSH 发行版提供内置 XConnect-One 零信任覆盖网络远程连接插件。

@@ -3,4 +3,5 @@ tarball: https://github.com/shipyard-products/dsh-aistudio-cloud-provider/releas
 name: shipyard-products/dsh-aistudio-cloud-provider
 category: model
 description:
-  en: Connects DeepSeek Harness to Google AI Studio Gemini models with matrix accounts and per-account quota management.
+  en: 'Connects DeepSeek Harness to Google AI Studio Gemini models with matrix accounts and per-account quota management. Note: registers HTTP routes without DSH route admission.'
+  zh: 将 DeepSeek Harness 连接至 Google AI Studio Gemini 模型，支持矩阵账号与按账号配额管理。注：注册了未接入 DSH 路由准入的 HTTP 路由。

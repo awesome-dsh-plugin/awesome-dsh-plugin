@@ -4,3 +4,4 @@ name: shipyard-products/xworkmate-app#dsh-env-sync
 category: tools
 description:
   en: Scans environment inventory, pushes zero-secret snapshots, and compares local and Cloud-Web environments.
+  zh: 扫描环境清单、推送零密钥快照，并比对本地与 Cloud-Web 环境差异。

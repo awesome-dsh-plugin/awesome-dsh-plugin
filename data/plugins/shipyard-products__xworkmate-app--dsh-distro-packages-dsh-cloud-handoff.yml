@@ -4,3 +4,4 @@ name: shipyard-products/xworkmate-app#dsh-cloud-handoff
 category: remote
 description:
   en: Syncs sessions between XWorkmate Desktop and Cloud-Web through cloud-relay handoff and incremental resume.
+  zh: 通过云端中继接力与增量恢复，在 XWorkmate 桌面端与 Cloud-Web 之间同步会话。

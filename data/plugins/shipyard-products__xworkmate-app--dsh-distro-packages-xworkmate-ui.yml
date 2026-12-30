@@ -4,3 +4,4 @@ name: shipyard-products/xworkmate-app#xworkmate-ui
 category: ui
 description:
   en: Provides the XWorkmate branded interface, layout, and home screen for DSH.
+  zh: 为 DSH 提供 XWorkmate 品牌化界面、布局与主屏体验。
