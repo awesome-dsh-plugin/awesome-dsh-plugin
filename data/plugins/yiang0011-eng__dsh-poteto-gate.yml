@@ -1,0 +1,6 @@
+url: https://github.com/yiang0011-eng/dsh-poteto-gate
+name: yiang0011-eng/dsh-poteto-gate
+category: workflow
+description:
+  en: 'A Poteto-style evidence gate for DeepSeek Harness: rewrites a new session''s first user message into a short task contract, nudges before unverified done claims, blocks verification-bypass instructions in new code, and trims tools and skills for the first task.'
+  zh: '土豆姐式证据门禁：把新会话的首条用户消息改写成简短任务契约，在未验证却宣称已完成时轻推一句，拦截新增代码里的绕过验证指令，并为首个任务裁剪工具与 Skill。'
