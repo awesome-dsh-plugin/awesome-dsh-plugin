@@ -1,6 +1,7 @@
 url: https://github.com/fufu10103/dsh-mcloud-lingxi
 name: fufu10103/dsh-mcloud-lingxi
 category: model
+icon: https://raw.githubusercontent.com/fufu10103/dsh-mcloud-lingxi/main/assets/icon-180.png
 description:
-  en: Brings China Mobile Cloud's Lingxi assistant into DeepSeek Harness as a model provider. Sign in by phone number or QR code through a controlled browser window, then pick Lingxi models from the picker; streams replies, offers thinking levels for the models that support them, calls tools, and answers questions about images and documents.
-  zh: 把中国移动云盘「灵犀」接入 DeepSeek Harness，作为一个模型提供商使用。通过受控浏览器窗口扫码或手机号验证码登录，之后即可在模型选择器里挑选灵犀的模型；支持流式输出、按模型能力提供思考档位、工具调用，以及图片与文档提问。
+  en: Brings China Mobile Cloud's Lingxi AI and personal Cloud Drive into DeepSeek Harness. Supports multi-account pools with automatic pre-output failover, token expiry warnings, toggleable web search, direct cloud file references without re-uploading, chat attachment cleanup, and a token quota dock, plus 5 personal Cloud Drive tools with directory whitelist and read-only protection, a sidebar Drive panel (online preview, multi-select batch ops, and 512 MB drag-and-drop chunked upload), and /mcloud-ls.
+  zh: 把中国移动云盘「灵犀」AI 与个人云盘接入 DeepSeek Harness。支持多账号池与回复输出前自动故障转移、令牌到期预警、可开关联网搜索、直引云盘文件免重复上传、临时对话附件清理与底部额度条，并内置 5 个支持目录白名单与只读保护的云盘工具、侧栏可视化云盘面板（在线预览、多选批量移动复制与 512 MB 拖拽分片上传）及 /mcloud-ls 命令。
