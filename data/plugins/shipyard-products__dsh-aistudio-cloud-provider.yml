@@ -1,0 +1,5 @@
+url: https://github.com/shipyard-products/dsh-aistudio-cloud-provider
+name: shipyard-products/dsh-aistudio-cloud-provider
+category: model
+description:
+  en: Connects DeepSeek Harness to Google AI Studio Gemini models with matrix accounts and per-account quota management.
