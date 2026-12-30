@@ -5,4 +5,4 @@ description:
   en: 'Adds a per-session task and subtask panel above the composer with a task_window tool, inline editing, confirmations, and optional auto-continuation of unfinished manual plans.'
   zh: '在输入框上方添加按会话跟踪的任务与子任务面板，提供 task_window 工具、行内编辑与确认操作，并可按配置自动续跑未完成的手工计划。'
 icon: https://raw.githubusercontent.com/johnson-learn/learn.dpharness.tasklist/main/docs/preview.png
-tarball: https://github.com/johnson-learn/learn.dpharness.tasklist/releases/download/v1.3.9/task-window-popup-0.4.9.tgz
+tarball: https://github.com/johnson-learn/learn.dpharness.tasklist/releases/download/v1.3.10/task-window-popup-0.4.10.tgz
