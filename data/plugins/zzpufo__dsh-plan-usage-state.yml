@@ -1,0 +1,6 @@
+url: https://github.com/zzpufo/dsh-plan-usage-state
+name: zzpufo/dsh-plan-usage-state
+category: usage
+description:
+  en: DSH sidebar usage card that follows the current session's model provider and shows DeepSeek balance and pricing, Volcengine Ark Agent Plan windows, or Qianwen Token Plan usage with reset countdowns.
+  zh: DSH 侧栏用量卡片，跟随当前会话的模型提供方显示 DeepSeek 余额与价格、火山方舟 Agent Plan 各窗口或千问 Token Plan 用量及重置倒计时。
