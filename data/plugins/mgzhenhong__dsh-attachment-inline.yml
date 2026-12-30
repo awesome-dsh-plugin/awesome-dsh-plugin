@@ -1,0 +1,7 @@
+url: https://github.com/mgzhenhong/dsh-attachment-inline
+name: mgzhenhong/dsh-attachment-inline
+category: ui
+icon: https://raw.githubusercontent.com/mgzhenhong/dsh-attachment-inline/main/assets/icon-180.png
+description:
+  en: "Place pasted or dropped images and files, and folded long pasted text, at the caret in the DeepSeek Harness composer as inline placeholders with hover previews and configurable preview rules."
+  zh: "在 DeepSeek Harness 输入框光标处行内显示粘贴或拖入的图片与文件，以及折叠后的长粘贴文本占位符，支持悬停预览和可配置的预览规则。"
