@@ -1,0 +1,8 @@
+url: https://github.com/jingyio/geneloop-dsh-plugin
+name: jingyio/geneloop-dsh-plugin
+category: workflow
+icon: https://raw.githubusercontent.com/jingyio/geneloop-dsh-plugin/main/assets/icon.png
+tarball: https://github.com/jingyio/geneloop-dsh-plugin/releases/download/v0.7.3/geneloop-dsh-plugin-v0.7.3.tgz
+description:
+  en: "0-LLM local learning and replay bundle for DeepSeek Harness: partial script folding and zero-schema read-only tool continuation."
+  zh: "适用于 DeepSeek Harness 的 0-LLM 本机学习与复用插件包：支持局部脚本折叠与零模式只读工具透明续接。"
