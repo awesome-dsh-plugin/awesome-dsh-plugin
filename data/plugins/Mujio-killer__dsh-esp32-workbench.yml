@@ -1,0 +1,7 @@
+url: https://github.com/Mujio-killer/dsh-esp32-workbench
+name: Mujio-killer/dsh-esp32-workbench
+category: ui
+description:
+  en: 'ESP32 hardware gallery in the DSH left sidebar: ships 19 curated projects with descriptions, screenshots or animations, cost estimates, difficulty ratings and video links; reads a bundled data.json that users or agents can update.'
+  zh: 'DSH 左侧栏里的 ESP32 硬件画廊：内置 19 个精选项目，展示简介、截图或动图、成本估算、难度评分与视频链接；读取随插件附带的 data.json，可由用户或 agent 更新。'
+icon: https://raw.githubusercontent.com/Mujio-killer/dsh-esp32-workbench/main/assets/icon-180.png
