@@ -1,0 +1,6 @@
+url: https://github.com/ciskonc/dsh-ssh-fleet
+name: ciskonc/dsh-ssh-fleet
+category: remote
+description:
+  en: Multi-agent SSH fleet operations with per-agent connection ownership, operator-approved cross-agent borrowing, progressive ssh/sftp/scp/ftp/db tool-family disclosure, terminal panel, tunnels and database tools.
+  zh: 多 Agent SSH 运维：连接按 Agent 归属，跨 Agent 借用需操作者批准；工具按 ssh/sftp/scp/ftp/db 分族渐进披露；含终端面板、隧道与数据库工具。

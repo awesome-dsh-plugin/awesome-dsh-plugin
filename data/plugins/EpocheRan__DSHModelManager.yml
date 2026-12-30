@@ -1,0 +1,7 @@
+url: https://github.com/EpocheRan/DSHModelManager
+name: EpocheRan/DSHModelManager
+category: model
+description:
+  en: Manage model providers, API keys, per-provider proxies, and reasoning levels from Settings, plus a composer model picker with provider icon rail, dynamic reasoning slider, and default agent teamwork switch.
+  zh: 在一个设置页里管理模型供应商、API 密钥、供应商级代理与推理档位，并提供带供应商图标栏、动态推理滑块与默认开启多 Agent 协作开关的对话模型选择器。
+tarball: https://github.com/EpocheRan/DSHModelManager/releases/download/v1.6.2/local-model-manager-1.6.2.tgz

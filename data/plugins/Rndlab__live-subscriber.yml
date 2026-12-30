@@ -1,0 +1,7 @@
+url: https://github.com/Rndlab/live-subscriber
+name: Rndlab/live-subscriber
+category: tools
+description:
+  en: Follows Bilibili uploaders and creator dynamics, summarizes uploads and livestream replays with the DSH default model, turns them into exportable daily, weekly and monthly reports, and shows DSH ticker alerts for new content and livestreams.
+  zh: 订阅 B 站 UP 主并同步投稿、直播回放与 UP 主动态，用 DSH 默认模型总结视频，生成可导出、可聚合的日报、周报与月报，并在 DSH 底部栏滚动提醒新内容与开播。
+icon: https://raw.githubusercontent.com/Rndlab/live-subscriber/main/assets/icon-180.png

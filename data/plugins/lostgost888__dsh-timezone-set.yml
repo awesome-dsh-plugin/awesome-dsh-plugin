@@ -1,0 +1,7 @@
+url: https://github.com/lostgost888/dsh-timezone-set
+name: lostgost888/dsh-timezone-set
+category: ui
+description:
+  en: Choose the IANA time zone for the built-in DSH clock from the conversation header or Settings, without changing the system time zone or existing schedules.
+  zh: 在对话标题栏或设置页选择 DSH 内置模型时钟使用的 IANA 时区，不改变系统时区或已有计划任务。
+icon: https://raw.githubusercontent.com/lostgost888/dsh-timezone-set/main/assets/market/icon-512.png

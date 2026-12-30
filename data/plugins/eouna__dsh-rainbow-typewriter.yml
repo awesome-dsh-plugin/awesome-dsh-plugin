@@ -1,0 +1,7 @@
+url: https://github.com/eouna/dsh-rainbow-typewriter
+name: eouna/dsh-rainbow-typewriter
+category: ui
+description:
+  en: Types out the assistant reply character by character with colorful particle bursts, and adds a settings page for reveal speed, particle density, rainbow text and an optional DSH-PET link that carries each new glyph along a Bézier curve.
+  zh: 让 AI 的回复逐字显现，每个新字符出现时喷出彩色粒子；设置页可调显现速度、粒子密度、彩虹文字，并可选与 DSH-PET 联动，用贝塞尔曲线把新字符送到文字位置。
+icon: https://raw.githubusercontent.com/eouna/dsh-rainbow-typewriter/main/assets/icon-180.png

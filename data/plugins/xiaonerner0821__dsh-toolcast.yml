@@ -1,0 +1,7 @@
+url: https://github.com/xiaonerner0821/dsh-toolcast
+name: xiaonerner0821/dsh-toolcast
+category: ui
+icon: https://raw.githubusercontent.com/xiaonerner0821/dsh-toolcast/main/assets/icon-180.png
+description:
+  en: Live panel above the composer that shows the agent's newest tool call or context injection, drawn by type as a terminal, code editor, Git diff, thinking view, browser, image frame or subagent thread.
+  zh: 在输入框上方实时显示 AI 最新的工具调用或上下文注入，按类型呈现为终端、代码编辑器、Git Diff、思考视图、浏览器、图片相框或子代理线程。

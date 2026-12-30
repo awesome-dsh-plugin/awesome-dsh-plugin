@@ -1,0 +1,6 @@
+url: https://github.com/jclikegoodtea/dsh-agent-preset-claude
+name: jclikegoodtea/dsh-agent-preset-claude
+category: workflow
+description:
+  en: 'Adds two selectable DSH agent presets, Claude-Std-lite and Claude-PTC-lite, that use a behavior prompt derived from Claude Code in place of the deployment persona while leaving the harness identity, tool descriptions, compaction and Plan Mode at their defaults; the tool set is trimmed from standard without the schedule, workflow and subagent_fork groups, and the PTC variant exposes run_code as the only tool the model calls directly.'
+  zh: '为 DSH 增加两个可选 Agent 预设 Claude-Std-lite 与 Claude-PTC-lite：用源自 Claude Code 的行为提示词替换部署人设段，保留 harness 身份行、官方工具描述、压缩策略与 Plan Mode；工具集在 standard 基础上精简，去掉 schedule、workflow、subagent_fork 三组，PTC 版只直接向模型暴露 run_code，其余工具经它调用。'

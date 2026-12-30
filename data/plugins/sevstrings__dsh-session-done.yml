@@ -1,0 +1,7 @@
+url: https://github.com/sevstrings/dsh-session-done
+name: sevstrings/dsh-session-done
+category: notify
+icon: https://raw.githubusercontent.com/sevstrings/dsh-session-done/main/assets/icon-180.png
+description:
+  en: Announces a finished DSH session with an in-page toast, a two-tone chime and an optional desktop notification. The session you are currently viewing only chimes; when the page is in the background, only the desktop notification appears.
+  zh: DSH 会话完成任务后，用页面提示卡、双音提示音和可选的桌面通知提醒你。正看着的那个会话只响一声；页面在后台时只发桌面通知。

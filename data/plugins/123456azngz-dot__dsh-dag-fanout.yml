@@ -1,0 +1,6 @@
+url: https://github.com/123456azngz-dot/dsh-dag-fanout
+name: 123456azngz-dot/dsh-dag-fanout
+category: workflow
+description:
+  en: Multi-model orchestration plugin with DAG planning, parallel runs, structured debate and work modes.
+  zh: 多模型协作编排插件，提供 DAG 规划、并行运行、结构化辩论与工作模式。

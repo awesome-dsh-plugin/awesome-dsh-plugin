@@ -1,0 +1,7 @@
+url: https://github.com/penguy-up/linux-computer-use/tree/main/packages/dsh-cua-linux
+name: penguy-up/linux-computer-use#dsh-cua-linux
+category: tools
+tarball: https://github.com/penguy-up/linux-computer-use/releases/latest/download/penguy-up-dsh-cua-linux.tgz
+description:
+  en: Native Linux (Deepin 25 / Treeland Wayland) Computer Use provider with background window capture, AT-SPI2 + RapidOCR hybrid accessibility tree, and safe input-gap control.
+  zh: Linux（Deepin 25 / Treeland Wayland）原生 Computer Use 插件：支持后台无打扰单窗截屏、AT-SPI2 + RapidOCR 混合无障碍树操控与防撞车安全输入。

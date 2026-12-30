@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-bullmq-doctor
+name: MeliodasYa/dsh-bullmq-doctor
+category: dev
+description:
+  en: 'Zero-token BullMQ and Redis job-queue auditor flagging missing removeOnComplete/Fail Redis RAM leaks, Workers lacking error listeners, huge buffer payloads, unbounded retries without backoff, and sync blocking inside processors, with a guarded Worker factory.'
+  zh: '零 Token BullMQ 与 Redis 任务队列诊断器：揪出漏设 removeOnComplete/Fail 导致 Redis 内存爆满、Worker 缺 error 监听致进程崩溃、往队列塞大文件 Buffer、无退避的死循环重试及阻塞锁续期，并生成稳健队列与 Worker 工厂。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-bullmq-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-bullmq-doctor/releases/download/v0.1.0/dsh-bullmq-doctor-0.1.0.tgz

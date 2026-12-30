@@ -1,0 +1,7 @@
+url: https://github.com/frederico-kluser/dsh-plugin-btw
+name: frederico-kluser/dsh-plugin-btw
+category: session
+description:
+  en: 'Ask a side question with /btw: it sees the whole conversation, uses no tools, writes nothing to the session and never interrupts the agent.'
+  zh: '用 `/btw` 提出一个侧问：它能看见完整对话、不使用任何工具、不向会话写入任何内容，也绝不打断智能体。'
+icon: https://raw.githubusercontent.com/frederico-kluser/dsh-plugin-btw/main/assets/icon-180.png

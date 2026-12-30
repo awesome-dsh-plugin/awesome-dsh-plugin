@@ -1,0 +1,6 @@
+url: https://github.com/liyanfeng2022-svg/dsh-rsi-memory
+name: liyanfeng2022-svg/dsh-rsi-memory
+category: memory
+description:
+  en: Self-evolving memory and guardrails for dsh that mines repeated corrections and avoidable tool errors from your past sessions, turns them into memory, skills and tool guards, and keeps or reverts each change based on its measured effect.
+  zh: 自我进化的记忆与护栏插件：从历史会话里挖出你反复强调的规则、纠正和可避免的工具错误，转成记忆、技能和工具护栏，并按实测效果保留或回滚每条改动。

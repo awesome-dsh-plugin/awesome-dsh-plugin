@@ -1,0 +1,6 @@
+url: https://github.com/ACGNnsj/dsh-terminal-panel-prompt
+name: ACGNnsj/dsh-terminal-panel-prompt
+category: tools
+description:
+  en: Removes the password and one-time-code warning from the terminal panel's system-prompt guidance.
+  zh: 移除终端面板系统提示词中关于密码和一次性验证码输入的提醒，其余终端指引保持不变。

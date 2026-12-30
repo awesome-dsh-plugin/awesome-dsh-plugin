@@ -1,0 +1,6 @@
+url: https://github.com/MyFaith/dsh-skill-radar
+name: MyFaith/dsh-skill-radar
+category: skill
+description:
+  en: Manage local and built-in DSH skills, search and install skills from skills.sh, and detect updates with in-app reminders.
+  zh: 管理本地与内置 Skill，支持从 skills.sh 搜索并安装技能，以及自动检测更新与界面提醒。

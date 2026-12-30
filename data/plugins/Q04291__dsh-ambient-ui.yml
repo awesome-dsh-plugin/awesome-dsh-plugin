@@ -1,0 +1,6 @@
+url: https://github.com/Q04291/dsh-ambient-ui
+name: Q04291/dsh-ambient-ui
+category: ui
+description:
+  en: 'Glassmorphism balance and token floating widget with a pixel-art agent-trail animation for DeepSeek Harness Web. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness Web 提供毛玻璃余额与 token 悬浮窗，以及像素风 agent 轨迹动画。注：注册了未接入 DSH 路由准入的 HTTP 路由。

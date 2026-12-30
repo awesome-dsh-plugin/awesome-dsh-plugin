@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-report-summarizer
+name: liuhange789/dsh-report-summarizer
+category: tools
+description:
+  zh: "报工照片、领料单本地OCR，自动生成车间生产日报和CSV；支持中文数字、千分位、两栏表单，图片不出本机。"
+  en: "Local OCR turns workshop work-report and material photos into a daily production report and CSV; supports Chinese numerals and two-column forms. Images never leave your machine."

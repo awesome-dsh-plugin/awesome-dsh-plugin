@@ -1,0 +1,7 @@
+url: https://github.com/Leviathan916/dah-Go-go-Soul
+name: Leviathan916/dah-Go-go-Soul
+category: tools
+description:
+  en: Local KataGo Go analysis workbench for DSH with SGF import, full-game review, candidate and PV analysis, tsumego training, and evidence-gated AI commentary.
+  zh: 面向 DSH 的本地 KataGo 围棋分析工作台：SGF 导入、整盘复盘、候选与 PV、死活训练，以及带证据约束的 AI 讲解。
+icon: https://raw.githubusercontent.com/Leviathan916/dah-Go-go-Soul/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/hifengzy/dsh-dynamic-workflow
+name: hifengzy/dsh-dynamic-workflow
+category: workflow
+description:
+  en: Run TypeScript-defined workflows in DeepSeek Harness with real subagent sessions, a confirmation step, and a replayable execution journal.
+  zh: 在 DeepSeek Harness 中用 TypeScript 编排真实子代理会话，支持执行前确认和可重放的运行日志。

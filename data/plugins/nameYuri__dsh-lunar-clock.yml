@@ -1,0 +1,7 @@
+url: https://github.com/nameYuri/dsh-lunar-clock
+name: nameYuri/dsh-lunar-clock
+category: ui
+icon: https://raw.githubusercontent.com/nameYuri/dsh-lunar-clock/main/assets/icon-180.png
+description:
+  en: Windows-11-style taskbar clock with a zoomable lunar calendar, solar terms, festivals and official PRC holiday marks, computed fully offline.
+  zh: 仿 Windows 任务栏时钟，三级缩放日历含农历、节气、传统节日与国务院放假调休标记，全部本地计算不联网。

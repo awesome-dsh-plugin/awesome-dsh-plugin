@@ -1,0 +1,6 @@
+url: https://github.com/zyggood/dsh-tool-isolation
+name: zyggood/dsh-tool-isolation
+category: security
+description:
+  en: Narrows chosen agent presets' tool surface to preset-declared tools via an agent-scoped whitelist, masking globally inherited and late-arriving MCP tools; pairs well with dsh-step-meter.
+  zh: 通过 agent 作用域白名单将指定预设的工具面收窄至预设自有工具，屏蔽全局继承及延迟接入的 MCP 工具，配合 dsh-step-meter 使用效果更佳。

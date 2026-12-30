@@ -1,0 +1,13 @@
+# awesome-dsh-plugin 目录条目 — 提交方式见
+# https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/contributing.md
+# 更新已有收录：PR 修改该仓库的 data/plugins/QDNBD__dsh-panel-pins.yml（fork 后编辑）
+# 每 PR 最多 3 条；description 含 ": " 必须加引号；不要手写 npm: 字段（自动采集）。
+# 2026-11-22 更新 5：v1.4.2 — 设置页桥接完备：启动器「设置页」分组与设置对话框行数/顺序/条目严格对齐（13/13，含宿主内置页与插件自身设置列）。
+# 2026-12-05 更新 6：v1.15.0 — 拼音/模糊搜索、命中高亮、右侧栏 tab 管理、四套界面皮肤、Pin 双源收敛、触屏拖拽、卡内搜索与白名单批量、设置页信息架构重构。
+url: https://github.com/QDNBD/dsh-panel-pins
+name: QDNBD/dsh-panel-pins
+category: ui
+icon: https://raw.githubusercontent.com/QDNBD/dsh-panel-pins/main/assets/icon-180.png
+description:
+  en: "Keyboard-first sidebar panel launcher for DeepSeek Harness — stop opening the sidebar at all. Ctrl+K anywhere, type two letters, Enter: panels, third-party plugin entries and EVERY settings page live in one searchable grouped menu with pinyin/fuzzy search, hit highlighting, Alt+1..9 direct jumps and Recent/MRU. Manage right-sidebar tab groups and drag rows into them; pin/top/hide/rename sidebar rows with pin state converged with the host (native unpin is never silently resurrected), drag-to-reorder with a live drop line, custom groups, named layout presets, icon-only mode, four interface skins (classic / precision / glass / structure), compact footer; touch long-press drag, a floating badge on the collapsed sidebar, and a one-row slash-menu entry registered in the host; automatically follows the host's resolved language and color scheme. The settings page gets a rebuilt IA: in-card search and folding for the whitelist and pin-manager cards, whitelist bulk actions, and clipboard/file/drag-drop export. Display-layer only, no DOM surgery, clean uninstall, theme-token styling, rc.3-rc.5 aware (DSH >= 0.2.0-rc.1, Node >= 20). Install: dsh plugin add dsh-panel-pins."
+  zh: "DeepSeek Harness 侧栏面板的键盘启动器——不必再打开侧栏：任意界面 Ctrl+K，打两个字回车，面板、第三方插件入口、每一个设置页全在同一个可搜索分组菜单里（拼音/模糊搜索、命中高亮、Alt+1..9 直达、最近使用）。右侧栏可直接管理面板分组、拖行入组；钉住/置顶/隐藏/重命名侧栏行，钉住状态与宿主双源收敛（原生取消固定不再被无声复活）、拖动排序（插入线）、自建分组、具名布局预设、仅图标模式、四套界面皮肤（经典/精密/玻璃/结构）、紧凑底部区；触屏长按拖拽、收起侧栏浮动徽标、宿主斜杠菜单一键入口；自动跟随宿主解析后的语言与配色方案。设置页信息架构重构：白名单与 Pin 管理卡内搜索/折叠、白名单批量操作、剪切板/文件/拖放三通道导出导入。只改显示层，不做 DOM 手术，卸载零残留，主题 token 化，rc.3~rc.5 兼容（DSH >= 0.2.0-rc.1 / Node >= 20）。安装：dsh plugin add dsh-panel-pins。"

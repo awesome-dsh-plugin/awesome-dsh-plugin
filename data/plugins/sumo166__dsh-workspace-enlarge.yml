@@ -1,0 +1,6 @@
+url: https://github.com/sumo166/dsh-workspace-enlarge
+name: sumo166/dsh-workspace-enlarge
+category: ui
+description:
+  en: 'Enlarges the DSH sidebar workspace list by collapsing chosen sidebar blocks, with a settings page to pick what gets hidden.'
+  zh: '放大 DSH 侧栏工作区列表：收起选定的侧栏区块，并在设置页里挑选隐藏哪些。'

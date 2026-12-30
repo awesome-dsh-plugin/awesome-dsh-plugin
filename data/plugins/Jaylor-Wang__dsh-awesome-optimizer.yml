@@ -1,0 +1,6 @@
+url: https://github.com/Jaylor-Wang/dsh-awesome-optimizer
+name: Jaylor-Wang/dsh-awesome-optimizer
+category: dev
+description:
+  en: 'DeepSeek Harness plugin that helps agents avoid repeated tool calls, navigate code with file outlines, and recover from failed edits. Includes runtime guards, custom prompts, and per-turn telemetry.'
+  zh: 'DeepSeek Harness 插件，帮助智能体减少重复工具调用、通过文件大纲浏览代码，并在编辑失败后恢复。提供运行时防护、自定义提示词和按轮次统计的遥测数据。'

@@ -1,0 +1,7 @@
+url: https://github.com/Marcus83043/dsh-ocs-bridge
+name: Marcus83043/dsh-ocs-bridge
+category: tools
+icon: https://raw.githubusercontent.com/Marcus83043/dsh-ocs-bridge/main/assets/icon-180.png
+description:
+  en: Bridges OCS 网课助手 to DeepSeek Harness so questions are answered by DSH with local question-bank hits, answer logs and usage stats.
+  zh: 把 OCS 网课助手接到 DeepSeek Harness 的本地答题桥，支持本地题库命中、解题记录与用量统计。

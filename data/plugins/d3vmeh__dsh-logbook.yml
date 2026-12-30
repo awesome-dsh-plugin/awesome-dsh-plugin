@@ -1,0 +1,6 @@
+url: https://github.com/d3vmeh/dsh-logbook
+name: d3vmeh/dsh-logbook
+category: dev
+description:
+  en: Makes plugin log output visible, with a /logs command in the chat and a stderr exporter for warnings and errors.
+  zh: 让插件日志输出可见，提供聊天内 /logs 命令以及针对警告与错误的 stderr 导出器。

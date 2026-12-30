@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-toolgate-plus
+name: liuhange789/dsh-toolgate-plus
+category: tools
+description:
+  zh: "会话阶段感知的动态工具准入插件 — 判断探索/编辑/调试阶段，并在切换时给出一行建议。"
+  en: "Stage-aware dynamic tool gate for DSH — detects explore, edit and debug phases from recent tool calls and prints a one-line hint when the phase changes."

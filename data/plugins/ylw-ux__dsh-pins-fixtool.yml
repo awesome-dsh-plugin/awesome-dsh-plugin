@@ -1,0 +1,6 @@
+url: https://github.com/ylw-ux/dsh-pins-fixtool
+name: ylw-ux/dsh-pins-fixtool
+category: ui
+description:
+  en: 'Pins selected passages into per-conversation right-sidebar notes with jump-back marks, quotes them from the selection toolbar or @, and adds tags, search, Markdown export, batch tag / quote / unpin, editable AI summaries, and a fragment map of conversations, tags and summaries.'
+  zh: '把对话中划选的段落固定到按对话隔离的右侧栏面板，在正文里留下可点击跳回的标记，并可从划选浮条或输入框 @ 引用进消息；支持标签、搜索、Markdown 导出与批量加标签 / 引用 / 取消固定，还能生成并编辑 AI 总结，用片段地图查看对话、标签与总结之间的关联。'

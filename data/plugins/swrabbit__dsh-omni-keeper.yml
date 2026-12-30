@@ -1,0 +1,7 @@
+url: https://github.com/swrabbit/dsh-omni-keeper
+name: swrabbit/dsh-omni-keeper
+category: session
+description:
+  zh: 'DSH 管家：集中管理 DSH 的会话、插件与通知——按工作区浏览与搜索（含对话内容）、归档/回收站/彻底删除、自动整理空会话与闲置/超大会话、会话统计与合并导出、插件检查更新、桌面通知与免打扰、备份恢复。'
+  en: 'DSH Omni Keeper: manage DSH sessions, plugins, and notifications — workspace browsing, title and conversation search, archive/trash/delete, auto-clean for blank/idle/large sessions, stats and merged export, plugin updates, desktop notifications with quiet hours, and backup/restore.'
+icon: https://raw.githubusercontent.com/swrabbit/dsh-omni-keeper/main/docs/screenshots/icon-512.png

@@ -1,0 +1,6 @@
+url: https://github.com/liuyuzhenn/dsh-tex-edit
+name: liuyuzhenn/dsh-tex-edit
+category: docs
+description:
+  en: 'LaTeX review workbench inside DeepSeek Harness: edit LaTeX source beside a PDF reader, jump between source and PDF with SyncTeX, attach annotations to source locations, compile with latexmk, and pass selected annotations to the AI as editing instructions.'
+  zh: 'DeepSeek Harness 中的 LaTeX 审阅工作台：在 PDF 旁直接编辑源码，用 SyncTeX 在源码与 PDF 之间双向跳转，按源码位置添加批注，使用 latexmk 编译，并把选中的批注作为修改指令交给 AI。'

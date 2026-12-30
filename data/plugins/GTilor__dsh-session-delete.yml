@@ -1,0 +1,6 @@
+url: https://github.com/GTilor/dsh-session-delete
+name: GTilor/dsh-session-delete
+category: session
+description:
+  en: Adds a Delete session action to the DeepSeek Harness sidebar and permanently removes local session records. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 给 DeepSeek Harness 侧栏补上「删除会话」，并永久清理本地会话记录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/wenhuang2333/liwenscip-dsh
+name: wenhuang2333/liwenscip-dsh
+category: dev
+description:
+  en: SCIP-backed repository semantic graph, denoised IDF-PPR RepoMap and incremental MoonBit code intelligence for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 提供基于 SCIP 的仓库语义图、IDF-PPR 去噪 RepoMap 与 MoonBit 增量代码智能。

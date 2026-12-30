@@ -1,0 +1,7 @@
+url: https://github.com/Stormlittleliu/agent-lavatory
+name: Stormlittleliu/agent-lavatory
+category: memory
+icon: https://raw.githubusercontent.com/Stormlittleliu/agent-lavatory/main/assets/logo-180.png
+description:
+  zh: 不要再让你的agent到处拉shit.md了。把计划、决策和交接笔记收进项目本地记忆。
+  en: Stop letting your agent drop shit.md all over your repo. Keep plans, decisions and handoff notes in local project memory.

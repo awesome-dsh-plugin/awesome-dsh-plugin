@@ -1,0 +1,7 @@
+url: https://github.com/Utmotc/dsh-balance-card
+name: Utmotc/dsh-balance-card
+category: ui
+description:
+  en: Self-contained dsh Web sidebar card showing the balance and quota windows of the provider behind the current model, with four card styles, per-vendor monitoring, three settings pages, and 21 direct vendor integrations.
+  zh: 把当前会话模型背后厂商的余额与额度窗口做成自包含的 dsh Web 侧边栏卡片，内置四种卡片样式、逐厂商监控、三个设置页与 21 家厂商直连。
+icon: https://raw.githubusercontent.com/Utmotc/dsh-balance-card/main/assets/icon-180.png

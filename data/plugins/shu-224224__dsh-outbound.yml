@@ -1,0 +1,7 @@
+url: https://github.com/shu-224224/dsh-outbound
+name: shu-224224/dsh-outbound
+category: security
+description:
+  en: Non-model traffic follows a system or manual HTTP proxy while model requests stay direct, with fail-closed behavior and an explicit emergency direct-host list.
+  zh: 非模型流量跟随系统或手动 HTTP 代理、模型请求保持直连；代理故障时 fail-closed，只放行应急直连名单。
+tarball: https://github.com/shu-224224/dsh-outbound/releases/latest/download/dsh-outbound.tgz

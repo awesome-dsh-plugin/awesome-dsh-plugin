@@ -1,0 +1,6 @@
+url: https://github.com/HandsYe/dsh-12306-countdown
+name: HandsYe/dsh-12306-countdown
+category: ui
+description:
+  en: '12306 holiday ticket-sale countdown for DeepSeek Harness: computes the on-sale time of outbound and return holiday trains from the 15-day presale window, reads each station sale time from 12306, cross-verifies public holidays against two sources, and shows a draggable countdown card opened from a ticket button in the left sidebar footer.'
+  zh: '12306 假期抢票倒计时插件：按 15 天预售期计算假期去程、返程车票的起售时间，从 12306 读取各车站起售时间，用两个来源交叉校验法定假期，并在左侧栏底部提供“票”按钮，点击打开可拖动的倒计时卡片。'

@@ -1,0 +1,6 @@
+url: https://github.com/gechengli/dsh-retry-guide
+name: gechengli/dsh-retry-guide
+category: dev
+description:
+  en: Shows manual retry guidance for HTTP 429 and 503 and suppresses automatic retries for those failures in DeepSeek Harness.
+  zh: 为 DeepSeek Harness 的 HTTP 429 和 503 错误显示手动重试提示，并阻止宿主对这些错误自动重试。

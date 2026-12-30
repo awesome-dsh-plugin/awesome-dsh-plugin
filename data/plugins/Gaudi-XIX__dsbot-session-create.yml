@@ -1,0 +1,6 @@
+url: https://github.com/Gaudi-XIX/dsbot-session-create
+name: Gaudi-XIX/dsbot-session-create
+category: session
+description:
+  en: "[Discontinued] The old dsbot-session-create package is no longer updated, and its GitHub repository has been renamed to dsh-worksession-create. Use the new Gaudi-XIX/dsh-worksession-create entry (npm package dsh-worksession-create) instead; only a deprecation notice remains on the old package."
+  zh: "【已停用】旧包 dsbot-session-create 不再更新，原 GitHub 仓已更名为 dsh-worksession-create。请改用新条目 Gaudi-XIX/dsh-worksession-create（npm 包 dsh-worksession-create）；旧包各版本只保留停用公告。"

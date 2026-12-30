@@ -1,0 +1,6 @@
+url: https://github.com/AntiRefusalAPI/chat-completions-examples/tree/main/dsh-plugin-antirefusal
+name: AntiRefusalAPI/chat-completions-examples#dsh-plugin-antirefusal
+category: model
+description:
+  en: Adds two DeepSeek V4.1 Flash text models via the paid Anti-Refusal API using the built-in pi-ai adapter.
+  zh: 通过内置的 pi-ai 适配器接入 Anti-Refusal 付费 API，提供两个 DeepSeek V4.1 Flash 文本模型。

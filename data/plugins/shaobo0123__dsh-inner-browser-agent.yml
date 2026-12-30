@@ -1,0 +1,6 @@
+url: https://github.com/shaobo0123/dsh-inner-browser-agent
+name: shaobo0123/dsh-inner-browser-agent
+category: browser
+description:
+  en: Zero-dependency plugin with 13 browser_* tools for driving DeepSeek Harness's built-in right-sidebar browser through JS, CDP, and Computer Use fallback tiers.
+  zh: 零运行时依赖的 DSH 浏览器插件，提供 13 个 browser_* 工具，通过 JS、CDP 与 Computer Use 三级策略驱动右侧内置浏览器。

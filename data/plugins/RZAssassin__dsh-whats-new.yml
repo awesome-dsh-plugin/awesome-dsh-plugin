@@ -1,0 +1,7 @@
+url: https://github.com/RZAssassin/dsh-whats-new
+name: RZAssassin/dsh-whats-new
+category: notify
+description:
+  en: 'Shows official DeepSeek Harness release notes after each update, catches up on skipped versions, and adds a What''s new chat-header entry for browsing the release history in Chinese or English with persistent read state. Note: registers HTTP routes without DSH route admission.'
+  zh: 每次 DeepSeek Harness 更新后自动弹出本次（及跳过版本）的官方更新说明，并在聊天页标题栏提供「更新速览」入口，可回看中英历史版本并记住已读状态。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/RZAssassin/dsh-whats-new/releases/download/v1.0.0/dsh-whats-new-1.0.0.tgz

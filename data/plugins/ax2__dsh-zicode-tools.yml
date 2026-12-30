@@ -1,0 +1,7 @@
+url: https://github.com/ax2/dsh-zicode-tools
+name: ax2/dsh-zicode-tools
+category: dev
+description:
+  en: 'A local-first developer toolbox for DeepSeek Harness: 20 browser tools for JSON/YAML/TOML, encoding, hashing, JWT, cron, CIDR, QR and more, plus a settings page, a chat-selection action and a read-only host tool.'
+  zh: '本地优先的 DeepSeek Harness 开发者工具箱：20 个浏览器工具（JSON/YAML/TOML、编码、哈希、JWT、Cron、CIDR、二维码等），另有设置页、聊天选区动作与只读 Host 工具。'
+icon: https://raw.githubusercontent.com/ax2/dsh-zicode-tools/main/assets/icon-256.png

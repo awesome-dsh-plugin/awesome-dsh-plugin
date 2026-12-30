@@ -1,0 +1,6 @@
+url: https://github.com/wjj-8283/dsh-mail-chat
+name: wjj-8283/dsh-mail-chat
+category: notify
+description:
+  en: 'Turns a mailbox into a DSH conversation channel: allowlisted incoming mail starts a session or continues an existing thread, the final answer of each turn is emailed back, and attachments can be fetched on demand.'
+  zh: 把邮箱变成 DSH 会话通道：白名单发件人的来信会开启会话或继续已有线程，每回合结束后自动回信，附件可按需获取。

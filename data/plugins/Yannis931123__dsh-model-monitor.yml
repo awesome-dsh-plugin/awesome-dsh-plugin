@@ -1,0 +1,7 @@
+url: https://github.com/Yannis931123/dsh-model-monitor
+name: Yannis931123/dsh-model-monitor
+category: model
+description:
+  en: 'Background monitor of Jet Hub model response latency: samples each enabled provider model, groups results by provider with recommendation tags, auto-disables models after repeated failures, and supports a dry-run mode.'
+  zh: '后台监控 Jet Hub 各渠道模型的响应延迟：逐个采样启用账号下的模型、按渠道聚合给出推荐标记，连续失败的模型自动禁用，并支持干跑模式。'
+tarball: https://github.com/Yannis931123/dsh-model-monitor/releases/download/v1.5.6/dsh-model-monitor-1.5.6.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/bit0620/dsh-regress
+name: bit0620/dsh-regress
+category: dev
+description:
+  en: 'Regression testing for DeepSeek Harness agents with YAML eval suites, deterministic checks, optional judge scoring, and baseline gates.'
+  zh: '面向 DeepSeek Harness Agent 的回归评测：YAML 用例、确定性检查、可选 judge 和 baseline 门禁。'

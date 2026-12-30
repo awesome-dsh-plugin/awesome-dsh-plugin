@@ -1,0 +1,6 @@
+url: https://github.com/cloveraicomputer-byte/dsh-jetson-bsp
+name: cloveraicomputer-byte/dsh-jetson-bsp
+category: skill
+description:
+  en: 'Registers the 24 Jetson / IGX BSP skills of NVIDIA-AI-IOT/jetson-bsp-skills (Apache-2.0) as agent skills through the DSH skill-provider registry: target-platform profiles and switching, BSP download and extraction, source-tree setup, carrier-board derivation, pinmux / clocks / fan / nvpmodel / PCIe / USB / camera / MGBE / UPHY customization, then build, promote, flash and validate. The upstream shared context and reference documents resolve from each skill''s own directory, and a same-named skill in the project or user roots still wins because the provider registers at the custom rank.'
+  zh: '通过 DSH 的 skill-provider 注册表，把 NVIDIA-AI-IOT/jetson-bsp-skills（Apache-2.0）的 24 个 Jetson / IGX BSP 技能注册成 agent 技能：目标平台建档与切换、BSP 下载与解压、源码树准备、载板派生，pinmux / 时钟 / 风扇 / nvpmodel / PCIe / USB / 相机 / MGBE / UPHY 定制，再到构建、暂存、烧录与验证。上游的共享 context 与参考文档按各技能所在目录解析；provider 以 custom 档位注册，项目或用户目录里的同名技能仍然优先。'

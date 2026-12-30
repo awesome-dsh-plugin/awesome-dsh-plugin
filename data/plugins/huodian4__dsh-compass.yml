@@ -1,0 +1,7 @@
+url: https://github.com/huodian4/dsh-compass
+name: huodian4/dsh-compass
+category: ui
+description:
+  en: Adds a composer button that runs an independent model call to summarise what the running session is doing, whether it is drifting and what problems it hit; its suggested correction can be inserted into the composer.
+  zh: 在输入框旁加一个自检按钮：用一次独立模型调用总结当前会话在做什么、有没有跑偏、遇到什么问题，并可把纠正建议填进输入框。
+icon: https://raw.githubusercontent.com/huodian4/dsh-compass/main/docs/icon-180.png

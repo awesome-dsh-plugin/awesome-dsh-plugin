@@ -1,0 +1,6 @@
+url: https://github.com/gechengli/dsh-pr-reviewer
+name: gechengli/dsh-pr-reviewer
+category: git
+description:
+  en: Uses DeepSeek Harness headless to review GitHub pull request diffs per file and export JSON findings or publish a GitHub review.
+  zh: 使用 DeepSeek Harness headless 逐文件审查 GitHub PR diff，并导出 JSON 报告或发布评审。

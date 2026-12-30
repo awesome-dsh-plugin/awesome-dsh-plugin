@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-doctor
+name: liuhange789/dsh-doctor
+category: dev
+description:
+  en: 'Read-only scan of one DSH profile for duplicate package versions and tool names, route and slot collisions, out-of-range engines ranges, missing bundle patches, peer drift, orphaned generations and recent load errors, citing the file or field behind each finding. Fix plans are dry-run first and write a timestamped backup when applied.'
+  zh: '只读扫描单个 DSH profile，检查重复的包版本与工具名、路由与插槽冲突、engines 越界、缺 bundle patch、peer 漂移、孤儿 generation 与最近的加载错误，每条都标出对应的文件或字段。修复方案先 dry-run，应用时写出带时间戳的备份。'

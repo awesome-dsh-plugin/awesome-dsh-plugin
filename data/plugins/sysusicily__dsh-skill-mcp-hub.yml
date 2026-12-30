@@ -1,0 +1,6 @@
+url: https://github.com/sysusicily/dsh-skill-mcp-hub
+name: sysusicily/dsh-skill-mcp-hub
+category: tools
+description:
+  en: 'Unified page for DSH MCP servers and Skills: status, enable/disable, restart, uninstall with 5s undo, install from pasted config or the built-in catalog, and read-only discovery of third-party agent MCP and Skill directories. Writes stay inside DSH; secrets are masked in the page, snapshots and export.'
+  zh: 'DSH 的 MCP 与 Skill 统一管理页：状态总览、启停、重启、卸载（5 秒撤销）、粘贴配置或内置索引安装，以及其它 Agent 的 MCP 与 Skill 目录只读发现与导入。写入只到 DSH，凭据在页面、快照和导出中掩码。'

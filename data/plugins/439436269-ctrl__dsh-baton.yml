@@ -1,0 +1,6 @@
+url: https://github.com/439436269-ctrl/dsh-baton
+name: 439436269-ctrl/dsh-baton
+category: ui
+description:
+  en: 'Suggests three next-step candidates above the composer and learns the phrasing you accept.'
+  zh: '在输入框上方给出三条不同走法的下一步候选，并记住你采纳过的口吻。'

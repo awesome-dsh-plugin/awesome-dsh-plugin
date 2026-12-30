@@ -1,0 +1,7 @@
+url: https://github.com/wjw1-Evan/dsh-provider-usage
+name: wjw1-Evan/dsh-provider-usage
+category: usage
+description:
+  en: 'OpenCode GO, Command Code and GLM Code Plan quotas and balances in one view: a DSH sidebar widget plus a standalone macOS panel that floats above windows or sits on the desktop, starts at login and keeps refreshing when DSH is closed.'
+  zh: '一屏查看 OpenCode GO、Command Code 与 GLM Code Plan 的套餐用量与余额：既是 DSH 侧边栏组件，也是独立的 macOS 桌面面板——可悬浮在窗口上方或贴在桌面、登录时自动启动，DSH 关闭后仍会刷新。'
+icon: https://raw.githubusercontent.com/wjw1-Evan/dsh-provider-usage/main/docs/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/ouch007/dsh-chatgpt-look
+name: ouch007/dsh-chatgpt-look
+category: ui
+description:
+  en: Live-configurable ChatGPT-style typography, spacing, and light colors via a floating drawer, rounded table cards, long-paste .txt conversion, multi-note selection annotations, image grid & annotator, inline edit & per-message delete, dual-mode streaming handoff, workspace move, and archived purge.
+  zh: 悬浮抽屉实时调节 ChatGPT 风格排版、间距与浅色配色；支持圆角表格卡片（复制/CSV/全屏）、超长粘贴转 .txt 附件、划词多条批注与双端回跳、图片网格与全屏标注看图器、提问原位编辑、单条消息删除（剔除上下文）、双模式流式交接开新对话、跨工作区移动及已归档彻底删除。
+tarball: https://github.com/ouch007/dsh-chatgpt-look/releases/download/v1.4.0/dsh-chatgpt-look-1.4.0.tgz

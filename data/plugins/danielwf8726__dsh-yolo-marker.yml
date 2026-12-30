@@ -1,0 +1,6 @@
+url: https://github.com/danielwf8726/dsh-yolo-marker
+name: danielwf8726/dsh-yolo-marker
+category: tools
+description:
+  en: 'YOLO object detection annotation tool: canvas bounding-box labeling, class management, one-click export to YOLO training dataset with train/val split and data.yaml. Note: registers HTTP routes without DSH route admission.'
+  zh: YOLO目标检测标注工具：Canvas画框标注、类别管理、一键导出YOLO训练数据集（含train/val拆分与data.yaml）。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,7 @@
+url: https://github.com/shenghai27/cn-yulin1
+name: shenghai27/cn-yulin1
+category: model
+icon: https://raw.githubusercontent.com/shenghai27/cn-yulin1/main/assets/icon-192.png
+description:
+  en: 'Probes locally configured DSH models with tiny real requests, skips dead ones, and switches the current session to the best working free model from a floating button.'
+  zh: '用极小真实请求实测本机已配置的模型，跳过失效模型，并通过对话区悬浮球一键切换到真正可用的免费模型。'

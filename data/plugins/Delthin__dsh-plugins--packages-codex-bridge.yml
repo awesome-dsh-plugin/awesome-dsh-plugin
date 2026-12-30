@@ -1,0 +1,6 @@
+url: https://github.com/Delthin/dsh-plugins/tree/main/packages/codex-bridge
+name: Delthin/dsh-plugins#codex-bridge
+category: model
+description:
+  en: 'Choose Ultra on the reasoning slider, set a Persistent time limit, switch Fast independently, and ask GPT-6.3 Astra about audio and video recordings. Work modes need a compatible model catalog; Fast forwards matching requests and their authorization headers to a configured endpoint. Media analysis requires FFmpeg and sends selected frames and audio to the model provider.'
+  zh: '在模型滑块上选择 Ultra，点 ∞ 设置持续工作时间，独立切换 Fast。GPT-6.3 Astra 可按时间片段分析录屏和录音。工作模式需要兼容的模型目录，Fast 会将匹配的请求连同认证头转发到指定端点。音视频分析需要 FFmpeg，并会将所选画面与声音发送给模型服务商。'

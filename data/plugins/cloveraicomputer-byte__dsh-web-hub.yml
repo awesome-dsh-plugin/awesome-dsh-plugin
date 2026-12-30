@@ -1,0 +1,6 @@
+url: https://github.com/cloveraicomputer-byte/dsh-web-hub
+name: cloveraicomputer-byte/dsh-web-hub
+category: ui
+description:
+  en: 'Sidebar "web" panel that collects the web versions of several chat services (Kimi, DeepSeek, GLM, Qwen and Doubao out of the box) as clickable tiles and opens the chosen one in the system default browser rather than an embedded frame. Entries can be added, edited and removed from the panel settings - name, emoji and an http/https address - and a deleted preset is remembered so it is not restored; the list lives in $DSH_HOME/dsh-web-hub/config.json. Its two routes validate each request against the DSH connection before answering.'
+  zh: '在侧栏加一个「网页」面板，把各厂家网页版（默认 Kimi、DeepSeek、GLM、Qwen、豆包）收成一排可点的标签，点击后在系统默认浏览器里打开，而不是内嵌页面。条目可在面板设置里增删改（名称、emoji、http/https 地址），删掉的预设会被记住、不再自动补回；列表存在 $DSH_HOME/dsh-web-hub/config.json。它的两个路由在应答前都会按 DSH 连接做请求校验。'

@@ -1,0 +1,7 @@
+url: https://github.com/RayZan-J/dsh-codex-status
+name: RayZan-J/dsh-codex-status
+category: ui
+description:
+  en: 'Replaces the sidebar session status dots with colored words in the page language: waiting for approval, finished but unopened, or running.'
+  zh: '把侧边栏会话状态的小圆点换成跟随页面语言的彩色文字：待审批、已完成、进行中。'
+icon: https://raw.githubusercontent.com/RayZan-J/dsh-codex-status/main/assets/icon-180.png

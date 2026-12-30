@@ -1,0 +1,7 @@
+url: https://github.com/dafeiyu1342/anima-engine/tree/main/panel
+name: dafeiyu1342/anima-engine#panel
+category: agi
+icon: https://raw.githubusercontent.com/dafeiyu1342/anima-engine/main/assets/icon-180.png
+description:
+  en: 'Experimental single-instance companion brain for DeepSeek Harness, pre-release and never run on a real host: an inner loop that wakes on its own, 13-dimension emotion with receptor adaptation, a growing associative memory with brain regions and sleep consolidation, a self model and gated long-term memory, plus a sidebar panel showing live state; several mechanisms are still unimplemented (shell reuse, voice assimilation, consequence learning, self-prediction) and the stage is FIFO so host automation can crowd out real conversation — see docs/ARCHITECTURE-GAPS.md. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DeepSeek Harness 的实验性单实例伴侣大脑（预发布，未在真实宿主跑过）：会自己醒来的内循环、13 维情绪与受体适应、带脑区与睡眠整理的联想记忆、自我模型与写闸式长期记忆，另有侧边栏面板实时呈现状态；空壳复用、说话方式顺应、后果学习、预料自己等机制尚未实现，舞台目前是纯 FIFO，宿主自动化任务会挤占真人对话——详见 docs/ARCHITECTURE-GAPS.md。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

@@ -1,0 +1,6 @@
+url: https://github.com/kaifengssr/dsh-comfortable-ops
+name: kaifengssr/dsh-comfortable-ops
+category: ui
+description:
+  en: Adds session deletion, settings, full restart, tool timer and cancel, update hints, delete protection, and auto plan to DeepSeek Harness.
+  zh: 为 DeepSeek Harness 增加会话删除、设置与完整重启、工具计时与取消、更新提醒、防删除保护和自动计划。

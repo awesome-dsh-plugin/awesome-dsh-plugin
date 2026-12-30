@@ -1,0 +1,7 @@
+url: https://github.com/zhounan36/dsh-microsoft-project
+name: zhounan36/dsh-microsoft-project
+category: tools
+description:
+  en: 'Lets AI agents work with Microsoft Project: read .mpp plans with the MPXJ parser without Project installed (task tree, resources, dependencies), run a plan health check (dependency cycles, overdue tasks, negative slack, hard constraints, past deadlines, over-allocation), write append-only weekly reports, and read weekly or daily reports (Markdown, CSV, Excel, Word tables) to advance task progress and flag overdue tasks; writes progress, tasks, links and resources back through Project COM/Interop after a dry run and a backup. Six tools.'
+  zh: '让 AI 直接操作 Microsoft Project：用 MPXJ 解析器读取 .mpp（任务树、资源、依赖，不用装 Project），做计划体检（依赖成环、逾期、负浮时、硬约束、超截止、资源超配等）、写追加式周报；读取周报或日报（Markdown、CSV、Excel、Word 表格）自动推进任务进度并给逾期任务标红；再通过 Project COM/Interop 在预演并备份后回写进度、任务、前置关系与资源。共六个工具。'
+icon: https://raw.githubusercontent.com/zhounan36/dsh-microsoft-project/main/assets/icon-180.png

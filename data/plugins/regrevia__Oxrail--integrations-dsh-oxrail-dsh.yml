@@ -1,0 +1,7 @@
+url: https://github.com/regrevia/Oxrail/tree/main/integrations/dsh/oxrail-dsh
+name: regrevia/Oxrail#oxrail-dsh
+category: browser
+description:
+  en: 'Drive the Chrome you are already signed in to, from the agent. Forty browser tools over MCP stdio: read a page under a character budget, get every control back with a number, and click by that number. It asks your own Chrome for one tab in a visible Oxrail group and never acts on a tab it did not open. The package carries its own runtime, so there is nothing to build.'
+  zh: '借你已登录的 Chrome 给 agent 用，四十个浏览器工具跑在 MCP stdio 上：按字符预算读页面，每个控件带着编号回来，点就是点那个编号。只要自己的 Chrome 开一个标签页，集中在可见的 Oxrail 组里，不经手的标签页不动。运行时随包，装完不用构建。'
+icon: https://raw.githubusercontent.com/regrevia/Oxrail/main/integrations/dsh/oxrail-dsh/icon.png

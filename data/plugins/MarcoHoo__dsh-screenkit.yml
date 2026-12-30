@@ -1,0 +1,7 @@
+url: https://github.com/MarcoHoo/dsh-screenkit
+name: MarcoHoo/dsh-screenkit
+category: tools
+icon: https://raw.githubusercontent.com/MarcoHoo/dsh-screenkit/main/native/assets/app-256.png
+description:
+  en: Translate selected text with the model configured in DSH, annotate and pin screenshots, or record a screen region as MP4 or GIF on Windows 10/11 x64. Press Alt+W to restore screenshots from local history, newest first.
+  zh: 在 Windows 10/11 x64 上用 DSH 配置的模型划词翻译，标注截图并置顶贴图，或将选区录制为 MP4 视频或 GIF 动图。连续按 Alt+W 可从新到旧逐张找回本地历史截图。

@@ -1,0 +1,6 @@
+url: https://github.com/jiemixi/dsh-bili-kb
+name: jiemixi/dsh-bili-kb
+category: tools
+description:
+  en: 'Turn a Bilibili creator channel into a local searchable knowledge base: list every video, transcribe locally with faster-whisper, run quality checks, then import the Markdown into a knowledge base. Weekly incremental sync only processes new videos.'
+  zh: '把一个 B 站 UP 主的全部视频转成本地可检索文字库：拉取整个空间清单、本地 faster-whisper 转写、五项质量门禁，再把 Markdown 导入知识库；支持每周增量同步，只处理新视频。'

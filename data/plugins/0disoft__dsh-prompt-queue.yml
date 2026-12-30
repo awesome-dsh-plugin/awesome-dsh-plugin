@@ -1,0 +1,7 @@
+url: https://github.com/0disoft/dsh-prompt-queue
+name: 0disoft/dsh-prompt-queue
+category: workflow
+icon: https://raw.githubusercontent.com/0disoft/dsh-prompt-queue/main/icon.png
+description:
+  en: 'Save reusable prompt sequences and run them one turn at a time in the current session, with input variables, repeat counts, review checkpoints and recovery after a reload.'
+  zh: '保存可复用的提示词序列，在当前会话中逐轮执行，支持输入变量、重复次数、人工审核节点和刷新后恢复。'

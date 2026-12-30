@@ -1,0 +1,6 @@
+url: https://github.com/Yilin1in/dsh-peak-valley-scheduler
+name: Yilin1in/dsh-peak-valley-scheduler
+category: workflow
+description:
+  en: Queues DeepSeek Harness prompts during configurable peak hours and dispatches them one at a time to their original conversations when an off-peak window opens.
+  zh: 在可配置的峰时时段把 DeepSeek Harness 的提示词暂存进等待队列，谷时窗口开启后逐条自动派发回原会话。

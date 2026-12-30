@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-rev-eng
+name: Stijnus/dsh-rev-eng
+category: skill
+description:
+  en: 'Two agent skill packs in one plugin bundle: REA explains how a shipped app, binary, or JavaScript bundle works and reports what it proved and what it could not, while BAMA takes a native macOS app from idea to Dock. 23 skills ride with the bundle into every session on the profile; the optional REA MCP server adds 274 analysis tools as a separate opt-in mount, since the bundle installs instructions rather than powers.'
+  zh: '一个插件包内含两套智能体技能：REA 说明已发布的 App、二进制或 JavaScript 包是如何工作的，并明确报告哪些已证实、哪些无法证实；BAMA 则把一个原生 macOS 应用从一个想法做到 Dock 上可运行。23 个技能随插件进入该配置上的每个会话，可选的 REA MCP 服务器作为独立的按需挂载提供 274 个分析工具。'

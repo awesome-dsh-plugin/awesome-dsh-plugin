@@ -1,0 +1,6 @@
+url: https://github.com/54moudai/dsh-more-motion-details
+name: 54moudai/dsh-more-motion-details
+category: ui
+description:
+  en: 'Adds transition animations to the DSH interface: streamed reply fade-ins and smooth line scrolling, card entrances, session switch fades, tab underline motion, hover tints, and a rolling background job count.'
+  zh: '给 DSH 界面加上过渡动画：流式回复淡入与逐行平滑滚动、卡片进场、会话切换淡入、标签下划线动效、悬停渐变与后台任务数字翻转。'

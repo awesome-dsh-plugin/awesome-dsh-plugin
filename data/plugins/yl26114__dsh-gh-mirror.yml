@@ -1,0 +1,6 @@
+url: https://github.com/yl26114/dsh-gh-mirror
+name: yl26114/dsh-gh-mirror
+category: tools
+description:
+  en: Automatically benchmarks GitHub download mirrors and fetches files via the fastest route with fallback and verification.
+  zh: 自动测速 GitHub 下载镜像，经最快线路下载，支持失败降级与大小校验。

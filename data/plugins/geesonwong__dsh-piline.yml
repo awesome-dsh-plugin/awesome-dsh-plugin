@@ -1,0 +1,6 @@
+url: https://github.com/geesonwong/dsh-piline
+name: geesonwong/dsh-piline
+category: workflow
+description:
+  en: "Stage-owned workflows for DeepSeek Harness: agents advance each stage and a person steps in only where a decision is needed."
+  zh: "PiLine 把任务拆成带负责人和人工验收节点的环节，由 Agent 分环节推进，人只在需要拍板的节点出现。"

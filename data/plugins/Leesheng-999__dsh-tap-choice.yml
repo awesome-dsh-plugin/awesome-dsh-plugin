@@ -1,0 +1,6 @@
+url: https://github.com/Leesheng-999/dsh-tap-choice
+name: Leesheng-999/dsh-tap-choice
+category: ui
+description:
+  en: 'Turns a choice fence in a reply into large tappable buttons that write their sentence into the composer without sending it, and ships the tap-choice skill that tells the model when to offer the choices.'
+  zh: '把回覆裡的 choice 區塊變成可點的大按鈕，點一下只把那句話放進輸入區、不會替你送出；同時附帶 tap-choice skill，模型知道什麼時候該給選項。'

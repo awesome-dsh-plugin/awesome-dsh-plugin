@@ -1,0 +1,7 @@
+url: https://github.com/metal-huang/dsh-workspace-split/tree/main/packages/dsh-workspace-split
+name: metal-huang/dsh-workspace-split#dsh-workspace-split
+category: ui
+icon: https://raw.githubusercontent.com/metal-huang/dsh-workspace-split/main/packages/dsh-workspace-split/assets/icon-180.png
+description:
+  en: 'Split grid of live sessions (up to 5x6) with draggable dividers, per-tile composer with attachments, model and permission controls, inline approvals, Markdown/KaTeX rendering, and persistent layout.'
+  zh: '多会话实时分屏网格（最高 5×6），支持拖动分隔条、每格独立输入与附件、模型与权限切换、格内审批与问答、Markdown/KaTeX 渲染及布局持久化。'

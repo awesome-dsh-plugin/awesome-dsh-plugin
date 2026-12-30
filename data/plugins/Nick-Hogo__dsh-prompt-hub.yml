@@ -1,0 +1,6 @@
+url: https://github.com/Nick-Hogo/dsh-prompt-hub
+name: Nick-Hogo/dsh-prompt-hub
+category: session
+description:
+  en: 'Manages global and per-workspace system prompt rules in a sidebar, with a community prompt Hub for browsing and subscribing to rules, live preview, hot reload, and rule import and export. Note: registers HTTP routes without DSH route admission.'
+  zh: 在侧栏管理全局和按工作区生效的系统提示词规则，支持从社区提示词 Hub 浏览和订阅规则、实时预览、热重载，以及规则导入导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。

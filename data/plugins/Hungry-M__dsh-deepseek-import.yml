@@ -1,0 +1,7 @@
+url: https://github.com/Hungry-M/dsh-deepseek-import
+name: Hungry-M/dsh-deepseek-import
+category: session
+icon: https://raw.githubusercontent.com/Hungry-M/dsh-deepseek-import/main/assets/icon-180.png
+description:
+  en: 'Imports DeepSeek web chats into DeepSeek Harness as resumable sessions: capture only the chats you open with the companion Edge extension (published on Edge Add-ons), or pick chosen sessions from an official deepseek_data v3 ZIP; keeps edit branches and attachment files when the capture carries them, deduplicates within one import, and adds session maintenance commands (move, delete, workspace-move, doctor).'
+  zh: '把 DeepSeek 网页对话导入为 DeepSeek Harness 可继续的会话：用已上架 Edge 加载项商店的配套扩展按需抓取打开的对话，或从官方 deepseek_data v3 ZIP 里挑选会话；保留编辑分支与抓取到的附件文件，同一次导入内去重，并提供会话迁移、删除、改工作区路径与体检命令（move / delete / workspace-move / doctor）。'

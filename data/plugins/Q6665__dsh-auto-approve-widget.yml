@@ -1,0 +1,7 @@
+url: https://github.com/Q6665/dsh-auto-approve-widget
+name: Q6665/dsh-auto-approve-widget
+category: ui
+description:
+  en: 'One-click switch beside the composer that puts the current session into Auto review (each tool call checked and approved by the model) or back to normal approvals; a small pet-fish widget, per-session only.'
+  zh: '输入框旁的一键开关：把当前会话切到「自动审查」（工具调用由模型复核后自动放行，无需逐次审批），再点一次切回询问；一只小鱼挂件，仅影响当前会话。'
+tarball: https://github.com/Q6665/dsh-auto-approve-widget/releases/latest/download/dsh-auto-approve-widget.tgz

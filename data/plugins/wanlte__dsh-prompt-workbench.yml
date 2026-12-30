@@ -1,0 +1,7 @@
+url: https://github.com/wanlte/dsh-prompt-workbench
+name: wanlte/dsh-prompt-workbench
+category: ui
+icon: https://raw.githubusercontent.com/wanlte/dsh-prompt-workbench/main/assets/icon-180.png
+description:
+  en: Adds an Enhance button to the message composer that rewrites the draft with the session's selected model while showing a slim, non-blocking status bar above the composer, and recommends matching skills, plugins, and plugin-market entries with install guidance. The workbench opens on demand, state persists per conversation across session switches, and Restore original recovers the pre-enhancement draft even after further edits.
+  zh: 在消息输入框内新增「增强」按钮，用当前会话所选模型改写草稿；进度与结果只在输入框上方以不遮挡视野的细条显示，并按会话保存，切换对话再回来不会丢失。同时推荐匹配的技能、插件与插件市场条目，附安装指引；「撤回原稿」可从后续修改恢复到增强前的最初版本。

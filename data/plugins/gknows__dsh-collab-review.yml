@@ -1,0 +1,6 @@
+url: https://github.com/gknows/dsh-collab-review
+name: gknows/dsh-collab-review
+category: workflow
+description:
+  en: 'Adds an explicit /collab-review workflow: a read-only reviewer returns structured findings, the author adjudicates and fixes them, and the review rounds are reported with the delivery.'
+  zh: '提供 /collab-review 显式协作评审流程：只读评审者返回结构化问题清单，作者逐条裁决并修复，交付时附评审轮次与遗留风险。'

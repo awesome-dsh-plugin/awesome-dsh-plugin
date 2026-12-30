@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-private-payment-sorter
+name: liuhange789/dsh-private-payment-sorter
+category: tools
+description:
+  zh: "导入私人账户收款流水，按备注和金额识别经营收款与个人往来，输出分类清单和月度汇总。"
+  en: "Imports personal-account payment records and separates business receipts from personal transfers by memo and amount, producing categorized lists and a monthly summary."

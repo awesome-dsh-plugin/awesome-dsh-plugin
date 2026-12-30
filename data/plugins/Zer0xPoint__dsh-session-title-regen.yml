@@ -1,0 +1,6 @@
+url: https://github.com/Zer0xPoint/dsh-session-title-regen
+name: Zer0xPoint/dsh-session-title-regen
+category: session
+description:
+  en: 'Regenerate session titles from the sidebar context menu, choose the title model in settings, and reframe titles to fit small context windows, with optional on-device titling. Note: registers HTTP routes without DSH route admission.'
+  zh: 从侧栏右键菜单重新生成会话标题，可在设置中选择标题模型，并按上下文窗口预算重述标题，支持可选的设备端标题生成。注：注册了未接入 DSH 路由准入的 HTTP 路由。

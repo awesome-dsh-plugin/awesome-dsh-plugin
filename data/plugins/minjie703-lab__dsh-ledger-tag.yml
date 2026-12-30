@@ -1,0 +1,7 @@
+url: https://github.com/minjie703-lab/dsh-ledger-tag
+name: minjie703-lab/dsh-ledger-tag
+category: memory
+tarball: https://github.com/minjie703-lab/dsh-ledger-tag/releases/download/v0.2.1/dsh-ledger-tag-0.2.1.tgz
+description:
+  en: 'Append-only project conclusion ledger for DSH: entries with source, conditions and path/line/anchor-checked evidence, valid/doubt/void states with supersede chains, tag vocabulary, glossary gate, and session injection of a status card, ranked lessons and glossary summary; 11 ledger tools.'
+  zh: '给 DeepSeek Harness（DSH）用的追加式项目结论账本：条目带来源、适用条件与按路径/行号/锚点核查的证据，支持有效/存疑/作废三态与取代链，提供标签词表、术语表登记闸，并在会话中注入状态卡、分层教训与术语表摘要；共 11 个记账工具。'

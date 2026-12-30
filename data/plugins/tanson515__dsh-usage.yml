@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-usage
+name: tanson515/dsh-usage
+category: usage
+description:
+  en: "OpenCode Go usage panel for DeepSeek Harness: official rolling 5-hour / weekly / monthly plan quota; official Console usage by model (model, monthly limit, official cost, share of limit, requests) covering every agent on the same account, with each account's own billing period (UTC-day approximation) and a usage:read API key; multi-account switching; local DSH token totals and cache hit rate; plus a one-click refresh of the Go model list (on DSH 0.3, catalog models newer than the installed catalog are served through separate routes). Requires DSH >=0.2.3; Settings -> Usage routes use DSH's authenticated /api channel."
+  zh: "DeepSeek Harness 的 OpenCode Go 用量面板：官方滚动 5 小时 / 每周 / 每月套餐额度；官方 Console 各模型用量（月额度、官方费用、折算占比、请求数），覆盖同一账号下所有 agent，按各账号自己的计费周期（UTC 日近似）汇总，API key 需要 usage:read 权限；多账号切换；本机 DSH 的 token 统计与缓存命中率；还可一键刷新 Go 模型清单（DSH 0.3 上内置目录尚未收录的新模型会通过独立路由提供）。需要 DSH >=0.2.3，设置 → 用量 的路由走 DSH 认证的 /api 通道。"

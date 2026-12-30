@@ -1,0 +1,6 @@
+url: https://github.com/terencedotl/session-namer
+name: terencedotl/session-namer
+category: session
+description:
+  en: Names local Orca Chat tabs and Bot branches at selected turns using the Orca CLI and DSH's acp profile, preserving manual titles.
+  zh: 通过 DSH 的 acp 配置和 Orca CLI，在指定回合结束后为本机 Orca Chat 标签页和 Bot 分支聊天自动命名，保留手动设置的标题。

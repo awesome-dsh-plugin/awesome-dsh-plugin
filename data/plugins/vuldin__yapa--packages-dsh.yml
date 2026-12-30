@@ -1,0 +1,7 @@
+url: https://github.com/vuldin/yapa/tree/main/packages/dsh
+name: vuldin/yapa#dsh
+category: memory
+description:
+  en: 'Durable, project-scoped memory and tasks with per-prompt recall, turn capture, summary harvest and optional team sync.'
+  zh: '持久、按项目归类的记忆与任务，含逐提示召回、逐轮捕获、摘要梳理与可选团队同步。'
+tarball: https://github.com/vuldin/yapa/releases/download/v1.24.0/vuldin-yapa-1.24.0-dsh.tgz

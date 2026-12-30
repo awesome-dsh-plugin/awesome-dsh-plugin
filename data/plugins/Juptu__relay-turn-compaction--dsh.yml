@@ -1,0 +1,6 @@
+url: https://github.com/Juptu/relay-turn-compaction/tree/main/dsh
+name: Juptu/relay-turn-compaction#dsh
+category: session
+description:
+  en: Compacts long DSH sessions by request units before relay stations (Xingchi, OmniAi) reject them at the 100-turn limit.
+  zh: 按请求单元计数提前压缩 DSH 长会话，避免星驰、OmniAi 等中转站的 100 轮上限中断任务。

@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-permit
+name: liuhange789/dsh-permit
+category: security
+description:
+  en: 'Reads the shipped code of a plugin statically and prints a capability card listing the files it reads or writes, environment keys, hosts called, process spawning and evaluation of generated code, each with file and line evidence. The audited plugin is never executed, and a local block list can be kept.'
+  zh: '静态读取插件代码并输出能力卡，列出它读写的文件、读取的环境变量、请求的域名、是否起子进程或执行生成代码，每项都带文件名与行号。被检查的插件不会被执行，另有一份可维护的本地黑名单。'

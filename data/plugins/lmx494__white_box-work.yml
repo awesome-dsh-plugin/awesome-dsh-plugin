@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/white_box-work
+name: lmx494/white_box-work
+category: workflow
+description:
+  en: "Code-enforced engineering decision workflow for DeepSeek Harness: splits work into reviewable parts, rates importance, gates high-impact decisions behind human approval, and verifies results with architecture guards and a tamper-evident audit chain. It is the planner part of the workflow-engine ecosystem: when the lubricant is installed it registers a planner slot, so /wsr and /wsrh drive the .whitebox state machine through clarification and human gates to a locked plan before search, execution and review run; without workflow-engine it still works standalone via the /whitebox command and whitebox_* tools."
+  zh: 面向 DeepSeek Harness 的代码强制工程决策流：把工作拆成可审查零件、评定重要性等级，高影响决策必须经人拍板，并用架构守卫与防篡改审计链验收结果。它是 workflow-engine 生态里的 planner 零件：装上润滑层后注册 planner 槽位，/wsr 与 /wsrh 会驱动 .whitebox 状态机走完澄清与人工审批，锁定计划后再进入检索、执行与审查；不装 workflow-engine 时仍可通过 /whitebox 命令与 whitebox_* 工具独立使用。

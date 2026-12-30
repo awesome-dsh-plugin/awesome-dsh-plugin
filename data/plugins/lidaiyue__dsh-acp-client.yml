@@ -1,0 +1,6 @@
+url: https://github.com/lidaiyue/dsh-acp-client
+name: lidaiyue/dsh-acp-client
+category: model
+description:
+  en: 'Runs the main DSH conversation through an official ACP agent chosen from the Agent preset picker: CodeBuddy, Claude, Codex, Grok, Antigravity, Kimi Code, GLM, MiniMax Code, or Qwen Code. Presets load no DSH tools — the agent brings its own tools and permission prompts — and the plugin adds per-agent quota chips and loopback/same-origin trust checks on its HTTP routes.'
+  zh: '在智能体预设里选择 CodeBuddy、Claude、Codex、Grok、Antigravity、Kimi Code、GLM、MiniMax Code 或 Qwen Code，主会话通过对应代理的 ACP stdio 进程运行。预设不加载 DSH 工具——工具与权限确认由代理自身提供；同时提供各代理额度提示，并对全部 HTTP 路由实施回环与同源校验。'

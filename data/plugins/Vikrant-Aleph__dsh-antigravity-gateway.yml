@@ -1,0 +1,6 @@
+url: https://github.com/Vikrant-Aleph/dsh-antigravity-gateway
+name: Vikrant-Aleph/dsh-antigravity-gateway
+category: model
+description:
+ en: Brings the Google Antigravity models available to your account into DeepSeek Harness, with built-in OAuth sign-in, a live per-account model list, multi-account quota meters and a settings page.
+ zh: 把 Google Antigravity 账号可用的模型接入 DeepSeek Harness，自带 OAuth 登录、按账号实时的模型目录、多账号配额面板与设置页。

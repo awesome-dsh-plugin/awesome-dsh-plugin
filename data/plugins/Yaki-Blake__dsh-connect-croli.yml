@@ -1,0 +1,7 @@
+url: https://github.com/Yaki-Blake/dsh-connect-croli
+name: Yaki-Blake/dsh-connect-croli
+category: model
+description:
+  en: Croli models inside DeepSeek Harness through a device-key signed local shim, with a three-way account pool and a credits panel that reports the daily trial quota. Its HTTP account routes are gated behind DSH's own trust fence.
+  zh: 把 Croli 的模型接入 DeepSeek Harness：本地设备签名转发、三种账号接入方式，以及显示每日试用额度的积分面板。账号 HTTP 路由已接入 DSH 自身的信任闸门。
+tarball: https://github.com/Yaki-Blake/dsh-connect-croli/releases/download/v0.1.1/dsh-connect-croli-0.1.1.tgz

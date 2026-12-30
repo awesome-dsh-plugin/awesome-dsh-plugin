@@ -1,0 +1,7 @@
+url: https://github.com/zizhennini/nextskills/tree/main/plugins/dsh-plugin-nexlink-mcp
+name: zizhennini/nextskills#dsh-plugin-nexlink-mcp
+category: tools
+description:
+  en: 'MCP bridge to a NexLink ESP32-S3 wireless debugger: read serial output, inspect timestamped protocol captures, measure or emit PWM, capture SPI and I2C traffic, reset the target into download mode, and switch the USB role.'
+  zh: '连接 NexLink（ESP32-S3 无线硬件调试器）的 MCP 桥：读串口、看带时间戳的协议抓包、测/发 PWM、抓 SPI 与 I2C、把目标板复位进下载模式、切换 USB 角色。'
+icon: https://raw.githubusercontent.com/zizhennini/nextskills/main/plugins/dsh-plugin-nexlink-mcp/assets/icon-180.png

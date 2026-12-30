@@ -1,0 +1,6 @@
+url: https://github.com/MistRipple/dsh-rea-gate
+name: MistRipple/dsh-rea-gate
+category: tools
+description:
+  en: 'Control REA tool visibility per session from the composer. New sessions start with REA off by default. Open REA in the sidebar to install or update REA, check local engines and dependencies, verify engine paths against the DSH registration, and retry failed syncs.'
+  zh: '在输入框的 REA 下拉中按会话控制工具可见性，新会话默认关闭。打开侧栏「REA」可安装或更新 REA、检查本机引擎和依赖、核对引擎路径与 DSH 注册，并在同步失败时重试。'

@@ -1,0 +1,8 @@
+url: https://github.com/wanghaoxin659/claude-desktop-pet/tree/main/packages/dsh-claude-desktop-pet
+name: wanghaoxin659/claude-desktop-pet#dsh-claude-desktop-pet
+category: fun
+description:
+  en: 'Claude pet for DSH: 166 animations; AI chat (NVIDIA/DeepSeek/Qwen/Kimi/Claude/Gemini/Ollama); macOS computer control (OCR, apps, WeChat); Windows visuals only.'
+  zh: '桌宠装进 DSH：166动作20类右键选、点击/待机/拖拽互动；macOS 可电脑操控（点击/输入/OCR/脚本/应用/音乐/微信），Windows 仅桌宠视觉效果；AI 对话用 NVIDIA 免费Key、DeepSeek、通义、Kimi、智谱、豆包、OpenAI、Claude、Gemini、Ollama 等API。'
+icon: https://raw.githubusercontent.com/wanghaoxin659/claude-desktop-pet/main/packages/dsh-claude-desktop-pet/assets/logo.png
+tarball: https://github.com/wanghaoxin659/claude-desktop-pet/releases/download/plugin-v0.1.3/dsh-claude-desktop-pet-0.1.3.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/zeng-x-ZX/dsh-sidebar-fold
+name: zeng-x-ZX/dsh-sidebar-fold
+category: ui
+description:
+  en: Adds a fold switch under New session that hides the sidebar's global panel list (plugins, plugin market, schedules, context insights, HyperFrames, more), leaving New session and the workspace tree. The fold state is kept in localStorage and survives reloads, restarts and host upgrades; the switch label follows the interface language.
+  zh: 在「新会话」下方加一行折叠开关，收起侧边栏的全局面板列表（插件、插件市场、自动化任务、上下文洞察、HyperFrames、更多），只留新会话与工作区。折叠状态存在 localStorage，刷新、重启与宿主升级后保持；开关文案跟随界面语言。

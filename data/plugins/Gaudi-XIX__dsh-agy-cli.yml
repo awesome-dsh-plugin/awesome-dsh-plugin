@@ -1,0 +1,6 @@
+url: https://github.com/Gaudi-XIX/dsh-agy-cli
+name: Gaudi-XIX/dsh-agy-cli
+category: model
+description:
+  en: 'Run your own Gemini account inside DeepSeek Harness (DSH) on your existing subscription, with no separate API key: every turn is issued and signed by the official Antigravity CLI agy.exe over its official ACP channel — no reverse proxy, no protocol spoofing, no binary patching — and credentials stay in your local Windows Credential Manager. Tool execution, approvals, and the workspace sandbox remain with DSH, visible and interceptable at every step; quota is shown right in the panel and common settings are edited on the plugin detail page; a run that goes silent is cleaned up after 30 minutes by default. Note: registers an explicitly anonymous local MCP callback route (auth: ''anonymous'', loopback + random-path Bearer token), bypassing DSH route admission.'
+  zh: '在 DSH 里直接用你本机已登录的 Gemini 账号跑模型：每一轮请求由官方 Antigravity CLI 的 agy.exe 经官方 ACP 通道自己发出并签名，不反代、不模拟协议、不改二进制，凭据留在你本机的 Windows 凭据管理器；工具执行、权限审批和工作区沙箱仍归 DSH，每一步可见可拦；额度在面板里直接看，常用项在插件详情页里改；无输出默认 30 分钟自动收尾。走原来的套餐，不用另配 API Key。注：为本机 MCP 回调注册了显式匿名的 HTTP 路由（auth: ''anonymous''，仅限回环且校验随机路径与 Bearer 令牌），绕过 DSH 路由准入。'

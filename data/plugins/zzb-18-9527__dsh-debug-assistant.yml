@@ -1,0 +1,6 @@
+url: https://github.com/zzb-18-9527/dsh-debug-assistant
+name: zzb-18-9527/dsh-debug-assistant
+category: tools
+description:
+  en: VS Code embedded debugging assistant that generates .vscode launch/build configs, keeps an editable debug SKILL, drives build/flash/serial diagnosis, archives only successful runs, and opens a draggable floating panel; CMake/Makefile + GCC only, no Keil.
+  zh: VS Code 嵌入式调试助手：生成 .vscode 调试/构建配置，维护可编辑的调试 SKILL，驱动构建/烧录/串口诊断，仅归档成功解决的运行，并提供可拖动浮动面板；仅支持 CMake/Makefile + GCC，不使用 Keil。

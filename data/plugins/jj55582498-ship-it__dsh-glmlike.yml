@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-glmlike
+name: jj55582498-ship-it/dsh-glmlike
+category: fun
+description:
+  en: 'Makes the model dump its whole overthinking — self-rebuttals, paranoia and second-guessing — into the visible reply before it finally commits; a fallback monologue covers answers that come back too short.'
+  zh: '无论问题多简单，都要求 AI 把自我推翻、被害妄想与过度解读全部写进正文，最后才给出结论；若直接给短答案，会在开头补一段纠结独白。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-glmlike/main/assets/icon-180.png

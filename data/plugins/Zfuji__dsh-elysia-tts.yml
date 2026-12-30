@@ -1,0 +1,6 @@
+url: https://github.com/Zfuji/dsh-elysia-tts
+name: Zfuji/dsh-elysia-tts
+category: voice
+description:
+  en: 'Reads completed assistant replies, selected text and plain-text files aloud through a self-hosted GPT-SoVITS voice, with automatic reading, eight style presets and an on-page control panel; requires a separately installed GPT-SoVITS engine and ffplay.'
+  zh: '用本地 GPT-SoVITS 音色朗读已完成的助手回复、选中文字和纯文本文件，支持自动朗读、8 档语气与页面控制面板；需自行安装 GPT-SoVITS 引擎和 ffplay。'

@@ -1,0 +1,7 @@
+url: https://github.com/yhjes2019/dsh-pulsewright
+name: yhjes2019/dsh-pulsewright
+category: ui
+description:
+  en: 'Writing-pulse panel for an Obsidian vault; lists open questions, unfinished drafts and tag momentum as a next-step view, and adds optional BYOK AI review through any OpenAI-compatible endpoint.'
+  zh: 'Obsidian 库的写作脉搏面板；3.0.0 新增「下一步」清单（悬而未决、开了头的草稿、标签热度）与可选的自带 key AI 复盘（任意 OpenAI 兼容接口），统计全部本地计算。'
+icon: https://raw.githubusercontent.com/yhjes2019/dsh-pulsewright/main/assets/icon-180.png

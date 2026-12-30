@@ -1,0 +1,6 @@
+url: https://github.com/axhani/dsh-gpt-sidebar
+name: axhani/dsh-gpt-sidebar
+category: browser
+description:
+  en: 'Adds a ChatGPT entry to the DeepSeek Harness session header and right sidebar, opening https://chatgpt.com/ in the plugin''s own persistent webview so the page survives sidebar collapse and session switches, and carries the current Harness conversation into the ChatGPT composer on demand (1/3/5/10/20 turns, written but never submitted). Keeping the sign-in across restarts needs the bundled desktop adapter to patch app.asar, and the plugin runs in the desktop app only. No OpenAI API key and no automatic sync of Harness conversations.'
+  zh: '在 DeepSeek Harness 会话顶部与右侧栏提供 ChatGPT 入口，用插件自有的持久化 webview 打开 https://chatgpt.com/，收起侧栏或切换会话不会销毁页面；并可按需把当前 Harness 对话带进 ChatGPT 输入框（可选 1/3/5/10/20 轮，只写入不自动发送）。跨重启保留登录需要运行随包提供的桌面适配脚本修改 app.asar，且仅支持桌面版。不需要 OpenAI API Key，也不会自动同步 Harness 对话。'

@@ -1,0 +1,6 @@
+url: https://github.com/followbin/dsh-selection
+name: followbin/dsh-selection
+category: vision
+description:
+  en: Select text or capture a screen region in any app, then translate, explain, summarize, extract text, or ask DSH about it; screenshots can be annotated, pinned, and saved.
+  zh: 在任意应用中划词或截图，用 DSH 翻译、解释、总结、提取文字或追问；截图支持标注、贴图和保存。

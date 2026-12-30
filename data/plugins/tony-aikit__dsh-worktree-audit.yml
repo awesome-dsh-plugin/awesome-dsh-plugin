@@ -1,0 +1,6 @@
+url: https://github.com/tony-aikit/dsh-worktree-audit
+name: tony-aikit/dsh-worktree-audit
+category: git
+description:
+  en: 'Read-only audit of the git worktrees in a repository: uncommitted changes, commits ahead of the upstream, prunable records, detached HEADs and stale worktrees, sorted by what is most likely to lose work, through a /worktrees command and a worktree_audit tool.'
+  zh: '只读审计一个仓库的 git worktree：未提交改动、领先上游的提交、可 prune 的残留记录、detached HEAD 与陈旧 worktree，按最容易丢工作的顺序排列，并提供 /worktrees 命令与 worktree_audit 工具。'

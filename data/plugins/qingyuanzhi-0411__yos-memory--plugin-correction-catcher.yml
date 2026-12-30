@@ -1,0 +1,6 @@
+url: 'https://github.com/qingyuanzhi-0411/yos-memory/tree/main/plugin/correction-catcher'
+name: 'qingyuanzhi-0411/yos-memory#correction-catcher'
+category: 'memory'
+description:
+  en: 'When the user corrects the agent, inserts a reminder in the next step to write the correction down before continuing; optional local logging is off by default.'
+  zh: '用户纠正时，在下一步提醒先写下纠正，再继续回答；可选本地日志默认关闭。'

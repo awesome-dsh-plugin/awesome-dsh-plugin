@@ -1,0 +1,6 @@
+url: https://github.com/yasaxiwind/dsh-excel-limited-editor
+name: yasaxiwind/dsh-excel-limited-editor
+category: tools
+description:
+  en: 'Restricted XLSX cell-value editor in the DSH right sidebar: edit existing text and number cells with an optional unlimited mode, and send selections to Data Console as datasets or worktables.'
+  zh: '在 DSH 右侧边栏直接修改 .xlsx 的单元格值，默认受限模式，可选无限制模式编辑普通公式、日期、布尔和富文本，并可将选区发送到数据台作为数据集或工作集。'

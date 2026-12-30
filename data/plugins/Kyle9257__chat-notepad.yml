@@ -1,0 +1,7 @@
+url: https://github.com/Kyle9257/chat-notepad
+name: Kyle9257/chat-notepad
+category: tools
+description:
+  en: 'An always-on-top Windows notepad for each conversation: a chat_notepad tool and chat-notepad skill keep the goal, four-level checklist and progress in sync with the agent. The window is the repository''s Python/Qt portable package, which must be installed first.'
+  zh: 给每个对话一个始终置顶的 Windows 桌面记事本：chat_notepad 工具与 chat-notepad 技能让目标、四级待办和进度与 agent 双向同步；窗口来自仓库的 Python/Qt 便携包，需要先安装。
+icon: https://raw.githubusercontent.com/Kyle9257/chat-notepad/main/assets/icon-512.png

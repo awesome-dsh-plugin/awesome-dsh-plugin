@@ -1,0 +1,7 @@
+url: https://github.com/PhoenixQian/dsh-codex-bridge
+name: PhoenixQian/dsh-codex-bridge
+category: workflow
+description:
+  en: 'Tongzhou brings named Codex–DSH discussions, read-only history and optional one-click Codex skill setup to macOS with DSH Desktop 0.3.0-rc.2, 0.2.2-rc.3 or 0.2.2-rc.1.'
+  zh: '同舟让 Codex 与 DSH 在本机具名讨论，提供只读会话视图，可一键接入 Codex 技能。支持 macOS 上的 DSH Desktop 0.3.0-rc.2、0.2.2-rc.3 和 0.2.2-rc.1。'
+tarball: https://github.com/PhoenixQian/dsh-codex-bridge/releases/download/v0.3.2/dsh-codex-bridge-0.3.2.tgz

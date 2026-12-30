@@ -1,0 +1,6 @@
+url: https://github.com/Pasumao/dsh-plugin-table-zoom
+name: Pasumao/dsh-plugin-table-zoom
+category: ui
+description:
+  en: 'Adds a floating viewer for long or wide Markdown tables in dsh, with independent scrolling, resizing, Ctrl-wheel zoom, Space-drag panning, and one-click Markdown copy.'
+  zh: 为 dsh 的长表或宽 Markdown 表格增加浮窗查看器，支持独立滚动、调整大小、Ctrl 加滚轮缩放、空格加拖动平移和一键复制 Markdown。

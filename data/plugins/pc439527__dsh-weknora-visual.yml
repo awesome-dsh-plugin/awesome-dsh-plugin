@@ -1,0 +1,6 @@
+url: https://github.com/pc439527/dsh-weknora-visual
+name: pc439527/dsh-weknora-visual
+category: tools
+description:
+  en: 'Sidebar workbench for WeKnora knowledge bases with document preview, Wiki pages and a knowledge graph; inline images in chat answers through a session-authenticated proxy, per-session /weknora Q&A with Agent, web-search and tag options, and ten weknora_* tools for search, cited RAG answers, wiki reading and importing notes or URLs.'
+  zh: '为 WeKnora 知识库提供侧边栏工作台，支持文档预览、Wiki 页面与知识图谱；通过会话鉴权代理在回答正文内嵌高清原图，/weknora 按会话隔离支持 Agent、联网与标签选项，并提供 10 个 weknora_* 工具用于检索、带引用问答、阅读 Wiki 以及导入笔记或网页。'

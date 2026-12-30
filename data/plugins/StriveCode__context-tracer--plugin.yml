@@ -1,0 +1,7 @@
+url: https://github.com/StriveCode/context-tracer/tree/main/plugin
+name: StriveCode/context-tracer#plugin
+category: dev
+description:
+  en: 'Use /context-trace to have the configured model check replies against explicit instructions and flag input passages that may have led them astray. Run /context-trace local to estimate context usage by source and find repeated passages in the current session without calling a model.'
+  zh: '用 /context-trace 让已配置的模型检查当前会话的回复是否遵守明确指令，并标出可能让回答跑偏的输入片段。用 /context-trace local 可在本地按来源估算上下文占用、找出重复段落，无需调用模型。'
+icon: https://raw.githubusercontent.com/StriveCode/context-tracer/main/plugin/assets/icon.png

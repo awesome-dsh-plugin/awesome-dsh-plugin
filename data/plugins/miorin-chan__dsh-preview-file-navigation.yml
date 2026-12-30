@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-preview-file-navigation
+name: miorin-chan/dsh-preview-file-navigation
+category: ui
+description:
+  en: 'Browse or search the active session''s working directory and turn-touched files from the left sidebar, and click any file to open DSH''s built-in preview.'
+  zh: '在左侧栏会话列表下方浏览或搜索当前会话工作目录及本轮读写过的文件，点击文件即可打开 DSH 内置预览。'

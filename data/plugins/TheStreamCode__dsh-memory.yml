@@ -1,0 +1,6 @@
+url: https://github.com/TheStreamCode/dsh-memory
+name: TheStreamCode/dsh-memory
+category: memory
+description:
+  en: Adds curated cross-session memory with one memory tool, automatic prompt recall and a sidebar page for adding, editing and deleting notes.
+  zh: 提供精选跨会话记忆功能，含单个记忆工具、自动提示词召回，以及用于增删改记忆笔记的侧栏管理页。

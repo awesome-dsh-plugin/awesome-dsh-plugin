@@ -1,0 +1,6 @@
+url: https://github.com/aaayeaaa-P1WS/dsh-plugin-auto-update
+name: aaayeaaa-P1WS/dsh-plugin-auto-update
+category: market
+description:
+  en: 'Keeps your DSH plugins up to date in the background. Set a check schedule and a release-age cooldown, review the update log, and fix plugins that are in use with one click.'
+  zh: '在后台自动更新已安装的 DSH 插件。可设置检查时机和新版本冷静期、查看更新日志，并在插件被占用时一键更新并重启。'

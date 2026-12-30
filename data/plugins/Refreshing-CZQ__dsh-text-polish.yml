@@ -1,0 +1,7 @@
+url: https://github.com/Refreshing-CZQ/dsh-text-polish
+name: Refreshing-CZQ/dsh-text-polish
+category: ui
+description:
+  en: A sidebar panel that rewrites the Chinese message you are about to send, streams the revised text with a change list and an optional shorter cut, and stores each round with any feedback for an agent to fold back into the rulebook. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 侧栏「语言打磨」面板：粘一段要发出去的中文话术，按 text-polish 规则库改一版，可选填期望或背景；每一轮和每条反馈都落盘，供 agent 沉淀回规则库。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/Refreshing-CZQ/dsh-text-polish/releases/download/v1.1.0/dsh-text-polish-1.1.0.tgz

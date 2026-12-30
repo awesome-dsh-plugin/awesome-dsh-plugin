@@ -1,0 +1,6 @@
+url: https://github.com/ZIye1208/dsh-github-mcp
+name: ZIye1208/dsh-github-mcp
+category: git
+description:
+  en: "GitHub's official MCP server for DSH. Token and toolsets set in Settings → GitHub MCP, stored in the credential store, auto-reconnect; tools appear as mcp__github__*."
+  zh: "把 GitHub 官方远程 MCP server 接进 DSH：token 与工具集在「设置 → GitHub MCP」里选，值存凭据中心，改完自动重连；GitHub 工具以 mcp__github__* 形式提供。"

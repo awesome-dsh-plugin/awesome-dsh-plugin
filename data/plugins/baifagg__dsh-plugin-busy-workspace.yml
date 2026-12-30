@@ -1,0 +1,7 @@
+url: https://github.com/baifagg/dsh-plugin-busy-workspace
+name: baifagg/dsh-plugin-busy-workspace
+category: ui
+description:
+  en: 'Pin workspaces by urgency and mark sessions waiting for input, running, failed, finished or recently read. Collapsed workspaces retain their status badges. Colours follow the active theme and retention times are configurable. Note: registers HTTP routes without DSH route admission.'
+  zh: 按紧急程度置顶工作区，用不同颜色标出待处理、运行中、失败未读、完成未读和刚查看的会话。折叠后仍能看到工作区状态，配色跟随主题，置顶时长可调。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/baifagg/dsh-plugin-busy-workspace/releases/latest/download/dsh-plugin-busy-workspace.tgz

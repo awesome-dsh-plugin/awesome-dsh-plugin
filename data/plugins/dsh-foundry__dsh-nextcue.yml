@@ -1,0 +1,8 @@
+url: https://github.com/dsh-foundry/dsh-nextcue
+name: dsh-foundry/dsh-nextcue
+category: ui
+description:
+  en: Suggests up to three follow-ups based on your conversation and task progress. Compare scores and sources, insert a draft with Tab, and track latency, token usage and adoption.
+  zh: 根据对话和任务进度推荐最多三条下一句，按 Tab 填入。可对比候选评分、追溯建议依据，查看请求耗时、Token 消耗和建议采纳情况。
+icon: https://raw.githubusercontent.com/dsh-foundry/dsh-nextcue/5fbfd700e9b5c8452080c150bb05a9ea22f988da/assets/icon-216.png
+tarball: https://github.com/dsh-foundry/dsh-nextcue/releases/download/v0.1.1/dsh-nextcue-0.1.1.tgz

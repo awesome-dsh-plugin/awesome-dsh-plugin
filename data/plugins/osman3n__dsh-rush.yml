@@ -1,0 +1,7 @@
+url: https://github.com/osman3n/dsh-rush
+name: osman3n/dsh-rush
+category: workflow
+description:
+  en: Three cost-no-object multi-agent modes for DeepSeek Harness, also available as /rush, /race and /fuse — Rush for speed, Race for a judged best-of-many result, and Fuse for the best synthesis.
+  zh: DeepSeek Harness 的不计成本多智能体插件，也可用 /rush、/race、/fuse 直接调用；提供追求速度的 Rush、并行择优的 Race 和融汇最佳部分的 Fuse 三种模式。
+icon: https://raw.githubusercontent.com/osman3n/dsh-rush/main/assets/icon-512.png

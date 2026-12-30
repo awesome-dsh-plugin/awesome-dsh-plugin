@@ -1,0 +1,6 @@
+url: https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin
+name: SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin
+category: vision
+description:
+  en: Creator workbench for DeepSeek Harness covering image, video, inspiration, game, and novel modes.
+  zh: DeepSeek Harness 创作工作台，覆盖图片、视频、灵感、游戏和小说模式。

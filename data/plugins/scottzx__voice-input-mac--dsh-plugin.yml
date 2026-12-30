@@ -1,0 +1,7 @@
+url: https://github.com/scottzx/voice-input-mac/tree/main/dsh-plugin
+name: scottzx/voice-input-mac#dsh-plugin
+category: voice
+description:
+  en: 'Offline dictation for DSH on Apple Silicon: the plugin replaces the composer microphone with a local Metal SenseVoice engine that splits utterances by voice activity and streams recognized text straight into the draft; it needs the VoiceInputMac.app helper and its SenseVoice model, both downloadable from the same repository.'
+  zh: 'Apple Silicon 上的 DSH 离线听写插件：把输入框的原生话筒换成常驻本机的 Metal SenseVoice 引擎，按音量 VAD 自动断句并把识别结果实时写进草稿；需要同仓库发布的 VoiceInputMac.app 与它的 SenseVoice 模型。'
+icon: https://raw.githubusercontent.com/scottzx/voice-input-mac/main/dsh-plugin/icon.png

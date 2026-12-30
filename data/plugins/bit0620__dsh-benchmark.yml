@@ -1,0 +1,6 @@
+url: https://github.com/bit0620/dsh-benchmark
+name: bit0620/dsh-benchmark
+category: dev
+description:
+  en: 'Benchmark runner for DeepSeek Harness agents: 15 tasks and 62 deterministic checks in a starter, a long-horizon and a strict-contract suite, run through dsh-regress as real DSH sessions against a matrix of profiles (headless by default), with repeats for flaky detection and per-model pass counts, tokens, wall time and timeouts written to results.json and leaderboard.md.'
+  zh: '面向 DeepSeek Harness Agent 的基准测试：starter、长任务、严格契约三个任务包共 15 个任务、62 项确定性检查，通过 dsh-regress 跑真实 DSH 会话，按 profile（默认 headless）组成模型矩阵，支持 repeat 检测 flaky，并把每个模型的通过数、token、耗时、超时写入 results.json 和 leaderboard.md。'

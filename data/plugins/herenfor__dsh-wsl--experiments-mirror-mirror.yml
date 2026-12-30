@@ -1,0 +1,6 @@
+url: https://github.com/herenfor/dsh-wsl/tree/main/experiments/mirror/mirror
+name: herenfor/dsh-wsl#mirror
+category: wsl
+description:
+  en: Runs DeepSeek Harness projects, sessions, and Linux plugins inside WSL2 from the Windows Desktop window without writing model credentials to WSL.
+  zh: 在 Windows Desktop 窗口中直接于 WSL2 运行项目、会话与 Linux 插件，统一展示双端任务且不将模型凭据写入 WSL 磁盘。

@@ -1,0 +1,6 @@
+url: https://github.com/Tanlok/dsh-session-dispose
+name: Tanlok/dsh-session-dispose
+category: session
+description:
+  en: Adds a Delete session action to the session context menu that permanently removes the session log, projection cache and workspace accounting, retiring a live Agent first.
+  zh: 在会话右键菜单增加「删除会话」，永久删除会话日志、投影缓存与工作区账务，删除前先让活跃 Agent 正常退出。

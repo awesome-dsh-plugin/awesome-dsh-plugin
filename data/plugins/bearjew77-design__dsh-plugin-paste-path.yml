@@ -1,0 +1,6 @@
+url: https://github.com/bearjew77-design/dsh-plugin-paste-path
+name: bearjew77-design/dsh-plugin-paste-path
+category: ui
+description:
+  en: Pasting a local file into the chat composer inserts its absolute path instead of uploading it as an attachment.
+  zh: 在输入框粘贴本地文件时插入其绝对路径，而不是上传为附件。

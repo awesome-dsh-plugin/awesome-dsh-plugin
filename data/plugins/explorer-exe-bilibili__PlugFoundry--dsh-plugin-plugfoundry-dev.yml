@@ -1,0 +1,6 @@
+url: https://github.com/explorer-exe-bilibili/PlugFoundry/tree/main/dsh-plugin-plugfoundry-dev
+name: explorer-exe-bilibili/PlugFoundry#dsh-plugin-plugfoundry-dev
+category: skill
+description:
+  en: "Registers the plugfoundry-dev skill for adding features to PlugFoundry: it prefers zero-compile Lua script plugins; for native C++ plugins it downloads the offline SDK, scaffolds from a template, builds with a compiler already on the machine (or portable GCC when none exists), and runs `PlugFoundry.exe --test-plugin` before installing."
+  zh: "注册 plugfoundry-dev 技能，为 PlugFoundry 添加功能：优先使用零编译 Lua 脚本插件；原生 C++ 插件则下载离线 SDK、从模板生成工程，使用本机已有编译器（没有时才下载便携 GCC）构建，并在安装前运行 `PlugFoundry.exe --test-plugin` 自检。"

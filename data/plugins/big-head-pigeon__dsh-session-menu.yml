@@ -1,0 +1,7 @@
+url: https://github.com/big-head-pigeon/dsh-session-menu
+name: big-head-pigeon/dsh-session-menu
+category: ui
+icon: https://raw.githubusercontent.com/big-head-pigeon/dsh-session-menu/main/assets/icon-180.png
+description:
+  en: Copy, reveal or open working folders; delete sessions and archives; view hover details; manage multi-folder projects and move sessions into or between projects.
+  zh: 增强会话菜单与项目管理，支持复制工作目录、文件管理器定位、其他应用打开、永久删除与批量清理归档、悬浮卡、多文件夹项目及未分组会话归类、跨项目移动。

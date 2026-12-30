@@ -1,0 +1,7 @@
+url: https://github.com/yancanny/dsh-plugin-melete
+name: yancanny/dsh-plugin-melete
+category: session
+description:
+  en: Reads a chosen range of local DSH sessions and shows a sidebar debrief with citations, covering how you use AI, how AI performed, social interaction, and self-observation.
+  zh: 读取所选时间范围内的本机 DSH 会话，在侧栏展示带出处的复盘，覆盖用法、AI 的表现、社会互动与自我观察。
+icon: https://raw.githubusercontent.com/yancanny/dsh-plugin-melete/main/assets/icon-180.png

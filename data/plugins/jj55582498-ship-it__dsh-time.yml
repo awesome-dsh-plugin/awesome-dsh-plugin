@@ -1,0 +1,7 @@
+url: https://github.com/jj55582498-ship-it/dsh-time
+name: jj55582498-ship-it/dsh-time
+category: fun
+description:
+  en: 'Eats the reply backwards at five characters per second, then deletes the user message too, and remembers the removed turns across page refreshes.'
+  zh: '每秒 5 个字倒着抹掉 AI 回复，再删掉你刚发的消息，刷新页面也救不回被抹掉的轮次。'
+icon: https://raw.githubusercontent.com/jj55582498-ship-it/dsh-time/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/ardesp0630/dsh-continue-button
+name: ardesp0630/dsh-continue-button
+category: ui
+description:
+  en: Adds a one-click Continue button to the DSH conversation composer, sending or appending "继续" to the current draft.
+  zh: 在 DSH 对话输入框中添加一键继续按钮，可直接发送「继续」或追加到现有草稿。

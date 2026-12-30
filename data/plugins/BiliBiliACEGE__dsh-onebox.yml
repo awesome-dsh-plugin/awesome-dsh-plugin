@@ -1,0 +1,8 @@
+url: https://github.com/BiliBiliACEGE/dsh-onebox
+name: BiliBiliACEGE/dsh-onebox
+category: tools
+icon: https://raw.githubusercontent.com/BiliBiliACEGE/dsh-onebox/main/assets/icon-180.png
+tarball: https://github.com/BiliBiliACEGE/dsh-onebox/releases/download/v1.0.0/dsh-onebox-1.0.0.tgz
+description:
+  en: One bundle that carries five local utilities, each with its own switch - change a task's working directory from the conversation header, add open-with and Send-to entries to a file's context menu, move deleted conversations into a restorable recycle bin, show elapsed time and token use under the composer, and manage external MCP servers from a settings page. A switched-off feature is never mounted, and the panels follow the active theme and language.
+  zh: 把五样本地工具合成一个插件，每样各带一个开关——在会话标题栏切换任务的工作目录、给文件右键菜单加「打开方式」与「发送到」、删除的对话先入可恢复的回收站、在输入框下方显示已用时间与 token 消耗、在设置页管理外部 MCP 服务器。关掉的功能不会被挂载，面板跟随当前主题与语言。

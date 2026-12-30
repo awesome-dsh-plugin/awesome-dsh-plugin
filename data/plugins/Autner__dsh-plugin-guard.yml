@@ -1,0 +1,7 @@
+url: https://github.com/Autner/dsh-plugin-guard
+name: Autner/dsh-plugin-guard
+category: dev
+icon: https://raw.githubusercontent.com/Autner/dsh-plugin-guard/main/assets/icon-256.png
+description:
+  en: 'Plugin compatibility guard for DeepSeek Harness: read-only-by-default compatibility audits of installed plugins against the running DSH (app.asar built-in modules, declared version ranges, Cordis runtime state), opt-in compatibility.json version exemptions, pause/resume, cross-version updates with rollback, and optional private GitHub sync of plugins.md.'
+  zh: 'DeepSeek Harness 插件兼容守护：默认只读体检（对照当前 DSH 的 app.asar 内置模块、版本声明与 Cordis 运行态识别异常插件），经确认后写入 compatibility.json 版本豁免，支持暂停/恢复、跨版本更新与回退，以及可选的私有 GitHub plugins.md 清单同步。'

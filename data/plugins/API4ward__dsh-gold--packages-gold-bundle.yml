@@ -1,0 +1,7 @@
+url: https://github.com/API4ward/dsh-gold/tree/main/packages/gold-bundle
+name: API4ward/dsh-gold#gold-bundle
+category: tools
+description:
+  en: 'Shows live gold quotes (bid, ask, spread, change) and a candlestick chart read from your own MetaTrader 5 terminal through its mt5-serve service, and gives agents a gold_quote tool to read the quote.'
+  zh: '通过你自己的 MetaTrader 5 终端的 mt5-serve 服务读取黄金实时报价（买价、卖价、点差、涨跌）和 K 线图，并提供 gold_quote 工具让 agent 读取报价。'
+tarball: https://github.com/API4ward/dsh-gold/releases/download/v0.1.0/api4ward-dsh-gold-bundle-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/zhaofish3-hash/dsh-nightcord-skin/tree/main/plugin
+name: zhaofish3-hash/dsh-nightcord-skin#plugin
+category: theme
+description:
+  en: 'Recolors the DSH interface with the Nightcord at 25:00 fan palette: a dark 1 a.m. room, and the same room with the lights on. The three title-bar dots become a one-click dark/light toggle.'
+  zh: '把 DSH 界面换成「25時、ナイトコードで。」同人配色：暗色是凌晨的房间，浅色是同一间屋开了灯；标题栏三色点可一键切换明暗。'

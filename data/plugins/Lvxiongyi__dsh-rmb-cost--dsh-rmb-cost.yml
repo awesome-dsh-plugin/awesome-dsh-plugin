@@ -1,0 +1,6 @@
+url: https://github.com/Lvxiongyi/dsh-rmb-cost/tree/main/dsh-rmb-cost
+name: Lvxiongyi/dsh-rmb-cost#dsh-rmb-cost
+category: usage
+description:
+  en: Estimates CNY cost per turn and per session from DeepSeek token usage, with per-turn summaries, model and reasoning badges, peak/off-peak pricing, and click-to-jump navigation.
+  zh: 按 DeepSeek 官方刊例价估算每轮和整个会话的人民币费用，分轮弹窗带提问摘要、模型与推理等级、峰谷金额，并可点击跳到对应轮次。

@@ -1,0 +1,7 @@
+url: https://github.com/SquareDance166123/dsh-mimic
+name: SquareDance166123/dsh-mimic
+category: model
+description:
+  en: 'Simulates Claude Code, Codex, and Antigravity client identities per provider with cross-protocol conversion, concurrency limits, and cache metrics. Note: registers HTTP routes without DSH route admission.'
+  zh: 按供应商模拟 Claude Code、Codex 与 Antigravity 客户端身份，支持跨协议转换、并发上限与缓存用量统计。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/SquareDance166123/dsh-mimic/releases/download/v0.8.1/dsh-mimic-0.8.1.tgz

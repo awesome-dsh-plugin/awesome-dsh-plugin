@@ -1,0 +1,7 @@
+url: https://github.com/swizardlv/dsh-plugin-intelligent-ui
+name: swizardlv/dsh-plugin-intelligent-ui
+category: ui
+description:
+  en: Renders a fenced intelligent-ui block (a JSON or JSX-lite component tree of 29 primitives) as an interactive React widget inside DSH answers.
+  zh: 把 intelligent-ui 代码块（JSON 或 JSX-lite 组件树，29 个原语）渲染成 DSH 回答里的可交互 React 组件。
+icon: https://raw.githubusercontent.com/swizardlv/dsh-plugin-intelligent-ui/main/assets/icon-180.png

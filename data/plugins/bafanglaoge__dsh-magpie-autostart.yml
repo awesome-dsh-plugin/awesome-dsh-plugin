@@ -1,0 +1,6 @@
+url: https://github.com/bafanglaoge/dsh-magpie-autostart
+name: bafanglaoge/dsh-magpie-autostart
+category: dev
+description:
+  en: 'Starts the Magpie LLM gateway when DeepSeek Harness boots: probes the gateway endpoint over TCP and runs `magpie tray` detached only when nothing is listening, so an already-running gateway is left alone.'
+  zh: 'DSH 启动时自动拉起 Magpie 网关：先探测网关端口，没有监听才以托盘模式在后台启动，已经在跑的网关不受影响。'

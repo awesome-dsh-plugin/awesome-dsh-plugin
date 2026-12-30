@@ -1,0 +1,6 @@
+url: https://github.com/Negulons/dsh-mobile-layout-fix
+name: Negulons/dsh-mobile-layout-fix
+category: ui
+description:
+  en: 'Fixes the DSH web drawer-mode grid so the conversation fills the screen on narrow viewports.'
+  zh: '修复 DSH Web 抽屉模式下的网格布局，让窄屏上的会话区占满屏幕。'

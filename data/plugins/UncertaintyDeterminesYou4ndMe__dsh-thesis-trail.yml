@@ -1,0 +1,6 @@
+url: https://github.com/UncertaintyDeterminesYou4ndMe/dsh-thesis-trail
+name: UncertaintyDeterminesYou4ndMe/dsh-thesis-trail
+category: workflow
+description:
+  en: 'Long-term tracking of falsifiable investment theses on boards: runs scheduled research passes through the DeepSeek Messages search API, logs evidence and stance history in SQLite, routes AI edits to reader-written fields through accept/reject proposals, and provides a panel and trail_brief/trail_timeline/trail_record agent tools. Requires a DeepSeek API key.'
+  zh: '按看板长期跟踪可证伪的投资命题：按定时规则用 DeepSeek Messages 联网搜索接口跑研究巡检，把证据与判断历史记入 SQLite；AI 改读者写过的字段会走接受/拒绝建议流程，并提供面板与 trail_brief/trail_timeline/trail_record 三个 agent 工具。需要配置 DeepSeek API key。'

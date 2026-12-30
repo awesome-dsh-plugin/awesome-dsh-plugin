@@ -1,0 +1,6 @@
+url: https://github.com/qingtianes/dsh-pet-bridge
+name: qingtianes/dsh-pet-bridge
+category: fun
+description:
+  zh: 基于 PC2005-cloud/dsh-pet 开发的加强补丁项目 qingtianes/dsh-pet-extended 的配套 DSH 桥接插件：将桌面桌宠绑定到指定的 DSH / QQBot 会话以共享同一份记忆，向该会话注册 7 个桌宠工具（气泡、动作、移动、定位、前往、截图、抱抱），支持同机与跨机 6 位配对码握手，并可复用 DSH 已启用的语音识别服务。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'DSH bridge plugin for qingtianes/dsh-pet-extended (a patch set built on PC2005-cloud/dsh-pet): binds the desktop pet to selected DSH or QQBot sessions to share memory, registers 7 pet tools (say, action, move, where, go, screenshot, hug), supports same-machine and cross-machine pairing via 6-digit code, and reuses DSH speech-to-text. Note: registers HTTP routes without DSH route admission.'

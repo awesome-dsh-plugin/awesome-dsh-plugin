@@ -1,0 +1,8 @@
+url: https://github.com/tiandashu/dsh-computer-optimizer
+name: tiandashu/dsh-computer-optimizer
+category: tools
+description:
+  en: Windows cleanup and tuning suite for DSH with cache, registry and startup management, eight-dimension health scoring, process and network tools, benchmarks, BIOS guidance and an AI star-map optimizer.
+  zh: Windows 清理与优化插件：垃圾、注册表、启动项管理，8 维体检，进程与网络工具，跑分，BIOS 诊断，以及 AI 星云优化。
+icon: https://raw.githubusercontent.com/tiandashu/dsh-computer-optimizer/main/docs/media/icon-180.png
+tarball: https://github.com/tiandashu/dsh-computer-optimizer/releases/download/v1.0.0/dsh-computer-optimizer-1.0.0.tgz

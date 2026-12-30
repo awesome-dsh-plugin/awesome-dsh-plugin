@@ -1,0 +1,6 @@
+url: https://github.com/alnxd/dsh-loop-habits
+name: alnxd/dsh-loop-habits
+category: tools
+description:
+  en: 'Tracks Loop Habit Tracker habits in DSH: a sidebar panel for check-ins, score, streaks and charts, plus six agent tools over the same store. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 把 Loop Habit Tracker 的习惯搬进 DSH：侧边栏面板打卡、看评分、连续天数和图表，另有 6 个 Agent 工具读写同一份数据。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

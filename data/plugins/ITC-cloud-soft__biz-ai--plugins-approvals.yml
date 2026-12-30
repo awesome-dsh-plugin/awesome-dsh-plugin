@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/approvals
+name: ITC-cloud-soft/biz-ai#approvals
+category: workflow
+description:
+  en: Delivers a business system's approval requests to each approver's chat as cards with Approve / Reject buttons or text replies, and records the decision in that system through the Bridge v1 protocol; needs a Bridge v1 business system, the bridge-events plugin and the dsh-im fork from the same repository.
+  zh: 把业务系统的审批请求以卡片（同意 / 驳回按钮或文字回复）发到每位审批人的聊天里，并通过 Bridge v1 协议把决定写回业务系统；需要实现 Bridge v1 的业务系统，以及同一仓库里的 bridge-events 插件和 dsh-im 分支。

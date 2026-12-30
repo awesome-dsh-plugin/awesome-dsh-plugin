@@ -1,0 +1,6 @@
+url: https://github.com/PretttyC/dsh-keep-awake
+name: PretttyC/dsh-keep-awake
+category: ui
+description:
+  en: 'Prevents the OS from sleeping while any DSH agent, subagent, or background job runs, with a configurable grace period, manual hold, display-on option, optional keep-awake while scheduled tasks are pending, and a web settings page. Fork of bearice/dsh-keep-awake that fixes settings saves in DSH Desktop 0.3.0-rc.4. Note: registers HTTP routes without DSH route admission.'
+  zh: 任意 DSH agent、subagent 或后台任务运行时阻止系统休眠，宽限期可配置，并支持手动保持、屏幕常亮选项、定时任务等待期间保持以及 Web 设置页。它是 bearice/dsh-keep-awake 的 fork，修复了 DSH Desktop 0.3.0-rc.4 的设置保存问题。注：注册了未接入 DSH 路由准入的 HTTP 路由。

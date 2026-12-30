@@ -1,0 +1,7 @@
+url: https://github.com/379385796-sys/dsh-sekai-simulator
+name: 379385796-sys/dsh-sekai-simulator
+category: fun
+description:
+  en: Runs character and world simulation for fanfiction, roleplay and original fiction in DeepSeek Harness. v1.1.2 — Simulation Optimization focuses on run resource efficiency and context governance, provides background semantic memory organization, fixes deterministic recovery and scheduling behavior, and improves settings and story data-maintenance UX; story modes, rules, world addendum and story data formats remain compatible. Verified on Windows x64 DSH Desktop 0.4.0-rc.1 with 1224 collected tests (1222 passing, 0 failing, 2 documented skips), isolated release install and status smoke tests, and pre-release real-model comparison runs that did not establish a stable quality advantage; existing story data is not migrated or rewritten, and no model provider or API credentials are included.
+  zh: 在 DeepSeek Harness 中运行面向同人二创、角色扮演与原创叙事的人物与世界推演。v1.1.2 — 推演优化专注于推演资源效率与上下文治理，提供后台语义记忆整理，修复确定性恢复与调度行为，并改进设置页与故事数据维护体验；故事模式、规则、世界附录与故事数据格式保持兼容。已在 Windows x64 DSH Desktop 0.4.0-rc.1 上验证：收集 1224 项测试（1222 通过、0 失败、2 项已有记录的跳过）、隔离发行安装与状态冒烟测试，以及发行前真实模型对照运行；对照未建立稳定的质量优势。既有故事数据不迁移、不改写，且不随包提供模型 Provider 或 API 凭据。
+tarball: https://github.com/379385796-sys/dsh-sekai-simulator/releases/download/v1.1.2/local-dsh-sekai-simulator-1.1.2.tgz

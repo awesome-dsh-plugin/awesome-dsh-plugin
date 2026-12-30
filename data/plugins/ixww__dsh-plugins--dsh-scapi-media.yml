@@ -1,0 +1,7 @@
+url: https://github.com/ixww/dsh-plugins/tree/main/dsh-scapi-media
+name: ixww/dsh-plugins#dsh-scapi-media
+category: tools
+description:
+  en: Generates images and short videos through SCAPI, with a per-call and per-session spend cap and a call log with previews beside the composer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 通过 SCAPI 生成图片与短视频，带单次与会话花费上限，并在输入框旁提供带预览的调用记录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+icon: https://raw.githubusercontent.com/ixww/dsh-plugins/main/dsh-scapi-media/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/pidongqianqian/dsh-quota-inline
+name: pidongqianqian/dsh-quota-inline
+category: usage
+description:
+  en: 'One-line reading in the DSH composer toolbar, left of the model selector: the selected provider''s balance or a usage window''s remaining percentage, with a click menu to choose auto, one balance, one window, or balance plus percentage, remembered per provider. DeepSeek Account and DeepSeek API probes are built in; other providers are described with HTTP templates declaring a balance path or used/limit window pairs, and credentials are resolved read-only through the local DSH credential service.'
+  zh: 在 DSH 输入框工具栏、模型选择器左侧显示当前供应商的一行读数：余额或用量窗口的剩余百分比；点击读数可在自动、单个余额、单个窗口、余额加百分比之间切换，并按供应商记住选择。内置 DeepSeek 账号与 DeepSeek API 查询，其他供应商用 HTTP 模板声明余额路径或已用/总量窗口对，凭证通过本地 DSH 凭证服务只读解析。

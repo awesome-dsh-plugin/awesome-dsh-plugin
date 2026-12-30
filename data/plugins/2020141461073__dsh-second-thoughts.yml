@@ -1,0 +1,6 @@
+url: https://github.com/2020141461073/dsh-second-thoughts
+name: 2020141461073/dsh-second-thoughts
+category: workflow
+description:
+  en: Gate the agent before it starts by classifying the request, turning vague asks into testable criteria, checking what already exists, and stating search coverage.
+  zh: 在 agent 动手前先分类并拦一道：把含糊需求写成可验收的句子，查清有没有现成方案，并给出检索覆盖范围。

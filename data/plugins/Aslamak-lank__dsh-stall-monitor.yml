@@ -1,0 +1,7 @@
+url: https://github.com/Aslamak-lank/dsh-stall-monitor
+name: Aslamak-lank/dsh-stall-monitor
+category: tools
+description:
+  en: 'Watches DSH shell jobs for stalled progress, warns on long-running calls, snapshots silent jobs, and only kills a job after sustained silence plus process-telemetry evidence.'
+  zh: '监控 DSH 后台作业的进展：长时间有进展时只告警，连续静默时生成诊断快照，只有持续静默且进程遥测相互印证时才终止作业。'
+icon: https://raw.githubusercontent.com/Aslamak-lank/dsh-stall-monitor/main/assets/icon-180.png

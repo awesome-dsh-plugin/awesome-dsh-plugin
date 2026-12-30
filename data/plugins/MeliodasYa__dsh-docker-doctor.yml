@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-docker-doctor
+name: MeliodasYa/dsh-docker-doctor
+category: workflow
+description:
+  en: 'Zero-token multi-stage Dockerfile and .dockerignore analyzer detecting cache-busting COPY before install, baked-in secrets, missing non-root USER in runtime stages, PID-1 shell CMD signal traps, and unpinned images.'
+  zh: '零 Token 多阶段 Dockerfile 与 .dockerignore 诊断插件：排查依赖安装前 COPY 导致缓存失效、镜像层泄露机密、生产阶段缺失非 root 用户、Shell 入口阻塞 SIGTERM 及未锁版本镜像。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-docker-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-docker-doctor/releases/download/v0.1.0/dsh-docker-doctor-0.1.0.tgz

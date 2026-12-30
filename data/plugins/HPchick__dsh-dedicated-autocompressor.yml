@@ -1,0 +1,6 @@
+url: https://github.com/HPchick/dsh-dedicated-autocompressor
+name: HPchick/dsh-dedicated-autocompressor
+category: session
+description:
+  en: Automatically summarizes earlier messages at a configurable token threshold, lets you edit the summary or recall the original text, and uses local DeepSeek tokenizers to estimate context usage.
+  zh: 达到设定的 token 阈值后自动压缩早期消息，支持编辑摘要、临时召回原文，并用本地 DeepSeek 分词器估算上下文用量。

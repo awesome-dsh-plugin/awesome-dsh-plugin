@@ -1,0 +1,7 @@
+url: https://github.com/kirkchinese/harness-forge/tree/main/packages/plugin
+name: kirkchinese/harness-forge#plugin
+category: dev
+icon: https://raw.githubusercontent.com/kirkchinese/harness-forge/main/docs/assets/logo.png
+description:
+  en: "Migration plugin: use plugins, skills and settings from Claude Code, Codex, OpenCode, Gemini CLI, Cursor, Copilot CLI and Kimi Code in DSH. Moves over what is installed on your computer, including commands, agents and MCP servers; installs their plugins from marketplaces, GitHub or npm without the original tools; and marks which parts work and why the others do not. Also imports Claude Code, Codex and OpenCode conversations."
+  zh: 迁移插件：把 Claude Code、Codex、OpenCode、Gemini CLI、Cursor、Copilot CLI 和 Kimi Code 里的插件、技能、命令、智能体、MCP 服务和设置搬进 DSH；没装这些工具，也能从插件市场、GitHub 或 npm 装它们的插件；每个部分标明能否使用及原因。

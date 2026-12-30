@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-token-lens
+name: MeliodasYa/dsh-token-lens
+category: usage
+description:
+  en: 'Token usage and Prefix Cache telemetry panel: tracks 14-day cached versus uncached input tokens, context window fill percentage, tool-output bloat attribution, editable local pricing, and CSV export.'
+  zh: 'Token 消耗与 Prefix Cache 统计面板：追踪近 14 天缓存命中与新输入分布、上下文占用比例、工具输出膨胀归因、本地费率估算及 CSV 导出。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-token-lens/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-token-lens/releases/download/v0.1.0/dsh-token-lens-0.1.0.tgz

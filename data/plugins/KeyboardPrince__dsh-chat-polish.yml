@@ -1,0 +1,6 @@
+url: https://github.com/KeyboardPrince/dsh-chat-polish
+name: KeyboardPrince/dsh-chat-polish
+category: tools
+description:
+  en: 'A sparkle chip in the chat composer that rewrites your draft in place, routing each draft to a conservative, standard, or expanded polish depth in at most one model call.'
+  zh: '聊天输入框里的星形润色按钮：一键就地改写草稿，按草稿自动分到保守、标准、扩写三档，全程至多一次模型调用。'

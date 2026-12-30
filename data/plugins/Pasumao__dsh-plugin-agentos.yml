@@ -1,0 +1,6 @@
+url: https://github.com/Pasumao/dsh-plugin-agentos
+name: Pasumao/dsh-plugin-agentos
+category: model
+description:
+  en: 'Adds an LLM scheduling gateway to dsh with concurrency limits, fair queues, transparent retries, rate limiting, circuit breaking, a live task-manager panel, and an in-process mixed channel for routing sessions across configured model providers.'
+  zh: 为 dsh 增加 LLM 调度网关，包含并发限制、公平队列、透明重试、限速、熔断、实时任务管理器面板，以及在会话间路由到多个已配置模型供应商的进程内混合通道。

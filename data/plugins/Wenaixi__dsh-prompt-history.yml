@@ -1,0 +1,6 @@
+url: https://github.com/Wenaixi/dsh-prompt-history
+name: Wenaixi/dsh-prompt-history
+category: ui
+description:
+  en: 'Claude Code-style prompt history: Up/Down recall, Ctrl+R reverse search, double-Esc picker, scoped history, fuzzy matching and inline slash completion.'
+  zh: 'Claude Code 风格提示词历史：上下键回溯、Ctrl+R 反向搜索、双击 Esc 列表、三态历史范围、模糊匹配与行内斜杠补全。'

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-dependabot-doctor
+name: MeliodasYa/dsh-dependabot-doctor
+category: security
+description:
+  en: 'Zero-token Dependabot and Renovate supply-chain auditor flagging missing cooldown/minimumReleaseAge, auto-merging major updates, omitted github-actions updates, missing PR limits, and ungrouped PR storms, with a cooldown-hardened dependabot.yml generator.'
+  zh: '零 Token Dependabot / Renovate 供应链自动更新审计器：揪出缺少冷静期（cooldown/minimumReleaseAge）立刻拉取刚投毒的新包、自动合并主版本大更、漏扫 github-actions 生态、缺 PR 并发上限及未分组引发 PR 风暴，并生成带冷静期配置。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dependabot-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-dependabot-doctor/releases/download/v0.1.0/dsh-dependabot-doctor-0.1.0.tgz

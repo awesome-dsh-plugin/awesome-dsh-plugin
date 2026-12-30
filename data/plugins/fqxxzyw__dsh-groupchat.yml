@@ -1,0 +1,6 @@
+url: https://github.com/fqxxzyw/dsh-groupchat
+name: fqxxzyw/dsh-groupchat
+category: session
+description:
+  en: Adds multi-agent group chats with configurable roles, task coordination, and member memory. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 为 DSH 提供支持自定义角色、任务协作和成员记忆的多智能体群聊。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

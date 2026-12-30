@@ -1,0 +1,7 @@
+url: https://github.com/hai9740/dsh-pitwall
+name: hai9740/dsh-pitwall
+category: session
+description:
+  en: 'Floating session board for DeepSeek Harness: a dockable panel beside the session sidebar that shows which sessions are running, waiting or failed, their token usage and context pressure, and relative update time; supports search, filters, dragging and resizing, one-click clearing of the achieved group, and clicking a row to switch.'
+  zh: '会话看板：在会话栏外侧挂一块可贴左/贴右的浮窗，看谁在跑、谁在等你、谁挂了，附 token 用量、上下文压力和相对时间，可搜索、筛选、拖动调整、一键已完成清空已达成组，点一行切过去。'
+tarball: https://github.com/hai9740/dsh-pitwall/releases/download/v1.1.0/dsh-pitwall-1.1.0.tgz

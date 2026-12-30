@@ -1,0 +1,6 @@
+url: https://github.com/jacktdw0017/dsh-sidebar-account-balance
+name: jacktdw0017/dsh-sidebar-account-balance
+category: ui
+description:
+  en: Shows the signed-in DeepSeek account balance (top-up plus bonus, all currencies) above the sidebar account menu, refreshing every 30 seconds and on click, with stale/error states and a sign-in prompt.
+  zh: 在侧边栏账号菜单上方显示已登录 DeepSeek 账号的余额（充值余额加赠金，支持多币种），每 30 秒自动刷新并支持点击刷新，带过期/错误状态与登录提示。

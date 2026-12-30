@@ -1,0 +1,6 @@
+url: https://github.com/Gipbear/opencode-clean-arch
+name: Gipbear/opencode-clean-arch
+category: dev
+description:
+  en: Python architecture diagnosis, interactive refactor-plan review, read-only phase gate, 4+1 SVG docs, and profiling across 10 skills and 5 tools.
+  zh: Python 架构诊断、交互式重构方案评审、只读阶段门禁、4+1 自包含 SVG 文档生成与性能剖析（含 10 个 skill 与 5 个工具）。

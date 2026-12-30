@@ -1,0 +1,6 @@
+url: https://github.com/PerpetualAgony/dsh-continual-habbit
+name: PerpetualAgony/dsh-continual-habbit
+category: session
+description:
+  en: Injects a short digest of the most recent session in the same workspace at session start, so a new session can pick up where you left off.
+  zh: 新会话开始时自动注入同一工作区最近会话的摘要，让新会话接上上次的进度。

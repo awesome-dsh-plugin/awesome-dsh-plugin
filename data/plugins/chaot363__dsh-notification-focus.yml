@@ -1,0 +1,8 @@
+url: https://github.com/chaot363/dsh-notification-focus
+name: chaot363/dsh-notification-focus
+category: notify
+description:
+  en: 'Focus-aware DSH notifications across Windows, macOS, Linux and Web in 6 languages (EN / 简体中文 / 繁體中文 / 日本語 / 한국어 / Русский) with completed, approval, needs-input, error and optional idle/subagent-error alerts. 0.7.3 adds OS-adaptive 4-tab settings with a platform capability strip, Extended away metadata Webhook (8 templates, HMAC-SHA256 signing, bounded retry, safe custom headers and generic JSON template), History v2 with status badges and sanitized export, ttsRate 0.5-2.0 and 8 audio formats, multi-DE Linux DND and macOS TCC DND, opt-in Windows/Linux in-toast approval actions, and guided diagnostics with one-click scrubbed report copy.'
+  zh: '面向 DSH Desktop 的跨平台专注感知通知：支持 Windows、macOS、Linux 与 Web，提供六种界面语言（EN / 简体中文 / 繁體中文 / 日本語 / 한국어 / Русский），覆盖完成、需要批准、等待输入、出错及可选的空闲／子代理出错提醒。0.7.3 新增 OS 自适应四分区设置页与平台能力条、Extended 离席元数据 Webhook（8 种模板、HMAC-SHA256 加签、有界重试、安全自定义请求头与 generic JSON 模板）、History v2（状态徽章与脱敏导出）、ttsRate 0.5–2.0 语速与 8 种音频格式、多桌面环境 Linux 免打扰链与 macOS TCC 感知免打扰、可选开启的 Windows／Linux 通知内审批动作，以及带一键复制脱敏报告功能的引导式诊断。'
+icon: https://raw.githubusercontent.com/chaot363/dsh-notification-focus/main/assets/icon-transparent.png
+tarball: https://github.com/chaot363/dsh-notification-focus/releases/latest/download/dsh-notification-focus.tgz

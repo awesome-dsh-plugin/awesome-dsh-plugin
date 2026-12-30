@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/novel-forge
+name: Feahter/dsh-plugins#novel-forge
+category: workflow
+description:
+  en: 'Ink Furnace: a full-pipeline AI novel-writing workflow. A general creation engine plus a novel recipe moves from premise, setting, characters, outline, beats and draft through continuity review and revision to Markdown or EPUB export, chapter by chapter, with resumable runs and craft checks.'
+  zh: '墨炉：AI 小说全流程创作流水线。通用创作引擎加小说 recipe，从故事核、设定、人物、大纲、细纲、草稿，经过连续性审校与修订，到导出 Markdown/EPUB，一章一章把长篇小说炼出来；支持断点续跑与文本质检。'

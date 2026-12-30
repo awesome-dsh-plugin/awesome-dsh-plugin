@@ -1,0 +1,8 @@
+url: https://github.com/ADkun/dsh-adg-compact/tree/main/plugin
+name: ADkun/dsh-adg-compact#plugin
+category: session
+description:
+  en: 'A context manager for DSH: the model decides when to fold and what to keep, the originals go to a local archive and stay retrievable, oversized tool results are trimmed to a budget, and the byte work runs in a local Rust binary.'
+  zh: 任务友好、缓存友好的上下文管理插件，将何时折、折什么的决定权部分放权给模型，原文进本地归档，可检索取回；工具输出根据预算减重。字节处理由本地 Rust 二进制完成。
+icon: https://raw.githubusercontent.com/ADkun/dsh-adg-compact/main/plugin/assets/icon-180.png
+tarball: https://github.com/ADkun/dsh-adg-compact/releases/latest/download/dsh-adg-compact.tgz

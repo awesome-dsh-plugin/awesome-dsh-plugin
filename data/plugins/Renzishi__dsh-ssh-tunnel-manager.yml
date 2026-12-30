@@ -1,0 +1,7 @@
+url: https://github.com/Renzishi/dsh-ssh-tunnel-manager
+name: Renzishi/dsh-ssh-tunnel-manager
+category: remote
+icon: https://raw.githubusercontent.com/Renzishi/dsh-ssh-tunnel-manager/main/assets/icon-180.png
+description:
+  zh: "通用 SSH 隧道管理器：隧道生命周期伴随 DSH——DSH 启动时自动连接、关闭时自动断开，每条连接可单独启用或停用；支持 -L/-R/SOCKS5 转发、跳板链、密钥/密码认证、主机密钥固定，连接与转发规则均可配置，断线后指数退避自动重连。"
+  en: "General-purpose SSH tunnel manager: tunnel lifecycle follows DSH — auto-connects when DSH starts, disconnects when it shuts down, and each connection can be individually enabled or disabled; supports -L/-R/SOCKS5 forwards, jump chains, key/password auth, host-key pinning, fully configurable connections and forward rules, and exponential-backoff reconnect."

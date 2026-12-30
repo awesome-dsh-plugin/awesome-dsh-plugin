@@ -1,0 +1,6 @@
+url: https://github.com/useragent-1/dsh-cnb
+name: useragent-1/dsh-cnb
+category: model
+description:
+  en: 'CNB (cnb.cool) console inside DSH, with eight tabs: QR sign-in with a multi-account vault, repository and cloud-native dev environment management, a 1600+ template market whose one-click deploy wires databases, ports and credentials for you, per-organization usage, NPC task dispatch, CNB AI gateway wiring, and keepalive planning against CNB lifetime limits. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '在 DSH 里管理 CNB（cnb.cool），共八个页签：微信扫码登录与多账户凭证库、仓库与云原生开发环境管理、1600+ 模板市场（一键部署会自动配好数据库、端口与登录凭据）、组织用量统计、NPC 任务派发、CNB AI 网关接入，以及针对平台存活上限的保活规划。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

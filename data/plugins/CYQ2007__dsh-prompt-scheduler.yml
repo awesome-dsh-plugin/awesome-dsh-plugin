@@ -1,0 +1,6 @@
+url: https://github.com/CYQ2007/dsh-prompt-scheduler
+name: CYQ2007/dsh-prompt-scheduler
+category: workflow
+description:
+  en: Schedules the send button itself, so a message leaves the composer later - off-peak or at a custom time - and what goes out is whatever the composer holds at that moment.
+  zh: 定时按下发送键本身：到谷价时段或自定义时间再发送，发出去的是那一刻输入框里的内容。

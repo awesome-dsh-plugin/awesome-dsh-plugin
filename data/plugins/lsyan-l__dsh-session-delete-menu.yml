@@ -1,0 +1,6 @@
+url: https://github.com/lsyan-l/dsh-session-delete-menu
+name: lsyan-l/dsh-session-delete-menu
+category: session
+description:
+  en: 'Adds Delete session to the sidebar session menu; running work is stopped only after asking, then a second confirmation removes the session log, projection cache and workspace record. Note: registers HTTP routes without DSH route admission.'
+  zh: 在侧栏会话右键菜单里加入「删除会话」；运行中的任务先询问是否终止，之后再次确认，再删除会话日志、投影缓存与工作区记录。注：注册了未接入 DSH 路由准入的 HTTP 路由。

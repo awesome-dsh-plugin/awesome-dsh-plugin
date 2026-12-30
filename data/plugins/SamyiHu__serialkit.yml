@@ -1,0 +1,7 @@
+url: https://github.com/SamyiHu/serialkit
+name: SamyiHu/serialkit
+category: dev
+description:
+  en: 'Serial port workbench for DSH, standalone Web console, and MCP server sharing one live session: frame tape, multi-channel waveform plotter, regex highlight & binary field dissector, auto-responder, DTR/RTS reset macros, capture/timeline orchestration, and three grouped Agent tools (uart_serial/uart_orchestrator/uart_view). Backed by a prebuilt native Rust daemon (uartd) for Windows/Linux/macOS with zero compile on install; Linux users need dialout group membership.'
+  zh: '跨端串口工作台（DSH 插件、独立 Web 控制台与 MCP 服务共用同一实时会话）：实时帧带、多通道波形图、正则高亮与二进制字段解码、自动应答、DTR/RTS 复位宏、条件采集与时序编排，以及三个分组 Agent 工具（uart_serial/uart_orchestrator/uart_view）。底层为预编译的原生 Rust 守护进程（uartd），支持 Windows/Linux/macOS 且安装免编译；Linux 需将用户加入 dialout 组。'
+icon: https://raw.githubusercontent.com/SamyiHu/serialkit/master/docs/icon.png

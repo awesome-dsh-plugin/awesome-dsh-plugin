@@ -1,0 +1,7 @@
+url: https://github.com/zihanchen111/dsh-job-tracker/tree/main/plugin
+name: zihanchen111/dsh-job-tracker#plugin
+category: tools
+description:
+  en: 'Launches and manages the JobTracker job-application tracker desktop widget from DSH: one job_tracker tool (status, start, stop, open_data), same-origin HTTP routes for start, stop, status and config, an on-demand runtime download verified against a SHA-256 manifest, a desktop shortcut, and a settings page. Windows x64 only.'
+  zh: '在 DSH 里启动和管理「求职进度」桌面挂件：提供 job_tracker 工具（status、start、stop、open_data）与同源的启动/停止/状态/配置 HTTP 路由，按需下载并按 SHA-256 校验运行组件、创建桌面快捷方式、提供设置页。仅支持 Windows x64。'
+tarball: https://github.com/zihanchen111/dsh-job-tracker/releases/download/plugin-v0.2.0/dsh-job-tracker-0.2.0.tgz

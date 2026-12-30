@@ -1,0 +1,6 @@
+url: https://github.com/Ethan-lamlam/dsh-meeting
+name: Ethan-lamlam/dsh-meeting
+category: voice
+description:
+  en: Windows meeting recorder that captures microphone and system audio, transcribes locally with faster-whisper or Fun-ASR, clusters speakers, imports phone recordings, and drafts two-page minutes. Audio never leaves the machine. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: Windows 会议录音插件：双轨采集麦克风与系统声音，本地 faster-whisper / Fun-ASR 转写，声纹聚类区分说话人，可导入手机录音，并生成两页纪要；音频不出本机。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

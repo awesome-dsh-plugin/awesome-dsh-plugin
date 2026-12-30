@@ -1,0 +1,7 @@
+url: https://github.com/Huasheng130828/huasheng-wardrobe
+name: Huasheng130828/huasheng-wardrobe
+category: fun
+description:
+  en: 'A right-click wardrobe menu for dsh-pet desktop pets: switch all eight bundled outfits and their 12-clip animation sets together (four redrawn packs and four AI-animated packs), or return to the original pet; installs back up existing files and failed switches roll back.'
+  zh: '给 dsh-pet 桌宠加一个右键「花生衣柜」菜单：八套衣服与 12 段动画整套切换（四套重绘包 + 四套 AI 动画包），也可一键切回原版主宠；安装会备份、切换失败会回滚。'
+icon: https://raw.githubusercontent.com/Huasheng130828/huasheng-wardrobe/main/assets/icon-180.png

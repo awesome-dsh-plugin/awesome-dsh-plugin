@@ -1,0 +1,7 @@
+url: https://github.com/Rheasilvia/dsh-swarmbeat
+name: Rheasilvia/dsh-swarmbeat
+category: workflow
+icon: https://raw.githubusercontent.com/Rheasilvia/dsh-swarmbeat/main/docs/brand/market.png
+description:
+  en: Start a multi-agent team with /swarmit, preview work live and replay handoffs on a shared board. One package supports DSH 0.3 and 0.4, so you can resume work after upgrading.
+  zh: 用 /swarmit 启动多智能体协作，实时预览成果，在共享看板回放任务交接。同一插件包兼容 DSH 0.3 和 0.4，原地升级后可继续未完成的协作。

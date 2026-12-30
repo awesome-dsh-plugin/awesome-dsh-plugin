@@ -1,0 +1,6 @@
+url: https://github.com/paranoidPhantom/dsh-latex-live
+name: paranoidPhantom/dsh-latex-live
+category: ui
+description:
+  en: 'Renders inline and display LaTeX as chat replies stream, both in ordinary text and in math or latex code blocks.'
+  zh: '在聊天回复生成过程中实时渲染正文中的行内公式和独立公式，也支持 math 或 latex 代码块。'

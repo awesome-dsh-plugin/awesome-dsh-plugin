@@ -1,0 +1,8 @@
+url: https://github.com/Sai-suki/dsh-helm/tree/main/plugins/dsh-helm
+name: Sai-suki/dsh-helm#dsh-helm
+category: remote
+description:
+  en: Connects real DSH sessions to a self-hosted relay for paired mobile viewing, follow-up messages, run cancellation, and supported question answers.
+  zh: 把真实 DSH 会话接入自托管 relay，供已配对移动设备查看任务、追加指令、停止运行并回答公开 CLI 支持的问题。
+icon: https://raw.githubusercontent.com/Sai-suki/dsh-helm/main/docs/icon-180.png
+tarball: https://github.com/Sai-suki/dsh-helm/releases/download/v0.2.0/dsh-helm-0.2.0.tgz

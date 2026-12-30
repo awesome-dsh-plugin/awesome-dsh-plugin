@@ -1,0 +1,7 @@
+url: https://github.com/diqierjia/StrataGate-AgentMemory
+tarball: https://github.com/diqierjia/StrataGate-AgentMemory/releases/latest/download/stratagate-dsh.tgz
+name: diqierjia/StrataGate-AgentMemory
+category: memory
+description:
+  en: 'Give DeepSeek a memory ledger you can verify. 📒 Daily notes automatically carry the last few days of progress, lessons learned, and next steps into new sessions. 🗜️ Older conversations are condensed layer by layer to save context, and the original messages can be reopened at any time. 🔎 Decisions and preferences are saved for the long term, and each can be traced back to its source. 🌙 With one click, Dreaming sends an Agent to organize your memory index. 🧳 Import memories from other AIs.'
+  zh: '给大鲸鱼一本能查证的记忆账本。📒 每日笔记：新会话自动带入最近几天的进展、踩过的坑和下一步；🗜️ 老对话逐层压缩省上下文，原话随时可翻回；🔎 决定和偏好长期保存，每条都能追到出处；🌙 Dreaming 一键派 Agent 整理记忆目录；🧳 支持导入其他 AI 的记忆。'

@@ -1,0 +1,6 @@
+url: https://github.com/starsky26/dsh-nuwa-personas
+name: starsky26/dsh-nuwa-personas
+category: identity
+description:
+  en: 'Persona library: recommends a persona as you type a question, applies it to the current session only, ships 8 built-in personas, and can import the ones distilled by huashu-nuwa. Note: registers HTTP routes without DSH route admission.'
+  zh: 人物库：按问题推荐人物，选中只对当前会话生效；内置 8 个人物，可自动收纳 huashu-nuwa 造出的人物。注：注册了未接入 DSH 路由准入的 HTTP 路由。

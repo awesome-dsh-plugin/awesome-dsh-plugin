@@ -1,0 +1,6 @@
+url: https://github.com/wiiwings1988/dsh-agent-bridge
+name: wiiwings1988/dsh-agent-bridge
+category: session
+description:
+  en: Lists Claude Code, Codex, Pi and passive harness sessions in the DSH Workspace browser, with per-engine switches, a master switch, a sidebar harness filter and terminal, file and git tabs.
+  zh: 在 DSH 工作区侧边栏列出 Claude Code、Codex、Pi 与被动接入的会话，带总开关、各引擎开关、侧栏筛选和终端、文件、Git 标签页。

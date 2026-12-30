@@ -1,0 +1,6 @@
+url: https://github.com/Chan-I/dsh-formation-skill
+name: Chan-I/dsh-formation-skill
+category: skill
+description:
+  en: Adds the global 编队skill, which directs a lead agent to split substantial tasks into a lead-and-workers formation, protect its context, delegate bulk reading and batch work to Flash-class child agents, and delegate reasoning to Pro-class child agents.
+  zh: 注册全局“编队skill”，指导主 agent 把复杂任务拆成一主多从的编队、保护上下文，将大段读取与批量操作交给 Flash 档子 agent，将逻辑推理与问题排查交给 Pro 档子 agent。

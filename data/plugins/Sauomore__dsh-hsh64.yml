@@ -1,0 +1,7 @@
+url: https://github.com/Sauomore/dsh-hsh64
+name: Sauomore/dsh-hsh64
+category: memory
+description:
+  en: 'Keeps a compacted conversation searchable: the shadowed original is encoded into a local 64-bit word index, and the exact sentences come back only when they are needed.'
+  zh: '让被压缩的历史仍然可检索：被遮掉的原文编码成本机 64 位词索引，需要时再按偏移取回原句。'
+icon: https://raw.githubusercontent.com/Sauomore/dsh-hsh64/main/docs/icon-180.png

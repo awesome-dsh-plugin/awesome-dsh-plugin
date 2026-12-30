@@ -1,0 +1,7 @@
+url: https://github.com/Kelsonz/dsh-pulse-harness-plugin
+name: Kelsonz/dsh-pulse-harness-plugin
+category: usage
+description:
+  en: A floating DeepSeek Pulse card in DeepSeek Harness showing wallet balance, today's spend and tokens, peak/off-peak countdown, per-model trend, and a 14-day heatmap.
+  zh: 在 DeepSeek Harness 面板上悬浮显示 DeepSeek 账号余额、今日消耗与 Token、峰谷倒计时、按模型趋势和近 14 天热力图。
+icon: https://raw.githubusercontent.com/Kelsonz/dsh-pulse-harness-plugin/main/assets/icon-180.png

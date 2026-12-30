@@ -1,0 +1,6 @@
+url: https://github.com/Delthin/dsh-plugins/tree/main/packages/gen-card
+name: Delthin/dsh-plugins#gen-card
+category: ui
+description:
+  en: 'Combine uploads and generated images into a gallery, read illustrated guides and charts, or edit plans and submit decisions in the conversation.'
+  zh: '在对话里把上传的照片和生成图排成画册，阅读图文和图表，或调整计划、填写表单，提交后让助手继续处理。'

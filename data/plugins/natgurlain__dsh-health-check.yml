@@ -1,0 +1,7 @@
+url: https://github.com/natgurlain/dsh-health-check
+name: natgurlain/dsh-health-check
+category: tools
+description:
+  en: 'Adds a Health page to settings that shows whether model servers, plugins, SSH hosts and the browser extension work, and what asked for approval or was refused in the last day, with one sentence on how to fix each problem; it only reads and changes nothing.'
+  zh: '在设置里加一个“健康”页，显示模型服务、插件、SSH 主机和浏览器扩展是否正常，以及过去一天里哪些操作请求了确认或被拒绝，每个问题附一句修复方法；只读取，不做任何改动。'
+tarball: https://github.com/natgurlain/dsh-health-check/releases/download/v0.1.1/dsh-health-check-plugin-v0.1.1.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard
+name: Xiaoguapi114/dsh-qt-i18n-layout-guard
+category: skill
+description:
+  en: 'Packages the qt-i18n-layout-guard skill for Chinese-canonical Qt Widgets projects: Chinese UI key extraction, translation validation, runtime language switching, and anti-truncation layout checks.'
+  zh: 为以简体中文为基准键的 Qt Widgets 项目打包 qt-i18n-layout-guard 技能：中文词条提取、翻译校验、运行时语言切换与防截断布局检查。
+icon: https://raw.githubusercontent.com/Xiaoguapi114/dsh-qt-i18n-layout-guard/main/docs/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/limochaishang/crash-guard-dsh
+name: limochaishang/crash-guard-dsh
+category: dev
+description:
+  en: Crash protection plugin that auto-isolates plugins causing startup crash or hang, with independent watchdog process for total hang recovery.
+  zh: 启动崩溃与卡死的保护插件：自动隔离引发问题的插件，并带独立看门狗进程，整体卡死时也能恢复。

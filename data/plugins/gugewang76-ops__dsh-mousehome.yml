@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-mousehome
+name: gugewang76-ops/dsh-mousehome
+category: tools
+description:
+  en: 'Match research goals to mouse strains, review husbandry and study timelines, compare supplier prices and export quote sheets.'
+  zh: '实验小鼠之家支持按研究目标选鼠、查阅饲养与繁育知识、查看实验周期和非预期结果、对比官网报价并导出核价单。'
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-mousehome/main/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-mousehome/releases/download/v0.2.0/dsh-mousehome-0.2.0.tgz

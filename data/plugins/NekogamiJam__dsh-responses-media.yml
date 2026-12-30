@@ -1,0 +1,6 @@
+url: https://github.com/NekogamiJam/dsh-responses-media
+name: NekogamiJam/dsh-responses-media
+category: vision
+description:
+  en: Sends native audio and on-demand locally decoded video segments to OpenAI Responses models in DeepSeek Harness, with per-model input toggles and a path-based read_media tool.
+  zh: 为 DeepSeek Harness 的 OpenAI Responses 模型提供原生音频直传与本机视频按需解码读取，按模型勾选输入类型，支持 read_media 按路径选段。

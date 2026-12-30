@@ -1,0 +1,6 @@
+url: https://github.com/synthidx/dsh-synthidx
+name: synthidx/dsh-synthidx
+category: tools
+description:
+  en: Connects DeepSeek Harness to the SynthIDX MCP server, adding AI-image detection, batch checks, original-byte upload and detection history tools with built-in OAuth sign-in.
+  zh: '把 SynthIDX MCP 服务器接入 DeepSeek Harness，提供 AI 生成图像检测、批量检查、原始字节上传与检测历史工具，并内置 OAuth 登录。'

@@ -1,0 +1,6 @@
+url: https://github.com/Lzzdyyy/dsh-codex-responses
+name: Lzzdyyy/dsh-codex-responses
+category: model
+description:
+  en: 'Fills in missing or blank instructions on Responses API requests to configured gateways to prevent duplicate Codex prompts.'
+  zh: '为发往指定中转站的 Responses API 请求补上缺失或空白的 instructions，避免重复注入 Codex 提示词。'

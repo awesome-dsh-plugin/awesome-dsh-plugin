@@ -1,0 +1,6 @@
+url: https://github.com/lengyuxuan/dsh-skill-guide
+name: lengyuxuan/dsh-skill-guide
+category: skill
+description:
+  en: "Generates Simplified Chinese guide cards for installed DeepSeek Harness skills, covering use cases, copyable example prompts, preparation, outcomes and cautions. Supports search, tag and source filters, incremental updates, and cancellation."
+  zh: "为 DeepSeek Harness 已安装的 skill 生成简体中文导读卡，涵盖适用场景、可复制的示例请求、使用前准备、预期结果和注意事项；支持搜索、标签和来源筛选、增量更新与取消。"

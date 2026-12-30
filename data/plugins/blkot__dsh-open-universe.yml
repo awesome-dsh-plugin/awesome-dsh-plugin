@@ -1,0 +1,8 @@
+url: https://github.com/blkot/dsh-open-universe
+name: blkot/dsh-open-universe
+category: usage
+description:
+  en: Explore model rankings, token usage and daily activity from local DSH sessions in three interactive 3D star systems, open a personalized three-card pack and export a landscape or portrait PNG of your year.
+  zh: 把本地 DSH 会话记录化为年度星图，在三个可交互的 3D 星系中探索模型排名、Token 用量和每日活跃轨迹，拆开按使用习惯生成的三张成就卡，导出横版或竖版 PNG。
+icon: https://raw.githubusercontent.com/blkot/dsh-open-universe/stable/assets/icon-180.png
+tarball: https://github.com/blkot/dsh-open-universe/releases/latest/download/dsh-open-universe.tgz

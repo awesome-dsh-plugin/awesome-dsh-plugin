@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-aftersales-followup
+name: liuhange789/dsh-aftersales-followup
+category: workflow
+description:
+  zh: "按行业复购周期给客户分层，生成每日回访清单和话术，并记录回访结果以调整下次优先级。"
+  en: "Segments customers by industry repurchase cycles, generates a daily follow-up list with talking points, and records outcomes to adjust the next priority."

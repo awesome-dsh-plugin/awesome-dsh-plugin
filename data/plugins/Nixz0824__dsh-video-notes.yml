@@ -1,0 +1,8 @@
+url: https://github.com/Nixz0824/dsh-video-notes
+name: Nixz0824/dsh-video-notes
+category: docs
+description:
+  en: 'Video notes sidebar panel for Bilibili and YouTube: captures subtitles and 4-12 adaptive keyframes via Ego Lite, classifies into four editorial genres (postmortem, tutorial, talk, news), renders standalone Quick/Deep HTML with Shadow DOM preview, and exports PDF, Markdown, or chat references.'
+  zh: 'B站/YouTube 视频笔记侧边栏面板：借 Ego Lite 抓取字幕与 4-12 张自适应关键帧，自动判别复盘/教程/对谈/资讯四种文体，生成可切速览/精读的单文件 HTML 与 Shadow DOM 预览，支持导出 PDF、Markdown 及引用到对话。'
+icon: https://raw.githubusercontent.com/Nixz0824/dsh-video-notes/main/assets/icon-180.png
+tarball: https://github.com/Nixz0824/dsh-video-notes/releases/download/v0.9.0/dsh-video-notes-0.9.0.tgz

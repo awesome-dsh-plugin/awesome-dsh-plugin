@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-mcp-pro
+name: maxisoft-git/dsh-mcp-pro
+category: tools
+description:
+  en: 'MCP client that loads server tools on demand through search-first meta tools, adds MCP skills to the skill catalog and maps MCP tasks to background jobs.'
+  zh: 'MCP 客户端：通过搜索式元工具按需加载服务器工具，把 MCP 技能并入技能目录，并把 MCP 任务映射为后台作业。'
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-mcp-pro/main/assets/icon-180.png

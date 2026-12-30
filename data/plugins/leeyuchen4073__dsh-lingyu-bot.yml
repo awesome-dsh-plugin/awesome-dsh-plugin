@@ -1,0 +1,6 @@
+url: https://github.com/leeyuchen4073/dsh-lingyu-bot
+name: leeyuchen4073/dsh-lingyu-bot
+category: notify
+description:
+  en: 'QQ channel for DeepSeek Harness over OneBot 11 (NapCat/SnowLuma), on Android and PC: private and group chats with per-chat sessions, media, QQ-side tools, ask/approval relays, proactive wake-ups and silent mode.'
+  zh: 'DeepSeek Harness 的 QQ 机器人插件（OneBot 11，兼容 NapCat/SnowLuma），支持安卓和 PC：私聊和群聊各自独立会话，支持媒体收发、QQ 会话内工具、提问卡/审批卡转发、主动开口和不想说话。'

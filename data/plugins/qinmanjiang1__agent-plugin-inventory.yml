@@ -1,0 +1,7 @@
+url: https://github.com/qinmanjiang1/agent-plugin-inventory
+name: qinmanjiang1/agent-plugin-inventory
+category: market
+tarball: https://github.com/qinmanjiang1/agent-plugin-inventory/releases/download/v0.4.0/agent-plugin-inventory-0.4.0.tgz
+description:
+  en: 'Cross-agent plugin, skill and MCP inventory across 9 AI coding agents (DSH, Claude Code, Codex, Cursor, Windsurf, Gemini CLI, OpenCode, Cline/Roo Code, Antigravity) plus ~/.agents/skills: registers 7 inventory_* tools and a bundled skill for secret-redacted auditing, symlink-aware duplicate detection, MCP conflict diffs, config health checks, skill sync preview, anonymous audit cards, and an on-demand 127.0.0.1 web dashboard protected by CSRF and YES confirmation.'
+  zh: '跨 9 大 AI 编程 Agent（DSH、Claude Code、Codex、Cursor、Windsurf、Gemini CLI、OpenCode、Cline/Roo Code、Antigravity）与 ~/.agents/skills 的插件、技能与 MCP 盘点工具：内置 7 个 inventory_* 原生工具与配套技能，支持全链路脱敏扫描、软链感知去重、MCP 冲突比对、配置健康体检、技能同步预览、匿名体检卡，以及按需启动的本地 127.0.0.1 可视化看板（CSRF + YES 确认与变更前备份回滚）。'

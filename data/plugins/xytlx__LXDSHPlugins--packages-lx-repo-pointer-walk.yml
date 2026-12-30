@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-repo-pointer-walk
+name: xytlx/LXDSHPlugins#lx-repo-pointer-walk
+category: git
+description:
+  en: Check submodule pointers and missing nested repositories before parent commits.
+  zh: 按仓库层级核对子模块指针、未初始化项与缺失嵌套仓，导出交付次序。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-repo-pointer-walk-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-repo-pointer-walk/assets/market.png

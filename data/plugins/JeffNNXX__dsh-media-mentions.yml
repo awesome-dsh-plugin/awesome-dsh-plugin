@@ -1,0 +1,6 @@
+url: https://github.com/JeffNNXX/dsh-media-mentions
+name: JeffNNXX/dsh-media-mentions
+category: voice
+description:
+  en: Stages selected workspace audio and image references as native attachments in supported Codex sessions, with a per-file path-only option.
+  zh: 在支持的 Codex 会话中把选中的工作区音频和图片引用自动加入原生附件，允许逐项改为仅发送路径。

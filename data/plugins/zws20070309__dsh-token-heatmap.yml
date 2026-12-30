@@ -1,0 +1,6 @@
+url: https://github.com/zws20070309/dsh-token-heatmap
+name: zws20070309/dsh-token-heatmap
+category: usage
+description:
+  en: 'GitHub-style 26-week token-usage heatmap on the account page: one cell per day with intensity by usage, plus plain-language equivalents for the amount of tokens spent.'
+  zh: '账号页的 GitHub 风格 26 周 token 用量热力图：每天一格深浅表用量，并用大白话解释烧掉的 token 量。'

@@ -1,0 +1,6 @@
+url: https://github.com/btspoony/mstar-harness/tree/main/packages/dsh
+name: btspoony/mstar-harness#dsh
+category: workflow
+description:
+  en: An omni-plugin for harness engineering workflows with multi-agents, programmatic gates and skills.
+  zh: 面向 harness 工程化工作流的 omni-plugin：多智能体、程序化闸门与技能。

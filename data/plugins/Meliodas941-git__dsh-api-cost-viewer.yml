@@ -1,0 +1,6 @@
+url: https://github.com/Meliodas941-git/dsh-api-cost-viewer
+name: Meliodas941-git/dsh-api-cost-viewer
+category: usage
+description:
+  en: Converts free API and local model token usage into paid-API cost equivalents and estimates local electricity cost, shown in a settings page with per-turn badges.
+  zh: 将白嫖 API 与本地模型的 token 用量换算成付费 API 的等价费用，并估算本地模型电费，在设置页展示，附带每轮对话徽标。

@@ -1,0 +1,7 @@
+url: https://github.com/yangpeng486-jpg/dsh-council-room
+name: yangpeng486-jpg/dsh-council-room
+category: agi
+icon: https://raw.githubusercontent.com/yangpeng486-jpg/dsh-council-room/main/assets/icon-180.png
+description:
+  en: 'Multi-agent divergence roundtable and anonymous group chat workbench with dual-blind framing, cross-perspective critique, @mentions, live model switching, persona library, heatmap archive, and token usage tracking. Note: registers HTTP routes without DSH route admission.'
+  zh: 多 Agent 碰撞与匿名实时群聊工作台，支持双盲议题提炼、跨视角重构、群聊 @点名、中途换模型、自定义角色库、归档思考热点图与 Token 消耗统计。注：注册了未接入 DSH 路由准入的 HTTP 路由。

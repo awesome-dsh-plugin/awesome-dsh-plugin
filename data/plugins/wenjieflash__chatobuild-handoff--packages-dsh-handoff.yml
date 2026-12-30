@@ -1,0 +1,6 @@
+url: https://github.com/wenjieflash/chatobuild-handoff/tree/main/packages/dsh-handoff
+name: wenjieflash/chatobuild-handoff#dsh-handoff
+category: session
+description:
+  en: Creates immutable handoff packages, requires native human approval, and resumes a successor session through a journaled lease-fenced continuation.
+  zh: 创建不可变交接包，要求原生人工审批，并通过 journal 与租约 fencing 受控续接子会话。

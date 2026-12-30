@@ -1,0 +1,7 @@
+url: https://github.com/flying-viber/dsh-brand-setting
+name: flying-viber/dsh-brand-setting
+category: ui
+description:
+  en: 'Customize in-app branding (logo, name, badge, page title) and new-session welcome hero title and badge in DeepSeek Harness Web, PWA, and Desktop.'
+  zh: '在 DeepSeek Harness 网页、PWA 与桌面端自定义应用内品牌（Logo、名称、徽章、页面标题）以及新会话欢迎页标题与徽标。'
+tarball: https://github.com/flying-viber/dsh-brand-setting/releases/download/v0.0.5/dsh-brand-setting-0.0.5.tgz

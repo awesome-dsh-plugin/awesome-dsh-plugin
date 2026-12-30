@@ -1,0 +1,7 @@
+url: https://github.com/anwesc/dsh-glassgate
+name: anwesc/dsh-glassgate
+category: security
+description:
+  en: 'Redacts sensitive data in the DSH composer item by item before sending, and automatically redacts outbound model requests while restoring its own placeholders; both layers share categories, dictionary and records. Note: registers HTTP routes without DSH route admission.'
+  zh: 发送前在 DSH 输入框中逐项确认并脱敏敏感信息，出网时自动脱敏发往模型的请求并还原自己写入的占位符；两层共用类别、词典与记录。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/anwesc/dsh-glassgate/main/icon.png

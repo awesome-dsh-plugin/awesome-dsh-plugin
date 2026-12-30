@@ -1,0 +1,6 @@
+url: https://github.com/awecsfgvs/dsh-win-topmost
+name: awecsfgvs/dsh-win-topmost
+category: ui
+description:
+  en: 'Pins the DSH main window above every other window on Windows, so agent-popup browser windows can no longer cover the composer. Uses SetWindowPos with SWP_NOACTIVATE (no focus stealing, no resize, no dialogs) and re-applies the pin every 15 seconds if something resets it. Touches no app.asar and needs no native module, so DSH upgrades keep it working.'
+  zh: '把 DSH 主窗口钉在所有窗口之上（Windows），agent 弹出的浏览器窗口再也盖不住输入框。走 SetWindowPos + SWP_NOACTIVATE，不抢焦点、不改位置尺寸、不弹窗，15 秒巡检被重置就补回；不改 app.asar、不装原生模块，DSH 升级后照旧可用。'

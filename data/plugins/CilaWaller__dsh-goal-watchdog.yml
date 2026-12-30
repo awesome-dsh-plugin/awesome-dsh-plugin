@@ -1,0 +1,7 @@
+url: https://github.com/CilaWaller/dsh-goal-watchdog
+name: CilaWaller/dsh-goal-watchdog
+category: workflow
+description:
+  en: 'A DeepSeek Harness Settings section that lists Goal-bearing sessions (live and cold summaries) and protects them per session. When a protected session goes idle before its Goal is complete, the watchdog resumes with the latest CAS revision, respecting the armed flag and the round budget; completed, armed, missing Goals and exhausted budgets are left alone. Event-driven - no polling, no prompt generation, no agent mutation tool.'
+  zh: 'DeepSeek Harness 设置页分区：列出带 Goal 的会话（含冷会话摘要）并按会话开启保护。受保护会话空闲且 Goal 未完成时，看门狗以最新 CAS revision 续跑，尊重 armed 状态与轮次预算；已完成、已 armed、无 Goal 或轮次耗尽的 Goal 不会续跑。事件驱动——不轮询、不生成提示词、不向 agent 暴露修改工具。'
+icon: https://raw.githubusercontent.com/CilaWaller/dsh-goal-watchdog/master/assets/icon-180.png

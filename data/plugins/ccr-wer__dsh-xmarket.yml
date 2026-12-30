@@ -1,0 +1,6 @@
+url: https://github.com/ccr-wer/dsh-xmarket
+name: ccr-wer/dsh-xmarket
+category: market
+description:
+  en: Browse Claude Code, WorkBuddy, Qoder, Cursor and Codex plugin marketplaces in DSH and convert their skills, commands, hooks and MCP servers into local DSH bundles, with a settings panel and two read-only model tools (xmarket_search, xmarket_inspect).
+  zh: 在 DSH 中浏览 Claude Code、WorkBuddy、Qoder、Cursor 与 Codex 的插件市场，把其中的技能、命令、钩子与 MCP 服务器转换为本地 DSH Bundle；提供设置面板与两个只读模型检索工具（xmarket_search、xmarket_inspect）。

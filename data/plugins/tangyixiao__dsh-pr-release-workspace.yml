@@ -1,0 +1,8 @@
+url: https://github.com/tangyixiao/dsh-pr-release-workspace
+name: tangyixiao/dsh-pr-release-workspace
+category: git
+description:
+  en: "Read-only GitHub pull request and release workspace for DSH with diffs, comments, CI checks, and release chain status. Uses your existing gh CLI login and enforces synchronous Host/Origin trust checks and owner admission. Version 0.1.17 adds DSH 0.4.0-rc.2 compatibility alongside 0.2.2-rc.1 through 0.4.0-rc.1 (Cordis 4.3.0 connection:authentication colon-key fallback)."
+  zh: "面向 DSH 的只读 GitHub PR 与发布工作台，展示差异、评论、CI 检查与发布链路状态。复用已有 gh 登录，并强制执行同步宿主信任策略与 owner 准入。0.1.17 新增 DSH 0.4.0-rc.2 兼容，保留 0.2.2-rc.1 至 0.4.0-rc.1 支持。"
+tarball: https://github.com/tangyixiao/dsh-pr-release-workspace/releases/download/v0.1.17/dsh-pr-release-workspace-0.1.17.tgz
+icon: https://raw.githubusercontent.com/tangyixiao/dsh-pr-release-workspace/v0.1.17/assets/logo.webp

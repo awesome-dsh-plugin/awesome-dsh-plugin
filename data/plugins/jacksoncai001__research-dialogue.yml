@@ -1,0 +1,8 @@
+url: https://github.com/jacksoncai001/research-dialogue
+name: jacksoncai001/research-dialogue
+category: workflow
+description:
+  en: Research Dialogue answers questions using web sources and local PDFs and can turn the conversation into a report with citations on Windows x64.
+  zh: 调研助手用通俗的语言回答问题，联网查证并结合本地 PDF 解读论文，按需将对话整理成带出处的调研报告，适用于 Windows x64。
+icon: https://raw.githubusercontent.com/jacksoncai001/research-dialogue/v0.1.6/assets/icon.png
+tarball: https://github.com/jacksoncai001/research-dialogue/releases/download/v0.1.6/research-dialogue-dsh-0.1.6.tgz

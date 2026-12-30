@@ -1,0 +1,6 @@
+url: https://github.com/cloveraicomputer-byte/dsh-jetson-device
+name: cloveraicomputer-byte/dsh-jetson-device
+category: skill
+description:
+  en: 'Registers the 14 Jetson device-runtime skills of NVIDIA-AI-IOT/jetson-device-skills (Apache-2.0) as agent skills through the DSH skill-provider registry: live device diagnostics, headless-mode planning, DRAM / NvMap memory audit and reclamation, vLLM / SGLang / llama.cpp serving and benchmarking, package and runtime-image selection, speculative decoding, and Video Codec SDK / PyNvVideoCodec capability checks, setup, pipelines and benchmarks. A same-named skill in the project or user roots still wins because the provider registers at the custom rank.'
+  zh: '通过 DSH 的 skill-provider 注册表，把 NVIDIA-AI-IOT/jetson-device-skills（Apache-2.0）的 14 个 Jetson 设备侧技能注册成 agent 技能：设备体检、无头模式规划、DRAM / NvMap 内存审计与回收、vLLM / SGLang / llama.cpp 服务与基准测试、软件包与运行时镜像选型、投机解码，以及 Video Codec SDK / PyNvVideoCodec 的能力核对、安装、流水线与压测。provider 以 custom 档位注册，项目或用户目录里的同名技能仍然优先。'

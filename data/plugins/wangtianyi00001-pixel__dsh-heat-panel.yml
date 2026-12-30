@@ -1,0 +1,6 @@
+url: https://github.com/wangtianyi00001-pixel/dsh-heat-panel
+name: wangtianyi00001-pixel/dsh-heat-panel
+category: ui
+description:
+  en: Adds a status strip and a panel that rank GitHub repositories (stars, forks, weekly gain), Hugging Face models (trending score, downloads, likes) and npm packages (weekly downloads, week-over-week change, monthly downloads), and can download a repository tarball or npm package to the local download directory with one tap.
+  zh: 输入框上方的状态条加一块面板，按星标、复刻、周新增，趋势分、下载量、收藏，周下载、周环比、月下载分列 GitHub 仓库、Hugging Face 模型与 npm 包；点条目可把仓库 tarball 或 npm 包一键下载到本地。

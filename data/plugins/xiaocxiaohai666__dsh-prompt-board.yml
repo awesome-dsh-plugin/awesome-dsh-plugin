@@ -1,0 +1,6 @@
+url: https://github.com/xiaocxiaohai666/dsh-prompt-board
+name: xiaocxiaohai666/dsh-prompt-board
+category: ui
+description:
+  en: 'Adds a prompt-term board to the DSH conversation header for picking positive and negative prompt terms from a bundled library and submitting local ComfyUI workflows without leaving the app. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 会话标题栏加入提示词词板，从随包词库点选正向与负向词条，并可提交本机 ComfyUI 工作流，无需离开当前页面。注：注册了未接入 DSH 路由准入的 HTTP 路由。

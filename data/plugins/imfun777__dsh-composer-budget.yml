@@ -1,0 +1,7 @@
+url: https://github.com/imfun777/dsh-composer-budget
+name: imfun777/dsh-composer-budget
+category: usage
+description:
+  en: 'Shows per-turn estimated model spend in the message composer and stops the agent when a user-set limit is reached.'
+  zh: '在输入区显示每轮估算花费，并在达到用户设置的金额上限时停止 Agent。'
+tarball: https://github.com/imfun777/dsh-composer-budget/releases/download/v1.0.0/dsh-composer-budget-1.0.0.tgz

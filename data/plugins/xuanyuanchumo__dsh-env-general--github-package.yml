@@ -1,0 +1,6 @@
+url: https://github.com/xuanyuanchumo/dsh-env-general/tree/main/github-package
+name: xuanyuanchumo/dsh-env-general#github-package
+category: dev
+description:
+  en: 'Environment and runtime manager for DeepSeek Harness: manages six-scope environment variables and installs or switches Node, npm, pnpm, Python, Java, Maven, Gradle, Go and Rust from a sidebar panel and 39 agent tools.'
+  zh: 'DeepSeek Harness 的统一环境与运行时管理器：管理六层作用域环境变量，并通过侧边栏面板和 39 个 agent 工具安装、切换 Node、npm、pnpm、Python、Java、Maven、Gradle、Go 与 Rust。'

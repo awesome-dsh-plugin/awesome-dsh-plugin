@@ -1,0 +1,6 @@
+url: https://github.com/mhlywxl/dsh-think-effort
+name: mhlywxl/dsh-think-effort
+category: model
+description:
+  en: 'Declarative thinking depths for DeepSeek routes in DSH: Auto resolves to the model-declared default, subagents get their own depth, cheap host-owned calls such as session titles, compaction and auto-review drop to Low, with a visual settings page, a per-request debug overlay, an opt-in adaptive policy and a parallel-work policy.'
+  zh: 为 DeepSeek 路由声明思考档位并加入 Auto：普通步骤落到模型声明的默认档，子代理可单独设档，会话标题、压缩、自动复审等廉价调用自动用 Low；同时提供可视化设置页、逐请求调试悬浮窗、实验性自动难度与并行工作策略。

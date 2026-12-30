@@ -1,0 +1,8 @@
+url: https://github.com/YohannHommet/dsh-scoped-rules
+name: YohannHommet/dsh-scoped-rules
+category: memory
+description:
+  en: Loads Markdown rules from .agents/rules folders into every agent, subagents included; a rule with paths globs in its frontmatter loads only after the agent reads, writes or edits a matching file.
+  zh: 将 .agents/rules 文件夹中的 Markdown 规则加载给每个智能体（包括子智能体）；frontmatter 中带有 paths 通配符的规则，只有在智能体读取、写入或编辑匹配的文件后才会加载。
+icon: https://raw.githubusercontent.com/YohannHommet/dsh-scoped-rules/main/docs/icon.png
+tarball: https://github.com/YohannHommet/dsh-scoped-rules/releases/latest/download/dsh-scoped-rules.tgz

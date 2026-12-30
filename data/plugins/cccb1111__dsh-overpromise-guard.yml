@@ -1,0 +1,6 @@
+url: https://github.com/cccb1111/dsh-overpromise-guard
+name: cccb1111/dsh-overpromise-guard
+category: tools
+description:
+  en: Adds a deliverability forecast before work starts and an independent supervisor that updates a hallucination score after every tool result.
+  zh: 动手前预判任务可兑现度，执行中由独立监督模型在每次工具结果后更新幻觉度与证据判断。

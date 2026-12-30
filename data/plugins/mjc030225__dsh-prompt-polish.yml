@@ -1,0 +1,6 @@
+url: https://github.com/mjc030225/dsh-prompt-polish
+name: mjc030225/dsh-prompt-polish
+category: ui
+description:
+  en: 'Adds a Polish button to the composer that hands the draft to the default model and writes executable prompts back into the input box - one rewrite in place, several to pick from, or clarifying questions with pickable answers - with the last conversation turn as context, three rewrite strengths, a restore button, selection-only polishing and reference chips kept.'
+  zh: '在输入框加一个润色按钮，把草稿交给默认模型改写后写回输入框：单条直接替换、多条供挑选、或用可点选的选项反问；带最后一轮对话作上下文，支持三档改写力度、还原、只润色选中文字并保留引用标记。'

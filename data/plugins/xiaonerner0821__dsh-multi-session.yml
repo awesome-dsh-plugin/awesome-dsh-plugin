@@ -1,0 +1,6 @@
+url: https://github.com/xiaonerner0821/dsh-multi-session
+name: xiaonerner0821/dsh-multi-session
+category: ui
+description:
+  en: 'Session tab bar for the DSH Web UI and the desktop app: open several sessions as browser-style tabs, group them into collapsible colour-coded workspaces, pin and reorder by drag, four-state status dots, a recent-closed list with undo, and a title-bar placement option on Windows. Installs from npm as dsh-multitab.'
+  zh: 'DSH Web 与桌面端的会话标签栏：像浏览器标签一样同时打开多个会话，可把标签归入可折叠的彩色工作区、固定与拖拽排序，带四态状态点、最近关闭与撤销；Windows 桌面端还可放在标题栏里。npm 包名为 dsh-multitab。'

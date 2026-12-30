@@ -1,0 +1,6 @@
+url: https://github.com/kuboprotocol/dsh-vertal-run
+name: kuboprotocol/dsh-vertal-run
+category: tools
+description:
+  en: Runs Python, JavaScript, Bash, Go and Rust in isolated Vertal Run cloud sandboxes through its hosted MCP server, with OAuth sign-in and a usage skill.
+  zh: 通过 Vertal Run 托管 MCP 服务器，在隔离的云端沙箱中运行 Python、JavaScript、Bash、Go 和 Rust 代码，支持 OAuth 登录并附带使用技能。

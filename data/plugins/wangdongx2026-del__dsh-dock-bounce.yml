@@ -1,0 +1,7 @@
+url: https://github.com/wangdongx2026-del/dsh-dock-bounce
+name: wangdongx2026-del/dsh-dock-bounce
+category: notify
+description:
+  en: Bounce the DeepSeek Harness macOS Dock icon when a task finishes, an agent errors, or an approval is requested; requires a one-time, reversible Electron main-process patch.
+  zh: 任务完成、出错或需要审批时让 DeepSeek Harness 的 macOS Dock 图标持续跳动；需一次性运行可逆的 Electron 主进程补丁。
+tarball: https://github.com/wangdongx2026-del/dsh-dock-bounce/releases/download/v1.0.0/dsh-dock-bounce-1.0.0.tgz

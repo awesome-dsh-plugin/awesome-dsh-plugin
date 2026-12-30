@@ -1,0 +1,6 @@
+url: https://github.com/lonelycrab888/dsh-meeting-anywhere
+name: lonelycrab888/dsh-meeting-anywhere
+category: voice
+description:
+  en: 'Records meetings in DeepSeek Harness, separates speakers locally, transcribes speech with DeepSeek ASR, and drafts Markdown meeting notes. Users can replay individual speakers and bring past transcripts into a chat for follow-up questions.'
+  zh: '在 DeepSeek Harness 中录制会议，在本地区分说话人，使用 DeepSeek ASR 转写，并生成 Markdown 会议纪要。支持按说话人回听，还能把历史转写引用到当前对话中继续追问。'

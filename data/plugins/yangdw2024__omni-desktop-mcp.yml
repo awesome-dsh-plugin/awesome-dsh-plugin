@@ -1,0 +1,8 @@
+url: https://github.com/yangdw2024/omni-desktop-mcp
+name: yangdw2024/omni-desktop-mcp
+category: tools
+icon: https://raw.githubusercontent.com/yangdw2024/omni-desktop-mcp/main/assets/icon-180.png
+tarball: https://github.com/yangdw2024/omni-desktop-mcp/releases/download/v0.3.0/yangdw2024-omni-desktop-mcp-0.3.0.tgz
+description:
+  en: 'Mounts omni-desktop-mcp over stdio for Windows desktop automation: COM UIA tree diffs, PrintWindow background capture, RapidOCR/WinRT OCR, OpenCV icon templates, SoM grid, Macro v2 playbooks, rich clipboard, HTTP Bearer auth, and JSONL audit logs.'
+  zh: '挂载 omni-desktop-mcp 实现 Windows 桌面自动化：COM UIA 增量控件树、PrintWindow 后台截屏、RapidOCR/WinRT 双引擎 OCR、OpenCV 图标匹配、SoM 网格、Macro v2 条件宏、文件剪贴板与 JSONL 审计。'

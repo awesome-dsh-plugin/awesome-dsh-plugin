@@ -1,0 +1,6 @@
+url: https://github.com/stopping5/dsh-skills-panel
+name: stopping5/dsh-skills-panel
+category: skill
+description:
+  en: Adds a Skills panel to the DSH sidebar for browsing, searching, and managing skills and their global sharing and invocation permissions.
+  zh: 在 DSH 侧边栏增加技能面板，用于浏览、搜索技能，并管理全局共享与调用权限。

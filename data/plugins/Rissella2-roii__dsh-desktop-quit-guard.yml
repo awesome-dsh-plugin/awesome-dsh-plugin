@@ -1,0 +1,7 @@
+url: https://github.com/Rissella2-roii/dsh-desktop-quit-guard
+name: Rissella2-roii/dsh-desktop-quit-guard
+category: ui
+description:
+  en: 'Adds a "Fully close DeepSeek Harness" switch to Settings → General. Off (the default), the Desktop window close button asks whether to minimize to the system tray or quit completely; on, it only confirms a full quit. The question is rendered by the app''s own themed UI. Windows only; requires running the small, reversible Desktop shell patch included in the repository. Note: registers HTTP routes without DSH route admission.'
+  zh: 在「设置 → 通用」新增「彻底关闭 DeepSeek Harness」开关：默认关闭时，点窗口关闭按钮会询问「最小化到系统托盘」还是「完全关闭」；打开后只确认是否完全关闭。询问框使用应用自身主题渲染。仅 Windows，需要运行仓库内附带的一次性桌面外壳补丁（可备份还原）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Rissella2-roii/dsh-desktop-quit-guard/main/icon.png

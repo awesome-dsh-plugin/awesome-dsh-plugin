@@ -1,0 +1,7 @@
+url: https://github.com/taoziliyouchong/dsh-plc-decode
+name: taoziliyouchong/dsh-plc-decode
+category: tools
+description:
+  en: 'In DSH, decode CoDeSys, Delta DVP, Siemens S7-200 SMART, and Omron CX-Programmer PLC projects and common HMI projects into readable code, text ladders, semantic indexes, and structured tables, with controlled edits, post-edit checks, hidden software open verification, and a sidebar program viewer.'
+  zh: '在 DSH 里解码 CoDeSys、台达 DVP、西门子 S7-200 SMART、欧姆龙 CX-Programmer 的 PLC 工程与常见触摸屏工程，产出可读代码、文字梯形图、语义索引与结构化表，并提供受控修改、改后体检、软件隐藏实开验证与侧栏程序速览。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'
+icon: https://raw.githubusercontent.com/taoziliyouchong/dsh-plc-decode/main/assets/icon-180.png

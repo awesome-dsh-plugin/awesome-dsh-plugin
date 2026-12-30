@@ -1,0 +1,6 @@
+url: https://github.com/Hanson-zhy/dsh-rea-folded
+name: Hanson-zhy/dsh-rea-folded
+category: tools
+description:
+  en: "Fork of dsh-rea that folds REA's 207 reverse-engineering MCP tools into two native DSH tools — rea_tools to browse the catalog and fetch one tool's schema, rea_call to run one — keeping the original settings page; the ~3.1 MB flat tool schema no longer rides in every request, so small-window models stop failing context compaction."
+  zh: "dsh-rea 的分叉：把 REA 的 207 个逆向 MCP 工具折叠成 rea_tools（浏览目录、取单个 schema）与 rea_call（执行）两个原生 DSH 工具，保留原设置页；约 3.1 MB 的平铺工具 schema 不再随每次请求上传，小窗口模型不再触发上下文压缩失败。"

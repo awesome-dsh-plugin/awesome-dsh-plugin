@@ -1,0 +1,7 @@
+url: https://github.com/JasonSong0215/dsh-advisor-mode
+name: JasonSong0215/dsh-advisor-mode
+category: workflow
+description:
+  en: Adds an optional read-only advisor that reviews conversation context and result images within configured limits, with attached images identified by filename.
+  zh: 提供可按会话开启的只读顾问，在配置限额内复核对话和结果图，并按文件名标记随附图片。
+icon: https://raw.githubusercontent.com/JasonSong0215/dsh-advisor-mode/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/markweioss/dsh-reveal-fix-local
+name: markweioss/dsh-reveal-fix-local
+category: ui
+description:
+  en: 'Fixes the Windows "reveal in file manager" action in DeepSeek Harness: explorer.exe is started without pipes so the window really appears, a folder is opened directly instead of selecting its parent, and workspace root entries are handled the same way. Windows only; other platforms keep the built-in behavior.'
+  zh: '修复 DeepSeek Harness 在 Windows 上的「在文件管理器中显示」：以无管道方式启动 explorer.exe，让窗口真正弹出；目录直接打开而不是选中上级目录；工作区根目录条目同样生效。仅在 Windows 生效，其它平台保留内置行为。'
+icon: https://raw.githubusercontent.com/markweioss/dsh-reveal-fix-local/main/assets/icon-180.png

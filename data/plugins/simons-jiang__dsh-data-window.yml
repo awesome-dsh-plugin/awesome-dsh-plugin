@@ -1,0 +1,7 @@
+url: https://github.com/simons-jiang/dsh-data-window
+name: simons-jiang/dsh-data-window
+category: dev
+description:
+  en: "A database window: the workspace's own configuration supplies each environment's host and credentials, so the tree shows instances, databases, tables and columns, F4 shows one table's create statement, and every database gets its own read-only SQL workbench."
+  zh: "数据库窗口：从工作区自己的配置解析出各环境的主机与账号，树里能看到实例、库、表与字段，F4 直接查看建表语句，每个库都有自己的只读 SQL 工作台。"
+icon: https://raw.githubusercontent.com/simons-jiang/dsh-data-window/main/assets/icon-180.png

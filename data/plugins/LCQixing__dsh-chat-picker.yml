@@ -1,0 +1,6 @@
+url: https://github.com/LCQixing/dsh-chat-picker
+name: LCQixing/dsh-chat-picker
+category: session
+description:
+  en: 'Pick chat turns by question and reply, then copy, export, forward, or share them via LAN and public links. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '按轮勾选对话的问题与回复，复制、导出、转发，或生成局域网与公网分享链接。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'

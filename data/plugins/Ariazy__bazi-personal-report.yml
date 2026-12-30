@@ -1,0 +1,6 @@
+url: https://github.com/Ariazy/bazi-personal-report
+name: Ariazy/bazi-personal-report
+category: workflow
+description:
+  en: 'BaZi chart report plugin: cast the chart, write a plain-language report, export a PDF, and follow up year by year. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 八字命盘报告插件：排盘、生成白话报告、导出 PDF，并可凭编号逐年追问。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。

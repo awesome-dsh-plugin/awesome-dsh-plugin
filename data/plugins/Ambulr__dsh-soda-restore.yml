@@ -1,0 +1,6 @@
+url: https://github.com/Ambulr/dsh-soda-restore
+name: Ambulr/dsh-soda-restore
+category: dev
+description:
+  en: 'Maintenance scripts for an agent workspace: memory file audit, session archiving and naming, hardcoded path scan, version reconciliation, and marketplace PR tracking, all through one selfcheck command.'
+  zh: '给 agent 工作区的维护脚本：记忆体检、会话归档与总结命名、硬编码路径扫描、版本对账、市场 PR 跟进，一条 selfcheck 跑全套。'

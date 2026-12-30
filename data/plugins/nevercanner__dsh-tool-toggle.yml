@@ -1,0 +1,7 @@
+url: https://github.com/nevercanner/dsh-tool-toggle
+name: nevercanner/dsh-tool-toggle
+category: tools
+description:
+  en: 'Per-turn tool permission switches for DSH sessions: hide unused tools from the request schema to cut tokens, open them on demand, and reclaim them at turn end.'
+  zh: 'DSH 会话每轮工具权限开关：隐藏未用工具省 token，按需打开，轮末自动回收。'
+

@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/notify
+name: ITC-cloud-soft/biz-ai#notify
+category: notify
+description:
+  en: Sends a business system's events to the right staff in their chat through the Bridge v1 protocol; the business system decides the recipients, their settings and quiet hours, and the plugin combines events into digests, holds messages during quiet hours, retries failed sends and reports every result back; needs a Bridge v1 business system, the bridge-events plugin and the dsh-im fork from the same repository.
+  zh: 通过 Bridge v1 协议把业务系统的事件发到相关员工的聊天里；收件人、个人设置和免打扰时段由业务系统决定，插件负责合并成摘要、免打扰时段内延后发送、失败重试，并把每条发送结果回报给业务系统；需要实现 Bridge v1 的业务系统，以及同一仓库里的 bridge-events 插件和 dsh-im 分支。

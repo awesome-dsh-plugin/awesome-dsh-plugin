@@ -1,0 +1,6 @@
+url: https://github.com/OnlyReme/dsh-conv-folder
+name: OnlyReme/dsh-conv-folder
+category: session
+description:
+  en: Chooses or creates a conversation folder before a new DeepSeek Harness session and binds that session's working directory to the folder.
+  zh: 新建 DeepSeek Harness 会话前先选择或创建会话文件夹，并把会话的真实工作目录绑定到该文件夹。

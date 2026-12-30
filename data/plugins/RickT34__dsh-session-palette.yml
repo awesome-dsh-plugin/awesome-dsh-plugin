@@ -1,0 +1,7 @@
+url: https://github.com/RickT34/dsh-session-palette
+name: RickT34/dsh-session-palette
+category: ui
+description:
+  en: 'Keyboard-first command palette for the DSH Web UI: Space in an empty composer opens recent sessions with live status and session commands; it searches titles and paths, and message text when DSH full-text indexing is enabled.'
+  zh: 'DSH Web 界面的键盘优先命令面板：输入框为空时按空格打开带实时状态的最近会话和会话命令；可按标题和路径搜索，启用 DSH 全文索引后还能搜索消息正文。'
+icon: https://raw.githubusercontent.com/RickT34/dsh-session-palette/main/assets/icon-180.png

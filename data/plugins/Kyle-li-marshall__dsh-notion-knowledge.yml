@@ -1,0 +1,6 @@
+url: https://github.com/Kyle-li-marshall/dsh-notion-knowledge
+name: Kyle-li-marshall/dsh-notion-knowledge
+category: memory
+description:
+  en: Adds two DSH tools to save knowledge as a new Notion page or append it to an existing page using the linked Notion connection.
+  zh: 添加两个 DSH 工具，使用已连接的 Notion 把知识保存为新页面，或追加到已有页面。

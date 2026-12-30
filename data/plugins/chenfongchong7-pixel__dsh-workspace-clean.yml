@@ -1,0 +1,6 @@
+url: https://github.com/chenfongchong7-pixel/dsh-workspace-clean
+name: chenfongchong7-pixel/dsh-workspace-clean
+category: security
+description:
+  en: 'Workspace cleanup protocol and a delete gate for DeepSeek Harness: the agent scans and classifies leftover files, shows a deletion plan, and delete commands need user confirmation before they run, except in full-access mode.'
+  zh: DeepSeek Harness 工作区清理协议与删除闸门：智能体扫描并分类残留文件、展示删除计划，删除命令执行前必须经用户确认（完全权限模式除外）。

@@ -1,0 +1,6 @@
+url: https://github.com/weiplwei/DeepSeek-chan-sleep-shutdown
+name: weiplwei/DeepSeek-chan-sleep-shutdown
+category: workflow
+description:
+  en: Shuts down Windows after DeepSeek Harness tasks finish, with a draggable button, a cancellable countdown, and light and dark theme support. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: DeepSeek Harness 任务完成后自动关闭 Windows，支持拖动按钮、取消倒计时和深浅主题。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

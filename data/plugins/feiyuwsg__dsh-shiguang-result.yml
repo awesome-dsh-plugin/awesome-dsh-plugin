@@ -1,0 +1,6 @@
+url: https://github.com/feiyuwsg/dsh-shiguang-result
+name: feiyuwsg/dsh-shiguang-result
+category: tools
+description:
+  en: Records one ledger line per tool return (tool, character count, and empty, error and long flags) for weekly review, without changing the tool result.
+  zh: 每次工具返回记一行台账（工具、字数、空、错、超长），供周检报数，不改工具结果。

@@ -1,0 +1,6 @@
+url: https://github.com/huangziyuan-general/taichu-memory
+name: huangziyuan-general/taichu-memory
+category: memory
+description:
+  en: 'Append-only, point-in-time memory ledger for DeepSeek Harness: facts, beliefs and pledges gated by verbatim evidence, as-of replay at any turn, revocable audit trail with row-level purge, an entity graph with explicit aliases, decay and consolidation, automatic per-turn recall injection, and a twelve-view sidebar panel. Note: registers HTTP routes without DSH route admission.'
+  zh: 太初记忆：为 DeepSeek Harness 提供的追加式、可回到任意时点的记忆账本。事实、认知与承诺都过逐字证据闸；支持任意轮号 as-of 回放、行级可撤销审计与内容擦除、实体图与显式别名、衰减与巩固、每轮自动召回注入，以及十二视图侧边栏面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。

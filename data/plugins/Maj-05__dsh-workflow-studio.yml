@@ -1,0 +1,6 @@
+url: https://github.com/Maj-05/dsh-workflow-studio
+name: Maj-05/dsh-workflow-studio
+category: workflow
+description:
+  en: Visual Agent workflow editor for DeepSeek Harness. Build a DAG with nine node types in a sidebar panel, compile to native workflow scripts, with local autosave and run history.
+  zh: DeepSeek Harness 可视化 Agent 工作流编排器：在侧边栏用九种节点连线构建 DAG，编译成原生 workflow 脚本，支持本地自动保存与运行历史。

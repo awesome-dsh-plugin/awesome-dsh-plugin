@@ -1,0 +1,6 @@
+url: https://github.com/duduk233/dsh-plugin-miliastra-toolbox
+name: duduk233/dsh-plugin-miliastra-toolbox
+category: docs
+description:
+  en: Connects the Miliastra Wonderland UGC knowledge base to DeepSeek Harness via query tools and skills, preventing node and API hallucinations with up-to-date docs, guides, tutorials, and FAQs.
+  zh: 将千星沙箱（原神千星奇域）知识库接入 DeepSeek Harness，通过查询工具与技能解决 AI 缺少官方节点/教程文档导致的幻觉问题，支持检索节点、指南、教程与 FAQ。

@@ -1,0 +1,7 @@
+url: https://github.com/hpuhsp/dsh-beauty-wallpaper
+name: hpuhsp/dsh-beauty-wallpaper
+category: theme
+description:
+  en: Shows a wallpaper behind the DSH main session area only, with five built-in animated scenes (sakura, neon, sea, moon, winter snow) or imported JPG, PNG, WebP and GIF pictures, plus one slider that controls how strongly the interface veil covers the picture.
+  zh: 只在 DSH 主会话区后面显示壁纸：内置五套动态场景（樱吹雪、霓虹夜色、海风晨光、月下静夜、冬雪松林），可导入 JPG / PNG / WebP / 动图 GIF，并用一条滑杆调节界面罩层的浓淡。
+icon: https://raw.githubusercontent.com/hpuhsp/dsh-beauty-wallpaper/main/assets/icon-180.png

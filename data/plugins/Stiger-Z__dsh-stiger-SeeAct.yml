@@ -1,0 +1,6 @@
+url: https://github.com/Stiger-Z/dsh-stiger-SeeAct
+name: Stiger-Z/dsh-stiger-SeeAct
+category: tools
+description:
+  en: 'Windows desktop and browser control for DSH: a see channel (screenshot, OCR, template match), an act channel (UI Automation by element id, coordinate fallback), and a browser channel (DOM-level Edge/Chrome), with every action followed by a screen check that reports what actually changed. Note: registers HTTP routes without DSH route admission.'
+  zh: 让 DSH 模型看得见、也动得了 Windows 桌面与网页：see（截图 / OCR / 模板匹配）、act（按控件 id 走 UI Automation，坐标兜底）、browser（Edge/Chrome 的 DOM 级操作）三条通道，每个动作之后回头核对屏幕真的变了没有，并把变了哪块一起回给模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。

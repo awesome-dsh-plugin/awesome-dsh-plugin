@@ -1,0 +1,7 @@
+url: https://github.com/CryingCamel/Ascii-Shark/tree/main/packages/dsh
+name: CryingCamel/Ascii-Shark#dsh
+category: fun
+icon: https://raw.githubusercontent.com/CryingCamel/Ascii-Shark/main/assets/icon-256.png
+description:
+  en: 'Full-window ASCII ocean for DeepSeek Harness: 8 customizable shark species with per-shark size and tone, fish density, ink tint, glyph scale, and click ripples.'
+  zh: 'DeepSeek Harness全窗口ASCII海洋插件：支持8种可自定义鲨鱼（独立大小与色调）、鱼群密度、墨色调色、字符缩放与点击涟漪。'

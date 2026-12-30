@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/identity
+name: ITC-cloud-soft/biz-ai#identity
+category: identity
+description:
+  en: 'Links each chat account (Slack, LINE, Feishu and other dsh-im platforms) to an employee of a Bridge v1 business system with a one-time link code, so the AI answers with that employee''s own permissions; unlinked senders and group chats are refused, and raw tool errors and links to hosts that are not allowed are removed from an answer before it is sent; needs a Bridge v1 business system and the dsh-im fork from the same repository.'
+  zh: 用一次性绑定码把聊天账号（Slack、LINE、飞书等 dsh-im 支持的平台）和 Bridge v1 业务系统里的员工对应起来，让 AI 按这个员工自己的权限回答；未绑定的账号和群聊会被拒绝，回答发出前会去掉原样引用的工具错误和指向未许可主机的链接；需要实现 Bridge v1 的业务系统，以及同一仓库里的 dsh-im 分支。

@@ -1,0 +1,7 @@
+url: https://github.com/CodeLab629/dsh-diff-workbench
+name: CodeLab629/dsh-diff-workbench
+category: ui
+description:
+  en: Browse every conversation round that changed code as history in the right sidebar, and open each file as a real whole-file git-style diff with old/new line numbers, red/green line backgrounds and syntax colouring for C/C++/Qt and Python.
+  zh: 在右侧栏按对话轮次回看改过的代码，每个文件都能打开成真实整文件的 git 风格差异，带双列旧/新行号、红绿行底色和 C/C++/Qt、Python 语法着色。
+icon: https://raw.githubusercontent.com/CodeLab629/dsh-diff-workbench/main/assets/icon-180.png

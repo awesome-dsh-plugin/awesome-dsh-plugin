@@ -1,0 +1,6 @@
+url: https://github.com/trhieu6179/dsh-theme-soft
+name: trhieu6179/dsh-theme-soft
+category: theme
+description:
+  en: Light and dark theme with accent colours, a Vietnamese/English/Chinese interface, opaque menus, and a Claude-style Environment sidebar showing workspace, MCP connections, plugins, context, auto-compact and Git changes.
+  zh: 亮色与暗色主题，可选强调色，支持越南语/英语/中文界面，并提供显示工作区、MCP 连接、插件、上下文、自动压缩与 Git 变更的 Claude 风格 Environment 侧栏。

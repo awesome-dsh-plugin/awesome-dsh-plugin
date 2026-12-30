@@ -1,0 +1,7 @@
+url: https://github.com/flipradar/resell-pro-claude-plugin
+name: flipradar/resell-pro-claude-plugin
+category: tools
+icon: https://raw.githubusercontent.com/flipradar/resell-pro-claude-plugin/main/assets/logo.png
+description:
+  en: Connects DeepSeek Harness to Resell Pro over MCP with OAuth to track Vinted shop sales, identify slow-moving listings and compare prices with similar items observed as sold.
+  zh: 通过 OAuth 和 MCP 将 DeepSeek Harness 连接到 Resell Pro，跟踪 Vinted 店铺销售情况，找出滞销商品，并比较同类商品标记为已售时的价格。

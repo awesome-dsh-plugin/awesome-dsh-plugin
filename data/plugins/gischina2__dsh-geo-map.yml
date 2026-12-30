@@ -1,0 +1,7 @@
+url: https://github.com/gischina2/dsh-geo-map
+name: gischina2/dsh-geo-map
+category: ui
+description:
+  en: Right-sidebar map panel for DeepSeek Harness that renders 13 spatial data formats (vector, raster and ArcGIS services) on the ArcGIS Maps SDK, with upload, drag-and-drop, workspace, URL and pasted layer JSON input, layer management (draw order, data sources, rename, visibility, styles, opacity, zoom, refresh), attribute popups, GeoJSON and Shapefile export, Tianditu and custom WMTS/XYZ/TMS/MapServer basemaps, geo_probe and geo_render agent tools, and fully offline assets.
+  zh: 在 DeepSeek Harness 右侧边栏提供地图面板，基于 ArcGIS Maps SDK 离线渲染 13 类空间数据（矢量、栅格与 ArcGIS 服务），支持文件上传与拖拽、工作区选择、URL、粘贴图层 JSON 四种入口，图层管理（绘制顺序、数据源分组、重命名、显隐、样式、透明度、定位、刷新）、属性弹窗、GeoJSON 与 Shapefile 导出、天地图及自定义 WMTS/XYZ/TMS/MapServer 底图、geo_probe 与 geo_render 智能体工具，资源完全离线。
+icon: https://raw.githubusercontent.com/gischina2/dsh-geo-map/main/assets/icon-180.png

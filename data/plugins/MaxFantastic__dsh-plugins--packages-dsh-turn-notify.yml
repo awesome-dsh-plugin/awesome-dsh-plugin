@@ -1,0 +1,8 @@
+url: https://github.com/MaxFantastic/dsh-plugins/tree/main/packages/dsh-turn-notify
+name: MaxFantastic/dsh-plugins#dsh-turn-notify
+category: notify
+icon: https://raw.githubusercontent.com/MaxFantastic/dsh-plugins/main/packages/dsh-turn-notify/assets/icon.png
+tarball: https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-turn-notify-v0.1.0/dsh-turn-notify-0.1.0.tgz
+description:
+  en: Focus-aware desktop notifications and synthesized Web Audio chimes for background long-turn completions, session errors, and pending approvals.
+  zh: 后台长回合完成、会话报错及等待审批/提问时的智能桌面提醒插件，仅在失焦时通知并内置轻量 Web Audio 合成提示音。

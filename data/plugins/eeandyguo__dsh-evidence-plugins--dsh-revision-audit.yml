@@ -1,0 +1,6 @@
+url: https://github.com/eeandyguo/dsh-evidence-plugins/tree/main/dsh-revision-audit
+name: eeandyguo/dsh-evidence-plugins#dsh-revision-audit
+category: docs
+description:
+  en: Diffs two LaTeX revisions by semantic block and marks each block declared or undeclared against a change list.
+  zh: 按语义块对比两份 LaTeX 稿，并对着直改清单逐块判定已申报或未申报。

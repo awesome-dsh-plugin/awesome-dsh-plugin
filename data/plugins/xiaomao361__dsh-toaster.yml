@@ -1,0 +1,7 @@
+url: https://github.com/xiaomao361/dsh-toaster
+name: xiaomao361/dsh-toaster
+category: ui
+description:
+  en: A retro toaster that shows DSH activity, approval waits and errors, with a Pomodoro timer, a tray for saving replies and Markdown export. On DSH 0.4 it follows streaming replies even when they are scrolled out of view.
+  zh: 吐司机用烘烤、半熟提醒和焦炭吐司显示任务进度、等待审批和报错，内置番茄钟、回复收藏和 Markdown 导出。在 DSH 0.4 中，滚动到别处也能收藏正在输出的最新回复。
+icon: https://raw.githubusercontent.com/xiaomao361/dsh-toaster/main/icon.png

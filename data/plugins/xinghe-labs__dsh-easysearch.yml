@@ -1,0 +1,7 @@
+url: https://github.com/xinghe-labs/dsh-easysearch
+name: xinghe-labs/dsh-easysearch
+category: browser
+icon: https://raw.githubusercontent.com/xinghe-labs/dsh-easysearch/main/docs/icon-180.png
+description:
+  en: Zero-key multi-engine RRF web search, code-preserving fetch, local research cache, and deep research for DSH.
+  zh: 零密钥多引擎 RRF 联网搜索、保留代码块的网页抓取、本地研究缓存与深度调研插件。

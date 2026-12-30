@@ -1,0 +1,6 @@
+url: https://github.com/hzzzcyn/dsh-notice-helper/tree/main/packages/dsh-notice-helper
+name: hzzzcyn/dsh-notice-helper#dsh-notice-helper
+category: notify
+description:
+  en: Shows taskbar flash, a sound and a toast card on Windows when a session needs confirmation or a main task completes, with per-event sound themes, a 30-second same-session merge and multi-display anchoring next to the DSH window. Requires DSH desktop 0.2.2-rc.x; uses the koffi native backend shipped with DSH. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: Windows 下会话需要确认或主任务完成时闪任务栏、响提示音并弹出通知卡片；按事件类型配声音主题，同一会话 30 秒内合并弹卡，多显示器时卡片锚定 DSH 所在屏幕。要求 DSH 桌面版 0.2.2-rc.x；使用 DSH 自带的 koffi 原生后端。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

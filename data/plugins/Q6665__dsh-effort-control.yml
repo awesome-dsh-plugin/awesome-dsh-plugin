@@ -1,0 +1,7 @@
+url: https://github.com/Q6665/dsh-effort-control
+name: Q6665/dsh-effort-control
+category: tools
+description:
+  en: 'Adds a set_reasoning_effort tool so the agent can read and change its own session reasoning effort (off/low/high/max), optionally writing the global default.'
+  zh: '给 Agent 一个 set_reasoning_effort 工具，让它读取并调整自己会话的推理档位（off/low/high/max），也可写成全局默认。'
+tarball: https://github.com/Q6665/dsh-effort-control/releases/latest/download/dsh-effort-control.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-approval-inbox
+name: miorin-chan/dsh-approval-inbox
+category: security
+description:
+  en: Sidebar Approvals inbox for reviewing pending tool approval requests across visible sessions, with Reject and Allow once actions plus a composer disclosure.
+  zh: 在侧栏「待审批」面板汇总查看当前浏览器可见各会话的工具审批请求，支持逐条拒绝或允许一次，并在输入框下方提供折叠展开入口。

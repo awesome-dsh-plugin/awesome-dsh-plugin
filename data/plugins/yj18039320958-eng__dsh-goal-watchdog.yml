@@ -1,0 +1,8 @@
+url: https://github.com/yj18039320958-eng/dsh-goal-watchdog
+name: yj18039320958-eng/dsh-goal-watchdog
+category: workflow
+description:
+  en: 'Protects chosen Goal sessions from a Settings page and resumes a protected live session automatically after a non-complete idle stop, so a Goal keeps running without a manual nudge.'
+  zh: '在设置页中选择要保护的 Goal 会话；受保护且仍在运行的会话在非完成停止后自动续跑，已完成或轮次耗尽的 Goal 不会被续跑。'
+icon: https://raw.githubusercontent.com/yj18039320958-eng/dsh-goal-watchdog/master/assets/icon-180.png
+tarball: https://github.com/yj18039320958-eng/dsh-goal-watchdog/releases/latest/download/dsh-goal-watchdog.tgz

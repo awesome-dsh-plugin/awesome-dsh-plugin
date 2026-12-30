@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp
+name: PeacekeeperMCP/pulado-arcade-studio-mcp
+category: fun
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/pulado-arcade-studio-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the Pulado Arcade Studio remote MCP server (Streamable HTTP + OAuth 2.1) with 35 tools to design, customize, generate sprites and music, play-test drafts in a browser, and publish HTML5 arcade games.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 将 DeepSeek Harness 接入 Pulado Arcade Studio 远程 MCP 服务，提供 35 个工具用于设计、自定义、生成精灵图与音乐、在浏览器中试玩草稿并发布 HTML5 街机游戏。

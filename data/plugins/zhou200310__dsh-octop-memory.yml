@@ -1,0 +1,7 @@
+url: https://github.com/zhou200310/dsh-octop-memory
+name: zhou200310/dsh-octop-memory
+category: memory
+tarball: https://github.com/zhou200310/dsh-octop-memory/releases/download/v0.2.0/dsh-octop-memory-0.2.0.tgz
+description:
+  en: 'Fork of ArvinQi/dsh-octop-memory: a native DSH memory-sharing plugin that recalls octop shared memory before each turn (keyword fan-out → memory_search) and reports the turn delta afterwards (memory_capture), all in-process — replacing the hooks approach that silently breaks. Default recall is atom-only (refined atomic memories, no raw conversation noise), with Chinese recall via octop per-character segmentation. Requires an octop-memory serve backend (MCP; endpoint must end with /mcp/). Deployment gotchas documented in the README.'
+  zh: 'ArvinQi/dsh-octop-memory 的 fork：DSH 原生「记忆共享」插件，每轮开始前关键词扇出召回 octop 共享记忆注入上下文、轮末把对话增量上报回 octop，全程进程内完成（替代会静默失效的 hooks 方案）。默认召回改为 atom（只召回精炼原子记忆，不混原始对话流水账），中文检索走 octop 按字分段。需配 octop-memory serve 后端（MCP，endpoint 需带 /mcp/ 后缀）。部署踩坑已写进 README。'

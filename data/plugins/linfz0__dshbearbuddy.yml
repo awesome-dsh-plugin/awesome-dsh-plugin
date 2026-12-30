@@ -1,0 +1,8 @@
+url: https://github.com/linfz0/dshbearbuddy
+name: linfz0/dshbearbuddy
+category: theme
+tarball: https://github.com/linfz0/dshbearbuddy/releases/latest/download/dsh-bear-buddy.tgz
+description:
+  en: 'A cozy bear theme with three eye-friendly palettes (honey, warm white and soft green), a monospace interface font, three cartoon wallpapers with a three-step transparency control, and a draggable bear pet that follows the agent state.'
+  zh: '小熊伙伴主题：三套护眼配色（蜂蜜米黄、暖白、浅豆绿）、等宽界面字体、三张卡通壁纸（淡／中／浓三档），以及一只跟随 agent 状态切换场景的可拖动桌面小熊。'
+icon: https://raw.githubusercontent.com/linfz0/dshbearbuddy/main/assets/icon-180.png

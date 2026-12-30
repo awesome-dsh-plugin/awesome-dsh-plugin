@@ -1,0 +1,7 @@
+url: https://github.com/xiaobaozi01/dsh-remote-workspace
+name: xiaobaozi01/dsh-remote-workspace
+category: remote
+description:
+  en: Use an SSH directory as a DeepSeek Harness workspace with remote file browsing, previews, transfers, terminal access, and in-chat file references.
+  zh: 通过 SSH 把远端目录用作 DeepSeek Harness 工作区，在侧栏浏览、预览和传输文件，打开目录终端，并在对话中引用远端文件。
+tarball: https://github.com/xiaobaozi01/dsh-remote-workspace/releases/download/v0.1.0/xiaobaozi01-dsh-remote-workspace-0.1.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/5alex52/dsh-session-timer
+name: 5alex52/dsh-session-timer
+category: usage
+description:
+  en: 'A Session-header chip with the active time and token total of a whole Session tree, subagents included.'
+  zh: 'Session 头部芯片：显示整棵 Session 树（含子代理）的活跃时间与 token 总量。'
+icon: https://raw.githubusercontent.com/5alex52/dsh-session-timer/main/assets/icon-180.png

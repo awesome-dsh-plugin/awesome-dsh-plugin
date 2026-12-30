@@ -1,0 +1,6 @@
+url: https://github.com/Magica-Chen/kicad-guided-routing
+name: Magica-Chen/kicad-guided-routing
+category: skill
+description:
+  en: Guides agents through routing a placed KiCad PCB with explicit track and via coordinates, checking the saved board against the plan, and running KiCad DRC before and after copper pours.
+  zh: 指导智能体按明确的走线和过孔坐标为已完成布局的 KiCad PCB 布线，将保存后的板图与布线方案逐项比对，并在铺铜前后运行 KiCad 设计规则检查（DRC）。

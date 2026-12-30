@@ -1,0 +1,7 @@
+url: https://github.com/wuerbaer/dsh-muyu-memory
+name: wuerbaer/dsh-muyu-memory
+category: memory
+description:
+  en: 'Long-term memory for DSH sessions: domain-split Markdown files, budgeted per-turn injection of rules and a domain index, and full-archive recall that returns file and line evidence. Local files only, no embeddings.'
+  zh: '给 DSH 会话一份长期记忆：记忆按域拆成 Markdown 文件，每轮在预算内注入规则与域索引，mem_recall 全库检索并给出「文件:行号」证据。纯本地文件，不上向量。'
+icon: https://raw.githubusercontent.com/wuerbaer/dsh-muyu-memory/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-watchtower-cj
+name: changjiang91/dsh-watchtower-cj
+category: dev
+description:
+  en: 'Watchtower for DSH: scheduled backups, per-target liveness checks with self-healing restarts, and a settings panel. Each target declares how it should be probed (TCP port, process name, command line, HTTP status, or a PowerShell exit code) and how to be restarted (executable plus arguments, or a shell command), so QQ, SnowLuma, NapCat, WeChat and custom HTTP bridges are configured rather than hard-coded.'
+  zh: 守护塔：DS 自动备份 + 可自定义的守护目标（谁该活着、怎么探活、掉了怎么拉起）+ 设置面板。每个目标自己说明探活方式（TCP 端口 / 进程名 / 命令行 / HTTP 状态码 / PowerShell 退出码）和拉起方式（可执行文件加参数，或一条 shell 命令），QQ、SnowLuma、NapCat、微信、自建 HTTP 桥都能配成目标，不再写死某一条链路。

@@ -1,0 +1,7 @@
+url: https://github.com/AwenJackson/dsh-ssh-remote
+name: AwenJackson/dsh-ssh-remote
+category: remote
+description:
+  en: SSH remote connection manager for DeepSeek Harness with a settings page, explicit per-session server selection, and automatic reconnect.
+  zh: DeepSeek Harness 的 SSH 远程连接插件：设置页管理多台服务器，在会话里显式授权，断线自动重连。
+tarball: https://github.com/AwenJackson/dsh-ssh-remote/releases/latest/download/dsh-ssh-remote.tgz

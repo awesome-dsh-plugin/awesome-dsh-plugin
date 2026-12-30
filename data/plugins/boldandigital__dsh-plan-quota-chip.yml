@@ -1,0 +1,6 @@
+url: https://github.com/boldandigital/dsh-plan-quota-chip
+name: boldandigital/dsh-plan-quota-chip
+category: usage
+description:
+  en: Adds a chip to the DeepSeek Harness web composer dock that shows the combined remaining plan quota of the MiniMax and OpenDesign providers, with per-provider details and reset countdowns in a click-to-open panel.
+  zh: 在 DeepSeek Harness 网页端输入框底部工具栏加入额度标签，汇总展示 MiniMax 与 OpenDesign 套餐剩余额度，点击面板可查看各提供商明细与重置倒计时。

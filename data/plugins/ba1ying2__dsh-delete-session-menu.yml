@@ -1,0 +1,6 @@
+url: https://github.com/ba1ying2/dsh-delete-session-menu
+name: "ba1ying2/dsh-delete-session-menu"
+category: session
+description:
+  en: 'Delete / remove a conversation from the DSH sidebar menu with a 10-second undo. The session log moves to a 7-day trash (recycle bin) instead of being erased, the workspace registry forgets the id (sessionIds, pin, archive), a live session is detached first, and api-session/removed drops the row from every client. Bilingual zh/en; one command mounts it (dsh.bundle.patch).'
+  zh: '在 DSH 侧栏会话菜单里删除对话（中英双语）：会话移入 7 天回收站而不是直接抹掉，10 秒内可撤销；同时清理 Workspace 记账（sessionIds、置顶、归档）、先 detach 活会话，再广播 api-session/removed 让所有客户端立刻移除该行。'

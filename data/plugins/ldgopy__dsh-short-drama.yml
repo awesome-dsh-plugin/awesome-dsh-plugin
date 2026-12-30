@@ -1,0 +1,6 @@
+url: https://github.com/ldgopy/dsh-short-drama
+name: ldgopy/dsh-short-drama
+category: workflow
+description:
+  en: 'Plan short drama episodes in chat and review the video request limit before filming with a MiniMax H3-compatible service. The plugin reuses character and voice references across shots, checks dialogue against the script locally and exports each episode as a subtitled MP4.'
+  zh: '在对话中规划短剧分镜，确认视频请求上限后用兼容 MiniMax H3 的服务拍摄。跨镜头复用角色形象和音色参考，在本机核对台词，逐集导出带字幕的 MP4。'

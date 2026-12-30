@@ -1,0 +1,6 @@
+url: https://github.com/ooo0L0ooo/dsh-session-delete
+name: ooo0L0ooo/dsh-session-delete
+category: session
+description:
+  en: 'Adds a Delete session action to the Workspace session menu that stops whatever the session is running and then permanently removes its record.'
+  zh: '在侧栏工作区会话菜单里加入「删除会话」：先停掉它还在运行的工作，再永久删除该会话记录。'

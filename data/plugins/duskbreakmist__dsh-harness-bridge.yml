@@ -1,0 +1,6 @@
+url: https://github.com/duskbreakmist/dsh-harness-bridge
+name: duskbreakmist/dsh-harness-bridge
+category: session
+description:
+  en: 'Controls DSH Desktop and Web sessions through native tools, a CLI, and local stdio MCP, with queued messages, turn history, and follow-up notifications.'
+  zh: '通过原生工具、命令行和本机 stdio MCP 管理 DSH 桌面与网页版会话，支持消息排队、轮次历史和完成通知。'

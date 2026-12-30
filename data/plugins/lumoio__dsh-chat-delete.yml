@@ -1,0 +1,7 @@
+url: https://github.com/lumoio/dsh-chat-delete
+name: lumoio/dsh-chat-delete
+category: session
+icon: https://raw.githubusercontent.com/lumoio/dsh-chat-delete/main/assets/icon-180.png
+description:
+  en: "Adds Delete conversation with two-step confirmation and Change workspace to the DSH conversation menu, including running-work safety checks and permanent removal of the stored log when deletion is confirmed."
+  zh: "在 DSH 对话菜单中加入删除对话与更改工作区：删除需要两步确认，确认后会永久删除本机存储日志；移动会把完整历史迁到另一个已有工作区，两项操作都会在对话仍有运行中的工作时拒绝。"

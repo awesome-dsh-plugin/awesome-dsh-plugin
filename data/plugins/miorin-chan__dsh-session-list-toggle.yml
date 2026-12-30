@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-list-toggle
+name: miorin-chan/dsh-session-list-toggle
+category: ui
+description:
+  en: 'Cycles the left sidebar session list through All, Collapsed, and Needs attention (pinned, running, awaiting approval or answer, unread completions, and drafts).'
+  zh: '点击左侧栏标题在「全部、收起、需关注」三态间切换，「需关注」集中展示置顶、运行中、待审批或回答、未读完成及含草稿的会话。'

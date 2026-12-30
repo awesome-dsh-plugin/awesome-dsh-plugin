@@ -1,0 +1,6 @@
+url: https://github.com/yekai1024/dsh-market-index-cache
+name: yekai1024/dsh-market-index-cache
+category: market
+description:
+  en: Caches the plugin-market index on disk so Discover reuses it across restarts instead of downloading it again.
+  zh: 把插件市场的索引缓存到本地，重启后打开「发现」不再重新下载。

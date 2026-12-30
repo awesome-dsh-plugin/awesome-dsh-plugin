@@ -1,0 +1,6 @@
+url: https://github.com/qdmz/dsh-android-app/tree/main/host-tools/companion/plugin
+name: qdmz/dsh-android-app#plugin
+category: workflow
+description:
+  en: 'Host companion plugin for the dsh Android/HarmonyOS apps: encrypted preview proxy, file browser, terminal, git and credentials tools, and the mobile channel bridge.'
+  zh: 'dsh 安卓/鸿蒙 App 的电脑端扩展包插件：加密预览代理、文件浏览器、终端、Git、凭据工具与手机消息通道桥接。'

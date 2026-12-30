@@ -1,0 +1,6 @@
+url: https://github.com/hellocyhgy/dsh-live-handoff
+name: hellocyhgy/dsh-live-handoff
+category: session
+description:
+  en: "Creates per-workspace handoff docs (status, plan, changelog, progress) on a workspace's first session, writes progress into them as you chat, reloads a bounded summary in a new conversation, and collapses the accumulated work into recent-3-plus-next-steps when you type 收工."
+  zh: 新工作区第一次开会话自动建好交接文档（交接-状态/计划/CHANGELOG/进度），聊天过程中实时写入进展，换对话自动载入有界摘要接着做，打「收工」把累积进展收敛成「最近 3 条 + 下一步」。

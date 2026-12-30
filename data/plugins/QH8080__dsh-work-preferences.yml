@@ -1,0 +1,6 @@
+url: https://github.com/QH8080/dsh-work-preferences
+name: QH8080/dsh-work-preferences
+category: ui
+description:
+  en: Adds a Settings page to save a standing work-task preference once and have it applied automatically to future DeepSeek Harness tasks.
+  zh: 在设置中保存一次长期工作任务偏好，之后在 DeepSeek Harness 的每次任务中自动应用。

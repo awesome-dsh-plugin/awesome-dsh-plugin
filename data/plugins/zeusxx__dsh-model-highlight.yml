@@ -1,0 +1,7 @@
+url: https://github.com/zeusxx/dsh-model-highlight
+name: zeusxx/dsh-model-highlight
+category: ui
+description:
+  en: "Show brand logos as model icons in the model picker, flag changes from your usual model or provider, and switch back without losing your draft."
+  zh: "模型高亮在模型按钮上显示厂商图标，选用其他模型或渠道时变色提醒，发送前可从模型切换菜单一键切回日常模型并保留草稿。"
+icon: https://raw.githubusercontent.com/zeusxx/dsh-model-highlight/main/assets/icon-180.png

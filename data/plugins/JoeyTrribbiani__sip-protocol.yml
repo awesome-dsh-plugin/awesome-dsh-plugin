@@ -1,0 +1,6 @@
+url: https://github.com/JoeyTrribbiani/sip-protocol
+name: JoeyTrribbiani/sip-protocol
+category: security
+description:
+  en: 'Provides five Python-backed DSH tools to verify both sides of a handshake in one local call (four suites, including two hybrid post-quantum options), encrypt and decrypt text, and pack and unpack encrypted files, with per-agent tool isolation and approval-based recovery within each plugin instance.'
+  zh: '提供五个基于 Python 的 DSH 工具，支持在单次本地调用中模拟双方并验证握手（四种套件可选，其中两种为混合后量子套件）、加解密文本、封装和解包加密文件，并在每个插件实例内按智能体隔离工具访问，经审批后恢复。'

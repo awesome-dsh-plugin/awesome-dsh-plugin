@@ -1,0 +1,6 @@
+url: https://github.com/mj789167/dsh-codex-notify
+name: mj789167/dsh-codex-notify
+category: notify
+description:
+  en: 'Windows desktop notifications for DeepSeek Harness: a toast and sound when a task finishes, fails, waits for confirmation, or asks a question, showing the reply text on completion. Windows only.'
+  zh: 'DeepSeek Harness 的 Windows 桌面通知：任务完成、出错、等待确认或向你提问时弹出系统通知并播放提示音，完成时显示回复正文。仅支持 Windows。'

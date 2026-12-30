@@ -1,0 +1,7 @@
+url: https://github.com/MyLegend2014/dsh-unity-mcp-plugin
+name: MyLegend2014/dsh-unity-mcp-plugin
+category: dev
+icon: https://raw.githubusercontent.com/MyLegend2014/dsh-unity-mcp-plugin/main/assets/icon-360.png
+description:
+  en: Connect DSH to the Unity Editor over MCP, with a live status line under the composer and a Reconnect button shown only while Unity is unreachable.
+  zh: 通过 MCP 把 DSH 接入 Unity 编辑器，在输入框下方常驻一条实时状态条，仅在 Unity 不可达时显示「重连」按钮。

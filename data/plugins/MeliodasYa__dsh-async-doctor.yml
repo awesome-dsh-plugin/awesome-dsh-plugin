@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-async-doctor
+name: MeliodasYa/dsh-async-doctor
+category: dev
+description:
+  en: 'Zero-token async concurrency analyzer: detects forEach(async) traps, async Promise executors, blocking sync I/O inside JS/TS and Python async functions, React useEffect leaks without cleanup, and unawaited local async calls.'
+  zh: '零 Token 异步并发诊断器：检出 forEach(async) 丢 Promise 陷阱、async Promise 构造器、JS/TS 与 Python 异步函数内阻塞同步 I/O、缺少清理的 React useEffect 泄漏及悬空未等待调用。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-async-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-async-doctor/releases/download/v0.1.0/dsh-async-doctor-0.1.0.tgz

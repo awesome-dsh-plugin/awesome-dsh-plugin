@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-session-reweave
+name: xytlx/LXDSHPlugins#lx-session-reweave
+category: session
+description:
+  en: Recover a continuous session from overlapping copies in a new folder and check it with DSH.
+  zh: 将同一会话的互补副本恢复到独立目录，用 DSH 验证。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-session-reweave-0.6.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-session-reweave/assets/market.png

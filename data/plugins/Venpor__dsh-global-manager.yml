@@ -1,0 +1,6 @@
+url: https://github.com/Venpor/dsh-global-manager
+name: Venpor/dsh-global-manager
+category: tools
+description:
+  en: 'Global manager for DeepSeek Harness: hidden built-in feature catalog, composer plan/build switch and skills picker, global skill management.'
+  zh: 'DeepSeek Harness 全局管理插件：集中展示官方内置但界面不直接显示的功能，提供对话框 Build/Plan 模式切换、技能快捷选择与全局技能管理。'

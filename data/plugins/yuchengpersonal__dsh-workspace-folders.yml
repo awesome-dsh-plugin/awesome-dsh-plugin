@@ -1,0 +1,7 @@
+url: https://github.com/yuchengpersonal/dsh-workspace-folders
+name: yuchengpersonal/dsh-workspace-folders
+category: tools
+icon: https://raw.githubusercontent.com/yuchengpersonal/dsh-workspace-folders/main/icon-180.png
+description:
+  en: 'Attach multiple source folders to one DSH workspace via a folder editor: add or remove folders, switch the primary folder for new blank sessions, pick several folders at once in the macOS native chooser, and share sandbox write access across the workspace.'
+  zh: '通过文件夹编辑弹窗为一个 DSH 工作区附加多个源文件夹：可增删文件夹、切换新空白会话使用的主文件夹，在 macOS 原生选择器中一次选择多个目录，并让该工作区的沙箱写入权限覆盖全部源文件夹。'

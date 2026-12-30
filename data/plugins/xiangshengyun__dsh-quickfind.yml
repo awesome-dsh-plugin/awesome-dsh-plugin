@@ -1,0 +1,6 @@
+url: https://github.com/xiangshengyun/dsh-quickfind
+name: xiangshengyun/dsh-quickfind
+category: ui
+description:
+  en: Adds Ctrl+F find-in-conversation search over the rendered transcript for the desktop app, with Enter and arrow-key match navigation.
+  zh: 为桌面版对话加上 Ctrl+F 查找已渲染文本的能力，回车与方向键在匹配项之间跳转。

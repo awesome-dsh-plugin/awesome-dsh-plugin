@@ -1,0 +1,6 @@
+url: https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-sidebar-layout
+name: hongmaple0820/dsh-plugin-pack#dsh-sidebar-layout
+category: ui
+description:
+  en: 'Sidebar workspace plugin with resizable split panels, unread/archive/workspace session filters, real-date grouping, and a composer-safe alert pill.'
+  zh: 提供可拖拽分栏、未读/归档/工作区多维会话筛选、真实日期分组与不遮挡输入区提醒胶囊的侧边栏调度台插件。

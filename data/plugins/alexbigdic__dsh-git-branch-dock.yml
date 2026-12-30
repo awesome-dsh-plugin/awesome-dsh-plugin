@@ -1,0 +1,6 @@
+url: https://github.com/alexbigdic/dsh-git-branch-dock
+name: alexbigdic/dsh-git-branch-dock
+category: git
+description:
+  en: 'Composer-dock git branch chip for the DSH Web GUI: shows the current branch above the input box, switches local and remote branches, fetches explicitly, renames or deletes branches safely, and shows nested repositories side by side. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH Web GUI 输入框上方的 git 分支 chip：显示当前分支，可切换本地/远端分支、手动 fetch、安全地重命名或删除分支，并排显示子目录里的多个仓库。注：注册了未接入 DSH 路由准入的 HTTP 路由。

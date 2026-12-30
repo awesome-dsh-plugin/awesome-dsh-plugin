@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-code-simplify
+name: liuhange789/dsh-code-simplify
+category: dev
+description:
+  en: 'Scans recent changes from git diff, staged files, a file or a directory for redundant if-return booleans, duplicate branches, unused imports, long functions and deep nesting, then applies fixes after a .bak backup and rolls back if tests fail.'
+  zh: '只扫描最近的改动（git diff、暂存区、文件或目录），找出重复分支、未用导入、长函数、深层嵌套等问题，修复前先做 .bak 备份，测试失败自动回滚。'

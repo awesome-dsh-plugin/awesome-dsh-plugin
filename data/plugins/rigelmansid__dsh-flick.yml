@@ -1,0 +1,7 @@
+url: https://github.com/rigelmansid/dsh-flick
+name: rigelmansid/dsh-flick
+category: notify
+description:
+  en: 'A macOS menu bar and Windows 10/11 system tray companion for DeepSeek Harness: see pending permission requests while the app is out of view, allow once or reject them, open DSH, start a session, and jump to recent sessions.'
+  zh: 'DeepSeek Harness 的 macOS 菜单栏 / Windows 10/11 系统托盘伴侣：主窗口不可见时查看权限请求并选择允许一次或拒绝，还能打开 DSH、新建会话和跳转最近会话。'
+icon: https://raw.githubusercontent.com/rigelmansid/dsh-flick/main/assets/icon-180.png

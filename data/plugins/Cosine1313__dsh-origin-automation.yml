@@ -1,0 +1,7 @@
+url: https://github.com/Cosine1313/dsh-origin-automation
+name: Cosine1313/dsh-origin-automation
+category: tools
+description:
+  en: 'Drive local Origin/OriginPro over COM from DeepSeek Harness to turn Excel/CSV data into journal-ready figures (PNG/TIFF/PDF/EPS) plus an editable .opju project, with Nature/ACS/RSC presets, missing-value alignment, data checks, readback QA gates, batch plotting, and offline verification of existing images. Requires Windows, Origin/OriginPro, and a Python 3 with pywin32 and numpy.'
+  zh: '在 DeepSeek Harness 里通过 COM 驱动本机 Origin/OriginPro，把 Excel/CSV 数据变成符合 Nature/ACS/RSC 规范的图件（PNG/TIFF/PDF/EPS）和可继续精修的 .opju 工程，内置期刊预设、缺失值对齐、数据体检、读回式质量门禁、批量出图，并能离线核验已有图片。需要 Windows、Origin/OriginPro，以及装了 pywin32 与 numpy 的 Python 3。'
+icon: https://raw.githubusercontent.com/Cosine1313/dsh-origin-automation/main/assets/icon-180.png

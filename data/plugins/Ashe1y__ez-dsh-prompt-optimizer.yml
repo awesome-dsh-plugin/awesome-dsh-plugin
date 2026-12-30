@@ -1,0 +1,6 @@
+url: https://github.com/Ashe1y/ez-dsh-prompt-optimizer
+name: Ashe1y/ez-dsh-prompt-optimizer
+category: ui
+description:
+  en: 'Adds a sparkle button beside the DSH composer to rewrite the draft with the current or a chosen model, plus three click-to-fill suggested replies after each normally completed assistant turn (never auto-sent). Supports attached images, optional recent context, local PDF/Office/text extraction, selection-only optimization, safe stop, custom shortcuts, and a session-list status indicator.'
+  zh: '在 DSH 输入框旁添加星芒按钮，用当前会话模型或指定的优化模型重写提示词草稿；每轮助手正常回复结束后，还会生成 3 条建议回复，点击只填入输入框、不自动发送。支持查看附件图片、可选参考最近会话、在本地提取 PDF、Word、Excel、PowerPoint 及文本附件中的文字和表格、只优化选中文字、随时停止且不覆盖已变化的草稿，并可自定义快捷键和在会话列表显示优化状态。'

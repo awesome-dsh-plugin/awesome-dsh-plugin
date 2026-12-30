@@ -1,0 +1,7 @@
+url: https://github.com/sybeau/dsh-bailian-usage
+name: sybeau/dsh-bailian-usage
+category: usage
+description:
+  en: Shows the Aliyun Bailian coupon balance under the composer, a ten-day usage chart with per-day API-key, model and billing-item detail, and price-multiple labels in the model picker. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 输入框下方显示阿里云百炼代金券余额，可查看近 10 天用量与当天按 API Key、模型、计费项拆分的明细，并在模型选择器里标出各模型的价格倍数。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+icon: https://raw.githubusercontent.com/sybeau/dsh-bailian-usage/main/assets/icon-180.png

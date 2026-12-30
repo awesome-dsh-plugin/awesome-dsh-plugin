@@ -1,0 +1,6 @@
+url: https://github.com/chenghuaian0721/dsh-skill-runner
+name: chenghuaian0721/dsh-skill-runner
+category: skill
+description:
+  en: 'Lists every installed skill grouped into five categories, each colour-coded on the header dot, the label and every card left bar, with a search box and built-in Chinese descriptions; clicking a card delivers it to the current session through agent.followup so the model loads the skill and starts working - not merely filling the composer.'
+  zh: '把已装技能按五类分组列出，每组在标题色点、标题文字与每张卡片左侧边条上同时染色，带搜索框与内置中文说明；点卡片后经 agent.followup 直接投递到当前会话，模型自己载入技能并开工，而不只是把指令填进输入框。'

@@ -1,0 +1,6 @@
+url: https://github.com/shaobo0123/dsh-web-connect
+name: shaobo0123/dsh-web-connect
+category: remote
+description:
+  en: LAN access for the running DeepSeek Harness Desktop interface with fixed-key login, QR codes, device management, and optional auto-start.
+  zh: 为运行中的 DeepSeek Harness 桌面端界面提供局域网访问、固定密钥登录、二维码、设备管理与可选自动启动。

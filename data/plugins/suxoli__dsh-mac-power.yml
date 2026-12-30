@@ -1,0 +1,7 @@
+url: https://github.com/suxoli/dsh-mac-power
+name: suxoli/dsh-mac-power
+category: usage
+icon: https://raw.githubusercontent.com/suxoli/dsh-mac-power/main/assets/icon-180.png
+description:
+  en: 'macOS-only: controls display sleep, system sleep and lid-closed behavior from the DSH Session header, with Always-on, Daily and Power-saver presets, lid close that goes dark without locking, undo/baseline and a switch that keeps the screen visible for remote control.'
+  zh: '仅 macOS：在 DSH 会话标题栏控制熄屏、系统睡眠与合盖行为，提供常亮/日常/省电预设、合盖熄屏但不锁屏、撤销/基准，以及远程控制时保持画面可见的开关。'

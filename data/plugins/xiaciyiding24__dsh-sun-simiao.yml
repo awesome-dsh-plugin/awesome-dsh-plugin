@@ -1,0 +1,8 @@
+url: https://github.com/xiaciyiding24/dsh-sun-simiao
+name: xiaciyiding24/dsh-sun-simiao
+category: skill
+description:
+  en: 'Runs structured TCM inquiry and report reading, delivers disease/pattern/Western-differential analysis with three medication-safety gates, and ships a 17-tool stdio MCP server.'
+  zh: '十问歌结构化问诊与报告解读、辨病辨证与西医鉴别分析，含三道用药安全闸与 17 个 stdio MCP 工具。'
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-sun-simiao/main/assets/icon-180.png
+tarball: https://github.com/xiaciyiding24/dsh-sun-simiao/releases/download/v0.1.0/dsh-sun-simiao-0.1.0.tgz

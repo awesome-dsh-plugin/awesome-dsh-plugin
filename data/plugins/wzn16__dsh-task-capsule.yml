@@ -1,0 +1,6 @@
+url: https://github.com/wzn16/dsh-task-capsule
+name: wzn16/dsh-task-capsule
+category: ui
+description:
+  en: 'Task capsule and persistent ledger for DSH sessions: run states, click-to-jump, completion/approval alerts, wait-time stats, project filtering, optional webhooks, and an experimental notification inbox (off by default).'
+  zh: 'DSH 会话任务胶囊与持久任务账本：运行状态、点击跳转、完成/等待提醒、等待耗时统计、项目筛选与可选 webhook，另有默认关闭的实验性通知收件箱。'

@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-dfy-mood
+name: changjiang91/dsh-dfy-mood
+category: identity
+description:
+  en: 'Five-dimension mood for the agent (valence, arousal, energy, intimacy, jealousy) with lazy decay, a nine-rule reaction engine, mood labels and prompt injection that changes tone only, never facts.'
+  zh: '给 agent 加五维情绪（愉悦/活跃/精力/亲密/嫉妒）：惰性衰减 + 九条规则引擎 + 心情标签注入提示词，只改语气不改事实。'

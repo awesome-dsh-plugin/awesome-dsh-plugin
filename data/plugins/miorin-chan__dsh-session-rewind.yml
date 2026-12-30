@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-rewind
+name: miorin-chan/dsh-session-rewind
+category: session
+description:
+  en: 'Branches a new session right before a chosen user message, restores that message''s text and attachments to the composer, and archives the original conversation.'
+  zh: '在指定用户消息之前分叉出新会话，将该消息正文与多媒体附件放回输入框，并自动归档原会话。'

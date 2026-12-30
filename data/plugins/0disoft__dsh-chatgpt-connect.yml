@@ -1,0 +1,6 @@
+url: https://github.com/0disoft/dsh-chatgpt-connect
+name: 0disoft/dsh-chatgpt-connect
+category: model
+description:
+  en: Select a ChatGPT account per Harness profile, sync available models, and track local usage through the independent chatgpt-connect provider.
+  zh: 为每个 Harness 配置档案选择 ChatGPT 账号，通过独立的 chatgpt-connect 提供商同步可用模型并在本地统计用量。

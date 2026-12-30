@@ -1,0 +1,6 @@
+url: https://github.com/natgurlain/dsh-free-web-search
+name: natgurlain/dsh-free-web-search
+category: browser
+description:
+  en: 'A search provider for DSH''s built-in web_search tool that needs no paid API: Tavily, Exa and You.com in keyless mode, Stack Overflow for error messages and GitHub for repository queries, with Wikipedia and Hacker News as a fallback, and site: and time filters taken from the query.'
+  zh: '为 DSH 内置 web_search 工具提供无需付费 API 的搜索：免密钥模式的 Tavily、Exa 和 You.com，报错信息查 Stack Overflow、仓库类查询查 GitHub，以 Wikipedia 和 Hacker News 兜底，并从查询中识别 site: 和时间筛选。'

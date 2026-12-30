@@ -1,0 +1,7 @@
+url: https://github.com/shalom-lab/dsh-rcoder-ggplot
+name: shalom-lab/dsh-rcoder-ggplot
+category: tools
+icon: https://raw.githubusercontent.com/shalom-lab/dsh-rcoder-ggplot/main/icon.png
+description:
+  en: Use AI-generated R code and local packages such as ggplot2 to recreate a wide range of charts, including research figures, or plot your own data. Browse others’ work and submit your charts to the community gallery.
+  zh: R语言绘图插件。用 AI 生成 R 代码，借助本地 ggplot2 等绘图包复刻各类 R 语言图表，包括科研图表，也可以用自己的数据作图。还可在共创图库浏览他人作品、投稿分享自己的图表。

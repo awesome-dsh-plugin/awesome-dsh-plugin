@@ -1,0 +1,6 @@
+url: https://github.com/NF000/dsh-skills-atlas
+name: NF000/dsh-skills-atlas
+category: skill
+description:
+  en: "A focused Skills manager for DeepSeek Harness: list, search, enable or disable skills, and permanently delete user-level skills."
+  zh: "专注管理的 DSH Skills 面板：列出、搜索、启停技能，并可永久删除用户级技能。"

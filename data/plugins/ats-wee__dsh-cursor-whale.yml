@@ -1,0 +1,7 @@
+url: https://github.com/ats-wee/dsh-cursor-whale
+name: ats-wee/dsh-cursor-whale
+category: ui
+description:
+  en: 'Collapses the dsh-mini popout into a transparent whale that follows the cursor, and brings it back with the mouse forward button.'
+  zh: '把 dsh-mini 的小窗收成跟着鼠标走的透明鲸鱼，鼠标前进键一键切回。'
+icon: https://raw.githubusercontent.com/ats-wee/dsh-cursor-whale/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/DSH-USER-GTB/dsh-answer-top
+name: DSH-USER-GTB/dsh-answer-top
+category: ui
+description:
+  en: Auto-scrolls to the start of the latest answer when it finishes.
+  zh: 回答结束后自动滚到回答开头。
+icon: https://raw.githubusercontent.com/DSH-USER-GTB/dsh-answer-top/main/assets/icon-180.png

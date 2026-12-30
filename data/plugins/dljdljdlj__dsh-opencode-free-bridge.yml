@@ -1,0 +1,7 @@
+url: https://github.com/dljdljdlj/dsh-opencode-free-bridge
+name: dljdljdlj/dsh-opencode-free-bridge
+category: model
+description:
+  en: 'Bridges DeepSeek Harness to a locally running OpenCode desktop client, exposing its keyless free chat models with SSE streaming, image input for vision-capable models, and prompt-based DSH tool calling. Requires OpenCode Desktop running on the same machine.'
+  zh: '把 DeepSeek Harness 桥接到本机运行的 OpenCode 桌面客户端，以 SSE 流式输出、识图（仅支持图片的模型）和基于 JSON 提示协议的 DSH 工具调用方式使用其免登录免费模型。需要本机运行 OpenCode 桌面版。'
+icon: https://raw.githubusercontent.com/dljdljdlj/dsh-opencode-free-bridge/main/assets/icon-180.png

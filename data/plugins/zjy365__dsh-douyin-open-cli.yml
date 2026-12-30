@@ -1,0 +1,7 @@
+url: https://github.com/zjy365/dsh-douyin-open-cli
+name: zjy365/dsh-douyin-open-cli
+category: tools
+description:
+  en: Operate Douyin videos, comments, search, account analytics, and digital humans via douyin-open-cli with guided QR login.
+  zh: 集成 douyin-open-cli，在对话中操作抖音视频、评论、搜索、账号数据与数字人能力并支持扫码授权。
+icon: https://raw.githubusercontent.com/zjy365/dsh-douyin-open-cli/main/assets/icon-180.png

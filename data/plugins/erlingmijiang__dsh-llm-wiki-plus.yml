@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-llm-wiki-plus
+name: erlingmijiang/dsh-llm-wiki-plus
+category: tools
+description:
+  en: 'Local-first LLM wiki plugin for DSH with ontology-gated claims, incremental sync, graph search, and a browser Studio.'
+  zh: 'DSH 本地优先的 LLM Wiki 插件：断言即真相、本体即闸门，支持增量同步、图谱检索与 Studio 工作台。'

@@ -1,0 +1,6 @@
+url: https://github.com/wjkkk-ai/dsh-explain-first
+name: wjkkk-ai/dsh-explain-first
+category: workflow
+description:
+  en: Injects an output contract into the system prompt and, in enforce mode, denies tool calls whose assistant message carries no visible text; also appends a short reminder after each tool result and reports per-turn compliance.
+  zh: 把「先说明意图再调用工具」变成可执行约束：注入输出契约，enforce 模式下拒绝没有正文的工具调用，并在工具结果后追加提醒、按轮统计合规率。

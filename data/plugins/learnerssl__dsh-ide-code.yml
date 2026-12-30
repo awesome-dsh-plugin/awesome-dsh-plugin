@@ -1,0 +1,7 @@
+url: https://github.com/learnerssl/dsh-ide-code
+name: learnerssl/dsh-ide-code
+category: dev
+icon: https://raw.githubusercontent.com/learnerssl/dsh-ide-code/master/docs/icon-180.png
+description:
+  en: IDE mode for DeepSeek Harness that turns the main panel into a Monaco workbench with a file tree, Git, SSH and a terminal while the official conversation stays docked on the right.
+  zh: 给 DeepSeek Harness 的 IDE 模式：把主面板变成 Monaco 工作台，左侧文件树、Git、SSH 与真实终端，右侧保留官方会话。

@@ -1,0 +1,6 @@
+url: https://github.com/xxgA717/dsh-plugins-monorepo/tree/main/packages/dsh-task-mail-notifier
+name: xxgA717/dsh-plugins-monorepo#dsh-task-mail-notifier
+category: notify
+description:
+  en: Sends SMTP email notifications when DSH session turns finish, with sidebar controls to enable or disable email reminders, mute email for IM sessions, toggle the whale widget completion chime when that widget is installed, and configure the sender mailbox.
+  zh: 可在 DSH 会话回合结束时通过 SMTP 发送邮件提醒，并在侧边栏开关邮件提醒、IM 会话免打扰、鲸鱼挂件完成语音（安装挂件时），以及配置发信邮箱。

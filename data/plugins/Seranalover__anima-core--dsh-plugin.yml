@@ -1,0 +1,6 @@
+url: https://github.com/Seranalover/anima-core/tree/main/dsh-plugin
+name: Seranalover/anima-core#dsh-plugin
+category: memory
+description:
+  en: 'Persistent memory, persona context, and a local memory workbench for DeepSeek Harness. Requires Python 3.11+ with anima-core-engine installed.'
+  zh: '为 DeepSeek Harness 提供持久记忆、人设上下文和本地记忆工作台；需要 Python 3.11+ 并安装 anima-core-engine。'

@@ -1,0 +1,6 @@
+url: https://github.com/jclikegoodtea/dsh-parallel-tools
+name: jclikegoodtea/dsh-parallel-tools
+category: tools
+description:
+  en: Marks DSH's read-only pwsh, grep and glob calls as concurrency-safe so independent calls in one batch run in parallel, and shows each batch's scheduling in a panel beside the session title.
+  zh: 为 DSH 的只读 pwsh、grep、glob 调用补上并发安全声明，让同一批里的独立调用真正并行，并在会话标题旁的面板显示每批的调度结构。

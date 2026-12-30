@@ -1,0 +1,6 @@
+url: https://github.com/sladerster/dsh-model-source-filter
+name: sladerster/dsh-model-source-filter
+category: model
+description:
+  en: Adds a "Model sources" panel to the chat model menu with an on/off switch for each model source; switched-off sources disappear from the model picker immediately and can be turned back on in the same panel, with a source and its ModLens vision wrapper grouped under one atomic switch. Changes only catalog visibility, leaving provider settings, API keys and the current model selection untouched.
+  zh: 在聊天模型菜单中新增「Model sources」面板，为每个模型来源提供独立开关：关闭后立即从模型选择器隐藏，并可在同一面板随时重新开启；同一来源及其 ModLens 视觉封装合并为一个原子开关。仅调整目录可见性，不改动服务商配置、API 密钥或当前模型选择。

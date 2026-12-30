@@ -1,0 +1,7 @@
+url: https://github.com/hstar-7/dsh-tool-manage
+name: hstar-7/dsh-tool-manage
+category: tools
+description:
+  en: One panel for MCP servers, on-disk Agent Skills, named variables, and per-preset tool visibility in DeepSeek Harness.
+  zh: 在一个面板里管理 MCP 服务、磁盘上的 Agent Skills、命名变量，以及按预设控制工具可见性。
+icon: https://raw.githubusercontent.com/hstar-7/dsh-tool-manage/main/assets/icon-180.png

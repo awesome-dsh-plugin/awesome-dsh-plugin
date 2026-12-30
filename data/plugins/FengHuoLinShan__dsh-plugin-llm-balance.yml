@@ -1,0 +1,6 @@
+url: https://github.com/FengHuoLinShan/dsh-plugin-llm-balance
+name: FengHuoLinShan/dsh-plugin-llm-balance
+category: usage
+description:
+  en: 'A draggable card in the DSH Web GUI showing API balances and coding-plan quotas for up to 3 recently used providers.'
+  zh: DSH 可拖动悬浮卡片：显示最近使用的最多 3 个 provider 的 API 余额与 Coding Plan 配额。

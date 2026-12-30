@@ -1,0 +1,8 @@
+url: https://github.com/cocoupup/dsh-approval-float
+name: cocoupup/dsh-approval-float
+category: notify
+description:
+  en: Shows Windows approval requests and task-finished quick replies when the DeepSeek Harness desktop window is in the background.
+  zh: 在 DeepSeek Harness 桌面窗口位于后台时，用 Windows 通知显示审批请求和任务完成快捷回复。
+icon: https://raw.githubusercontent.com/cocoupup/dsh-approval-float/main/assets/icon.png
+tarball: https://github.com/cocoupup/dsh-approval-float/releases/download/v0.5.0/dsh-approval-float-0.5.0.tgz

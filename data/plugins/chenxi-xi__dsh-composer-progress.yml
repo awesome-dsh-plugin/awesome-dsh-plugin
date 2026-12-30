@@ -1,0 +1,6 @@
+url: https://github.com/chenxi-xi/dsh-composer-progress
+name: chenxi-xi/dsh-composer-progress
+category: ui
+description:
+  en: 'Shows background task progress (title, bar, percentage) under the composer and hints at the current stage (injecting context, thinking, running a command, reading a file); ships a PowerShell wrapper that turns 12/45 or 37% in a command output into reports. Since 1.1.1 its HTTP routes reject cross-site browser requests with 403 (checks Sec-Fetch-Site, then whether the Origin hostname is localhost/127.0.0.1/::1), but it does not use DSH connection authentication (connection.requestRejection), so scripts on a same-origin page can still call them. Requires DSH >= 0.2.1.'
+  zh: '在输入框下方显示后台任务进度（标题、进度条、百分比），并提示当前阶段（注入上下文、正在思考、正在运行命令、正在读取文件）；附带 PowerShell 包装脚本，把命令输出里的 12/45 或 37% 变成进度上报。1.1.1 起 HTTP 路由会以 403 拒绝跨站浏览器请求（先看 Sec-Fetch-Site，再看 Origin 的主机名是否为本机），但它未接入 DSH 的连接鉴权（connection.requestRejection），同源页面里的脚本仍可调用。要求 DSH >= 0.2.1。'

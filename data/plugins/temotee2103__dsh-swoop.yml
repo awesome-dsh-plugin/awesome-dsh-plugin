@@ -1,0 +1,7 @@
+url: https://github.com/temotee2103/dsh-swoop
+name: temotee2103/dsh-swoop
+category: tools
+description:
+  en: 'Swoop - real-time computer use inside DeepSeek Harness. It watches the screen and drives mouse and keyboard from voice or text on Windows, macOS and Linux; pauses before risky actions. Note: registers HTTP routes without DSH route admission.'
+  zh: Swoop——DeepSeek Harness 里的实时电脑操控：持续看屏幕，按语音或打字指令操作鼠标和键盘，支持 Windows / macOS / Linux，危险动作前会暂停确认。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/temotee2103/dsh-swoop/main/assets/icon-180.png

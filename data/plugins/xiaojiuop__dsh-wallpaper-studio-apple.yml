@@ -1,0 +1,8 @@
+url: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple
+name: xiaojiuop/dsh-wallpaper-studio-apple
+category: theme
+description:
+  en: "Sets an uploaded image or video, or an http(s) link, as the background of the whole DSH interface, with cover/contain/tile scaling, four scene presets, background effect sliders, four independent opacity controls and JSON config import/export. Media and settings stay in the local browser and are never uploaded."
+  zh: "把上传的图片或视频、或 http(s) 直链铺成整个 DSH 界面的背景，支持填充/适应/平铺、四套场景预设、背景效果滑块、四档独立不透明度与配置导入导出；素材和配置只保存在本机浏览器，不上传。"
+icon: https://raw.githubusercontent.com/xiaojiuop/dsh-wallpaper-studio-apple/main/icon.png
+tarball: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple/releases/download/v0.3.2-apple.2/dsh-wallpaper-studio-0.3.2-apple.2.tgz

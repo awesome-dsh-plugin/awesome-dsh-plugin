@@ -1,0 +1,6 @@
+url: https://github.com/Fjdksl666/dsh-session-folders
+name: Fjdksl666/dsh-session-folders
+category: session
+description:
+  en: Collects unused sessions into collapsible folders at the bottom of the sidebar; sessions inside keep the native row time, status dot and hover actions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 把不常用的会话收进侧栏底部的可折叠文件夹；夹子里的会话行沿用原生行的时间、状态点与悬停按钮。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

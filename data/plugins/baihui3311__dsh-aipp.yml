@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-aipp
+name: baihui3311/dsh-aipp
+category: workflow
+description:
+  en: 'Publish agents, mini-apps, apps and dashboards generated in DeepSeek Harness sessions as cards, with gallery, categories, publish audit, read-only data-source queries and local folder knowledge base. Companion plugin of M10 Publisher: mounts 14 MCP tools (publish 5 + data/KB 9) via a stdio launcher. No standalone UI; requires a local M10 Publisher installation.'
+  zh: '把 DSH 会话生成的智能体、小程序、应用与数据大屏一键发布成卡片：发布画廊、分类管理、上架/下线/审计，含数据源只读取数与本地知识库检索。M10 Publisher 的 DSH 伴侣包：经 launcher 挂载 14 个 MCP 工具，无独立界面，需先完成 M10 Publisher 前置安装。'

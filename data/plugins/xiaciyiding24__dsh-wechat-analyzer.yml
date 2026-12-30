@@ -1,0 +1,7 @@
+url: https://github.com/xiaciyiding24/dsh-wechat-analyzer
+name: xiaciyiding24/dsh-wechat-analyzer
+category: tools
+description:
+  en: "Privacy-first local chat analysis: topic maps, MBTI and Big Five, sentiment, risk scan, group structure and reply prediction via 31 MCP tools."
+  zh: 隐私优先的本地聊天记录分析：话题地图、MBTI 与大五人格、情感趋势、风险扫描、群聊结构与回复预测，31 个 MCP 工具。
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-wechat-analyzer/main/assets/icon-180.png

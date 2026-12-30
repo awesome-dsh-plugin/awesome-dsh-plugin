@@ -1,0 +1,6 @@
+url: https://github.com/JinRuiAMOPhy/dsh-branch-handoff
+name: JinRuiAMOPhy/dsh-branch-handoff
+category: session
+description:
+  en: Cut a long DSH session at chosen turns and export one Markdown seed per segment, and carry a session's saved materials, milestone excerpts and selected turns into a fresh conversation from a package button in the title bar.
+  zh: 在选定轮次把长会话切开、按段导出可粘贴的 Markdown 种子；标题栏的会话材料包把已导出材料、里程碑摘录和选定轮次复制成种子，带进一个新会话。

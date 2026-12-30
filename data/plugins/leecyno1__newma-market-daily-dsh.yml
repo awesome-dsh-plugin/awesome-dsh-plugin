@@ -1,0 +1,7 @@
+url: https://github.com/leecyno1/newma-market-daily-dsh
+name: leecyno1/newma-market-daily-dsh
+category: workflow
+description:
+  en: Opens the daily price timeline and market workspaces from the DSH sidebar and requires separate access to the local Newma business service. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 DSH 侧栏打开日线时间轴等市场页面，需要另行取得并运行本机 Newma 市场终端服务。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/leecyno1/newma-market-daily-dsh/releases/download/v0.1.0-rc.2/newma-market-dsh-0.1.0-rc.2.tgz

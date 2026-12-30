@@ -1,0 +1,7 @@
+url: https://github.com/developerdh/dsh-jenkins-panel
+name: developerdh/dsh-jenkins-panel
+category: dev
+description:
+  en: 'Integrates Jenkins with dsh through jenkins_* AI tools and a right-sidebar panel for triggering builds, viewing logs and artifacts, managing connections, and automatic build-failure analysis. Note: registers HTTP routes without DSH route admission.'
+  zh: 通过 jenkins_* 工具与右侧栏面板将 Jenkins 接入 dsh，支持触发构建、查看日志与产物、管理连接以及构建失败自动分析。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/developerdh/dsh-jenkins-panel/main/assets/jenkins.png

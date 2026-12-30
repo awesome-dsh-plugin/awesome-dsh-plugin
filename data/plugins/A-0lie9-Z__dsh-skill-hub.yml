@@ -1,0 +1,7 @@
+url: https://github.com/A-0lie9-Z/dsh-skill-hub
+name: A-0lie9-Z/dsh-skill-hub
+category: skill
+icon: https://raw.githubusercontent.com/A-0lie9-Z/dsh-skill-hub/main/assets/icon.png
+description:
+  en: Sidebar panel that inventories local agent skills from DSH, shared and third-party roots, shows per-session availability, and installs, shares or removes them.
+  zh: 在 DSH 侧边栏汇总本机各来源的 Agent Skill，标注当前会话可调用性，并支持安装、共享与可恢复卸载。

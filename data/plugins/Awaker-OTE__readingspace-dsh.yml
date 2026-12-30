@@ -1,0 +1,8 @@
+url: https://github.com/Awaker-OTE/readingspace-dsh
+name: Awaker-OTE/readingspace-dsh
+category: docs
+icon: https://raw.githubusercontent.com/Awaker-OTE/readingspace-dsh/main/assets/icon-180.png
+tarball: https://github.com/Awaker-OTE/readingspace-dsh/releases/download/v0.4.0/dsh-readingspace-0.4.0.tgz
+description:
+  en: 'Read and annotate documents in DeepSeek Harness and use chat to search your library, organize excerpts, and set reading reminders.'
+  zh: 'DeepSeek Harness 的本地阅读插件，支持阅读 PDF、EPUB 和网页、批注回跳，并在对话中查藏书、整理摘录和设置阅读提醒。'

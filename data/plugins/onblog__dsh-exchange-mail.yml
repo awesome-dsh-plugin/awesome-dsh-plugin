@@ -1,0 +1,7 @@
+url: https://github.com/onblog/dsh-exchange-mail
+name: onblog/dsh-exchange-mail
+category: tools
+description:
+  en: Read, search and send Exchange (EWS), QQ, Gmail and other IMAP/SMTP mail from the DSH sidebar, with provider presets, multiple accounts, attachments and an agent CLI.
+  zh: 在 DSH 侧边栏收发和检索 Exchange（EWS）、QQ、Gmail 等 IMAP/SMTP 邮箱，支持服务商预设、多账号切换、附件与 Agent CLI。
+icon: https://raw.githubusercontent.com/onblog/dsh-exchange-mail/main/assets/icon-180.png

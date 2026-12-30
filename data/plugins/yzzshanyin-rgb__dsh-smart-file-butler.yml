@@ -1,0 +1,6 @@
+url: https://github.com/yzzshanyin-rgb/dsh-smart-file-butler
+name: yzzshanyin-rgb/dsh-smart-file-butler
+category: tools
+description:
+  en: Local file organization on Apple Silicon Macs with classification, duplicate detection, reviewed moves and renames, and undo.
+  zh: 面向 Apple Silicon Mac 的本地文件管家，支持分类、查重、确认后移动与重命名，以及撤销。

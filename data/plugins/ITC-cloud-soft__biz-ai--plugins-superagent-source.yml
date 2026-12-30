@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/superagent-source
+name: ITC-cloud-soft/biz-ai#superagent-source
+category: workflow
+description:
+  en: 'Source for dsh-superagent: a business system that implements the Bridge v1 protocol wakes the agent the way GitHub and Feishu do; each business event becomes a Trigger, and the agent''s reply is written back to the business object as a proposal that stays pending until a person accepts or rejects it there. It registers through superagent''s own Source extension point and registers no HTTP routes; it needs dsh-superagent installed and through its setup (on Linux, macOS or WSL) and a Bridge v1 business system.'
+  zh: 'dsh-superagent 的来源（Source）：实现 Bridge v1 协议的业务系统可以像 GitHub、飞书那样唤醒 agent；每条业务事件变成一个 Trigger，agent 的回复以「提案」写回对应的业务对象，由人在业务系统里接受或驳回之前一直是待审状态。通过 superagent 自己的 Source 扩展点注册，不注册 HTTP 路由；需要已安装并完成初始设置的 dsh-superagent（Linux、macOS 或 WSL）和一个实现 Bridge v1 的业务系统。'

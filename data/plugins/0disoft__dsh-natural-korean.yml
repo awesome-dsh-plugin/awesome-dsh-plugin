@@ -1,0 +1,8 @@
+url: https://github.com/0disoft/dsh-natural-korean
+name: 0disoft/dsh-natural-korean
+category: identity
+icon: https://raw.githubusercontent.com/0disoft/dsh-natural-korean/main/docs/images/icon-256.png
+tarball: https://github.com/0disoft/dsh-natural-korean/releases/download/v1.34.0/dsh-natural-korean-1.34.0.tgz
+description:
+  en: Sets Korean response tone, writing style and terminology per project or session, with a settings panel in six languages for previewing the instructions added to the system prompt.
+  zh: 按项目或会话设置韩语回复的语气、文风和术语，并在支持六种语言的设置面板中预览加入系统提示的指令。

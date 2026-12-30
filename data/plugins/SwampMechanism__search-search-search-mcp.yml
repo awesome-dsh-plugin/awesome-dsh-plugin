@@ -1,0 +1,7 @@
+url: https://github.com/SwampMechanism/search-search-search-mcp
+name: SwampMechanism/search-search-search-mcp
+category: browser
+description:
+  en: Google search in a real browser, with page reading, link discovery and a research report, exposed as five MCP tools for DeepSeek Harness.
+  zh: 在真实浏览器中进行 Google 搜索，读取页面、发现链接并生成调研报告，以五个 MCP 工具提供给 DeepSeek Harness。
+icon: https://raw.githubusercontent.com/SwampMechanism/search-search-search-mcp/main/assets/icon-180.png

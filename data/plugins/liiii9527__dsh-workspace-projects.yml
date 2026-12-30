@@ -1,0 +1,7 @@
+url: https://github.com/liiii9527/dsh-workspace-projects
+name: liiii9527/dsh-workspace-projects
+category: ui
+description:
+  en: 'Workspace project panel: lists workspace directories with size, activity and git, and can open, reveal, trash or permanently delete them.'
+  zh: '工作区项目面板：列出目录的体量、活跃度与 git 摘要，可打开文件夹、定位会话、移入回收区或彻底删除。'
+icon: https://raw.githubusercontent.com/liiii9527/dsh-workspace-projects/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/LL593805601/dsh-walkie-talkie
+name: LL593805601/dsh-walkie-talkie
+category: voice
+description:
+  en: Push-to-talk dictation for DeepSeek Harness; hold Space to record and release to send, with an optional Enter-to-confirm mode. Requires the official Voice Input bundle.
+  zh: 对讲机式听写：按住空格说话，松开即发，可切回车确认。依赖官方 Voice Input 插件。

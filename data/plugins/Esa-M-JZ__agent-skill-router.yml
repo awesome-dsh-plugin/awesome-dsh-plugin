@@ -1,0 +1,7 @@
+url: https://github.com/Esa-M-JZ/agent-skill-router
+name: Esa-M-JZ/agent-skill-router
+category: skill
+tarball: https://github.com/Esa-M-JZ/agent-skill-router/releases/download/v0.2.0/agent-skill-router-0.2.0.tgz
+description:
+  en: 'Deterministic, zero-LLM task-to-skill router: matches each prompt against an editable rule table and tells the agent which installed skill to load first with a short hint (about 40 tokens on a hit), filtering out skills that are not installed. Ships as a universal SKILL.md plus CLI for any Agent Skills-compatible agent, and as a DeepSeek Harness plugin that injects the hint before the first model request.'
+  zh: '任务→Skill 路由器：按可编辑的正则规则表判断每轮任务该先加载哪些已安装的 skill，命中时注入一行约 40 token 的提示（零模型调用），并自动过滤本机没装的 skill。既可作为通用 SKILL.md 与命令行工具用于任何支持 Agent Skills 的 Agent，也提供 DeepSeek Harness 插件在模型首次请求前自动注入提示。'

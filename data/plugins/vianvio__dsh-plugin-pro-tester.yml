@@ -1,0 +1,6 @@
+url: https://github.com/vianvio/dsh-plugin-pro-tester
+name: vianvio/dsh-plugin-pro-tester
+category: dev
+description:
+  en: 'Evidence-first testing & test-suite governance plugin for DSH: 9 tester_* tools, 14 parallel probe strategies (11 code/behavior audit + 3 suite governance), runnable proof cases, item-by-item fix supervision, manual check adjudication, and coverage baseline tracking.'
+  zh: 'DSH 证据驱动测试与套件治理插件：提供 9 个 tester_* 工具与 14 个并行分析方向（11 项代码与行为探测 + 3 项套件治理），支持可执行用例真跑、人工裁决、逐条修复监督、自动分批复核与覆盖率基线管理。'

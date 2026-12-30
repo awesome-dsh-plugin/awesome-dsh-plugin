@@ -1,0 +1,8 @@
+url: https://github.com/k39846336-collab/dsh-novel-plugin
+name: k39846336-collab/dsh-novel-plugin
+category: workflow
+description:
+  en: 'Long-form web-novel pipeline with platform-accurate word counting: scaffold a book, outline volumes from a target length, report progress, audit the manuscript for repeated paragraphs, colliding titles and numbering gaps, then export an upload-ready chapter package. Ships three workflow skills and has zero dependencies.'
+  zh: '长篇网文流水线，字数按平台上架口径统计：建书、按目标字数排分卷、看进度、全稿体检（章内重复段落、章节标题撞车、缺章号）、导出上架包（每章 txt 加卷章对照表）。带三个技能，零依赖。'
+tarball: https://github.com/k39846336-collab/dsh-novel-plugin/releases/download/v0.1.0/dsh-novel-plugin-0.1.0.tgz
+icon: https://raw.githubusercontent.com/k39846336-collab/dsh-novel-plugin/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/lxy0714/dsh-prompt-polish
+name: lxy0714/dsh-prompt-polish
+category: ui
+description:
+  en: 'Rewrites the composer draft into a clearer prompt and shows the change first: a diff/result/original popover with 5 strength levels, 6 modes, a three-variant comparison, in-panel history with undo and redo, and a model route that follows the session default or a pinned provider.'
+  zh: '把输入框草稿改写为更清晰的提示词，且先给你看改动：贴着按钮弹出的对比浮层提供 5 档强度、6 种玩法、三档对比、面板内历史与撤销/恢复，模型可跟随会话默认或固定指定。'

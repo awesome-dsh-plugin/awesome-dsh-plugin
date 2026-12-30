@@ -1,0 +1,7 @@
+url: https://github.com/1cy3ish/dsh-desktop-notify
+name: 1cy3ish/dsh-desktop-notify
+category: notify
+description:
+  en: 'Native Windows notifications for DeepSeek Harness: alerts for turn completion (with duration and reply summary), errors, output limits, questions/plan reviews and tool approval requests. Approvals and 2–4-option questions can be handled right in the notification — Allow once, Reject, Go to reply, or pick an option — without switching back to the window; clicking the toast body brings up DSH on that session. A black circle with a white number on the taskbar icon counts sessions needing attention (unread completed turns or pending approvals/questions; subagents excluded) and drops as you read or answer. Sound, reply snippets, minimum turn duration, quiet-when-focused, the badge and actionable-notification timeout are configurable; timeouts hand back to the app and never auto-approve or auto-reject. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的 Windows 原生桌面通知：任务完成（带用时和回复摘要）、出错、输出达到上限、助手提问/计划确认、工具申请权限时弹出提醒。审批和提问可以直接在通知里处理——允许一次、拒绝、去回复，或点选 2–4 个选项作答，不用先切回窗口；点通知正文会拉起 DSH 并跳到对应会话。任务栏图标用黑底白字数字显示未处理会话数（未读完成回合，或等待审批/回答，子代理不计入），打开或回答后自动减少。提示音、摘要、最短通知时长、前台静默、角标与可操作通知超时均可配置；超时只交回应用内，不自动批准或拒绝。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/1cy3ish/dsh-desktop-notify/main/icon.png

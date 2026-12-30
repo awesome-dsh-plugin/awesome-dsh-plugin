@@ -1,0 +1,6 @@
+url: https://github.com/iguowz/dsh-autotest
+name: iguowz/dsh-autotest
+category: tools
+description:
+  en: A multi-channel UI automation plugin for AI/software/testing engineers, supporting Android, browsers, IOS, HarmonyOS, reduce token consumption.
+  zh: 面向AI/软件/测试工程师的多通道 UI 自动化插件，支持安卓、浏览器、IOS、鸿蒙，减少token消耗。

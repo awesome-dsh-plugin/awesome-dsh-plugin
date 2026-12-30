@@ -1,0 +1,6 @@
+url: https://github.com/aazjzkskkw/dsh-egg-flower
+name: aazjzkskkw/dsh-egg-flower
+category: ui
+description:
+  en: 'Adds an egg-and-flower feedback tray under every completed answer in the DSH Web chat: throwing an egg makes the AI reflect, ask 1-2 targeted questions with ask_user_question and rewrite, sending a flower records praise, and a New take button asks for a direct rewrite. Keeps a per-session taste notebook (taste_note, with add/remove/list), shows a session report panel, and has combo titles, animations, optional synthesized sound, and the /egg, /flower, /again and /taste commands.'
+  zh: '在 DSH Web 聊天的每条已完成回答下方加一个「蛋花台」：砸蛋让 AI 回看回答、用 ask_user_question 问 1–2 个关键问题再重写，送花记录好评，「换一版」直接要求重写。带本会话口味小本本（taste_note，可增删查）、战报面板（蛋花数、AI 心情、本局称号、最受欢迎/最惨回答）、连击称号、动画与可开关的合成音效，以及 /egg、/flower、/again、/taste 命令。'

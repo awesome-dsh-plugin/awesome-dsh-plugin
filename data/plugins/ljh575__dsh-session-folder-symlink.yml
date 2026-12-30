@@ -1,0 +1,6 @@
+url: https://github.com/ljh575/dsh-session-folder-symlink
+name: ljh575/dsh-session-folder-symlink
+category: session
+description:
+  en: 'Creates one private folder per conversation on its first message, switches the session working directory there, and names the real folder after the first title of the conversation (the generated summary or a manual title); later renames add directory links beside the folder, or rename the folder itself when configured to. Links are relative symlinks on macOS and Linux and symlinks with an NTFS junction fallback on Windows.'
+  zh: '每个新会话在首条消息时创建独立文件夹并把工作目录切过去，随后以会话的第一个标题（自动生成的摘要标题或手动标题）命名真实文件夹；之后再改名时在文件夹旁添加目录链接，也可配置为直接改名文件夹。macOS 与 Linux 用相对软链接，Windows 用软链接并以 NTFS junction 兜底。'

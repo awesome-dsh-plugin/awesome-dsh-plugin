@@ -1,0 +1,7 @@
+url: https://github.com/louifinn/dsh-tower
+name: louifinn/dsh-tower
+category: workflow
+description:
+  en: 'Turns a DeepSeek Harness session into a control tower: it plans missions, runs worker agents in isolated git worktrees under a scope fence, and gates merges behind an independent review.'
+  zh: '把一个 DeepSeek Harness 会话变成控制塔：规划任务线，派发执行代理在隔离的 git worktree 中按改动范围完成任务，并在合并前由独立审查把门。'
+icon: https://raw.githubusercontent.com/louifinn/dsh-tower/main/assets/icon-180.png

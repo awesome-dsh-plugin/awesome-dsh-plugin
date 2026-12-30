@@ -1,0 +1,7 @@
+url: https://github.com/Cyberbolt/dsh-chat-code-interpreter
+name: Cyberbolt/dsh-chat-code-interpreter
+category: tools
+description:
+  en: "A Python sandbox for DeepSeek Harness Chat mode: one run_python tool runs Monty Python with variables, functions and imports kept for the whole session, returning the last expression's value or print output, with no network, host files, shell, environment variables or third-party packages."
+  zh: "为 DeepSeek Harness 聊天模式打造的 Python 沙箱：一个 run_python 工具在 Monty 上执行 Python，变量、函数与导入在整个会话内保留，返回最后一个表达式的值或 print 输出；不联网、不读写宿主文件、没有 shell、环境变量与第三方包。"
+icon: https://raw.githubusercontent.com/Cyberbolt/dsh-chat-code-interpreter/main/assets/icon-180.png

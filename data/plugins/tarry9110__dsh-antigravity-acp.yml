@@ -1,0 +1,7 @@
+url: https://github.com/tarry9110/dsh-antigravity-acp
+name: tarry9110/dsh-antigravity-acp
+category: model
+tarball: https://github.com/tarry9110/dsh-antigravity-acp/releases/download/v0.4.0/dsh-antigravity-acp-0.4.0.tgz
+description:
+  en: 'Google Antigravity ACP model provider for DeepSeek Harness: DSH-owned tools over a loopback MCP bridge, a subagent route guard and a Settings panel.'
+  zh: 'DeepSeek Harness 的 Google Antigravity ACP 模型提供商：经本机回环 MCP 桥使用 DSH 自有工具，含子代理模型路由兜底与设置面板。'

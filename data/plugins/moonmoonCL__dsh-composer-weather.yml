@@ -1,0 +1,7 @@
+url: https://github.com/moonmoonCL/dsh-composer-weather
+name: moonmoonCL/dsh-composer-weather
+category: ui
+description:
+  en: 'Adds a local weather band about 160px above the DSH composer with fine snow (default) or fine rain, following the light/dark theme; it does not read drafts, react to sends, capture input, or change the host theme or layout.'
+  zh: '在 DSH 输入框上方约 160px 的局部区域加入克制天气带，提供细雪（默认）与细雨，跟随深浅主题；不读取草稿、不响应发送、不接管输入，也不改宿主主题或布局。'
+icon: https://raw.githubusercontent.com/moonmoonCL/dsh-composer-weather/main/docs/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/fubai-fenzhi/dsh-team-room
+name: fubai-fenzhi/dsh-team-room
+category: tools
+description:
+  en: 'DSH team room plugin: chat, tasks, release requests, members, ownership and unread receipts, plus session wake-up, mounted on DSH webServer and starting/stopping with DSH. Local-origin guard only: no accounts, login or tenant isolation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DSH 团队协作室：聊天 / 任务 / 发布请求 / 成员 / 归属与红条 / 未读回执 + 会话唤醒（已并入原 coordination-bridge），挂在 DSH 自己的 webServer 上，随 DSH 启停。仅本机来源防护，无账号体系。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

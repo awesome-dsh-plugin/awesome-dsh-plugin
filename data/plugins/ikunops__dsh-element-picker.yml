@@ -1,0 +1,6 @@
+url: https://github.com/ikunops/dsh-element-picker
+name: ikunops/dsh-element-picker
+category: browser
+description:
+  en: 'Adds a Pick element button under the composer that quotes the element clicked in the sidebar browser into the draft: its CSS selector, box size and position, page address, key computed styles and markup.'
+  zh: '在输入框下方增加「选取元素」按钮：点击侧栏浏览器页面里的元素，就把它的 CSS 选择器、尺寸位置、页面地址、关键计算样式和标记作为引用插入草稿。'

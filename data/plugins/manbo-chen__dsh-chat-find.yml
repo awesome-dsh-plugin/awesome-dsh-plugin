@@ -1,0 +1,6 @@
+url: https://github.com/manbo-chen/dsh-chat-find
+name: manbo-chen/dsh-chat-find
+category: ui
+description:
+  en: 'Adds a browser-like Ctrl+F find bar to the conversation: it highlights matches as you type, steps through them, and scrolls the transcript to each one; the loaded, visible transcript is its scope.'
+  zh: '给对话加上类似浏览器 Ctrl+F 的查找栏：输入即高亮匹配、逐条跳转并滚动到对应位置，搜索范围是已加载且可见的对话内容。'

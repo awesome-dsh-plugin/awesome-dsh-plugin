@@ -1,0 +1,7 @@
+url: https://github.com/Rex-LX/win-disk-cleanup
+name: Rex-LX/win-disk-cleanup
+category: skill
+description:
+  en: Adds a Windows cleanup skill that clears temp files, browser caches and the recycle bin, reports what fills AppData, and moves large folders to another drive with NTFS junctions.
+  zh: 添加一个 Windows 磁盘清理技能，清理临时文件、浏览器缓存与回收站，列出 AppData 里的空间占用，并用 NTFS Junction 把大文件夹透明迁移到副盘。
+icon: https://raw.githubusercontent.com/Rex-LX/win-disk-cleanup/main/assets/icon-180.png

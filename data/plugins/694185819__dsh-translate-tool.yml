@@ -1,0 +1,7 @@
+url: https://github.com/694185819/dsh-translate-tool
+name: 694185819/dsh-translate-tool
+category: tools
+description:
+  en: Translate text inside the Web GUI and show the source-language romanization, with Google Translate speech for both the source and the translation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 在 Web 界面里翻译文本并显示源语言罗马音，原文和译文都能用 Google 翻译的语音朗读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+tarball: https://github.com/694185819/dsh-translate-tool/releases/download/v1.0.0/dsh-translate-tool-1.0.0.tgz

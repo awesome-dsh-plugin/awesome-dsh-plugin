@@ -1,0 +1,7 @@
+url: https://github.com/xjiang-yyds/dsh-runtime-workbench
+name: xjiang-yyds/dsh-runtime-workbench
+category: ui
+description:
+  en: 'Runtime workbench for agent sessions: embeds a battle-screen dashboard with ten switchable themes driven by real DeepSeek Harness session projections, plus a scrubber that replays durable session history event by event.'
+  zh: '运行工作台：A 页内嵌十主题作战大屏，由真实会话投影驱动，并可按事件回放历史。'
+tarball: https://github.com/xjiang-yyds/dsh-runtime-workbench/releases/download/v0.10.2/dsh-runtime-workbench-0.10.2.tgz

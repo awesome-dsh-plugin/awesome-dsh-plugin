@@ -1,0 +1,6 @@
+url: https://github.com/ECNU/EduWork/tree/main/packages/dsh-verymath
+name: ECNU/EduWork#dsh-verymath
+category: workflow
+description:
+  en: "Select and manage official VeryMath mathematics-research skills in DSH, with environment checks, an editable glossary and paper dependency graphs; external mathematical toolchains are configured separately."
+  zh: "在 DSH 中选择和管理 VeryMath 官方数学研究技能，提供环境检查、可编辑术语库和论文依赖图；数学工具链需另行配置。"

@@ -1,0 +1,7 @@
+url: https://github.com/MingoYung/dsh-superagent-power
+name: MingoYung/dsh-superagent-power
+category: ui
+description:
+  en: Adds a shared Sup switch in the Windows composer to start or gracefully stop an independent Super-agent process. Supports DSH 0.3.0-rc.3. Requires DSH NEXT, Node 24+, the standalone DSH CLI and a configured Super-agent profile with the bundled bridge.js registered. Installing the desktop package alone does not complete setup.
+  zh: 在 Windows 输入栏添加全局 Sup 开关，按需启动或正常关闭独立的 Super-agent 后台进程，支持 DSH 0.3.0-rc.3。需安装 DSH NEXT、Node 24+ 和独立 DSH CLI，配置独立的 Super-agent Profile，并在该 Profile 注册包内的 bridge.js。仅安装桌面插件无法完成配置。
+tarball: https://github.com/MingoYung/dsh-superagent-power/releases/download/v0.1.3/local-superagent-power-0.1.3.tgz

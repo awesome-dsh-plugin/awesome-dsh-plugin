@@ -1,0 +1,6 @@
+url: https://github.com/wellsoren/dsh-skill-lazy
+name: wellsoren/dsh-skill-lazy
+category: skill
+description:
+  en: Loads DSH skills on demand instead of injecting a skill catalog at session start; `list_skills` lists the skills the session can use and `skill` loads one by name.
+  zh: 让 DSH 的 skill 按需加载，而不是在会话启动时注入目录：`list_skills` 列出当前会话可用的 skill，`skill` 按名加载完整说明。

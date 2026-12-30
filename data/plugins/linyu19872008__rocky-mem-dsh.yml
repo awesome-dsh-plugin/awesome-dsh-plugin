@@ -1,0 +1,7 @@
+url: https://github.com/linyu19872008/rocky-mem-dsh
+name: linyu19872008/rocky-mem-dsh
+category: memory
+icon: https://raw.githubusercontent.com/linyu19872008/rocky-mem-dsh/main/assets/brand/icon-180.png
+description:
+  en: 'Engineering experience ledger for DSH: standing preferences at session start, provenance-backed lessons before work, and explicit applicability conditions.'
+  zh: '面向编码 agent 的工程经验台账：会话启动注入常驻偏好，任务前检索带出处的经验，并明确记录每条经验的适用条件。'

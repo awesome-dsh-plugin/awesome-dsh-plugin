@@ -1,0 +1,7 @@
+url: https://github.com/aluluvip/dsh-memos-tab
+name: aluluvip/dsh-memos-tab
+category: tools
+description:
+  en: Unofficial Memos panel for DSH with a sidebar list, Markdown rendering, a settings page, and read/write agent tools for self-hosted usememos notes.
+  zh: 非官方 Memos 面板插件：侧边栏列表、Markdown 渲染、独立设置页，以及读写 agent 工具，操作自托管 usememos 笔记。
+icon: https://raw.githubusercontent.com/aluluvip/dsh-memos-tab/main/assets/icon-180.png

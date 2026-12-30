@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-output-span-port
+name: xytlx/LXDSHPlugins#lx-output-span-port
+category: remote
+description:
+  en: Capture one approved remote text result in memory and resume it in the same session.
+  zh: 明确授权后在内存保留一次远程文本结果，在同一会话分段取回。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-output-span-port-0.6.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-output-span-port/assets/market.png

@@ -1,0 +1,6 @@
+url: https://github.com/GitHubChuan/dsh-confirmation-chime
+name: GitHubChuan/dsh-confirmation-chime
+category: notify
+description:
+  en: 'Plays a two-note chime when a DeepSeek Harness approval, question, or plan review card is waiting, with a Play sample button in Settings → General → Notifications.'
+  zh: '审批、提问或方案确认卡片出现时播放两音提示音，并可在“设置 → 通用设置 → 通知”里试听。'

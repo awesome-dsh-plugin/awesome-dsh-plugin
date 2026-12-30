@@ -1,0 +1,7 @@
+url: https://github.com/HanEightTurtle/dsh-web-run
+name: HanEightTurtle/dsh-web-run
+category: tools
+description:
+  en: 'Replaces the official web_fetch tool with web_run: static HTTP documents for outline, find and read_range, or live patchright browser pages with click, type, press, scroll and navigation. Keeps web_search for URL discovery.'
+  zh: '用 web_run 替换官方 web_fetch 工具：支持 HTTP 静态文档的 outline、find、read_range，以及 patchright 浏览器活页面上的 click、type、press、scroll 与导航操作；保留 web_search 用于发现 URL。'
+icon: https://raw.githubusercontent.com/HanEightTurtle/dsh-web-run/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/aishenkiki/dsh-go-printable-doc
+name: aishenkiki/dsh-go-printable-doc
+category: docs
+description:
+  en: 'Installs the printable-doc skill: lays an article or video out as a print-ready A4 Word document, usually two pages on one double-sided sheet, with fixed line spacing, a page-area budget and rendered per-page checks.'
+  zh: '装上它等于装好 printable-doc 技能：把文章或视频排成可直接打印的 A4 Word（通常两页、正反面一张纸），固定行距、版心预算，生成后逐页渲染核对。'

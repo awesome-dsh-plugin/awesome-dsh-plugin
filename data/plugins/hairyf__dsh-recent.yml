@@ -1,0 +1,7 @@
+url: https://github.com/hairyf/dsh-recent
+name: hairyf/dsh-recent
+category: session
+description:
+  en: Adds a Recent section to the sidebar so you can reopen sessions from any workspace.
+  zh: 在侧栏顶部添加「最近活动」分组，方便跨工作区快速打开最近使用的会话。
+tarball: https://github.com/hairyf/dsh-recent/releases/download/v0.1.1/dsh-recent-0.1.1.tgz

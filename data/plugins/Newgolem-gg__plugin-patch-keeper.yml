@@ -1,0 +1,6 @@
+url: https://github.com/Newgolem-gg/plugin-patch-keeper
+name: Newgolem-gg/plugin-patch-keeper
+category: dev
+description:
+  en: 'Applies local patches to installed DSH plugin files and restores them when a plugin update overwrites them.'
+  zh: 给已安装的 DSH 插件文件打本地补丁，插件更新覆盖后自动重新打上。

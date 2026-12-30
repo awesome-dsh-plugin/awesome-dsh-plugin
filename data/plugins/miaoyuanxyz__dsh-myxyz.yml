@@ -1,0 +1,7 @@
+url: https://github.com/miaoyuanxyz/dsh-myxyz
+name: miaoyuanxyz/dsh-myxyz
+category: memory
+icon: https://raw.githubusercontent.com/miaoyuanxyz/dsh-myxyz/main/assets/icon-180.png
+description:
+  en: Daily wins for DeepSeek Harness. It chimes when the work is done (sound cues and system notifications for finished answers, questions, approvals and errors); Restart is one click under your bottom-left avatar; the starter memory browses headless-first. The bundled session-handoff skill keeps weighted experience via 4/7, and context-budget and ponytail add method skills. On Windows get a GitHub-only proxy.
+  zh: 给 DeepSeek Harness 的一小包日常快乐。干完了会“叮”你一下：完成、提问、授权、出错各有提示音和系统通知；左下角头像菜单点一下就能重新启动；出厂记忆默认浏览器无头，能后台干的不弹窗。内置 session-handoff 用 4/7 维护带权重的经验，context-budget 与 ponytail 提供方法技能；Windows 上还有 GitHub 专用代理。

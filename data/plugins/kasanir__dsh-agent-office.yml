@@ -1,0 +1,6 @@
+url: https://github.com/kasanir/dsh-agent-office
+name: kasanir/dsh-agent-office
+category: ui
+description:
+  en: 'Pixel-art office page for DeepSeek Harness Agent Teams: a live task board, an agent chat, and what every agent is doing right now. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: 面向 DeepSeek Harness 智能体团队的像素风办公室页面：提供实时任务看板、智能体对话，以及每位智能体当前正在执行的工作状态。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

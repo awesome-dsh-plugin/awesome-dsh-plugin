@@ -1,0 +1,7 @@
+url: https://github.com/ada87/dsh-hello
+name: ada87/dsh-hello
+category: remote
+description:
+  en: "Phone access for DeepSeek Harness: pair a device, browse sessions, reply, approve tool calls, and open terminals and files."
+  zh: DSH 的手机入口：配对后在手机上浏览会话、回复、审批工具调用，打开终端和文件。
+icon: https://raw.githubusercontent.com/ada87/dsh-hello/main/docs/images/icon-180.png

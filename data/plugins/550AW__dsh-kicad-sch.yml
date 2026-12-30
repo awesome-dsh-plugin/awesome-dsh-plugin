@@ -1,0 +1,7 @@
+url: https://github.com/550AW/dsh-kicad-sch
+name: 550AW/dsh-kicad-sch
+category: tools
+description:
+  en: Read KiCad schematics, render them to SVG, and export netlists and BOM CSVs, plus an Altium-to-KiCad converter that runs the altium2kicad Perl scripts.
+  zh: 读取 KiCad 原理图并渲染为 SVG、导出网表与 BOM CSV，另含一个调用 altium2kicad Perl 脚本的 Altium 转 KiCad 工具。
+icon: https://raw.githubusercontent.com/550AW/dsh-kicad-sch/main/icon.png

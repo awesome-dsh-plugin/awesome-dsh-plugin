@@ -1,0 +1,7 @@
+url: https://github.com/zjjk658t5h-del/dsh-course-watch
+name: zjjk658t5h-del/dsh-course-watch
+category: browser
+icon: https://raw.githubusercontent.com/zjjk658t5h-del/dsh-course-watch/main/icon.png
+description:
+  en: 'Keeps a headed browser session on the Air China online learning platform alive and reachable — virtual display, VNC server, noVNC web proxy and Tailscale exposure, repaired on a 30-second check — so a phone can watch the browser run; exposes three tools: capture the 国航之翼 sign-in QR code (scanned by hand, no password or captcha handling), report login state, and report or advance Boeing CBT courseware progress page by page through the player page''s own SCORM 1.2 API. Turning the plugin off stops the checks and leaves running components in place.'
+  zh: '国航在线学习平台的有头浏览器会话守护：维持虚拟显示、VNC 服务、noVNC 网页代理与 Tailscale 暴露链路，30 秒巡检一次自动拉起掉线组件，让手机能看到浏览器的运行画面；对外提供三个工具——抓取国航之翼登录二维码（由人手动扫码，不代填密码、不碰人脸核验）、查询登录状态、以及通过播放器页面自身的 SCORM 1.2 API 报告或逐页推进 Boeing CBT 课件进度。关闭插件只停止巡检，已运行的组件保持不动。'

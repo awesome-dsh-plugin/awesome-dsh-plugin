@@ -1,0 +1,6 @@
+url: https://github.com/lingda-ai/dsh-plugin-vault
+name: lingda-ai/dsh-plugin-vault
+category: dev
+description:
+  en: Snapshots a DSH profile's config files and restores them in one command; credentials, sessions, storage and node_modules are never copied. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 给 DSH profile 的配置文件拍快照，改坏了一条命令恢复；凭据、会话、存储与 node_modules 一律不复制。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

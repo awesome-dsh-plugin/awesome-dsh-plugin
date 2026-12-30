@@ -1,0 +1,6 @@
+url: https://github.com/Wizard-Aox/dsh-preset-tuning/tree/master/packages/preset-tuning
+name: Wizard-Aox/dsh-preset-tuning#preset-tuning
+category: tools
+description:
+  en: Filter tools and hide skills per agent preset, with a web page to manage them.
+  zh: 按 agent preset 过滤工具、隐藏技能，并提供 Web 管理界面。

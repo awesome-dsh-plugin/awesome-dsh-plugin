@@ -1,0 +1,6 @@
+url: https://github.com/KKKcrk126/dsh-work-countdown
+name: KKKcrk126/dsh-work-countdown
+category: ui
+description:
+  en: 'A live clock-out countdown in the left sidebar: seconds to the next clock-out, time already worked and today progress, with editable start and end times stored in this browser.'
+  zh: '在左侧栏逐秒显示到下一个下班点的倒计时，同时显示已上班时长和今日进度；上下班时间可改，只保存在本机浏览器。'

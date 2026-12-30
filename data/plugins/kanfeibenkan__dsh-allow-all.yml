@@ -1,0 +1,6 @@
+url: https://github.com/kanfeibenkan/dsh-allow-all
+name: kanfeibenkan/dsh-allow-all
+category: security
+description:
+  en: Registers workspace-allow and allow-all permission presets and answers every approval request automatically, while user questions still reach you.
+  zh: 注册 workspace-allow 与 allow-all 两个权限预设，自动放行全部审批请求；征求你意见的提问仍会来找你。

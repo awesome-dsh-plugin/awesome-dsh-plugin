@@ -1,0 +1,7 @@
+url: https://github.com/Oldmanspider/CLIP-Monitor
+name: Oldmanspider/CLIP-Monitor
+category: usage
+description:
+  en: 'Monitors five-hour and weekly Codex quotas across local CLIProxyAPI accounts, shows upcoming resets, estimates remaining runtime, and alerts when either quota falls below 20%.'
+  zh: '汇总本机 CLIProxyAPI 中 Codex 账号的 5 小时和每周剩余额度，展示恢复时间、估算可用时长，并在任一窗口剩余低于 20% 时提醒。'
+tarball: https://github.com/Oldmanspider/CLIP-Monitor/releases/download/v1.0.0/clip-monitor-dsh-1.0.0.tgz

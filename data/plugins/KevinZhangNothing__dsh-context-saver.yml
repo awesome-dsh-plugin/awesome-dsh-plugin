@@ -1,0 +1,6 @@
+url: https://github.com/KevinZhangNothing/dsh-context-saver
+name: KevinZhangNothing/dsh-context-saver
+category: session
+description:
+  en: 'Cuts the context a session carries: MCP tools are exposed on demand through three broker tools instead of full schema declarations, stale tool results fold into reversible {#code FOLDED} pointers, and compaction writes a deterministic seed index instead of calling the model for a summary.'
+  zh: 压缩会话上下文：MCP 工具改为按需暴露，过期工具结果折叠成可还原的指针，压缩时输出确定性 seed index 而不调用模型。

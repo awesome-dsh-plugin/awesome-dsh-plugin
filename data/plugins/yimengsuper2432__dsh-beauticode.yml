@@ -1,0 +1,6 @@
+url: https://github.com/yimengsuper2432/dsh-beauticode
+name: yimengsuper2432/dsh-beauticode
+category: theme
+description:
+  en: 'Wallpaper plugin for DeepSeek Harness: shows an image or video as the chat backdrop, with separate slots for dark and light mode, plus frosted blur, shadow and fullscreen controls. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 背景插件：图片或视频当聊天背景，深色与浅色模式各存一份，支持磨砂、阴影与全屏。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,6 @@
+url: https://github.com/42ans/Ipsenav-browser/tree/main/plugins/dsh-plugin-ipsenav-browser
+name: 42ans/Ipsenav-browser#dsh-plugin-ipsenav-browser
+category: browser
+description:
+  en: 'Browser I/O for DSH that drives a real Chrome through nine tools: observe a page, click and fill, extract data, screenshot and record, install extensions, and log in through a visible window, with fingerprint emulation, human-like pointer and typing timing, and a persistent profile that keeps sign-ins between conversations.'
+  zh: '为 DSH 提供浏览器 I/O：九个工具驱动真实 Chrome，可观察页面、点击填表、提取数据、截图录屏、安装扩展，并在可见窗口中完成登录；带指纹仿真与拟人的指针和输入时序，登录态保存在持久 profile 中，跨会话复用。'

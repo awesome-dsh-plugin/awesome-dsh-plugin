@@ -1,0 +1,7 @@
+url: https://github.com/ljl0425/dsh-agent-team
+name: ljl0425/dsh-agent-team
+category: agi
+tarball: https://github.com/ljl0425/dsh-agent-team/releases/download/v0.1.0/dsh-agent-team-0.1.0.tgz
+description:
+  en: 'DSH Web multi-agent team plugin with a team canvas, custom model providers, coordinator-led task dispatch, scoped edit/shell permission approvals, a read-only group chat, and viewable plan documents. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH Web 多 Agent 团队插件：提供团队画布、模型供应商配置、总指挥派工与子 Agent 权限审批，以及只读群聊和可查看的方案文档。注：注册了未接入 DSH 路由准入的 HTTP 路由。

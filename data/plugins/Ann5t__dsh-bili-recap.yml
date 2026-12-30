@@ -1,0 +1,6 @@
+url: https://github.com/Ann5t/dsh-bili-recap
+name: Ann5t/dsh-bili-recap
+category: tools
+description:
+  en: Turn Bilibili links into illustrated notes with timestamps, expandable chapters and offline HTML export.
+  zh: 把 B 站视频链接整理成带时间戳的图文笔记，支持按章展开、引用和离线 HTML 导出。

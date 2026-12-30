@@ -1,0 +1,6 @@
+url: https://github.com/yuuuuu778/dsh-reader-disguise
+name: yuuuuu778/dsh-reader-disguise
+category: ui
+description:
+  en: 'Reads txt and epub inside the conversation column: the pane covers the chat transcript and copies its font, size, line height, colour and width, so it reads as one long assistant answer. Esc hides it instantly. Pick any folder as your shelf; epub chapters come from the NCX/nav and the same book resumes at the same position in every session. Note: registers HTTP routes without DSH route admission.'
+  zh: 在对话区里读 txt / epub：阅读区覆盖聊天记录，字体、字号、行距、文字颜色与行宽都随聊天区实时量取，读起来就是一段很长的正常回答。Esc 立即收起。书库目录自己选；按 epub 的 NCX/nav 切章，同一本书在任何会话都续读到同一位置。注：注册了未接入 DSH 路由准入的 HTTP 路由。

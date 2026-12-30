@@ -1,0 +1,6 @@
+url: https://github.com/Y-q-g/dsh-image-quick
+name: Y-q-g/dsh-image-quick
+category: vision
+description:
+  en: Adds an image_quick_gen tool that generates images through any OpenAI-compatible images/generations endpoint, defaulting to SiliconFlow, and saves them to local disk.
+  zh: 注册 image_quick_gen 工具，通过任意 OpenAI 兼容的 images/generations 接口生成图片（默认硅基流动），并保存到本地。

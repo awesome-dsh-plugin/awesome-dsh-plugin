@@ -1,0 +1,6 @@
+url: https://github.com/qicheng-YAN/dsh-send-to-chat
+name: qicheng-YAN/dsh-send-to-chat
+category: ui
+description:
+  en: 'Send a file path, a folder path, or a selected line range from the editor, spreadsheet or file tree into the DSH conversation as a removable quote chip that jumps back to its source.'
+  zh: '把文件路径、目录路径或选中的行范围从编辑器、表格或文件树发进 DSH 对话，变成可跳回原处的引用胶囊。'

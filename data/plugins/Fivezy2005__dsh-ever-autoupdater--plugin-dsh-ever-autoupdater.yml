@@ -1,0 +1,6 @@
+url: https://github.com/Fivezy2005/dsh-ever-autoupdater/tree/main/plugin/dsh-ever-autoupdater
+name: Fivezy2005/dsh-ever-autoupdater#dsh-ever-autoupdater
+category: tools
+description:
+  en: Checks installed plugins for updates at startup and every 3 hours and installs them automatically by default (up to 3 per run), restores the previous version when an install fails, waits while agents are running, and adds a settings page. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.
+  zh: 启动时及每 3 小时检查插件更新，默认自动安装（每轮最多 3 个），安装失败装回旧版，有 Agent 运行时暂缓，并提供设置页。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

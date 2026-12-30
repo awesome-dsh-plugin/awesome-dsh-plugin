@@ -1,0 +1,6 @@
+url: https://github.com/hentai-joshu/dsh-narration-policy
+name: hentai-joshu/dsh-narration-policy
+category: usage
+description:
+  en: 'Encourages the agent to give brief progress updates before tool calls and appends reminders after silent reasoning-only steps without invalidating the cached system prompt prefix.'
+  zh: '让 agent 在调工具前用一两句话说明正在做什么，并在连续多步只有思考没有正文时追加提醒；只往对话尾部追加内容，不影响前缀缓存。'

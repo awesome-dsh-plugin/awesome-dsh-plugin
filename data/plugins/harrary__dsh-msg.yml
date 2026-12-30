@@ -1,0 +1,6 @@
+url: https://github.com/harrary/dsh-msg
+name: harrary/dsh-msg
+category: session
+description:
+  en: Bridge messages between a local DeepSeek Harness desktop session and external scripts or agents as the signed-in user; list, send, read, wait for replies and delete sessions over the LAN mobile API.
+  zh: 以已登录用户身份在本地 DeepSeek Harness 桌面会话与外部脚本或 agent 之间桥接消息；通过 LAN mobile API 列出、投递、读取、等待回复并删除会话。

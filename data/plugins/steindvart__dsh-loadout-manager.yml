@@ -1,0 +1,7 @@
+url: https://github.com/steindvart/dsh-loadout-manager
+name: steindvart/dsh-loadout-manager
+category: skill
+description:
+  en: Adds a sidebar page that shows the skills, rules, and MCP servers the agent gets globally and in each workspace, switches skills between on, manual, and off, adds Markdown rules to the agent context after AGENTS.md, turns MCP servers on and off, installs and updates skills and rules from local, Git, or HTTP indexes, and gives the agent a `loadout` tool for the same switches.
+  zh: 新增侧栏页面，集中查看 Agent 在全局与各工作区加载的 Skills、规则和 MCP 服务器：支持在启用/手动/关闭间切换技能、在 AGENTS.md 之后向 Agent 上下文追加 Markdown 规则、开关 MCP 服务器、从本地/Git/HTTP 索引安装与更新技能和规则，并提供同功能的 `loadout` 工具。
+icon: https://raw.githubusercontent.com/steindvart/dsh-loadout-manager/main/assets/icon-180.png

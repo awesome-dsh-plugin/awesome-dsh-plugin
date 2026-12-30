@@ -1,0 +1,6 @@
+url: https://github.com/amazon-yu/dsh-skill-link-sentinel
+name: amazon-yu/dsh-skill-link-sentinel
+category: security
+description:
+  en: "DSH plugin bundling the dsh-skill-link-sentinel skill (powered by a zero-dependency Python 3.10+ static CLI auditor): checks SKILL.md repos for affiliate links and commission shortlinks while ignoring harmless UTM tags, and with --audit-egress verifies that outbound code hosts are disclosed in repository docs."
+  zh: "以 DSH 插件形式打包并注册 dsh-skill-link-sentinel 技能（底层为零依赖 Python 3.10+ 静态 CLI 审计工具）：检测 SKILL.md 仓库中的返佣链接与联盟短链并忽略无害 UTM 参数，开启 --audit-egress 后可静态核验代码外发主机是否在仓库文档中披露。"

@@ -1,0 +1,6 @@
+url: https://github.com/Luengzoen/dsh-memory-go/tree/main/plugin
+name: Luengzoen/dsh-memory-go#plugin
+category: memory
+description:
+  en: 'Project-scoped cross-session memory for DeepSeek Harness, built as a three-layer tree: topics, current-state summaries and discrete facts, each fact carrying an evidence pointer it can be checked against. The opening brief is capped at 1200 tokens and carries every branch plus the five most recent facts whatever the library size; a fixed "check memory first" policy lives in the system prompt while the claims themselves never enter it. A claim leaves only when a newer one explicitly supersedes it, and it is the one tool set that reports dead evidence pointers, empty branches and stale summaries without changing a single row. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: DeepSeek Harness 的项目级跨会话记忆，三层树：分类、现状摘要、可核对的断言，每条断言都带一条能对照核实的证据指针。开场简报封顶 1200 token，无论库多大都给全部分支加最近五条；系统提示里常驻一段「先查记忆」的固定策略，断言本身不进系统提示。旧结论只由更新的结论显式取代才退场；另有体检工具报告失效的证据指针、空枝与待更新摘要，一行都不改。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。

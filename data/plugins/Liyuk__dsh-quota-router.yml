@@ -1,0 +1,6 @@
+url: https://github.com/Liyuk/dsh-quota-router
+name: Liyuk/dsh-quota-router
+category: workflow
+description:
+  en: 'Policy-only multi-source quota router: peak-hour scheduling, prompt cache affinity, daily token budgets, vertical escalation, and a bundled setup skill.'
+  zh: 纯策略多源配额路由：支持峰谷避险、Prompt Cache 亲和、日 Token 预算护栏、失败纵向升级与内置一键配置 Skill。

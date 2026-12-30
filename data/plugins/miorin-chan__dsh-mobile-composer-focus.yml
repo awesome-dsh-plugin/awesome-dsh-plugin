@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-mobile-composer-focus
+name: miorin-chan/dsh-mobile-composer-focus
+category: remote
+description:
+  en: Keeps the message composer unfocused when opening or switching sessions on mobile and desktop Web UIs so typing starts only after a tap or click.
+  zh: 打开或切换会话时不自动聚焦消息输入框，点按或点击输入框后再开始输入，手机端与桌面端均生效。

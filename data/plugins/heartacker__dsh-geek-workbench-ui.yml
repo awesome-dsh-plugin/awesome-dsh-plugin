@@ -1,0 +1,6 @@
+url: https://github.com/heartacker/dsh-geek-workbench-ui
+name: heartacker/dsh-geek-workbench-ui
+category: ui
+description:
+  en: Geek workbench UI for the DSH desktop titlebar with three-zone session tabs (running/unread/read), click-to-jump task notifications, a live monitor panel, chat width modes, and compact titlebar controls.
+  zh: DSH 桌面极客 UI 工作台：三区会话 Tab（运行/完成/已读+折叠）、可点击跳转唤窗的任务通知、实时监控面板、聊天宽度五档与紧凑标题栏控件。

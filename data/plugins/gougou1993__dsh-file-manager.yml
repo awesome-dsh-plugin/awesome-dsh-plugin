@@ -1,0 +1,7 @@
+url: https://github.com/gougou1993/dsh-file-manager
+name: gougou1993/dsh-file-manager
+category: tools
+description:
+  en: 'A workspace file manager for DSH. Open the left sidebar "File Manager" entry to browse workspace files, preview and edit text, and perform basic file/folder operations (create, rename, delete). Supports workspace switching, breadcrumb navigation, name search, hidden-file toggle, UTF-8/GBK preview encoding, and 4MB file size limit. All operations are confined to the registered workspace root.'
+  zh: '一款工作区文件管理插件。打开左侧栏「文件管理」入口，可浏览当前工作区的文件、预览与编辑文本，并进行基础的文件/文件夹增删改操作。支持工作区切换、面包屑导航、名称搜索、隐藏文件切换、UTF-8/GBK 预览编码与 4MB 文件大小限制；所有操作均限制在已注册工作区目录内。'
+icon: https://raw.githubusercontent.com/gougou1993/dsh-file-manager/refs/heads/main/icon.png

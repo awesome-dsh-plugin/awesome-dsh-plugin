@@ -1,0 +1,6 @@
+url: https://github.com/shadowmoon23/dsh-plugins/tree/main/plugins/dsh-wide-chat
+name: shadowmoon23/dsh-plugins#dsh-wide-chat
+category: ui
+description:
+  en: 'Widens the chat message column to fill the visible column, leaving just 32px of margin, and it scales along with window maximising and sidebar toggling. Pure front-end: a single global CSS override of the chat width variable, so message body, composer and user bubbles follow automatically. No build step, no host services, no tools.'
+  zh: '把会话消息列铺满可见区域（只留 32px 边距），随窗口最大化与侧边栏开合自动缩放。纯前端：只覆盖一个全局 CSS 宽度变量，消息正文、输入框、用户气泡同步跟随。无需构建，不注册主机服务、不加工具。'

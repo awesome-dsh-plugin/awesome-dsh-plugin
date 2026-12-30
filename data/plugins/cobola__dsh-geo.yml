@@ -1,0 +1,6 @@
+url: https://github.com/cobola/dsh-geo
+name: cobola/dsh-geo
+category: tools
+description:
+  en: Deterministic GEO/SEO website visibility audit that reports crawlability, parseability and citation-ready evidence, then re-scans to verify repairs.
+  zh: 确定性的 GEO/SEO 网站可见性体检：输出可抓取性、可解析性与可引用性证据，修改后再复扫验证。

@@ -1,0 +1,8 @@
+url: https://github.com/FoxCatEye/dsh-sensenova-quota
+name: FoxCatEye/dsh-sensenova-quota
+category: usage
+icon: https://raw.githubusercontent.com/FoxCatEye/dsh-sensenova-quota/main/assets/icon-180.png
+tarball: https://github.com/FoxCatEye/dsh-sensenova-quota/releases/latest/download/dsh-sensenova-quota.tgz
+description:
+  en: 'SenseNova Token Plan credit pools in the DSH sidebar: one card per pool with the remaining share of the 5-hour rolling window and the weekly allowance, the returned-credit balance and its expiry, a bar that shortens as the allowance is spent, a collapsible headline naming the tightest pool, and sign-in from the sidebar itself so the console never has to be opened again.'
+  zh: '在 DSH 侧栏显示商汤 Token Plan 的积分池额度：每个积分池一张卡，含 5 小时滚动窗口与每周额度的剩余占比、返赠积分余额与到期日，进度条随额度消耗变短，标题栏可折叠并显示最紧张的积分池摘要，侧栏内直接登录，之后不必再打开控制台。'

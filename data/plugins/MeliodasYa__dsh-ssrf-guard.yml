@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-ssrf-guard
+name: MeliodasYa/dsh-ssrf-guard
+category: security
+description:
+  en: 'Zero-token SSRF, cloud-metadata and DNS-rebinding auditor for JS/TS and Python flagging user-controlled outbound URLs, redirect-following bypasses, weak host substring checks, non-HTTPS schemes, and unpinned DNS checks, with a private-CIDR & DNS-pinning safeFetch/safe_urlopen generator.'
+  zh: '零 Token SSRF 与云元数据/DNS 重绑定审计器（JS/TS、Python）：揪出直传外网请求的用户可控 URL、重定向跳转绕过、弱字符串包含校验、危险协议（file/gopher）与未固定 IP 的 DNS 预检，并生成内置私有网段封禁的 safeFetch 与 safe_urlopen 安全函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-ssrf-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-ssrf-guard/releases/download/v0.1.0/dsh-ssrf-guard-0.1.0.tgz

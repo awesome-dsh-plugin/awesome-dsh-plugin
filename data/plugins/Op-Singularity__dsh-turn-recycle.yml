@@ -1,0 +1,6 @@
+url: https://github.com/Op-Singularity/dsh-turn-recycle
+name: Op-Singularity/dsh-turn-recycle
+category: session
+description:
+  en: Delete a single Q&A turn from a DeepSeek Harness session into a restorable recycle bin, and restore it at its original turn; physical archive rewrite is opt-in and verified.
+  zh: 把 DeepSeek Harness 会话里的一轮问答删进可还原的回收站，并能按原轮号还原；物理重写归档需显式开启且会校验。

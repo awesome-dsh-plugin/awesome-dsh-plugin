@@ -1,0 +1,7 @@
+url: https://github.com/Fjdksl666/dsh-web-panel
+name: Fjdksl666/dsh-web-panel
+category: browser
+icon: https://raw.githubusercontent.com/Fjdksl666/dsh-web-panel/main/assets/icon-180.png
+description:
+  en: Adds a toolbar entry that opens a web page in the main area with the desktop app's own webview; the page name and address are editable in settings.
+  zh: 在左侧工具栏加一个入口，用桌面端自带的 webview 在主区域打开网页；名称和网址可在设置里修改。

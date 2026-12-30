@@ -1,0 +1,7 @@
+url: https://github.com/ElonGu/dsh-timebox
+name: ElonGu/dsh-timebox
+category: workflow
+description:
+  en: 'Personal timeboxing for DeepSeek Harness: a task queue with a focus block of configurable length per task, a corner countdown that keeps running while you switch pages, an end-of-block chime with a Windows toast and optional auto-start of the next task, per-task time totals for today and this week, a one-line idea inbox, and a `timebox` tool plus a system-prompt status line so the agent can read the queue and generate reports. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '面向 DeepSeek Harness 的个人时间盒：任务队列与每项自定义时长的专注段、切换页面也照常走的角落倒计时、到点响铃与 Windows 通知并可自动开始下一项、按任务统计今日与本周投入、一行输入的想法收集箱，以及 `timebox` 工具和系统提示状态行，让 Agent 能读取队列并生成报告。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'
+icon: https://raw.githubusercontent.com/ElonGu/dsh-timebox/main/icon.png

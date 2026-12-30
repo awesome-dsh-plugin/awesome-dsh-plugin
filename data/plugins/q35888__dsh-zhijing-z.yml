@@ -1,0 +1,7 @@
+url: https://github.com/q35888/dsh-zhijing-z
+name: q35888/dsh-zhijing-z
+category: docs
+description:
+  en: Build interactive lessons with dynamic step-by-step demos, predictions, derivations, source verification, and transfer exercises.
+  zh: 用动态交互演示、先猜后验、完整推导、原文溯源与迁移练习构建本地互动课堂。
+icon: https://raw.githubusercontent.com/q35888/dsh-zhijing-z/main/assets/icon-180.png

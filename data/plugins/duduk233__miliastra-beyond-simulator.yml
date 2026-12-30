@@ -1,0 +1,6 @@
+url: https://github.com/duduk233/miliastra-beyond-simulator
+name: duduk233/miliastra-beyond-simulator
+category: dev
+description:
+  en: 'External Lua-driven 2D sandbox and UI simulator for Miliastra Wonderland, letting agents and developers preview, render, and playtest UI/Lua changes without launching the game client. Note: registers HTTP routes without DSH route admission.'
+  zh: 千星沙箱外置 2D 模拟器，解决在游戏内反复调试 UI 与 Lua 脚本效率低的问题，让 AI 与开发者无需启动游戏客户端即可预览、渲染并试玩奇域界面。注：注册了未接入 DSH 路由准入的 HTTP 路由。

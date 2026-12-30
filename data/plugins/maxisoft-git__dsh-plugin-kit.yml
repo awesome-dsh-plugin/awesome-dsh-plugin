@@ -1,0 +1,7 @@
+url: https://github.com/maxisoft-git/dsh-plugin-kit
+name: maxisoft-git/dsh-plugin-kit
+category: dev
+description:
+  en: 'Scaffolds a DeepSeek Harness plugin bundle from a template and checks its manifest, patch rows, icon, locales and file coverage before install.'
+  zh: '从模板生成 DeepSeek Harness 插件包，并在安装前检查清单、补丁行、图标、多语言与打包文件覆盖。'
+icon: https://raw.githubusercontent.com/maxisoft-git/dsh-plugin-kit/main/assets/icon-180.png

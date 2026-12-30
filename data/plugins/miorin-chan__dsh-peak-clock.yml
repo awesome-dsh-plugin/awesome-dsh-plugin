@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-peak-clock
+name: miorin-chan/dsh-peak-clock
+category: usage
+description:
+  en: 'Displays DeepSeek peak, off-peak, and holiday pricing hours above the sidebar account row as a 12-hour timeline bar or a compact text countdown.'
+  zh: '在左侧栏账号区域上方显示 DeepSeek 峰时、谷时与节假日计费时段，支持 12 小时时间线或紧凑文字倒计时两种样式。'

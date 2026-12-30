@@ -1,0 +1,6 @@
+url: https://github.com/sidleo/llm-wiki/tree/main/packages/dsh
+name: sidleo/llm-wiki#dsh-wiki
+category: memory
+description:
+  en: 'DSH wiki: local Markdown knowledge base for agent rules, pitfalls and workflows. OKF v0.3; per-category prompt rules + write gates; shared across agents; progressive disclosure, auto index/log, a global wiki for cross-project rules plus project/workspace wikis, and Git sync; one core across 10 host integrations. Karpathy''s llm-wiki pattern. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 本地 Markdown 知识库：沉淀口径、踩坑和流程；遵循 OKF v0.3，沿用 Karpathy 的 llm-wiki 范式；分类规则自动注入、写入按目录门控，渐进披露查阅、自动维护索引和日志；同一份库可跨 agent 共用；全局库存放跨项目规则与口径，项目/工作区库存放当前项目知识，可 Git 同步。注：注册了未接入 DSH 路由准入的 HTTP 路由。

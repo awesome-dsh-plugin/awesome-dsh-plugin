@@ -1,0 +1,7 @@
+url: https://github.com/foxfish-bfk/dsh-global-rules
+name: foxfish-bfk/dsh-global-rules
+category: tools
+description:
+  en: Keeps a list of standing rules in a sidebar panel and injects the enabled ones into the system prompt of every session and sub-agent. Its HTTP routes declare the DSH auth policy as required, so the host admits a request before the panel route runs; on DSH 0.2.2, which ignores that field, the plugin's own rejection check covers it.
+  zh: 在侧边栏维护一组长期规则，并把已启用的规则注入每个会话和子智能体的系统提示。其 HTTP 路由声明了 DSH 的 auth 准入要求，请求先由宿主准入、再进入面板路由；对忽略该字段的 DSH 0.2.2，由插件自身的拒绝校验兜底。
+icon: https://raw.githubusercontent.com/foxfish-bfk/dsh-global-rules/main/assets/icon-180.png

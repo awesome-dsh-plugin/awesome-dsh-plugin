@@ -1,0 +1,7 @@
+url: https://github.com/EoLW/dsh-selection-explainer
+name: EoLW/dsh-selection-explainer
+category: ui
+description:
+  en: 'Explains a selected snippet in a DSH conversation in a small floating card that follows the selection; sends no message and writes nothing to the session, with a custom prompt preset and a per-card model.'
+  zh: '在 DSH 会话里选中一段文字，就用一张跟随选区的小卡片就地解释；不发消息、不写会话，可自定义提问预设、可另选模型。'
+icon: https://raw.githubusercontent.com/EoLW/dsh-selection-explainer/main/docs/icon-180.png

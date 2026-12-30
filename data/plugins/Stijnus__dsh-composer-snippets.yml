@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-composer-snippets
+name: Stijnus/dsh-composer-snippets
+category: ui
+description:
+  en: 'Reusable prompt, command, and example snippets for the DeepSeek Harness composer: every snippet is a Markdown file you insert from the / menu or by typing its trigger and pressing Space, a sidebar page manages those files, and the Ideas tab turns the prompts you sent in the last 24 hours into new snippet drafts. Insertion is local; the only model call is the one you start from Ideas.'
+  zh: 'DeepSeek Harness 输入框的可复用提示词、命令与示例片段：每个片段都是一个 Markdown 文件，可从 / 菜单插入，或输入触发词后按空格插入；侧边栏页面统一管理这些文件，「Ideas」标签把最近 24 小时发送的提示词整理成新的片段草稿。插入完全在本地完成，唯一的模型调用由你从 Ideas 主动发起。'

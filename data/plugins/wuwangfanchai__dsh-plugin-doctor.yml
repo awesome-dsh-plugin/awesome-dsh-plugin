@@ -1,0 +1,7 @@
+url: https://github.com/wuwangfanchai/dsh-plugin-doctor
+name: wuwangfanchai/dsh-plugin-doctor
+category: dev
+description:
+  en: Checks DSH plugin manifests, Cordis patches and entry points, with a CLI for verifying tool registration across DSH versions.
+  zh: 检查 DSH 插件清单、Cordis 补丁和入口文件，并提供命令行工具验证不同 DSH 版本中的工具注册情况。
+tarball: https://github.com/wuwangfanchai/dsh-plugin-doctor/releases/download/v1.0.1/dsh-plugin-doctor-1.0.1.tgz

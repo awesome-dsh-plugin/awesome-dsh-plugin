@@ -1,0 +1,6 @@
+url: https://github.com/airkate36/Wakefile
+name: airkate36/Wakefile
+category: identity
+description:
+  en: File-first identity layer for DSH that binds sessions to explicit identities and injects persona, handoff, and optional memory context on start or resume.
+  zh: 为 DSH 会话绑定明确身份的本地身份层，在会话开始或恢复时注入人格、交接与可选记忆上下文。

@@ -1,0 +1,7 @@
+url: https://github.com/danniod/dsh-model-cascader
+name: danniod/dsh-model-cascader
+category: ui
+icon: https://raw.githubusercontent.com/danniod/dsh-model-cascader/main/assets/icon.png
+description:
+  en: 'Replaces the composer model menu with a two-pane cascading picker: providers on the left, their models on the right, with search, independent name/rate/provider sorting, effort selection, a gear button that opens model settings, and an agent-teamwork switch.'
+  zh: '把输入框模型菜单替换为两栏级联选择器：左栏供应商、右栏该供应商的模型，支持搜索、名称/倍率/供应商三种独立排序、推理等级选择、打开模型设置的齿轮按钮和智能体团队协作开关。'

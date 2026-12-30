@@ -1,0 +1,7 @@
+url: https://github.com/wm-1688/dsh-workbench
+name: wm-1688/dsh-workbench
+category: workflow
+description:
+  en: WeChat Official Account workbench for topic discovery, drafting, review, layout and publishing, bundled with a 369-style image studio and a 50-skill library.
+  zh: 公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。
+icon: https://raw.githubusercontent.com/wm-1688/dsh-workbench/main/media/moyu-logo.png

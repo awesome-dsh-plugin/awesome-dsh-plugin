@@ -1,0 +1,6 @@
+url: https://github.com/dustleafwjl/dsh-projdict
+name: dustleafwjl/dsh-projdict
+category: docs
+description:
+  en: 'Explains a term selected in a DSH conversation in the context of the current project, with a general sense and evidence showing file paths and line numbers.'
+  zh: '在 DSH 对话中选中一个词，先给出它在当前项目中的含义，再给出通用义，以及带文件路径和行号的可核对依据。'

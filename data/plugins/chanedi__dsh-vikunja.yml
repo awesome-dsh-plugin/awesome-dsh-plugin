@@ -1,0 +1,6 @@
+url: https://github.com/chanedi/dsh-vikunja
+name: chanedi/dsh-vikunja
+category: ui
+description:
+  en: Personal todo workbench with List, Gantt, Table and Kanban views over one task collection, plus pull-only external REST/JSON sync, stored locally in IndexedDB.
+  zh: 个人待办工作台，在单一任务集合上提供列表、甘特、表格、看板四种视图，支持仅拉取的外部 REST/JSON 同步，数据本地存储于 IndexedDB。

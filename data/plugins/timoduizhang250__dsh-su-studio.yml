@@ -1,0 +1,7 @@
+url: https://github.com/timoduizhang250/dsh-su-studio
+name: timoduizhang250/dsh-su-studio
+category: tools
+description:
+  en: 'A SketchUp modeling entry point for AI agents: create and modify solid models with the bundled Windows x64 Hew engine, deliver .skp files for continued editing in SketchUp, and preview .skp and .hew models in the DSH sidebar with a structure tree, heuristic checks, and material information. Note: registers HTTP routes without DSH route admission.'
+  zh: 'SketchUp 建模的 AI Agent 入口：用随包内置的 Windows x64 版 Hew 引擎创建和修改实体模型，交付可继续在 SketchUp 中编辑的 .skp，并在 DSH 侧边栏预览 .skp / .hew 模型、结构树、启发式结构体检和材质信息。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
+tarball: https://github.com/timoduizhang250/dsh-su-studio/releases/download/v0.5.0/dsh-su-studio-0.5.0.tgz

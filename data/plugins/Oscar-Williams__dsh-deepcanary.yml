@@ -1,0 +1,6 @@
+url: https://github.com/Oscar-Williams/dsh-deepcanary
+name: Oscar-Williams/dsh-deepcanary
+category: notify
+description:
+  en: "Native task inbox, real-time SSE alerts, time-zone quiet hours, and metadata-only away-from-desk webhooks for DeepSeek Harness."
+  zh: "面向 DeepSeek Harness 的原生任务收件箱、实时 SSE 通知、时区静默时段与纯元数据离席 Webhook 提醒。"

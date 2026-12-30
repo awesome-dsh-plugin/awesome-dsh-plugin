@@ -1,0 +1,7 @@
+url: https://github.com/horhehuhe/dsh-workbuddy-publish
+name: horhehuhe/dsh-workbuddy-publish
+category: dev
+icon: https://raw.githubusercontent.com/horhehuhe/dsh-workbuddy-publish/main/assets/icon-180.png
+description:
+  en: Publish static sites and web apps from DeepSeek Harness to WorkBuddy Cloud Apps through the local WorkBuddy desktop channel.
+  zh: 通过本机 WorkBuddy 桌面版通道，把 DeepSeek Harness 里的站点或 Web 应用发布为 WorkBuddy 云应用。

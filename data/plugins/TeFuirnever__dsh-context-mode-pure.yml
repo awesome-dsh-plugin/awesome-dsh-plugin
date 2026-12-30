@@ -1,0 +1,7 @@
+url: https://github.com/TeFuirnever/dsh-context-mode-pure
+name: TeFuirnever/dsh-context-mode-pure
+category: session
+icon: https://raw.githubusercontent.com/TeFuirnever/dsh-context-mode-pure/main/docs/assets/icon-512.png
+description:
+  en: 'Runs context-mode for DeepSeek Harness from its published npm package: stores large tool results and leaves a one-line pointer the model reads back with ctx_search, refuses reads above the one-read limit, and keeps its own index apart from a context-mode installed for other tools.'
+  zh: '在 DeepSeek Harness 中运行发布版 context-mode：过大的工具结果会被保存并换成一行指引，模型用 ctx_search 取回；超过单次读取上限的读取会被拒绝；索引独立保存，不影响为其他工具安装的 context-mode。'

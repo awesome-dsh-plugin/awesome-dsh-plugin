@@ -1,0 +1,7 @@
+url: https://github.com/ExTetragon/dsh-illuminating-skin
+name: ExTetragon/dsh-illuminating-skin
+category: theme
+icon: https://raw.githubusercontent.com/ExTetragon/dsh-illuminating-skin/main/assets/icon-180.png
+description:
+  en: 'Flat card-style frosted-glass theme with six customizable titlebar glows, three tinted-card styles, dual composer layouts, a new-session usage dashboard, fused model picker with reasoning effort slider, and built-in multi-provider quota monitor.'
+  zh: '卡片式扁平毛玻璃主题：支持六色可自定义标题栏光晕、三款扁平彩色卡片、双风格输入栏、新会话引导仪表盘、融合模型推理滑条与内置多渠道余额/配额监控。'

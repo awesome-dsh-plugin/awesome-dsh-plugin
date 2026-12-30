@@ -1,0 +1,6 @@
+url: https://github.com/Yves11923331/dsh-go-march7th/tree/main/插件/dsh-go-march7th
+name: Yves11923331/dsh-go-march7th#dsh-go-march7th
+category: workflow
+description:
+  en: 'Native control panel for the March7th cloud-game setup: start, watch and stop Honkai: Star Rail routine tasks, and read run logs and login state; the buttons call the scripts of that setup on the same machine.'
+  zh: '三月七云游戏编排的原生控制面板：启停《崩坏：星穹铁道》日常任务、查看运行日志与登录态；按钮直接调同一台机器上那套编排的脚本。'

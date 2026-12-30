@@ -1,0 +1,6 @@
+url: https://github.com/zjking/dsh-model-picker
+name: zjking/dsh-model-picker
+category: ui
+description:
+  en: Replaces the composer model picker with two-level provider navigation, a draft-first reasoning-effort slider and 6 color themes.
+  zh: 两级服务方导航的模型选择窗口，选中模型后用滑动条调整思考强度，点击空白处确认，内置 6 套配色方案。

@@ -1,0 +1,6 @@
+url: https://github.com/1234ab484/dsh-question
+name: 1234ab484/dsh-question
+category: ui
+description:
+  en: 'Heads-up: DSH has natively supported recommended-option preselection, advancing to the next question after a single-select choice, and Enter-to-continue in "Other" at least since 0.2.1-rc.3. This plugin only adds compact key-point options, hover/tap details, keyboard shortcuts, a multi-question navigator, and final single-select auto-submit, so it may be discontinued.'
+  zh: '提示：DSH 至少自 0.2.1-rc.3 起已原生支持推荐项默认选中、单选选中后跳到下一题，以及「其他」回车继续；本插件只补充重点式选项、悬停或长按详情、键盘快捷键、多题导航和末题单选自动提交等体验，可能停止维护。'

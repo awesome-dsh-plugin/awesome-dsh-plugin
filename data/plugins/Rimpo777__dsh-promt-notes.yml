@@ -1,0 +1,6 @@
+url: https://github.com/Rimpo777/dsh-promt-notes
+name: Rimpo777/dsh-promt-notes
+category: ui
+description:
+  en: 'Local prompt notebook for DeepSeek Harness: colored cards and a list view, modal reading and editing, clipboard copy, Markdown/TXT export, and starting a new session with the note as an unsent draft; notes and settings stay in a local JSON file with replace/merge backup import.'
+  zh: DeepSeek Harness 本地提示词笔记本：支持彩色卡片与列表视图、弹窗阅读与编辑、剪贴板复制、Markdown/TXT 导出，以及将笔记作为未发送草稿开启新会话；笔记与设置保存在本地 JSON 文件中，支持覆盖/合并备份导入。

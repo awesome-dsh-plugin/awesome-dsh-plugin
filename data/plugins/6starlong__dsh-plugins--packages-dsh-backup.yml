@@ -1,0 +1,6 @@
+url: https://github.com/6starlong/dsh-plugins/tree/main/packages/dsh-backup
+name: 6starlong/dsh-plugins#dsh-backup
+category: tools
+description:
+  en: 'Packages DSH user data (including large files like sessions and attachments) into a zip, with folder selection, named presets, encryption, integrity checks, incremental restore that keeps your progress, scheduled backups, and GitHub cloud sync.'
+  zh: '把 DSH 用户数据（含会话、附件等大文件）打包成 zip，支持按目录勾选、命名预设、加密、完整性校验、增量还原保留工作进度、定时自动备份和 GitHub 云端同步。'

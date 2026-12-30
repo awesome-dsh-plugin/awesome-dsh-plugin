@@ -1,0 +1,6 @@
+url: https://github.com/wlyzqm/DSH-Window-Title
+name: wlyzqm/DSH-Window-Title
+category: ui
+description:
+  en: "Adds a general setting for a persistent DSH Web browser-tab title while retaining the active session name."
+  zh: "在 DSH 网页版通用设置中添加可持久保存的浏览器标签页标题，并保留当前会话名。"

@@ -1,0 +1,7 @@
+url: https://github.com/xiaciyiding24/dsh-job-hunter
+name: xiaciyiding24/dsh-job-hunter
+category: workflow
+description:
+  en: "Job-hunting copilot with 24 offline MCP tools: profile building, explainable JD matching, evidence-graded employer checks, ATS resumes, application tracking and interview packs."
+  zh: 覆盖校招、社招、实习与体制内的全流程求职工具：建档、JD 解析与可解释匹配、雇主背调、ATS 简历、投递看板与面试题包，24 个离线 MCP 工具。
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-job-hunter/main/assets/icon-180.png

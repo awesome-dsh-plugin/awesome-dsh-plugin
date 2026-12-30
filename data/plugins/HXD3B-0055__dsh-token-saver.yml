@@ -1,0 +1,6 @@
+url: https://github.com/HXD3B-0055/dsh-token-saver
+name: HXD3B-0055/dsh-token-saver
+category: usage
+description:
+  en: Reduces DeepSeek Harness context size by compacting long tool results, old tool-call arguments, duplicate results and idle reasoning, loading tool groups on demand, and adding a local savings dashboard. Compressed results keep a head, a tail and a ref that the token_saver tool can recall later.
+  zh: 压缩 DeepSeek Harness 的超长工具结果、旧工具参数、重复结果和空闲思考，按需加载工具组，并附带本地节省看板。压缩后的工具结果保留头尾与编号，可用 token_saver 工具召回。

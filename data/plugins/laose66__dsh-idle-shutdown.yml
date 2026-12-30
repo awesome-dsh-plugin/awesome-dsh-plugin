@@ -1,0 +1,6 @@
+url: https://github.com/laose66/dsh-idle-shutdown
+name: laose66/dsh-idle-shutdown
+category: workflow
+description:
+  en: 'Shuts the PC down once every DeepSeek Harness conversation has been idle inside the configured time windows, with a cancellable countdown. Note: registers HTTP routes without DSH route admission.'
+  zh: 在所有对话都空闲且处于设定时间段内时关闭电脑，带可撤销倒计时。注：注册了未接入 DSH 路由准入的 HTTP 路由。

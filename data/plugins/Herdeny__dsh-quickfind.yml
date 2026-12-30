@@ -1,0 +1,7 @@
+url: https://github.com/Herdeny/dsh-quickfind
+name: Herdeny/dsh-quickfind
+category: session
+description:
+  en: Local chat history search for DeepSeek Harness with in-chat Find, global title and message search, pinyin and initials, typo tolerance, and offline BGE semantic search.
+  zh: DeepSeek Harness 本地聊天历史搜索，支持会话内查找、全局标题与正文搜索、拼音全拼与首字母、错字容错及离线 BGE 语义搜索。
+tarball: https://github.com/Herdeny/dsh-quickfind/releases/download/v0.5.2/dsh-quickfind-0.5.2.tgz

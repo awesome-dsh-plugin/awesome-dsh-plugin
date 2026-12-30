@@ -1,0 +1,8 @@
+url: https://github.com/Artistjiu/dsh-diaolong
+name: Artistjiu/dsh-diaolong
+category: skill
+description:
+  en: 'Make AI write like literature, not like an AI: a 5-tab UI panel (prose checkup, 27 style profiles with smart matching, a 16-technique matrix, one-click author dossiers, an officialese zone) plus a fusion mode that picks style × technique × author across Chinese and world literature in any language, 64 one-click author dossiers spanning Hugo to Poe, close-reading and practice-review workflows, a prose linter, and Cuigengji-linked novel critique.'
+  zh: 让 AI 写得更像文学、更不像 AI：五页签雕龙面板（文笔体检、27 种文风谱系智能选型、16 技法速查、名家档案一键按作者改写、公文官话专区）、fusion 融会贯通模式（风格×技法×作家三维自选，古今中外不限语种）、精读拆解与练习批改闭环、AI 腔体检与催更姬联动审校。
+icon: https://raw.githubusercontent.com/Artistjiu/dsh-diaolong/main/assets/icon-180.png
+tarball: https://github.com/Artistjiu/dsh-diaolong/releases/download/v0.14.0/dsh-diaolong-0.14.0.tgz

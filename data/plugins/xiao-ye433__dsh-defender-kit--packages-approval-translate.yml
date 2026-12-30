@@ -1,0 +1,6 @@
+url: https://github.com/xiao-ye433/dsh-defender-kit/tree/main/packages/approval-translate
+name: xiao-ye433/dsh-defender-kit#approval-translate
+category: ui
+description:
+  en: Adds a Translate button to DSH approval cards that explains the pending command or file change in plain Chinese, with a short list of the risks it detected.
+  zh: 在 DSH 权限申请卡片上加一个「翻译」按钮，用中文说明这次要执行的命令或文件改动，并列出检测到的风险点。

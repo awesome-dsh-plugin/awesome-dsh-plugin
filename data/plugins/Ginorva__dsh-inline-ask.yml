@@ -1,0 +1,6 @@
+url: https://github.com/Ginorva/dsh-inline-ask
+name: Ginorva/dsh-inline-ask
+category: ui
+description:
+  en: Adds one isolated side-ask drawer per conversation for code blocks (with interactive line-range selection) and highlighted text, with /compact, clear-context reset, and promote-to-session.
+  zh: 为每个会话提供唯一的独立侧边追问抽屉，支持代码块选行与划词引用追问且不污染主对话，并内置上下文压缩、清除重置与升级为独立会话。

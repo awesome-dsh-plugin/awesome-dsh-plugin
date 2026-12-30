@@ -1,0 +1,6 @@
+url: https://github.com/jidekaixin2dian/dsh-recall-search
+name: jidekaixin2dian/dsh-recall-search
+category: session
+description:
+  en: Search DeepSeek Harness session titles, messages, and attachment names across workspaces with live readonly preview and snippet quoting into the current draft.
+  zh: 跨工作区检索 DeepSeek Harness 会话标题、消息与附件名，支持现场只读预览并将原文或选段引用到当前草稿。

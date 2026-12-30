@@ -1,0 +1,7 @@
+url: https://github.com/OverDustD7/dsh-account-relay
+name: OverDustD7/dsh-account-relay
+category: model
+description:
+  en: Groups configured DSH model sources into relay models with shared concurrency limits and session priorities.
+  zh: 将 DSH 已配置的模型来源编为接力模型，统一管理来源并发和会话优先顺序。
+

@@ -1,0 +1,7 @@
+url: https://github.com/huaiaishuai/dsh-memory-box
+name: huaiaishuai/dsh-memory-box
+category: memory
+tarball: https://github.com/huaiaishuai/dsh-memory-box/releases/latest/download/dsh-memory-box.tgz
+description:
+  zh: "Memory Box（记忆队列）：把 OpenViking 的记忆写入队列变成看得见、管得住的看板。右下角实时显示还有多少条对话内容排队等着写进记忆库、来自哪些会话；每条可【保留】【关闭】（下次启动再放回）【清理】（可恢复），也能整体暂停/恢复写入；服务卡住时一键补写 100 条；服务离线会自动给出原因、日志与手动步骤，并支持一键让 AI 自动修复。附带跨 Agent 命令行工具与 SKILL.md，在 Codex、Trae、Claude Code 等 Agent 里同样可用。纯 JS、无构建脚本、不联网、不收集数据。"
+  en: "Memory Box turns the OpenViking memory write queue into a visible, controllable panel. A floating badge shows how many conversation items are still queued for the memory bank and which sessions they belong to; each item can be kept, held until next launch, or discarded (restorable), and the whole queue can be paused/resumed. One click replays 100 items when the queue stalls; when the service is offline it reports the cause, log tail and manual steps, with one-click AI auto-repair. Ships a cross-agent CLI and SKILL.md so Codex/Trae/Claude Code can use it too. Pure JS, no build scripts, no network calls, no telemetry."

@@ -1,0 +1,6 @@
+url: https://github.com/ACGNnsj/dsh-provider-hub
+name: ACGNnsj/dsh-provider-hub
+category: usage
+description:
+  en: 'A provider status page in settings: every provider and model shows busy, warm or idle with idle duration and concurrency conflicts, and idle channels are ranked least-recently-used first for quick model switching. Also audits provider references across profiles and plugins, flags dangling references, and offers one-click sync to eliminate NO_ADAPTER errors.'
+  zh: 设置页新增「供应商中心」：实时状态页列出每个 provider/model 的占用中、近期活跃、闲置状态与闲置时长，标注并发冲突，闲置渠道按最久未用排序便于快速切换模型；另含引用审计，扫描各 profile 与插件的供应商引用、标记悬空引用，并支持一键同步补齐定义，消除 NO_ADAPTER 故障。

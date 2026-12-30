@@ -1,0 +1,7 @@
+url: https://github.com/flying-viber/dsh-fast-office
+name: flying-viber/dsh-fast-office
+category: docs
+tarball: https://github.com/flying-viber/dsh-fast-office/releases/download/v1.0.0/dsh-fast-office-1.0.0.tgz
+description:
+  en: 'All-in-one offline preview and editor for Word, Excel, PowerPoint, Markdown, Draw.io, and PDF in DSH.'
+  zh: 'DSH 一体化离线文档插件，支持 Word、Excel、PPT、Markdown、Draw.io 与 PDF 极速预览与在线编辑保存。'

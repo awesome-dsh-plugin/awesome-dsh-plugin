@@ -1,0 +1,6 @@
+url: https://github.com/MrMingZhang/dsh-tui-rewind-files
+name: MrMingZhang/dsh-tui-rewind-files
+category: session
+description:
+  en: 'File restore for dsh-TUI built-in rewind: snapshots the workspace per user message and on turn end, then offers a rewind mode that restores the workspace files and removes files added since, with configurable snapshot retention, size cap and ignore list.'
+  zh: '为 dsh-TUI 内置回溯补上文件回退：在每条用户消息落盘时和回合结束时对工作区做快照，回溯确认页多出「回退会话并恢复文件」模式，把文件恢复到那条消息时的状态并删除此后新增的文件，可配置快照保留数、体积上限与忽略目录。'

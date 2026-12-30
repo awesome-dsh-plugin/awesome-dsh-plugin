@@ -1,0 +1,6 @@
+url: https://github.com/Stijnus/dsh-workspace-studio
+name: Stijnus/dsh-workspace-studio
+category: session
+description:
+  en: 'Organize the DeepSeek Harness sidebar: named, collapsible sections over the native Workspaces list, a background AI organizer that works on the same plan, and conversation moves DSH cannot perform in place. Sections are a browser view layer, every conversation operation runs on the Host after an owner check, and a move copies the transcript into a new session bound to the target workspace so the original stays archived.'
+  zh: '整理 DeepSeek Harness 侧边栏：在原生工作区列表之上提供命名、可折叠的分组，一个基于同一方案工作的后台 AI 整理器，以及 DSH 本身无法原地完成的对话移动。分组属于浏览器端视图层，每个对话操作都在所有者校验后由 Host 执行；移动会把对话记录复制成绑定目标工作区的新会话，原会话保持归档。'

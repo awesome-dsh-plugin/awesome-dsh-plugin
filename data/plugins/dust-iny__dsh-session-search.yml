@@ -1,0 +1,6 @@
+url: https://github.com/dust-iny/dsh-session-search
+name: dust-iny/dsh-session-search
+category: session
+description:
+  en: 'Adds Ctrl+F-style find to the current DeepSeek Harness conversation, with highlighted matches in rendered content, source filters, results grouped by turn, and jump-to-match navigation.'
+  zh: '在当前 DeepSeek Harness 会话中用 Ctrl+F 查找已渲染的内容，支持命中高亮、按来源筛选、按轮次分组及跳转到匹配位置。'

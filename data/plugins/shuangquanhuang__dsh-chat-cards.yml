@@ -1,0 +1,7 @@
+url: https://github.com/shuangquanhuang/dsh-chat-cards
+name: shuangquanhuang/dsh-chat-cards
+category: ui
+description:
+  en: 'Adds a show_chat_preview tool that renders cards below replies: trees, charts, tables, option comparisons and forms, drawn by the plugin in a sandboxed frame, with the full message shown before a form is sent.'
+  zh: '提供 show_chat_preview 工具，在回复下方显示卡片：树状图、图表、表格、方案对比和表单，由插件在沙箱框架中绘制，表单发送前显示完整消息。'
+tarball: https://github.com/shuangquanhuang/dsh-chat-cards/releases/latest/download/dsh-chat-cards.tgz

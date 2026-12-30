@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-contract-lens
+name: liuhange789/dsh-contract-lens
+category: docs
+description:
+  en: 'Reads a contract from the perspective of a tenant, employee, freelancer, buyer or founder, returning a five-sentence summary, a risk table with severity levels and verbatim quotes, missing protections, five questions for the other side and a modification request template; IDs, phone numbers and emails are redacted.'
+  zh: '站在租客、劳动者、自由职业者、买方或创始股东的立场读合同：输出五句摘要、带等级与逐字引用的风险表、缺失保护条款、5 个必问问题和修改请求模板，并自动脱敏身份证、手机号与邮箱。'

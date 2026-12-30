@@ -1,0 +1,6 @@
+url: https://github.com/atorber/dsh-model-smart-switch
+name: atorber/dsh-model-smart-switch
+category: model
+description:
+  en: 'Automatically switches to an ordered list of fallback models when the active model fails after retries and resumes generation, with per-fallback reasoning-effort selection, error-code trigger/ignore rules, optional reset to the primary model on success, optional subagent failover, and a per-conversation toggle in the model menu. Ships a sidebar panel to edit fallbacks live alongside rolling 60s TPM and latest generation throughput per model; requires DSH ^0.2.3-alpha.3. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '当前模型重试后仍失败时，按有序备选列表自动切换到下一个模型并继续生成；支持逐备选配置推理强度、按错误码触发或忽略、备选成功后切回原模型、子代理切换，以及对话页模型菜单内的按对话开关。自带侧栏管理面板，可实时增删排序并查看各模型近 60 秒 TPM 与最近一次生成速度；需要 DSH ^0.2.3-alpha.3。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。'

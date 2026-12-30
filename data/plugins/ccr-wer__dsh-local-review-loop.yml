@@ -1,0 +1,6 @@
+url: https://github.com/ccr-wer/dsh-local-review-loop
+name: ccr-wer/dsh-local-review-loop
+category: model
+description:
+  en: Runs a task on a local Ollama or llama.cpp model, then lets the current session model accept or reject it with bounded retries. Clears each engine cache through its own API.
+  zh: 本地模型执行、当前会话模型验收：扫描 Ollama / llama.cpp，执行后由会话模型判定通过与否并在不通过时带意见重跑；两个引擎各自用自己的接口清缓存。

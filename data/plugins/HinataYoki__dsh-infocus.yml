@@ -1,0 +1,7 @@
+url: https://github.com/HinataYoki/dsh-infocus
+name: HinataYoki/dsh-infocus
+category: tools
+icon: https://raw.githubusercontent.com/HinataYoki/dsh-infocus/main/assets/infocus.png
+description:
+  en: InFocus enhances PTC with streamlined tool descriptions, shared file reads and compact output to keep the model focused on the task.
+  zh: InFocus 增强 PTC 预设，通过精简工具描述、复用文件读取和压缩工具输出，减少上下文干扰，让模型专注于任务本身。

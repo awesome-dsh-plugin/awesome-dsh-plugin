@@ -1,0 +1,7 @@
+url: https://github.com/bluefateludi/dsh-token-seismograph
+name: bluefateludi/dsh-token-seismograph
+category: usage
+description:
+  en: Explore local usage across conversations by date and compare each conversation's token peak with its estimated cost peak.
+  zh: 按时段查看所有本地对话的用量，进入对话可对比 Token 峰值与估算费用峰值并查看逐轮明细。
+tarball: https://github.com/bluefateludi/dsh-token-seismograph/releases/latest/download/dsh-token-seismograph.tgz

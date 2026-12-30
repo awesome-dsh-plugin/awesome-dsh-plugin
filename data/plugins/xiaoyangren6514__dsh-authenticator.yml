@@ -1,0 +1,6 @@
+url: https://github.com/xiaoyangren6514/dsh-authenticator
+name: xiaoyangren6514/dsh-authenticator
+category: security
+description:
+  en: 'A local TOTP authenticator for DeepSeek Harness that imports accounts from QR codes or setup keys, generates 2FA/MFA codes from an encrypted browser vault with auto-lock, and restores encrypted backups.'
+  zh: 'DeepSeek Harness 的本地 TOTP 验证器，可通过二维码或设置密钥导入账户，在带自动锁定的浏览器加密库中生成 2FA/MFA 动态验证码，并恢复加密备份。'

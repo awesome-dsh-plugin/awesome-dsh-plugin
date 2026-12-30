@@ -1,0 +1,7 @@
+url: https://github.com/zeusxx/dsh-composer-live
+name: zeusxx/dsh-composer-live
+category: ui
+description:
+  en: 'Preview Markdown prompts in the DeepSeek Harness web composer. Review highlighted code, tick task boxes and switch to Markdown source before sending.'
+  zh: '在 DeepSeek Harness 网页输入框里实时预览 Markdown 提示词。发送前可以检查高亮代码、勾选任务，再切到源码查看原文。'
+icon: https://raw.githubusercontent.com/zeusxx/dsh-composer-live/main/assets/icon-180.png

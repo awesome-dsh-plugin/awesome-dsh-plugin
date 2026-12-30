@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/assistant
+name: ITC-cloud-soft/biz-ai#assistant
+category: remote
+description:
+  en: 'Lets signed-in employees of a business web app ask a DSH AI employee questions from a side panel in that app, with their own permissions: only the app backend calls it, through a loopback-only admin RPC; the employee is identified by a ticket the business system issues for their web session (exchanged for a delegation token, so a ticket from another application is not accepted); each application, employee and AI employee pair gets its own DSH session, bridge-tools from the same repository lets business tool calls through only during turns that employee sent from the panel, image and document attachments are optional, and messages are kept only in memory (200 per conversation, 12 hours); needs a Bridge v1 business system that issues the tickets.'
+  zh: 让业务 Web 里已登录的员工在右侧面板里以本人的权限向 DSH 的 AI 员工提问：只由业务 Web 的后端通过只接受回环地址的管理 RPC 调用；员工由业务系统为其 Web 会话签发的 ticket 识别（换成委托令牌，别的应用的 ticket 不被接受）；每个「应用 × 员工 × AI 员工」各自一个 DSH 会话，同一仓库的 bridge-tools 只在该员工从面板发出的回合里放行业务工具调用，可选图片和文档附件，消息只存在内存里（每个会话 200 条，12 小时）；需要实现 Bridge v1、能签发 ticket 的业务系统。

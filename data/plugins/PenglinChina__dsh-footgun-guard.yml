@@ -1,0 +1,7 @@
+url: https://github.com/PenglinChina/dsh-footgun-guard
+name: PenglinChina/dsh-footgun-guard
+category: workflow
+description:
+  en: 'A GuardList guard shipped as a DeepSeek Harness plugin: bundles 80 known footguns — code patterns and deliverable quality — as a skill, scans edited files and feeds findings back to the model, and can block writes that still contain error-level findings.'
+  zh: 'GuardList 守卫，以 DeepSeek Harness 插件的形式分发：把 80 条已知 footgun（代码写法 + 交付物质量）打包成技能注入会话，编辑代码后自动扫描并把发现回灌给模型，可选在写入前拦截。'
+icon: https://raw.githubusercontent.com/PenglinChina/dsh-footgun-guard/main/assets/icon-180.png

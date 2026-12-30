@@ -1,0 +1,7 @@
+url: https://github.com/cheso-ai-platform/dsh-cheso-video
+name: cheso-ai-platform/dsh-cheso-video
+category: tools
+description:
+  en: Use Cheso in DeepSeek Harness to create videos from scripts, product briefs, and reference materials.
+  zh: 使用腾讯 Cheso 创意平台，将脚本、产品资料和参考素材做成视频，从智能生成到团队协作，一站式搞定。
+icon: https://raw.githubusercontent.com/cheso-ai-platform/dsh-cheso-video/main/assets/icon-180.png

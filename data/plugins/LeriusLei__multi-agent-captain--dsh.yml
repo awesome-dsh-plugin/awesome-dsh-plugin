@@ -1,0 +1,8 @@
+url: https://github.com/LeriusLei/multi-agent-captain/tree/main/dsh
+name: LeriusLei/multi-agent-captain#dsh
+category: workflow
+description:
+  en: Follow agent delegations in a live graph, filter tasks awaiting approval, and compare activity timelines by project and conversation.
+  zh: 按项目和会话查看智能体委派关系，筛选待确认任务，对比各成员的活动时间线。
+icon: https://raw.githubusercontent.com/LeriusLei/multi-agent-captain/main/images/icon.png
+tarball: https://github.com/LeriusLei/multi-agent-captain/releases/download/v0.4.0/multiagent-captain-0.4.0.tgz

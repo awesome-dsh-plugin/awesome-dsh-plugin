@@ -1,0 +1,7 @@
+url: https://github.com/wanzimaokylin/dsh-github-first
+name: wanzimaokylin/dsh-github-first
+category: workflow
+description:
+  en: 'GitHub-first development assistant for DSH: before building anything technical, it searches GitHub, rates the candidates and records whether you should reuse, fork or build from scratch.'
+  zh: '开发前先搜 GitHub：自动生成中英文关键词、评估候选仓库（star、维护状态、许可证、依赖），并把「直接复用 / 二次开发 / 自行实现」的结论记录下来。'
+icon: https://raw.githubusercontent.com/wanzimaokylin/dsh-github-first/main/icon.png

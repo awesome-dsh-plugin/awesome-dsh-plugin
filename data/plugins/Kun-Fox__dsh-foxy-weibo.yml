@@ -1,0 +1,6 @@
+url: https://github.com/Kun-Fox/dsh-foxy-weibo
+name: Kun-Fox/dsh-foxy-weibo
+category: fun
+description:
+  en: 'Lets Foxy browse Weibo, like and comment through an editable prompt, and remember what it saw. Read-only browsing is safe; commenting and replying may trigger Weibo risk control on the account. Requires dsh-foxy.'
+  zh: '让 Foxy 按兴趣浏览微博、用可编辑提示词点赞与评论，并记住看到的内容。只读浏览安全；评论与回复类操作可能触发微博账号风控。需先安装 dsh-foxy。'

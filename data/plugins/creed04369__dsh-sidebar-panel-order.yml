@@ -1,0 +1,6 @@
+url: https://github.com/creed04369/dsh-sidebar-panel-order
+name: creed04369/dsh-sidebar-panel-order
+category: ui
+description:
+  en: 'Drag to reorder the left sidebar panel entries, with the order persisted across restarts and working in any UI language.'
+  zh: '拖拽调整左侧栏面板条目的顺序，重启后保持，且不受界面语言影响。'

@@ -1,0 +1,6 @@
+url: https://github.com/lambeta/dsh-first-mate
+name: lambeta/dsh-first-mate
+category: workflow
+description:
+  en: Plans the work, then hands each independent piece to a crewmate subagent with a self-contained brief; inside a git repository every crewmate gets its own worktree, one failed crewmate is reported without cancelling the others, and results come back as evidence (branch, path, summary). A Crew tab in the right sidebar streams the runs, and crewmates mount their own agent preset so they can write files and run commands even when the session is read-only.
+  zh: 先做计划，再把每个独立片段连同一份自足的 brief 交给船员子智能体；在 git 仓库里每位船员各占一个 worktree，一位失败不会连带取消其他，结果以证据形式回来（分支、路径、摘要）。右侧栏的「船员」页签实时展示运行，船员挂载自己的 agent preset，因此即使本会话只读，它们也能写文件、跑命令。

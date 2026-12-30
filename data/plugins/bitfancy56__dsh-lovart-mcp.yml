@@ -1,0 +1,6 @@
+url: https://github.com/bitfancy56/dsh-lovart-mcp
+name: bitfancy56/dsh-lovart-mcp
+category: tools
+description:
+  en: Lovart MCP over native OAuth for DSH, with per-account servers and cost quoting.
+  zh: 为 DSH 提供 Lovart MCP 原生 OAuth 多账号接入，支持生成前报价与 Relax 优先。

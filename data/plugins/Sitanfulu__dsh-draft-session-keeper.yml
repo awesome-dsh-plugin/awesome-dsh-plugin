@@ -1,0 +1,6 @@
+url: https://github.com/Sitanfulu/dsh-draft-session-keeper
+name: Sitanfulu/dsh-draft-session-keeper
+category: ui
+description:
+  en: Keep unsent draft sessions listed in the sidebar, allow several draft sessions at once, and preview or delete them.
+  zh: 在侧边栏保留未发送的草稿会话，支持同时保留多个草稿会话，并可预览或删除草稿。

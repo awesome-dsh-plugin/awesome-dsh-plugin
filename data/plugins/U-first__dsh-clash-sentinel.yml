@@ -1,0 +1,7 @@
+url: https://github.com/U-first/dsh-clash-sentinel
+name: U-first/dsh-clash-sentinel
+category: tools
+description:
+  en: 'Clash, Clash Verge, and Mihomo proxy evaluator and selector for DSH: scores nodes by P95 latency/jitter, IPPure/IPInfo/Cloudflare IP purity and geo-consensus, and Claude/OpenAI/Gemini/GitHub reachability, with isolated probing, hysteresis-guarded switching, automatic rollback, 3 agent tools, and /proxy-check.'
+  zh: '面向 Clash / Clash Verge / Mihomo 的 DSH 代理评估与选路插件：按 P95 延迟抖动、IPPure/IPInfo/Cloudflare IP 纯净度与地理位置共识，以及 Claude/OpenAI/Gemini/GitHub 可达性多维评分，支持隔离探测、迟滞防抖切换、自动回滚、3 个 Agent 工具与 /proxy-check 命令。'
+tarball: https://github.com/U-first/dsh-clash-sentinel/releases/download/v0.1.0/dsh-clash-sentinel-0.1.0.tgz

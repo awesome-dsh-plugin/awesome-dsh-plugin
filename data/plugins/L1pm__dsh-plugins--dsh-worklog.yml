@@ -1,0 +1,6 @@
+url: https://github.com/L1pm/dsh-plugins/tree/main/dsh-worklog
+name: L1pm/dsh-plugins#dsh-worklog
+category: workflow
+description:
+  en: Appends a traceable Markdown work log to each workspace after each turn and adds tools for structured entries and tail reads.
+  zh: 每轮任务结束后向工作区自动追加一条可追溯的 Markdown 工作日志，并提供结构化写入与读取末尾记录的工具。

@@ -1,0 +1,6 @@
+url: https://github.com/netaudio/dsh-session-search
+name: netaudio/dsh-session-search
+category: session
+description:
+  en: 'Searches message content across sessions in the DSH Web UI, shows a highlighted snippet, and jumps to the matching message.'
+  zh: '在 DSH Web 端跨会话搜索消息内容，显示高亮摘要，并跳转到命中的那条消息。'

@@ -1,0 +1,8 @@
+url: https://github.com/hanbingzhiyao/deepseek-everything-plus
+name: hanbingzhiyao/deepseek-everything-plus
+category: tools
+description:
+  en: Filename search over the local Everything index, with parallel multi-pattern queries and a count step before fetching results.
+  zh: 在本地 Everything 索引上按文件名检索，支持多模式并行查询，并可先计数再取结果。
+icon: https://raw.githubusercontent.com/hanbingzhiyao/deepseek-everything-plus/main/assets/icon-180.png
+tarball: https://github.com/hanbingzhiyao/deepseek-everything-plus/releases/latest/download/dsh-everything-plus.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/dixieWithHeart/dsh-comfort
+name: dixieWithHeart/dsh-comfort
+category: ui
+description:
+  en: 'Adds a Comfort settings page whose home screen groups 13 feature cards in three sections: right-click a delivered file or change card to open it in the system app, view historical turn changes, rewind user messages with optional file restore, auto-order and pin workspaces, configure the plan-mode entry prompt and sidebar guard, auto-continue after transient turn failures, suggest follow-up prompts, optimize prompt drafts, provide agent context-compaction tools, play notification chimes, manage session title rules, inject conditional prompt rules, and guard against repetitive reasoning loops. Compatible with DSH 0.4, which provides its own built-in session search.'
+  zh: '设置页首页分三组展示 13 张功能卡片：右键交付卡片或改动卡用系统默认程序打开、历史轮改动文件、用户消息撤回与文件恢复、工作区自动排序与置顶、自动进入计划模式提示词与侧栏守卫、临时故障后自动继续、推荐继续提示词、优化输入提示词、上下文自压缩工具、提示音与系统通知、会话标题规则、条件规则、推理死循环防护。兼容 DSH 0.4（宿主已内置会话搜索）。'

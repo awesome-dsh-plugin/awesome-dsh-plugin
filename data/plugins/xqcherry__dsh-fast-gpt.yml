@@ -1,0 +1,6 @@
+url: https://github.com/xqcherry/dsh-fast-gpt
+name: xqcherry/dsh-fast-gpt
+category: ui
+description:
+  en: 'Adds an OpenAI-logo button to the DeepSeek Harness Web composer toolbar that opens ChatGPT in a separate popup window, focusing the existing popup when allowed and showing an inline notice when popups are blocked.'
+  zh: '在 DeepSeek Harness Web 输入框工具栏添加 OpenAI 标志按钮，点击后在独立弹窗中打开 ChatGPT；浏览器允许时聚焦已打开的弹窗，弹窗被拦截时在按钮上方显示提示。'

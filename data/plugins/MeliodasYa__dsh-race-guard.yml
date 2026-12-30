@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-race-guard
+name: MeliodasYa/dsh-race-guard
+category: dev
+description:
+  en: 'Zero-token race-condition and TOCTOU auditor catching read-modify-write lost updates, check-then-create duplicates, exists-then-write file races, unlocked global counters, and overlapping setInterval(async) jobs, with an atomic SQL/Prisma/Django/SQLAlchemy update generator.'
+  zh: '零 Token 并发竞态与 TOCTOU 审计器：捕获「读-改-写」丢失更新（余额/库存超卖）、先查后建导致的重复记录、exists 后再写的文件竞态、无锁全局计数器与会重叠执行的 setInterval(async) 任务，并生成 SQL/Prisma/Django/SQLAlchemy 原子更新写法。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-race-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-race-guard/releases/download/v0.1.0/dsh-race-guard-0.1.0.tgz

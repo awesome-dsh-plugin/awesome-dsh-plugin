@@ -1,0 +1,6 @@
+url: https://github.com/2768651338/dsh-api-limit
+name: 2768651338/dsh-api-limit
+category: usage
+description:
+  en: Per-provider API balance and token-plan quota in a one-line composer dock, with built-in presets and sandboxed custom scripts.
+  zh: 按模型服务商查询 API 余额与 Token Plan 额度，在输入框下方以一行显示，内置预设并支持沙箱自定义脚本。

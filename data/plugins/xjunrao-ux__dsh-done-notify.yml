@@ -1,0 +1,6 @@
+url: https://github.com/xjunrao-ux/dsh-done-notify
+name: xjunrao-ux/dsh-done-notify
+category: notify
+description:
+  en: "Minimal-permission, host-only Windows notification plugin for DeepSeek Harness: zero npm dependencies, no network requests, no admin rights, no user-file writes and no client code; when a root conversation turn finishes it shows a native toast with the conversation title, the reason the turn ended and a preview of the last reply."
+  zh: "DeepSeek Harness 的最小权限、纯宿主机端 Windows 通知插件：零 npm 依赖、不发起网络请求、无需管理员权限、不写用户文件、无客户端代码；根会话一轮结束时弹出系统原生 Toast，显示会话标题、结束原因和最后一条回复的摘要。"

@@ -1,0 +1,7 @@
+url: https://github.com/wzysbkzsd/dsh-whale-voyage/tree/main/plugin
+name: wzysbkzsd/dsh-whale-voyage#plugin
+category: fun
+description:
+  en: A whale in DSH Web shows agent status and brings back postcards from long tasks. In v0.0.2, only the DSH owner can access the plugin's Web routes.
+  zh: 小鲸鱼在 DSH Web 中显示任务状态，长任务结束后会带回明信片。v0.0.2 的 Web 接口仅向已登录的 DSH 所有者开放。
+tarball: https://github.com/wzysbkzsd/dsh-whale-voyage/releases/download/v0.0.2/dsh-whale-voyage-0.0.2.tgz

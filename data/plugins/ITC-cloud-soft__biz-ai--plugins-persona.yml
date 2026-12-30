@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/persona
+name: ITC-cloud-soft/biz-ai#persona
+category: identity
+description:
+  en: 'Turns the AI employee profile that an administrator edits in the business web app (nickname, first person and tone, company introduction, personality, background, speaking examples; versioned and audited in the business system) into a section of the DSH conversation''s system prompt, fetched through the optional Bridge v1 endpoint GET /bridge/v1/ai-profile: fixed rules come first and override the profile, the profile is text only and cannot change rules, permissions or tools, the company introduction is marked as reference rather than instructions, the section stays fixed for a whole conversation so the prompt cache is kept, and the reply language follows the business system''s manifest locale; needs a Bridge v1 business system that offers that endpoint (server-kit in the same repository provides it by default).'
+  zh: 把管理员在业务 Web 里编辑的 AI 员工资料（称呼、第一人称与语气、公司介绍、性格、背景、说话示例；在业务系统里带版本和审计）通过 Bridge v1 的可选接口 GET /bridge/v1/ai-profile 取来，变成 DSH 会话 system prompt 中的一节：固定规则写在最前、优先于资料，资料只是文字、不能改变规则、权限或工具，公司介绍标明仅供参考而不是指示，这一节在整个会话中保持不变以保住 prompt cache，回复语言跟随业务系统 manifest 的 locale；需要提供该接口的 Bridge v1 业务系统（同一仓库的 server-kit 默认提供）。

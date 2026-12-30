@@ -1,0 +1,6 @@
+url: https://github.com/Miint-Sunny/dsh-media-look
+name: Miint-Sunny/dsh-media-look
+category: vision
+description:
+  en: Lets the model watch videos, listen to recordings and read PDFs, photos, web pages and Office files, and say which second, page or spot an answer came from. Transcription and text recognition can run locally on a Mac, with the cloud optional; the same tools also work in Claude Code and Codex as an MCP server.
+  zh: 让模型看视频、听录音，读 PDF、照片、网页和 Office 文档，并说出答案在哪一秒、哪一页、哪个位置。Mac 上可以在本机转写和识别文字，云端可选；同一套工具也能作为 MCP 给 Claude Code、Codex 用。

@@ -1,0 +1,8 @@
+url: https://github.com/Bao-qing/dsh-markdown-craft
+name: Bao-qing/dsh-markdown-craft
+category: ui
+description:
+  en: 'Right-sidebar Markdown workbench with Read, Live, Source and Split modes: block and visual table editing, live KaTeX preview, safe HTML and table math rendering, configurable viewport virtualization, Quote-to-Chat, DSH plugin slot bridging and turn-picker Save-to-Note.'
+  zh: 右侧栏阅读/实时/源码/分屏四模式 Markdown 笔记工坊：支持块级与可视化表格编辑、实时公式、安全 HTML 与表格公式渲染、可调视口预渲染虚拟化、划词引用到对话、DSH 原生插件槽位桥接及按轮次存为笔记。
+icon: https://raw.githubusercontent.com/Bao-qing/dsh-markdown-craft/main/docs/assets/icon-256.png
+tarball: https://github.com/Bao-qing/dsh-markdown-craft/releases/download/v0.6.0/dsh-markdown-craft-0.6.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/MGHTprog/dsh-touchbar-companion/tree/main/plugin
+name: MGHTprog/dsh-touchbar-companion#plugin
+category: ui
+description:
+  en: Connects DeepSeek Harness Desktop to a separate macOS Touch Bar helper for viewing session stats, switching sessions, and selecting models.
+  zh: 将 DeepSeek Harness 桌面端连接到独立的 macOS Touch Bar 助手，以查看会话统计、切换会话和选择模型。
+tarball: https://github.com/MGHTprog/dsh-touchbar-companion/releases/download/v0.2.1/dsh-touchbar-companion-bridge-0.2.1.tgz

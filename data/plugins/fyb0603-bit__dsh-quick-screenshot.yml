@@ -1,0 +1,6 @@
+url: https://github.com/fyb0603-bit/dsh-quick-screenshot
+name: fyb0603-bit/dsh-quick-screenshot
+category: vision
+description:
+  en: 'Floating screenshot control over every DSH page and in the composer tool row: region capture with window snapping, a window picker, and whole-desktop capture. Shots land directly in the composer draft as PNG attachments, or go to the clipboard when no composer is mounted. An annotation editor is reachable from the image preview; a screenshot settings page and rebindable shortcuts are included. OCR, always-on-top pinning and the optional global hotkey are Windows-only, and macOS and Linux capture the display only. Version 2.2.1 updates compatibility to DSH 0.4.0-rc.1: draft attachments follow the session-aware upload path, and the Windows hotkey helper uses a loopback-only route. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '悬浮在任意 DSH 页面和输入框工具行的截图控件，支持带窗口边缘吸附的区域截取、窗口选择和整桌面截取。截图直接作为 PNG 附件进入输入框草稿，没有输入框时写入剪贴板。需要标注时从对话图片预览进入标注编辑器，另有截图设置页和可改键的快捷键。OCR、置顶钉图和可选的全局热键仅支持 Windows；macOS 和 Linux 只提供整屏截取。v2.2.1 将兼容版本更新为 DSH 0.4.0-rc.1：草稿附件按会话类型使用正确的上传路径，Windows 全局热键助手改用仅限本机回环的路由。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
