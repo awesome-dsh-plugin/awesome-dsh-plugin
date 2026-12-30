@@ -1,0 +1,6 @@
+url: https://github.com/Xing3561/dsh-generated-files
+name: Xing3561/dsh-generated-files
+category: ui
+description:
+  en: 'Adds an AI File Trail sidebar panel to DeepSeek Harness that groups files AI created or modified by conversation, records creation and modification times, change status and tool, and offers search, collapsible groups, preview and open/save actions, record removal, and confirmed deletion of existing files inside the workspace.'
+  zh: '在 DeepSeek Harness 左侧栏添加「AI 文件足迹」面板，按对话分组显示 AI 新建或修改过的文件，记录生成时间、最后修改时间、变更状态和所用工具，支持搜索、收起展开、预览与打开或另存文件、移除记录，以及经二次确认删除工作区内仍存在的文件。'
