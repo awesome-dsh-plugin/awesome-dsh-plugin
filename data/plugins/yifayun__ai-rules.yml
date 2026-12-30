@@ -1,0 +1,6 @@
+url: https://github.com/yifayun/ai-rules
+name: yifayun/ai-rules
+category: ui
+description:
+  en: 'View and edit AGENTS.md, CLAUDE.md and Cursor rules from the DSH composer without injecting their contents into the model context.'
+  zh: '从 DSH 输入框旁打开并编辑当前工作区的 AGENTS.md、CLAUDE.md 和 Cursor 规则文件，不向模型上下文注入内容。'
