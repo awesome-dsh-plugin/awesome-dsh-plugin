@@ -1,0 +1,8 @@
+url: https://github.com/hexiaotan/dsh-task-pulse
+name: hexiaotan/dsh-task-pulse
+category: ui
+tarball: https://github.com/hexiaotan/dsh-task-pulse/releases/download/v0.2.0/dsh-taskpulse-0.2.0.tgz
+description:
+  en: 'Live task cockpit with an automatic process timeline and bottom progress capsule; native duplicate reasoning and tool rows stay hidden.'
+  zh: '把待办清单、自动执行过程（思考、工具调用与输出）与耗时汇成输入框上方的任务驾驶舱和底部进度胶囊，原生重复流水账自动隐藏。'
+icon: https://raw.githubusercontent.com/hexiaotan/dsh-task-pulse/main/assets/icon-180.png
