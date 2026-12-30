@@ -1,0 +1,7 @@
+url: https://github.com/a1525331/weread-obsidian
+name: a1525331/weread-obsidian
+category: docs
+icon: https://raw.githubusercontent.com/a1525331/weread-obsidian/main/assets/icon.png
+description:
+  en: DSH sidebar panel that exports WeRead reading statistics, per-book daily reading details, highlights and reviews to Obsidian Markdown while preserving handwritten content outside update markers.
+  zh: DSH 左侧栏面板：把微信读书的阅读统计、单书逐日阅读明细、划线和想法导出为 Obsidian Markdown，并保留更新标记外的手写内容。
