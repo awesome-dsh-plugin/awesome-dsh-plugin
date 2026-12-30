@@ -1,0 +1,6 @@
+url: https://github.com/QiangGeGood/dsh-plugin-figma-tools
+name: QiangGeGood/dsh-plugin-figma-tools
+category: tools
+description:
+  en: 'Read-only Figma REST tools for DeepSeek Harness that fetch design node trees and export frame images into the workspace.'
+  zh: '面向 DeepSeek Harness 的只读 Figma REST 工具，可读取设计节点树并将画板图片导出到工作区。'
