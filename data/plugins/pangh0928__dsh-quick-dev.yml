@@ -1,0 +1,6 @@
+url: https://github.com/pangh0928/dsh-quick-dev
+name: pangh0928/dsh-quick-dev
+category: dev
+description:
+  en: "Find development services in the current local workspace, run multiple projects at once, restart or stop individual services, view logs and open local URLs from a DSH session."
+  zh: "在 DSH 会话中扫描当前本地工作区的开发服务，支持同时启动多个项目、单独重启或停止服务、查看日志和打开本地地址。"
