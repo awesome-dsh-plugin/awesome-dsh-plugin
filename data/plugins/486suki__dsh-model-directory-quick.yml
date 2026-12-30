@@ -1,0 +1,7 @@
+url: https://github.com/486suki/dsh-model-directory-quick
+name: 486suki/dsh-model-directory-quick
+category: model
+icon: https://raw.githubusercontent.com/486suki/dsh-model-directory-quick/main/assets/icon-180.png
+description:
+  en: Adds a live model directory to the DeepSeek Harness model menu, grouping providers automatically with collapsible sources, search, local favorites, and color-coded multiplier tags.
+  zh: 在 DeepSeek Harness 的模型菜单中增加实时模型目录，自动按来源分组并可折叠，支持全目录搜索、本机常用收藏与倍率颜色标识。
