@@ -1,0 +1,7 @@
+url: https://github.com/lieyanzeng/dsh-personalization
+name: lieyanzeng/dsh-personalization
+category: identity
+description:
+  en: Adds a Personalization page to DSH Settings with two saved text blocks. The first holds custom instructions for how every Agent works, answers and carries out tasks; the second holds background about you with your long-term preferences. Both are sent as system-prompt sections in every Session of the active profile, subagents included.
+  zh: 在 DSH 设置中新增「个性化」页面，包含「自定义指令」与「关于你」两栏文本并各自保存。前者规定每个 Agent 如何工作、回答与执行任务，后者记录你的背景与长期偏好；两段内容都会作为系统提示词片段进入当前 profile 下每个会话（含子代理）的上下文。
+icon: https://raw.githubusercontent.com/lieyanzeng/dsh-personalization/main/assets/icon-180.png

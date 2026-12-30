@@ -4,5 +4,5 @@ category: tools
 description:
   en: Preview a flat copy from a path list, flag Windows name collisions and suggest distinct filenames without writing files.
   zh: 根据路径清单模拟平铺复制，标出大小写、Unicode 和设备名冲突，生成无覆盖候选名。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-flat-path-clashes-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-flat-path-clashes-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-flat-path-clashes/assets/market.png

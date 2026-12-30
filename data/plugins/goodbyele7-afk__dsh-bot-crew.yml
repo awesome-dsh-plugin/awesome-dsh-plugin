@@ -1,0 +1,8 @@
+url: https://github.com/goodbyele7-afk/dsh-bot-crew
+name: goodbyele7-afk/dsh-bot-crew
+category: ui
+description:
+  en: 'Multi-model bot group chat and collaborative workspace for DeepSeek Harness: bots on different LLM providers discuss, delegate tickets, and edit files in shared group rooms with @mentions, approvals, task boards, cross-group and per-project memory, and an interactive 3D anime office with customizable furniture layouts.'
+  zh: 'DeepSeek Harness 多模型 Bot 群聊与协作工作台：不同供应商的大模型 Bot 在共享群聊里讨论、通过 @点名 与工单派活、在共享目录中改代码，支持审批卡片、任务板、全局与项目双层记忆，并内置可自由布置家具的 3D 动漫工作小屋。'
+icon: https://raw.githubusercontent.com/goodbyele7-afk/dsh-bot-crew/main/assets/icon-180.png
+tarball: https://github.com/goodbyele7-afk/dsh-bot-crew/releases/latest/download/dsh-bot-crew.tgz

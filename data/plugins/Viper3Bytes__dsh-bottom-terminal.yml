@@ -1,0 +1,7 @@
+url: https://github.com/Viper3Bytes/dsh-bottom-terminal
+name: Viper3Bytes/dsh-bottom-terminal
+category: ui
+description:
+  en: 'Adds an interactive full-width terminal panel below the conversation and retains the shell process across session switches.'
+  zh: '在对话下方增加一个全宽交互式终端面板，并在切换会话时保留终端进程。'
+icon: https://raw.githubusercontent.com/Viper3Bytes/dsh-bottom-terminal/main/assets/icon-180.png

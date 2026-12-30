@@ -1,8 +1,8 @@
 url: https://github.com/gifts1912/software-copyright-ruanzhu-copyreg/tree/main/packages/harness
-name: gifts1912/software-copyright-ruanzhu-copyreg#软著申请-软著源代码-软件著作权
+name: gifts1912/software-copyright-ruanzhu-copyreg#harness
 category: docs
 description:
-  en: 'Software Copyright & Source Code · CopyReg: turns a repository into the documents for China''s software copyright (ruanzhu) registration: the source code document at 50 lines per page (first and last 30 pages, Word and PDF), the user manual outline and layout, character counts for the application form and a check of common correction reasons. Does not write the manual with AI. Runs locally.'
-  zh: '软著申请材料与软著源代码整理 · CopyReg：申请软件著作权（计算机软件著作权登记）前，把代码仓库排成软著材料：软著源代码每页50行、前后各30页，页眉页码齐全，导出 Word 和 PDF；软著说明书提纲与截图排版，软著申请表逐栏字数检查，软著补正自查。本机处理，按 2026 年新申请表的承诺，不用AI代写。'
+  en: 'Software Copyright & Source Code · CopyReg: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local.'
+  zh: '软著申请材料与软著源代码整理 · CopyReg：申请软件著作权登记前，把仓库排成软著材料。源程序鉴别材料每页50行、前后各30页，导出Word和PDF；软著说明书提纲与截图排版，申请表字数检查，软著补正自查。本机处理，不用AI代写。'
 icon: https://raw.githubusercontent.com/gifts1912/software-copyright-ruanzhu-copyreg/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/software-copyright-ruanzhu-copyreg/releases/download/v0.1.8/dsh-software-copyright-ruanzhu-copyreg-0.1.8.tgz
+tarball: https://github.com/gifts1912/software-copyright-ruanzhu-copyreg/releases/download/v0.1.9/dsh-software-copyright-ruanzhu-copyreg-0.1.9.tgz

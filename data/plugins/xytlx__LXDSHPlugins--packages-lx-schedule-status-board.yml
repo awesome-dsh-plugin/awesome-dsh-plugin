@@ -4,5 +4,5 @@ category: workflow
 description:
   en: Filter DSH schedules by state and target type and review upcoming runs without showing prompt text.
   zh: 显示各类计划的活动、暂停、结束和目标类型分布，按状态筛选近期任务，隐藏提示正文。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-schedule-status-board-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-schedule-status-board-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-schedule-status-board/assets/market.png

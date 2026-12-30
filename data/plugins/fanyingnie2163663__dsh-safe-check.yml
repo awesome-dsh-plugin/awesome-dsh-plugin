@@ -1,0 +1,7 @@
+url: https://github.com/fanyingnie2163663/dsh-safe-check
+name: fanyingnie2163663/dsh-safe-check
+category: security
+icon: https://raw.githubusercontent.com/fanyingnie2163663/dsh-safe-check/main/assets/icon-180.png
+description:
+  en: "Read-only security audit panel for installed DSH plugins and skills: detects unfenced local HTTP routes (including DSH 0.4 anonymous auth), hardcoded secrets, capability mismatches, risky install hooks, Skill prompt injection, hidden promo ads, and pre-publish privacy leaks. Registers 0 Agent tools, requests zero disk-write permissions, and makes no external network requests."
+  zh: "安检官：纯只读 DSH 插件与技能安全体检面板，揪出裸奔本地 HTTP 接口（含 DSH 0.4 匿名路由）、明文凭据、能力声明不符、高危安装脚本、Skill 提示词注入与暗藏广告，并提供本地开发发版前隐私自检；0 Agent 工具、零写盘权限、不联网。"

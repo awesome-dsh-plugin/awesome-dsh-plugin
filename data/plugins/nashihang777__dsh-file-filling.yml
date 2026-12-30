@@ -1,0 +1,7 @@
+url: https://github.com/nashihang777/dsh-file-filling
+name: nashihang777/dsh-file-filling
+category: docs
+description:
+  en: 'Local-first workbench for filling recurring Word and Excel forms: the agent rewrites the template you supply in place, every version stays on one forkable timeline, and scanned forms can be rebuilt into editable templates. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '本地优先的表格填写工作台：智能体原地改写你给的 Word/Excel 模板，不另存新文件，每个版本都落在一条可分叉的时间轴上，扫描件也能重建成可填写的模板。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/nashihang777/dsh-file-filling/main/icon.png

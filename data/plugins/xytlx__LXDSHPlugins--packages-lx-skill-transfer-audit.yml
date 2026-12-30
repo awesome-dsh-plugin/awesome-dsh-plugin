@@ -4,5 +4,5 @@ category: skill
 description:
   en: Review a skill migration with a guided comparison of invocation settings, sections and resource references in two SKILL.md files.
   zh: 提供逐项迁移复核技能，配套比较两份 SKILL.md 的触发设置、章节和本地资源引用变化。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-skill-transfer-audit-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-skill-transfer-audit-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-skill-transfer-audit/assets/market.png

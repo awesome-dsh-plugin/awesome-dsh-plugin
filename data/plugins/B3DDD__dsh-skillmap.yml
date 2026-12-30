@@ -1,0 +1,7 @@
+url: https://github.com/B3DDD/dsh-skillmap
+name: B3DDD/dsh-skillmap
+category: skill
+description:
+  en: 'Intent-routed skill management for large DeepSeek Harness skill libraries: a three-level index, on-demand loading, near-synonym disambiguation, and trigger-driven review.'
+  zh: '面向大规模 DeepSeek Harness skill 库的意图路由管理层：三层索引、按需加载、近义 skill 区分与触发统计驱动的动态升降级。'
+icon: https://raw.githubusercontent.com/B3DDD/dsh-skillmap/main/assets/icon-180.png

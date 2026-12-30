@@ -1,0 +1,6 @@
+url: https://github.com/lingcSun/dsh-workspace-status-lights
+name: lingcSun/dsh-workspace-status-lights
+category: session
+description:
+  zh: "工作区与会话的侧栏状态灯，工作区折叠后也能看到内部状态：琥珀色等待审批或回答、蓝色会话回合执行中、青色后台任务或子代理延续运行、红色执行失败未读、浅紫色完成未读，五种状态各有独立图形与动效。数据全部来自官方 rc.1 的 uiSession:sessionStatus、jobs 名册、subagentCatalog 投影与 workspaces 快照，不自建未读记账、不写 localStorage。"
+  en: "Sidebar status lights for workspaces and sessions, visible even when a workspace is collapsed. Five states with distinct glyphs and motion: amber waiting for approval or questions, blue while the session's own agent turn is running, cyan keeping while background jobs or subagents remain active after the parent turn ends, red failed unread, and quiet violet completed unread. Reads official DSH 0.4.0-rc.1 services only (uiSession:sessionStatus, jobs, subagentCatalog projections, workspaces snapshots), with no custom unread state or localStorage."

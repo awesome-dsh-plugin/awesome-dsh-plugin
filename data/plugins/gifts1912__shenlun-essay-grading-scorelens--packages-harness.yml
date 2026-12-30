@@ -1,8 +1,8 @@
 url: https://github.com/gifts1912/shenlun-essay-grading-scorelens/tree/main/packages/harness
-name: gifts1912/shenlun-essay-grading-scorelens#申论批改-采分点-公务员考试-公考
+name: gifts1912/shenlun-essay-grading-scorelens#harness
 category: tools
 description:
-  en: 'Shenlun (申论) essay grading: quote the source of every scoring point, mark hits and misses, count answer-sheet cells, comment in Word. Reference scores only.'
-  zh: '申论批改与采分点分析：从给定资料抽出采分点并逐字标出处，逐条判断作答命中、部分命中或遗漏；整份卷子自动拆题，按答题格算字数、查分条和总括句；批注写回 Word 原句，失分点记进本机档案。参考评分，用于公考申论练习。'
+  en: 'Shenlun Essay Grading & Feedback · ScoreLens: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.'
+  zh: '申论批改与采分点分析 · ScoreLens：从给定材料抽出采分点并标出处，逐条判断作答命中、部分命中或遗漏，检查字数和结构，批注写回 Word，失分点存进本机档案；用于公务员考试和公考申论练习，结果为参考评分。'
 icon: https://raw.githubusercontent.com/gifts1912/shenlun-essay-grading-scorelens/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/shenlun-essay-grading-scorelens/releases/download/v0.1.20/dsh-shenlun-essay-grading-scorelens-0.1.20.tgz
+tarball: https://github.com/gifts1912/shenlun-essay-grading-scorelens/releases/download/v0.1.21/dsh-shenlun-essay-grading-scorelens-0.1.21.tgz

@@ -4,5 +4,5 @@ category: skill
 description:
   en: Build a reusable column dictionary from CSV or TSV with a skill to check types, missing values and leading zeros in later batches.
   zh: 提供数据交接技能，按列归纳空值、类型和前导零，生成可复用的字段规范并定位后续批次的例外行。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-column-dictionary-kit-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-column-dictionary-kit-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-column-dictionary-kit/assets/market.png

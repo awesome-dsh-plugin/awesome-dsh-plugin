@@ -2,7 +2,7 @@ url: https://github.com/gugewang76-ops/dsh-fijipilot
 name: gugewang76-ops/dsh-fijipilot
 category: vision
 icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-fijipilot/main/assets/icon.png
-tarball: https://github.com/gugewang76-ops/dsh-fijipilot/releases/download/v0.9.0/dsh-fijipilot-0.9.0.tgz
+tarball: https://github.com/gugewang76-ops/dsh-fijipilot/releases/download/v0.9.1/dsh-fijipilot-0.9.1.tgz
 description:
-  en: 'FijiPilot connects DSH to local Fiji/ImageJ for Western blot densitometry, fluorescence measurements and cell counting. Automated results require manual review. Tissue models are for noncommercial research only.'
-  zh: '像析连接本机 Fiji/ImageJ，辅助科研人员测量 WB 条带灰度、免疫荧光强度与面积，统计颗粒和细胞，支持手动修正和批处理。自动结果需人工核定，尤其要检查弱信号漏检、细胞粘连和条带错位。组织模型仅限非商业研究。'
+  en: 'FijiPilot connects DSH to local Fiji/ImageJ for blot densitometry, fluorescence measurements and cell segmentation. Manual review is required. Only 44 of 91 weak proSPC objects matched in a 21-field replay. Tissue models are for noncommercial research only.'
+  zh: '像析连接本机 Fiji/ImageJ，支持 WB 单带查漏与灰度试算、IF 定量、亮膜细胞分割、按实验学习复核顺序和模板批处理。结果需人工核定，21 个既有视野的弱 proSPC 仅匹配 44/91，粘连和弱带仍可能漏检。组织模型仅限非商业研究。'

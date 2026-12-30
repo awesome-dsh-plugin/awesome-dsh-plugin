@@ -1,0 +1,6 @@
+url: https://github.com/GUNNN8/Obsidiary/tree/main/packages/dsh-obsidiary
+name: GUNNN8/Obsidiary#dsh-obsidiary
+category: memory
+description:
+  en: 'Native DeepSeek Harness Cordis bundle for Obsidiary: injects a 3-section systemPrompt (protocol, global MEMORY.md hot index, and cwd-aware Workspace Vault index), runs agent/pre-step Pre-Recall, triggers background Auto-Dream on agent/turn-stopping, and adds a Web left-sidebar Control Plane panel plus /obsidiary command. Paired with the local Obsidian + node:sqlite MCP engine (install via npm install -g @gunnn8/obsidiary && obsidiary connect --target dsh; Node >= 22.13).'
+  zh: 'Obsidiary 的原生 DeepSeek Harness Cordis 插件：注入三段 systemPrompt（协作协议、全局 MEMORY.md 热索引、按工作目录路由的工作区专属库索引），在 agent/pre-step 自动预召回、agent/turn-stopping 后台触发 Auto-Dream，并在 Web 端提供左侧栏控制面板与 /obsidiary 命令；配套本地 Obsidian + node:sqlite MCP 引擎使用（通过 npm install -g @gunnn8/obsidiary && obsidiary connect --target dsh 安装，需 Node >= 22.13）。'
