@@ -1,0 +1,6 @@
+url: https://github.com/samucc/dsh-plugin-bid-doc
+name: samucc/dsh-plugin-bid-doc
+category: docs
+description:
+  en: A local workbench for producing service procurement technical bid documents from source files through traceable baselines, section writing, human acceptance, checks, and DOCX export.
+  zh: 面向服务类采购投标的本地技术文件工作台：从采购资料和可追溯底册，经分章写作、人工采纳与检查，导出 DOCX 候选交付件。
