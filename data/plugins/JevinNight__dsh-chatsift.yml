@@ -1,0 +1,7 @@
+url: https://github.com/JevinNight/dsh-chatsift
+name: JevinNight/dsh-chatsift
+category: tools
+description:
+  en: ChatSift imports WeChat chat archives, extracts information by topic with AI, and links each result to the sender and original messages.
+  zh: 聊摘导入微信私聊或群聊 ZIP，按自定义专题用 AI 整理信息，可检索并追溯发布人和聊天原文。
+icon: https://raw.githubusercontent.com/JevinNight/dsh-chatsift/main/assets/market/icon.png
