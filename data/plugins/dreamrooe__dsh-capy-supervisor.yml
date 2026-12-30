@@ -3,6 +3,6 @@ name: dreamrooe/dsh-capy-supervisor
 category: workflow
 description:
   en: 'Supervises the local Capy desktop agent from DSH: capy_work, capy_send and capy_review delegate tasks, enforce audit, test and acceptance gates with rework loops, map one DSH session to one Capy thread, and self-update from GitHub Releases.'
-  zh: '璁?DSH 褰撶洃宸ヨ皟搴︽湰鏈?Capy 妗岄潰搴旂敤骞叉椿锛歝apy_work銆乧apy_send銆乧apy_review 璐熻矗浠诲姟涓嬪彂銆佽繑淇笌閫愰」楠屾敹锛堜唬鐮佸璁°€佹祴璇曘€佷氦浠橀獙鏀讹紝涓嶉€氳繃鑷姩鎵撳洖锛夛紝涓€涓?DSH 浼氳瘽瀵瑰簲涓€涓?Capy 瀵硅瘽锛屾敮鎸佷粠 GitHub Releases 鑷姩鏇存柊銆?
+  zh: '让 DSH 当监工调度本机 Capy 桌面应用干活：capy_work、capy_send、capy_review 负责任务下发、返修与逐项验收（代码审计、测试、交付验收，不通过自动打回），一个 DSH 会话对应一个 Capy 对话，支持从 GitHub Releases 自动更新。'
 icon: https://raw.githubusercontent.com/dreamrooe/dsh-capy-supervisor/main/assets/icon-180.png
 tarball: https://github.com/dreamrooe/dsh-capy-supervisor/releases/latest/download/dsh-capy-supervisor.tgz
