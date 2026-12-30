@@ -1,0 +1,8 @@
+url: https://github.com/xiaoyuyu6420/dsh-rewind
+name: xiaoyuyu6420/dsh-rewind
+category: session
+icon: https://raw.githubusercontent.com/xiaoyuyu6420/dsh-rewind/main/assets/icon-180.png
+tarball: https://github.com/xiaoyuyu6420/dsh-rewind/releases/download/v0.3.8/dsh-rewind-0.3.8.tgz
+description:
+  en: 'Rewind a DeepSeek Harness conversation to before any question by forking a new session there and moving the original session to the archive (the history is never rewritten), with optional per-turn workspace file restore from content-addressed checkpoints that honour .gitignore and need no git repository; an optional auto git commit can run before each turn. Also adds a Quick menu to the composer with saved prompts, input history (↑↓), one-click continue, starred-turn jump, copy this turn as Markdown and a rest reminder. For DSH 0.3.x; install from GitHub or the release tarball (not on npm yet).'
+  zh: '将 DeepSeek Harness 的对话回退到任意提问之前：在该提问前分叉出新会话，并把原会话移入归档（不改写会话历史）；可选按轮内容寻址（CAS）检查点还原该轮之后工作区被改动的文件，尊重 .gitignore、不依赖 git 仓库，也可选在每轮开始前自动 git 提交。另在输入框提供「快捷」菜单：常用提示词、输入历史（↑↓）、一键继续、收藏跳转、复制本轮 Markdown 与休息提醒。面向 DSH 0.3.x；目前从 GitHub 或 Release tarball 安装（尚未发布 npm）。'
