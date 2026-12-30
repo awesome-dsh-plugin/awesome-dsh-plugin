@@ -1,0 +1,7 @@
+url: https://github.com/moyuboy/dsh-connect-qoder
+name: moyuboy/dsh-connect-qoder
+category: model
+icon: https://raw.githubusercontent.com/moyuboy/dsh-connect-qoder/main/icons/dsh-connect-qoder-128.png
+description:
+  en: Connects Qoder (China and global) models to DSH through personal access tokens, with a dual-region account pool and automatic failover, optional automatic daily check-in, read-only balance alerts, an estimated credit ledger with per-conversation breakdowns, and settings-panel management of model catalogs, reasoning effort, context tiers and image input.
+  zh: 通过个人访问令牌将 Qoder（国内版与国际版）模型接入 DSH，提供双区域账号池与自动换号、可选自动每日签到、只读余额预警、总账及按对话统计的积分估算，以及模型目录、思考强度、上下文档位和图片输入的设置页管理。
