@@ -1,4 +1,5 @@
 url: https://github.com/shipyard-products/dsh-aistudio-cloud-provider
+tarball: https://github.com/shipyard-products/dsh-aistudio-cloud-provider/releases/download/v0.1.1/ai-workspace-lab-dsh-aistudio-cloud-provider-0.1.1.tgz
 name: shipyard-products/dsh-aistudio-cloud-provider
 category: model
 description:
