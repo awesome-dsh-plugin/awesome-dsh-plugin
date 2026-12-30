@@ -1,5 +1,5 @@
 url: https://github.com/weidusuo/dsh
-name: weidusuo/dsh
+name: dsh-studymap
 category: ui
 description:
   en: 'Adds a mind map page to the DSH sidebar that turns text, PDF, Word, Markdown, and web links into expandable knowledge trees, using local rules or the current DSH model.'
