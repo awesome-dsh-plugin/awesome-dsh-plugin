@@ -1,0 +1,7 @@
+url: https://github.com/prog44ru/dsh-session-status-panel
+name: prog44ru/dsh-session-status-panel
+category: ui
+description:
+  en: Adds a compact session list to the left sidebar with sessions that need action, unread sessions, running sessions, and five recent sessions, plus workspace labels and a pin toggle.
+  zh: 在左侧边栏添加紧凑的会话列表，显示需要处理、未读、运行中和最近的会话，并带有工作区标签和固定开关。
+icon: https://raw.githubusercontent.com/prog44ru/dsh-session-status-panel/main/assets/icon-180.png
