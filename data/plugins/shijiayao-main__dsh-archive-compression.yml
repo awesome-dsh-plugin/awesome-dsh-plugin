@@ -1,0 +1,7 @@
+url: https://github.com/shijiayao-main/dsh-archive-compression
+name: shijiayao-main/dsh-archive-compression
+category: session
+icon: https://raw.githubusercontent.com/shijiayao-main/dsh-archive-compression/main/icon-180.png
+description:
+  en: 'Compress archived DeepSeek Harness sessions by project and time bucket: lossless repacking and AI digests, plus automatic archiving of idle sessions.'
+  zh: '按项目与时间桶压缩已归档的 DeepSeek Harness 会话：L1 无损重封装与 AI 摘要，并支持闲置会话自动归档。'
