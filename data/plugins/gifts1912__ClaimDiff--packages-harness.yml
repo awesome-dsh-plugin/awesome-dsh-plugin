@@ -5,4 +5,4 @@ description:
   en: 'Git Diff Review & Split Commit · ClaimDiff: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local.'
   zh: 'AI代码审查与Git拆分提交 · ClaimDiff：把AI改的跨文件Git Diff按功能点聚合做代码改动对比，标出漏改虚报和暗改；审完按功能点拆分提交、安全撤销或批注退回。支持Cursor、Claude Code、VS Code，本机运行。'
 icon: https://raw.githubusercontent.com/gifts1912/ClaimDiff/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/ClaimDiff/releases/download/v0.2.25/dsh-claimdiff-0.2.25.tgz
+tarball: https://github.com/gifts1912/ClaimDiff/releases/download/v0.2.30/dsh-claimdiff-0.2.30.tgz
