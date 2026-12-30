@@ -1,0 +1,5 @@
+url: https://github.com/kdv6751-hub/dsh-audio-transcriber
+name: kdv6751-hub/dsh-audio-transcriber
+category: voice
+description:
+  en: Local audio transcription for DeepSeek Harness with speaker diarization, editable speaker names and voice merging, optional timestamps, and keyword or local Qwen summaries.
