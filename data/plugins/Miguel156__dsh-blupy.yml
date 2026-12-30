@@ -1,0 +1,7 @@
+url: https://github.com/Miguel156/dsh-blupy
+name: Miguel156/dsh-blupy
+category: fun
+description:
+  en: A little pixel-art whale for the DSH composer that acts out the agent's work, floats over the chat above the input, minimizes to a small pill, speaks Portuguese or English, and keeps 23 outfits, 30 accessories and 29 idle tricks, including an acrobatic leap-and-flip, pocket-watch hypnosis and a rabbit who shouts Do a barrel roll. When DSH runs subagents, up to five mini Blupys line up on the left while the main whale moves to the right, and a helper who finishes successfully gives a detailed thumbs-up in its own palette before leaving. The gear and minimize buttons stay hidden until the mouse hovers over Blupy or the buttons receive keyboard focus, keeping the strip clean.
+icon: https://raw.githubusercontent.com/Miguel156/dsh-blupy/main/assets/icon-180.png
+tarball: https://github.com/Miguel156/dsh-blupy/releases/download/v1.4.1/dsh-blupy-1.4.1.tgz
