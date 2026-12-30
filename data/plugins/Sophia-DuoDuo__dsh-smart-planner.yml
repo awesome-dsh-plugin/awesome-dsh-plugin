@@ -1,7 +1,7 @@
 url: https://github.com/Sophia-DuoDuo/dsh-smart-planner
 name: Sophia-DuoDuo/dsh-smart-planner
 category: workflow
-tarball: https://github.com/Sophia-DuoDuo/dsh-smart-planner/releases/latest/download/dsh-smart-planner-1.4.0.tgz
+tarball: https://github.com/Sophia-DuoDuo/dsh-smart-planner/releases/latest/download/dsh-smart-planner-1.4.1.tgz
 description:
   en: 'A quiet two-mode task planner for DeepSeek Harness: AndSophia staged projects, weekly timetable, capacity and reviews; LikeYu notes, project tasks with due dates and loose progress; seven paper skins, dual personas, a weekly quote, and bird/fish header icons.'
   zh: '面向 DeepSeek Harness 的任务规划助手：AndSophia 项目规划与 LikeYu 随手记/截止日期双模式、周课表、容量与复盘完成率、七种纸色皮肤、每周一句、双人格协作，以及对话标题前的飞鸟/小鱼图标。'
