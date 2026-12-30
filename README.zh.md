@@ -3234,7 +3234,7 @@ dsh plugin --profile web add dshmarket
 - [weibaohui/dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) — 使用量仪表盘：离线扫描会话日志，统计每日/每周/每月 token、估算费用、模型/工具/技能/命令榜、输出速度、工作时段与质量指标；gridstack+ECharts 卡片可拖拽编排，支持自定义公式与 AI 编排（提示词往返导入）。
 - [weibaohui/dsh-settings-ui](https://github.com/weibaohui/dsh-settings-ui) — 设置界面自定义：调整原生设置窗口大小（全屏/预置大尺寸/自定义宽高）、背景透明度与背景（主题/自定义颜色/图片），悬浮球即开即调，存本机浏览器。
 - [weibaohui/dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) — 侧栏收纳：把「新会话」下方被各插件塞满的入口行——全局面板行、插件入口行（自家/第三方一律识别）、底部入口——统统收进一个菜单按钮，点开二级菜单原样触发各入口；想常驻的加名称白名单即可，侧栏折叠成窄轨时按钮自动变纯图标。
-- [weidusuo/dsh](https://github.com/weidusuo/dsh) — 在 DSH 侧栏新增「墨图」页面，把文字、PDF、Word、Markdown 和网页链接整理成可逐层展开的知识树，支持本地规则与 DSH 当前模型。
+- [dsh-studymap](https://github.com/weidusuo/dsh) — 在 DSH 侧栏新增「墨图」页面，把文字、PDF、Word、Markdown 和网页链接整理成可逐层展开的知识树，支持本地规则与 DSH 当前模型。
 - [weien666/dsh-conversation-density-map](https://github.com/weien666/dsh-conversation-density-map) — 在 DSH 聊天区右侧添加非等长非等距对话密度地图（历史聊天标签），一轮对话一个刻度，刻度长度与纵向距离反映消息大小，点击刻度可跳转至对应对话，标签繁杂时鼠标悬停会自动拉伸便于点击。
 - [weimingyu9312/DSHSwitch](https://github.com/weimingyu9312/DSHSwitch) — 在 DSH Web GUI 聊天输入框左侧添加可自定义的 switch 快捷按钮，一键插入斜杠命令。
 - [weixiaolv/dsh-sidebar-cards](https://github.com/weixiaolv/dsh-sidebar-cards) — 一个侧边栏工具：可在卡片列表与原生列表之间切换，并支持工作区分组管理、插件分组管理以及项目文件树浏览。
