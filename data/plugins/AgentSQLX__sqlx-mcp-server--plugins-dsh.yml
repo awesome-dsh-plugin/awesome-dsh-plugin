@@ -1,0 +1,8 @@
+url: https://github.com/AgentSQLX/sqlx-mcp-server/tree/main/plugins/dsh
+name: AgentSQLX/sqlx-mcp-server#dsh
+category: tools
+description:
+  en: Connects DSH to a running SQL MCP Server over Streamable HTTP so agents can inspect schemas and query databases authorized by the MCP token.
+  zh: 通过 Streamable HTTP 将 DSH 接入已运行的 SQL MCP Server，让智能体在 MCP 令牌授权的数据库中查看表结构、执行 SQL 查询。
+icon: https://raw.githubusercontent.com/AgentSQLX/.github/main/assets/agentsqlx.png
+tarball: https://github.com/AgentSQLX/sqlx-mcp-server/releases/download/dsh-sqlx-mcp%400.1.1/dsh-sqlx-mcp-0.1.1.tgz
