@@ -1,0 +1,6 @@
+url: https://github.com/lamweilun/dsh-plus
+name: lamweilun/dsh-plus
+category: tools
+description:
+  en: 'Adds owner tools to DSH Desktop: remote access, session deletion, global instruction and skill editing, subagent roles, HTML diagrams, and a local memory vault.'
+icon: https://raw.githubusercontent.com/lamweilun/dsh-plus/main/assets/icon-180.png
