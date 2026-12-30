@@ -4,4 +4,4 @@ category: tools
 description:
   en: 'All-in-one sidebar downloader and AI video analysis tool. Supports Bilibili, Douyin, Xiaohongshu and 1,000+ sites via yt-dlp. Save HD videos, galleries, audio and covers or recover download sources. Inspect footage frame by frame, detect shots, trace motion, zoom into details and compare audio changes with original frames.'
   zh: 侧边栏全能视频下载与 AI 多模态观察理解工具。支持 B站、抖音、小红书及 yt-dlp 等1000+站点解析，高清原画下载、图集提取、音视频分离、封面保存、下载记录与来源恢复。支持全片逐帧分析、镜头识别、运动追踪、局部放大、声画对照与精准回查，让 AI 深入理解视频内容。
-tarball: https://github.com/xin96536129-art/dsh-media-video-downloader-pro/releases/download/v2.3.0/dsh-media-video-downloader-pro-2.3.0.tgz
+tarball: https://github.com/xin96536129-art/dsh-media-video-downloader-pro/releases/download/v2.3.1/dsh-media-video-downloader-pro-2.3.1.tgz
