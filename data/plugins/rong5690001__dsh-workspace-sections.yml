@@ -1,0 +1,7 @@
+url: https://github.com/rong5690001/dsh-workspace-sections
+name: rong5690001/dsh-workspace-sections
+category: ui
+description:
+  en: Codex-style workspace sections for the DSH sidebar — every workspace belongs to at most one named section, rendered as collapsible headings in the same list (section → workspace → session). Sections can be created, renamed and deleted, and workspaces move between sections and Ungrouped by drag and drop.
+  zh: 在 DSH 侧栏中按 Codex 风格给工作区分区：每个工作区最多属于一个自定义分区，分区标题内嵌在同一条列表里并可折叠，层级为分区 → 工作区 → 会话；可新建、重命名、删除分区，拖动工作区即可在分区与未分组之间移动。
+icon: https://raw.githubusercontent.com/rong5690001/dsh-workspace-sections/main/assets/icon-180.png
