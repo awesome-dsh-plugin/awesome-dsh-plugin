@@ -1,0 +1,8 @@
+url: https://github.com/darrryZ/dsh-plugin
+name: darrryZ/dsh-plugin
+category: tools
+description:
+  en: "Windows-only: keeps an unlocked Windows session active on AC power while DSH runs by simulating a one-pixel mouse nudge after the configured idle threshold (4 minutes by default), and exposes a keep_awake tool for status, pause, and resume."
+  zh: "仅支持 Windows：DSH 运行时，在接通电源且桌面未锁定的情况下，空闲达到配置阈值（默认 4 分钟）后模拟一次 1 像素鼠标移动以保持会话活跃；提供 keep_awake 工具查看状态、暂停或恢复。"
+icon: https://raw.githubusercontent.com/darrryZ/dsh-plugin/main/assets/icon-180.png
+tarball: https://github.com/darrryZ/dsh-plugin/releases/download/v1.0.0/dsh-keep-awake-windows-1.0.0.tgz
