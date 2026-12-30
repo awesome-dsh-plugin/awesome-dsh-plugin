@@ -1,0 +1,7 @@
+url: https://github.com/ai-workspace-lab/dsh-subagent-acp
+name: ai-workspace-lab/dsh-subagent-acp
+category: agi
+description:
+  en: ACP subagent runner supporting Gemini CLI, Codex ACP, and isolated git worktree repair.
+  zh: 支持 Gemini CLI、Codex ACP 与隔离 git worktree 修复的外部 ACP 子代理插件。
+tarball: https://github.com/shipyard-products/dsh-subagent-acp/releases/download/v0.1.1/ai-workspace-lab-dsh-subagent-acp-0.1.1.tgz
