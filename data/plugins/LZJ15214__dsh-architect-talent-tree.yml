@@ -1,0 +1,8 @@
+url: https://github.com/LZJ15214/dsh-architect-talent-tree
+name: LZJ15214/dsh-architect-talent-tree
+category: ui
+description:
+  en: "A system-architecture study talent tree with 23 chapter goals, 718 prerequisite-linked knowledge points and a clean first run; each learner's answers are kept in a separate local file."
+  zh: "系统架构设计师学习天赋树：内置 23 个章节目标、718 个带前置关系的知识点，初始全部未点亮；每位学习者的答题记录保存在各自独立的本地文件里。"
+icon: https://raw.githubusercontent.com/LZJ15214/dsh-architect-talent-tree/main/icon.png
+tarball: https://github.com/LZJ15214/dsh-architect-talent-tree/releases/download/v0.1.0/dsh-architect-talent-tree-0.1.0.tgz
