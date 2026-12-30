@@ -2,6 +2,6 @@ url: https://github.com/xubbllanan-lab/dsh-context-gear
 name: xubbllanan-lab/dsh-context-gear
 category: session
 description:
-  en: 'Session-scoped context window switch (300K, 600K, 1M) with pressure-based Auto tuning, overflow step-down, and round-dot matrix with left-scrolling dotted bands and contour impact sparks.'
-  zh: '会话级上下文窗口档位切换（300K、600K、1M），支持按上下文压力自动调档的 Auto 模式、超窗自动降档，圆点矩阵左滚点阵带与杠杆轮廓落档火星。'
-tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.13/dsh-context-gear-0.2.13.tgz
+  en: 'Session-scoped context window switch (300K, 600K, 1M) with pressure-based Auto tuning, native-window clamping, overflow step-down, and round-dot matrix with left-scrolling dotted bands and contour impact sparks.'
+  zh: '会话级上下文窗口档位切换（300K、600K、1M），支持按上下文压力自动调档的 Auto 模式、原生窗口封顶与超窗自动降档，圆点矩阵左滚点阵带与杠杆轮廓落档火星。'
+tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.14/dsh-context-gear-0.2.14.tgz
