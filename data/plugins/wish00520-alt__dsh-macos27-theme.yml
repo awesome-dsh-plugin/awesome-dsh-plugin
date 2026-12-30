@@ -2,6 +2,6 @@ url: https://github.com/wish00520-alt/dsh-macos27-theme
 name: wish00520-alt/dsh-macos27-theme
 category: theme
 description:
-  en: 'macOS 27 Liquid Glass theme for DeepSeek Harness: low-saturation gradient, frosted floating panes, large rounded cards and Apple-blue #0071e3 user bubbles.'
-  zh: '把 DeepSeek Harness 的界面改造成 macOS 27 液态玻璃风格：低饱和渐变背景、悬浮毛玻璃面板、大圆角卡片和系统蓝 #0071e3 用户气泡。'
+  en: 'macOS 27 Liquid Glass theme for DeepSeek Harness, bundled with a My Plugins workbench to view, install, enable, update and remove the profile''s plugins.'
+  zh: '为 DeepSeek Harness 提供 macOS 27 液态玻璃主题，并内置「我的插件」工作台：在侧边栏查看、安装、启停、更新与卸载当前 profile 的已装插件。'
 icon: https://raw.githubusercontent.com/wish00520-alt/dsh-macos27-theme/main/assets/icon-180.png
