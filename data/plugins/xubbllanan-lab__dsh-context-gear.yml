@@ -4,4 +4,4 @@ category: session
 description:
   en: 'Session-scoped context window switch (300K, 600K, 1M) with pressure-based Auto tuning, overflow step-down, and toolbar integration with dsh-claude-style.'
   zh: '会话级上下文窗口档位切换（300K、600K、1M），支持按上下文压力自动调档的 Auto 模式、超窗自动降档，并适配 dsh-claude-style 工具栏座位。'
-tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.0/dsh-context-gear-0.2.0.tgz
+tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.1/dsh-context-gear-0.2.1.tgz
