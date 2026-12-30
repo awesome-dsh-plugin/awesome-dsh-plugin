@@ -2,7 +2,7 @@ url: https://github.com/zhangjunjie2008/dsh-video-mode
 name: zhangjunjie2008/dsh-video-mode
 category: usage
 icon: https://raw.githubusercontent.com/zhangjunjie2008/dsh-video-mode/main/assets/icon-180.png
-tarball: https://github.com/zhangjunjie2008/dsh-video-mode/releases/download/v1.19.0/dsh-video-mode-1.19.0.tgz
+tarball: https://github.com/zhangjunjie2008/dsh-video-mode/releases/download/v1.20.0/dsh-video-mode-1.20.0.tgz
 description:
-  en: 'Video mode: watch Bilibili, Douyin (including image posts), YouTube, local video/audio files and direct URLs; turn tutorials into verifiable execution plans and carry them out with DSH tools; cross-video search, timestamped evidence frames and token-saving overview sheets. Bundles yt-dlp for YouTube.'
-  zh: '视频模式：观看 B 站、抖音（含图文）、YouTube、本地视频 / 音频文件与直链视频，把教程整理成可验收的执行计划并用 DSH 工具照做；支持跨视频检索、按时间点取证与省 token 的总览拼图，并内置 yt-dlp 解析 YouTube。'
+  en: 'Video mode: watch Bilibili, Douyin (including image posts), YouTube, local video/audio files and direct URLs; turn tutorials into verifiable execution plans and carry them out with DSH tools; download videos/audio without parsing via download_video; cross-video search, timestamped evidence frames and token-saving overview sheets. Bundles yt-dlp.'
+  zh: '视频模式：观看 B 站、抖音（含图文）、YouTube、本地视频 / 音频文件与直链视频，把教程整理成可验收的执行计划并用 DSH 工具照做；支持只下载不解析（不写入知识库）、自定义下载目录、跨视频检索、按时间点取证与省 token 的总览拼图；内置 yt-dlp。'
