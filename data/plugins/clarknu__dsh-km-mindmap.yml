@@ -1,0 +1,6 @@
+url: https://github.com/clarknu/dsh-km-mindmap
+name: clarknu/dsh-km-mindmap
+category: ui
+description:
+  en: 'View, edit and save KityMinder (.km) mind maps in the DSH right-sidebar document preview — structure, themes, layouts, templates, priority, progress, notes, links, images, text styles and resource tags; undo/redo, backups and conflict-safe saving.'
+  zh: '在 DSH 右侧文档预览里直接查看、编辑并保存 KityMinder（.km）思维导图：结构、主题布局模板、优先级、进度、备注、链接、图片、文字样式与资源标签，支持撤销重做、写前备份和冲突保护。'
