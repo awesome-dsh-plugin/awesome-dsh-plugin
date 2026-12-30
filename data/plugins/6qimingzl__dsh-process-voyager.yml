@@ -1,0 +1,8 @@
+url: https://github.com/6qimingzl/dsh-process-voyager
+name: 6qimingzl/dsh-process-voyager
+category: ui
+description:
+  en: 'Sidebar panel for following long DeepSeek Harness tasks: review stages, branches and checks, then trace summaries back to original actions.'
+  zh: '在 DeepSeek Harness 侧栏跟进长任务：查看阶段、分支与操作依据，并从概括回到原始操作核对。'
+icon: https://raw.githubusercontent.com/6qimingzl/dsh-process-voyager/main/docs/icon-180.png
+tarball: https://github.com/6qimingzl/dsh-process-voyager/releases/download/v0.1.0-beta.6/dsh-process-voyager-0.1.0-beta.6.tgz
