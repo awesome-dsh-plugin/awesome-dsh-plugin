@@ -1,0 +1,6 @@
+url: https://github.com/VickChen1992/dsh-schedule-rebind
+name: VickChen1992/dsh-schedule-rebind
+category: session
+description:
+  en: Recreates the bound Session under the same id when a scheduled task's Session has been deleted, so delivery continues; an existing Session is reused and archived Sessions are left alone.
+  zh: 定时任务绑定的会话被删除后，用同一个 id 重建会话，让提醒继续投递；存活的会话沿用，已归档的会话不重建。
