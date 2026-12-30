@@ -2,6 +2,6 @@ url: https://github.com/xin96536129-art/dsh-media-video-downloader-pro
 name: xin96536129-art/dsh-media-video-downloader-pro
 category: tools
 description:
-  en: 'DSH-Video-downloader-lens-pro: Download videos from Bilibili, Douyin, Xiaohongshu and other yt-dlp sites. Choose quality, save galleries, extract audio and recover sources. Let AI inspect frames by time and region, follow motion and compare captions with audio changes to pinpoint steps, study cuts or spot flicker.'
-  zh: DSH-Video-downloader-lens-pro｜多平台视频下载与 AI 逐帧观察。支持 B站、抖音、小红书及 yt-dlp 支持的其他站点。选画质下载视频、批量保存图集、提取音轨、找回下载来源。让 AI 按时间和区域回查原画，追踪连续动作、对照字幕与声音变化，定位教程步骤、拆解转场、排查录屏闪烁。
+  en: 'All-in-one sidebar downloader and AI video analysis tool. Supports Bilibili, Douyin, Xiaohongshu and 1,000+ sites via yt-dlp. Save HD videos, galleries, audio and covers or recover download sources. Inspect footage frame by frame, detect shots, trace motion, zoom into details and compare audio changes with original frames.'
+  zh: 侧边栏全能视频下载与 AI 多模态观察理解工具。支持 B站、抖音、小红书，并通过 yt-dlp 扩展至 1000+ 站点。支持高清原画下载、图集提取、音轨提取、封面保存、下载记录与来源恢复。通过全片逐帧分析、镜头识别、运动变化追踪、局部放大、声画对照与精准回查，让 AI 深入理解视频内容。
 tarball: https://github.com/xin96536129-art/dsh-media-video-downloader-pro/releases/download/v2.3.0/dsh-media-video-downloader-pro-2.3.0.tgz
