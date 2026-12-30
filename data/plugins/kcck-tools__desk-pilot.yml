@@ -1,0 +1,6 @@
+url: https://github.com/kcck-tools/desk-pilot
+name: kcck-tools/desk-pilot
+category: tools
+description:
+  en: 'Strict background Windows desktop control for AI agents and DeepSeek Harness: one desk tool that never activates windows or moves the mouse.'
+  zh: '面向 AI agent 与 DeepSeek Harness 的严格后台 Windows 桌面操控：一个 desk 工具，绝不激活窗口或移动鼠标。'
