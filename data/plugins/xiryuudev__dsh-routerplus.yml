@@ -1,0 +1,6 @@
+url: https://github.com/xiryuudev/dsh-routerplus
+name: xiryuudev/dsh-routerplus
+category: model
+description:
+  en: RouterPlus model provider with per-model provider routing and a signed-in Pass console for usage, logs and billing.
+icon: https://raw.githubusercontent.com/xiryuudev/dsh-routerplus/main/assets/icon-180.png
