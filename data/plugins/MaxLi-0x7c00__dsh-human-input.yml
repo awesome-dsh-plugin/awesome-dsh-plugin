@@ -1,0 +1,6 @@
+url: https://github.com/MaxLi-0x7c00/dsh-human-input
+name: MaxLi-0x7c00/dsh-human-input
+category: usage
+description:
+  en: Counts the characters you type in each DeepSeek Harness session, with a composer pill and per-session details, plus a full-page overview of input volume, daily and hourly charts, top sessions, and an incremental on-disk scan cache.
+  zh: 统计你在每个 DeepSeek Harness 会话中输入的字数：输入框下方显示本会话字数胶囊与明细弹层，整页面板汇总全部会话的输入量、每日与每小时分布及输入最多的会话，并带有磁盘增量扫描缓存。
