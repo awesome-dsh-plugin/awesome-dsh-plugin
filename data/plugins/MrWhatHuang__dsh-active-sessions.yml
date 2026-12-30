@@ -1,0 +1,7 @@
+url: https://github.com/MrWhatHuang/dsh-active-sessions
+name: MrWhatHuang/dsh-active-sessions
+category: ui
+description:
+  en: 'Adds an Active sessions area above the Workspace list in the DSH sidebar that collects running, awaiting, unread, and recently active Sessions, with locate-workspace, drop-active, and always-active controls and a settings page for the activity window.'
+  zh: '在 DSH 侧栏的「工作区」列表上方增加「活跃会话」区域，集中显示正在运行、等待你处理、待查看和近期活跃的会话，并提供定位到工作区、失去活跃与始终活跃按钮及活跃时间窗设置。'
+icon: https://raw.githubusercontent.com/MrWhatHuang/dsh-active-sessions/main/docs/icon-180.png
