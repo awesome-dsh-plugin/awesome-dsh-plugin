@@ -1,0 +1,6 @@
+url: https://github.com/kcck-tools/dsh-session-move
+name: kcck-tools/dsh-session-move
+category: session
+description:
+  en: 'DeepSeek Harness plugin: move a conversation to another project from the sidebar menu or by dragging it onto a project header, with rollback on failure.'
+  zh: 'DeepSeek Harness 插件：通过会话菜单或拖拽把会话移动到另一个项目，失败时自动回滚。'
