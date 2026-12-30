@@ -1,0 +1,6 @@
+url: https://github.com/zduo777/dsh-workspace-migrator
+name: zduo777/dsh-workspace-migrator
+category: session
+description:
+  en: Workspace path migration for DeepSeek Harness with read-only preflight and offline apply/rollback preserving session history, projection caches, workspace membership, and parent/child sessions.
+  zh: DSH 工作区路径迁移插件：只读预检与离线 apply/rollback，迁移工作区目录时保留会话历史、投影缓存、工作区成员关系及父子会话。
