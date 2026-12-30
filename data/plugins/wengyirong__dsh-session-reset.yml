@@ -1,5 +1,5 @@
-url: https://github.com/wengyirong/dsh-session-rewind
-name: wengyirong/dsh-session-rewind
+url: https://github.com/wengyirong/dsh-session-reset
+name: wengyirong/dsh-session-reset
 category: session
 description:
   en: 'Edit a user message and resend it by branching the session at its previous reply and sending the edited text again. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
