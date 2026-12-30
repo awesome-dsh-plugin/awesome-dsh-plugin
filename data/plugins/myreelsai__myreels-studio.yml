@@ -1,0 +1,6 @@
+url: https://github.com/myreelsai/myreels-studio
+name: myreelsai/myreels-studio
+category: workflow
+description:
+  en: 'Turns scripts into short dramas inside DeepSeek Harness: script analysis, character and scene assets, storyboard video generation, subtitles, and local episode assembly.'
+  zh: '在 DeepSeek Harness 中把剧本制作成短剧：剧本分析、角色与场景资产、分镜视频生成、字幕与本地成片。'
