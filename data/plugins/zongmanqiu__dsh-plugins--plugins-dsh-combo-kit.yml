@@ -1,7 +1,7 @@
 url: https://github.com/zongmanqiu/dsh-plugins/tree/main/plugins/dsh-combo-kit
 name: zongmanqiu/dsh-plugins#dsh-combo-kit
 category: ui
-tarball: https://github.com/zongmanqiu/dsh-plugins/releases/download/dsh-combo-kit-v1.1.0/dsh-combo-kit-1.1.0.tgz
+tarball: https://github.com/zongmanqiu/dsh-plugins/releases/download/dsh-combo-kit-v1.1.1/dsh-combo-kit-1.1.1.tgz
 description:
   en: 'All-in-one DSH enhancement suite: auto-max chat width, Git sync, titlebar restart menu, scenario sounds, session deletion, and a built-in lightweight plugin catalog.'
   zh: '综合增强套件：自动最大宽度、Git 同步、标题栏重启菜单、场景提示音、会话删除与精简插件市场。'
