@@ -1,0 +1,6 @@
+url: https://github.com/Jerryyyyy1/dsh-travel-planner
+name: Jerryyyyy1/dsh-travel-planner
+category: workflow
+description:
+  en: Plans trips in mainland China using 12306, Open-Meteo and Amap MCP data plus two travel skills, and renders verified itineraries as offline HTML reports.
+  zh: 结合 12306、Open-Meteo 与高德地图数据和两份旅行技能规划中国境内行程，并把核验后的方案渲染成离线 HTML 手帖。

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-scope-quarantine
+name: xytlx/LXDSHPlugins#lx-scope-quarantine
+category: security
+description:
+  en: Block PowerShell deletion before dispatch and move selected files into reversible local quarantine.
+  zh: 执行前阻止 PowerShell 删除，手动隔离和还原选定文件。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-scope-quarantine-0.6.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-scope-quarantine/assets/market.png

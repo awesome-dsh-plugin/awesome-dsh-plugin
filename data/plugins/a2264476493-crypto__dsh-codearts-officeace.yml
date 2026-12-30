@@ -1,6 +1,0 @@
-url: https://github.com/a2264476493-crypto/dsh-codearts-officeace
-name: a2264476493-crypto/dsh-codearts-officeace
-category: model
-description:
-  en: 'Aggregates Huawei Cloud CodeArts and OfficeAce as model providers for DSH with pure browser OAuth (no OfficeAce desktop install needed), multi-account pooling, credit and usage tracking, and model allowlists. Do not install alongside the upstream dsh-codearts package by elegant01. Note: registers HTTP routes without DSH route admission.'
-  zh: 把华为云码道(CodeArts)与果办(OfficeAce)聚合成 DSH 模型 provider：纯浏览器 OAuth 登录（免装果办桌面端）、多账号池化轮换、积分与用量跟踪、模型白名单与实测可用性黑名单；非官方衍生，勿与上游同名包 dsh-codearts（elegant01 发布，非华为官方）同装。注：注册了未接入 DSH 路由准入的 HTTP 路由。

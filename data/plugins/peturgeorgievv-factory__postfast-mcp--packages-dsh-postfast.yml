@@ -1,0 +1,7 @@
+url: https://github.com/peturgeorgievv-factory/postfast-mcp/tree/main/packages/dsh-postfast
+name: peturgeorgievv-factory/postfast-mcp#dsh-postfast
+category: tools
+description:
+  en: Connects DSH to the hosted MCP server of PostFast, a social media scheduler, and adds five skills to plan, schedule and approve posts on Instagram, TikTok, Facebook, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky, Telegram and Google Business Profile, answer comments, and report how posts performed. New posts stay on hold until they are approved. Needs a PostFast API key.
+  zh: 将 DSH 连接至社交媒体排期平台 PostFast 的托管 MCP 服务，并提供 5 项技能，用于规划、排期与审批 Instagram、TikTok、Facebook、YouTube、LinkedIn、X、Threads、Pinterest、Bluesky、Telegram 及 Google Business Profile 贴文、回复评论并汇报发布数据。新贴文默认暂存待审批，需自备 PostFast API Key。
+icon: https://raw.githubusercontent.com/peturgeorgievv-factory/postfast-mcp/main/packages/dsh-postfast/icon.png

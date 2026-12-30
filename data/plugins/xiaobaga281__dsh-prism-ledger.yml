@@ -1,0 +1,6 @@
+url: https://github.com/xiaobaga281/dsh-prism-ledger
+name: xiaobaga281/dsh-prism-ledger
+category: ui
+description:
+  en: 'DeepSeek Harness plugin bundle with three parts: Prism personalization (four dark/light palettes, switchable accents, optical frosted material, pixel companions and fluid prism backdrop), a Spend ledger with a sidebar balance and peak-hours row plus an embedded usage view in Account & Balance (usage composition, 7/30-day and total metrics, daily heatmap and 14-day trend), and a daily usage heatmap under the composer. The latest version is available on GitHub: `dsh plugin --profile web add github:xiaobaga281/dsh-prism-ledger`.'
+  zh: 'DeepSeek Harness 三合一插件包：Prism 个性化提供四套深浅配色、可切换强调色、光学磨砂材质、像素伙伴与流体棱镜背景；Spend 用量账本在侧栏显示余额与峰谷状态，并在官方「账号与余额」页嵌入用量构成、近 7 天/近 30 天/累计/日均/缓存命中统计、每日用量热力图与 14 天趋势；另有输入框下方的每日用量热力图。最新版可在 GitHub 获取：`dsh plugin --profile web add github:xiaobaga281/dsh-prism-ledger`。'

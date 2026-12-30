@@ -1,0 +1,6 @@
+url: https://github.com/wengyirong/dsh-session-rewind
+name: wengyirong/dsh-session-rewind
+category: session
+description:
+  en: 'Edit a user message and resend it by branching the session at its previous reply and sending the edited text again. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '编辑用户消息并重发：从该输入的上一个回复处拉分支，重发修改后的文本并切换到新分支。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'

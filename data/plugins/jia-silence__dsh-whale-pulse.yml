@@ -1,0 +1,6 @@
+url: https://github.com/jia-silence/dsh-whale-pulse
+name: jia-silence/dsh-whale-pulse
+category: workflow
+description:
+  en: 'Reads a JSON wish ledger and wakes a dedicated DSH session when an entry is due; when no wish is due, sends an occasional idea prompt during daytime. Yields while other sessions are active, refunds the daily budget on failed delivery, and provides a whale_pulse status, preview, and test tool.'
+  zh: '读取 JSON 心愿账本，在条目到期时唤醒专用 DSH 会话；没有到期心愿时按间隔在白天发送一次想法提示。其他会话繁忙时让路，投递失败退回每日预算，并提供 whale_pulse 状态、预览和测试工具。'

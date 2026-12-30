@@ -2,7 +2,7 @@ url: https://github.com/zhangjunjie2008/dsh-video-mode
 name: zhangjunjie2008/dsh-video-mode
 category: usage
 icon: https://raw.githubusercontent.com/zhangjunjie2008/dsh-video-mode/main/assets/icon-180.png
-tarball: https://github.com/zhangjunjie2008/dsh-video-mode/releases/download/v1.16.1/dsh-video-mode-1.16.1.tgz
+tarball: https://github.com/zhangjunjie2008/dsh-video-mode/releases/download/v1.17.2/dsh-video-mode-1.17.2.tgz
 description:
-  en: Video mode that watches Bilibili and Douyin videos, turns tutorials into verifiable execution plans, and helps carry them out with DSH tools.
-  zh: 视频模式：完整观看 B 站与抖音视频，把教程整理成可验收的执行计划，并配合 DSH 工具照做。
+  en: 'Video mode: watch Bilibili, Douyin (including image posts) and direct videos, turn tutorials into verifiable execution plans and carry them out with DSH tools; cross-video search, timestamped evidence frames and token-saving overview sheets.'
+  zh: '视频模式：观看 B 站、抖音（含图文）与直链视频，把教程整理成可验收的执行计划并用 DSH 工具照做；支持跨视频检索、按时间点取证与省 token 的总览拼图。'

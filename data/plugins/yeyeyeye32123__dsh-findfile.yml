@@ -1,0 +1,7 @@
+url: https://github.com/yeyeyeye32123/dsh-findfile
+name: yeyeyeye32123/dsh-findfile
+category: ui
+description:
+  en: Adds a button to the conversation header that opens the folder containing the current conversation's files in the system file manager.
+  zh: 在对话标题栏添加「文件夹」按钮，点击后在系统资源管理器中打开当前对话文件所在的文件夹。
+icon: https://raw.githubusercontent.com/yeyeyeye32123/dsh-findfile/main/assets/icon-180.png
