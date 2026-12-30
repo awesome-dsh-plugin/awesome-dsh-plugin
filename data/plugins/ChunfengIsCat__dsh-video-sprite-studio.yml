@@ -1,0 +1,8 @@
+url: https://github.com/ChunfengIsCat/dsh-video-sprite-studio
+name: ChunfengIsCat/dsh-video-sprite-studio
+category: ui
+icon: https://raw.githubusercontent.com/ChunfengIsCat/dsh-video-sprite-studio/main/assets/icon-256.png
+tarball: https://github.com/ChunfengIsCat/dsh-video-sprite-studio/releases/download/v1.0.0/dsh-video-sprite-studio-1.0.0.tgz
+description:
+  en: Video-to-sprite studio with a left sidebar entry for DeepSeek Harness. Drag in a video, matte the character locally with FFmpeg and Python/OpenCV, pick action keyframes, edit game-state segments, preview animations, and export a transparent sprite sheet per state with Atlas JSON, individual PNG frames and a ZIP.
+  zh: 带左侧栏入口的 DSH 视频序列帧工作室：拖入视频，用 FFmpeg 与 Python/OpenCV 在本机提取角色、拆解动作关键帧，并通过时间线拆分和调整游戏状态，预览动画后按状态导出透明序列帧图集、单帧 PNG、Atlas JSON 与 ZIP。需要本机安装 FFmpeg 和 Python（numpy、Pillow，主体识别可选 OpenCV），不上传视频。
