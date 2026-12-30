@@ -1,0 +1,7 @@
+url: https://github.com/weimo1998/dsh-comfy-video
+name: weimo1998/dsh-comfy-video
+category: workflow
+description:
+  en: 'Local AI video production line for DSH with a director workflow: 24 ComfyUI workflow templates for text/image-to-video, upscaling, frame interpolation, image generation, music and 3D model generation; optional Premiere Pro, After Effects, Photoshop, Jianying, Cinema 4D, Blender and Unreal Engine adapters; local VoxCPM2/dots TTS and Qwen3 ASR with optional online Edge TTS; project folders, storyboard and final-cut review gates, automatic /grilling result-detail confirmation and a GPU serial lock.'
+  zh: '本地 AI 视频生产线：提供 24 个 ComfyUI 模板（文生/图生视频、超分、插帧、文生图、音乐与 3D 模型生成）、可选的外部软件适配器（Premiere Pro、After Effects、Photoshop、剪映、Cinema 4D、Blender、Unreal Engine）、本地 VoxCPM2/dots TTS 与 Qwen3 ASR（可选在线 Edge TTS）、项目目录与审片门、自动 /grilling 结果细节确认和 GPU 串行锁。'
+tarball: https://github.com/weimo1998/dsh-comfy-video/releases/download/v2.1.0/dsh-comfy-video-2.1.0.tgz
