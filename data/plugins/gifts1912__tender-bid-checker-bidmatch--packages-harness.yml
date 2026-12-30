@@ -5,4 +5,4 @@ description:
   en: 'Tender Compliance & Bid Checker · BidMatch: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.'
   zh: '标书检查与投标文件响应核对 · BidMatch：从招标文件（PDF、Word）抽出★号实质性条款、资格项和评分项，逐条核对投标文件并标出页码或章节，提交前标出漏答、负偏离和报价、有效期问题，导出响应对照表；文件在本机解析。'
 icon: https://raw.githubusercontent.com/gifts1912/tender-bid-checker-bidmatch/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/tender-bid-checker-bidmatch/releases/download/v0.1.26/dsh-tender-bid-checker-bidmatch-0.1.26.tgz
+tarball: https://github.com/gifts1912/tender-bid-checker-bidmatch/releases/download/v0.1.32/dsh-tender-bid-checker-bidmatch-0.1.32.tgz
