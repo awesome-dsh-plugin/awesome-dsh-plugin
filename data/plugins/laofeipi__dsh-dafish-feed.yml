@@ -1,0 +1,8 @@
+url: https://github.com/laofeipi/dsh-dafish-feed
+name: laofeipi/dsh-dafish-feed
+category: tools
+description:
+  en: 'Read-only local feed that lets a Wallpaper Engine web wallpaper display DSH session state, running task, timetable, agenda and countdowns. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '只读本地 feed，让 Wallpaper Engine 网页壁纸显示 DSH 会话状态、在跑任务、课表、日程与重要日期倒计时。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/laofeipi/dsh-dafish-feed/main/assets/icon-180.png
+tarball: https://github.com/laofeipi/dsh-dafish-feed/releases/download/v0.6.0/dsh-wallpaper-feed-0.6.0.tgz

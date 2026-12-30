@@ -2,5 +2,5 @@ url: https://github.com/Bright-1n/dsh-qwen-voucher
 name: Bright-1n/dsh-qwen-voucher
 category: usage
 description:
-  en: Shows the live balance of your Qwen vouchers below the composer, polls the local qianwen CLI, and automatically renews expired CLI authorization through the browser.
-  zh: 在输入框下方实时显示千问代金券余额，定时调用本机 qianwen CLI，并在登录过期时自动打开浏览器续期。
+  en: Shows active Qwen voucher balances below the DSH composer, supports manual refresh, totals, and browser renewal when login expires. Requires official qianwen CLI 1.14.0+ installed and signed in; local balances refresh every 60 seconds by default and are reference only—Alibaba Cloud billing is authoritative.
+  zh: 在 DSH 输入框下方显示千问有效代金券余额，支持手动刷新、多券合计和过期后打开浏览器续期。需先安装并登录官方 qianwen CLI（≥1.14.0）；默认每 60 秒查询本机 CLI，结果仅供参考，以阿里云账单为准。

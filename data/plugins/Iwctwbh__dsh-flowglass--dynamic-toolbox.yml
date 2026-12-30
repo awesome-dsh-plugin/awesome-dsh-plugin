@@ -1,0 +1,6 @@
+url: https://github.com/Iwctwbh/dsh-flowglass/tree/main/dynamic-toolbox
+name: Iwctwbh/dsh-flowglass#dynamic-toolbox
+category: tools
+description:
+  en: Open a toolbox in DeepSeek Harness sessions to browse workspace files, inspect Git history, debug HTTP requests and view session traces.
+  zh: 在 DeepSeek Harness 会话中打开工具箱，浏览工作区文件、查看 Git 历史、调试 HTTP 请求和追踪会话。

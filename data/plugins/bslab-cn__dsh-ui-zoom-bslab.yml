@@ -1,0 +1,6 @@
+url: https://github.com/bslab-cn/dsh-ui-zoom-bslab
+name: bslab-cn/dsh-ui-zoom-bslab
+category: ui
+description:
+  en: 'Multi-monitor auto UI zoom for DeepSeek Harness (BSLab Suite): automatically scales interface fonts and controls on the laptop secondary display when connected to an external monitor, and restores 100% scale on single screen or main display with zero popover offset.'
+  zh: 'DSH 多屏自动界面缩放插件（BSLab）：连接外接显示器时自动放大笔记本副屏字号与控件，拔屏或移回主屏自动恢复 100% 且弹层零偏移，兼容 DSH 0.3.0。'

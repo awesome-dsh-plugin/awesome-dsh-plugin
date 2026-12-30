@@ -1,0 +1,7 @@
+url: https://github.com/B3DDD/dsh-skillmap
+name: B3DDD/dsh-skillmap
+category: skill
+description:
+  en: 'Save your context and attention: fold hundreds of SKILLs into one intent map — only 982 tokens always-on (−97.7%). Three-level routing loads skills on demand, near-synonym dialogs disambiguate, and trigger logs drive promote/demote reviews.'
+  zh: '救回你的上下文和注意力：把上百个 SKILL 折叠成一张意图地图，常驻只占 982 tokens（省 97.7%）。三层索引按需加载、近义 skill 弹窗区分，触发统计驱动动态升降级。'
+icon: https://raw.githubusercontent.com/B3DDD/dsh-skillmap/main/assets/icon-180.png

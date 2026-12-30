@@ -1,0 +1,7 @@
+url: https://github.com/loopling-ai/loopling-plugins/tree/main/dsh
+name: loopling-ai/loopling-plugins#dsh
+category: tools
+description:
+  en: 'Text to video and image to video (Seedance, Kling, HappyWan, MAGI-2.5 and more) through loopling, a video API paid for by use, on your own account: dsh shows the price of each clip and asks first, then saves the MP4 in the workspace and plays it in the chat. Three agent tools: loopling_make_clip, loopling_get_clip and loopling_models. A clip still being made when dsh closes can be picked up afterwards. Needs a loopling API key and a balance on the account.'
+  zh: '文生视频、图生视频（Seedance、可灵 Kling、HappyWan、MAGI-2.5 等）：通过 loopling（按用量付费的视频 API），用你自己的账户生成：dsh 先显示每段视频的价格并征求同意，成片保存到工作区并在对话中播放。提供三个智能体工具：loopling_make_clip、loopling_get_clip、loopling_models。dsh 关闭时仍在生成的视频，之后可以接着取回。需要 loopling API 密钥，且账户里有余额。'
+icon: https://raw.githubusercontent.com/loopling-ai/loopling-plugins/main/assets/icon.png

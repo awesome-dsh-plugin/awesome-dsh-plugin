@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-drive-path-mender
+name: xytlx/LXDSHPlugins#lx-drive-path-mender
+category: wsl
+description:
+  en: Repair malformed Windows paths in Markdown links while preserving code samples.
+  zh: 修订 Markdown 交付链接中误加的盘符前导斜杠，保留代码示例，导出逆向记录。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-drive-path-mender-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-drive-path-mender/assets/market.png

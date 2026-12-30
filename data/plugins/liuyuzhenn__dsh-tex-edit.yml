@@ -1,0 +1,6 @@
+url: https://github.com/liuyuzhenn/dsh-tex-edit
+name: liuyuzhenn/dsh-tex-edit
+category: docs
+description:
+  en: '[A LaTeX editing tool built for interaction with AI] Select text in the PDF and add a comment; the AI edits the corresponding LaTeX source, and you review and compile it right beside the PDF. Also supports two-way SyncTeX navigation, LaTeX completion, and source editing.'
+  zh: '【便于 AI 交互的 LaTeX 编辑工具】在 PDF 里选中文字写批注，AI 直接改对应 LaTeX 源码，改完就在旁边审阅、编译。也支持 SyncTeX 双向定位、LaTeX 补全和源码编辑。'

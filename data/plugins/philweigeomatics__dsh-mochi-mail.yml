@@ -1,0 +1,8 @@
+url: https://github.com/philweigeomatics/dsh-mochi-mail
+name: philweigeomatics/dsh-mochi-mail
+category: remote
+description:
+  en: Runs tasks emailed to a dedicated Outlook mailbox after checking a one-time Ed25519 signature and sender allowlist, gives each email thread its own DSH session, and emails back a signed result. Requires your own Microsoft Entra app registration.
+  zh: 监听专用 Outlook 邮箱，校验一次性 Ed25519 签名和发件人白名单后运行邮件任务，每个邮件会话对应一个 DSH 会话，并通过邮件发回签名结果。需要自行注册 Microsoft Entra 应用。
+icon: https://raw.githubusercontent.com/philweigeomatics/dsh-mochi-mail/main/assets/icon-180.png
+tarball: https://github.com/philweigeomatics/dsh-mochi-mail/releases/latest/download/dsh-mochi-mail.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/Sitanfulu/dsh-draft-valley-sender
+name: Sitanfulu/dsh-draft-valley-sender
+category: workflow
+description:
+  en: Queue unsent drafts from blank or existing sessions and send them automatically during DeepSeek off-peak hours.
+  zh: 把空白或已有会话里未发送的草稿加入队列，在 DeepSeek 谷时段自动发送。

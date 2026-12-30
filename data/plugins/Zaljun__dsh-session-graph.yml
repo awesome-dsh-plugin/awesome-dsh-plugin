@@ -1,0 +1,7 @@
+url: https://github.com/Zaljun/dsh-session-graph
+name: Zaljun/dsh-session-graph
+category: session
+icon: https://raw.githubusercontent.com/Zaljun/dsh-session-graph/main/docs/assets/icon-180.png
+description:
+  en: 'Workspace session graph, fork provenance, agent fleets, and read-only manual handoff for DSH Web — inspect every branch on one canvas without switching conversations or calling a model.'
+  zh: 'DSH Web 工作空间会话图谱、分支来源追溯、编队聚合与手动交接工作台：一张画布看清全部会话关系，支持右键原生操作，查看不切对话、不调模型。'

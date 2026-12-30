@@ -1,0 +1,7 @@
+url: https://github.com/jtm808206/dsh-animal-notes
+name: jtm808206/dsh-animal-notes
+category: notify
+icon: https://raw.githubusercontent.com/jtm808206/dsh-animal-notes/main/assets/icon-360.png
+description:
+  en: Plays an original bird chirp or dog woof when a Windows DSH main conversation finishes, with /voice controls for choosing, previewing, or silencing the sound.
+  zh: 在 Windows 的 DSH 主对话回答收尾时播放原创的小鸟啾啾或小狗汪汪，并可用 /voice 切换、试听或静音。

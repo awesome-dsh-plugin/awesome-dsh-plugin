@@ -1,0 +1,8 @@
+url: https://github.com/xiaomengxinbb/dsh-abyssal-whale-theme
+name: xiaomengxinbb/dsh-abyssal-whale-theme
+category: theme
+icon: https://raw.githubusercontent.com/xiaomengxinbb/dsh-abyssal-whale-theme/main/assets/icon.png
+tarball: https://github.com/xiaomengxinbb/dsh-abyssal-whale-theme/releases/download/v1.0.2/dsh-abyssal-whale-theme-1.0.2.tgz
+description:
+  en: 'Big Fat Fish glassmorphic UI theme with four material presets, dual widescreen wallpapers (looping MP4 and WebGL2 live mode), local media upload, Cloud Round fonts, quick orb, sidebar crystal art, and boot splash. Note: registers HTTP routes without DSH route admission.'
+  zh: 大肥鱼磨砂玻璃 UI 主题：内置四套材质、深浅双套动态壁纸（循环 MP4 与 WebGL2 实时动效）、本地图片视频上传、云朵圆体、快捷光环球、侧边栏晶簇视效与开屏动画。注：注册了未接入 DSH 路由准入的 HTTP 路由。

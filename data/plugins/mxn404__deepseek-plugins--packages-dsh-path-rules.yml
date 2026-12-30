@@ -1,0 +1,6 @@
+url: https://github.com/mxn404/deepseek-plugins/tree/main/packages/dsh-path-rules
+name: mxn404/deepseek-plugins#dsh-path-rules
+category: dev
+description:
+  en: 'Path-scoped repository rules: markdown conventions under .dsh/rules/ load into the agent context when it touches a matching file, while pathless rules apply from session start.'
+  zh: '按路径生效的仓库规则：.dsh/rules/ 下的 Markdown 约定在 agent 碰到匹配文件时加载，无路径条件的规则从会话开始即生效。'

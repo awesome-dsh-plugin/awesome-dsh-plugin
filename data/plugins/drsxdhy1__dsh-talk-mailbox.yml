@@ -1,0 +1,6 @@
+url: https://github.com/drsxdhy1/dsh-talk-mailbox
+name: drsxdhy1/dsh-talk-mailbox
+category: session
+description:
+  en: Gives DSH sessions a shared local mailbox with direct messages between sessions (waking or silent), channel boards with subscribe, replay and seven-day dormancy, a per-session 24-hour wake budget, and plaintext local JSON storage.
+  zh: 给 DSH 的各个会话一个本地共享信箱：会话间定向私聊（可唤醒或静默投递）、可订阅回放且 7 天不活跃自动休眠的频道公告板、每会话 24 小时唤醒预算，消息存本机明文 JSON。

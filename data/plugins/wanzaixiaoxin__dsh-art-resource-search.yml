@@ -2,5 +2,5 @@ url: https://github.com/wanzaixiaoxin/dsh-art-resource-search
 name: wanzaixiaoxin/dsh-art-resource-search
 category: tools
 description:
-  en: 'Art asset searcher: search and preview 3D models, PBR materials, texture maps, icons and reference images from Poly Haven, ambientCG, Sketchfab CC0, 3DTextures.me, the Met and Game-Icons.net in a DSH sidebar panel. Useful for game art, scene, prop and art reference. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: '美术资源搜索器：在 DSH 侧栏搜索并预览 Poly Haven、ambientCG、Sketchfab CC0、3DTextures.me、大都会博物馆与 Game-Icons.net 的 3D 模型、PBR 材质、纹理贴图素材、图标与参考图等美术素材，也适合查找游戏美术的场景、道具与艺术参考。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'
+  en: 'Art asset searcher: search 17 engines (Poly Haven, ambientCG, Sketchfab, Iconify, Kenney, OpenGameArt, Poly Pizza, Cleveland Museum of Art and more) for 3D models, PBR materials, HDRI, UI icons, VFX, fonts and reference images in a DSH sidebar, with category, license and source filters plus the GResource catalog. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
+  zh: '美术资源搜索器：在 DSH 侧栏搜索 17 类引擎（Poly Haven、ambientCG、Sketchfab、Iconify、Kenney、OpenGameArt、Poly Pizza、Cleveland Museum of Art 等）的 3D 模型、PBR 材质、HDRI、UI 图标、特效动效、字体与参考图，支持资源大类/授权/来源筛选与 GResource 目录。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。'

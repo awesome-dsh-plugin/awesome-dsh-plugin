@@ -1,0 +1,6 @@
+url: https://github.com/yasin0324/dsh-theme-rainglow
+name: yasin0324/dsh-theme-rainglow
+category: theme
+description:
+  en: "Ports all 325 Rainglow color themes to DeepSeek Harness: a searchable Settings picker, persisted selection, light, dark and contrast variants, and a hand-tuned Heroku Light."
+  zh: "把 Rainglow 的全部 325 款配色主题移植到 DeepSeek Harness：设置里提供可搜索的主题选择器，选择会持久化保存，包含浅色、深色与高对比版本，并内置手工精调的 Heroku Light。"

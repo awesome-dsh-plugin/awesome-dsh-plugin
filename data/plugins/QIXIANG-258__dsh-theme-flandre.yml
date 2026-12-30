@@ -1,0 +1,7 @@
+url: https://github.com/QIXIANG-258/dsh-theme-flandre
+name: QIXIANG-258/dsh-theme-flandre
+category: theme
+description:
+  en: 'Flandre Scarlet (Scarlet Devil Mansion) theme for DeepSeek Harness: dark wine-red and light parchment palettes, inset rounded conversation canvas, separate hero and active-chat wallpaper galleries (including animated blood-moon scenes), sidebar chibi sticker and dual-state parchment chibi companion, Gothic ornaments, composer-top pixel companion, native settings section, and live tuner drawer with dsh-whale-widget avoidance. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '东方 Project 芙兰朵露·红魔馆双模式主题：暗色酒红地下室与浅色暖羊皮纸双态配色、包围式内嵌圆角画布、首页人物与对话纯景（含血月动态）双画廊、左侧栏常驻 Q 版贴纸与羊皮纸双态伴读、哥特暗纹与角花、输入框像素伴宠、独立设置页与自动避让右侧栏和 dsh-whale-widget 的实时微调抽屉。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/QIXIANG-258/dsh-theme-flandre/main/docs/icon-256.png

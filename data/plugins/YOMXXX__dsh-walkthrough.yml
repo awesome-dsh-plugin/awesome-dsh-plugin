@@ -1,0 +1,6 @@
+url: https://github.com/YOMXXX/dsh-walkthrough
+name: YOMXXX/dsh-walkthrough
+category: workflow
+description:
+  en: 'Proof, not prose. Turn a coding task into a reviewable acceptance walkthrough: checklist first, deterministic evidence from the host, a self-contained HTML receipt per version, and review notes one click back to the agent. Zero LLM, zero network, zero telemetry.'
+  zh: '别再只信「做完了」。把一次编码任务变成可验收的走查：先立验收项，宿主确定性收集证据，每个版本生成一页可发的自包含 HTML 回执，批注一键退回给 Agent。零模型、零外联、零遥测。'

@@ -1,0 +1,7 @@
+url: https://github.com/ZixinYZX/dsh-session-manager
+name: ZixinYZX/dsh-session-manager
+category: session
+icon: https://raw.githubusercontent.com/ZixinYZX/dsh-session-manager/main/assets/icon.png
+description:
+  en: "Project and session management for DeepSeek Harness: multi-folder @file completion and source-folder shortcuts, session hover card and context menu, archive/restore with search, filters and batch actions, favorites, cross-workspace move, recycle-bin soft delete, and idle auto-archive."
+  zh: "DeepSeek Harness 项目与会话管理：多文件夹 @文件 补全与源文件夹快捷入口、会话悬浮卡与右键菜单、归档/恢复及搜索筛选批量操作、收藏、跨工作区移动、回收站软删除与闲置自动归档。"

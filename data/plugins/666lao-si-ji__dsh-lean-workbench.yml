@@ -1,0 +1,6 @@
+url: https://github.com/666lao-si-ji/dsh-lean-workbench
+name: 666lao-si-ji/dsh-lean-workbench
+category: ui
+description:
+  en: Adds a better-sidebar tab that embeds a local-only control center for inspecting and editing configured models, tools, scenes and experience rules, and viewing vault status.
+  zh: 在 better-sidebar 中增加省钱工作台原生页，用仅本机可访问的控制台查看和编辑已配置的模型、工具、场景与经验规则，并查看本地保险库状态。
