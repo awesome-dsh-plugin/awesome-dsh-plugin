@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-move-reconcile
+name: xytlx/LXDSHPlugins#lx-move-reconcile
+category: tools
+description:
+  en: Reconcile multiple source folders against a destination without overwriting anything.
+  zh: 多源目录合并前后核对目标，列出碰撞、差异与安全补件清单。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-move-reconcile-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-move-reconcile/assets/market.png

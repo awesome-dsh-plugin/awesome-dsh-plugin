@@ -4,5 +4,5 @@ category: docs
 description:
   en: Check saved Word bookmarks, internal links and REF-family fields for missing or ambiguous targets in a DOCX file.
   zh: 核对 Word 内部书签、跳转和 REF 类域，定位失效目标、重复书签和无法确定的字段。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-bookmark-field-check-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-bookmark-field-check-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-bookmark-field-check/assets/market.png

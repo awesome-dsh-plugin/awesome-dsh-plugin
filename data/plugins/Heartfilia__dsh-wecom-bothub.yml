@@ -1,0 +1,7 @@
+url: https://github.com/Heartfilia/dsh-wecom-bothub
+name: Heartfilia/dsh-wecom-bothub
+category: identity
+description:
+  en: 'Connects WeCom, Feishu and DingTalk bots to DSH with one shared inbox, multiple bot accounts per platform, per-conversation roles and models, and WeCom remote approvals. Inbound IM messages are default-deny: only whitelisted sender IDs trigger the agent, and an explicit public mode is required when the whitelist is empty. It registers an HTTP route under /wecom guarded by its own local token, not by DSH route admission.'
+  zh: '把企业微信、飞书、钉钉机器人接入 DSH，统一收件箱按平台区分，支持同平台多个机器人、每会话独立的角色与模型，以及企微远程审批。外部 IM 入站默认拒绝：只有白名单内的发送者 ID 能触发 Agent，白名单为空时必须显式开启公开模式。插件在 /wecom 下注册了由自身本地令牌校验的 HTTP 路由，未接入 DSH 的路由准入。'
+icon: https://raw.githubusercontent.com/Heartfilia/dsh-wecom-bothub/main/assets/icon-180.png

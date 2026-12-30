@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-run-recovery
+name: xytlx/LXDSHPlugins#lx-run-recovery
+category: workflow
+description:
+  en: Prepare follow-up drafts for confirmed pre-execution failures without repeating completed tasks.
+  zh: 按单次触发对账，为确认未执行的失败任务生成补跑草稿，剔除已补跑项。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-run-recovery-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-run-recovery/assets/market.png

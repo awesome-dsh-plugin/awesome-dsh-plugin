@@ -2,5 +2,5 @@ url: https://github.com/beeeeeeef/dsh-tool-defer
 name: beeeeeeef/dsh-tool-defer
 category: tools
 description:
-  en: Keeps only resident tool schemas in the model's tool list and folds the rest into a one-line manifest with parameter signatures, calling folded tools on demand through tool_describe and tool_call.
-  zh: 只把常驻工具的完整 schema 发给模型，其余工具折叠成带参数签名的单行清单，需要时经 tool_describe 和 tool_call 按需调用。
+  en: 'Progressive tool disclosure for DeepSeek Harness 0.4+: keeps only resident tool schemas in the model''s tool list and folds the rest into a line-per-tool manifest with parameter signatures, fetching schemas and calling folded tools on demand through tool_describe and tool_call.'
+  zh: '面向 DeepSeek Harness 0.4+ 的工具渐进式披露：只把常驻工具的完整 schema 发给模型，其余工具折叠成每行一个的带参数签名清单，需要时经 tool_describe 与 tool_call 按需取 schema、调用。'

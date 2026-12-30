@@ -1,0 +1,7 @@
+url: https://github.com/plusls/dsh-plugins/tree/main/packages/plugins/dsh-newapi-stats
+name: plusls/dsh-plugins#dsh-newapi-stats
+category: usage
+icon: https://raw.githubusercontent.com/plusls/dsh-plugins/main/packages/plugins/dsh-newapi-stats/icon-180.png
+description:
+  en: "NewAPI/New API stats: token usage, balance, quota, daily usage, model charts, cost, access token permission checks, admin channel subscription quotas. Codex channel quota windows are queried live; today's token usage shows in the composer stats bar; charts cover 7/30 days; PAT scopes are checked in settings and costs use the site's currency settings."
+  zh: 'NewAPI（New API / new-api）统计：输入框下方统计栏显示今日用量（token 用量），点击打开余额查询：账户余额、已用额度、请求次数、近 7/30 天用量统计、每日用量图表与模型用量图表、花费与费用统计；支持访问令牌权限检查（PAT），管理员视角可查看渠道订阅余量与 Codex 实时查询。'

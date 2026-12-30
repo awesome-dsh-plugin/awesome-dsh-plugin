@@ -4,5 +4,5 @@ category: git
 description:
   en: Check a Git patch for mode changes, symlinks, submodules, renames and binary updates outside the text hunks.
   zh: 从 Git 补丁中提取文件模式、符号链接、子模块、改名和二进制变化，避免只读正文。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-patch-mode-audit-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-patch-mode-audit-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-patch-mode-audit/assets/market.png
