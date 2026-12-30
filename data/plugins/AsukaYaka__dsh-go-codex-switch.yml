@@ -1,0 +1,6 @@
+url: https://github.com/AsukaYaka/dsh-go-codex-switch
+name: AsukaYaka/dsh-go-codex-switch
+category: model
+description:
+  en: 'DSH Go native panel for Codex CLI only (requires dsh-go, not for DSH Web/Desktop UI): switch API key profiles and models, auto-parse pasted config.toml, adjust context window limits, and check/upgrade Codex CLI versions.'
+  zh: '仅支持 dsh-go 原生界面、仅适用于 Codex CLI：在输入框上方切换 API Key 档位与模型、粘贴 config.toml 自动识别填入、调整默认上下文窗口并检测升级 Codex CLI 版本。'
