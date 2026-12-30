@@ -4,5 +4,5 @@ category: workflow
 description:
   en: Compare models recorded after scheduled deliveries in the active session with an expected model and flag missing evidence.
   zh: 以本会话定时消息为起点，比对实际记录的模型与期望模型，区分不一致和没有可核对记录。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-schedule-model-trace-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-schedule-model-trace-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-schedule-model-trace/assets/market.png

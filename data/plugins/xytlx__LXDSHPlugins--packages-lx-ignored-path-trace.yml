@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-ignored-path-trace
+name: xytlx/LXDSHPlugins#lx-ignored-path-trace
+category: git
+description:
+  en: Distinguish deletion, ignored paths and incomplete file searches using explicit evidence.
+  zh: 结合存在性、跟踪状态与忽略规则，区分真删除、被忽略和漏搜。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-ignored-path-trace-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-ignored-path-trace/assets/market.png

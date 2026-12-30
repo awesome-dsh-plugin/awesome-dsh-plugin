@@ -4,5 +4,5 @@ category: git
 description:
   en: Check a Git branch export for tracking state, ahead and behind counts and worktree use before deciding which branches to keep.
   zh: 检查 Git 分支清单的上游、领先落后、当前分支和工作树占用，逐项给出保留依据。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-branch-retention-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-branch-retention-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-branch-retention/assets/market.png

@@ -1,0 +1,6 @@
+url: https://github.com/KUKU-0/moon-memory
+name: KUKU-0/moon-memory
+category: memory
+description:
+  en: Local long-term memory for DeepSeek Harness that stores conversation text, daily memory notes and current progress in local files, with automatic saving, old-chat import and local search.
+  zh: 给 DeepSeek Harness 用的本地长期记忆插件：把对话原文、每日记忆条和当前进展存在本地文件里，支持自动保存、旧对话导入和本地检索。

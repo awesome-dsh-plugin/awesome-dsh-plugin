@@ -1,0 +1,6 @@
+url: https://github.com/HTempt/dsh-token-board
+name: HTempt/dsh-token-board
+category: usage
+description:
+  en: 'Token usage dashboard for DSH: metric cards, a heatmap calendar for 3, 6, or 12 months or all history, per-day provider breakdown, provider and model rankings, and dual-metric trend charts. Reads local session logs only. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 的 Token 用量看板：指标卡、3/6/12 个月或全部历史的热力日历、点开任意一天看提供商明细、提供商与模型排行、双指标趋势图；只读本地会话日志。注：注册了未接入 DSH 路由准入的 HTTP 路由。

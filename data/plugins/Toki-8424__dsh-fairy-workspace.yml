@@ -1,0 +1,8 @@
+url: https://github.com/Toki-8424/dsh-fairy-workspace
+name: Toki-8424/dsh-fairy-workspace
+category: theme
+icon: https://raw.githubusercontent.com/Toki-8424/dsh-fairy-workspace/main/assets/icon-180.png
+tarball: https://github.com/Toki-8424/dsh-fairy-workspace/releases/download/v1.3.4/dsh-fairy-workspace-1.3.4.tgz
+description:
+  en: Fairy provides two themes, groups session tabs by workspace, and shows each agent’s progress in a task graph.
+  zh: Fairy 提供曜黑和星流蓝两套主题，按工作区分组会话标签，并在任务网络中展示各个智能体的执行进度。

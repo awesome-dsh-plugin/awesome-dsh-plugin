@@ -4,5 +4,5 @@ category: git
 description:
   en: Chart added and removed lines by directory and file from a Git patch, with renames and binary changes shown separately.
   zh: 按目录和文件显示补丁增删规模与集中度，区分改名和二进制项，可筛选本次评审重点。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-review-load-chart-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-review-load-chart-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-review-load-chart/assets/market.png

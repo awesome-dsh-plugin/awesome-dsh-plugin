@@ -4,5 +4,5 @@ category: docs
 description:
   en: Locate tracked edits, comments and missing anchors by DOCX part without displaying author names or document text.
   zh: 按 DOCX 正文、页眉页脚等部件清点修订、批注和缺失锚点，隐藏作者姓名与正文。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-revision-residue-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-revision-residue-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-revision-residue/assets/market.png

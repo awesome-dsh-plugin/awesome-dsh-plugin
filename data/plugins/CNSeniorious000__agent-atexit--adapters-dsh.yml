@@ -1,0 +1,6 @@
+url: https://github.com/CNSeniorious000/agent-atexit/tree/main/adapters/dsh
+name: CNSeniorious000/agent-atexit#dsh
+category: tools
+description:
+  en: Lets agents register cleanup commands to stop temporary servers or remove scratch files when a session is archived or disposed.
+  zh: 让智能体登记清理命令，在会话归档或释放时停止临时服务、删除临时文件。

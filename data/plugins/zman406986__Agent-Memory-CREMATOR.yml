@@ -1,0 +1,6 @@
+url: https://github.com/zman406986/Agent-Memory-CREMATOR
+name: zman406986/Agent-Memory-CREMATOR
+category: session
+description:
+  en: Let your agent smartly burn away trash from its context window, allowing longer sessions without compaction and saves tokens. Can recall removed results when needed.
+  zh: 让模型自主烧掉记忆中的垃圾，实现千轮上下文无需压缩，节省token。如需可恢复已移除的结果。

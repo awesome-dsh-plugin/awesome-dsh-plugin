@@ -1,0 +1,6 @@
+url: https://github.com/andykwokatgithub/dsh-drawio-mcp
+name: andykwokatgithub/dsh-drawio-mcp
+category: tools
+description:
+  en: 'Draw.io diagrams in DeepSeek Harness through the official @drawio/mcp server, with in-conversation cards, turn panels and sidebar previews; previews work without Desktop. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DeepSeek Harness 中接入官方 @drawio/mcp 服务器绘制 draw.io 图表，在对话卡片、轮末面板和侧栏中预览，未安装 Desktop 也可本地预览。注：注册了未接入 DSH 路由准入的 HTTP 路由。

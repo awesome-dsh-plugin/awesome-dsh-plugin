@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-change-origin-bands
+name: xytlx/LXDSHPlugins#lx-change-origin-bands
+category: git
+description:
+  en: Separate uniquely supported changes from overlaps and unattributed edits.
+  zh: 用基准、路径和差异内容复核并发会话的改动归属，单列重叠和未知项。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-change-origin-bands-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-change-origin-bands/assets/market.png

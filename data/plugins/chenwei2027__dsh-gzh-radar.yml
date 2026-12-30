@@ -1,0 +1,7 @@
+url: https://github.com/chenwei2027/dsh-gzh-radar
+name: chenwei2027/dsh-gzh-radar
+category: workflow
+description:
+  en: "Content radar for DeepSeek Harness: tracks trending posts from WeChat, Toutiao, Douyin and WeChat Channels, extracts reusable viral-writing features, drafts articles with local style cards and skill libraries, and manages browser-based publishing for all four platforms."
+  zh: "面向 DeepSeek Harness 的多平台内容雷达：抓取微信公众号、今日头条、抖音和视频号的热榜，按关键词追踪垂类，拆解可复用的爆款写法，用本地风格卡片与技能库生成稿件，并在同一界面管理四平台发布动作和记录。"
+icon: https://raw.githubusercontent.com/chenwei2027/dsh-gzh-radar/main/icon.png

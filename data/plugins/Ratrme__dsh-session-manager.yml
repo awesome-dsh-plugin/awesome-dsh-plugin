@@ -1,0 +1,6 @@
+url: https://github.com/Ratrme/dsh-session-manager
+name: Ratrme/dsh-session-manager
+category: session
+description:
+  en: 'DeepSeek Harness session manager: group sessions by workspace, archive/unarchive them, move deleted sessions to a recycle bin with restore and configurable retention, and optionally clean session data, exclusive attachments, the request-image cache and session-created workspace files when permanently deleting. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 会话管理插件：按工作区分组管理会话，支持归档与取消归档；删除的会话先移入回收站，可还原或按保留期自动清理；永久删除时可清理会话数据、独占附件、请求图片缓存及该会话新建的工作区文件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,7 @@
+url: https://github.com/doctorpancode/dsh-openalex
+name: doctorpancode/dsh-openalex
+category: tools
+description:
+  en: Adds an OpenAlex settings section for saving a personal API key and four read-only literature tools for biomedical search, paper details, citation tracking, and entity lookup in DeepSeek Harness.
+  zh: 在 DSH 设置页提供 OpenAlex 侧边栏，用于保存个人 API key，并注册四个只读文献检索工具，支持生物医学论文的检索、详情读取、引文追踪以及作者、期刊和主题解析。
+tarball: https://github.com/doctorpancode/dsh-openalex/releases/download/v0.1.0/dsh-openalex-0.1.0.tgz

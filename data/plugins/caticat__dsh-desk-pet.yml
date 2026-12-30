@@ -2,7 +2,7 @@ url: https://github.com/caticat/dsh-desk-pet
 name: caticat/dsh-desk-pet
 category: ui
 icon: https://raw.githubusercontent.com/caticat/dsh-desk-pet/master/icon.png
-tarball: https://github.com/caticat/dsh-desk-pet/releases/download/v2.13.0/dsh-desk-pet-2.13.0.tgz
+tarball: https://github.com/caticat/dsh-desk-pet/releases/download/v2.16.0/dsh-desk-pet-2.16.0.tgz
 description:
-  en: Five companions sit above the composer, including a Blender 3D whale with six animations. Separate chats, personas, local GLB imports and a static fallback.
-  zh: 五款内置伙伴陪伴在输入框上方，新增 Blender 3D 小鲸和六组骨骼动画。支持独立对话、人设、本地 GLB 角色包导入和静态回退。
+  en: Six companions sit above the composer with individual chats and personas. Includes a Blender 3D whale and 30 fps recorded Live2D animations.
+  zh: 六款内置伙伴陪伴在输入框上方，支持独立对话和人设。包含 DeepSeek 3D 骨骼模型和 30 帧/秒的 Live2D 预渲染动画。

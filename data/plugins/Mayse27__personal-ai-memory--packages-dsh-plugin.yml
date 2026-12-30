@@ -1,0 +1,8 @@
+name: Mayse27/personal-ai-memory#dsh-plugin
+category: memory
+url: https://github.com/Mayse27/personal-ai-memory/tree/main/packages/dsh-plugin
+icon: https://raw.githubusercontent.com/Mayse27/personal-ai-memory/main/assets/icon-180.png
+tarball: https://github.com/Mayse27/personal-ai-memory/releases/download/v0.4.0/personalai-dsh.tgz
+description:
+  en: 'Local encrypted long-term memory for DSH: review AI-proposed memories, edit confirmed ones, and inject relevant recall into chats. Note: registers HTTP routes without DSH route admission.'
+  zh: 给 DSH 用的本地加密长期记忆：审阅 AI 提议的记忆、自己增改删，并把相关记忆自动召回进对话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-handoff-excerpt-pack
+name: xytlx/LXDSHPlugins#lx-handoff-excerpt-pack
+category: workflow
+description:
+  en: Assemble selected requirements, files and pending actions into byte-limited handoff notes.
+  zh: 把选定的要求、文件和待办编成可直接粘贴到新会话的限长交接包。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-handoff-excerpt-pack-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-handoff-excerpt-pack/assets/market.png
