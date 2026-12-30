@@ -1,0 +1,8 @@
+url: https://github.com/508729728qq/deskmate-bridge
+name: 508729728qq/deskmate-bridge
+category: fun
+description:
+  en: 'Bridges DeepSeek Harness to the Deskmate desktop pet: tool-activity summaries (tool names and durations only), host-model pet speech, host Voice-Input ASR and Agent Q&A, usage/cost metering, and auto-launch (bootstrap-install when missing).'
+  zh: '把 DeepSeek Harness 接入桌面宠物「小棉袄」：工具活动摘要（仅工具名与时长）、宿主模型给宠物说话、宿主语音输入转文字与 Agent 问答、用量话费统计，失联自动拉起、本机未安装可自举下载安装。'
+icon: https://raw.githubusercontent.com/508729728qq/deskmate-bridge/main/icon.png
+tarball: https://github.com/508729728qq/deskmate-bridge/releases/download/v0.4.0/deskmate-bridge-0.4.0.tgz

@@ -2,5 +2,5 @@ url: https://github.com/terencedotl/session-namer
 name: terencedotl/session-namer
 category: session
 description:
-  en: Automatically sets or suggests session titles for Pi, Pi Roam, Codex, DeepSeek Harness, Claude Code, and Antigravity at configurable turn checkpoints using templates and the current model by default.
-  zh: 在可配置的回合检查点使用模板并默认沿用当前模型，为 Pi、Pi Roam、Codex、DeepSeek Harness、Claude Code 和 Antigravity 自动设置或建议会话标题。
+  en: Names local Orca Chat tabs and Bot branches at selected turns using the Orca CLI and DSH's acp profile, preserving manual titles.
+  zh: 通过 DSH 的 acp 配置和 Orca CLI，在指定回合结束后为本机 Orca Chat 标签页和 Bot 分支聊天自动命名，保留手动设置的标题。

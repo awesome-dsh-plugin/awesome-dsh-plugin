@@ -1,0 +1,6 @@
+url: https://github.com/gengwg/dsh-auto-distill
+name: gengwg/dsh-auto-distill
+category: memory
+description:
+  en: 'Once a session has been idle for 30 minutes, makes a background model call that pulls out decisions, preferences, causes and lessons, keeps only notes whose quoted sentence is found word for word in the session, and writes them to a daily review file; saving to Engram is optional, and /distill runs it at once.'
+  zh: '会话空闲 30 分钟后，用一次后台模型调用提取决策、偏好、原因和经验，只保留引文能在会话中逐字找到的笔记，写入每日审阅文件；可选保存到 Engram，也可用 /distill 立即运行。'

@@ -1,0 +1,8 @@
+url: https://github.com/Mengzeovo/dsh-t3-inbox
+name: Mengzeovo/dsh-t3-inbox
+category: ui
+icon: https://raw.githubusercontent.com/Mengzeovo/dsh-t3-inbox/v0.3.0/docs/images/icon.png
+tarball: https://github.com/Mengzeovo/dsh-t3-inbox/releases/download/v0.3.0/dsh-t3-inbox-plus-0.3.0.tgz
+description:
+  en: 'T3 Inbox Plus, a fork of tungloong/dsh-t3-inbox, adds named multi-folder projects, main-folder switching, search by additional folder and native project editing to the DSH sidebar.'
+  zh: 'T3 收件箱 Plus，基于 tungloong/dsh-t3-inbox 二次开发，在侧栏中创建多文件夹项目，支持自定义名称、切换主目录、按附加目录搜索和原生项目编辑。'

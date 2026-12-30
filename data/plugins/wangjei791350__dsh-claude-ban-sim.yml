@@ -1,0 +1,8 @@
+url: https://github.com/wangjei791350/dsh-claude-ban-sim
+name: wangjei791350/dsh-claude-ban-sim
+category: security
+description:
+  en: Unofficial local self-check for DeepSeek Harness that scores community risk signals, simulates hold, appeal, and restore screens, checks IP data from four public sources, and optionally generates an AI report.
+  zh: 面向 DeepSeek Harness 的非官方本地自检插件，按社区风险信号打分，模拟暂停、申诉和解封页面，使用四个公开来源做 IP 体检，并可选生成 AI 报告。
+icon: https://raw.githubusercontent.com/wangjei791350/dsh-claude-ban-sim/main/assets/deepropic-dsh-logo.png
+tarball: https://github.com/wangjei791350/dsh-claude-ban-sim/releases/download/v0.1.2/dsh-claude-ban-sim-0.1.2.tgz

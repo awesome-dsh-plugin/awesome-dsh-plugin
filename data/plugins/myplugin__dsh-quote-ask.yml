@@ -1,0 +1,6 @@
+url: https://github.com/myplugin/dsh-quote-ask
+name: myplugin/dsh-quote-ask
+category: ui
+description:
+  en: Select text in an AI reply to write quoted follow-up questions and send them together with your next message.
+  zh: 在 AI 回复里选中文字写追问，可连选多段，随下一条消息一次性发出。

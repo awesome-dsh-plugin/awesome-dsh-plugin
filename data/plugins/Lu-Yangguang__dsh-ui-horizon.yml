@@ -1,0 +1,7 @@
+url: https://github.com/Lu-Yangguang/dsh-ui-horizon
+name: Lu-Yangguang/dsh-ui-horizon
+category: theme
+description:
+  en: Multi-column skin for DeepSeek Harness with chat/work/code modes, pinned sessions, a reasoning-effort slider and local Codex/OpenCode CLI bridges.
+  zh: DeepSeek Harness 的多栏界面皮肤：聊天 / 工作 / 代码三态、最近会话、推理滑杆，以及本机 Codex / OpenCode CLI 桥接。
+icon: https://raw.githubusercontent.com/Lu-Yangguang/dsh-ui-horizon/main/assets/icon-180.png

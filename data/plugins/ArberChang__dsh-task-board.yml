@@ -1,0 +1,6 @@
+url: https://github.com/ArberChang/dsh-task-board
+name: ArberChang/dsh-task-board
+category: workflow
+description:
+  en: Ultimate customization, keeping the core task to-do board. A local-first daily task board for DeepSeek Harness with a drag-and-drop Kanban, a Gantt timeline, and a persistent local archive sorted by completion time with keyword search.
+  zh: 极致的客制化，保留核心的任务待办看板。为 DeepSeek Harness 提供本地优先的日常任务看板，含拖拽看板、甘特图和按完成时间排序并支持关键词查询的永久本地归档。

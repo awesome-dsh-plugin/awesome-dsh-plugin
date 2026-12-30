@@ -1,0 +1,6 @@
+url: https://github.com/bluelan-star/dsh-task-pad
+name: bluelan-star/dsh-task-pad
+category: ui
+description:
+  en: 'Shared to-do pad in the right sidebar (requires dsh-better-sidebar): you and the agent add, complete, and reorganize nested tasks, saved per session, workspace, or globally. Note: registers HTTP routes without DSH route admission.'
+  zh: 右侧栏里的共享待办清单（需先安装 dsh-better-sidebar）：你和 agent 都能添加、完成和整理嵌套任务，按本会话、本工作区或全局保存。注：注册了未接入 DSH 路由准入的 HTTP 路由。

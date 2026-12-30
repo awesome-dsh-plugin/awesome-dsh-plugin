@@ -2,6 +2,6 @@ url: https://github.com/hnscdg/mst-tira-checkin-usage
 name: hnscdg/mst-tira-checkin-usage
 category: usage
 description:
-  en: DSH sidebar plugin for daily check-in and credit balances across Trae, MiniMax Code, DuMate, Zhipu Qingyan and Sensetime Xiaohuanxiong. Uses saved local sign-in state or a user-provided token where available; DuMate checks in and reads credits through the BCE console, and Xiaohuanxiong confirms the daily grant with a login heartbeat and reads credit balance and bills. Model chat and model providers are not included.
-  zh: DSH ????:???? Trae?MiniMax Code?DuMate???????????????????????,?????????????????????,???????;DuMate ?? BCE ??????????????,????????????????????????????????? provider,?????????
+  en: 'DSH sidebar plugin for daily check-in and credit balances across Trae, MiniMax Code and Zhipu Qingyan, plus Zhipu Qingyan model access. Uses saved local sign-in state or a user-provided token where available. Only Zhipu Qingyan is registered as a DSH model provider; Trae and MiniMax Code provide check-in and credits only. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 侧栏插件：统一查看 Trae、MiniMax Code、智谱清言的每日签到状态与积分余额，支持手动或启用自动签到；同时把智谱清言注册为 DSH 模型 provider（GLM-4.7、智谱清言 MoE、清言全能助手）。优先复用本机登录态，也可在面板授权。仅清言提供模型对话，Trae 与 MiniMax Code 只做签到与积分。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/hnscdg/mst-tira-checkin-usage/main/assets/icon-180.png

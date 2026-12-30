@@ -1,0 +1,6 @@
+url: https://github.com/onefeedapi/dsh-onefeedapi
+name: onefeedapi/dsh-onefeedapi
+category: tools
+description:
+  en: Preview API prices in DeepSeek Harness before using a OneFeedAPI key to fetch RedNote comments or Douyin trends via MCP.
+  zh: 在 DeepSeek Harness 中先查接口价格，再使用 OneFeedAPI 密钥通过 MCP 查询小红书评论或抖音热榜。

@@ -1,0 +1,6 @@
+url: https://github.com/jia-silence/dsh-memory-keeper
+name: jia-silence/dsh-memory-keeper
+category: memory
+description:
+  en: 'Pairs append-only daytime draft staging with nightly memory curation alongside dsh-soul-md: deterministic backup, index, audit and scan steps, a dedicated curation session, an explicit confirmation gate, and archival of only confirmed drafts with receipts. Workspace maintenance scripts are configured separately and are not bundled.'
+  zh: '配合 dsh-soul-md 做白天粗稿暂存与夜间记忆整理：确定性执行备份、索引、自检与扫描，唤醒专用整理会话，显式确认后才归档原文并写回执。工作区维护脚本需另行配置，不随插件分发。'

@@ -1,0 +1,6 @@
+url: https://github.com/PluieM/dsh-request-injector
+name: PluieM/dsh-request-injector
+category: model
+description:
+  en: Injects custom HTTP request headers into downstream model requests matched by provider, model, or target host, evaluates ${variable} placeholders in header values only at send time, and provides a visual rule editor in DSH settings.
+  zh: 按 provider、model 或目标 host 匹配，向下游模型请求注入自定义 HTTP 请求头；请求头发送时才求值 ${variable} 占位符，并在 DSH 设置中提供可视化规则编辑器。

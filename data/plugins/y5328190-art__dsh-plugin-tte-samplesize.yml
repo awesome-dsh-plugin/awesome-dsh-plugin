@@ -1,0 +1,6 @@
+url: https://github.com/y5328190-art/dsh-plugin-tte-samplesize
+name: y5328190-art/dsh-plugin-tte-samplesize
+category: tools
+description:
+  en: "Adds a sidebar workbench that runs a local rpact time-to-event sample size Shiny application with interim analyses, SAP text and simulations; it requires R 4.4.x and downloads pinned R packages only when they are missing."
+  zh: "在侧边栏增加 TTE 样本量工作台：通过本机 rpact 运行 Shiny 应用，支持期中分析、SAP 文本与模拟；需要 R 4.4.x，缺少固定版本 R 包时自动下载。"

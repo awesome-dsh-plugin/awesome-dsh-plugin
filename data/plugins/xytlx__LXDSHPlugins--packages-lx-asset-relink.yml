@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-asset-relink
+name: xytlx/LXDSHPlugins#lx-asset-relink
+category: session
+description:
+  en: Find missing attachments in a backup by content digest and build a portable reading folder.
+  zh: 用内容摘要在备份中找回缺失附件，导出独立阅读目录。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-asset-relink-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-asset-relink/assets/market.png

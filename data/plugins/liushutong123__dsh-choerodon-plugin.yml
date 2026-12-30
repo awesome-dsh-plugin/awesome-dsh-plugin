@@ -5,7 +5,9 @@ description:
   en: >-
     Connects a Choerodon account and project to DeepSeek Harness. A sidebar board filters by status, epic and
     assignee, and 27 agent tools cover issues, comments, worklogs, attachments, sub-issues and transitions, plus a
-    branch or worktree session that opens with the work item's context. Delivery is verifiable: a completion review
+    branch or worktree session that opens with the work item's context. Frontend mode uses the selected repository
+    and its own scripts for verification. AI Companion can use a separate model or follow the DSH default.
+    Supports DSH 0.4.0-rc.1. Delivery is verifiable: a completion review
     refuses "done" without a real check that passed, and write-back runs prepare, commit and reconcile so a timeout
     can never post the same comment twice. Per-goal task memory survives compaction, development records expose the
     linked branches, commits and merge requests, and oversized tool output spills to disk for paged read-back. The AI
@@ -19,7 +21,8 @@ description:
   zh: >-
     把猪齿鱼（Choerodon）的账号与项目接进 DeepSeek Harness。侧栏看板按状态泳道排列，可按史诗与经办人筛选；
     27 个模型工具覆盖工作项、评论、工时、附件、子任务与状态流转，也能按任务建分支或 worktree，让会话带着
-    工作项上下文开局。交付可核对：完成复核在缺少真实通过的验证时拒绝「做完了」，写回走 prepare、commit、
+    工作项上下文开局。前端模式按所选仓库的脚本和页面交互验证。AI 伙伴可独立切换模型或跟随 DSH 默认模型。
+    支持 DSH 0.4.0-rc.1。完成复核在缺少真实通过的验证时拒绝「做完了」，写回走 prepare、commit、
     reconcile 三段，超时不会把同一条评论发两遍。分目标任务记忆跨上下文压缩不丢，开发记录能取到关联分支、
     提交与合并请求，超大工具结果落盘后按页回读。AI 伙伴页签会取平台技能包、读包里的脚本并真的执行脚本产出
     xlsx 测试用例；结构化种子数据模块覆盖七类配置对象（值集、导入模板、调度任务、系统参数、事件规则、编码规则），

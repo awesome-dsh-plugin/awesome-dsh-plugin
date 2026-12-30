@@ -1,0 +1,6 @@
+url: https://github.com/fly206/model-capability-autofill
+name: fly206/model-capability-autofill
+category: model
+description:
+  en: Automatically fills image input and exact reasoning effort levels for DSH pi-ai models from each endpoint's /models metadata through configEditor.
+  zh: 通过 configEditor 根据各端点的 /models 元数据，自动为 DSH pi-ai 模型补全图片输入能力和精确推理档位。

@@ -1,0 +1,7 @@
+url: https://github.com/Zeroalpha-cn/dsh-prompt-optimizer
+name: Zeroalpha-cn/dsh-prompt-optimizer
+category: workflow
+description:
+  en: "Rewrites prompts inside the DeepSeek Harness chat using the current conversation as reference, with replace, copy, and rollback actions."
+  zh: "在 DeepSeek Harness 对话窗口内结合当前对话上下文优化提示词，支持替换草稿、复制和回退。"
+icon: https://raw.githubusercontent.com/Zeroalpha-cn/dsh-prompt-optimizer/main/assets/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/IDGenhao/dsh-ui-tune
+name: IDGenhao/dsh-ui-tune
+category: ui
+description:
+  en: 'Adjusts the DSH sidebar title and panel-entry font sizes, shows, hides or renames panel entries, and toggles the new-session button from Settings → General, with Standard and Simple presets and a reset to defaults.'
+  zh: '在「设置 → 通用」里调节 DSH 左侧栏的标题字号、面板入口字号、入口显隐与改名，以及顶部新会话按钮的开关，支持标准 / 简洁预设与恢复默认。'

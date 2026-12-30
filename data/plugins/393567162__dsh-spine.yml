@@ -1,0 +1,8 @@
+url: https://github.com/393567162/dsh-spine
+name: 393567162/dsh-spine
+category: memory
+icon: https://raw.githubusercontent.com/393567162/dsh-spine/main/assets/icon-180.png
+tarball: https://github.com/393567162/dsh-spine/releases/download/v0.8.13/dsh-spine-0.8.13.tgz
+description:
+  en: 'Workspace handoff ledger and bounded context assembly bus for DSH root sessions, with privacy gates, metadata audit, a management panel, and optional bundled persona, memory, and project modules.'
+  zh: '面向 DSH 根会话的工作区交接账本与有界上下文装配总线，带隐私门禁、元数据审计、内置管理面板，以及按需选装的人格、记忆与项目目录拆件。'

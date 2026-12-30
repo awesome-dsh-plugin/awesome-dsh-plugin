@@ -1,0 +1,6 @@
+url: https://github.com/huyu-j/dsh-stream-fade
+name: huyu-j/dsh-stream-fade
+category: ui
+description:
+  en: Stream Fade adds message and reply animations, adjustable conversation width, and long-session rendering optimizations to the DSH desktop chat view, with native, standard fade-in, and smart-follow reply modes.
+  zh: Stream Fade 为 DSH 桌面版对话界面提供消息与回复动画、可调对话宽度和长会话渲染优化，支持原生、标准渐显和智能跟随三种回复方式。

@@ -1,0 +1,6 @@
+url: https://github.com/1ibo/dsh-deveco-free-model
+name: 1ibo/dsh-deveco-free-model
+category: model
+description:
+  en: 'Registers a DevEco Code model provider in DeepSeek Harness (DSH 0.3.0-rc.5 and 0.4.0-rc.1 supported) using the free model of a locally signed-in DevEco Code CLI, with streaming replies, reasoning content, native tool calls, and an optional loopback OpenAI/Anthropic-compatible gateway.'
+  zh: '在 DeepSeek Harness 中注册 DevEco Code 模型提供方（支持 DSH 0.3.0-rc.5 与 0.4.0-rc.1），复用本机已登录 DevEco Code CLI 的免费模型，支持流式回答、思考内容、原生工具调用，并可选开启本地 OpenAI/Anthropic 兼容网关。'

@@ -1,0 +1,8 @@
+url: https://github.com/yonezukenish-alt/dsh-whale-skin
+name: yonezukenish-alt/dsh-whale-skin
+category: theme
+icon: https://raw.githubusercontent.com/yonezukenish-alt/dsh-whale-skin/main/assets/icon-180.png
+tarball: https://github.com/yonezukenish-alt/dsh-whale-skin/releases/download/v0.4.0/dsh-whale-skin-0.4.0.tgz
+description:
+  en: "Custom wallpaper and chat composer skin with six presets and separate controls for wallpaper and composer tint, opacity, blur and corner radius."
+  zh: "自定义壁纸与聊天输入框主题：内置水彩鲸鱼插画，支持本地或链接图片，六款预设与独立的色调、透明度、模糊和圆角调节。"
