@@ -1,5 +1,5 @@
-url: https://github.com/liuli-zsl/dsh-unreal-engine-skills
-name: liuli-zsl/dsh-unreal-engine-skills
+url: https://github.com/liuli-zsl/dsh-unreal-engine-plugin
+name: liuli-zsl/dsh-unreal-engine-plugin
 category: skill
 description:
   en: Connects Harness to Unreal Editor and finds workflows for UE 5.8 and 5.9, with three Epic client skills, offline guidance and live project skills.
