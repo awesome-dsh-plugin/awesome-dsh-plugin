@@ -1,0 +1,7 @@
+url: https://github.com/Hyrixcy/dsh-im-remote-approval
+name: Hyrixcy/dsh-im-remote-approval
+category: remote
+description:
+  en: Queues manual DSH tool approvals for Weixin private chats and sends concise Chinese summaries with session, permission, reason, and queue position through dsh-im's native phone approval flow, then advances to the next request after either the desktop or phone decision.
+  zh: 将 DSH 中需要人工决定的工具授权排队，并通过 dsh-im 的原生微信私聊手机审批流程发送含会话、权限、原因和排队位置的精简中文摘要；电脑端或手机端任一端作出决定后自动推进下一条。
+icon: https://raw.githubusercontent.com/Hyrixcy/dsh-im-remote-approval/main/icon-180.png
