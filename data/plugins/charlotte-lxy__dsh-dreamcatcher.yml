@@ -1,0 +1,7 @@
+url: https://github.com/charlotte-lxy/dsh-dreamcatcher
+name: charlotte-lxy/dsh-dreamcatcher
+category: ui
+description:
+  en: Adds a Dream Catcher entry to the left sidebar that opens a placeholder panel showing only its title.
+  zh: 在左侧边栏添加“捕梦网”条目，点击后显示一个仅写有“捕梦网”字样的占位面板。
+icon: https://raw.githubusercontent.com/charlotte-lxy/dsh-dreamcatcher/main/assets/icon-180.png
