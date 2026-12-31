@@ -10961,6 +10961,7 @@ dsh plugin --profile web add dshmarket
 - [starvingarc/dsh-sleep-staging](https://github.com/starvingarc/dsh-sleep-staging) — 分析附到对话里的睡眠脑电文件（EDF、CSV、NPZ）：标出信号急跳和平坦片段，按 30 秒一段判为 W、N1、N2、N3 或 R，计算频带功率、纺锤波和慢波候选，并支持人工复核与导出。
 - [steelunicorn/dsh-db-tool-ru](https://github.com/steelunicorn/dsh-db-tool-ru) — 基于 mengqi1436/dsh-db-tool 的分支：界面为俄语、服务端消息为英文；授权内可收窄到具体库，且只放行显式勾选的库；新增 export_to_file / execute_file，在项目目录与数据库之间逐字节搬运查询结果与语句。作为原版替代使用——工具名与共用数据目录（Documents/DSH/db-tool）相同，请勿与原版同时安装。
 - [steelunicorn/dsh-mcp-tool](https://github.com/steelunicorn/dsh-mcp-tool) — 按工作文件夹管理 MCP 服务器：一份全局服务器清单，由预设决定每个文件夹允许哪些服务器，自己持有的服务器按需启动与停止（mcp_load / mcp_release，空闲十分钟后停止）。
+- [stevendinghaocheng-cpu/dsh-skyfall](https://github.com/stevendinghaocheng-cpu/dsh-skyfall) — DeepSeek Harness 桌面操作插件：原生 macOS 引擎读无障碍树、直接发输入事件，一个捆绑包，不需要 Skyfall.app。十一个工具（看、按、打字、按键、滚、拖、开应用、截图、报状态、自装引擎、换模型），带快速提问浮窗，look 约 50 毫秒，中文输入法友好的三条键盘路由。
 - [Stiger-Z/dsh-stiger-SeeAct](https://github.com/Stiger-Z/dsh-stiger-SeeAct) — 让 DSH 模型看得见、也动得了 Windows 桌面与网页：see（截图 / OCR / 模板匹配）、act（按控件 id 走 UI Automation，坐标兜底）、browser（Edge/Chrome 的 DOM 级操作）三条通道，每个动作之后回头核对屏幕真的变了没有，并把变了哪块一起回给模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [Stijnus/dsh-supabase](https://github.com/Stijnus/dsh-supabase) — 把 DeepSeek Harness 连接到 Supabase 托管的 MCP 服务器：支持 OAuth 登录（无需个人访问令牌），附带官方 supabase 与 supabase-postgres-best-practices 智能体技能，并提供可设置项目范围、只读模式、功能组、工具加载和技能开关的实时设置表单。
 - [StillQuery/hgdb_monitor](https://github.com/StillQuery/hgdb_monitor) — 面向 HGDB 与 PostgreSQL 14+ 的只读监控插件，提供实时指标、会话与阻塞链、Top SQL、复制状态、历史趋势及八个 DSH 智能体工具。
