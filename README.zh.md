@@ -4222,7 +4222,7 @@ dsh plugin --profile web add dshmarket
 - [hsushjk/dsh-traffic-statistics](https://github.com/hsushjk/dsh-traffic-statistics) — DSH 进程树的公网流量统计：把 TCP/UDP 字节按聊天 / 工具 / 插件 / 其它四类分账，排除局域网流量，并给出各产生者的用量。仅支持 Linux。
 - [HTempt/dsh-token-board](https://github.com/HTempt/dsh-token-board) — DSH 的 Token 用量看板：指标卡、3/6/12 个月或全部历史的热力日历、点开任意一天看提供商明细、提供商与模型排行、双指标趋势图；只读本地会话日志。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [huangfuren/dsh-client-ui-balance](https://github.com/huangfuren/dsh-client-ui-balance) — 会话标题栏里的 DeepSeek 账户余额胶囊。由本包自带的 host 半注册同源路由，从凭据服务解析 API Key 后查询 api.deepseek.com/user/balance，Key 始终不进页面；胶囊每 60 秒轮询，可展开明细面板，显示分币种总额、赠送与充值部分、更新时间与手动刷新。纯只读 UI：不接触提示词、工具结果与模型流量。
-- [huangminxx/dsh-today-usage](https://github.com/huangminxx/dsh-today-usage) — 在 DSH Web 侧边栏以万/亿单位展示今日大模型 token 用量，并可展开查看按模型明细。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [huangminxx/dsh-today-usage](https://github.com/huangminxx/dsh-today-usage) — 在 DSH Web 侧边栏以万/亿单位展示今日大模型 token 总量与缓存用量，并可展开查看按模型明细。只读 API 走 DSH 路由准入（auth: required）。
 - [huangxicheng1/dsh-hxc-homepage](https://github.com/huangxicheng1/dsh-hxc-homepage) — 个人主页面板：Token 总量、近一年活动热力图、模型与工具排行、工作区卡片与最近会话。
 - [huangyuheng/dsh-token-use](https://github.com/huangyuheng/dsh-token-use) — 设置中的 Token 用量面板：总量（输入/输出/缓存读/缓存写/推理/调用次数），按模型、按天、按月、按项目的明细，以及最近 30 天的按日趋势折线图；历史在 Worker 线程上一次性重建，之后由会话事件实时累加。
 - [huanyuLv/dsh-balance-tide](https://github.com/huanyuLv/dsh-balance-tide) — 在输入框下方状态行的下一行显示 DeepSeek 账户余额与本会话估算花费，并实时标出当前是高峰还是低峰（北京时间，周末与法定节假日全天低峰）、当前时段何时结束、下个时段的起止时间，悬停可看两档单价表。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
