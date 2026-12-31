@@ -1,0 +1,6 @@
+url: https://github.com/ETC-yekong/dsh-shared-sessions
+name: ETC-yekong/dsh-shared-sessions
+category: session
+description:
+  en: Keeps one set of DSH sessions across dual-boot Windows and Linux by redirecting session logs, storage, and attachments to a shared volume and normalizing working-directory paths between the two systems.
+  zh: 双系统共享工作区插件：把 DSH 的会话日志、存储与附件重定向到 Windows/Linux 共用分区，并统一两套系统下的工作目录路径写法，切换系统后可继续同一批会话。
