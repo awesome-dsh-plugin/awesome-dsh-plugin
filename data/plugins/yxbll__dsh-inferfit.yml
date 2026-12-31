@@ -1,0 +1,8 @@
+url: https://github.com/yxbll/dsh-inferfit
+name: yxbll/dsh-inferfit
+category: model
+description:
+  en: Monitor local and SSH Linux hosts, estimate electricity costs and compare LLM inference latency and throughput in a DSH workspace.
+  zh: 在 DSH 工作台监控本机和 SSH Linux 服务器，估算电费，对比大模型推理延迟与吞吐量。
+icon: https://raw.githubusercontent.com/yxbll/dsh-inferfit/main/assets/icon.png
+tarball: https://github.com/yxbll/dsh-inferfit/releases/download/v0.2.0-beta/dsh-inferfit-0.2.0-beta.tgz
