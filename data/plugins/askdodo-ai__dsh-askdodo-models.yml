@@ -1,0 +1,8 @@
+url: https://github.com/askdodo-ai/dsh-askdodo-models
+name: askdodo-ai/dsh-askdodo-models
+category: model
+icon: https://raw.githubusercontent.com/askdodo-ai/dsh-askdodo-models/v0.3.0/docs/images/askdodo-models.png
+tarball: https://github.com/askdodo-ai/dsh-askdodo-models/releases/download/v0.3.0/dsh-askdodo-models-0.3.0.tgz
+description:
+  en: 'Choose AskDodo Abliterated models in the native DeepSeek Harness picker to edit code, run commands and write copy.'
+  zh: '在 DeepSeek Harness 原生模型选择器中选 AskDodo Abliterated（破甲）模型，改代码、运行命令和写文案。'
