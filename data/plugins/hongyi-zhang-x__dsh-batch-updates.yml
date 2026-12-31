@@ -1,0 +1,7 @@
+url: https://github.com/hongyi-zhang-x/dsh-batch-updates
+name: hongyi-zhang-x/dsh-batch-updates
+category: market
+description:
+  en: Filter plugins by source or category, update selected plugins, or schedule daily or weekly updates while the client is open.
+  zh: 按来源或功能分类筛选插件，批量更新选中项，或在客户端打开时按每天或每周的计划自动更新。
+icon: https://raw.githubusercontent.com/hongyi-zhang-x/dsh-batch-updates/main/assets/market-icon.png
