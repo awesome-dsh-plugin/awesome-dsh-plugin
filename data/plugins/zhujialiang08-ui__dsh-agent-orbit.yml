@@ -1,0 +1,6 @@
+url: https://github.com/zhujialiang08-ui/dsh-agent-orbit
+name: zhujialiang08-ui/dsh-agent-orbit
+category: workflow
+description:
+  en: Visualize multi-agent collaboration in DeepSeek Harness with interactive task dependency graphs, member statistics, activity timelines and team templates.
+  zh: 为 DeepSeek Harness 提供多智能体协作可视化工作台，支持任务依赖拓扑、成员统计、活动时间线和团队模板。
