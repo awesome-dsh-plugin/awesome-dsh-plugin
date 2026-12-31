@@ -1,0 +1,6 @@
+url: https://github.com/kza20080815-cmd/dsh-user-message-edit
+name: kza20080815-cmd/dsh-user-message-edit
+category: ui
+description:
+  en: 'Edit a user message and regenerate the reply in a new branch; the original conversation stays unchanged.'
+  zh: '编辑用户消息并重新生成回复：在消息之前创建新分支，原对话保持不变。'
