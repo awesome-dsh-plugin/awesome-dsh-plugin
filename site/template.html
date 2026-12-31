@@ -811,6 +811,8 @@ function bootVirtual(data) {
   catalogBySlug = new Map(data.items.map((e) => [e.slug, e]));
   for (const e of items) {
     e.hay = `${e.owner}/${e.short} ${e.desc || ''} ${e.tag}`.toLowerCase();
+    // cardCmd ends with the verified package name, which can differ from owner/repo.
+    e.pkg = e.npm && e.cmd ? e.cmd.slice(e.cmd.lastIndexOf(' ') + 1).toLowerCase() : '';
     if (e.stars != null) e.hay += ` ${e.stars}`;
     if (e.dl != null) e.hay += ` ${e.dl}`;
   }
@@ -826,7 +828,7 @@ function bootVirtual(data) {
 
   function hit(e) {
     return (activeCat === 'all' || e.cat === activeCat)
-      && (!query || e.hay.includes(query))
+      && (!query || e.hay.includes(query) || e.pkg === query)
       && (!onlyNpm || e.npm)
       && (!onlyNew || e.added >= cutoff)
       && (!onlyStack || stackSlugs.includes(e.slug));
