@@ -2,7 +2,7 @@ url: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple
 name: xiaojiuop/dsh-wallpaper-studio-apple
 category: theme
 description:
-  en: "Sets an uploaded image or video, or an http(s) link, as the background of the whole DSH interface, with cover/contain/tile scaling, four scene presets, background effect sliders, four independent opacity controls and JSON config import/export. Media and settings stay in the local browser and are never uploaded."
-  zh: "把上传的图片或视频、或 http(s) 直链铺成整个 DSH 界面的背景，支持填充/适应/平铺、四套场景预设、背景效果滑块、四档独立不透明度与配置导入导出；素材和配置只保存在本机浏览器，不上传。"
-icon: https://raw.githubusercontent.com/xiaojiuop/dsh-wallpaper-studio-apple/main/icon.png
-tarball: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple/releases/download/v0.3.2-apple.2/dsh-wallpaper-studio-0.3.2-apple.2.tgz
+  en: "Sets an image, GIF, video, http(s) link or one of six built-in WebGL shader scenes (Aurora, Silk, Dune, Tide, Nebula, Ember) as the background of the whole DSH interface, with colour grades, switch transitions, pointer parallax, time-of-day grade, slideshow, a contrast-safe transparency engine and configurable entry locations. Media and settings stay in the local browser and are never uploaded."
+  zh: "把图片、GIF、视频、http(s) 直链或 6 个内置 WebGL 实时着色器场景（极光、绸缎、沙丘、潮汐、星云、熔金）铺成整个 DSH 界面的背景，支持调色预设、切换过渡、指针视差、时段光影、自动轮播、对比度安全的通透引擎与入口位置设置；素材和配置只保存在本机浏览器，不上传。"
+icon: https://raw.githubusercontent.com/xiaojiuop/dsh-wallpaper-studio-apple/main/assets/icon-180.png
+tarball: https://github.com/xiaojiuop/dsh-wallpaper-studio-apple/releases/download/v1.1.0/dsh-wallpaper-studio-1.1.0.tgz
