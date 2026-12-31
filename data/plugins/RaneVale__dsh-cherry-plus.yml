@@ -1,0 +1,7 @@
+url: https://github.com/RaneVale/dsh-cherry-plus
+name: RaneVale/dsh-cherry-plus
+category: model
+description:
+  en: Signs in to a Cherry Plus account from the DSH settings panel and registers its Cherry Cloud models as the cherry-plus LLM provider, with per-entitlement model listing, OpenAI and Anthropic streaming, tool calls, reasoning, image input and automatic token refresh.
+  zh: 在 DSH 设置面板中登录 Cherry Plus 账号，并把该账号可用的 Cherry Cloud 模型注册为 cherry-plus LLM 提供方，支持按账号权益列出模型、OpenAI 与 Anthropic 流式协议、工具调用、推理内容、图像输入与令牌自动刷新。
+icon: https://raw.githubusercontent.com/RaneVale/dsh-cherry-plus/main/assets/icon-180.png
