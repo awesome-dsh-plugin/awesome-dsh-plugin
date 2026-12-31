@@ -4,4 +4,4 @@ category: ui
 description:
   en: 'Replaces the dsh-claude-style reasoning-effort slider with a round-dot strip left of the lever, magnetic glide, tiered impact sparks, and optional Auto effort selection.'
   zh: '把 dsh-claude-style 的推理等级滑块替换为杠杆左侧小圆点条带，带磁吸滑行、回弹涟漪、按档位分级的落档火星，并支持可开关的 Auto 思考强度模式。'
-tarball: https://github.com/xubbllanan-lab/dsh-effort-gear/releases/download/v1.2.0/dsh-effort-gear-1.2.0.tgz
+tarball: https://github.com/xubbllanan-lab/dsh-effort-gear/releases/download/v1.2.1/dsh-effort-gear-1.2.1.tgz
