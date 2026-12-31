@@ -1,0 +1,6 @@
+url: https://github.com/hua-ri/dsh-session-persistence-postgres
+name: hua-ri/dsh-session-persistence-postgres
+category: session
+description:
+  en: Store DSH sessions in PostgreSQL and check the active storage backend and connection health in DSH settings.
+  zh: 将 DSH 会话保存到 PostgreSQL，并在设置中查看当前存储后端和数据库连接状态。
