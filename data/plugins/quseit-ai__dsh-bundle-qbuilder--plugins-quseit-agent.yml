@@ -5,4 +5,4 @@ description:
   en: Ships a QUSEIT skill center with a skill store that supports both hosted and private-deployment backends (the private-deployment store is an open-source project) and a conversational skill studio in one bundle, with each component toggleable in the plugin manager.
   zh: 以单个包提供 QUSEIT 技能中心，包含支持托管式与私有部署式后端的技能商店（私有部署的技能商店本身也是开源项目）以及会话式技能工作室，各组件可在插件管理器中分别开启或关闭。
 icon: https://raw.githubusercontent.com/quseit-ai/dsh-bundle-qbuilder/main/plugins/quseit-agent/assets/icon.png
-tarball: https://github.com/quseit-ai/dsh-bundle-qbuilder/releases/download/v0.2.14/dsh-quseit-agent-0.2.14.tgz
+tarball: https://github.com/quseit-ai/dsh-bundle-qbuilder/releases/download/v0.2.24/dsh-quseit-agent-0.2.24.tgz
