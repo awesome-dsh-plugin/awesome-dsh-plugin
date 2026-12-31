@@ -1,7 +1,6 @@
 url: https://github.com/mortvyyded/dsh-visual-explainer
 name: mortvyyded/dsh-visual-explainer
 category: ui
-tarball: https://github.com/mortvyyded/dsh-visual-explainer/releases/download/v0.4.2/dsh-visual-explainer-0.4.2.tgz
 description:
   en: 'Proactive SVG explanation cards for DeepSeek Harness chat: 14 diagram kinds rendered locally from structured JSON specs.'
   zh: '主动式 SVG 可视化说明卡片：根据结构化 JSON 规格在本地渲染 14 种图表并直接显示在 DeepSeek Harness 聊天中。'
