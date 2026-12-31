@@ -7030,7 +7030,7 @@ dsh plugin --profile web add dshmarket
 - [FEITENG-0828/dsh-standing-rules](https://github.com/FEITENG-0828/dsh-standing-rules) — 把 AGENTS.md 的规则附加到用户消息上作为提醒，可配置规则文件和插话提醒开关。
 - [feiyuwsg/dsh-shiguang-fold](https://github.com/feiyuwsg/dsh-shiguang-fold) — 把已经结束的旧对话压成模型自己写的摘要块，带提醒、到期遗忘和提及续期。
 - [feiyuwsg/dsh-shiguang-handover](https://github.com/feiyuwsg/dsh-shiguang-handover) — 给 AI 一本交班本：收工写三行「停在哪／下一步／什么前提下做」，外加清单、白名单，以及一次只报不改的体检（红黄绿）。
-- [FelixRaySun/dsh-session-cleanup](https://github.com/FelixRaySun/dsh-session-cleanup) — 真正删除会话且可还原——通过官方 API 解绑注册表，把日志原子移动到保留 7 天的回收站，并清理孤儿日志目录与孤儿投影缓存。支持侧栏右键删除与会话迁移、选中拖拽迁移，并提供紧凑面板与会话排序。所有 HTTP 路由都经过校验：DSH 0.2.x 用 ctx.connection.requestRejection，0.3.x 用 ctx.connection.admit，不可信或未认证的调用会被拒绝。
+- [FelixRaySun/dsh-session-cleanup](https://github.com/FelixRaySun/dsh-session-cleanup) — 真正删除会话且可还原——通过官方 API 解绑注册表，把日志原子移入保留 7 天的回收站，并清理孤儿日志目录与孤儿投影缓存。支持侧栏右键删除与会话迁移、选中拖拽迁移，并提供带会话状态与空间分析环形图、8 周活跃度热力图和可排序会话表的清理面板。设置中心迁移到基于 DSH 官方 pluginSections 与 plugins.section.detail 扩展点的插件详情页——身份区、设置与概述标签、通过 Host Config schema 实时生效的设置（保留天数、每页条数、启动自动清理、允许删除运行中、直接删除模式），以及含 11 项事实的版本栏和对 GitHub main 的只读版本检查。启用、停用与卸载调用原生 pluginManager 接口。所有 HTTP 路由都经过校验：DSH 0.2.x 用 ctx.connection.requestRejection，0.3.x 用 ctx.connection.admit，不可信或未认证的调用会被拒绝。
 - [fengxiforcy/dsh-surrogate-guard](https://github.com/fengxiforcy/dsh-surrogate-guard) — 在工具输出写入会话日志前中和落单的 UTF-16 代理字符，避免会话永久 400 无法继续。
 - [FenrirCait/dsh-session-leftover-purge](https://github.com/FenrirCait/dsh-session-leftover-purge) — 在 DeepSeek Harness 中删除会话后，清理 billion-context 快照；cost-meter 账本记录的清理默认关闭，可在设置里打开。
 - [feverZHONG/dsh-preset-chat-lite](https://github.com/feverZHONG/dsh-preset-chat-lite) — 为 DeepSeek Harness 添加中英文两个独立的精简版聊天 Agent 预设：只保留对话与上下文压缩，不加载联网工具，也不向模型提供任何可调用工具。
