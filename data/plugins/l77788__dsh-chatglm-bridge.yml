@@ -1,0 +1,6 @@
+url: https://github.com/l77788/dsh-chatglm-bridge
+name: l77788/dsh-chatglm-bridge
+category: model
+description:
+  en: Connect the locally signed-in Zhipu Qingyan desktop client to DeepSeek Harness as a model provider with streaming chat, separate reasoning output, image understanding through Qingyan upload API, points balance, daily check-in and paginated spending statistics, plus a six-tab management page.
+  zh: 把本机智谱清言桌面端接入 DeepSeek Harness 作为模型提供方：读取本地登录态，提供流式对话、独立思考过程、图片识别、积分余额、每日签到与分页汇总的累计消耗统计，并提供六标签管理页。
