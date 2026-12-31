@@ -1,0 +1,8 @@
+url: https://github.com/zyz674/dsh-draftahead
+name: zyz674/dsh-draftahead
+category: ui
+description:
+  en: Suggests replies and draft completions that respect your constraints, with phrase-by-phrase acceptance in Chinese, granular privacy controls and prediction budgets.
+  zh: 遵循用户的明确限制，预测下一条消息或续写草稿，支持按中文短语逐段采纳、逐项管理数据权限和设置预测预算。
+icon: https://raw.githubusercontent.com/zyz674/dsh-draftahead/main/assets/market-icon.png
+tarball: https://github.com/zyz674/dsh-draftahead/releases/download/v1.0.0/dsh-draftahead-1.0.0.tgz

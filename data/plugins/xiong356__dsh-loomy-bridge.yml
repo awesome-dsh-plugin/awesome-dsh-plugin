@@ -1,0 +1,7 @@
+url: https://github.com/xiong356/dsh-loomy-bridge
+name: xiong356/dsh-loomy-bridge
+category: model
+description:
+  en: "Brings Loomy account models into DeepSeek Harness as a model provider, with a local login console, an OpenAI-compatible loopback bridge, loomy_* tools and automatic daily points check-in."
+  zh: "把 Loomy 账号下的模型接入 DeepSeek Harness 模型选择器，并提供本地登录控制台、OpenAI 兼容桥接、loomy_* 工具以及每日积分自动签到。"
+tarball: https://github.com/xiong356/dsh-loomy-bridge/releases/download/v1.2.3/dsh-loomy-model-bridge-1.2.3.tgz

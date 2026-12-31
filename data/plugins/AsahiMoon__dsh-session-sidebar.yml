@@ -1,0 +1,6 @@
+url: https://github.com/AsahiMoon/dsh-session-sidebar
+name: AsahiMoon/dsh-session-sidebar
+category: ui
+description:
+  en: 'Replaces the DSH sidebar with a two-row session browser offering time-grouped and flat views, workspace folders, status filters, search, sorting, global and workspace-scoped pinning, an in-progress dock, and a settings page.'
+  zh: '将 DSH 侧边栏替换为双行工具栏的会话浏览器，提供时间分组与平铺视图、工作区文件夹、状态筛选、搜索、排序、全局与工作区内置顶、进行中任务停靠栏及插件设置页。'

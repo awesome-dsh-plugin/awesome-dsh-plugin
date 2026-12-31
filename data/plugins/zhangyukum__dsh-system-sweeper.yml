@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-system-sweeper
+name: zhangyukum/dsh-system-sweeper
+category: workflow
+description:
+  en: 'System doctor for DSH: audits and repairs your target project against your goals, standards and rules defined in rules.json (file_fresh / file_exists / forbidden / temp_archive / command), scores goal completion (x/y), runs every 30 min and writes daily doctor reports; each finding carries root cause, rule basis, minimal action, permission and verify reading. Reversible items are rename-archived, never deleted; explicitly authorized repair (permission=auto + repair) runs only scripts under trusted roots, backs up first, uses no shell, applies timeouts and is marked resolved only after a re-scan shows the rule no longer fires; items that cannot be auto-handled are reported with reason, owner and minimal step. Built-in red lines: never delete, never change thresholds, never place orders, never steal focus.'
+  zh: '体系医生（dsh-system-sweeper 2.0.0）——按你写下的目标、标准与规矩体检并修复项目：rules.json 定义 goals 与 file_fresh / file_exists / forbidden / temp_archive / command 五类规则，每 30 分钟巡检并输出“目标达成 x/y”；每条发现带根因、规则依据、最小动作、权限与复验读数。可逆项自动改名归档、绝不删除；显式授权（permission=auto + repair）且脚本在信任根内的规则可自动修复——先备份、无 shell、超时、复扫该规则确认消除才销项；不能自动处理的写明原因、责任方与最小一步。红线内置：不删除、不改生产阈值、不自动下单、不抢前台。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-system-sweeper/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-system-sweeper/releases/download/v2.0.0/dsh-system-sweeper-2.0.0.tgz

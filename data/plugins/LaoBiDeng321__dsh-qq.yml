@@ -1,0 +1,6 @@
+url: https://github.com/LaoBiDeng321/dsh-qq
+name: LaoBiDeng321/dsh-qq
+category: remote
+description:
+  en: 'QQ channel plugin for DeepSeek Harness over OneBot v11: maps every private or group chat to its own DSH session, with message buffering, file exchange by content type, sticker search and random sending, long-reply image rendering, and scheduled or random proactive wake-ups. The settings HTTP route uses anonymous DSH auth with a separate connection admission check.'
+  zh: 基于 OneBot v11 的 DSH QQ 通道插件：把每个私聊和群聊映射为独立的 DeepSeek Harness 会话，支持消息缓冲合并、按文件头识别收发的文件、表情检索/入库/随机发送、长回复渲染成图片，以及定时和随机主动唤醒。设置路由声明匿名访问，另行调用连接准入检查。

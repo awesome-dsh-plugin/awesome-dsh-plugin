@@ -1,0 +1,8 @@
+url: https://github.com/ftw-ag/fair-trade-window-public/tree/main/integrations/deepseek-harness/ftw-mcp
+name: ftw-ag/fair-trade-window-public#ftw-mcp
+category: tools
+description:
+  en: Connects DeepSeek Harness to FTW.AG's Sui testnet MCP server to find signed offers, prepare wallet-approved offers, and read fees and settlement receipts.
+  zh: 将 DeepSeek Harness 连接到 FTW.AG 的 Sui 测试网 MCP 服务器，用于查找签名报价、准备需钱包批准的报价，并查看费用与结算回执。
+icon: https://raw.githubusercontent.com/ftw-ag/fair-trade-window-public/main/integrations/deepseek-harness/ftw-mcp/icon.png
+tarball: https://github.com/ftw-ag/fair-trade-window-public/releases/download/dsh-ftw-mcp-v0.1.0/ftw-ag-dsh-ftw-mcp-0.1.0.tgz

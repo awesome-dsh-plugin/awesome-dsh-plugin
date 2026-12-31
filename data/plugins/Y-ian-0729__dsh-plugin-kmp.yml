@@ -1,0 +1,7 @@
+url: https://github.com/Y-ian-0729/dsh-plugin-kmp
+name: Y-ian-0729/dsh-plugin-kmp
+category: session
+description:
+  en: Shows English progress messages with Simplified Chinese translations in the sidebar and lets you save explanations of selected text as flashcards.
+  zh: 在侧栏对照查看英文过程消息和简体中文译文，选中文字即可获取讲解，还能把讲解存为卡片自测。
+tarball: https://github.com/Y-ian-0729/dsh-plugin-kmp/releases/download/v0.1.1/dsh-plugin-kmp-0.1.1.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/crazy-engineer-hub/dsh-luggage
+name: crazy-engineer-hub/dsh-luggage
+category: tools
+description:
+  en: Backs up DeepSeek Harness conversation history and installed plugins as separate ZIP archives, supports LAN direct transfer, Gitee private-repo relay, and additive import that skips already-imported sessions and installed plugins. Optional Content backup moves replaced old archives into a content-backup folder. Registers HTTP routes without guaranteed DSH route admission on all supported versions.
+  zh: 将 DeepSeek Harness 的对话历史与插件分别打包成 ZIP 备份，支持局域网直传、Gitee 私有仓库中转与不覆盖的导入；已导入的会话与本机已有插件会自动略过，另可选开启「内容备份」把被替换的旧备份移入 content-backup 文件夹保存。注册了 HTTP 路由，并非所有支持的版本都保证执行 DSH 路由准入。

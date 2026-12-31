@@ -1,0 +1,7 @@
+url: https://github.com/cui-2017/dsh-grant-center
+name: cui-2017/dsh-grant-center
+category: security
+tarball: https://github.com/cui-2017/dsh-grant-center/releases/download/v0.1.4/dsh-grant-center-0.1.4.tgz
+description:
+  en: 'Task-scoped, revocable grants for DeepSeek Harness Desktop on Windows: a grant panel plus the grant_preflight, grant_status, grant_use and grant_revoke tools cover reading or creating workspace text files, running registered Python programs and scheduling tasks that only query redacted receipts. Requires DSH 0.4.0-rc.2 and installs from a GitHub Release tarball.'
+  zh: '面向 Windows 上 DeepSeek Harness Desktop 的按任务限定、可撤销授权：授权面板与 grant_preflight、grant_status、grant_use、grant_revoke 四个工具，覆盖读取或新建工作区文本文件、运行已登记的 Python 程序、登记只查询脱敏回执的定时任务。需要 DSH 0.4.0-rc.2，从 GitHub Release 安装包安装。'

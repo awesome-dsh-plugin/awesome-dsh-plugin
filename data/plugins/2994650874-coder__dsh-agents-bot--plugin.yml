@@ -1,0 +1,6 @@
+url: https://github.com/2994650874-coder/dsh-agents-bot/tree/main/plugin
+name: 2994650874-coder/dsh-agents-bot#plugin
+category: ui
+description:
+  en: Explore an experimental animation framework that maps conversation activity to a companion rendered in an isolated DSH page with adjustable frame rates.
+  zh: 供学习参考的实验性动画框架，将会话状态映射为伴侣动作，在 DSH 隔离子页面中逐帧绘制，支持调整帧率。

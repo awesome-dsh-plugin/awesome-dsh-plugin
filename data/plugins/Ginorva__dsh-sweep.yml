@@ -1,0 +1,7 @@
+url: https://github.com/Ginorva/dsh-sweep
+name: Ginorva/dsh-sweep
+category: workflow
+icon: https://raw.githubusercontent.com/Ginorva/dsh-sweep/main/docs/assets/icon-180.png
+description:
+  en: 'Draggable floating orb cleaner for DeepSeek Harness: scan temp and cache leftovers with nested-Git noise filtering, batch-clean across workspaces, restore from per-project quarantine, and purge only after explicit confirmation.'
+  zh: '全局可拖动悬浮球临时文件清理插件：结合嵌套 Git 仓与归档/夹具/原子写备份降噪，支持单项目与全部项目批量移入可逆隔离区一键恢复、卡片内二次确认彻底删除及默认关闭的自动护航。'

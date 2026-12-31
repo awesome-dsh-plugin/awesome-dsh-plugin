@@ -1,0 +1,6 @@
+url: https://github.com/peng533-w/dsh-credit-router
+name: peng533-w/dsh-credit-router
+category: model
+description:
+  en: 'Aggregates cached provider credit balances, schedules usage by layered expiry pressure minus measured burn rate with free-gateway fallback and isolated cooldown recovery, and provides a virtual credit-router/auto proxy model with multi-hop failover. Note: registers HTTP routes without DSH route admission.'
+  zh: 聚合各供应商连接插件的积分与到期信息，按「分层到期压力 − 实测燃烧速率」自动切换消耗目标，支持免费网关兜底、独立冷却恢复及带多跳故障转移的 credit-router/auto 虚拟代理模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。

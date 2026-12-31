@@ -1,0 +1,6 @@
+url: https://github.com/Erikoyyy/dsh-parcel-radar
+name: Erikoyyy/dsh-parcel-radar
+category: ui
+description:
+  en: "A local-first parcel dashboard for DeepSeek Harness desktop: paste tracking numbers, watch delivery progress on brand-colored carrier cards, auto-refresh updates, and mask tracking and phone numbers on screen."
+  zh: "DeepSeek Harness 桌面端的本地优先快递看板：粘贴单号查看物流进度，支持承运商品牌色卡片、自动刷新，并可在界面隐藏单号和电话号码。"

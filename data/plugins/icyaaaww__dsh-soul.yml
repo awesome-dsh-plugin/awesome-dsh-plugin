@@ -2,6 +2,6 @@ url: https://github.com/icyaaaww/dsh-soul
 name: icyaaaww/dsh-soul
 category: agi
 description:
-  en: 'Records recurring task corrections and tool failures locally, then compiles them into changes to eight harness components through explicitly started evolution, paired baseline/candidate checks, trial activation and rollback. Includes a budget and audit ledger; requires Node.js 24+ and a compatible DSH 0.2.1-rc.2 or later 0.2.x host.'
-  zh: '在本地记录重复的任务纠正与工具错误，通过显式启动的演化将经验编译为八类运行组件的改动，经过基线与候选成对验证、影子试用和回滚，并提供预算与审计账本。需要 Node.js 24+ 及兼容的 DSH 0.2.1-rc.2 起的 0.2.x 宿主。'
-tarball: https://github.com/icyaaaww/dsh-soul/releases/download/v1.0.0/dsh-soul-1.0.0.tgz
+  en: 'Zero-dependency local cognitive shared-memory kernel (v4.0 CONVERGENCE) with Semantic MESI coherence, MemTX transactions, Byzantine consensus, conjunctive hypergraph, Merkle-CRDT sync, 2-hop self-healing, and multi-host Hook CLI + MCP for DSH 0.2.1-rc.2–0.4.x and Node.js 24+.'
+  zh: '零依赖单文件本地认知共享记忆内核（v4.0 CONVERGENCE·万法合一），提供语义 MESI 缓存一致性、MemTX 投机事务、拜占庭跨模型共识、联合点火超图、Merkle-CRDT 同步、2 跳自愈波与多宿主 Hook/MCP，支持 Node.js 24+ 及 DSH 0.2.1-rc.2–0.4.x。'
+tarball: https://github.com/icyaaaww/dsh-soul/releases/download/v4.0.0/dsh-soul-4.0.0.tgz

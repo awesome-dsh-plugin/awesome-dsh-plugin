@@ -1,0 +1,6 @@
+url: https://github.com/yut-cyber/dsh-persistent-jobs
+name: yut-cyber/dsh-persistent-jobs
+category: workflow
+description:
+  en: Approval-gated persistent jobs that keep running after DSH closes, with cross-session status, logs and a live panel.
+  zh: 经审批的持久任务，关闭 DSH 后继续运行，可跨会话查看状态、日志并通过实时面板管理。

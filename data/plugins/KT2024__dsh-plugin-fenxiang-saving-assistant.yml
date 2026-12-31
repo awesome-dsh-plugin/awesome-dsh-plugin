@@ -1,0 +1,7 @@
+url: https://github.com/KT2024/dsh-plugin-fenxiang-saving-assistant
+name: KT2024/dsh-plugin-fenxiang-saving-assistant
+category: tools
+description:
+  en: 'Shopping price comparison and buying advice: remote MCP tools for Taobao/Tmall, JD, and Vipshop prices and historical lows, a bundled Skill, and native A2A agent tools.'
+  zh: '购物比价与省钱导购：提供淘宝/天猫、京东、唯品会到手价与历史价 MCP 工具、导购 Skill，以及 A2A 智能体调用工具。'
+icon: https://raw.githubusercontent.com/KT2024/dsh-plugin-fenxiang-saving-assistant/main/assets/icon-512.png

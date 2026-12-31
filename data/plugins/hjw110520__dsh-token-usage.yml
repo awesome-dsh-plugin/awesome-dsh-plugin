@@ -1,0 +1,6 @@
+url: https://github.com/hjw110520/dsh-token-usage
+name: hjw110520/dsh-token-usage
+category: usage
+description:
+  en: 'Adds a Token Usage page to DeepSeek Harness with day, week, month and time-slot views, hourly comparison charts, and provider, model and workspace filters. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 增加 Token 用量页面：支持日、周、月、时段视图与每小时对比图，并可按渠道、模型和工作区筛选。注：注册了未接入 DSH 路由准入的 HTTP 路由。

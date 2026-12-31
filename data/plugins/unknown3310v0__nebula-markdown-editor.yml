@@ -1,0 +1,6 @@
+url: https://github.com/unknown3310v0/nebula-markdown-editor
+name: unknown3310v0/nebula-markdown-editor
+category: ui
+description:
+  en: Markdown editor for the DSH sidebar with split edit/preview, citations, a floating outline, fullscreen preview, image and PlantUML dialogs, and undo/redo.
+  zh: DSH 侧边栏 Markdown 在线编辑器：左右分栏编辑/预览、Citation 引用、悬浮目录、全屏预览、图片与 PlantUML 图表弹窗，以及撤销/重做。

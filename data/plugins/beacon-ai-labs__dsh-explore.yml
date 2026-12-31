@@ -3,5 +3,5 @@ name: beacon-ai-labs/dsh-explore
 category: tools
 icon: https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/market-assets/icon.png
 description:
-  en: DSH Explore lets you search for interactive projects in DeepSeek Harness chat, try AI games, 3D scenes and charts in the sidebar, and draft Remix prompts with creator credits and source links for supported projects.
-  zh: DSH Explore 让你在 DeepSeek Harness 对话里搜索互动作品，在侧栏试玩 AI 游戏、3D 场景和图表，并为支持改编的作品起草带作者署名和原作链接的 Remix 提示词。
+  en: DSH Explore by Beacon AI Labs adds an AI gallery to DeepSeek Harness. Try AI games, 3D scenes and interactive charts. Select interactive projects support Remix.
+  zh: DSH Explore 是 Beacon AI Labs 为 DeepSeek Harness 开发的 AI 作品库插件。在对话里搜索 AI 游戏、AI App 交互和数据可视化案例，在侧栏试玩小游戏、探索 3D 场景或看交互图表。可为支持改编的互动作品起草带署名和原作链接的 Remix 提示词。

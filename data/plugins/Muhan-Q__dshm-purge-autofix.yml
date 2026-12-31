@@ -1,0 +1,6 @@
+url: https://github.com/Muhan-Q/dshm-purge-autofix
+name: Muhan-Q/dshm-purge-autofix
+category: dev
+description:
+  en: 'HarmonyOS DSHM companion bundle that pins DSH_BASE to the running core and repairs the dsh-purge #78 overlay fallback after DSH upgrades.'
+  zh: '鸿蒙端 DSHM 伴生插件：把 DSH_BASE 固定到当前运行核心，并在 DSH 升级后自动补上 dsh-purge #78 的 overlay 回退。'

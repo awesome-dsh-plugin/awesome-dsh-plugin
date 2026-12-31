@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/dsh-release-agent-loop
+tarball: https://github.com/shipyard-products/dsh-release-agent-loop/releases/download/v0.1.1/ai-workspace-lab-dsh-release-agent-loop-0.1.1.tgz
+name: shipyard-products/dsh-release-agent-loop
+category: dev
+description:
+  en: Orchestrates DSH plugin builds, tests, and releases across macOS, iOS, Android, Windows, and Linux with store and distribution checks.
+  zh: 编排跨 macOS、iOS、Android、Windows 与 Linux 的 DSH 插件构建、测试与发布流程，并执行商店与分发校验。

@@ -1,0 +1,6 @@
+url: https://github.com/cxy200086/dsh-plugin-release-notes
+name: cxy200086/dsh-plugin-release-notes
+category: ui
+description:
+  en: 'Shows the latest DeepSeek Harness release notes in a draggable popover when hovering the New version button.'
+  zh: '鼠标悬停在 DeepSeek Harness 的「新版本」按钮上时，弹出一个可拖动的浮窗，显示最新版本的更新说明。'

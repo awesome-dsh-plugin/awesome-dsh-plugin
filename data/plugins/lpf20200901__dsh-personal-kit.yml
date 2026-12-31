@@ -1,0 +1,7 @@
+url: https://github.com/lpf20200901/dsh-personal-kit
+name: lpf20200901/dsh-personal-kit
+category: skill
+description:
+  en: Private Git-backed library for DSH skills and plugin snapshots - install or sync missing items in batches, inspect details, and manage local skills from Settings → Personal skills (global/project/trash views, invocation switches, import, restore). Access tokens stay with Git; divergent local copies are never overwritten. Plugin snapshots exclude node_modules and install only via DSH's official pluginManager. Verified on DSH 0.4.0-rc.1; supports the 0.3 and 0.4 lines from 0.3.0-rc.1; 0.1.x and 0.2.x are not supported. Zero runtime dependencies, MIT.
+  zh: 给 DSH 用的私有 Git 个人技能与插件库：按需批量安装或同步缺失项、预览详情，并在设置「个人技能」里管理本机技能（全局/项目/回收站、启停调用、导入、恢复）。访问令牌只交给 Git，不覆盖分叉的本地内容；插件快照不含 node_modules，只走 DSH 官方 pluginManager 安装。已在 DSH 0.4.0-rc.1 实机验证；支持 0.3、0.4 线（从 0.3.0-rc.1 起），0.1、0.2 线暂不支持。零运行时依赖，MIT。
+tarball: https://github.com/lpf20200901/dsh-personal-kit/releases/download/v1.0.0/dsh-personal-kit-1.0.0.tgz

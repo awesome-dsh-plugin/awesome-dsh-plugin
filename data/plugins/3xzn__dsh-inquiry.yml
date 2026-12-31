@@ -2,5 +2,5 @@ url: https://github.com/3xzn/dsh-inquiry
 name: 3xzn/dsh-inquiry
 category: tools
 description:
-  en: 'Adds an Inquiry learning preset with a local question library. It connects questions, original replies and grounds so a learner can resume their own attempts across sessions. Note: registers HTTP routes without DSH route admission.'
-  zh: 给 DeepSeek Harness 加一个求索模式学习预设与本地疑问库：把疑问、原话回答与根据连起来，跨会话接着自己的尝试学。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: Inquiry 2.0.2 uses Inquiry Core to revisit questions, replies and evidence across sessions. It is licensed under Apache-2.0. Library HTTP routes use default authentication on DSH 0.4.0-rc.1 and require an active owner identity for reads and writes.
+  zh: 问学 2.0.2 使用新版问学内核 Inquiry Core，支持跨会话回顾疑问、回答与依据，采用 Apache-2.0 许可。学习库 HTTP 路由沿用 DSH 0.4.0-rc.1 的默认认证，读写均需有效的本人身份。

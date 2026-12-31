@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/writing-style-content-analytics-penprint/tree/main/packages/harness
+name: gifts1912/writing-style-content-analytics-penprint#harness
+category: tools
+description:
+  en: 'Writing Style & Content Analytics · PenPrint: Writing style & content analytics: learn your personal brand voice and style guide from past posts, run creator analytics on Xiaohongshu (RedNote), WeChat or Douyin CSV/Excel exports, suggest deduped topic ideas, check draft style locally.'
+  zh: '写作风格学习与账号复盘 · PenPrint：写作风格学习与账号复盘：从旧稿做个人文风与文风学习生成风格卡辅助去AI味、去AI腔，读公众号、抖音数据做小红书复盘与数据复盘（Excel/CSV），挖掘爆款选题与选题灵感并查重，检查新稿像不像你；存本机。'
+icon: https://raw.githubusercontent.com/gifts1912/writing-style-content-analytics-penprint/main/assets/icon.png
+tarball: https://github.com/gifts1912/writing-style-content-analytics-penprint/releases/download/v0.1.7/dsh-writing-style-content-analytics-penprint-0.1.7.tgz

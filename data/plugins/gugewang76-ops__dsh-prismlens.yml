@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-prismlens
+name: gugewang76-ops/dsh-prismlens
+category: tools
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-prismlens/main/assets/icon-180.png
+tarball: https://github.com/gugewang76-ops/dsh-prismlens/releases/download/v0.7.3/dsh-prismlens-0.7.3.tgz
+description:
+  en: 'PrismLens reviews statistical plans from pasted tables and creates editable charts and comparisons in local GraphPad Prism 10.6.0 (890), English UI on Windows x64 with code page 936.'
+  zh: '统计绘图助手可从粘贴的表格生成待核对方案，在本机英文版 GraphPad Prism 10.6.0（890）中完成统计、组间比较和原生图续改，适用于代码页 936 的 Windows x64。'

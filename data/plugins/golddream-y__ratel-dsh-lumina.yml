@@ -3,5 +3,5 @@ name: golddream-y/ratel-dsh-lumina
 category: ui
 icon: https://raw.githubusercontent.com/golddream-y/ratel-dsh-lumina/main/assets/brand/lumina-icon.webp
 description:
-  en: 'A developer experience suite for DeepSeek Harness with an agent overview, shared task dependencies in team mode and customizable motion.'
-  zh: '为 DeepSeek Harness 打造的开发体验增强套件。在右栏查看 Agent 分工与运行状态，开启团队协作后可追踪共享任务依赖。支持自定义动效与减少动态效果。'
+  en: 'A developer experience suite for DeepSeek Harness. See how agents work together, and spot sessions that need your attention. Personalize your workspace with fluid animations, colors, and logos.'
+  zh: '为 DeepSeek Harness 打造的开发体验增强套件。看清 Agent 分工和任务依赖，及时发现需要你处理的会话。用流畅的动效、自选配色和标识，让开发更有趣。'

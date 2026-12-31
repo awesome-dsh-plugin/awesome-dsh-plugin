@@ -1,0 +1,7 @@
+url: https://github.com/rommanssur-dot/dsh-chat-spend
+name: rommanssur-dot/dsh-chat-spend
+category: usage
+description:
+  en: Shows an estimate of the current chat's DeepSeek model spending in the DSH session header, in Chinese yuan or Russian rubles, with click-to-switch currency and a hover or keyboard-focus breakdown of tokens, models and rates. Uses dated list prices and flags unpriced routes, so the total is an estimate rather than an official bill.
+  zh: 在 DSH 会话标题栏估算当前对话的 DeepSeek 模型花费，可点击切换人民币或卢布，悬停或键盘聚焦时查看 token、模型和汇率明细。金额按标明日期的公开价目估算，并会提示未计价的模型路由，因此它不是官方账单。
+icon: https://raw.githubusercontent.com/rommanssur-dot/dsh-chat-spend/main/assets/icon-512.png

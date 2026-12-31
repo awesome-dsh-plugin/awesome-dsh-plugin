@@ -1,0 +1,6 @@
+url: https://github.com/3360474914/dsh-net-doctor-ai
+name: 3360474914/dsh-net-doctor-ai
+category: dev
+description:
+  en: "AI-only network diagnosis: ask the assistant why a site will not open and it runs net_doctor to find the failing step (DNS, TCP, TLS, HTTP, or proxy) and suggest the next step. Adds no UI buttons; tokens are billed as normal chat only when the AI calls it."
+  zh: "只给 AI 用的网络诊断：跟 AI 说“帮我看看 xxx 为什么打不开”，它会调用 net_doctor 判断断在哪一步（DNS、TCP、TLS、HTTP 或代理）并给出下一步建议。不新增界面按钮；仅在 AI 调用时按正常对话消耗 token。"

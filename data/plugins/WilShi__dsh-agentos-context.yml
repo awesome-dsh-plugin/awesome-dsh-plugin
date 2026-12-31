@@ -1,0 +1,6 @@
+url: https://github.com/WilShi/dsh-agentos-context
+name: WilShi/dsh-agentos-context
+category: memory
+description:
+  en: 'Local-first long-term agent memory inside DeepSeek Harness: hybrid retrieval, automatic capture and consolidation, evidence, a finite ontology, human review, knowledge-base import and optional on-device embeddings — no external service required.'
+  zh: 'DeepSeek Harness 的本地优先长期智能体记忆：混合检索、自动采集与整理、证据、有限本体、人工复核、知识库导入与可选端侧嵌入，无需外部服务。'

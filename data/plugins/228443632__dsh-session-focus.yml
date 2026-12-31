@@ -1,0 +1,6 @@
+url: https://github.com/228443632/dsh-session-focus
+name: 228443632/dsh-session-focus
+category: ui
+description:
+  en: Highlights running sessions and their ancestor workspaces in the DSH sidebar, adds a flowing border around the selected session, and locates the current session on demand.
+  zh: 在 DSH 侧栏高亮运行中的会话及其父级、祖父级工作区，为选中会话添加流动光边，并支持一键定位当前会话。

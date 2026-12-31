@@ -1,0 +1,6 @@
+url: https://github.com/lium1128/dsh-zentao-web
+name: lium1128/dsh-zentao-web
+category: tools
+description:
+  en: 'ZenTao web-session workbench for DSH: multi-account login with overview, filters, detail history, dynamic create/edit forms and permission-gated workflow actions (including batch); adds three agent tools and works with ZenTao 11.2 and 13.0.'
+  zh: 'DSH 的禅道网页会话工作台：支持多账号登录、概览、筛选、详情动态、动态创建/编辑表单和按权限显示的工作流操作（含批量），提供三个 Agent 工具，兼容禅道 11.2 与 13.0。'

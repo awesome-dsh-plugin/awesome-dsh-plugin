@@ -1,0 +1,6 @@
+url: https://github.com/itamzxm/aios-dsh-context
+name: itamzxm/aios-dsh-context
+category: session
+description:
+  en: 'Compacts long DSH Desktop sessions on Windows x64 by folding older tool output that the assistant can retrieve on demand, then summarizing history if space is still tight. Uses fastsh instead of pwsh by default.'
+  zh: '在 Windows x64 版 DSH Desktop 中压缩长会话上下文，先折叠可按需补读原文的旧工具输出，空间仍不足时再生成历史摘要。默认用 fastsh 替代 pwsh。'

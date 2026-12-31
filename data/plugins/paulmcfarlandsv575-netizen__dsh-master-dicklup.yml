@@ -1,0 +1,7 @@
+url: https://github.com/paulmcfarlandsv575-netizen/dsh-master-dicklup
+name: paulmcfarlandsv575-netizen/dsh-master-dicklup
+category: workflow
+icon: https://raw.githubusercontent.com/paulmcfarlandsv575-netizen/dsh-master-dicklup/main/assets/brand/logo-256.png
+description:
+  en: "An independently maintained fork of ZhuFrank/dsh-master, retargeted at DSH 0.4.0-rc.1. Runs one master session per project: it splits a request into tasks, dispatches them to member sessions, collects structured reports and stops at every gate for review; member questions arrive as cards on a side-panel board. Adds master handover between sessions, a persisted roadmap, a tagged devlog with recall, handbook evidence links, and an explicit migration command for moving an older install to this package. Plugin state lives under its own directory, so it can coexist with the upstream plugin in one profile."
+  zh: "ZhuFrank/dsh-master 的独立维护分叉，面向 DSH 0.4.0-rc.1。每个项目一位总管会话：把要求拆成任务、派给成员会话、收结构化回报，每到闸门停下等验收；成员的问题以卡片出现在右侧栏看板。新增会话间总管交接、持久化路线图、带标签可回忆的 devlog、手册证据链接，以及把旧安装迁到本包的显式迁移命令。插件状态在独立目录，可与上游插件同 profile 共存。"

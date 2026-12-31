@@ -1,0 +1,7 @@
+url: https://github.com/ivy-lyy/dsh-unfinished-inbox
+name: ivy-lyy/dsh-unfinished-inbox
+category: workflow
+icon: https://raw.githubusercontent.com/ivy-lyy/dsh-unfinished-inbox/main/docs/icon.png
+description:
+  en: Scans your DSH conversation history with your configured model after you confirm the scope, collects unresolved decisions and actions into a local todo inbox, and adds only-priority filtering, short priority reasons checked against quoted source text, manual priority overrides, undo, and privacy exclusions.
+  zh: 用你配置的模型回看 DSH 历史对话（首次整理前由你确认范围，不会自动扫描），把尚未拍板或落实的事项整理成本地待办收件箱，提供只看优先、带原话核对的短依据、手动优先级、撤销与隐私排除。
