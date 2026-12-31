@@ -1,0 +1,6 @@
+url: https://github.com/mzzsfy/dsh-plugin/tree/main/packages/dsh-run-dashboard
+name: mzzsfy/dsh-plugin#dsh-run-dashboard
+category: dev
+description:
+  en: 'Run dashboard for DeepSeek Harness that manages workspace run configurations, execution targets and SDKs; supports pre-run builds, task start/stop/restart, one-off commands, live log tails and previous-run search; exposes runner_run and runner_config Agent tools without taking over hand-written VS Code tasks.'
+  zh: 'DeepSeek Harness 运行看板：管理本工作区运行配置、执行目标与 SDK，支持启动前构建、任务启停与重启、一次性命令、实时日志和上次运行检索；提供 runner_run 与 runner_config Agent 工具，不接管手写 VS Code 任务。'

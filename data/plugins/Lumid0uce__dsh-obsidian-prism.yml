@@ -1,0 +1,8 @@
+url: https://github.com/Lumid0uce/dsh-obsidian-prism
+name: Lumid0uce/dsh-obsidian-prism
+category: theme
+description:
+  en: Community GPL-3.0 Obsidian Prism port for DSH with Classic and Borealis dark/light themes, OKLCH/APCA adaptive wallpaper palettes, a WebGL2 context vial HUD, a unified model picker with per-model reasoning effort memory, session overview, home usage dashboard, clickable file chips, annotation share cards, and pixel mascots.
+  zh: 基于 Obsidian Prism 的 GPL-3.0 社区移植主题与工作台套件，内置 Classic 与 Borealis 深浅主题、OKLCH/APCA 自适应壁纸配色、WebGL2 上下文药水瓶仪表、按模型记忆推理档位的统一模型选择器、会话概览卡、首页用量仪表盘、可点击文件芯片、划词批注分享卡与像素桌宠。
+tarball: https://github.com/Lumid0uce/dsh-obsidian-prism/releases/download/v1.2.14/dsh-obsidian-prism-1.2.14.tgz
+icon: https://raw.githubusercontent.com/Lumid0uce/dsh-obsidian-prism/main/assets/icon-192.png

@@ -5,3 +5,4 @@ description:
   en: 'Sidebar panel that runs a local loopback trace viewer with graph, timeline, stats, chat flow, and modified files views for DSH, Antigravity, and Codex logs; downloads the platform binary from GitHub Releases with SHA-256 verification on first start.'
   zh: '侧边栏本地执行轨迹面板，通过本地回环服务提供图谱、时间线、统计、对话流与文件改动五个视图，支持 DSH、Antigravity 与 Codex 日志；首次启动自动从 GitHub Releases 下载并校验当前平台二进制。'
 tarball: https://github.com/Ye-LuoSheng/AgentTraceViewer/releases/download/v0.2.1/dsh-agent-trace-viewer-0.2.1.tgz
+icon: https://raw.githubusercontent.com/Ye-LuoSheng/AgentTraceViewer/main/dsh-plugin/assets/icon-180.png

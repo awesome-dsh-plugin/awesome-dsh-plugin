@@ -1,0 +1,6 @@
+url: https://github.com/nofantasysorry/dsh-session-trash
+name: nofantasysorry/dsh-session-trash
+category: session
+description:
+  en: Adds a 30-day recoverable trash to DeepSeek Harness, with native archive, restore, and permanent session deletion.
+  zh: 为 DeepSeek Harness 增加 30 天可恢复回收站，支持原生归档、恢复与永久删除会话。

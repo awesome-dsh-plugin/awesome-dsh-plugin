@@ -1,0 +1,8 @@
+url: https://github.com/johnson-learn/learn.dpharness.tasklist
+name: johnson-learn/learn.dpharness.tasklist
+category: workflow
+description:
+  en: 'Adds a multi-task Task popup above the composer with per-session task and subtask tracking, inline editing, a triage inbox for new user messages, and optional auto-continuation of unfinished manual plans.'
+  zh: '在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。'
+icon: https://raw.githubusercontent.com/johnson-learn/learn.dpharness.tasklist/main/docs/preview.png
+tarball: https://github.com/johnson-learn/learn.dpharness.tasklist/releases/download/v1.3.12/task-window-popup-0.5.2.tgz

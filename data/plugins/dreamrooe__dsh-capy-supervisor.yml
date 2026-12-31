@@ -1,0 +1,8 @@
+url: https://github.com/dreamrooe/dsh-capy-supervisor
+name: dreamrooe/dsh-capy-supervisor
+category: workflow
+description:
+  en: 'Supervises the local Capy desktop agent from DSH: capy_work, capy_send and capy_review delegate tasks, enforce audit, test and acceptance gates with rework loops, map one DSH session to one Capy thread, and self-update from GitHub Releases. Note: registers HTTP routes without DSH route admission.'
+  zh: 让 DSH 当监工调度本机 Capy 桌面应用干活：capy_work、capy_send、capy_review 负责任务下发、返修与逐项验收（代码审计、测试、交付验收，不通过自动打回），一个 DSH 会话对应一个 Capy 对话，支持从 GitHub Releases 自动更新。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/dreamrooe/dsh-capy-supervisor/main/assets/icon-180.png
+tarball: https://github.com/dreamrooe/dsh-capy-supervisor/releases/latest/download/dsh-capy-supervisor.tgz

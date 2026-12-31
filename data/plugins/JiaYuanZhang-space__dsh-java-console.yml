@@ -1,0 +1,8 @@
+url: https://github.com/JiaYuanZhang-space/dsh-java-console
+name: JiaYuanZhang-space/dsh-java-console
+category: dev
+description:
+  en: Spring Boot service cockpit with folder management, selectable JDK/Maven toolchains, parallel builds, live logs, and session forks from selected logs.
+  zh: Spring Boot 服务管理面板：支持文件夹管理、JDK/Maven 选择、并行构建启动、实时日志，以及选中日志后分叉会话排查。
+icon: https://raw.githubusercontent.com/JiaYuanZhang-space/dsh-java-console/main/assets/icon-512.png
+tarball: https://github.com/JiaYuanZhang-space/dsh-java-console/releases/latest/download/dsh-java-console.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/ypyang-code/dsh-waiting-ping
+name: ypyang-code/dsh-waiting-ping
+category: notify
+description:
+  en: 'Windows desktop reminders for DeepSeek Harness: a native toast when the agent needs your approval, is waiting for your answer, or finishes a turn — one click brings DSH back to the front. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: 'DeepSeek Harness 的 Windows 桌面提醒：需要你确认权限、等你回答问题、或一轮任务结束时弹出原生横幅，点一下就能切回 DSH。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/ypyang-code/dsh-waiting-ping/main/icon.png

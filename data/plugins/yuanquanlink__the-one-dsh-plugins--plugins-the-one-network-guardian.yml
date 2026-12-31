@@ -1,0 +1,6 @@
+url: https://github.com/yuanquanlink/the-one-dsh-plugins/tree/main/plugins/the-one-network-guardian
+name: yuanquanlink/the-one-dsh-plugins#the-one-network-guardian
+category: dev
+description:
+  en: 'Six-layer network, device and local-service health diagnostics for DSH, with per-layer status, diagnostic details and suggestions, without changing system settings. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 提供六层网络、设备与本地服务健康诊断：逐层状态、诊断详情与建议，不自动修改系统设置。注：注册了未接入 DSH 路由准入的 HTTP 路由。

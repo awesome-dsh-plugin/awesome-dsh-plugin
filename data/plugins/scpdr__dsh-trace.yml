@@ -1,0 +1,8 @@
+url: https://github.com/scpdr/dsh-trace
+name: scpdr/dsh-trace
+category: ui
+tarball: https://github.com/scpdr/dsh-trace/releases/download/v0.6.2/dsh-trace-0.6.2.tgz
+description:
+  en: 'A JetBrains-inspired right-sidebar workspace for DSH that streams agent commands, file writes and code edits as they happen, with a complete live Trace window for every agent in the team overview, per-agent focus, live editor and tool stages, a searchable timeline, and color-coded behaviors.'
+  zh: '受 JetBrains IDE 启发的 DSH 右侧栏工作台：实时展示 Agent 的指令、文件写入与代码修改，总览中每个 Agent 都有跟随自身 Trace 的完整实时小窗，并支持单个 Agent 专注、实时编辑器与工具舞台、可搜索时间线，以及用不同颜色标注不同行为。'
+icon: https://raw.githubusercontent.com/scpdr/dsh-trace/main/docs/icon.png
