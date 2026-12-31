@@ -4,5 +4,5 @@ category: docs
 description:
   en: Copy a Markdown table as TSV with handling for escaped pipes, line breaks and possible spreadsheet formula prefixes.
   zh: 从指定 Markdown 表格生成可复制 TSV，识别转义、代码区、换行和可能被电子表格执行的前缀。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-markdown-paste-grid-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-markdown-paste-grid-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-markdown-paste-grid/assets/market.png

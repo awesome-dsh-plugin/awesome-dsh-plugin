@@ -1,0 +1,7 @@
+url: https://github.com/deeroad/dsh-simple-office
+name: deeroad/dsh-simple-office
+category: docs
+description:
+  en: 'Opens, edits, and saves .docx files in the DSH right sidebar, and adds selected text with comments to the chat input.'
+  zh: '在 DSH 右侧栏打开、编辑并保存 .docx 文件，并把文档选区与修改意见加入输入框。'
+icon: https://raw.githubusercontent.com/deeroad/dsh-simple-office/master/icon.png

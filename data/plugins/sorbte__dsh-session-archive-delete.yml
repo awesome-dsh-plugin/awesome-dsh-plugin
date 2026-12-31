@@ -1,0 +1,7 @@
+url: https://github.com/sorbte/dsh-session-archive-delete
+name: sorbte/dsh-session-archive-delete
+category: session
+icon: https://raw.githubusercontent.com/sorbte/dsh-session-archive-delete/main/assets/icon-180.png
+description:
+  en: 'Permanently deletes archived DeepSeek Harness sessions from a row trash button, the session menu, or an archived-only picker grouped by workspace with tri-state group checkboxes, per-session checkboxes, live progress and retry of failed items; every deletion is confirmed first and runs through the native DSH 0.4 delete flow.'
+  zh: '从会话行垃圾桶按钮、会话菜单，或按工作区分组的仅归档选择器（工作区三态复选框、单条复选框、实时进度与失败项重试）永久删除已归档的 DeepSeek Harness 会话；每次删除都先确认，再走 DSH 0.4 原生删除流程。'

@@ -4,5 +4,5 @@ category: tools
 description:
   en: Estimate inner, left, right and full join sizes for two CSV or TSV tables and locate keys that multiply rows.
   zh: 预估两张分隔表按指定列关联后的行数、未匹配数和多对多膨胀，标出影响最大的行。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-join-row-budget-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-join-row-budget-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-join-row-budget/assets/market.png

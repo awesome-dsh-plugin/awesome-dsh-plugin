@@ -1,0 +1,7 @@
+url: https://github.com/XimfengYao/dsh-mobile-ui
+name: XimfengYao/dsh-mobile-ui
+category: remote
+icon: https://raw.githubusercontent.com/XimfengYao/dsh-mobile-ui/main/assets/icon-180.png
+description:
+  en: Self-hosted mobile PWA for DeepSeek Harness with device pairing, live conversations, workspace management, artifact previews, and optional Cloudflare Tunnel access.
+  zh: 面向 DeepSeek Harness 的自托管手机端 PWA，支持设备配对、实时对话、工作区管理、产物预览及可选的 Cloudflare Tunnel 远程访问。

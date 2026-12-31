@@ -1,0 +1,7 @@
+url: https://github.com/wangblem/dsh-progress-assistant
+name: wangblem/dsh-progress-assistant
+category: workflow
+description:
+  en: Adds optional progress check-ins and a local participation inbox for choices, reviews, and replies during a DSH session.
+  zh: 为 DSH 会话增加可选的进度提醒，以及收集选择、批改和自由回复的本地待参与栏。
+icon: https://raw.githubusercontent.com/wangblem/dsh-progress-assistant/main/assets/icon-180.png

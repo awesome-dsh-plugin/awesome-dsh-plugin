@@ -1,0 +1,6 @@
+url: https://github.com/CyrusAurora/dsh-subscriptions-lite
+name: CyrusAurora/dsh-subscriptions-lite
+category: model
+description:
+  en: Adds SuperGrok, Grok Build (Cursor) and OpenCode subscriptions plus free OpenRouter and Agnes models as DeepSeek Harness providers on one settings page.
+  zh: 把 SuperGrok、Grok Build（Cursor）和 OpenCode 订阅，以及 OpenRouter、Agnes 的免费模型接入 DeepSeek Harness，在同一个设置页管理。

@@ -4,5 +4,5 @@ category: workflow
 description:
   en: Plan parallel batches from a table of durations and shared resources and estimate the finish time without running jobs.
   zh: 根据清单中的时长和互斥资源安排并发批次，列出各通道顺序、峰值与估计完成时间。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-batch-slot-plan-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-batch-slot-plan-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-batch-slot-plan/assets/market.png

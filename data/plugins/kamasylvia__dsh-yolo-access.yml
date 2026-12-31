@@ -1,0 +1,7 @@
+url: https://github.com/kamasylvia/dsh-yolo-access
+name: kamasylvia/dsh-yolo-access
+category: security
+description:
+  en: Adds a Yolo Mode permission preset (full-access sandbox) that auto-allows every request reaching approval with a JSONL audit log, and gives the composer permission selector an icon on every preset row.
+  zh: 新增 Yolo Mode 权限预设（全权限沙箱），自动放行所有到达审批的请求并写入 JSONL 审计日志，composer 权限选择器每个预设行都有图标。
+icon: https://raw.githubusercontent.com/kamasylvia/dsh-yolo-access/main/assets/icon-180.png

@@ -2,5 +2,5 @@ url: https://github.com/firefly1376/dsh-harness-update
 name: firefly1376/dsh-harness-update
 category: dev
 description:
-  en: 'Self-update for git-source DeepSeek Harness installs: choose any official release tag, update through a stop-build-restart handoff page, and roll back when needed. Note: registers HTTP routes without DSH route admission.'
-  zh: Git 源码安装的 DeepSeek Harness 自更新插件：可从全部官方发布 tag 中选择目标版本，经「停服→构建→重启」交接页完成更新，并支持回滚。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Self-update for git-source DeepSeek Harness installs: choose any official release tag, update through a stop-build-restart handoff page, and roll back when needed.'
+  zh: Git 源码安装的 DeepSeek Harness 自更新插件：可从全部官方发布 tag 中选择目标版本，经「停服→构建→重启」交接页完成更新，并支持回滚。

@@ -4,5 +4,5 @@ category: docs
 description:
   en: Expand multiline XLSX cell strings by sheet and coordinate, preserving empty lines and distinguishing shared and inline strings.
   zh: 按工作表展开被预览压平的单元格，保留实际换行、空行与坐标，区分共享文本与内联文本。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-cell-line-view-0.4.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-cell-line-view-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-cell-line-view/assets/market.png

@@ -1,0 +1,6 @@
+url: https://github.com/laurence8023/dsh-whalemaid-hider
+name: laurence8023/dsh-whalemaid-hider
+category: ui
+description:
+  en: 'Hides the two whale-maid figures the Maid Atelier skin shows on the left and right of DeepSeek Harness conversations, and switches the right whale maid between her regular and glasses artwork; the two hide switches are on by default, glasses are off by default, and all three live on the plugin page and save to its own settings.'
+  zh: '隐藏深海女仆工坊（Maid Atelier）皮肤在 DeepSeek Harness 对话页面左右两侧显示的两个鲸鱼娘女仆立绘，并可切换右侧鲸鱼娘使用普通立绘还是戴眼镜立绘；隐藏左侧、隐藏右侧默认开启，右侧戴眼镜默认关闭，三个开关都直接显示在本插件页内并保存到自己的配置。'

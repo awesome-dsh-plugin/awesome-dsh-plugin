@@ -1,0 +1,7 @@
+url: https://github.com/VemodaDaibis/dsh-token-deals-radar
+name: VemodaDaibis/dsh-token-deals-radar
+category: usage
+description:
+  en: 'Scans Chinese LLM and AI coding platforms daily at 08:00 for free quotas, vouchers, credits, plan discounts and limited-time drops, with dated evidence, countdowns and source links. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '每天 08:00 扫描国内大模型与 AI 编程平台的免费额度、代金券、积分、套餐折扣和限量开抢活动，附原文证据、倒计时与来源链接。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/VemodaDaibis/dsh-token-deals-radar/main/assets/icon-180.png

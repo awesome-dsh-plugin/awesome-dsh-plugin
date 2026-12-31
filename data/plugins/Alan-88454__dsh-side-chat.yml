@@ -1,7 +1,7 @@
 url: https://github.com/Alan-88454/dsh-side-chat
 name: Alan-88454/dsh-side-chat
 category: session
-tarball: https://github.com/Alan-88454/dsh-side-chat/releases/download/v0.6.1/dsh-side-chat-plus-0.6.1.tgz
+tarball: https://github.com/Alan-88454/dsh-side-chat/releases/download/v0.8.6/alan_88454-dsh-side-chat-plus-0.8.6.tgz
 description:
-  en: 'Codex-style per-session side chat panel for DSH 0.3.0+ with text selection, question-dialog assistance, and reply bring-back (maintained fork of heartmove/dsh-side-chat). Note: registers HTTP routes without DSH route admission.'
-  zh: 面向 DSH 0.3.0+ 的 Codex 式按会话隔离侧边聊天面板，支持划词提问、问题弹框答疑与回复带回主会话（基于 heartmove/dsh-side-chat 适配维护）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Per-session side chat panel for DSH 0.3.0+ (docked in the right sidebar with embedded native conversation view, or classic floating panel). Supports right-click or instant selection-to-ask, /side and /btw commands, question-dialog analysis without interrupting the main turn, and bringing replies or summaries back to the main session.'
+  zh: '面向 DSH 0.3.0+ 的按主会话隔离侧边聊天插件（支持停靠右侧栏嵌入式原生对话视图或经典浮动面板），提供选中文本右键提问、/side 与 /btw 命令、主会话问题弹框旁路答疑，以及将回复原文或摘要带回主会话。'
