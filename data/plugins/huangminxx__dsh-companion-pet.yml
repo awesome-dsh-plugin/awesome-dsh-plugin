@@ -1,0 +1,7 @@
+url: https://github.com/huangminxx/dsh-companion-pet
+name: huangminxx/dsh-companion-pet
+category: fun
+description:
+  en: 'A companion pet for DSH with ten built-in pets: it reacts to session activity with sprite animations and bubbles, streams the model''s reasoning, offers inline approve/reject buttons, and on Windows DSH Desktop can open a separate transparent always-on-top window after the user enables it (which downloads an Electron runtime).'
+  zh: 'DSH 伙伴宠物，内置 10 只宠物（9 只 Codex 原版 + 原创豆奶 Dounai）：随会话活动切换动画与气泡，实时滚动显示模型思考过程，并可在宠物上直接同意或拒绝授权；在 Windows DSH Desktop 上，用户主动开启后会以独立透明置顶悬浮窗显示（开启时才下载 Electron 运行时）。'
+icon: https://raw.githubusercontent.com/huangminxx/dsh-companion-pet/main/icon.png
