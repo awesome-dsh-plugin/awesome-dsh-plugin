@@ -1,0 +1,6 @@
+url: https://github.com/jhlbzl/dsh-prompt-tab
+name: jhlbzl/dsh-prompt-tab
+category: ui
+description:
+  en: Infers the next prompt from current session context and shows it as multiline ghost text in the empty composer, filled with Tab.
+  zh: 根据当前会话上下文推断下一句提示词，以多行幽灵字显示在空输入框中，按 Tab 一键填入。
