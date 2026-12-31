@@ -1,0 +1,7 @@
+url: https://github.com/TTZY123537/dsh-auto-continue
+name: TTZY123537/dsh-auto-continue
+category: session
+description:
+  en: Automatically monitors every user session in DeepSeek Harness and continues a failed turn after a backoff delay, showing session titles in a sidebar panel.
+  zh: 自动监控 DeepSeek Harness 的所有用户会话，本轮运行失败后按退避策略自动继续生成，并在左侧栏面板按会话名称展示监控记录。
+tarball: https://github.com/TTZY123537/dsh-auto-continue/releases/download/v1.1.0/dsh-auto-continue-1.1.0.tgz
