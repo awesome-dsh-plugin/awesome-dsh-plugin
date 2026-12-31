@@ -1,5 +1,6 @@
 url: https://github.com/myreelsai/myreels-studio
 name: myreelsai/myreels-studio
+icon: https://raw.githubusercontent.com/myreelsai/myreels-studio/main/assets/icon.png
 category: workflow
 description:
   en: 'Turns scripts into short dramas inside DeepSeek Harness: script analysis, character and scene assets, storyboard video generation, subtitles, and local episode assembly.'
