@@ -1,0 +1,8 @@
+url: https://github.com/Garnerye/dsh-prompt-enhancer-plus
+name: Garnerye/dsh-prompt-enhancer-plus
+category: ui
+description:
+  en: Adds an Enhance Prompt button to the left of the composer model picker that rewrites the draft using the original WorkBuddy prompt, streams the result into the input, and restores the original text with one click.
+  zh: 在输入框模型选择器左侧增加增强提示词按钮，使用 WorkBuddy 原版提示词改写草稿，流式写入结果并支持一键恢复原文。
+icon: https://raw.githubusercontent.com/Garnerye/dsh-prompt-enhancer-plus/main/assets/icon-180.png
+tarball: https://github.com/Garnerye/dsh-prompt-enhancer-plus/releases/download/v1.0.14/dsh-prompt-enhancer-plus-1.0.14.tgz

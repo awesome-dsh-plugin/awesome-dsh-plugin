@@ -2,7 +2,7 @@ url: https://github.com/zhangjunjie2008/dsh-video-mode
 name: zhangjunjie2008/dsh-video-mode
 category: usage
 icon: https://raw.githubusercontent.com/zhangjunjie2008/dsh-video-mode/main/assets/icon-180.png
-tarball: https://github.com/zhangjunjie2008/dsh-video-mode/releases/download/v1.17.2/dsh-video-mode-1.17.2.tgz
+tarball: https://github.com/zhangjunjie2008/dsh-video-mode/releases/download/v1.22.1/dsh-video-mode-1.22.1.tgz
 description:
-  en: 'Video mode: watch Bilibili, Douyin (including image posts) and direct videos, turn tutorials into verifiable execution plans and carry them out with DSH tools; cross-video search, timestamped evidence frames and token-saving overview sheets.'
-  zh: '视频模式：观看 B 站、抖音（含图文）与直链视频，把教程整理成可验收的执行计划并用 DSH 工具照做；支持跨视频检索、按时间点取证与省 token 的总览拼图。'
+  en: 'Video mode: watch Bilibili, Douyin (including image posts), YouTube, local video/audio files and direct URLs; turn tutorials into verifiable execution plans; universal download_video (pure download with zero model reading, yt-dlp plus CocoCut-style browser media-stream sniffing fallback for sites yt-dlp cannot parse); cross-video search, timestamped evidence and overview sheets. Folder icon opens a directory picker at the current folder.'
+  zh: '视频模式：观看 B 站、抖音（含图文）、YouTube、本地视频 / 音频文件与直链视频，把教程整理成可验收的执行计划并用 DSH 工具照做；支持全平台纯下载不解析（说下载即直接 download_video、不探测不读取，内置 yt-dlp 加 CocoCut 式浏览器抓流兜底覆盖冷门/动态网站，中文名/无 FFmpeg/代理场景加固）、自定义下载目录、点文件夹图标在当前选择的目录打开选择窗口、跨视频检索、按点取证与总览拼图；内置 yt-dlp。'

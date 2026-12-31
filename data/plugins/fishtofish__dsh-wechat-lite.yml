@@ -1,0 +1,6 @@
+url: https://github.com/fishtofish/dsh-wechat-lite
+name: fishtofish/dsh-wechat-lite
+category: remote
+description:
+  en: 'Personal WeChat ClawBot bridge for DeepSeek Harness with two-way text, image and file support. The paired owner can approve one request at a time, answer questions, and switch workspaces or sessions with numbered replies; sessions are grouped automatically and recreated after deletion.'
+  zh: '个人微信 ClawBot 桥：支持文字、图片和文件双向收发，仅绑定者本人可驱动 DSH；支持数字回复单次审批/回答问题、切换工作区和已有会话；会话自动归入工作区，删除后自动新开续接。'

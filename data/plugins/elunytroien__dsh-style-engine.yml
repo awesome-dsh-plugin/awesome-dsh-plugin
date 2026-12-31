@@ -1,0 +1,8 @@
+url: https://github.com/elunytroien/dsh-style-engine
+name: elunytroien/dsh-style-engine
+category: ui
+description:
+  en: Lets you define HTML layout styles with CSS, HTML templates, a reference HTML file, or natural-language notes, and injects and checks that style kit when generating HTML.
+  zh: 用 CSS、HTML 模板、参考 HTML 或自然语言描述自由定义 HTML 排版风格，并在生成 HTML 时注入和校验风格套件。
+icon: https://raw.githubusercontent.com/elunytroien/dsh-style-engine/main/assets/icon-180.png
+tarball: https://github.com/elunytroien/dsh-style-engine/releases/download/v0.1.0/dsh-style-engine-0.1.0.tgz

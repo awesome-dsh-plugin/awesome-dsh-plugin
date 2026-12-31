@@ -1,8 +1,8 @@
 url: https://github.com/gugewang76-ops/dsh-phaselens
-name: gugewang76-ops/dsh-phaselens
+name: 相分离实验室 · PhaseLab
 category: tools
 description:
-  en: 'PhaseLab predicts protein disorder (IDR) and LLPS propensity locally with metapredict and catGRANULE 2.0, compares FASTA profiles, and searches MLOsMetaDB for membraneless organelle members.'
+  en: 'PhaseLab (dsh-phaselens) predicts protein disorder (IDR) and LLPS propensity locally with metapredict and catGRANULE 2.0, compares FASTA profiles, and searches MLOsMetaDB for membraneless organelle members.'
   zh: '相分离实验室 · PhaseLab，蛋白质无序区与生物分子相分离分析平台。可本地预测固有无序区（IDR）和液液相分离（LLPS）倾向，批量比较 FASTA，查看人源 PSAP 参考值，检索无膜细胞器与凝聚体成员。'
 icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-phaselens/v0.2.0/assets/icon.png
 tarball: https://github.com/gugewang76-ops/dsh-phaselens/releases/latest/download/dsh-phaselens.tgz

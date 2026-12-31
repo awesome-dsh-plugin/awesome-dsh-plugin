@@ -2,5 +2,5 @@ url: https://github.com/EricWang1358/dsh-web-studyhub
 name: EricWang1358/dsh-web-studyhub
 category: tools
 description:
-  en: 'On DSH 0.4.0-rc.1, install StudyHub 5.9.5 from the full plugin .tgz on GitHub Releases. Turn course files into questions linked to their sources and review them with FSRS-6. From StudyHub 5.9.0, open Plugins → StudyHub → Check for updates. If DSH flags an older copy as incompatible, use the reinstall steps in the repository. Imported recordings need a transcription provider key. Live classes can use local SenseVoice.'
-  zh: '使用 DSH 0.4.0-rc.1 时，请从 GitHub 发布页下载 StudyHub 5.9.5 完整主包（.tgz），在「添加插件」中填入文件路径。导入课件，生成能点回原页的题目，按 FSRS-6 复习。5.9.0 起可在「插件 → StudyHub」检查更新。旧版若显示不兼容，请按仓库中文指南重装。导入录音转写需自备服务密钥，课堂实录可用本机 SenseVoice。'
+  en: 'On DSH 0.4.0-rc.2, install StudyHub 5.9.6 from the full plugin .tgz on GitHub Releases. Turn course files into questions linked to their sources and review them with FSRS-6. From StudyHub 5.9.0, open Plugins → StudyHub → Check for updates. If DSH flags an older copy as incompatible, use the reinstall steps in the repository. Imported recordings need a transcription provider key. Live classes can use local SenseVoice.'
+  zh: '使用 DSH 0.4.0-rc.2 时，请从 GitHub 发布页下载 StudyHub 5.9.6 完整主包（.tgz），在「添加插件」中填入文件路径。导入课件，生成能点回原页的题目，按 FSRS-6 复习。5.9.0 起可在「插件 → StudyHub」检查更新。旧版若显示不兼容，请按仓库中文指南重装。导入录音转写需自备服务密钥，课堂实录可用本机 SenseVoice。'

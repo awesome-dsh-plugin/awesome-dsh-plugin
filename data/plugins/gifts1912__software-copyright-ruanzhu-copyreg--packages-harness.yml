@@ -5,4 +5,4 @@ description:
   en: 'Software Copyright & Source Code · CopyReg: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local.'
   zh: '软著申请材料与软著源代码整理 · CopyReg：申请软件著作权登记前，把仓库排成软著材料。源程序鉴别材料每页50行、前后各30页，导出Word和PDF；软著说明书提纲与截图排版，申请表字数检查，软著补正自查。本机处理，不用AI代写。'
 icon: https://raw.githubusercontent.com/gifts1912/software-copyright-ruanzhu-copyreg/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/software-copyright-ruanzhu-copyreg/releases/download/v0.1.9/dsh-software-copyright-ruanzhu-copyreg-0.1.9.tgz
+tarball: https://github.com/gifts1912/software-copyright-ruanzhu-copyreg/releases/download/v0.1.12/dsh-software-copyright-ruanzhu-copyreg-0.1.12.tgz

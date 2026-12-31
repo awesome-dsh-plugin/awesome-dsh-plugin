@@ -1,0 +1,8 @@
+url: https://github.com/yuexian7/dsh-ir-connect
+name: yuexian7/dsh-ir-connect
+category: model
+description:
+  en: 'Connects DeepSeek Harness to a local IR (Magpie) bridge: runs IR-initiated fingerprint tests in three chat sessions, shows the provider and model that actually answered, and sends "continue" to an idle session after IR confirms the actual model of that request was deferred.'
+  zh: '连接本机 IR（Magpie）桥：承接 IR 发起的指纹测试（在默认工作区开启 3 个聊天会话），在会话底部显示本次实际回答的供应商与叶模型，并在 IR 确认请求的实际模型已置后后，向原空闲会话发送「继续」。'
+tarball: https://github.com/yuexian7/dsh-ir-connect/releases/download/v0.7.3/dsh-ir-connect-0.7.3.tgz
+icon: https://raw.githubusercontent.com/yuexian7/dsh-ir-connect/main/assets/icon-180.png

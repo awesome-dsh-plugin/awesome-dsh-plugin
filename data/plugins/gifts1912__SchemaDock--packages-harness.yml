@@ -5,4 +5,4 @@ description:
   en: 'ER Diagram & SQL Migration Risk · SchemaDock: draw a database ER diagram from SQL, Prisma or Drizzle schemas, score migrations 0-100 for dropped columns, table locks and missing FK indexes, dry-run SQL in a SQL sandbox, make seed data. 100% local.'
   zh: '数据库ER图与SQL迁移风险检查 · SchemaDock：本机把 SQL、Prisma、Drizzle 表结构画成ER图，按 0-100 分查出删列、锁表、外键缺索引等数据库迁移风险，在SQL沙箱里试跑看影响行数，并生成测试数据，数据不出本机。'
 icon: https://raw.githubusercontent.com/gifts1912/SchemaDock/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/SchemaDock/releases/download/v0.1.21/dsh-schemadock-0.1.21.tgz
+tarball: https://github.com/gifts1912/SchemaDock/releases/download/v0.1.25/dsh-schemadock-0.1.25.tgz

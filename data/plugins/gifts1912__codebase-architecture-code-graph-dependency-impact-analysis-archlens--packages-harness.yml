@@ -5,4 +5,4 @@ description:
   en: 'Codebase Graph & Blast Radius · ArchLens: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local.'
   zh: '代码依赖图与改动影响分析 · ArchLens：本机索引TypeScript、JavaScript、Python、Go、Rust依赖关系图，重构前算出受影响调用方、路由、数据表和测试（爆炸半径），找出循环依赖与分层越界，生成5步代码架构导读。'
 icon: https://raw.githubusercontent.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/releases/download/v0.1.23/dsh-archlens-0.1.23.tgz
+tarball: https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/releases/download/v0.1.28/dsh-archlens-0.1.28.tgz

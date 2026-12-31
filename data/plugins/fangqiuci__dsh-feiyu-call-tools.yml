@@ -2,7 +2,7 @@ url: https://github.com/fangqiuci/dsh-feiyu-call-tools
 name: fangqiuci/dsh-feiyu-call-tools
 category: voice
 icon: https://raw.githubusercontent.com/fangqiuci/dsh-feiyu-call-tools/main/assets/icon-180.png
-tarball: https://github.com/fangqiuci/dsh-feiyu-call-tools/releases/download/v0.6.0/dsh-feiyu-call-tools-0.6.0.tgz
+tarball: https://github.com/fangqiuci/dsh-feiyu-call-tools/releases/download/v0.7.0/dsh-feiyu-call-tools-0.7.0.tgz
 description:
-  en: 'Adds a native “Feiyu call” panel to the DSH sidebar (call status, latest summary, latency, speak, hang up, switch looks, auto-answer), a 15-second boot animation entry that leads into the wardrobe and Console, plus local MCP tools for the Feiyu QQ video-call bridge; requires the local Windows call runtime r31 or newer.'
-  zh: '在 DSH 侧栏加入“大肥鱼通话”原生面板（通话状态、最近总结、延迟、说话、挂断、换造型、自动接听）、15 秒开机动画入口（进入形象衣橱后点 Console）和本机 MCP 工具；需要本机运行大肥鱼 QQ 通话运行时 r31 或更新版本。'
+  en: 'Adds a native “Feiyu call” panel to the DSH sidebar (status, summary, latency, speak, hang up, switch looks, auto-answer, offline-guarded Full Console), an ~18.4-second boot animation with a 3D volumetric figure leading into the wardrobe and Console, 12 local MCP tools including proactive calling, and call memory linked to Feiyu-brain; requires the local Windows call runtime r32 or newer.'
+  zh: '在 DSH 侧栏加入“大肥鱼通话”原生面板（状态、总结、延迟、说话、挂断、换造型、自动接听、离线保护的完整 Console 入口）、约 18.4 秒带 3D 体积人物的开机动画（进入形象衣橱后点 Console）、12 个本机 MCP 工具（含大肥鱼主动拨打电话）和联动鱼脑的通话记忆；需要本机运行大肥鱼 QQ 通话运行时 r32 或更新版本。'

@@ -1,0 +1,7 @@
+url: https://github.com/xhqm597/dsh-cad-drafting
+name: xhqm597/dsh-cad-drafting
+category: tools
+description:
+  en: Draw, verify and export GB-standard 2D mechanical drawings in AutoCAD 2025 through five MCP tools and a drafting skill.
+  zh: 在 AutoCAD 2025 中通过五个 MCP 工具与制图技能绘制、校验并导出符合国标的二维机械图。
+tarball: https://github.com/xhqm597/dsh-cad-drafting/releases/download/v1.0.0/dsh-cad-drafting-1.0.0.tgz

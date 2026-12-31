@@ -1,0 +1,6 @@
+url: https://github.com/DenAbr/dsh-project-plugins
+name: DenAbr/dsh-project-plugins
+category: market
+description:
+  en: Configure plugins and MCP servers per project through .dsh/cordis.patch.yml, with workspace trust prompts and shared runtime instances.
+  zh: 通过 .dsh/cordis.patch.yml 为每个项目独立配置插件和 MCP 服务器，支持工作区信任确认和运行实例共享。
