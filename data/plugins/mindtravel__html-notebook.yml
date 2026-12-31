@@ -2,6 +2,6 @@ url: https://github.com/mindtravel/html-notebook
 name: mindtravel/html-notebook
 category: docs
 description:
-  en: 'Adds a bar to plain HTML pages, so that you and your agent share them as a notebook: find pages by folder, edit their text in place, and have what you tick or fill in saved into the file. Each new conversation is told which folders there are; pages the agent writes are checked at once; a click on a link to a script in the notebook runs it. On first start it sets up ~/html-notebook and a skill in ~/.dsh/skills, and runs a small background program on 127.0.0.1 that starts at login on Windows. Needs Node.js 20 or newer and git.'
-  zh: '给普通网页加上一条顶栏，变成你和 agent 共用的笔记本：按文件夹找页面，直接在页面上改字，勾选和填写的内容存进文件。每个新对话一开始就知道有哪些文件夹；agent 写完的页面当场检查；点一下指向笔记本里脚本的链接就会运行它。首次启动时会建好 ~/html-notebook、在 ~/.dsh/skills 放一个 skill，并在本机运行一个只监听 127.0.0.1 的小后台程序（Windows 上随登录启动）。需要 Node.js 20 以上和 git。'
+  en: 'Turns your projects, memory and habits into good-looking web pages that all your AI agents maintain together, with one-click editing and sharing.'
+  zh: '将你的项目、记忆与习惯整理成美观的网页，各家 AI 一起维护，支持一键编辑和分享。'
 icon: https://raw.githubusercontent.com/mindtravel/html-notebook/main/docs/icon.png
