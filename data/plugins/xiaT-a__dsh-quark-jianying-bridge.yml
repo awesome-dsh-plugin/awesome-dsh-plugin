@@ -1,0 +1,6 @@
+url: https://github.com/xiaT-a/dsh-quark-jianying-bridge
+name: xiaT-a/dsh-quark-jianying-bridge
+category: workflow
+description:
+  en: 'Controller plugin that drives Quark Drive and Jianying AI on a remote Windows worker via 13 qj_* tools, covering selection, background downloads, AI editing and generation tasks, export, publishing back to Quark, and job tracking.'
+  zh: '通过远程 Windows 节点 worker 编排夸克网盘与剪映 AI 的 DSH 插件，提供 13 个 qj_* 工具，覆盖选片、后台下载、AI 剪辑与生成任务、导出、回传夸克与作业跟踪。'
