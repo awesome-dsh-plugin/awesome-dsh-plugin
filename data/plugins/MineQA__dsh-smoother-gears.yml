@@ -1,0 +1,6 @@
+url: https://github.com/MineQA/dsh-smoother-gears
+name: MineQA/dsh-smoother-gears
+category: ui
+description:
+  en: Independent smoother-dsh variant with three adaptive context-window gears and selectable proportional or cap-first output pairing, persistent gear memory, a numeric composer badge, fine-tuning and model favorites, plus Agent Teams memory, composer resizing and unsent-image editing.
+  zh: 独立改版的 smoother-dsh：提供三挡自适应上下文窗口、可切换的按比例或上限优先最大输出配套、持久挡位记忆、底栏纯数字徽标、预算微调与模型收藏，并保留 Agent Teams 记忆、输入框高度调整及待发送图片编辑。
