@@ -1,0 +1,8 @@
+url: https://github.com/B3DDD/dsh-continue-doings
+name: B3DDD/dsh-continue-doings
+category: session
+description:
+  en: "Keep unfinished conversations visible in DeepSeek Harness: register manual open items, light a manual in-progress lamp, and let the native hover card surface the next step from the latest answer."
+  zh: "在 DeepSeek Harness 会话列表里记住还没收尾的事：显式登记手动待办、点亮手动进行中灯，并在原生悬停卡中自动显示最新回答的下一步。"
+icon: https://raw.githubusercontent.com/B3DDD/dsh-continue-doings/main/assets/icon-180.png
+tarball: https://github.com/B3DDD/dsh-continue-doings/releases/download/v0.2.0/dsh-continue-doings-0.2.0.tgz
