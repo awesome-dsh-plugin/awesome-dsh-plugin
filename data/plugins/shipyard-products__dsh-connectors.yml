@@ -1,5 +1,5 @@
-url: https://github.com/ai-workspace-lab/dsh-connectors
-name: ai-workspace-lab/dsh-connectors
+url: https://github.com/shipyard-products/dsh-connectors
+name: shipyard-products/dsh-connectors
 category: remote
 description:
   en: Remote MCP and cloud connector hub with a Settings UI and DSH Credential Store integration.
