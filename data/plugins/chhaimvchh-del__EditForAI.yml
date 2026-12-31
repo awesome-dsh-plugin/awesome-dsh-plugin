@@ -1,0 +1,7 @@
+url: https://github.com/chhaimvchh-del/EditForAI
+name: chhaimvchh-del/EditForAI
+category: tools
+description:
+  en: Turns a spec.json exported by the EditForAI (SnapSpec) Chrome extension into an implementation-ready screenshot change prompt for single- or multi-screenshot specs.
+  zh: 读取 EditForAI（SnapSpec）Chrome 扩展导出的 spec.json，在 DSH 中还原为可直接执行的单图或多图截图修改提示词。
+icon: https://raw.githubusercontent.com/chhaimvchh-del/EditForAI/main/icon.png
