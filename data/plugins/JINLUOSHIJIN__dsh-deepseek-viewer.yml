@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-deepseek-viewer
+name: JINLUOSHIJIN/dsh-deepseek-viewer
+category: tools
+description:
+  en: 'Read-only DeepSeek chat workbench and agent tools for DeepSeek Harness: search and read chat.deepseek.com history, extract cited conclusion cards, export Markdown/JSON, pin chats and organize them in a category tree.'
+  zh: '只读的 DeepSeek 网页对话工作台与 Agent 工具：检索并阅读 chat.deepseek.com 历史对话、提取带出处的结论卡、导出 Markdown/JSON，还可置顶并按分类树整理。'
+icon: https://raw.githubusercontent.com/JINLUOSHIJIN/dsh-deepseek-viewer/main/assets/icon-180.png
