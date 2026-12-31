@@ -1,6 +1,6 @@
-url: https://github.com/camik86/dsh-tarot-page
-tarball: https://github.com/camik86/dsh-tarot-page/releases/latest/download/dsh-tarot-page.tgz
-name: camik86/dsh-tarot-page
+url: https://github.com/camik86/dsh-astra-tarot-page
+tarball: https://github.com/camik86/dsh-astra-tarot-page/releases/latest/download/dsh-astra-tarot-page.tgz
+name: camik86/dsh-astra-tarot-page
 category: fun
 description:
   en: Tarot page for the DSH Web GUI with 78 public-domain Rider-Waite-Smith cards, four spreads (single, three-card, relationship, Celtic cross), shuffle and deal animation, local reading history, and an in-page AI reading streamed from the model configured in the user's DSH profile. Registers no model-facing tools, skills, slash commands, or system prompts.
