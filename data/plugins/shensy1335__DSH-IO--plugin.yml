@@ -1,0 +1,7 @@
+url: https://github.com/shensy1335/DSH-IO/tree/main/plugin
+name: shensy1335/DSH-IO#plugin
+category: remote
+description:
+  en: View DeepSeek Harness tasks on RayNeo iO glasses over a local network and send confirmed voice transcripts to the selected session.
+  zh: 在局域网内用雷鸟 iO 眼镜查看 DSH 任务，通过拨轮选择会话并发送确认后的语音转写文本。
+tarball: https://github.com/shensy1335/DSH-IO/releases/download/v0.2.2/dsh-io-rayneo-0.2.2.tgz
