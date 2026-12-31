@@ -5,4 +5,4 @@ description:
   en: 'Journal Figure & Three-Line Table · PaperPlot: scientific plots for a thesis or paper from Excel or CSV data (bar chart with error bars, line chart, scatter plot, box plot, heatmap) and Word or LaTeX tables, exact in cm. PDF, TIFF, SVG.'
   zh: '论文作图与三线表 · PaperPlot：论文图表、论文插图、SCI作图用，把 Excel、CSV 数据画成柱状图、折线图、散点图、箱线图、热力图（带误差棒），或做成 Word、WPS 里的三线表；科研绘图按学位论文和期刊规范定尺寸字号。'
 icon: https://raw.githubusercontent.com/gifts1912/scientific-figure-three-line-table-paperplot/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/scientific-figure-three-line-table-paperplot/releases/download/v0.1.12/dsh-scientific-figure-three-line-table-paperplot-0.1.12.tgz
+tarball: https://github.com/gifts1912/scientific-figure-three-line-table-paperplot/releases/download/v0.1.15/dsh-scientific-figure-three-line-table-paperplot-0.1.15.tgz

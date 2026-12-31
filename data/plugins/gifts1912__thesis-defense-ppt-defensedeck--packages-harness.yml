@@ -5,4 +5,4 @@ description:
   en: 'Thesis Defense PPT & Slides · DefenseDeck: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school''s template, your own figures and tables, and speaker notes. Numbers are checked.'
   zh: '论文答辩PPT与开题报告PPT · DefenseDeck：论文转PPT，把Word毕业论文做成可编辑的幻灯片；按答辩时长排页，套学校PPT模板，图表公式原样搬，数字和论文核对，带答辩讲稿；毕业答辩、中期检查、组会汇报等学术PPT都能用；本机处理。'
 icon: https://raw.githubusercontent.com/gifts1912/thesis-defense-ppt-defensedeck/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/thesis-defense-ppt-defensedeck/releases/download/v0.1.16/dsh-thesis-defense-ppt-defensedeck-0.1.16.tgz
+tarball: https://github.com/gifts1912/thesis-defense-ppt-defensedeck/releases/download/v0.1.18/dsh-thesis-defense-ppt-defensedeck-0.1.18.tgz
