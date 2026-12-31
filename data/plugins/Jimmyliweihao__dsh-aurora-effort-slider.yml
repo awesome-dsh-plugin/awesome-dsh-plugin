@@ -1,0 +1,8 @@
+url: https://github.com/Jimmyliweihao/dsh-aurora-effort-slider
+name: Jimmyliweihao/dsh-aurora-effort-slider
+category: ui
+description:
+  en: Adds a starfield slider below the native reasoning effort row, previews supported levels while dragging, and applies changes on release.
+  zh: 在原生模型菜单的推理等级下方添加星河滑轨，拖动时预览模型支持的档位，松手后应用更改。
+icon: https://raw.githubusercontent.com/Jimmyliweihao/dsh-aurora-effort-slider/main/assets/icon.png
+tarball: https://github.com/Jimmyliweihao/dsh-aurora-effort-slider/releases/latest/download/dsh-aurora-effort-slider.tgz
