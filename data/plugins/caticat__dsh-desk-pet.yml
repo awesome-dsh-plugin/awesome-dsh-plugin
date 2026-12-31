@@ -2,7 +2,7 @@ url: https://github.com/caticat/dsh-desk-pet
 name: caticat/dsh-desk-pet
 category: ui
 icon: https://raw.githubusercontent.com/caticat/dsh-desk-pet/master/icon.png
-tarball: https://github.com/caticat/dsh-desk-pet/releases/download/v2.18.0/dsh-desk-pet-2.18.0.tgz
+tarball: https://github.com/caticat/dsh-desk-pet/releases/download/v2.19.0/dsh-desk-pet-2.19.0.tgz
 description:
-  en: Desktop companions with individual chats and personas. DeepSeek includes 19 Live2D motions, 30 fps recorded playback, original and 3D appearances.
-  zh: 输入框上方的桌面伙伴，支持独立对话和人设。DeepSeek 提供 19 组 Live2D 动作、30 帧预渲染动画、原始和 3D 外观。
+  en: Companions with task reactions, personal chats and one-image creation. Place them above the composer, anywhere in DSH or in an optional local Windows desktop window.
+  zh: 跟随任务变化的伙伴，支持独立对话、人设和单图创建。可停在对话栏上方、在 DSH 内自由摆放，或使用本机 Windows 桌面原画小窗。
