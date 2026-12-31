@@ -2,6 +2,6 @@ url: https://github.com/xubbllanan-lab/dsh-effort-gear
 name: xubbllanan-lab/dsh-effort-gear
 category: ui
 description:
-  en: 'Replaces the dsh-claude-style reasoning-effort slider with a round-dot strip flush to the lever (spatial 0% to 100% dot probability left to right, per-dot blinking whose Hz rises with the tier, 1.0Hz to 8.4Hz) plus Context Gear-matched glide, echo rings, and impact sparks. Pure manual selection with no Auto mode, protecting prompt prefix cache hit rate.'
-  zh: '把 dsh-claude-style 的推理等级滑块替换为紧贴杠杆左侧的小圆点条带（出点概率从左往右 0%→100% 不变，小圆点原地闪烁且档位越高闪得越快，1.0Hz→8.4Hz），配磁吸滑行、回弹涟漪与 Context Gear 同款落档火星；纯手动切档、无 Auto 模式，保护提示词前缀缓存命中率。'
-tarball: https://github.com/xubbllanan-lab/dsh-effort-gear/releases/download/v1.3.2/dsh-effort-gear-1.3.2.tgz
+  en: 'Replaces the dsh-claude-style reasoning-effort slider with a round-dot strip flush to the lever (spatial 0% to 100% dot probability left to right, per-dot blink whose duty equals its local generation probability p (so every frame keeps the 0% to 100% ramp) and whose Hz rises with the tier, 1.0Hz to 8.4Hz) plus Context Gear-matched glide, echo rings, and impact sparks. Pure manual selection with no Auto mode, protecting prompt prefix cache hit rate.'
+  zh: '把 dsh-claude-style 的推理等级滑块替换为紧贴杠杆左侧的小圆点条带（出点概率从左往右 0%→100% 不变，小圆点原地闪烁、亮灭占空比=该位置生成概率 p（每帧都保持 0%→100% 梯度），且档位越高闪得越快，1.0Hz→8.4Hz），配磁吸滑行、回弹涟漪与 Context Gear 同款落档火星；纯手动切档、无 Auto 模式，保护提示词前缀缓存命中率。'
+tarball: https://github.com/xubbllanan-lab/dsh-effort-gear/releases/download/v1.3.3/dsh-effort-gear-1.3.3.tgz
