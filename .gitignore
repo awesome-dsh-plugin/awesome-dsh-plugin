@@ -24,3 +24,5 @@ data/screenshots-declared.json
 data/screenshots-live.json
 
 .npm-cache/
+
+pnpm-lock.yaml
