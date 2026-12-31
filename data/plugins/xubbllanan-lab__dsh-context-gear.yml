@@ -2,6 +2,6 @@ url: https://github.com/xubbllanan-lab/dsh-context-gear
 name: xubbllanan-lab/dsh-context-gear
 category: session
 description:
-  en: 'Session-scoped manual context window switch (300K / 600K / 1M; Auto removed) with a 6-row compact round-dot belt (dot Ø3.1px, row pitch 4.0px, height unchanged), uniform-probability left-scrolling dotted bands, 320ms smooth tier transitions, hover-immediate popover, 1:1 pointer-follow drag with magnetic release and contour impact sparks. Compatible with dsh-claude-style.'
-  zh: '会话级手动上下文窗口切换（300K / 600K / 1M，已彻底移除 Auto），6 行紧凑圆点条带（点径 Ø3.1px、行距 4.0px、高度不变）：全轨均匀概率左滚点阵带、悬停立即弹出、320ms 平滑切档过渡、拖动 1:1 跟手且松手磁吸落档与杠杆轮廓落档火星；兼容 dsh-claude-style。'
-tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.16/dsh-context-gear-0.2.16.tgz
+  en: 'Session-scoped manual context window switch (300K / 600K / 1M; Auto removed) with a 6-row compact round-dot belt: dragging follows a smooth monotonic magnetic-detent curve (slows and holds near tiers, no teleport), release glides magnetically and fires contour impact sparks; 320ms smooth tier transitions, hover-immediate popover, uniform left-scrolling dotted bands. Compatible with dsh-claude-style.'
+  zh: '会话级手动上下文窗口切换（300K / 600K / 1M，已彻底移除 Auto），6 行紧凑圆点条带：拖动采用平滑单调磁吸曲线，经过档位减速吸附、不瞬移，松手磁吸落档并触发杠杆轮廓火星；含悬停立即弹出、320ms 切档过渡与全轨均匀概率左滚点阵带；兼容 dsh-claude-style。'
+tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.17/dsh-context-gear-0.2.17.tgz
