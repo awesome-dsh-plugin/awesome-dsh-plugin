@@ -1,6 +1,0 @@
-url: https://github.com/jaminkle1337-stack/dsh-session-delete
-name: jaminkle1337-stack/dsh-session-delete
-category: session
-description:
-  en: Permanently deletes a DSH session and its subagent children with a confirmation dialog through the built-in deleteSession API.
-  zh: 通过确认对话框和内置 deleteSession API 永久删除 DSH 会话及其子代理会话。
