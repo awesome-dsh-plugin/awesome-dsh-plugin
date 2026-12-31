@@ -1,0 +1,6 @@
+url: https://github.com/etkane/dsh-llm-rate-limiter-bi
+name: etkane/dsh-llm-rate-limiter-bi
+category: model
+description:
+  en: 'Per-model LLM call rate limiter for DeepSeek Harness with dedicated-rule priority, billing-variant rules, two unlimited modes and live status logs.'
+  zh: 'DeepSeek Harness 按模型 LLM 调用限速插件，支持专属规则优先、按可见计费变体区分、两种不限制模式与实时状态日志。'
