@@ -4,4 +4,3 @@ category: session
 description:
   en: 'BiCang derivative of guicaiyue/dsh-context-domains: groups skills and tools by source plugin with one-click group toggles, settings size presets, Chinese-first source labels, always-on hidden domains, redesigned layout and an upstream update checker for easy merging.'
   zh: '基于 guicaiyue/dsh-context-domains 的 BiCang 改造版：技能与工具按来源插件分组并整组开关，设置界面尺寸三档、来源标记中文化、常开领域在对话栏隐藏、布局重排，内置原版更新检查便于随时整合。'
-tarball: https://github.com/etkane/dsh-context-domains-bi/releases/download/v0.4.6-bi.1/dsh-context-domains-bi-0.4.6-bi.1.tgz
