@@ -2,6 +2,6 @@ url: https://github.com/mindtravel/html-notebook
 name: mindtravel/html-notebook
 category: docs
 description:
-  en: 'Keeps projects, memory and habits as web pages that you and your agents maintain together. A bar on top lists the pages, edits text in place, and packs a page into a single file to share.'
-  zh: '把项目、记忆和习惯整理成网页，你和各家 AI 共同维护。网页顶部自带目录，能直接改字，能一键打包分享。'
+  en: 'Turns your projects, memory and habits into good-looking web pages that all your AI agents maintain together, with one-click editing and sharing.'
+  zh: '将你的项目、记忆与习惯整理成美观的网页，各家 AI 一起维护，支持一键编辑和分享。'
 icon: https://raw.githubusercontent.com/mindtravel/html-notebook/main/docs/icon.png
