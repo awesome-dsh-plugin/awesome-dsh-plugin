@@ -1,0 +1,7 @@
+url: https://github.com/roninhong/dsh-delta-loadout-guide
+name: roninhong/dsh-delta-loadout-guide
+category: ui
+description:
+  en: A sidebar page with 10 Delta Force loadout purchase plans that shows readiness values, reference prices and differences, and can manually refresh DerGame quotes and recalculate the plans.
+  zh: 在侧边栏展示《三角洲行动》10 套单枪卡战备采购方案的战备值、参考价与差值，并可用页面按钮手动刷新 DerGame 行情、重算方案。
+tarball: https://github.com/roninhong/dsh-delta-loadout-guide/releases/download/v1.0.2/dsh-delta-loadout-guide-1.0.2.tgz
