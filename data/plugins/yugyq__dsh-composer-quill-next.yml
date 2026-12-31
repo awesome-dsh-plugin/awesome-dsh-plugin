@@ -1,0 +1,7 @@
+url: https://github.com/yugyq/dsh-composer-quill-next
+name: yugyq/dsh-composer-quill-next
+category: ui
+description:
+  en: 'Quill Next suggests one follow-up in the empty DSH composer. Tab fills the draft without sending. Automatic predictions are on by default and can send context to the model provider and incur charges. Disable legacy Quill first.'
+  zh: '续笔 Next 在 DSH 空输入框中建议下一条消息，按 Tab 填入草稿，不自动发送。默认开启自动预测，可能向模型供应商发送上下文并产生费用。请先停用旧版续笔。'
+tarball: https://github.com/yugyq/dsh-composer-quill-next/releases/download/v1.0.0/dsh-composer-quill-next-1.0.0.tgz
