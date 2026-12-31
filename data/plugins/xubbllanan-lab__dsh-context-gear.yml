@@ -2,6 +2,6 @@ url: https://github.com/xubbllanan-lab/dsh-context-gear
 name: xubbllanan-lab/dsh-context-gear
 category: session
 description:
-  en: 'Session-scoped manual context window switch (300K / 600K / 1M; Auto removed) with a 6-row compact round-dot belt: drag is directional per-step snap (knob does not track the cursor; left drag snaps smoothly to the previous adjacent tier, right drag to the next adjacent tier every 14px, smooth glide, no teleport). Release settles on the tier and fires contour impact sparks; 320ms smooth tier transitions, hover-immediate popover, uniform left-scrolling dotted bands. Compatible with dsh-claude-style.'
-  zh: '会话级手动上下文窗口切换（300K / 600K / 1M，已彻底移除 Auto），6 行紧凑圆点条带：拖动为按方向逐档吸附（滑块不跟鼠标走，左拖每 14px 平滑吸附到左边相邻档位，右拖吸附到右边相邻档位，平滑滑行不瞬移），松手落档并触发杠杆轮廓火星；含悬停立即弹出、320ms 切档过渡与全轨均匀概率左滚点阵带；兼容 dsh-claude-style。'
-tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.18/dsh-context-gear-0.2.18.tgz
+  en: 'Session-scoped manual context window switch (300K / 600K / 1M; Auto removed) with a 6-row compact round-dot belt: the knob slides to whichever tier the pointer points to (continuous tracking across tiers during a single press) and always lands on exact tier positions, never stopping halfway between tiers; release commits the pointed tier and fires contour impact sparks. Black-outlined grab/grabbing cursor on hover and drag. 320ms smooth tier transitions, hover-immediate popover, uniform left-scrolling dotted bands. Compatible with dsh-claude-style.'
+  zh: '会话级手动上下文窗口切换（300K / 600K / 1M，已彻底移除 Auto），6 行紧凑圆点条带：鼠标指到哪个档位滑块就滑到哪个档位（同一次按住可在多档间连续来回跟随），每次落点精确停在档位上、绝不停在两个档位中间，松手提交指向档位并触发杠杆轮廓火星；悬停与拖动使用带黑色描边的抓手光标（张开/握紧）；含悬停立即弹出、320ms 切档过渡与全轨均匀概率左滚点阵带；兼容 dsh-claude-style。'
+tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.21/dsh-context-gear-0.2.21.tgz
