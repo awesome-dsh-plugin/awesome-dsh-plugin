@@ -1,5 +1,5 @@
-url: https://github.com/kanxingyv/dsh-continuous-voice-input
-name: kanxingyv/dsh-continuous-voice-input
+url: https://github.com/dxhbcc/dsh-continuous-voice-input
+name: dxhbcc/dsh-continuous-voice-input
 category: voice
 description:
   en: "Continuous voice dictation for the DSH composer that keeps recording through window switches and shared-microphone use, with Ctrl+D and hold-to-talk hotkeys, diff-previewed tidy and optional auto tidy."
