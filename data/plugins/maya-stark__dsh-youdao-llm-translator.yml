@@ -1,0 +1,7 @@
+url: https://github.com/maya-stark/dsh-youdao-llm-translator
+name: maya-stark/dsh-youdao-llm-translator
+category: ui
+description:
+  en: Unofficial Youdao large-model word-selection translation for DeepSeek Harness, with click-to-copy cards, a 10-minute cache and token usage.
+  zh: 非官方的有道大模型划词翻译插件，支持划选即译、点击复制、固定与拖动、10 分钟临时缓存和 Token 用量显示。
+icon: https://raw.githubusercontent.com/maya-stark/dsh-youdao-llm-translator/main/docs/marketplace-icon.png
