@@ -4,4 +4,4 @@ category: memory
 description:
   en: Workspace-aware, self-learning development memory for DeepSeek Harness with layered injection, Dreaming consolidation, provenance, correction controls, and offline auto-learning.
   zh: 面向 DeepSeek Harness 的工作区自学习研发记忆：分层注入、Dreaming 深度整理、来源溯源、更正与遗忘控制，以及离线自动学习。
-tarball: https://github.com/JINLUOSHIJIN/dsh-dev-memory/releases/download/v1.1.0/dsh-dev-memory-1.1.0.tgz
+tarball: https://github.com/JINLUOSHIJIN/dsh-dev-memory/releases/download/v1.2.0/dsh-dev-memory-1.2.0.tgz
