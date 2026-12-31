@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-update
+name: sparkjokerben/dsh-update
+category: market
+description:
+  en: Adds an Update all tab to the Plugins page that upgrades installed third-party npm plugins and asks for confirmation before a single Web UI refresh or a DSH restart.
+  zh: 在插件页增加「全部更新」标签页，升级当前 profile 中已安装的第三方 npm 插件，并在需要时分别确认刷新一次 Web UI 或重启 DSH。
