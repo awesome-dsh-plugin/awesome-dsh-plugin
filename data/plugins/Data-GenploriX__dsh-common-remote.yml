@@ -5,4 +5,4 @@ description:
   en: 'Mobile PWA bridge for DeepSeek Harness with per-agent conversations for DSH and OpenClaw, QR pairing, approvals, attachments, and Web Push over a Cloudflare tunnel. Note: registers HTTP routes without DSH route admission.'
   zh: 手机端 PWA 桥：在 iPhone / Android 上和 DSH 与 OpenClaw 智能体对话，支持扫码配对、审批、附件与 Web Push，可通过 Cloudflare 隧道访问。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 icon: https://raw.githubusercontent.com/Data-GenploriX/dsh-common-remote/main/public/icons/icon-192.png
-tarball: https://github.com/Data-GenploriX/dsh-common-remote/releases/download/v0.8.0/dsh-common-remote-0.8.0.tgz
+tarball: https://github.com/Data-GenploriX/dsh-common-remote/releases/download/v1.0.0/dsh-common-remote-1.0.0.tgz
