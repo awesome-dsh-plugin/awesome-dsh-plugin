@@ -2,5 +2,5 @@ name: Xiaoyu-hub/dsh-dora-cli-game-development
 url: https://github.com/Xiaoyu-hub/dsh-dora-cli-game-development
 category: skill
 description:
-  en: Build, preview and test 2D games with Dora SSR, TypeScript and Lua in DeepSeek Harness.
-  zh: 用 Dora SSR 开发 2D 小游戏，支持 TypeScript、Lua、截图预览和玩法自测。
+  en: Build, preview and debug 2D and 3D games in Dora SSR, from playable prototypes to new levels in existing projects.
+  zh: 用中文描述玩法，在 Dora SSR 中开发、预览和调试 2D、3D 游戏，快速验证创意或持续迭代已有项目。
