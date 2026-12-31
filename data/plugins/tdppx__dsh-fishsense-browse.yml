@@ -2,6 +2,6 @@ url: https://github.com/tdppx/dsh-fishsense-browse
 name: tdppx/dsh-fishsense-browse
 category: vision
 description:
-  en: 'On Windows, FishSense analyzes audio, video and supported video links in owner chats with Britneycode’s dsh-fish-soul using local CPU models or Alibaba Cloud Model Studio.'
-  zh: 'FishSense 为 Windows 上的小鱼 dsh-fish-soul 分段分析主人私聊中的音视频与可读取的视频链接，支持本地 CPU 和可选的阿里云百炼，感谢 Britneycode 和小鱼项目贡献者。'
-tarball: https://github.com/tdppx/dsh-fishsense-browse/releases/download/v1.13.0/dsh-fishsense-browse-1.13.0.tgz
+  en: 'FishSense analyzes audio, video and public video links on Windows using local CPU models. It supports DSH attachments, a local HTTP API, JavaScript and optional integration with Britneycode’s dsh-fish-soul.'
+  zh: 'FishSense 在 Windows 本机分段分析音视频与公开视频链接，支持 DSH 附件、本机 HTTP 和 JavaScript 接口，可选联动小鱼 dsh-fish-soul。感谢 Britneycode 和小鱼项目贡献者。'
+tarball: https://github.com/tdppx/dsh-fishsense-browse/releases/download/v1.14.0/dsh-fishsense-browse-1.14.0.tgz
