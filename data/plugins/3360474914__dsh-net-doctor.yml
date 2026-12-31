@@ -1,5 +1,6 @@
 url: https://github.com/3360474914/dsh-net-doctor
 name: 3360474914/dsh-net-doctor
 category: dev
-description:/n  en: "Site won't open? Type /netd <url> to see which step failed — domain, port, encryption, site, or proxy — and what to do next. Runs locally with no token use; AI-initiated calls bill as normal chat."
+description:
+  en: "Site won't open? Type /netd <url> to see which step failed — domain, port, encryption, site, or proxy — and what to do next. Runs locally with no token use; AI-initiated calls bill as normal chat."
   zh: "打不开网页？输入 /netd 网址，马上告诉你卡在哪一步：域名、端口、加密、网站还是代理，并告诉你该怎么办。本地运行、不消耗 token；让 AI 调用时按正常对话计费。"
