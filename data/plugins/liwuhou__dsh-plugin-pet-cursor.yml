@@ -2,7 +2,7 @@ url: https://github.com/liwuhou/dsh-plugin-pet-cursor
 name: liwuhou/dsh-plugin-pet-cursor
 category: fun
 description:
-  en: 'Desktop pet companion with 9 rigged animals (black cat, orange cat, silver tabby Cola, British blue Yuanbao with lazy stamina pacing, dog, pug, dachshund, hamster and rabbit), dual On-Duty/Play modes with live 7-state Agent reaction and laser-dot chase, dual-host DSH + Orca support via a single-pet IPC broker, native macOS/Windows x64 overlays, and an in-window canvas fallback.'
-  zh: '桌面萌宠光标插件：内置 9 种骨骼动画角色（黑猫、橘猫、美短·可乐、带专属懒猫体力条的英短·元宝、棕小狗、巴哥犬、腊肠犬、金丝熊仓鼠、灰兔子），支持营业模式（鼠标穿透、可拎起拖拽、空闲漫游与 Agent 7 态联动）与玩耍模式（激光红点追逐+毛线球），同仓支持 DSH 与 Orca 双宿主并通过单宠 IPC Broker 共享联动，提供 macOS/Windows x64 原生全屏浮层与客户端窗口内 Canvas 双范围。'
+  en: 'Desktop pet companion with 10 rigged animals (black cat, orange cat, silver tabby Cola, British blue Yuanbao, Silver Shaded Wubai with true-cat expressions, dog, pug, dachshund, hamster and rabbit), dual On-Duty/Play modes with stamina and light care vitals (hunger & cleanliness), a positive Vibrant +20% coin buff, per-pet wallets earned from on-duty time and real Agent token usage, a shop with 5 permanent 3-slot 3D accessories, 3 snacks and 2 grooming supplies (Soft Brush & Bubble Bath), compact pet body right-click menu, 4-tab UI with Dev Sandbox Mode, dual-host DSH + Orca support via a single-pet IPC broker, native macOS/Windows x64 overlays (with runtime PBGRA accessory rendering), and an in-window canvas fallback.'
+  zh: '桌面萌宠光标插件：内置 10 种骨骼动画角色（黑猫、橘猫、美短·可乐、英短·元宝、带真猫表情系统的银渐层·五百、棕小狗、巴哥犬、腊肠犬、金丝熊仓鼠、灰兔子），支持营业与玩耍双模式及轻养成三围（体力/饱食/清洁）与「元气满满 +20%」正向金币加成，按宠独立金币钱包（营业保底与 DSH/Orca 真实 Token 用量结算）、商店与 5 件 3 槽位 3D 装扮、3 款零食与 2 款洗护日用品（软毛梳/泡泡浴）、精简宠物本体右键快捷护理菜单、4 标签页交互与开发沙盒模式，同仓支持 DSH 与 Orca 双宿主单宠 IPC Broker 共享联动，提供 macOS/Windows x64 原生全屏浮层（含 Windows 运行时 PBGRA 饰品叠加）与窗口内 Canvas 双范围。'
 icon: https://raw.githubusercontent.com/liwuhou/dsh-plugin-pet-cursor/main/Assets/AppIcon.png
-tarball: https://github.com/liwuhou/dsh-plugin-pet-cursor/releases/download/v1.4.0/dsh-plugin-pet-cursor-1.4.0.tgz
+tarball: https://github.com/liwuhou/dsh-plugin-pet-cursor/releases/download/v1.7.0/dsh-plugin-pet-cursor-1.7.0.tgz
