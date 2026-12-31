@@ -1,0 +1,7 @@
+url: https://github.com/gunian2022/deepseek-plugin-AI-company
+name: gunian2022/deepseek-plugin-AI-company
+category: workflow
+icon: https://raw.githubusercontent.com/gunian2022/deepseek-plugin-AI-company/main/assets/icon.png
+description:
+  en: AI virtual company for DeepSeek Harness with employee agents, token salaries and budgets, positions, objectives, approvals, and a CEO auto-run loop.
+  zh: DeepSeek Harness 的虚拟 AI 公司插件：提供员工 agent、token 月薪与预算、岗位、目标、审批与 CEO 自动巡检。
