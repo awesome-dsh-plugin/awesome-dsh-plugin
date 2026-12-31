@@ -1,0 +1,6 @@
+url: https://github.com/kiyose408/mentor-bench
+name: kiyose408/mentor-bench
+category: workflow
+description:
+  en: 'Project-based coding mentor for DeepSeek Harness with project planning, verifiable unit breakdown, non-destructive code review annotations, evidence-based assessment, knowledge cards, and read-only local Git awareness.'
+  zh: '面向 DeepSeek Harness 的项目式编程带教插件，提供项目规划、可验证的单元拆分、不修改源码的审查标注、带证据的验收、知识卡沉淀与只读本地 Git 感知。'
