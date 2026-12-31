@@ -2,6 +2,6 @@ url: https://github.com/zexuanl070-del/dsh-intent-interpreter
 name: zexuanl070-del/dsh-intent-interpreter
 category: workflow
 description:
-  en: Appends a structured, advisory intent brief (explicit vs inferred requirements, unknowns, acceptance criteria, ambiguities) after each human message without rewriting the original, and ships a zero-dependency UserPromptSubmit hook for Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.
-  zh: 在每条人类消息后追加一份结构化「意图理解单」（明确要求、推断、未知、验收标准、歧义），原话一个字不改；另附零依赖通用 UserPromptSubmit hook，可用于 Claude Code、Codex、Gemini CLI、Cursor、OpenCode。
-tarball: https://github.com/zexuanl070-del/dsh-intent-interpreter/releases/download/v0.3.0/dsh-intent-interpreter-0.3.0.tgz
+  en: Adds a ✨ Optimize button to the DSH composer that rewrites a draft into a clearer prompt (five modes, streamed, undoable, never auto-sent) and appends an advisory structured intent brief after each human message without rewriting the original; also ships a zero-dependency UserPromptSubmit hook for Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.
+  zh: 在 DSH 输入框加一个 ✨ 优化 按钮，把草稿改写成更清晰的提示词（五种模式、流式输出、可撤销、绝不自动发送）；同时在每条人类消息后追加一份结构化「意图理解单」，原话一个字不改；另附零依赖通用 UserPromptSubmit hook，可用于 Claude Code、Codex、Gemini CLI、Cursor、OpenCode。
+tarball: https://github.com/zexuanl070-del/dsh-intent-interpreter/releases/download/v0.5.0/dsh-intent-interpreter-0.5.0.tgz
