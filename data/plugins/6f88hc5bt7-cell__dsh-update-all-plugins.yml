@@ -1,0 +1,6 @@
+url: https://github.com/6f88hc5bt7-cell/dsh-update-all-plugins
+name: 6f88hc5bt7-cell/dsh-update-all-plugins
+category: tools
+description:
+  en: Checks every installed third-party DSH plugin for newer versions compatible with the running DSH, then updates them one by one from the Plugins page, an agent tool, or a slash command.
+  zh: 检查所有已安装的第三方 DSH 插件是否有兼容当前 DSH 的新版本，并从插件页、智能体工具或斜杠命令逐个更新。
