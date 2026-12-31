@@ -1,5 +1,5 @@
-url: https://github.com/ai-workspace-lab/dsh-sre-agent-loop
-name: ai-workspace-lab/dsh-sre-agent-loop
+url: https://github.com/shipyard-products/dsh-sre-agent-loop
+name: shipyard-products/dsh-sre-agent-loop
 category: workflow
 description:
   en: Four-bot SRE closed-loop orchestrator with Alertmanager/Owl ingestion, deduplication, and Markdown RCA.
