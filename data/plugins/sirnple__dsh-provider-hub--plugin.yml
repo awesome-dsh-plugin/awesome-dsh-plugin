@@ -1,8 +1,0 @@
-url: https://github.com/sirnple/dsh-provider-hub/tree/main/plugin
-name: sirnple/dsh-provider-hub#plugin
-category: model
-icon: https://raw.githubusercontent.com/sirnple/dsh-provider-hub/main/assets/icon-180.png
-tarball: https://github.com/sirnple/dsh-provider-hub/releases/latest/download/dsh-provider-hub.tgz
-description:
-  en: 'Manage Model Providers and Agent Providers in DeepSeek Harness (^0.4.0-rc.2): track per-account quotas, balances, and today/7d/all-time usage windows with cache and per-model breakdowns; sign in multiple accounts with duplicate detection, persistent round-robin new-session load balancing, automatic failover, and two-layer account-in-use removal protection (HTTP 409 ACCOUNT_IN_USE plus default/last-account confirmation); set per-provider percentage compaction thresholds for native DSH providers with opt-in Antigravity/Grok overrides (off by default); run 12 built-in non-Claude official Agents (with managed client install/takeover and Grok permission-mode switching) plus Custom Agent (ACP) (launch command only, structured env editor, home-full isolation). Mounts @sirnple/dsh-acp-adapter@0.4.0-rc.2.1-sirnple.1 for proxy-free official Agents and structured native approval cards.'
-  zh: 'DeepSeek Harness（^0.4.0-rc.2）的模型提供商与 Agent 提供商统一管理中心：按账号查看配额、余额与今日/7 天/总计多窗口用量（含缓存与按模型明细），支持多账号登录与重复账号检测、新会话持久化轮询负载均衡、自动换号及使用中删除两层保护（HTTP 409 ACCOUNT_IN_USE 与默认/末账号确认）；支持 DSH 原生按提供商百分比压缩及 Antigravity/Grok Build 默认关闭的可选外部阈值覆盖；内置 12 家非 Claude 官方 Agent（含托管客户端安装/接管与 Grok 权限模式选择）及自定义 Agent（ACP，仅启动命令必填、结构化环境变量编辑器、默认 home-full 隔离）。自动挂载必需依赖 @sirnple/dsh-acp-adapter@0.4.0-rc.2.1-sirnple.1，实现官方 Agent 免反代接入与原生审批卡片结构化展示。'
