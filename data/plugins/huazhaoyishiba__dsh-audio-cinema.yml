@@ -2,6 +2,6 @@ url: https://github.com/huazhaoyishiba/dsh-audio-cinema
 name: huazhaoyishiba/dsh-audio-cinema
 category: fun
 description:
-  en: 'Music and film player for DeepSeek Harness: LX-compatible custom music scripts and declarative JSON music sources with platform search, recommendations, lyrics, favorites, history and queue playback, plus zyfun-compatible CMS site sources with search, favorites, history and direct or HLS playback. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
-  zh: 'DeepSeek Harness 的音乐与影视播放器：支持落雪音乐（LX）自定义源脚本与声明式 JSON 音乐音源，提供平台搜索、热门推荐、歌词、收藏、历史与队列播放；支持 zyfun 兼容 CMS 站点源（含完整备份及 T0 XML / T1 JSON 适配器），提供聚合搜索、收藏、历史与直链或 HLS 线路播放。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
+  en: 'Music and film player for DeepSeek Harness: LX-compatible custom music scripts and declarative JSON music sources with platform search, recommendations, lyrics, favorites, history and queue playback, plus zyfun-compatible CMS site sources with search, favorites, history and direct or HLS playback.'
+  zh: 'DeepSeek Harness 的音乐与影视播放器：支持落雪音乐（LX）自定义源脚本与声明式 JSON 音乐音源，提供平台搜索、热门推荐、歌词、收藏、历史与队列播放；支持 zyfun 兼容 CMS 站点源（含完整备份及 T0 XML / T1 JSON 适配器），提供聚合搜索、收藏、历史与直链或 HLS 线路播放。'
 tarball: https://github.com/huazhaoyishiba/dsh-audio-cinema/releases/latest/download/dsh-audio-cinema.tgz
