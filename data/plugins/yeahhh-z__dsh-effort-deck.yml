@@ -1,0 +1,7 @@
+url: https://github.com/yeahhh-z/dsh-effort-deck
+name: yeahhh-z/dsh-effort-deck
+category: ui
+icon: https://raw.githubusercontent.com/yeahhh-z/dsh-effort-deck/main/docs/icon-180.png
+description:
+  en: 'Replaces the composer model selector with a grouped model popover, a reasoning-effort dial, an Agent Teams switch and ten switchable skins.'
+  zh: '替换输入框模型选择器：提供分组模型弹层、推理强度滑块、Agent Teams 开关与十套可切换皮肤。'
