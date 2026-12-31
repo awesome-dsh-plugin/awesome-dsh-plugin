@@ -2,5 +2,5 @@ url: https://github.com/Z06528/dsh-tutorflow
 name: Z06528/dsh-tutorflow
 category: tools
 description:
-  en: 'Gives the model a teaching method instead of a lecture: decide between a quick answer and real understanding, then teach one step and one question at a time, diagnose why a wrong answer is wrong, and draw local figures. Works for any subject, including topics with no preset course. Progress stays on disk.'
-  zh: 给模型一套会教书的方法：先判断你要快速答案还是想弄懂，再一步一步讲、一次只问一个问题，答错先分清错在哪一类，并用本地图形辅助。不限学科，没有预设课程的知识点同样适用。学习记录写在本机。
+  en: 'Gives the model a teaching method instead of a lecture: decide between a quick answer and real understanding, then teach one step and one question at a time, diagnose why a wrong answer is wrong, and draw local figures. Drop in a pile of study materials (slides, problems, highlighted pages, lecture recordings) and it inventories them first, teaching the exam-critical parts first. Works for any subject. Progress stays on disk.'
+  zh: 给模型一套会教书的方法：先判断你要快速答案还是想弄懂，再一步一步讲、一次只问一个问题，答错先分清错在哪一类，并用本地图形辅助。把一堆复习资料（PPT、题目、划重点、录音、拍的书页）丢给它，它先盘点再一点点教，必考的排最前。不限学科，学习记录写在本机。
