@@ -1,0 +1,6 @@
+url: https://github.com/jhlbzl/dsh-context-aura
+name: jhlbzl/dsh-context-aura
+category: ui
+description:
+  en: Renders a data-driven context aura around the DeepSeek Harness composer based on live context usage, with four procedural visual themes.
+  zh: 根据当前会话真实上下文占用率，在 DeepSeek Harness 输入框四周呈现墨染、晶化、引力场、潮汐四种程序化光晕。
