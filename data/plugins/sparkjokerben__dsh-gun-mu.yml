@@ -1,0 +1,7 @@
+url: https://github.com/sparkjokerben/dsh-gun-mu
+name: sparkjokerben/dsh-gun-mu
+category: identity
+description:
+  en: Adds a fixed system-prompt instruction that lets the assistant use 「滚木」 to mean nonexistent, blank or empty content and read 棍母 and 棍木 the same way.
+  zh: 在系统提示词中加入固定的「滚木」用语说明：助手可用「滚木」表达「不存在」「空白」或「无内容」，并按相同含义理解「棍母」「棍木」等同音说法。
+icon: https://raw.githubusercontent.com/sparkjokerben/dsh-gun-mu/main/assets/icon.jpg
