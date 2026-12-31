@@ -1,0 +1,7 @@
+url: https://github.com/henry1996-yl/dsh-memory
+name: henry1996-yl/dsh-memory
+category: memory
+description:
+  en: 'Persistent memory for DSH: USER.md and MEMORY.md runtime memory, per-project docs, tagged memory spaces, five AI tools, a turn memory bar, a save-to-memory button and a management panel.'
+  zh: '给 DSH 的持久记忆：USER.md/MEMORY.md 运行记忆、项目文档、带标签的记忆空间、五个 AI 工具，以及回合记忆栏、「存入记忆」按钮和管理面板。'
+tarball: https://github.com/henry1996-yl/dsh-memory/releases/download/v1.0.0/dsh-memory-1.0.0.tgz
