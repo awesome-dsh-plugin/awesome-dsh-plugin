@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-always-guide
+name: zhangyukum/dsh-always-guide
+category: workflow
+description:
+  en: 'Always-on guidance for DSH: inject a user-configured main guide and up to 20 external sources into every conversation, on every turn, read live from a single source of truth; explicit missing-source notices; local-only, AI tools read-only, backed-up and logged.'
+  zh: '常驻指导：把主指导与最多 20 个外部真源（路径+起止标记）注入每个对话的每一轮，改源即生效；未配置不注入、缺源如实报「未注入」；输入框底部面板编辑，保存下一轮生效；本地存储、只读工具、自动备份与渲染日志。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-always-guide/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-always-guide/releases/download/v0.1.0/dsh-always-guide-0.1.0.tgz
