@@ -2,5 +2,6 @@ url: https://github.com/deer-ai/dsh-subagent-mcode
 name: deer-ai/dsh-subagent-mcode
 category: workflow
 description:
-  en: 'Registers the locally signed-in MiniMax Code CLI as a one-shot DSH subagent provider over ACP: each delegation runs a fresh `mcode acp` process in the session workspace and returns only the final answer, with the model, reasoning effort and unattended permission posture set in configuration.'
-  zh: '把本机已登录的 MiniMax Code CLI 注册为 DSH 的一次性 ACP 子代理提供者：每次委派在会话工作目录中启动一个新的 `mcode acp` 进程，只把最终回答回传给父会话；模型、推理强度与无人值守的权限策略在配置中指定。'
+  en: 'Registers the locally signed-in MiniMax Code CLI as a one-shot DSH subagent provider over ACP: each delegation runs a fresh `mcode acp` process in the session workspace and returns only the final answer, with the model, reasoning effort and unattended permission posture set in configuration; the bundle settings page reads the model list of the signed-in account and stores the default model and reasoning level for the row.'
+  zh: '把本机已登录的 MiniMax Code CLI 注册为 DSH 的一次性 ACP 子代理提供者：每次委派在会话工作目录中启动一个新的 `mcode acp` 进程，只把最终回答回传给父会话；模型、推理强度与无人值守的权限策略在配置中指定，bundle 详情页的设置页读取已登录账号的模型列表，并为该行保存默认模型与推理档位。'
+icon: https://raw.githubusercontent.com/deer-ai/dsh-subagent-mcode/master/assets/icon-180.png
