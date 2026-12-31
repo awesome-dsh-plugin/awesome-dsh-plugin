@@ -4060,7 +4060,7 @@ dsh plugin --profile web add dshmarket
 - [bwtymdb/kimi-quota-status](https://github.com/bwtymdb/kimi-quota-status) — 在输入框状态项旁显示 Kimi 编程套餐的 5 小时、每周与月度已用百分比。API 月度数据优先；未提供时才通过本机 web-access CDP Proxy 读取 Kimi 订阅页补数，提供手动登录路径，不保存 Cookie、页面令牌或完整正文。
 - [cailikelog/dsh-plugin-account-balance](https://github.com/cailikelog/dsh-plugin-account-balance) — 在输入框底部统计行、紧挨「缓存命中」右侧显示账号剩余额度，点击打开平台用量页。需要登录 DeepSeek 账号；仅用 API Key 不显示。
 - [Camelia163/dsh-aliyun-credit](https://github.com/Camelia163/dsh-aliyun-credit) — 在侧栏显示阿里云余额，整页查看代金券、每日账单与预算提醒，并统计本机会话的 token / 缓存用量、按可编辑的 models.dev 价目估算成本；只读调用 BSS，支持 CSV / XLSX 导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-- [camik86/dsh-astra-minimal-balance](https://github.com/camik86/dsh-astra-minimal-balance) — DSH Web 侧栏底部的极简 DeepSeek 余额徽章：峰谷计价指示线、低余额提醒与手动刷新。API key 只留在 Host 进程，余额路由默认只允许私有网段客户端读取。
+- [camik86/dsh-astra-minimal-balance](https://github.com/camik86/dsh-astra-minimal-balance) — DSH Web 侧栏底部的极简 DeepSeek 余额徽章：峰谷计价指示线、低余额提醒与手动刷新。API key 只留在 Host 进程，余额路由默认只允许私有网段客户端读取。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。
 - [camik86/dsh-astra-receipt](https://github.com/camik86/dsh-astra-receipt) — 在 DeepSeek Harness 会话中显示用量小票，按模型和子代理汇总 Token 用量，并按可配置的本机单价估算费用。
 - [CarbonZhao-02692/dsh-offpeak-send](https://github.com/CarbonZhao-02692/dsh-offpeak-send) — 高峰时段按发送自动排队，到谷时（半价）开始后 3 秒投递；输入框上方 dock 显示倒计时并提供立即发送/修改/取消，关掉浏览器或重启 DSH 队列不丢，支持附件。
 - [Cassius0924/dsh-usage-dashboard](https://github.com/Cassius0924/dsh-usage-dashboard) — DSH Web 的 DeepSeek 用量仪表盘：按近期日均消耗估算可用天数，今日/本月/累计花费环比对照，分模型成本排行、缓存节省、峰谷定价影响，以及可拖动的悬浮余额窗。
@@ -7596,7 +7596,7 @@ dsh plugin --profile web add dshmarket
 - [NoneadChina/dsh-nonead-prompt-rewind](https://github.com/NoneadChina/dsh-nonead-prompt-rewind) — DSH 对话回退：一键就地回退到任意更早的用户消息（也可用 /rewind、/undo 命令），无需新建分支或切换窗口，并可一并还原被写类工具修改过的工作区文件；设置页按工作区列出最近的回退记录，可撤销最新一次回退的文件改动。基于 SiriLee/dsh-rewind 派生并独立维护，不能与上游同装（共用 /rewind、/undo 命令和 rewind-snapshots 备份目录）。
 - [nonefora11/dsh-intent-debt-radar](https://github.com/nonefora11/dsh-intent-debt-radar) — 把聊天里被顺口搁置的“回头再说”记成一份带利息的账本：每句承诺是一张卡，搁得越久排名越靠前，点一下回到当初那句话所在的会话。
 - [Noob-stupid/dsh-connection-card-host](https://github.com/Noob-stupid/dsh-connection-card-host) — 把两个 DSH 会话之间的「连接」做成一等对象：从输入框锚点或会话行拖拽建连，两个方向各自设权限，并可在连接上装载卡片。两端各获得五个宿主工具，用于按指定紧急度传话、读取对端工作状态、共用公约盒；感知为拉取式，空闲连接不占上下文。
-- [NOOBnoob163/dsh-self-restart](https://github.com/NOOBnoob163/dsh-self-restart) — 让 Agent 拥有自主重启 DSH 宿主的能力并继续工作。脱离进程的助手会关闭并重新拉起宿主、验证端口，并按名单把每个等待中的会话用它自己的理由叫醒。多个会话可以排进同一次重启（默认上限 8 个、可配置）；提供三种模式：劝停（等所有会话空闲）、等待并切断（按手动时间轴提醒，到切断点再切）和直接切断（立即切，或先等排队成员把这一轮说完）。支持豁免工作区、设置页和可选通知；两种切断模式需要官方「会话续跑」插件；仅支持 Windows 桌面版。
+- [NOOBnoob163/dsh-self-restart](https://github.com/NOOBnoob163/dsh-self-restart) — 让 Agent 拥有自主重启 DSH 宿主的能力并继续工作。脱离进程的助手会关闭并重新拉起宿主、验证端口，并按名单把每个等待中的会话用它自己的理由叫醒。多个会话可以排进同一次重启（默认上限 8 个、可配置）；提供三种模式：劝停（等所有会话空闲）、等待并切断（按手动时间轴提醒，到切断点再切）和直接切断（立即切，或先等排队成员把这一轮说完）。支持豁免工作区、设置页和可选通知；两种切断模式需要官方「会话续跑」插件；仅支持 Windows 桌面版。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。
 - [NoProblUm/dsh-codexlike-projectless](https://github.com/NoProblUm/dsh-codexlike-projectless) — 提供类似 Codex 的无项目草稿、各项目草稿切换及首次发送时按日期和主题创建目录的功能；支持 Windows DSH Desktop 0.2.1-rc.2，无需归档补丁或外部安装器。
 - [NorwinYu/dsh-session-consult](https://github.com/NorwinYu/dsh-session-consult) — 让一个会话去咨询另一个会话：把目标历史读成有界摘要，交给只读子会话作答，并在每次回答后附上出处（来源、截到第几条、丢弃了多少）。
 - [Nothree-code/review-quote-sh](https://github.com/Nothree-code/review-quote-sh) — 对话消息审查与引用：多模型并行互审（代码/回复审查、严重度分级、综合汇总）、引用问答胶囊、评审历史与偏好记忆。
@@ -18202,7 +18202,7 @@ dsh plugin --profile web add dshmarket
 - [CryingCamel/Ascii-Shark#dsh](https://github.com/CryingCamel/Ascii-Shark/tree/main/packages/dsh) — DeepSeek Harness全窗口ASCII海洋插件：支持8种可自定义鲨鱼（独立大小与色调）、鱼群密度、墨色调色、字符缩放与点击涟漪。
 - [CryingCamel/Pixel-Companion#dsh](https://github.com/CryingCamel/Pixel-Companion/tree/main/packages/dsh) — 常驻DeepSeek Harness输入框上方的7只像素伙伴，支持自由漫游与叠叠乐，并随打字、流式生成和模型切换做出反应。
 - [cyanfish-x/dsh-live2d-pets](https://github.com/cyanfish-x/dsh-live2d-pets) — DSH Web GUI 的 Live2D 桌宠悬浮层：镜像 agent 思考/空闲/出错/完成/待审批状态，配动画与气泡，支持分部位触摸反应、拖动停靠、切换人设，以及通过 URL 或本地路径加载自定义模型。
-- [cyber-shi/dsh-plugin-vector-graph](https://github.com/cyber-shi/dsh-plugin-vector-graph) — 我是天才：算一算你和「天才」有多像？把几个词或名字做成向量，算出两两余弦相似度，画成星形图或完全图，可下载 PNG。仅供娱乐，数值只反映语料关联，不代表对任何人的评价。
+- [cyber-shi/dsh-plugin-vector-graph](https://github.com/cyber-shi/dsh-plugin-vector-graph) — 我是天才：算一算你和「天才」有多像？把几个词或名字做成向量，算出两两余弦相似度，画成星形图或完全图，可下载 PNG。仅供娱乐，数值只反映语料关联，不代表对任何人的评价。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。
 - [Cyrus0719/dsh-pet-remielle](https://github.com/Cyrus0719/dsh-pet-remielle) — 常驻 Windows 桌面的透明置顶桌宠，754 帧原分辨率动画，能在桌面上直接和真实 DSH 智能体会话对话，支持图片与 emoji、Markdown 回复、可拖动调整大小的聊天卡片、AI 下一步建议，卡住后自动重建窗口恢复。
 - [d-ouyang/dsh-plugin-ascension](https://github.com/d-ouyang/dsh-plugin-ascension) — 渡劫飞升：仙逆王林修炼伙伴。实时监控会话状态，用打坐、掐诀、御剑、雷龙等丰富交互动画演绎大模型的每一个动作，随使用修炼升境。
 - [daixin315/dsh-xiaoshuang#plugin](https://github.com/daixin315/dsh-xiaoshuang/tree/master/packages/plugin) — 小双桌面宠物人格：六层记忆、人设注入、跟随 agent 状态的视频形象、手动表情菜单与 TTS 语音回复。
