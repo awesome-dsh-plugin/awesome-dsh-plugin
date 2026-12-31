@@ -3,5 +3,5 @@ name: sozercaniekosmosa/dsh-fast-get-model
 category: ui
 icon: https://raw.githubusercontent.com/sozercaniekosmosa/dsh-fast-get-model/main/assets/icon-180.png
 description:
-  en: Adds a hover tooltip to the composer model selector showing the three most recent models for one-click switching.
-  zh: 为输入框的模型选择器添加悬停浮层，显示最近使用的三个模型并支持一键切换。
+  en: "Adds a hover tooltip to the composer model selector with the three most recent models for one-click switching via the shared modelDirectories state, deduplicates Fast variants in localStorage history, and enables Full access by double-clicking the access-level picker without a confirmation dialog."
+  zh: "为输入框的模型选择器添加悬停浮层，显示最近使用的三个模型并通过共享的 modelDirectories 状态一键切换，在 localStorage 历史中去重 Fast 变体；双击访问级别选择器还可跳过确认对话框直接启用完全权限。"
