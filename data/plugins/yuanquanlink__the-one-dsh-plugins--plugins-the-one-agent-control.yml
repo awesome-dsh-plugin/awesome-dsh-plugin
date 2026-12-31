@@ -1,0 +1,6 @@
+url: https://github.com/yuanquanlink/the-one-dsh-plugins/tree/main/plugins/the-one-agent-control
+name: yuanquanlink/the-one-dsh-plugins#the-one-agent-control
+category: remote
+description:
+  en: 'Permissioned remote task control for DSH: QQ/OneBot commands, allowlists, task leases and constrained local worker execution. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 提供带权限的远程任务控制：QQ/OneBot 指令、白名单、任务租约与受限的本地 Worker 执行。注：注册了未接入 DSH 路由准入的 HTTP 路由。

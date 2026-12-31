@@ -1,0 +1,7 @@
+url: https://github.com/OrphBladean/dsh-think-chinese
+name: OrphBladean/dsh-think-chinese
+category: session
+icon: https://raw.githubusercontent.com/OrphBladean/dsh-think-chinese/main/assets/icon-180.png
+description:
+  en: Forces every thinking output to be Chinese with a Chinese system-prompt section and a short user-role reminder before every model step; final answers follow the user's language.
+  zh: 通过中文系统提示词段落与每步用户级提醒，强制所有思考输出使用中文；最终回答仍跟随用户语言。

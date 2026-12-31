@@ -1,0 +1,7 @@
+url: https://github.com/gqy20/dsh-presentation-coach
+name: gqy20/dsh-presentation-coach
+category: docs
+description:
+  en: 'Build editable PowerPoint slides from text, rehearse with live captions and slide-aware questions, then send a question back to chat to revise the slide and speaker notes. Note: registers HTTP routes without DSH route admission.'
+  zh: 从文字生成可编辑的 PowerPoint，试讲时根据已展示的页面和发言提出追问，再把问题带回对话修改原页和讲稿。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/gqy20/dsh-presentation-coach/main/icon.png

@@ -1,0 +1,7 @@
+url: https://github.com/zexuanl070-del/dsh-intent-interpreter
+name: zexuanl070-del/dsh-intent-interpreter
+category: workflow
+description:
+  en: Appends a structured, advisory intent brief (explicit vs inferred requirements, unknowns, acceptance criteria, ambiguities) after each human message without rewriting the original, and ships a zero-dependency UserPromptSubmit hook for Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.
+  zh: 在每条人类消息后追加一份结构化「意图理解单」（明确要求、推断、未知、验收标准、歧义），原话一个字不改；另附零依赖通用 UserPromptSubmit hook，可用于 Claude Code、Codex、Gemini CLI、Cursor、OpenCode。
+tarball: https://github.com/zexuanl070-del/dsh-intent-interpreter/releases/download/v0.3.0/dsh-intent-interpreter-0.3.0.tgz

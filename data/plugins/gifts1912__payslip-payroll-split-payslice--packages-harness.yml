@@ -5,4 +5,4 @@ description:
   en: 'Payslip Generator & Payroll Split · PaySlice: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI.'
   zh: '工资条拆分与工资表加密 · PaySlice：把一张工资表按人拆成工资条，保留表头格式，一人一表、每份单独加密码，生成逐人邮件草稿，并核对人数和合计金额；隐藏列、批注和别人的数据不会带进单人文件。只在本机处理，工资数据不经过 AI 模型。'
 icon: https://raw.githubusercontent.com/gifts1912/payslip-payroll-split-payslice/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/payslip-payroll-split-payslice/releases/download/v0.1.20/dsh-payslip-payroll-split-payslice-0.1.20.tgz
+tarball: https://github.com/gifts1912/payslip-payroll-split-payslice/releases/download/v0.1.24/dsh-payslip-payroll-split-payslice-0.1.24.tgz

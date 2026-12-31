@@ -1,0 +1,7 @@
+url: https://github.com/CXk253-chenxing/dsh-chunk-download
+name: CXk253-chenxing/dsh-chunk-download
+category: tools
+tarball: https://github.com/CXk253-chenxing/dsh-chunk-download/releases/download/v0.6.1/dsh-chunk-download-0.6.1.tgz
+description:
+  en: 'Multi-protocol downloader for DeepSeek Harness with a Go kernel (TTS Kernel) and Rust tools. HTTP/HTTPS (auto H1/H2), FTP/FTPS/FTPES, SFTP, Metalink, HLS (VOD + live), DASH (size-based pure-Go/Rust streaming A/V mux with ffmpeg fallback), BitTorrent (magnet/torrent, seeding, tracker subscriptions), ED2K. Parallel ranges, resume, mirrors, rate limits, checksum verification, proxy auto-routing, batch downloads, yt-dlp/JS/command resolvers (built-in goja JS sandbox), auto-extract/category/postScript/webhooks, recursive HTTP/FTP, Android support. Toolbar progress bar, completion toast, header chip, sidebar entry, task panel; export to phone Download. Kernel also exposes a standalone MCP stdio server. Note: registers HTTP routes without DSH route admission.'
+  zh: 多协议下载插件（Go 内核 TTS Kernel + Rust 工具）：HTTP/HTTPS（HTTP/1.1/HTTP/2 自动择优）、FTP/FTPS/FTPES、SFTP、 Metalink、HLS（VOD + 直播）、DASH（按输入大小自动选择纯 Go/Rust 流式音视频合并，ffmpeg 回退）、BitTorrent（magnet/torrent、做种、tracker 订阅）、 ED2K；分片并发、断点续传、多源镜像、限速、校验、代理自动分流、批量下载；支持 yt-dlp/JS/自定义命令解析器 （内置 goja JS 沙箱）、自动解压/分类/脚本/webhook、HTTP/FTP 递归、Android 支持；工具栏进度条、完成通知、 会话标题栏胶囊、侧边栏入口与任务面板；可送进手机 Download。内核另提供独立 MCP stdio 服务。注：注册了未接入 DSH 路由准入的 HTTP 路由。

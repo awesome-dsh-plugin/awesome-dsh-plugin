@@ -2,6 +2,6 @@ url: https://github.com/xyyliuxyy/dsh-project-worktrees
 name: xyyliuxyy/dsh-project-worktrees
 category: git
 description:
-  en: Combines branches from multiple Git repositories into DSH project workspaces, reuses shared branch worktrees, and tracks branch occupancy and synchronization.
-  zh: 将多个 Git 仓库的分支组合为 DSH 项目工作区，复用共享分支 worktree，并跟踪分支占用与同步状态。
-tarball: https://github.com/xyyliuxyy/dsh-project-worktrees/releases/download/v0.7.0/dsh-project-worktrees-0.7.0.tgz
+  en: DSH Project Worktrees is an AI engineering collaboration workspace for DeepSeek Harness. It uses Git Worktree to create an isolated parallel sandbox for each requirement, connects requirements, design, testing, and acceptance end to end, and combines document-code consistency checks, live previews, and plugin ecosystem routing to prevent branch conflicts and documentation drift. It makes every human-AI collaboration traceable and turns fragmented AI conversations into reliable, deliverable engineering assets.
+  zh: dsh-project-worktrees 是一款面向 DeepSeek Harness 的 AI 研发协同工作台。它用 Git Worktree 为每个需求开辟独立并行沙箱，打通需求、设计、测试与验收全链路，配合文档代码核对、实时预览与插件生态路由，告别分支冲突与文档失真。我们希望让每一次人机协作都有迹可循，把零散的 AI 对话，真正沉淀为可靠、可交付的工程资产。
+tarball: https://github.com/xyyliuxyy/dsh-project-worktrees/releases/download/v0.8.0/dsh-project-worktrees-0.8.0.tgz

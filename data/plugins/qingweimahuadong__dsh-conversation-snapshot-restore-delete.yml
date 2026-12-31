@@ -1,7 +1,7 @@
 url: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete
 name: qingweimahuadong/dsh-conversation-snapshot-restore-delete
 category: session
-tarball: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete/releases/download/v2.0.1/dsh-conversation-snapshot-restore-delete-2.0.1.tgz
+tarball: https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete/releases/download/v2.0.2/dsh-conversation-snapshot-restore-delete-2.0.2.tgz
 description:
-  en: 'Snapshots every new conversation and rolls it back by a change ledger, deleting only that conversation files; now installable on DSH 0.4.0-rc.1. Note that it registers HTTP routes without DSH route admission.'
-  zh: '每个新对话自动快照；回滚按变更账本判断归属，只删本对话产生的文件；已适配 DSH 0.4.0-rc.1。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
+  en: 'Snapshots every new conversation and rolls it back by a change ledger, deleting only that conversation files; now installable on DSH 0.4.0-rc.2. Note that it registers HTTP routes without DSH route admission.'
+  zh: '每个新对话自动快照；回滚按变更账本判断归属，只删本对话产生的文件；已适配 DSH 0.4.0-rc.2。注：注册了未接入 DSH 路由准入的 HTTP 路由。'

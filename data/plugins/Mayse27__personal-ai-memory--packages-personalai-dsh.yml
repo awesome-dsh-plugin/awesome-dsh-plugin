@@ -1,0 +1,8 @@
+name: Mayse27/personal-ai-memory#personalai-dsh
+category: memory
+url: https://github.com/Mayse27/personal-ai-memory/tree/main/packages/personalai-dsh
+icon: https://raw.githubusercontent.com/Mayse27/personal-ai-memory/main/assets/icon-180.png
+tarball: https://github.com/Mayse27/personal-ai-memory/releases/download/v1.0.0/personalai-dsh.tgz
+description:
+  en: 'Your AI remembers. You stay in control. Local encrypted memory for DSH with automatic recall. Optional on-device semantic search is downloaded only when you switch it on; background notes are off by default and wait in Pending for your approval. Note: registers HTTP routes without DSH route admission.'
+  zh: AI 记得住，你管得住。给 DSH 的本地加密长期记忆：自动想起相关经验；离线语义模型默认不下载，设置里按需开启。后台提炼默认关闭，线索只进「待你确认」，你点头才进「已记住」。注：注册了未接入 DSH 路由准入的 HTTP 路由。

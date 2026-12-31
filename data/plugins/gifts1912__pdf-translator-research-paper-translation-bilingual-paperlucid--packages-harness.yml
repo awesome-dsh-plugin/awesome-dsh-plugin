@@ -5,4 +5,4 @@ description:
   en: 'Research Paper & PDF Translator · PaperLucid: turn English papers into Chinese with layout, formulas, figures and tables kept in place, as a bilingual or Chinese-only PDF. Terms stay consistent. Layout parsed locally; your DeepSeek model translates.'
   zh: '英文论文翻译与PDF文献翻译 · PaperLucid：读英文论文、看英文文献吃力时，把整篇PDF翻译成中文，保留排版、公式和图表，生成双语对照PDF，术语全文统一；版面在本机解析，正文由你的 DeepSeek 模型翻译。'
 icon: https://raw.githubusercontent.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid/main/assets/icon.png
-tarball: https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid/releases/download/v0.1.9/dsh-pdf-translator-research-paper-translation-bilingual-paperlucid-0.1.9.tgz
+tarball: https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid/releases/download/v0.1.13/dsh-pdf-translator-research-paper-translation-bilingual-paperlucid-0.1.13.tgz

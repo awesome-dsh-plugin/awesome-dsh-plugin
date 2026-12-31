@@ -1,0 +1,7 @@
+url: https://github.com/Leonard614/dsh-window-state-plus
+name: Leonard614/dsh-window-state-plus
+category: notify
+description:
+  en: Remembers the main DeepSeek Harness desktop window position, size, and maximized state on Windows, and shows Windows notifications when a task completes, fails, reaches the output limit, or needs tool approval.
+  zh: 在 Windows 上记住 DeepSeek Harness 桌面主窗口的位置、大小与最大化状态，在任务完成、失败、达到输出上限或需要批准工具调用时发送 Windows 通知。
+icon: https://raw.githubusercontent.com/Leonard614/dsh-window-state-plus/main/assets/icon-512.png

@@ -2,7 +2,7 @@ url: https://github.com/gugewang76-ops/dsh-chemlens
 name: gugewang76-ops/dsh-chemlens
 category: tools
 description:
-  en: ChemLens checks compound names, CAS numbers and SMILES offline, displays structures and ChEMBL activity records with citations, and exports Excel reports.
-  zh: ChemLens 化合物身份与活性助手，可离线核对中英文名称、CAS 和 SMILES，查看二维结构与靶点图谱，追溯 ChEMBL 实验和文献，批量导出 Excel。
+  en: ChemLens checks compound identities and automatically looks up missing bioactivity, links reported protein interactions to experiments and publications, and exports Excel reports.
+  zh: ChemLens 化合物身份与活性助手，核对中英文名、CAS 和 SMILES，自动补全身份与活性，按互作蛋白追溯 ChEMBL 实验、结构及文献，导出 Excel。
 icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-chemlens/main/assets/icon.png
-tarball: https://github.com/gugewang76-ops/dsh-chemlens/releases/download/v0.1.0/dsh-chemlens-0.1.0.tgz
+tarball: https://github.com/gugewang76-ops/dsh-chemlens/releases/download/v0.2.0/dsh-chemlens-0.2.0.tgz

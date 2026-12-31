@@ -5,4 +5,4 @@ description:
   en: 'API Contract Drift & OpenAPI Mock · PactPulse: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local.'
   zh: '接口调试与前后端联调 · PactPulse：本机对比后端路由、OpenAPI 接口文档与前端调用，标出字段不一致、漏传参数等 7 类问题，内置 .http/SSE 调试和 127.0.0.1 接口Mock服务，数据不出本机。'
 icon: https://raw.githubusercontent.com/gifts1912/PactPulse/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/PactPulse/releases/download/v0.1.21/dsh-pactpulse-0.1.21.tgz
+tarball: https://github.com/gifts1912/PactPulse/releases/download/v0.1.26/dsh-pactpulse-0.1.26.tgz
