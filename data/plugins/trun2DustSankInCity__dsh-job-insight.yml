@@ -2,5 +2,5 @@ url: https://github.com/trun2DustSankInCity/dsh-job-insight
 name: trun2DustSankInCity/dsh-job-insight
 category: workflow
 description:
-  en: 'Career insight plugin for DeepSeek Harness with resume management, job collection, filtering, application tracking and local vector search. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
-  zh: '职业洞察插件：原生侧栏与主面板，支持简历管理、职位采集、筛选、投递跟进和本地向量检索。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
+  en: 'Job-search assistant for DeepSeek Harness: gathers public job listings from public search/page results and Hong Kong Labour Department jobs.gov.hk based on your saved resume, builds a local job database, and provides dashboards, filtering, semantic search, application tracking and manual verification. Not an official enterprise-website API; verify details on the original listing. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: 'DeepSeek Harness 求职助手：按已保存简历从公开搜索、公开网页及香港劳工处 jobs.gov.hk 获取公开招聘信息，整理成本地职位库，支持数据总览、筛选与语义检索、投递跟进和人工核验。非企业官网 API，职位信息以原始招聘页面为准。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'
