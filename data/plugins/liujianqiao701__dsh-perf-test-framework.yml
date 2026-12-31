@@ -1,0 +1,6 @@
+url: https://github.com/liujianqiao701/dsh-perf-test-framework
+name: liujianqiao701/dsh-perf-test-framework
+category: workflow
+description:
+  en: 'JMeter-driven performance testing for DSH: collects preconditions and time estimates, runs benchmark, load, stress, soak, concurrency, spike, capacity and scalability plans, discovers module or product page APIs with Playwright, probes each read-only endpoint for its max safe concurrency against an SLA, and writes reports with optimization suggestions and importable JMeter scripts; bundles a portable JMeter + JRE runtime.'
+  zh: '面向 DSH 的 JMeter 驱动性能测试插件：先收集前置条件与耗时预估，支持基准、负载、压力、稳定性、并发、尖峰、容量、可扩展性 8 类测试；可用 Playwright 探索模块或整产品页面抓取 XHR/fetch 接口清单，逐接口做并发阶梯按 SLA 求最大安全并发；输出报告、优化建议与可导入 JMeter 的脚本，内置便携 JMeter + JRE 运行时，无需本机安装。'
