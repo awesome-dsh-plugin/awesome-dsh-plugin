@@ -2,7 +2,7 @@ url: https://github.com/BlueGene89/dsh-awake-for-macos
 name: BlueGene89/dsh-awake-for-macos
 category: ui
 description:
-  en: 'Keep this Mac awake as needed: always on, only while tasks run (with a grace period), or after display sleep and lock. Tune modes, grace, and menu-bar reminders in Settings. The menu-bar whale adapts its colors to light and dark menu bars: idle monochrome, blue sweep while running, solid blue for completed-unread, gold sweep for confirmation; it opens tasks, a new chat, restart, or quit.'
-  zh: '按需保持 Mac 常亮：一直常开、仅任务（含排队消息与后台任务，带宽限期）或熄屏锁屏后继续运行；设置页调整模式、宽限期与菜单栏提醒；顶部菜单栏鲸鱼随深浅外观适配配色：空闲单色、运行蓝色轻扫、完成待查看静态蓝、待确认金色轻扫；可查看任务、新建对话、重启或退出。'
+  en: 'Stay-awake plugin for DeepSeek Harness Desktop on macOS. Keep the Mac awake always, only while tasks run (with a grace period), or after display sleep and lock. Tune modes, grace, and menu-bar reminders in the plugin’s Settings tab.'
+  zh: 'DeepSeek Harness Desktop（macOS）防休眠插件：按需让 Mac 保持常亮，支持「一直常开」「仅任务」与熄屏锁屏后继续运行；在插件设置的「设置」标签调整模式、宽限期与菜单栏鲸鱼提醒。'
 icon: https://raw.githubusercontent.com/BlueGene89/dsh-awake-for-macos/main/assets/icon-256.png
-tarball: https://github.com/BlueGene89/dsh-awake-for-macos/releases/download/v0.9.10/dsh-awake-for-macos-0.9.10.tgz
+tarball: https://github.com/BlueGene89/dsh-awake-for-macos/releases/download/v0.9.11/dsh-awake-for-macos-0.9.11.tgz
