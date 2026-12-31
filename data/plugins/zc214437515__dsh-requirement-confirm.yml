@@ -1,0 +1,7 @@
+url: https://github.com/zc214437515/dsh-requirement-confirm
+name: zc214437515/dsh-requirement-confirm
+category: workflow
+description:
+  en: "Adds an optimize-prompt button to the DSH composer that replaces the draft with a structured requirement awaiting user approval; asks the agent to restate its understanding and wait for confirmation before acting, and collects clarifications one question at a time with recommended options."
+  zh: 在 DSH 输入框添加「优化提示词」按钮，用结构化需求稿替换草稿并经用户确认后才发送；要求模型动手前先复述理解并等待确认，有歧义时逐项给出带推荐选项的澄清问题。
+icon: https://raw.githubusercontent.com/zc214437515/dsh-requirement-confirm/main/icon-180x180.png
