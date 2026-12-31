@@ -1,0 +1,6 @@
+url: https://github.com/Winnie-0721/dsh-dialogue-cleanup
+name: Winnie-0721/dsh-dialogue-cleanup
+category: session
+description:
+  en: 'Delete sessions from the running Web GUI one by one from the session menu or in bulk from a Settings panel, using the official workspaceRegistry.deleteSession protocol with running sessions protected.'
+  zh: '在运行中的 Web 界面通过会话菜单单条删除或在设置面板批量删除会话，调用官方 workspaceRegistry.deleteSession 协议并保护运行中的会话。'
