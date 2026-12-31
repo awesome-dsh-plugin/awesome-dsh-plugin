@@ -2,5 +2,5 @@ url: https://github.com/NoCandles/dsh-stock-bar
 name: NoCandles/dsh-stock-bar
 category: ui
 description:
-  en: 'An always-on stock ticker at the top of the DSH window: watchlist, holdings P&L, charts, order book and price alerts, plus an isolated paper-trading account (AI or rule-based auto-trading), quant backtests and AI reviews.'
-  zh: '钉在 DSH 窗口顶部的股票行情条：自选、持仓盈亏、K 线与盘口、价格预警；带独立模拟盘（AI / 规则自动交易）、量化回测和 AI 复盘。'
+  en: 'An always-on stock ticker at the top of the DSH window: watchlist, holdings P&L, charts, order book and price alerts, plus an isolated paper-trading account (AI or rule-based auto-trading), quant backtests and AI reviews. Note: registers HTTP routes without DSH route admission.'
+  zh: 钉在 DSH 窗口顶部的股票行情条：自选、持仓盈亏、K 线与盘口、价格预警；带独立模拟盘（AI / 规则自动交易）、量化回测和 AI 复盘。注：注册了未接入 DSH 路由准入的 HTTP 路由。
