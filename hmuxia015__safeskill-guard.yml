@@ -1,6 +1,0 @@
-url: https://github.com/hmuxia015/safeskill-guard
-name: hmuxia015/safeskill-guard
-category: security
-description:
-  en: 'Scans DeepSeek Harness plugins against SafeSkill on install — blocks malicious, warns on suspicious, with a management panel, whitelist, and one-click scanning.'
-  zh: '安装 DeepSeek Harness 插件时联动 SafeSkill 做安全检测：恶意拦截、可疑告警，提供白名单、检测历史与管理面板，支持单个/一键检测。'
