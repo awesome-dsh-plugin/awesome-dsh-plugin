@@ -1,0 +1,6 @@
+url: https://github.com/AnthonyMura/dsh-nk-system-monitor
+name: AnthonyMura/dsh-nk-system-monitor
+category: ui
+description:
+  en: 'Live system resource monitor: sidebar strip, System Monitor tab, composer pill, and system_stats agent tool covering RAM, CPU, and per-GPU VRAM, temperature, utilization, and power.'
+  zh: 'Live system resource monitor: sidebar strip, System Monitor tab, composer pill, and system_stats agent tool covering RAM, CPU, and per-GPU VRAM, temperature, utilization, and power.'
