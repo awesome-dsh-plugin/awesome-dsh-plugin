@@ -1,0 +1,7 @@
+url: https://github.com/FatFishNet/dsh-fatfish-handoff/tree/master/dsh-fatfish-handoff
+name: FatFishNet/dsh-fatfish-handoff#dsh-fatfish-handoff
+category: session
+description:
+  en: 'Context handoff plugin for DeepSeek Harness: runs a three-question behavior self-check after compaction, restores lost task references, writes an eleven-section handoff document with post-write checks via /handoff, and adds /handoff draft and /handoff check commands.'
+  zh: 'DeepSeek Harness 上下文交接插件：压缩后执行三项行为自检、恢复丢失的任务参考，通过 /handoff 写出十一节交接单并在写后核验，另有 /handoff draft 本地草稿与 /handoff check 手动自检命令。'
+icon: https://raw.githubusercontent.com/FatFishNet/dsh-fatfish-handoff/master/dsh-fatfish-handoff/icon.png
