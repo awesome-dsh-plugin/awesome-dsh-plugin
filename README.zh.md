@@ -531,7 +531,7 @@ dsh plugin --profile web add dshmarket
 - [anneheartrecord/dsh-desk-pet](https://github.com/anneheartrecord/dsh-desk-pet) — 装在 DSH 页面之外的 macOS 桌宠：一个真的置顶窗口，全屏 Space 也盖得住；六种状态跟着本地 DSH 走，原生右键菜单里有免打扰与会话清单；自带的 skill 用你自己的画图工具和额度，把一张照片变成整套十八个姿势的皮肤。跑系统自带的 Python 与 ctypes，不用 Electron，零依赖。
 - [anonamerjaxon-dev/dsh-model-grid](https://github.com/anonamerjaxon-dev/dsh-model-grid) — 把 DeepSeek Harness 输入框的模型选择器改成按供应商分组的响应式卡片网格。纯宿主端：通过 webserver/index-inject 注入样式、无需重建前端包，同时支持官方选择器与 dsh-peakrate 菜单。
 - [Antares422/dsh-design-board](https://github.com/Antares422/dsh-design-board) — 右侧栏交互式设计画布，内置 165 套设计体系：选好风格直接生成可交互页面，支持单页精修、多方案并排对比、点选或框选 DOM 元素留批注原地改稿、深浅主题切换与多格式导出。
-- [AnthonyMura/dsh-nk-system-monitor](https://github.com/AnthonyMura/dsh-nk-system-monitor) — Live system resource monitor: sidebar strip, System Monitor tab, composer pill, and system_stats agent tool covering RAM, CPU, and per-GPU VRAM, temperature, utilization, and power.
+- [AnthonyMura/dsh-nk-system-monitor](https://github.com/AnthonyMura/dsh-nk-system-monitor) — 在侧栏、系统监视器标签页和输入框旁显示实时资源用量，提供 system_stats 工具，可查看内存、CPU 和各显卡的显存、温度、利用率及功耗。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。
 - [AnthonyMura/dsh-system-monitor](https://github.com/AnthonyMura/dsh-system-monitor) — 仅限 Windows 的系统资源监控：侧边栏统计条、System Monitor 标签页、输入框状态胶囊，以及 system_stats 代理工具，显示内存、CPU 负载和每块 GPU 的显存、温度、利用率与功耗（基于 NVIDIA 驱动）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [antnesswcm/dsh-shell-card-plus](https://github.com/antnesswcm/dsh-shell-card-plus) — 用自定义 Shell 命令卡片替换 DSH Web 原版 bash/pwsh 工具行：长命令自动换行带行号不再截断，并提供独立的复制命令/复制输出按钮。
 - [anye-99/dsh-next-step-suggest](https://github.com/anye-99/dsh-next-step-suggest) — 下一步建议：每轮回答结束后，用会话当前模型做一次辅助调用提炼 3 条可点击的后续提问建议，显示在输入框上方，点击任意一条即填入草稿。
@@ -4930,8 +4930,8 @@ dsh plugin --profile web add dshmarket
 - [Anime2Real/Chobits-Chii-DSH](https://github.com/Anime2Real/Chobits-Chii-DSH) — DeepSeek Harness Web UI 的小叽绘本风皮肤：明暗双 token、拍立得照片墙，以及内置 Live2D 小叽桌宠（视线跟随）。
 - [anise0x7c/dsh-harunosakura-theme](https://github.com/anise0x7c/dsh-harunosakura-theme) — 「春日樱花」印象配色的 DSH 主题插件，纯配色主题没有其他额外装饰。
 - [Ansellwan/DSH-Custom-Wallpaper](https://github.com/Ansellwan/DSH-Custom-Wallpaper) — 把本机任意图片设为 DSH Web 客户端壁纸：铺满方式四选一，另有五个滑杆实时调节壁纸不透明度、界面通透度、压暗、压底薄纱与薄纱虚化；设置页内置于「设置 → 壁纸」，支持拖入、选图与仅在面板内生效的 Ctrl+V 粘贴换图；图片入库前压到长边 2560px，存本机 localStorage。
-- [AnthonyMura/dsh-nk-font-probe](https://github.com/AnthonyMura/dsh-nk-font-probe) — Web GUI font control: CJK/Latin/code font families plus weights, letter-spacing, line-height, paragraph spacing, and first-line indent; font sizes remain in the official Appearance settings.
-- [AnthonyMura/dsh-nk-terminal-chat](https://github.com/AnthonyMura/dsh-nk-terminal-chat) — Web GUI terminal-style chat theme: reply bubble cards, animated gradient ring, terminal semantic palette with mirrored light-theme colors.
+- [AnthonyMura/dsh-nk-font-probe](https://github.com/AnthonyMura/dsh-nk-font-probe) — 调整网页界面的中日韩文字、拉丁文字和代码字体，以及字重、字距、行高、段距和首行缩进。字号仍在官方外观设置中调整。
+- [AnthonyMura/dsh-nk-terminal-chat](https://github.com/AnthonyMura/dsh-nk-terminal-chat) — 为网页聊天界面提供终端风格主题，包含回复气泡卡片、动态渐变光环和终端语义配色，支持浅色模式。
 - [Apple-TWININGS/DEEPSEEK-HARNESS-Boot-Animation-Male-Version](https://github.com/Apple-TWININGS/DEEPSEEK-HARNESS-Boot-Animation-Male-Version) — 打开 Web 界面时播放可跳过的 8.6 秒开机动画，并提供三张同主题壁纸作为页面背景。
 - [ArimaKana-Akane/dsh-wallpaper-position](https://github.com/ArimaKana-Akane/dsh-wallpaper-position) — dsh-dream-skin 的壁纸位移插件：在设置里按像素微调当前壁纸的 X 与 Y 偏移，图片、URL、渐变三类壁纸各自记忆。
 - [ArmedHelicopter/dsh-timelessNascence-skin](https://github.com/ArmedHelicopter/dsh-timelessNascence-skin) — DSH 客户端主题，藏青 / 黑 / 白：同一套令牌驱动深色与浅色两套配色，唯一的装饰是一道 1px 横向光痕，启动时播放一段 3.9 秒动画并在结尾淡入字标。设置项包括字体方案（无衬线 / 等宽 / 像素）、中文字体、极淡星野与启动动画声音。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -12409,7 +12409,7 @@ dsh plugin --profile web add dshmarket
 - [ALittleLov/dsh-soundcheck](https://github.com/ALittleLov/dsh-soundcheck) — 把本地音频拆成速度、调性、动态、削波与编曲形状，合成一段人话结论，原始测量值另列；音频不出本机。
 - [amethyst-cosmos/meeting-crew#mode](https://github.com/amethyst-cosmos/meeting-crew/tree/main/mode) — DeepSeek Harness 会议助手，支持实时云端转写、说话人标记、分屏 AI 协助、会议纪要以及 WAV 录音和 TXT 转写导出。
 - [AndyYang12345/dsh-dictation-hotkey](https://github.com/AndyYang12345/dsh-dictation-hotkey) — 输入框按住说话：按住快捷键录音，经 DSH 自带语音 Remote（本地 SenseVoice）识别后写入草稿，可选自动发送。
-- [AnthonyMura/dsh-nk-sound](https://github.com/AnthonyMura/dsh-nk-sound) — Notification sound when a turn finishes: six synthesized presets (doorbell default) or bring-your-own WAV/OGG/MP3 or audio URL; fork of yuunisan/dsh-plugin-sound.
+- [AnthonyMura/dsh-nk-sound](https://github.com/AnthonyMura/dsh-nk-sound) — 每轮对话结束时播放提示音。内置六种合成音效，默认使用门铃声，也可使用 WAV、OGG、MP3 文件或音频链接。基于 yuunisan/dsh-plugin-sound 开发。
 - [antixiaoe/dsh-dingtalk-minutes](https://github.com/antixiaoe/dsh-dingtalk-minutes) — 自动将 DingTalk A1 Pro 和个人 AI 听记中的录音、逐字稿、章节及 AI 摘要归档到本机，打造可搜索的私人录音资料库。
 - [anweat/dsh-voice-webspeech](https://github.com/anweat/dsh-voice-webspeech) — 浏览器 Web Speech API 语音输入：零服务端、零密钥、零模型下载（Edge=Azure 语音、Chrome=Google 语音）。
 - [Asya903/dsh-voice-deepseek](https://github.com/Asya903/dsh-voice-deepseek) — 每条助手回复的操作条里加一个朗读按钮，点击用 DeepSeek 官方 TTS 念出来；默认女声 stella，可切男声 tide。同一句重复播放走本地缓存、不重复计费。需要自备 DeepSeek API key，按现价五折约 1.5 元/万字符。
