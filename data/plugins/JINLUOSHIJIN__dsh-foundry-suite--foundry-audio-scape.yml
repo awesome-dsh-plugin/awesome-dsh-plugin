@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-audio-scape
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-audio-scape
+category: tools
+description:
+  en: 'Foundry audio scape: design ambient/music/sfx layers, generate an audio event table, audit levels/loops/fades/triggers; writes audio gate evidence.'
+  zh: 场景音频设计台：定义环境 / 音乐 / 音效分层（scape_design），生成引擎可消费的 audio events（scape_events），并审计音量、淡入淡出、触发器与资源是否存在（scape_audit，写 audio 门证据）。只做设计期检查，不生成音频、不测响度。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-audio-scape-0.2.0.tgz
