@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-roadmap
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-roadmap
+category: workflow
+description:
+  en: 'Foundry roadmap: dependency levels, hour-based critical path, wave milestones, risk checklist and drop-task what-if from the crew task graph.'
+  zh: 里程碑排期：按依赖层级与小时估算生成关键路径、wave 里程碑与风险（roadmap_plan / roadmap_risk / roadmap_report），支持删任务 / 加时的 what-if 模拟（roadmap_simulate）。基于小时，不含日历与资源平衡。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-roadmap-0.2.0.tgz
