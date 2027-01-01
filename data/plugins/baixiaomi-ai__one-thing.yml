@@ -1,0 +1,6 @@
+url: https://github.com/baixiaomi-ai/one-thing
+name: baixiaomi-ai/one-thing
+category: agi
+description:
+  en: 'Autonomous self-running heartbeat for DSH: each tick predicts, reads real file signals (and optional system or file-watch signals), compares the delta, and writes back only on evidence; keeps a self-ledger with remembered concerns, attribution, co-varying associations, self-concept and a local voice; exposes status, nudge and stop tools plus a standalone CLI.'
+  zh: 'DSH 鑷富蹇冭烦锛氭瘡涓€杞厛棰勬祴銆佽鍙栫湡瀹炴枃浠朵俊鍙凤紙鍙€夌郴缁熻鏁版垨鏂囦欢鐩戝惉浜嬩欢锛夛紝姣斿宸锛屾湁鍑嵁鎵嶅啓鍥烇紱缁存姢涓€浠借嚜璐︼紝鍚寕蹇佃蹇嗐€佸綊鍥犮€佸叡鍙樼壍杩炪€佽嚜鎴戞蹇典笌鏈湴璇煶锛涙彁渚涙煡鐪嬬姸鎬併€佸偓涓€杞€佽瀹冩瓏涓変釜宸ュ叿锛屽苟甯︾嫭绔?CLI銆?
