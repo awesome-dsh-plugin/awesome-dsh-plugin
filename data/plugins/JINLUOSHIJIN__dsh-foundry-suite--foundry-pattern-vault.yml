@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-pattern-vault
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-pattern-vault
+category: memory
+description:
+  en: 'Foundry pattern vault: explicit capture/search/recommend of reusable patterns and antipatterns in a local JSONL knowledge base (keyword/tag only).'
+  zh: 模式库：显式采集可复用模式与反模式（vault_capture / vault_antipattern），按关键词搜索（vault_search）或按标签重叠推荐（vault_recommend）。本地 JSONL 知识库，无向量检索。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-pattern-vault-0.2.0.tgz
