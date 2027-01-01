@@ -2,5 +2,5 @@ url: https://github.com/AnthonyMura/dsh-nk-sound
 name: AnthonyMura/dsh-nk-sound
 category: voice
 description:
-  en: 'Notification sound when a turn finishes: six synthesized presets (doorbell default) or bring-your-own WAV/OGG/MP3 or audio URL; fork of yuunisan/dsh-plugin-sound.'
-  zh: 每轮对话结束时播放提示音。内置六种合成音效，默认使用门铃声，也可使用 WAV、OGG、MP3 文件或音频链接。基于 yuunisan/dsh-plugin-sound 开发。
+  en: 'Notification sound when a turn finishes: six synthesized presets (doorbell default) or bring-your-own WAV/OGG/MP3 or audio URL; draggable floating bell trigger with persisted position; fork of yuunisan/dsh-plugin-sound.'
+  zh: 每轮对话结束时播放提示音。内置六种合成音效，默认使用门铃声，也可使用 WAV、OGG、MP3 文件或音频链接；铃铛触发器可拖动，位置持久保存。基于 yuunisan/dsh-plugin-sound 开发。
