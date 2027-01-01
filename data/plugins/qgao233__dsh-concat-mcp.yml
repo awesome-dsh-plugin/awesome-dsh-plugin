@@ -1,0 +1,6 @@
+url: https://github.com/qgao233/dsh-concat-mcp
+name: qgao233/dsh-concat-mcp
+category: tools
+description:
+  en: Connects a local Concat video editor to DSH through Concat's built-in MCP server, exposing 50 editing tools in selectable categories (Core required; other categories off by default) with expandable tool lists, connection settings, automatic reconnect, and a Concat 0.2.15 minimum version check.
+  zh: 通过 Concat 内置的 MCP 服务器把本地 Concat 视频编辑器接入 DSH，将 50 个编辑工具归入可选择的分类（核心分类必需，其余分类默认关闭），支持展开查看工具说明、连接设置、自动重连，并校验 Concat 最低版本 0.2.15。
