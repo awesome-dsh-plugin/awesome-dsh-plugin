@@ -2,7 +2,7 @@ url: https://github.com/AgentSQLX/sqlx-mcp-server/tree/main/plugins/dsh
 name: AgentSQLX/sqlx-mcp-server#dsh
 category: tools
 description:
-  en: SQLX MCP connects DSH to a running SQL MCP Server using OAuth or a token to inspect schemas and query authorized databases.
-  zh: SQLX MCP 通过 OAuth 或令牌将 DSH 接入已运行的 SQL MCP Server，让智能体查看表结构并查询已授权的数据库。
+  en: SQLX MCP connects DSH directly to multiple SQL databases for schema browsing and SQL. New instances allow writes by default within database permissions.
+  zh: SQLX MCP 让 DSH 直连多个数据库，浏览表结构并执行 SQL。新实例默认允许写入，可逐个设为只读，实际权限由数据库账号决定。
 icon: https://raw.githubusercontent.com/AgentSQLX/.github/main/assets/agentsqlx.png
-tarball: https://github.com/AgentSQLX/sqlx-mcp-server/releases/download/dsh-sqlx-mcp%400.1.2/dsh-sqlx-mcp-0.1.2.tgz
+tarball: https://github.com/AgentSQLX/sqlx-mcp-server/releases/download/dsh-sqlx-mcp%400.4.0/dsh-sqlx-mcp-0.4.0.tgz
