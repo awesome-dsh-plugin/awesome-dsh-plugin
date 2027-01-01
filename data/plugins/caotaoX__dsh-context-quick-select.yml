@@ -1,0 +1,7 @@
+url: https://github.com/caotaoX/dsh-context-quick-select
+name: caotaoX/dsh-context-quick-select
+category: ui
+description:
+  en: "Adds a context-window selector to the composer's model menu with four presets (200K / 300K / 600K / 1M); choosing one writes the current model's contextWindow through the settings service and applies to every session using that model. It is hidden when the current model has no writable pi-ai configuration entry, and it does not change the model's actual capacity."
+  zh: 在输入区的模型菜单里加入上下文窗口选择器，提供 200K / 300K / 600K / 1M 四档；选择会通过设置服务写入当前模型的 contextWindow，对使用该模型的所有会话生效。当前模型没有可写的 pi-ai 配置项时隐藏；它不会改变模型的实际容量。
+icon: https://raw.githubusercontent.com/caotaoX/dsh-context-quick-select/main/assets/icon.png
