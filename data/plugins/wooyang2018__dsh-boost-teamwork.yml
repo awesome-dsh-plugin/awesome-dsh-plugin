@@ -1,0 +1,8 @@
+url: https://github.com/wooyang2018/dsh-boost-teamwork
+name: wooyang2018/dsh-boost-teamwork
+category: workflow
+description:
+  en: "Adds /boost reasoning iterations and /teamwork multi-agent runs with isolated Git worktrees, native approval cards, and evidence-checked gates."
+  zh: "提供 /boost 迭代推理与 /teamwork 多智能体长任务编排，使用独立 Git worktree、原生审批卡片和证据校验门禁。"
+icon: https://raw.githubusercontent.com/wooyang2018/dsh-boost-teamwork/main/icon-180.png
+tarball: https://github.com/wooyang2018/dsh-boost-teamwork/releases/latest/download/dsh-boost-teamwork.tgz
