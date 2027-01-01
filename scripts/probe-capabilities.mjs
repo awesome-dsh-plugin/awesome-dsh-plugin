@@ -13,9 +13,8 @@
  * Where the tree comes from follows what a user would install (see
  * lib/capabilities.mjs): the npm tarball when the entry is published there,
  * the author's prebuilt release when that is the only distribution, and the
- * repository's own codeload artifact otherwise. Subdirectory entries
- * (`/tree/<ref>/<sub>`) are scanned at the subdirectory, because that is the
- * package the user gets — the monorepo root would report its siblings.
+ * repository's own codeload artifact otherwise. Only codeload archives need
+ * the listed subdirectory. npm and release archives are already packages.
  *
  * Incremental by release, then by age: a new npm version invalidates the
  * record, a branch tarball (which can change under the same URL) expires
@@ -39,7 +38,7 @@ import { join } from 'node:path'
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 import { readEntries } from './lib/entries.mjs'
-import { SCANNER_SCHEMA, factsFromScan, rememberPrevious, scanSourceFor, shouldRescan, subdirOf } from './lib/capabilities.mjs'
+import { SCANNER_SCHEMA, factsFromScan, rememberPrevious, scanDirectory, scanSourceFor, shouldRescan } from './lib/capabilities.mjs'
 
 const OUT_FILE = 'data/capabilities.json'
 const NPM_MAP_FILE = 'data/npm-map.json'
@@ -154,13 +153,9 @@ async function scanEntry(entry) {
     const extracted = join(dir, 'x')
     fs.mkdirSync(extracted)
     await run('tar', ['xzf', file, '-C', extracted], { maxBuffer: 1024 * 1024 })
-    // Both npm tarballs and codeload archives wrap everything in one top-level
-    // directory; a subdirectory entry starts one level further in.
     const top = fs.readdirSync(extracted).filter(name => !name.startsWith('.'))[0]
     if (top === undefined) throw new Error('empty archive')
-    const sub = subdirOf(entry.url)
-    const packageDir = sub === null ? join(extracted, top) : join(extracted, top, sub)
-    if (!fs.existsSync(packageDir)) throw new Error(`no such subdirectory: ${sub}`)
+    const packageDir = scanDirectory(join(extracted, top), entry.url, source.kind)
     const { stdout: raw } = await run(scannerCommand(), scannerArgs(packageDir, source.spec),
       { encoding: 'utf8', timeout: SCAN_TIMEOUT_MS, maxBuffer: 8 * 1024 * 1024 })
     const payload = JSON.parse(raw)

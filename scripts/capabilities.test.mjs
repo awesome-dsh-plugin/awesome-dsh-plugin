@@ -1,7 +1,10 @@
 import assert from 'node:assert/strict'
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import test from 'node:test'
 import {
-  SCANNER_SCHEMA, factsFromScan, rememberPrevious, repoOf, scanSourceFor, shouldRescan, subdirOf,
+  SCANNER_SCHEMA, factsFromScan, rememberPrevious, repoOf, scanDirectory, scanSourceFor, shouldRescan, subdirOf,
 } from './lib/capabilities.mjs'
 
 // The values in these tests are not invented: the scanner responses are the
@@ -15,6 +18,7 @@ test('names the repository and the subdirectory a URL points at', () => {
   assert.equal(repoOf('https://github.com/zhu1090093659/dsh-web/tree/main/packages/dsh-task-board'), 'zhu1090093659/dsh-web')
   assert.equal(repoOf('https://github.com/'), null)
   assert.equal(subdirOf('https://github.com/zhu1090093659/dsh-web/tree/main/packages/dsh-task-board'), 'packages/dsh-task-board')
+  assert.equal(subdirOf('https://github.com/o/r/tree/main/plugins/tree/dsh'), 'plugins/tree/dsh')
   assert.equal(subdirOf('https://github.com/omdsh-dev/dsh-mnemon'), null)
 })
 
@@ -42,6 +46,38 @@ test('prefers the npm package, then the author tarball, then the repository', ()
     scanSourceFor({ url }),
     { kind: 'github', url: 'https://codeload.github.com/anionex/dsh-vision-toolkit/tar.gz/HEAD', spec: 'github:anionex/dsh-vision-toolkit', version: null },
   )
+})
+
+function archiveRoot(t) {
+  const root = mkdtempSync(join(tmpdir(), 'capabilities-'))
+  t.after(() => rmSync(root, { recursive: true, force: true }))
+  return root
+}
+
+test('npm and release tarballs already contain the package at their root', (t) => {
+  const root = archiveRoot(t)
+  const url = 'https://github.com/o/r/tree/main/plugins/dsh'
+  const npm = scanSourceFor({ url }, { [url]: { npm: 'dsh-example', version: '1.0.0' } })
+  const release = scanSourceFor({ url }, {}, { [url]: { tarball: 'https://github.com/o/r/releases/download/v1/plugin.tgz' } })
+  assert.equal(scanDirectory(root, url, npm.kind), root)
+  assert.equal(scanDirectory(root, url, release.kind), root)
+})
+
+test('GitHub archives require the exact listed directory and never follow links', (t) => {
+  const root = archiveRoot(t)
+  const repo = 'https://github.com/o/r'
+  const url = `${repo}/tree/main/plugins/dsh`
+  const { kind } = scanSourceFor({ url })
+  assert.equal(scanDirectory(root, repo, kind), root)
+  assert.throws(() => scanDirectory(root, url, kind), /no such subdirectory/)
+  mkdirSync(join(root, 'plugins', 'dsh'), { recursive: true })
+  assert.equal(scanDirectory(root, url, kind), join(root, 'plugins', 'dsh'))
+  for (const sub of ['plugins/..', '../outside', 'plugins/../plugins/dsh', '..\\\\outside', '/absolute', 'C:/absolute']) {
+    assert.throws(() => scanDirectory(root, `${repo}/tree/main/${sub}`, kind), /invalid subdirectory/)
+  }
+  symlinkSync(join(root, 'plugins'), join(root, 'alias'), 'junction')
+  assert.throws(() => scanDirectory(root, `${repo}/tree/main/alias/dsh`, kind), /no such subdirectory/)
+  assert.throws(() => scanDirectory(join(root, 'alias'), url, 'npm'), /invalid archive root/)
 })
 
 test('rescan decisions follow the release, then age', () => {
