@@ -5024,6 +5024,7 @@ dsh plugin --profile web add dshmarket
 - [chenglixue66-dotcom/dsh-rococo-theme](https://github.com/chenglixue66-dotcom/dsh-rococo-theme) — 洛可可风 DSH Web GUI 主题，以一份 CSS 覆盖层实现：雾蓝/银蓝/奶白配色与香槟金细线、模切吊牌侧栏、带蝴蝶结的扇贝纸输入卡、磨砂助手气泡、鎏金代码块横幅、每条消息的头像徽章；侧栏面板显示样式表状态与头像预览。深浅色跟随应用主题自动切换。
 - [chenhongbo01/dsh-chatgpt-theme](https://github.com/chenhongbo01/dsh-chatgpt-theme) — 把 DSH Web GUI 改成 ChatGPT 桌面端风格的主题插件，包含明暗配色。
 - [chenhongbo01/dsh-deepsearch](https://github.com/chenhongbo01/dsh-deepsearch) — 给 DSH Web GUI 换上《星际穿越》星空海面背景，作为作者对这部电影的热爱与致敬；界面表面随浅色/深色主题半透明，并可在设置中调节背景浓淡。
+- [Chenjiangwen/dsh-dot-stage-skin](https://github.com/Chenjiangwen/dsh-dot-stage-skin) — 为 DSH Web GUI 提供的全窗口点阵纸墨皮肤，包含海洋、长空、天象三种场景、场景转场与独立网页。
 - [cherrchen/dsh-theme-studio](https://github.com/cherrchen/dsh-theme-studio) — 在「设置 → 通用」的官方「外观」与「字号」之间注入「主题」行：8 套内置配色 + 默认项，悬停预览不写盘、点击应用并由 Host 持久化；支持导入/导出自定义 dsh-theme.json 主题文件，另有可选的 Theme Creator skill（/dsh-theme-creator）。
 - [Cherzing/dsh-grove-theme](https://github.com/Cherzing/dsh-grove-theme) — 为 DeepSeek Harness 添加松风、海盐、暮霞、紫藤和麦浪五套可选配色，可重新着色界面与语法高亮 token，同时保留原生浅色、深色和跟随系统外观设置。
 - [chouxiaohuai/dsh-uiskin-theme](https://github.com/chouxiaohuai/dsh-uiskin-theme) — DeepSeek Harness Web 的海洋幻想玻璃皮肤：清澈海洋背景、玻璃气泡、海洋侧边栏（金色渐变「HARNESS」字标 + 底部卡通角色）、鲸鱼设置按钮、渐变模型文字。
@@ -16676,6 +16677,7 @@ dsh plugin --profile web add dshmarket
 - [running-grass/dsh-nix-dev-shell](https://github.com/running-grass/dsh-nix-dev-shell) — 工作区存在 flake.nix 时，让 DeepSeek Harness 的 bash 命令在 nix develop 的 devShell 环境中执行。
 - [ruochen361/dsh-script-runner](https://github.com/ruochen361/dsh-script-runner) — 把本机 PowerShell、Python、Bash 脚本变成带参数表单的按钮，输出实时流式返回，运行记录可回放，侧栏与 agent 共用同一个 runner。
 - [ryubyte/dsh-a2a](https://github.com/ryubyte/dsh-a2a) — 为 DSH 实现 Agent2Agent 协议 v1.0：以标准 A2A server 接收其他 Agent 的调用，以 A2A client 连接远程 Agent，并在可视化设置页统一管理连接。
+- [sadffgsrt/pnpm-store](https://github.com/sadffgsrt/pnpm-store) — 维护 profile 的 pnpm 11 store 的 DSH 插件：只读扫描孤立文件（nlink == 1），支持按插件与版本筛选预览；在执行 pnpm store prune 前对全部孤立文件与 index.db 做真实复制并逐文件 SHA-256 校验的快照，可从快照仅恢复 store 文件与 index.db，并可将清理列表导出为 JSON 或 CSV。
 - [SaiSenBox/dsh-boot-guard](https://github.com/SaiSenBox/dsh-boot-guard) — 独立于常规客户端插件加载链的 DSH Web 启动救援工具，可定位疑似故障插件、临时跳过，并且只恢复 Boot Guard 写入的配置。
 - [sakikoTGW/dsh-plugin-resolver](https://github.com/sakikoTGW/dsh-plugin-resolver) — 面向 agent 的插件安装器：解析 DSH 兼容版本、处理同名歧义，并在安装后校验 loader 入口。
 - [SakuraYH1080/dsh-quick-restart](https://github.com/SakuraYH1080/dsh-quick-restart) — 在 DSH 桌面端账号菜单中新增“快速重启”入口，一键退出并重新打开 DSH。仅 Windows 桌面端。
