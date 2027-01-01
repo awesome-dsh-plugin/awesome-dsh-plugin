@@ -1,0 +1,6 @@
+url: https://github.com/xingcheng214/dsh-screenshot-composer
+name: xingcheng214/dsh-screenshot-composer
+category: ui
+description:
+  en: Adds a screenshot button and a customizable global shortcut to the Windows DSH Desktop composer. Drag to select a region, click a window, or capture all displays, then insert the PNG directly into the current input.
+  zh: 在 Windows 版 DSH Desktop 的输入框下方添加截图按钮和可自定义的全局快捷键。可拖动选择区域、单击截取窗口或截取所有显示器，并把 PNG 直接插入当前输入框。
