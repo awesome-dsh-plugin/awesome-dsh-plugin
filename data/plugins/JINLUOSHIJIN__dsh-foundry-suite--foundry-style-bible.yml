@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-style-bible
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-style-bible
+category: tools
+description:
+  en: 'Foundry style bible: define the project''s visual style contract (style lock, palette, required keywords, forbidden terms) and lint art prompts against it. Tools: style_bible_define, style_bible_get, style_bible_check.'
+  zh: 风格圣经：style_bible_define 定义风格锁定 / 调色板 / 必备关键词 / 禁用词，style_bible_get 读取，style_bible_check 对美术提示词做确定性 lint 并写 style 门证据（PASS / FAIL / SKIP）。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-style-bible-0.2.0.tgz
