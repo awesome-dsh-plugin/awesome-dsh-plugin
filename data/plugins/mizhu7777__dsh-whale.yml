@@ -1,0 +1,7 @@
+url: https://github.com/mizhu7777/dsh-whale
+name: mizhu7777/dsh-whale
+category: workflow
+description:
+  en: Whale dispatches tasks to independent native DSH sessions, manages a persistent task queue, supports remote collaboration through QQ, and provides a per-session AI advisor for independent review.
+  zh: Whale 将任务派发到独立的 DSH 原生会话，提供持久化任务队列、QQ 远程协作，以及按会话启用的独立 AI 顾问。
+icon: https://raw.githubusercontent.com/mizhu7777/dsh-whale/main/assets/icon-180.png
