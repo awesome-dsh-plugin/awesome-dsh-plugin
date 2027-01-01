@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-decision-log
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-decision-log
+category: memory
+description:
+  en: 'Foundry decision log: structured, append-only architecture/design decisions (decision_record / decision_trace) for game-development projects on DSH.'
+  zh: 把架构、设计与玩法取舍记成结构化、只追加的决策日志：decision_record 写入，decision_trace 按关键词 / 标签 / 状态 / supersedes 检索和追溯；数据在 .dsh/memory/decisions.jsonl。轻量 ADR，不替代团队讨论。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-decision-log-0.2.0.tgz
