@@ -1,0 +1,6 @@
+url: https://github.com/coocier/wechat-auto-ops-mcp/tree/main/packages/dsh-plugin
+name: coocier/wechat-auto-ops-mcp#dsh-plugin
+category: tools
+description:
+  en: Bundles the zero-dependency wechat-auto-ops-mcp Python core for multi-account WeChat Official Account draft-only operations, with 4 toggleable tool groups, Outbox 40164 recovery, and @deepseek-ai/dsh-schedule guidance.
+  zh: 内置零第三方依赖的 wechat-auto-ops-mcp Python 核心，支持多公众号草稿箱运营（只建草稿绝不发表）、4 组可开关工具、Outbox 40164 补推与官方定时调度联动指引。
