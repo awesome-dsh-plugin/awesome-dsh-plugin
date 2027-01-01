@@ -1,0 +1,6 @@
+url: https://github.com/b6vbtckmz8-afk/dsh-bot-router
+name: b6vbtckmz8-afk/dsh-bot-router
+category: model
+description:
+  en: Routes each DS Bot to the best available free model provider by quota status, per-bot context usage and model fit, and flags drift.
+  zh: 按额度状态、每 Bot 上下文用量与模型适配给 DS Bot 选最优免费模型，并检测漂移。
