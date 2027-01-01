@@ -1,0 +1,6 @@
+url: https://github.com/muchengracedriver/awesome-requirements-writer
+name: muchengracedriver/awesome-requirements-writer
+category: skill
+description:
+  en: Skill that turns engineering notes, standards and test expectations into atomic, testable technical product requirements with IDs, named static variables and acceptance criteria; it follows the language of the request and adds no tools.
+  zh: 把工程笔记、标准和测试预期整理成原子化、可测试的技术产品需求的技能，含编号、命名静态变量与验收标准；输出语言跟随请求，不添加工具。
