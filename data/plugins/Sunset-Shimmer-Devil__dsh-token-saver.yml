@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-token-saver
+name: Sunset-Shimmer-Devil/dsh-token-saver
+category: usage
+description:
+  en: 'Adds an Extra high tier between High and Max and delegates self-contained work to local Ollama, WorkBuddy free models, and Qoder CN with automatic routing.'
+  zh: '在 High 与 Max 之间新增 Extra high 档位，把自包含任务自动路由给本地 Ollama、WorkBuddy 免费模型与 Qoder CN，节省 token。'
