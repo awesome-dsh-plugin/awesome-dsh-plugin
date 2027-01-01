@@ -1,0 +1,7 @@
+url: https://github.com/xufuyu/dsh-file-lock
+name: xufuyu/dsh-file-lock
+category: tools
+description:
+  en: Cooperative file and directory locks, per-file FIFO wait queues, and wake-up messages for waiting sessions after release.
+  zh: 提供协作式文件与目录锁、按文件维护的 FIFO 等待队列，并在锁释放后向等待会话发送唤醒消息。
+tarball: https://github.com/xufuyu/dsh-file-lock/releases/download/v0.1.0/dsh-file-lock-0.1.0.tgz
