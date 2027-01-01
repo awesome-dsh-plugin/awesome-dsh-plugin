@@ -1,0 +1,6 @@
+url: https://github.com/MidNight072/dsh-composer-focus
+name: MidNight072/dsh-composer-focus
+category: ui
+description:
+  en: Adds a bare Tab shortcut that moves focus back to the current session's composer and puts the caret at the end of the text.
+  zh: 按 Tab 把焦点跳回当前会话的输入框，并把光标放到文本末尾。
