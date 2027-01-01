@@ -1,0 +1,7 @@
+url: https://github.com/RuyNol/dsh-depbot
+name: RuyNol/dsh-depbot
+category: dev
+description:
+  en: Checks npm projects for outdated dependencies, upgrades package.json with install and tests, rolls back on failure, and optionally opens a pull request.
+  zh: 检查 npm 项目过期依赖，改写 package.json 并执行安装与测试，失败自动回滚，可选创建 Pull Request。
+tarball: https://github.com/RuyNol/dsh-depbot/releases/download/v0.1.0/dsh-depbot-0.1.0.tgz
