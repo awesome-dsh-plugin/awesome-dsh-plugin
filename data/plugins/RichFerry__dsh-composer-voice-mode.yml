@@ -1,0 +1,7 @@
+url: https://github.com/RichFerry/dsh-composer-voice-mode
+name: RichFerry/dsh-composer-voice-mode
+category: voice
+description:
+  en: 'In-composer voice mode for DeepSeek Harness: the send-button slot shows five bars when idle, turns into a cross while listening, and switches to the native send arrow when you type, with no extra panel. Native chat streaming is unchanged and finalized stage and final replies are read aloud. Requires the Voice input and Read aloud plugins.'
+  zh: 'DeepSeek Harness 的输入框语音模式：不打开额外面板，发送按钮位置空闲时显示 5 根竖线、聆听时变为叉、输入文字时切回原生发送箭头。保持原生聊天流式输出，并逐条朗读已定稿的阶段回复与最终回复。需要启用「语音输入」与「朗读」插件。'
+icon: https://raw.githubusercontent.com/RichFerry/dsh-composer-voice-mode/main/docs/icon-180.png
