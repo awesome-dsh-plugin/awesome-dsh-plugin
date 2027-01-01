@@ -1,0 +1,7 @@
+url: https://github.com/Cogit-oergo-sum/dsh-privacy-shield
+name: Cogit-oergo-sum/dsh-privacy-shield
+category: security
+description:
+  en: 'Two-layer privacy shield for DSH: scrubs outbound tracking headers per epoch, reversibly pseudonyms PII and Google/channel IDs across streaming chunks, and adds a metadata-only privacy_audit tool.'
+  zh: 'DSH 两层隐私保护插件：按纪元净化出站追踪请求头，对正文 PII 与渠道/Google ID 做确定性可逆假名脱敏及流式还原，并提供纯元数据 privacy_audit 巡检工具。'
+tarball: https://github.com/Cogit-oergo-sum/dsh-privacy-shield/releases/download/v0.1.0/cogit-oergo-sum-dsh-privacy-shield-0.1.0.tgz
