@@ -1,0 +1,7 @@
+url: https://github.com/boboty/agent-board/tree/main/dsh-plugin
+name: boboty/agent-board#dsh-plugin
+category: workflow
+description:
+  en: "DeepSeek Harness adapter for Agent Board: a persistent work ledger for AI agents. Record tasks, deliveries, verification results, and decisions. Resume work across sessions with a durable, auditable record. Shares the same ledger with aboard CLI, MCP, and Web. No agent scheduling. No workflow orchestration."
+  zh: "Agent Board 的 DeepSeek Harness 适配插件：为 AI 智能体提供持久化工作账本，记录任务、交付、验收与决策事实，支持跨会话工作恢复和历史追溯。与 aboard CLI、MCP、Web 共享同一份账本。不调度智能体，不编排工作流。"
+icon: https://raw.githubusercontent.com/boboty/agent-board/main/dsh-plugin/market/icon-180.png
