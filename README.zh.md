@@ -1858,7 +1858,7 @@ dsh plugin --profile web add dshmarket
 - [laurence8023/dsh-ig5-badge-hider](https://github.com/laurence8023/dsh-ig5-badge-hider) — 已被 dsh-infinite-genx-ui-hider 替代。本插件只隐藏无限五代（IG5）输入框上方的徽章；替代插件可分别隐藏 IG5 与 IGN 的徽章、侧边栏入口和 View 标签。请改用 dsh-infinite-genx-ui-hider，本插件仅作存档保留。
 - [laurence8023/dsh-infinite-genx-ui-hider](https://github.com/laurence8023/dsh-infinite-genx-ui-hider) — 隐藏 Infinite Gen（IG）系列插件在 DeepSeek Harness 里贡献的界面：输入区上方的 IG 徽标、侧边栏的 IG 全局面板入口和会话里的 IG View 标签，三项开关直接显示在本插件页内（默认全部开启），可分别关闭以恢复对应界面。
 - [laurence8023/dsh-sidebar-pin-persistence](https://github.com/laurence8023/dsh-sidebar-pin-persistence) — 把 DSH 内置左侧栏的固定与取消固定选择保存到浏览器 localStorage，手动取消固定的面板在重启后仍留在「更多」中。
-- [laurence8023/dsh-whalemaid-hider](https://github.com/laurence8023/dsh-whalemaid-hider) — 隐藏深海女仆工坊（Maid Atelier）皮肤在 DeepSeek Harness 对话页面左右两侧显示的两个鲸鱼娘女仆立绘，并可切换右侧鲸鱼娘使用普通立绘还是戴眼镜立绘；隐藏左侧、隐藏右侧默认开启，右侧戴眼镜默认关闭，三个开关都直接显示在本插件页内并保存到自己的配置。
+- [laurence8023/dsh-whalemaid-hider](https://github.com/laurence8023/dsh-whalemaid-hider) — 本插件为ui-skin-maid-atelier提供鲸鱼娘立绘隐藏及小屏紧凑模式：隐藏两侧立绘，收紧侧栏行高、字号、间距，并启用花边顶饰；可调亮度、顶栏菜单、眼镜与置顶，一键还原原生，详见插件设置页。
 - [lavapapa/dsh-composer-layout](https://github.com/lavapapa/dsh-composer-layout) — 面向长提示词的 Web Composer 布局：输入框可保留在底部，也可停靠到可调宽度的右栏，与长回答并排阅读和写作。
 - [Lawrencezeng818/dsh-plugin-bwm-friend](https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend) — DSH Web UI 的数字人工作台外壳：空闲数字人视频在会话旁循环播放，嵌入式复用原生 DSH 视图不改动业务流，语音为可选。
 - [lazboy4/dsh-message-search](https://github.com/lazboy4/dsh-message-search) — 会话内查找栏，支持按用户/助手筛选、结果列表、正文高亮，并可跨会话全文检索。
@@ -4244,7 +4244,7 @@ dsh plugin --profile web add dshmarket
 - [HaoyueQin/dsh-deepseek-monitor](https://github.com/HaoyueQin/dsh-deepseek-monitor) — 在官方供应商卡片内实时监控 DeepSeek 余额与开放平台用量——输入框工具行模型名称左侧的余额 chip，可展开的账户明细面板含按模型用量与每日堆叠图表。
 - [HaoyueQin/dsh-usage-statistics-panel](https://github.com/HaoyueQin/dsh-usage-statistics-panel) — 用量统计设置面板：26 周活跃热力图、按日 Token 趋势与缓存命中率曲线、模型用量环形图与明细、时间范围筛选、汇总卡片，支持历史会话回扫与无损重建。
 - [happy256/dsh-model-monitor](https://github.com/happy256/dsh-model-monitor) — 模型调用监控面板：调用中实时 token 速度、日/周/月/年用量与费用（内置每模型价目表）、速度/调用量排名与 GPU/CPU 温度卡片。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-- [happyde2b/dsh-balance-display-simple](https://github.com/happyde2b/dsh-balance-display-simple) — 在 DSH 侧边栏品牌行下方显示 DeepSeek API 账户余额，每 60 秒刷新一次；圆点绿色表示账户可用，红色表示不可用，橙色表示请求失败。余额经宿主提供的同源端点获取，该端点会拒绝不受信任的请求，API Key 与账号 token 都不会进入浏览器。已登录 DeepSeek 账号时余额来自账号钱包（充值 + 赠送额度按币种求和），否则回退到 DEEPSEEK_API_KEY 的余额接口。金额右侧会标注当前处于 DeepSeek 峰时还是谷时定价。
+- [Happyde213/dsh-balance-display-simple](https://github.com/Happyde213/dsh-balance-display-simple) — 在 DSH 侧边栏品牌行下方显示 DeepSeek API 账户余额，每 60 秒刷新一次；圆点绿色表示账户可用，红色表示不可用，橙色表示请求失败。余额经宿主提供的同源端点获取，该端点会拒绝不受信任的请求，API Key 与账号 token 都不会进入浏览器。已登录 DeepSeek 账号时余额来自账号钱包（充值 + 赠送额度按币种求和），否则回退到 DEEPSEEK_API_KEY 的余额接口。金额右侧会标注当前处于 DeepSeek 峰时还是谷时定价。
 - [HATO-24/dsh-offpeak-guard](https://github.com/HATO-24/dsh-offpeak-guard) — 峰时自动暂停正在运行的 DeepSeek 任务，谷价开始后自动恢复继续；识别时段与模型，并提供错峰规划队列与左栏倒计时。
 - [hb-degithub/dsh-usage-guard](https://github.com/hb-degithub/dsh-usage-guard) — Web GUI 与桌面端的用量统计面板：静默按模型采集 token、活跃热力图、趋势图、费用估算与每日超限守卫。
 - [hbgdjb/dsh-mimo-quota](https://github.com/hbgdjb/dsh-mimo-quota) — MIMO Quota Panel —— DeepSeek Harness 的模型额度面板。装上即用，零配置：从会话事件日志逐调用自动记账（真实时间戳、全历史、实时增量），一屏展示 Token 用量、消费金额、请求次数、趋势波形、模型构成，支持按模型 / 粒度 / 时间范围 / 项目·对话 统计切换。内置可编辑定价，DeepSeek 峰谷价按记录时间自动套算，小米全系牌价开箱即用。
@@ -14857,6 +14857,7 @@ dsh plugin --profile web add dshmarket
 - [SummerTea/oh-my-opencode-slim-dsh](https://github.com/SummerTea/oh-my-opencode-slim-dsh) — 一个编排器把任务分派给五个专职子代理（oracle、designer、fixer、explorer、fast-generic），支持按角色配置模型、思考强度、工具与 MCP，内置九个技能包并提供原生设置卡片。
 - [sunaono1/dsh-plugin-dual-brain](https://github.com/sunaono1/dsh-plugin-dual-brain) — 双脑协作 agent 预设：主脑先出框架，再把执行步骤委派给锁定另一模型的子代理。内置 brain-ds（DeepSeek-V4.1-Flash 规划、MiMo-V2.6-Flash 执行）与 brain-mimo（反向），按会话切换。需配置 Xiaomi MiMo 与 DeepSeek 账号两个 provider，主脑须手动选择。
 - [SunneeYang/LogicMargin#deepseek-harness](https://github.com/SunneeYang/LogicMargin/tree/main/plugins/deepseek-harness) — 用有来源依据的流程图和代码差异开展人工评审，保留批注、回复与多轮修订。首次启用时会下载 LogicMargin 官方发行包（校验 SHA-256）；macOS / Linux 上需要 curl、unzip 与 shasum 或 sha256sum。
+- [Sunset-Shimmer-Devil/dsh-cheap-ag](https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag) — cheap-ag 的 DSH 移植：由强模型规划、廉价模型在隔离 git worktree 中写代码，由测试决定是否落地。
 - [super-503/dsh-newsassistant#dsh-plugin](https://github.com/super-503/dsh-newsassistant/tree/main/dsh-plugin) — 资讯助手通过个人 Cloudflare Worker 汇集 AIBase、微信公众号、RSS 和 B 站更新，支持阅读、AI 分析和飞书定时简报。
 - [SuperWheel/dsh-cliworker-now](https://github.com/SuperWheel/dsh-cliworker-now) — 适用于 macOS / Windows 和 DeepSeek Harness 0.2.0-rc.2 的多 CLI 智能体侧栏插件，提供任务派遣、实时对话查看、停止与续聊及自定义角色预设。
 - [Swcmb/dsh-spec-driven-delivery](https://github.com/Swcmb/dsh-spec-driven-delivery) — 把需求按六个固定步骤推进的 Agent 预设（需求澄清、建仓、写 SPEC.md、评审循环、写 PLAN.md、实现与验证），自带技能与文档评审子代理。
