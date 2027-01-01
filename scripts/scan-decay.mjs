@@ -3,7 +3,7 @@
 //   gone       repo 404
 //   archived   repo archived
 //   dormant    no push in DORMANT_MONTHS months
-//   subpath-gone  the entry's subdirectory is gone (repo alive, moved)
+//   subpath-gone  the listed subdirectory manifest returns 404
 //   unbundled  dsh.bundle no longer found anywhere in the tree
 //
 // Findings go into one tracking issue (created or updated in place, matched
@@ -271,7 +271,7 @@ async function scan(entry, meta) {
   if (bundled === 'subpath-gone') {
     return {
       kind: 'subpath-gone',
-      detail: `\`${sub}/\` no longer exists in the repository — the published install command points at \`#path:/${sub}\``,
+      detail: `\`${sub}/package.json\` returned 404 — check whether the catalog uses npm, a release tarball or \`#path:/${sub}\``,
     }
   }
   if (bundled === false) return { kind: 'unbundled', detail: 'dsh.bundle no longer found in any package.json' }
@@ -316,7 +316,7 @@ const KINDS = [
   // Above `unbundled` on purpose: this is the section a maintainer can usually
   // clear the same day by repointing the url, while `unbundled` means opening
   // a deadline and waiting a week.
-  ['subpath-gone', 'Subpath gone (repo alive, directory moved)'],
+  ['subpath-gone', 'Subpath gone (repo alive, manifest returned 404)'],
   ['unbundled', '`dsh.bundle` removed'],
   ['dormant', `Dormant (no push in ${DORMANT_MONTHS}+ months)`],
 ]
@@ -352,7 +352,7 @@ const stamp = new Date().toISOString().slice(0, 10)
 const body = [
   `Weekly scan of every listed entry, ${stamp}. **Nothing has been removed** — each item below needs a human decision: remove the entry (delete its \`data/plugins/\` file and regenerate), or keep it and note why.`,
   '',
-  '**Subpath gone** is the exception, and usually the cheapest section to clear: the repository is alive and the directory simply moved, so the fix is normally to repoint `url` / `name` / the filename at the new location rather than to remove anything. Renaming an entry file resets its derived added-date, so pin the new URL in `data/added-dates.json`, and check `data/screenshots.json` and `data/stars.json` for keys that still carry the old URL — a stale screenshots key fails the build outright.',
+  '**Subpath gone** means the listed `package.json` returned 404. Check where the plugin lives before changing `url`, `name` and the filename. For a move within the same GitHub repository ID, preserve the original date under the new URL in `data/added-dates.json`. For a different ID, leave the dates file unchanged so `main` assigns a new date. If the IDs cannot be verified, flag the entry for review. Check `data/screenshots.json` and `data/stars.json` for old URL keys. A stale screenshot key breaks the build.',
   '',
   ...KINDS.flatMap(([kind, label]) => {
     const rows = findings.filter((f) => f.kind === kind)
