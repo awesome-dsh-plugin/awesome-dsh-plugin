@@ -1,0 +1,8 @@
+url: https://github.com/happysunguy841031/dsh-locale-zh-hant
+name: happysunguy841031/dsh-locale-zh-hant
+category: ui
+icon: https://raw.githubusercontent.com/happysunguy841031/dsh-locale-zh-hant/main/assets/icon-180.png
+tarball: https://github.com/happysunguy841031/dsh-locale-zh-hant/releases/download/v0.1.2/dsh-locale-zh-hant-0.1.2.tgz
+description:
+  en: Adds a Traditional Chinese (Taiwan) interface locale, converts DSH and locale-aware plugin dictionaries plus remaining rendered plugin text, and instructs the assistant to reply in Traditional Chinese without changing code or stored content.
+  zh: 在介面新增繁體中文（台灣）語系，轉換 DSH 與使用語系的第三方外掛字典及剩餘的畫面文案，並要求助理以繁體中文回覆，不改程式碼或已儲存的內容。
