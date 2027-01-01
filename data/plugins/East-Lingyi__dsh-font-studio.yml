@@ -2,7 +2,7 @@ url: https://github.com/East-Lingyi/dsh-font-studio
 name: East-Lingyi/dsh-font-studio
 category: ui
 icon: https://raw.githubusercontent.com/East-Lingyi/dsh-font-studio/main/assets/icon-180.png
-tarball: https://github.com/East-Lingyi/dsh-font-studio/releases/download/v1.2.0/dsh-font-studio-1.2.0.tgz
+tarball: https://github.com/East-Lingyi/dsh-font-studio/releases/download/v1.3.0/dsh-font-studio-1.3.0.tgz
 description:
-  en: 'Font Studio sets interface, prose, heading, code and terminal fonts, previews each font name in its own typeface, and adjusts body/code/terminal sizes with live preview and auto-save. Built with assistance from DeepSeek; feedback and corrections are welcome. Colors follow the active theme, or the original DSH black or white palette without one.'
-  zh: '字体工坊：分别设置界面、正文、标题、代码与终端字体，候选字体名以各自字体渲染，并可调节正文字号、代码字号与终端字号，支持实时预览与自动保存。本项目由 DeepSeek 协助编写和上传，如有问题或建议，作者非常愿意倾听和纠正。界面配色随当前主题变化，未使用主题时采用 DSH 原本的黑色或白色配色。'
+  en: 'Font Studio adjusts interface, prose, heading, code and terminal fonts plus three text sizes with live preview and auto-save. Four typography recipes switch the whole style in one click; candidate names render in their own typefaces, and focusing one previews it live. Warm cinnabar seal accents follow the active theme, or the original DSH black or white palette without one.'
+  zh: '字体工坊：分别设置界面、正文、标题、代码与终端字体及字号。四套字风配方一键换整套字风，候选字体名以各自字体渲染，聚焦或指向即可试字，改动实时预览并自动保存。界面以暖朱砂印章点缀，配色跟随当前主题；未使用主题时沿用 DSH 原本的黑白配色。'
