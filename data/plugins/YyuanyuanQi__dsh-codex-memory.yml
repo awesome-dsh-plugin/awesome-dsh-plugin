@@ -1,0 +1,6 @@
+url: https://github.com/YyuanyuanQi/dsh-codex-memory
+name: YyuanyuanQi/dsh-codex-memory
+category: memory
+description:
+  en: 'Maintained fork of rocco623/dsh-codex-memory that adapts the V2 memory pipeline to DSH 0.3 and adds a native dsh-go status panel and settings; it shares the plugin ID, routes, and memory data with the upstream package, so install one or the other, not both.'
+  zh: 'rocco623/dsh-codex-memory 的维护分支，适配 DSH 0.3，并新增 dsh-go 原生状态面板与设置项；与上游共用插件 ID、路由和记忆数据，不能与上游同时安装或启用。'
