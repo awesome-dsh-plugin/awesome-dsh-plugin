@@ -3,5 +3,5 @@ name: yubaoquan/dsh-gy-theme
 category: theme
 icon: https://raw.githubusercontent.com/yubaoquan/dsh-gy-theme/main/assets/icon-180.png
 description:
-  en: Lime accent and slate-blue base with a restrained soft-UI feel — pressed pits for active items, raised primary buttons, 15 switchable palettes, frosted-glass material with adjustable transparency and ambient glow.
-  zh: 青绿强调色与黛蓝底色的轻拟物皮肤，激活处压成凹坑、主按钮凸起，15 套预设一键切换，磨砂材质可调透明度与氛围光。
+  en: A skin theme for DSH. Two materials — frosted glass (composer, dialogs and menus become glass with adjustable transparency and blur) or clay soft-UI (pressed pits, raised buttons); 15 Morandi color presets or any custom CSS color, with the whole surface palette derived from the accent; ambient glow in a canvas corner and a whale animation on the logo. Follows light/dark mode; no font or layout changes.
+  zh: DSH 皮肤主题。两种材质：磨砂（输入框 / 对话框 / 菜单变成磨砂玻璃，透明度与模糊半径可调）与黏土（软拟物阴影：激活处压成凹坑，主行动按钮凸起）。配色 15 套莫兰迪预设或自定义任意 CSS 颜色，强调色与底色整套派生；磨砂下另有画布角落的氛围光与左上角 logo 的鲸鱼动效。深浅色自动跟随，不改字体与布局。
