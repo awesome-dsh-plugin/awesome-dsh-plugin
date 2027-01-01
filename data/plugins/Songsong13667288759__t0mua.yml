@@ -1,0 +1,6 @@
+url: https://github.com/Songsong13667288759/t0mua
+name: Songsong13667288759/t0mua
+category: tools
+description:
+  en: 'T0Mua DSH bundle: 4 offline read-only tools to list, verify and serve-check the two bundled rev108 T10 product pages and read the current honesty boundary. Python 3 standard library only, zero network, zero credentials.'
+  zh: 'T0Mua DSH 插件包：4 个离线只读工具，列举、核验和预览自检两款内置 rev108 T10 产品页，并读取现行诚实边界；仅用 Python 3 标准库，零网络、零凭据。'
