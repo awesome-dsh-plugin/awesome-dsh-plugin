@@ -1,0 +1,6 @@
+url: https://github.com/yiQi-AcembreStellure/dsh-agent-automation
+name: yiQi-AcembreStellure/dsh-agent-automation
+category: workflow
+description:
+  en: 'Event-driven automation conditions for DSH: watches session turn ends, file changes, web pages and GitHub events, filters and debounces rules, then delivers durable batches through native Schedule with an optional LLM judge.'
+  zh: '面向 DSH 的事件驱动自动化条件：监听会话回合结束、文件变化、网页与 GitHub 动态，支持布尔过滤、防抖、聚合与可选 LLM 判断，并通过原生 Schedule 持久化投递。'
