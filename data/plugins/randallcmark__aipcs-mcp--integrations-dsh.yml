@@ -1,0 +1,6 @@
+url: https://github.com/randallcmark/aipcs-mcp/tree/main/integrations/dsh
+name: randallcmark/aipcs-mcp#dsh
+category: memory
+description:
+  en: Save project decisions in local SQLite storage and recall or revise them in a fresh DSH session through AIPCS.
+  zh: 通过 AIPCS 将项目决策保存在本地 SQLite 数据库中，并在新的 DSH 会话中查阅或更新。
