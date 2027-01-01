@@ -2,6 +2,7 @@ url: https://github.com/LeonChou-168/dsh-chat-extras
 name: LeonChou-168/dsh-chat-extras
 category: ui
 description:
-  en: Edit and resend earlier prompts in place, reuse one independent side chat per conversation, and send annotations both ways with source grouping and links back to the selected text. On first activation, the plugin automatically installs and enables the official Side Chat plugin if missing.
-  zh: 在原会话中编辑重发历史提问，每个主会话复用一个独立侧聊，支持双向划选注释、按来源分组与原文定位。首次启用时，若缺少官方「侧栏对话」，会自动安装并启用。
+  en: Edit and resend previous prompt versions in the same conversation, review annotations, and pass selected text between the main chat and one independent side chat. On first activation, the plugin automatically installs and enables the official Side Chat plugin if missing.
+  zh: 在原会话中编辑、重发历史版本的提问，逐条审阅注释，在主聊和独立侧聊之间双向传递选文。首次启用时，若缺少官方「侧栏对话」，会自动安装并启用。
 icon: https://raw.githubusercontent.com/LeonChou-168/dsh-chat-extras/main/assets/icon-180.png
+tarball: https://github.com/LeonChou-168/dsh-chat-extras/releases/download/v0.5.0/dsh-chat-extras-v0.5.0.tgz
