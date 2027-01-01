@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-GitHubSteward/tree/main/packages/dsh-github-steward
+name: JINLUOSHIJIN/dsh-GitHubSteward#dsh-github-steward
+category: dev
+description:
+  en: 'GitHub project steward for DeepSeek Harness: scan multiple local project roots, preview read-only sync plans with privacy and secret scanning, initialize or connect repositories, safely commit and push without force pushes, publish releases, and manage state from a Chinese Web panel or nine gh_steward_* agent tools. Tokens stay in the DSH credential service; new repositories default to private. Version 0.2.1 adds its own scroll container for the fixed-height DSH panel.'
+  zh: 面向 DeepSeek Harness 的 GitHub 项目管家：扫描多个本地项目根目录，生成带隐私与密钥扫描的只读同步计划，初始化或连接仓库，在不 force push 的前提下安全提交推送，发布 Release，并通过中文 Web 面板或 9 个 gh_steward_* Agent 工具管理状态。令牌只存于 DSH 凭据服务，新仓库默认私有。
+tarball: https://github.com/JINLUOSHIJIN/dsh-GitHubSteward/releases/download/v0.2.1/dsh-github-steward-0.2.1.tgz
