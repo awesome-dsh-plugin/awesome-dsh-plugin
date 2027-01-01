@@ -1,0 +1,6 @@
+url: https://github.com/xx-hub/dsh-sidebar-folders
+name: xx-hub/dsh-sidebar-folders
+category: ui
+description:
+  en: 'Read-only Folders tab for the DeepSeek Harness Web right sidebar: enter an absolute path, browse directories one level at a time with breadcrumbs, and click a file to open it in the shipped preview.'
+  zh: 'DeepSeek Harness Web 右侧栏的只读「文件夹」标签页：输入绝对路径逐层浏览目录（面包屑、返回、上一级、刷新、隐藏文件开关），点击文件交给官方预览打开。'
