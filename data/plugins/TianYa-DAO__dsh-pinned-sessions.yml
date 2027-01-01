@@ -1,7 +1,7 @@
 url: https://github.com/TianYa-DAO/dsh-pinned-sessions
 name: TianYa-DAO/dsh-pinned-sessions
-category: session
+category: ui
 description:
-  en: Keeps running, finished-but-unopened and currently open sessions pinned above the workspace groups in the DSH Web sidebar, and lets any session or workspace be pinned there from its own "..." menu.
-  zh: 把运行中、跑完未点开和当前打开的会话固定在 DSH Web 侧栏工作区分组上方，并可从任意会话/工作区的「...」菜单里全局置顶。
-tarball: https://github.com/TianYa-DAO/dsh-pinned-sessions/releases/latest/download/dsh-pinned-sessions-0.2.0.tgz
+  en: Pins running (including sessions whose child agents are busy), finished-but-unopened, and explicitly pinned sessions above the workspace groups in the DSH Web sidebar, with rename, fork, copy ID and unpin on every row. Supports DSH 0.2.x through 0.4.x.
+  zh: 在 DSH Web 侧栏工作区分组上方固定显示进行中（含子智能体在跑的会话）、跑完未点开的会话，以及从「...」菜单显式置顶的会话与工作区；每行都可重命名、分叉、复制 Session ID 与取消置顶。支持 DSH 0.2.x 至 0.4.x。
+tarball: https://github.com/TianYa-DAO/dsh-pinned-sessions/releases/latest/download/dsh-pinned-sessions-0.3.0.tgz
