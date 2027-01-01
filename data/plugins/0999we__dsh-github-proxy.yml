@@ -1,0 +1,7 @@
+url: https://github.com/0999we/dsh-github-proxy
+name: 0999we/dsh-github-proxy
+category: tools
+description:
+  en: 'Routes GitHub requests from DSH and its git/gh child processes through a configurable HTTP/HTTPS proxy, with an in-app settings card plus connection and download-speed tests; other sites stay direct.'
+  zh: '让 DSH 及 git、gh 等子进程中的 GitHub 请求走可配置的 HTTP/HTTPS 代理，提供应用内设置卡片和连接/下载测速，其他网站保持直连。'
+icon: https://raw.githubusercontent.com/0999we/dsh-github-proxy/main/assets/icon-180.png
