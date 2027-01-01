@@ -4,4 +4,4 @@ category: workflow
 description:
   en: Adds a ✨ Optimize button to the DSH composer that rewrites a draft into a clearer prompt (five modes, streamed, undoable, never auto-sent) and appends an advisory structured intent brief after each human message without rewriting the original; also ships a zero-dependency UserPromptSubmit hook for Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.
   zh: 在 DSH 输入框加一个 ✨ 优化 按钮，把草稿改写成更清晰的提示词（五种模式、流式输出、可撤销、绝不自动发送）；同时在每条人类消息后追加一份结构化「意图理解单」，原话一个字不改；另附零依赖通用 UserPromptSubmit hook，可用于 Claude Code、Codex、Gemini CLI、Cursor、OpenCode。
-tarball: https://github.com/zexuanl070-del/dsh-intent-interpreter/releases/download/v0.5.0/dsh-intent-interpreter-0.5.0.tgz
+tarball: https://github.com/zexuanl070-del/dsh-intent-interpreter/releases/download/v0.5.1/dsh-intent-interpreter-0.5.1.tgz
