@@ -69,6 +69,61 @@ test('targeted npm refresh selects only the exact root entry and preserves all o
   assert.equal(f.requests().some(({ url }) => url.includes('/packages/plugin/')), false)
 })
 
+test('a registry 404 demotes a previously published npm mapping', (t) => {
+  const f = fixture(t)
+  f.put('data/npm-map.json', {
+    [ROOT]: { npm: 'root-pkg', version: '1.0.0', publishedAt: 123, enginesDsh: '^1.0.0', checkedAt: FRESH_DATE },
+  })
+  f.put('replies.json', {
+    'https://raw.githubusercontent.com/Owner/repo/HEAD/package.json': { status: 200, body: { name: 'root-pkg' } },
+    'https://registry.npmjs.org/root-pkg': { status: 404 },
+  })
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: ROOT })
+  assert.deepEqual(f.get('data/npm-map.json')[ROOT], {
+    npm: null, version: null, checkedAt: new Date().toISOString().slice(0, 10),
+  })
+})
+
+test('transient registry failures keep the previously published npm mapping', (t) => {
+  for (const status of [429, 500, 503]) {
+    const f = fixture(t)
+    const previous = { npm: 'root-pkg', version: '1.0.0', checkedAt: FRESH_DATE }
+    f.put('data/npm-map.json', { [ROOT]: previous })
+    f.put('replies.json', {
+      'https://raw.githubusercontent.com/Owner/repo/HEAD/package.json': { status: 200, body: { name: 'root-pkg' } },
+      'https://registry.npmjs.org/root-pkg': { status },
+    })
+    f.run('probe-npm.mjs', { PROBE_TARGET_REPO: ROOT })
+    assert.deepEqual(f.get('data/npm-map.json')[ROOT], previous)
+  }
+})
+
+test('a registry 404 during version backfill demotes the stale npm mapping', (t) => {
+  const f = fixture(t)
+  f.put('data/npm-map.json', {
+    [ROOT]: { npm: 'root-pkg', checkedAt: FRESH_DATE },
+    [SUB]: { npm: 'sub-pkg', version: '1.0.0', publishedAt: null, checkedAt: FRESH_DATE },
+    [OTHER]: { npm: 'other-pkg', version: '1.0.0', publishedAt: null, checkedAt: FRESH_DATE },
+  })
+  f.put('replies.json', {
+    'https://registry.npmjs.org/root-pkg': { status: 404 },
+  })
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: '' })
+  const map = f.get('data/npm-map.json')
+  assert.deepEqual(map[ROOT], { npm: null, version: null, checkedAt: new Date().toISOString().slice(0, 10) })
+  assert.equal(map[SUB].version, '1.0.0')
+  assert.equal(map[OTHER].version, '1.0.0')
+})
+
+test('a missing repository package.json keeps the prior npm mapping', (t) => {
+  const f = fixture(t)
+  const previous = { npm: 'root-pkg', version: '1.0.0', checkedAt: FRESH_DATE }
+  f.put('data/npm-map.json', { [ROOT]: previous })
+  f.put('replies.json', {})
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: ROOT })
+  assert.deepEqual(f.get('data/npm-map.json')[ROOT], previous)
+})
+
 test('targeted README refresh selects only the exact root entry and preserves all other rows', (t) => {
   const f = fixture(t)
   f.put('data/readmes.json', {
