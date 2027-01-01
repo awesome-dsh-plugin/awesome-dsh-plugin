@@ -1,0 +1,7 @@
+url: https://github.com/liang-liang2008/dsh/tree/main/optimization/session-memory-guard
+name: liang-liang2008/dsh#session-memory-guard
+category: memory
+description:
+  en: Unloads idle or memory-heavy DSH live sessions through the official disposal lifecycle without touching persisted history, with an audit report.
+  zh: 按闲置超时或内存压力安全回收 DSH 驻留会话，走官方销毁流程、不改动磁盘记录，附审计报表。
+icon: https://raw.githubusercontent.com/liang-liang2008/dsh/main/optimization/session-memory-guard/assets/icon-180.png
