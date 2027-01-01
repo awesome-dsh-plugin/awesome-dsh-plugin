@@ -1,0 +1,7 @@
+url: https://github.com/LanXiYaa/dsh_update_all_plugins
+name: LanXiYaa/dsh_update_all_plugins
+category: market
+description:
+  zh: '一键检查并安装 DSH 中所有兼容的插件更新。'
+  en: 'Check for compatible DSH plugin updates and install them all with one click.'
+icon: https://raw.githubusercontent.com/LanXiYaa/dsh_update_all_plugins/main/assets/icon-180.png
