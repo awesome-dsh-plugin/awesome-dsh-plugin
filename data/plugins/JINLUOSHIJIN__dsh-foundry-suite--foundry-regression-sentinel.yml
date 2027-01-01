@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-regression-sentinel
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-regression-sentinel
+category: workflow
+description:
+  en: 'Foundry regression sentinel: snapshot the latest evidence per gate/source/type as a baseline, then detect regressions (PASS reverting to FAIL or disappearing) and write regression gate evidence.'
+  zh: 回归哨兵：regression_snapshot 固化每个 gate+source+type 的最新证据基线，regression_check 检出 PASS→FAIL、证据消失与新 FAIL，写 regression 门证据；忽略自身回归证据，避免自污染。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-regression-sentinel-0.2.0.tgz
