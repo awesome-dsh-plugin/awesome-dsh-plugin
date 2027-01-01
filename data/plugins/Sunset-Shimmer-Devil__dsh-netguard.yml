@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-netguard
+name: Sunset-Shimmer-Devil/dsh-netguard
+category: notify
+description:
+  en: 'Monitors the DSH-to-DeepSeek network path, notifies on failures, stops retry loops, and collects read-only diagnostics.'
+  zh: '持续探测 DSH 到 DeepSeek 的链路，故障时通知、停止重试循环并收集只读诊断。'
