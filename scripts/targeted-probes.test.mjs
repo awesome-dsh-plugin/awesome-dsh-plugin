@@ -69,6 +69,30 @@ test('targeted npm refresh selects only the exact root entry and preserves all o
   assert.equal(f.requests().some(({ url }) => url.includes('/packages/plugin/')), false)
 })
 
+test('a missing latest tag only preserves a version for the same npm package', (t) => {
+  const f = fixture(t)
+  f.put('data/npm-map.json', {
+    [ROOT]: { npm: 'old-pkg', version: '1.2.3' },
+    [SUB]: { npm: 'sub-pkg', version: '2.3.4' },
+    [OTHER]: { npm: 'other-pkg', version: '3.4.5' },
+  })
+  const nextOnly = { 'dist-tags': { next: '4.0.0-beta.1' }, repository: 'github:Owner/repo' }
+  f.put('replies.json', {
+    'https://raw.githubusercontent.com/Owner/repo/HEAD/package.json': { status: 200, body: { name: 'new-pkg' } },
+    'https://raw.githubusercontent.com/Owner/repo/HEAD/packages/plugin/package.json': { status: 200, body: { name: 'sub-pkg' } },
+    'https://registry.npmjs.org/new-pkg': { status: 200, body: nextOnly },
+    'https://registry.npmjs.org/sub-pkg': { status: 200, body: nextOnly },
+    'https://raw.githubusercontent.com/Other/repo/HEAD/package.json': { status: 503 },
+  })
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: '', PROBE_ALL: '1' })
+  const map = f.get('data/npm-map.json')
+  assert.equal(map[ROOT].npm, 'new-pkg')
+  assert.equal(map[ROOT].version, null)
+  assert.equal(map[SUB].version, '2.3.4')
+  assert.deepEqual(map[OTHER], { npm: 'other-pkg', version: '3.4.5' })
+  assert.equal(f.requests().length, 5)
+})
+
 test('targeted README refresh selects only the exact root entry and preserves all other rows', (t) => {
   const f = fixture(t)
   f.put('data/readmes.json', {

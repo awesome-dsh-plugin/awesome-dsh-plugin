@@ -25,7 +25,7 @@
  * that predate the `version` field
  * get a one-shot registry-only backfill (key absent → fetch once, write the
  * key). Network failures leave the existing entry untouched. A packument
- * missing `dist-tags.latest` does not wipe a previously recorded string.
+ * missing `dist-tags.latest` keeps a prior version only for the same npm package.
  *
  * Usage: node scripts/probe-npm.mjs
  *        PROBE_TARGET_REPO=owner/repo node scripts/probe-npm.mjs
@@ -56,9 +56,9 @@ const today = new Date().toISOString().slice(0, 10)
 const ageDays = (entry) =>
   entry?.checkedAt ? (Date.now() - new Date(entry.checkedAt).getTime()) / 86400000 : Infinity
 
-const priorVersion = (url) => {
-  const v = map[url]?.version
-  return typeof v === 'string' ? v : null
+const priorVersion = (url, name) => {
+  const entry = map[url]
+  return entry?.npm === name && typeof entry.version === 'string' ? entry.version : null
 }
 
 const hasVersionKey = (entry) => Object.prototype.hasOwnProperty.call(entry ?? {}, 'version')
@@ -153,10 +153,10 @@ async function probe(url) {
     const repoField = typeof repository === 'string' ? repository : repository?.url ?? ''
     const linked = repoField.toLowerCase().includes(repo.toLowerCase())
     if (!linked) return { npm: null, version: null, checkedAt: today }
-    // Always write the version key. Keep a prior string when latest is absent.
+    // A listing can switch packages without changing its GitHub URL.
     return {
       npm: name,
-      version: latest ?? priorVersion(url),
+      version: latest ?? priorVersion(url, name),
       ...publishFields(meta, latest),
       checkedAt: today,
     }
@@ -174,7 +174,7 @@ async function backfillVersion(url) {
     const latest = typeof meta['dist-tags']?.latest === 'string' ? meta['dist-tags'].latest : null
     // Write the key even when latest is missing (null), so push-time backfill
     // does not re-trigger forever on typeof-null checks.
-    return { npm: name, version: latest ?? priorVersion(url), ...publishFields(meta, latest), checkedAt: today }
+    return { npm: name, version: latest ?? priorVersion(url, name), ...publishFields(meta, latest), checkedAt: today }
   } catch {
     return null
   }
