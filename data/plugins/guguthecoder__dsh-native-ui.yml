@@ -1,0 +1,8 @@
+url: https://github.com/guguthecoder/dsh-native-ui
+name: guguthecoder/dsh-native-ui
+category: ui
+description:
+  en: Renders native-ui fenced JSON blocks inside DeepSeek Harness answers as interactive tables, charts, steps, timelines, callouts, facts, progress bars, forms, checklists, quizzes, formulas, QR codes, media, sandboxed HTML, Mermaid diagrams, 3D scenes and maps, with local export and a card studio.
+  zh: 把 DeepSeek Harness 回答中的 native-ui JSON 围栏就地渲染为可交互的表格、图表、步骤、时间线、提示、键值详情、进度、表单、清单、小测、公式、二维码、音视频、沙盒 HTML、Mermaid、3D 场景和地图，并提供本地导出与卡片工作室。
+icon: https://raw.githubusercontent.com/guguthecoder/dsh-native-ui/main/assets/icon-180.png
+tarball: https://github.com/guguthecoder/dsh-native-ui/releases/download/v0.4.2/dsh-native-ui.tgz
