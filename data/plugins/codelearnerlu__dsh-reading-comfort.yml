@@ -1,0 +1,8 @@
+url: https://github.com/codelearnerlu/dsh-reading-comfort
+name: codelearnerlu/dsh-reading-comfort
+category: ui
+description:
+  en: Adds eye-friendly reading controls to DeepSeek Harness, including adjustable body and Plugin Market text sizes, remembered per-session and per-page sizes, reading palettes, Ctrl/Cmd + wheel zoom, and comfortable typography for code blocks and previews.
+  zh: 为 DeepSeek Harness 添加护眼阅读控制，包括可调的正文字号与插件市场字号、按会话和页面记住的字号、多种护眼背景、Ctrl/⌘ + 滚轮缩放，以及跟随阅读尺寸的代码块与预览排版。
+icon: https://raw.githubusercontent.com/codelearnerlu/dsh-reading-comfort/main/assets/market-icon.png
+tarball: https://github.com/codelearnerlu/dsh-reading-comfort/releases/download/v2.6.1/dsh-reading-comfort.tgz
