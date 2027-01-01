@@ -1,0 +1,7 @@
+url: https://github.com/cui-2017/dsh-model-matrix
+name: cui-2017/dsh-model-matrix
+category: model
+tarball: https://github.com/cui-2017/dsh-model-matrix/releases/download/v0.3.1/cui-2017-dsh-model-matrix-0.3.1.tgz
+description:
+  en: Adds a Models tab to switch between local subagent presets, adjust the model and reasoning effort for each task, and manage auxiliary model preferences.
+  zh: 在会话中添加「模型」页，支持整套切换子助手模型组合、按任务调整模型和推理强度，以及管理辅助模型偏好。
