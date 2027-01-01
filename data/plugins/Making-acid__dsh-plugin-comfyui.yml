@@ -2,6 +2,6 @@ url: https://github.com/Making-acid/dsh-plugin-comfyui
 name: Making-acid/dsh-plugin-comfyui
 category: tools
 description:
-  en: Local ComfyUI image generation for DeepSeek Harness — discovers or starts the ComfyUI installed on the machine, generates a text-to-image result from a chat request, and attaches it to the conversation.
-  zh: 让 DeepSeek Harness 用本机 ComfyUI 真正生图——自动查找或启动本地服务，在对话里完成文生图并附图。
+  en: 'LayerStream-Diff + ComfyUI for DeepSeek Harness: native C++ layer-streaming diffusion (Windows x64, requires LayerStream-Diff: 4 GB VRAM cap, 0-CUDA OpenCL UMA iGPU, Hybrid dual-GPU, Krea2 image, Wan2.1/Wan2.2 GGUF video) plus cross-platform local/remote ComfyUI HTTP text-to-image.'
+  zh: 'LayerStream-Diff + ComfyUI 联合插件：接入 LayerStream-Diff 原生 C++ 逐层流式扩散引擎（Windows x64，需安装 LayerStream-Diff：4 GB 显存限额、0-CUDA 核显、双卡混合、Krea2 生图、Wan2.1/Wan2.2 GGUF 视频与通用流式）并内置跨平台本地/远程 ComfyUI HTTP 生图。'
 icon: https://raw.githubusercontent.com/Making-acid/dsh-plugin-comfyui/main/assets/icon-180.png
