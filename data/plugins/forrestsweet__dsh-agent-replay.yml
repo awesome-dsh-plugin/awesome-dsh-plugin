@@ -1,0 +1,6 @@
+url: https://github.com/forrestsweet/dsh-agent-replay
+name: forrestsweet/dsh-agent-replay
+category: session
+description:
+  en: Adds a native session replay view and exports messages, tool calls, commands, errors, and timing as a redacted standalone HTML timeline.
+  zh: 增加原生会话回放视图，并将消息、工具调用、命令、错误和耗时的脱敏时间线导出为独立 HTML。
