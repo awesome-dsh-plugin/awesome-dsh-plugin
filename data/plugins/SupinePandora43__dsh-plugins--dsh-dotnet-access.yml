@@ -1,0 +1,5 @@
+url: https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-dotnet-access
+name: SupinePandora43/dsh-plugins#dsh-dotnet-access
+category: tools
+description:
+  en: "Wraps the sandbox runner command to grant every sandboxed agent command read-write access to the .NET data directories (~/.templateengine, ~/.local/share/dotnet) under any confinement mode; chains into dsh-nuget-access / dsh-nvrun when installed so their grants survive. Linux only."
