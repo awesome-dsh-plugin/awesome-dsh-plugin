@@ -8339,6 +8339,7 @@ dsh plugin --profile web add dshmarket
 - [bufan528/dsh-longterm-memory](https://github.com/bufan528/dsh-longterm-memory) — 为 DSH 提供本地 Markdown 长期记忆：Obsidian 兼容仓库、侧边栏管理页、四个记忆工具，以及按预算的每回合召回。
 - [BurninIce/dsh-membubble](https://github.com/BurninIce/dsh-membubble) — 面向长期运行和大群聊的 dsh 对话记忆：焦点限制个人管线、固定注入预算、append-only 事件归档。
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin) — 把 DeepSeek Harness 接入 Busabase：检索工作区知识、操作结构化记录与应用、将写入提交为可审阅的 ChangeRequest，并在实时卡片中查看结果。
+- [byjameson/SuperAgent-DSH](https://github.com/byjameson/SuperAgent-DSH) — 为 DeepSeek Harness 提供本地项目记忆、搜索和无损历史记录工具，并压缩大型工具输出。
 - [c505016310-maker/dsh-safety-memory](https://github.com/c505016310-maker/dsh-safety-memory) — 在每个 DSH 会话中注入可编辑的安全守则与项目记忆工作流，并自动读取项目的 MEMO.md。
 - [caimc21069065-prog/dsh-reflect](https://github.com/caimc21069065-prog/dsh-reflect) — 把对模型的纠正变成永久规则：remember: 显式触发与自动检测的纠正经确认条确认后写入 AGENTS.md 的标记段（全局或项目作用域，可编辑、可跳过），当前会话立即生效，新会话由 dsh 原生指令加载器读取；规则去重、版本守卫写入、疑似密钥拒绝落盘。
 - [caiyijohn/dsh-workspace-library](https://github.com/caiyijohn/dsh-workspace-library) — 面向 Windows 上 DeepSeek Harness 的本地优先工作区：提供全局 SKILL.md 技能库与 Markdown 知识库，支持将 PDF、Office、HTML、CSV 和文本导入为 Markdown；提供非阻塞后台导入、可预览的安全文本规范化（自动备份、可回滚、后台任务卡片）与全库质量账本及导入质量门禁、待审清单；提供可人工核对的书目信息（题名、作者、年份、DOI）与人工文献分类管理，并对未分类文献提供保守、人工优先且可撤销的本地自动归类（关键词规则与既有本地文档向量双信号、双门槛）；原生侧栏浏览器支持卡片、列表与极简布局，并支持 DYNA R14 切片来源标签与原文回源；支持关键词或可选的双语混合检索与本地重排、可点击的行级引用、启发式的作答前证据差异提示与引用可信提示、运行状态引导、离线交付自检及只读索引诊断。
@@ -13569,6 +13570,7 @@ dsh plugin --profile web add dshmarket
 - [morehao/dsh-skills-console](https://github.com/morehao/dsh-skills-console) — 汇总共享技能目录里的技能并标注来源与版本，可从 GitHub 仓库安装与更新，删除时先进保留 7 天的回收站，并控制每个技能对各 Agent 的可见性与模型可调用性。
 - [MoYan1638/love-companion](https://github.com/MoYan1638/love-companion) — AI 陪伴技能：人设配置（8 种预设 + 自定义）、六类长时记忆、情绪识别与反馈、多轮情感对话及语气后处理。技能本体需放进 Agent 技能目录（~/.dsh/skills/love-companion/SKILL.md）；人设/记忆管线依赖本机 Python 3（仅标准库）。
 - [MrMingZhang/dsh-karpathy-auto](https://github.com/MrMingZhang/dsh-karpathy-auto) — 为 DeepSeek Harness 注册 Karpathy 编码准则技能；会话出现编码意图后，准则常驻系统提示词，对话历史被上下文压缩也不会丢失。
+- [muchengracedriver/awesome-requirements-writer](https://github.com/muchengracedriver/awesome-requirements-writer) — 把工程笔记、标准和测试预期整理成原子化、可测试的技术产品需求的技能，含编号、命名静态变量与验收标准；输出语言跟随请求，不添加工具。
 - [mutucun/dsh-obsidian-skills-sync](https://github.com/mutucun/dsh-obsidian-skills-sync) — 从 GitHub 同步官方 Obsidian Agent Skills 到 ~/.agents/skills。
 - [Mvyvn/dsh-skill-manager](https://github.com/Mvyvn/dsh-skill-manager) — 按会话独立切换技能分组，无需重命名文件，还可用默认模型按需翻译技能名称和描述。
 - [mwk719/dsh-skill-center](https://github.com/mwk719/dsh-skill-center) — DSH Web GUI 的技能中心：侧栏入口把可配置来源目录里的技能铺成卡片，点击卡片查看完整 SKILL.md；卡片上的开关会写入 disable-model-invocation，并同步把该技能注册进或移出模型可用的技能表，让「模型能加载的技能」与开关一致。同时识别 WorkBuddy 专家团目录（带 agents 的 .codebuddy-plugin/plugin.json），以头像、描述、标签、快捷提示与团队成员的形式展示，打开开关即把它的 lead 提示词注册为技能（不写这些文件）。卡片还支持在文件管理器中定位、复制路径，来源目录本身也可在面板里编辑。
@@ -14945,7 +14947,7 @@ dsh plugin --profile web add dshmarket
 - [vicTop-cw/FIST-Mbt](https://github.com/vicTop-cw/FIST-Mbt) — 把 FIST 指挥官任务编排做成 MCP 服务：七态任务生命周期、层级拆解、DAG 排程、自驱闭环与 Omega 强验证，账本落在一个 SQLite 里；自带预构建 CLI，安装无需构建；需 Node 24+。
 - [victorzhong0110/dsh-code-reference](https://github.com/victorzhong0110/dsh-code-reference) — 在开发前检索本地代码与 GitHub/npm 的可复用实现，评估复用与重写成本，并检查架构耦合。
 - [victorzhong0110/dsh-outcome-loop](https://github.com/victorzhong0110/dsh-outcome-loop) — 为 DSH 保存本地任务结果账本，依据确定性证据验证验收标准，记录用户处置与 token 用量，并支持摘要绑定导出。
-- [Vikrant-Aleph/DSH-FortisLoop](https://github.com/Vikrant-Aleph/DSH-FortisLoop) — DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。
+- [Vikrant-Aleph/DSH-FortisLoop](https://github.com/Vikrant-Aleph/DSH-FortisLoop) — 为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。
 - [vioeveann/dsh-rhine-lab-team](https://github.com/vioeveann/dsh-rhine-lab-team) — 给 DeepSeek Harness 配一支 Bot 团队：每只 Bot 有自己的职责提示、项目记忆、头像和 ID，侧边栏成员卡显示谁在待命、谁在干活、谁等你验收。领队把活派给某只 Bot，它在自己的子会话里干完回结果，领队按交付物验收并给评分，评分折算成它的经验；教给它的规矩写进它的项目记忆，经验攒够就升级、还能升阶。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [vip-pan/dsh-speccode](https://github.com/vip-pan/dsh-speccode) — DSH 的 speccode 工作流编排插件：注册十个 speccode 引擎工具（配置读写备份、默认分支、分支解析、新分支号、PR 查询、生命周期 hook、合并就绪、合约版本）和一个手册工具（投递 init、proposing、creating-feature、executing-plans、finishing-feature 等 23 个命令指南），按会话工作目录定位仓库，经池化的 speccode-mcp stdio 客户端代理。
 - [virggle/dsh-shutdown-after-task](https://github.com/virggle/dsh-shutdown-after-task) — 任务完成后自动关机：右下角按钮开启模式，任务成功完成后进入可取消的倒计时（取消走 shutdown /a），零运行时依赖。
