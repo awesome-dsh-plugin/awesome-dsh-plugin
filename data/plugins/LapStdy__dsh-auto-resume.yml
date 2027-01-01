@@ -1,0 +1,7 @@
+url: https://github.com/LapStdy/dsh-auto-resume
+name: LapStdy/dsh-auto-resume
+category: session
+description:
+  en: Monitors context usage and, at the configured threshold, asks the current session to write a handoff card, validates it, starts a fresh session, relays in-flight items, and drains the old session.
+  zh: 上下文占用达到阈值时自动发起交接：旧会话写下交接卡，插件校验后开启新会话、中继在飞项并排空旧会话，全程记录审计。
+tarball: https://github.com/LapStdy/dsh-auto-resume/releases/download/v0.2.16/dsh-auto-resume-0.2.16.tgz
