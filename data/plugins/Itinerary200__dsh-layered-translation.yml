@@ -1,0 +1,7 @@
+url: https://github.com/Itinerary200/dsh-layered-translation
+name: Itinerary200/dsh-layered-translation
+category: ui
+description:
+  en: "Display-only Chinese translations for collapsed and expanded reasoning in DeepSeek Harness while the original English stays untouched."
+  zh: "在 DeepSeek Harness 中为折叠预览与展开正文提供只改显示的思考中文翻译，底层英文原文保持不变。"
+tarball: https://github.com/Itinerary200/dsh-layered-translation/releases/download/v1.0.0/dsh-layered-translation-1.0.0.tgz
