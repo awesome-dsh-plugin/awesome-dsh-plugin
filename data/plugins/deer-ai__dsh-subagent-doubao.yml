@@ -2,6 +2,6 @@ url: https://github.com/deer-ai/dsh-subagent-doubao
 name: deer-ai/dsh-subagent-doubao
 category: tools
 description:
-  en: 'Registers the locally signed-in Doubao CLI as a DSH subagent backend over its official ACP interface: each delegation starts a fresh `doubao acp serve` process, sends one self-contained text task, and returns only the final answer, with the model, reasoning effort and unattended permission mode fixed per instance.'
-  zh: '通过官方 ACP 接口把本机已登录的豆包 CLI 注册为 DSH 子代理后端：每次委派启动一个新的 doubao acp serve 进程，只发送一个自包含文本任务并仅返回最终答案，模型、推理强度与无人值守权限姿态按实例固定。'
+  en: 'Registers the locally signed-in Doubao CLI as a DSH subagent backend over its official ACP interface: each delegation starts a fresh `doubao acp serve` process, sends one self-contained text task, and returns only the final answer, with the model, reasoning effort and unattended permission mode fixed per instance. Adapted for DeepSeek Harness 0.4.0-rc.2 (rc.2 and later releases of the same 0.4.0 core supported).'
+  zh: '通过官方 ACP 接口把本机已登录的豆包 CLI 注册为 DSH 子代理后端：每次委派启动一个新的 doubao acp serve 进程，只发送一个自包含文本任务并仅返回最终答案，模型、推理强度与无人值守权限姿态按实例固定。已适配 DeepSeek Harness 0.4.0-rc.2（支持同一 0.4.0 核心的 rc.2 及之后版本）。'
 icon: https://raw.githubusercontent.com/deer-ai/dsh-subagent-doubao/master/assets/icon-180.png

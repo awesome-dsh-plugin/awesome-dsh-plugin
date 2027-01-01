@@ -9413,7 +9413,7 @@ dsh plugin --profile web add dshmarket
 - [Deanyu148/dsh-import-newapi](https://github.com/Deanyu148/dsh-import-newapi) — 一键从new api站点导入复制的连接信息。
 - [DeepLifeStudio/dsh-lark-studio](https://github.com/DeepLifeStudio/dsh-lark-studio) — 飞书智能工作台：一句话生成多维表格，并在侧栏处理日程、待办、群聊、邮件与通讯录。
 - [DeepTrial/dsh-bash-rtk](https://github.com/DeepTrial/dsh-bash-rtk) — 将符合条件的 shell 命令路由给 rtk，压缩工具输出并节省 token。
-- [deer-ai/dsh-subagent-doubao](https://github.com/deer-ai/dsh-subagent-doubao) — 通过官方 ACP 接口把本机已登录的豆包 CLI 注册为 DSH 子代理后端：每次委派启动一个新的 doubao acp serve 进程，只发送一个自包含文本任务并仅返回最终答案，模型、推理强度与无人值守权限姿态按实例固定。
+- [deer-ai/dsh-subagent-doubao](https://github.com/deer-ai/dsh-subagent-doubao) — 通过官方 ACP 接口把本机已登录的豆包 CLI 注册为 DSH 子代理后端：每次委派启动一个新的 doubao acp serve 进程，只发送一个自包含文本任务并仅返回最终答案，模型、推理强度与无人值守权限姿态按实例固定。已适配 DeepSeek Harness 0.4.0-rc.2（支持同一 0.4.0 核心的 rc.2 及之后版本）。
 - [Delthin/dsh-plugins#tool-wrap](https://github.com/Delthin/dsh-plugins/tree/main/packages/tool-wrap) — 在 PTC 会话中把工具定义精简为插件级简介与工具名，模型以精确插件 ID 调用 unwrap 时返回当前可见的完整工具包，不改变作用域与调用权限。
 - [dengwei84/dsh-session-digest](https://github.com/dengwei84/dsh-session-digest) — 跨工作区会话摘要：搜索本机所有工作区的 DSH 会话，再按预算读取选中会话的对话摘要；只读，不改动被引用的会话。
 - [dengwei84/dsh-workspace-tidy](https://github.com/dengwei84/dsh-workspace-tidy) — 工作区自动整理插件：每轮结束时把根目录的临时文件、渲染产物和生成脚本收进隐藏的 .dsh 目录，不拦截、不删除，让工作区保持整洁。
