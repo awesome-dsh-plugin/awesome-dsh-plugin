@@ -1,0 +1,7 @@
+url: https://github.com/102876-qgzy/dsh-lora-lab
+name: 102876-qgzy/dsh-lora-lab
+category: model
+description:
+  en: 'Native LoRA weight scaling, A/B evaluation, budgeted grid and beam search, and pairwise adapter interaction analysis for local llama.cpp language models.'
+  zh: '在 Harness 内调节本地 llama.cpp 语言模型的 LoRA 权重，支持 A/B 对照评测、预算约束的网格与束搜索及两两适配器交互分析。'
+tarball: https://github.com/102876-qgzy/dsh-lora-lab/releases/download/v0.3.1/dsh-lora-lab-0.3.1.tgz
