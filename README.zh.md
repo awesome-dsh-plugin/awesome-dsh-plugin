@@ -3028,6 +3028,7 @@ dsh plugin --profile web add dshmarket
 - [Sunday530/dsh-sidebar-panel-collapse](https://github.com/Sunday530/dsh-sidebar-panel-collapse) — 在侧边栏「新会话」下方加一行箭头开关，就地折叠面板列表，把高度还给工作区和会话列表。隐藏由一个页面根属性加纯 CSS 驱动：不打宿主补丁、不注销任何条目；插件注入在面板槽位之外的入口，也按各自的 data 属性一并折叠。状态按浏览器记忆，56px 窄栏下开关自动隐藏。
 - [SunkDiagram1865/dsh-plugin-codex-slider](https://github.com/SunkDiagram1865/dsh-plugin-codex-slider) — 接管输入框的模型选择器，换成 Codex 风格的模型与推理强度滑条，支持模型搜索、拖动与键盘操作、可开关的闪电动画、长按 ∞ 启用并在切换模型后沿用新模型最高档的 Persistent 锁定模式，以及亮色/暗色主题。
 - [sunnystarye-ui/dsh-plugin-text-quote](https://github.com/sunnystarye-ui/dsh-plugin-text-quote) — Codex 风格对话文字批注：选中原文加注释、引用进对话、发送后以「N 条注释」胶囊展开。
+- [Sunset-Shimmer-Devil/dsh-slidecraft](https://github.com/Sunset-Shimmer-Devil/dsh-slidecraft) — 在 DSH 左侧栏打开 SlideCraft 工作台，一句话生成可编辑演示文稿并导出 PPTX。
 - [sunshaobei/dsh-file-mention](https://github.com/sunshaobei/dsh-file-mention) — Codex 式 @文件/@文件夹提及插件：输入框弹出工作区文件与文件夹选择菜单，通过平台词法扫描插入纯文本着色提及 token，内置嵌套 git 感知的文件索引。
 - [sunshaobei/dsh-input-history](https://github.com/sunshaobei/dsh-input-history) — DSH 输入框历史记录切换器：本地保存每条已提交的提示词（含附件，最多 50 条），空输入框时用上下方向键召回，并自动恢复文件引用与图片预览。
 - [Sunshine334419520/dsh-trackpad-zoom](https://github.com/Sunshine334419520/dsh-trackpad-zoom) — 为 DSH 对话区与 Markdown 预览加上浏览器式触摸板捏合缩放：保持换行、以指针为中心、超过 100% 可横向平移，两个区域各自记忆比例。
@@ -3349,7 +3350,7 @@ dsh plugin --profile web add dshmarket
 - [wmengxiang/dsh-prompt-optimizer](https://github.com/wmengxiang/dsh-prompt-optimizer) — 在输入框新增图标按钮，一键调用当前模型把提示词优化得更清晰具体。
 - [wmingzhou7-cell/DSH-English-learning](https://github.com/wmingzhou7-cell/DSH-English-learning) — 输入框下方轮播单词与短语闪卡，右侧栏提供当前会话主题英文简报、主题词汇与生词本。
 - [WMXS-A/dsh-utility-plugins#dsh-skill-cheatsheet](https://github.com/WMXS-A/dsh-utility-plugins/tree/main/packages/dsh-skill-cheatsheet) — 在输入框工具栏提供一个按钮，一键打开技能面板，列出当前会话的全部技能（中文标题、用途与例句），并可一键收录新安装但尚未录入词典的技能（保存在本机）。
-- [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) — 在 DeepSeek Harness 的空输入框中淡显下一条提示建议，按 Tab 填入草稿但不会自动发送；还支持历史补全、行内续写、提示词优化与可调上下文。
+- [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) — 在一轮回答结束后，于空输入框中淡显下一条可能的提示建议。按 Tab 填入可编辑草稿，Alt+G 可重猜；不会自动发送。还支持历史补全、行内续写、提示词优化与可调上下文。
 - [wodongx123/dsh-desktop-tray](https://github.com/wodongx123/dsh-desktop-tray) — 为 DSH Desktop 增加系统托盘图标，可在设置中选择最小化或关闭时隐藏到托盘，应用更新后自动恢复。
 - [Woeful001/dsh-refresh](https://github.com/Woeful001/dsh-refresh) — 在侧边栏底部添加一个刷新按钮，一键重载插件列表与页面，让新安装的插件无需重启应用即可生效。
 - [WolfGenerals/ncm-player](https://github.com/WolfGenerals/ncm-player) — 网易云音乐浮窗播放器：可拖拽/折叠浮窗与迷你条，歌单发现（搜索/热门歌单），逐行同步歌词与翻译，播放队列持久化，扫码或 Cookie 登录，颜色跟随 DSH 皮肤主题。
@@ -8506,6 +8507,7 @@ dsh plugin --profile web add dshmarket
 - [juki001/dsh-memory-curate](https://github.com/juki001/dsh-memory-curate) — 给 DSH 的可审计长期记忆：把记忆、决策和提示版本写进同一个只追加的 NDJSON 文件；最近 5 个真人回合不参与压缩；写入、召回、压缩都能追溯到来源并随时改。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [JunNanLYS/dsh-layered-memory](https://github.com/JunNanLYS/dsh-layered-memory) — dsh 长期记忆：对话自动蒸馏为原子事实、场景摘要与用户画像，每步模型调用前自动注入相关记忆。开箱零配置——BM25 + 向量混合检索，可选本地离线嵌入，chat/work 双族隔离。
 - [JY129279/dsh-dialogue-ledger](https://github.com/JY129279/dsh-dialogue-ledger) — 本地优先的 DSH 对话档案与知识台账：支持可拖拽虚拟目录、多个独立 SQLite 数据库、按会话控制 AI 访问、分层读取已保存的对话与工具事件、写入预览与强制整库备份、搜索与恢复，以及统一管理会话留存、存储维护、压缩迁移与桌面重启。AI 可通过有界并行的模型调用或独立 DSH 子代理整理已存轮次，也可由用户选取对话让 AI 逐轮筛选，仅把选中的轮次整理入库。每个对话可独立一键入库：AI 对照库内已有知识和跨轮草稿审核查重，只应用确认唯一的新知识，审核与强制备份规则保持不变；写入恢复点可按每个对话一份或每累计 20 条知识一份轮换。
+- [jyz48prsbr-netizen/dsh-experience-memory](https://github.com/jyz48prsbr-netizen/dsh-experience-memory) — 跨会话长期经验记忆：从本机历史会话与 GitHub 记录初始化，每轮按需只注入少量最相关的已核验记忆，支持去重、淡忘归档与经主人确认的覆盖提案。
 - [Kagurazaka135/dsh-memory](https://github.com/Kagurazaka135/dsh-memory) — 明文 YAML 的分层跨会话记忆：事实带版本链而非覆盖，会话开始注入简报，夜间整理并在超过阈值后按主题分片。零运行时依赖，在 dsh 安卓版实测可用。
 - [Kanadego/dsh-shiori](https://github.com/Kanadego/dsh-shiori) — 面向 DSH Agent 的分层记忆：人设卡常驻，核心记忆与派生索引每轮注入，Spark 卡片按触发词浮回，专题按需展开，并自带整理、遗忘与原生 Web 面板。
 - [kaveys/agent-user-profile](https://github.com/kaveys/agent-user-profile) — 把「你是谁」记成一份持久画像——从红线、口味到沟通习惯共十类，每轮任务前先读一遍，偏好不用反复交代。候选事实先进待审队列，确认后才进画像；注入前过相关性闸门，可以要求某一轮不读画像。写入时自动合并近义条目，别家 AI 导出的画像文本能整段搬进来并拆成条目；另带七页签面板、`profile` 命令行与 14 个 MCP 工具，覆盖审阅、修改、置顶、软失效、快照、恢复与加密备份。
@@ -11902,8 +11904,12 @@ dsh plugin --profile web add dshmarket
 - [joansgwjbsu/dsh-plugin-cdp](https://github.com/joansgwjbsu/dsh-plugin-cdp) — 通过自管 Chrome 实例驱动 CDP 的自动化插件：页内弹窗收集规则、简历与岗位匹配打分、岗位数据的文本视图，以及长驻 worker 的无停机热替换。
 - [JohnXu22786/browser-automation](https://github.com/JohnXu22786/browser-automation) — dsh 的真实浏览器自动化:基于 Playwright 的 MCP 服务,提供导航、点击、填写、输入、截图与带编号引用的无障碍快照操作,22 个 web_* 工具经 stdio 接入 Agent。
 - [jyz48prsbr-netizen/dsh-chatglm-link](https://github.com/jyz48prsbr-netizen/dsh-chatglm-link) — 在左侧栏加入口，用内嵌 Electron webview 打开新版智谱清言 AgentMore 网页版（chatglm.cn），不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-chatgpt-link](https://github.com/jyz48prsbr-netizen/dsh-chatgpt-link) — 在左侧栏加入口，用内嵌 Electron webview 打开原生 ChatGPT 网页版，不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-doubao-link](https://github.com/jyz48prsbr-netizen/dsh-doubao-link) — 在左侧栏加入口，用内嵌 Electron webview 打开原生豆包网页版，不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-grok-link](https://github.com/jyz48prsbr-netizen/dsh-grok-link) — 在左侧栏加入口，用内嵌 Electron webview 打开原生 Grok 网页版，不消耗 Harness 会话 token，仅桌面版可用。
 - [jyz48prsbr-netizen/dsh-mimo-studio-link](https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link) — 在左侧栏加入口，用内嵌 Electron webview 打开小米 MiMo Studio 网页版（aistudio.xiaomimimo.com），不消耗 Harness 会话 token，仅桌面版可用。
 - [jyz48prsbr-netizen/dsh-web-link](https://github.com/jyz48prsbr-netizen/dsh-web-link) — 在左侧栏加入口，用内嵌 Electron webview 打开 chat.deepseek.com，不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-web-link-external-opener](https://github.com/jyz48prsbr-netizen/dsh-web-link-external-opener) — 为侧栏所有 AI 网页版入口追加常驻 ↗ 外链图标：点图标用本机默认浏览器打开同一网址，点入口名称仍打开 DSH 内嵌面板。
 - [kakajun/dsh-web-recorder](https://github.com/kakajun/dsh-web-recorder) — 网页操作录制器：录制用户引导会话中的真实点击、输入、导航与网络请求，生成 Markdown 操作时间线报告（report.md + events.jsonl），用于沉淀接口级 skill。
 - [kaminn/dsh-web-fetch-fakeip](https://github.com/kaminn/dsh-web-fetch-fakeip) — ctx.web 的 fake-ip 感知抓取后端，接管官方 http provider id：当某主机名的每一条 DNS 应答都是代理 fake-ip 段（默认 198.18.0.0/15）内的占位地址时予以接受，从而在 mihomo/Clash TUN 模式下无需关闭 fake-ip、也无需设置代理环境变量即可使用 web_fetch；IP 字面量与私有、回环、保留地址仍被拒绝。
 - [kanxue0201/dsh-element-ref](https://github.com/kanxue0201/dsh-element-ref) — 在 DSH 右栏浏览器里点一下网页元素，模型就拿到它的选择器、文本、样式和带框截图，写一句话就能改这一块。
@@ -12628,6 +12634,7 @@ dsh plugin --profile web add dshmarket
 - [SuCriss/dsh-voice-control](https://github.com/SuCriss/dsh-voice-control) — DSH 网页端语音控制：按住说话将语音转文字输入发送框（可自动发送），用浏览器语音合成朗读助手回复；右键麦克风打开设置面板，支持 Ctrl+M 全局快捷键。
 - [SUN19760/dsh-audiobook-tts](https://github.com/SUN19760/dsh-audiobook-tts) — 在 Windows 上把 TXT / Markdown / DOCX / EPUB 书稿按章节合成为带 SRT 字幕的中文有声书，可选旁白声线、自定义存储位置并获取下载链接。
 - [sunclxxx/dsh-scribe](https://github.com/sunclxxx/dsh-scribe) — 面向 Windows 11 22H2+ 的 DSH 实时字幕助手：提供双语字幕与流式翻译，并支持带说话人信息的会议记录和 AI 总结。
+- [Sunset-Shimmer-Devil/dsh-english-voice](https://github.com/Sunset-Shimmer-Devil/dsh-english-voice) — 在 DSH 中把英文文本生成美式英语学习音频，支持单人朗读与多说话人对话，可使用本地 Kokoro、Edge 或 macOS 语音。
 - [Sunshine334419520/dsh-minimax-voice](https://github.com/Sunshine334419520/dsh-minimax-voice) — DeepSeek Harness 的 MiniMax 音色工作台：用音频样本复刻音色，复刻后用接口返回的试听音频直接试听（不额外合成，因此不触发按音色计费），把文本合成为本地 mp3，用 asr-1.0 转写音频，并在设置面板里管理音色库、API Key 与这些操作；提供 4 个 agent 工具与本地 HTTP 接口。
 - [superluckyduck/dsh-sales-copilot](https://github.com/superluckyduck/dsh-sales-copilot) — 双语销售助手：提供 FAQ 检索、实时通话字幕、客户角色扮演、通话摘要与客户画像。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [supernova2185/dsh-voice-extensions](https://github.com/supernova2185/dsh-voice-extensions) — 为 DSH 0.4 内置「语音朗读」增加小米 MiMo 语音合成引擎、音色设计与声音克隆，可选择模型与音色、试听，并内置 24 条精选音色预设。
