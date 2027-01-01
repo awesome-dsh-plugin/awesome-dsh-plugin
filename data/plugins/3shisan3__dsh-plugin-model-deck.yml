@@ -4,4 +4,4 @@ category: model
 description:
   en: Manage subscription quotas and choose a session account or local Codex or Antigravity CLI chat in DSH (MIT-NC, noncommercial only).
   zh: 管理订阅额度，在主聊天中按会话选择账号，或接入本机 Codex、Antigravity CLI 续聊（MIT-NC，仅限非商业用途）。
-tarball: https://github.com/3shisan3/dsh-plugin-model-deck/releases/download/v0.7.0/dsh-plugin-model-deck-0.7.0.tgz
+tarball: https://github.com/3shisan3/dsh-plugin-model-deck/releases/download/v0.9.0/dsh-plugin-model-deck-0.9.0.tgz

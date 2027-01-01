@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-our-ear
+name: xiaoxuxwy/xiaoxu#dsh-our-ear
+category: voice
+description:
+  en: "Gives DSH agents a local ear for audio and video: timestamped transcription, acoustic measurements, anonymous speaker clustering, sound events and anchor frames, plus on-demand deep listening, opt-in real-time Chinese streaming ASR, link fetch, a layered pipeline panel and a pre-load memory budget gate. Runs through a loopback-only sidecar; media stays on your machine."
+  zh: "给 DSH Agent 装一只本地耳朵：音视频带时间戳转写、声学实测、匿名说话人、声音事件与锚点帧，支持按需深听、可选实时听与链接抓取，配分层流水线面板与加载前内存预算闸门。本地回环 sidecar 处理，媒体不出本机。"

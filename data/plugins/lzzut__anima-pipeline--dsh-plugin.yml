@@ -1,0 +1,7 @@
+url: https://github.com/lzzut/anima-pipeline/tree/main/dsh-plugin
+name: lzzut/anima-pipeline#dsh-plugin
+category: tools
+tarball: https://github.com/lzzut/anima-pipeline/releases/download/v0.1.0/dsh-plugin-artdesk-0.1.0.tgz
+description:
+  en: 'Local loopback bridge to ArtDesk and ComfyUI: inspect workspace, 3D skeleton and node state via artdesk_status, queue whitelisted v1 pose and node-edit plans via artdesk_send_plan, and run framework-selectable drawing via artdesk_draw.'
+  zh: '连接本机画笺 ArtDesk 与 ComfyUI 的仅回环桥接插件：通过 artdesk_status 读取工作台、3D 骨架与节点状态，通过 artdesk_send_plan 投递 v1 白名单姿态与节点微调计划，并通过 artdesk_draw 按选定提示词框架执行出图。'

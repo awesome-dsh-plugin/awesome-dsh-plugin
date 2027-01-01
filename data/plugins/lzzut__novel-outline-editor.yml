@@ -1,0 +1,8 @@
+url: https://github.com/lzzut/novel-outline-editor
+name: lzzut/novel-outline-editor
+category: skill
+description:
+  en: 'Reviews fiction outlines for likely reader drop-off points, tracks how major events change hooks and relationships, and checks fanfiction against supplied canon.'
+  zh: '编排小说大纲，定位读者可能弃读的章节，跟踪重大事件后钩子、关系与主支线的变化，并依据所给原作检查二创。'
+icon: https://raw.githubusercontent.com/lzzut/novel-outline-editor/main/icon.png
+tarball: https://github.com/lzzut/novel-outline-editor/releases/download/v0.1.0/novel-outline-editor-dsh-0.1.0.tgz

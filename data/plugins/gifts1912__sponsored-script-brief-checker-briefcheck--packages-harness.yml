@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/sponsored-script-brief-checker-briefcheck/tree/main/packages/harness
+name: gifts1912/sponsored-script-brief-checker-briefcheck#harness
+category: tools
+description:
+  en: 'Sponsored Script & Brief Checker · BriefCheck: Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your influencer sponsored post or video script with quotes, flag missed points, ad-law conflicts and revision regressions locally.'
+  zh: '商单脚本检查与Brief核对 · BriefCheck：商单脚本检查与Brief核对：把甲方brief、品牌方brief（Word/PDF/Excel）拆成清单，供蒲公英、星图达人交稿前对照广告脚本与种草文案，标出漏写卖点、广告法冲突和返稿修改是否改全并导出表；本机解析。'
+icon: https://raw.githubusercontent.com/gifts1912/sponsored-script-brief-checker-briefcheck/main/assets/icon.png
+tarball: https://github.com/gifts1912/sponsored-script-brief-checker-briefcheck/releases/download/v0.1.9/dsh-sponsored-script-brief-checker-briefcheck-0.1.9.tgz

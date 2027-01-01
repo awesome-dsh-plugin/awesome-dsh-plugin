@@ -5,4 +5,4 @@ description:
   en: 'AI Refactor & Regression Guard · KeepFix: stop coding agents deleting old bug fixes in a refactor. Mines surviving Git bugfixes, warns the agent before edits, flags deleted or reordered fixes inline in VS Code, Cursor & Claude Code. 100% local.'
   zh: 'AI代码重构防回归与Bug修复保护 · KeepFix：防止智能体重构时删掉旧修复、让老Bug复发。从Git历史挖出仍生效的修复，改前提醒，误删或顺序颠倒时在编辑器标红；支持Cursor、Claude Code、VS Code，本机运行。'
 icon: https://raw.githubusercontent.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/main/packages/vscode/images/icon-512.png
-tarball: https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/releases/download/v0.1.25/dsh-keepfix-0.1.25.tgz
+tarball: https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/releases/download/v0.1.29/dsh-keepfix-0.1.29.tgz

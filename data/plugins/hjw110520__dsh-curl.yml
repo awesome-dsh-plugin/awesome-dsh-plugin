@@ -1,0 +1,6 @@
+url: https://github.com/hjw110520/dsh-curl
+name: hjw110520/dsh-curl
+category: dev
+description:
+  en: 'Adds a curl workbench to DeepSeek Harness: paste a curl command, send it from the Host process, and inspect the JSON response in a virtualized tree with search and copy support. Note: registers HTTP routes with auth: ''anonymous'' (outside DSH peer route admission).'
+  zh: '为 DeepSeek Harness 增加 curl 调试台：粘贴 curl 命令后由 Host 进程发送，并在虚拟滚动 JSON 树中查看响应，支持搜索与复制。注：注册了 auth: ''anonymous'' 的 HTTP 路由（不经过 DSH 宿主登录态准入）。'

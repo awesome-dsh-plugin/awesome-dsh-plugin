@@ -1,0 +1,7 @@
+url: https://github.com/ligyff/dsh-mcp-cards
+name: ligyff/dsh-mcp-cards
+category: ui
+tarball: https://github.com/ligyff/dsh-mcp-cards/releases/download/v0.1.2/dsh-mcp-cards-0.1.2.tgz
+description:
+  en: Renders MCP Apps interactive cards in DSH conversations and manages multiple MCP servers from the plugin details page with hot-reloaded config.
+  zh: 在 DSH 对话中渲染 MCP Apps 交互卡片，支持在插件详情页增删多个 MCP 服务器并热重载配置而无需重启。

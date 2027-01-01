@@ -1,0 +1,6 @@
+url: https://github.com/niukakak1047529849-bit/dsh-workbuddy-session-overview
+name: niukakak1047529849-bit/dsh-workbuddy-session-overview
+category: session
+description:
+  en: Adds a read-only sidebar overview that merges local sessions from DSH, WorkBuddy, Qwen Work and Codex plus authorized cloud caches from Doubao, Kimi and Qwen Work, with source badges, filters, search, sorting, pagination and workspace path actions. Some HTTP routes explicitly allow anonymous access outside DSH route admission.
+  zh: 在侧边栏合并展示 DSH、WorkBuddy、通义千问与 Codex 的本地会话，以及经授权后可见的豆包、Kimi 与通义千问云端缓存，带来源徽标、筛选、搜索、排序、分页与工作区路径操作。部分 HTTP 路由显式允许匿名访问，不要求 DSH 登录。

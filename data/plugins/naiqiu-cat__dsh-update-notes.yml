@@ -1,0 +1,6 @@
+url: https://github.com/naiqiu-cat/dsh-update-notes
+name: naiqiu-cat/dsh-update-notes
+category: ui
+description:
+  en: Adds a Version details button at the DSH sidebar foot that opens the offered update's release notes in a dialog. Some HTTP routes explicitly allow anonymous access outside DSH route admission.
+  zh: 在 DSH 侧栏底部增加“版本详情”按钮，点开后用弹窗查看当前新版本的更新说明。部分 HTTP 路由显式允许匿名访问，不要求 DSH 登录。

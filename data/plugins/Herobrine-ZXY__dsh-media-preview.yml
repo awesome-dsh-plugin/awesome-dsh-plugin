@@ -1,0 +1,6 @@
+url: https://github.com/Herobrine-ZXY/dsh-media-preview
+name: Herobrine-ZXY/dsh-media-preview
+category: ui
+description:
+  en: Preview video and audio files in the DSH right sidebar with seeking, playback speed, volume, loop, picture-in-picture, fullscreen, local Range streaming, and opening in the system application.
+  zh: 在 DSH 右侧边栏预览视频和音频文件，支持进度拖动、倍速、音量、循环、画中画、全屏，并可用本机应用打开。

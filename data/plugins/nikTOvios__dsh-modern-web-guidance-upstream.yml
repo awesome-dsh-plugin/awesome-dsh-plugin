@@ -2,6 +2,6 @@ url: https://github.com/nikTOvios/dsh-modern-web-guidance-upstream
 name: nikTOvios/dsh-modern-web-guidance-upstream
 category: skill
 description:
-  en: 'Unofficial DeepSeek Harness port of GoogleChrome Modern Web Guidance for DSH 0.3/0.4: the official npm package v1.0.4 is kept unmodified under upstream/, exposing four offline tools (modern_web_search, modern_web_retrieve, modern_web_list, modern_web_legacy_scan) and the modern-web-guidance and chrome-extensions skills.'
-  zh: '把 GoogleChrome Modern Web Guidance 官方 npm 包 v1.0.4 原样内置到 DSH 0.3/0.4 的非官方适配插件，提供四个离线工具（modern_web_search、modern_web_retrieve、modern_web_list、modern_web_legacy_scan）以及 modern-web-guidance 和 chrome-extensions 两个技能。'
-tarball: https://github.com/nikTOvios/dsh-modern-web-guidance-upstream/releases/download/v0.1.0/dsh-modern-web-guidance-upstream-0.1.0.tgz
+  en: 'Unofficial DeepSeek Harness port of GoogleChrome Modern Web Guidance for DSH 0.3/0.4: keeps the official npm package v1.0.4 unmodified under upstream/, exposing five offline tools (modern_web_search, modern_web_retrieve, modern_web_list, modern_web_legacy_scan, modern_web_config), the modern-web-guidance and chrome-extensions skills, a /modern-web command, and a plain-language DSH Settings page for choosing a web-feature compatibility range and project .mwgrc opt-in gates.'
+  zh: '把 GoogleChrome Modern Web Guidance 官方 npm 包 v1.0.4 原样内置到 DSH 0.3/0.4 的非官方适配插件，提供五个离线工具（modern_web_search、modern_web_retrieve、modern_web_list、modern_web_legacy_scan、modern_web_config）、modern-web-guidance 与 chrome-extensions 两个技能、/modern-web 命令，以及一个通俗易懂的 DSH 可视化设置页，用于选择网页新功能兼容范围和项目 .mwgrc 的 opt-in 门控。'
+tarball: https://github.com/nikTOvios/dsh-modern-web-guidance-upstream/releases/download/v0.2.1/dsh-modern-web-guidance-upstream-0.2.1.tgz

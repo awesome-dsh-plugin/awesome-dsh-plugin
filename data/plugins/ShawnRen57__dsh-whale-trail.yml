@@ -2,7 +2,7 @@ url: https://github.com/ShawnRen57/dsh-whale-trail
 name: ShawnRen57/dsh-whale-trail
 category: ui
 description:
-  en: Whale Trail turns new chats into a pixel aquarium. Unlock 160 species and 107 badges, get Agent task alerts and discover your developer persona each year.
-  zh: 鲸迹 · 把新会话页变成像素水族馆。和 Agent 对话，解锁 160 种海洋生物、收集 107 枚徽章。鲸鱼娘会提醒你处理任务，年度航海护照里还藏着你的开发者人格。
-tarball: https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v4.0.1/dsh-whale-trail-4.0.1.tgz
-icon: https://raw.githubusercontent.com/ShawnRen57/dsh-whale-trail/v4.0.1/icon.png
+  en: Whale Trail turns new chats into a pixel aquarium. Resume a chat on another day to grow coral or work with multiple subagents to attract a school of fish. Revisit six kinds of changes on your timeline and collect 160 species.
+  zh: 鲸迹把新会话页变成像素水族馆。跨天接着聊，珊瑚慢慢生长。多个子 Agent 同轮协作成功，鱼群结伴游来。收集 160 种生物，沿时间线回看六种海域变化。
+tarball: https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v5.0.0/dsh-whale-trail-5.0.0.tgz
+icon: https://raw.githubusercontent.com/ShawnRen57/dsh-whale-trail/v5.0.0/icon.png

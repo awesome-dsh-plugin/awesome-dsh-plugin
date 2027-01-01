@@ -1,6 +1,0 @@
-url: https://github.com/kanxingyv/dsh-continuous-voice-input
-name: kanxingyv/dsh-continuous-voice-input
-category: voice
-description:
-  en: "Continuous voice dictation for the DSH composer that keeps recording through window switches and shared-microphone use, with Ctrl+D and hold-to-talk hotkeys, diff-previewed tidy and optional auto tidy."
-  zh: "在 DSH 输入框中连续听写：切换窗口或共享麦克风时不中断，支持 Ctrl+D 与长按 Alt、带 Diff 预览的整理和可选自动整理。"

@@ -1,0 +1,6 @@
+name: ii-Icon/dsh-graceful-terminal
+url: https://github.com/ii-Icon/dsh-graceful-terminal
+category: tools
+description:
+  en: 'Let Agents use the terminal with fewer, more accurate calls: structured results, paginated output, persistent shells, and sandbox facts.'
+  zh: 更优雅的命令行：让 Agent 以更少、更准的调用使用终端命令行——一次性命令、内联脚本、跨调用持久 shell、交互式终端会话，全部返回结构化结果。

@@ -1,0 +1,6 @@
+url: https://github.com/ViCrack/dsh-toolview-kit
+name: ViCrack/dsh-toolview-kit
+category: ui
+description:
+  en: Readable tool cards for DSH shell commands, file reads and diffs, and JumpServer MCP output instead of raw JSON.
+  zh: 为 DSH 的 shell 命令、文件读取与 Diff、JumpServer MCP 输出提供可读卡片，替代原始 JSON。

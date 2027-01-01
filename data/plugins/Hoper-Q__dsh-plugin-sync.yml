@@ -1,0 +1,6 @@
+url: https://github.com/Hoper-Q/dsh-plugin-sync
+name: Hoper-Q/dsh-plugin-sync
+category: tools
+description:
+  en: Sync installed DSH plugins and their enabled state across computers through an HTTP server or local JSON files.
+  zh: 通过 HTTP 服务或本地 JSON 文件在多台电脑之间同步已安装的 DSH 插件及其启用状态。

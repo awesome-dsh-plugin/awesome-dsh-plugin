@@ -2,5 +2,5 @@ url: https://github.com/cf1875/openspec-delivery
 name: cf1875/openspec-delivery
 category: workflow
 description:
-  en: Configurable OpenSpec plan, development, independent review and Git delivery workflow for DeepSeek Harness, with plugin-owned DSH subagent orchestration and optional dsh-pharos stage notifications.
-  zh: 面向 DeepSeek Harness 的可配置 OpenSpec 方案、开发、独立审查与 Git 交付工作流；插件自带 DSH subagent 阶段编排，并可选复用 dsh-pharos 阶段通知。
+  en: OpenSpec planning, development, independent review and Git delivery for DeepSeek Harness, with resumable stages and built-in notifications. Optional dsh-pharos integration.
+  zh: 面向 DeepSeek Harness 的 OpenSpec 方案、开发、独立审查与 Git 交付工作流，支持断点续跑和内置通知，可选接入 dsh-pharos。

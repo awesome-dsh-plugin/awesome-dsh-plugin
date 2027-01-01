@@ -2,5 +2,5 @@ url: https://github.com/ymtao0908-lgtm/dsh-net-boost
 name: ymtao0908-lgtm/dsh-net-boost
 category: git
 description:
-  en: 'Measures public GitHub mirrors with the same git ls-remote preflight DSH runs before installing a github: plugin, accepts a mirror only if every round fits the connection budget and a real shallow clone succeeds, then writes a git insteadOf rewrite into a marked block in ~/.gitconfig and rolls back from a backup if the post-check fails. Note: registers HTTP routes without DSH route admission.'
-  zh: '用 DSH 安装 github: 插件前跑的那条 git ls-remote 预检来测量一批公共 GitHub 镜像：每一轮都要落在连接预算内、还要真跑通一次浅克隆才算可用，选中的镜像以一段带标记的 git insteadOf 重写写进 ~/.gitconfig，复核不过就从备份回滚。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
+  en: 'Measures public GitHub mirrors with the same git ls-remote preflight DSH runs before installing a github: plugin, accepts a mirror only if every round fits the connection budget and a real shallow clone succeeds, then writes a git insteadOf rewrite into a marked block in ~/.gitconfig and rolls back from a backup if the post-check fails.'
+  zh: '用 DSH 安装 github: 插件前跑的那条 git ls-remote 预检来测量一批公共 GitHub 镜像：每一轮都要落在连接预算内、还要真跑通一次浅克隆才算可用，选中的镜像以一段带标记的 git insteadOf 重写写进 ~/.gitconfig，复核不过就从备份回滚。'

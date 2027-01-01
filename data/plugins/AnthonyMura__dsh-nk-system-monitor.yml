@@ -1,0 +1,6 @@
+url: https://github.com/AnthonyMura/dsh-nk-system-monitor
+name: AnthonyMura/dsh-nk-system-monitor
+category: ui
+description:
+  en: 'Live system resource monitor: sidebar strip, System Monitor tab, composer pill, and system_stats agent tool covering RAM, CPU, and per-GPU VRAM, temperature, utilization, and power. Older DSH versions may not enforce login for the plugin’s HTTP routes (DSH route admission).'
+  zh: 在侧栏、系统监视器标签页和输入框旁显示实时资源用量，提供 system_stats 工具，可查看内存、CPU 和各显卡的显存、温度、利用率及功耗。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。

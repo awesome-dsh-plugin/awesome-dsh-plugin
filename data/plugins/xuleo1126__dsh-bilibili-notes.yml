@@ -1,0 +1,7 @@
+url: https://github.com/xuleo1126/dsh-bilibili-notes
+name: xuleo1126/dsh-bilibili-notes
+category: docs
+description:
+  en: 'Bilibili video course notes for DeepSeek Harness: watches Bilibili video pages in the foreground browser, checks whether a video is a course using metadata and an opening-transcript review, generates a single-video Word note, publishes it to FlowUs under the B站课程笔记 page, and delivers the note to a new DSH session. Windows only; requires FlowUs OAuth authorization, faster-whisper for local transcription, and the dsh-memory-evolve plugin for session delivery. Note: registers HTTP routes without DSH route admission.'
+  zh: B站视频课程笔记：观察前台浏览器的 B 站视频页，结合元数据和开场讲解复核判断是否为课程，生成单视频 Word 知识笔记，写入 FlowUs 的「B站课程笔记」目录，并投递到新的 DSH 会话。仅限 Windows；需要授权 FlowUs，本地转写依赖 faster-whisper，会话投递依赖 dsh-memory-evolve 插件。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/xuleo1126/dsh-bilibili-notes/releases/download/v0.1.4/dsh-bilibili-notes-0.1.4.tgz

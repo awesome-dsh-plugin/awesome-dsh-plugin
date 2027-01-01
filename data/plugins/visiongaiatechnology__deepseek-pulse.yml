@@ -1,0 +1,7 @@
+url: https://github.com/visiongaiatechnology/deepseek-pulse
+name: visiongaiatechnology/deepseek-pulse
+category: usage
+description:
+  en: 'DeepSeek Harness plugin: peak/off-peak tariff status, cache-aware session cost estimates including local subagent usage, and DeepSeek account balance.'
+  zh: 'DeepSeek Harness 插件：显示高峰/非高峰费率、包含本地子代理用量的缓存感知会话成本估算，以及 DeepSeek 账户余额。'
+tarball: https://github.com/visiongaiatechnology/deepseek-pulse/releases/download/v0.4.0/deepseek-pulse-0.4.0.tgz

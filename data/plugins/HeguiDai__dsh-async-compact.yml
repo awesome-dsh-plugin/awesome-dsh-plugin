@@ -1,0 +1,6 @@
+url: https://github.com/HeguiDai/dsh-async-compact
+name: HeguiDai/dsh-async-compact
+category: session
+description:
+  en: Run the native /compact command asynchronously in DeepSeek Harness Web to reduce reverse proxy timeouts.
+  zh: 在后台执行 DeepSeek Harness Web 的原生 /compact 命令，减少反向代理超时。

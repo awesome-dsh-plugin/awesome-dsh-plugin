@@ -1,0 +1,7 @@
+url: https://github.com/victoriawey/victoria-wey-plugin
+name: victoriawey/victoria-wey-plugin
+category: tools
+description:
+  en: Connects DeepSeek Harness to Victoria Wey, a cross-border trade scouting agent that finds and qualifies buyers or suppliers in 200+ markets.
+  zh: 将 DeepSeek Harness 接入 Victoria Wey 跨境贸易寻源智能体：在 200+ 市场寻找并筛选买家和供应商。
+icon: https://raw.githubusercontent.com/victoriawey/victoria-wey-plugin/main/assets/icon_400.png

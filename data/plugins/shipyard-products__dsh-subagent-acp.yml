@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/dsh-subagent-acp
+name: shipyard-products/dsh-subagent-acp
+category: agi
+description:
+  en: 'ACP subagent runner supporting Gemini CLI, Codex ACP, and isolated git worktree repair. Note: registers HTTP routes without DSH route admission.'
+  zh: 支持 Gemini CLI、Codex ACP 与隔离 git worktree 修复的外部 ACP 子代理插件。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/shipyard-products/dsh-subagent-acp/releases/download/v0.1.1/ai-workspace-lab-dsh-subagent-acp-0.1.1.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/0degaard/dsh-balance-history
+name: 0degaard/dsh-balance-history
+category: usage
+icon: https://raw.githubusercontent.com/0degaard/dsh-balance-history/main/assets/icon-180.png
+description:
+  en: "A clear, concise balance and prompt-spending drawer for DeepSeek Harness that shows the account balance below the composer and opens a colour-coded history of each prompt's Token use and estimated cost."
+  zh: "简洁明了的 DeepSeek Harness 余额与会话消费小窗：在输入框下方显示账户余额，点开后按金额着色展示每条用户提示词的 Token 用量与估算金额。"
