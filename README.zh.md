@@ -7361,6 +7361,7 @@ dsh plugin --profile web add dshmarket
 - [john-walks-slow/dsh-message-datetime](https://github.com/john-walks-slow/dsh-message-datetime) — 每轮对话开始向模型上下文注入单行时间戳读数（星期 / 日期 / 时间 / UTC 偏移 / IANA 时区），收尾再注入 Turn ended 关闭读数——模型始终知道现在几点、今天星期几、上一轮何时结束，日期运算与跨轮间隔不再靠猜；轻量时钟感知，每条约 30 token。
 - [john-walks-slow/dsh-session-prefix](https://github.com/john-walks-slow/dsh-session-prefix) — 基于 Jev 决策模型或 Agent 工具为会话自动分类，并将任务阶段直观展示为标题前缀 Emoji（进行中 🚧、阻塞 ⏸️、待验收 👀、已完成 ✅、规划 💡、排障 🐛）。支持生命周期状态自愈、可选 Jev 决策推断（需配置 Jev API Key）、Agent 自主标记与可视化设置面板。
 - [JohnshyCY/dsh-session-active-top](https://github.com/JohnshyCY/dsh-session-active-top) — 把正在运行的对话浮到所在工作区会话列表的最上方，运行结束后仍保留在该位置。
+- [Johnson-Nie/dsh-kt-rewind#plugin](https://github.com/Johnson-Nie/dsh-kt-rewind/tree/main/plugin) — DeepSeek Harness 的对话原地回退、单条/整轮删除、带交接文档的上下文压缩与证据取回、对话交接以及老会话整理插件。
 - [joinGitHub01/dsh-session-delete](https://github.com/joinGitHub01/dsh-session-delete) — 在侧栏会话菜单中加入「删除会话」，删除会话日志，并把这条对话从工作区列表里移除。
 - [joyboy-yy/dsh-archive-purge](https://github.com/joyboy-yy/dsh-archive-purge) — 无论侧栏「归档显示」如何设置都强制隐藏已归档会话，并提供管理面板：取消归档，或彻底删除会话日志目录、归档与置顶登记及投影缓存。
 - [JRJRJPRO/dsh-chat-tree](https://github.com/JRJRJPRO/dsh-chat-tree) — 把一个对话的所有分支画成聊天区旁边的一棵可点击的树，支持收藏、自定义图标与颜色、分支合并与拆分、撤回感知的布局，以及带记忆的 Claude Code 分支。
