@@ -1,0 +1,7 @@
+url: https://github.com/chenzemin/dsh-claude-preset
+name: chenzemin/dsh-claude-preset
+category: identity
+description:
+  en: Maintained fork of killher1/dsh-claude-preset for DSH 0.4.x adapting the system prompt, 11 tool descriptions, Plan Mode, 9-section compaction, and live-compact mode.
+  zh: 适配 DSH 0.4.x 的 dsh-claude-preset 维护分支，包含行为系统提示词、11 项工具描述覆盖、Plan Mode、9 段式压缩及 live-compact 模式。
+icon: https://raw.githubusercontent.com/chenzemin/dsh-claude-preset/main/assets/icon-180.png
