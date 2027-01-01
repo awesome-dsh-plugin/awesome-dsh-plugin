@@ -1,0 +1,6 @@
+url: https://github.com/moka-zhan/dsh-whale-bin
+name: moka-zhan/dsh-whale-bin
+category: session
+description:
+  en: Drag conversations onto a floating whale to move them to local trash, then search, restore or permanently delete them in batches.
+  zh: 把对话拖给悬浮小鲸鱼即可移入本地回收站，支持搜索、批量恢复和永久删除。
