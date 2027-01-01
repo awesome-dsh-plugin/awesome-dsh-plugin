@@ -1,0 +1,8 @@
+url: https://github.com/Cosine1313/dsh-dumate
+name: Cosine1313/dsh-dumate
+category: model
+description:
+  en: 'Connects locally signed-in DuMate desktop models to DSH: streaming chat with reasoning and tool calls, per-model picker visibility, live enterprise/personal quota settings and composer dock readout, and automatic enterprise SSO session renewal.'
+  zh: '把本机已登录的 DuMate 桌面端接入 DSH：支持带推理和工具调用的流式对话、模型显示筛选、企业/个人实时额度设置页与输入框底栏额度读数，并在企业会话过期时自动走 SSO 链路续期。'
+icon: https://raw.githubusercontent.com/Cosine1313/dsh-dumate/main/assets/icon-180.png
+tarball: https://github.com/Cosine1313/dsh-dumate/releases/latest/download/dsh-dumate.tgz
