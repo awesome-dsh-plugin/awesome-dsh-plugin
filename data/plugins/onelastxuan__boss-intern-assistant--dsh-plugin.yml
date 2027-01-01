@@ -1,0 +1,6 @@
+url: https://github.com/onelastxuan/boss-intern-assistant/tree/main/dsh-plugin
+name: onelastxuan/boss-intern-assistant#dsh-plugin
+category: tools
+description:
+  en: 'Local-first China job-search toolkit for DeepSeek Harness: ships the boss-intern skill plus an MCP bridge (uvx boss-intern-mcp on PyPI, zero external Python dependencies) with 7 tools for concurrent mainland-China foreign-company ATS fetching (Greenhouse/Lever/SmartRecruiters), batch outsourcing/agency filtering, obfuscated recruit-email parsing, resume routing, and local cross-channel deduplication.'
+  zh: '面向国内实习、校招与全职求职的 DeepSeek Harness 本地插件包：内置 boss-intern 技能与 PyPI 零依赖 MCP 桥接（uvx boss-intern-mcp），提供 7 个工具，支持 2.8 秒并发直查 18 家在华外企（Greenhouse/Lever/SmartRecruiters）大陆岗位、单次 50 家批量排雷外包/中介/未融资、招聘帖变形邮箱提取、多方向简历路由与本机跨渠道防重。'
