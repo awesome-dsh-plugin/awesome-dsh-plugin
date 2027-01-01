@@ -3028,7 +3028,10 @@ dsh plugin --profile web add dshmarket
 - [Sunday530/dsh-sidebar-panel-collapse](https://github.com/Sunday530/dsh-sidebar-panel-collapse) — 在侧边栏「新会话」下方加一行箭头开关，就地折叠面板列表，把高度还给工作区和会话列表。隐藏由一个页面根属性加纯 CSS 驱动：不打宿主补丁、不注销任何条目；插件注入在面板槽位之外的入口，也按各自的 data 属性一并折叠。状态按浏览器记忆，56px 窄栏下开关自动隐藏。
 - [SunkDiagram1865/dsh-plugin-codex-slider](https://github.com/SunkDiagram1865/dsh-plugin-codex-slider) — 接管输入框的模型选择器，换成 Codex 风格的模型与推理强度滑条，支持模型搜索、拖动与键盘操作、可开关的闪电动画、长按 ∞ 启用并在切换模型后沿用新模型最高档的 Persistent 锁定模式，以及亮色/暗色主题。
 - [sunnystarye-ui/dsh-plugin-text-quote](https://github.com/sunnystarye-ui/dsh-plugin-text-quote) — Codex 风格对话文字批注：选中原文加注释、引用进对话、发送后以「N 条注释」胶囊展开。
+- [Sunset-Shimmer-Devil/dsh-note-wall](https://github.com/Sunset-Shimmer-Devil/dsh-note-wall) — 在 DSH 左侧栏加入便签墙，随手记录灵感与待办，支持颜色、置顶、搜索、编辑和导入导出。
+- [Sunset-Shimmer-Devil/dsh-offwork-countdown](https://github.com/Sunset-Shimmer-Devil/dsh-offwork-countdown) — 在 DSH 窗口底部显示下班倒计时，含工作进度、自定义班次、工作日与下班庆祝。
 - [Sunset-Shimmer-Devil/dsh-slidecraft](https://github.com/Sunset-Shimmer-Devil/dsh-slidecraft) — 在 DSH 左侧栏打开 SlideCraft 工作台，一句话生成可编辑演示文稿并导出 PPTX。
+- [Sunset-Shimmer-Devil/dsh-vibe-video-workbench](https://github.com/Sunset-Shimmer-Devil/dsh-vibe-video-workbench) — 输入一句话生成 2–3 分钟竖屏短视频方案，支持 vibe 卡片成片与白板手绘成片。
 - [sunshaobei/dsh-file-mention](https://github.com/sunshaobei/dsh-file-mention) — Codex 式 @文件/@文件夹提及插件：输入框弹出工作区文件与文件夹选择菜单，通过平台词法扫描插入纯文本着色提及 token，内置嵌套 git 感知的文件索引。
 - [sunshaobei/dsh-input-history](https://github.com/sunshaobei/dsh-input-history) — DSH 输入框历史记录切换器：本地保存每条已提交的提示词（含附件，最多 50 条），空输入框时用上下方向键召回，并自动恢复文件引用与图片预览。
 - [Sunshine334419520/dsh-trackpad-zoom](https://github.com/Sunshine334419520/dsh-trackpad-zoom) — 为 DSH 对话区与 Markdown 预览加上浏览器式触摸板捏合缩放：保持换行、以指针为中心、超过 100% 可横向平移，两个区域各自记忆比例。
@@ -4675,6 +4678,7 @@ dsh plugin --profile web add dshmarket
 - [SuLiuCanYing/dsh-billing-statistics](https://github.com/SuLiuCanYing/dsh-billing-statistics) — DSH 本地计费面板：多平台、按平台/模型明细汇总调用次数、token 与花费，支持峰谷/阶梯计价、CSV 人工导入价格（含峰时窗口）、官方账单对齐，以及 HTML/PDF/CSV 导出。
 - [sumingwang233/dsh-provider-quota-rings](https://github.com/sumingwang233/dsh-provider-quota-rings) — 在会话标题旁为已配置的提供商画订阅额度圆环，内环是短周期，外环是周周期。
 - [sumomok/dsh-plugins#balance](https://github.com/sumomok/dsh-plugins/tree/main/packages/balance) — 侧栏脚注显示 DeepSeek 账户余额，并按会话/今日/本月/累计统计花费，按可配置的分时价格表（按币种分表，内置 DeepSeek 人民币/美元默认表）计价。两个只读远程方法，无宿主路由，密钥每次经宿主凭据缝读取，只向配置的供应商域名出网。
+- [Sunset-Shimmer-Devil/dsh-token-saver](https://github.com/Sunset-Shimmer-Devil/dsh-token-saver) — 在 High 与 Max 之间新增 Extra high 档位，把自包含任务自动路由给本地 Ollama、WorkBuddy 免费模型与 Qoder CN，节省 token。
 - [sunshaobei/dsh-balance-panel](https://github.com/sunshaobei/dsh-balance-panel) — DSH Web 端的供应商额度与余额状态小组件，在输入框底部的停靠区展示剩余额度、用量与限流窗口。wenzetan/dsh-quota-panel 的本地分叉。
 - [sunzhentao/dsh--prompt--enhance](https://github.com/sunzhentao/dsh--prompt--enhance) — DSH Web 界面提示词增强插件：基础/标准/专家三档模式，标准/专家模式结合项目上下文与最近会话历史重写草稿；网关拒绝推理档位参数时自动去参重试；增强结果支持对比确认与撤回。
 - [sunzphy/dsh-sidebar-status](https://github.com/sunzphy/dsh-sidebar-status) — 侧边栏底部固定状态区：DeepSeek 账号钱包余额、当前计费时段（高峰/空闲）、手动刷新与官方充值入口。
@@ -11029,6 +11033,7 @@ dsh plugin --profile web add dshmarket
 - [summersummer-liu/dsh-su](https://github.com/summersummer-liu/dsh-su) — SketchUp Pro 2023 桥接插件：让 Agent 检查实时模型、执行 Ruby 任务脚本、保存 .skp 并截取视口 PNG。
 - [sunclxxx/dsh-select](https://github.com/sunclxxx/dsh-select) — 面向 Windows 10/11 (x64) 的 DSH 全局划词插件：通过悬浮操作调用 ctx.llm 翻译、解释和优化提示词，可切换模型、思考强度与场景模板，支持追问和按需保存，不创建会话或保留历史。
 - [SunnyRad/dsh-a-share-toolkit](https://github.com/SunnyRad/dsh-a-share-toolkit) — 把 A 股估值分位体检与个股财务体检做成 4 个可直接调用的工具：估值分位（PE/PB/PS 历史序列，亏损股负 PE 剔除、样本量门槛、周期股切 PB）与三表体检（勾稽校验、杜邦拆解、造假红旗、同业分位）。数据由调用方自带，本插件不取行情、不自带数据源。需要 Python 3.8 及以上（只用标准库）。
+- [Sunset-Shimmer-Devil/dsh-qoder-input#package](https://github.com/Sunset-Shimmer-Devil/dsh-qoder-input/tree/main/package) — 通过 Electron CDP 从 DSH 控制 Qoder CN 聊天输入框：状态、DOM 输入、读取、清空与确认后发送。
 - [suomir1995/dsh-link-collect](https://github.com/suomir1995/dsh-link-collect) — 把收藏的链接存成你指定文件夹里的 Markdown 文件，带侧栏页面管理收藏夹与链接、全库搜索、自动抓取图标，以及三个 agent 工具。
 - [SupAngel1/SUP](https://github.com/SupAngel1/SUP) — 面向智能化养殖趋势，养殖工作平台基于 DeepSeek Harness 构建，聚焦对虾养殖场景。支持五种养殖模式、塘口档案、饲料投喂与水质检测，以及虾子打样和抓虾记录的规格与累计产量曲线；单塘产量页按虾种显示累计产量、存塘密度和存塘量，沼虾套白虾分白虾和沼虾计算。可按年份和造次封存复盘，修改历史批次的喂料和水质记录，并支持 Excel、JSON、CSV 导出。内置养殖 AI 助手提供风险评估与建议。
 - [supart/DSH-FHL-Image-Plugin](https://github.com/supart/DSH-FHL-Image-Plugin) — 为 DeepSeek Harness 提供 FHL Images 生图、多参考图编辑与透明 PNG，含四个 Agent 工具、最多十个 API Key Worker 的池、聊天内配置 Key，以及可固定单一模型的图像模型目录。
@@ -15776,6 +15781,7 @@ dsh plugin --profile web add dshmarket
 - [stuarthu/dsh-update-notifier](https://github.com/stuarthu/dsh-update-notifier) — 每小时检查 npm 上已安装插件的新版本，并询问升级其中哪些。
 - [subeichen1/dsh-feishu-digest](https://github.com/subeichen1/dsh-feishu-digest) — 把 DeepSeek Harness 每个回合的结果压缩成「结论 / 产物 / 待办」推送到飞书群自定义机器人：成功且无待办的回合按项目聚合成一行型消息，失败或含待办时发详情卡片，可选 LLM 压缩并带本地兜底，全文本地归档，发送失败指数退避重试、连续失败后告警。
 - [sunqing975/dsh-email-monitor](https://github.com/sunqing975/dsh-email-monitor) — 基于 dsh-email 的邮件助手：后台监听 163 IMAP 新邮件并创建 DSH 对话生成摘要和回复建议，也可选择已有邮件手动生成建议；持久记录自动及手动处理结果并关联会话。支持多品牌邮箱浏览，自动监听目前仅支持 163 IMAP。请用它替换 dsh-email，不要同时启用（两者挂载同一个 tool-email 行）；不注册发信和草稿工具；邮件正文会交给你配置的模型并保存在会话记录里；监听需要 DSH 持续运行和 163 IMAP 授权码。
+- [Sunset-Shimmer-Devil/dsh-netguard](https://github.com/Sunset-Shimmer-Devil/dsh-netguard) — 持续探测 DSH 到 DeepSeek 的链路，故障时通知、停止重试循环并收集只读诊断。
 - [suuuuuu-1/dsh-discord](https://github.com/suuuuuu-1/dsh-discord) — DeepSeek Harness 的 Discord 原生远程控制器：通过私信、需提及机器人的服务器频道及 Thread 操作持久化的编程 Agent Session，并支持斜杠命令、进度更新、工具审批、结构化问题、图片和文本附件。
 - [sviktor75/dsh-sound-notification](https://github.com/sviktor75/dsh-sound-notification) — 当任意会话的回复完成（上升音调）或提出问题/请求（下降音调）时播放提示音，带点击静音徽章。
 - [sweet560/dsh-plugin-wechat-session](https://github.com/sweet560/dsh-plugin-wechat-session) — 面向 DeepSeek Harness 桌面端的会话互通提醒包。出现待选择、待确认或回合结束时弹一张带具体问题内容的应用内浮层卡片并响提示音，不依赖系统通知权限；超时（需选择/确认 60 秒、跑完 30 秒）后经 dsh-im 微信机器人发一条极简留底提醒。多条并行会话逐条监督，可选模式把所有会话状态实时推送到同一个微信私聊并支持 /session 切换。
