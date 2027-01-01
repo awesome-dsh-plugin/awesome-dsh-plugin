@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/gamedev-roles
+name: JINLUOSHIJIN/dsh-foundry-suite#gamedev-roles
+category: workflow
+description:
+  en: Six registered game-dev agent presets (Orchestrator, Game Designer, Engine Programmer, Gameplay Programmer, Art & Audio Director, independent Verifier) layered on the shipped standard preset.
+  zh: 注册六个 agent preset：Orchestrator / Game Designer / Engine Programmer / Gameplay Programmer / Art & Audio Director / Verifier。共用标准工具集，各自拥有角色职责、红线与工作流提示，不是权限隔离。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/gamedev-roles-0.2.0.tgz
