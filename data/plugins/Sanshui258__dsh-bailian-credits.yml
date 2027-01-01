@@ -1,0 +1,7 @@
+url: https://github.com/Sanshui258/dsh-bailian-credits
+name: Sanshui258/dsh-bailian-credits
+category: usage
+description:
+  en: "Shows Alibaba Cloud Model Studio Token Plan remaining Credits in the DSH conversation bar, plus today's token usage, an estimated daily Credit figure and the next reset date."
+  zh: "在 DSH 对话底部显示阿里云百炼 Token Plan 的剩余 Credits，并展示今日 Tokens 用量、今日 Credits 估算和下次重置日期。"
+tarball: https://github.com/Sanshui258/dsh-bailian-credits/releases/download/v0.4.0/dsh-bailian-credits-0.4.0.tgz
