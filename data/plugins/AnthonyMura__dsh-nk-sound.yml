@@ -1,0 +1,6 @@
+url: https://github.com/AnthonyMura/dsh-nk-sound
+name: AnthonyMura/dsh-nk-sound
+category: voice
+description:
+  en: 'Notification sound when a turn finishes: six synthesized presets (doorbell default) or bring-your-own WAV/OGG/MP3 or audio URL; fork of yuunisan/dsh-plugin-sound.'
+  zh: 'Notification sound when a turn finishes: six synthesized presets (doorbell default) or bring-your-own WAV/OGG/MP3 or audio URL; fork of yuunisan/dsh-plugin-sound.'
