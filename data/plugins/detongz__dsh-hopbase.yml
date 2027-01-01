@@ -1,0 +1,7 @@
+url: https://github.com/detongz/dsh-hopbase
+name: detongz/dsh-hopbase
+category: model
+description:
+  en: Connect HopBase through OpenAI or Anthropic protocols, check exact model IDs for your key, and see DeepSeek off-peak hours locally.
+  zh: 通过 OpenAI 或 Anthropic 协议接入 HopBase，核对密钥可用的完整模型 ID，并在本地查看 DeepSeek 低峰时段。
+icon: https://raw.githubusercontent.com/detongz/dsh-hopbase/main/assets/icon-180.png
