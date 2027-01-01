@@ -1,6 +1,7 @@
 url: https://github.com/M1aS1i/dsh-shot-ask-win
 name: M1aS1i/dsh-shot-ask-win
 category: tools
+icon: https://raw.githubusercontent.com/M1aS1i/dsh-shot-ask-win/main/docs/icon-180.png
 description:
   en: 'Windows screenshot plugin for DeepSeek Harness Desktop: type /shot, capture the screen or the DSH window, select a region, and insert the image into the current session composer without sending it. Note: registers HTTP routes without DSH route admission.'
   zh: 为 DeepSeek Harness 桌面版提供的 Windows 截图插件：输入 /shot，截取屏幕或 DSH 窗口并框选，把图片放入当前会话输入框，图片不会自动发送。注：注册了未接入 DSH 路由准入的 HTTP 路由。
