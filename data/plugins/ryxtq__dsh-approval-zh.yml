@@ -1,0 +1,7 @@
+url: https://github.com/ryxtq/dsh-approval-zh
+name: ryxtq/dsh-approval-zh
+category: ui
+icon: https://raw.githubusercontent.com/ryxtq/dsh-approval-zh/main/assets/icon-180.png
+description:
+  en: 'Translates the explanation line of a DeepSeek Harness approval prompt into Chinese before the card renders, using the composition translator service; paths, commands, sandbox mode names and inline code are masked, the audit text stays unchanged, and a failed translation falls back to the original.'
+  zh: '在审批卡片渲染之前，用宿主自带的翻译服务把 DSH 审批提示里那句说明文字翻成中文；路径、命令、沙箱模式名和反引号代码会先做占位保护，审计原文不变，翻译失败时保留原文。'
