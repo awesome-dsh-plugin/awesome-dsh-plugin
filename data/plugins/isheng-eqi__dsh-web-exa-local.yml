@@ -1,0 +1,6 @@
+url: https://github.com/isheng-eqi/dsh-web-exa-local
+name: isheng-eqi/dsh-web-exa-local
+category: browser
+description:
+  en: Adds Exa as a provider for the built-in web_search and web_fetch tools, using the official API when EXA_API_KEY is configured and a shared keyless channel otherwise.
+  zh: 为内置的 web_search 和 web_fetch 工具增加 Exa 后端：配置 EXA_API_KEY 时使用官方 API，否则使用共享的无 Key 通道。
