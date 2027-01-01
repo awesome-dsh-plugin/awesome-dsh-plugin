@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-rolling-context
+name: sparkjokerben/dsh-rolling-context
+category: session
+description:
+  en: 'Sets a rolling context window for each automation task: leave older history untouched, summarize it, or discard it. Task, step, and token windows all limit earlier history only, and system prompts stay intact. Configure each task’s mode and window size directly in its task form.'
+  zh: 为每个自动化任务设置滚动上下文窗口：关闭、窗口外压缩为摘要，或直接丢弃。任务、步骤与 Token 窗口都只限制此前历史，系统提示词保持完整。在自动化任务的新建与编辑表单中直接配置模式与窗口大小。

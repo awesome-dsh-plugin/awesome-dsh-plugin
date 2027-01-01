@@ -2,5 +2,5 @@ url: https://github.com/sparkjokerben/dsh-async-ask
 name: sparkjokerben/dsh-async-ask
 category: workflow
 description:
-  en: Makes the native `ask_user_question` tool asynchronous for root agents. Calls return `pending` immediately by default, the question stays answerable in the native UI, and only an explicit `timeout` of `-1` waits synchronously.
-  zh: 将根 Agent 的原生 `ask_user_question` 默认改为异步。调用立即返回 `pending`，问题仍可在原生界面回答，只有显式把 `timeout` 设为 `-1` 才同步等待。
+  en: Makes native user questions asynchronous so the assistant can keep working, with the answer returning later as a new user message.
+  zh: 让原生提问默认异步返回，助手可以继续处理工作，回答会稍后作为新的用户消息回到会话。
