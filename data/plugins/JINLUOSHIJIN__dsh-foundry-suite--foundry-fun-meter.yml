@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-fun-meter
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-fun-meter
+category: tools
+description:
+  en: 'Foundry fun meter: compute a transparent fun heuristic from latest per-persona playtest results and write experience-gate evidence. Tool: fun_meter_measure.'
+  zh: 乐趣计：从每位试玩 persona 的最新结果计算 funScore（数值均分）、blockers 与通过率，对照 targetScore（默认 70）写 experience 门证据。透明、可重算的启发式，不是客观乐趣测量。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-fun-meter-0.2.0.tgz
