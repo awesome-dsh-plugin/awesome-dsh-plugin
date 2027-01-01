@@ -1,0 +1,6 @@
+url: https://github.com/VixenMeyora/soul-memory
+name: VixenMeyora/soul-memory
+category: memory
+description:
+  en: 'Persona and memory store for DSH: Markdown files for SOUL persona, user profile, playbook, memory, archive and source index, edited in a sidebar panel, with soul and memory tools and a bundled memory-tidy skill.'
+  zh: 给 DSH 的人格与记忆插件：用 Markdown 文件保存 SOUL 人设、用户画像、操作手册、记忆、档案与来源索引，可在侧栏面板里编辑，并提供 soul、memory 工具和记忆整理技能。
