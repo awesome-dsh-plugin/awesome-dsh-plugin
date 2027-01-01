@@ -1,0 +1,6 @@
+url: https://github.com/yiQi-AcembreStellure/dsh-project-session-controller-preset
+name: yiQi-AcembreStellure/dsh-project-session-controller-preset
+category: session
+description:
+  en: 'DSH agent preset for one-project multi-session governance: project-scoped discovery, autonomous directive dispatch and session creation, evidence-based acceptance, scoped child-turn reports, optional event automation, and confirmation-gated archive-stop.'
+  zh: '面向单个项目的 DSH 多会话治理 Agent 预设：项目内会话发现、自治指令派发与建会话、证据验收、限定作用域的子回合回报、可选事件自动化，以及需逐会话确认的归档终止。'
