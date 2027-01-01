@@ -1,0 +1,8 @@
+url: https://github.com/jingyio/geneloop-dsh-plugin
+name: jingyio/geneloop-dsh-plugin
+category: workflow
+icon: https://raw.githubusercontent.com/jingyio/geneloop-dsh-plugin/main/assets/icon.png
+tarball: https://github.com/jingyio/geneloop-dsh-plugin/releases/download/v0.8.1/geneloop-dsh-plugin-v0.8.1.tgz
+description:
+  en: "Learn and reuse verified tool steps and Python workflows locally. Choose Online or Offline in DeepSeek Harness."
+  zh: "在本机学习并复用已验证的工具步骤和 Python 脚本，支持在线和离线模式。"
