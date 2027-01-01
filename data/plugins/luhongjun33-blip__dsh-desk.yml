@@ -1,0 +1,8 @@
+url: https://github.com/luhongjun33-blip/dsh-desk
+name: luhongjun33-blip/dsh-desk
+category: ui
+description:
+  en: Shows the current DeepSeek Harness conversation's tool activity, elapsed time and recent actions in a floating Windows panel, with optional local Windows child sessions and manual takeover.
+  zh: DSH 桌面在 Windows 悬浮小窗中显示当前对话的工具进度、耗时和最近操作，支持按需连接本机子桌面和手动接管。
+icon: https://raw.githubusercontent.com/luhongjun33-blip/dsh-desk/main/assets/dsh-activity.png
+tarball: https://github.com/luhongjun33-blip/dsh-desk/releases/download/v0.2.0-beta.4/dsh-desk.tgz
