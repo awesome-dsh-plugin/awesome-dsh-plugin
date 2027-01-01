@@ -3028,6 +3028,8 @@ dsh plugin --profile web add dshmarket
 - [Sunday530/dsh-sidebar-panel-collapse](https://github.com/Sunday530/dsh-sidebar-panel-collapse) — 在侧边栏「新会话」下方加一行箭头开关，就地折叠面板列表，把高度还给工作区和会话列表。隐藏由一个页面根属性加纯 CSS 驱动：不打宿主补丁、不注销任何条目；插件注入在面板槽位之外的入口，也按各自的 data 属性一并折叠。状态按浏览器记忆，56px 窄栏下开关自动隐藏。
 - [SunkDiagram1865/dsh-plugin-codex-slider](https://github.com/SunkDiagram1865/dsh-plugin-codex-slider) — 接管输入框的模型选择器，换成 Codex 风格的模型与推理强度滑条，支持模型搜索、拖动与键盘操作、可开关的闪电动画、长按 ∞ 启用并在切换模型后沿用新模型最高档的 Persistent 锁定模式，以及亮色/暗色主题。
 - [sunnystarye-ui/dsh-plugin-text-quote](https://github.com/sunnystarye-ui/dsh-plugin-text-quote) — Codex 风格对话文字批注：选中原文加注释、引用进对话、发送后以「N 条注释」胶囊展开。
+- [Sunset-Shimmer-Devil/dsh-ielts-workbench](https://github.com/Sunset-Shimmer-Devil/dsh-ielts-workbench) — 在 DSH 左侧栏加入雅思备考工作台，包含每日打卡、单词、听说读写、模考、错题、同义替换与数据统计。
+- [Sunset-Shimmer-Devil/dsh-local-models#dsh-local-model-badges](https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-model-badges) — 在 DSH 模型选择器中为本机 Ollama 的 Qwen / DeepSeek 小模型加上本地版徽标。
 - [Sunset-Shimmer-Devil/dsh-note-wall](https://github.com/Sunset-Shimmer-Devil/dsh-note-wall) — 在 DSH 左侧栏加入便签墙，随手记录灵感与待办，支持颜色、置顶、搜索、编辑和导入导出。
 - [Sunset-Shimmer-Devil/dsh-offwork-countdown](https://github.com/Sunset-Shimmer-Devil/dsh-offwork-countdown) — 在 DSH 窗口底部显示下班倒计时，含工作进度、自定义班次、工作日与下班庆祝。
 - [Sunset-Shimmer-Devil/dsh-slidecraft](https://github.com/Sunset-Shimmer-Devil/dsh-slidecraft) — 在 DSH 左侧栏打开 SlideCraft 工作台，一句话生成可编辑演示文稿并导出 PPTX。
@@ -6309,6 +6311,7 @@ dsh plugin --profile web add dshmarket
 - [success-c/dsh-smart-model-failover](https://github.com/success-c/dsh-smart-model-failover) — 运行时发现本 profile 所有已配置厂商及外部接入厂商的可用模型，请求失败时自动切到下一个，并让 agent 继续被中断的工作；可在「插件 → dsh-smart-model-failover」设置面板配置总开关、模型调用顺序与厂商优先顺序。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [summerscar/dsh-plugins#dsh-connect-agentscope-platform](https://github.com/summerscar/dsh-plugins/tree/main/plugins/dsh-connect-agentscope-platform) — 把 AgentScope Platform 接入 DSH：管理多个平台账号（手动切换计费账号、按额度自动选号、测活与健康标记），可自行开关的 OpenAI 兼容模型供应商（模型目录可自动获取、手动添加并逐行修改元数据），输入框下方的可用 Credits 与可兑换贡献值读数，以及包含每日签到、额度、贡献值、用量明细与价目表的设置面板。切换账号只影响新请求，不会打断正在进行的会话。
 - [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) — 在 DeepSeek Harness 中管理多个 WorkBuddy 和 Trae 账号，监控流式响应性能并调度会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [Sunset-Shimmer-Devil/dsh-local-models#dsh-local-ollama-fetch](https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-ollama-fetch) — 提高本机 Ollama 请求的 undici fetch 响应头超时，避免长 CPU 请求在五分钟后被截断。
 - [suntianc/dsh-antigravity-auth](https://github.com/suntianc/dsh-antigravity-auth) — 通过非官方 Antigravity OAuth 通道提供 LLM 路由、网页搜索、图片生成与编辑、视频理解、配额状态和 DSH Web 设置控件。
 - [suntianc/dsh-codex-auth](https://github.com/suntianc/dsh-codex-auth) — 复用 Codex CLI 的 ChatGPT 登录态注册 `openai-codex` LLM 路由，并在 DSH Web 设置中提供 GPT Auth 控件。
 - [sunyifeisb-art/dsh-llm-chatgpt-web](https://github.com/sunyifeisb-art/dsh-llm-chatgpt-web) — 用本地 Chrome 驱动你自己已登录的 chatgpt.com 会话作答，消耗的是 ChatGPT 网页额度而非 Codex 额度；并用 JSON 工具调用协议让网页端模型可以调用 DSH 工具。
@@ -7842,7 +7845,7 @@ dsh plugin --profile web add dshmarket
 - [starslittle/dsh-queue-plus](https://github.com/starslittle/dsh-queue-plus) — DSH 排队消息增强面板，支持编辑、删除、插话、排序和批量删除。
 - [startime-ltk/dsh-handover](https://github.com/startime-ltk/dsh-handover) — 把旧 DSH 会话压成有字数上限的交接包（进度、动过的文件、改变过状态的命令、待办），让当前会话接着干；旧会话全程只读，list / pack / search / read 由同一个工具承担。
 - [Steven-Cn-w/dsh-sync-folder](https://github.com/Steven-Cn-w/dsh-sync-folder) — 把当前工作区所选会话、其引用的附件以及上传时可选打包的成果文件打成单个 ZIP 放进本机同步文件夹（上传弹窗有“同步成果文件”勾选项）；在另一台电脑导入时，按历史快进覆盖、跳过已一致会话，分叉历史按时间顺序合并回同一会话：以轮次时间序正常的日志为底稿，将缺失轮次插回原本位置，保留双方的压缩摘要和校验生命周期。无法保证安全重建时（如受影响区间含压缩检查点或轮次不完整），或合并后最终可见对话会超过模型上下文安全预算时，会拒绝合并并保持本机会话不变，避免再次出现上下文爆满。支持 DSH 0.4 环境：导入的会话会重定位到本机同 id 会话环境或工作区默认环境。HTTP 路由仅允许本机 DSH owner 操作。
-- [stevenup/dsh-session-manager](https://github.com/stevenup/dsh-session-manager) — 在侧边栏添加会话管理面板，并在每个会话行菜单中加入删除会话操作，可查看、搜索并在确认后永久删除已保存会话（在 DSH 0.4 上同时删除子代理与侧边对话后代）；已加载的会话需重启 DSH 后才能删除。
+- [stevenup/dsh-session-manager](https://github.com/stevenup/dsh-session-manager) — 在侧边栏添加会话管理面板，并在每个会话行菜单中加入删除会话操作，可查看、搜索并在确认后永久删除已保存会话（在 DSH 0.4 上同时删除子代理与侧边对话后代）；已加载的空闲会话会先被释放再删除，正在运行的会话需先停止当前回合。
 - [stevenwang15/dsh-session-workspace](https://github.com/stevenwang15/dsh-session-workspace) — 让 DeepSeek Harness 默认工作区里新建的每个对话自动拥有独立工作区和沙箱根（手动添加的项目工作区默认保持共用，设 mode: all 才全部隔离），并在输入框旁提供临时开关。
 - [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) — 整理 DeepSeek Harness 侧边栏：在原生工作区列表之上提供命名、可折叠的分组，一个基于同一方案工作的后台 AI 整理器，以及 DSH 本身无法原地完成的对话移动。分组属于浏览器端视图层，每个对话操作都在所有者校验后由 Host 执行；移动会把对话记录复制成绑定目标工作区的新会话，原会话保持归档。
 - [Stmol/dsh-prompt-lib](https://github.com/Stmol/dsh-prompt-lib) — 提示词库存放在插件配置中，含 Settings 页面与输入框选择器：勾中的提示词注入该会话的每一步模型调用，subagent 继承其最近祖先会话的选择。
@@ -11033,6 +11036,7 @@ dsh plugin --profile web add dshmarket
 - [summersummer-liu/dsh-su](https://github.com/summersummer-liu/dsh-su) — SketchUp Pro 2023 桥接插件：让 Agent 检查实时模型、执行 Ruby 任务脚本、保存 .skp 并截取视口 PNG。
 - [sunclxxx/dsh-select](https://github.com/sunclxxx/dsh-select) — 面向 Windows 10/11 (x64) 的 DSH 全局划词插件：通过悬浮操作调用 ctx.llm 翻译、解释和优化提示词，可切换模型、思考强度与场景模板，支持追问和按需保存，不创建会话或保留历史。
 - [SunnyRad/dsh-a-share-toolkit](https://github.com/SunnyRad/dsh-a-share-toolkit) — 把 A 股估值分位体检与个股财务体检做成 4 个可直接调用的工具：估值分位（PE/PB/PS 历史序列，亏损股负 PE 剔除、样本量门槛、周期股切 PB）与三表体检（勾稽校验、杜邦拆解、造假红旗、同业分位）。数据由调用方自带，本插件不取行情、不自带数据源。需要 Python 3.8 及以上（只用标准库）。
+- [Sunset-Shimmer-Devil/dsh-local-models#dsh-local-model-tools](https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-model-tools) — 使用本机 Ollama 本地模型时隐藏全局 MCP/插件工具，提供 local_tools_search/use/clear 按需启用少量工具。
 - [Sunset-Shimmer-Devil/dsh-qoder-input#package](https://github.com/Sunset-Shimmer-Devil/dsh-qoder-input/tree/main/package) — 通过 Electron CDP 从 DSH 控制 Qoder CN 聊天输入框：状态、DOM 输入、读取、清空与确认后发送。
 - [suomir1995/dsh-link-collect](https://github.com/suomir1995/dsh-link-collect) — 把收藏的链接存成你指定文件夹里的 Markdown 文件，带侧栏页面管理收藏夹与链接、全库搜索、自动抓取图标，以及三个 agent 工具。
 - [SupAngel1/SUP](https://github.com/SupAngel1/SUP) — 面向智能化养殖趋势，养殖工作平台基于 DeepSeek Harness 构建，聚焦对虾养殖场景。支持五种养殖模式、塘口档案、饲料投喂与水质检测，以及虾子打样和抓虾记录的规格与累计产量曲线；单塘产量页按虾种显示累计产量、存塘密度和存塘量，沼虾套白虾分白虾和沼虾计算。可按年份和造次封存复盘，修改历史批次的喂料和水质记录，并支持 Excel、JSON、CSV 导出。内置养殖 AI 助手提供风险评估与建议。
