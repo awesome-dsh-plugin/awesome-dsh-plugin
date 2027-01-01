@@ -271,7 +271,7 @@ async function scan(entry, meta) {
   if (bundled === 'subpath-gone') {
     return {
       kind: 'subpath-gone',
-      detail: `\`${sub}/package.json\` returned 404 — the published install command points at \`#path:/${sub}\``,
+      detail: `\`${sub}/package.json\` returned 404 — check whether the catalog uses npm, a release tarball or \`#path:/${sub}\``,
     }
   }
   if (bundled === false) return { kind: 'unbundled', detail: 'dsh.bundle no longer found in any package.json' }
