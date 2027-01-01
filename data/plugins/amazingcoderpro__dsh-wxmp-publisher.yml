@@ -1,0 +1,6 @@
+url: https://github.com/amazingcoderpro/dsh-wxmp-publisher
+name: amazingcoderpro/dsh-wxmp-publisher
+category: tools
+description:
+  en: 'Publish WeChat Official Account drafts from DeepSeek Harness through the 404w service: save an API key in settings, load MCP tools on demand, upload covers and inline images, and manage drafts, publishing, permanent materials and comments.'
+  zh: '通过 404w 服务在 DeepSeek Harness 中发布微信公众号草稿：在设置页保存 API Key，按需加载 MCP 工具，上传封面与正文图片，并管理草稿、发表、永久素材与留言。'
