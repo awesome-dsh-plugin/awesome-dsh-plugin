@@ -3,5 +3,5 @@ name: JY129279/dsh-local-ai
 category: model
 icon: https://raw.githubusercontent.com/JY129279/dsh-local-ai/main/assets/icon-180.png
 description:
-  en: Local llama.cpp control panel and model provider for DSH, with one-click load/unload of GGUF models on NVIDIA, Intel and AMD GPUs, adjustable context, multimodal mmproj pairing and server logs.
-  zh: DSH 内置的本地 llama.cpp 模型部署与控制面板：一键加载/卸载 GGUF 模型，支持 NVIDIA / Intel Arc / AMD 显卡、可调上下文、多模态视觉投影（mmproj）与日志调试，加载后可作为普通 API 模型使用工具、技能与图片。
+  en: Local AI control panel and model provider for DSH. One-click load/unload of GGUF models via llama.cpp on NVIDIA/Intel/AMD GPUs and safetensors models via Aila on Intel Arc, adjustable context, multimodal vision, DFlash2 draft pairing, runtime logs, and a built-in OpenAI-compatible router exposed as a DSH model provider so local models work with tools, skills and images.
+  zh: DSH 内置的本地 AI 部署与控制面板：一键加载/卸载模型，支持 llama.cpp（GGUF，NVIDIA / Intel / AMD 显卡）与 Aila（safetensors，Intel Arc），可调上下文、多模态视觉、DFlash2 草稿加速与日志调试；加载后的模型通过 OpenAI 兼容路由接入 DSH 模型提供方，可像 API 模型一样使用工具、技能与图片。
