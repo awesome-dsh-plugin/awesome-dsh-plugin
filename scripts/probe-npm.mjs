@@ -34,6 +34,7 @@
 import fs from 'node:fs'
 import LOCALES from '../site/locales.mjs'
 import { resolveDshCompat } from './lib/dsh-compat.mjs'
+import { githubRepoOf } from './lib/github-repo.mjs'
 import { publishedNpmName } from './lib/npm-name.mjs'
 import { listedProbeUrls, selectProbeUrls } from './lib/probe-target.mjs'
 
@@ -135,6 +136,32 @@ function publishFields(meta, latest) {
   }
 }
 
+// Listed URLs keep pointing at a repository's pre-rename address: GitHub serves
+// the old path as a redirect. The npm manifest's `repository` names the current
+// one, so the direct comparison below fails for every renamed repository until
+// a metadata refresh catches up — which may never happen for a repo that has
+// stopped publishing. Resolve the listed repo's current name once per run.
+const canonicalRepos = new Map()
+
+async function canonicalRepo(repo) {
+  const key = repo.toLowerCase()
+  if (canonicalRepos.has(key)) return canonicalRepos.get(key)
+  let canonical = null
+  try {
+    const res = await fetch(`https://github.com/${repo}`, {
+      method: 'HEAD',
+      redirect: 'manual',
+      headers: { 'user-agent': 'awesome-dsh-plugin-npm-probe' },
+      signal: AbortSignal.timeout(10000),
+    })
+    if (res.status >= 300 && res.status < 400) canonical = githubRepoOf(res.headers.get('location'))
+  } catch {
+    canonical = null
+  }
+  canonicalRepos.set(key, canonical)
+  return canonical
+}
+
 async function probe(url) {
   const repoPath = url.replace('https://github.com/', '').replace(/\/$/, '')
   const repo = repoPath.split('/').slice(0, 2).join('/')
@@ -151,7 +178,12 @@ async function probe(url) {
     const latest = typeof meta['dist-tags']?.latest === 'string' ? meta['dist-tags'].latest : null
     const repository = (latest === null ? null : meta.versions?.[latest]?.repository) ?? meta.repository
     const repoField = typeof repository === 'string' ? repository : repository?.url ?? ''
-    const linked = repoField.toLowerCase().includes(repo.toLowerCase())
+    const field = repoField.toLowerCase()
+    let linked = field.includes(repo.toLowerCase())
+    if (!linked) {
+      const canonical = await canonicalRepo(repo)
+      linked = canonical !== null && field.includes(canonical)
+    }
     if (!linked) return { npm: null, version: null, checkedAt: today }
     // Always write the version key. Keep a prior string when latest is absent.
     return {
