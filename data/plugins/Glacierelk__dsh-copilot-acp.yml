@@ -1,0 +1,7 @@
+url: https://github.com/Glacierelk/dsh-copilot-acp
+name: Glacierelk/dsh-copilot-acp
+category: model
+tarball: https://github.com/Glacierelk/dsh-copilot-acp/releases/download/v0.4.2/dsh-bundle-copilot-acp-0.4.2.tgz
+description:
+  en: 'Connects GitHub Copilot CLI to DSH chat and subagents over ACP using the existing CLI login. Sessions with matching tool lists share a CLI process, tool calls run through DSH permissions, and the settings panel shows subscription quota.'
+  zh: '通过 ACP 将 GitHub Copilot CLI 接入 DSH 主对话和子代理，沿用本机 CLI 登录状态。工具清单相同的会话可并发共享一个进程，工具调用由 DSH 审批和执行，设置面板可查看订阅剩余额度。'
