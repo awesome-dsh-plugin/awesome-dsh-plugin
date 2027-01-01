@@ -1,0 +1,6 @@
+url: https://github.com/Herobrine-ZXY/dsh-streampilot
+name: Herobrine-ZXY/dsh-streampilot
+category: vision
+description:
+  en: 'Continuous screen-change vision and desktop control for DeepSeek Harness in one plugin: it watches meaningful screen changes over time, captures real frames, and drives the Windows mouse and keyboard.'
+  zh: '为 DeepSeek Harness 把连续屏幕变化视觉和 Windows 桌面操控合为一个插件：持续观察有意义的变化、抓取真实画面，并操作鼠标键盘。'
