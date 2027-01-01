@@ -1,0 +1,8 @@
+url: https://github.com/mikazuhe13-ui/dsh-deepstudy
+name: mikazuhe13-ui/dsh-deepstudy
+category: workflow
+tarball: https://github.com/mikazuhe13-ui/dsh-deepstudy/releases/download/v0.1.0/dsh-deepstudy-0.1.0.tgz
+icon: https://raw.githubusercontent.com/mikazuhe13-ui/dsh-deepstudy/main/docs/images/icon.png
+description:
+  en: 'Plan courses, take lesson-linked notes, practice weak topics, and schedule reviews from a study dashboard in DeepSeek Harness.'
+  zh: '在 DeepSeek Harness 学习看板中规划课程、记录课节笔记、针对薄弱知识点练习并安排复习。'
