@@ -1,0 +1,6 @@
+url: https://github.com/AnthonyMura/dsh-nk-font-probe
+name: AnthonyMura/dsh-nk-font-probe
+category: theme
+description:
+  en: 'Font control for the Web GUI: CJK/Latin/code font families plus weights, letter-spacing, line-height, paragraph spacing, and first-line indent; font sizes stay in the official Appearance settings.'
+  zh: 'Web GUI font control: CJK/Latin/code font families plus weights, letter-spacing, line-height, paragraph spacing, and first-line indent; font sizes remain in the official Appearance settings.'
