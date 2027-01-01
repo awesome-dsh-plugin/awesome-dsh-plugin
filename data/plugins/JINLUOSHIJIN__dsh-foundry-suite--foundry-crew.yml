@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-crew
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-crew
+category: workflow
+description:
+  en: 'Foundry crew: a dependency-aware task board and slot ledger for the Orchestrator -> Specialist -> Verifier workflow. Tools: crew_plan, crew_status, crew_next, crew_dispatch, crew_update.'
+  zh: 依赖感知的任务板与并行槽位账本：crew_plan 拆任务定依赖，crew_next 给就绪任务，crew_dispatch 占槽，crew_update 记状态与证据，crew_merge 预检并真实合并已完成分支；数据在 .dsh/memory/crew-board.json。不自动 spawn 代理。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-crew-0.2.0.tgz
