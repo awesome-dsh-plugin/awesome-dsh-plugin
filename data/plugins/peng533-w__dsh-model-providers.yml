@@ -2,6 +2,6 @@ url: https://github.com/peng533-w/dsh-model-providers
 name: peng533-w/dsh-model-providers
 category: model
 description:
-  en: 'Manages model providers, API keys, OAuth logins, and channels in DSH settings with a local OpenAI-compatible loopback gateway, cordis.patch.yml sync, Codex import, dual-model orchestration, multi-engine vision/OCR bridge, multi-engine web search and fetch, cache-aware token saving, usage stats, and daily check-in. Note: registers HTTP routes without DSH route admission.'
-  zh: 在 DSH 设置里统一管理模型提供商、API Key、OAuth 登录与多渠道账号，内置本机回环 OpenAI 兼容网关、cordis.patch.yml 同步、Codex 导入、双模型编排、多引擎视觉/OCR 桥接、多引擎联网搜索与抓取、缓存感知 Token 节省、用量统计与每日签到。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-tarball: https://github.com/peng533-w/dsh-model-providers/releases/download/v1.23.1/dsh-model-providers-1.23.1.tgz
+  en: 'Manages model providers, API keys, OAuth logins, and channels in DSH settings with a local OpenAI-compatible loopback gateway, native Anthropic /v1/messages bridge, smart fallback routing, live request traces, encrypted backup, cordis.patch.yml sync, Codex import, dual-model orchestration, multi-engine vision/OCR bridge, multi-engine web search and fetch, cache-aware token saving, usage stats, and daily check-in.'
+  zh: 在 DSH 设置里统一管理模型提供商、API Key、OAuth 登录与多渠道账号，内置本机回环 OpenAI 兼容网关、原生 Anthropic /v1/messages 协议桥、智能兜底路由、实时请求诊断流水、加密备份与恢复、cordis.patch.yml 同步、Codex 导入、双模型编排、多引擎视觉/OCR 桥接、多引擎联网搜索与抓取、缓存感知 Token 节省、用量统计与每日签到。
+tarball: https://github.com/peng533-w/dsh-model-providers/releases/download/v1.24.0/dsh-model-providers-1.24.0.tgz

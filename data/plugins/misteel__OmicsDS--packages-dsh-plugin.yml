@@ -1,0 +1,6 @@
+url: https://github.com/misteel/OmicsDS/tree/main/packages/dsh-plugin
+name: misteel/OmicsDS#dsh-plugin
+category: tools
+description:
+  en: 'Local-first omics data asset manager for DSH: browse, edit, download, and manage local dataset libraries with a guided CLI and Agent Skill.'
+  zh: '在 DSH 中浏览、编辑、下载与管理本地组学数据集库，并引导安装配套 CLI 与 Agent Skill 的本地优先数据资产管理插件。'

@@ -1,0 +1,6 @@
+url: https://github.com/Jielieva/dsh-agent-manager
+name: Jielieva/dsh-agent-manager
+category: workflow
+description:
+  en: Agent Manager page for DSH that runs concurrent task sessions with agent teams, deep-dive and swarm modes, automatic verification with repair rounds, change snapshots, and approval-gated dangerous commands. Registers HTTP routes without guaranteed DSH route admission on all supported versions.
+  zh: DSH 的智能体管理页面：并发运行任务会话，支持智能体团队、深度攻坚与蜂群模式、自动验证与修复轮次、改动快照，以及危险命令审批。注册了 HTTP 路由，并非所有支持的版本都保证执行 DSH 路由准入。

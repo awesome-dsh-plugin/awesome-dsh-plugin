@@ -1,0 +1,7 @@
+url: https://github.com/afnath-ahamed/dsh-session-delete-trash
+name: afnath-ahamed/dsh-session-delete-trash
+category: session
+description:
+  en: 'Moves DeepSeek Harness sessions to a recoverable trash, offers undo right after moving and restore later, protects running sessions, and requires a second confirmation for permanent deletion.'
+  zh: '把 DeepSeek Harness 会话移入可恢复的回收站，移动后支持撤销、之后可还原，运行中的会话受保护，彻底删除需要二次确认。'
+icon: https://raw.githubusercontent.com/afnath-ahamed/dsh-session-delete-trash/main/docs/logo.png

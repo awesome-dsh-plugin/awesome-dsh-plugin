@@ -2,6 +2,6 @@ url: https://github.com/Wahwayhale/dsh-connect-doubao
 name: Wahwayhale/dsh-connect-doubao
 category: model
 description:
-  en: 'Connects Doubao to DeepSeek Harness on Windows x64 through official Doubao CLI (@bytedance/doubao-cli) for multi-model chat, prompt-emulated tool calls, reasoning effort selection and Seedream image generation, with a warm ACP session pool and safe CLI fallback. Shows model multipliers on the model selector, a points-balance pill with collapsible scrollable per-model consumption, aligned context windows with compaction headroom, paced streaming for stable speed stats, and a DPAPI-sealed cookie quota panel with hardened automatic check-in. Version 1.0.1 fixes in-card CLI QR login where QR images sometimes failed to appear and surfaces live scan progress and failure reasons on the card.'
-  zh: '在 Windows x64 上通过官方豆包 CLI（@bytedance/doubao-cli）接入 DeepSeek Harness，支持多模型对话、提示词模拟工具调用、推理强度档位与 Seedream 生图，采用常驻 ACP 会话池加速并保留 CLI 兜底。支持模型选择器倍率标签、积分余额胶囊与可折叠滚动的按模型积分消耗明细、上下文窗口对齐与压缩余量、输出流平滑以稳定速度统计，以及 DPAPI 密封 Cookie 的额度面板与加固自动签到。1.0.1 修复卡片内 CLI 扫码登录二维码偶发不弹出的问题，并在卡片直接显示扫码进度阶段与失败原因。'
+  en: 'Connects the official Doubao CLI to DeepSeek Harness on Windows x64 for multi-model streaming chat, image input, Seedream generation and editing, permission-controlled tools, points tracking and cloud session management with optional synchronized deletion.'
+  zh: '在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、读图、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。'
 icon: https://raw.githubusercontent.com/Wahwayhale/dsh-connect-doubao/main/docs/assets/dsh-connect-doubao-icon.png

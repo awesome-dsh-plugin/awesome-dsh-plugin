@@ -1,0 +1,6 @@
+url: https://github.com/AnthonyMura/dsh-nk-font-probe
+name: AnthonyMura/dsh-nk-font-probe
+category: theme
+description:
+  en: 'Font control for the Web GUI: CJK/Latin/code font families plus weights, letter-spacing, line-height, paragraph spacing, and first-line indent; font sizes stay in the official Appearance settings.'
+  zh: 调整网页界面的中日韩文字、拉丁文字和代码字体，以及字重、字距、行高、段距和首行缩进。字号仍在官方外观设置中调整。

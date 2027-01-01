@@ -1,0 +1,6 @@
+url: https://github.com/bingwenwen05-lab/dsh-session-delete-ng
+name: bingwenwen05-lab/dsh-session-delete-ng
+category: session
+description:
+  en: Adds a Delete session action to the sidebar session menu for DeepSeek Harness 0.4.0-rc.2, removing the session together with its subagent sessions through the host deletion API and cleaning projection-cache and spill leftovers.
+  zh: 为 DeepSeek Harness 0.4.0-rc.2 的侧栏会话菜单增加「删除会话」，经宿主删除接口一并移除会话与子代理会话，并清理投影缓存和 spill 残留。

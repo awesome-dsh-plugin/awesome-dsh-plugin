@@ -1,0 +1,6 @@
+url: https://github.com/laurence8023/dsh-sidebar-pin-persistence
+name: laurence8023/dsh-sidebar-pin-persistence
+category: ui
+description:
+  en: "Saves DSH built-in sidebar pin and unpin choices in localStorage so manually unpinned panels stay in More after a restart."
+  zh: "把 DSH 内置左侧栏的固定与取消固定选择保存到浏览器 localStorage，手动取消固定的面板在重启后仍留在「更多」中。"

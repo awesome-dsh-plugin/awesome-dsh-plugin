@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/dsh-release-orchestrator/tree/main/packages/dsh-plugin
+tarball: https://github.com/shipyard-products/dsh-release-orchestrator/releases/download/dsh-release-orchestrator-v0.1.1/ai-workspace-lab-dsh-release-orchestrator-0.1.1.tgz
+name: shipyard-products/dsh-release-orchestrator#dsh-plugin
+category: dev
+description:
+  en: 'Orchestrates DSH plugin releases across five platforms through a Cordis host and client plugin. Note: registers HTTP routes without DSH route admission.'
+  zh: 通过 Cordis 宿主与客户端插件编排跨五大平台的 DSH 插件发布流程。注：注册了未接入 DSH 路由准入的 HTTP 路由。

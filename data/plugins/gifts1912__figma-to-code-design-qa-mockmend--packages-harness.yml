@@ -5,4 +5,4 @@ description:
   en: 'Figma to Code & Design QA · MockMend: turn a Figma or MasterGo design to code, run a UI review against the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.'
   zh: '设计稿还原度检查与Figma转代码 · MockMend：Figma、MasterGo设计稿转代码、设计图转代码、切图，支持Vue、React、小程序、iOS、安卓；再做UI走查和设计走查，逐处比对间距、颜色、字号，修正UI还原差异并导出报告，在本机比对。'
 icon: https://raw.githubusercontent.com/gifts1912/figma-to-code-design-qa-mockmend/main/assets/icon.png
-tarball: https://github.com/gifts1912/figma-to-code-design-qa-mockmend/releases/download/v0.1.8/dsh-figma-to-code-design-qa-mockmend-0.1.8.tgz
+tarball: https://github.com/gifts1912/figma-to-code-design-qa-mockmend/releases/download/v0.1.12/dsh-figma-to-code-design-qa-mockmend-0.1.12.tgz

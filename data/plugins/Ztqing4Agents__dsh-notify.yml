@@ -1,0 +1,7 @@
+url: https://github.com/Ztqing4Agents/dsh-notify
+name: Ztqing4Agents/dsh-notify
+category: notify
+icon: https://raw.githubusercontent.com/Ztqing4Agents/dsh-notify/main/assets/icon-180.png
+description:
+  en: 'Native OS desktop notifications for DeepSeek Harness preserving the app icon, with multi-window deduplication and plugin-page settings. Note: registers HTTP routes with auth: ''anonymous'' (outside DSH peer route admission).'
+  zh: 'DeepSeek Harness 原生桌面通知插件，保留应用原生图标，支持多窗口去重与插件详情页设置。注：注册了 auth: ''anonymous'' 的 HTTP 路由（不经过 DSH 宿主登录态准入）。'

@@ -1,0 +1,6 @@
+url: https://github.com/majiang-man/dsh-qwen-image-studio
+name: majiang-man/dsh-qwen-image-studio
+category: vision
+description:
+  en: Adds a sidebar image studio that generates images with a model managed by DeepSeek Harness, saves PNGs locally, and keeps a deletable history.
+  zh: 在左侧栏增加生图页面，用 DSH 已管理的模型生成图片，结果保存到本地，并保留可删除的历史记录。

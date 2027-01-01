@@ -5,4 +5,4 @@ description:
   en: 'Token Cost Estimate & Budget Limit · TokenLid: estimate a task''s cost before it runs from past sessions, add up spend with DeepSeek peak, off-peak and cache rates, warn at 80% and stop tool calls at 100% in DeepSeek Harness and Claude Code.'
   zh: 'Token费用预估与预算止损 · TokenLid：开跑前按本机历史预估花费，按 DeepSeek 峰谷价和缓存价逐步累计，子代理也算在内；80% 提醒，在 DeepSeek Harness 和 Claude Code 里到 100% 叫停工具调用。'
 icon: https://raw.githubusercontent.com/gifts1912/token-cost-budget-limit-tokenlid/main/packages/claude-plugin/.claude-plugin/icon.png
-tarball: https://github.com/gifts1912/token-cost-budget-limit-tokenlid/releases/download/v0.1.23/dsh-token-cost-budget-limit-tokenlid-0.1.23.tgz
+tarball: https://github.com/gifts1912/token-cost-budget-limit-tokenlid/releases/download/v0.1.31/dsh-token-cost-budget-limit-tokenlid-0.1.31.tgz

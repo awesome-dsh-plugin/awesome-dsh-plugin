@@ -1,0 +1,8 @@
+url: https://github.com/jmdzwt/dsh-schulte-grid
+name: jmdzwt/dsh-schulte-grid
+category: fun
+description:
+  en: Focus training game for DeepSeek Harness with grid, irregular and circular boards, timed training, daily check-ins and local records.
+  zh: 面向 DeepSeek Harness 的舒尔特方格专注力训练插件，支持基础、不规则和圆盘盘面、计时训练、打卡与本地成绩记录。
+icon: https://raw.githubusercontent.com/jmdzwt/dsh-schulte-grid/main/assets/icon-180.png
+tarball: https://github.com/jmdzwt/dsh-schulte-grid/releases/download/v0.3.5/dsh-schulte-grid-0.3.5.tgz

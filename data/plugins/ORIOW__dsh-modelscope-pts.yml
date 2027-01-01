@@ -2,6 +2,6 @@ url: https://github.com/ORIOW/dsh-modelscope-pts
 name: ORIOW/dsh-modelscope-pts
 category: ui
 description:
-  en: Shows your ModelScope account's remaining magicubes (points) balance in the DSH model selector and plugin page, with token-first and session-cookie fallback.
-  zh: 在 DSH 模型选择器与插件页展示 ModelScope 账号剩余魔粒（积分）余额，支持访问令牌优先、会话 Cookie 回退。
+  en: Shows your ModelScope account's remaining magicubes (points) balance in the DSH model selector and plugin page, with token-first and session-cookie fallback. Verified compatible with DeepSeek Harness 0.4.0-rc.1 / 0.4.0-rc.2.
+  zh: 在 DSH 模型选择器与插件页展示 ModelScope 账号剩余魔粒（积分）余额，支持访问令牌优先、会话 Cookie 回退。已验证兼容 DeepSeek Harness 0.4.0-rc.1 / 0.4.0-rc.2。
 tarball: https://github.com/ORIOW/dsh-modelscope-pts/releases/download/v0.5.0/dsh-modelscope-pts-0.5.0.tgz

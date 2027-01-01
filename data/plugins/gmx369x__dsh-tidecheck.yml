@@ -1,0 +1,7 @@
+url: https://github.com/gmx369x/dsh-tidecheck
+name: gmx369x/dsh-tidecheck
+category: dev
+description:
+  en: Runs a project's own tests, lint, type check and build when a coding task ends, sends failures back to the agent for up to two fixes by default, and shows the result in a card. It also checks the tests by putting small mistakes into a temporary copy, compares the code's answers with a second AI request, and pauses tasks at time, step and cost limits.
+  zh: 在编程任务结束时自动运行项目的测试、代码检查、类型检查与构建，默认将失败结果回传给智能体最多修复两次并以卡片展示结果；还可通过在临时副本注入小错误来检验测试集、用第二次 AI 请求对照代码答案，并在达到时间、步数或费用上限时暂停任务。
+icon: https://raw.githubusercontent.com/gmx369x/dsh-tidecheck/main/assets/icon.png

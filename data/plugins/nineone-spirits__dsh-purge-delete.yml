@@ -2,5 +2,5 @@ url: https://github.com/nineone-spirits/dsh-purge-delete
 name: nineone-spirits/dsh-purge-delete
 category: session
 description:
-  en: 'Adds a Purge action to DSH 0.3/0.4 session and workspace menus that moves session logs into a recoverable seven-day plugin trash, removes workspaces through the host registry, optionally sends workspace folders to the Windows Recycle Bin, and provides a cleanup center to view and restore trash entries with automatic list refresh.'
-  zh: '在 DSH 0.3/0.4 的会话和工作区菜单中新增「彻底删除」操作：会话日志移入可恢复的 7 天插件暂存区，工作区经宿主注册表移除且可选将工作区文件夹移入 Windows 回收站，并提供清理中心查看、恢复暂存记录与自动刷新列表。'
+  en: 'Adds a Purge action to DSH 0.3/0.4 session and workspace menus that moves session logs into a recoverable plugin trash with configurable retention and capacity limits, removes workspaces through the host registry, optionally sends workspace folders to the Windows Recycle Bin, warns about uncommitted Git changes before deletion, and provides a cleanup center with one-click scanning, safe cleanup, SHA-256 verified restore conflict handling, and automatic list refresh.'
+  zh: '在 DSH 0.3/0.4 的会话和工作区菜单中新增「彻底删除」操作：会话日志移入可恢复且可配置保留天数与容量上限的插件暂存区，工作区经宿主注册表移除且可选将工作区文件夹移入 Windows 回收站，删除前提示 Git 未提交改动，并提供清理中心一键体检、安全清理、SHA-256 校验恢复（支持冲突自动重命名/备份/跳过）与自动刷新列表。'

@@ -2,7 +2,6 @@ url: https://github.com/caoyi1455-cy/dsh-live-meeting
 name: caoyi1455-cy/dsh-live-meeting
 category: voice
 icon: https://raw.githubusercontent.com/caoyi1455-cy/dsh-live-meeting/main/assets/icon-180.png
-tarball: https://github.com/caoyi1455-cy/dsh-live-meeting/releases/download/v0.1.0/dsh-live-meeting-0.1.0.tgz
 description:
-  en: 'Real-time AI meeting recorder and notes sidebar panel: live VAD microphone transcription via DSH speech-to-text, selectable LLM rolling summaries, timestamped notes, in-meeting Q&A, AI minutes revision, glossary correction, MD/SRT/WAV export, and 3 agent tools.'
-  zh: '实时 AI 会议记录侧边栏面板：基于 DSH 语音识别的麦克风实时 VAD 转写、可选大模型滚动摘要、时间戳手写笔记、会中实时追问、纪要指令改写、术语纠偏、MD/SRT/WAV 导出及 3 个 Agent 查询工具。'
+  en: 'Real-time AI meeting recorder and standalone Meeting Assistant sidebar panel: live VAD microphone transcription with pause/resume/continue, local temp docs (DOCX/XLSX/PPTX/PDF/MD/TXT) and up to 6 parallel remote KB APIs with automatic web search and selectable LLM fallback, color-coded citations, rolling AI summaries, timestamped notes, AI minutes revision, glossary and pinyin homophone correction, MD/SRT/WAV export, and 3 agent tools. Uses its own HTTP admission checks. The declared DSH version range does not require 0.2.3 or later.'
+  zh: 实时 AI 会议记录与独立「会议助手」侧边栏面板：支持暂停/续录的麦克风实时 VAD 转写；会中提出疑问自动联查本地资料与最多 6 路远程知识库 API，查不到自动联网搜索或由所选大模型兜底（三色区分来源与出处）；含滚动 AI 摘要、时间戳笔记、纪要改写、术语与拼音纠偏、MD/SRT/WAV 导出及 3 个 Agent 查询工具。HTTP 路由另有准入检查，插件未要求 DSH 版本至少为 0.2.3。

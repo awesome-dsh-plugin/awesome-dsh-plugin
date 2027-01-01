@@ -1,0 +1,7 @@
+url: https://github.com/qx-1024/dsh-juanyu-knowledge-base
+name: qx-1024/dsh-juanyu-knowledge-base
+category: docs
+description:
+  en: A local knowledge base plugin for DeepSeek Harness with a file tree, search, knowledge graph, and in-panel preview and editing.
+  zh: 卷屿是 DeepSeek Harness 的本地知识库插件，提供文件树、搜索、知识星图，以及多格式文档的面板内预览与编辑。
+tarball: https://github.com/qx-1024/dsh-juanyu-knowledge-base/releases/download/v0.1.1/dsh-juanyu-knowledge-base-0.1.1.tgz

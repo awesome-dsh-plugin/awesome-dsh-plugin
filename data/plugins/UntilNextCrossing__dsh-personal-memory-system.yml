@@ -1,0 +1,6 @@
+url: https://github.com/UntilNextCrossing/dsh-personal-memory-system
+name: UntilNextCrossing/dsh-personal-memory-system
+category: memory
+description:
+  en: Personal long-term memory plugin for DeepSeek Harness that stores preferences, decisions, facts and todos in local SQLite and supports BM25, optional embedding, rerank and graph recall.
+  zh: 给 DeepSeek Harness 用的个人长期记忆插件，把偏好、决定、事实和待办存进本地 SQLite，支持 BM25、可选向量、重排与图谱召回。

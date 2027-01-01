@@ -1,0 +1,6 @@
+url: https://github.com/WilShi/dsh-feishu-surface
+name: WilShi/dsh-feishu-surface
+category: identity
+description:
+  en: 'Feishu/Lark chat surface for DeepSeek Harness: streaming cards, in-card questions and approvals, workspace and session controls, conversation history, mobile cards, and guided app setup.'
+  zh: 'DeepSeek Harness 的飞书/Lark 聊天界面：流式卡片、卡片内提问与审批、工作区与会话控制、会话历史、移动卡片，以及引导式应用配置。'

@@ -1,0 +1,6 @@
+url: https://github.com/jojojo-quant/dsh-cache-predict
+name: jojojo-quant/dsh-cache-predict
+category: ui
+description:
+  en: 'Codex-style same-prefix Prompt Cache next-message predictions in the empty composer (Web & Desktop); streams 1-3 ghost-text candidates with live cache-hit & latency badge, Tab to accept without auto-sending, Alt+Up/Down to cycle, Alt+R to refresh, and triple CJK IME protection.'
+  zh: 'Codex 级同前缀 Prompt Cache 复用的输入框下一句预测插件（Web & Desktop）；在空输入框流式展示 1-3 条灰字候选并实时显示缓存命中率与耗时，Tab 仅填草稿不自动发送、Alt+↑↓ 切换、Alt+R 换一批，内置三重中文输入法护栏与自动降级。'
