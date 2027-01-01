@@ -2,5 +2,5 @@ url: https://github.com/wobushilixi/dsh-composer-ghost-text
 name: wobushilixi/dsh-composer-ghost-text
 category: ui
 description:
-  en: 'Predicts your next prompt as dim ghost text in the DeepSeek Harness composer. Press Tab to fill it — nothing is sent automatically. Also adds history completion, inline continuation, prompt optimization, and tunable context.'
-  zh: 在 DeepSeek Harness 的空输入框中淡显下一条提示建议，按 Tab 填入草稿但不会自动发送；还支持历史补全、行内续写、提示词优化与可调上下文。
+  en: 'Predicts your likely next prompt as dim ghost text in the empty composer after a reply. Tab fills it, Alt+G regenerates; nothing sends automatically. Also offers history completion, inline continuation, prompt optimization, and tunable context.'
+  zh: 在一轮回答结束后，于空输入框中淡显下一条可能的提示建议。按 Tab 填入可编辑草稿，Alt+G 可重猜；不会自动发送。还支持历史补全、行内续写、提示词优化与可调上下文。
