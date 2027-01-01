@@ -1,0 +1,7 @@
+url: https://github.com/TimeLord00/dsh-qwen-tokenplan-media
+name: TimeLord00/dsh-qwen-tokenplan-media
+category: vision
+description:
+  en: "Adds tools for image and video generation, speech synthesis, audio transcription and channel checks through Qwen Token Plan, DSH-managed model channels or custom channels."
+  zh: "提供图片与视频生成、语音合成、音频转写和渠道检查工具，支持千问 Token Plan、DSH 已配置的模型渠道或自定义渠道。"
+icon: https://raw.githubusercontent.com/TimeLord00/dsh-qwen-tokenplan-media/main/assets/icon-180.png
