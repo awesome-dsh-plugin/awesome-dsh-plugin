@@ -1,7 +1,0 @@
-url: https://github.com/UmbrellaKMA/dsh-narration-guard
-name: UmbrellaKMA/dsh-narration-guard
-category: agi
-description:
-  en: 'Enforces process narration: injects a system-prompt rule requiring a short narration before each action, and adds a next-step reminder when a step calls tools without any text.'
-  zh: '强制「每个动作前写一句说明」：向系统提示注入固定规则，并在某个步骤没有文本却调用工具时，为下一步注入一条提醒。'
-icon: https://raw.githubusercontent.com/UmbrellaKMA/dsh-narration-guard/main/icon.png
