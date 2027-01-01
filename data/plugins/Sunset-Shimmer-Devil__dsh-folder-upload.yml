@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-folder-upload
+name: Sunset-Shimmer-Devil/dsh-folder-upload
+category: ui
+description:
+  en: 'Adds a folder picker to the DSH composer: a toolbar button and a + menu entry pick a whole folder with its subfolders, inserting a folder path reference on DSH Desktop and uploading every file in the folder as an attachment on the web.'
+  zh: '在 DSH 输入框添加文件夹选择：工具行按钮与「+」菜单入口可选中整个文件夹（含子文件夹）；桌面端插入文件夹路径引用，网页端把文件夹内全部文件作为附件上传。'
