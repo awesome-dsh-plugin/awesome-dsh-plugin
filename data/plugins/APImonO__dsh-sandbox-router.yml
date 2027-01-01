@@ -1,0 +1,6 @@
+url: https://github.com/APImonO/dsh-sandbox-router
+name: APImonO/dsh-sandbox-router
+category: dev
+description:
+  en: "Opt-in execution sandbox for DeepSeek Harness on Windows that routes agent commands to WSL2, Docker, SSH, or the local host without replacing the model's built-in tools, with per-session switches, backend probes, timeouts, and UTF-8 byte-capped output."
+  zh: "为 Windows 上的 DeepSeek Harness 提供可选的多后端执行沙箱：在不替换模型现有工具的前提下把命令路由到 WSL2、Docker、SSH 或本机，支持按会话切换、后端探测、超时和按 UTF-8 字节限制的输出。"
