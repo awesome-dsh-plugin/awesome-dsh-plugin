@@ -1,0 +1,6 @@
+url: https://github.com/Putsborough/dsh-media-reach
+name: Putsborough/dsh-media-reach
+category: browser
+description:
+  en: 'Adds read-only account sign-in and a model-driven /find command whose generic background page tool lets the current model search and read signed-in Xiaohongshu, Bilibili and Weibo pages; Web lookups use its general web tools.'
+  zh: '在设置中提供只读的小红书、哔哩哔哩和微博账号登录，并提供由当前模型执行的 /find 命令：通过通用后台页面工具搜索、阅读和操作已登录页面，Web 则使用通用网页工具。'
