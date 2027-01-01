@@ -1,0 +1,6 @@
+url: https://github.com/APImonO/dsh-local-kb
+name: APImonO/dsh-local-kb
+category: memory
+description:
+  en: "Local-first knowledge base for DeepSeek Harness that builds an in-process ONNX vector index of Markdown, PDF, DOCX, HTML, and CSV documents, injects relevant source-attributed passages into new user turns, and exposes kb_search, kb_ingest, kb_status, and kb_docs without an external service at runtime."
+  zh: "本地优先的 DeepSeek Harness 知识库：为 Markdown、PDF、DOCX、HTML 和 CSV 文档建立进程内 ONNX 向量索引，在新用户消息时注入带来源的相关片段，并提供 kb_search、kb_ingest、kb_status、kb_docs 工具，运行时不依赖外部服务。"
