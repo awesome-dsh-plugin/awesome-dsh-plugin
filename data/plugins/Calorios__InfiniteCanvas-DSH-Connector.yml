@@ -1,0 +1,8 @@
+url: https://github.com/Calorios/InfiniteCanvas-DSH-Connector
+name: Calorios/InfiniteCanvas-DSH-Connector
+category: tools
+description:
+  en: Connects DSH to the local basketikun/infinite-canvas workbench over MCP to read the active canvas in chat and removes the tools when the service stops. Not for the web-only edition.
+  zh: 通过 MCP 自动连接本机运行的 basketikun/infinite-canvas 无限画布工作台，在 DSH 对话中读取当前画布，服务离线时撤销工具。不适用于纯 Web 版。
+tarball: https://github.com/Calorios/InfiniteCanvas-DSH-Connector/releases/download/v2.0.0/dsh-infinite-canvas-connector.tgz
+icon: https://raw.githubusercontent.com/Calorios/InfiniteCanvas-DSH-Connector/v2.0.0/assets/icon-180.png
