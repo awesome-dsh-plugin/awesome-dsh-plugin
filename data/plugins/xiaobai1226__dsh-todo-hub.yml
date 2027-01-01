@@ -1,0 +1,6 @@
+url: https://github.com/xiaobai1226/dsh-todo-hub
+name: xiaobai1226/dsh-todo-hub
+category: workflow
+description:
+  en: 'To-do lists, a board and milestone plans for DeepSeek Harness, stored as issues in your own GitHub or Gitea repositories so the page and AI sessions read and write the same tasks.'
+  zh: '面向 DeepSeek Harness 的待办清单、看板与方案工具，待办保存在你自己的 GitHub 或 Gitea 工单里，页面和 AI 会话读写同一份数据。'
