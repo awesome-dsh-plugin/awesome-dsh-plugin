@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-playtest-synth
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-playtest-synth
+category: workflow
+description:
+  en: 'Foundry playtest synth: structured persona playtest plans, recorded synthetic playtest results, and an experience-gate report. Tools: playtest_synth_plan, playtest_synth_record, playtest_synth_report.'
+  zh: 合成试玩：生成 persona 试玩计划（playtest_synth_plan），记录每次试玩结果（playtest_synth_record），按最新每人结果汇总 experience 门报告（playtest_synth_report）。不执行游戏；只做结构化试玩记录与启发式汇总。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-playtest-synth-0.2.0.tgz
