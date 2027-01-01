@@ -2,5 +2,5 @@ url: https://github.com/Haken-Zeppo/dsh-pocket-public/tree/main/plugin
 name: Haken-Zeppo/dsh-pocket-public#plugin
 category: remote
 description:
-  en: Exposes the DSH Web GUI to the DSH Pocket phone app over an end-to-end encrypted relay, with QR pairing, session notifications and file transfer.
-  zh: 把 DSH Web GUI 经端到端加密中继暴露给手机端 DSH Pocket，支持扫码配对、会话通知与文件传输。
+  en: Pairs the native DSH Pocket phone app with DeepSeek Harness on a computer or server over an end-to-end encrypted QUIC tunnel, with QR pairing, chat continuation, scoped file browsing and transfer, Magpie Web access, and phone notifications.
+  zh: 将 DSH Pocket 原生手机端与电脑或服务器上的 DeepSeek Harness 通过端到端加密 QUIC 隧道配对，支持扫码连接、继续对话、浏览与传输授权目录文件、打开 Magpie Web 与接收会话通知。
