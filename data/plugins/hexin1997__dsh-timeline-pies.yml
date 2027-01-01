@@ -1,0 +1,8 @@
+url: https://github.com/hexin1997/dsh-timeline-pies
+name: hexin1997/dsh-timeline-pies
+category: ui
+description:
+  en: Adds progress rings, task icons, automatic folding and new-tree selection to Timeline, and guides agents to plan complex tasks separately and reuse trees for follow-ups.
+  zh: 为时间线增加进度圆环、状态图标、完成折叠和新树跟随，引导智能体简单任务直接做、复杂任务独立建树、后续修改复用原树。
+icon: https://raw.githubusercontent.com/hexin1997/dsh-timeline-pies/main/docs/images/market-icon.png
+tarball: https://github.com/hexin1997/dsh-timeline-pies/releases/download/v1.7.1/local-timeline-pies-1.7.1.tgz
