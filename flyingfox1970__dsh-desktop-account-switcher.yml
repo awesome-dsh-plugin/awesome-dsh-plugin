@@ -1,0 +1,6 @@
+url: https://github.com/flyingfox1970/dsh-desktop-account-switcher
+name: flyingfox1970/dsh-desktop-account-switcher
+category: ui
+description:
+  en: Saves several DeepSeek sign-ins and adds an Accounts block with avatars to the official sidebar account menu, so one click switches account and each account keeps its own workspaces and session list. Snapshots are encrypted and never leave this machine.
+  zh: 把多个 DeepSeek 登录保存为账号，在官方侧边栏账号菜单里多出一段带头像的账号列表，点一下即切换，每个账号保留自己的工作区与会话列表。快照加密后只存本机。
