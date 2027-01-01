@@ -1,0 +1,6 @@
+url: https://github.com/Moke110/dsh-wsl-mcp-bridge
+name: Moke110/dsh-wsl-mcp-bridge
+category: wsl
+description:
+  en: Lets WSL execution-host sessions call MCP tools already configured on the Windows DSH host, without starting or proxying MCP servers.
+  zh: 让 WSL 执行宿主会话直接调用 Windows 侧 DSH 宿主已配置的 MCP 工具，不启动也不代理 MCP 服务器。
