@@ -1,0 +1,8 @@
+url: https://github.com/uinsun/dsh-wentian-notepad
+name: uinsun/dsh-wentian-notepad
+category: ui
+icon: https://raw.githubusercontent.com/uinsun/dsh-wentian-notepad/main/icon-180.png
+tarball: https://github.com/uinsun/dsh-wentian-notepad/releases/download/v2.2.6/dsh-wentian-notepad-2.2.6.tgz
+description:
+  en: Adds a sidebar project notepad to DeepSeek Harness that records prompts and writes next-prompt suggestions plus cumulative optimization summaries for each row to a seven-column A4 Excel workbook.
+  zh: 在 DeepSeek Harness 左侧栏提供项目记事本，自动记录提示词，生成下一次提问优化建议，并把从项目第 1 条到每一行的累计优化汇总写入七列 A4 竖版 Excel 工作簿。
