@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-qoder-input/tree/main/package
+name: Sunset-Shimmer-Devil/dsh-qoder-input#package
+category: tools
+description:
+  en: 'Controls Qoder CN chat input from DSH over Electron CDP: status, DOM typing, reading, clearing, and confirmation-gated sending.'
+  zh: '通过 Electron CDP 从 DSH 控制 Qoder CN 聊天输入框：状态、DOM 输入、读取、清空与确认后发送。'
