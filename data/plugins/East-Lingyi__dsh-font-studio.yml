@@ -1,0 +1,7 @@
+url: https://github.com/East-Lingyi/dsh-font-studio
+name: East-Lingyi/dsh-font-studio
+category: ui
+icon: https://raw.githubusercontent.com/East-Lingyi/dsh-font-studio/main/assets/icon-180.png
+description:
+  en: 'A font studio page for the DeepSeek Harness Web GUI: set the interface, prose, heading, code and terminal font families independently, preview font names in their own typefaces, and adjust prose, code and terminal font sizes with live preview and auto-save.'
+  zh: '字体工坊：在独立的字体设置页中分别调整界面、正文、标题、代码和终端的字体，选择器中的字体名以各自字体渲染，并可调节正文、代码与终端字号，支持实时预览和自动保存。'
