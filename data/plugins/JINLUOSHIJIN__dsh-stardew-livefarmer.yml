@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-stardew-livefarmer
+name: JINLUOSHIJIN/dsh-stardew-livefarmer
+category: fun
+description:
+  en: 'Play Stardew Valley through DSH with real-time keyboard and mouse control: one sdv_live gateway tool, timed macros, frame-based waits, automatic fishing and minigames, save loading, emergency stop, in-game F9 player takeover and a hash-chained audit log. Bundles the Windows SMAPI LiveFarmerBridge mod; optional owner-only Aurabot integration. Requires Stardew Valley 1.6.x and SMAPI 4.x.'
+  zh: 通过 DSH 实时键鼠玩星露谷物语：单一 sdv_live 网关工具，支持定时宏、按帧等待、自动钓鱼与小游戏、合法读档、急停、游戏内 F9 玩家接管和哈希链审计；随包 Windows SMAPI 模组 LiveFarmerBridge，可选 Aurabot 仅主人私聊接入。需要星露谷物语 1.6.x 与 SMAPI 4.x。
+tarball: https://github.com/JINLUOSHIJIN/dsh-stardew-livefarmer/releases/download/v1.0.0/dsh-stardew-livefarmer-1.0.0.tgz
