@@ -1,0 +1,6 @@
+url: https://github.com/koayweihong/dsh-plugin-config-guardian
+name: koayweihong/dsh-plugin-config-guardian
+category: dev
+description:
+  en: 'On-demand snapshot, compatibility check, and rollback for DeepSeek Harness plugin configuration via the /guard commands.'
+  zh: '通过 /guard 命令对 DeepSeek Harness 插件配置做按需快照、兼容性检查与回滚。'
