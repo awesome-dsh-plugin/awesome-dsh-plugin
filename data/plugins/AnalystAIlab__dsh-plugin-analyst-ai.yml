@@ -1,0 +1,8 @@
+url: https://github.com/AnalystAIlab/dsh-plugin-analyst-ai
+name: AnalystAIlab/dsh-plugin-analyst-ai
+category: dev
+icon: https://raw.githubusercontent.com/AnalystAIlab/dsh-plugin-analyst-ai/main/assets/icon-180.png
+tarball: https://github.com/AnalystAIlab/dsh-plugin-analyst-ai/releases/download/v0.1.0/dsh-plugin-analyst-ai-0.1.0.tgz
+description:
+  en: "Connects analyst.ai live QA MCP server (web, Android .apk, localhost) with guest fallback, credential-store auth, and status tool."
+  zh: "将 analyst.ai 实时 QA 测试 MCP 接入 DSH（网页、Android .apk、本地服务），支持免配置访客模式、凭据中心鉴权与只读状态工具。"
