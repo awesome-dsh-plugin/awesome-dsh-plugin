@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-review-board
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-review-board
+category: workflow
+description:
+  en: 'Foundry review board: record uniform evidence.json objects and evaluate quality gates. Tools: evidence_record, gate_evaluate, review_board.'
+  zh: 证据与门禁中枢：evidence_record 写统一证据，gate_evaluate 按 project.yaml 裁决必需门禁并输出 blockers，review_board 读盘。另含多视角评审账本 review_convene / review_submit / review_verdict / review_diff / review_list（PASS / FAIL / PENDING；不自动召唤评审员）。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-review-board-0.2.0.tgz
