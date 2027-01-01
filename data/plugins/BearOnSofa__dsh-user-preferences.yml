@@ -1,0 +1,8 @@
+url: https://github.com/BearOnSofa/dsh-user-preferences
+name: BearOnSofa/dsh-user-preferences
+category: ui
+description:
+  en: Configure workspace defaults for new chats and scheduled sessions, and assign Markdown prompt sections to agent presets.
+  zh: 为手动新建和定时任务新建的对话设置工作区默认值，并按 Agent 预设分配 Markdown 提示词段落。
+icon: https://raw.githubusercontent.com/BearOnSofa/dsh-user-preferences/main/assets/icon-180.png
+tarball: https://github.com/BearOnSofa/dsh-user-preferences/releases/latest/download/dsh-user-preferences.tgz
