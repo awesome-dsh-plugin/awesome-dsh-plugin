@@ -1,0 +1,6 @@
+url: https://github.com/Voyageur-jieke/voyageur-skills/tree/main/dsh-plugin
+name: Voyageur-jieke/voyageur-skills#dsh-plugin
+category: skill
+description:
+  en: Registers nine Voyageur creative and development skills (original visual creation, character sheets, scene sheets, weapon posters, prompt workshop, video director, card forge, style atlas, dev spec) plus a voyageur-prompt-library skill indexing 73 bilingual prompt cards, with Chinese or English skill text selectable in the plugin config.
+  zh: 把 Voyageur 的 9 个原创创意与开发技能（原创视觉创作、角色设定表、场景多机位、武器海报、提示词工坊、视频导演、卡牌、画风图鉴、开发规范）以及检索 73 张双语提示词卡的 voyageur-prompt-library 技能注册进 DSH，技能正文可在配置中选择中文或英文。
