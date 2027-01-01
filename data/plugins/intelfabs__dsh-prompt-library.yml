@@ -1,0 +1,6 @@
+url: https://github.com/intelfabs/dsh-prompt-library
+name: intelfabs/dsh-prompt-library
+category: tools
+description:
+  en: Save finalized replies, explicit prompt blocks, or hand-written prompts to a local searchable library, insert them into the composer, and title them automatically with DSH auxiliary-model tasks.
+  zh: 将最终回复、显式 prompt 代码块或手写提示词保存到本地可搜索的提示词库，插入输入框，并通过 DSH 辅助模型任务自动生成标题。
