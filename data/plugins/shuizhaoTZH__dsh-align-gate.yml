@@ -1,0 +1,6 @@
+url: https://github.com/shuizhaoTZH/dsh-align-gate
+name: shuizhaoTZH/dsh-align-gate
+category: workflow
+description:
+  en: Pre-work alignment gate for DSH. It restates the request on a native card and auto-releases after confirmation, supports directions and built-in or custom workflows, optional material checks, scheduled-session exemption, a read-only review mode, and the /align command.
+  zh: 开工前对齐门禁：在原生卡片中复述需求，确认后自动放行；支持方向与内置/自定义工作方式、可选材料门禁、定时会话豁免、只读 review 模式及 /align 命令。
