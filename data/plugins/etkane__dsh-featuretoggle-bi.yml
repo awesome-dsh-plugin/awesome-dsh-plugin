@@ -1,0 +1,6 @@
+url: https://github.com/etkane/dsh-featuretoggle-bi
+name: etkane/dsh-featuretoggle-bi
+category: session
+description:
+  en: 'BiCang derivative of guicaiyue/dsh-context-domains: groups skills, tools and bundles by source plugin with one-click group toggles, resizable settings window, Chinese-first source labels, always-on hidden domains, redesigned layout and an upstream update checker for easy merging.'
+  zh: '基于 guicaiyue/dsh-context-domains 的 BiCang 改造版：技能、工具与整包按来源插件分组并整组开关，设置界面尺寸可调、来源标记中文化、常开领域在对话栏隐藏、布局重排，内置原版更新检查便于随时整合。'
