@@ -1,0 +1,6 @@
+url: https://github.com/etkane/dsh-speedlimitgeneralsettings-bi
+name: etkane/dsh-speedlimitgeneralsettings-bi
+category: model
+description:
+  en: 'General LLM speed limit settings (BiCang fork of Leafyezi233/dsh-llm-rate-limiter 0.7.0): four tabs (live status, rate limits, dsh-llm-retry-guard, auto-retry), per-model rules and third-party plugin guidance.'
+  zh: '限速通用设置（基于 Leafyezi233/dsh-llm-rate-limiter 0.7.0 的 BiCang 衍生版）：四个选项卡（实时展示、限速设置、dsh-llm-retry-guard 设置、auto-retry 设置），按模型规则与第三方插件安装说明。'
