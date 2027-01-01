@@ -1,0 +1,7 @@
+url: https://github.com/ameninner/zhangshanglaicai-dsh-plugin
+name: ameninner/zhangshanglaicai-dsh-plugin
+category: remote
+icon: https://raw.githubusercontent.com/ameninner/zhangshanglaicai-dsh-plugin/main/assets/icon-192.png
+description:
+  en: Connects a paired Android phone to DeepSeek Harness sessions, file delivery, and a local ledger through a self-hosted bridge.
+  zh: 通过自托管桥接服务，将已配对的 Android 手机连接到 DeepSeek Harness，提供会话、文件投递与本地记账能力。
