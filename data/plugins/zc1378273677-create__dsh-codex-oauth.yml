@@ -1,0 +1,6 @@
+url: https://github.com/zc1378273677-create/dsh-codex-oauth
+name: zc1378273677-create/dsh-codex-oauth
+category: model
+description:
+  en: 'A fork of callqh/dsh-codex-oauth that adds a quota ring beside the model picker, 5-hour and 7-day reset countdowns, optional colors and a quota endpoint test without model inference. It shares the upstream package name and replaces the original rather than running alongside it.'
+  zh: '基于原作者 Liuqh233（@callqh）的 Codex 登录插件，在模型选择器旁增加额度圆环，展示 5 小时和 7 天剩余额度与重置倒计时，支持按余额变色和无需调用模型的额度接口测试。与原版包名相同，二者不能同时安装。'
