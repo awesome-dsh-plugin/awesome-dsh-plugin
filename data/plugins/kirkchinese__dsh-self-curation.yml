@@ -1,0 +1,7 @@
+url: https://github.com/kirkchinese/dsh-self-curation
+name: kirkchinese/dsh-self-curation
+category: session
+icon: https://raw.githubusercontent.com/kirkchinese/dsh-self-curation/main/docs/icon.png
+description:
+  en: 'Lets the model of a conversation curate its own context before it fills up: it decides what stays word for word, what is summarized and what goes, then carries on. It can also ask for this when a piece of work is done, and look up what was removed. A panel compares and restores each change. The conversation stops while it works.'
+  zh: '上下文快满时，让对话正在用的模型自己整理：决定哪些原样留下、哪些概括、哪些拿掉，再接着干。做完一段工作时它也可以主动申请，拿掉的原文能查回来。面板里能逐处对照和还原。整理期间对话会暂停。'
