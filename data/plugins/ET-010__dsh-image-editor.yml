@@ -1,5 +1,5 @@
 url: https://github.com/ET-010/dsh-image-editor
-name: ET-010/dsh-image-editor
+name: 图片涂鸦编辑器（dsh-image-editor）
 category: vision
 description:
   en: 'Right-click an image in a DeepSeek Harness conversation, or a pending image attachment in the composer, to edit it with a drag tool, brush, lines, arrows, rectangles, ellipses, text, numbered markers, crop, undo and redo, and zoom with Ctrl+wheel or toolbar buttons. Done puts the edited copy into the composer as a pending attachment without sending or overwriting the original.'
