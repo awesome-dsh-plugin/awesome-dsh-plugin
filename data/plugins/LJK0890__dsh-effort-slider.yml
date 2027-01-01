@@ -1,0 +1,6 @@
+url: https://github.com/LJK0890/dsh-effort-slider
+name: LJK0890/dsh-effort-slider
+category: ui
+description:
+  en: Replaces the reasoning-effort selector with a slider that supports native model levels, separate Max and Ultra stops, provider-specific prompt injection and a Fast toggle.
+  zh: 将推理强度选择器替换为滑杆，支持模型原生档位、独立的 Max 与 Ultra 档、按 provider 注入行为提示词以及 Fast 开关。
