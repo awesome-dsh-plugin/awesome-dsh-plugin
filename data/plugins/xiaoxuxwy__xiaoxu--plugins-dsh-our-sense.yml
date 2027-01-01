@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-our-sense
+name: xiaoxuxwy/xiaoxu#dsh-our-sense
+category: vision
+description:
+  en: 'Local audio and video analysis for DSH — unified timestamped timeline with transcription, shots, keyframes, OCR and object tracks; single-item and cross-library keyword search, time-window evidence lookup, offline candidate relations and judgment cards, on-demand local VLM deep look and card review, micro motion probes, heuristic highlights with EDL/SRT/MD export, streaming captions with extractive live minutes, and accessibility captions and scene descriptions.'
+  zh: '给 DSH 装上本地音视频分析：统一时间轴整合转写、镜头切分、关键帧、OCR 与物体轨迹；支持单素材与跨素材库关键词检索、按时间窗取证、离线候选关系与判断卡、按需本地 VLM 深看与判断卡复核、显微运动量测、启发式高光与剪辑点导出（EDL/SRT/MD）、流式字幕与抽取式实时纪要，以及无障碍大字字幕与画面简述。'
