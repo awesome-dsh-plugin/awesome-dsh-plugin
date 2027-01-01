@@ -1,0 +1,6 @@
+url: https://github.com/amphyxs/dsh-model-router
+name: amphyxs/dsh-model-router
+category: model
+description:
+  en: Automatic model routing for DeepSeek Harness with a per-chat composer toggle that selects a cheap model for routine prompts and a smart model for important ones, using Jev classification, a fallback chat judge, same-model retries on provider failures, and route-unavailable handling.
+  zh: 为 DeepSeek Harness 提供自动模型路由，输入框开关按对话在便宜模型与智能模型间切换，配合 Jev 分类、聊天判题回退、同模型重试与路由不可用处理。
