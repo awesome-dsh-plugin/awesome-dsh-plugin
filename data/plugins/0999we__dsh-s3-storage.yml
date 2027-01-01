@@ -1,0 +1,7 @@
+url: https://github.com/0999we/dsh-s3-storage
+name: 0999we/dsh-s3-storage
+category: tools
+description:
+  en: 'Adds S3-compatible storage tools so AI can upload files or folders and get shareable links, with a settings UI for the endpoint, region, bucket, and access key.'
+  zh: '接入 S3 兼容对象存储，让 AI 上传文件或文件夹并获取分享链接，同时在应用内设置界面配置端点、区域、存储桶和访问密钥。'
+tarball: https://github.com/0999we/dsh-s3-storage/releases/download/v0.1.0/dsh-s3-storage-0.1.0.tgz
