@@ -1,0 +1,6 @@
+url: https://github.com/SUN19760/dsh-audiobook-tts
+name: SUN19760/dsh-audiobook-tts
+category: voice
+description:
+  en: On Windows, generate chapter-by-chapter Chinese audiobooks as MP3 and SRT files from TXT, Markdown, DOCX or EPUB, with a selectable narrator voice, custom output folders and download links.
+  zh: 在 Windows 上把 TXT / Markdown / DOCX / EPUB 书稿按章节合成为带 SRT 字幕的中文有声书，可选旁白声线、自定义存储位置并获取下载链接。

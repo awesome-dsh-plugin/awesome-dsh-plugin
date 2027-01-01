@@ -1,0 +1,6 @@
+url: https://github.com/mxn404/deepseek-plugins/tree/main/packages/dsh-mattpocock-skills-pack
+name: mxn404/deepseek-plugins#dsh-mattpocock-skills-pack
+category: skill
+description:
+  en: 'Bundles all 39 skills from mattpocock/skills v1.3.2 across engineering, productivity, in-progress and misc, with their reference files, as a native DSH bundled skill provider.'
+  zh: '打包 mattpocock/skills v1.3.2 的 engineering、productivity、in-progress 与 misc 全部 39 个技能及其参考文件，并注册为 DSH 原生 bundled 技能 provider。'

@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-log-to-session
+name: erlingmijiang/dsh-log-to-session
+category: session
+description:
+  en: 'Restore an exported DSH session log (ZIP or session.v4.jsonl) into a new session that can continue the conversation. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 DSH 导出的会话日志（ZIP 或 session.v4.jsonl）恢复成可继续对话的新会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

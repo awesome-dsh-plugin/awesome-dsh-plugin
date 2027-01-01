@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/sidebar-entries
+name: Feahter/dsh-plugins#sidebar-entries
+category: ui
+description:
+  en: 'Adds an Entry settings row to the DSH sidebar. Reorder the left-hand entries, hide the ones you rarely open, and keep both choices across reloads and restarts. Hidden entries stay reachable under More, and Plugins can never be hidden, so there is always a way back.'
+  zh: '给 DSH 左侧入口列表加一行「入口设置」：调整上下顺序、勾选显示或隐藏，刷新与重启都保留。隐藏的入口仍可在「更多」里打开，「插件」是兜底入口、不可隐藏，所以不会出现找不到回来的死路。'

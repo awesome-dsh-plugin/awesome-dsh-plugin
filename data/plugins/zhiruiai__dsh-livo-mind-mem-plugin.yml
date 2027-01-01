@@ -1,0 +1,8 @@
+url: https://github.com/zhiruiai/dsh-livo-mind-mem-plugin
+name: zhiruiai/dsh-livo-mind-mem-plugin
+category: memory
+description:
+  en: MindMem saves project conventions in local SQLite and recalls the original messages across sessions, scoped by user, workspace and role.
+  zh: MindMem 用本机 SQLite 分别保存各项目的约定，按用户、工作区和角色隔离，跨会话找回原话。
+icon: https://raw.githubusercontent.com/zhiruiai/dsh-livo-mind-mem-plugin/49e1b83468552849ba92fa57a1e5977c586d9d74/docs/mindmem.png
+tarball: https://github.com/zhiruiai/dsh-livo-mind-mem-plugin/releases/download/v1.0.0/dsh-mind-mem-plugin-1.0.0.tgz

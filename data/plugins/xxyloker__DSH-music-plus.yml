@@ -1,0 +1,6 @@
+url: https://github.com/xxyloker/DSH-music-plus
+name: xxyloker/DSH-music-plus
+category: ui
+description:
+  en: Adds a sidebar music player for local audio files to DeepSeek Harness, with playlists, a ten-band equalizer, and a host-scanned music library.
+  zh: 为 DeepSeek Harness 增加侧边栏本地音乐播放器，支持播放列表、十段均衡器和宿主扫描的音乐曲库。

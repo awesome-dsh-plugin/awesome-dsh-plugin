@@ -1,0 +1,6 @@
+url: https://github.com/3360474914/dsh-net-doctor-ui
+name: 3360474914/dsh-net-doctor-ui
+category: ui
+description:
+  en: "Site won't open? Type the address in the panel at the bottom of a chat and click Diagnose. It tells you which step failed — domain, port, encryption, site, or proxy — and what to do next. Runs locally without calling a model, so it uses no tokens."
+  zh: "打不开网页？在对话页底部的“网络诊断”输入框填上网址，点“开始诊断”，马上告诉你卡在哪一步：域名、端口、加密、网站还是代理，并说清该怎么办。本地运行、不经过大模型，不消耗 token。"

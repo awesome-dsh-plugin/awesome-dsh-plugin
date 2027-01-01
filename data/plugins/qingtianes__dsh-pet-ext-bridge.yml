@@ -1,0 +1,8 @@
+url: https://github.com/qingtianes/dsh-pet-ext-bridge
+name: qingtianes/dsh-pet-ext-bridge
+category: fun
+icon: https://raw.githubusercontent.com/qingtianes/dsh-pet-ext-bridge/master/assets/icon-180.png
+tarball: https://github.com/qingtianes/dsh-pet-ext-bridge/releases/download/v0.2.0/dsh-pet-ext-bridge-0.2.0.tgz
+description:
+  zh: 【仅适配官方独立版，不兼容 DSH 插件版（含网页端与桌面应用内插件模式）】需搭配官方独立版 PC2005-cloud/dsh-pet (v0.4.15 绿色包) + 加强补丁 qingtianes/dsh-pet-extended (https://github.com/qingtianes/dsh-pet-extended/releases/tag/v0.4.15-ext.3)。将独立桌宠绑定到指定 DSH / QQBot 会话共享记忆，注册 7 个桌宠工具（气泡、动作、移动、定位、前往、截图、抱抱），支持同机与跨机 6 位配对码握手并复用语音识别。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: '[Standalone desktop edition ONLY — NOT compatible with the DSH plugin edition (web overlay or desktop-app plugin)] Requires PC2005-cloud/dsh-pet standalone (v0.4.15 portable) + patch qingtianes/dsh-pet-extended (https://github.com/qingtianes/dsh-pet-extended/releases/tag/v0.4.15-ext.3). Binds the standalone pet to DSH/QQBot sessions to share memory, registers 7 pet tools, supports 6-digit pairing, and reuses DSH STT. Note: registers HTTP routes without DSH route admission.'

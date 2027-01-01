@@ -1,0 +1,6 @@
+url: https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/examples/deepseek-harness-mcp
+name: everyinfra/everyinfra-agent-plugins#deepseek-harness-mcp
+category: tools
+description:
+  en: 'Configuration-only DeepSeek Harness bundle wiring @deepseek-ai/dsh-mcp-client to the hosted EveryInfra Streamable HTTP MCP endpoint (https://api.everyinfra.com/mcp) with toolLoading: on-demand and EVERYINFRA_API_KEY Bearer authentication; ships a stdlib Python config verifier and links an online cordis.patch.yml generator.'
+  zh: '纯配置 DeepSeek Harness 插件包，将 @deepseek-ai/dsh-mcp-client 接到托管的 EveryInfra Streamable HTTP MCP 端点（https://api.everyinfra.com/mcp），默认开启 toolLoading: on-demand 并从 EVERYINFRA_API_KEY 读取 Bearer 令牌；附带无依赖 Python 配置校验脚本与在线 cordis.patch.yml 生成器链接。'

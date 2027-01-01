@@ -1,0 +1,6 @@
+url: https://github.com/hentai-joshu/dsh-session-finder
+name: hentai-joshu/dsh-session-finder
+category: session
+description:
+  en: 'Fork of dsh-search-plus and zyl33687 session-finder with frame-yielding decompression so large session index builds no longer freeze the UI. Note: registers HTTP routes without DSH route admission.'
+  zh: 基于 dsh-search-plus 与 zyl33687 会话定位版的 fork，索引构建解压时逐帧让出事件循环，避免大型日志扫描卡死界面。注：注册了未接入 DSH 路由准入的 HTTP 路由。

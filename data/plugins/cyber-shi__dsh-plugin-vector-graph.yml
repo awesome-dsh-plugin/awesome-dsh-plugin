@@ -1,0 +1,6 @@
+url: https://github.com/cyber-shi/dsh-plugin-vector-graph
+name: cyber-shi/dsh-plugin-vector-graph
+category: fun
+description:
+  en: 'I am a Genius: how similar are you to the word "genius"? Turns words or names into embeddings, computes pairwise cosine similarities, draws star or complete graphs, and exports PNG. For fun only; the numbers reflect corpus association, not an evaluation of anyone. Older DSH versions may not enforce login for the plugin’s HTTP routes (DSH route admission).'
+  zh: 我是天才：算一算你和「天才」有多像？把几个词或名字做成向量，算出两两余弦相似度，画成星形图或完全图，可下载 PNG。仅供娱乐，数值只反映语料关联，不代表对任何人的评价。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。

@@ -1,0 +1,6 @@
+url: https://github.com/yehuoshun/dsh-prompt-nul-guard
+name: yehuoshun/dsh-prompt-nul-guard
+category: dev
+description:
+  en: 'Strips U+0000 (NUL) characters from model-visible prompts in DeepSeek Harness and repairs NUL-poisoned session nodes with an in-place retry.'
+  zh: '在模型可见提示词进入请求前清除 U+0000（NUL）字符，并在请求被 NUL 拒绝后修复会话节点、原地重试。'

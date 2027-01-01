@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/dsh-profile-backup-rollback-and-cloud-sync
+tarball: https://github.com/shipyard-products/dsh-profile-backup-rollback-and-cloud-sync/releases/download/v0.1.1/ai-workspace-lab-dsh-profile-backup-rollback-and-cloud-sync-0.1.1.tgz
+name: shipyard-products/dsh-profile-backup-rollback-and-cloud-sync
+category: tools
+description:
+  en: 'Backs up DSH profiles, exports plugin lists and versions, rolls state back, and syncs profiles across accounts. Note: registers HTTP routes without DSH route admission.'
+  zh: 备份 DSH 配置档案、导出插件列表与版本、回滚状态并支持跨账号云同步。注：注册了未接入 DSH 路由准入的 HTTP 路由。

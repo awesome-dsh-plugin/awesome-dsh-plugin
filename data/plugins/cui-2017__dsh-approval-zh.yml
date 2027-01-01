@@ -1,0 +1,7 @@
+url: https://github.com/cui-2017/dsh-approval-zh
+name: cui-2017/dsh-approval-zh
+category: ui
+tarball: https://github.com/cui-2017/dsh-approval-zh/releases/download/v1.0.1/dsh-approval-zh-1.0.1.tgz
+description:
+  en: 'Shows DeepSeek Harness tool approval cards in Chinese when the interface language is Chinese: the reason text is rewritten locally by rules and the original stays available through a view-original control, while the native approval card, tool details and decision buttons are unchanged. It makes no network requests and no model calls, and never approves or rejects on its own. Supports DSH 0.4.0-rc.1 and 0.4.0-rc.2.'
+  zh: '在 DeepSeek Harness 界面语言为中文时，把工具审批卡片的事由按本地规则整理成中文显示，并可通过查看原文核对原始事由；沿用原生审批卡、工具详情和决定按钮，不发起网络请求、不调用模型，也不会自行批准或拒绝。支持 DSH 0.4.0-rc.1 与 0.4.0-rc.2。'

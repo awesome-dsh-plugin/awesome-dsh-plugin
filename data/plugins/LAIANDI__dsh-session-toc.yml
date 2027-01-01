@@ -1,0 +1,7 @@
+url: https://github.com/LAIANDI/dsh-session-toc
+name: LAIANDI/dsh-session-toc
+category: ui
+description:
+  en: Native right-sidebar session outline with search and click-to-jump navigation for the current conversation.
+  zh: 在 DSH 原生右侧栏展示当前会话的回合目录，支持搜索与点击跳转。
+icon: https://raw.githubusercontent.com/LAIANDI/dsh-session-toc/main/assets/icon-180.png

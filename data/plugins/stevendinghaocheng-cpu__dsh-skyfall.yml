@@ -1,0 +1,8 @@
+url: https://github.com/stevendinghaocheng-cpu/dsh-skyfall
+name: stevendinghaocheng-cpu/dsh-skyfall
+category: tools
+description:
+  en: 'Skydive computer use for DeepSeek Harness: a native macOS engine reads accessibility trees and posts input in one bundle — no Skyfall.app required. 11 tools (look, click, type, press, scroll, drag, open, capture, status, build, set_model), a floating quick-ask window and CJK-safe keyboard routes.'
+  zh: DeepSeek Harness 桌面操作插件：原生 macOS 引擎读无障碍树、直接发输入事件，一个捆绑包，不需要 Skyfall.app。十一个工具（看、按、打字、按键、滚、拖、开应用、截图、报状态、自装引擎、换模型），带快速提问浮窗，中文输入法友好的三条键盘路由。
+icon: https://raw.githubusercontent.com/stevendinghaocheng-cpu/dsh-skyfall/main/assets/icon-180.png
+tarball: https://github.com/stevendinghaocheng-cpu/dsh-skyfall/releases/download/v3.3.0/stevendinghaocheng-cpu-dsh-skyfall-3.3.0.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MiseryOvO/dsh-fairy
+name: MiseryOvO/dsh-fairy
+category: theme
+description:
+  en: 'DSH 0.4.1-compatible fork of the Zenless Zone Zero H.D.D Fairy skin for the DSH Web UI: boot animation, animated eye core with usage bubble, time-of-day greeting, light and dark palettes, optional local GPT-SoVITS voice, and a Fairy agent mode preset aligned with the DSH 0.4.1 tool set. Its local HTTP routes do not check DSH access, so a web page open in the browser could call them.'
+  zh: '适配 DSH 0.4.1 的《绝区零》H.D.D Fairy 皮肤分支：开机动画、带用量气泡的动画眼徽、按时段问候、深浅色配色、可选的本地 GPT-SoVITS 语音，以及已对齐 DSH 0.4.1 工具集的 Fairy agent 模式预设。它的本地 HTTP 路由没有 DSH 访问检查，浏览器里打开的网页可以调用它们。'
+icon: https://raw.githubusercontent.com/MiseryOvO/dsh-fairy/main/assets/icon-180.png
+tarball: https://github.com/MiseryOvO/dsh-fairy/releases/download/v1.1.1/dsh-fairy-plugin-1.1.1.tgz

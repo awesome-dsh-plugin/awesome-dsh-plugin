@@ -1,0 +1,6 @@
+url: https://github.com/Tianjian/dsh-tencentcloud-mcp
+name: Tianjian/dsh-tencentcloud-mcp
+category: tools
+description:
+  en: 'Connects official Tencent Cloud MCP servers for CVM, TAT, Lighthouse, COS and Auto Scaling through the DSH MCP manager, with DSH credential-store templates, optional STS AssumeRole, a left-sidebar status and credential panel, and on-demand tool loading.'
+  zh: '通过 DSH MCP 管理器接入腾讯云官方 CVM、TAT、Lighthouse、COS 与弹性伸缩 MCP 服务，支持 DSH 凭据库模板、可选 STS AssumeRole、左侧栏状态与凭据配置面板，以及按需加载工具。'

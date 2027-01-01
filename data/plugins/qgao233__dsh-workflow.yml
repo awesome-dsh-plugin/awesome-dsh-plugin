@@ -1,0 +1,7 @@
+url: https://github.com/qgao233/dsh-workflow
+name: qgao233/dsh-workflow
+category: workflow
+description:
+  en: Visual workflow canvas for DSH that runs sub-agents, ESM JS scripts, condition branches, loops, schedules and listeners as a node graph, with workflow definitions, instances and run history. Uses its own HTTP admission checks. The declared DSH version range does not require 0.2.3 or later.
+  zh: 为 DSH 提供可视化工作流画布，用节点图编排子 Agent、ESM JS 脚本、条件分支、循环、定时与监听，并管理流程定义、实例与运行历史。HTTP 路由另有准入检查，插件未要求 DSH 版本至少为 0.2.3。
+icon: https://raw.githubusercontent.com/qgao233/dsh-workflow/main/docs/images/icon-180.png

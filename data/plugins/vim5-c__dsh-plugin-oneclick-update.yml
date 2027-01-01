@@ -1,0 +1,6 @@
+url: https://github.com/vim5-c/dsh-plugin-oneclick-update
+name: vim5-c/dsh-plugin-oneclick-update
+category: dev
+description:
+  en: One-click updates, enable, disable and uninstall controls for installed DeepSeek Harness plugins, with a dedicated batch-settings mode, repeatable select-first-five in display order, stop-after-current and force-stop controls for batch operations, optional self auto-update for this plugin, and support for npm plus GitHub, GitLab and Bitbucket sources.
+  zh: 一键检查、更新、启用、停用或卸载已安装的 DeepSeek Harness 插件，支持专用批量设置、按列表顺序一键选五个（可连点续选）、批量操作的停止后续与强制终止、本插件自动更新自己，兼容 npm 及 GitHub、GitLab、Bitbucket 来源。

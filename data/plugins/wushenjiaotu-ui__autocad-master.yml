@@ -1,0 +1,7 @@
+url: https://github.com/wushenjiaotu-ui/autocad-master
+name: wushenjiaotu-ui/autocad-master
+category: skill
+description:
+  en: Deterministic AutoCAD/DXF GB drafting, Revit offline C# 5 compile-verify & addin deployment, GB 50017 steel truss & GB 50010 RC deep checks, legacy Excel/Word/PDF table fidelity & anti-clipping multimodal QA, and editable Word OMML calculation-book skill bundle.
+  zh: AutoCAD/DXF 国标工程制图、Revit 离线编译校验与挂载、钢屋架与混凝土深水区验算、老旧 Excel/Word/PDF 表格保真与防裁切多模态 QA，以及 Office/WPS 原生可编辑 Word OMML 计算书技能包。
+tarball: https://github.com/wushenjiaotu-ui/autocad-master/releases/download/v4.0.0/dsh-autocad-master-4.0.0.tgz

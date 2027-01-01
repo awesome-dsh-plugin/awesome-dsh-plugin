@@ -1,0 +1,7 @@
+url: https://github.com/arkudryavtsev/yandex360-wiki-tracker-forms-mcp
+name: arkudryavtsev/yandex360-wiki-tracker-forms-mcp
+category: tools
+icon: https://raw.githubusercontent.com/arkudryavtsev/yandex360-wiki-tracker-forms-mcp/main/assets/icon-180.png
+description:
+  en: 'Unofficial DSH bundle that connects the official Yandex 360 MCP servers - Wiki, Tracker and Forms - as separate connectors, with a built-in write gate that asks for user approval before any data change (ask/deny/off modes); credentials stay in the DSH credential store.'
+  zh: '非官方 DSH 插件：接入官方 Yandex 360 MCP 服务器（Wiki、Tracker、Forms）作为独立连接器，内置写入门控，任何数据修改前都会请求用户确认（ask/deny/off 模式）；凭据仅存于 DSH 凭据存储。'

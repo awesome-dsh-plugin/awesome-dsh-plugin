@@ -1,0 +1,6 @@
+url: https://github.com/ch1llness/dsh-theme-gbc
+name: ch1llness/dsh-theme-gbc
+category: theme
+description:
+  en: Girls Band Cry (TOGENASHI TOGEARI) animated theme with 1080p60 live video wallpapers, startup splash, and light/dark palettes. Uses its own HTTP admission checks. The declared DSH version range does not require 0.2.3 or later.
+  zh: 《Girls Band Cry》无刺有刺动态主题，内置 1080p60 合体与五人演出动态壁纸、开机动画与深浅双色切换。HTTP 路由另有准入检查，插件未要求 DSH 版本至少为 0.2.3。

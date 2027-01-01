@@ -1,0 +1,6 @@
+url: https://github.com/vpndetection-io/dsh-plugin
+name: vpndetection-io/dsh-plugin
+category: security
+description:
+  en: 'Connects DeepSeek Harness to VPNDetection''s hosted MCP server, with browser sign-in or an API key: ten read-only tools and four skills for checking whether an IP address, or each address in a log or a CSV file, is a VPN, Tor, a privacy relay or a proxy. Needs a VPNDetection account: a free one answers VPN, Tor and relay, and a paid plan adds proxies, hosting and the VPN''s name.'
+  zh: 通过浏览器登录或 API 密钥连接 VPNDetection 托管的 MCP 服务，提供十个只读工具和四项技能，可查询 IP、代理及数据库信息。

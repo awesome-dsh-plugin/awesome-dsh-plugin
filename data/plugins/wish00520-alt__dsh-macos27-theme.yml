@@ -1,0 +1,7 @@
+url: https://github.com/wish00520-alt/dsh-macos27-theme
+name: wish00520-alt/dsh-macos27-theme
+category: theme
+description:
+  en: 'macOS 27 Liquid Glass theme for DeepSeek Harness, bundled with a My Plugins workbench to view, install, enable, update and remove the profile''s plugins.'
+  zh: '为 DeepSeek Harness 提供 macOS 27 液态玻璃主题，并内置「我的插件」工作台：在侧边栏查看、安装、启停、更新与卸载当前 profile 的已装插件。'
+icon: https://raw.githubusercontent.com/wish00520-alt/dsh-macos27-theme/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/17612587/dsh-plugin-power-button
+name: 17612587/dsh-plugin-power-button
+category: ui
+description:
+  en: 'Adds a power button to the right of the DSH desktop sidebar account row, with a two-item menu: shut down (fully quit the app, including the tray icon) or restart. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 桌面端侧边栏账号行右侧加一个电源按钮，菜单只有两项：关机（彻底退出应用，托盘图标一起消失）或重新启动。注：注册了未接入 DSH 路由准入的 HTTP 路由。

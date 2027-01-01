@@ -1,0 +1,6 @@
+url: https://github.com/cyhano/ds-bot-token-usage
+name: cyhano/ds-bot-token-usage
+category: usage
+description:
+  en: 'Token usage dashboard for DeepSeek Harness: rebuilds an hourly token ledger from DSH Session logs and meters live auxiliary model calls into $DSH_HOME/token-usage/usage.sqlite, adding a sidebar Token usage panel with hourly-today, 7-day, 30-day, 12-week, 12-month and custom ranges, stacked token trends by model, cache hit rate, output tokens, call counts, model ranking, per-model drilldowns with share ring, token-kind split, usage purpose and yearly activity heatmap, a model color editor, keyboard-focusable chart bars, and a visually hidden daily table for the heatmap; UI in Simplified Chinese and English; data served over DSH authenticated GET api/token-usage/view route.'
+  zh: 'DeepSeek Harness 的 Token 用量面板：从 DSH Session 日志并叠加实时辅助模型调用重建小时 Token 账本，保存到 $DSH_HOME/token-usage/usage.sqlite；在侧边栏新增「Token 用量」入口，提供今天按小时、7 天、30 天、12 周、12 个月和自定义范围的按模型堆叠走势、缓存命中率、输出 Token、调用次数、模型排行，以及含占比环图、Token 类型拆分、用途列表和年度活跃热力图的模型下钻、模型颜色编辑器、可聚焦的图表柱和热力图的隐藏每日表格；界面为简体中文和英文；数据通过 DSH 鉴权路由 GET api/token-usage/view 返回。'

@@ -1,0 +1,6 @@
+url: https://github.com/2016012036liuyun/dsh-context-safety-kit/tree/main/packages/dsh-context-archive
+name: 2016012036liuyun/dsh-context-safety-kit#dsh-context-archive
+category: memory
+description:
+  en: Archives a DSH session's complete raw event history into layered files, syncing after each turn and freezing a pre-compaction checkpoint on compaction/start.
+  zh: 将 DSH 会话的完整原始事件历史增量归档为分层文件，每轮结束同步，并在 compaction/start 时冻结一份压缩前原始内容。

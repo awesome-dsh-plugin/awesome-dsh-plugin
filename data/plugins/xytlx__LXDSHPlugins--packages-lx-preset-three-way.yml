@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-preset-three-way
+name: xytlx/LXDSHPlugins#lx-preset-three-way
+category: dev
+description:
+  en: Carry local edits into updated structured presets and separate conflicts before applying anything.
+  zh: 对照新旧默认值与本地设置，生成保留个人修改的预设草稿和冲突表。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-preset-three-way-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-preset-three-way/assets/market.png

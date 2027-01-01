@@ -1,0 +1,7 @@
+url: https://github.com/wyy542719087-web/dsh-fatfish-guard
+name: wyy542719087-web/dsh-fatfish-guard
+category: dev
+icon: https://raw.githubusercontent.com/wyy542719087-web/dsh-fatfish-guard/main/icon.png
+description:
+  en: Fatfish Guard saves the enabled plugin list before the agent changes it through plugin_manager in DSH Web on Windows. If DSH fails to start, the separate Windows app from Releases can undo the last recorded change offline.
+  zh: 肥鱼魔王护在 Agent 通过 plugin_manager 启停插件前保存启用列表。若 DSH 无法启动，可用发布页单独下载的救援程序离线撤销最近一次记录的改动。仅支持 Windows 上的 DSH Web。

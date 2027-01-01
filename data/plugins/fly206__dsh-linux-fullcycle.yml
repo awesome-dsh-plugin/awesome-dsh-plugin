@@ -1,0 +1,6 @@
+url: https://github.com/fly206/dsh-linux-fullcycle
+name: fly206/dsh-linux-fullcycle
+category: workflow
+description:
+  en: Adds a Linux full-cycle coding agent preset with a seven-stage workflow from requirements and research through coding, testing, tuning and deployment, plus eight bundled stage skills.
+  zh: 提供 Linux 流程化编程 Agent 预设，包含从需求、预研、原型、编码、测试、调优到部署的七阶段流程与八个内置阶段技能。

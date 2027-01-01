@@ -1,0 +1,7 @@
+url: https://github.com/mlkgrnt/dsh-junimo
+name: mlkgrnt/dsh-junimo
+icon: https://raw.githubusercontent.com/mlkgrnt/dsh-junimo/main/assets/icon.jpg
+category: fun
+description:
+  en: 'Stardew Valley game automation for DeepSeek Harness: bundles Junimo-MCP (43 MCP tools for farming, fishing, one-call daily routines, step-by-step walking and more) and works with the JunimoBridge mod, plus four native tools (doctor diagnostics, launching the game, loading saves, and focusing the game window), an in-app plugin config page, a Stardew Valley settings panel with one-click actions, and a right-sidebar season calendar. Requires the JunimoBridge SMAPI mod; fully supported on Windows only.'
+  zh: '把《星露谷物语》接进 DeepSeek Harness 的插件：随包内置 Junimo-MCP（43 个 MCP 工具，覆盖种地、钓鱼、一键日常、原生行走等），配合 JunimoBridge 执行器让 AI 真的能玩；另有 4 个原生工具（junimo_doctor 体检、启动游戏、读档、聚焦窗口）、插件配置页、带一键操作的「星露谷」设置页，以及右侧边栏季历面板。需要安装 JunimoBridge SMAPI 模组，仅 Windows 完整可用。'

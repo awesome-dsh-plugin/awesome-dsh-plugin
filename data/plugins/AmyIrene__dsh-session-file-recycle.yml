@@ -1,0 +1,8 @@
+url: https://github.com/AmyIrene/dsh-session-file-recycle
+name: AmyIrene/dsh-session-file-recycle
+category: session
+description:
+  en: "Adds session deletion and a configurable, recoverable bin for verified generated files, manually selected related files, and classified directories."
+  zh: "为 DSH 增加会话删除及可更改位置的回收站，可还原或永久处理经确认的生成文件、手动选择的相关文件及已归类目录。"
+icon: https://raw.githubusercontent.com/AmyIrene/dsh-session-file-recycle/main/assets/icon-180.png
+tarball: https://github.com/AmyIrene/dsh-session-file-recycle/releases/download/v0.8.5/dsh-session-file-recycle-0.8.5.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/Ziqian-Huang0607/dsh-kimi-work-connector
+name: Ziqian-Huang0607/dsh-kimi-work-connector
+category: model
+description:
+  en: 'Connects DeepSeek Harness to the local Kimi Work app for native Kimi model selection, chat and swarm tools (parallel, DAG, debate, pipeline, native agentSwarm), subagent delegation, subscription credit and token usage bars in Settings, the sidebar, and a right-side usage panel, and bidirectional Kimi to DeepSeek memory sync. Note: registers HTTP routes without DSH route admission.'
+  zh: 将 DeepSeek Harness 连接到本机 Kimi Work 应用，提供原生 Kimi 模型选择、对话与蜂群工具（parallel、DAG、debate、pipeline、原生 agentSwarm）、子智能体委派，在设置页、侧边栏和右侧用量面板展示订阅额度与 Token 用量条，并支持 Kimi 与 DeepSeek 双向记忆同步。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/Ziqian-Huang0607/dsh-kimi-work-connector/releases/download/v0.7.2/dsh-kimi-work-connector-0.7.2.tgz
+icon: https://raw.githubusercontent.com/Ziqian-Huang0607/dsh-kimi-work-connector/main/assets/icon-180.png

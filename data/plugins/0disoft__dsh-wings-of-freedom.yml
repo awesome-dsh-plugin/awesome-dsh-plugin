@@ -1,0 +1,6 @@
+url: https://github.com/0disoft/dsh-wings-of-freedom
+name: 0disoft/dsh-wings-of-freedom
+category: security
+description:
+  en: Request-boundary kernel and security/policy gate with scoped limits, audit records, event observability, a web console, and evaluation and research tools.
+  zh: 在请求边界提供内核以及安全与策略网关，支持作用域限制、审计记录、事件观测、Web 控制台以及评估与研究工具。

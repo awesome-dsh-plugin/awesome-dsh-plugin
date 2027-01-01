@@ -1,0 +1,7 @@
+url: https://github.com/addxing/dsh-reply-notification
+name: addxing/dsh-reply-notification
+category: notify
+icon: https://raw.githubusercontent.com/addxing/dsh-reply-notification/main/assets/icon-180.png
+description:
+  en: Sends macOS desktop notifications when a DSH reply completes or needs your approval, confirmation, or answer, and opens the session when the notification is clicked.
+  zh: DSH 在后台时，回复完成或需要审批、确认、回答问题时发送 macOS 桌面通知，点击通知可唤起并切换到对应会话。

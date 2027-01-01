@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-report-parcel-gate
+name: xytlx/LXDSHPlugins#lx-report-parcel-gate
+category: workflow
+description:
+  en: Check scheduled messages, completed turns and local files before publishing a whole report set.
+  zh: 核对定时投递、回合状态和本地文件后整套交付报告。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-report-parcel-gate-0.6.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-report-parcel-gate/assets/market.png

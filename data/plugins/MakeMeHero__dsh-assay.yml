@@ -1,0 +1,7 @@
+url: https://github.com/MakeMeHero/dsh-assay
+name: MakeMeHero/dsh-assay
+category: workflow
+description:
+  en: Independently verifies agent completion claims using versioned packs, read-only evidence collection, and PASS, FAILED, or UNKNOWN verdicts.
+  zh: 通过版本化验证包、只读证据采集和三态判定，独立核验 Agent 的完成声明。
+icon: https://raw.githubusercontent.com/MakeMeHero/dsh-assay/main/assets/icon.png

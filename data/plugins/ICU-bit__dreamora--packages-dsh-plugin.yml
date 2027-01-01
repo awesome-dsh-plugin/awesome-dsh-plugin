@@ -1,0 +1,7 @@
+url: https://github.com/ICU-bit/dreamora/tree/main/packages/dsh-plugin
+name: ICU-bit/dreamora#dsh-plugin
+category: memory
+description:
+  en: Local-first SQLite memory with workspace, project and global scopes, source readback and revocation, and a built-in Memory Center panel.
+  zh: 本地优先的 SQLite 记忆插件，支持工作区、项目与全局作用域、来源回读与撤权，以及内置记忆中心面板。
+tarball: https://github.com/ICU-bit/dreamora/releases/latest/download/dreamora-dsh-plugin.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/Whisper634/dsh-music-rest
+name: Whisper634/dsh-music-rest
+category: notify
+description:
+  en: 'Headphone-only listening break reminders for NetEase Cloud Music: counts only while headphones are the output, reminds after 60 minutes and tells you when a 10-minute break is complete.'
+  zh: '只在戴耳机听网易云音乐时计时：连续听满 60 分钟提醒休息，停播休满 10 分钟后再提醒「休息完成」。'
+tarball: https://github.com/Whisper634/dsh-music-rest/releases/download/v1.0.3/dsh-music-rest-1.0.3.tgz
