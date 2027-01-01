@@ -1,0 +1,6 @@
+url: https://github.com/JialeHao/dsh-built-in-browser
+name: JialeHao/dsh-built-in-browser
+category: browser
+description:
+  en: Lets the agent open, read and interact with pages in the current DSH Desktop sidebar, with manual takeover and automatic page text sharing enabled by default.
+  zh: 让智能体在当前 DSH 桌面会话的右侧栏打开网页、读取、输入和点击，支持手动接管，默认自动操作并向模型发送网页文字。
