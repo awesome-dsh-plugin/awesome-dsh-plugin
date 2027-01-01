@@ -1,0 +1,6 @@
+url: https://github.com/jyz48prsbr-netizen/dsh-web-link-external-opener
+name: jyz48prsbr-netizen/dsh-web-link-external-opener
+category: browser
+description:
+  en: 'Adds a persistent external-link icon beside every AI web-link entry in the DSH sidebar: clicking the icon opens the same URL in the default desktop browser while clicking the entry name still opens the in-app panel.'
+  zh: '为侧栏所有 AI 网页版入口追加常驻 ↗ 外链图标：点图标用本机默认浏览器打开同一网址，点入口名称仍打开 DSH 内嵌面板。'
