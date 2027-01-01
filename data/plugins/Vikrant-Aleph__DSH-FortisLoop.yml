@@ -2,6 +2,6 @@ url: https://github.com/Vikrant-Aleph/DSH-FortisLoop
 name: Vikrant-Aleph/DSH-FortisLoop
 category: workflow
 description:
-  en: Independent completion checks for DeepSeek Harness with gap feedback and rechecks.
-  zh: DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。
-tarball: https://github.com/Vikrant-Aleph/DSH-FortisLoop/releases/download/v0.1.0/dsh-fortisloop-0.1.0.tgz
+  en: FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop.
+  zh: 为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。
+tarball: https://github.com/Vikrant-Aleph/DSH-FortisLoop/releases/download/v0.1.4/dsh-fortisloop-0.1.4.tgz
