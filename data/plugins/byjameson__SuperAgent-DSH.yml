@@ -1,0 +1,7 @@
+url: https://github.com/byjameson/SuperAgent-DSH
+name: byjameson/SuperAgent-DSH
+category: memory
+icon: https://raw.githubusercontent.com/byjameson/SuperAgent-DSH/main/icon.png
+description:
+  en: Local project memory, search, and lossless history tools with large tool-output compression for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 提供本地项目记忆、搜索和无损历史记录工具，并压缩大型工具输出。
