@@ -4,5 +4,5 @@ category: model
 icon: https://raw.githubusercontent.com/sirnple/dsh-provider-hub/main/assets/icon-180.png
 tarball: https://github.com/sirnple/dsh-provider-hub/releases/latest/download/dsh-provider-hub.tgz
 description:
-  en: 'Model and Agent provider hub for DeepSeek Harness. See per-account quotas and today, 7-day, and all-time usage, load-balance accounts, compact by provider percentage, and connect 12 managed official Agents or custom ACP Agents.'
-  zh: '在 DSH 中统一管理模型与 Agent 提供商。查看配额与今日、近 7 天、累计用量，支持负载均衡、自动换号与百分比压缩；内置 12 家可一键托管、免反代直连的官方 Agent，也支持自定义 ACP Agent。'
+  en: 'Run 12 official Agents and custom stdio ACP Agents as main Agents in DSH alongside API key models and ChatGPT subscriptions. Includes one-click managed CLI installs, isolated multi-account round-robin, native approval cards and slash commands, per-account usage tracking, and provider compaction limits.'
+  zh: '在 DSH 中直接将 12 家官方 Agent 与自定义 ACP 作为主 Agent 运行，并统一管理 API 模型与 ChatGPT 订阅。内置一键托管安装、多账号隔离轮询、自动换号、原生审批卡与 / 命令融合、全账号用量配额及按提供商压缩。'
