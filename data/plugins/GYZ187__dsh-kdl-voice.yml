@@ -1,0 +1,8 @@
+url: https://github.com/GYZ187/dsh-kdl-voice
+name: GYZ187/dsh-kdl-voice
+category: voice
+description:
+  en: 'Local voice conversation and a customizable animated desktop companion for DeepSeek Harness, with configurable TTS API and voices, Live2D or three-state image import, custom chatter lines, and local song requests.'
+  zh: '给 DeepSeek Harness 的本地语音连线与可定制动态桌宠：可填写语音 API 并选择模型声线，支持导入 Live2D 或三态帧包、自定义唠嗑短句和本地点歌。'
+icon: https://raw.githubusercontent.com/GYZ187/dsh-kdl-voice/main/assets/icon-180.png
+tarball: https://github.com/GYZ187/dsh-kdl-voice/releases/download/v0.1.0-prototype.0/dsh-kdl-voice-0.1.0-prototype.0.tgz
