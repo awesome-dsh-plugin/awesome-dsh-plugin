@@ -1,0 +1,7 @@
+url: https://github.com/liuguang6699/dsh-cross-review
+name: liuguang6699/dsh-cross-review
+category: workflow
+description:
+  en: CrossReview sends selected turn evidence to independent tool-free reviewers and reports findings and coverage gaps before the turn closes.
+  zh: CrossReview 在回合结束前将获准的本轮证据交给无工具的独立模型评审，反馈问题与未覆盖项。
+tarball: https://github.com/liuguang6699/dsh-cross-review/releases/download/v0.1.0/dsh-cross-review-0.1.0.tgz
