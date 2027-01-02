@@ -1,0 +1,6 @@
+url: https://github.com/CooperLawGit/dsh-tiny-memory
+name: CooperLawGit/dsh-tiny-memory
+category: memory
+description:
+  en: 'Hot-layer memory for MEMORY.md: when the file exceeds a size budget, a model only selects entries while the plugin moves them verbatim into a non-injected archive, with a snapshot and fidelity checks; each turn locally scores the archive against the current message and injects matching fragments, plus tools to curate manually and read the archive.'
+  zh: '热层记忆插件：当 MEMORY.md 超过大小预算时，模型只负责挑选条目，插件按原文将其搬运到不注入的归档，并留快照、做保真校验；每回合用本地关键词打分对归档按需召回并注入匹配片段，另提供手动下沉与归档读取工具。'
