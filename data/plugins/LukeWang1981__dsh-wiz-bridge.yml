@@ -1,0 +1,7 @@
+url: https://github.com/LukeWang1981/dsh-wiz-bridge
+name: LukeWang1981/dsh-wiz-bridge
+category: tools
+description:
+  en: "WizNote Bridge adds a WizNote panel to DeepSeek Harness for browsing, searching, editing, importing and exporting notes through the WizNote OpenAPI; AI drafts go to a staging inbox for confirmation and local snapshots allow rollback."
+  zh: "为知桥把为知笔记面板接入 DeepSeek Harness：通过为知笔记 OpenAPI 浏览、搜索、编辑、导入、导出笔记；AI 整理稿先进入「待入库」等你确认，保存前自动留存本地快照可回退。"
+icon: https://raw.githubusercontent.com/LukeWang1981/dsh-wiz-bridge/main/assets/icon-256.png
