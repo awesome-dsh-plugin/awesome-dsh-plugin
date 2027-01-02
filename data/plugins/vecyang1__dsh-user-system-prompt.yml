@@ -1,0 +1,6 @@
+url: https://github.com/vecyang1/dsh-user-system-prompt
+name: vecyang1/dsh-user-system-prompt
+category: identity
+description:
+  en: Adds a global System prompt field to Settings → General and appends the saved instructions to every agent's system prompt, including subagents, from the next model step.
+  zh: 在「设置 → 通用设置」中增加全局「系统提示词」输入框，把保存的指令追加到所有 Agent（含子 Agent）的系统提示词之后，从下一次模型步骤起生效。
