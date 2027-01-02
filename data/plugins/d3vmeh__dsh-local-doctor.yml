@@ -1,0 +1,5 @@
+url: https://github.com/d3vmeh/dsh-local-doctor
+name: d3vmeh/dsh-local-doctor
+category: dev
+description:
+  en: Shows where the time went in your sessions on local models (repeated compaction, timeouts, cut-off replies) and which setting to change, with a /local-doctor command or npx.
