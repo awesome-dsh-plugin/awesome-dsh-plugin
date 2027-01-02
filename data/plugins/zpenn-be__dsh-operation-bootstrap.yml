@@ -1,0 +1,8 @@
+url: https://github.com/zpenn-be/dsh-operation-bootstrap
+name: zpenn-be/dsh-operation-bootstrap
+category: skill
+icon: https://raw.githubusercontent.com/zpenn-be/dsh-operation-bootstrap/main/icon.png
+description:
+  en: 'Installs the operation-bootstrap skill for creating operation-be style Spring Boot monolith projects, with a backend API, React console, MyBatis-Plus CRUD generation, and smoke-test scripts.'
+  zh: '安装 operation-bootstrap 技能，按 operation-be 风格生成 Spring Boot 后端与前端单体项目，包含后端 API、React 控制台、MyBatis-Plus CRUD 生成与冒烟脚本。'
+  
