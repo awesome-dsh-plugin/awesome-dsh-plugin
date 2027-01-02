@@ -1,0 +1,7 @@
+url: https://github.com/1wangkker/dsh-mnemon-source-cue-index
+name: 1wangkker/dsh-mnemon-source-cue-index
+category: memory
+description:
+  en: Cue-indexed memory source for DSH Mnemon that auto-imports runtime memories, user profile entries, and active work documents for on-demand retrieval.
+  zh: 面向 DSH Mnemon 的线索索引记忆源，自动导入运行记忆、用户画像和工作文档，按线索检索后再按需读取正文。
+tarball: https://github.com/1wangkker/dsh-mnemon-source-cue-index/releases/download/v0.5.1/dsh-mnemon-source-cue-index-0.5.1.tgz
