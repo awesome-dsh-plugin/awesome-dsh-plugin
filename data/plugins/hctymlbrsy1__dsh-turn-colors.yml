@@ -2,6 +2,6 @@ url: https://github.com/hctymlbrsy1/dsh-turn-colors
 name: hctymlbrsy1/dsh-turn-colors
 category: ui
 description:
-  en: Adds colour marks and short notes to the DSH chat history rail; right-click a turn to highlight it in yellow, green, blue, purple, red or orange and optionally attach a note shown on hover.
+  en: Adds colour marks and short notes to the DSH chat history rail: right-click a turn to highlight it in yellow, green, blue, purple, red or orange and optionally attach a note shown on hover.
   zh: 在 DSH 会话页面的历史导轨上右键点击某一轮的横线，即可把它标记为黄色、绿色等醒目颜色，还能写一句备注或标签，悬停彩色横线即可看到，方便在长会话中快速找回关键节点。
 tarball: https://github.com/hctymlbrsy1/dsh-turn-colors/releases/latest/download/dsh-turn-colors.tgz
