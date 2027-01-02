@@ -1,0 +1,6 @@
+url: https://github.com/zmengle/dsh-plugin-alarm-clock
+name: zmengle/dsh-plugin-alarm-clock
+category: ui
+description:
+  en: 'Sidebar alarm clock and countdown with multiple alarms, time zones, repeat rules, snooze, full-screen ringing, local audio sounds, world clock, stopwatch, focus timer and five built-in wallpapers.'
+  zh: '侧栏闹钟与倒计时：多个闹钟、跨时区、重复规则、贪睡、全屏响铃、本地音频铃声、世界时钟、秒表、专注计时与 5 套内置壁纸。'
