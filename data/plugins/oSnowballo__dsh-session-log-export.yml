@@ -1,0 +1,6 @@
+url: https://github.com/oSnowballo/dsh-session-log-export
+name: oSnowballo/dsh-session-log-export
+category: session
+description:
+  en: 'Adds an Export thinking log button to the session header that downloads the current session as a Markdown report or, with Shift+click, a raw JSON snapshot of every persisted event, covering reasoning, tool calls and results, streaming records and token usage.'
+  zh: '在会话标题栏添加「导出思考日志」按钮：点击把当前会话下载为 Markdown 报告，按住 Shift 点击则下载原始 JSON 快照，包含思考过程、工具调用与结果、流式记录和 Token 用量等全部已持久化事件。'
