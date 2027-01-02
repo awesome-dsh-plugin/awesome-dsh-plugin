@@ -1,0 +1,6 @@
+url: https://github.com/NHHY7/dsh-style-voice-continuity
+name: NHHY7/dsh-style-voice-continuity
+category: tools
+description:
+  en: 'Local-only Cordis plugin for DeepSeek Harness that distills confirmed chapters into an editable 600-character style baseline, builds pre-write briefs from the baseline and chapter outlines, and checks chapters sentence by sentence for banned phrases, direct emotion, paragraph-end elevation and negation-correction patterns, with optional backed-up write-back.'
+  zh: '纯本地 Cordis 插件：从已确认章节提炼可手工编辑的 600 字以内风格基线，结合基线和大纲生成写前简报，写后逐句定位禁语、情绪直述、段末升华与否定-修正式并给出替换建议，显式开启写回时先备份原稿。'
