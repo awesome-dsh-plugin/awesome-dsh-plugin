@@ -1,0 +1,7 @@
+url: https://github.com/Qing45/dsh-ql-translate
+name: Qing45/dsh-ql-translate
+category: docs
+description:
+  en: 'Sidebar full-page translation for DSH: English web pages, text PDFs, Word (.docx) and Markdown with free Bing or Google endpoints; supports view switching, background continuation, and better-sidebar preview.'
+  zh: '侧边栏整页翻译：在 DSH 右侧边栏翻译英文网页、文字版 PDF、Word（.docx）和 Markdown，使用 Bing/Google 免费机翻，支持原文/译文切换、切换标签后继续翻译，并适配 better-sidebar 的 Markdown 预览。'
+icon: https://raw.githubusercontent.com/Qing45/dsh-ql-translate/main/assets/icon-180.png
