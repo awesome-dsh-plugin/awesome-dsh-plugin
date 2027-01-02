@@ -2,5 +2,5 @@ url: https://github.com/xuanyuanchumo/dsh-plugin-anicgate
 name: xuanyuanchumo/dsh-plugin-anicgate
 category: tools
 description:
-  en: 'Workspace-scoped tool gateway for DeepSeek Harness: keeps a minimal always-on tool set per workspace, moves unmanaged tools behind progressive disclosure with a gateway_tools discovery and activation tool plus per-session minimal tool-set overrides, blocks hidden calls in pre-execute and guard checks, and adds audit query/export and a seven-tab React operations panel over a loopback-only HTTP bridge.'
-  zh: '面向 DeepSeek Harness 的工作空间级工具网关：按工作空间维护最小常驻工具集，把未纳管工具收进渐进披露并通过 gateway_tools 发现与激活，支持会话级最小工具集覆盖；隐藏调用在 pre-execute 与 guard 检查中被拦截；提供审计查询/导出以及通过仅回环 HTTP 桥接提供的七标签 React 运维面板。'
+  en: 'Workspace-scoped tool gateway for DeepSeek Harness: keeps a minimal always-on tool set per workspace, moves unmanaged tools behind progressive disclosure with a gateway_tools discovery and activation tool plus per-session minimal tool-set overrides, blocks hidden calls in pre-execute and guard checks, and adds audit query/export and a seven-tab React operations panel over a loopback-only HTTP bridge. Some HTTP routes are explicitly anonymous and bypass DSH login checks.'
+  zh: 面向 DeepSeek Harness 的工作空间级工具网关：按工作空间维护最小常驻工具集，把未纳管工具收进渐进披露并通过 gateway_tools 发现与激活，支持会话级最小工具集覆盖；隐藏调用在 pre-execute 与 guard 检查中被拦截；提供审计查询/导出以及通过仅回环 HTTP 桥接提供的七标签 React 运维面板。部分 HTTP 路由显式声明为匿名，绕过 DSH 登录准入。

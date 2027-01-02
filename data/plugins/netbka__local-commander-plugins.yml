@@ -2,6 +2,6 @@ url: https://github.com/netbka/local-commander-plugins
 name: netbka/local-commander-plugins
 category: remote
 description:
-  en: Give your AI hands on every computer you own. One chat, all your machines — even from your phone. Connects DeepSeek Harness to the hosted Local Commander MCP server at localcmd.app via mcp-remote with browser sign-in. Requires a Local Commander account and the agent on each computer.
-  zh: 让你的 AI 在你拥有的每台电脑上动手干活。一个对话管所有机器，手机上也能用。通过 mcp-remote 把 DeepSeek Harness 接到 localcmd.app 上托管的 Local Commander MCP 服务（浏览器登录）。需 Local Commander 账号，且每台电脑上都要运行 agent。
+  en: Connects DSH to the hosted Local Commander MCP service via mcp-remote and browser sign-in. Requires an account and a paired agent running Node.js 20 or later on Windows 11 x64, macOS (Apple Silicon) or Linux (x64 or ARM64). Supports mobile browser access.
+  zh: 通过 mcp-remote 和浏览器登录将 DSH 接入 Local Commander 托管的 MCP 服务。需有账号并在受控电脑上配对 Agent，支持 Windows 11 x64、macOS（Apple Silicon）或 Linux（x64 或 ARM64），Agent 需要 Node.js 20 或更高版本。支持手机浏览器访问。
 tarball: https://github.com/netbka/local-commander-plugins/releases/download/v1.0.0/local-commander-dsh-1.0.0.tgz

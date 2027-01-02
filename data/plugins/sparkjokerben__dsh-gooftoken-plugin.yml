@@ -2,6 +2,6 @@ url: https://github.com/sparkjokerben/dsh-gooftoken-plugin
 name: sparkjokerben/dsh-gooftoken-plugin
 category: model
 description:
-  en: Adds a GoofToken panel to the left sidebar for account login, quota, models, web search, and host-level remote control.
-  zh: 在左侧侧栏增加「若智词元」面板，用于登录 GoofToken 账号、查看额度、配置模型与网页搜索，以及管理宿主级远控。
+  en: Adds a GoofToken panel to the left sidebar for account login, quota, models, web search, and host-level remote control. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在左侧侧栏增加「若智词元」面板，用于登录 GoofToken 账号、查看额度、配置模型与网页搜索，以及管理宿主级远控。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 icon: https://raw.githubusercontent.com/sparkjokerben/dsh-gooftoken-plugin/main/assets/icon.png

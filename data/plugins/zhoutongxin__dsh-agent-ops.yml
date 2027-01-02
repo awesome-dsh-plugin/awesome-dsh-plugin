@@ -2,5 +2,5 @@ url: https://github.com/zhoutongxin/dsh-agent-ops
 name: zhoutongxin/dsh-agent-ops
 category: usage
 description:
-  en: "Read-only dashboard for coding agent status and usage in DSH."
-  zh: "在 DSH 中只读展示 Coding Agent 的状态和用量。"
+  en: Read-only dashboard for coding agent status and usage in DSH. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在 DSH 中只读展示 Coding Agent 的状态和用量。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

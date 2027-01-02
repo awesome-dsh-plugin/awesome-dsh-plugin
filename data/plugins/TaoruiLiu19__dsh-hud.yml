@@ -2,5 +2,5 @@ url: https://github.com/TaoruiLiu19/dsh-hud
 name: TaoruiLiu19/dsh-hud
 category: ui
 description:
-  en: 'Read-only heads-up display over a DeepSeek Harness conversation: one state word in the centre, fixed seats around the ring for terminal, code, search, documents, web and a catch-all, and a sub-agent ring when more than one agent runs.'
-  zh: 'DeepSeek Harness 会话上的只读状态浮层：中心一行状态词，外圈按固定位置显示终端、代码、检索、文档、网页与其它六类活动，多 Agent 时显示内圈子 Agent。'
+  en: 'Read-only heads-up display over a DeepSeek Harness conversation: one state word in the centre, fixed seats around the ring for terminal, code, search, documents, web and a catch-all, and a sub-agent ring when more than one agent runs. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).'
+  zh: DeepSeek Harness 会话上的只读状态浮层：中心一行状态词，外圈按固定位置显示终端、代码、检索、文档、网页与其它六类活动，多 Agent 时显示内圈子 Agent。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

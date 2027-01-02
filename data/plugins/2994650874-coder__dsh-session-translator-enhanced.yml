@@ -2,5 +2,5 @@ url: https://github.com/2994650874-coder/dsh-session-translator-enhanced
 name: 2994650874-coder/dsh-session-translator-enhanced
 category: ui
 description:
-  en: Translates reasoning, error messages and trajectory details in place, with automatic fallback to a second translation channel.
-  zh: 原位翻译思考过程、运行报错和轨迹详情，主通道失败时自动切换到备用通道。
+  en: Translates reasoning, error messages and trajectory details in place, with automatic fallback to a second translation channel. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 原位翻译思考过程、运行报错和轨迹详情，主通道失败时自动切换到备用通道。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

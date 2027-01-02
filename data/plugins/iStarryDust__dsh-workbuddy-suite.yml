@@ -2,5 +2,5 @@ url: https://github.com/iStarryDust/dsh-workbuddy-suite
 name: iStarryDust/dsh-workbuddy-suite
 category: model
 description:
-  en: Integrates WorkBuddy and Doubao accounts into DSH with model access, daily check-ins, WorkBuddy growth-center automation, and Doubao quota and account management.
-  zh: 在 DSH 中接入 WorkBuddy 与豆包，提供模型访问、每日签到、WorkBuddy 成长中心自动化以及豆包额度与账号管理。
+  en: Integrates WorkBuddy and Doubao accounts into DSH with model access, daily check-ins, WorkBuddy growth-center automation, and Doubao quota and account management. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在 DSH 中接入 WorkBuddy 与豆包，提供模型访问、每日签到、WorkBuddy 成长中心自动化以及豆包额度与账号管理。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
