@@ -1,0 +1,7 @@
+url: https://github.com/CrassusX/dsh-update-orchestrator
+name: CrassusX/dsh-update-orchestrator
+category: workflow
+description:
+  en: 'Runs a guarded DSH maintenance flow: verifies the plugin market, updates every updatable plugin serially with on-disk version verification, checks DSH, and requests a restart only when explicitly allowed.'
+  zh: '按顺序执行受保护的 DSH 维护流程：校验插件市场、逐个更新所有可更新插件并核对落盘版本、检查 DSH，仅在明确允许时请求重启。'
+icon: https://raw.githubusercontent.com/CrassusX/dsh-update-orchestrator/main/assets/icon-180.png
