@@ -1,0 +1,6 @@
+url: https://github.com/toyamacoder25/dsh-voice-dictation-hotkey
+name: toyamacoder25/dsh-voice-dictation-hotkey
+category: voice
+description:
+  en: Double-tap Ctrl to start native DSH voice input and single-tap Ctrl to stop; successful transcripts are inserted as usual and also copied to the system clipboard.
+  zh: 双击 Ctrl 开始 DSH 原生语音输入、单击停止，识别成功后将文本照常插入并自动复制到系统剪贴板。
