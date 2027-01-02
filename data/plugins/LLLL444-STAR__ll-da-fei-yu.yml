@@ -1,0 +1,7 @@
+url: https://github.com/LLLL444-STAR/ll-da-fei-yu
+name: LLLL444-STAR/ll-da-fei-yu
+category: identity
+description:
+  en: Persona plugin with two preset personas (Da-Fei-Yu and Yomiya-Ro), custom persona management, quick switching from the composer, global or per-conversation scope, and an eight-language forced output override for reasoning and answers. Language section order -900 aligns with zhong-wen-thinks for stable precedence.
+  zh: 内置「大肥鱼」与「雨宫洛」两个人格，可创建自定义人格并从输入框工具行快捷切换；支持全局与仅本对话两级生效，并可将思考链与回答强制输出为八国语言之一。语言 section order -900 对齐 zhong-wen-thinks 实证位置，保证语言强制压过人格文本。
+tarball: https://github.com/LLLL444-STAR/ll-da-fei-yu/releases/download/v0.1.6/ll-da-fei-yu-0.1.6.tgz
