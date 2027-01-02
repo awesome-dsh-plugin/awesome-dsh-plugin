@@ -1,0 +1,6 @@
+url: https://github.com/DeepSeek-fish/dsh-character-hub
+name: DeepSeek-fish/dsh-character-hub
+category: memory
+description:
+  en: 'Character Hub for DeepSeek Harness: edit character personas and memory folders, and generate native DSH agent presets with per-character preset modes and tool sets.'
+  zh: '角色簿：在 DeepSeek Harness 中可视化编辑角色人设、记忆目录和记忆方式，按角色选择预设模式与工具集，生成原生 Agent 预设。'
