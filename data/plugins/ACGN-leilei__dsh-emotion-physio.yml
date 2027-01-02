@@ -1,0 +1,6 @@
+url: https://github.com/ACGN-leilei/dsh-emotion-physio
+name: ACGN-leilei/dsh-emotion-physio
+category: identity
+description:
+  en: Persona state engine for DeepSeek Harness: simulates fatigue, stress, heart rate/HRV, mood decay and a configurable menstrual cycle, injects the resulting tone directives into the system prompt, and ships a native settings section plus an emotion_status tool.
+  zh: DeepSeek Harness 人格状态引擎：模拟疲劳、压力、心率/HRV、情绪衰减与可配置的月经周期，将生成的语气指令注入系统提示词；自带原生设置面板与 emotion_status 工具。
