@@ -1,0 +1,8 @@
+url: https://github.com/LaaaaHaaaa/dsh-t3-effort-picker
+name: LaaaaHaaaa/dsh-t3-effort-picker
+category: ui
+description:
+  en: 'Replaces the composer model selector with a T3-style two-pane picker: a text-only provider rail on the left, searchable and favoritable models on the right, a reasoning-effort slider at the bottom, and a frosted per-level colored effort tag next to the model name on the trigger.'
+  zh: 'T3 风格双栏模型选择器：左侧纯文字渠道列表，右侧可搜索、可收藏的模型与底部推理强度滑条，并在输入框模型名右侧显示随档位分色的毛玻璃思考强度标签。'
+icon: https://raw.githubusercontent.com/LaaaaHaaaa/dsh-t3-effort-picker/main/assets/icon-180.png
+tarball: https://github.com/LaaaaHaaaa/dsh-t3-effort-picker/releases/download/v0.2.3/dsh-t3-effort-picker-0.2.3.tgz
