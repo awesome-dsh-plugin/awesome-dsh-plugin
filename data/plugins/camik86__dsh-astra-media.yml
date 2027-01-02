@@ -1,0 +1,8 @@
+url: https://github.com/camik86/dsh-astra-media
+tarball: https://github.com/camik86/dsh-astra-media/releases/latest/download/dsh-astra-media.tgz
+name: camik86/dsh-astra-media
+category: tools
+icon: https://raw.githubusercontent.com/camik86/dsh-astra-media/main/assets/icon-256.png
+description:
+  en: Adds image generation and editing (references, masks, outpainting, camera angles and regional layouts) and MiMo text-to-speech with custom voices to DSH chat and a sidebar workbench, using user-configured provider endpoints and keys.
+  zh: 在 DSH 对话和侧栏工作台中加入图像生成与编辑（参考图、蒙版、扩图、多角度、区域构图）以及 MiMo 语音合成与自定义音色，使用用户自行配置的服务地址与密钥。
