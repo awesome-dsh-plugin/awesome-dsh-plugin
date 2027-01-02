@@ -1,0 +1,7 @@
+url: https://github.com/ArmageddonKnight/dsh-plugins/tree/main/packages/turn-overview
+name: ArmageddonKnight/dsh-plugins#turn-overview
+category: ui
+description:
+  en: Generates a short Done / Todo overview after each completed turn with the auxiliary model, shows it as a card beneath the turn, and refreshes the session title.
+  zh: 每轮对话结束后用辅助模型生成简短的「已完成 / 待办」概览，以卡片显示在回复下方，并同步刷新会话标题。
+icon: https://raw.githubusercontent.com/ArmageddonKnight/dsh-plugins/main/market/icons/turn-overview.png
