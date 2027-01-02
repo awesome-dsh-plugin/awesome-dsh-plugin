@@ -1,0 +1,6 @@
+url: https://github.com/apenugon/chronovm/tree/main/packages/dsh-chronovm-sandbox
+name: apenugon/chronovm#dsh-chronovm-sandbox
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to ChronoVM hosted Linux microVM sandboxes over Streamable HTTP MCP (zero-signup trial key or CHRONOVM_API_KEY) and bundles two microVM sandbox and parallel checkpoint/fork swarm skills.'
+  zh: '通过 Streamable HTTP MCP 将 DeepSeek Harness 连接到 ChronoVM 托管 Linux 微虚拟机沙箱（支持免注册试用密钥或 CHRONOVM_API_KEY），并内置微虚拟机隔离执行与并行快照分叉集群两项技能。'
