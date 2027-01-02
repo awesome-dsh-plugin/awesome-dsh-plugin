@@ -1,0 +1,6 @@
+url: https://github.com/realmetalkk/dsh-quota-info
+name: realmetalkk/dsh-quota-info
+category: usage
+description:
+  en: Shows the signed-in DeepSeek account balance in the DeepSeek Harness sidebar and opens a wallet panel with the main balance, positive bonus wallets, usage details, top-up links, and manual refresh.
+  zh: 在 DeepSeek Harness 侧栏显示已登录的 DeepSeek 账户余额，并可打开钱包面板查看主余额和大于零的赠送余额、打开用量明细或充值入口以及手动刷新。
