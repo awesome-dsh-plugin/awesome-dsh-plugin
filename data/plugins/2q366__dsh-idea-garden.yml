@@ -1,0 +1,7 @@
+url: https://github.com/2q366/dsh-idea-garden
+name: 2q366/dsh-idea-garden
+category: workflow
+description:
+  en: 'A local-first idea garden for DSH: capture ideas as cards, move them through five stages with watering care and progress logs, via a sidebar page, a quick-capture dock and eight agent tools with automatic AI progress logging.'
+  zh: '本地优先的灵感花园：把灵感记成卡片，浇水照料、记录进展，在五个阶段间流转，配侧栏页面、速记条与八个助手工具，AI 完成一小步自动写进展。'
+icon: https://raw.githubusercontent.com/2q366/dsh-idea-garden/main/assets/icon.png

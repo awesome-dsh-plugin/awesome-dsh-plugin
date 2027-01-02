@@ -1,0 +1,7 @@
+url: https://github.com/2q366/dsh-voice-router
+name: 2q366/dsh-voice-router
+category: voice
+description:
+  en: 'A loopback-only HTTP bridge for voice assistants: send a transcript into an existing DSH session with queue or steer mode, wait for the turn to finish and return the final assistant reply, guarded by a bearer key.'
+  zh: '仅监听本机的语音 HTTP 桥：把文本以排队或插队方式送进已有 DSH 会话，等本轮结束带回最终助手回复，Bearer 密钥鉴权。'
+icon: https://raw.githubusercontent.com/2q366/dsh-voice-router/main/assets/icon.png
