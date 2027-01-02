@@ -1,0 +1,7 @@
+url: https://github.com/helidan136/ink-vault
+name: helidan136/ink-vault
+category: docs
+icon: https://raw.githubusercontent.com/helidan136/ink-vault/main/icon-180.png
+description:
+  en: Local Markdown knowledge base inside DeepSeek Harness with multi-vault wikilinks, a rotatable 3D star-cluster graph, JSON Canvas whiteboards, full-text search and wikilink autocomplete.
+  zh: DeepSeek Harness 里的本地 Markdown 知识库，支持多子仓库双向链接、可旋转缩放的三维星团图谱、JSON Canvas 白板、全库搜索与双链自动补全。
