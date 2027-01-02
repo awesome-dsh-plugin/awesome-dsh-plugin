@@ -1,0 +1,6 @@
+url: https://github.com/zhujialiang08-ui/dsh-agent-orbit
+name: zhujialiang08-ui/dsh-agent-orbit
+category: workflow
+description:
+  en: Visualize multi-agent work in a team tree and dependency map, edit team templates, simulate execution waves locally without using tokens, and check roles and dependencies.
+  zh: 通过协作树和依赖拓扑查看多智能体协作，在团队工作室编辑团队模板、进行零 Token 本地模拟运行，并通过团队体检发现角色重名、职责重复和循环依赖。
