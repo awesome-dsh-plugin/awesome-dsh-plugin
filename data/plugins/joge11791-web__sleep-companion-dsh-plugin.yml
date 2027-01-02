@@ -1,0 +1,7 @@
+url: https://github.com/joge11791-web/sleep-companion-dsh-plugin
+name: joge11791-web/sleep-companion-dsh-plugin
+category: skill
+description:
+  en: DeepSeek Harness bundle that registers the sleep-companion bedtime relaxation skill for adults 18+.
+  zh: 注册睡前陪伴放松技能的 DeepSeek Harness Bundle，面向 18 岁以上成年人。
+icon: https://raw.githubusercontent.com/joge11791-web/sleep-companion-dsh-plugin/main/icon.png
