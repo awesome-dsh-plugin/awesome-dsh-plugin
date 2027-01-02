@@ -1,0 +1,6 @@
+url: https://github.com/EA-Studio-SHARK/fuel-free
+name: EA-Studio-SHARK/fuel-free
+category: tools
+description:
+  en: Free, open-source token usage tracking by day, session and turn, covering input, output and cache usage.
+  zh: 免费开源的 Token 用量统计插件，按天、会话和回合查看输入、输出与缓存用量。
