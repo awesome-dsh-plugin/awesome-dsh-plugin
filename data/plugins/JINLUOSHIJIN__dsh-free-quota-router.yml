@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-free-quota-router
+name: JINLUOSHIJIN/dsh-free-quota-router
+category: model
+description:
+  en: Routes DSH model calls through an ordered chain of configured free-quota providers and falls back to the current official DeepSeek account when they are rate-limited, exhausted or cooling down. Adds a free-first/auto virtual model, per-failure cooldowns, local rate and token budgets, a Web settings panel and status snapshots. It does not send model requests itself or store API keys. Version 0.1.1 fixes DSH 0.4.x activation and was installed and boot-smoke-tested on DSH 0.3.0-rc.1 and 0.4.1-alpha.1.
+  zh: 把 DSH 模型请求按顺序交给已配置的免费额度 provider，遇到限流、额度耗尽或冷却时自动回退到当前官方 DeepSeek 账号。注册 free-first/auto 虚拟模型，提供按失败类型冷却、本地速率与 token 预算、Web 设置面板与状态快照；插件本身不发模型请求，也不保存 API Key。
+tarball: https://github.com/JINLUOSHIJIN/dsh-free-quota-router/releases/download/v0.1.1/dsh-free-quota-router-0.1.1.tgz
