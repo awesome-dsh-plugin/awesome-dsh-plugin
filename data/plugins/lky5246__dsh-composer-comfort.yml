@@ -1,0 +1,6 @@
+url: https://github.com/lky5246/dsh-composer-comfort
+name: lky5246/dsh-composer-comfort
+category: ui
+description:
+  en: Drag the DeepSeek Harness composer's top grip to set and remember its height, double-click to restore the default, press Alt+Enter for a newline, and hide the duplicate Windows-MCP control switch.
+  zh: 拖动 DeepSeek Harness 输入框顶部抓手可调整并记忆高度，双击恢复默认，Alt+Enter 换行，并隐藏 Windows-MCP 重复的电脑控制开关。
