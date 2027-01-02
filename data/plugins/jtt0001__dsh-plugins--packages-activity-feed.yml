@@ -1,0 +1,6 @@
+url: https://github.com/jtt0001/dsh-plugins/tree/main/packages/activity-feed
+name: jtt0001/dsh-plugins#activity-feed
+category: session
+description:
+  en: 'A bell and an activity board listing recently completed sessions, with unread badges, read tracking, keyboard toggle, and a one-hour retention window.'
+  zh: '铃铛配活动看板：列出最近完成的会话，带未读角标、已读追踪、快捷键切换与 1 小时保留窗口。'

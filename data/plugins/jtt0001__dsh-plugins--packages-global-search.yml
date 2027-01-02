@@ -1,0 +1,6 @@
+url: https://github.com/jtt0001/dsh-plugins/tree/main/packages/global-search
+name: jtt0001/dsh-plugins#global-search
+category: tools
+description:
+  en: 'One sidebar button opens a search overlay: full-text search across every conversation, plus fuzzy content search across workspace files.'
+  zh: '侧栏一个按钮打开搜索浮层：跨全部对话的全文检索，外加跨工作区文件的内容模糊搜索。'
