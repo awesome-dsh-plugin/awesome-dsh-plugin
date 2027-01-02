@@ -1,0 +1,6 @@
+url: https://github.com/OldDeng261225/dsh-history-search-sidebar
+name: OldDeng261225/dsh-history-search-sidebar
+category: session
+description:
+  en: 'Right-sidebar history search for DeepSeek Harness: searches questions and answers across all workspaces in a read-only page. Results stay in the original grouped list, while opening a result shows a bubble-style read-only transcript with Markdown rendering and yellow keyword highlights.'
+  zh: 'DeepSeek Harness 右侧栏只读历史搜索：跨全部工作区搜索历史会话中的提问和回答。搜索结果保持原来的分组列表；点开后在右侧栏以提问靠右、回答靠左的气泡样式只读查看，支持 Markdown 渲染和黄色关键词高亮。'
