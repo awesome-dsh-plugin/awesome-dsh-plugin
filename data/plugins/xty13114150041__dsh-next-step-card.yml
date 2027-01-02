@@ -1,0 +1,7 @@
+url: https://github.com/xty13114150041/dsh-next-step-card
+name: xty13114150041/dsh-next-step-card
+category: ui
+description:
+  en: "Shows optional next-step buttons at the end of the latest reply; selecting one sends it verbatim or appends it to an existing draft."
+  zh: "在最新回复末尾显示可选的下一步按钮，点击原样发送；已有草稿时只追加，不自动发送。"
+tarball: https://github.com/xty13114150041/dsh-next-step-card/releases/download/v0.1.0/dsh-next-step-card.tgz
