@@ -1,0 +1,6 @@
+url: https://github.com/kasuganosora444/dsh-voice-mouse
+name: kasuganosora444/dsh-voice-mouse
+category: voice
+description:
+  en: Binds the official voice input plugin to mouse side buttons. One button starts and stops recording, the other sends and waits for the transcript while it is not ready yet. No keyboard needed.
+  zh: 把官方语音输入绑到鼠标侧键：一个键开始/停止录音，另一个键发送，转写未完成时自动等待。全程不用键盘。
