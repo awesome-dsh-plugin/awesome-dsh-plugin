@@ -1,0 +1,7 @@
+url: https://github.com/ahao430/dsh-plugin-3dmaker
+name: ahao430/dsh-plugin-3dmaker
+category: tools
+icon: https://raw.githubusercontent.com/ahao430/dsh-plugin-3dmaker/main/assets/icon-180.png
+description:
+  en: 'WebGL 3D modeling and sculpting studio: 10 built-in 3D templates, AI chat-to-3D creation, live 3D split-view with 7 native agent tools (including Sculpt brushes), multi-image reference modeling, concept-art-to-3D workflow, 6 GLSL shaders, 8 material presets, 360-degree orbit viewer, and OBJ/PNG export.'
+  zh: 'WebGL 3D 创作与雕刻工坊：内置 10 套 3D 模型模板、AI 对话建模与部件微调、原生 AI 助手左 3D 预览 + 7 个实时建模/Sculpt 雕刻工具、多图参考与先画概念图再建模、6 套 GLSL 着色器热编译、8 种材质预设、360° 轨道旋转及 OBJ/PNG 导出。'
