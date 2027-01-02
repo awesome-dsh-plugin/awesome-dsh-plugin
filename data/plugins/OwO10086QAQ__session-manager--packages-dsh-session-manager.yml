@@ -1,0 +1,6 @@
+url: https://github.com/OwO10086QAQ/session-manager/tree/main/packages/dsh-session-manager
+name: OwO10086QAQ/session-manager#dsh-session-manager
+category: session
+description:
+  en: 'Cross-session tasks and session management with per-session permissions, completion receipts, and LAN device pairing.'
+  zh: '跨会话任务与会话管理：按会话授权、完成回执，并支持局域网设备配对。'
