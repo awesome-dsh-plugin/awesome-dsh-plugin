@@ -1,0 +1,7 @@
+url: https://github.com/Jasonfa/dsh-workspace-delete-reminder
+name: Jasonfa/dsh-workspace-delete-reminder
+category: ui
+description:
+  en: "Adds a backup reminder before a DSH workspace is deleted, warning that the workspace's .mnemon project memory may be lost."
+  zh: "在删除 DSH 工作区前追加备份提醒，提示工作区内的 .mnemon 项目记忆也可能一并丢失。"
+icon: https://raw.githubusercontent.com/Jasonfa/dsh-workspace-delete-reminder/main/assets/icon-180.png
