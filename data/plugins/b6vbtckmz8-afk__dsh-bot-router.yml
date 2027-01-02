@@ -1,0 +1,7 @@
+url: https://github.com/b6vbtckmz8-afk/dsh-bot-router
+name: b6vbtckmz8-afk/dsh-bot-router
+category: model
+description:
+  en: Adds a 免费模型路由 settings tab with 3 bot_router_* tools that route each DS Bot to the best available free model provider by quota status, per-bot context usage and model fit, and flag or apply drift.
+  zh: 提供「免费模型路由」设置页选项卡与 3 个 bot_router_* 原生工具，按额度状态、每 Bot 上下文用量与模型适配给 DS Bot 选最优免费模型，并检测/应用漂移复位。
+tarball: https://github.com/b6vbtckmz8-afk/dsh-bot-router/releases/download/v1.1.0/dsh-bot-router-1.1.0.tgz
