@@ -1,0 +1,7 @@
+url: https://github.com/qmspr/dsh-voice-card
+name: qmspr/dsh-voice-card
+category: voice
+tarball: https://github.com/qmspr/dsh-voice-card/releases/download/v0.1.0/dsh-voice-card-0.1.0.tgz
+description:
+  en: Draws a voice card from a short recording with local analysis of main voice type, timbre traits, six-axis radar, grade and companion voice, plus an optional realtime audio-model mode.
+  zh: 录制一段说话声生成声鉴卡，本地分析主音色、辅音色、六维雷达、等级与最佳搭档，并可选接入实时听觉模型点评。
