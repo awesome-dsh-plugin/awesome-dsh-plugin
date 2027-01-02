@@ -1,0 +1,6 @@
+url: https://github.com/OnlyFlashEobard/dsh-task-float
+name: OnlyFlashEobard/dsh-task-float
+category: ui
+description:
+  en: "Windows always-on-top task list for DeepSeek Harness: one compact window showing the sessions you select from session headers, with per-row status, phase, progress and elapsed time."
+  zh: "Windows 桌面任务悬浮窗：一个置顶小窗用任务列表显示你在会话标题栏勾选的会话，逐行呈现状态、当前阶段、进度与耗时，可折叠并记忆位置。"

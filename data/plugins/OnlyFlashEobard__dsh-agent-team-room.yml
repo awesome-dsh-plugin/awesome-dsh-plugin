@@ -1,0 +1,6 @@
+url: https://github.com/OnlyFlashEobard/dsh-agent-team-room
+name: OnlyFlashEobard/dsh-agent-team-room
+category: workflow
+description:
+  en: "Multi-agent collaboration studio for DeepSeek Harness with its own sidebar page: configure member roles, models and personas, then watch them discuss a mission round by round while a lead agent decides whether to deliver or continue. Supports automatic team planning, pausing and resuming, run history, Markdown export and an experimental subagent execution mode; its HTTP routes check only loopback requests and have no Origin or CSRF protection."
+  zh: "面向 DeepSeek Harness 的多智能体协作工作室，提供独立侧栏页面：可配置成员的角色、模型与人设，让成员围绕任务逐轮发言，由主 Agent 判定交付或继续。支持自动组队、暂停与继续、运行历史、Markdown 导出及实验性的子代理执行模式；HTTP 接口只校验回环请求，未做 Origin 或 CSRF 防护。"
