@@ -1,0 +1,7 @@
+url: https://github.com/KawenLab/dsh-scholarflow
+name: KawenLab/dsh-scholarflow
+category: workflow
+tarball: https://github.com/KawenLab/dsh-scholarflow/releases/download/v0.1.0/dsh-scholarflow-0.1.0.tgz
+description:
+  en: Read RSS and Atom literature briefs in the DSH Web sidebar, ask about a paper, and compare selected papers in local ReviewLab collections.
+  zh: 在 DSH Web 侧栏订阅 RSS 和 Atom 文献简报，按篇提问，并在本地 ReviewLab 专题中比较选定论文。
