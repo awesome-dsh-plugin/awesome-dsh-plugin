@@ -1,0 +1,6 @@
+url: https://github.com/rossyang77-Deep/JPKC-Auction-Sim
+name: rossyang77-Deep/JPKC-Auction-Sim
+category: tools
+description:
+  en: Evaluates Beijing-plated car judicial auctions with hard filters, history-calibrated win probability from cumulative draws, accident-adjusted cost of the plate, ROI and a sidebar page.
+  zh: 固定流水线评估京牌小汽车司法处置：硬约束筛选、按摇号次数估算中标概率、事故折价与净买牌成本 ROI、历史回测，并附左侧导航页。
