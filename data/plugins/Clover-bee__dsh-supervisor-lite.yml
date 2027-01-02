@@ -1,0 +1,6 @@
+url: https://github.com/Clover-bee/dsh-supervisor-lite
+name: Clover-bee/dsh-supervisor-lite
+category: workflow
+description:
+  en: 'Idle-by-default supervisor for DeepSeek Harness that splits a goal across tagged worker sessions, routes approvals, and keeps handoff cards and notes; read-only workers never approve writes.'
+  zh: '默认空闲的 DeepSeek Harness 主管：把目标拆分给带用途标签的工作会话，可由主管逐次审批，并维护交接卡与长期笔记；只读工作会话的写操作审批会被硬拒。'
