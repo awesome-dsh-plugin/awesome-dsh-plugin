@@ -74,6 +74,36 @@ dsh plugin --profile web add dshmarket
 - [免责声明](#免责声明)
 <!-- END TOC -->
 
+<!-- BEGIN CATALOG -->
+**想按分类单独看？** 每个分类也会单独发布成一个 Markdown 文件，方便快速打开和 AI/agent 检索；完整索引见 [llms.txt](llms.txt)。
+
+| 分类                | 插件数  | 独立文件                                             |
+| ----------------- | ---- | ------------------------------------------------ |
+| AGI 架构探索          | 155  | [catalog/zh/agi.md](catalog/zh/agi.md)           |
+| UI 增强             | 3468 | [catalog/zh/ui.md](catalog/zh/ui.md)             |
+| 用量与计费             | 905  | [catalog/zh/usage.md](catalog/zh/usage.md)       |
+| 主题与外观             | 614  | [catalog/zh/theme.md](catalog/zh/theme.md)       |
+| 模型与账号接入           | 876  | [catalog/zh/model.md](catalog/zh/model.md)       |
+| 身份与通信             | 209  | [catalog/zh/identity.md](catalog/zh/identity.md) |
+| 会话与消息             | 1374 | [catalog/zh/session.md](catalog/zh/session.md)   |
+| 记忆                | 717  | [catalog/zh/memory.md](catalog/zh/memory.md)     |
+| 工具与能力             | 2521 | [catalog/zh/tools.md](catalog/zh/tools.md)       |
+| WSL 与 Windows 互操作 | 91   | [catalog/zh/wsl.md](catalog/zh/wsl.md)           |
+| 浏览器与网页            | 307  | [catalog/zh/browser.md](catalog/zh/browser.md)   |
+| 视觉与多模态            | 294  | [catalog/zh/vision.md](catalog/zh/vision.md)     |
+| 语音与音频             | 253  | [catalog/zh/voice.md](catalog/zh/voice.md)       |
+| 文档与渲染             | 371  | [catalog/zh/docs.md](catalog/zh/docs.md)         |
+| 技能包               | 635  | [catalog/zh/skill.md](catalog/zh/skill.md)       |
+| 工作流与自动化           | 1164 | [catalog/zh/workflow.md](catalog/zh/workflow.md) |
+| Git 与代码评审         | 254  | [catalog/zh/git.md](catalog/zh/git.md)           |
+| 通知与集成             | 520  | [catalog/zh/notify.md](catalog/zh/notify.md)     |
+| 开发与运行时            | 941  | [catalog/zh/dev.md](catalog/zh/dev.md)           |
+| 安全与权限             | 498  | [catalog/zh/security.md](catalog/zh/security.md) |
+| 远程与移动端            | 455  | [catalog/zh/remote.md](catalog/zh/remote.md)     |
+| 插件市场与管理           | 196  | [catalog/zh/market.md](catalog/zh/market.md)     |
+| 娱乐                | 557  | [catalog/zh/fun.md](catalog/zh/fun.md)           |
+<!-- END CATALOG -->
+
 ## 插件
 
 <!-- BEGIN PLUGINS -->

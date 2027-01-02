@@ -5,13 +5,26 @@
 //   node scripts/generate-readme.mjs          # write
 //   node scripts/generate-readme.mjs --check  # verify in sync (CI)
 import fs from 'node:fs'
+import path from 'node:path'
 import LOCALES from '../site/locales.mjs'
-import { BASE_LOCALE, CAT_EMOJI, CAT_IDS, orderEntries, readEntries, validateEntries } from './lib/entries.mjs'
+import { BASE_LOCALE, CAT_IDS, orderEntries, readEntries, validateEntries } from './lib/entries.mjs'
+import {
+  CATALOG_INDEX_FILE,
+  LLMS_FILE,
+  catalogFile,
+  categoryHeading,
+  entryLine,
+  renderCatalogIndex,
+  renderCategoryFile,
+  renderLlms,
+  renderReadmeCatalog,
+} from './lib/catalog.mjs'
 
 const CHECK = process.argv.includes('--check')
 
 const MARKERS = {
   toc: ['<!-- BEGIN TOC -->', '<!-- END TOC -->'],
+  catalog: ['<!-- BEGIN CATALOG -->', '<!-- END CATALOG -->'],
   plugins: ['<!-- BEGIN PLUGINS -->', '<!-- END PLUGINS -->'],
 }
 
@@ -31,11 +44,6 @@ function anchor(heading) {
     .replaceAll(' ', '-')
 }
 
-/** Translated READMEs carry an emoji prefix on headings; README.md does not. */
-function headingFor(loc, id) {
-  const name = loc.categories[id]
-  return loc.code === 'en' ? name : `${CAT_EMOJI[id]} ${name}`
-}
 
 // The non-category rows of the Contents list. awesome-lint wants one single
 // list, so the markers wrap the whole thing and these are emitted too — an
@@ -99,27 +107,6 @@ if (problems.length) {
   process.exit(1)
 }
 
-// A description is prose supplied by a contributor, but it lands in a Markdown
-// document, and `[like this]` is a link reference there. remark-lint fails the
-// whole README on one — "expected corresponding definition", the entire
-// awesome-lint step red for everybody — so a plugin that says its marker looks
-// like [Shot N HH:mm] takes CI down and the author has no way to know why.
-//
-// Escape the opening bracket, but only where it really is a stray reference:
-//
-//   `[存档 N]`        inside a code span — remark ignores it, and a backslash
-//                     there would RENDER, so code spans are skipped entirely
-//   [label](url)      a real inline link; three entries depend on these
-//   \[ENGRAM\]        the author escaped it by hand already
-//
-// Verified a no-op against all 4,279 descriptions currently in data/plugins:
-// this changes nothing that exists and only catches what would arrive next.
-const escapeRefs = (s) =>
-  s
-    .split(/(`[^`]*`)/)
-    .map((part, i) => (i % 2 ? part : part.replace(/(^|[^\\])\[(?![^\]]*\]\()/g, '$1\\[')))
-    .join('')
-
 const ordered = orderEntries(entries)
 const used = CAT_IDS.filter((id) => ordered.some((e) => e.category === id))
 
@@ -133,7 +120,7 @@ for (const loc of LOCALES) {
   }
   const toc = [
     `- [${shell.top}](#${anchor(shell.top)})`,
-    ...used.map((id) => `  - [${headingFor(loc, id)}](#${anchor(headingFor(loc, id))})`),
+    ...used.map((id) => `  - [${categoryHeading(loc, id)}](#${anchor(categoryHeading(loc, id))})`),
     ...shell.tail.map((t) => `- [${t}](#${anchor(t)})`),
   ].join('\n')
 
@@ -144,16 +131,16 @@ for (const loc of LOCALES) {
         .map((e) => {
           // Untranslated entries render their English text rather than blocking
           // the build — an honest gap a maintainer closes later.
-          const d = e.description[loc.code] ?? e.description[BASE_LOCALE]
           if (e.description[loc.code] === undefined) untranslated.push(`${loc.readme}: ${e.url}`)
-          return `- [${e.name}](${e.url}) ${loc.sep} ${escapeRefs(d)}`
+          return entryLine(loc, e)
         })
-      return `### ${headingFor(loc, id)}\n\n${lines.join('\n')}`
+      return `### ${categoryHeading(loc, id)}\n\n${lines.join('\n')}`
     })
     .join('\n\n')
 
   const before = normalizeNewlines(fs.readFileSync(loc.readme, 'utf8'))
   let after = replaceBlock(before, MARKERS.toc, toc, loc.readme)
+  after = replaceBlock(after, MARKERS.catalog, renderReadmeCatalog(loc, ordered), loc.readme)
   after = replaceBlock(after, MARKERS.plugins, plugins, loc.readme)
 
   if (before !== after) {
@@ -178,6 +165,29 @@ for (const loc of LOCALES) {
   for (const u of missing) console.error(`${loc.readme}: ${u} is declared in data/plugins but the README doesn't list it`)
   if (smuggled.length || missing.length) stale = true
 }
+
+// The category files, JSON index and llms.txt are generated from the same
+// ordered entries as the READMEs. `--check` verifies them too, so a stale
+// standalone catalog cannot be merged while the READMEs agree with the data.
+const generatedFiles = [
+  ...LOCALES.flatMap((loc) => used.map((id) => [catalogFile(loc, id), renderCategoryFile(loc, id, ordered)])),
+  [CATALOG_INDEX_FILE, renderCatalogIndex(LOCALES, ordered)],
+  [LLMS_FILE, renderLlms(LOCALES, ordered)],
+]
+let catalogWrites = 0
+for (const [file, content] of generatedFiles) {
+  const before = fs.existsSync(file) ? normalizeNewlines(fs.readFileSync(file, 'utf8')) : null
+  if (before === normalizeNewlines(content)) continue
+  if (CHECK) {
+    console.error(`${file} is out of sync with data/plugins/`)
+    stale = true
+    continue
+  }
+  fs.mkdirSync(path.dirname(file), { recursive: true })
+  fs.writeFileSync(file, content)
+  catalogWrites++
+}
+if (!CHECK && catalogWrites) console.log(`${catalogWrites} catalog file(s) regenerated`)
 
 if (untranslated.length) {
   console.log(`\n${untranslated.length} entr${untranslated.length === 1 ? 'y' : 'ies'} awaiting translation (showing ${BASE_LOCALE} for now):`)

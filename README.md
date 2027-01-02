@@ -74,6 +74,36 @@ A listing isn't permanent either: entries whose repos go away, stop being mainta
 - [Disclaimer](#disclaimer)
 <!-- END TOC -->
 
+<!-- BEGIN CATALOG -->
+**Prefer one file per category?** Each category is also published as a standalone Markdown file for faster reading and AI/agent retrieval; see [llms.txt](llms.txt) for the full index.
+
+| Category                     | Plugins | Standalone file                                  |
+| ---------------------------- | ------- | ------------------------------------------------ |
+| AGI Architecture Exploration | 155     | [catalog/en/agi.md](catalog/en/agi.md)           |
+| UI Enhancements              | 3468    | [catalog/en/ui.md](catalog/en/ui.md)             |
+| Usage & Billing              | 905     | [catalog/en/usage.md](catalog/en/usage.md)       |
+| Themes & Appearance          | 614     | [catalog/en/theme.md](catalog/en/theme.md)       |
+| Models & Providers           | 876     | [catalog/en/model.md](catalog/en/model.md)       |
+| Identity & Communication     | 209     | [catalog/en/identity.md](catalog/en/identity.md) |
+| Sessions & Messages          | 1374    | [catalog/en/session.md](catalog/en/session.md)   |
+| Memory                       | 717     | [catalog/en/memory.md](catalog/en/memory.md)     |
+| Tools & Capabilities         | 2521    | [catalog/en/tools.md](catalog/en/tools.md)       |
+| WSL & Windows Interop        | 91      | [catalog/en/wsl.md](catalog/en/wsl.md)           |
+| Browser & Web                | 307     | [catalog/en/browser.md](catalog/en/browser.md)   |
+| Vision & Multimodal          | 294     | [catalog/en/vision.md](catalog/en/vision.md)     |
+| Voice & Audio                | 253     | [catalog/en/voice.md](catalog/en/voice.md)       |
+| Docs & Rendering             | 371     | [catalog/en/docs.md](catalog/en/docs.md)         |
+| Skills                       | 635     | [catalog/en/skill.md](catalog/en/skill.md)       |
+| Workflow & Automation        | 1164    | [catalog/en/workflow.md](catalog/en/workflow.md) |
+| Git & Code Review            | 254     | [catalog/en/git.md](catalog/en/git.md)           |
+| Notifications & Integrations | 520     | [catalog/en/notify.md](catalog/en/notify.md)     |
+| Development & Runtime        | 941     | [catalog/en/dev.md](catalog/en/dev.md)           |
+| Security & Permissions       | 498     | [catalog/en/security.md](catalog/en/security.md) |
+| Remote & Mobile              | 455     | [catalog/en/remote.md](catalog/en/remote.md)     |
+| Plugin Markets & Managers    | 196     | [catalog/en/market.md](catalog/en/market.md)     |
+| Just for Fun                 | 557     | [catalog/en/fun.md](catalog/en/fun.md)           |
+<!-- END CATALOG -->
+
 ## Plugins
 
 <!-- BEGIN PLUGINS -->
