@@ -1,7 +1,8 @@
 url: https://github.com/wushenjiaotu-ui/autocad-master
 name: wushenjiaotu-ui/autocad-master
 category: skill
+icon: https://raw.githubusercontent.com/wushenjiaotu-ui/autocad-master/main/docs/icon-180.png
 description:
-  en: Deterministic AutoCAD/DXF GB drafting, Revit offline C# 5 compile-verify & addin deployment, GB 50017 steel truss & GB 50010 RC deep checks, legacy Excel/Word/PDF table fidelity & anti-clipping multimodal QA, and editable Word OMML calculation-book skill bundle.
-  zh: AutoCAD/DXF 国标工程制图、Revit 离线编译校验与挂载、钢屋架与混凝土深水区验算、老旧 Excel/Word/PDF 表格保真与防裁切多模态 QA，以及 Office/WPS 原生可编辑 Word OMML 计算书技能包。
-tarball: https://github.com/wushenjiaotu-ui/autocad-master/releases/download/v4.0.0/dsh-autocad-master-4.0.0.tgz
+  en: 'GB engineering CAD/BIM skill bundle (AutoCAD 2018/2025 tested; Revit 2016 end-to-end & 2020 offline C# 5 compile): parametric DXF drafting & non-invasive deep audit (recursive blocks, missing *D* dims, TTF 1.40x bounds, 2D sheet packing), GB 50017-2017 steel & GB 50010-2010(2015) RC checks with 16 truss assertions, legacy Excel fidelity, and Word OMML/PDF dual QA.'
+  zh: '国标工程制图与结构验算技能包（AutoCAD 2018/2025 实测；Revit 2016 全链路 / 2020 离线 C# 5 编译）：支持参数化 DXF 出图与无侵入深度审计（递归块、空 *D* 标注阻断、TTF 字宽越界与 2D 装箱拆图）、GB 50017-2017 钢屋架（16 项节点断言）与 GB 50010-2010(2015) 混凝土验算、老旧 Excel 表格保真及 Word OMML/PDF 双审门禁。'
+tarball: https://github.com/wushenjiaotu-ui/autocad-master/releases/download/v4.1.0/dsh-autocad-master-4.1.0.tgz
