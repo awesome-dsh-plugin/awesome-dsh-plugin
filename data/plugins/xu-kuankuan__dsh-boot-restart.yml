@@ -1,0 +1,7 @@
+url: https://github.com/xu-kuankuan/dsh-boot-restart
+name: xu-kuankuan/dsh-boot-restart
+category: tools
+tarball: https://github.com/xu-kuankuan/dsh-boot-restart/releases/download/v1.1.0/dsh-boot-restart-1.1.0.tgz
+description:
+  en: 'Restarts DSH on Linux systemd, DSH Desktop on Windows, and standalone Windows dsh web, and adds a per-user Windows logon autostart switch for DSH Desktop.'
+  zh: '在 Linux systemd、Windows DSH Desktop 和 Windows 独立 dsh web 中重启 DSH，并增加 DSH Desktop 的 Windows 用户登录自启动开关。'
