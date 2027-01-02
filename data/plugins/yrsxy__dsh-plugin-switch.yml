@@ -1,0 +1,7 @@
+url: https://github.com/yrsxy/dsh-plugin-switch
+name: yrsxy/dsh-plugin-switch
+category: ui
+icon: https://raw.githubusercontent.com/yrsxy/dsh-plugin-switch/main/assets/icon-180.png
+description:
+  en: Adds a batch tab to the Plugins page — tick many plugins and turn them on or off in one serial pass, save the mix as presets, undo any batch, keep a protected list, and isolate a broken third-party plugin.
+  zh: 在「插件」页新增批量标签：勾选多个插件一次开启或关闭（逐个串行、失败不影响其余），常用组合存成预设一键切换，每次批量都能撤销，另有保护名单与第三方插件故障隔离。
