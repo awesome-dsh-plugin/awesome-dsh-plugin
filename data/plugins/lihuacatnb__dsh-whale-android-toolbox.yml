@@ -1,0 +1,6 @@
+url: https://github.com/lihuacatnb/dsh-whale-android-toolbox
+name: lihuacatnb/dsh-whale-android-toolbox
+category: tools
+description:
+  en: Adds adb-based Android toolbox tools: list connected devices with model, Android version, SDK and ABI; inspect a local APK (package, version, minSdk, ABIs); download an APK from APKPure by package name (latest or a specific versionCode) and fall back to archive.org for a build whose minSdk fits the connected device; install an APK via adb; capture phone screenshots; and run adb shell commands.
+  zh: 增加基于 adb 的安卓工具箱工具：查看连接设备的型号、Android 版本、SDK 与 ABI；读取本地 APK 的包名、版本、minSdk 与架构；按包名从 APKPure 下载 APK（最新或指定版本），minSdk 不兼容时自动去 archive.org 找能装的旧版；用 adb 安装 APK；截取手机屏幕；执行 adb shell 命令。
