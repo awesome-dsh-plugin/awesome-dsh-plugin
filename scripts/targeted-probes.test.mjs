@@ -6,6 +6,8 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { selectProbeUrls } from './lib/probe-target.mjs'
+import { activeNpmData, readEntries } from './lib/entries.mjs'
+import { releaseMetadataFor } from './lib/release-manifest.mjs'
 
 const scripts = fileURLToPath(new URL('.', import.meta.url))
 const FRESH_DATE = new Date().toISOString().slice(0, 10)
@@ -308,3 +310,76 @@ test('npm compat backfill derives enginesDsh from peerDependencies once and skip
   f.run('probe-npm.mjs', { PROBE_TARGET_REPO: '' })
   assert.throws(() => readFileSync(join(f.dir, 'requests.jsonl')), /ENOENT/)
 })
+
+// Scoped Release probing uses real entry files and the CLI, not just helper calls.
+{
+const script = fileURLToPath(new URL('./probe-releases.mjs', import.meta.url))
+const ROOT = 'https://github.com/Owner/voice'
+const OTHER = 'https://github.com/Other/ordinary'
+const OPT_IN = 'https://github.com/Other/opt-in'
+const SUB = ROOT + '/tree/main/packages/sub'
+const asset = url => url.split('/tree/')[0] + '/releases/latest/download/plugin.tgz'
+const npm = Object.fromEntries([ROOT, OTHER, OPT_IN, SUB].map(url => [url, { npm: url.split('/').pop(), version: '1.0.0' }]))
+const untouched = { statistics: { downloads: 23, checkedAt: '2026-01-01T00:00:00Z' } }
+
+test('scheduled opt-in refresh bypasses retained npm; targeted refresh preserves every unrelated cache row', t => {
+  const dir = mkdtempSync(join(tmpdir(), 'release-probe-'))
+  t.after(() => rmSync(dir, { recursive: true, force: true }))
+  mkdirSync(join(dir, 'data', 'plugins'), { recursive: true })
+  const put = (name, data) => writeFileSync(join(dir, name), JSON.stringify(data))
+  const get = name => JSON.parse(readFileSync(join(dir, name), 'utf8'))
+  for (const [i, url] of [ROOT, OTHER, OPT_IN, SUB].entries()) {
+    writeFileSync(join(dir, 'data', 'plugins', `entry-${i}.yml`),
+      `url: ${url}\nname: plugin-${i}\ncategory: voice\ndescription:\n  en: Plugin.\ntarball: ${asset(url)}\npreferTarball: ${url !== OTHER}\n`)
+  }
+  put('data/npm-map.json', npm)
+  put('data/releases.json', { [OTHER]: untouched, [OPT_IN]: untouched, [SUB]: untouched })
+  writeFileSync(join(dir, 'fetch-stub.mjs'), `
+    import fs from 'node:fs'
+    const replies = JSON.parse(fs.readFileSync('replies.json', 'utf8'))
+    globalThis.fetch = async url => {
+      fs.appendFileSync('requests.jsonl', JSON.stringify(String(url)) + '\\n')
+      const body = replies[String(url)]
+      return new Response(JSON.stringify(body ?? {}), { status: body ? 200 : 404 })
+    }
+  `)
+  const release = (tag, id) => ({ draft: false, prerelease: false, tag_name: tag, assets: [{ id, name: 'plugin.tgz', state: 'uploaded' }] })
+  const manifest = version => ({ name: 'plugin', version, dsh: { bundle: { patch: './cordis.patch.yml' } } })
+  const run = (target, replies) => {
+    put('replies.json', replies)
+    writeFileSync(join(dir, 'requests.jsonl'), '')
+    execFileSync(process.execPath, ['--import', pathToFileURL(join(dir, 'fetch-stub.mjs')).href, script, '--prefer-tarball-only'], {
+      cwd: dir, env: { ...process.env, GITHUB_TOKEN: '', PROBE_TARGET_REPO: target, RELEASE_METADATA_OUTPUT: 'data/releases.json' },
+      encoding: 'utf8',
+    })
+    return readFileSync(join(dir, 'requests.jsonl'), 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse)
+  }
+  const own = tag => ({ 'https://api.github.com/repos/Owner/voice/releases/latest': release(tag, 1),
+    [`https://raw.githubusercontent.com/Owner/voice/${tag}/package.json`]: manifest(tag.slice(1)),
+    [`https://raw.githubusercontent.com/Owner/voice/${tag}/packages/sub/package.json`]: manifest(tag.slice(1)) })
+  const calls = run('Owner/voice', own('v1.2.0'))
+  assert.deepEqual(calls, ['https://api.github.com/repos/Owner/voice/releases/latest', 'https://raw.githubusercontent.com/Owner/voice/v1.2.0/package.json'])
+  let cache = get('data/releases.json')
+  assert.deepEqual(cache[OTHER], untouched)
+  assert.deepEqual(cache[OPT_IN], untouched)
+  assert.deepEqual(cache[SUB], untouched)
+  assert.equal(cache[ROOT].manifest.version, '1.2.0')
+  assert.deepEqual(get('data/npm-map.json'), npm)
+  const entries = readEntries(join(dir, 'data', 'plugins'))
+  const effective = activeNpmData(entries, npm)
+  assert.equal(effective[ROOT], undefined)
+  assert.deepEqual(effective[OTHER], npm[OTHER])
+  assert.equal(releaseMetadataFor(entries.find(e => e.url === ROOT), cache[ROOT]).releaseManifest.version, '1.2.0')
+
+  const full = run('', { ...own('v1.3.0'),
+    'https://api.github.com/repos/Other/opt-in/releases/latest': release('v2.0.0', 2),
+    'https://raw.githubusercontent.com/Other/opt-in/v2.0.0/package.json': manifest('2.0.0') })
+  cache = get('data/releases.json')
+  assert.equal(cache[ROOT].manifest.version, '1.3.0')
+  assert.equal(cache[SUB].manifest.version, '1.3.0')
+  assert.equal(cache[OPT_IN].manifest.version, '2.0.0')
+  assert.deepEqual(cache[OTHER], untouched)
+  assert.ok(!full.some(url => url.includes('/Other/ordinary/')))
+  assert.deepEqual(get('data/npm-map.json'), npm)
+})
+}

@@ -14,6 +14,7 @@
  * repository records none.
  */
 import semver from 'semver'
+import { prefersReleaseTarball } from './entries.mjs'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
 import { rankingDownloadsOf } from './download-integrity.mjs'
 import { slugOf, slugHref } from './terms.mjs'
@@ -144,7 +145,7 @@ export function buildMarketIndex({ entries, npmMap, starsMap = {}, downloadsMap 
   const claimed = new Map()
 
   for (const entry of entries) {
-    const record = npmMap[entry.url]
+    const record = prefersReleaseTarball(entry) ? undefined : npmMap[entry.url]
     if (typeof record?.npm !== 'string' || record.npm === '') { skipped.noNpm += 1; continue }
     if (typeof record.version !== 'string' || record.version === '') { skipped.noVersion += 1; continue }
     if (!Number.isInteger(record.publishedAt)) { skipped.noPublishTime += 1; continue }

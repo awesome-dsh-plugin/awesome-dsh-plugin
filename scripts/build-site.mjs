@@ -17,7 +17,7 @@ import { Marked } from 'marked'
 import LOCALES from '../site/locales.mjs'
 import COMMENTS from '../site/comments.mjs'
 import { CAPABILITY_LABELS, CATEGORY_INTROS, FLAGSHIP_CATS, GUIDES, GUIDE_FAQS } from '../site/guides-content.mjs'
-import { CAT_IDS as ENTRY_CAT_IDS, readEntries } from './lib/entries.mjs'
+import { CAT_IDS as ENTRY_CAT_IDS, readEntries, activeNpmData } from './lib/entries.mjs'
 import { buildMarketIndex } from './lib/market-index.mjs'
 import { fillMissingAddedDates, firstAddedDate } from './lib/added-dates.mjs'
 import { slugOf, slugHref, termOf } from './lib/terms.mjs'
@@ -48,14 +48,15 @@ const tarballVerdicts = fs.existsSync(TARBALLS_FILE) ? JSON.parse(fs.readFileSyn
 // url -> data/plugins/<slug>.yml. The rest of this file works from entries
 // parsed out of the READMEs, which carry no file path; the added-date
 // derivation below needs one to ask git when an entry first appeared.
-const entryFiles = Object.fromEntries(readEntries().map((e) => [e.url, e.file]))
+const sourceEntries = readEntries()
+const entryFiles = Object.fromEntries(sourceEntries.map((e) => [e.url, e.file]))
 const iconMap = Object.fromEntries(
-  readEntries()
+  sourceEntries
     .filter((e) => e.icon !== undefined)
     .map((e) => [e.url, e.icon]),
 )
 const tarballMap = Object.fromEntries(
-  readEntries()
+  sourceEntries
     .filter((e) => {
       if (!e.tarball) return false
       const v = tarballVerdicts[e.url]
@@ -162,7 +163,7 @@ const N = ordered.length
 // commit that first added its line to the default-locale README. Nothing is
 // ever written back; git history is the ledger.
 const dates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {}
-const npmMap = fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {}
+const npmMap = activeNpmData(sourceEntries, fs.existsSync(NPM_MAP_FILE) ? JSON.parse(fs.readFileSync(NPM_MAP_FILE, 'utf8')) : {})
 const starsMap = fs.existsSync('data/stars.json') ? JSON.parse(fs.readFileSync('data/stars.json', 'utf8')) : {}
 const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFileSync('data/releases.json', 'utf8')) : {}
 // Missing (not yet bootstrapped, or an entry with no npm package) is a
@@ -170,14 +171,14 @@ const releasesMap = fs.existsSync('data/releases.json') ? JSON.parse(fs.readFile
 // here needs no publish-blocking floor of its own: probe-downloads.mjs
 // already refuses to WRITE the file on a bad run, so whatever is on disk is
 // the last known-good result, or nothing yet.
-const downloadsMap = fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {}
+const downloadsMap = activeNpmData(sourceEntries, fs.existsSync('data/downloads.json') ? JSON.parse(fs.readFileSync('data/downloads.json', 'utf8')) : {})
 
 // The plugin market index (format 1) that hosts read as a market source.
 // Built here rather than in a second pass so the page can tell whether THIS
 // deploy actually carries one: a push build restores the probe cache, and a
 // cache from before the publish-time field existed lists nothing — in that
 // case the panel is left out instead of advertising a URL that 404s.
-const builtIndex = buildMarketIndex({ entries: readEntries(), npmMap, starsMap, downloadsMap, locales: LOCALES, origin: ORIGIN })
+const builtIndex = buildMarketIndex({ entries: sourceEntries, npmMap, starsMap, downloadsMap, locales: LOCALES, origin: ORIGIN })
 const indexBuilt = builtIndex.index.plugins.length > 0
 // Minified, not pretty: the host that reads this has a fixed 15 s fetch
 // timeout (dsh 0.2.1 `fetchTimeoutMs`), and one-space indentation added 25%

@@ -1,16 +1,24 @@
 #!/usr/bin/env node
 /** Repository-wide public Release asset downloads, separate from npm's 30-day counts. */
 import fs from 'node:fs'
-import { readEntries } from './lib/entries.mjs'
+import { readEntries, prefersReleaseTarball } from './lib/entries.mjs'
 import { repoOf } from './lib/probe-updates-graphql.mjs'
 import { repositoryStatistics } from './lib/github-statistics.mjs'
-import { releaseManifestUrl, releaseManifestFacts } from './lib/release-manifest.mjs'
+import { releaseManifestUrl, releaseManifestFacts, latestReleaseAsset, probeLatestManifest, readReleaseJson } from './lib/release-manifest.mjs'
+import { selectProbeUrls } from './lib/probe-target.mjs'
 
 const file = process.env.RELEASE_METADATA_OUTPUT ?? 'data/releases.json'
 const previous = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {}
 const npm = fs.existsSync('data/npm-map.json') ? JSON.parse(fs.readFileSync('data/npm-map.json', 'utf8')) : {}
+
 const selected = process.argv.find(arg => arg.startsWith('--repo='))?.slice(7)
-const entries = readEntries().filter(entry => entry.tarball && !npm[entry.url]?.npm && (!selected || repoOf(entry.url) === selected))
+const preferOnly = process.argv.includes('--prefer-tarball-only')
+const all = readEntries()
+const target = process.env.PROBE_TARGET_REPO ?? ''
+const targets = new Set(selectProbeUrls(all.map(entry => entry.url), target).urls)
+const entries = all.filter(entry => targets.has(entry.url) && entry.tarball &&
+  (preferOnly ? prefersReleaseTarball(entry) : prefersReleaseTarball(entry) || !npm[entry.url]?.npm) &&
+  (!selected || repoOf(entry.url) === selected))
 const now = new Date().toISOString(), token = process.env.GITHUB_TOKEN
 const stale = entry => process.env.PROBE_ALL === '1' || Date.now() - Date.parse(entry?.checkedAt ?? '') >= 86400000 || !Number.isFinite(Date.parse(entry?.checkedAt ?? ''))
 const pending = entries.filter(entry => stale(previous[entry.url]?.statistics))
@@ -30,24 +38,26 @@ for (let offset = 0; offset < entries.length; offset += 6) {
   await Promise.all(entries.slice(offset, offset + 6).map(async entry => {
     const stored = previous[entry.url] ??= {}, fresh = stats.get(repoOf(entry.url))
     if (fresh) stored.statistics = { downloads: fresh.downloads, checkedAt: now }
+    if (latestReleaseAsset(entry)) {
+      const result = await probeLatestManifest(entry, stored.manifest, { token })
+      if (result.manifest) stored.manifest = result.manifest
+      else delete stored.manifest
+      if (result.status === 'read') manifests++
+      else failed++
+      return
+    }
     const url = releaseManifestUrl(entry)
     if (!url || stored.manifest?.tarball === entry.tarball) return
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout(15000) })
-      if (!response.ok) throw Error(`HTTP ${response.status}`)
-      const chunks = []; let size = 0
-      for await (const chunk of response.body) {
-        size += chunk.length
-        if (size > 1024 * 1024) throw Error('manifest exceeds 1 MiB')
-        chunks.push(chunk)
-      }
-      stored.manifest = { ...releaseManifestFacts(JSON.parse(Buffer.concat(chunks).toString('utf8'))), tarball: entry.tarball, checkedAt: new Date().toISOString() }
+      stored.manifest = { ...releaseManifestFacts(await readReleaseJson(response)), tarball: entry.tarball, checkedAt: new Date().toISOString() }
       manifests++
     } catch { failed++ }
   }))
 }
-// A failed probe preserves the last complete observation and its original time.
-if (!selected) {
+// Preserve unrelated cache rows for targeted or opt-in-only probes. Transient
+// failures retain the last complete observation and its original time.
+if (!selected && !target && !preferOnly) {
   const listed = new Set(entries.map(entry => entry.url))
   for (const url of Object.keys(previous)) if (!listed.has(url)) delete previous[url]
 }
