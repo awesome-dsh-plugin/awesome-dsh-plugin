@@ -1,0 +1,6 @@
+url: https://github.com/sqxy090123/dsh-append-instant-request
+name: sqxy090123/dsh-append-instant-request
+category: session
+description:
+  en: 'Keeps tool-phase queued messages, and merges the ones the user sends immediately into one ordered appended-info context injection before the next model step.'
+  zh: '保留工具阶段排队消息，将用户点击立即发送的消息按顺序合并为一条追加信息上下文注入，在下一步模型请求前送达。'
