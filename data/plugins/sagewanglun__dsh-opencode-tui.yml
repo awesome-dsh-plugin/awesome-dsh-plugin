@@ -1,0 +1,7 @@
+url: https://github.com/sagewanglun/dsh-opencode-tui
+name: sagewanglun/dsh-opencode-tui
+category: ui
+description:
+  en: "OpenCode-inspired terminal UI for DeepSeek Harness with shared local sessions, native tools and permissions, interactive approvals, queued prompts, themes, and a command palette."
+  zh: "受 OpenCode 启发的 DeepSeek Harness 终端界面，支持本地共享会话、原生工具与权限、交互式审批、排队提示、主题和命令面板。"
+tarball: https://github.com/sagewanglun/dsh-opencode-tui/releases/download/v0.2.4/dsh-opencode-tui-0.2.4.tgz
