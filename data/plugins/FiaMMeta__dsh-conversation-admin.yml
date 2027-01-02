@@ -1,0 +1,7 @@
+url: https://github.com/FiaMMeta/dsh-conversation-admin
+name: FiaMMeta/dsh-conversation-admin
+category: session
+description:
+  en: Move a conversation into another workspace, delete conversations permanently, and keep a reusable archive that can be imported back into any workspace.
+  zh: 把对话移动到其他工作区、永久删除对话，并在删除前保存可复用存档，随时导入回任意工作区。
+tarball: https://github.com/FiaMMeta/dsh-conversation-admin/releases/download/v1.0.1/dsh-conversation-admin-1.0.1.tgz
