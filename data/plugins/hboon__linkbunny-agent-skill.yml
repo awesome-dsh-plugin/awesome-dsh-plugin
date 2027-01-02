@@ -1,0 +1,6 @@
+url: https://github.com/hboon/linkbunny-agent-skill
+name: hboon/linkbunny-agent-skill
+category: skill
+description:
+  en: 'Adds the LinkBunny skill, which has instructions for building and exchanging nofollow backlinks: checking in for a link request, finding a relevant page on a site you control, and reporting the link once it is live. Needs a LinkBunny account and API token. The first exchange is free for one site; after that it is paid.'
+  zh: '添加 LinkBunny 技能，提供建设和交换 nofollow 外链的操作说明：签到获取链接请求，在你管理的网站上找到相关页面，并在链接上线后回报。需要 LinkBunny 账号和 API token。首次交换对一个网站免费，之后付费。'
