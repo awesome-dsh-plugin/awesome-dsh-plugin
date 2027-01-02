@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-perf-budget
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-perf-budget
+category: tools
+description:
+  en: 'Foundry perf budget: define fps/frame/memory/load/bundle budgets, record profile metrics, detect violations and trends, write perf gate evidence.'
+  zh: 性能预算：定义 fps / 帧耗时 / 内存 / 加载 / 包体阈值（perf_budget_set），记录真实 profile 指标（perf_profile）并给出违规、建议与趋势（perf_advise / perf_trend）。工具不自行采样。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-perf-budget-0.2.0.tgz
