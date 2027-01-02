@@ -1,0 +1,7 @@
+url: https://github.com/XIEBINtech/dsh-doc-annotate
+name: XIEBINtech/dsh-doc-annotate
+category: docs
+description:
+  en: Preview, annotate, and revise Markdown and Word (.docx/.docm) documents in the DSH right sidebar, then send all notes and edits to the composer as one instruction.
+  zh: 在 DSH 右侧栏预览、批注和修订 Markdown 与 Word（.docx/.docm）文档，并把全部批注与改动整理成一条指令发送到输入框。
+icon: https://raw.githubusercontent.com/XIEBINtech/dsh-doc-annotate/main/assets/icon-180.png
