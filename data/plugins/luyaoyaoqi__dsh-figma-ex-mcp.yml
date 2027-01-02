@@ -1,0 +1,7 @@
+url: https://github.com/luyaoyaoqi/dsh-figma-ex-mcp
+name: luyaoyaoqi/dsh-figma-ex-mcp
+category: tools
+description:
+  en: 'Connects the EX Mini desktop app to DeepSeek Harness over its local MCP endpoint: 24 mcp__figma-ex-mcp__* tools read and edit the open Figma design file and drive EX Mini windows and tabs. The bundle ships no code of its own.'
+  zh: '把 EX Mini 桌面端通过本地 MCP 端点接入 DeepSeek Harness：24 个 mcp__figma-ex-mcp__* 工具可读取和修改当前打开的 Figma 设计文件，并控制 EX Mini 窗口与标签页。本插件自身不含代码。'
+icon: https://raw.githubusercontent.com/luyaoyaoqi/dsh-figma-ex-mcp/main/assets/icon-180.png
