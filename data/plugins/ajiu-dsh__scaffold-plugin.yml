@@ -1,0 +1,6 @@
+url: https://github.com/ajiu-dsh/scaffold-plugin
+name: ajiu-dsh/scaffold-plugin
+category: dev
+description:
+  en: Adds a /new-plugin slash command that scaffolds a minimal DSH plugin directory.
+  zh: 加一个 /new-plugin 斜杠命令，在指定目录生成最小 DSH 插件骨架。
