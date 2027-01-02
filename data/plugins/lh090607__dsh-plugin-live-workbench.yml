@@ -1,0 +1,7 @@
+url: https://github.com/lh090607/dsh-plugin-live-workbench
+name: lh090607/dsh-plugin-live-workbench
+category: ui
+description:
+  en: Adds a live workbench to the current conversation header with file content and diffs, foreground terminal output, and a live screen feed from the DSH host. On headless hosts the virtual display streams at 60 fps via H.264 and MSE, with frame-by-frame JPEG snapshots as a fallback; physical displays use snapshots. Requires ImageMagick; the 60 fps stream also needs ffmpeg, and headless hosts need Xvfb and Chromium.
+  zh: 在当前对话头部加入实时工作台，展示文件内容与改动、前台命令输出，以及运行 DSH 的主机屏幕。无物理桌面的环境会把虚拟显示器以 60fps H.264 视频流（MSE 播放）实时呈现，并以逐帧 JPEG 快照作为回退；物理显示器目前使用快照。需要 ImageMagick；60fps 视频流还需要 ffmpeg；无物理桌面时还需要 Xvfb 和 Chromium。
+icon: https://raw.githubusercontent.com/lh090607/dsh-plugin-live-workbench/main/assets/icon-180.png
