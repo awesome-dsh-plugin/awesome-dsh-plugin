@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-research-ops
+name: ZZR-rui-997/dsh-research-ops
+category: skill
+description:
+  en: "Structured fact-finding: split research into parallel subagent lanes with per-lane briefs and output contracts, deduplicate against a research archive first, spot-check conclusions, and archive results for reuse."
+  zh: "成建制事实调研：拆 ≥2 路外派子智能体查事实，先查调研档案防重复，每路任务书四件套+输出契约，结论抽验落痕，归档 research-log.md 复用。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-research-ops/main/icon.png
