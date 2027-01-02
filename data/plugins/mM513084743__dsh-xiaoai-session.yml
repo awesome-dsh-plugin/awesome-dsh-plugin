@@ -1,0 +1,7 @@
+url: https://github.com/mM513084743/dsh-xiaoai-session
+name: mM513084743/dsh-xiaoai-session
+category: voice
+description:
+  en: Connect a stock XiaoAI Pro (LX06) to a dedicated DSH session, switch providers in the session, and optionally skip extra replies when XiaoAI has answered.
+  zh: 让原厂小爱音箱 Pro（LX06）通过专用 DSH 会话进行语音问答，可在会话内切换提供商，也可在小爱已回答时跳过补答。
+icon: https://raw.githubusercontent.com/mM513084743/dsh-xiaoai-session/main/icon.png
