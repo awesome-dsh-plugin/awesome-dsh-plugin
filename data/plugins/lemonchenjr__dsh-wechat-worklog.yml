@@ -1,0 +1,6 @@
+url: https://github.com/lemonchenjr/dsh-wechat-worklog
+name: lemonchenjr/dsh-wechat-worklog
+category: workflow
+description:
+  en: 'Archives selected WeChat groups and contacts read-only into a local Markdown work log, with OCR search, keyword alerts, tasks, reports and DingTalk push.'
+  zh: '只读采集本机微信指定群和好友的消息并归档为本地 Markdown 工作日志，提供 OCR 全文搜索、关键词提醒、待办看板、日报周报导出与钉钉推送。'
