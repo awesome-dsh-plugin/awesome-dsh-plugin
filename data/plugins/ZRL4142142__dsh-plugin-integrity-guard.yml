@@ -1,0 +1,6 @@
+url: https://github.com/ZRL4142142/dsh-plugin-integrity-guard
+name: ZRL4142142/dsh-plugin-integrity-guard
+category: security
+description:
+  en: 'Verifies SHA-256 and MD5 fingerprints of DSH plugin packages before activation; removes unpinned or mismatched installs and never loads them.'
+  zh: '在 DSH 安装或更新插件前校验插件目录的 SHA-256/MD5 指纹，不匹配或未固定则回滚，且不加载。'
