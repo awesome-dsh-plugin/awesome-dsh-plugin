@@ -1,0 +1,6 @@
+url: https://github.com/sheecegardezi/dsh-init
+name: sheecegardezi/dsh-init
+category: skill
+description:
+  en: Adds the /init command that analyzes a repository and generates a rich AGENTS.md context file with project overview, tech stack, architecture, directory map, verified commands, conventions, and gotchas.
+  zh: 添加 /init 命令，分析仓库并生成内容丰富的 AGENTS.md 上下文文件：项目概览、技术栈、架构、目录地图、经核实的命令、约定与注意事项。
