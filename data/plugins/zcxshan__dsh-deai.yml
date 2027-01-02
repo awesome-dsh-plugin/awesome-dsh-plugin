@@ -1,0 +1,8 @@
+url: https://github.com/zcxshan/dsh-deai
+name: zcxshan/dsh-deai
+category: skill
+icon: https://raw.githubusercontent.com/zcxshan/dsh-deai/main/assets/icon.png
+tarball: https://github.com/zcxshan/dsh-deai/releases/download/v0.1.0/dsh-deai-0.1.0.tgz
+description:
+  en: 'De-AI-flavor skill plus a zero-LLM bilingual scanner. Rewrites structure first, rhythm second, wording last, then rescans to verify meaning is intact. Not a synonym swapper, no promise of beating detectors.'
+  zh: '去 AI 味 skill 加零模型调用的中英双语扫描器：按结构→句长→用词重写，复扫验证原意未丢。不是换词器，也不承诺骗过检测器。'
