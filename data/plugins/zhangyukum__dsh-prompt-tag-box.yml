@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-prompt-tag-box
+name: zhangyukum/dsh-prompt-tag-box
+category: workflow
+description:
+  en: 'Prompt tag box for DSH: put frequently used prompt sentences on colored tag papers inside one prompt tag box section in the right session panel; click a tag to send that prompt to the current conversation; add / edit / reorder / delete / filter tags, with 6 built-in starter tags, a prompt_tag AI tool and local persistence.'
+  zh: '常用提示词标签盒：把经常用到的提示句做成一张张彩色标签纸，全部放进右侧会话面板的提示词标签盒；点哪张标签纸，就把那句提示词发到当前对话；支持新增、编辑、调序、删除、筛选，自带 6 张示例标签纸，本地保存。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-prompt-tag-box/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-prompt-tag-box/releases/download/v1.0.1/dsh-prompt-tag-box-1.0.1.tgz
