@@ -1,0 +1,7 @@
+url: https://github.com/schvinkk/kkgo-dsh-mobile-link
+name: schvinkk/kkgo-dsh-mobile-link
+category: remote
+icon: https://raw.githubusercontent.com/schvinkk/kkgo-dsh-mobile-link/main/docs/assets/icon-180.png
+description:
+  en: 'Runs a LAN or mesh-VPN bridge inside any DSH installation so KK Go Mobile can connect over HTTP and WebSocket without KK Go Desktop, with a sidebar panel, offline QR code, tokenized entry URL, multi-interface binding, and owner-only management routes.'
+  zh: '在任意 DSH 内运行局域网 / 组网桥接，让 KK Go 手机版无需 KK Go 桌面端即可通过 HTTP 与 WebSocket 连接；提供侧栏面板、离线二维码、带 token 地址、多网卡监听与仅 owner 可用的管理接口。'
