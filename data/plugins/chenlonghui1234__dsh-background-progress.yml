@@ -1,0 +1,8 @@
+url: https://github.com/chenlonghui1234/dsh-background-progress
+name: chenlonghui1234/dsh-background-progress
+category: ui
+description:
+  en: Shows live progress strips above the composer for the current task and this session's background jobs, including elapsed time, active tool, todo or context occupancy progress, and job output tails.
+  zh: 在输入框上方显示当前任务和当前会话后台任务的实时进度条，包括已用时间、正在调用的工具、待办或上下文占用进度，以及后台任务的最新输出。
+icon: https://raw.githubusercontent.com/chenlonghui1234/dsh-background-progress/main/icon-180.png
+tarball: https://github.com/chenlonghui1234/dsh-background-progress/releases/download/v1.1.4/dsh-background-progress-1.1.4.tgz
