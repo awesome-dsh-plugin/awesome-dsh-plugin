@@ -1,0 +1,7 @@
+url: https://github.com/Huasheng130828/dsh-huasheng-drama
+name: Huasheng130828/dsh-huasheng-drama
+category: tools
+description:
+  en: '花生短剧社 — turns a short premise into an 8-shot vertical 720x1280 motion-comic short drama: 8 shot types (title card, dialog bubble, doorbell, shout burst, time card, question, accuse, outro), four of Huasheng''s outfits, DeepSeek TTS voice-over per line, and local Remotion rendering producing MP4, cover PNG and a scene timeline at zero Beatra credits. Needs dsh-remotion runtime and local ffmpeg; assets are fixed illustrations, not per-frame skeletal animation.'
+  zh: '花生短剧社：把一句话梗概做成 8 场 720×1280 竖屏动态漫短剧。内置 8 种镜头（标题、对白、门铃、大字爆发、时间卡、质问、甩锅现场、片尾预告）、花生四套立绘，DeepSeek TTS 逐句配音（按时长自动排幕），本地 Remotion 渲染出 MP4、封面 PNG 与分镜时间表，不花积分。需已安装 dsh-remotion runtime 与本机 ffmpeg；画面为固定立绘+动效，不是逐帧骨骼动画。'
+icon: https://raw.githubusercontent.com/Huasheng130828/dsh-huasheng-drama/main/assets/icon-180.png
