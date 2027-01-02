@@ -1,0 +1,7 @@
+url: https://github.com/hxkeji/dsh-welcome
+name: hxkeji/dsh-welcome
+category: ui
+description:
+  en: 'Replaces the new-conversation welcome headline with a default text plus time-window rules, configured from a dedicated Settings page.'
+  zh: '替换新对话页欢迎语：在设置中配置默认欢迎语与按时间段生效的专属规则（HH:MM，支持跨午夜）。'
+# re-trigger checks
