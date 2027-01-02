@@ -5,4 +5,4 @@ description:
   en: 'Free read-aloud for DeepSeek Harness through a local zhuantou-tts server and Microsoft Edge voices: keeps the official Read aloud button, adds a settings page for voice, reading rate (default +20%), pitch, volume and fast-start streaming, plus update notifications, SHA-256 verified downloads and self-update from its own GitHub Releases.'
   zh: '把官方朗读按钮接到本机 zhuantou-tts 的微软 Edge 语音朗读插件：设置页可选音色、语速（默认 +20%）、音高、音量与快速出声，检查本仓库 GitHub Releases 提示更新，并支持 SHA-256 校验的下载与自更新。'
 icon: https://raw.githubusercontent.com/Gongkddz/dsh-zhuantou-tts/main/assets/icon-180.png
-tarball: https://github.com/Gongkddz/dsh-zhuantou-tts/releases/download/v0.3.1/dsh-zhuantou-tts-0.3.1.tgz
+tarball: https://github.com/Gongkddz/dsh-zhuantou-tts/releases/download/v0.4.0/dsh-zhuantou-tts-0.4.0.tgz
