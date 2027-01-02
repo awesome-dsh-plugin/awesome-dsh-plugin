@@ -1,0 +1,6 @@
+url: https://github.com/Jiyr0119/dsh-swarm-preset
+name: Jiyr0119/dsh-swarm-preset
+category: workflow
+description:
+  en: 'Swarm formation for DeepSeek Harness: three swarm mode presets and six runtime-switchable directions define role slots, write scopes, gates and seat-level model/effort suggestions, with a right-sidebar formation view and session summary.'
+  zh: 'DeepSeek Harness 蜂群编队：三个蜂群模式预设和六个可运行时切换的方向，定义岗位槽位、写域、闸门与席位级模型/思考强度建议，并提供右侧栏编队视图和会话摘要。'
