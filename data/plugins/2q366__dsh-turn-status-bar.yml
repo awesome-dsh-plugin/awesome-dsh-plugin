@@ -1,0 +1,7 @@
+url: https://github.com/2q366/dsh-turn-status-bar
+name: 2q366/dsh-turn-status-bar
+category: ui
+description:
+  en: 'A status bar above the composer showing work/chat mode, today''s progress and next step, with an instant scope selector (workspace, session or global); one hidden status line is injected per user turn, editable by button, by hand or via the set_status tool. Progress and next step reset at midnight.'
+  zh: '输入框上方的状态条：显示工作/闲聊模式、今日进度与下一步，可在条上直接切换作用域（工作区 / 会话 / 全局）；每轮真人消息注入一行隐藏状态，可点按钮、手动编辑或让助手调用 set_status 修改；跨天自动清零。'
+icon: https://raw.githubusercontent.com/2q366/dsh-turn-status-bar/main/assets/icon.png
