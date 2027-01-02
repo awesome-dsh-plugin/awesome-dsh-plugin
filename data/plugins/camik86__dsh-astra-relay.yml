@@ -1,0 +1,8 @@
+url: https://github.com/camik86/dsh-astra-relay
+tarball: https://github.com/camik86/dsh-astra-relay/releases/latest/download/dsh-astra-relay.tgz
+name: camik86/dsh-astra-relay
+category: workflow
+icon: https://raw.githubusercontent.com/camik86/dsh-astra-relay/main/assets/icon-256.png
+description:
+  en: Watches failed DSH turns for upstream policy refusals or the specific opaque invalid_request refusal and by default sends up to three bounded continuation messages that ask the model to keep its goal and resume, without bypassing safety policies, handling network or quota errors, or switching models.
+  zh: 监听 DSH 失败回合中的上游策略拒绝或特定的不透明 invalid_request 拒绝，默认按退避发送最多三次有上限的续跑提示，让模型保留目标并继续；不绕过安全策略，不处理网络或额度错误，也不切换模型。
