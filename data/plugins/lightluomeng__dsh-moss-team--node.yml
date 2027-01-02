@@ -1,0 +1,7 @@
+url: https://github.com/lightluomeng/dsh-moss-team/tree/main/node
+name: 'lightluomeng/dsh-moss-team#node'
+category: workflow
+description:
+  en: 'MOSS Team brings multi-agent collaboration to DeepSeek Harness: a shared task tree for planning, assignment, review and blocking, leader and member roles with messaging, a versioned constraint engine, and a sidebar for tasks and events, backed by a bundled Orleans host (Windows x64).'
+  zh: 'MOSS团队为 DeepSeek Harness 带来多 Agent 协作：共享任务树（规划、派单、验收、阻塞）、leader 与成员角色及消息、版本化约束规则引擎，以及展示任务和事件的侧边栏；由随包分发的 Orleans Host 驱动（目前仅 Windows x64）。'
+icon: https://raw.githubusercontent.com/lightluomeng/dsh-moss-team/main/node/assets/icon-180.png
