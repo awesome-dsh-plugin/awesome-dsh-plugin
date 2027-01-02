@@ -1,0 +1,7 @@
+url: https://github.com/Hgw717122/dsh-fraction-bar
+name: Hgw717122/dsh-fraction-bar
+category: ui
+description:
+  en: 'Adds a prompt rule for concise, clean Markdown replies and asks the assistant to write fractions in TeX so new replies show a stacked numerator and denominator with a horizontal bar.'
+  zh: '加入一条提示词规则，引导助手先给结论、减少废话与无关代码并用清晰的 Markdown 排版；同时请助手用 TeX 写分数，让新回复中的分子和分母上下排列并带横向分数线。'
+icon: https://raw.githubusercontent.com/Hgw717122/dsh-fraction-bar/main/assets/icon-180.png
