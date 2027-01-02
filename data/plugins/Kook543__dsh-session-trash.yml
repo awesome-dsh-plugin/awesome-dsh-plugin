@@ -1,0 +1,6 @@
+url: https://github.com/Kook543/dsh-session-trash
+name: Kook543/dsh-session-trash
+category: session
+description:
+  en: Windows-only DeepSeek Harness plugin that adds a Delete session action to the session menu and moves the local log files of a session to the Windows Recycle Bin behind a native confirmation dialog.
+  zh: 仅限 Windows 的 DeepSeek Harness 插件：在会话菜单中增加“删除会话”，把会话的本地日志文件移入 Windows 回收站，删除前弹出原生确认框。
