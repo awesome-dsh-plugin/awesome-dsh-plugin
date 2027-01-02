@@ -1,0 +1,8 @@
+url: https://github.com/wbohui123-sys/blueprint/tree/main/blueprint
+name: wbohui123-sys/blueprint#blueprint
+category: workflow
+description:
+  en: Assign tasks to multiple AI agents on one canvas, start or pause each agent, and inspect its conversations and output files.
+  zh: 在同一张画布上给多个 AI 节点分工，分别启动或暂停任务，查看各自的对话和产出文件。
+icon: https://raw.githubusercontent.com/wbohui123-sys/blueprint/main/app/desktop/blueprint-icon.png
+tarball: https://github.com/wbohui123-sys/blueprint/releases/download/v2.1.0/Blueprint-2.1.0-DSH-plugin.tgz
