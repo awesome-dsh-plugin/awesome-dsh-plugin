@@ -1,0 +1,8 @@
+url: https://github.com/Lonelylongly/dsh-pet-lcd
+name: Lonelylongly/dsh-pet-lcd
+category: fun
+description:
+  en: Mirrors dsh-pet work-state animations onto a Lian Li HydroShift 480x480 LCD over HID on Windows.
+  zh: 把 dsh-pet 的工作状态动画通过 HID 实时投到联力隐流一代 480×480 水冷屏（Windows）。
+icon: https://raw.githubusercontent.com/Lonelylongly/dsh-pet-lcd/main/icon.png
+tarball: https://github.com/Lonelylongly/dsh-pet-lcd/releases/download/v0.1.0/dsh-pet-lcd-0.1.0.tgz
