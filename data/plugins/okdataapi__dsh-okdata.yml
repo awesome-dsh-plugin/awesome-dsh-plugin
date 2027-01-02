@@ -1,0 +1,7 @@
+url: https://github.com/okdataapi/dsh-okdata
+name: okdataapi/dsh-okdata
+category: tools
+description:
+  en: Connects the okdata remote MCP server through DSH's own MCP client and adds a skill for reading public posts, comments, accounts, search results and trending lists from TikTok, YouTube, X, Reddit, RedNote, Douyin, WeChat and other platforms. Finding an endpoint and its price works without a key; fetching data uses OKDATA_API_KEY from the environment.
+  zh: 通过 DSH 自带的 MCP 客户端接入 okdata 远程 MCP 服务，并附带一个技能，读取抖音、小红书、微信公众号、TikTok、YouTube、X、Reddit 等平台的公开内容、评论、账号、搜索结果和热榜。查接口和价格不需要 key，取数时从环境变量 OKDATA_API_KEY 读取。
+icon: https://raw.githubusercontent.com/okdataapi/dsh-okdata/main/assets/logo.png
