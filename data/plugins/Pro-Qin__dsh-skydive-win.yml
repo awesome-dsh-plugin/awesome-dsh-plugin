@@ -1,0 +1,8 @@
+url: https://github.com/Pro-Qin/dsh-skydive-win
+name: Pro-Qin/dsh-skydive-win
+category: ui
+description:
+  en: 'Windows floating panel for DeepSeek Harness: fast local app launch and model relay, in-panel approval, real-time voice, a Codex-style dark UI, and a DeepSeek whale brand mark.'
+  zh: 'DeepSeek Harness 的 Windows 浮窗：本地快速启动应用、模型接力、面板内授权、实时语音、Codex 风格暗色界面与 DeepSeek 鲸鱼标识。'
+icon: https://raw.githubusercontent.com/Pro-Qin/dsh-skydive-win/main/whale-256.png
+tarball: https://github.com/Pro-Qin/dsh-skydive-win/releases/download/v4.2.0/dsh-skydive-win-4.2.0.tgz
