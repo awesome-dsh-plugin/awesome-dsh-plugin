@@ -1,0 +1,7 @@
+url: https://github.com/Invincible1265/dsh-invincible-mode
+name: Invincible1265/dsh-invincible-mode
+category: workflow
+description:
+  en: "Invincible Mode: an all-in-one DeepSeek Harness preset with persistent PowerShell, balance thresholds, an auto-stop/auto-resume watchdog, safety guardrails, configurable language optimization, auto-restart, health checks, memory and skill libraries, browser MCP, and image generation."
+  zh: 帝乂模式：融合标准/PTC/极简/创造能力的 DeepSeek Harness 模式，带持久 PowerShell、余额分级、看门狗自动续做、安全护栏、语言优化、配置自动重启、环境体检、长期记忆与技能库、浏览器自动化与对话生图。
+tarball: https://github.com/Invincible1265/dsh-invincible-mode/releases/download/v2.38.0/dsh-invincible-mode-2.38.0.tgz
