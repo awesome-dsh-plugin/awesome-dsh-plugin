@@ -1,0 +1,8 @@
+url: https://github.com/Jokersama2021/MyNur-DSH
+name: Jokersama2021/MyNur-DSH
+category: dev
+description:
+  en: Create SSVEP controllers and offline games in Harness, test saved settings with synthetic signals and reuse the tools via MCP.
+  zh: 在 Harness 中生成 SSVEP 翻页器和离线游戏，用合成信号检查改过的参数，也可通过 MCP 调用同一套工具。
+icon: https://raw.githubusercontent.com/Jokersama2021/MyNur-DSH/main/assets/icon.png
+tarball: https://github.com/Jokersama2021/MyNur-DSH/releases/download/v0.3.2/dsh-mynur-0.3.2.tgz
