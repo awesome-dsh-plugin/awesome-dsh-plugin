@@ -1,0 +1,8 @@
+url: https://github.com/JINLUOSHIJIN/dsh-GameAgentStudio
+name: JINLUOSHIJIN/dsh-GameAgentStudio
+category: workflow
+description:
+  en: Game-development team control plane for DSH with 20 lifecycle gates and four-state verdicts, a 49-role tiered roster with boundary cards, a scope-change ledger, asset/license audit, rollback-capable change transactions, a 7-stage playbook and a Web team workbench; registers 20 gas_* tools and Compatible with DSH 0.3.0-rc.1 through stable 0.3.x, 0.4.0-rc.1 through 0.4.1-alpha.1 and later stable 0.4.x releases.
+  zh: 面向 DSH 的游戏开发团队控制面：20 道生命周期门禁与四态裁决、49 岗位分档名册与中文边界卡、范围变更台账、素材许可审计、可回滚的改动事务、7 阶段工作流手册与侧栏「游戏团队」Web 工作台；注册 20 个 gas_* 工具， 兼容 DSH 0.3.0-rc.1 至 0.3.x 正式版、0.4.0-rc.1 至 0.4.1-alpha.1 及后续 0.4.x 正式版。
+icon: https://raw.githubusercontent.com/JINLUOSHIJIN/dsh-GameAgentStudio/main/assets/icon-180.png
+tarball: https://github.com/JINLUOSHIJIN/dsh-GameAgentStudio/releases/download/v0.4.0/dsh-game-agent-studio-0.4.0.tgz
