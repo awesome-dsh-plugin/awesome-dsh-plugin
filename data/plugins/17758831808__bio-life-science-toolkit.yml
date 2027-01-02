@@ -1,0 +1,6 @@
+url: https://github.com/17758831808/bio-life-science-toolkit
+name: 17758831808/bio-life-science-toolkit
+category: tools
+description:
+  en: 'Usable standalone, provenance-first life-science database toolkit for DSH (11 tools): query PubMed, Open Targets, ClinicalTrials.gov, ChEMBL, RCSB PDB, UniProt and AlphaFold; resolve protein identifiers, assemble evidence packs, and export JSON/CSV/Markdown. Optional recommended companions, installed and licensed separately, not bundled: dsh-pubmed (multi-source literature and full text), dsh-science-workbench (local Python/R analysis and figures), dsh-molecular-viewer (interactive Mol* 3D and measurements); plus local UCSF ChimeraX for guarded structure rendering.'
+  zh: '可独立使用的可溯源 DSH 生命科学数据库工具（11 个工具）：查询 PubMed、Open Targets、ClinicalTrials.gov、ChEMBL、RCSB PDB、UniProt 与 AlphaFold，支持跨库蛋白标识解析、证据包和 JSON/CSV/Markdown 导出。推荐按需另装、独立维护与许可、不随包捆绑的配套：dsh-pubmed（多源文献与全文）、dsh-science-workbench（本机 Python/R 可复现计算与出图）、dsh-molecular-viewer（Mol* 对话内三维查看与测量）；另可选本机 UCSF ChimeraX 做受控结构渲染。'
