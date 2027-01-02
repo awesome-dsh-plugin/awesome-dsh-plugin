@@ -1,0 +1,8 @@
+url: https://github.com/ChunfengIsCat/dsh-video-sprite-studio
+name: ChunfengIsCat/dsh-video-sprite-studio
+category: ui
+icon: https://raw.githubusercontent.com/ChunfengIsCat/dsh-video-sprite-studio/main/assets/icon-256.png
+tarball: https://github.com/ChunfengIsCat/dsh-video-sprite-studio/releases/download/v1.1.0/dsh-video-sprite-studio-1.1.0.tgz
+description:
+  en: Video-to-sprite studio and 2D VFX workbench with a left sidebar entry for DeepSeek Harness. Drag in a video, matte locally with FFmpeg and Python/OpenCV, split game-state animations, preview, and export transparent sprite sheets with Atlas JSON and ZIP. Also author multiple per-frame action effects with six layered pixel styles, 60 Anormal VFX presets, five trajectory brushes and Godot 4 / Unity effect-script export. Requires local FFmpeg and Python (numpy, Pillow; OpenCV optional), and never uploads videos.
+  zh: 带左侧栏入口的 DSH 视频序列帧与动作特效工作室：拖入视频，用 FFmpeg 与 Python/OpenCV 在本机提取角色、拆解动作关键帧、拆分游戏状态，并导出透明序列帧图集、单帧 PNG、Atlas JSON 与 ZIP；还可在动作上叠加多条逐帧特效，提供六种分层像素风格、60 套 Anormal VFX 参考卡预设和五种手绘轨迹笔触，并导出 Godot 4 / Unity 特效脚本。需要本机安装 FFmpeg 和 Python（numpy、Pillow，主体识别可选 OpenCV），不上传视频。
