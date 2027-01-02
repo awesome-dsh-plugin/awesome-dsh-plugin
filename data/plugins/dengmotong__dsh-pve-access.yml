@@ -1,0 +1,7 @@
+url: https://github.com/dengmotong/dsh-pve-access
+name: dengmotong/dsh-pve-access
+category: security
+description:
+  en: Per-conversation, VM-scoped Proxmox VE API token grants approved through native DSH prompts, with PVE status views and a security audit.
+  zh: 通过 DSH 原生审批按对话授予仅限指定虚拟机的 Proxmox VE API 令牌，附带 PVE 状态视图与安全审计。
+tarball: https://github.com/dengmotong/dsh-pve-access/releases/download/v0.1.1/dsh-pve-access-0.1.1.tgz
