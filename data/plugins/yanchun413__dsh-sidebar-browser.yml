@@ -1,0 +1,6 @@
+url: https://github.com/yanchun413/dsh-sidebar-browser
+name: yanchun413/dsh-sidebar-browser
+category: browser
+description:
+  en: Operate the DSH right-sidebar built-in browser from agent tools with click, type, scroll and screenshot.
+  zh: 让 DSH 代理操作右侧栏内置浏览器，支持点击、输入、滚动和截图。
