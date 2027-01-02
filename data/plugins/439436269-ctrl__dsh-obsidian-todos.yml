@@ -1,0 +1,6 @@
+url: https://github.com/439436269-ctrl/dsh-obsidian-todos
+name: 439436269-ctrl/dsh-obsidian-todos
+category: ui
+description:
+  en: 'A read-only Obsidian todo page for the DeepSeek Harness sidebar. Set vaultRoot to your Obsidian vault and active task notes from 50-待办/待办事项 are grouped into an importance / urgency four-quadrant view with status, due date, related object and next step.'
+  zh: 'DeepSeek Harness 左侧栏的只读 Obsidian 待办页：把 vaultRoot 设为 Obsidian 知识库的绝对路径后，按重要 / 紧急四象限展示 50-待办/待办事项 下的活跃任务，并显示状态、计划完成、关联对象与下一步。'

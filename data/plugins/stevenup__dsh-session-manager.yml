@@ -2,5 +2,5 @@ url: https://github.com/stevenup/dsh-session-manager
 name: stevenup/dsh-session-manager
 category: session
 description:
-  en: 'Adds a Session manager sidebar panel and a Delete session action to every session row menu for listing, searching, and permanently deleting stored sessions after confirmation, including subagent and side-conversation descendants on DSH 0.4; loaded sessions are refused until DSH restarts.'
-  zh: '在侧边栏添加会话管理面板，并在每个会话行菜单中加入删除会话操作，可查看、搜索并在确认后永久删除已保存会话（在 DSH 0.4 上同时删除子代理与侧边对话后代）；已加载的会话需重启 DSH 后才能删除。'
+  en: 'Adds a Session manager sidebar panel and a Delete session action to every session row menu for listing, searching, and permanently deleting stored sessions after confirmation, including subagent and side-conversation descendants on DSH 0.4; loaded idle sessions are released before deletion, while running sessions are refused until their current turn stops.'
+  zh: '在侧边栏添加会话管理面板，并在每个会话行菜单中加入删除会话操作，可查看、搜索并在确认后永久删除已保存会话（在 DSH 0.4 上同时删除子代理与侧边对话后代）；已加载的空闲会话会先被释放再删除，正在运行的会话需先停止当前回合。'

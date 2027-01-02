@@ -1,0 +1,6 @@
+url: https://github.com/9fenyu/wb2api
+name: 9fenyu/wb2api
+category: model
+description:
+  en: 'DeepSeek Harness plugin that starts or reuses the bundled local wb2api bridge for WorkBuddy (Python 3.10+ required), registers the wb2api provider route with the models the bridge advertises, and adds wb2api_login, wb2api_status and wb2api_models tools.'
+  zh: '在 DeepSeek Harness 中启动或复用随包的本地 wb2api 反代桥（需要 Python 3.10+），按桥实际公布的模型注册提供方路由 wb2api，并提供 wb2api_login、wb2api_status、wb2api_models 三个工具。'

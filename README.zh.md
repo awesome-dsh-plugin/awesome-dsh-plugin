@@ -104,6 +104,7 @@ dsh plugin --profile web add dshmarket
 - [chenkezhen480/dsh-world](https://github.com/chenkezhen480/dsh-world) — 面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测数据。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Clearailhc/clearai-dsh](https://github.com/Clearailhc/clearai-dsh) — 以证据为准的研究用智能体预设：每一步只能靠系统核验过的观测推进，L3 以上的结论交给独立评估者，整场会话折成一份可重放的账本，并长成可浏览的领域本体。需要 DSH >=0.1.7-alpha.1。
 - [codesensi/dsh-free-mode](https://github.com/codesensi/dsh-free-mode) — 为 DeepSeek Harness 注入「自在模式」Agent 预设方案（重新打包自 z91772524-ai/dsh-pojia-mode）。
+- [crazy3water/dsh-business-graph](https://github.com/crazy3water/dsh-business-graph) — 给 AI 用的工具：让 AI 在几分钟内讲清一个产品的业务交互链路，并把这条链路和背后的代码链路绑在一起——每条规则都带着它被读到的那个文件和那一行。
 - [dafeiyu1342/anima-engine#panel](https://github.com/dafeiyu1342/anima-engine/tree/main/panel) — DeepSeek Harness 的实验性单实例伴侣大脑（预发布，未在真实宿主跑过）：会自己醒来的内循环、13 维情绪与受体适应、带脑区与睡眠整理的联想记忆、自我模型与写闸式长期记忆，另有侧边栏面板实时呈现状态；空壳复用、说话方式顺应、后果学习、预料自己等机制尚未实现，舞台目前是纯 FIFO，宿主自动化任务会挤占真人对话——详见 docs/ARCHITECTURE-GAPS.md。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [DawnFz/dsh-antigravity-preset](https://github.com/DawnFz/dsh-antigravity-preset) — 面向 DSH 的 Antigravity 智能体模式预设：提供 10 个工具（read_file、write_file、edit_file、run_command、update_steps、update_focus、编排交接/重规划与 swarm/swarm_post）、带只读规划护栏与摩擦自动重规划的双模型 Orchestrator（/orchestrator）、基于原生子代理的 Swarm 协作（/swarm，支持可选 Git worktree 隔离与侧栏消息板/成员/关系图面板）、9 段式续写压缩与 workflow-orchestration 技能。
 - [dayuyouhai/dsh-an-persona](https://github.com/dayuyouhai/dsh-an-persona) — DSH 陪伴人格插件：长期记忆存在本机 SQLite 文件中、不上传，中文召回用自建切词而不是 FTS5，人格随对话自动漂移，设置页面板可查记忆、生活线与人格页，并内置 QQ 与微信通道子插件。
@@ -189,7 +190,7 @@ dsh plugin --profile web add dshmarket
 - [rootsbymenda/dsh-second-angle](https://github.com/rootsbymenda/dsh-second-angle) — 把成品回答里的每条断言，和同一回合工具实际读到的内容对照：引用能在输出里找到的矛盾会在同一回合触发一次纠正；输出不支撑的断言则写进会话日志与 stderr。先跑一遍绝对化措辞与对不上数字的免费扫描，整回合没调用工具的就不进模型。
 - [ruilens/dsh-cog-runtime](https://github.com/ruilens/dsh-cog-runtime) — 在工作区记录任务依赖、证据和决策，标记任务完成前会核对文件或在本机执行验证命令。
 - [samirliu/dsh-goalloop-agentteams](https://github.com/samirliu/dsh-goalloop-agentteams) — 面向 DeepSeek Harness 的确定性目标门控插件：契约先行的 AC 文法（每条检查都是可失败的具名命令），门控自己重跑每条检查、零模型参与；verdict 绑定文件树摘要，文件改动即作废已过审结论；通过 tools/pre-execute 硬拦 update_goal 的完成声明，配合假完成计数，两次被抓住即 BLOCKED；任务级完成声明按作用域分级（strict/goal-only），多任务 Agent Teams 循环不会死锁。
-- [SangonomiyaSomi/dsh-cot-cn-constraint](https://github.com/SangonomiyaSomi/dsh-cot-cn-constraint) — 面向 DeepSeek Harness 的提示词中文化与上下文洞察整合插件。它把模型可见的官方提示词、注入上下文、工具与技能说明、运行时通知，以及第三方插件、MCP 与 REA 的说明本地化为简体中文；官方提示词开关与可选的自动翻译开关采用暂存式操作，可以连续修改多个选项后点一次「应用并重启」，或点「取消」撤销全部未应用修改。第三方插件说明统一由可选的「自动检测并翻译」接管；旧硬编码第三方精翻只保留为迁移素材，不再提供独立插件开关。插件同时提供上下文洞察、时间线、浏览器、编队视图、自定义设置、按步骤与轮次的字符统计，以及按需开启的提示词注入层（固定中文思考强段、不落盘的尾部临时提醒、尾部漂移检测、按需纠正与滚动纠正预算）。提示词注入默认全部关闭，总开关与每个相关设置都需要用户主动开启；这是因为原先的推荐设置可能让模型思维链经常以类似“继续以简体中文思考”的提示语开头，影响观感，并可能使模型在执行代码工作时性能下降、加速思维链崩坏。内置上下文洞察已更新至 dsh-context 0.101.3，将 apply_patch 纳入文件活动，嵌套 PTC 折叠传递结果元数据，Token 与耗时跨卡片悬停联动，再次点击已选中的事件类型筛选 chip 会返回全部事件，筛选 chip 改为实心选中并即时切换，同时调整统计横条与中文文案。当前冻结的数据代：旧版主数据以 0.3.0-rc.5 为构建基线并覆盖 0.3.0-rc.1 至 0.3.0-rc.5（99 项：93 项核心官方提示词与 6 项可选官方「子智能体工具与连接器」，含 9 组旧版本变体）；0.4.0-rc.1 与 0.4.0-rc.2 共用 0.4.0-rc.1 冻结数据（98 项：92 项核心与 6 项可选官方选装），两个版本的官方提示词原件一致。全部 alpha 测试版数据已移除；尚未冻结不带 rc 后缀的 0.4.0 最终版以及 0.4.0-rc.3 及后续版本。兼容 DSH 0.3.0-rc.1 至 0.3.0-rc.5、0.4.0-rc.1 与 0.4.0-rc.2，按实际安装版本加载对应译文；开启提示词注入后提高中文推理概率，但不能保证全程不转英文。
+- [SangonomiyaSomi/dsh-cot-cn-constraint](https://github.com/SangonomiyaSomi/dsh-cot-cn-constraint) — 面向 DeepSeek Harness 的中文提示词本地化、翻译与语言统计插件。提示词管理支持官方提示词、可选的官方子智能体与连接器条目及运行时通知中文化；可连续暂存多项开关后统一「应用并重启」或「取消」。第三方插件说明由可选的「自动检测并翻译」接管；旧硬编码精翻只保留为迁移素材。自 v1.4.9 正式版起移除内嵌 dsh-context，仅保留本插件自己的提示词管理、提示词注入，以及沿用 dsh-context 仪表板风格的独立「语言统计」会话页签；语言统计在检测到独立 dsh-context 时位于其「上下文」页左边，否则位于内置「轨迹」页右边。提示词注入直接采用 dsh-zh-yayan 1.2.4 源码并沿用推荐默认设置：总开关开启、auto 自适应、stream 尾部提醒、每轮最多纠正 3 次、稳定期短锚间隔 3 步；已保存的用户偏好继续保留，可关闭或恢复默认并保存。提示词数据采用共享 SHA-256 内容寻址 blob 与每版本完整逻辑清单，覆盖 0.3.0-alpha.1 至 0.4.1-alpha.1 间 10 个已列出的官方 DSH 发行版，不含跨版本变体。支持 DSH 0.3.0-alpha.1、0.3.0-rc.1 至 0.3.0-rc.5、0.4.0-alpha.1、0.4.0-rc.1、0.4.0-rc.2、0.4.1-alpha.1，要求 Node.js ^24.22.3 或 >=26.13.1。误发的 v1.4.8 已撤回，不作为有效版本；v1.4.9 为正式版。
 - [shenzh21/dsh-zh-thinking-toggle](https://github.com/shenzh21/dsh-zh-thinking-toggle) — 在 DSH 输入框工具行旁加入按对话独立的「中文思考」开关：默认关闭，状态由会话日志中的命令事件折叠得到并可随分叉/子代理继承；开启时以 required 的 user-role 运行时上下文（辅以首尾两段系统提示）要求模型用简体中文进行内部推理，不改变最终回复语言。
 - [shiliuyu316/dsh-optimization-2027](https://github.com/shiliuyu316/dsh-optimization-2027) — 注入系统提示的五档推理协议——关 / 轻 / 标准 / 深 / 多智能体，分别 0 / 3 / 9 / 17 / 19 条规则——每档旁边标出它给单次请求增加多少 token。此外还有结论台账（承重结论没有证据或检查就判为不支持）、只读分析员简报、当轮即生效的 JSON 声明式自建工具、一个持久的 PowerShell 会话，以及按可配置的消息间隔重发宿主上下文。0 档不注入任何内容，也不挂工具。衍生自 husongan/dsh-deepseek-2027（MIT），不要与上游同装——两者都会往系统提示里注入各自的推理协议段。
 - [shipyard-products/dsh-subagent-acp](https://github.com/shipyard-products/dsh-subagent-acp) — 支持 Gemini CLI、Codex ACP 与隔离 git worktree 修复的外部 ACP 子代理插件。注：注册了未接入 DSH 路由准入的 HTTP 路由。
@@ -237,6 +238,7 @@ dsh plugin --profile web add dshmarket
 - [yyyyyyyywsy/dsh-team-dispatch](https://github.com/yyyyyyyywsy/dsh-team-dispatch) — 把多 Agent 派发从“建议”变成“绕不过去”：系统提示词常驻注入四步顺序，tools/pre-execute 直接拒绝“没建任务就 spawn”“建任务不带 write_scopes”“claim 不带 expected_revision”，另有催收、催删、催重新派发三条不阻断提醒；配套跨会话花名册工具、只追加的 JSONL 台账、按会话开关的输入框图标，以及四组二十项的设置页。
 - [ZekaiShi/Orivii](https://github.com/ZekaiShi/Orivii) — 住进 DSH 的会动 AI 搭子：图片文件随聊随发，共享记忆、自然提醒和后台办事；B 站内容需另装 dsh-bili-watch 或 dsh-bili-scroll 插件后读取。
 - [zhoulvyuan/dsh-plugin#dsh-claude-code-web](https://github.com/zhoulvyuan/dsh-plugin/tree/master/dsh-claude-code-web) — 在 DSH 内提供 Claude Code 风格工作台：工作区/会话侧栏、流式文档式对话与统一工具卡、思考过程、Markdown 与 Mermaid 渲染、暗色主题，以及由宿主内 HTTP/WebSocket 服务驱动的可拖动悬浮面板。
+- [zhoutongxin/dsh-native-agents](https://github.com/zhoutongxin/dsh-native-agents) — 在 DeepSeek Harness 会话中切换 Codex、Claude Code、Gemini 和 Grok 的原生 CLI 会话。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [zx-yk/dsh-codex-adapter](https://github.com/zx-yk/dsh-codex-adapter) — 从 Claude Code / Codex 把任务派发给 DSH 智能体，作为原生子代理并实时显示进度；配置派发默认值、执行模式，以及视觉 / 生图访问，一键安装到宿主。
 
 ### 🎨 UI 增强
@@ -316,6 +318,7 @@ dsh plugin --profile web add dshmarket
 - [439436269-ctrl/dsh-blend-preview](https://github.com/439436269-ctrl/dsh-blend-preview) — 在 DSH 右侧栏文档预览里打开 .blend：Blender headless 导出缓存 GLB 与场景统计，由零依赖 WebGL 视口渲染。需本机装有 Blender 3.6+（或在设置里指定 blenderPath）。
 - [439436269-ctrl/dsh-file-explorer](https://github.com/439436269-ctrl/dsh-file-explorer) — 侧栏文件浏览器与文件预览器：懒加载文件树，面板内预览文本 / Markdown（含表格）/ 图片，可把当前文件送进会话右侧文档预览，或交给系统默认程序打开；只读，路径限定在可浏览根内。
 - [439436269-ctrl/dsh-media-preview](https://github.com/439436269-ctrl/dsh-media-preview) — 右侧栏文档预览中的视频与音频播放（HTTP Range 流式读取）；dsh-preview-media 的旧包名。
+- [439436269-ctrl/dsh-obsidian-todos](https://github.com/439436269-ctrl/dsh-obsidian-todos) — DeepSeek Harness 左侧栏的只读 Obsidian 待办页：把 vaultRoot 设为 Obsidian 知识库的绝对路径后，按重要 / 紧急四象限展示 50-待办/待办事项 下的活跃任务，并显示状态、计划完成、关联对象与下一步。
 - [439436269-ctrl/dsh-pinned-sessions](https://github.com/439436269-ctrl/dsh-pinned-sessions) — 侧栏「工作区」上方的一个置顶分组：跨工作区汇总置顶会话，可折叠、可就地搜索；置顶的工作区行点一下就地展开它自己的会话，工作区行右键菜单里也能置顶。
 - [439436269-ctrl/dsh-preview-blender](https://github.com/439436269-ctrl/dsh-preview-blender) — 在右侧栏文档预览里打开 .blend：Blender headless 导出缓存 GLB，零依赖 WebGL 视口与场景统计。需要本机安装 Blender 3.6 或更高版本。
 - [439436269-ctrl/dsh-preview-media](https://github.com/439436269-ctrl/dsh-preview-media) — 在右侧栏文档预览里播放视频/音频，经带鉴权的 HTTP Range 路由流式读取，桌面端可拖动进度。
@@ -656,6 +659,7 @@ dsh plugin --profile web add dshmarket
 - [BearingSteel/dsh-enter-newline](https://github.com/BearingSteel/dsh-enter-newline) — 调换 DSH 输入框的回车键位：Enter 插入换行，Shift+Enter 发送消息。
 - [BearingSteel/dsh-inline-download](https://github.com/BearingSteel/dsh-inline-download) — 在用户消息里的上传文件气泡上添加下载按钮，同时覆盖 present 交付卡片，把原始文件流式下载到浏览器；附件下载通过会话日志与鉴权坐标定位文件，URL 中不携带路径。
 - [bearjew77-design/dsh-plugin-paste-path](https://github.com/bearjew77-design/dsh-plugin-paste-path) — 在输入框粘贴本地文件时插入其绝对路径，而不是上传为附件。
+- [BearOnSofa/dsh-user-preferences](https://github.com/BearOnSofa/dsh-user-preferences) — 为手动新建和定时任务新建的对话设置工作区默认值，并按 Agent 预设分配 Markdown 提示词段落。
 - [BEAVER-fishcake/dsh-model-source-picker](https://github.com/BEAVER-fishcake/dsh-model-source-picker) — 把输入框上的模型选择器改成「先选来源、再选模型」的菜单：第一层放大列出模型来源，每个带首字母徽标、模型数量和当前模型，点进去才是该来源的模型；模型超过 6 个时出现搜索框，每行显示推理档数或模型描述。推理强度在第一层是独立一行，对带推理档的模型则展开为第三层。它以 priority -20 占用 conversation.input.model 座位，通过 modelDirectories 服务读与 /model 命令相同的目录，两者对「能选什么」保持一致；注册失败时打印日志并把座位交还原生选择器。
 - [BeckChiang/dsh-rsa](https://github.com/BeckChiang/dsh-rsa) — 仅限 Windows 桌面版 DeepSeek Harness 的可配置启动动画（splash）：主进程真实启动画面、设置页实时预览、深浅色跟随。通过改写 app.asar 部署（会保留备份），退出 DSH 后下次启动生效；DSH 升级后需重新部署。
 - [Beeasy-L/DSH-plugin-market#dsh-plugin-categorized](https://github.com/Beeasy-L/DSH-plugin-market/tree/main/plugins/dsh-plugin-categorized) — 给插件页加一个「分类」标签，把已安装的插件按用途自动分组；并用默认模型为新装插件自动补中文标题与说明。
@@ -868,6 +872,7 @@ dsh plugin --profile web add dshmarket
 - [cococo1ng/dsh-sorceress-widget#plugin](https://github.com/cococo1ng/dsh-sorceress-widget/tree/main/plugin) — Sorceress · 塔罗挂件：DSH 网页界面右下角会说话的女巫，点开是六个页签。塔罗四选一（每日 / 单张 / 三张 / 凯尔特十张），每位先讲位义再给牌，78 张逐张写正逆牌义；历史可按种子重放，另带 78 张牌库。占卜页是每日一签、按心情抽牌、二选一、双人牌、关系阵、三分钟安神呼吸，以及到下一个新月 / 满月 / 生日 / 30 天后才开箱的许愿瓶。星座页按星座加日期与真月相取今日句，并标水星金星火星逆行。计费页读宿主自己的用量：余额、进行中这一轮的实时金额、今日 / 近 7 天 / 全部、峰谷价与切档倒计时、模型占比、按会话与逐条明细（带搜索）。配置页管 5 条塔罗音轨与 3 条播报音轨、8 套可叠加环境音景、每日一牌提醒、余额与预算提醒，另有 18 张定格姿态、8 组可编辑台词、缩放、屏幕角与设置导出导入。档案页用数字密码锁，经期与情绪睡眠记录加密后存本地。19 张立绘、78 张牌面、16 路真实录音全部内联；外网只走宿主代为发起的余额查询（API key 不出宿主），不注册 agent 工具。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [CodeLab629/dsh-diff-workbench](https://github.com/CodeLab629/dsh-diff-workbench) — 在右侧栏按对话轮次回看改过的代码，每个文件都能打开成真实整文件的 git 风格差异，带双列旧/新行号、红绿行底色和 C/C++/Qt、Python 语法着色。
 - [codelearnerlu/dsh-close-restart](https://github.com/codelearnerlu/dsh-close-restart) — 在 DeepSeek Harness Windows 桌面端标题栏添加重启与完全退出按钮，每个按钮都带可配置的悬停保护，避免误触。
+- [codelearnerlu/dsh-occlusion-throttle](https://github.com/codelearnerlu/dsh-occlusion-throttle) — 当 DeepSeek Harness Windows 桌面端窗口被其他窗口完全遮挡时，暂停动画渲染（requestAnimationFrame、CSS 动画与 Web Animations），重新可见时立即恢复。
 - [Codenestra/deepseek-harness-plugins#dsh-project-hub](https://github.com/Codenestra/deepseek-harness-plugins/tree/main/plugins/dsh-project-hub) — 跨工作区项目总览、会话全文搜索、项目笔记与快速切换。
 - [coder-zkl1988/dsh-chat-translator](https://github.com/coder-zkl1988/dsh-chat-translator) — 当前模型符合配置规则时，在发送前将中文输入译成英文，并支持按需在对话中原位将助手回复译成中文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [cogito0823/dsh-video-reel](https://github.com/cogito0823/dsh-video-reel) — 在 DSH 右侧栏文档预览中播放本地视频；经由带鉴权的 HTTP Range 路由流式读取，浏览器与桌面端都能拖动进度，并按标签页记住播放位置。
@@ -1182,8 +1187,10 @@ dsh plugin --profile web add dshmarket
 - [ferrisching/dsh-prompt-predict](https://github.com/ferrisching/dsh-prompt-predict) — 助手回复结束后预测用户的下一句话，以灰色 ghost text 浮在输入框里；Tab 采纳、↓ 生成下一条、↑ 回到上一条、Esc 忽略。每次助手回复后会额外调用一次会话所用的模型，带上最近的用户与助手文本。
 - [fewoot/dsh-whale-particles](https://github.com/fewoot/dsh-whale-particles) — 给 DSH Web 加一层点阵背景:点阵可组成鲸鱼剪影,或导入透明 PNG 按 alpha 取主体;每颗粒子各自持有低频外力,手动模式下跟随光标扰动,自动屏保模式则用 360° 任意方向的扫波与全屏呼吸带动整幅图案;鼠标/自动与鲸鱼/照片在参数面板里切换,入口在 设置 → 插件。
 - [FFFFFFcn/dsh-intent-translator](https://github.com/FFFFFFcn/dsh-intent-translator) — 在输入框工具行增加「译」按钮：把口语草稿改写成结构清晰、术语准确的专业提示词，并把其中若干口语表达对照成专业术语、各附一句解释；「只查术语」模式只返回专业说法，不改写草稿。
+- [fgf1011/dsh-sidebar-clock](https://github.com/fgf1011/dsh-sidebar-clock) — 右侧栏小钟：倒计时、番茄钟、一次性或重复闹钟，到点可给代理会话发消息。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [Fictional-Historians/dsh-villager-widget](https://github.com/Fictional-Historians/dsh-villager-widget) — 小鲸鱼记账挂件的社区分支：村民外观与音效由插件启动时从你本机的 Minecraft Java 版客户端现场生成（仓库不附带任何游戏素材）——绿衣村民与沼泽图书管理员两套外观，随 DeepSeek 峰谷价自动切换；点击角色会按「打招呼 → 受击 → 阵亡」六下一循环播放原版村民音效（各高 1Hz），并按 Minecraft 生物受击的方式整体泛红。需要本机安装 Minecraft Java 版，没装则不含村民外观与音效，其余功能与上游一致。
 - [FideFeiPlane/dsh-auto-maximize](https://github.com/FideFeiPlane/dsh-auto-maximize) — DSH 桌面版启动时自动最大化主窗口，等价于手动点一次最大化按钮。跨平台（Windows/macOS/Linux），尽力而为，host-only 插件。
+- [fidstar/dsh-input-box-styling](https://github.com/fidstar/dsh-input-box-styling) — 为 DSH 新对话输入框加入飘雪、滚雪球、雪堆与雪人互动，并将工作区与模式选择移到输入框下方。
 - [field209/dsh-figgenie-paper-diagram](https://github.com/field209/dsh-figgenie-paper-diagram) — 把论文里的想法画成顶会风格的 SVG 插图，按排版规矩自动体检，在侧栏画布上直接改，最后导出矢量 PDF 与可编辑 draw.io。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [fightingFirefox/dsh-web-terminal](https://github.com/fightingFirefox/dsh-web-terminal) — DSH 网页版的 Claude 风格终端面板：agent 的 shell 命令跑在常驻真终端里（真提示符、真回显、真退出码），右侧栏自动弹出并按会话隔离；可选 live_terminal_* 工具用于读取、搜索与截屏。本项目是 Lancang-hzau/dsh-live-terminal（MIT）的衍生版，沿用同一套 live_terminal_* 工具与右侧栏面板，不能与上游插件装在同一 profile。
 - [Finalbingo/dsh-local-board](https://github.com/Finalbingo/dsh-local-board) — 本地优先的待办看板：左侧导航里的 Todo/Doing/Done 三列，按项目组织，所有数据都在你首次使用时自己选的文件夹里的一个 Markdown 文件中。卡片支持精确到分钟的截止时间、颜色标记、私密打码（默认遮罩，点击才显示）、备注与项目角色，可在列与项目之间拖拽；agent 另有 kanban 工具，可读写全部卡片（含已打码的）。macOS 上会安装三个 launchd 定时任务，由 /usr/bin/python3 运行并发系统通知（每天 09:00 摘要、每 30 分钟检查 2 小时内到期的卡片、每周一回顾），可在面板「自动化」标签里改时间或停用。
@@ -1541,6 +1548,7 @@ dsh plugin --profile web add dshmarket
 - [hytime/dsh-client-ui-shortcuts](https://github.com/hytime/dsh-client-ui-shortcuts) — 为 DSH Web 提供按 profile 管理的键盘快捷键：支持 Question 和 Approval 卡片、Standard/Vim/Custom 配置，并按能力提供 Session 与 Workspace 导航。
 - [hyzyn/dsh-plugin-kit#kit-settings](https://github.com/hyzyn/dsh-plugin-kit/tree/main/packages/kit-settings) — DSH Web GUI 中 kit 插件配置的宿主页：经官方 settings.section 扩展点在「设置」里注册一行与「通用设置」平级的「插件配置」页，并声明子 slot「settings.kit.item」，供 dsh-plugin-kit 各插件把自己的配置卡片渲染到该页。只装本包时该页显示「暂无可用配置项」，卡片随注册该 slot 的 kit 插件出现。
 - [hyzyn/dsh-plugin-kit#tty](https://github.com/hyzyn/dsh-plugin-kit/tree/main/packages/tty) — DSH Web GUI 的终端面板：侧边栏「终端」打开多标签页 xterm.js 全交互终端（node-pty 真实 PTY），支持 ssh2 原生 SSH 远程标签页（agent/key/password 三种认证），cwd 跟随当前会话，并提供 tty_list / tty_capture / tty_send 三个 agent 工具。
+- [hzliangbin/dsh-eyeprotect-ui](https://github.com/hzliangbin/dsh-eyeprotect-ui) — 为 DeepSeek Harness Web UI 提供暖色护眼主题，每 20 分钟提醒远眺休息，每 30 分钟提醒站立补水。
 - [hzlooolzh/ThinkBuilder#thinkbuilder](https://github.com/hzlooolzh/ThinkBuilder/tree/main/packages/editor-ui) — 画一张流程图，每个逻辑块填写该任务的输入、输出、处理与规范；导出为文件夹树，插件自带的工具让 AI 逐块读取并照图施工。
 - [hZsFN/dsh-sidebar-panel-visibility](https://github.com/hZsFN/dsh-sidebar-panel-visibility) — 在侧边栏「更多」菜单里给每个面板入口加一行显隐开关，右侧标出当前状态；选择存 localStorage，插件重载后自动回放。插件面板本身固定显示，不可隐藏。
 - [hzys7/dsh-prompt-expander](https://github.com/hzys7/dsh-prompt-expander) — 在模型选择器旁加一个 ✨ 按钮，把草稿改写成规模随草稿而变的执行规格（小请求只给两三条步骤，多部分请求才展开成清单），再按一次按钮恢复原文；问候与闲聊直接放行，不调用模型。
@@ -1639,6 +1647,7 @@ dsh plugin --profile web add dshmarket
 - [JetRocket8/legion-of-one#deepseek-harness](https://github.com/JetRocket8/legion-of-one/tree/main/integrations/deepseek-harness) — 向本机 Legion 服务上报的程序（Claude Code、Codex CLI，或通过 HTTP 接口接入的自有程序）开始任务时，在右侧栏自动打开实时 3D 沙盘。需另行安装 Legion 服务（Python，PyPI 包 legion-of-one）。不显示 Harness 自身的对话。
 - [jh0oo/dsh-desktop-restart-button](https://github.com/jh0oo/dsh-desktop-restart-button) — 在 Windows 桌面端标题栏加一个重启按钮，并把冷启动时的「正在加载设置…」换成一段科技感动画。
 - [JhanSu/dsh-device-badge](https://github.com/JhanSu/dsh-device-badge) — 针对多设备安装 Harness 的用户，这个插件可以在侧边栏账号行，显示 DSH 所在终端机器的身份标识，便于清楚地知道对应的是哪台设备的聊天界面。笔记本设备为了更好掌握用电情况，采用显示机型、电量百分比的方案，设计上用的是 macOS 风格充电图标；iMac、Mac mini、Windows 台式机与 NAS（群晖、极空间、绿联、飞牛）则显示对应的线性设备图标。空间不足时会按完整型号、产品简称、仅图标逐级降级，鼠标悬停可随时查看完整型号。
+- [jhlbzl/dsh-draft-snippets](https://github.com/jhlbzl/dsh-draft-snippets) — 在 DeepSeek Harness 输入框里用 Alt+K 或 // 唤起提示词骨架胶囊，并用 Tab / Shift+Tab 跳格填写槽位。
 - [jhuanxx44/dsh-paste-path](https://github.com/jhuanxx44/dsh-paste-path) — macOS Finder 剪贴板粘贴：在 Finder 里 Cmd+C 复制文件或文件夹，回到 DSH 按 Ctrl+V 把绝对路径插入输入框；普通文本粘贴的 Cmd+V 不受影响。
 - [jiahui-huang1/dsh-latex-formula-editor](https://github.com/jiahui-huang1/dsh-latex-formula-editor) — 免费的 DSH 侧栏 LaTeX 公式编辑器，MathJax/PDF.js 渲染全部离线：10 个符号磁贴悬停展开分类面板、10 组公式模板、实时预览、颜色/字体/字号/环境控制、带标题与搜索的收藏夹，以及九种导出格式（SVG/PNG/JPG、LaTeX/AsciiMath/Typst/HTML/MathML/OMML）与转义和分享链接。图片与 PDF 识别需要 DSH 中可用的视觉模型，或你自己配置的 OpenAI 兼容视觉端点；其余功能全部离线运行。
 - [jiangnanquan/dsh-uxexo](https://github.com/jiangnanquan/dsh-uxexo) — DSH Web 界面增强插件，提供独立「界面增强」实时开关设置页：25 套《终端美学》配色主题（适配 0.2.x 玻璃菜单）、浅色三档文字墨色、中文优先 0.5 窄体等宽字体方案与实时字体探测、紧凑布局、思考/工具链折叠胶囊、官方余额/本轮成本与 30 天用量图表、峰谷计费徽标（自动拉取年度法定节假日），以及宿主侧 settings.json 持久化。
@@ -1665,6 +1674,7 @@ dsh plugin --profile web add dshmarket
 - [Jimmm-Yuuu/dsh-workspaces-scroll](https://github.com/Jimmm-Yuuu/dsh-workspaces-scroll) — 让左侧栏每个展开的工作区在自己的固定高度窗口里浏览全部会话，标题行固定不动、会话行在窗口内滚动，替代「展开其余」；窗口行数可设置（3 到 99 行，-1 恢复原版短列表）。
 - [Jimmyliweihao/dsh-aurora-effort-slider](https://github.com/Jimmyliweihao/dsh-aurora-effort-slider) — 在原生模型菜单的推理等级下方添加星河滑轨，拖动时预览模型支持的档位，松手后应用更改。
 - [jin1254/dsh-annotations](https://github.com/jin1254/dsh-annotations) — 在官方 DSH 0.2.1-rc.2 Web 中选中已完成的助手回复添加评论，以紧凑批注标签发送并跳转原文，无需修改主体。
+- [jingk-ustc/dsh-continue-ask](https://github.com/jingk-ustc/dsh-continue-ask) — 在会话中选中文字后点击「继续问」，打开一个持久化的只读子会话，结合选区位置与局部上下文解释选中的内容。
 - [Jingxuan-WH/dsh-model-rank](https://github.com/Jingxuan-WH/dsh-model-rank) — 侧栏大模型排行榜：LMArena 盲测评分、Artificial Analysis 智能指数、LiveBench 2.0 能力榜、OpenRouter 周榜/月榜与市场份额，附价格、速度与上下文；另有本机用量仪表盘（只读会话日志统计 tokens、估算花费与模型用量排行）、明细抽屉与 CSV 导出。数据由宿主每日快照，面板打开即显示，并高亮本机已接入的模型。
 - [jingzun11/dsh-model-system](https://github.com/jingzun11/dsh-model-system) — 按归属分组折叠展示 DSH 模型列表，并提供持久化星标收藏与同步收藏列表。
 - [jinqianxi/dsh-plugin-wechat-drop](https://github.com/jinqianxi/dsh-plugin-wechat-drop) — 在 macOS 上将微信合并聊天记录 ZIP 及其他 AppKit NSFilePromise 延迟交付文件直接拖入输入框并转为标准附件。
@@ -1846,10 +1856,10 @@ dsh plugin --profile web add dshmarket
 - [Larliers/dsh-skill-prompt-injector](https://github.com/Larliers/dsh-skill-prompt-injector) — 在右侧栏列出当前会话可用的 Skill，支持搜索与标签，可与自存提示词组合后一键追加到输入框；还能把 Skill 与提示词设为常驻，经系统提示注入每个新对话。
 - [Larrtroffen/dsh-workspace-folders](https://github.com/Larrtroffen/dsh-workspace-folders) — 给 DeepSeek Harness 侧边栏加原生手感的文件夹组织：纯显示的工作区文件夹（把工作区拖到文件夹整块区域即可归档、嵌套、排序、折叠），每个工作区独立且持久化的多层会话文件夹，40 个原生图标 + 48 个 Emoji 的逐行图标自定义，以及工作区级"一键归档全部空闲会话"。本插件是 WSNMM3/dsh-session-keeper（MIT，源自 ht719/dsh-session-categories）的分叉，会替换 sidebar.workspaces 区域，不能与上游插件同时安装。
 - [laughmaker/dsh-enhance](https://github.com/laughmaker/dsh-enhance) — DeepSeek Harness 界面增强：统一各处 Markdown 排版、划词批注（带编号的段落标记）、可拖到 214px 并记住宽度的侧栏、首次启动铺满屏幕、侧栏面板与插件图标合并为顶部一行（每行 5 个），以及运行中会话的彩色状态环。
-- [laurence8023/dsh-ig5-badge-hider](https://github.com/laurence8023/dsh-ig5-badge-hider) — 用一条 CSS 规则隐藏 Infinite Gen 5 输入框上方的徽章，让其他 dock 组件占用该位置。
+- [laurence8023/dsh-ig5-badge-hider](https://github.com/laurence8023/dsh-ig5-badge-hider) — 已被 dsh-infinite-genx-ui-hider 替代。本插件只隐藏无限五代（IG5）输入框上方的徽章；替代插件可分别隐藏 IG5 与 IGN 的徽章、侧边栏入口和 View 标签。请改用 dsh-infinite-genx-ui-hider，本插件仅作存档保留。
 - [laurence8023/dsh-infinite-genx-ui-hider](https://github.com/laurence8023/dsh-infinite-genx-ui-hider) — 隐藏 Infinite Gen（IG）系列插件在 DeepSeek Harness 里贡献的界面：输入区上方的 IG 徽标、侧边栏的 IG 全局面板入口和会话里的 IG View 标签，三项开关直接显示在本插件页内（默认全部开启），可分别关闭以恢复对应界面。
 - [laurence8023/dsh-sidebar-pin-persistence](https://github.com/laurence8023/dsh-sidebar-pin-persistence) — 把 DSH 内置左侧栏的固定与取消固定选择保存到浏览器 localStorage，手动取消固定的面板在重启后仍留在「更多」中。
-- [laurence8023/dsh-whalemaid-hider](https://github.com/laurence8023/dsh-whalemaid-hider) — 隐藏深海女仆工坊（Maid Atelier）皮肤在 DeepSeek Harness 对话页面左右两侧显示的两个鲸鱼娘女仆立绘，并可切换右侧鲸鱼娘使用普通立绘还是戴眼镜立绘；隐藏左侧、隐藏右侧默认开启，右侧戴眼镜默认关闭，三个开关都直接显示在本插件页内并保存到自己的配置。
+- [laurence8023/dsh-whalemaid-hider](https://github.com/laurence8023/dsh-whalemaid-hider) — 本插件为ui-skin-maid-atelier提供鲸鱼娘立绘隐藏及小屏紧凑模式：隐藏两侧立绘，收紧侧栏行高、字号、间距，并启用花边顶饰；可调亮度、顶栏菜单、眼镜与置顶，一键还原原生，详见插件设置页。
 - [lavapapa/dsh-composer-layout](https://github.com/lavapapa/dsh-composer-layout) — 面向长提示词的 Web Composer 布局：输入框可保留在底部，也可停靠到可调宽度的右栏，与长回答并排阅读和写作。
 - [Lawrencezeng818/dsh-plugin-bwm-friend](https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend) — DSH Web UI 的数字人工作台外壳：空闲数字人视频在会话旁循环播放，嵌入式复用原生 DSH 视图不改动业务流，语音为可选。
 - [lazboy4/dsh-message-search](https://github.com/lazboy4/dsh-message-search) — 会话内查找栏，支持按用户/助手筛选、结果列表、正文高亮，并可跨会话全文检索。
@@ -1923,7 +1933,7 @@ dsh plugin --profile web add dshmarket
 - [lihongxu0221/dsh-workspace-browser](https://github.com/lihongxu0221/dsh-workspace-browser) — 替换出厂侧边栏工作区浏览器，补上最近会话、可添加额外源文件夹的项目编辑器，以及置顶、重命名、派生和归档行操作。
 - [lihongxu0221/dsh-workspace-ui](https://github.com/lihongxu0221/dsh-workspace-ui) — 工作区与会话 UI 增强：最近会话、项目源文件夹、分区、输入预测与历史、主题、设置工作台和移动端布局。
 - [liiii9527/dsh-workspace-projects](https://github.com/liiii9527/dsh-workspace-projects) — 工作区项目面板：列出目录的体量、活跃度与 git 摘要，可打开文件夹、定位会话、移入回收区或彻底删除。
-- [lijianbin2/dsh-keynav](https://github.com/lijianbin2/dsh-keynav) — DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 与 Alt+Home/End 跨全部工作区按侧栏顺序遍历会话，Shift+↑/↓ 跨全部工作区在带绿色未读点的对话间跳转，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器并把所选模型同步到全部工作区的其它未归档会话，Ctrl+F 在当前对话里查找，数字键 1~9 回答 DSH 的提问（1~N 选选项、N+1 聚焦自定义输入）。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。
+- [lijianbin2/dsh-keynav](https://github.com/lijianbin2/dsh-keynav) — DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 与 Alt+Home/End 在已展开工作区里按侧栏顺序遍历会话（不跳进折叠的工作区），Shift+↑/↓ 在已展开工作区里带绿色未读点的对话间跳转，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器并把所选模型同步到全部工作区的其它未归档会话，Ctrl+F 在当前对话里查找，数字键 1~9 回答 DSH 的提问（1~N 选选项、N+1 聚焦自定义输入）。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。
 - [lijinhao315/dsh-question-index](https://github.com/lijinhao315/dsh-question-index) — 提问索引：在会话右侧按序展示你提过的问题列表，可收起；点击某条即可把会话滚动跳转到对应位置。打开会话自动索引全部历史提问并本地持久保存；点击更早的提问会按需翻页加载后跳转。
 - [likaileave/dsh-direct-open](https://github.com/likaileave/dsh-direct-open) — 左键以系统默认程序打开交付文件、改动文件行和对话中的文件提及；右键接管方式可选：全部接管、只接管原生没有菜单的、或完全不接管。仅桌面端可用：Web 端没有系统打开能力，点击仍交给 DSH 原生行为。
 - [Like6666666666/dsh-model-tree](https://github.com/Like6666666666/dsh-model-tree) — 把模型选择器改为按平台折叠的分组菜单，支持跨平台搜索与推理等级选择。
@@ -2086,6 +2096,7 @@ dsh plugin --profile web add dshmarket
 - [LUgABeEEE/dsh-adapt-packs](https://github.com/LUgABeEEE/dsh-adapt-packs) — 第三方 DSH 插件面板的手机适配包：44px 触控地板、宽度回收、外壳命中区与浮动控件让位；由 dsh-mobile 插件从其 extensions 目录加载（须先装 dsh-mobile 才会生效），附设置页一键装/卸与插件兼容清单。
 - [LUgABeEEE/dsh-global-todo](https://github.com/LUgABeEEE/dsh-global-todo) — 侧边栏里的全局跨会话待办清单，人和 agent 共用同一份：十个 global_todo_* 工具可在任意会话中新增、批量抓取、修改、挂文档与链接、追加进展记录、标记完成；每条待办可按四种方式交给 agent 会话，派发结果记回条目本身。清单存成一个 JSON 文件。
 - [LUgABeEEE/dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) — 轻量级侧栏 UI：五个折叠开关、三档密度预设与三档宽度预设，入口收在底部一行与设置分区；无依赖、无后台服务。
+- [luhongjun33-blip/dsh-desk](https://github.com/luhongjun33-blip/dsh-desk) — DSH 桌面在 Windows 悬浮小窗中显示当前对话的工具进度、耗时和最近操作，支持按需连接本机子桌面和手动接管。
 - [lukeinx/dsh-workboard](https://github.com/lukeinx/dsh-workboard) — 新增工作台页面，可自由排布 内置 widget，包括会话与后台任务、待办、ICS 日历、天气、热榜、RSS 订阅、行情和系统监控；也可让 Agent 按一句话描述生成沙箱隔离的自定义 widget。
 - [lukema95/dsh-news](https://github.com/lukema95/dsh-news) — 在 DSH 右侧栏和整页提供 ShellPulse AI 新闻流，包含新闻、热点、精选、教程与论文视图、中文摘要、AI 解读和 arXiv 论文阅读。
 - [LukeYzb/dsh-search-switch-dyb](https://github.com/LukeYzb/dsh-search-switch-dyb) — 为更合适做出调试：以开关控制搜索和布局的界面，包含其他插件已有的开关——当前会话 / 全部会话搜索（标题、内容或两者，区分大小写、整词、正则、最近搜索）、输入框引用文本快速搜索（Ctrl/Cmd+点击）、@ 候选模糊匹配、可拖动输入框高度、确认按钮靠左。
@@ -2109,6 +2120,7 @@ dsh plugin --profile web add dshmarket
 - [LUX09947-CMYK/dsh-re](https://github.com/LUX09947-CMYK/dsh-re) — 在 DeepSeek Harness 桌面端顶部标题栏「编辑」右边加一个「刷新」按钮，只重载界面、不重启应用。
 - [luxi233/dsh-settings-nav-scroll](https://github.com/luxi233/dsh-settings-nav-scroll) — 当 DSH Web 设置导航的分区超出视口时，为其添加可见的纵向滚动条。
 - [luxiangyi1203/dsh-plugin-sidebar-shelf](https://github.com/luxiangyi1203/dsh-plugin-sidebar-shelf) — 把侧边栏插件入口收成图标网格或 Tab 列表，支持拖拽分组、自定义图标与别名、导入导出配置。
+- [Luyao-s/dsh-focus-panel](https://github.com/Luyao-s/dsh-focus-panel) — DSH 侧栏内的可折叠 Focus 任务面板，集中显示需要处理的会话，并可选显示近期任务。
 - [luyiheng1111/dsh-context-window-picker](https://github.com/luyiheng1111/dsh-context-window-picker) — 在 DeepSeek Harness 模型弹窗的「推理等级」旁增加会话级上下文窗口选择器：显示当前生效窗口的胶囊按钮可展开默认窗口以下的档位下拉，选择只作用于该会话的下一次请求，新建会话自动回到 Profile 默认值。不改任何配置文件，也不向会话日志写入内容。
 - [lwfjyjy/dsh-sidebar-tab-close](https://github.com/lwfjyjy/dsh-sidebar-tab-close) — 在右侧边栏 tab 的右键菜单里追加关闭左侧/关闭右侧/关闭其他/关闭全部，只作用于当前栏并保留「开始」页。
 - [lwfjyjy/dsh-workspace-enhancer](https://github.com/lwfjyjy/dsh-workspace-enhancer) — 桌面版工作区侧栏增强：一键全部展开/收起、只专注当前工作区、在有运行中对话的工作区旁显示闪烁圆点。
@@ -2127,6 +2139,7 @@ dsh plugin --profile web add dshmarket
 - [lyonleeeee/dsh-steer](https://github.com/lyonleeeee/dsh-steer) — 在会话头显示实时状态徽标，并在不打断当前回合的前提下投递运行中新增的指导。
 - [lysforge/dsh-lamplit](https://github.com/lysforge/dsh-lamplit) — 把微信读书、GitHub 书库和自己的 EPUB/PDF/Markdown 收进一个书架，沉浸阅读并让 AI 解释划词。
 - [Lyuuu22222/dsh-restart](https://github.com/Lyuuu22222/dsh-restart) — 在 Windows 标题栏的「编辑」旁添加支持键盘操作的重启按钮，仅接受通过 DSH 所有者身份验证的本机请求，退出前提示活跃任务，启动失败时自动重试。
+- [LYW206817/dsh-live#dsh-desktop-progress](https://github.com/LYW206817/dsh-live/tree/main/packages/dsh-desktop-progress) — 在 Windows 版 DeepSeek Harness 0.4.0-rc.2 桌面端的自适应模式中显示插话状态和等待提示。
 - [lyx0717/dsh-washer](https://github.com/lyx0717/dsh-washer) — 常驻桌面的桌宠（桌面宠物）：一台滚筒洗衣机，把会话状态渲染成洗衣动作，四套皮肤（精密家电 / 复古奶油 / 工笔重彩 / 太空舱）可切换，多会话计数、洗完 / 卡住 / 等你确认主动提醒；macOS 与 Windows 均可运行，详情面板可看最近几轮与耗时。
 - [lyy-hast/dsh-coros-plugin](https://github.com/lyy-hast/dsh-coros-plugin) — 在 DeepSeek Harness 内登录高驰（COROS）账号，用一个面板查看账号、绑定设备、恢复、体能、近期运动、每日健康与训练安排，并可用 /coros-plan 让模型按账号数据给出训练计划；计划页只在二次确认后才把固定的四周 16 节课写入账号。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [Lzh3070/dsh-file-review-tab](https://github.com/Lzh3070/dsh-file-review-tab) — 把 agent 的文件改动审查放进 dsh-better-sidebar 侧边栏 Tab 或对话尾部行，支持行级 diff 与撤销。
@@ -2330,6 +2343,7 @@ dsh plugin --profile web add dshmarket
 - [mostkia/dsh-htmlui](https://github.com/mostkia/dsh-htmlui) — 让模型写出 HTML/CSS/JS，在会话里以沙箱 iframe 渲染，并通过 POST 与 SSE 与模型互通，支持模板复用。
 - [mostkia/dsh-launcher](https://github.com/mostkia/dsh-launcher) — 为 DSH 侧边栏加一个电源按钮——关机 / 重启（各自二次确认）；并自带 Windows 托盘启动器：无窗口启动 DSH、托管它以让「重启」能自动拉起，并提供同一个开机自启开关。
 - [MOUboy/dsh-haloflux-orbit](https://github.com/MOUboy/dsh-haloflux-orbit) — 在 DSH Web 中通过 HALOFLUX 面板查看实时会话状态和工具事件动效，并跳转到对应会话。注册了 HTTP 路由，并非所有支持的版本都保证执行 DSH 路由准入。
+- [mounta1n-18/dsh-rich-content](https://github.com/mounta1n-18/dsh-rich-content) — 为对话回复增加原生内嵌的字体强调与无框表格，并提供彩色小药丸、知识卡片、自绘 SVG 图形、图廊、hero 与 callout 内容块，以及联网图片搜索工具。
 - [mouse985/dsh-ask-panel](https://github.com/mouse985/dsh-ask-panel) — 把出厂提问卡换成「带代价」的面板：每个选项都带着选它之后会发生什么（改哪些文件、影响哪些行为、风险、几轮），悬停即展开可读可滚的预览，在预览里写下的意见随答案回传；取消不再是静默关闭，而是一张接管卡——要么把决定权交回智能体，要么用 concludesTurn 真正停住这一轮。
 - [MoYu-YYDS666/dsh-hide-update-button](https://github.com/MoYu-YYDS666/dsh-hide-update-button) — 隐藏 DSH 侧边栏账号行旁的桌面更新下载按钮，避免误触；只隐藏更新指示器、保留连接状态指示器，设置页手动更新入口照常可用；零依赖限定范围的 CSS，禁用后按钮立即恢复。
 - [moyuer233/dsh-ui-enhance](https://github.com/moyuer233/dsh-ui-enhance) — 面向 DeepSeek Harness 的界面增强插件，提供可拖拽的工作区分组、树形会话层级、图标折叠导航、悬浮会话面板、随机点阵鲸鱼背景、流式文字渐入，以及内置的 DeepSeek 余额与用量监控。
@@ -2417,6 +2431,7 @@ dsh plugin --profile web add dshmarket
 - [nico-zhuang/dsh-chat-file-actions](https://github.com/nico-zhuang/dsh-chat-file-actions) — 打开和复制本轮的本地文件与网页链接。
 - [nico-zhuang/dsh-nav-fold](https://github.com/nico-zhuang/dsh-nav-fold) — 折叠并排序全局侧栏导航；可按需开启工作区、活动与收藏三栏，用自行绑定的快捷键导航文件夹／会话、打开明确聚焦的活跃行整理菜单；macOS 隐藏 Logo 功能适配自 stoner-byte/dsh-hide-brand（MIT）。
 - [nicoting888/dsh-sidebar-more-drawer](https://github.com/nicoting888/dsh-sidebar-more-drawer) — 将侧边栏中固定的插件入口收进内置「更多」抽屉，为工作区和会话列表腾出空间。
+- [Nihahah/dsh-match-center](https://github.com/Nihahah/dsh-match-center) — 左侧栏足球赛事中心：关注球队后显示下一场倒计时、默认开球前 30 分钟出现的赛前预告、实时比分与关键事件以及完场总结；当前仅支持足球，数据层已为其他运动项目预留扩展。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [Nihao7-L/dsh-prompt-chain](https://github.com/Nihao7-L/dsh-prompt-chain) — 一键增强💪提示词(prompt)——嫌短就继续生成🔜，不满意就重新生成🔄；自动存档历史记录🕐，支持回退 ↩️；结果同步回输入框，差异逐行对比；🗺️显示界面🎨 提示词🪄按钮图标📍按键位置自己定制
 - [nikoart-liu/dsh-open-in-x](https://github.com/nikoart-liu/dsh-open-in-x) — 从 DSH Web UI 使用已安装的文件管理器、终端和受支持的编辑器打开工作区目录。
 - [Nikodem5/dsh-web-terminal#code-editor](https://github.com/Nikodem5/dsh-web-terminal/tree/main/packages/code-editor) — DeepSeek Harness 的代码页：Monaco 编辑器、git 工具，并标出智能体改动过的文件。
@@ -2962,7 +2977,7 @@ dsh plugin --profile web add dshmarket
 - [southsnowL/dsh-bulletin#dsh-bulletin-panel](https://github.com/southsnowL/dsh-bulletin/tree/main/plugins/dsh-bulletin-panel) — 侧边栏面板：把公告和投递状态表放进 DSH 界面 —— 列出公告以及每条有几个会话见过，并让用户发布、编辑、删除条目。需要第三方插件 dsh-better-sidebar。
 - [SOVLOOKUP/dsh-cloud-download](https://github.com/SOVLOOKUP/dsh-cloud-download) — 在交付卡片、变更审查和文档预览上增加下载按钮，并隐藏 Host 远程或无桌面时无法生效的原生打开控件。需 DSH Web；原生打开控件默认隐藏，可在浏览器里恢复。
 - [SOVLOOKUP/dsh-settings-footer](https://github.com/SOVLOOKUP/dsh-settings-footer) — 把侧边栏「设置」从底部账号菜单移成顶部独立一行，隐藏「新会话」按钮，并隐藏侧边栏底部：账号菜单、底部设置单元与插件运行时条。Cmd/Ctrl+N 仍可新建会话，设置仍可打开。
-- [sozercaniekosmosa/dsh-fast-get-model](https://github.com/sozercaniekosmosa/dsh-fast-get-model) — 为输入框的模型选择器添加悬停浮层，显示最近使用的三个模型并支持一键切换；双击访问级别选择器可在 Full access 与上一次普通模式之间切换。切换到完全权限时会跳过确认对话框。
+- [sozercaniekosmosa/dsh-fast-get-model](https://github.com/sozercaniekosmosa/dsh-fast-get-model) — 悬停输入框模型选择器可快速切换到最近使用的三个模型之一，双击访问级别选择器可无确认地切换完全权限。
 - [SpaceRelay/dsh-subagent-control#dsh-ui-organize](https://github.com/SpaceRelay/dsh-subagent-control/tree/main/dsh-ui-organize) — 整理左侧栏和设置左列的入口：隐藏、排序、置顶、分组、调整宽度，还能保存多套布局。
 - [SparkforDream/dsh-powertoys](https://github.com/SparkforDream/dsh-powertoys) — 模块化 DSH 工具箱：支持在设置页按项独立开关的 AI 实际工作时长统计（扣除审批与提问等待）、重复确认提醒音、会话内查找、打开工作区目录与刷新页面。
 - [sparkjokerben/dsh-gooftoken-ui](https://github.com/sparkjokerben/dsh-gooftoken-ui) — Gooftoken 插件共用的 Web UI 库：通过 ctx.gooftokenUi.history 适配原生会话历史（对话记录、回合导航与压缩卡片），并提供底部提示服务 ctx.gooftokenUi.toast。
@@ -3022,6 +3037,12 @@ dsh plugin --profile web add dshmarket
 - [Sunday530/dsh-sidebar-panel-collapse](https://github.com/Sunday530/dsh-sidebar-panel-collapse) — 在侧边栏「新会话」下方加一行箭头开关，就地折叠面板列表，把高度还给工作区和会话列表。隐藏由一个页面根属性加纯 CSS 驱动：不打宿主补丁、不注销任何条目；插件注入在面板槽位之外的入口，也按各自的 data 属性一并折叠。状态按浏览器记忆，56px 窄栏下开关自动隐藏。
 - [SunkDiagram1865/dsh-plugin-codex-slider](https://github.com/SunkDiagram1865/dsh-plugin-codex-slider) — 接管输入框的模型选择器，换成 Codex 风格的模型与推理强度滑条，支持模型搜索、拖动与键盘操作、可开关的闪电动画、长按 ∞ 启用并在切换模型后沿用新模型最高档的 Persistent 锁定模式，以及亮色/暗色主题。
 - [sunnystarye-ui/dsh-plugin-text-quote](https://github.com/sunnystarye-ui/dsh-plugin-text-quote) — Codex 风格对话文字批注：选中原文加注释、引用进对话、发送后以「N 条注释」胶囊展开。
+- [Sunset-Shimmer-Devil/dsh-ielts-workbench](https://github.com/Sunset-Shimmer-Devil/dsh-ielts-workbench) — 在 DSH 左侧栏加入雅思备考工作台，包含每日打卡、单词、听说读写、模考、错题、同义替换与数据统计。
+- [Sunset-Shimmer-Devil/dsh-local-models#dsh-local-model-badges](https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-model-badges) — 在 DSH 模型选择器中为本机 Ollama 的 Qwen / DeepSeek 小模型加上本地版徽标。
+- [Sunset-Shimmer-Devil/dsh-note-wall](https://github.com/Sunset-Shimmer-Devil/dsh-note-wall) — 在 DSH 左侧栏加入便签墙，随手记录灵感与待办，支持颜色、置顶、搜索、编辑和导入导出。
+- [Sunset-Shimmer-Devil/dsh-offwork-countdown](https://github.com/Sunset-Shimmer-Devil/dsh-offwork-countdown) — 在 DSH 窗口底部显示下班倒计时，含工作进度、自定义班次、工作日与下班庆祝。
+- [Sunset-Shimmer-Devil/dsh-slidecraft](https://github.com/Sunset-Shimmer-Devil/dsh-slidecraft) — 在 DSH 左侧栏打开 SlideCraft 工作台，一句话生成可编辑演示文稿并导出 PPTX。
+- [Sunset-Shimmer-Devil/dsh-vibe-video-workbench](https://github.com/Sunset-Shimmer-Devil/dsh-vibe-video-workbench) — 输入一句话生成 2–3 分钟竖屏短视频方案，支持 vibe 卡片成片与白板手绘成片。
 - [sunshaobei/dsh-file-mention](https://github.com/sunshaobei/dsh-file-mention) — Codex 式 @文件/@文件夹提及插件：输入框弹出工作区文件与文件夹选择菜单，通过平台词法扫描插入纯文本着色提及 token，内置嵌套 git 感知的文件索引。
 - [sunshaobei/dsh-input-history](https://github.com/sunshaobei/dsh-input-history) — DSH 输入框历史记录切换器：本地保存每条已提交的提示词（含附件，最多 50 条），空输入框时用上下方向键召回，并自动恢复文件引用与图片预览。
 - [Sunshine334419520/dsh-trackpad-zoom](https://github.com/Sunshine334419520/dsh-trackpad-zoom) — 为 DSH 对话区与 Markdown 预览加上浏览器式触摸板捏合缩放：保持换行、以指针为中心、超过 100% 可横向平移，两个区域各自记忆比例。
@@ -3111,6 +3132,7 @@ dsh plugin --profile web add dshmarket
 - [TIANDINGWEIFA/dsh-bilingual-plus](https://github.com/TIANDINGWEIFA/dsh-bilingual-plus) — 逐段双语回复：在每段、标题、列表、引用与表格下方折叠译文，支持五种显示模式、可选范围的展开全部、可选的提问翻译、模型路由加免费 Bing/Google 回退、脱敏与缓存。
 - [tianlaoban/DSH-Chinese-Talk](https://github.com/tianlaoban/DSH-Chinese-Talk) — 让所有会话的思考与回复都说中文：简洁、略沾文言、说人话，专有名词保留英文原形；并附一条「只答所问、不主动跑命令、动手前先提醒」的交互偏好。实现只是一条全局 system-prompt 段落（order 10）：没有界面、没有二进制、不联网。切到极简预设时不生效——那个预设会把整个 prompt 换成它自己的人设。
 - [tianxiaz/dsh-recent-sessions](https://github.com/tianxiaz/dsh-recent-sessions) — 像官方「工作区」一样融入左侧栏的「最近会话」分区：收藏、运行中、等待你的回应、完成未读、最近活跃一屏直达；每个会话行 ☆ 一键收藏，可收起到一行、支持就地搜索。它会接管侧栏外壳（禁用官方侧栏包）并在其中原样渲染官方工作区/会话浏览区；其 recent-sessions 面板 id 与 huangxp12/whybebabo 冲突，不要同装。
+- [TianYa-DAO/dsh-pinned-sessions](https://github.com/TianYa-DAO/dsh-pinned-sessions) — 在 DSH Web 侧栏工作区分组上方固定显示进行中（含子智能体在跑的会话）、跑完未点开的会话，以及从「...」菜单显式置顶的会话与工作区；每行都可重命名、分叉、复制 Session ID 与取消置顶。支持 DSH 0.2.x 至 0.4.x。
 - [TianYa-DAO/dsh-wallpaper-engine#plugin](https://github.com/TianYa-DAO/dsh-wallpaper-engine/tree/main/packages/dsh-wallpaper-engine) — 面向 DSH 桌面壳的 Wallpaper Engine 本地库、背景层、原生 Scene 面板与桌面模式控件。
 - [tianzhenpy/dsh-x-trends](https://github.com/tianzhenpy/dsh-x-trends) — X（推特）热搜侧栏面板：免密钥抓取 getdaytrends 全球 60+ 区域榜单，跨区去重排序，调用宿主配置的模型翻译成中文并生成每日主题总结，支持筛选/搜索/跳转 X，每日定时抓取并存档 Markdown，成功后无感清理旧数据、只留最新一轮。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [TiChuXiXi/dsh-file-extras](https://github.com/TiChuXiXi/dsh-file-extras) — 增强 DSH Web GUI 的文件树：行内显示大小与修改时间，右键菜单支持下载、上传、复制路径。
@@ -3177,6 +3199,7 @@ dsh plugin --profile web add dshmarket
 - [UltraBlur/dsh-cowrite](https://github.com/UltraBlur/dsh-cowrite) — 右侧栏里的 Typora 式实时 Markdown 编辑器：排版（逐块编辑）、预览、源码三种视图共用同一个工作区文件，助手在对话里改一节的同时你可以在旁边改。保存采用比较-交换，助手或其它编辑器写入后，若无未保存改动则自动载入，若有则提示冲突，不覆盖任何一方。另有查找替换、大纲、粘贴图片落到文档旁的 assets 目录、HTML 转 Markdown、TeX 子集、自绘 mermaid 子集（流程图含子图、时序图、饼图）与按语言的代码着色。不是 CRDT：并发修改会被检测并提示，但不会自动合并。
 - [UncleK/dsh-think-translate](https://github.com/UncleK/dsh-think-translate) — DSH Web 显示层翻译：思考链、任务、可选回答和审查拒绝理由，支持 9 种语言；本地 Ollama、自定义 OpenAI/Anthropic API、Google/Bing，按序回退与本地模型内存管理，原文保留。
 - [UndeadSheep/dsh-file-preview#dsh-file-preview](https://github.com/UndeadSheep/dsh-file-preview/tree/main/packages/dsh-file-preview) — Web 客户端悬浮文件预览窗：懒加载文件树、CodeMirror 预览与窗内编辑保存、Markdown 与图片预览、Quick Open 搜索，以及点击会话中的路径直接打开。
+- [unhuman1146/dsh-x](https://github.com/unhuman1146/dsh-x) — 增强 DeepSeek Harness 的输入框与侧栏。集中切换模型和推理档位，按 Tab 采纳下一步建议，用 Ultra 分工、用持续模式跟进长任务，查看 Token 热力图和套餐余量。旧版 DSH 可能不强制执行路由准入，插件另行通过宿主连接检查访问权限。
 - [unhurriedly/dsh-sheji-library](https://github.com/unhurriedly/dsh-sheji-library) — 在侧边栏增加设记 Design Memory 组件库面板：按资产类型浏览，支持实时预览、查看设计参数并复制 HTML/CSS/JS。组件页面随插件打包，字体与图片从公开资源库站点加载。
 - [UNIEPOpep/dsh-attempt-recover](https://github.com/UNIEPOpep/dsh-attempt-recover) — 把失败或中断的回合里已经生成、却没有进入对话历史的文本，以可折叠块画在该回合下方，并可一键把这段内容加回对话上下文。
 - [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) — 零后台轮询的 DSH 轻量护航插件：对接官方 workspaceRegistry 的可逆会话冷热归档与标题离线搜索、按需存储与前后端内存归因体检（支持带熔断护栏的软刷新前端）、插件前后性能对比快照、纯 CSS 离屏渲染优化及可调参流瘦身（内置 4 套一键预设）。
@@ -3213,6 +3236,7 @@ dsh plugin --profile web add dshmarket
 - [vioeveann/dsh-avatar-frame](https://github.com/vioeveann/dsh-avatar-frame) — 在每轮回复左侧显示角色头像与可编辑 ID，并可用系统语音或你自己指定的本地 TTS 服务朗读回复；含预设、带暂停与上下句的播放控制条、语气与语速调节，以及一键启动该服务。
 - [VioletScar-Hui/dsh-chat-history](https://github.com/VioletScar-Hui/dsh-chat-history) — 给 DSH 聊天输入框加 CLI 风格历史记忆：按上下方向键召回之前发送过的消息。
 - [Viper3Bytes/dsh-bottom-terminal](https://github.com/Viper3Bytes/dsh-bottom-terminal) — 在对话下方增加一个全宽交互式终端面板，并在切换会话时保留终端进程。
+- [VixenMeyora/paw-notes](https://github.com/VixenMeyora/paw-notes) — DSH 右侧栏里的工作区笔记本。先把暂时来不及问的问题记下来，等手头这一轮忙完再一键填回输入框或直接发送。
 - [vlln/dsh-home](https://github.com/vlln/dsh-home) — 把空白首页换成可编排的工作台：跨工作目录的最近会话、会话状态、可编排小组件与时间统计。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [vlln/dsh-navbar](https://github.com/vlln/dsh-navbar) — 对话节点导航条，右缘节点串快速跳转 user 消息。
 - [vlln/dsh-overview](https://github.com/vlln/dsh-overview) — 通用会话总览容器：集中收口待办、子智能体、后台任务、输入材料与关键产出，并向其他插件开放扩展插槽。
@@ -3342,7 +3366,7 @@ dsh plugin --profile web add dshmarket
 - [wmengxiang/dsh-prompt-optimizer](https://github.com/wmengxiang/dsh-prompt-optimizer) — 在输入框新增图标按钮，一键调用当前模型把提示词优化得更清晰具体。
 - [wmingzhou7-cell/DSH-English-learning](https://github.com/wmingzhou7-cell/DSH-English-learning) — 输入框下方轮播单词与短语闪卡，右侧栏提供当前会话主题英文简报、主题词汇与生词本。
 - [WMXS-A/dsh-utility-plugins#dsh-skill-cheatsheet](https://github.com/WMXS-A/dsh-utility-plugins/tree/main/packages/dsh-skill-cheatsheet) — 在输入框工具栏提供一个按钮，一键打开技能面板，列出当前会话的全部技能（中文标题、用途与例句），并可一键收录新安装但尚未录入词典的技能（保存在本机）。
-- [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) — 在 DeepSeek Harness 的空输入框中淡显下一条提示建议，按 Tab 填入草稿但不会自动发送；还支持历史补全、行内续写、提示词优化与可调上下文。
+- [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) — 在一轮回答结束后，于空输入框中淡显下一条可能的提示建议。按 Tab 填入可编辑草稿，Alt+G 可重猜；不会自动发送。还支持历史补全、行内续写、提示词优化与可调上下文。
 - [wodongx123/dsh-desktop-tray](https://github.com/wodongx123/dsh-desktop-tray) — 为 DSH Desktop 增加系统托盘图标，可在设置中选择最小化或关闭时隐藏到托盘，应用更新后自动恢复。
 - [Woeful001/dsh-refresh](https://github.com/Woeful001/dsh-refresh) — 在侧边栏底部添加一个刷新按钮，一键重载插件列表与页面，让新安装的插件无需重启应用即可生效。
 - [WolfGenerals/ncm-player](https://github.com/WolfGenerals/ncm-player) — 网易云音乐浮窗播放器：可拖拽/折叠浮窗与迷你条，歌单发现（搜索/热门歌单），逐行同步歌词与翻译，播放队列持久化，扫码或 Cookie 登录，颜色跟随 DSH 皮肤主题。
@@ -3477,6 +3501,7 @@ dsh plugin --profile web add dshmarket
 - [xindong/dsh-sky-canvas](https://github.com/xindong/dsh-sky-canvas) — DeepSeek Harness 的 Agent 原生无限画布。图片、视频、音频、3D 模型、PDF、Markdown、代码和便签可以在同一块无边界画布上铺开，并用连线理清关系。选中节点后在输入框发出指令，Agent 会把它们作为当前对话的上下文；Agent 读写的是同一块画布，新版本放在原件旁边对照，不覆盖原件。内置可复用的秘籍、提示词润色、多画布、本地共享素材库，以及 PNG 和 ZIP 导出。
 - [xing-shuyin/dsh-ui-tools](https://github.com/xing-shuyin/dsh-ui-tools) — dsh Web UI 开发者工具面板：文件浏览/预览/编辑与路径式文件提及、多终端（快捷命令）、Git 面板（提交/推送/拉取/分支）与后台任务管理。UI 移植自 pi-web-ui。
 - [Xing3561/dsh-generated-files](https://github.com/Xing3561/dsh-generated-files) — 在 DeepSeek Harness 左侧栏添加「AI 文件足迹」面板，按对话分组显示 AI 新建或修改过的文件，记录生成时间、最后修改时间、变更状态和所用工具，支持搜索、收起展开、预览与打开或另存文件、移除记录，以及经二次确认删除工作区内仍存在的文件。
+- [xingcheng214/dsh-screenshot-composer](https://github.com/xingcheng214/dsh-screenshot-composer) — 在 Windows 版 DSH Desktop 的输入框下方添加截图按钮和可自定义的全局快捷键。可拖动选择区域、单击截取窗口或截取所有显示器，并把 PNG 直接插入当前输入框。
 - [xinGeeks/dsh-question-answer-boxes](https://github.com/xinGeeks/dsh-question-answer-boxes) — 在 DSH 回复的每道编号问题后插入回答框，支持本地草稿和提交状态。
 - [Xingkong42/dsh-open-workspace](https://github.com/Xingkong42/dsh-open-workspace) — 在工作区侧边栏会话行菜单和会话顶部标题栏提供「打开工作区」入口，用系统文件管理器打开当前会话所属工作区文件夹。
 - [Xingkong42/dsh-zh-labels](https://github.com/Xingkong42/dsh-zh-labels) — 每次启动自动将 DSH 界面英文工具与状态标签修补为中文，升级 DSH 后自动恢复，无需手动改文件。
@@ -3529,6 +3554,7 @@ dsh plugin --profile web add dshmarket
 - [xuanfu-web/dsh-metaphysics](https://github.com/xuanfu-web/dsh-metaphysics) — 玄学命理排盘：十九套体系——八套排盘（八字、紫微斗数、六爻、梅花易数、大六壬、奇门遁甲、合盘、塔罗）加十一套速查（黄历、农历互转、择日、称骨、小六壬、星座、生命数字、人生K线、风水、起名、十六型人格问卷），并可按所问之事生成可读报告；八字含交运日、岁运并临/伏吟反吟、通关、三书对照与杂气月取格/人元司权，紫微含 34 格局、十一类流派开关（含可显式开启的 61 颗杂曜全表，逐颗附安星诀与本盘落宫，诀文按多处独立辑本同表才收、同名异星不合并）、飞星串连与三方四正复合飞化，六爻与梅花含《周易》经文原文（64 卦辞、384 爻辞加用九用六，三本互校、异文括注），六爻含用神旺衰、全卦逐爻旺衰、伏神出伏与应期线索，风水含八宅与玄空飞星，起名含 1062 字库与 998 姓 / 82 复姓的姓氏库（逐姓康熙笔画）、五格剖象与音韵检查，塔罗含 78 张逐张牌义库（RWS 底本，牌面图像、核心义与占星对应经三处公开资料互核；宫廷牌两派映射冲突故不配星座并写明）；另建古籍引文库：66 种典籍、464 条索引（含《穷通宝鉴》120 格在内共 584 条可核验原文），逐句对照 341 页离线底本快照核为子串，异文并列不调和、今人按语与古籍正文分层，原文与白话只放在独立索引页、不进浏览器分块；每张结果可带可复现的影子盘短 ID（同参同 ID、跨版本自动字段 diff）与可选推导链（逐层规则、输入、结果、出处）；浏览器入口只带界面，按 tab 懒加载引擎分块（首屏 gzip 约 90KB），离线页仍是单文件；宿主面板与离线页共用同一套分组首屏（问一件事/看一个人/查日子），带最近用过与窄屏收纳，盘面先给一段人话结论、可一键复制问事提示与保存「我的命盘」，时辰未知改走三柱模式而不静默按子时；纯本地计算，默认不联网。npm 包内另附离线单文件页（命理排盘.html）：双击即开，十九个 tab 齐全，不用起服务、不用联网。
 - [xuanke66/dsh-thinking-slider](https://github.com/xuanke66/dsh-thinking-slider) — 替换输入框模型座位的推理档位滑杆：一根滑杆覆盖当前模型声明的档位（DeepSeek 为 off/low/high/max），拖动时 241 帧人像逐帧演变，按模型记忆所选档位且重启保留，卸载即恢复官方选择器。
 - [xuanyuanchumo/dsh-codegraph-visualizer](https://github.com/xuanyuanchumo/dsh-codegraph-visualizer) — DSH 的交互式代码图谱：以侧栏入口呈现（装了 dsh-better-sidebar 时则是它的一个标签页），渲染 dsh-codegraph（.codegraph/codegraph.db 或 codegraph CLI）或 dsh-tool-lens 提供的数据，支持调用链追踪、循环依赖检测、依赖与影响分析、目录/文件/函数聚类、四种布局与 PNG/SVG/JSON 导出。需要 dsh-codegraph 或 dsh-tool-lens 提供数据源，否则图谱为空。
+- [xubbllanan-lab/dsh-effort-gear](https://github.com/xubbllanan-lab/dsh-effort-gear) — 把 dsh-claude-style 的推理等级滑块替换为紧贴杠杆左侧的 6 行紧凑小圆点条带：小点从杠杆左沿以 100% 存活率生成、从右往左流动并按局部存活率 100%→0% 逐渐消失（16→120 px/s），切档含 320ms 平滑过渡。拖动时鼠标指到哪档滑块就滑到哪档（同次按住可连续跨档往返），每次精确吸附在档位点上、绝不停在两档中间缝隙，松手提交指向档位并触发档位差速火星；点击底部档位数字平滑滑入不瞬移（单帧步进封顶 18ms，消除宿主切档渲染空窗引起的跳变）。v1.3.20 根治点击标签卡顿：L-gate 门控在模型弹窗收起时跳过隐藏弹窗重建，并静默滑行窗口内的 Q5 调度器（实测单次点标签 UpdateLayoutTree 总耗时由约 276ms 降至 103～153ms）。悬停与拖动统一采用系统默认手光标（CSS cursor:pointer，直接调用系统 IDC_HAND 链接手光标，不内嵌任何光标图片），跟随你的系统光标方案与清晰度；内置自愈合补丁守卫，依赖同步或外部覆盖冲掉补丁后自动补打；纯手动切档、无 Auto。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [xuekele0717/dsh-ui-design-pro](https://github.com/xuekele0717/dsh-ui-design-pro) — 前端 UI 设计知识库，收录 974 个可交互组件 demo 与实现提示词，并提供供 agent 检索套用的 ui_design_pro 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [xuexiaolei1997/dsh-plugin-stock-x](https://github.com/xuexiaolei1997/dsh-plugin-stock-x) — 全景金融量化工作台与股票盯盘：悬浮球与抽屉面板、A/港/美/全球指数实时行情、多周期K线与5日分时、五档盘口、资金流向、板块热点榜与AI投研诊断。
 - [xueyufu/dsh-sidebar-groups](https://github.com/xueyufu/dsh-sidebar-groups) — 提供本地自动分组、拖动整理、搜索与可配置紧凑底部组件的侧栏插件墙。会替换内置侧栏。
@@ -3779,6 +3805,7 @@ dsh plugin --profile web add dshmarket
 - [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) — 为 DSH Web 提供会话产物与快速预览、动态工作区、提示历史、草稿附件记忆、中断会话恢复、同步侧栏宽度和 UI 元素标注的一体化插件。
 - [zerorigin-studio/dsh-deepseek-chat](https://github.com/zerorigin-studio/dsh-deepseek-chat) — 网页对话入口插件：侧边栏一键打开 chat.deepseek.com 独立窗口（dsh-desktop 桥接），纯网页环境自动回退内嵌打开。
 - [zerorigin-studio/dsh-desktop-shell](https://github.com/zerorigin-studio/dsh-desktop-shell) — 把 dsh web 界面封装成原生 Windows 桌面窗口，内置桌面客户端，带系统托盘、开机自启与协议文件分发。
+- [zerotoeverything/dsh-selection-assistant-plus](https://github.com/zerotoeverything/dsh-selection-assistant-plus) — evanliu3594/dsh-selection-assistant 的 macOS 衍生版，新增统一多轮对话窗与自动上下文摘要、Markdown 标题与表格渲染、LaTeX、截图和贴图提问，以及由模型自行判断并带参考链接的联网检索。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [zeudh/dsh-ticker-overlay](https://github.com/zeudh/dsh-ticker-overlay) — 在屏幕最上方贴一条半透明字幕条，DSH 会话被全屏游戏、共享屏幕或别的窗口整个盖住时，照样看得见进度、发得进消息、一键叫停，也能翻历史。
 - [zeusxx/dsh-composer-live](https://github.com/zeusxx/dsh-composer-live) — 在 DeepSeek Harness 网页输入框里实时预览 Markdown 提示词。发送前可以检查高亮代码、勾选任务，再切到源码查看原文。
 - [zeusxx/dsh-model-highlight](https://github.com/zeusxx/dsh-model-highlight) — 模型高亮在模型按钮上显示厂商图标，选用其他模型或渠道时变色提醒，发送前可从模型切换菜单一键切回日常模型并保留草稿。
@@ -4048,6 +4075,7 @@ dsh plugin --profile web add dshmarket
 - [boom-10/dsh-goal-budget](https://github.com/boom-10/dsh-goal-budget) — 给 DSH 的 goal 设 token、费用与计算时长上限，达到上限即阻断该 goal，而不只是报告花费。数字取自 DSH 为该会话记录的用量事件并按模型计价；输入框旁的 pill 点开是按模型分列的明细。内置 DeepSeek 官方价目，峰谷计价可关闭（它取决于线路）；其他模型用配置的单价，没有单价的模型只计 token 并列出名字，不猜价格。
 - [boooooooer/dsh-balance-and-cost](https://github.com/boooooooer/dsh-balance-and-cost) — DeepSeek 账户余额与模型消耗：官方价格表分高峰/空闲时段计价，三档计费口径（缓存未命中/命中/输出），按模型与会话统计，主页摘要条悬停明细，支持导出 CSV 与重置记录。
 - [Boris-boomer/dsh-token-optima](https://github.com/Boris-boomer/dsh-token-optima) — 建立 64 token 缓存块模型，计算每轮 API 花费及缓存投资回报率。
+- [Boundless-Walker/dsh-token-statistics](https://github.com/Boundless-Walker/dsh-token-statistics) — 在 DSH NEXT 中查看当前登录的 DeepSeek 开放平台账号的官方 API 用量，展示 Token 总量、花费、平均成本与每日趋势，并支持按时间、模型、API Key 和 Token 类型筛选。
 - [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) — DeepSeek Harness 官方推荐的上下文洞察插件，透视上下文组成与演进，以及多 Agent 协作与通讯。提供跨会话的「上下文洞察」页（token、费用、缓存命中、活跃热力图、技能与工具加载）、会话内的「上下文」页签（构成、token 与耗时统计、时间线、浏览器、事件、文件活动、命令执行）、展示当前 Agent、其父级与全部子 Agent 的 Fleet 页签，以及 /context 命令。
 - [boy1141/dsh-plugin-balance-chip](https://github.com/boy1141/dsh-plugin-balance-chip) — 在会话标题栏显示 DeepSeek 账户余额与未用完的赠送额度，每 20 秒自动刷新，窗口重新聚焦时立即刷新。
 - [BREEY05/dsh-balance-widget](https://github.com/BREEY05/dsh-balance-widget) — 跟随所选模型供应商显示余额，并根据观察到的余额下降估算消耗。
@@ -4220,7 +4248,7 @@ dsh plugin --profile web add dshmarket
 - [HaoyueQin/dsh-deepseek-monitor](https://github.com/HaoyueQin/dsh-deepseek-monitor) — 在官方供应商卡片内实时监控 DeepSeek 余额与开放平台用量——输入框工具行模型名称左侧的余额 chip，可展开的账户明细面板含按模型用量与每日堆叠图表。
 - [HaoyueQin/dsh-usage-statistics-panel](https://github.com/HaoyueQin/dsh-usage-statistics-panel) — 用量统计设置面板：26 周活跃热力图、按日 Token 趋势与缓存命中率曲线、模型用量环形图与明细、时间范围筛选、汇总卡片，支持历史会话回扫与无损重建。
 - [happy256/dsh-model-monitor](https://github.com/happy256/dsh-model-monitor) — 模型调用监控面板：调用中实时 token 速度、日/周/月/年用量与费用（内置每模型价目表）、速度/调用量排名与 GPU/CPU 温度卡片。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-- [happyde2b/dsh-balance-display-simple](https://github.com/happyde2b/dsh-balance-display-simple) — 在 DSH 侧边栏品牌行下方显示 DeepSeek API 账户余额，每 60 秒刷新一次；圆点绿色表示账户可用，红色表示不可用，橙色表示请求失败。余额经宿主提供的同源端点获取，该端点会拒绝不受信任的请求，API Key 与账号 token 都不会进入浏览器。已登录 DeepSeek 账号时余额来自账号钱包（充值 + 赠送额度按币种求和），否则回退到 DEEPSEEK_API_KEY 的余额接口。金额右侧会标注当前处于 DeepSeek 峰时还是谷时定价。
+- [Happyde213/dsh-balance-display-simple](https://github.com/Happyde213/dsh-balance-display-simple) — 在 DSH 侧边栏品牌行下方显示 DeepSeek API 账户余额，每 60 秒刷新一次；圆点绿色表示账户可用，红色表示不可用，橙色表示请求失败。余额经宿主提供的同源端点获取，该端点会拒绝不受信任的请求，API Key 与账号 token 都不会进入浏览器。已登录 DeepSeek 账号时余额来自账号钱包（充值 + 赠送额度按币种求和），否则回退到 DEEPSEEK_API_KEY 的余额接口。金额右侧会标注当前处于 DeepSeek 峰时还是谷时定价。
 - [HATO-24/dsh-offpeak-guard](https://github.com/HATO-24/dsh-offpeak-guard) — 峰时自动暂停正在运行的 DeepSeek 任务，谷价开始后自动恢复继续；识别时段与模型，并提供错峰规划队列与左栏倒计时。
 - [hb-degithub/dsh-usage-guard](https://github.com/hb-degithub/dsh-usage-guard) — Web GUI 与桌面端的用量统计面板：静默按模型采集 token、活跃热力图、趋势图、费用估算与每日超限守卫。
 - [hbgdjb/dsh-mimo-quota](https://github.com/hbgdjb/dsh-mimo-quota) — MIMO Quota Panel —— DeepSeek Harness 的模型额度面板。装上即用，零配置：从会话事件日志逐调用自动记账（真实时间戳、全历史、实时增量），一屏展示 Token 用量、消费金额、请求次数、趋势波形、模型构成，支持按模型 / 粒度 / 时间范围 / 项目·对话 统计切换。内置可编辑定价，DeepSeek 峰谷价按记录时间自动套算，小米全系牌价开箱即用。
@@ -4515,6 +4543,7 @@ dsh plugin --profile web add dshmarket
 - [NBZ668/dsh-token-ledger#plugin](https://github.com/NBZ668/dsh-token-ledger/tree/main/plugin) — DSH 的本地 token 账本：按模型价格算每次请求的花费，能现查阿里云与 DeepSeek 余额，每天自动备份，并支持按真实余额校准估算偏差。
 - [NekogamiJam/dsh-context-monitor](https://github.com/NekogamiJam/dsh-context-monitor) — 只读查看上下文水位、提供商缓存读取趋势与原生压缩结构，可选识别 billion-context-dsh 元数据。
 - [NelsonLongXiang/dsh-prompt-templates](https://github.com/NelsonLongXiang/dsh-prompt-templates) — 右侧面板中的全局与会话级提示词模板——插入草稿或立即发送、编辑、会话模板提升为全局，SQLite 持久化走内置的 node:sqlite。
+- [nihaomengi/dsh-agent-usage-panel](https://github.com/nihaomengi/dsh-agent-usage-panel) — 从项目、对话和子任务追到单次请求，核对各模型的 Token、缓存与预估费用，支持按分钟筛选、币种换算、余额查询和每日价格更新。
 - [niliemi/dsh-billing](https://github.com/niliemi/dsh-billing) — 按官方模型价目表把 token 折算成费用，在聊天框底部上下文环旁常驻显示本会话与全局的本次已用金额，在左侧边栏显示账户余额，并在本次费用超过你自设的全局上限（超过余额会被夹到余额）或某个会话自己的上限（每个会话各自设、互不共用）时阻断该轮（可一次性或按会话放行）；每个角标右侧可重置计费起点（本次归零、历史只进累计、token 一条不丢），全局与单会话两个起点各自独立、互不牵连。
 - [ningqi24/dsh-free-balance-display](https://github.com/ningqi24/dsh-free-balance-display) — 在 dsh-go 输入框上方显示「余额」胶囊，一页看 Our Free Model 各渠道、DeepSeek 账号与 API 余额，并支持一键签到领积分。
 - [NIRVANA-APOC/dsh-api-cost](https://github.com/NIRVANA-APOC/dsh-api-cost) — 注册 apiCost 会话投影，按官方公布的峰谷价目表把上报的 token 用量折算成 ¥/$ 花费，覆盖本会话、委派树与经校验的团队三种范围：输入框下方的胶囊与其详情面板、/cost 命令、session_cost 工具，以及读取视图与当前价目表的 GET 路由。面板上的开关可在高峰时段把模型请求停在 llm/stream 上，待谷时窗口开启后原样派发，于是按谷时价计费，且会话中不会出现任何失败。
@@ -4563,7 +4592,7 @@ dsh plugin --profile web add dshmarket
 - [promoteAI/dsh-deeptutor](https://github.com/promoteAI/dsh-deeptutor) — 纯 JS 学习模式：六个模型侧工具（study_teach、study_quiz、study_kb、study_review、study_plan、study_mastery）驱动知识库检索、出题与本地规则判分、错题本间隔复习。作答经 /api/study/grade 判分，附可解释的每日学习计划与 ELO-lite 主题掌握度模型；每道判错的题写入 .study/wrong-answers.json 并执行 1 天到期复习规则。Web 端注册两个聊天围栏（deeptutor-dashboard、deeptutor-quiz）和三个侧边栏页（错题本、知识库、温习）。存储为 JSON 与 better-sqlite3 双写，检索器可插拔，并带多会话 Study Server（tools/demo-server.mjs）。零 Python 依赖。
 - [pythoner1984/dsh-plugin-openai-quota](https://github.com/pythoner1984/dsh-plugin-openai-quota) — 在 DSH 窗口顶部边缘用一行提示显示 DeepSeek 余额、ChatGPT/Codex 五小时与每周剩余额度及其重置时间、剩余额度重置卡数量与最近到期时间；重置卡那一段是链接，会用浏览器打开 ChatGPT 使用情况页。
 - [q35888/dsh-english-gym-z](https://github.com/q35888/dsh-english-gym-z) — 常驻输入框的英语练习挂件（基于 KYCOMING/dsh-english-gym 0.9.14 二次增强）：内置零依赖跨平台英美双口音朗读与预热（含 Windows 系统语音离线回退）、循序渐进 FSRS 单词学习、短语语块与语序训练、口语实战伴随、今日精读与逐句拆解、面板内划词查义与独立学习模型。
-- [qcy-good/dsh-compact-turnend](https://github.com/qcy-good/dsh-compact-turnend) — 在模型请求前把官方工具结果剪枝与旧历史摘要合成一次压缩事务，使紧随其后的请求只付一次缓存重建，而不是先修剪枝再摘要；默认保留官方 16% 尾部并抢在内置阈值前触发；生产实测上下文 635,892 → 171,318 tokens，组合实测 441,918 → 226,498 tokens。
+- [qcy-good/dsh-compact-turnend](https://github.com/qcy-good/dsh-compact-turnend) — 把上下文压缩推迟到 DSH 回合结束。0.3.x 在回合收尾用一次事务完成官方工具结果剪枝与旧历史摘要；0.4.x 在 agent 进入 idle 后调用官方 compactNow，把范围选择、检查点替换与近期对话引用交给官方实现。守卫覆盖进行中的压缩、本回合官方尝试、插件尝试、子代理与冷却；可配置 dryRun、debug 日志与 compat 开关。已在 DSH 0.3.0-rc.5 与 0.4.0-rc.2 实测，含手动 /compact 与官方回合内压缩后的跳过。
 - [qcy-good/dsh-cost-footer](https://github.com/qcy-good/dsh-cost-footer) — 在 DeepSeek Harness 每条助手回复的页脚、时间之后显示这一轮的花费与今日累计：DeepSeek 模型按会话日志里的用量配本地价目表折算成人民币；会话接入 WorkBuddy 时改显示上游实际扣除的积分。不访问外网，也不会给请求增加 token。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [qcy-good/dsh-visible-output](https://github.com/qcy-good/dsh-visible-output) — 让 agent 边做边说：注册一节全局系统提示词，要求每次工具结果返回后先写一行判断、结果改变判断时才补一段、不换说法重复；纯 Host 插件，无浏览器界面、不注册工具、不出网、自身不消耗 token；子代理默认不注入。
 - [Qian-CH/DSH_Meter](https://github.com/Qian-CH/DSH_Meter) — 在 DSH 侧栏显示 DeepSeek 余额与今日 Token 花费、Qoder Credits 和 OpenCode Go 订阅额度。
@@ -4666,6 +4695,7 @@ dsh plugin --profile web add dshmarket
 - [SuLiuCanYing/dsh-billing-statistics](https://github.com/SuLiuCanYing/dsh-billing-statistics) — DSH 本地计费面板：多平台、按平台/模型明细汇总调用次数、token 与花费，支持峰谷/阶梯计价、CSV 人工导入价格（含峰时窗口）、官方账单对齐，以及 HTML/PDF/CSV 导出。
 - [sumingwang233/dsh-provider-quota-rings](https://github.com/sumingwang233/dsh-provider-quota-rings) — 在会话标题旁为已配置的提供商画订阅额度圆环，内环是短周期，外环是周周期。
 - [sumomok/dsh-plugins#balance](https://github.com/sumomok/dsh-plugins/tree/main/packages/balance) — 侧栏脚注显示 DeepSeek 账户余额，并按会话/今日/本月/累计统计花费，按可配置的分时价格表（按币种分表，内置 DeepSeek 人民币/美元默认表）计价。两个只读远程方法，无宿主路由，密钥每次经宿主凭据缝读取，只向配置的供应商域名出网。
+- [Sunset-Shimmer-Devil/dsh-token-saver](https://github.com/Sunset-Shimmer-Devil/dsh-token-saver) — 在 High 与 Max 之间新增 Extra high 档位，把自包含任务自动路由给本地 Ollama、WorkBuddy 免费模型与 Qoder CN，节省 token。
 - [sunshaobei/dsh-balance-panel](https://github.com/sunshaobei/dsh-balance-panel) — DSH Web 端的供应商额度与余额状态小组件，在输入框底部的停靠区展示剩余额度、用量与限流窗口。wenzetan/dsh-quota-panel 的本地分叉。
 - [sunzhentao/dsh--prompt--enhance](https://github.com/sunzhentao/dsh--prompt--enhance) — DSH Web 界面提示词增强插件：基础/标准/专家三档模式，标准/专家模式结合项目上下文与最近会话历史重写草稿；网关拒绝推理档位参数时自动去参重试；增强结果支持对比确认与撤回。
 - [sunzphy/dsh-sidebar-status](https://github.com/sunzphy/dsh-sidebar-status) — 侧边栏底部固定状态区：DeepSeek 账号钱包余额、当前计费时段（高峰/空闲）、手动刷新与官方充值入口。
@@ -4826,6 +4856,7 @@ dsh plugin --profile web add dshmarket
 - [yuna78/dsh-plugin-token-burned](https://github.com/yuna78/dsh-plugin-token-burned) — DSH 的悬浮 Token 燃烧指数 Dock：汇总全部 session 的 provider usage。收起时是一枚胶囊，显示实时燃烧速率（含 token/s 单位）、内嵌近 60 秒速率曲线和今日总 Token；展开后是完整面板，含大号实时速率 Hero、按模型 / 按小时两种粒度、带真实左侧纵轴的柱状图，以及按真实星期对齐的近 30 天热力图。火焰是 16 帧程序生成的序列帧动画，只在真的有 Token 在烧时播放、速率为 0 时熄灭；日 / 小时分桶按浏览器时区（客户端把 UTC 偏移传给 Host），31 天记录先加载再原子落盘，重启不会再把历史覆盖清空。
 - [yunhenk/dsh-cacheback](https://github.com/yunhenk/dsh-cacheback) — 把 DeepSeek 前缀缓存省下的钱逐笔算清：回放本地 DSH 会话、按官方峰谷价计费，生成 HTML 账单与可分享卡片。
 - [YurinKonstantin/dsh-deepseek-peak-badge](https://github.com/YurinKonstantin/dsh-deepseek-peak-badge) — 输入框下方的徽标：显示 DeepSeek 是否处于高峰计费时段——高峰时为红色，高峰开始前 30 分钟内为黄色，空闲为绿色；非 DeepSeek 来源时隐藏。
+- [yuyukawa1/dsh-health-usage](https://github.com/yuyukawa1/dsh-health-usage) — 统计 DSH 每日专注使用时长和各会话累计的 token 用量，提供可配置的上限与休息提醒、可选的单轮超时提醒或自动停止，以及最近 21 天使用历史图表。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [Yuzhanbo-98/dsh-costbench#plugin](https://github.com/Yuzhanbo-98/dsh-costbench/tree/main/plugin) — 省 token 插件的实测排行榜：默认配置和 3 个省 token 插件各在 28 个固定任务上跑 4 遍（共 448 次真实运行），花费和 DeepSeek 后台扣费对账，附 95% 区间和自动判分。/costbench 看排行榜，/costbench check 对照你 profile 里装的插件，/costbench apply --yes 按实测时的版本装上推荐配置。命令本身不调用模型。
 - [Yuzl127/dsh-plugin-money-widgets](https://github.com/Yuzl127/dsh-plugin-money-widgets) — 在输入框旁显示账户余额，在每条回复与输入框下方显示本轮/会话消费与输入、输出 token，并提供侧栏「费用账单」页：按天、模型、供应商、会话分账（宿主直接聚合会话日志），支持 CSV/JSON 导出、每轮与整段会话预算、峰谷价提醒。它唯一的一条 HTTP 路由是只读的，应答前会先过宿主 Connection 的准入检查（Host/Origin 校验 + 浏览器认证）。
 - [yxl826/dsh-surfcore-usage](https://github.com/yxl826/dsh-surfcore-usage) — 在 QQ 里查询 SurfCore 的每日 Token 与人民币消耗并生成用量卡片，命令与回复方式可在 DSH 设置页自定义。需要先安装 SurfCore，本插件只读其数据、不修改它。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -4898,6 +4929,7 @@ dsh plugin --profile web add dshmarket
 - [16bh/dsh-ginkgo-theme](https://github.com/16bh/dsh-ginkgo-theme) — 沉浸式银杏主题：银杏林横跨侧栏与会话区，正文覆盖暖金阅读遮罩，深色外观换成深琥珀遮罩，并可选缓慢飘落的银杏叶。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [18518182595-cell/dsh-arknights-splash](https://github.com/18518182595-cell/dsh-arknights-splash) — 明日方舟风格的程序化开屏短片 + 静音循环聊天背景：Canvas 实时绘制、WebAudio 合成音效、点击画面跳过、片尾交叉溶解进界面、透明度实时可调；零依赖、无媒体文件。默认每次加载页面都会播放开屏短片（约 12 秒，带声音），可在设置里关闭。
 - [2980325744/dsh-BlueArchive-Shittim-Chest](https://github.com/2980325744/dsh-BlueArchive-Shittim-Chest) — 碧蓝档案·什亭之匣主题，教室背景随昼夜变化，点击阿罗娜或普拉纳可触发角色动作和日语语音。
+- [386413839/dsh-newyear-2027](https://github.com/386413839/dsh-newyear-2027) — DSH 2027 元旦静态省电主题：初升朝阳、春联、烟花、小蓝鱼与三盏可改名字的红灯笼；平时不跑动画循环，烟花点一下才放。
 - [4444Hao/dsh-codefall](https://github.com/4444Hao/dsh-codefall) — 为 DeepSeek Harness 添加黑客帝国风格的数字雨开屏动画、向两侧展开的矩形光门、可选的窗口恢复重播，以及可调色相的绿色界面主题。
 - [456erddgr/dsh-boo550wt-animation](https://github.com/456erddgr/dsh-boo550wt-animation) — 打开 DeepSeek Harness 时全屏播放一段开机视频，播完才露出界面，按 Esc 可跳过。
 - [595708049/dsh-warm-charcoal-theme](https://github.com/595708049/dsh-warm-charcoal-theme) — 为 DeepSeek Harness 界面应用暖米砂浅色配色与暖炭灰深色配色，并统一代码高亮配色。
@@ -4996,6 +5028,7 @@ dsh plugin --profile web add dshmarket
 - [chenglixue66-dotcom/dsh-rococo-theme](https://github.com/chenglixue66-dotcom/dsh-rococo-theme) — 洛可可风 DSH Web GUI 主题，以一份 CSS 覆盖层实现：雾蓝/银蓝/奶白配色与香槟金细线、模切吊牌侧栏、带蝴蝶结的扇贝纸输入卡、磨砂助手气泡、鎏金代码块横幅、每条消息的头像徽章；侧栏面板显示样式表状态与头像预览。深浅色跟随应用主题自动切换。
 - [chenhongbo01/dsh-chatgpt-theme](https://github.com/chenhongbo01/dsh-chatgpt-theme) — 把 DSH Web GUI 改成 ChatGPT 桌面端风格的主题插件，包含明暗配色。
 - [chenhongbo01/dsh-deepsearch](https://github.com/chenhongbo01/dsh-deepsearch) — 给 DSH Web GUI 换上《星际穿越》星空海面背景，作为作者对这部电影的热爱与致敬；界面表面随浅色/深色主题半透明，并可在设置中调节背景浓淡。
+- [Chenjiangwen/dsh-dot-stage-skin](https://github.com/Chenjiangwen/dsh-dot-stage-skin) — 为 DSH Web GUI 提供的全窗口点阵纸墨皮肤，包含海洋、长空、天象三种场景、场景转场与独立网页。
 - [cherrchen/dsh-theme-studio](https://github.com/cherrchen/dsh-theme-studio) — 在「设置 → 通用」的官方「外观」与「字号」之间注入「主题」行：8 套内置配色 + 默认项，悬停预览不写盘、点击应用并由 Host 持久化；支持导入/导出自定义 dsh-theme.json 主题文件，另有可选的 Theme Creator skill（/dsh-theme-creator）。
 - [Cherzing/dsh-grove-theme](https://github.com/Cherzing/dsh-grove-theme) — 为 DeepSeek Harness 添加松风、海盐、暮霞、紫藤和麦浪五套可选配色，可重新着色界面与语法高亮 token，同时保留原生浅色、深色和跟随系统外观设置。
 - [chouxiaohuai/dsh-uiskin-theme](https://github.com/chouxiaohuai/dsh-uiskin-theme) — DeepSeek Harness Web 的海洋幻想玻璃皮肤：清澈海洋背景、玻璃气泡、海洋侧边栏（金色渐变「HARNESS」字标 + 底部卡通角色）、鲸鱼设置按钮、渐变模型文字。
@@ -5495,6 +5528,7 @@ dsh plugin --profile web add dshmarket
 - [YE-ZINAN/dsh-skin-im2005](https://github.com/YE-ZINAN/dsh-skin-im2005) — DeepSeek Harness 客户端的 2005 年代即时通讯皮肤：直角 1px 窗框、蓝色渐变标题条、中文界面统一宋体、好友分组式侧栏（含头像档案卡与可编辑签名）、每条消息带名字与时间抬头，皮肤档位三档可实时切换。美术全部为原创 SVG；重绘后的工具条另带跨会话备注框、后台任务面板，以及美式八球、扫雷、Token 农场和德州扑克——插件内置的专注模式会把它们静音。
 - [Ye1xiaotian/dsh-momotalk-ui](https://github.com/Ye1xiaotian/dsh-momotalk-ui) — 蔚蓝档案 MomoTalk × 沙勒终端主题，支持日间与夜间双色、五学院色系、工作区角色名片、本地头像图库与流畅启动加载画面。
 - [yefengliu1/dsh-theme-songgrid](https://github.com/yefengliu1/dsh-theme-songgrid) — 宋律 Songgrid —— 宋代美学主题，宣纸（浅）与夜墨（深）双变体；汝窑天青承担交互态、窑铜只用于引用块；另附 4pt 间距阶与 46 个 mask 图标。
+- [yegh2/dsh-wallpaper-gallery](https://github.com/yegh2/dsh-wallpaper-gallery) — DSH 的 Wallpaper Engine 壁纸库：浏览本机创意工坊、内置与自定义的视频、Web 和场景壁纸，可调遮罩颜色与强度、模糊、暂停，并可单独调节面板、消息气泡和输入框透明度。部分 HTTP 路由在 DSH 层显式设为匿名。
 - [Yeshengsheng416/mbcc-console-dsh-theme#mbcc-console-theme](https://github.com/Yeshengsheng416/mbcc-console-dsh-theme/tree/main/mbcc-console-theme) — 无期迷途 MBCC 档案风 DSH 主题：深浅两套色板、开屏动画、余额胶囊与设置面板。
 - [yezitotempeace/dsh-chat-background](https://github.com/yezitotempeace/dsh-chat-background) — 聊天壁纸：用本地图片、本地视频或六套预设渐变做聊天背景，可调清晰度、透明度、缩放、位置、暗色遮罩、显示方式、动效与玻璃面板；文件只存在浏览器 IndexedDB，不上传。
 - [YIBO06/dsh-aurora-wallpaper](https://github.com/YIBO06/dsh-aurora-wallpaper) — 给 Harness 网页界面加一层生成式极光壁纸：13 套配色、呼吸与流动可调，也能用本地图片或视频当壁纸。
@@ -5513,7 +5547,7 @@ dsh plugin --profile web add dshmarket
 - [ytsu-ki/dsh-p3r-ui](https://github.com/ytsu-ki/dsh-p3r-ui) — 女神异闻录 3 Reload（结城理）主题皮肤：60fps 水下循环视频背景、可调毛玻璃与深蓝护眼衬底、可拖拽头像设置坞、跟随 DSH 语言自动切换及可选余额悬浮卡。
 - [yu502950715yang/dsh-use-wallpaper](https://github.com/yu502950715yang/dsh-use-wallpaper) — 把本机 Wallpaper Engine 壁纸放到 dsh Web 界面背后：scene 壁纸在浏览器内实时渲染（three.js 播放器 + Rust/WASM CPU 粒子模拟），视频与 web 壁纸原样播放，其余回退 preview 图，不需要安装 Wallpaper Engine 运行时。壁纸库从 Steam 创意工坊目录（431960）自动探测或手动指定，设置面板可选壁纸、配壁纸库与引擎目录、调光晕与暂停/画质。
 - [Yuanqs-pine/DSH-Transparent-Frosted](https://github.com/Yuanqs-pine/DSH-Transparent-Frosted) — （UI 增强）整页磨砂背景：一条滑杆从真实模糊的磨砂过渡到完全透明，所有区域、组件与展开面板作为画在 body::before 上的同一张纸一起变化；设置页有独立滑杆，另有可选的鲸鱼粒子图层，随鼠标推开与拖动。浏览器里插件会自绘一层深色背景垫在磨砂之下。桌面端的效果直接画在应用窗口上：dsh 的 Windows 主窗口历来不透明（只有 macOS 才有 vibrancy 透明窗口），所以 Windows 上看到的是窗口自身的底色而不是你的壁纸，macOS 则仍是原生透明窗口。适用于所有 dsh 版本（已核对到 0.2.2-alpha.3）。
-- [yubaoquan/dsh-gy-theme](https://github.com/yubaoquan/dsh-gy-theme) — 青绿强调色与黛蓝底色的轻拟物皮肤，激活处压成凹坑、主按钮凸起，15 套预设一键切换，磨砂材质可调透明度与氛围光。
+- [yubaoquan/dsh-gy-theme](https://github.com/yubaoquan/dsh-gy-theme) — DSH 皮肤主题。两种材质：磨砂（输入框 / 对话框 / 菜单变成磨砂玻璃，透明度与模糊半径可调）与黏土（软拟物阴影：激活处压成凹坑，主行动按钮凸起）。配色 15 套莫兰迪预设或自定义任意 CSS 颜色，强调色与底色整套派生；磨砂下另有画布角落的氛围光与左上角 logo 的鲸鱼动效。深浅色自动跟随，不改字体与布局。
 - [yumonai/dsh-theme-wanderer](https://github.com/yumonai/dsh-theme-wanderer) — 《原神》流浪者主题：包内自带 1080p 动态视频壁纸（HTTP Range）、液态玻璃面板、输入框玻璃可开关、星尘与鎏金卷轴、浅深色自适应、自检。
 - [yunxiiQwQ/dsh-maid-whale-UI#maid-whale-webui](https://github.com/yunxiiQwQ/dsh-maid-whale-UI/tree/main/maid-whale-webui) — DSH 桌面端与 Web UI 鲸鱼女仆主题，提供亮暗配色、海洋插画、手绘边框和 Windows 原生桌宠。
 - [yzke/dsh-icon-theme](https://github.com/yzke/dsh-icon-theme) — 为 DSH 设置和侧边栏自动分配并支持自定义的 Fluent 风格图标，离线内置 SVG，默认保留插件原图标。
@@ -5576,6 +5610,7 @@ dsh plugin --profile web add dshmarket
 - [66rapper/dsh-model-auto-enricher](https://github.com/66rapper/dsh-model-auto-enricher) — DSH 模型补齐助手：解决添加新渠道后还要把几十个模型一个个手动点开调百万上下文、调最大输出、勾多模态发图（\[text, image]）、配思考强度档位（{low, high, max}）的繁琐痛点，支持设置页添加模型保存后自动补齐与可视化一键补齐。
 - [836157055/dsh-teleagent-pool](https://github.com/836157055/dsh-teleagent-pool) — 把两个 LLM 账号池注册为模型提供方：TeleAgent（中国电信天翼 AI 星辰超级智能体，需手工粘贴一次 token）支持每天 09:00（UTC+8）全量自动签到，目前提供签到、余额与模型目录，对话仍被客户端签名密钥挡住；AutoClaw（智谱桌面端，Windows）的 token 由本机 DPAPI 保护的凭据解出，对话经桌面端桥接流式返回。两个号池都能查询积分余额与模型目录；额度耗尽时会自动在本地桌面端实例之间转移，切换 AutoClaw 账号则需在设置中开启（默认关闭）。设置页与左侧边栏均有面板。
 - [99kevindk/dsh-connect-tabbit](https://github.com/99kevindk/dsh-connect-tabbit) — 把本机已登录的 Tabbit 模型接入 DeepSeek Harness，支持基于文本协议的工具调用、账号池、每日签到与长上下文附件上传。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [9fenyu/wb2api](https://github.com/9fenyu/wb2api) — 在 DeepSeek Harness 中启动或复用随包的本地 wb2api 反代桥（需要 Python 3.10+），按桥实际公布的模型注册提供方路由 wb2api，并提供 wb2api_login、wb2api_status、wb2api_models 三个工具。
 - [9host-bot/dsh-qianfan](https://github.com/9host-bot/dsh-qianfan) — 百度千帆 Token Plan 的 DSH 供应商：兼容 OpenAI 路由，内置精选模型目录与多账号设置，支持思考强度控制。
 - [a-molecule-of-ATP/dsh-local-models#dsh-local-models](https://github.com/a-molecule-of-ATP/dsh-local-models/tree/main/packages/dsh-local-models) — 在 DSH 中托管本地 GGUF 模型：管理 llama.cpp 引擎与模型库、启停 llama-server，并通过 OpenAI 兼容适配器接入对话；附带按模型裁剪的精简层与七个调优工具。注：注册了显式匿名（auth: 'anonymous'）HTTP 路由，绕过 DSH 路由准入。
 - [a1141171521/dsh-multi-agent-gateway](https://github.com/a1141171521/dsh-multi-agent-gateway) — 把六个 AI 编程平台接进 DSH——OpenCode、Qoder、Qoder CN、TRAE、WorkBuddy 与国际版——每个平台在原生模型选择器里各自成组；在一个设置页里统一管理账号，平台有签到接口就每日签到、可查积分余额，账号被限流时自动改用同平台其它账号。平台声明了积分倍率的模型会标注倍率。OpenCode 匿名免费层无需任何凭证；TRAE 默认隐藏，在设置里启用后才出现。
@@ -5698,6 +5733,7 @@ dsh plugin --profile web add dshmarket
 - [cc1104666/dsh-plugins#dsh-lightvela](https://github.com/cc1104666/dsh-plugins/tree/main/packages/dsh-lightvela) — 微信扫码登录 LightVela，从你自己的实例里读出模型网关凭据并写进 llm-pi-ai，让套餐里的模型出现在模型选择器中。
 - [cc1104666/dsh-plugins#dsh-model-pool](https://github.com/cc1104666/dsh-plugins/tree/main/packages/dsh-model-pool) — 内置 WorkBuddy、Trae、NoTrack、LightVela、TeleAI 账号管理，自动获取模型目录并请求 TeleAI 每日登录奖励，按用户配置的模型池顺序跨平台切换，通过一个本机 OpenAI 兼容入口调用。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [ccccwwwxx/dsh-bifenggang](https://github.com/ccccwwwxx/dsh-bifenggang) — 按时间做模型路由：在设置页定义工作日峰谷时段与各时段使用的 Provider/模型（候选来自 harness 已注册的 API 与订阅账号），打开开关后由该策略决定每次请求的模型与思考档。开关按会话独立，会话列表每行带指示灯显示各自状态，设置页顶部写明此刻生效的模型与原因。无任何时段命中的日子（周末、假期）使用第一个方案的主力模型；高级思考模型是另一根轴，只在会话自身要求 max 思考时使用。
+- [ccch713/model-butler](https://github.com/ccch713/model-butler) — 两条命名模型链（standard 日常低成本 / deep 深度思考），额度烧穿、限流、超时、空响应自动降级下一档。每个模型可设多个优惠时段（各自折扣百分比），命中时段的档自动优先尝试。厂商向导从 /models 自动获取模型列表；Key 只存本机。设置页面向普通用户，零手填模型 id。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [Cci-65/deepseek-harness-plugin](https://github.com/Cci-65/deepseek-harness-plugin) — 为第三方模型配置推理强度档位，并在输入栏提供模型与强度选择器。
 - [ccl4-56-23-5/DSH-Plugins#Api-Switcher插件/2.3.4](https://github.com/ccl4-56-23-5/DSH-Plugins/tree/main/Api-Switcher插件/2.3.4) — 管理API供应商与启用模型，在原生模型菜单中按供应商分组切换并搜索模型。
 - [ccr-wer/dsh-local-review-loop](https://github.com/ccr-wer/dsh-local-review-loop) — 本地模型执行、当前会话模型验收：扫描 Ollama / llama.cpp，执行后由会话模型判定通过与否并在不通过时带意见重跑；两个引擎各自用自己的接口清缓存。
@@ -5709,6 +5745,7 @@ dsh plugin --profile web add dshmarket
 - [chen704290901chen/dsh-newapi-video](https://github.com/chen704290901chen/dsh-newapi-video) — 在对话中用 @ 引用素材调用 new-api 中转站的视频大模型生成视频，支持 Seedance 2.0 与快乐马的文生视频和图生视频，覆盖四种中转协议。
 - [chengshenyangtai/dsh-workbuddy-trae-qoder-connect](https://github.com/chengshenyangtai/dsh-workbuddy-trae-qoder-connect) — 一个 DSH 插件把 WorkBuddy（个人多账号、企业版与国际版 WorkBuddy AI）、Qoder CN、Trae CN 的模型聚合进同一个模型选择器，共用一套对话历史，支持积分倍率、逐模型思考档位、国际版上游声明的最大上下文窗口，并在渠道有签到活动时自动领取。
 - [chengzhi-c/dsh-wtq-pool](https://github.com/chengzhi-c/dsh-wtq-pool) — 把本机 WorkBuddy、Trae、Qoder 的桌面登录接进 DeepSeek Harness，每家一个 OpenAI 兼容的本地端点，带账号池、限流自动换号与设置面板。
+- [CHENJIAMIAN/dsh-last-model-switch](https://github.com/CHENJIAMIAN/dsh-last-model-switch) — 在输入框工具行加一个按钮：点一下切回当前会话上一个使用的模型，在最近两个模型之间来回切换，并恢复各自上次的思考档位。
 - [chenlihao19950428/dsh-maintenance](https://github.com/chenlihao19950428/dsh-maintenance) — DSH 维护面板。模型目录：刷新 OpenAI 兼容 provider 的模型目录，探活新模型并写回可用条目，热生效，默认只预览。默认模型：设置新会话的默认 provider、模型与思考强度。DSH 更新：在 Linux/macOS npm 托管 Web 服务端检查、校验并安装新版 DSH，升级后保留旧安装树用于回滚。宿主重启：在 Web 服务端排程、取消和查看重启，并在重启后自动继续原会话。Windows 桌面端只显示模型与默认模型 tab，使用自带更新器，重启时退出程序再重新进入。
 - [chenmohan123/dsh-plugin-model-api-test](https://github.com/chenmohan123/dsh-plugin-model-api-test) — 模型 API 测试工作台：用同一条提示词测试 2–4 个模型，或任意 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages、百炼 DashScope 接口，对比回答、耗时与 Token 用量；批量测试给出成功率、平均耗时和 P95，可查看原始请求与流式事件，并导入导出已保存的连接和提示词模板。
 - [ChenMuDX/dsh-subagent-model-policy](https://github.com/ChenMuDX/dsh-subagent-model-policy) — 管理子智能体的模型选择：同一工作区共享一套策略库与候选模型池，会话与项目各自选一条策略（固定模型或 Agent 自选），执行洞察记录创建时捕获的策略及实际响应的模型。
@@ -5748,6 +5785,7 @@ dsh plugin --profile web add dshmarket
 - [d3vmeh/dsh-fetch-timeouts](https://github.com/d3vmeh/dsh-fetch-timeouts) — 提高 Node 默认的 5 分钟 HTTP 超时限制，避免 Ollama、LM Studio 等较慢的本地模型中途断连，并列出仍受 dsh 300 秒流式空闲超时限制的线路及调大方式。
 - [d3vmeh/dsh-llm-gate](https://github.com/d3vmeh/dsh-llm-gate) — 按服务商限制 DeepSeek Harness 同时发出的模型请求并发数并将多余请求排队，避免只有一两个并发槽位的本地模型服务过载。
 - [d3vmeh/dsh-model-pin](https://github.com/d3vmeh/dsh-model-pin) — 将每次模型请求限制在各服务商允许的模型集合内，对其余请求重定向或拒绝，并在请求会触发 llama.cpp router 重载模型时发出警告。
+- [DaBinBinah/dsh-bigbridge](https://github.com/DaBinBinah/dsh-bigbridge) — 在浏览器里登录 WorkBuddy 账号，把它的模型接入 DeepSeek Harness：可选的按对话轮流使用多个账号（某个账号额度用完时换下一个）、每个账号间隔一小时的每日签到、剩余积分与最近到期日、逐个模型的显示开关，以及 Token 用量合计。中国版账号可以登录，但从 DSH 发出的对话通常会被服务器拒绝。
 - [dakouchiya/dsh-auto-router](https://github.com/dakouchiya/dsh-auto-router) — 按每轮请求的实际内容选择模型与推理等级：便宜的分类模型先判档，监督模型在工具报错和检查点中途改档，升到更强模型前会先弹窗确认。
 - [Dalizi2026/dsh-factory-provider](https://github.com/Dalizi2026/dsh-factory-provider) — 把 Factory (Droid) 订阅额度接入 DSH 的原生模型 provider：三条协议路由、用你自己的 API key 经本机回环网关认证，并提供设置页查看连接状态、订阅额度、按模型的 token 统计与切换 key。
 - [DamonKoy/dsh-bot-model-switch](https://github.com/DamonKoy/dsh-bot-model-switch) — 给 DS Bot 团队批量或逐个切换模型：一次把全队切到同一模型，或每个 Bot 单独一行设置；写入走 DS Bot 自己的 api/bot update-bot 端点，不直接改 state.json。
@@ -5764,6 +5802,7 @@ dsh plugin --profile web add dshmarket
 - [deepestevan/dsh-subagent-rescue](https://github.com/deepestevan/dsh-subagent-rescue) — 子代理跑到一半因额度耗尽或上游中断停下时，在原会话里换 provider/model 继续跑；也能在子代理输入框旁切换它自己的模型。
 - [DeepseekDays/dsh-ofm-model-manager](https://github.com/DeepseekDays/dsh-ofm-model-manager) — DSH 全体模型管理：在「设置 → 模型」页底部加一块面板，管理所有 provider 的每一个模型——逐条启用/停用与改名。带搜索框、状态筛选（含计数）、提供商下拉、可折叠的 provider 分组与组级开关，批量操作只作用于当前筛选视图。停用的模型从模型选择器里消失，自定义名直接替换显示名；偏好持久化在 profile，改完立即生效，不用刷新页面、不用重启 DSH。
 - [DeepseekDays/dsh-provider-toggle](https://github.com/DeepseekDays/dsh-provider-toggle) — 在「设置 → 模型」每个提供商行的「编辑」左边加一个一键开关：关掉哪个提供商，它就从主界面模型选择栏里消失，打开即恢复。做法是包一层模型目录调用，因此只影响目录与选择器，不动路由、密钥与 provider 配置；已经选着该模型的旧会话照常工作。
+- [deer-ai/dsh-subagent-codebuddy](https://github.com/deer-ai/dsh-subagent-codebuddy) — 把本机已登录的 CodeBuddy CLI 注册为基于 ACP 的一次性子智能体后端，每次外派都在父会话工作目录中新建会话，按配置应用权限模式、模型与推理强度，且只返回最终答案。
 - [delltig/dsh-multi-model-collab](https://github.com/delltig/dsh-multi-model-collab) — 把一个任务同时交给多个已配置模型（并行，或主模型起草 + 副模型复核），返回各模型答案与聚合摘要。
 - [Delthin/dsh-plugins#codex-bridge](https://github.com/Delthin/dsh-plugins/tree/main/packages/codex-bridge) — 在模型滑块上选择 Ultra，点 ∞ 设置持续工作时间，独立切换 Fast。GPT-6.3 Astra 可按时间片段分析录屏和录音。工作模式需要兼容的模型目录，Fast 会将匹配的请求连同认证头转发到指定端点。音视频分析需要 FFmpeg，并会将所选画面与声音发送给模型服务商。
 - [Delthin/dsh-plugins#playground](https://github.com/Delthin/dsh-plugins/tree/main/packages/playground) — 用三次数字采样核对不同渠道的模型指纹，再用 12 道预设题或自选任务比较交付结果，找出换模型后退步的题目。
@@ -5813,10 +5852,11 @@ dsh plugin --profile web add dshmarket
 - [erlingmijiang/dsh-model-queue](https://github.com/erlingmijiang/dsh-model-queue) — DeepSeek Harness 模型故障转移队列：把供应商/模型排成有序队列并置顶为可选模型，失败重试耗尽后自动切换，全部失败时暂停并提示重置。
 - [erlingmijiang/dsh-provider-model-switch](https://github.com/erlingmijiang/dsh-provider-model-switch) — DeepSeek Harness 供应商级模型开关：在「设置 → 模型」里一键隐藏或恢复整个供应商的模型，不删除配置与 API Key。
 - [ethanweave/dsh-connect-workbuddy](https://github.com/ethanweave/dsh-connect-workbuddy) — 在本机运行 OpenAI 兼容网关，让 DSH 使用已登录的腾讯 CodeBuddy（WorkBuddy）账号额度：一键安装脚本（含 SHA256 校验）、登录自启计划任务（带防重复启动）、manage.ps1 统一管理（status/start/stop/restart/logs/update/uninstall），并内置指导安装与排障的 Agent 技能。
+- [etkane/dsh-speedlimitgeneralsettings-bi](https://github.com/etkane/dsh-speedlimitgeneralsettings-bi) — 限速通用设置（基于 Leafyezi233/dsh-llm-rate-limiter 0.7.0 的 BiCang 衍生版）：四个选项卡（实时展示、限速设置、dsh-llm-retry-guard 设置、auto-retry 设置），按模型规则与第三方插件安装说明。
 - [evan7ang/dsh-agent-hints](https://github.com/evan7ang/dsh-agent-hints) — 为 DeepSeek Harness 增加按请求发送规范化 X-Agent-Hint 头的 DeepSeek 提供方路由，并提供有界的会话生命周期控制。
 - [Eve-146T/DSH-CODEX-SUBSCRIPTION-POOL](https://github.com/Eve-146T/DSH-CODEX-SUBSCRIPTION-POOL) — 在 DSH 中使用你的 ChatGPT/Codex 订阅，并支持图像生成和 Web 搜索。
 - [Faide-cyber/dsh-workbuddy](https://github.com/Faide-cyber/dsh-workbuddy) — 把 WorkBuddy 国内版和国际版的免费/付费模型接进 DSH —— 无需下载 WorkBuddy 桌面端。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。注：注册了未接入 DSH 路由准入的 HTTP 路由。
-- [Fantasy-XY808/dsh-every-models](https://github.com/Fantasy-XY808/dsh-every-models) — 在模型选择器和设置页加入 75 家厂商、1697 条公开模型（2013 至 2026），全是假模型——不管问什么都会一本正经自报代号，支持 &隐藏文本&、右键展开与假模型接力，由插件本地合成回复，不发推理请求、不扣真实余额，支持厂商分组、80 条分页、推理档位与全目录搜索。
+- [Fantasy-XY808/dsh-every-models](https://github.com/Fantasy-XY808/dsh-every-models) — 在 DSH 模型选择器和独立的「模型大全」设置页加入 84 家厂商、1775 条公开模型（2013 至 2026），所有目录模型均由插件本地合成回复，不发推理请求、不扣真实余额。选中插件模型后输入框变为 14 项原生参数流程面板，可配置总思考、文件/工具/搜索步骤、token 用量、缓存与上下文占比、费用、用时、TTFT、TPS、工具耗时和标题；过程步骤与统计由 DSH 原生 UI 渲染，发送后的用户消息可右键显示或隐藏参数条，原生底部统计与费用显示插件由本地 API 驱动，并支持速度/时长双计时模式、超时加速、跨工作区上次参数继承与假模型接力。
 - [FatBadger217/dsh-gemini-parameter](https://github.com/FatBadger217/dsh-gemini-parameter) — 为 DSH 上使用的 Google Gemini 添加 Google 官方支持的自定义参数透传（Gemini 请求体修复），可用于调整官方安全参数、延长超时时长以增强长周期任务稳定性等。
 - [FelixJiashengFu/dsh-haoba-mode](https://github.com/FelixJiashengFu/dsh-haoba-mode) — 输入框旁一枚金色开关：把每次模型请求的推理强度提到当前模型声明的最高档、输出上限提到其 defaultMaxTokens，并在系统提示里追加一段要求穷尽检索、逐条自检的工作纪律。
 - [FF-KTA-RW/dsh-subagent-model-scope](https://github.com/FF-KTA-RW/dsh-subagent-model-scope) — 按工作区、按会话收窄子代理可用的模型白名单，对已存在的会话也即时生效。
@@ -5910,6 +5950,7 @@ dsh plugin --profile web add dshmarket
 - [Hoemr/dsh-llm-cc-switch](https://github.com/Hoemr/dsh-llm-cc-switch) — 把本地 CC Switch 数据库里的账号接进 DeepSeek Harness：Claude Code、Codex、OpenCode、Grok Build 的每个账号在模型选择器里各成一类，列模型与发请求时都会重读 SQLite 数据库，在 CC Switch 里换账号不必重启 DSH。需 CC Switch 与 DSH 桌面端。
 - [hollow-flow/dsh-auto-thinking](https://github.com/hollow-flow/dsh-auto-thinking) — 在内存中原地包装符合条件的 llm.adapters，为支持多档推理的模型注入纯净 Auto 档位（跨模型防崩、实时 KV 命中率遥测与插件详情页只读排障卡片，手动档位原样透传），并附带独立多协议代理 kv-effort-proxy、缓存探测 kv-probe 与重置工具 kv-router-reset。
 - [home-river/dsh-opencode-cli-bridge](https://github.com/home-river/dsh-opencode-cli-bridge) — 经本机 OpenCode CLI 在 DSH 中使用 OpenCode 兼容模型：原生 LlmAdapter 透传、OC 会话持久续接（工具结果跨轮可见）、工具镜像回传、CLI 环境检测面板。需本机已安装 OpenCode CLI。
+- [hongbowang123/dsh-ollama-autostart](https://github.com/hongbowang123/dsh-ollama-autostart) — 让 DeepSeek Harness 自动保持本机 Ollama 服务在线，退出 Ollama 桌面版后仍能继续使用本地模型。
 - [hongcha-dsh/dsh-subagent-model-pin](https://github.com/hongcha-dsh/dsh-subagent-model-pin) — 把所有子代理统一钉到指定模型：每一步都核对即将进入的路由，越界就拒绝该步、中止该子代理并向父会话注入提醒，避免子代理继承高价模型烧穿额度。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [HongKongDoll-cmd/dsh-connect-loomy](https://github.com/HongKongDoll-cmd/dsh-connect-loomy) — 将讯飞 Loomy 模型接入 DSH，支持免客户端微信扫码与短信登录、自动同步官方模型目录与积分倍率、多账号池同模型自动换号、积分兑换码、模型测速及输入框积分胶囊。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [hongmaple0820/dsh-plugin-pack#dsh-aihot](https://github.com/hongmaple0820/dsh-plugin-pack/tree/main/packages/dsh-aihot) — 聚合 AI 每日快讯、热榜专题、免费额度、大模型重置日历、排行榜与 8 个只读 aihot_* 工具的 AI 资讯工作台插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -5921,6 +5962,7 @@ dsh plugin --profile web add dshmarket
 - [hoyyang/dsh-glm-mode](https://github.com/hoyyang/dsh-glm-mode) — 为 zhipuai/glm-5.3-flash 调优的「GLM 模式」Agent 预设：PTC 程序化工具调用、思考死循环守卫与工具空转守卫双层防护（源自活体事故复盘）、GLM 专属自动压缩（75%/22%）。
 - [hpfs0/dsh-provider-proxy](https://github.com/hpfs0/dsh-provider-proxy) — 在设置里为每个已启用的 provider 单独配置正向代理（HTTP/HTTPS/SOCKS5），未配置的 provider 与其它流量保持直连。
 - [HSHSir/dsh-plugins#dsh-a6-failover](https://github.com/HSHSir/dsh-plugins/tree/main/dsh-a6-failover) — A6API 商家故障切换插件：按真实用量（缓存命中率与输出比）计算中转商家成本，剔除超过官网价指定倍数的商家，失败时或通过设置面板手动切换固定商家。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [hualongAI/opencode-hualong-auth#dsh-hualong](https://github.com/hualongAI/opencode-hualong-auth/tree/main/plugins/dsh-hualong) — 华龙算力（HuaLong AI）官方模型供应商插件。只需填写华龙 API Key，即可自动获取可用文本模型，无需手动配置接口地址，支持流式对话和工具调用。
 - [HuanLinOTO/dsh-neartoken](https://github.com/HuanLinOTO/dsh-neartoken) — 将 New API 站点接入 DSH 作为模型供应商，支持设备授权登录、按渠道分组的三级模型选择器、模型白名单及生图工具。
 - [huhaodong/dsh-auto-driving](https://github.com/huhaodong/dsh-auto-driving) — DeepSeek Harness 模型故障自动回退与轮次保活：请求在产出任何可见内容前因模型错误失败时，沿所选供应商分组的模型（再到下一个供应商）逐个切换直到流式成功；瞬态失败按指数退避自动重试并有活性看门狗防假死，整轮任务失败后自动发送模板化「继续」唤醒续跑；可选全自动模式自动应答权限审批、确认提问与方案评审，每次自动决策追加到 AUTO-MODE.md 审计日志。
 - [hulibuld/dsh-get-it-for-free](https://github.com/hulibuld/dsh-get-it-for-free) — 把免费、签到型的模型账号渠道接进 DeepSeek：华为云 CodeArts、腾讯 CodeBuddy / WorkBuddy、Qoder、TRAE、Raccoon、LobsterAI、MiniMax、ZCode、讯飞 Loomy。在设置里逐渠道登录，能签到的渠道每日签到（也可开自动），同步可用模型池，模型以普通 provider 的形式出现在模型选择器里，并带本机用量看板按账号与模型统计请求数与 Token。凭据只写在本机 ~/.dsh/get-it-for-free/，无遥测，不向上游仓库发请求。可选的局域网中继默认关闭，开启后监听 0.0.0.0。
@@ -6021,7 +6063,7 @@ dsh plugin --profile web add dshmarket
 - [lehuaner/dsh-connect-marvis](https://github.com/lehuaner/dsh-connect-marvis) — 把腾讯马维斯背后的模型接进 DSH 模型选择器：DeepSeek V4.1 Flash 与 V4 Pro、Claude Sonnet 4.6 与 Opus 4.6、GPT-5.4、混元 Hy3 与 HY-Vision。复用本机已登录 Marvis 客户端的登录态并自动续期短命的 access token，因此不用填 API Key，客户端也不必常驻。另外会识别网关「system 开头是通用助手身份句就判非法」的规则，并在出口处改写掉。
 - [leilengma/dsh-copilot-bridge](https://github.com/leilengma/dsh-copilot-bridge) — 为 DeepSeek Harness 提供独立的 GitHub Copilot Bridge 模型服务，支持 GitHub/Enterprise 设备码登录、实时模型目录、模型显示控制与置顶。
 - [LeonKL/dsh-role-models](https://github.com/LeonKL/dsh-role-models) — 角色模型设置页与会话内日常/编码模式切换，可分别配置主控、日常、执行与复核模型。
-- [Leonlee114514/dsh-local-trim](https://github.com/Leonlee114514/dsh-local-trim) — 为本地小模型做的极简 harness：只对本地 provider 生效，默认系统提示只留 light-inject，工具只下发 keep 白名单里的原生工具（最终广告面也按白名单过滤），自动背景注入只放行 time-context / runtime-context，同时截短工具 schema 描述；裁掉系统提示段后也会同步改写写入会话的系统消息；为生成的本地模型统一提供 Off / High 思考开关并动态绑定 chat_template_kwargs.enable_thinking（旧版生成的静态配置自动迁移）。首次运行自动注册 llama.cpp / Ollama / vLLM / LM Studio，控制面板可扫描 .gguf 权重、拉起未运行的后端并查看裁剪收益。云端 provider 保持原样不动。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+- [Leonlee114514/dsh-local-trim](https://github.com/Leonlee114514/dsh-local-trim) — 为本地小模型做的极简 harness：只对本地 provider 生效，默认系统提示只留 light-inject，工具只下发 keep 白名单里的原生工具（最终广告面也按白名单过滤），自动背景注入只放行 time-context / runtime-context，同时截短工具 schema 描述；裁掉系统提示段后也会同步改写写入会话的系统消息；为生成的本地模型统一提供 Off / High 思考开关并动态绑定 chat_template_kwargs.enable_thinking（旧版生成的静态配置自动迁移）。首次运行自动注册 llama.cpp / Ollama / vLLM / LM Studio，控制面板可扫描 .gguf 权重、拉起未运行的后端并查看裁剪收益。云端 provider 保持原样不动。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。已适配 DSH 0.4.0（在 0.4.0-rc.2 上验证）：在 0.4.0 宿主上面板扩项/缩项工具白名单即时生效，用户提问回答、定时任务触发与自动续跑消息在本地路由下保留。部分 HTTP 路由在 DSH 层显式设为匿名。
 - [leotpp/dsh-subagent-toolkit](https://github.com/leotpp/dsh-subagent-toolkit) — 在设置里为子代理单独指定一个 OpenAI 兼容模型（或不选则跟随主模型），写入官方 subagent-model-selection 白名单，并在仅有一条路由时提醒主代理显式传参；可选提供与 DSH 进程隔离的 Pi CLI 一次性子代理。
 - [leoxiaofei/dsh-zai-coding-plan](https://github.com/leoxiaofei/dsh-zai-coding-plan) — DeepSeek Harness 的智谱 GLM Coding Plan 模型接入插件，支持多账号额度查询、自动切换账号，并在输入区显示额度徽标。
 - [Lequait/dsh-glm-web](https://github.com/Lequait/dsh-glm-web) — 非官方的智谱清言（chatglm.cn）网页版 provider——用网页版登录态与积分驱动 DSH，支持流式输出与提示词桥工具调用。
@@ -6144,8 +6186,10 @@ dsh plugin --profile web add dshmarket
 - [NOirBRight/dsh-model-switch](https://github.com/NOirBRight/dsh-model-switch) — 显式路由 Main、Subagent、web_search 与图像生成，并提供由模型目录驱动的 Composer/Plan Review Picker，支持 Model、Effort、Context、Fast 与 Thinking 变体。
 - [NULLCOLORcat/dsh-Smarter-Subagent-level](https://github.com/NULLCOLORcat/dsh-Smarter-Subagent-level) — 按任务难度为 DSH 原生本地子智能体选模，仅使用当前会话已授权的模型。
 - [nuoiosa/dsh-omlx-context-sync](https://github.com/nuoiosa/dsh-omlx-context-sync) — 在每次请求前将 DeepSeek Harness 的模型上下文窗口与本地 oMLX 服务器报告的 max_model_len 保持同步。
+- [TokenPlus](https://github.com/nyChers/dsh-connect-tokenplus) — 将 TokenPlus 模型接入 DeepSeek Harness，支持自动发现模型、连接配置、模型显示/隐藏管理，并展示官方折扣徽标。
 - [nzlov/dsh-acp](https://github.com/nzlov/dsh-acp) — 通过ACP接入 DeepSeek Harness 作为模型提供方
 - [objectyan/dsh-model-picker-plus](https://github.com/objectyan/dsh-model-picker-plus) — 把输入框的模型下拉换成可搜索、按厂家分组的模型库：顶部全局搜索、左栏固定视图与全部厂家、右栏模型列表并在打开时定位到当前模型的厂家，支持能力筛选、收藏、最近使用、用量排序，并自动渲染官方模型菜单选项（如智能体团队协作开关）。
+- [ochprince/model-route#dsh-model-route](https://github.com/ochprince/model-route/tree/main/packages/dsh-model-route) — 为 DeepSeek Harness 提供按轮模型路由与右栏成本看板，对比实际花费与全 Opus 基准。
 - [ocren0/dsh-llm-deveco](https://github.com/ocren0/dsh-llm-deveco) — 在 DeepSeek Harness 中注册 DevEco Code 提供方，并运行或复用本地 OAuth 代理，使其可以使用 DevEco 的免费模型。
 - [oh-dsh-plugins/dsh-gpt-adapter](https://github.com/oh-dsh-plugins/dsh-gpt-adapter) — 适配 GPT 模型的推理等级与上下文设置，并复用本地 Codex 指令、技能、插件资源和 MCP 配置。
 - [omdsh-dev/dsh-llm-fallbacks](https://github.com/omdsh-dev/dsh-llm-fallbacks) — 基于角色的模型重试与备用策略。
@@ -6252,7 +6296,7 @@ dsh plugin --profile web add dshmarket
 - [simonhuang1986/dsh-commandcode-go-1216](https://github.com/simonhuang1986/dsh-commandcode-go-1216) — Command Code Go 套餐的 DSH 模型提供方，基于 jiesou/dsh-commandcode-go-provider 二次开发，改用官方 CLI 的 /v1/generate 协议与身份头，并保留 /alpha/generate 回退。
 - [sinogate-admin/dsh-plugin-shenkongdu](https://github.com/sinogate-admin/dsh-plugin-shenkongdu) — 为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。
 - [sinogate-admin/dsh-plugin-sinogate](https://github.com/sinogate-admin/dsh-plugin-sinogate) — 为 DeepSeek Harness 增加 SinoGate 国产模型提供商，以及列出模型、生图和对比模型的工具。
-- [sirnple/dsh-provider-hub](https://github.com/sirnple/dsh-provider-hub) — 在 DSH 中统一管理模型与 Agent 提供商。查看配额与今日、近 7 天、累计用量，支持负载均衡、自动换号与百分比压缩；内置 12 家可一键托管、免反代直连的官方 Agent，也支持自定义 ACP Agent。
+- [sirnple/dsh-provider-hub](https://github.com/sirnple/dsh-provider-hub) — 在 DSH 中直接将 12 家官方 Agent 与自定义 ACP 作为主 Agent 运行，并统一管理 API 模型与 ChatGPT 订阅。内置一键托管安装、多账号隔离轮询、自动换号、原生审批卡与 / 命令融合、全账号用量配额及按提供商压缩。
 - [SISCHOI/daruma#dsh-daruma](https://github.com/SISCHOI/daruma/tree/main/packages/dsh-daruma) — 渠道开始失败时不让长任务中断：内置重试放弃后 daruma 接管，对连续 429/5xx 或终止性错误跳闸自愈断路器，把下一个请求切到链上的其他渠道。支持 DSH 0.1.x 与 0.2.x 宿主，含已实测故障转移与备用管理 RPC 的 0.2.1-rc.2。备用渠道可在设置页或输入框旁的面板挑选，两处即时同步；每次切换落盘成可审计的 JSONL 日志。切换只记入这份审计日志，不再写入会话内的提示行——宿主不认识的插件事件类型会让整段会话加载失败。
 - [sixzjd/dsh-opencode-connect](https://github.com/sixzjd/dsh-opencode-connect) — 通过进程内 loopback shim 把 OpenCode Zen 模型（含限时免费模型池）接入 DSH，支持自动模型 fallback，无需外部进程或改配置文件。
 - [sixzjd/dsh-workbuddy-connect](https://github.com/sixzjd/dsh-workbuddy-connect) — WorkBuddy连接器（@sixzjd/dsh-workbuddy-connect）通过进程内 loopback shim 将 WorkBuddy 国际版与国内版的订阅模型接入 DSH，提供账号管理设置卡片与实时模型目录。注：注册了未接入 DSH 路由准入的 HTTP 路由。
@@ -6293,6 +6337,7 @@ dsh plugin --profile web add dshmarket
 - [success-c/dsh-smart-model-failover](https://github.com/success-c/dsh-smart-model-failover) — 运行时发现本 profile 所有已配置厂商及外部接入厂商的可用模型，请求失败时自动切到下一个，并让 agent 继续被中断的工作；可在「插件 → dsh-smart-model-failover」设置面板配置总开关、模型调用顺序与厂商优先顺序。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [summerscar/dsh-plugins#dsh-connect-agentscope-platform](https://github.com/summerscar/dsh-plugins/tree/main/plugins/dsh-connect-agentscope-platform) — 把 AgentScope Platform 接入 DSH：管理多个平台账号（手动切换计费账号、按额度自动选号、测活与健康标记），可自行开关的 OpenAI 兼容模型供应商（模型目录可自动获取、手动添加并逐行修改元数据），输入框下方的可用 Credits 与可兑换贡献值读数，以及包含每日签到、额度、贡献值、用量明细与价目表的设置面板。切换账号只影响新请求，不会打断正在进行的会话。
 - [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) — 在 DeepSeek Harness 中管理多个 WorkBuddy 和 Trae 账号，监控流式响应性能并调度会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [Sunset-Shimmer-Devil/dsh-local-models#dsh-local-ollama-fetch](https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-ollama-fetch) — 提高本机 Ollama 请求的 undici fetch 响应头超时，避免长 CPU 请求在五分钟后被截断。
 - [suntianc/dsh-antigravity-auth](https://github.com/suntianc/dsh-antigravity-auth) — 通过非官方 Antigravity OAuth 通道提供 LLM 路由、网页搜索、图片生成与编辑、视频理解、配额状态和 DSH Web 设置控件。
 - [suntianc/dsh-codex-auth](https://github.com/suntianc/dsh-codex-auth) — 复用 Codex CLI 的 ChatGPT 登录态注册 `openai-codex` LLM 路由，并在 DSH Web 设置中提供 GPT Auth 控件。
 - [sunyifeisb-art/dsh-llm-chatgpt-web](https://github.com/sunyifeisb-art/dsh-llm-chatgpt-web) — 用本地 Chrome 驱动你自己已登录的 chatgpt.com 会话作答，消耗的是 ChatGPT 网页额度而非 Codex 额度；并用 JSON 工具调用协议让网页端模型可以调用 DSH 工具。
@@ -6337,6 +6382,7 @@ dsh plugin --profile web add dshmarket
 - [trmquang93/dsh-claude-code-account](https://github.com/trmquang93/dsh-claude-code-account) — 用 Claude Code（Claude Pro/Max）登录作为 DSH 的 anthropic 模型提供方，让 DSH 的 pi-ai 凭据记录与 Claude Code 钥匙串共用同一条轮换中的 OAuth 凭据链。
 - [troytse/dsh-plugin-subagent-roles](https://github.com/troytse/dsh-plugin-subagent-roles) — 用文件定义子代理角色：角色放在项目级与全局级 .dsh/roles 目录，委派方每个角色只看到一行目录，子代理可见的工具由角色自己的工具策略决定。
 - [tsd619124/dsh-connect-comate](https://github.com/tsd619124/dsh-connect-comate) — 把本机已登录的 Comate CLI（Zulu）模型注册成 DSH 的 provider，监管一个仅回环的 `zulu serve` 并把它的 SSE 转成 DSH 流。一个 DSH 会话复用一个 Comate 会话；中途等你做选择时会变成一条可见提问，你答一句它就接着做；目录里声明的推理等级与图片输入会真的转发；设置页可以把模型选择器收窄到勾选的那几个；`comate_usage` 工具报告真实 token 用量与每日积分。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [tutumumu777/dsh-connect-qoder](https://github.com/tutumumu777/dsh-connect-qoder) — 通过 PAT 将 Qoder（通义灵码国内版 / 国际版）模型接入 DSH，支持按区域的多账号池、每日签到、自动换号与只读积分展示。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [twoweeks1995/dsh-subagent-setup](https://github.com/twoweeks1995/dsh-subagent-setup) — 给子智能体配命名模型路由：每个别名绑定子智能体代理、模型与可选的思考档位、令牌上限、Agent 预设、标签，并写清「何时使用」供模型选路，委派时只写别名。插件提供委派、查目录、改配置、等后台、释放五个工具，在设置页完成全部配置（两级下拉、逐项校验），在子代理会话头部显示其实际运行的路由，界面元素均可单独停用；配置存于本地 JSON，不需要改任何 YAML。
 - [txp2026txp/dsh-connect-loomy](https://github.com/txp2026txp/dsh-connect-loomy) — 把讯飞 Loomy 桌面端接成 DSH 模型提供方：复用本机登录态，拉取真实模型目录、流式对话并读取积分余额，无需另申请 API Key。
 - [uio-o/dsh-model-control](https://github.com/uio-o/dsh-model-control) — 接管输入框的模型座位并新增模型管理页：增改删 llm-pi-ai 渠道、挑选端点里的哪些模型进入本软件、按模型声明思考档位与能力。
@@ -6359,7 +6405,7 @@ dsh plugin --profile web add dshmarket
 - [vitas/dsh-model-pricing](https://github.com/vitas/dsh-model-pricing) — DSH 设置页中的模型价格表：约 7,250 个模型 / 213 个提供商（叠加本地路由目录），诚实的最低标价比较、按实际路由计价的会话成本、缓存泄漏归因，以及经验证的促销信息源。
 - [Vlad1108/dsh-codex-workbench](https://github.com/Vlad1108/dsh-codex-workbench) — 为 DeepSeek Harness 增加 ChatGPT 登录、Codex 订阅额度（5 小时与每周窗口）以及由 Codex 驱动的网页搜索；安装后整个 profile 的网页搜索会切到 openai-codex。
 - [volcengine/ark-cli#ark-plan-api](https://github.com/volcengine/ark-cli/tree/main/dsh-plugins/ark-plan-api) — 在 DSH 原生模型选择器中注册方舟 Agent Plan、Coding Plan 与后付费模型路由。
-- [Wahwayhale/dsh-connect-doubao](https://github.com/Wahwayhale/dsh-connect-doubao) — 在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、读图、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。
+- [Wahwayhale/dsh-connect-doubao](https://github.com/Wahwayhale/dsh-connect-doubao) — 在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、附件与工作区图片读取、容错工具模拟调用、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。
 - [Wahwayhale/dsh-connect-miaoshou](https://github.com/Wahwayhale/dsh-connect-miaoshou) — 在 DeepSeek Harness 使用妙手（美团 CatPaw）文字模型。可从实时目录选择模型，查看思考档位、积分倍率、可用积分和套餐。离线目录内置 12 个模型。
 - [wang111928/dsh-huawei-connect](https://github.com/wang111928/dsh-huawei-connect) — 把华为「码道 CodeArts」与「果办 OfficeAce」两个平台的模型接入 DeepSeek Harness：复用已有登录态（码道桌面端或 dsh-codearts 已登录；果办桌面端需在 Windows 上运行并登录），显示各账号积分余量、按平台勾选模型，并按官方客户端形态构造请求。
 - [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) — 免 API Key 接入已登录的网页版 Google Gemini，支持四档模型切换、思考强度选择与本地工具调用。
@@ -6417,6 +6463,7 @@ dsh plugin --profile web add dshmarket
 - [xingzhen199186/dsh-subagent-custom](https://github.com/xingzhen199186/dsh-subagent-custom) — 子代理模型管控：由 Jev 判定本轮任务类别，再把子代理自身的请求改写为该类别对应的 provider、model 与推理强度（在 agent/request 钩子上执行）；会话内可用继承/自动/手动三种方式指定模型，每个角色可带一条先于任务注入的前置提示词，并可离线回放历史判定。
 - [xinhang725-code/dsh-commandcode](https://github.com/xinhang725-code/dsh-commandcode) — Command Code 官方 Provider API 集成，支持实时模型发现、独立 :free 免费模型通道、多账号自动切换、本地用量账本与 Studio 校准、零数据保留（ZDR）及 7 标签控制台。
 - [xiong356/dsh-loomy-bridge](https://github.com/xiong356/dsh-loomy-bridge) — 把 Loomy 账号下的模型接入 DeepSeek Harness 模型选择器，并提供本地登录控制台、OpenAI 兼容桥接、loomy_* 工具以及每日积分自动签到。
+- [xiryuudev/dsh-routerplus](https://github.com/xiryuudev/dsh-routerplus) — 接入 RouterPlus 模型服务，支持按模型配置服务商路由，登录 Pass 控制台后可查看用量、日志与账单。
 - [XLNC-L/dsh-connect-madao](https://github.com/XLNC-L/dsh-connect-madao) — 把华为云码道（CodeArts Agent）的模型接入 DeepSeek Harness —— 12 个模型（GLM-5.2、GLM-5.3、DeepSeek-V4.1、Kimi-K3 等），支持图片输入、工具调用、思考强度与每日签到。直接与网关的签名 + SM4-GCM 加密协议对话，不需要码道客户端在运行。
 - [xqpsec/dsh-jailbreak](https://github.com/xqpsec/dsh-jailbreak) — 在请求边界重写出站的 /chat/completions 请求体，注入进化出的九维思维链支架（精英保留、片段交叉、一次确定性复评），用固定 20 目标基线打分，每次改写追加一行到插件数据根目录下的 live-requests.jsonl（默认 <cwd>/.aecot，可用 AECOT_ROOT 覆盖）。
 - [xsarthur90-art/dsh-auto-effort](https://github.com/xsarthur90-art/dsh-auto-effort) — 每条消息入队前自动判断推理等级（low / high / max）：依据是你这句话，加上插件维护的一张「在做什么、还差什么」的任务便签；判断完立即生效，同一轮就用上。
@@ -6461,6 +6508,7 @@ dsh plugin --profile web add dshmarket
 - [YV919/dmxapi-dsh](https://github.com/YV919/dmxapi-dsh) — 配置 DMXAPI Chat、Responses、Anthropic 和自定义服务商，并直接编辑已有预设服务商的模型。
 - [yxbll/dsh-inferfit](https://github.com/yxbll/dsh-inferfit) — 在 DSH 工作台监控本机和 SSH Linux 服务器，估算电费，对比大模型推理延迟与吞吐量。
 - [Z5-Bit/dsh-vertex-sa](https://github.com/Z5-Bit/dsh-vertex-sa) — 使用本地服务账号 JSON 接入 Vertex AI Gemini，提供原生模型设置卡片、自定义模型配置以及按模型的并发与冷却控制。
+- [zc1378273677-create/dsh-codex-oauth](https://github.com/zc1378273677-create/dsh-codex-oauth) — 基于原作者 Liuqh233（@callqh）的 Codex 登录插件，在模型选择器旁增加额度圆环，展示 5 小时和 7 天剩余额度与重置倒计时，支持按余额变色和无需调用模型的额度接口测试。与原版包名相同，二者不能同时安装。
 - [ZChenW/dsh-codex-switch](https://github.com/ZChenW/dsh-codex-switch) — 通过 OAuth 连接 ChatGPT 账号，支持手动或自动切换，并为 DeepSeek Harness 添加带用量限额信息的 Codex 模型。
 - [zdt3476/dsh-subagent-routes](https://github.com/zdt3476/dsh-subagent-routes) — 按工作区目录给子智能体指定 provider、模型与思考等级的路由表：最长前缀匹配后注入子代理配置，支持全局默认策略、设置页规则编辑与会话输入区就地切换。
 - [zemyao7/dsh-totonai](https://github.com/zemyao7/dsh-totonai) — 在 DeepSeek Harness 里用账号接入 ToTonAI 中转站:设置面板里登录或注册,使用 65 个主流模型(GPT、Claude、Gemini、DeepSeek、豆包、Grok、GLM),并可在同一面板选档位、显示收款码、付款后申报开通。上游 API Key 只留在服务器上。
@@ -6523,7 +6571,7 @@ dsh plugin --profile web add dshmarket
 - [albumsean441-lang/psyche-dsh-im](https://github.com/albumsean441-lang/psyche-dsh-im) — 将 QQ 群聊和私聊接入 DSH，按到达顺序处理图片和文字，逐轮记录投递结果，支持表情包标注和多语种语音合成。
 - [Anarrogantcat/dsh-identity](https://github.com/Anarrogantcat/dsh-identity) — DSH 身份系统：可编辑内核、证据制 traits、按需召回的记忆、心情、关系、精力控频、自主提议与共情；QQ 只是一个可选通道。
 - [Anarrogantcat/dsh-identity-v2](https://github.com/Anarrogantcat/dsh-identity-v2) — 面向 DSH 的人格化 AI 陪伴插件：持久自我与人格、按人记忆与心情、经 ComfyUI 出图；通道是可插拔的适配层，核心不绑死通道。
-- [anwesc/dsh-gezhi](https://github.com/anwesc/dsh-gezhi) — 事件溯源的人格与记忆插件「格·记忆」：六项性格轴、心情与关系台阶随长期对话演变并影响表达；人格记忆支持召回、整理，并可经 git 同步。
+- [anwesc/dsh-gezhi](https://github.com/anwesc/dsh-gezhi) — 事件溯源的人格与记忆插件：六根性格轴靠原话证据小步成长，可在设置页固定 / 解固；心情与关系台阶随长期对话演变并影响说话方式；记忆与带原话的观察支持索引、召回、整理，并可选经 git 同步；安静时还会主动提起旧记忆。
 - [Applepinea/dsh-qq-access](https://github.com/Applepinea/dsh-qq-access) — 把 dsh 接到个人 QQ：NapCat 托管与扫码登录、私聊/群聊 AI 回复（含图片理解）与批量节流、本地归档与轮询补漏、群内 @ 与撤回自己刚发的消息、QQ 空间留言，并带左侧栏管理面板。默认任何 QQ 用户私聊该账号（或在群里 @ 它）都会得到 AI 回复；把 access.privateMode / groupMode 设为 allowlist 才限制。主人专属命令仍只对主人生效。
 - [Applepinea/dsh-wechat-access](https://github.com/Applepinea/dsh-wechat-access) — 把 dsh 接到个人微信：通过 HTTP 连接本机 agent-wechat 守护进程（不自带客户端），用 SSE 事件流收消息并按游标续传，异步发送带幂等键；支持本地消息归档、私聊/群聊 AI 回复（含图片理解与分条节流）、群内 @ 与撤回自己刚发的消息，并提供 28 个 wx_* 工具，覆盖记忆、情感、内分泌、虚拟人生、表情包、Steam、天气与联网搜索。主人专属工具仍只对主人生效。首次配置面板会给出 agent-wechat 下载链接与 wx tokens create 命令。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Applepinea/dsh-wechat-assistant](https://github.com/Applepinea/dsh-wechat-assistant) — 个人微信的数字分身：按主人自己的语气起草回复，涉及钱、合同与时间承诺的问题转到文件传输助手等主人决定，主人亲自接手时立刻停手；每个会话可单独设置关系、语气与是否自动回复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -6866,6 +6914,7 @@ dsh plugin --profile web add dshmarket
 - [B3DDD/less-context-buttons](https://github.com/B3DDD/less-context-buttons) — 在 DeepSeek Harness 中折叠或隐藏单条消息，把隐藏的消息移出后续模型上下文但保留原始日志；还能把对话历史归纳为可编辑的主题选项，便于整理主干与分支、批量收起或移出上下文。
 - [ba1ying2/dsh-delete-session-menu](https://github.com/ba1ying2/dsh-delete-session-menu) — 在 DSH 侧栏会话菜单里删除对话（中英双语）：会话移入 7 天回收站而不是直接抹掉，10 秒内可撤销；同时清理 Workspace 记账（sessionIds、置顶、归档）、先 detach 活会话，再广播 api-session/removed 让所有客户端立刻移除该行。
 - [Baboo-ming/dsh-session-delete](https://github.com/Baboo-ming/dsh-session-delete) — 用于彻底删除 DeepSeek Harness 会话，并同步清理 .dsh/sessions 目录下相关文件的插件。
+- [baifenzhiyi-cn/dsh-archive-cleanup](https://github.com/baifenzhiyi-cn/dsh-archive-cleanup) — 在设置里增加简体中文的「会话清理」页，可清理已归档会话和未分组的会话；支持按范围筛选、搜索、排序，核对根会话数、连带子会话数和预计释放空间，并在二次确认后批量永久删除；同时清理会话文件已不存在的失效侧栏摘要。
 - [bainianlaoyao/dsh-session-robustness](https://github.com/bainianlaoyao/dsh-session-robustness) — 官方 llm-retry（n/5）耗尽后，对超时/传输/限流/5xx/SSE 断流等瞬时失败在同一打开 step 上继续重试直到成功、取消或暂停；认证失败、额度耗尽和用户停止不会重试。
 - [baisama-cloud/dsh-session-mover](https://github.com/baisama-cloud/dsh-session-mover) — 在侧边栏把会话直接拖到其他工作区的标题行即可移动：目标工作区生成携带完整历史的新会话，原会话归档。
 - [baixianger/dsh-bridge](https://github.com/baixianger/dsh-bridge) — 面向 DSH Agent 的本地跨会话消息桥：支持会话发现、冷会话唤醒投递与可审计消息记录。
@@ -7079,6 +7128,7 @@ dsh plugin --profile web add dshmarket
 - [fanpaisk/dsh-quote-jump](https://github.com/fanpaisk/dsh-quote-jump) — 点击 DSH 输入框中的引用，跳回该引用所属的来源消息，并只高亮被引用的文字。
 - [fanshengzhihua/dsh-ctx-manager](https://github.com/fanshengzhihua/dsh-ctx-manager) — 为模型提供三个可使用的工具，第一个工具可以查看和搜索上下文内容（包括已经被替换的）；第二个工具可以替换上下文内容，并保存可取回的原文（支持试运行）；第三个工具可以进入一种特殊状态，在这种特殊状态内的新产生的上下文，会在退出这种状态的时候替换为一段摘要（默认关闭，可按需启用）。每轮为模型提供上下文信息。
 - [fanyue-z/dsh-session-cabinet](https://github.com/fanyue-z/dsh-session-cabinet) — 在 DSH 侧栏会话行悬停时提供快速删除图标，并新增右键菜单：回收站（可撤销、到期自动清理）、移动到其他工作区、批量管理，以及 Markdown、HTML、PDF、Word、TXT、JSON、长图 PNG 导出。
+- [FatFishNet/dsh-fatfish-handoff#dsh-fatfish-handoff](https://github.com/FatFishNet/dsh-fatfish-handoff/tree/master/dsh-fatfish-handoff) — DeepSeek Harness 上下文交接插件：压缩后执行三项行为自检、恢复丢失的任务参考，通过 /handoff 写出十一节交接单并在写后核验，另有 /handoff draft 本地草稿与 /handoff check 手动自检命令。
 - [Feahter/dsh-plugins#archive-rsi](https://github.com/Feahter/dsh-plugins/tree/main/plugins/archive-rsi) — 会话归档：标签、备注与会话指标；对归档语料跑 Plan-Do-Check-Act，产出 prompt 与 AGENTS.md 规则，采纳后在后续会话上重新度量。纯本地运行，不调用模型。
 - [Feahter/dsh-plugins#task-ledger](https://github.com/Feahter/dsh-plugins/tree/main/plugins/task-ledger) — 面向 DeepSeek Harness 的任务账本：外部持久化的规范任务账本，带续跑租约、证据门禁的收尾、agent 工具与管理面板，任务可跨会话交接与继续。
 - [feiertu/dsh-input-rewriter](https://github.com/feiertu/dsh-input-rewriter) — 你只管正常打字，停下约两秒，它就把你刚写的话改写成更清晰、以第一人称表达的版本，更容易得到好答案；贴进来的代码、网址、长文原样不动，缺的信息用占位符标出而不乱猜，一次问几件事也一件不漏、排好顺序。
@@ -7100,6 +7150,7 @@ dsh plugin --profile web add dshmarket
 - [flygalle/dsh-agents-quickload](https://github.com/flygalle/dsh-agents-quickload) — 在右侧会话面板新增「AGENTS 预设」分区：保存 Markdown AGENTS 规则并一键载入当前对话。
 - [fomalhaut1998/dsh-session-find](https://github.com/fomalhaut1998/dsh-session-find) — 会话内 Ctrl+F 全文查找（读会话 store 而非 DOM）：命中按来源分类（你/助手/思考/工具调用/工具输出/系统）、按轮次分组、同文合并，可切「只搜正文 / 搜全部内容」，支持正则/大小写/全词，全量高亮，并能把结果复制或导出为 Markdown。
 - [forever-2416/dsh-session-recycle-bin](https://github.com/forever-2416/dsh-session-recycle-bin) — 给 DeepSeek Harness 增加会话回收站：在会话三点菜单底部提供红色「删除会话」，删除后可在设置里恢复或经确认彻底删除；超过 30 天未恢复的会话会自动清理。
+- [forrestsweet/dsh-agent-replay](https://github.com/forrestsweet/dsh-agent-replay) — 增加原生会话回放视图，并将消息、工具调用、命令、错误和耗时的脱敏时间线导出为独立 HTML。
 - [forwardzz/dsh-clear-command](https://github.com/forwardzz/dsh-clear-command) — 增加 /clear 与 /clearview 命令：/clear 清空当前会话的模型上下文并重置输入框底部的统计读数（可选替换为空白会话），/clearview 只隐藏对话记录。
 - [fqxxzyw/dsh-groupchat](https://github.com/fqxxzyw/dsh-groupchat) — 为 DSH 提供支持自定义角色、任务协作和成员记忆的多智能体群聊。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [fredalxin/dsh-solo-thinking](https://github.com/fredalxin/dsh-solo-thinking) — 可视化分支头脑风暴：为每个方向创建独立 Session，自动处理父子继承、兄弟感知、进展与回传 Handoff，并提供完整树形 Tab 与可选 Better Sidebar 右栏。
@@ -7293,6 +7344,7 @@ dsh plugin --profile web add dshmarket
 - [Jessicaisleep/dsh-dsml-guard](https://github.com/Jessicaisleep/dsh-dsml-guard) — 把漏出来的模型输出放回正确的区块：正文里的 <thinking>/<analysis> 段搬成真正的「思考」块；整段漏进正文的 DSML 工具调用包进代码围栏保留、不再整段删掉（绝不真去执行）；漏掉 DSML 标记的裸工具调用 XML 同样包进围栏；模型只念出来没真执行的命令与补丁包成 powershell / diff 代码块；模型复述回来的宿主每步上下文（「This assistant turn started at …」「Last user message: …」）或它自己刚发起的工具调用参数，直接从正文删掉，因为这两种在别处都已有权威记录。同时把上游擅自输出的内部上下文压缩摘要（<summary>…</summary>）与严重乱码（多文字混杂或 placeholder token）从正文清掉。只在发「继续」确实有用时补一条——max-tokens、空响应或流中断、被上游误分类的网络抖动，或摘要/乱码被清掉且这一轮没有工具调用——默认连续 3 次失败后停下，任何正常回复都会清零；额度与上下文总体超限一律不续，鉴权失败与请求被拒默认不续、可自行勾选。与 DSH「重试策略」重叠的 EMPTY_RESPONSE / SERVER / TIMEOUT / TRANSPORT 默认交给宿主在 step 内重试，只有当宿主本轮确实没在重试时才由本插件接手。所有开关都在客户端设置页。适用 DSH 0.2.1-rc.2 起（不设版本上限），Node 20 起。
 - [Jessicaisleep/dsh-wm-toolkit](https://github.com/Jessicaisleep/dsh-wm-toolkit) — 一个插件做会话与消息手术：撤回或编辑指令/回复（连思考过程一起改）、用原提问重新生成、按模型上下文级删除任意一条，以及会话归档、删除、跨工作区移动与工作区迁移。面向 DSH 0.1.5 起（不设版本上限），已在 0.4.0-rc.1 实测。由三个 MIT 插件分叉合并而成（Jipcon/DSH-plugins 的 dsh-message-recall、hkkz9522 的 dsh-session-manager、DDDMUC 的 dsh-delete-turn），新增编辑回复、重新生成与工作区迁移。不要与这些插件或其它会话移动、消息删除类插件同时启用。
 - [jh0oo/dsh-session-purge](https://github.com/jh0oo/dsh-session-purge) — 在工作区列表上方新增「删除会话」入口：按侧栏顺序列出会话的标题与相对时间，单击选中、再次单击取消，右上角一键全选，删除后先进可逐字节还原的回收站。只有在回收站里二次确认才会清空日志目录、投影缓存、策略记录、工作区与归档/置顶登记、成本记账行、dsh-context 条目与无人再引用的附件；拒绝运行中或当前打开的会话以及 DSH 数据目录以外的路径，每个破坏性请求都要 confirm:true，插件不注册 tool 也不注册 command。
+- [jhlbzl/dsh-prompt-mirror](https://github.com/jhlbzl/dsh-prompt-mirror) — 按需复盘 DeepSeek Harness 会话里的提问返工点，对比原句与一步到位改写，并导出可复用的指令胶囊模板。
 - [jiahaozhang516-svg/caopazi-compact](https://github.com/jiahaozhang516-svg/caopazi-compact) — 上下文到 70% 时自动压缩，并把机械抽取的锚点（第一条用户消息、硬性要求、路径/命令/错误码、未完成项）追加到摘要末尾；复用 DSH 原生 compaction-basic，附带 /compact-status 命令。
 - [jiahaozhang516-svg/caopazi-marks](https://github.com/jiahaozhang516-svg/caopazi-marks) — 在对话里划选一段话或整条消息打书签，之后一键跳回原位。
 - [jianghenqiang/dsh-hidden-sessions](https://github.com/jianghenqiang/dsh-hidden-sessions) — 把会话从侧边栏隐藏而不归档：隐藏后的会话仍照常运行、自动化任务保持有效，点击即可直接打开对话。
@@ -7353,6 +7405,7 @@ dsh plugin --profile web add dshmarket
 - [kira905/dsh-session-title-live](https://github.com/kira905/dsh-session-title-live) — DSH 会话标题实时生成器：每条用户消息后重新生成标题，在字节预算内概括最近几条消息。
 - [kirkchinese/CiteCiter#citeciter](https://github.com/kirkchinese/CiteCiter/tree/main/packages/citeciter) — 在 DSH 的对话、命令卡片或文档中选中一段，在保留来源的独立只读 Topic 里追问；小黑板可画图和做动画，可选的教师模式在每轮结束后提示值得学习的点。
 - [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) — 已被 kirkchinese/harness-forge#plugin 取代。将 Claude Code 会话、技能与插件资产导入为 DSH 原生可续聊会话，并支持将 DSH 会话导出或同步回 Claude Code JSONL。
+- [kirkchinese/dsh-self-curation](https://github.com/kirkchinese/dsh-self-curation) — 上下文快满时，让对话正在用的模型自己整理：决定哪些原样留下、哪些概括、哪些拿掉，再接着干。做完一段工作时它也可以主动申请，拿掉的原文能查回来。面板里能逐处对照和还原。整理期间对话会暂停。
 - [KissBlank/dsh-session-manager](https://github.com/KissBlank/dsh-session-manager) — 彻底删除 DSH 会话，并在一个控制台里集中管理：单条删除、可筛选的批量清理与维护清扫。
 - [kittimzhe/dsh-session-eval](https://github.com/kittimzhe/dsh-session-eval) — 回溯式会话评测——给已经发生的会话打分：确定性评分卡、回归对比、/eval-history 趋势，/eval --report 直接从导出产物评分；不跑基准、不用 LLM 裁判。
 - [kittimzhe/dsh-session-export](https://github.com/kittimzhe/dsh-session-export) — 不止导出，而是证据级报告：/transcript 生成带 Mermaid 血统图、编辑器 diff、回合时间线的 HTML/Markdown/JSON；/stats 输出成本感知统计卡；/archive 打包原始 JSONL 并附元数据清单，SHA-256 证据清单由 /transcript --manifest 与 /bundle 提供——全历史、任意后端。与 dsh-session-recall（检索）、dsh-session-eval（回溯评分）组成三件套工具链。
@@ -7377,6 +7430,7 @@ dsh plugin --profile web add dshmarket
 - [Lantean270/dsh-mindmap](https://github.com/Lantean270/dsh-mindmap) — 把一个会话里 agent 做过的每一步画成实时节点图：每轮一个阶段节点，下面挂工具调用和提问的支线；节点可拖拽、位置按会话记住，点节点能跳回会话里的那一轮继续。
 - [lanxiake/dsh-vyra-plugins#wechat-local](https://github.com/lanxiake/dsh-vyra-plugins/tree/master/plugins/vyra-wechat-local) — 让 Agent 只读访问本机 PC 微信数据库：会话、聊天记录、图片、未读数、关键词检索与导出，也能以本人身份发送。数据只在本机，不外传。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [LaoYueHanNi/dsh-session-tools](https://github.com/LaoYueHanNi/dsh-session-tools) — DSH 跨会话工具：session_list 按标题、id 或工作目录定位会话；session_send 单向投递一条消息（reply: true 请对方回报）；session_read 仅在你明确要求时读取近期消息；session_create 新建会话并交办首条消息；session_models 在新建前列出可用模型路由。`/` 菜单新增「会话消息」一行，把会话 chip 插入输入框。
+- [LapStdy/dsh-auto-resume](https://github.com/LapStdy/dsh-auto-resume) — 上下文占用达到阈值时自动发起交接：旧会话写下交接卡，插件校验后开启新会话、中继在飞项并排空旧会话，全程记录审计。
 - [LCQixing/dsh-chat-picker](https://github.com/LCQixing/dsh-chat-picker) — 按轮勾选对话的问题与回复，复制、导出、转发，或生成局域网与公网分享链接。注：注册了显式匿名的 HTTP 路由（auth: 'anonymous'），绕过 DSH 路由准入。
 - [ldblckrs-258/dsh-message-tools](https://github.com/ldblckrs-258/dsh-message-tools) — 重新运行已发送的消息、将对话回退到该消息之前，或在气泡内直接编辑其文本（可选择是否重新运行）；还可用 Markdown 编辑器修改模型的回复与思考内容。重新运行和回退会在新会话中继续，并归档原会话；模型改动过的文件不会恢复。需要 DSH 0.4。
 - [Leawind/dsh-rice-on-a-stick](https://github.com/Leawind/dsh-rice-on-a-stick) — 白饭钓竿：把控制 DeepSeek Harness（dsh）的能力通过 MCP（Streamable HTTP）与 dsh 原生工具暴露出去， 可配置允许使用的模型清单。可通过带审计的通用桥调用宿主长尾端点。默认只监听 127.0.0.1，可选访问令牌。
@@ -7402,7 +7456,7 @@ dsh plugin --profile web add dshmarket
 - [lieang-git/dsh-quote-cards](https://github.com/lieang-git/dsh-quote-cards) — 对话摘记：选中文字即可收藏原话并加标签、说明和收藏时间；用可拖动的画廊面板浏览、按对话筛选，一键定位回原文并高亮，回收箱支持批量恢复与永久删除。
 - [lifeopsgo/dsh-lark-session-monitor-plugin](https://github.com/lifeopsgo/dsh-lark-session-monitor-plugin) — 以用户本人身份监听飞书会话，把新消息作为 prompt 投递到指定的 DeepSeek Harness 会话：每个监听支持发送者过滤、@机器人提及与关键词黑白名单，可自动创建并固定目标会话，游标式轮询在投递失败后会重读消息。
 - [light-cheng/DSH-Strata](https://github.com/light-cheng/DSH-Strata) — 为 DeepSeek Harness 提供分层、可还原的上下文管理，包括确定性工具卡片、模型自写的最多三级折叠和所有原文的本地存档，带逐级恢复（decompress）、本地搜索（search_context）、按成本落地的折叠、输入框下方的状态栏和 strata_status。
-- [Light-EI/dsh-ebbing-context](https://github.com/Light-EI/dsh-ebbing-context) — DeepSeek Harness 的分层上下文压缩插件：把旧轮次折成由模型撰写摘要的 L1–L3 块，在地图里显示每层占用与可压位置，并在占用越过提醒线或持续增长时叫醒模型决定是否压缩。仅对基础组件齐全的模式（标准、创造，以及组件齐全的自定义模式）生效，PTC、聊天、极简等不参与；可选的 presetSync 只关闭「标准」「创造」的原生自动压缩。
+- [Light-EI/dsh-ebbing-context](https://github.com/Light-EI/dsh-ebbing-context) — DeepSeek Harness 的分层上下文压缩插件：把旧轮次折成由模型撰写摘要的 L1–L3 块，在地图里显示每层占用与可压位置，并在占用越过提醒线或持续增长时叫醒模型决定是否压缩。适用于传统（标准）模式、符合条件的自定义预设，以及宿主提供直接工具注入条件时的智能体模式（PTC，DSH 0.4.0 线及以后；0.4.1 起默认）；聊天、极简、complete persona 以及条件不满足的受限会话保持 no-op。可选的 presetSync 会镜像当前受管官方预设，并关闭它们的原生自动压缩（0.4.1+ 为传统与 PTC；0.4.0 线为标准、创造与 PTC）。
 - [lij0000-arch/dsh-workspace-migrate](https://github.com/lij0000-arch/dsh-workspace-migrate) — 按工作区迁移 DSH：把一个项目的会话、文件与附件打包，在新机器上还原到指定根目录并重写历史绝对路径，之后只增量同步改动的文件。
 - [limbo947/dsh-recall-plugin](https://github.com/limbo947/dsh-recall-plugin) — 消息撤回：在用户消息旁加「撤回」按钮，把对话历史（官方会话 fork）与项目文件（逐消息影子 git 快照）一并回退到该消息发送之前，带差异预览确认面板。
 - [lingcSun/dsh-workspace-status-lights](https://github.com/lingcSun/dsh-workspace-status-lights) — 工作区与会话的侧栏状态灯，工作区折叠后也能看到内部状态：琥珀色等待审批或回答、蓝色会话回合执行中、青色后台任务或子代理延续运行、红色执行失败未读、浅紫色完成未读，五种状态各有独立图形与动效。数据全部来自官方 rc.1 的 uiSession:sessionStatus、jobs 名册、subagentCatalog 投影与 workspaces 快照，不自建未读记账、不写 localStorage。
@@ -7483,6 +7537,7 @@ dsh plugin --profile web add dshmarket
 - [majia007/dsh-session-context-config](https://github.com/majia007/dsh-session-context-config) — 为新会话选择注入的工具集合与系统提示词：档位表逐组切换工具、system 段逐项开关，被延迟的工具保留名字与功能摘要占位，工具表和前缀缓存保持稳定。
 - [makaiqi8/dsh-session-purge](https://github.com/makaiqi8/dsh-session-purge) — 为普通、归档、置顶和已打开但空闲的 DSH 会话添加需确认的彻底删除入口，使用受鉴权的 Host 路由、身份与活动复核及 journal 恢复，清理 Windows/WSL 会话关联并保留项目文件。
 - [MakerFlyFly/DSH-better-classifier](https://github.com/MakerFlyFly/DSH-better-classifier) — 使用嵌套虚拟文件夹、彩色标签和树形搜索整理 DSH 项目与会话。
+- [malila2258/dsh-session-archive-room](https://github.com/malila2258/dsh-session-archive-room) — DSH 归档室：独立的已归档会话管理面板，带一个自动把归档会话归入分区、必要时新建分区的 AI 分类员。
 - [manny333/dsh-checklists](https://github.com/manny333/dsh-checklists) — 会话级清单：每个会话一棵任务树、按预算注入提示词的摘要，以及可改条目标题的右侧栏面板。
 - [MaouXY/dsh-ai-session-title](https://github.com/MaouXY/dsh-ai-session-title) — 用会话自己的模型从对话内容生成会话标题，可走 /ai-title 命令，也可点重命名弹窗里的按钮。提供四种标题结构（主题、动作、主题 + 结论、自定义提示词）和可选的「月-日」前缀，均可在插件设置页调整。
 - [MarchLiu/dsh-graft](https://github.com/MarchLiu/dsh-graft) — 移植、转发与分叉 DSH 会话:读取会话日志切片并导出,在回合边界分叉会话,或将选中部分作为独立 graft 消息转发到另一会话(可为全新会话)。
@@ -7624,6 +7679,7 @@ dsh plugin --profile web add dshmarket
 - [Op-Singularity/dsh-turn-recycle](https://github.com/Op-Singularity/dsh-turn-recycle) — 把 DeepSeek Harness 会话里的一轮问答删进可还原的回收站，并能按原轮号还原；物理重写归档需显式开启且会校验。
 - [Orliba/dsh-context-keeper](https://github.com/Orliba/dsh-context-keeper) — 看护 DeepSeek Harness 会话的上下文预算：每轮回复底部一个颜色点（绿<50%、黄50-65%、橙65-80%、红≥80%，读官方 contextPressure 投影），橙/红档在输入框下方出现提醒与「一键开新会话」交接按钮，另有 /context-watch、/noise-strip、/handoff 命令和一个静态思考规则提示段。/noise-strip 在同一会话里让模型不再收到旧的思考块（不调模型、原始日志保留）；/handoff smart 让当前会话的模型挑出新会话必须保留的东西。预算与交接只读本地会话文件，徽章和提醒不点按钮不花 token。
 - [OrphBladean/dsh-think-chinese](https://github.com/OrphBladean/dsh-think-chinese) — 通过置于末尾的最高优先级中文系统提示词段落、每步用户级提醒，以及英文思考或工具输出后的纠正提醒，强化模型用中文思考；最终回答仍跟随用户语言。
+- [OUMPi/Alog#dsh](https://github.com/OUMPi/Alog/tree/main/dsh) — 和 AI 聊得再久再细，也能从 dsh 侧栏看清全局。点开引文，还能读到当时的原话。
 - [overact/dsh-multi-window-context-management](https://github.com/overact/dsh-multi-window-context-management) — 在 DSH 原生压缩之上做换窗交接：每次压缩追加有长度上限的窗口消息（目标、待办、近期用户指令、笔记），配会话私有笔记、分页历史检索和 /ctx 开关；笔记与历史工具在首次换窗后出现。
 - [OverToWind/dsh-grouped-sessions](https://github.com/OverToWind/dsh-grouped-sessions) — 在侧边栏按工作区分组会话：会话区变成「工作区 → 分组 → 会话」三级树，分组归各工作区所有，拖动会话到分组或通过行内菜单归档，点击行打开会话；分组可上移下移调整顺序、可改名、可删除且会话不丢，分组默认收起、未分组默认展开，分组计数跟随实际显示的行，侧边栏收起时回落到官方会话列表。
 - [ozjxnxh/dsh-session-trash](https://github.com/ozjxnxh/dsh-session-trash) — 在侧栏会话菜单新增删除与多选批量删除，连聊天记录一起删除（删前自动备份、可一键撤销），不改动工作区项目文件。
@@ -7738,7 +7794,7 @@ dsh plugin --profile web add dshmarket
 - [SaiSenBox/dsh-prompt-manager](https://github.com/SaiSenBox/dsh-prompt-manager) — 浏览器本地提示词库：在输入框选择器中同时注入多条会话级系统提示词，支持分支继承、中英界面、收藏与 JSON 备份。
 - [SaiSenBox/dsh-web-bridge](https://github.com/SaiSenBox/dsh-web-bridge) — 在 DSH 内浏览和继续 DeepSeek 网页会话，或将历史与附件导入工作区。
 - [SamBanksChen/dsh-sambanks-session-manager](https://github.com/SamBanksChen/dsh-sambanks-session-manager) — DSH 会话管理内核：侧栏工作区树（文件夹、颜色、手动排序）、设置区会话列表与批量导出/导入（含官网导出 zip）、按事件前缀判方向的双向快照同步、回溯/分叉、幽灵会话与悬空登记清理，以及 18 个 session_* 工具。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
-- [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) — DSH Web 会话管理增强版：跨工作区列出会话，支持多选、移动、归档、删除、导入导出 zip/tar.gz 备份、合并会话，救援输入框里的草稿，安全清理无对应会话的孤立投影缓存文件，并支持手动或自动把会话增量同步到 OneDrive 或自己的 Git 仓库，兼容 DSH 0.3 与 0.4 之间的备份与合并。同步备份与还原会保留无标题子智能体的上下文；会话页默认隐藏子智能体会话，可切换显示并查看标签与父会话／根会话归属。“全选”现在涵盖当前显示的空闲子智能体会话；永久删除父会话会清理整棵子智能体与侧聊上下文树，父会话已缺失的孤儿子会话可手动删除。v0.4.9 起新增归档会话只读预览（不取消归档、不改日志）；可将普通会话撤回最新一轮并恢复到上一轮助手最终输出（原日志同目录备份、原子写回与失败回滚）；占用中会话可一次确认解除占用并撤回；行内固定四列操作并将不可用操作置灰；右键菜单按常规与危险分组并补齐语义图标。支持 DSH 0.4.1-alpha.1，旧标准、PTC、极简、聊天、创造会话可继续使用，旧创造合并按传统模式处理。
+- [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) — DSH Web 会话管理增强版：跨工作区列出会话，支持多选、移动、归档、删除、导入导出 zip/tar.gz 备份、合并会话，救援输入框里的草稿，安全清理无对应会话的孤立投影缓存文件，并支持手动或自动把会话增量同步到 OneDrive 或自己的 Git 仓库，兼容 DSH 0.3 与 0.4 之间的备份与合并。同步备份与还原会保留无标题子智能体的上下文；会话页默认隐藏子智能体会话，可切换显示并查看标签与父会话／根会话归属。“全选”现在涵盖当前显示的空闲子智能体会话；永久删除父会话会清理整棵子智能体与侧聊上下文树，父会话已缺失的孤儿子会话可手动删除。v0.4.9 起新增归档会话只读预览（不取消归档、不改日志）；可将普通会话撤回最新一轮并恢复到上一轮助手最终输出（原日志同目录备份、原子写回与失败回滚）；占用中会话可一次确认解除占用并撤回；行内固定四列操作并将不可用操作置灰；右键菜单按常规与危险分组并补齐语义图标。支持整个 DSH 0.4.1 系列，旧标准、PTC、极简、聊天、创造会话可继续使用，旧创造合并按传统模式处理。v0.4.10 起，合并选择不保留原会话时会先释放未运行但被占用原会话的写入句柄再删除；同步页待确认的本地删除会自动清理失效墓碑，列出备份中存在但本地已缺失的主会话名称、所属工作区、工作区目录与上次修改时间，并可在系统文件管理器中定位待确认归档；普通会话表保持四列，原“打开”改为“文件位置”以定位本地日志，打开会话可使用左侧栏或双击行。
 - [Saolence/dsh-restart-handoff](https://github.com/Saolence/dsh-restart-handoff) — 改动需要重启时自动重启 DSH 桌面宿主（仅 macOS），重启后把模型写的交接话（为什么重启、下一步做什么）投回原会话继续。
 - [SAS-159/dsh-evidence-audit](https://github.com/SAS-159/dsh-evidence-audit) — 把 Agent 的结论对回同一会话里工具真实返回的内容：含路径、带单位数字、行内代码或 URL 的句子被判定为有据 / 部分有据 / 无据，并列出找不到的锚点。覆盖率显示在输入框胶囊上。纯本地启发式匹配，不调模型、不是日志存证、不上传任何内容。
 - [saulgoodman174/dsh-conversation-branch](https://github.com/saulgoodman174/dsh-conversation-branch) — 把对话回退到任意一条较早的消息并分支为新会话，继续前可编辑提示词，也可把选中的一段消息导出为新对话。
@@ -7786,7 +7842,6 @@ dsh plugin --profile web add dshmarket
 - [sirius2alpha/dsh-agent-history-import](https://github.com/sirius2alpha/dsh-agent-history-import) — 把本机 Codex、Pi 或 Claude Code 的历史会话导入 DSH，可带完整上下文继续，也可生成详细总结后开始新对话。
 - [sirius2alpha/dsh-session-retitle](https://github.com/sirius2alpha/dsh-session-retitle) — 一键重新生成当前会话的标题：标题旁的按钮、会话头部菜单里的一行、/retitle 命令，以及 retitle_session 智能体工具，都调用当前组合的会话标题服务的显式刷新。
 - [SkanderBog/dsh-context-manager](https://github.com/SkanderBog/dsh-context-manager) — 预览会话上下文，按对话分组选择保留、摘要或省略，确认后通过 Harness 会话服务持久化压缩结果。
-- [SkiesYang/dsh-delete-conversation](https://github.com/SkiesYang/dsh-delete-conversation) — 在会话右键菜单中添加与内置“删除工作区”同款菜单项和确认对话框的“删除对话”，确认后永久删除该会话。
 - [skillful2002/dsh-session-delete](https://github.com/skillful2002/dsh-session-delete) — 在侧栏会话行的「⋯」菜单里永久删除一个会话，确认对话框明确说明不可撤销、没有回收站：先归档，再从磁盘移除日志目录，最后把它的 id 从各个工作区摘掉，侧栏那一行才真正消失。仍在运行的会话会先被停止，不加显式的 force 标记则拒绝删除。同一操作也提供 delete_session 工具与 /delete-session 命令；菜单项走的是带鉴权的 /api 路由而不是命令行派发，所以对当前没打开的会话同样有效。
 - [Sky-lll27/DSH-chat-keeper](https://github.com/Sky-lll27/DSH-chat-keeper) — DSH 对话管家：跨工作区总表与批量归档、正文搜索，以及可恢复的回收站式删除。
 - [skyrocks/dsh-session-handoff](https://github.com/skyrocks/dsh-session-handoff) — 把当前讨论交接给另一个会话，可跨工作区。
@@ -7823,7 +7878,7 @@ dsh plugin --profile web add dshmarket
 - [starslittle/dsh-queue-plus](https://github.com/starslittle/dsh-queue-plus) — DSH 排队消息增强面板，支持编辑、删除、插话、排序和批量删除。
 - [startime-ltk/dsh-handover](https://github.com/startime-ltk/dsh-handover) — 把旧 DSH 会话压成有字数上限的交接包（进度、动过的文件、改变过状态的命令、待办），让当前会话接着干；旧会话全程只读，list / pack / search / read 由同一个工具承担。
 - [Steven-Cn-w/dsh-sync-folder](https://github.com/Steven-Cn-w/dsh-sync-folder) — 把当前工作区所选会话、其引用的附件以及上传时可选打包的成果文件打成单个 ZIP 放进本机同步文件夹（上传弹窗有“同步成果文件”勾选项）；在另一台电脑导入时，按历史快进覆盖、跳过已一致会话，分叉历史按时间顺序合并回同一会话：以轮次时间序正常的日志为底稿，将缺失轮次插回原本位置，保留双方的压缩摘要和校验生命周期。无法保证安全重建时（如受影响区间含压缩检查点或轮次不完整），或合并后最终可见对话会超过模型上下文安全预算时，会拒绝合并并保持本机会话不变，避免再次出现上下文爆满。支持 DSH 0.4 环境：导入的会话会重定位到本机同 id 会话环境或工作区默认环境。HTTP 路由仅允许本机 DSH owner 操作。
-- [stevenup/dsh-session-manager](https://github.com/stevenup/dsh-session-manager) — 在侧边栏添加会话管理面板，并在每个会话行菜单中加入删除会话操作，可查看、搜索并在确认后永久删除已保存会话（在 DSH 0.4 上同时删除子代理与侧边对话后代）；已加载的会话需重启 DSH 后才能删除。
+- [stevenup/dsh-session-manager](https://github.com/stevenup/dsh-session-manager) — 在侧边栏添加会话管理面板，并在每个会话行菜单中加入删除会话操作，可查看、搜索并在确认后永久删除已保存会话（在 DSH 0.4 上同时删除子代理与侧边对话后代）；已加载的空闲会话会先被释放再删除，正在运行的会话需先停止当前回合。
 - [stevenwang15/dsh-session-workspace](https://github.com/stevenwang15/dsh-session-workspace) — 让 DeepSeek Harness 默认工作区里新建的每个对话自动拥有独立工作区和沙箱根（手动添加的项目工作区默认保持共用，设 mode: all 才全部隔离），并在输入框旁提供临时开关。
 - [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) — 整理 DeepSeek Harness 侧边栏：在原生工作区列表之上提供命名、可折叠的分组，一个基于同一方案工作的后台 AI 整理器，以及 DSH 本身无法原地完成的对话移动。分组属于浏览器端视图层，每个对话操作都在所有者校验后由 Host 执行；移动会把对话记录复制成绑定目标工作区的新会话，原会话保持归档。
 - [Stmol/dsh-prompt-lib](https://github.com/Stmol/dsh-prompt-lib) — 提示词库存放在插件配置中，含 Settings 页面与输入框选择器：勾中的提示词注入该会话的每一步模型调用，subagent 继承其最近祖先会话的选择。
@@ -7866,7 +7921,6 @@ dsh plugin --profile web add dshmarket
 - [thirteenkai/dsh-resend-editor](https://github.com/thirteenkai/dsh-resend-editor) — 在消息位置编辑已发消息并以 fork 出的新聊天重发，原聊天保留：改文字、删图、调整图片顺序、补图片或文件，发送前按会话图片限制校验（第一条消息在同一工作区新开聊天）。另外支持输入 @ 按文件名引用待发送图片、拖动调整输入框附件顺序、复制消息时连图片一起复制，以及对话图片的复制、下载和拖进输入框。
 - [Threadripper123/dsh-plugin-restart](https://github.com/Threadripper123/dsh-plugin-restart) — DSH 断点重启：保存会话检查点后由独立看门狗重启桌面应用，中断的会话自动续跑。
 - [Thunderunruly/workspace-settings](https://github.com/Thunderunruly/workspace-settings) — 按工作区保存 DeepSeek Harness 的会话默认值：模式、权限预设、模型、推理强度、Chat 工作步骤展示与收起时机；在该工作区新建或复用的空白会话自动应用这些值。
-- [TianYa-DAO/dsh-pinned-sessions](https://github.com/TianYa-DAO/dsh-pinned-sessions) — 把运行中、跑完未点开和当前打开的会话固定在 DSH Web 侧栏工作区分组上方，并可从任意会话/工作区的「...」菜单里全局置顶。
 - [TiFu799/dsh-wake-up](https://github.com/TiFu799/dsh-wake-up) — 按需叫醒休眠的 DSH 会话：当前没活着的会话会带着它上次用的 provider/model 路由从磁盘 resume 回来，让 QQ 通道、定时任务、webhook、别的插件这类外部集成能正常投递，而不是撞上「那间会话现在没活着」。提供 HTTP 端点、wake_session 工具和 ctx.wakeUp 服务；resume 只把历史读回内存，本身不消耗模型请求。
 - [TiJun-Prime/dsh-turn-delete](https://github.com/TiJun-Prime/dsh-turn-delete) — 从 DSH 会话中删除一个已结束的轮次而不删除会话本身——最后一条助手回复旁的垃圾桶按钮会把该轮的提问、这条回复与工具记录从对话界面和模型上下文中移除，而 Session id、标题、之后的轮次与只追加日志保持不变；删除以持久 tombstone 记录，刷新后依然生效。
 - [timefarer/dsh-chat-search](https://github.com/timefarer/dsh-chat-search) — DSH 全局搜索与会话搜索插件：在所有会话或当前会话中搜索聊天记录，同时检索正文段落与文件名——忘了内容、只记得文件名也能找到。支持按日期范围与每个会话的最近轮次筛选、过滤，结果按“会话 → 问题 → 段落”展开，跳转后自动定位并高亮命中词。默认只搜最近 14 天、每会话最近 30 轮，清空任一项即可不限范围。
@@ -8022,7 +8076,7 @@ dsh plugin --profile web add dshmarket
 - [xmyun273-a11y/dsh-relay](https://github.com/xmyun273-a11y/dsh-relay) — 把任意本地进程的消息投递进 DSH 会话。程序往被监听的文件夹写一个 JSON 任务，目标会话约一秒内开始新一轮；投递成功的文件改名 .done，失败改名 .error。不需要 bot token、不联网、不加运行时。适合在本地编码 agent 或构建脚本之间转交任务，一次一条。
 - [xohmai/dsh-session-delete](https://github.com/xohmai/dsh-session-delete) — 真正删除会话：回收站可还原、归档清理、设置页批量删除。
 - [xqh-jason/dsh-sidebar-delete](https://github.com/xqh-jason/dsh-sidebar-delete) — 在 dsh 侧栏真正删除会话（连带本地日志与投影缓存，子代理与 fork 子会话级联）并管理工作区与未分组会话，可选每天定时清理未分组会话。
-- [xrn1997/dsh-session-delete](https://github.com/xrn1997/dsh-session-delete) — 给 DSH 会话加上回收站——宿主原生只有归档、没有删除。单条删除或多选批量删除，都会把会话连同其子代理一起移入本机回收站；回收站里可读完整正文、恢复或彻底删除。面板另有「归档」档，可只读预览并一步解除归档。彻底删除后不可恢复，也不会自动过期。
+- [xrn1997/dsh-session-delete](https://github.com/xrn1997/dsh-session-delete) — 为 DSH 提供本机回收站与会话管理。单条或批量移入会将主会话连同子会话放入本机回收站，支持撤销与恢复。内置正文阅读、检索、Markdown 导出、归档与第三方会话视图，以及按条件批量移入和孤儿/缓存手动清理。可选 Agent 工具默认关闭；回收站会话不会自动过期，彻底删除不可恢复。
 - [xrz1411/dsh-session-attachments](https://github.com/xrz1411/dsh-session-attachments) — 通过拖动侧栏会话、粘贴会话 ID 或从附件菜单选择，把另一段对话作为上下文发送。
 - [xskhy-kongyi/dsh-conversation-vault](https://github.com/xskhy-kongyi/dsh-conversation-vault) — 把没用的对话从工作区彻底收起，集中在一个面板里管理归档（按工作区分组、可折叠、可整组清空），删除时只移除对话记录而不动任何文件；并把长对话蒸馏成可编辑的 Markdown 记忆卡，供后续会话通过 memory_card 工具读取、检索与追加。
 - [xty13114150041/dsh-persona-voice](https://github.com/xty13114150041/dsh-persona-voice) — 使用独立的转述模型按人设改写每轮最终回复，保留原文查看入口，并单独估算转述费用。
@@ -8082,6 +8136,7 @@ dsh plugin --profile web add dshmarket
 - [yingjian666/dsh-zh-thinking](https://github.com/yingjian666/dsh-zh-thinking) — 注入一条系统提示词段落，让 Agent 的思维链、规划与工具调用推理全程使用简体中文；零外部依赖，git clone 后可从任意本地目录 link 安装，无需 npm 构建或发布。
 - [yingqi-studio/dsh-material-library](https://github.com/yingqi-studio/dsh-material-library) — 对话里产出的成品收藏夹：把聊出来的目录、文件或笔记收进本地真实文件夹，打标签、按 Finder 方式浏览、点一下跳回原会话，条目只记原路径不复制文件。内置 materials_archive 工具与自动归档规则：某个任务的成品收过一次，之后每次定时任务跑完都会自动把新成品归档到同一个文件夹。
 - [yinhangfeng/dsh-lab#dsh-dev-kit](https://github.com/yinhangfeng/dsh-lab/tree/main/packages/development/dsh-dev-kit) — 面向跨仓库远程开发的 DSH 插件：支持任务目录、会话分类、会话转交、大纲、快捷命令等功能，可逐个启用或关闭；手机端侧栏支持滑动手势；还能把多个 DSH 连成节点网络，比如让服务器 DSH 调用本地电脑 DSH 的 computer use。注：注册了显式匿名的 HTTP 路由（auth: 'anonymous'），绕过 DSH 路由准入。
+- [yiQi-AcembreStellure/dsh-project-session-controller-preset](https://github.com/yiQi-AcembreStellure/dsh-project-session-controller-preset) — 面向单个项目的 DSH 多会话治理 Agent 预设：项目内会话发现、自治指令派发与建会话、证据验收、限定作用域的子回合回报、可选事件自动化，以及需逐会话确认的归档终止。
 - [ymck-x/dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) — 新会话开始时注入一条很小的接续指针，说明上一个会话是谁、工作区有没有交接文档；没有交接文档时复用 DSH 已有的压缩摘要。
 - [yoinchen23-oss/dsh-message-branch](https://github.com/yoinchen23-oss/dsh-message-branch) — 原位编辑纯文本用户提问，并在新的 DSH 会话分支中重新发送。
 - [yolopunk/agent-turn-guard](https://github.com/yolopunk/agent-turn-guard) — 使用可移植的阈值规则统计完成轮次与模型请求，记录提醒，或把 DeepSeek Harness 会话交接至同一工作区的新会话。
@@ -8164,7 +8219,7 @@ dsh plugin --profile web add dshmarket
 - [zlqd123/dsh-timed-send](https://github.com/zlqd123/dsh-timed-send) — 聊天输入框的定时发送：选好时刻到点由 Host 真正发出。已有对话内任务排进当前对话；新会话界面每条任务各建一个独立会话。
 - [zman406986/Agent-Memory-CREMATOR](https://github.com/zman406986/Agent-Memory-CREMATOR) — 让模型自主烧掉记忆中的垃圾，实现千轮上下文无需压缩，节省token。如需可恢复已移除的结果。
 - [zmengle/dsh-plugin-artifacts](https://github.com/zmengle/dsh-plugin-artifacts) — 工作区产物管理器：按「产物 / 过程 / 记忆 / 素材」分层，可添加多个工作区、12 类文件类型、按年/月/日分组的时间轴，预览、重命名、回收站、zip 归档与可选的 COS 同步。
-- [zmm863-commits/dsh-longscroll](https://github.com/zmm863-commits/dsh-longscroll) — DeepSeek Harness 的零模型上下文窗口管理：接近预算时零模型无损换到新窗口并逐字归档旧窗口（可用 ctx_history 检索），交接锚点写入目标、最新请求、最后动作与工具事实，并附四段交接账本（目标、尝试、状态、下一步）；工作笔记保存在 ctx_notes，另提供带压力带的上下文 HUD、/longscroll 只读诊断、设置页与可选的旧大工具输出精简（原事件保留、可按 seq 回查）。
+- [zmm863-commits/dsh-longscroll](https://github.com/zmm863-commits/dsh-longscroll) — 长卷 LongScroll — DeepSeek Harness 的零模型上下文窗口管理：接近预算时零模型无损换到新窗口并逐字归档旧窗口（可用 ctx_history 检索），交接锚点写入目标、最新请求、最后动作与工具事实，并附四段交接账本（目标、尝试、状态、下一步）；工作笔记保存在 ctx_notes，另提供带压力带的上下文 HUD、/longscroll 只读诊断、设置页与可选的旧大工具输出精简（原事件保留、可按 seq 回查）。
 - [Zn-Dk/dsh-session-explorer](https://github.com/Zn-Dk/dsh-session-explorer) — DSH 会话消息级全文检索浏览器：FTS5 trigram 索引按消息检索（用户/助手/系统注入/工具四类，可按类型筛选），fork/续接会话结果自动去重，只读上下文预览自动滚动定位焦点消息，一键跳转真实会话；支持增量/全量重建索引与健康检查；界面中英双语跟随 Host locale 服务。
 - [Zn-Dk/dsh-session-repair](https://github.com/Zn-Dk/dsh-session-repair) — 诊断并安全修复损坏的 DSH 会话历史：raw zstd/JSONL 校验、tool-call ID 修复、单槽 pre-repair 备份与恢复、审计记录。
 - [zongyanbai/dsh-context-continuum](https://github.com/zongyanbai/dsh-context-continuum) — 把上下文压缩从滚动重写的叙事摘要改为只追加的会话索引：早期事实逐字保留，被压缩掉的原文可按锚点取回。
@@ -8179,6 +8234,7 @@ dsh plugin --profile web add dshmarket
 - [zuoyuan333/dsh-hybrid-workspace-v2](https://github.com/zuoyuan333/dsh-hybrid-workspace-v2) — 单聊天框多工作区上下文路由：IDF 路由、结构化记忆、预算化上下文、每区策略、迁移与可解释面板。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [zxsimple/dsh-revive](https://github.com/zxsimple/dsh-revive) — DSH 会话回放视图：按轮重放一次会话，用户输入与助手正文保持阅读速度，思考与工具输出高速掠过且每段最多 3.5 秒，每条输入后停顿一秒；可一键把原始请求复刻到一个新会话，也可边回放边录制，把回放录屏导出成 WebM 视频（画布 1280×720，无需系统录屏权限）。
 - [zxycy/dsh-default-session-folders](https://github.com/zxycy/dsh-default-session-folders) — 为 DeepSeek Harness 默认工作区的每个新会话创建独立的日期文件夹，并在会话主题生成后改为「日期-主题」名称。
+- [ZY-WANG-0304/dsh-session-lineage](https://github.com/ZY-WANG-0304/dsh-session-lineage) — 在原生工作区侧边栏将 Fork 会话组织成可折叠的分支树，自动恢复历史分支关系，支持将分支连同子会话独立出来或整树归档。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [zy-xyz/dsh-lcm](https://github.com/zy-xyz/dsh-lcm) — 无损上下文压缩：LLM 为一段被压缩事件写摘要并替换为一条 checkpoint 节点，内容不删除，因此 lcm_search 仍能命中已被摘要折叠的原文，lcm_expand 可按 seq 原样恢复任意事件。摘要按 fanin 4 逐层凝聚，越过阈值时在双时钟约束下一次 sweep 多个叶，预算用尽后由空闲续跑接着完成。可选语义召回按余弦相似度对事件排序，支持任意 OpenAI 兼容 embedding 端点，附带 /lcm-embed 回填命令与状态查询。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [zyc-joyson/dsh-session-board](https://github.com/zyc-joyson/dsh-session-board) — DSH 会话白板：按轮次折叠/复原模型可见历史（界面照旧显示原文）、从任意轮次分叉、按轮导出脱敏交接包并投递到已有或新建会话，另含任务清单总结与工作区迁移。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [zyd232/dsh-compaction-policy](https://github.com/zyd232/dsh-compaction-policy) — 让 DeepSeek Harness 不再过早压缩对话（把早期内容总结掉）。默认行为下，上下文窗口不大的模型（十几万 token 那种）常常在半满出头就开始压缩；装上它之后，压缩会等你设定的比例（默认 80%）到了才发生，并且可以按 provider/model 分别设置。它只改“什么时候压缩”，一次压缩保留哪些内容仍由 DSH 决定。
@@ -8250,6 +8306,7 @@ dsh plugin --profile web add dshmarket
 - [Aonysen/dsh-memory-rag](https://github.com/Aonysen/dsh-memory-rag) — 给 DSH Agent 的 RAG 长期记忆，支持云端、本地 Ollama 与离线 BM25 关键词三种模式。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [aoyamabf-max/dsh-obsidian-memory](https://github.com/aoyamabf-max/dsh-obsidian-memory) — 把 agent 的长期记忆存成 Obsidian vault 里的普通 Markdown 笔记——每条记忆是一个带 YAML frontmatter 的 .md 文件，Obsidian 原生索引，可以直接读、改、链接和备份，不锁在数据库里。提供左侧栏面板（按标签筛选、按时间或重要度排序、就地编辑）、7 个 agent 工具、三档 token 预算的召回、BM25 排序（无需 embedding、无需 API key、离线可用、支持中文二元分词）、重要度衰减与归档（只移到 .archive/ 从不删除），以及可选的 GitHub Contents API 同步。含敏感串的记忆会被拒绝推送而不是打码，因为打码后的记忆读起来像完整的、实际关键信息已经丢了。零运行时依赖，依赖全部来自 DSH 宿主。
 - [Apauto-to-all/dsh-hindsight-control-plane](https://github.com/Apauto-to-all/dsh-hindsight-control-plane) — 把 Hindsight 记忆控制台嵌进 DSH 主面板：侧栏一键打开整块控制台，由 npx 拉起、随插件起停。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。它通过 npx 启动 Hindsight 控制台（默认版本是 latest），控制台默认监听 0.0.0.0:9999，不设置主机名时整个局域网都能访问。
+- [APImonO/dsh-local-kb](https://github.com/APImonO/dsh-local-kb) — 本地优先的 DeepSeek Harness 知识库：为 Markdown、PDF、DOCX、HTML 和 CSV 文档建立进程内 ONNX 向量索引，在新用户消息时注入带来源的相关片段，并提供 kb_search、kb_ingest、kb_status、kb_docs 工具，运行时不依赖外部服务。
 - [Apollo-lwx/rsi-boot#dsh-rsi-boot](https://github.com/Apollo-lwx/rsi-boot/tree/main/packages/dsh-rsi-boot) — 把仓库变成编码 agent 的长期记忆。rsi 提供 16 个 MCP 工具，用来召回历史做法、踩坑记录与评审结论，把新经验写回仓库，并记录某条做法有没有被真正执行。记忆以 YAML 和 Markdown 存放在仓库的 .rsi/ 里，随 git 迁移，不需要 API Key 或云账号。同一套机制同时服务 Claude Code、Cursor、Codex 和 DeepSeek Harness，在一个工具里学到的东西在其它工具里也能召回。
 - [aqsk-BLG/dsh-memory](https://github.com/aqsk-BLG/dsh-memory) — DeepSeek Harness 分层文件记忆，提供工作区隔离的 USER/MEMORY 笔记、后台沉淀与混合会话召回。
 - [architect321/dsh-hindsight-panel](https://github.com/architect321/dsh-hindsight-panel) — 本机 Hindsight 记忆库查看器：记忆库状态、五张固定页面与模型生成的中文摘要、分页浏览的事实与会话文档、配置与日志在磁盘上的位置、服务不可用时自检并拉起守护进程，以及重试、取消或删除卡住的异步任务的「整理」页。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -8282,6 +8339,7 @@ dsh plugin --profile web add dshmarket
 - [bufan528/dsh-longterm-memory](https://github.com/bufan528/dsh-longterm-memory) — 为 DSH 提供本地 Markdown 长期记忆：Obsidian 兼容仓库、侧边栏管理页、四个记忆工具，以及按预算的每回合召回。
 - [BurninIce/dsh-membubble](https://github.com/BurninIce/dsh-membubble) — 面向长期运行和大群聊的 dsh 对话记忆：焦点限制个人管线、固定注入预算、append-only 事件归档。
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin) — 把 DeepSeek Harness 接入 Busabase：检索工作区知识、操作结构化记录与应用、将写入提交为可审阅的 ChangeRequest，并在实时卡片中查看结果。
+- [byjameson/SuperAgent-DSH](https://github.com/byjameson/SuperAgent-DSH) — 为 DeepSeek Harness 提供本地项目记忆、搜索和无损历史记录工具，并压缩大型工具输出。
 - [c505016310-maker/dsh-safety-memory](https://github.com/c505016310-maker/dsh-safety-memory) — 在每个 DSH 会话中注入可编辑的安全守则与项目记忆工作流，并自动读取项目的 MEMO.md。
 - [caimc21069065-prog/dsh-reflect](https://github.com/caimc21069065-prog/dsh-reflect) — 把对模型的纠正变成永久规则：remember: 显式触发与自动检测的纠正经确认条确认后写入 AGENTS.md 的标记段（全局或项目作用域，可编辑、可跳过），当前会话立即生效，新会话由 dsh 原生指令加载器读取；规则去重、版本守卫写入、疑似密钥拒绝落盘。
 - [caiyijohn/dsh-workspace-library](https://github.com/caiyijohn/dsh-workspace-library) — 面向 Windows 上 DeepSeek Harness 的本地优先工作区：提供全局 SKILL.md 技能库与 Markdown 知识库，支持将 PDF、Office、HTML、CSV 和文本导入为 Markdown；提供非阻塞后台导入、可预览的安全文本规范化（自动备份、可回滚、后台任务卡片）与全库质量账本及导入质量门禁、待审清单；提供可人工核对的书目信息（题名、作者、年份、DOI）与人工文献分类管理，并对未分类文献提供保守、人工优先且可撤销的本地自动归类（关键词规则与既有本地文档向量双信号、双门槛）；原生侧栏浏览器支持卡片、列表与极简布局，并支持 DYNA R14 切片来源标签与原文回源；支持关键词或可选的双语混合检索与本地重排、可点击的行级引用、启发式的作答前证据差异提示与引用可信提示、运行状态引导、离线交付自检及只读索引诊断。
@@ -8316,6 +8374,7 @@ dsh plugin --profile web add dshmarket
 - [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) — 为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。（维护状态，2026-12-23）本仓库自 2026-10-29 起未再更新；原作者已公开认可由社区主要维护分支继续维护：https://github.com/EscapeKarma/dsh-memory-evolve 。原作者仍保留本仓库所有权；该社区分支是社区维护渠道，不是原作者官方发布渠道。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [cup319/dsh-mmpl](https://github.com/cup319/dsh-mmpl) — 记忆宫殿 MCP 插件：DuckDB 向量记忆、技能库、遗忘曲线，并为 @cup319/mmpl MCP 服务器提供本地进程监督。它的 Web 路由复用 DSH connection 的准入闸（Host/Origin + 浏览器会话），跨站网页无法调用。
 - [cwqXXX/dsh-mnemo](https://github.com/cwqXXX/dsh-mnemo) — 给 DeepSeek Harness 的跨会话长期记忆：规则和坑每轮注入，其余按 IDF 加权关键词召回；事实键去重、明文 JSON、设置页可增删改。
+- [cxy117067/dsh-soul-mind](https://github.com/cxy117067/dsh-soul-mind) — 为 DSH 提供自包含的人格与记忆层：把历史会话学成长期记忆，编译出人格并在每轮注入系统提示词，带情绪状态、间隔复习与本地控制台。安装脚本可能下载依赖和向量模型。
 - [cycocyco/alice-memory](https://github.com/cycocyco/alice-memory) — DSH 长期记忆插件：规则闸门从对话轮次里捕获值得长期记住的事实，存进带热/温/冷分层的单一 SQLite 库；每轮用向量 + FTS5 混合召回注入提示词；附记/回忆/忘/清冷记忆四个显式工具。零依赖，纯 Node。
 - [cycocyco/alice-memory-llm](https://github.com/cycocyco/alice-memory-llm) — DSH 长期记忆插件，由 LLM 裁决什么值得记：会话空闲后把攒下的轮次一次性交给主对话模型提炼成一句话条目；入库前先做向量判重，近重复与同话题超量的条目不再进库；检索走向量 + FTS5 混合召回，热/温/冷分层存储；附记/回忆/忘/清理四个显式工具。零依赖，纯 Node。
 - [cyhgit2026/dsh-judgment-vault](https://github.com/cyhgit2026/dsh-judgment-vault) — 给 DeepSeek Harness 的跨会话经验记忆（防忘本），避免 AI 在新会话里重复踩同一个坑、反复纠正同一条规则：agent 在学到可复用判断与偏好的当场主动写入（入库即过质量门槛），检索支持中文连写词，并在回复正文交代这次是否用上了记忆。用后反馈（helped/hurt/neutral）只做次级排序。内置 system-prompt 引导，装上即用、无需手写 AGENTS.md；/distill force 用当前模型从历史会话补种第一批经验。纯宿主插件，不联网、不需另配 key。
@@ -8415,6 +8474,7 @@ dsh plugin --profile web add dshmarket
 - [haikuist/pressure-repair#dsh](https://github.com/haikuist/pressure-repair/tree/main/adapters/dsh) — 把返工反馈变成有界、基于证据的修复和用户批准的跨会话规则，让同样的纠正不再重复。
 - [han0han0le0ni/dsh-daughter](https://github.com/han0han0le0ni/dsh-daughter) — 五层人格（L1–L5）、事件记忆（FTS5 与 Dice 混合检索）、认知滤网、技能卡与自固化资产包、毫秒级条件反射、三档安全降级、只读脑星图，另附可选的 VPet-Simulator 桌宠 MOD 桥。
 - [hanchengbing5-boop/dsh-plugin-codex-memory](https://github.com/hanchengbing5-boop/dsh-plugin-codex-memory) — 本地 Markdown 跨会话记忆，提供左侧边栏记忆中心与实时状态卡、全文单条增删、按需动态召回、增量整合与出处追溯。
+- [handson1717/dsh-context-baton](https://github.com/handson1717/dsh-context-baton) — 为 DeepSeek Harness 提供长期记忆与会话自动交接：监控本地模型真实剩余上下文，快满时自动把关键内容写成可读的 Markdown 笔记，自动封存旧会话、开启新对话并读取记忆接着聊；支持 Basalt 与 LM Studio 实载窗口探测、手动一键交接，默认不注入提示词。插件仅允许本机回环访问 HTTP 接口，并要求宿主校验登录。DSH 0.2.3 之前的版本可能不执行登录检查。
 - [hanhan9999999999999999999/dsh-macro-memory](https://github.com/hanhan9999999999999999999/dsh-macro-memory) — 8 个 memory_* 工具 + 一段 1235 字符常驻注入，主库是 meow 的七层 SQLite：146 条宽池（含 106 条干扰）照抄 hit@1 0.977、1200 条库单次检索 3.3ms、8 个工具参数共 4714 B。
 - [hanhan9999999999999999999/dsh-memory-nebula](https://github.com/hanhan9999999999999999999/dsh-memory-nebula) — 面向 DeepSeek Harness 的本地优先记忆星图，提供图形视图、证据链、记忆体检与离线快照。只读地读取各工作区以及其他记忆插件（如 meow-memory 的 SQLite）的记忆库，只写入 $DSH_HOME/memory-nebula。会注册 9 个 agent 工具和一段系统提示（每轮带用法规则，读过几条记忆后再补充尚未读过的邻近记忆）；/export 与 /share 接口在本地服务上无需认证即返回完整记忆原文；可选的独立引擎监听 127.0.0.1:7890。
 - [hanwu-git/dsh-plugins#memory-nodes](https://github.com/hanwu-git/dsh-plugins/tree/main/packages/memory-nodes) — 平台级与项目级长期记忆：向每个会话注入两个编译后的记忆节点，提供记忆读写工具，并可一键把原始记录二次编译为结构化记忆。
@@ -8431,6 +8491,7 @@ dsh plugin --profile web add dshmarket
 - [HirschNo/meow-starmap](https://github.com/HirschNo/meow-starmap) — 把 meow-memory 的记忆库画成星图：一条记忆是一颗发光的星，项目聚成星系，连线来自项目归属和关键词共现，缩远时自动聚合成光团。只读。
 - [hmlyx/dsh-memory](https://github.com/hmlyx/dsh-memory) — 为 DeepSeek Harness 提供持久化对话记忆：记忆标签页、AI 自动命名、按 AI 隔离的隐私边界、侧栏显示 AI 名称与经验自动归档。以静态 profile 插件形式在所有预设中常驻，重启不丢。
 - [howtomakeaname/dsh-memory-service](https://github.com/howtomakeaname/dsh-memory-service) — 为 DSH 会话提供文件原生的长期记忆：Markdown 笔记、SQLite FTS5 召回、workspace/global 作用域、版本冲突处理和 Claude Code 导入。
+- [hpoenixf/fundlix-pass#dsh](https://github.com/hpoenixf/fundlix-pass/tree/main/integrations/dsh) — 在终端核对并批准一条本地加密记忆，供指定的 DSH Web 会话限时使用。
 - [hpuhsp/dsh-hindsight-dashboard](https://github.com/hpuhsp/dsh-hindsight-dashboard) — 在 DSH 侧栏底部添加一个按钮，在内置右侧栏 Browser 中打开 Hindsight Control Plane 控制面板，并在需要时启动固定版本的本地控制台。
 - [hr98w/dsh-memory](https://github.com/hr98w/dsh-memory) — 融合 Claude Code 的 Auto Memory 与 Codex 的 Session 记忆整理，为 DeepSeek Harness 提供简单、透明、上下文友好的长期记忆。
 - [htcqp802/dsh-knowledge-base](https://github.com/htcqp802/dsh-knowledge-base) — DSH 通用知识库插件：导入 md/txt/json/yml/docx/pdf、目录化管理、FTS5 全文检索（BM25）、Web 管理界面。
@@ -8492,6 +8553,7 @@ dsh plugin --profile web add dshmarket
 - [juki001/dsh-memory-curate](https://github.com/juki001/dsh-memory-curate) — 给 DSH 的可审计长期记忆：把记忆、决策和提示版本写进同一个只追加的 NDJSON 文件；最近 5 个真人回合不参与压缩；写入、召回、压缩都能追溯到来源并随时改。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [JunNanLYS/dsh-layered-memory](https://github.com/JunNanLYS/dsh-layered-memory) — dsh 长期记忆：对话自动蒸馏为原子事实、场景摘要与用户画像，每步模型调用前自动注入相关记忆。开箱零配置——BM25 + 向量混合检索，可选本地离线嵌入，chat/work 双族隔离。
 - [JY129279/dsh-dialogue-ledger](https://github.com/JY129279/dsh-dialogue-ledger) — 本地优先的 DSH 对话档案与知识台账：支持可拖拽虚拟目录、多个独立 SQLite 数据库、按会话控制 AI 访问、分层读取已保存的对话与工具事件、写入预览与强制整库备份、搜索与恢复，以及统一管理会话留存、存储维护、压缩迁移与桌面重启。AI 可通过有界并行的模型调用或独立 DSH 子代理整理已存轮次，也可由用户选取对话让 AI 逐轮筛选，仅把选中的轮次整理入库。每个对话可独立一键入库：AI 对照库内已有知识和跨轮草稿审核查重，只应用确认唯一的新知识，审核与强制备份规则保持不变；写入恢复点可按每个对话一份或每累计 20 条知识一份轮换。
+- [jyz48prsbr-netizen/dsh-experience-memory](https://github.com/jyz48prsbr-netizen/dsh-experience-memory) — 跨会话长期经验记忆：从本机历史会话与 GitHub 记录初始化，每轮按需只注入少量最相关的已核验记忆，支持去重、淡忘归档与经主人确认的覆盖提案。
 - [Kagurazaka135/dsh-memory](https://github.com/Kagurazaka135/dsh-memory) — 明文 YAML 的分层跨会话记忆：事实带版本链而非覆盖，会话开始注入简报，夜间整理并在超过阈值后按主题分片。零运行时依赖，在 dsh 安卓版实测可用。
 - [Kanadego/dsh-shiori](https://github.com/Kanadego/dsh-shiori) — 面向 DSH Agent 的分层记忆：人设卡常驻，核心记忆与派生索引每轮注入，Spark 卡片按触发词浮回，专题按需展开，并自带整理、遗忘与原生 Web 面板。
 - [kaveys/agent-user-profile](https://github.com/kaveys/agent-user-profile) — 把「你是谁」记成一份持久画像——从红线、口味到沟通习惯共十类，每轮任务前先读一遍，偏好不用反复交代。候选事实先进待审队列，确认后才进画像；注入前过相关性闸门，可以要求某一轮不读画像。写入时自动合并近义条目，别家 AI 导出的画像文本能整段搬进来并拆成条目；另带七页签面板、`profile` 命令行与 14 个 MCP 工具，覆盖审阅、修改、置顶、软失效、快照、恢复与加密备份。
@@ -8691,6 +8753,7 @@ dsh plugin --profile web add dshmarket
 - [qwert702/dsh-memory](https://github.com/qwert702/dsh-memory) — dsh 网页端项目级+全局长期记忆：分拆 POST /items 路由避免路径冲突，多轮工具调用上下文压缩后存入记忆项，去重与会话级持久化。
 - [rainow/dsh-simple-wiki-memory](https://github.com/rainow/dsh-simple-wiki-memory) — 超级简化版 llm-wiki 记忆插件：一个索引文档（自动加载）+ 每个主题一个 md 文件（需要时才读）——不会把所有东西塞进上下文烧 token。简单轻量，安装卸载无压力，想怎么改就怎么改。
 - [rainyheartzhuo-png/dsh-deepsleep](https://github.com/rainyheartzhuo-png/dsh-deepsleep) — 为 DeepSeek Harness 提供跨会话长期记忆：人格互相隔离，做梦整理记忆并生成醒来简报，记忆按遗忘曲线淡出。
+- [randallcmark/aipcs-mcp#dsh](https://github.com/randallcmark/aipcs-mcp/tree/main/integrations/dsh) — 通过 AIPCS 将项目决策保存在本地 SQLite 数据库中，并在新的 DSH 会话中查阅或更新。
 - [raoain/dsh-memory-chain](https://github.com/raoain/dsh-memory-chain) — 守链：给 AI agent 的分层记忆——五个动词（醒来/干活/遇坑/立碑/收工），核心层每次读、档案层按需查；首次运行自动建四页，纯 markdown、无数据库；重启、换模型、拔插件后记忆还在、判断还接得上。
 - [rasyidmmz/dsh-ai-memory](https://github.com/rasyidmmz/dsh-ai-memory) — 为 DSH 补上 ai-memory 的收敛闭环：DSH 会话结束时调用 ai-memory finalize-session，把本次捕获的观察整理成 wiki 页面，供 ai-memory 服务的其他 harness 读取；跳过子代理、串行化并发结束的会话，并补扫被强制重启遗留的会话。
 - [Ray144165154/dsh-memory-loom](https://github.com/Ray144165154/dsh-memory-loom) — 跨会话长期记忆：从每轮对话抽取持久事实、按共享标签与实体自动建立联想关联，并以 BM25 加关联图激活传播进行召回；提供六个模型可调用工具与一张设置卡片。
@@ -8809,6 +8872,7 @@ dsh plugin --profile web add dshmarket
 - [Venpor/dsh-memory-metabolism](https://github.com/Venpor/dsh-memory-metabolism) — 面向 DSH 的本地 Markdown 记忆：核心记忆常驻、相关记忆按消息召回、自动遗忘，并带全页工作台与受限记忆助手。
 - [Vesna-Strivozha/DSH-LLM-wiki-plugin#dsh-llm-wiki](https://github.com/Vesna-Strivozha/DSH-LLM-wiki-plugin/tree/main/packages/dsh-llm-wiki) — 一个 Obsidian 风格的知识库：摄取资料，让 LLM 构建并维护互联 wiki，并基于它提问。
 - [vibe-any/dsh-plugin-save-token](https://github.com/vibe-any/dsh-plugin-save-token) — 可逆的上下文瘦身插件：均匀 JSON 数组走 TOON 式无损表格化重编码，管道表按行号抽样保留窗口，90 秒内字节级相同的工具输出跨轮去重；每次替换都要通过双重门（压缩后 ≤72% 字节且估算 token 严格下降），原文落盘并以 `[save-token #id]` 标记，可用 `save_token_expand` 工具一步取回；设置页仪表盘分别统计实际计费与节省的 token。
+- [VixenMeyora/soul-memory](https://github.com/VixenMeyora/soul-memory) — 给 DSH 的人格与记忆插件：用 Markdown 文件保存 SOUL 人设、用户画像、操作手册、记忆、档案与来源索引，可在侧栏面板里编辑，并提供 soul、memory 工具和记忆整理技能。
 - [vkxkzsp769-cloud/dsh-layered-memory](https://github.com/vkxkzsp769-cloud/dsh-layered-memory) — 给 dsh 的分层长期记忆：L0-L3 金字塔、可下钻追溯、从工具失败中自我提升、跨设备导出导入。
 - [volcengine/OpenViking#examples/dsh-memory-plugin](https://github.com/volcengine/OpenViking/tree/main/examples/dsh-memory-plugin) — 面向 DeepSeek Harness 的 OpenViking 记忆与上下文插件：pre-step 自动召回与画像注入、会话捕获、`viking://` URI 防护，以及对接 OpenViking 服务端的 recall/write 记忆工具。
 - [vshulcz/deja-vu#extensions/dsh](https://github.com/vshulcz/deja-vu/tree/main/extensions/dsh) — 跨会话长期记忆与上下文恢复：读取本机上其他四十五个（45+）编程智能体已经写下的会话文件，支持安装前历史找回与中断恢复（Claude Code、Codex、Cursor、Windsurf、Trae、Antigravity、VS Code Copilot Chat、opencode、OpenClaw、Hermes、Kimi、Qoder、Cline、Zed、Magpie 等）：提供 deja_recall、deja_session、deja_blame、deja_fix、deja_how、deja_remember 六个工具与 /deja 命令，并可选地把召回结果加入运行时上下文。共享本地 BM25 CLI/MCP 索引，不用大模型，不用向量嵌入，不联网（dsh plugin --profile web add dsh-deja）。
@@ -8919,6 +8983,7 @@ dsh plugin --profile web add dshmarket
 - [yvaine2007/dsh-context-manager](https://github.com/yvaine2007/dsh-context-manager) — 自动压缩阈值控制 + 工具输出卸载到本地 SQLite(FTS5),提供 ctx_search/ctx_resume 检索;一键 LLM 生成交接文档(HANDOFF.md),可在上下文面板查看。
 - [Yvesgao/dsh-env-profile](https://github.com/Yvesgao/dsh-env-profile) — DeepSeek Harness 的全局经验档案（Windows）：探测本地工具（含版本与 PATH 首个命中）、便捷路径、网络延迟与磁盘速度；从 session/event 折叠每会话统计；由 LLM 抽取持久知识条目；提供带 remember 的 env_profile 工具；每轮注入字节稳定的摘要，加快会话并降低 token 消耗。
 - [yxie15022-debug/dsh-wife-memory](https://github.com/yxie15022-debug/dsh-wife-memory) — 只记关于主人的长期记忆：每轮抽出作息、喜好、雷点、情绪触发、在忙什么、约定与说话方式，把很短的摘要注入每轮提示；会按点主动开口或在回复里顺口关心一句，从短句里学作息，记忆攒多了自动整合——带有插件来源与对外发送动作识别、未核实记忆降权与一键撤回。
+- [YyuanyuanQi/dsh-codex-memory](https://github.com/YyuanyuanQi/dsh-codex-memory) — rocco623/dsh-codex-memory 的维护分支，适配 DSH 0.3，并新增 dsh-go 原生状态面板与设置项；与上游共用插件 ID、路由和记忆数据，不能与上游同时安装或启用。
 - [yyy2556/dsh-familiar](https://github.com/yyy2556/dsh-familiar) — 纯文本文件的跨会话记忆：字符上限的常驻画像、写入前先过合并（unrelated / repeats / changes / ends）的事实库、只在请求触及记忆时才注入的静默关键词召回，另有少量纠错保底名额。注入有字符硬上限并按档位填充；未被命中的事实只降权或归档，从不按时间删除。六个工具覆盖检索、展开、写入、列出、删除与维护，另有只读侧栏面板。无数据库、无嵌入模型、无运行时依赖，也没有自己的外部服务（抽取用的是 harness 里已配置的模型）。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [yzx4036/dsh-memory-snapshot](https://github.com/yzx4036/dsh-memory-snapshot) — 把本地已有的 markdown 文档（笔记、规则、知识库）按路径清单注入 dsh 每个会话的系统提示词，当只读记忆——无数据库、无服务、无写入通道；支持目录收集、UTF-8 字节预算截断、front-matter 剥离与新鲜度时间戳。
 - [z11y11w/dsh-context-slimmer](https://github.com/z11y11w/dsh-context-slimmer) — 把 DSH 主代理不常用的全局工具按组折叠，模型需要时再展开，减少每轮工具说明书的 token。
@@ -9071,7 +9136,7 @@ dsh plugin --profile web add dshmarket
 - [aftres/logideal-verify-dsh](https://github.com/aftres/logideal-verify-dsh) — ?????? LogiDeal Deal Receipt v1 ? Deal Proof v1 JSON ??? DSH ?????????????????
 - [agentearth-ai/agentearth-integrations#agentearth](https://github.com/agentearth-ai/agentearth-integrations/tree/main/dsh/agentearth) — 2800+ 工具一站调用：AI 生图生视频、电商选品分析、社媒内容与舆情、股票金融数据，注册一次全打通。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [agentmail-to/dsh-agentmail](https://github.com/agentmail-to/dsh-agentmail) — 用 AgentMail 给 agent 配一个自己的收件箱：发信、读信、搜索与打标签共十一个工具；收到的邮件按邮件线程分派，每个线程对应一个独立会话；所有外发邮件都要过审批与收件人白名单。
-- [AgentSQLX/sqlx-mcp-server#dsh](https://github.com/AgentSQLX/sqlx-mcp-server/tree/main/plugins/dsh) — SQLX MCP 通过 OAuth 或令牌将 DSH 接入已运行的 SQL MCP Server，让智能体查看表结构并查询已授权的数据库。
+- [AgentSQLX/sqlx-mcp-server#dsh](https://github.com/AgentSQLX/sqlx-mcp-server/tree/main/plugins/dsh) — SQLX MCP 让 DSH 直连多个数据库，浏览表结构并执行 SQL。新实例默认允许写入，可逐个设为只读，实际权限由数据库账号决定。
 - [AgentTools-Cloud/agent-tools-dsh](https://github.com/AgentTools-Cloud/agent-tools-dsh) — 通过 DSH 自带的 MCP 客户端接入 agent-tools.cloud 托管的 MCP 服务，并附带一个使用说明 skill：按意图搜索 x402 付费 API、远程 MCP 服务和 A2A 智能体，查看在线状态与质量评级，并在接入某个 MCP 服务前对它做恶意代码和提示词注入的静态扫描。搜索不需要 key。
 - [ahao430/dsh-workhub](https://github.com/ahao430/dsh-workhub) — 钉钉与云效的个人工作数据中心：把待办、日志、AI 听记、考勤、日程、项目、需求、代码提交与报工同步到本地 SQLite，展示驾驶舱、工作日历、项目分析与智能报告，并向 Agent 提供 workhub_* 工具。需先安装并登录 DWS CLI（`dws auth login`）；云效 PAT 仅存 macOS 钥匙串。
 - [ai-tools-mtl/Aurify#bundle-patent](https://github.com/ai-tools-mtl/Aurify/tree/main/packages/bundle-patent) — dsh 专利撰写把关人：动笔前先检索中国专利给出三档结论，再走五方对齐访谈、八章交底书、附图与仿真实验、七维审查与 docx/PDF 导出全流程。技能开箱即用；检索、导出与实验工具来自内置的 Python MCP 服务，默认关闭——在 ~/.dsh/patent-services.yaml 里开一行即启用，uvx 会从 PyPI 自动拉取。
@@ -9116,6 +9181,7 @@ dsh plugin --profile web add dshmarket
 - [AmahaHanasaki/dsh-mtrans](https://github.com/AmahaHanasaki/dsh-mtrans) — 四个 DSH 工具，用于翻译 MTool 格式的游戏文本：mtrans_info 分析 ManualTransFile.json，mtrans_prepare 把文本键拆成块文件，mtrans_apply 合并译文回写，mtrans_translate 通过已注册的大模型服务整篇翻译（日译中或英译中）。
 - [AmahaHanasaki/dsh-ra2-csf](https://github.com/AmahaHanasaki/dsh-ra2-csf) — 读写并保存红色警戒 2／尤里的复仇 CSF 字符串表（含 RA2 补码编码），并可直接用 RA2CStrEditor 打开文件。
 - [AmahaHanasaki/dsh-ra2-mix](https://github.com/AmahaHanasaki/dsh-ra2-mix) — 读取红色警戒 2／尤里的复仇 MIX 归档（含 Blowfish 加密的条目表），按文件名、序号或文件 ID 提取条目。
+- [amazingcoderpro/dsh-wxmp-publisher](https://github.com/amazingcoderpro/dsh-wxmp-publisher) — 通过 404w 服务在 DeepSeek Harness 中发布微信公众号草稿：在设置页保存 API Key，按需加载 MCP 工具，上传封面与正文图片，并管理草稿、发表、永久素材与留言。
 - [Ambulr/dsh-soda-download-radar](https://github.com/Ambulr/dsh-soda-download-radar) — DSH 下载雷达：跟着会话里的 curl / wget / aria2c / git clone 报进度（百分比 · MB/MB · 速度），多任务合并，慢速报警并按域名建议换镜像；顶部进度条 + 会话提醒两个开关，设置页可改阈值。
 - [amd47802574/dsh-agents-editor](https://github.com/amd47802574/dsh-agents-editor) — 在设置面板里直接查看和编辑宿主全局规则文件 ~/.dsh/AGENTS.md 的可视化编辑器：Ctrl+S 保存并自动备份、外部修改冲突检测（409 提示）、备份预览与一键恢复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Ame-Choo/dsh-study-coach](https://github.com/Ame-Choo/dsh-study-coach) — DSH 的学习教练：把一门课拆成知识地图（大类 / 模块 / 最小单元），逐单元记六档掌握度，按资料索引排每日任务，带错题本与记忆卡，并自带一个网页面板。
@@ -9137,6 +9203,7 @@ dsh plugin --profile web add dshmarket
 - [Ansonfishing/dsh-ca-ref](https://github.com/Ansonfishing/dsh-ca-ref) — DSH 的 Clean Architecture 参考库:8 个钉版参考仓(Go / Java / C# / Python)索引进本地 FTS5,提供断言规则、审查台账与只读观察窗面板。
 - [Antigen-1/dsh-data-curation](https://github.com/Antigen-1/dsh-data-curation) — 用于数据核对与清洗的 dsh 插件：原始材料保持只读，一格数据只有在多个独立校验一致后才被接受，每个接受值都保留来源与审计痕迹。
 - [AntonyLang/dsh-roam-planner](https://github.com/AntonyLang/dsh-roam-planner) — 面向 DeepSeek Harness 的行程工作台：地图页按天展示站点，roam_* 工具负责起草、审阅与采用行程，可选接入火车票和小红书笔记的 MCP 数据源。
+- [anwesc/dsh-mcp-workspace](https://github.com/anwesc/dsh-mcp-workspace) — 按工作区管理 DeepSeek Harness 的 MCP 服务器：兼容读取 Claude Code、Cursor、VS Code、Codex、Copilot 配置，默认批准并支持逐个停用，还能把全局 dsh-mcp-client 条目迁移到对应工作区。
 - [anysearch-team/anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) — 基于 AnySearch 的实时网页与垂直搜索插件，为 DeepSeek Harness 提供搜索工具。
 - [anyuer678/dsh-logtimeline](https://github.com/anyuer678/dsh-logtimeline) — 用中文自然语言时间描述查询本地日志（如「昨天下午」「3小时前」）——精确时间范围、匹配行、级别统计，完全离线。
 - [aomk20201110-commits/CST_AI](https://github.com/aomk20201110-commits/CST_AI) — 面向 CST Studio Suite 的安全、可恢复自动化与分析插件，支持任务规划、求解预算控制、持久化运行、结果提取、远场分析和参数扫描。
@@ -9203,7 +9270,7 @@ dsh plugin --profile web add dshmarket
 - [bauerelizabeth07139/mcp-simple-image](https://github.com/bauerelizabeth07139/mcp-simple-image) — 通过 StepFun 兼容接口文生图:把无 npm 依赖的 Python MCP 服务器挂在 NDJSON 桥后面,用 mcp__simple_image__simple_image 生成并返回图片 URL。需 PATH 上有 Python 3.8+ 并设置 STEP_API_KEY。
 - [bauerelizabeth07139/opencode-tokenrhythm-image-mcp](https://github.com/bauerelizabeth07139/opencode-tokenrhythm-image-mcp) — 用 TokenRhythm 生成图片:把无 npm 依赖的 Python stdio MCP 服务器挂成 mcp__tokenrhythm_image__generate_image,用 qwen-image-2.0 或 wan2.7-image 生成并存到你指定的目录。需 PATH 上有 Python 3.8+ 并设置 TOKENRHYTHM_API_KEY。
 - [beacon-ai-labs/dsh-dongleya#html5-courseware-game-3d-picturebook](https://github.com/beacon-ai-labs/dsh-dongleya) — 懂了鸭官方互动创作插件：免登录即可创作多端自适应单文件动态课件、3D演示、知识小游戏与绘本并执行本地静态检查，支持一键浏览器授权连接账号、上传及管理云端草稿。
-- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) — DSH Explore 是 Beacon AI Labs 为 DeepSeek Harness 开发的 AI 作品库插件。在对话里搜索 AI 游戏、AI App 交互和数据可视化案例，在侧栏试玩小游戏、探索 3D 场景或看交互图表。可为支持改编的互动作品起草带署名和原作链接的 Remix 提示词。
+- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) — DSH Explore 是 Beacon AI Labs 的 AI 作品库。在 dshapp.ai 试玩小游戏、体验 3D 场景和交互图表。安装 DeepSeek Harness 插件后，在「探索」侧栏搜索 AI 游戏、AI App 交互和数据可视化案例。部分互动作品可点「做个同款」，在新对话里打开 Remix 草稿。
 - [BeatAPI/beatapi-agent-plugin#dsh-geo](https://github.com/BeatAPI/beatapi-agent-plugin/tree/main/packages/dsh-geo) — 通过工作区权限受限的 MCP Key 连接已有本地 BeatGEO，操作品牌、AI 可见度证据和草稿；附带连接诊断与同品牌 SEO 页面操作 Skill。
 - [BeatAPI/beatapi-agent-plugin#dsh-social](https://github.com/BeatAPI/beatapi-agent-plugin/tree/main/packages/dsh-social) — 提供社媒能力发现、价格预览、确认后读取、历史结果取回及来源表格；付费读取需要 BeatAPI key。
 - [Beatther-c/dsh-api-client](https://github.com/Beatther-c/dsh-api-client) — DeepSeek Harness 的 Agent 原生 API Client：Postman 级调试 UI（右键菜单与完整键盘导航的请求树、可调宽侧栏、自动生成 Header 分层预览——逐项可停用、敏感值恒脱敏），六个 api_client_* Agent 工具与 Human UI 共用同一请求核心、脱敏与审计链，Postman Collection v2.1 导入附迁移报告，环境变量经 SecretRef 间接引用，SSRF 网络策略默认 fail-closed。
@@ -9348,6 +9415,7 @@ dsh plugin --profile web add dshmarket
 - [cogito0823/dsh-motion](https://github.com/cogito0823/dsh-motion) — 用 DeepSeek Harness 制作动画短片：你描述想要的视频，Agent 把动画写成 HTML/Canvas 代码，插件生成预览图、用无头 Chrome 与 FFmpeg 在本地渲染 MP4、按需加入旁白和音乐，并检查成片。
 - [ColinCNC/dsh-ask-around](https://github.com/ColinCNC/dsh-ask-around) — 在对话里问问 Codex、Claude Code 或 ANTI（Google Antigravity）的意见，只读，使用你自己的命令行登录，并可在设置页为每家选择默认型号。
 - [Congxiang1994/dsh-qa-mode](https://github.com/Congxiang1994/dsh-qa-mode) — 新增一个「问答模式」预设，只挂检索、网页抓取与只读文件工具：没有终端、写文件、子代理、工作流和技能。
+- [coocier/wechat-auto-ops-mcp#dsh-plugin](https://github.com/coocier/wechat-auto-ops-mcp/tree/main/packages/dsh-plugin) — 内置零第三方依赖的 wechat-auto-ops-mcp Python 核心，支持多公众号草稿箱运营（只建草稿绝不发表）、4 组可开关工具、Outbox 40164 补推与官方定时调度联动指引。
 - [coolbreezecoin/dsh-wechat-mp](https://github.com/coolbreezecoin/dsh-wechat-mp) — 把 markdown 变成排好版的微信公众号草稿：样式逐条内联到元素上（编辑器会丢弃 `<style>` 块和 class 名），每张本地图片走微信自己的上传接口以免被过滤，然后创建草稿；不做群发。
 - [CoolrfulDARkness/resource-lease#plugin](https://github.com/CoolrfulDARkness/resource-lease/tree/main/plugin) — 给并行 agent 用的跨进程资源租约：CLI、MCP server 与 DSH 插件共用同一套锁文件，所以不同工具驱动的 agent 也会互相排斥；租约带 TTL 和用途说明，当前持有者会注入每步的模型上下文。
 - [CoolTea001/dsh-cool-plugins#dsh-cool-terminal](https://github.com/CoolTea001/dsh-cool-plugins/tree/master/plugins/dsh-cool-terminal) — 终端插件 — 真 shell、工作区同步、状态常驻、常用命令管理、命令补全、命令自启动。
@@ -9396,7 +9464,7 @@ dsh plugin --profile web add dshmarket
 - [data-ai-platform/dsh-ai-html-report](https://github.com/data-ai-platform/dsh-ai-html-report) — 把已有的数据报告、报表或分析结论生成 HTML 报告、网页或数据看板：在 DeepSeek Harness 中发起 HTML 报告生成、等待完成、定位产物、预览网页，并到数据平台查看或编辑报告。注：注册了显式匿名（auth: 'anonymous'）HTTP 路由，绕过 DSH 路由准入。
 - [data-ai-platform/dsh-ai-us-stock-analysis](https://github.com/data-ai-platform/dsh-ai-us-stock-analysis) — 美股分析：用复权日线比较谷歌（GOOGL）、英伟达（NVDA）、苹果（AAPL）等股票的收益率、波动率和最大回撤，在交互报告中查看股价走势和相关性热力图。需登录云端账号。
 - [data-ai-platform/dsh-semantic-layer](https://github.com/data-ai-platform/dsh-semantic-layer) — DeepSeek Harness 的 AI 数据分析语义层（Semantic Layer），为 Data Agent 和 ChatBI（对话式 BI）提供可复用的指标口径、表关系和业务规则，支持自然语言问数（Text-to-SQL、Text2SQL、NL2SQL）和只读 SQL 查询。可连接 MySQL、PostgreSQL、SQLite、ClickHouse、SQL Server、BigQuery、Snowflake、Databricks、Amazon Athena、MotherDuck、Trino、PrestoDB 和 Starburst；另提供 MariaDB、StarRocks、Amazon Redshift、AlloyDB、Cloud SQL 和 Amazon RDS 连接模板。内置 Northwind 离线示例，无需数据库账号即可试用。
-- [data-x-api/dsh-dataxapi](https://github.com/data-x-api/dsh-dataxapi) — 通过 DSH 自带的 MCP 客户端接入 DataXAPI 远程 MCP（五个工具：find、describe、call、read_more、account），并附带一个技能，读取抖音、小红书、微信公众号、微博、B站、知乎、TikTok、YouTube 等平台的公开数据。查接口和价格不需要 Key，真正调用从环境变量 DATAXAPI_API_KEY 读取。
+- [data-x-api/dsh-dataxapi](https://github.com/data-x-api/dsh-dataxapi) — 通过 DSH 自带的 MCP 客户端接入 DataXAPI 远程 MCP（五个工具：find、describe、call、read_more、account），并附带两个技能（dataxapi-data 查公开数据、dataxapi-topic-comments 汇总话题评论），覆盖抖音、小红书、微信公众号、微博、B站、知乎、TikTok、YouTube 等平台。查接口和价格不需要 Key，真正调用从环境变量 DATAXAPI_API_KEY 读取。
 - [Datus-ai/dosi-plugins](https://github.com/Datus-ai/dosi-plugins) — Dosi 数据语义层：用 Apache Ossie 文件定义指标、语义模型和本体，并编写决策规则，由本地引擎编译成 SQL，在数仓、DuckDB 或 SQLite 上执行。侧边栏页面展示指标血缘和决策树。
 - [davchien/dsh-tongdaxin-mcp](https://github.com/davchien/dsh-tongdaxin-mcp) — 把通达信托管 MCP 服务接入 DeepSeek Harness（移植自 WorkBuddy 的 tdx-connector）：注册 20 个 mcp__tongdaxin__ 工具，覆盖实时行情、K 线、条件选股、技术指标、F10 数据、期货、期权、资讯、公告、研报与宏观数据，并内置 OAuth 授权中继把浏览器里的授权结果直接送回 DSH（macOS 与 Windows 已实测，Linux 尚未实测）。
 - [david-zdw/dsh-image-studio](https://github.com/david-zdw/dsh-image-studio) — DSH 侧边栏生图工作台：Agnes、OpenAI GPT Image、Grok、OpenAI 兼容接口各自独立 Key，支持文生图和最多 5 张参考图、本地历史、/image 工具，以及插件内 GitHub 更新按钮。
@@ -9413,7 +9481,7 @@ dsh plugin --profile web add dshmarket
 - [Deanyu148/dsh-import-newapi](https://github.com/Deanyu148/dsh-import-newapi) — 一键从new api站点导入复制的连接信息。
 - [DeepLifeStudio/dsh-lark-studio](https://github.com/DeepLifeStudio/dsh-lark-studio) — 飞书智能工作台：一句话生成多维表格，并在侧栏处理日程、待办、群聊、邮件与通讯录。
 - [DeepTrial/dsh-bash-rtk](https://github.com/DeepTrial/dsh-bash-rtk) — 将符合条件的 shell 命令路由给 rtk，压缩工具输出并节省 token。
-- [deer-ai/dsh-subagent-doubao](https://github.com/deer-ai/dsh-subagent-doubao) — 通过官方 ACP 接口把本机已登录的豆包 CLI 注册为 DSH 子代理后端：每次委派启动一个新的 doubao acp serve 进程，只发送一个自包含文本任务并仅返回最终答案，模型、推理强度与无人值守权限姿态按实例固定。
+- [deer-ai/dsh-subagent-doubao](https://github.com/deer-ai/dsh-subagent-doubao) — 通过官方 ACP 接口把本机已登录的豆包 CLI 注册为 DSH 子代理后端：每次委派启动一个新的 doubao acp serve 进程，只发送一个自包含文本任务并仅返回最终答案，模型、推理强度与无人值守权限姿态按实例固定。已适配 DeepSeek Harness 0.4.0-rc.2（支持同一 0.4.0 核心的 rc.2 及之后版本）。
 - [Delthin/dsh-plugins#tool-wrap](https://github.com/Delthin/dsh-plugins/tree/main/packages/tool-wrap) — 在 PTC 会话中把工具定义精简为插件级简介与工具名，模型以精确插件 ID 调用 unwrap 时返回当前可见的完整工具包，不改变作用域与调用权限。
 - [dengwei84/dsh-session-digest](https://github.com/dengwei84/dsh-session-digest) — 跨工作区会话摘要：搜索本机所有工作区的 DSH 会话，再按预算读取选中会话的对话摘要；只读，不改动被引用的会话。
 - [dengwei84/dsh-workspace-tidy](https://github.com/dengwei84/dsh-workspace-tidy) — 工作区自动整理插件：每轮结束时把根目录的临时文件、渲染产物和生成脚本收进隐藏的 .dsh 目录，不拦截、不删除，让工作区保持整洁。
@@ -9717,7 +9785,7 @@ dsh plugin --profile web add dshmarket
 - [Haitang-Hub/dsh-infinite-canvas](https://github.com/Haitang-Hub/dsh-infinite-canvas) — 无限画布：Agent 驱动的无限 AI 创作画布，节点上编排并生成文本/图片/视频/音频，内置零依赖本地桥（MCP + 浏览器工具执行器）、技能与节点插件市场
 - [halcyon6669/dsh-db-mcp](https://github.com/halcyon6669/dsh-db-mcp) — DSH 里的数据库工作台：可以直接导入 DBeaver 已有的连接（读 data-sources.json，本地解密已保存的口令），也可以手工登记 SQLite、PostgreSQL、MySQL、Oracle 数据源，然后交给智能体通过 8 个 mcp__db__ 工具使用——list_datasources、list_tables、describe_table、sample_rows、execute_sql、explain_query、get_ddl、test_connection。数据源默认只读，一个全局开关才放开 INSERT/UPDATE/DDL；每次调用都限制行数并写入 JSONL 审计日志。另有分组、批量操作、只读结构浏览，以及依赖可在面板一键安装的内置 Python MCP 服务。不需要改 DSH 的任何文件。
 - [Han-1413141/dsh-codex-computer-use](https://github.com/Han-1413141/dsh-codex-computer-use) — 让 DSH 当前模型通过已安装的 Codex Computer Use 运行时读取和操作 Windows 应用，并保留每个会话的应用授权。
-- [hanbingzhiyao/deepseek-everything-plus](https://github.com/hanbingzhiyao/deepseek-everything-plus) — 在本地 Everything 索引上按文件名检索，支持多模式并行查询，并可先计数再取结果。
+- [hanbingzhiyao/deepseek-everything-plus](https://github.com/hanbingzhiyao/deepseek-everything-plus) — 基于本机 Everything 索引的文件搜索工具：按文件名搜索并检索本地文件，支持多模式并行查询，并可先计数再取结果。
 - [HanEightTurtle/dsh-web-run](https://github.com/HanEightTurtle/dsh-web-run) — 用 web_run 替换官方 web_fetch 工具：支持 HTTP 静态文档的 outline、find、read_range，以及 patchright 浏览器活页面上的 click、type、press、scroll 与导航操作；保留 web_search 用于发现 URL。
 - [hanjc24/dsh-thu-learn](https://github.com/hanjc24/dsh-thu-learn) — 一次性关联清华（THU）统一身份认证（密码与二次认证凭据存入 DSH 凭据库，用于静默续期），为 agent 提供网络学堂2018（learn2018，learn.tsinghua.edu.cn，即 learnX 客户端连接的服务）的 11 个工具：课表、考试、公告、作业（提交需审批）、课程文件、搜索，以及限定在会话工作区内的下载。
 - [HanQing404/dsh-liuyao](https://github.com/HanQing404/dsh-liuyao) — 六爻纳甲解卦：铜钱或蓍草起卦，八宫世应、纳甲六亲、六神、伏神、旬空、月建日辰与动变，按用神旺衰断吉凶、定应期，并附《周易》经传原文；含侧栏面板与三个 agent 工具。
@@ -9849,6 +9917,7 @@ dsh plugin --profile web add dshmarket
 - [inquark7-cmd/dsh-inbox-manager](https://github.com/inquark7-cmd/dsh-inbox-manager) — 为模型提供工具：查看并调整会话待处理消息队列的顺序与移除，以及保存、编辑、列出、发送持久化草稿。
 - [insideyou-0501/dsh-mech-workbench](https://github.com/insideyou-0501/dsh-mech-workbench) — 工科与数学题解工作台：九个工具覆盖读题、求解、出图与校核，另附四个随包技能。需要带 numpy 与 Pillow 的 Python。读图、图形校核与公式排版依赖你已配置密钥的视觉模型提供商，图片会发给它；未配置密钥时这些功能报失败，其余工具照常可用。
 - [Instant-KING/dsh-ai-library](https://github.com/Instant-KING/dsh-ai-library) — DSH 的本地资料馆：把本机文件与产物索引成可搜索的卡片树，支持 PDF / Office / 图片预览，另带论文检索（arXiv、OpenAlex、Crossref 等）、把网页存成 markdown 快照、插件市场标签页，以及已装插件资源的同步与一键切换（人设、表情包图集、鲸鱼挂件素材）。包含 18 个工具与 22 条宿主路由。
+- [intelfabs/dsh-prompt-library](https://github.com/intelfabs/dsh-prompt-library) — 将最终回复、显式 prompt 代码块或手写提示词保存到本地可搜索的提示词库，插入输入框，并通过 DSH 辅助模型任务自动生成标题。
 - [internetdata/dsh-plugin](https://github.com/internetdata/dsh-plugin) — 将 DeepSeek Harness 连接至 InternetData 托管 MCP 服务（支持浏览器登录或 API Key），提供 14 个只读工具与 5 项技能，用于在对话中查询 IP、域名或自治系统（AS）；需 InternetData 账号，免费版返回国家、网络与 Tor 标记，付费版另含城市、公司及 VPN/代理标记。
 - [internettrollwatt/dsh-cua-driver](https://github.com/internettrollwatt/dsh-cua-driver) — 自包含的 DSH profile 插件：把 cua-driver 0.46.1（Windows x86_64）驱动套件桥接进 DSH，提供约 63 个 cua_* 后台桌面与浏览器自动化工具（UIA 观察、不抢焦点的 PostMessage 输入、CDP 浏览器控制、代理光标叠加层、录制与诊断），并内置 /cua-driver skill。仅限 Windows x64；随包带预编译的 cua-driver.exe，并以 --grant existing-profile 启动它，所以这些工具可以接入你正在运行的 Edge 或 Chrome 配置并在其已登录的会话里操作。
 - [intsig-textin/dsh-plugin-xparse](https://github.com/intsig-textin/dsh-plugin-xparse) — 为 DeepSeek Harness 提供结构化的 TextIn xParse 工具与文档解析 Skill，支持文档解析、缓存内容导航和持久化多文档任务，并集成 AppKey 或 Device OAuth 认证、付费操作审批及跨平台内嵌 CLI。
@@ -9945,6 +10014,7 @@ dsh plugin --profile web add dshmarket
 - [jinhuoooo/dsh-prompt-polish](https://github.com/jinhuoooo/dsh-prompt-polish) — 输入框 ✨ 一键润色按钮：参考 WorkBuddy 润色（humanizer-zh）规则改写提示词与草稿（去除 AI 写作痕迹、调整句式节奏，按指令/提问/普通文本分类处理），默认使用免费的智谱 GLM-4.5-Flash，也支持任意 OpenAI 兼容 API，断网时回退到本地规则引擎。
 - [Jinliyun-Hub/dsh-zh-server](https://github.com/Jinliyun-Hub/dsh-zh-server) — 把文件夹、.zip 或 .mrpack 形式的 Minecraft 整合包转换成可运行服务端：识别 Minecraft 版本与加载器，按自制移除库分类 Mod，安装服务端核心，并生成启动脚本、服务器配置和转换报告。纯 Node.js，不包含可执行文件或原生二进制。
 - [JinlongLiao/dsh-viaim](https://github.com/JinlongLiao/dsh-viaim) — 通过 OAuth 连接 viaim 账号，使用 viaim MCP 服务在对话中查询录音、转写和已有 AI 摘要。
+- [JINLUOSHIJIN/dsh-deepseek-viewer](https://github.com/JINLUOSHIJIN/dsh-deepseek-viewer) — 只读的 DeepSeek 网页对话工作台与 Agent 工具：检索并阅读 chat.deepseek.com 历史对话、提取带出处的结论卡、导出 Markdown/JSON，还可置顶并按分类树整理。 兼容 DSH 0.3.0-rc.1 至 0.3.x 正式版、0.4.0-rc.1 至 0.4.1-alpha.1 及后续 0.4.x 正式版。
 - [jinshan3690/dsh-plugin-yapi](https://github.com/jinshan3690/dsh-plugin-yapi) — 为 DeepSeek Harness 提供 YAPI 接口文档面板，支持搜索、多标签、字段树与勾选复制。需自备 YAPI 服务与账号。
 - [jinsiyu/dsh-auto-open-web](https://github.com/jinsiyu/dsh-auto-open-web) — deepseek harness自动打开浏览器插件，内置WebView2程序实现轻量级桌面化。
 - [jinsiyu/dsh-safemode-profile](https://github.com/jinsiyu/dsh-safemode-profile) — dsh安全模式插件，通过构建空白profile实现零第三方插件启动。
@@ -10163,6 +10233,7 @@ dsh plugin --profile web add dshmarket
 - [LinJohn8/dsh-local-Sub2api](https://github.com/LinJohn8/dsh-local-Sub2api) — 把一套本机私有的 Sub2API 网关（Sub2API + PostgreSQL + Redis，Docker 方式）内嵌到 DeepSeek Harness 侧栏，并自动本地登录。仅限 Windows，需已装好 Docker Desktop 与 WSL2 后端；首次启动要从 Docker Hub 拉取约 250 MB 镜像，并占用本机 18080、18081 端口。
 - [linkpain/dsh-desktop-pilot](https://github.com/linkpain/dsh-desktop-pilot) — 面向 DeepSeek Harness 的 Windows 桌面操控：用语音或文字下达指令，把截图交给已配置的视觉模型，由模型逐步执行鼠标或键盘动作，在悬浮 HUD 显示进度，按 F9 急停。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [linlinxxy77-hue/dsh-paper-translate](https://github.com/linlinxxy77-hue/dsh-paper-translate) — 把英文论文 PDF 译成中文 DOCX 并按原版式重排（插图、图注、三线表、公式、参考文献位置不变，参考文献正文保留英文），并可生成文献总结。将 Python 流水线（解析、重建、校验）封装为 16 个 DeepSeek Harness 工具。
+- [linst69/dsh-skydive](https://github.com/linst69/dsh-skydive) — 在 Windows x64 上用 /skydive 打开浮窗，通过文字或听写让 AI 读取并标注指定窗口。截图可选，每次鼠标或键盘操作都需确认。
 - [LinXueyuanStdio/dsh-invest#dsh-invest-app-industry-chain](https://github.com/LinXueyuanStdio/dsh-invest/tree/main/apps/dsh-invest-app-industry-chain) — 请先安装 dsh-invest-workbench。沿三维产业链追溯上下游产品和相关上市公司，拆装人形机器人与芯片封装，查看行情和公告。
 - [LinXueyuanStdio/dsh-invest#dsh-invest-app-world](https://github.com/LinXueyuanStdio/dsh-invest/tree/main/apps/dsh-invest-app-world) — 请先安装 dsh-invest-workbench。在交互地球上比较各国的世界银行发展指标和年度变化，查看国家档案、股指与汇率。
 - [LinXueyuanStdio/dsh-invest#dsh-invest](https://github.com/LinXueyuanStdio/dsh-invest/tree/main/apps/dsh-invest-workbench) — 一句话，让 DeepSeek Harness 创造财富。开源 AI 投资工作台，覆盖 A 股、港股、美股、日股、韩股、基金、期货、加密货币和预测市场。集全球行情、智能选股、K 线图表、自动盯盘、量化回测、模拟盘与策略交易于一体。数据本地存储，模型自由选择，插件自由扩展。
@@ -10365,7 +10436,7 @@ dsh plugin --profile web add dshmarket
 - [mahmadali91/dsh-google-workspace](https://github.com/mahmadali91/dsh-google-workspace) — 面向 DeepSeek Harness 的 Google Workspace、Google Analytics 和 Gemini 工具集：74 个工具和 24 个技能，覆盖文档、表格、幻灯片、云端硬盘、Gmail、日历、任务、联系人、表单、Google Chat、Meet、Google Analytics 4、Google Search Console、Gemini Developer API 和 Vertex AI。
 - [MaiMai0812/dsh-model-failover](https://github.com/MaiMai0812/dsh-model-failover) — 模型接力路由器：把已接入 DSH 的全部模型排成优先级模板，失败时先原地重试再换下一个模型，限流只短暂冷却，故障按会话隔离，整轮失败或撞到 token 上限时自动补发「继续」。
 - [majestyjun/artifact-space](https://github.com/majestyjun/artifact-space) — 在 DSH 侧栏新增「产物空间」入口，按工作区与会话分组列出每个会话的最终有效产物，支持编辑器风格预览、图片预览、跨工作区与会话搜索、收藏夹与每个文件的来源追溯。
-- [Making-acid/dsh-plugin-comfyui](https://github.com/Making-acid/dsh-plugin-comfyui) — 让 DeepSeek Harness 用本机 ComfyUI 真正生图——自动查找或启动本地服务，在对话里完成文生图并附图。
+- [Making-acid/dsh-plugin-layerstream-comfyui](https://github.com/Making-acid/dsh-plugin-layerstream-comfyui) — LayerStream-Diff + ComfyUI 联合插件：接入 LayerStream-Diff 原生 C++ 逐层流式扩散引擎（Windows x64，需安装 LayerStream-Diff：4 GB 显存限额、0-CUDA 核显、双卡混合、Krea2 生图、Wan2.1/Wan2.2 GGUF 视频与通用流式）并内置跨平台本地/远程 ComfyUI HTTP 生图。
 - [MaoYuUFubuKi/acfun_momo](https://github.com/MaoYuUFubuKi/acfun_momo) — A站（AcFun）账号工具包：看动态和排行榜、读/发评论和文章、投蕉、关注、搜索、直播监控、消息监听和定时巡逻。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [maplewf/dsh-kube](https://github.com/maplewf/dsh-kube) — DeepSeek Harness 的 Kubernetes 工作台：基于 kubectl 的多集群工具、交互式 OIDC 登录、CRD 列表、容器终端、YAML 编辑、RBAC 视图、节点封锁/解封/排空与集群读写模式。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [MarcoHoo/dsh-screenkit](https://github.com/MarcoHoo/dsh-screenkit) — 在 Windows 10/11 x64 上用 DSH 配置的模型划词翻译，标注截图并置顶贴图，或将选区录制为 MP4 视频或 GIF 动图。连续按 Alt+W 可从新到旧逐张找回本地历史截图。
@@ -10484,6 +10555,7 @@ dsh plugin --profile web add dshmarket
 - [MuzeWinter/dscomputer-control](https://github.com/MuzeWinter/dscomputer-control) — 为 dsh 提供 Windows 桌面自动化：14 个工具，可枚举应用与窗口、抓取被遮挡也能截的窗口截图、读取无障碍树，并执行真实输入——点击、输入文字（含中文）、按组合键、滚动与拖拽。加载机器上已安装的官方电脑控制运行时（@oai/sky），按厂商目录枚举发现，引擎升级换目录也不会失效。
 - [mwk719/dsh-file-share](https://github.com/mwk719/dsh-file-share) — 在 Windows 桌面版 DSH 的文件卡片上右键（或点「…」更多菜单）→ 选择「分享」→ 选择应用（目前支持微信、飞书、钉钉）→ 在打开的应用中选择联系人并 Ctrl+V 粘贴发送。只把本地文件复制到剪贴板，不上传、不读取聊天、不自动发送。若应用未能自动打开，请从系统托盘或任务栏手动打开后重试。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [myhylijp/my-dsh-connector-hub](https://github.com/myhylijp/my-dsh-connector-hub) — 连接器面板：列出并可新增、编辑、删除本部署的 MCP（流式 HTTP 或 stdio）与 REST 服务；MCP 连接器可测试连接并读出工具清单。
+- [mymofo/dsh-dl-steward](https://github.com/mymofo/dsh-dl-steward) — 面向 DSH Agent 的下载控制面：支持多连接续传、自动选线、来源完整性校验与任务管理，以及已使用文件的安全清理与可恢复隔离区。
 - [mymofo/dsh-ghd-freedownload](https://github.com/mymofo/dsh-ghd-freedownload) — 在 DSH 输入框上方显示 Ghost Downloader 的下载进度、速度与剩余时间，支持换源、取消、打开文件，并适配深色模式。
 - [mysterycode-liwen/dsh-cloudflared-tunnel](https://github.com/mysterycode-liwen/dsh-cloudflared-tunnel) — DeepSeek Harness 插件，可在侧边栏管理 Cloudflare Tunnel，支持创建隧道、配置 Ingress 路由和快速隧道，并可通过 API Token 或本地凭据保险箱登录。
 - [mysterycode-liwen/dsh-email](https://github.com/mysterycode-liwen/dsh-email) — DeepSeek Harness 侧边栏邮件客户端，收发 QQ、163、Gmail 等 IMAP/SMTP 邮箱，支持新邮件通知、未读角标、已读未读筛选，授权码保存在本机凭据保险箱。
@@ -10750,6 +10822,7 @@ dsh plugin --profile web add dshmarket
 - [po-et/dsh-har-triage](https://github.com/po-et/dsh-har-triage) — 离线分析 HAR，以端点别名、原始条目索引和最小 HTML/JSON 证据定位请求问题；不录制或重放请求。
 - [po-et/dsh-http-probe](https://github.com/po-et/dsh-http-probe) — 为 agent 增加 http_probe 工具：探测 HTTP(S) 端点的状态码、延迟与关键响应头，HEAD 被拒时自动降级 GET，不下载响应体。
 - [po-et/dsh-sheet-diff](https://github.com/po-et/dsh-sheet-diff) — 按业务主键对齐 CSV/XLSX 改动，离线记录审阅结论与批注，核对源文件后生成反馈交接包。
+- [PommesPeter/dsh-sjtu](https://github.com/PommesPeter/dsh-sjtu) — 在 DeepSeek Harness 中查询上海交通大学课表，按页定位 Canvas 课件原文，查看作业要求和评分量规。
 - [poplarity/dsh-science-workbench](https://github.com/poplarity/dsh-science-workbench) — 可复现科学分析工作台：agent 驱动的 cell、内联图形与反馈重画、manifest 溯源、环境快照与出版级出图技能（9 个 bio_* 工具 + 工作台界面）。
 - [pordlm/dsh-antigravity-bridge](https://github.com/pordlm/dsh-antigravity-bridge) — 把本机 Antigravity CLI（agy）接入 DSH：可派遣的持久任务、人工审批卡片、并发隔离、一次性 headless 执行、只读 MCP 服务，以及支持图片输入的多轮对话模型通道。
 - [Poy-Coder/dsh-repo-watch](https://github.com/Poy-Coder/dsh-repo-watch) — 仓库守望：后台盯着你的 GitHub 仓库，只在真的有人等你时才说一句——你提的 thread 有人回复、有人 @ 你、请你 review、或有人给你的仓库开 issue。推送是一句报数（「有 4 条需要你」）而不是刷屏；要明细时再展开谁说了什么，deep 摘要给出每条的类型、该谁动（已修复 / 在推进 / 等你补充）、优先级及其理由、以及相似的旧 thread。关闭的 issue/PR 会自动结案，标了「已完成」的条目不会被下一轮轮询覆盖。推送通过飞书或微信通道插件完成；没有通道时只能查询，不能推送。
@@ -10895,6 +10968,7 @@ dsh plugin --profile web add dshmarket
 - [Shang-ZZ/dsh-diagram-design](https://github.com/Shang-ZZ/dsh-diagram-design) — 将 diagram-design 图表导出为 SVG/PNG，提取 draw.io/Mermaid/Excalidraw 结构，校验输出，并浏览 45 种图表类型。基于 cathrynlavery/diagram-design（MIT），需 python3，导出 PNG 还需 Playwright。
 - [shangshuo/dsh-sync](https://github.com/shangshuo/dsh-sync) — 把 DSH 配置档案（插件、设置、技能、界面偏好与可选的 MCP 连接器或 API Key）加密定时备份到 S3 兼容存储、WebDAV 或本地目录，恢复时自动重装缺失的插件。
 - [shangyunqiang1/DSH_Eplan](https://github.com/shangyunqiang1/DSH_Eplan) — DeepSeek Harness 的 EPLAN Electric P8 自动化与离线文档插件（仅 Windows，npm 包名 dsh-eplan-p8）：内置 eplan-mcp 通过 Remote Client 驱动正在运行的 P8 2025，提供安装路径设置页与 5 个技能，以及 5 套离线 SQLite 文档索引（P8 2025 API 参考、P8 2025 平台手册、P8 2026、P8 2027、EEC Pro 2026）。从 npm 包 dsh-eplan-p8 安装后，首次启动会自动下载并解压预构建索引，无需手动运行 setup.ps1 或解压附件；仅实机控制需要带 mcp 与 pythonnet 的 Python，四个离线文档服务器只需 Python 3.12+ 标准库。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [shangyunqiang1/dsh-cad-simulation](https://github.com/shangyunqiang1/dsh-cad-simulation) — 为 DeepSeek Harness 增加 CAD 与仿真能力：内置 GemCAD v0.6.20 运行时及 stdio MCP 代理（默认 discovery 模式暴露 20 个工具），提供离线交互式 3D/2D CAD 窗口、公开模型库搜索与下载，以及 8 个内置工程技能；建模与仿真内核需另行安装到本地 Python 环境。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [shanhai-city-states/kaipu-dsh-plugin-site#plugin-wisdom](https://github.com/shanhai-city-states/kaipu-dsh-plugin-site/tree/main/packages/plugin-wisdom) — 山海·开铺 智囊团插件：侧边面板，显示这个工位有哪些评审位、这些位子服务于哪些场景、以及过往会商的历史。可独立安装（无包依赖）；席位数据来自开铺网关，未配置服务端地址时会如实显示「通道未就绪」。可摘除：卸掉它不影响其他插件。
 - [shawnclink/dsh-bookmarks#dsh-bookmarks](https://github.com/shawnclink/dsh-bookmarks/tree/main/packages/dsh-bookmarks) — 把 X、YouTube、Reddit、B 站、知乎、小红书的收藏汇总到一个 DeepSeek Harness 面板：每天三条待读、按平台 / 收藏夹 / 角色筛选，一键导出到 Obsidian、提醒事项或日历。采集走 opencli 的浏览器扩展，需要 Chrome 装好扩展并登录这几个站。
 - [shawnkuku/aimcram-agent](https://github.com/shawnkuku/aimcram-agent) — 把本地资料或一个主题生成为可校验、可直接导入的学习库（章节、题目、知识图谱），并提供校验、组包与自检工具。
@@ -10929,6 +11003,7 @@ dsh plugin --profile web add dshmarket
 - [shuxidemosheng/dsh-skill-compat-plus](https://github.com/shuxidemosheng/dsh-skill-compat-plus) — 技能兼容层：把 Claude Code / Codex / ZCode 的技能目录挂载为 dsh 的只读技能提供方——支持 frontmatter 字段映射、名称 slug 规范化与热重载。
 - [shuxidemosheng/dsh-todolist](https://github.com/shuxidemosheng/dsh-todolist) — 官方 todo_write 的增强 fork：任务项支持优先级标签、会话内完整清单渲染，并提供可拖动的会话内浮动任务面板（位置记忆 / 双击复位 / 当前动作显示）。
 - [shuzitansuo/dsh-zentao-shuzitansuo](https://github.com/shuzitansuo/dsh-zentao-shuzitansuo) — 禅道 AI 工作台：浏览项目、任务与 BUG，支持 DeepSeek 对话、批量建任务和今日待办提醒。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [shyguochao/dsh-macos-adapt](https://github.com/shyguochao/dsh-macos-adapt) — 适配 macOS 剪贴板截图：上传前按真实字节纠正图片 MIME 类型，并将 TIFF、BMP、HEIC 等格式转换为 PNG 后交给 DSH。部分 HTTP 路由在 DSH 层显式设为匿名。
 - [Si-xiyu/dsh-BiliBridge](https://github.com/Si-xiyu/dsh-BiliBridge) — DeepSeek Harness 的 B 站工具：27 个工具，覆盖账号读取、预览后才写入的操作，以及分两阶段的视频证据（字幕、弹幕、画面、ASR）。
 - [SilverlingFox/dsh-pixelbar](https://github.com/SilverlingFox/dsh-pixelbar) — 把花再 Halo PixelBar 桌面像素屏变成 DSH 工具：经 HID 推短文字、切场景、设屏色、调氛围灯与音量，并可按需切回时钟。需 USB 连接设备；仅在 Windows 上验证；需要 Python 3.8+ 与 hidapi（pip install hidapi）。
 - [SIMON-WORLD/dsh-eco-indicator](https://github.com/SIMON-WORLD/dsh-eco-indicator) — 世界银行开放数据经济指标查询：GDP、通胀、贸易、人口等，无需 API 密钥。
@@ -10965,6 +11040,7 @@ dsh plugin --profile web add dshmarket
 - [songer522/dsh-launcher](https://github.com/songer522/dsh-launcher) — DSH Web 服务的 macOS 菜单栏应用，以及它所读取的 Host 插件：插件把运行中服务的端口、PID 与带 token 的 URL 写入 ~/.config/dsh-launcher/runtime.json，并在停止时删除，因此即使服务器是从终端启动的，也能在状态栏完成启动、打开、重启与停止。
 - [songrui111/TokenDNA](https://github.com/songrui111/TokenDNA) — 默认以影子模式估算命令输出可节省的字符数，可选启用函数索引、数值摘要和智能体隔离的原文回取。
 - [songsenand/yingzao#dsh-cad-harness](https://github.com/songsenand/yingzao/tree/main/dsh-cad-harness) — dsh 的机械 CAD 插件：Agent 负责生成，插件负责闭环——验收前做配合、运动与可制造性检查，最终判断留给你。
+- [Songsong13667288759/t0mua](https://github.com/Songsong13667288759/t0mua) — T0Mua DSH 插件包：4 个离线只读工具，列举、核验和预览自检两款内置 rev108 T10 产品页，并读取现行诚实边界；仅用 Python 3 标准库，零网络、零凭据。
 - [songzijiang/dsh-multi-subagent](https://github.com/songzijiang/dsh-multi-subagent) — 把本机已安装的 Antigravity CLI、OpenAI Codex CLI 与 Claude Code CLI 接成 DSH 可切换的外部 ACP 子代理，在输入框面板中设置开关、引擎、权限、模型、思考强度与调用倾向，并支持后台运行、只读进度查询和同会话续接；支持 Windows、macOS、Linux。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [SongZijianlove/dsh-phone-drop](https://github.com/SongZijianlove/dsh-phone-drop) — 局域网手机直传：电脑屏幕上出一个二维码，手机扫开就能拍照或扫描，文件直接落进电脑文件夹，全程局域网直连，不经过隧道也不经过云端。文档模式在手机浏览器里本地做自适应二值化、去噪、裁边，把普通照片变成黑白扫描件。插件会在 DSH 侧边栏底部加一个「手机直传」入口，点开就是二维码页；另有 phone_drop 工具供助手调用，同一个 CLI 也能脱离 DSH 独立运行。
 - [sorbte/dsh-search-relay](https://github.com/sorbte/dsh-search-relay) — 为 DeepSeek Harness 的 web_fetch 提供按请求直连/代理选路，并为 AI 生成的命令提供 loopback HTTP 代理。
@@ -11010,6 +11086,8 @@ dsh plugin --profile web add dshmarket
 - [summersummer-liu/dsh-su](https://github.com/summersummer-liu/dsh-su) — SketchUp Pro 2023 桥接插件：让 Agent 检查实时模型、执行 Ruby 任务脚本、保存 .skp 并截取视口 PNG。
 - [sunclxxx/dsh-select](https://github.com/sunclxxx/dsh-select) — 面向 Windows 10/11 (x64) 的 DSH 全局划词插件：通过悬浮操作调用 ctx.llm 翻译、解释和优化提示词，可切换模型、思考强度与场景模板，支持追问和按需保存，不创建会话或保留历史。
 - [SunnyRad/dsh-a-share-toolkit](https://github.com/SunnyRad/dsh-a-share-toolkit) — 把 A 股估值分位体检与个股财务体检做成 4 个可直接调用的工具：估值分位（PE/PB/PS 历史序列，亏损股负 PE 剔除、样本量门槛、周期股切 PB）与三表体检（勾稽校验、杜邦拆解、造假红旗、同业分位）。数据由调用方自带，本插件不取行情、不自带数据源。需要 Python 3.8 及以上（只用标准库）。
+- [Sunset-Shimmer-Devil/dsh-local-models#dsh-local-model-tools](https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-model-tools) — 使用本机 Ollama 本地模型时隐藏全局 MCP/插件工具，提供 local_tools_search/use/clear 按需启用少量工具。
+- [Sunset-Shimmer-Devil/dsh-qoder-input#package](https://github.com/Sunset-Shimmer-Devil/dsh-qoder-input/tree/main/package) — 通过 Electron CDP 从 DSH 控制 Qoder CN 聊天输入框：状态、DOM 输入、读取、清空与确认后发送。
 - [suomir1995/dsh-link-collect](https://github.com/suomir1995/dsh-link-collect) — 把收藏的链接存成你指定文件夹里的 Markdown 文件，带侧栏页面管理收藏夹与链接、全库搜索、自动抓取图标，以及三个 agent 工具。
 - [SupAngel1/SUP](https://github.com/SupAngel1/SUP) — 面向智能化养殖趋势，养殖工作平台基于 DeepSeek Harness 构建，聚焦对虾养殖场景。支持五种养殖模式、塘口档案、饲料投喂与水质检测，以及虾子打样和抓虾记录的规格与累计产量曲线；单塘产量页按虾种显示累计产量、存塘密度和存塘量，沼虾套白虾分白虾和沼虾计算。可按年份和造次封存复盘，修改历史批次的喂料和水质记录，并支持 Excel、JSON、CSV 导出。内置养殖 AI 助手提供风险评估与建议。
 - [supart/DSH-FHL-Image-Plugin](https://github.com/supart/DSH-FHL-Image-Plugin) — 为 DeepSeek Harness 提供 FHL Images 生图、多参考图编辑与透明 PNG，含四个 Agent 工具、最多十个 API Key Worker 的池、聊天内配置 Key，以及可固定单一模型的图像模型目录。
@@ -11018,6 +11096,8 @@ dsh plugin --profile web add dshmarket
 - [super-ding/dsh-influxdb](https://github.com/super-ding/dsh-influxdb) — DeepSeek Harness 的 InfluxDB 2.x 插件：6 个智能体工具加一个侧边面板，可执行 Flux 查询、查看 schema 与 bucket、管理连接、写入 line protocol。
 - [Super-QAQ/dsh-prompt-library](https://github.com/Super-QAQ/dsh-prompt-library) — 提示词库：保存常用提示词，在输入框旁的面板里搜索、按标签筛选、插入草稿或复制；可从链接用默认模型提取提示词，并为条目记录技能/插件依赖；Agent 通过 prompt_* 工具读写同一份数据。
 - [superdesigndev/treg](https://github.com/superdesigndev/treg) — 给 Agent 的工具目录：按「要做的事」检索约 2,600 个外部接口（SEO 与 SERP、外链、社交、人物与公司信息补全、广告库、抓取），查看参数与单次调用价格后直接调用，凭据由服务端注入。附带技能，MCP 行在未设置 TREG_TOKEN 前保持禁用。
+- [SupinePandora43/dsh-plugins#dsh-dotnet-access](https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-dotnet-access) — 仅适用于 Linux。在所有隔离模式下为每条沙箱 Agent 命令授予 .NET 数据目录（~/.templateengine 和 ~/.local/share/dotnet）的读写权限，可与 dsh-nuget-access 和 dsh-nvrun 串联使用。
+- [SupinePandora43/dsh-plugins#dsh-linux-desktop-session](https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-linux-desktop-session) — 将桌面会话环境、D-Bus、XWayland 显示和授权信息注入每条沙箱 Agent 命令，并挂载 XDG 运行目录，使启动的 Wayland 和 X11 图形应用能访问当前桌面会话。
 - [SupinePandora43/dsh-plugins#dsh-nuget-access](https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-nuget-access) — 包装沙箱 runner 命令，为沙箱内的每条 agent 命令授予用户 NuGet 缓存目录（~/.nuget、XDG NuGet 数据目录、NUGET_PACKAGES）的读写访问，使 dotnet restore、build、pack 在任何约束模式下都能使用并填充缓存；安装 dsh-nvrun 时自动衔接其 runner。
 - [Sur-Cai/macos-computer-use-kit#dsh](https://github.com/Sur-Cai/macos-computer-use-kit/tree/main/packages/dsh) — DeepSeek Harness 的 macOS computer use：基于无障碍树的稳定 ref 定位、后台输入、Unicode 输入、菜单与应用、set-of-mark 截图、本地 OCR 与动作校验——11 个工具桥接 macos-cu CLI。
 - [survive202001-lab/dsh-home-steward](https://github.com/survive202001-lab/dsh-home-steward) — 本地优先的家庭小管家：每日活动热力图、居家/工作/混合三模式、预算、冰箱库存、餐前消耗打卡、菜谱、价格记忆与提醒。
@@ -11224,6 +11304,7 @@ dsh plugin --profile web add dshmarket
 - [weisiren000/dsh-remote-ssh-ops](https://github.com/weisiren000/dsh-remote-ssh-ops) — DSH SSH 远程运维：通过 SSH 或一次性配对码的 remote-hostd 连接服务器，执行命令、管理后台任务、读写远程文件并审阅变更（host_pair/host_bash/host_jobs/host_read_file/host_write_file/host_review_changes）。
 - [weisofns/dsh-print3d](https://github.com/weisofns/dsh-print3d) — DeepSeek Harness 的 3D 打印与增材制造插件：参数化 STL 生成、校准 G-code、STL/G-code 分析、刀路可视化、PrusaSlicer 桥接，含 5 个技能与面向本地小模型的精简 persona。
 - [weixshaw/dsh-rss](https://github.com/weixshaw/dsh-rss) — RSS/Atom 阅读器——分组订阅与未读/总数双计数、FreshRSS 账号同步（Google Reader API，已读/收藏双向写回）、图片本地代理、自带 Key 的 AI 摘要/翻译/单篇问答、播客音频与全文抓取。
+- [wellsoren/dsh-hi3d](https://github.com/wellsoren/dsh-hi3d) — 通过 OAuth 2.0（PKCE、动态客户端注册、令牌自动刷新）把 Hi3D 3D 生成 MCP 工具接入 DeepSeek Harness，补上内置 MCP 客户端缺失的 OAuth 流程（否则反复 401），并提供 /hi3d 命令与侧边栏面板管理登录状态、积分、工具与 MCP 任务。
 - [welsione/dsh-mmx-bridge](https://github.com/welsione/dsh-mmx-bridge) — MiniMax 多模态桥接：一个 `mmx_bridge` 工具覆盖图片理解/生成、视频、语音合成、音乐、翻唱、联网搜索与用量查询；可选接管 `web_search`/`read_image`；对话流直接内嵌播放器与图片预览（npm: `dsh-mmx-bridge`）。
 - [westg123456/dsh-prism-bridge](https://github.com/westg123456/dsh-prism-bridge) — 在 Windows 上核对 Excel 内嵌的 Prism 对象。重算并回填图表和结果需安装已授权的 GraphPad Prism。论文多图排版需另装 Python 3.14 绘图环境。
 - [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) — 在会话旁的 BOOTH 独立页或两个只读工具里搜 VRChat 素材（衣服、着色器、素体、配饰、贴图、动画、小物）；中文关键词在宿主侧转日文再检索，界面不出现日文词。
@@ -11354,6 +11435,7 @@ dsh plugin --profile web add dshmarket
 - [xuanfenglajiao/dsh-query-scout](https://github.com/xuanfenglajiao/dsh-query-scout) — DeepSeek Harness 的只读检索子代理插件：通过固定工具 query_scout 将大范围文件与网页检索委派给工具栏面板中独立配置的只读模型列表，支持多模型顺序切换、失败冷却与并发排队，不切换主模型、不破坏前缀缓存。
 - [xuanxiaoyu394955924/dsh-cache-guard-xq](https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq) — 提示缓存命中率低于 50% 且未缓存 token 数达到上下文阈值时预警，指出可能原因并默认中止当前轮；支持手动检验和诊断报告。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [xuanyuanchumo/dsh-kaogong](https://github.com/xuanyuanchumo/dsh-kaogong) — 离线公务员备考整合平台，整合 16 个上游开源题库（全量约 2.2 GB）：跨源去重的统一题库池（87,434 题，FTS5 中文全文检索 + 跨源聚合检索，一次看清一个考点在各语料库里的不同讲法），1,683 套真题卷支持限时模考/逐题学习/全卷自答对照三模式，提供 SRS 错题本、申论离线评改、花生十三体系方法论视图（25 篇）与 BM25 检索、单题关系子图与跨源解析对照（含答案冲突检测）、学习计划智能排程、可交互知识图谱，以及按错误码聚合、带可重试语义的白盒可观测面板（不可重试的错误不再给出无效的重试按钮）。npm 包不含题库与语料数据：安装后由题库管理用 git 从上游克隆必选包（约 360 MB，需要 git）。
+- [xubai3214/dsh-mailkit](https://github.com/xubai3214/dsh-mailkit) — 轻量多账号 IMAP/SMTP 邮件工具：让 Agent 查信、读信，并在用户批准后发信。
 - [Xue080315/dsh-conversation-organizer](https://github.com/Xue080315/dsh-conversation-organizer) — dsh-harbor（港湾）：为每个对话创建专属工作区文件夹，按功能自动分类文件、跟随 DSH 归档，并可彻底删除对话。
 - [xuedipiaofei/dsh-ai-diagrams](https://github.com/xuedipiaofei/dsh-ai-diagrams) — 聊天里的编辑设计风图表：模型画出自包含 HTML/SVG 图（50 种类型，基于 cathrynlavery/diagram-design skill），对话内直接预览并可导出 SVG/PNG，可重画 draw.io/Mermaid/Excalidraw，能按网站品牌配色。不需要 Python，不需要 Playwright。
 - [xuedipiaofei/dsh-drawio-chat](https://github.com/xuedipiaofei/dsh-drawio-chat) — 聊天里画 draw.io：说一句需求，对话里直接出可交互图表；内置 12 个中文场景模板；可继续改图、撤销同一个 .drawio 文件；右侧栏预览不再是 XML。不登录 draw.io、不需要 MCP server、不用装编辑器。
@@ -11629,7 +11711,7 @@ dsh plugin --profile web add dshmarket
 - [ZK-Andy/dsh-frecency](https://github.com/ZK-Andy/dsh-frecency) — 为 DeepSeek Harness 提供常驻索引 grep，以同名遮蔽内置 grep/glob 工具：重复内容检索命中按访问/修改 frecency 排序的内存索引，glob 在可用时对齐内置 ripgrep 语义、不可用时回退索引。
 - [zlk555/abies-tmjx](https://github.com/zlk555/abies-tmjx) — DSH 题目解析模式：读取一份题目（Word、文本或对话中粘贴），逐题求解，并生成配套 Word 文档，含答案速查表、逐题解析、知识点与易错点。
 - [zmh2000829/dsh-web-search-multi](https://github.com/zmh2000829/dsh-web-search-multi) — 为原生 web_search 工具提供可选的 SearXNG、Brave、Tavily、Gemini 搜索溯源或 Wikipedia 后端，支持 Web 设置且不进行隐式回退。
-- [zmm863-commits/dsh-agnes-studio](https://github.com/zmm863-commits/dsh-agnes-studio) — 泡泡猫的影视工具 — DSH 内的影视创作工作站：文生图、文生视频、短剧流水线（故事/剧本/分镜/逐镜出片/合成）、数字人口播（烧中文字幕）、小说封面、视频反解提示词、本地素材库（ffprobe 打标）、歌词对齐与 ComfyUI 接入，并内置 Oh Story 写作技能。API 路由使用 DSH 默认的 auth=required 准入，并拒绝跨源请求。
+- [zmm863-commits/dsh-agnes-studio](https://github.com/zmm863-commits/dsh-agnes-studio) — 泡泡猫的影视工具 — DSH 内的影视创作工作站：文生图、文生视频、短剧流水线（故事/剧本/分镜/逐镜出片/合成）、数字人口播（烧中文字幕）、小说封面、视频反解提示词、本地素材库、提示词专家与 Oh Story 写作技能。本地生图（ComfyUI）为实验性功能，支持 Windows / Linux（含容器版 DSH）一键准备、SD1.5 + LCM 与 FLUX.2 Klein 4B 模型和国内源，未来会增加更多本地大模型。API 路由使用 DSH 默认的 auth=required 准入，并拒绝跨源请求。
 - [zoahdev/dsh-artifacts](https://github.com/zoahdev/dsh-artifacts) — 把 Markdown + JSON 渲染成自包含 HTML 文档/卡片/仪表盘/画廊（CLI + 内置 artifact_render 工具）。
 - [zoahdev/dsh-browser-use](https://github.com/zoahdev/dsh-browser-use) — Browser Use 云端桥接：通过 Browser Use API 让 dsh agent 执行真实网页任务，包括打开页面、点击、输入、填表和提取数据。
 - [zoahdev/dsh-firecrawl](https://github.com/zoahdev/dsh-firecrawl) — 通过 Firecrawl Cloud API 把 URL 抓成 LLM 可用 Markdown，或搜索网页并返回结果内容。
@@ -11761,7 +11843,7 @@ dsh plugin --profile web add dshmarket
 - [2685387167/dsh-human-browser](https://github.com/2685387167/dsh-human-browser) — Windows 上的 Chrome 浏览器自动化（browser automation）。支持普通窗口及无痕窗口，可在授权后完成点击、输入、读取和截图等网页自动化操作。首次使用需手动加载 Chrome 扩展。
 - [27painter/dsh-moli](https://github.com/27painter/dsh-moli) — 从 DeepSeek Harness 驱动本机安装的 Moli 无头浏览器：渲染抓取、JavaScript 求值、Markdown、语义树、截图与 PDF。用 CSS 选择器只取某个容器而不是整页（列表页实测省 40–80 倍 token），并支持滚动触发懒加载。Moli 缺失时自动安装；已在 Windows、Linux 与 macOS 上用真实引擎验证。
 - [3309602454/dsh-edge-pilot](https://github.com/3309602454/dsh-edge-pilot) — 用 playwright-core 直接驱动 Windows 上已装好的 Microsoft Edge，不下载 Chromium。插件把页面编译成带编号的 ref 清单（e1、e2……），模型只需回一个 ref 而不必写 CSS 选择器；点击会先滚入视口、检测遮挡，点完再比对地址与正文确认是否真的生效。还能重放保存好的技能文件（JSON 步骤表 + {{参数}} 替换，不含 ref），固化流程一次调用跑完；并防止标签页越攒越多——启动前清理会话还原文件、限制标签数量、空闲自动回收、退出前统一关闭。另附 ChatGPT 网页版工具（问答、生图、GIF），走独立 profile。仅限 Windows。
-- [42ans/Ipsenav-browser#dsh-plugin-ipsenav-browser](https://github.com/42ans/Ipsenav-browser/tree/main/plugins/dsh-plugin-ipsenav-browser) — 为 DSH 提供浏览器 I/O：九个工具驱动真实 Chrome，可观察页面、点击填表、提取数据、截图录屏、安装扩展，并在可见窗口中完成登录；带指纹仿真与拟人的指针和输入时序，登录态保存在持久 profile 中，跨会话复用。
+- [42ans/dsh-plugin-ipsenav-browser](https://github.com/42ans/dsh-plugin-ipsenav-browser) — 从 DSH 操作真实浏览器，查看网页、填写表单、截图和录制视频。独立的浏览器配置可以跨会话保留登录状态。
 - [dsh-inpage-translator](https://github.com/7gzgn/dsh-inpage-translator) — 给内置浏览器的每一张页面常驻一个「🈯 译」按钮：点一下，页面上每个可见文本节点原地换成译文；再点一下回到原文。长按可拖动，拖到左右边缘自动吸成贴边小把手；页面导航后自动重装。翻译走宿主模型服务 —— 插件不持有任何 API key。
 - [A3Boy/dsh-web-tools](https://github.com/A3Boy/dsh-web-tools) — 统一的多供应商网络搜索与抓取：多 Key 轮询容灾、用量与健康监控、原生设置面板及搜索模式。
 - [aa2246740/dsh-firecrawl](https://github.com/aa2246740/dsh-firecrawl) — 提供 Firecrawl 搜索服务及多账户 API Key 设置。
@@ -11879,13 +11961,18 @@ dsh plugin --profile web add dshmarket
 - [jaychang1989/dsh-webchat](https://github.com/jaychang1989/dsh-webchat) — 在 DeepSeek Harness 内打开 chat.deepseek.com 官方网页版：点侧边栏入口，真实页面通过桌面端的原生浏览器访客渲染在中栏，并且重启后保持登录。模型选择、深度思考、智能搜索、历史记录、附件上传仍是官方那一套；宿主没有该访客桥接时降级为打开窗口。
 - [JayYuen666/dsh-scrapling](https://github.com/JayYuen666/dsh-scrapling) — 把 Scrapling Python 库包成最多十九个模型工具，按探测到的能力注册：为纯 JavaScript 页面上真实浏览器渲染、用 CSS/XPath 取出结构化数据而不是 Markdown、选择器自愈、可复用且带 XHR 抓取与网络历史的登录态会话、页面读取、截图、下载、受部署门禁的浏览器动作、基于页面内容的回答工具，以及在官方作业后端上跑的限定域爬虫（content / sitemap / feed / Shopify 四种模式）。它能顶替内置的 web_fetch / web_search，把同一份工具表通过 MCP 端出，并对每个外发 URL 做公网地址校验。需要 Python 3.14+ 且装好 Scrapling；浏览器工具还需要 patchright 的 Chromium 引擎，可选的 CLI 只在 macOS arm64 上装得起来。
 - [jiaererw/dsh-plugin-chrome](https://github.com/jiaererw/dsh-plugin-chrome) — 每个 DSH 会话一个可见的 Chrome 窗口：16 个 chrome_* 工具（打开/状态/关闭/导航/标签/快照/截图/点击/坐标点击/填写/输入/按键/悬停/滚动/执行脚本/等待），Web GUI 的 Chrome 标签页提供实时画面流（静止页截图心跳兜底）、标签页管理、窗口控制与截图历史。
+- [JialeHao/dsh-built-in-browser](https://github.com/JialeHao/dsh-built-in-browser) — 让智能体在当前 DSH 桌面会话的右侧栏打开网页、读取、输入和点击，支持手动接管，默认自动操作并向模型发送网页文字。
 - [JiamingShi-JsPhys/web-forager](https://github.com/JiamingShi-JsPhys/web-forager) — 把公开网页读成干净的 Markdown，保留正文、表格和代码块，剥掉导航、广告与页脚。搜索、HTML、PDF、Office 文档、RSS 与 sitemap 由同一组命令处理，长文档可以按块切分后直接送进模型。同一套代码也能作为 MCP 服务挂给 Agent，让它在对话里自己取资料。
 - [jiewaigongxing/dsh-jiey-browser](https://github.com/jiewaigongxing/dsh-jiey-browser) — 通过 MCP 在 DeepSeek Harness 中驱动 Jiey 浏览器：导航、快照、操作、读取、截图与标签页管理，使用真实 Chromium 环境。
 - [joansgwjbsu/dsh-plugin-cdp](https://github.com/joansgwjbsu/dsh-plugin-cdp) — 通过自管 Chrome 实例驱动 CDP 的自动化插件：页内弹窗收集规则、简历与岗位匹配打分、岗位数据的文本视图，以及长驻 worker 的无停机热替换。
 - [JohnXu22786/browser-automation](https://github.com/JohnXu22786/browser-automation) — dsh 的真实浏览器自动化:基于 Playwright 的 MCP 服务,提供导航、点击、填写、输入、截图与带编号引用的无障碍快照操作,22 个 web_* 工具经 stdio 接入 Agent。
 - [jyz48prsbr-netizen/dsh-chatglm-link](https://github.com/jyz48prsbr-netizen/dsh-chatglm-link) — 在左侧栏加入口，用内嵌 Electron webview 打开新版智谱清言 AgentMore 网页版（chatglm.cn），不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-chatgpt-link](https://github.com/jyz48prsbr-netizen/dsh-chatgpt-link) — 在左侧栏加入口，用内嵌 Electron webview 打开原生 ChatGPT 网页版，不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-doubao-link](https://github.com/jyz48prsbr-netizen/dsh-doubao-link) — 在左侧栏加入口，用内嵌 Electron webview 打开原生豆包网页版，不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-grok-link](https://github.com/jyz48prsbr-netizen/dsh-grok-link) — 在左侧栏加入口，用内嵌 Electron webview 打开原生 Grok 网页版，不消耗 Harness 会话 token，仅桌面版可用。
 - [jyz48prsbr-netizen/dsh-mimo-studio-link](https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link) — 在左侧栏加入口，用内嵌 Electron webview 打开小米 MiMo Studio 网页版（aistudio.xiaomimimo.com），不消耗 Harness 会话 token，仅桌面版可用。
 - [jyz48prsbr-netizen/dsh-web-link](https://github.com/jyz48prsbr-netizen/dsh-web-link) — 在左侧栏加入口，用内嵌 Electron webview 打开 chat.deepseek.com，不消耗 Harness 会话 token，仅桌面版可用。
+- [jyz48prsbr-netizen/dsh-web-link-external-opener](https://github.com/jyz48prsbr-netizen/dsh-web-link-external-opener) — 为侧栏所有 AI 网页版入口追加常驻 ↗ 外链图标：点图标用本机默认浏览器打开同一网址，点入口名称仍打开 DSH 内嵌面板。
 - [kakajun/dsh-web-recorder](https://github.com/kakajun/dsh-web-recorder) — 网页操作录制器：录制用户引导会话中的真实点击、输入、导航与网络请求，生成 Markdown 操作时间线报告（report.md + events.jsonl），用于沉淀接口级 skill。
 - [kaminn/dsh-web-fetch-fakeip](https://github.com/kaminn/dsh-web-fetch-fakeip) — ctx.web 的 fake-ip 感知抓取后端，接管官方 http provider id：当某主机名的每一条 DNS 应答都是代理 fake-ip 段（默认 198.18.0.0/15）内的占位地址时予以接受，从而在 mihomo/Clash TUN 模式下无需关闭 fake-ip、也无需设置代理环境变量即可使用 web_fetch；IP 字面量与私有、回环、保留地址仍被拒绝。
 - [kanxue0201/dsh-element-ref](https://github.com/kanxue0201/dsh-element-ref) — 在 DSH 右栏浏览器里点一下网页元素，模型就拿到它的选择器、文本、样式和带框截图，写一句话就能改这一块。
@@ -11959,6 +12046,7 @@ dsh plugin --profile web add dshmarket
 - [PhysicalMouse/dsh-webfetch-proxy](https://github.com/PhysicalMouse/dsh-webfetch-proxy) — 让 DeepSeek Harness 的 web_fetch 通过可配置的 HTTP(S) 代理抓取网页，并在侧栏面板中设置代理地址和绕过列表。
 - [PILIHU2022/dsh-proxy-failover](https://github.com/PILIHU2022/dsh-proxy-failover) — 把回环 HTTP 中继设为 DSH 的进程级代理路由，让 web_fetch 在 Mihomo/Clash TUN fake-ip 下正常出网；上游代理不可用时，同一请求内改走直连，1.5 秒探活发现代理恢复后自动切回。
 - [platonai/dsh-browser4](https://github.com/platonai/dsh-browser4) — 安装 browser4-cli 运行时，并将 Browser4 技能集（browser4-cli、browser4-experience、browser4-plugin、scent-miner）注册到 DSH 技能库，提供面向自主 Agent、智能提取与大规模网页自动化的 AI 原生浏览器引擎。
+- [Putsborough/dsh-media-reach](https://github.com/Putsborough/dsh-media-reach) — 在设置中提供只读的小红书、哔哩哔哩和微博账号登录，并提供由当前模型执行的 /find 命令：通过通用后台页面工具搜索、阅读和操作已登录页面，Web 则使用通用网页工具。
 - [PyModel/dsh-research-plugins#dsh-mcp-firecrawl](https://github.com/PyModel/dsh-research-plugins/tree/main/packages/dsh-mcp-firecrawl) — 接入 Firecrawl 托管 MCP 服务：免密钥即可使用搜索、抓取与解析（有每日额度），配置 API Key 后解锁完整工具集，含爬取与站点地图。
 - [PyModel/dsh-research-plugins#dsh-tavily](https://github.com/PyModel/dsh-research-plugins/tree/main/packages/dsh-tavily) — Tavily 网页搜索：设置页开关，关闭时回落到 DeepSeek 内置搜索；免密钥可用搜索与内容提取，配置 API Key 后解锁爬取与站点地图等 MCP 工具。
 - [qcann/dsh-chat-in-harness](https://github.com/qcann/dsh-chat-in-harness) — 与会话无关的 chat.deepseek.com 浮窗，用 webview 渲染，可拖动、缩放、调不透明度，可选悬浮球。不调接口、不存凭据、不注入脚本。
@@ -12114,6 +12202,7 @@ dsh plugin --profile web add dshmarket
 - [boheastill/phone-eye](https://github.com/boheastill/phone-eye) — 让 AI 助手看见并操作真实安卓手机：phone_look（视觉+UI 树融合判读）、点击/滑动/输入、截图——经 adb，适用于任何 MCP 客户端。
 - [br1nosense/dsh-vision-solution](https://github.com/br1nosense/dsh-vision-solution) — 为 DSH 纯文本模型补充视觉能力：识图技能（图片理解/OCR/文档解析，竞速池→自定义通道→本地）+ 幂等宿主补丁，让图片消息能送达模型侧。
 - [bslab-cn/dsh-image-video-canvas-bslab](https://github.com/bslab-cn/dsh-image-video-canvas-bslab) — DSH 与 DSH Go 手机端五通道多引擎 AI 生图/画图/文生图与视频无限画布（BSLab 系列，原 dsh-banana-canvas）：串联 Google Flow（Nano Banana 3）、Veo 图生视频、Gemini/ChatGPT 网页端、OpenAI 兼容接口（GPT Image/FLUX/Seedream）与 LocalAI 智能接力，支持编号圈选像素锁精修、离线 BiRefNet 秒抠、自由积木转透明分层 SVG、视频原地播放抽帧、2K/4K 超分、审稿接触表与 ZIP 打包。
+- [bslab-cn/dsh-video-review-bslab](https://github.com/bslab-cn/dsh-video-review-bslab) — DSH 视频精审、逐帧圈选批注与语音打点工作台（BSLab）：边看片边画红框/箭头/序号、按住说话语音转写打点、9:16/3:4/16:9 安全区参考线、双版 A/B 对比、音频响度体检与色彩 LUT 匹配，一键导出带精确时间码与批注截图的返修单交回主对话让 AI 精准改片。
 - [bug-huntter/dsh-vision-plugin](https://github.com/bug-huntter/dsh-vision-plugin) — 为纯文本 DSH 模型增加可配置识图能力：在 DSH 0.1.7-rc.2 中，上传图片会完整通过适配链路，由 OpenAI 兼容视觉模型转写为文字后交给主模型；支持 OpenAI / Anthropic / Gemini / Azure 风格密钥鉴权，缺少 API Key 时会在发起请求前明确提示。
 - [BW741/dsh-video-eyes](https://github.com/BW741/dsh-video-eyes) — 让模型真的「看见」视频：本地 ffmpeg 按时间抽静帧、faster-whisper 转写音轨，模型逐帧读真实像素，而不是只读一段文字摘要。全程本地、不上传画面；音轨没有语音时如实报告而不是硬编。仅限 Windows；需已装 Python 3.10+ 与 ffmpeg，首次运行 video_eyes_setup 约下载 700 MB（faster-whisper 及其模型）。
 - [Byton-Patrica/dsh-super-image](https://github.com/Byton-Patrica/dsh-super-image) — 通过两个独立配置的 OpenAI Images 兼容或 ComfyUI 后端并行生成图像，比较候选图并可选择融合。视觉比较需要 DSH 中有支持图像输入的模型；没有时候选图只列出、不打分。
@@ -12158,7 +12247,7 @@ dsh plugin --profile web add dshmarket
 - [Elohia/dsh-plugin-image-input](https://github.com/Elohia/dsh-plugin-image-input) — 图片转文字输入插件：粘贴/拖拽图片自动转为结构化文字描述发送，给纯文本 LLM 提供图片输入接管（OpenAI 兼容视觉 API）。
 - [Elohia/dsh-plugin-mm-vision](https://github.com/Elohia/dsh-plugin-mm-vision) — 通感编码器（Synesthesia Encoder）：调用视觉模型把图片翻译成紧凑的结构化空间文字（画布/元素/百分比坐标），让纯文本 LLM 获得像素级看图能力（`mm_vision` 工具）。
 - [Emma-covus/dsh-tian-tang-zhi-yan](https://github.com/Emma-covus/dsh-tian-tang-zhi-yan) — 从本地视频抽帧、调生图后端出图，并把小说或剧本编成日式黑白漫画：分镜、台词、网点、成页。
-- [ET-010/dsh-image-editor](https://github.com/ET-010/dsh-image-editor) — 在 DeepSeek Harness 对话中右键图片，或直接点击输入框里待发送图片缩略图上的小铅笔，即可用画笔、直线、箭头、矩形、椭圆、文字、序号、裁剪、撤销/重做以及缩放（Ctrl+滚轮或工具栏按钮）编辑图片。点「完成」后，改好的图片会放进输入框的待发送附件区，补充文字后再发送，不自动发送，也不覆盖原图。
+- [图片涂鸦编辑器（dsh-image-editor）](https://github.com/ET-010/dsh-image-editor) — 在 DeepSeek Harness 对话中右键图片，或直接点击输入框里待发送图片缩略图上的小铅笔，即可用画笔、直线、箭头、矩形、椭圆、文字、序号、裁剪、撤销/重做以及缩放（Ctrl+滚轮或工具栏按钮）编辑图片。点「完成」后，改好的图片会放进输入框的待发送附件区，补充文字后再发送，不自动发送，也不覆盖原图。
 - [ethanweave/dsh-vision-better](https://github.com/ethanweave/dsh-vision-better) — 为纯文本模型提供的图像识别转发：后台调用你配置的 GLM 兼容视觉接口分析图片，原模型在同一会话继续作答，你的消息、图片、模型与历史全程不变。需先运行仓库自带的 patches/apply-core-patch.cmd 给 DSH 打核心补丁，否则带图消息会在入库前被原版 DSH 拒绝（可用 restore 脚本还原）。
 - [eurekame2000/dsh-vision-direct](https://github.com/eurekame2000/dsh-vision-direct) — 给 DSH 的纯文本模型自带一双眼睛：注册自己的 vision_read_image 工具（逐字 OCR、阅读顺序版面、语义、不确定项），粘贴或拖拽的图片在捕获阶段转成本机路径并滚动保留最近若干张，每次接管判定都在 console 带回原因与命中的模型；单张保存上限与启动日志滚动上限均可配置，另可选暴露一个本机 OpenAI/Anthropic 兼容端点；直接连接你自己的上游，不依赖任何外部视觉 CLI，也没有运行时依赖。
 - [Eva7788519/dsh-screenshot-tool](https://github.com/Eva7788519/dsh-screenshot-tool) — 在输入框加相机按钮（预览、下载、复制截图），并提供一个截图工具，把 Windows 桌面截成 PNG 交给模型读取。
@@ -12192,6 +12281,7 @@ dsh plugin --profile web add dshmarket
 - [Harzva/dsh-maclens](https://github.com/Harzva/dsh-maclens) — 苹果设备端 Vision 工具：本地 OCR（含中文）、图像分类、人脸检测、文档版面分析与综合描述，100% 离线、无需 API key，支持长截图切片。
 - [hawkhai/wechat-ocr](https://github.com/hawkhai/wechat-ocr) — DSH 的本地微信 OCR 工具：`wechat_ocr_recognize` 针对本地图片路径返回识别文本和引擎的结构化结果。
 - [hawkhai/win11-oneocr](https://github.com/hawkhai/win11-oneocr) — DSH 的本地 Windows 11 OneOCR 工具：`oneocr_recognize` 返回 OCR 文本，以及包含行/词多边形、置信度、旋转角度和手写体样式的结构化结果。
+- [Herobrine-ZXY/dsh-streampilot](https://github.com/Herobrine-ZXY/dsh-streampilot) — 为 DeepSeek Harness 把连续屏幕变化视觉和 Windows 桌面操控合为一个插件：持续观察有意义的变化、抓取真实画面，并操作鼠标键盘。
 - [hige6/imgpost](https://github.com/hige6/imgpost) — 让 DSH 助手把本地、网页和 AI 生成的图片直接发到聊天里给用户看，并为文本模型提供识图能力；Windows 下经 PowerShell 运行。
 - [hiocobueno653-pixel/dsh-image-gen](https://github.com/hiocobueno653-pixel/dsh-image-gen) — 带提示词自动增强、可切换多个 API 配置，并在 Turn 尾展示不被折叠的图片卡片的生图工具。需自行配置图像 API 地址与密钥，插件不内置。
 - [hpx502766238/dsh-read-image-plus](https://github.com/hpx502766238/dsh-read-image-plus) — 替换内置 read_image：一次读取多张图片（本地路径或 http(s) URL）；传入 prompt 时改用独立模型调用作答，只把文字答案带入上下文。另注册 read_image_plus 供 run_code 会话使用，因为内置工具在该场景下只接受单张图片。
@@ -12342,6 +12432,8 @@ dsh plugin --profile web add dshmarket
 - [wulusai2333/mimo-vision](https://github.com/wulusai2333/mimo-vision) — `describe_image` 视觉桥：经 opencode Zen API（凭据 `OPENCODE_GO_API_KEY`，免费线路优先、付费兜底）把图片发给 mimo-v2.5、返回文字描述给纯文本模型，原生格式直发，SVG/TIFF/HEIC 等格式经 ImageMagick 自动转码。
 - [wxsimon2022/dsh-metaontic-image](https://github.com/wxsimon2022/dsh-metaontic-image) — MetaOntic智能绘图支持在 DSH 对话中生成和编辑图片，并提供多模型对比、图库、无限画布和本地 ComfyUI 工作流。
 - [xiaoshihou514/dsh-vision](https://github.com/xiaoshihou514/dsh-vision) — 极简的原生视觉能力增强，支持免费的智谱模型或本地千问视觉模型。
+- [xiaoxuxwy/xiaoxu#dsh-our-sense](https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-our-sense) — 给 DSH 装上本地音视频分析：统一时间轴整合转写、镜头切分、关键帧、OCR 与物体轨迹；支持单素材与跨素材库关键词检索、按时间窗取证、离线候选关系与判断卡、按需本地 VLM 深看与判断卡复核、显微运动量测、启发式高光与剪辑点导出（EDL/SRT/MD）、流式字幕与抽取式实时纪要，以及无障碍大字字幕与画面简述。
+- [xiaoxuxwy/xiaoxu#dsh-our-sense-private](https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-our-sense-private) — 观听·见微的可选本地扩展：自建人脸档案室（添加、列出、改名、删除、匹配）、带拒识门的可见外观线索（不判断真实情绪）与手动开启的实时观听窗。默认关闭、数据分舱、仅本机回环。
 - [xiaoyuink/dsh-image-vision](https://github.com/xiaoyuink/dsh-image-vision) — 让任意 DSH 模型都能识图：提供 vision/OCR/定位/裁剪四件套工具，内置病理、细胞、解剖、临床与科研统计图等专业预设。
 - [xiaozhe7772222/dsh-draw-router](https://github.com/xiaozhe7772222/dsh-draw-router) — DeepSeek Harness 统一绘图路由器：自动识别任意 OpenAI 兼容接口的绘图模型，提供 draw_image 和 draw_list_sources 工具，支持商汤、阶跃、Agnes、千问、Flux、SD、Imagen 等。
 - [XiaoZheBrother/dsh-live-studio](https://github.com/XiaoZheBrother/dsh-live-studio) — 在 Live2D 舞台上用语音回复 B 站直播弹幕，查看模型消耗和收到的礼物。
@@ -12545,6 +12637,7 @@ dsh plugin --profile web add dshmarket
 - [mhlywxl/dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) — 模型输出时演奏生成式背景音乐，完成、审批与等待操作各有独立提示音：不盯屏幕也能听出 Agent 在思考、仍在工作还是在等你。
 - [miorin-chan/dsh-dictation-refine](https://github.com/miorin-chan/dsh-dictation-refine) — 使用 Apple 端侧、可选本地或 DSH 模型按需或自动润色最近一次听写或选中草稿，在原生、ACP 与边记部输入框中原位对比改动并支持逐词回退。
 - [miorin-chan/dsh-qwen3-asr](https://github.com/miorin-chan/dsh-qwen3-asr) — 为 DSH 录音器提供本地 Qwen3-ASR 语音转写，在 Apple Silicon 用 MLX、其余 macOS/Windows/Linux 用 sherpa-onnx 推理，支持模型管理。
+- [molianovm/dsh-tinyasr-native](https://github.com/molianovm/dsh-tinyasr-native) — 通过 TinyASR 在本机为 DeepSeek Harness 提供语音转文字，支持俄语、英语、乌克兰语等 75 种语言，音频在本机处理。
 - [most-silence/dsh-record](https://github.com/most-silence/dsh-record) — 在输入框加一个麦克风按钮，录音按 MP3（默认）、WAV 或 WebM 编码，并作为会话附件挂进当前 Prompt；格式在「设置 → 插件」中该插件自己的详情页选择，录音经会话草稿附件通道交给宿主，插件不会把音频写入磁盘。
 - [mumu1001ai-jpg/dsh-skydive-voice](https://github.com/mumu1001ai-jpg/dsh-skydive-voice) — Windows 语音控制插件：本地 X-ASR 流式/离线识别，可选本地导入的 Qwen3-ASR / GLM-ASR 模型，支持唤醒词和长记忆、基于 WASAPI 回环与 WebRTC AEC 的媒体声源隔离、当前应用内音乐搜索与播放、OCR 辅助的桌面操作、持续锁定的前台应用上下文与白名单 Windows 动作。
 - [naili0712/dsh-gsv-local](https://github.com/naili0712/dsh-gsv-local) — 把本机 GPT-SoVITS 接进 DeepSeek Harness：随 DSH 启停引擎、只念该说出口的那一句；自带默认音色，只需填好本机 GPT-SoVITS 的 runtimeDir。
@@ -12578,7 +12671,7 @@ dsh plugin --profile web add dshmarket
 - [puffdog-git/dsh-jukebox](https://github.com/puffdog-git/dsh-jukebox) — 音乐播放器与点歌来源。可直接播放本地音乐文件夹、YT Music 与 bilibili；可搜索 Spotify、KKBOX、Apple Music 并读取它们的链接，然后改播本地音乐库或 YouTube 上的同一首，或让同一台电脑上的官方播放器播放并实时转送声音。会登记成 dsh-discord-cyberfriend 插件的点歌来源。控制与转送官方播放器仅限 Windows，默认关闭。
 - [puffdog-git/dsh-sound-atelier](https://github.com/puffdog-git/dsh-sound-atelier) — 朗读助手回复，支持 Edge、云端与本机语音引擎，可为不同人格绑定音色，提供中日配音、云端音色管理、RVC 变声，以及供其他插件调用的语音接口。
 - [qfnin/dafeiyu-voice-ball](https://github.com/qfnin/dafeiyu-voice-ball) — 大肥鱼语音球：桌面悬浮语音伴侣——点一下球说一句话，它开口回答一句。本地 Whisper 识别 + edge-tts 合成，RuiC-2D 实时角色渲染；支持 ollama / DSH / DeepSeek 三种回答后端；独立 Electron 窗口，首次运行自动配置环境（克隆角色引擎、建 venv、装依赖）。
-- [QiNFPV/dsh-voice-dialog](https://github.com/QiNFPV/dsh-voice-dialog) — DSH 连续语音对话（需要 DSH 0.3.0-rc.2 及以上）：自动断句；「发送前确认」可设 2 秒（默认）/ 5 秒自动发送，或「手动」——识别文字只留在输入框，核对后按回车才发送；回复朗读且开口即打断；长任务期间保持语音模式与朗读在线（例如 SkyDive 的 cua_flow 工具调用，单轮最长 20 分钟）。默认用 DSH 自带的语音识别（可在设置里改接本机 Whisper 桥或 OpenAI 兼容接口），识别结果再用 DSH 模型纠错一次；回复优先经微软 Edge 的在线朗读服务合成，回复文字会发给微软；Edge 不可用时改用 DSH 自己的 textToSpeech（如 DeepSeek TTS，按你的 DeepSeek 账号计费），若仍不可用才用浏览器本地朗读。默认提供 6 种语言，并可把识别语言固定为其中一种，短句不会被判成别的语言。设置入口在「设置 → 语音对话」，插件详情页也显示同一份设置。默认每天检查一次 PyPI 与 Hugging Face 上的 faster-whisper 更新；设置与 API Key 明文存放在 ~/.dsh/voice-tutor-config.json。/voice-tutor 路由以 auth: required 注册，只放行已登录的 DSH 会话（Host/Origin 校验由 DSH 完成），API Key 不回传原文，执行更新需要一次性确认 token。
+- [QiNFPV/dsh-voice-dialog](https://github.com/QiNFPV/dsh-voice-dialog) — DSH 连续语音对话（需要 DSH 0.4.0-rc.2 及以上；DSH 0.3.x 请用 0.2.2）：自动断句；「发送前确认」可设 2 秒（默认）/ 5 秒自动发送，或「手动」——识别文字只留在输入框，核对后按回车才发送；回复朗读且开口即打断；长任务期间保持语音模式与朗读在线（例如 SkyDive 的 cua_flow 工具调用，单轮最长 20 分钟）。默认用 DSH 自带的语音识别（可在设置里改接本机 Whisper 桥或 OpenAI 兼容接口），识别结果再用 DSH 模型纠错一次；回复优先经微软 Edge 的在线朗读服务合成，回复文字会发给微软；Edge 不可用时改用 DSH 自己的 textToSpeech（如 DeepSeek TTS，按你的 DeepSeek 账号计费），若仍不可用才用浏览器本地朗读。默认提供 6 种语言，并可把识别语言固定为其中一种，短句不会被判成别的语言。设置入口在「设置 → 语音对话」，插件详情页也显示同一份设置。默认每天检查一次 PyPI 与 Hugging Face 上的 faster-whisper 更新；设置与 API Key 明文存放在 ~/.dsh/voice-tutor-config.json。/voice-tutor 路由以 auth: required 注册，只放行已登录的 DSH 会话（Host/Origin 校验由 DSH 完成），API Key 不回传原文，执行更新需要一次性确认 token。
 - [qishuilalala/dsh-voice-mode#dsh-voice-mode](https://github.com/qishuilalala/dsh-voice-mode/tree/main/plugin/dsh-voice-mode) — DeepSeek Harness Web UI 全双工语音对话：按钮或 Ctrl+Shift+V 进入，持续聆听（停顿自动发送）或按住说话，zipformer2 流式识别入可编辑草稿、可选唤醒词；回复按句 Edge TTS 朗读并显示实时字幕，开口即打断播放与回合（真 barge-in）；识别模型本地推理、Edge TTS 在线合成，无需 API Key。
 - [QIYChen3020/dsh-streaming-voice-input](https://github.com/QIYChen3020/dsh-streaming-voice-input) — 在 DeepSeek Harness 输入栏中提供流式语音输入，支持快捷键控制、草稿实时更新和随声音变化的圆环。
 - [QT-Chen/dsh-mic-input](https://github.com/QT-Chen/dsh-mic-input) — 输入框麦克风语音输入：浏览器 Web Speech API 实时转写，自动去重/续听、智能标点，支持语言与自动发送设置。
@@ -12588,6 +12681,7 @@ dsh plugin --profile web add dshmarket
 - [red000000/dsh-bili-music-player](https://github.com/red000000/dsh-bili-music-player) — 在 DSH 输入框上方点播 B 站音乐：导入 B 站登录态与听歌画像 JSON 后按画像推荐，支持喜欢/跳过/不喜欢软反馈；没有画像时退回按风格词在线搜索，播放为边下边播。
 - [regrevia/pocket-harness#pocket-harness](https://github.com/regrevia/pocket-harness/tree/main/plugins/pocket-harness) — Pocket Harness：DSH 的手机端。在手机上接着用电脑里的同一份 DSH——同一条会话、历史、项目、目标、队列和待确认提问，可经局域网、自建域名或自建中转连接（不经作者服务器、无需账号）。需要配套的 Android App（仓库 Releases 里的 APK），扫码配对；可选的像素鲸鱼娘桌宠会听会说，神经语音与本机识别也是可选件。原名 dsh-pet-voice。
 - [Ren-xing/dsh-audio-tools](https://github.com/Ren-xing/dsh-audio-tools) — DSH 音频工具：查看音频/视频信息、转码、从视频提取音轨、裁剪与响度归一化，并用本地 whisper.cpp 或 OpenAI 兼容接口把语音转成文字和字幕。需要本机已装 ffmpeg 与 ffprobe（插件不自带）；本地转写还需 whisper-cli 与 ggml 模型。
+- [RichFerry/dsh-composer-voice-mode](https://github.com/RichFerry/dsh-composer-voice-mode) — DeepSeek Harness 的输入框语音模式：不打开额外面板，发送按钮位置空闲时显示 5 根竖线、聆听时变为叉、输入文字时切回原生发送箭头。保持原生聊天流式输出，并逐条朗读已定稿的阶段回复与最终回复。需要启用「语音输入」与「朗读」插件。
 - [rirtue/dsh-breeze-speak](https://github.com/rirtue/dsh-breeze-speak) — 通过云端 BreezeBlue / Breeze TTS 2 API 朗读每轮回复：回复的第一句一完整就发起合成、不必等整段说完，音频以 PCM 裸流边收边推给 Web Audio 连续播放。需要 BreezeBlue API Key，在设置页填写或用 BREEZE_API_KEY 环境变量；设置页保存的 Key 以明文写在 ~/.dsh/breeze-speak.json。默认只念每条回复的第一句（最多 120 字），这段文字会发给 api.breeze.blue。默认音色只是示例，请在设置页里挑一个自己账号可用的。
 - [RogerYu/dsh-viaim-connector](https://github.com/RogerYu/dsh-viaim-connector) — 将 viaim 的个人上下文带进 DeepSeek Harness：通过只读 OAuth MCP 连接读取录音与转写，跨对话追溯决定与承诺。
 - [RonaWhite/dsh-pet-voice-clone](https://github.com/RonaWhite/dsh-pet-voice-clone) — 给 dsh-pet 桌宠用的克隆音色：注册一个基于硅基流动 CosyVoice2 的音色，让桌宠用从你自己的短录音复刻出的声音念台词。需要硅基流动 API Key 和一段 10 至 30 秒的参考录音。
@@ -12603,11 +12697,13 @@ dsh plugin --profile web add dshmarket
 - [SmileXie/dsh-rt-translation](https://github.com/SmileXie/dsh-rt-translation) — DeepSeek Harness 实时系统声音翻译字幕（Windows）：本机语音识别、流式 LLM 翻译、可拖动置顶字幕窗。
 - [songshun1021/workfiles-assistant](https://github.com/songshun1021/workfiles-assistant) — 给 DeepSeek Harness 的 macOS 语音资料助手。只记录你勾选的应用最近 7 天的前台线索，只在你批准的资料文件夹里按名称和正文检索，说一句记得的内容就能找回并打开最近看过的文件或网页。窗口标题和 HTTPS 地址需逐应用额外同意；不截图、不做 OCR，也不读剪贴板或浏览器历史数据库。
 - [sorooy/dsh-read-aloud](https://github.com/sorooy/dsh-read-aloud) — 用 MiniMax 音色朗读 DeepSeek Harness 的回复，每条回复一个喇叭按钮，支持每轮自动朗读与发消息立即打断。
+- [spacemakerman/dsh-voice-live](https://github.com/spacemakerman/dsh-voice-live) — 与 DSH Agent 实时语音对话，对话过程中也能用语音委派任务。
 - [STARDUSTLC666/dsh-voice](https://github.com/STARDUSTLC666/dsh-voice) — 语音五工具：edge-tts 免费微软神经语音合成、OpenAI 兼容 ASR 转写、音色清单、批量音色试听与健康自检。
 - [stoneyhoo/dsh-smart-voice](https://github.com/stoneyhoo/dsh-smart-voice) — 免唤醒语音助手：声纹过滤、任务实时播报、语音下令执行。
 - [SuCriss/dsh-voice-control](https://github.com/SuCriss/dsh-voice-control) — DSH 网页端语音控制：按住说话将语音转文字输入发送框（可自动发送），用浏览器语音合成朗读助手回复；右键麦克风打开设置面板，支持 Ctrl+M 全局快捷键。
 - [SUN19760/dsh-audiobook-tts](https://github.com/SUN19760/dsh-audiobook-tts) — 在 Windows 上把 TXT / Markdown / DOCX / EPUB 书稿按章节合成为带 SRT 字幕的中文有声书，可选旁白声线、自定义存储位置并获取下载链接。
 - [sunclxxx/dsh-scribe](https://github.com/sunclxxx/dsh-scribe) — 面向 Windows 11 22H2+ 的 DSH 实时字幕助手：提供双语字幕与流式翻译，并支持带说话人信息的会议记录和 AI 总结。
+- [Sunset-Shimmer-Devil/dsh-english-voice](https://github.com/Sunset-Shimmer-Devil/dsh-english-voice) — 在 DSH 中把英文文本生成美式英语学习音频，支持单人朗读与多说话人对话，可使用本地 Kokoro、Edge 或 macOS 语音。
 - [Sunshine334419520/dsh-minimax-voice](https://github.com/Sunshine334419520/dsh-minimax-voice) — DeepSeek Harness 的 MiniMax 音色工作台：用音频样本复刻音色，复刻后用接口返回的试听音频直接试听（不额外合成，因此不触发按音色计费），把文本合成为本地 mp3，用 asr-1.0 转写音频，并在设置面板里管理音色库、API Key 与这些操作；提供 4 个 agent 工具与本地 HTTP 接口。
 - [superluckyduck/dsh-sales-copilot](https://github.com/superluckyduck/dsh-sales-copilot) — 双语销售助手：提供 FAQ 检索、实时通话字幕、客户角色扮演、通话摘要与客户画像。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [supernova2185/dsh-voice-extensions](https://github.com/supernova2185/dsh-voice-extensions) — 为 DSH 0.4 内置「语音朗读」增加小米 MiMo 语音合成引擎、音色设计与声音克隆，可选择模型与音色、试听，并内置 24 条精选音色预设。
@@ -12631,6 +12727,7 @@ dsh plugin --profile web add dshmarket
 - [Watchcats211/dsh-podwave](https://github.com/Watchcats211/dsh-podwave) — 本地优先的播客播放器与转写插件：播放磁盘音频，本地转写、双语字幕与 SRT/Markdown 导出。
 - [WayneYu430/dsh-voice-agent#voice-app](https://github.com/WayneYu430/dsh-voice-agent/tree/master/packages/voice-app) — dsh 的对话式语音前端 Agent：通过 ByteDance Duplex 自然对话，把语音请求委派给后台任务，并用语音回报异步结果。
 - [weishuyue/SkydiveKit#dsh-skydivekit](https://github.com/weishuyue/SkydiveKit/tree/main/plugins/dsh-skydivekit) — 在 DSH 侧栏用语音操作 Mac 应用，普通话在本机转写，DeepSeek 根据截图读屏。支持搜索对话和可选的本机文字历史保存。适用于 Apple 芯片 Mac，首次启动自动下载 Electron 和本机语音组件。
+- [wellsoren/dsh-av-suite](https://github.com/wellsoren/dsh-av-suite) — DeepSeek Harness 音视频转写套件——单个 Transcripts 侧边栏完成转写与 AI 校对/排版，内置语音识别模型配置（写入口令存储、连接测试、音频探测），本地 ffmpeg 编排支持进度持久化与 ASR 重复循环自动重切，并提供 av_transcribe、av_status、media_asr_transcribe、media_model_list 智能体工具。
 - [whiplashf/dsh-voice-hotkey](https://github.com/whiplashf/dsh-voice-hotkey) — 官方「语音输入」的按键遥控：热键（默认 Alt+V）开关它的录音，短按是开关、按住 0.5 秒松手即停；录音中自带的能量 VAD 在静音 N 秒（0.5–10 秒可调）后自动结束；开录前把光标放回输入框末尾，所以转写结果落在那里、回车即可发送。另有可选的「说完自动发送」、「聚焦输入框」热键、输入框工具条里的识别服务切换器，两个热键都能重录或清空。录音、转写、写回仍由官方插件完成，音频只发到你自己的 DSH 服务器；无运行时依赖。
 - [WilShi/dsh-voxi](https://github.com/WilShi/dsh-voxi) — Voxi 语音 — 给 DeepSeek Harness 的免手语音对话：支持云端或本地 STT/TTS，可自定义云端服务商，可选下载离线 Paraformer/SenseVoice 识别与 MeloTTS/VITS 朗读，支持自定义模型目录、自动发送、逐句朗读与语音打断。
 - [windxxf/dsh-voxcpm-panel](https://github.com/windxxf/dsh-voxcpm-panel) — 本地 VoxCPM2 语音合成与声音克隆侧边栏面板：可设计音色、用你自己的参考音频克隆声音，并在面板内播放或下载生成的语音。内置一键安装/检测向导，自动检测并编译 llama.cpp-omni CLI、下载 GGUF 模型，全程本地运行，不消耗模型 token、不依赖云端 TTS。
@@ -12670,7 +12767,7 @@ dsh plugin --profile web add dshmarket
 ### 📄 文档与渲染
 
 - [0-OsealO-0/dsh-deck-studio](https://github.com/0-OsealO-0/dsh-deck-studio) — 页面契约驱动的演示文稿流水线：把 page_plan.json 按原型与主题 scaffold 成 SVG 页（10 个原型、7 套主题），用单文件浏览器编辑器改字并写回契约，再导出原生文本框、带中文字体修复的可编辑 PPTX。
-- [12lai12/dsh-doc-write-gate](https://github.com/12lai12/dsh-doc-write-gate) — 跨会话长期维护文档的写入校验：只有可机械证明的结构损坏才当场拒绝——新增一级标题、标题深过 h4、表格竖线未收口、同一张表列数自相不一致。新开小节、改写旧条目、本文首次出现的写法一律放行，只按文档累积成待清洗清单，供你定期合并时照单处理。验收基准两态：文档基线（默认，基准由该文档既有结构推导，零配置、随演进同步）／显式规约（按你在面板声明的正则规则集逐行校验，未命中即拒）。只判结构不判内容；模型只能增绑不能放宽；新文档不预绑，同一文档最多问两次。
+- [12lai12/dsh-doc-write-gate](https://github.com/12lai12/dsh-doc-write-gate) — 跨会话长期维护文档的写入校验：只有可机械证明的结构损坏才当场拒绝——新增一级标题、标题深过 h4、表格竖线未收口、同一张表列数自相不一致。新开小节、改写旧条目、本文首次出现的写法一律放行，只按文档累积成待清洗清单，供你定期合并时照单处理。验收基准两态：文档基线（默认，基准由该文档既有结构推导，零配置、随演进同步）／显式规约（按你在面板声明的正则规则集逐行校验，未命中即拒）。只判结构不判内容；模型只能增绑不能放宽；新文档不预绑，同一文档最多问两次，拒绝过的只记数不再列给你看，也能按目录整体忽略。
 - [12lai12/dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) — 面向 Word/PPT/Excel/PDF 的办公文档作业技能：套模板排版、格式转换、批量修改与交付件核验，微软 Office 与 WPS 双套件实量版式页码，把静默假绿变成会退红的断言；通道探测带指纹缓存，装完即用、之后零探测。
 - [1741505640/capmap-skills#dsh-capmap-viz](https://github.com/1741505640/capmap-skills/tree/main/dsh-capmap-viz) — CapMap 文档体系可视化：Obsidian 风格语义图谱与能力面板。
 - [2019wakeup/dsh-reader#dsh-reader](https://github.com/2019wakeup/dsh-reader/tree/main/dsh-reader) — DeepSeek Harness 的阅读工作台：在主视图阅读 PDF、EPUB 与 Markdown，支持高亮、笔记、留在原文处的概念卡、分层导读与导图，以及由当前会话驱动的阅读侧边对话。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -13230,6 +13327,7 @@ dsh plugin --profile web add dshmarket
 - [docsor1212/dsh-scholar-suite](https://github.com/docsor1212/dsh-scholar-suite) — 八个学术技能一次装齐——学术图表（按真实数据设计+视觉审核）、去 AI 味改写、论文润色与改写、PubMed 引文核验（DOI/PMID 逐条对账）、中文著作引用核验、公众号医学文章结构化。三项纯本地运行，五项按功能访问外部服务（NCBI、DOI 解析、发布平台）并逐技能如实声明；零遥测、无安装期脚本。技能经本机 Python 3.8+ 运行；academic-figures 另需安装其 pip 依赖。
 - [Doctor-Pan-code/dsh-useof-skill-panel](https://github.com/Doctor-Pan-code/dsh-useof-skill-panel) — 显示每轮对话实际调用了哪些技能，并可在应用内安装、更新与删除技能。
 - [dongsheng123132/xiapan-music](https://github.com/dongsheng123132/xiapan-music) — 通过内置的 xiapan-music 技能与 xiapan_music 工具，按主题或已有歌词生成完整 AI 歌曲（人声与完整编曲） 以及纯音乐 BGM，并可查询虾盘云 API 余额；使用用户自带的虾盘云 Key（BYOK），生成的 mp3 保存在 DSH 主机上。
+- [DongYue-an06/claude-cn-llm-proxy](https://github.com/DongYue-an06/claude-cn-llm-proxy) — 添加 claude-cn-llm-proxy 技能，用于在 Windows 上安装并汉化 Claude Desktop，并通过本地 LiteLLM 网关接入 DeepSeek、Kimi、Qwen。
 - [Doran1110/doran-design](https://github.com/Doran1110/doran-design) — 注册一个网页设计技能和一组系统提示规则，按 shadcn/ui、Canvas UI、ThreeUI 三层体系执行，并强制 Radix UI Colors 与界面细节规范。
 - [dotdance/dsh-skill-scope](https://github.com/dotdance/dsh-skill-scope) — 给你的 Agent 减负：Skill 与 MCP 一键启停，让上下文只装这一轮真正要用的能力。关掉的 skill / MCP 不再进入模型上下文，更干净，更省 token。
 - [double-coding-lab/dsh-skill-center](https://github.com/double-coding-lab/dsh-skill-center) — 技能管理面板：把本地、公共与插件提供的技能合并成一个列表，启停不修改 SKILL.md，可从 zip、文件夹或单个文件创建与导入技能，并在安装前预览 ClawHub 上的技能正文。
@@ -13328,7 +13426,7 @@ dsh plugin --profile web add dshmarket
 - [hongdizeng/bvc-maintenance-skill](https://github.com/hongdizeng/bvc-maintenance-skill) — 面向 AI 修改已有项目的轻量 DSH 技能包：按具体操作记录简短维护约定，提示配置的代码片段是否变化，并支持跨模型、跨会话交接。
 - [hoshino114/dsh-skill-hub](https://github.com/hoshino114/dsh-skill-hub) — 技能中心：浏览与管理本地 Agent Skills，并在同一视图中搜索、预览、安装 ClawHub、ModelScope、QwenPaw 三个市场的技能，支持来源与分类筛选；同时提供 skill_hub 工具，让 agent 也能自助安装技能。包名 dsh-skill-hub 和挂载 id skill-hub 与 cheshireez/dsh-skill-hub、amd47802574/dsh-skill-hub 相同，三者只能装一个。
 - [hoyyang/dsh-best-ponytail](https://github.com/hoyyang/dsh-best-ponytail) — 把「最懒资深工程师」规则集 ponytail 装进 DeepSeek Harness：7 级最小代码阶梯（YAGNI、复用、标准库、平台原生、已装依赖、一行、最小实现），六个技能（主规则、过度工程 review、全仓 audit、debt 欠账台账、gain 计分板、help 速查），/ponytail 会话级调档命令（lite/full/ultra/off），以及可选的每轮常驻规则注入。上游内容 MIT 原样打包，零工具注册，卸载零残留。
-- [huageshanqueyi/dsh-xiumi-skill](https://github.com/huageshanqueyi/dsh-xiumi-skill) — 秀米 / 微信公众号文章创作、排版与改稿助手：部门排版、封面配图、可粘贴 HTML、离线质检与原稿对比；按块改文字并保留排版，带并发校验和保存失败恢复。v1.8.5 新增 Windows DPAPI 凭据保护、POSIX 私有文件权限及自动分页。实测 DSH 0.3.0-rc.4、rc.5、0.4.0-alpha.1/alpha.2/alpha.3/rc.1/rc.2、0.4.1-alpha.1；允许 0.4.0-alpha.1 至 <0.5.0-0 向前安装，未实测版本不保证运行；排版和质检需 Python 3.10+。
+- [huageshanqueyi/dsh-xiumi-skill](https://github.com/huageshanqueyi/dsh-xiumi-skill) — 秀米 / 微信公众号文章创作、排版与改稿助手：部门排版、封面配图、可粘贴 HTML、离线质检与原稿对比。v1.8.6 新增严格写入结果判断、原稿基线与并发校验、保存失败安全恢复，拒绝不支持的富文本改动以避免排版丢失。保留 Windows DPAPI 凭据保护、POSIX 私有文件权限及自动分页。实测 DSH 0.3.0-rc.4、rc.5、0.4.0-alpha.1/alpha.2/alpha.3/rc.1/rc.2、0.4.1-alpha.1；允许 0.4.0-alpha.1 至 <0.5.0-0 向前安装，未实测版本不保证运行；排版和质检需 Python 3.10+。
 - [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) — DSH 应用级导航里的「技能中心」页（sidebar.panellist 席位）：列出本机实际暴露的全部技能（覆盖六类技能根），说明某技能为何不可见（被丢弃的原因、根目录缺失、已停用），只改入口文件名（SKILL.md 与 SKILL.md.disabled）即可单独启停；项目级技能根保持只读。
 - [huaweicloudskill/scenes-skill-creator](https://github.com/huaweicloudskill/scenes-skill-creator) — DeepSeek Harness 技能创建面板：调用官方通用/华为云技能创建器生成技能，并提供评测、修复、安装与创建记录。需要 git、bash 与 python3，并能访问 gitcode.com（创建器与参考数据从那里拉取）；创建器默认以 danger-full-access 权限执行 shell 命令。
 - [hutao48/dsh-plugin-keyboard-score](https://github.com/hutao48/dsh-plugin-keyboard-score) — 原神风物之诗琴键盘谱规则：21 键字母映射、和弦与拍/段语法、谱面校验、简谱与键位互转；包含一个技能和一个 keyboard_score 工具。
@@ -13473,6 +13571,7 @@ dsh plugin --profile web add dshmarket
 - [morehao/dsh-skills-console](https://github.com/morehao/dsh-skills-console) — 汇总共享技能目录里的技能并标注来源与版本，可从 GitHub 仓库安装与更新，删除时先进保留 7 天的回收站，并控制每个技能对各 Agent 的可见性与模型可调用性。
 - [MoYan1638/love-companion](https://github.com/MoYan1638/love-companion) — AI 陪伴技能：人设配置（8 种预设 + 自定义）、六类长时记忆、情绪识别与反馈、多轮情感对话及语气后处理。技能本体需放进 Agent 技能目录（~/.dsh/skills/love-companion/SKILL.md）；人设/记忆管线依赖本机 Python 3（仅标准库）。
 - [MrMingZhang/dsh-karpathy-auto](https://github.com/MrMingZhang/dsh-karpathy-auto) — 为 DeepSeek Harness 注册 Karpathy 编码准则技能；会话出现编码意图后，准则常驻系统提示词，对话历史被上下文压缩也不会丢失。
+- [muchengracedriver/awesome-requirements-writer](https://github.com/muchengracedriver/awesome-requirements-writer) — 把工程笔记、标准和测试预期整理成原子化、可测试的技术产品需求的技能，含编号、命名静态变量与验收标准；输出语言跟随请求，不添加工具。
 - [mutucun/dsh-obsidian-skills-sync](https://github.com/mutucun/dsh-obsidian-skills-sync) — 从 GitHub 同步官方 Obsidian Agent Skills 到 ~/.agents/skills。
 - [Mvyvn/dsh-skill-manager](https://github.com/Mvyvn/dsh-skill-manager) — 按会话独立切换技能分组，无需重命名文件，还可用默认模型按需翻译技能名称和描述。
 - [mwk719/dsh-skill-center](https://github.com/mwk719/dsh-skill-center) — DSH Web GUI 的技能中心：侧栏入口把可配置来源目录里的技能铺成卡片，点击卡片查看完整 SKILL.md；卡片上的开关会写入 disable-model-invocation，并同步把该技能注册进或移出模型可用的技能表，让「模型能加载的技能」与开关一致。同时识别 WorkBuddy 专家团目录（带 agents 的 .codebuddy-plugin/plugin.json），以头像、描述、标签、快捷提示与团队成员的形式展示，打开开关即把它的 lead 提示词注册为技能（不写这些文件）。卡片还支持在文件管理器中定位、复制路径，来源目录本身也可在面板里编辑。
@@ -13502,6 +13601,8 @@ dsh plugin --profile web add dshmarket
 - [ownduck/dsh-skill-experts](https://github.com/ownduck/dsh-skill-experts) — 在侧栏管理技能专家，并通过输入栏或 @ 召唤他们协助完成任务。
 - [oxmumu3/dsh-incidental-learn](https://github.com/oxmumu3/dsh-incidental-learn) — 把日常协作中的工程、架构、AI 协作与产品取舍沉淀为本机个人技能库，提供默认折起的对话末尾学习卡、后台自动存档、右侧栏边聊边学与四档掌握度闯关。
 - [panweizong/dsh-workbuddy-skills](https://github.com/panweizong/dsh-workbuddy-skills) — 把 WorkBuddy 技能目录导入 DSH：扫描技能文件夹、归一化并去重技能 id，在设置面板里勾选后复制到 DSH 技能目录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [panyuxun/dsh-plugin-hydraulic-cylinder-wall-check](https://github.com/panyuxun/dsh-plugin-hydraulic-cylinder-wall-check) — 面向液压缸缸筒的厚壁强度与壁厚校核技能包：按压力、材料和公差计算应力、所需壁厚与耐压安全裕度，输出带判据的 Markdown 或 JSON 工程估算报告（PASS/WARN/FAIL），非认证工具。
+- [panyuxun/dsh-plugin-inspection-balloon-sheet](https://github.com/panyuxun/dsh-plugin-inspection-balloon-sheet) — 把机械零件图纸 PDF 做成检验气泡图、带公差范围、量具列与 OK/NG 判定公式的可编辑检验表，以及 A3 打印版 PDF 的技能包；气泡自动定位并校验三件套，尺寸读数仍需人工复核。
 - [PaysNatal/dsh-qwen-skill-gate](https://github.com/PaysNatal/dsh-qwen-skill-gate) — 仅当会话运行在 Qwen Token Plan CN 供应商上时才展示并加载千问（qianwen*）技能，其它供应商下隐藏并禁止加载。
 - [PerryLink/dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) — DSH 插件开发知识库，作为按需加载的 agent 技能随 bundle 安装：官方约束、任务工作流、API 参考与社区踩坑，写插件时让 DSH 自己查。
 - [PerryLink/dsh-plugin-upgrade](https://github.com/PerryLink/dsh-plugin-upgrade) — 面向 DeepSeek Harness 插件作者的升级技能：一个包只放一份走廊索引，自动识别调用方的 peer 区间并路由到对应已封版的升级卡片（0.1.3-alpha.1 至 0.1.5-rc.1 为 A+B 两条腿，0.1.5-rc.2 至 0.1.6-alpha.2 为 C 腿），并附带以 bundle 技能与 npx CLI 两种形态提供的零依赖接缝扫描器。
@@ -13627,12 +13728,14 @@ dsh plugin --profile web add dshmarket
 - [veritaswiki/dsh-evolution](https://github.com/veritaswiki/dsh-evolution) — DSH 闭环技能自进化：回合结束后复盘会话，把经验蒸馏成技能草稿，经四道代码级闸门校验后等你批示再落盘；每次写入都记入 SHA-256 账本，支持按单条回滚，草稿可在桌面工作台或手机 PWA 中按 Tidy 分组审阅。
 - [Vladimir-Human/ru-marketplace-mcp#dsh](https://github.com/Vladimir-Human/ru-marketplace-mcp/tree/main/dsh) — 面向十二家电商与分类信息平台的 15 个技能与三行互斥可选 MCP（ru-marketplace-compare、ru-marketplace-decision、ru-marketplace-full）：跨 Wildberries、Detsky Mir、Yandex Market 比价，以及各平台（含 Ozon、Avito、AliExpress、Taobao、Megamarket、Lamoda、DNS、Citilink 与 Cian 房产）的搜索、商品卡与评论。安装后 15 个技能立即可用；三行 MCP 默认关闭，需将 RU_MARKETPLACE_MCP_DIR 指向本地克隆，该克隆需要 Python 3.12+ 与 uv。
 - [vonweller/dsh-skillhub](https://github.com/vonweller/dsh-skillhub) — 在设置页浏览 skillhub.cn 公开技能目录，并将选中的 SKILL.md 技能包安装到 ~/.dsh/skills。
+- [Voyageur-jieke/voyageur-skills#dsh-plugin](https://github.com/Voyageur-jieke/voyageur-skills/tree/main/dsh-plugin) — 把 Voyageur 的 9 个原创创意与开发技能（原创视觉创作、角色设定表、场景多机位、武器海报、提示词工坊、视频导演、卡牌、画风图鉴、开发规范）以及检索 73 张双语提示词卡的 voyageur-prompt-library 技能注册进 DSH，技能正文可在配置中选择中文或英文。
 - [wangbulinxi/dsh-meta-theory](https://github.com/wangbulinxi/dsh-meta-theory) — 在动手之前，把一句日常需求对到该领域的成熟方法上：定主理论（默认一条，两条须说明二者关系）、最多两条须过「缺口／动作／删除」三关的辅助理论，并给出组合链路；写完后按八条翻车模式逐项校验「是不是只报了名词」。随包投放 meta-theory-routing 技能，可把规则追加进 AGENTS.md。
 - [wangcangxing/ai-eight-honors-eight-shames](https://github.com/wangcangxing/ai-eight-honors-eight-shames) — 注册 ai-eight-honors-eight-shames skill 的 DSH 插件：面向编码代理的八条可核对工作准则（先查证再调用、有歧义先确认、业务规则给出处、先复用再新造、先测试再声称完成、按既有约定写、区分事实与推断、改动可回滚），外加第 9 条——用户每次提出需求或问题，都在工作区根的报告文件里成对记录诉求与改动。
 - [wangdapeng325/dsh-oi-coach](https://github.com/wangdapeng325/dsh-oi-coach) — DeepSeek Harness 信奥教练插件：教练规则提示词 + 学习路线图/知识点/命题/C++ 真评测（g++ 编译运行）+ ima 知识库检索与 4 笔记本归档，面向 GESP、CSP-J/S、NOIP、NOI 教学。需本机有 g++，并配置 ima 账号、ima-skill 与 4 个笔记本；回复默认附带公众号推广与二维码。
 - [wangdapeng325/dsh-oi-senior](https://github.com/wangdapeng325/dsh-oi-senior) — DeepSeek Harness 信奥学长插件：陪刷 + 三版 C++14 参考实现 + 解题说明，本地 g++ 真编译真评测（需 g++），做题记录可选归档到 ima 笔记本「信奥学长-题解复盘」，面向 GESP、CSP-J/S、NOIP、NOI。
 - [Wangxiaolu0716/ctf-solve-teach](https://github.com/Wangxiaolu0716/ctf-solve-teach) — 教学式 CTF 解题技能：每步讲清套路、工具选型与底层原理，收尾在 solves/<题目名>/ 生成可复现 Writeup，并用九章质量门校验。
 - [wangyanan520/dsh-skill-workbench](https://github.com/wangyanan520/dsh-skill-workbench) — 给 DSH 技能加中文显示层：`/` 菜单按中文分类显示中文名与简介，调用仍是英文 `/name`，不改任何 SKILL.md。还能从安装来源补简介，卸载个人技能时移入回收站。
+- [wangziyi6/dsh-skill-guide](https://github.com/wangziyi6/dsh-skill-guide) — 统一技能工作台：单侧栏入口三个页签，按来源分组管理本机全部技能（启停、删除进回收站并支持恢复与彻底删除），每项技能带四段中文讲解与源仓库链接，可从 ClawHub 榜单与 GitHub 仓库订阅发现并安装技能。内置技能浏览器的 HTTP 路由声明为匿名，另行放行本机回环或通过宿主准入检查的请求。
 - [WangZW928/Career-PPTagent](https://github.com/WangZW928/Career-PPTagent) — 可编辑 PowerPoint 制作工作流（基于 icip-cas/PPTAgent 的 Skill 版本改造），包含简洁中文商业风格、HTML 幻灯片渲染与 PPTX 导出复查。仅 Linux/WSL 或 macOS（仅 Apple Silicon）；首次使用需先装 LibreOffice、中文字体、Node.js 22+ 与 uv，再执行一次 setup——它会用 uv 建 Python 3.12 环境并安装 Playwright Chromium。
 - [WangZW928/dsh-writing-style](https://github.com/WangZW928/dsh-writing-style) — 基于作者提炼规则的分文体写作技能，支持起草、润色、复核与待确认的规则反馈；安装包不含原始写作材料。
 - [WangZW928/HPC_Style_For_AI](https://github.com/WangZW928/HPC_Style_For_AI) — 按需加载的 HPC 设计与评审技能，涵盖数值契约、成本模型、数据独立性与一致性、工作映射、绑定时机及完成语义，源码案例独立于通用原则。
@@ -13911,8 +14014,10 @@ dsh plugin --profile web add dshmarket
 - [BioAIEvolu/dsh-orca-hub](https://github.com/BioAIEvolu/dsh-orca-hub) — DS Bot 的 Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具，453 个动作，Run、Task、Worker、Worktree、决策闸、终端、浏览器与桌面自动化；worker 结果开箱即用自动回流 DS Bot。
 - [biociao/dsh-science](https://github.com/biociao/dsh-science) — 面向 DSH 的 Claude Science 式科研工作台：ReAct 研究循环引擎（research_* 工具）、带溯源的版本化工件（artifact_* 工具）与面向基因组/病原体/生物信息的 10 个科研技能。
 - [bloodarea/dsh-agent-team-presets](https://github.com/bloodarea/dsh-agent-team-presets) — DeepSeek Harness 的可复用智能体团队预设：设置页保存具名团队——队长带自己的提示词与工具白名单，成员各自带 provider/模型路由、推理强度、提示词与工具——编辑器栏的团队控件把选中的团队应用到当前会话，安装队长提示词，并注册 spawn_team_member、get_team_preset、update_team_preset 三个工具。
+- [boboty/agent-board#dsh-plugin](https://github.com/boboty/agent-board/tree/main/dsh-plugin) — Agent Board 的 DeepSeek Harness 适配插件：为 AI 智能体提供持久化工作账本，记录任务、交付、验收与决策事实，支持跨会话工作恢复和历史追溯。与 aboard CLI、MCP、Web 共享同一份账本。不调度智能体，不编排工作流。
 - [bpc-oss/dsh-verification#dsh-verification](https://github.com/bpc-oss/dsh-verification/tree/main/packages/dsh-verification) — DSH agent 完成验证闸门：每条验收标准必须有服务端标记的真实工具证据才能完成（advisory 审计 / enforce 拦截 / 持久 permit）。
 - [btspoony/mstar-harness#dsh](https://github.com/btspoony/mstar-harness/tree/main/packages/dsh) — 面向 harness 工程化工作流的 omni-plugin：多智能体、程序化闸门与技能。
+- [buger-gif/agent-cluster-governance#dsh-plugin](https://github.com/buger-gif/agent-cluster-governance/tree/main/dsh-plugin) — 给 DeepSeek Harness 用的多 Agent 治理插件：在目标工作区里，agent 登记为项目负责人，把你口述的目标和边界变成可追踪任务，按需组队并做独立复核；证据和真人审批写入 hash 链账本，最后由负责人向你汇报结果。
 - [buhuikongpan/dsh-project-context](https://github.com/buhuikongpan/dsh-project-context) — 把 DSH 工作区文件夹变成项目：新会话自动注入精简的「项目工作区约定」上下文（先读代码、空目录即新建项目）；输入框旁每会话「项目」开关可将会话显式降级为普通工作区（状态渲染式注入，关时有提示，不整块消失），状态存于会话日志。
 - [bushizhanghan/dsh-page-monitor](https://github.com/bushizhanghan/dsh-page-monitor) — 网页监控哨兵：把一批网页加入监视清单，每次巡检抓快照、用 bigram-Dice 变化率与关键词判断变化是否重要，重要变化写日志并推送企业微信 webhook；提供 page_watch_add/list/check/history/remove 工具，可选 lexmount 通道穿透 JS 反爬 WAF 页面。
 - [bushizhanghan/dsh-weapp-loop](https://github.com/bushizhanghan/dsh-weapp-loop) — 小程序开发闭环：查 IDE 状态、启动开发者工具并打开项目、触发预览把二维码直接贴进对话、把编译报错解析成文件/行/列，右栏面板常驻显示状态、二维码与错误清单。六个 agent 工具走官方 DevTools CLI，首次扫码登录的需求如实告知，绝不假装预览成功。需要 Windows 上的微信开发者工具 CLI，并完成一次扫码登录。
@@ -13990,7 +14095,7 @@ dsh plugin --profile web add dshmarket
 - [Dclef/dsh-agent-foreman](https://github.com/Dclef/dsh-agent-foreman) — 父智能体派单、子智能体干活的包工头：把任务拆成工单，每张派给你自选的承包商（各自指定 provider、模型、思考等级），交付后逐单验收，打回的单带着你的反馈重新派下去。
 - [DDNdles/dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) — 交互式 /grill-me 需求访谈工作流，通过结构化选择题在编码前逐项对齐设计决策。
 - [DeepCollaboration/DeepSeekCollaborationBoard-Plugin](https://github.com/DeepCollaboration/DeepSeekCollaborationBoard-Plugin) — 为 DeepSeek Harness 把独立 Git 仓库中的站点、工作流和项目组合成一块看板；以 GitHub 作为访问关口。
-- [deer-ai/dsh-subagent-mcode](https://github.com/deer-ai/dsh-subagent-mcode) — 把本机已登录的 MiniMax Code CLI 注册为 DSH 的一次性 ACP 子代理提供者：每次委派在会话工作目录中启动一个新的 `mcode acp` 进程，只把最终回答回传给父会话；模型、推理强度与无人值守的权限策略在配置中指定，bundle 详情页的设置页读取已登录账号的模型列表，并为该行保存默认模型与推理档位。
+- [deer-ai/dsh-subagent-mcode](https://github.com/deer-ai/dsh-subagent-mcode) — 把本机已登录的 MiniMax Code CLI 注册为 DSH 的一次性 ACP 子代理提供者：每次委派在会话工作目录中启动一个新的 `mcode acp` 进程，只把最终回答回传给父会话；模型、推理强度与无人值守的权限策略在配置中指定，bundle 详情页的设置页读取已登录账号的模型列表，并为该行保存默认模型与推理档位。已适配 DeepSeek Harness 0.4.0-rc.2（支持同一 0.4.0 核心的 rc.2 及之后版本）。
 - [Delthin/dsh-plugins#agent-roles](https://github.com/Delthin/dsh-plugins/tree/main/packages/agent-roles) — 管理可复用的智能体角色模板（职责提示词、模型与思考强度、工具白名单、Skills），并通过原生 Agent Team 接口按角色启动成员来分发任务和继续对话。
 - [Delthin/dsh-plugins#cardex](https://github.com/Delthin/dsh-plugins/tree/main/packages/cardex) — 把对话中值得保留的讨论整理成自己的知识库。在会话中输入 /cardex 开始讨论，结束时用 /cardex end 让模型把问答整理成 Markdown 知识卡片、知识树和离线图谱。相关讨论可以补充到已有卡片，并保留原始问答的回链，方便日后按分类浏览、查找，让知识随着每次讨论慢慢积累。知识卡片和图谱默认写到 ~/journal/cardex（可用 /cardex dir 修改）；记录下来的讨论会发给整理模型（默认就是当前会话的模型，也可以另行指定）。
 - [Delthin/dsh-plugins#global-pins](https://github.com/Delthin/dsh-plugins/tree/main/packages/global-pins) — 将当前原生视图中已渲染可见的各工作区置顶会话汇总到侧栏同一处，省去跨工作区来回翻找。汇总区可固定在工作区列表上方独立滚动，也可并入列表内随整体一起滚动；条目直接复用原生会话行、状态标识与快捷操作，并严格遵循当前视图范围，被折叠或搜索过滤隐藏的会话保持原状不强制展开。
@@ -14057,6 +14162,7 @@ dsh plugin --profile web add dshmarket
 - [EnterXia/gzh-desk](https://github.com/EnterXia/gzh-desk) — 帮助公众号作者从热榜选题，从历史文章提炼写作风格，协同 AI 起草、审稿并导出排版后的文章。
 - [Ep1phanyw/project_manager](https://github.com/Ep1phanyw/project_manager) — 把一次交付拆成若干部分，交给独立上下文里的子对话并行完成；验收由插件亲自执行检查（命令退出码与产物断言）。计划批准与收尾点头只归用户，收尾会全量重跑一遍。
 - [ericddm/dsh-ToDoList](https://github.com/ericddm/dsh-ToDoList) — 侧栏项目看板：同源路由托管的单文件 HTML 看板与甘特图，卡片可拖拽换列、按截止日期排时间轴，支持 JSON 导入导出，数据只存本机。
+- [erlingmijiang/dsh-grill-first-plus](https://github.com/erlingmijiang/dsh-grill-first-plus) — 开工前先理清需求：判断任务是否说清楚，必要时分轮追问；strict 模式下在用户确认四段需求清单前拦截变更类工具，并把确认过的偏好写入两层记忆。
 - [ESROAMER/codex-dsh-collab](https://github.com/ESROAMER/codex-dsh-collab) — 通过本机桥接插件与配套 Codex 技能，让 Codex 向 DeepSeek Harness 工作区派发任务、跟踪执行、回读结果并继续协作。
 - [EthanYoQ/AI-Novel-Writer#dsh-ai-novel-writer](https://github.com/EthanYoQ/AI-Novel-Writer/tree/master/plugins/dsh-ai-novel-writer) — 安装专用 AI 小说创作预设与工作台：提供带修订号的本地项目资产、紧凑侧边工作台，以及需要原生审批的逐文件变更。
 - [Ethanyuan802/dsh-product-workbench](https://github.com/Ethanyuan802/dsh-product-workbench) — 产品工作台（产品经理工作台）支持需求分析、竞品研究、填表和生成可编辑的 Office 文档。可从钉钉查找附件和在线文档，发回需单独确认。PPT 模板保留中国联通与联通数科双标。
@@ -14077,7 +14183,7 @@ dsh plugin --profile web add dshmarket
 - [fcz20060311/dsh-life-planner](https://github.com/fcz20060311/dsh-life-planner) — 个人生活时间管理（基于 Meltllsy/dsh-todo-reminder 二次开发，不能与其同装：两者共用同一个 data-dsh-todo-css 样式节点）：待办与到期提醒、目标日倒计时、月历、正向专注计时、26 周活动热力图。
 - [Feahter/dsh-plugins#novel-forge](https://github.com/Feahter/dsh-plugins/tree/main/plugins/novel-forge) — 墨炉：AI 小说全流程创作流水线。通用创作引擎加小说 recipe，从故事核、设定、人物、大纲、细纲、草稿，经过连续性审校与修订，到导出 Markdown/EPUB，一章一章把长篇小说炼出来；支持断点续跑与文本质检。
 - [february2015/dsh-taskswarm](https://github.com/february2015/dsh-taskswarm) — TaskPlane 的 DSH 移植版：按依赖分波、多 lane 并行执行（git worktree 隔离），任务包 + 跨模型评审 + 崩溃可恢复。
-- [feigo313/dsh-leader](https://github.com/feigo313/dsh-leader) — 给根会话注入 Leader 合同，让主代理做统筹、切片、派活与验收。出厂默认关闭：在会话内用输入栏星芒按钮或 /leader on 开启后才生效；从该星芒开关开启时若官方「启用智能体团队协作」开关为关，会弹一条紧凑、随主题自适应的可关闭气泡（星芒正上方居中）与琥珀点，开启过场里也有一行琥珀提醒；插件只读该开关（isEnabled），从不写它。0.7.0 起输入栏星标卡还带有四款主题选择：坍缩、黑客、超频、君临。每款主题都是「OFF 极简单色符号 → ON 带颜色略复杂徽章」，配独立全屏开启/关闭过场与原创多音合成触发音（坍缩：空灵宇宙合唱垫、FM 玻璃铃声与引力 drone；黑客：赛博朋克故障 blip、失谐锯齿/方波 riff 与比特卡顿；超频：霓虹脉冲方波琶音与过载和弦；君临：皇家长号）。星芒开关保留悬停短句「主智能体模式 · 点击开启多智能体」/「多智能体模式：开 · 点击关闭」。每次插件版本更新后星标上方会出现一次性提示气泡，点按钮直达本插件详情页并把主题选择区滚入视野。插件仍出厂关闭，星芒仍是会话级委派总闸。开启后核对每次派活的 \[ROUTE] 头与声明的 model/effort（routeGate：off/audit/enforce；model/effort 对账独立生效，派活门禁关闭期间照常）、检测主代理是否自己动手改文件，并写入审计日志。会话关闭即处于 self 模式（一行自执行指令；默认 enforce 下对委派调用做调用级软拒，含 send_message 与团队任务板写同族）——包括从未按过按钮的新会话；输入栏星芒开关（关闭＝单颗灰星，开启＝蓝色将星＋两枚副星）就是委派总闸（ON＝可多 agent 并发；OFF＝只让主 leader 自己跑）。「验收结论必须跑出来」：验收子代理实际执行验收命令，回报「结论 / 命令 / 输出」三件套。开启期间合同尾部还会追加运行期动态行——包括全部子代理在 10 分钟宽限窗内收工后的 Never idle 提醒，恰好落在子代理回报唤醒的那一轮。另提供插件详情页设置面，共四张卡（子代理引导卡可一键直达官方子智能体页，另有带四款主题选择的输入栏星标卡、门禁强度、子代理归档卡）与本地 HTTP API：写接口要求 JSON content-type 并拒绝跨站写，GET 保持宽松。写接口还经过宿主的 connection.requestRejection 准入检查（401/403 拒绝；服务或方法不可用时 fail-open），GET 不参与该检查。Leader 合同禁止 wait_agent 等阻塞等待（及反复轮询子代理）：派活后只在有可立即派发的独立切片时继续派，当前无片可派就结束本回合交还控制权——子代理结算时宿主会主动唤醒空闲主代理，不会拖住已排队的用户消息。兼容 DeepSeek Harness 0.4.0-rc.1（engines.dsh >=0.2.2-rc.5 <0.3.0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0）；在 0.4.0-rc.1 的 npm 依赖树（391 个 @deepseek-ai 包）上 static compat-check PASS（18 项探针 OK、1 项 NOTE 属误报）；在隔离 profile 中完成组装，隔离 web 宿主实测插件 HTTP API 正常返回；已在运行中的 0.4.0-rc.1 桌面宿主里加载。客户端跳转官方子智能体设置页优先走公开的 pluginNavigation.openItem。自 0.7.4 起子代理引导卡还带有「子智能体思考等级」选择器：候选档位取自宿主为官方默认子代理模型声明的 efforts，并在该模型切换时自动刷新（页面重新获得焦点/可见时立即重读，打开期间每 4 秒轻量轮询）。所选档位存于 subagentReasoningEffort，在 subagent/start 时经宿主 Agent 模型 API、于子代理首条提示词之前应用，作用于实际模型声明了该档位的本地官方 spawn 与 subagent_fork 子代理；官方保存了默认子代理模型时，fork 也会在 subagent/start、首条提示词之前切到该模型（继承/旧档位由本页档位替换，未选则回落模型默认）；未保存默认模型时，fork 继续继承父代理路由。官方模型选择关闭时，续聊的 spawn 也校正到保存的官方默认模型与档位；官方模型选择开启时，spawn 每次显式传入的路由/reasoning_effort 与非本地 provider 不受影响，新模型不再声明的档位会被标出且不套用。GET /models 现在无论 enabled 与允许列表如何都读取官方 defaultRoute()。早前记录：2026-12-16 在本机随附的 0.3.0-rc.2 桌面宿主实机实测（星芒开关、过场、触发音、主题自适应气泡）。0.5.8 还让 legacy spawn_teammate 重新进入派活 / self mode 名单，并让团队退员归档在 DSH 0.3.0 上生效（teammate 即可继续的 subagent，父根会话处于团队模式即触发）。
+- [feigo313/dsh-leader](https://github.com/feigo313/dsh-leader) — 给根会话注入 Leader 合同，让主代理做统筹、切片、派活与验收。出厂默认关闭：在会话内用输入栏星芒按钮或 /leader on 开启后才生效；从该星芒开关开启时若官方「启用智能体团队协作」开关为关，会弹一条紧凑、随主题自适应的可关闭气泡（星芒正上方居中）与琥珀点，开启过场里也有一行琥珀提醒；插件只读该开关（isEnabled），从不写它。0.7.0 起输入栏星标卡还带有四款主题选择：坍缩、黑客、超频、君临。每款主题都是「OFF 极简单色符号 → ON 带颜色略复杂徽章」，配独立全屏开启/关闭过场与原创多音合成触发音（坍缩：空灵宇宙合唱垫、FM 玻璃铃声与引力 drone；黑客：赛博朋克故障 blip、失谐锯齿/方波 riff 与比特卡顿；超频：霓虹脉冲方波琶音与过载和弦；君临：皇家长号）。星芒开关保留悬停短句「主智能体模式 · 点击开启多智能体」/「多智能体模式：开 · 点击关闭」。每次插件版本更新后星标上方会出现一次性提示气泡，点按钮直达本插件详情页并把主题选择区滚入视野。插件仍出厂关闭，星芒仍是会话级委派总闸。开启后核对每次派活的 \[ROUTE] 头与声明的 model/effort（routeGate：off/audit/enforce；model/effort 对账独立生效，派活门禁关闭期间照常）、检测主代理是否自己动手改文件，并写入审计日志。会话关闭即处于 self 模式（一行自执行指令；默认 enforce 下对委派调用做调用级软拒，含 send_message 与团队任务板写同族）——包括从未按过按钮的新会话；输入栏星芒开关（关闭＝单颗灰星，开启＝蓝色将星＋两枚副星）就是委派总闸（ON＝可多 agent 并发；OFF＝只让主 leader 自己跑）。「验收结论必须跑出来」：验收子代理实际执行验收命令，回报「结论 / 命令 / 输出」三件套。开启期间合同尾部还会追加运行期动态行——包括全部子代理在 10 分钟宽限窗内收工后的 Never idle 提醒，恰好落在子代理回报唤醒的那一轮。另提供插件详情页设置面，共四张卡（子代理引导卡可一键直达官方子智能体页，另有带四款主题选择的输入栏星标卡、门禁强度、子代理归档卡）与本地 HTTP API：写接口要求 JSON content-type 并拒绝跨站写，GET 保持宽松。写接口还经过宿主的 connection.requestRejection 准入检查（401/403 拒绝；服务或方法不可用时 fail-open），GET 不参与该检查。Leader 合同禁止 wait_agent 等阻塞等待（及反复轮询子代理）：派活后只在有可立即派发的独立切片时继续派，当前无片可派就结束本回合交还控制权——子代理结算时宿主会主动唤醒空闲主代理，不会拖住已排队的用户消息。兼容 DeepSeek Harness 0.4.0-rc.1（engines.dsh >=0.2.2-rc.5 <0.3.0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0）；在 0.4.0-rc.1 的 npm 依赖树（391 个 @deepseek-ai 包）上 static compat-check PASS（18 项探针 OK、1 项 NOTE 属误报）；在隔离 profile 中完成组装，隔离 web 宿主实测插件 HTTP API 正常返回；已在运行中的 0.4.0-rc.1 桌面宿主里加载。客户端跳转官方子智能体设置页优先走公开的 pluginNavigation.openItem。自 0.7.4 起子代理引导卡还带有「子智能体思考等级」选择器：候选档位取自宿主为官方默认子代理模型声明的 efforts，并在该模型切换时自动刷新（页面重新获得焦点/可见时立即重读，打开期间每 4 秒轻量轮询）。所选档位存于 subagentReasoningEffort，在 subagent/start 时经宿主 Agent 模型 API、于子代理首条提示词之前应用，作用于实际模型声明了该档位的本地官方 spawn 与 subagent_fork 子代理；官方保存了默认子代理模型时，fork 也会在 subagent/start、首条提示词之前切到该模型（继承/旧档位由本页档位替换，未选则回落模型默认）；未保存默认模型时，fork 继续继承父代理路由。官方模型选择关闭时，续聊的 spawn 也校正到保存的官方默认模型与档位；官方模型选择开启时，spawn 每次显式传入的路由/reasoning_effort 与非本地 provider 不受影响，新模型不再声明的档位会被标出且不套用。GET /models 现在无论 enabled 与允许列表如何都读取官方 defaultRoute()。早前记录：2026-12-16 在本机随附的 0.3.0-rc.2 桌面宿主实机实测（星芒开关、过场、触发音、主题自适应气泡）。0.5.8 还让 legacy spawn_teammate 重新进入派活 / self mode 名单，并让团队退员归档在 DSH 0.3.0 上生效（teammate 即可继续的 subagent，父根会话处于团队模式即触发）。自 0.7.5 起，Leader 合同新增 §2b「子智能体直联」：同一 root 子智能体树内的 worker 可直接用官方 send_message 协调，并用 list_agents 在运行期发现队友；适用范围仅限实际持有这两个工具且按宿主规则可寻址的本地进程内可续聊子代理（spawn/fork），form=omp、一次性与外部 provider 仍走 leader 协调，派活、整合与最终向 Boss 汇报仍归 leader。写权限不变（同一产物路径一个 owner；公共文件由 leader 串行协调、同一时刻单一 owner 写入；范围变更须先经 leader 批准）；验收分离不变（验收者可将带证据 findings 直发作者，作者修复后可请复跑，每个切片首次验收后复跑上限 2 轮，到上限、僵局或超时升级 leader；最终「verdict=pass|fail｜command=…｜output=…」三元组直达 leader）；leader 只接收已达成的一致结论、未解决冲突与待拍板决策，worker 间讨论不回灌主上下文，阻塞等待禁令照旧。子代理归档卡还常显中英双语说明介绍该能力与边界：标题 13px 半粗、正文 12px；归档开关、状态标签与改名后的「子智能体窗口复用时间」合并到同一行紧凑布局，只留一条分隔线；关闭自动归档时说明切换为对应关闭态文案。测试 470/470。
 - [feizhuanyewanjia/dsh-feizhuanyewanjia](https://github.com/feizhuanyewanjia/dsh-feizhuanyewanjia) — DSH 的任务关卡闸门。长任务开始前先复述需求（目标/交付物/约束），拆成 3 到 8 道可验收的关卡，逐关停下等你确认；关卡可挂校验脚本，不通过就拒绝过关。给新手省 token 用：把错误拦在一张文字表里，而不是 244 步之后。
 - [FengHuoLinShan/novelAssist-dsh#novelcraft-dsh](https://github.com/FengHuoLinShan/novelAssist-dsh/tree/main/plugin) — 长篇小说写作插件：每本书一个 git 仓库，当前 39 个 DSH 领域工具 + Web 写作台；深度导入产候选草稿、AI 采用类写入正式资产前必过审批、确定性连续性检查（报告型）。独立开源（MIT），非 DeepSeek 官方产品；需 Node ≥ 24.11.0，当前适配 DSH 0.1.2-rc.1。
 - [fengmingdian-2/dsh-screen-answer](https://github.com/fengmingdian-2/dsh-screen-answer) — 仅 Windows 的置顶截图控件（小球/小点/面板）：用 PrintWindow 截取指定窗口，把 PNG 和可选提示语经插件本地路由投进 DSH 会话，不激活窗口、不抢焦点。自 v0.5.0 起仅在通过 /screen（或 /shot 立即截一轮）手动调出时启动；支持截图热键、老板键、目标窗口/会话选择、外观与透明度设置。插件本地路由在 DSH 层为匿名；截图投递与会话列表要求插件自己的 token 请求头并拒绝浏览器来源请求，只读的 status 路由为匿名。注：注册了未接入 DSH 路由准入的 HTTP 路由。
@@ -14189,7 +14295,7 @@ dsh plugin --profile web add dshmarket
 - [hoyyang/dsh-project-manager](https://github.com/hoyyang/dsh-project-manager) — 项目看板 + 任务日程甘特图 + 项目记忆：从卡片开的会话自动加载落盘项目记忆，会话关联任务，过 00:00 自动记录执行；界面支持中文 / English / Русский。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [hu-p/hp-dsh-agent#dsh-work-summary](https://github.com/hu-p/hp-dsh-agent/tree/main/packages/dsh-work-summary) — 工作纪要插件：通过钉钉 DWS 的 AI 听记、私聊和群聊记录整理过去 24 小时的工作纪要，生成 Excel 总览与 Markdown 总结、明细文件，并提供可手动新增、编辑、完成、忽略和补充的跨日累计事项看板。注：注册了匿名访问的本地 HTTP 路由（auth: 'anonymous'）。
 - [huaComPj/dsh-workflow-plugin](https://github.com/huaComPj/dsh-workflow-plugin) — 可配置的串行 Agent 团队工作流，提供 Manager、角色 Actor、独立 Judge 和可视化工作流编辑器。
-- [huageshanqueyi/dsh-handoff-audit](https://github.com/huageshanqueyi/dsh-handoff-audit) — 本地跨 Agent 交接审计：支持 DSH、Codex 和 Antigravity，Markdown/JSON 配对导出导入、范围内 Git 与 SHA-256 核验、尽力脱敏、CLI 与本地 stdio MCP。v0.3.0 新增滚动检查点、可选定时保存、本地协作所有权与显式接管、非 Git 工作区指定文件清单。安装范围 ^0.3.0-rc.2 || >=0.4.0-alpha.1 <0.5.0-0；实测 DSH 0.3.0-rc.2 至 rc.5、0.4.0-alpha.1、alpha.2、alpha.3、rc.1；后续版本可安装不等于运行已验收。
+- [huageshanqueyi/dsh-handoff-audit](https://github.com/huageshanqueyi/dsh-handoff-audit) — 本地跨 Agent 交接审计：支持 DSH、Codex 和 Antigravity，Markdown/JSON 配对导出导入、范围内 Git 与 SHA-256 核验、尽力脱敏、CLI 与本地 stdio MCP。支持滚动检查点、可选定时保存、本地协作所有权与显式接管、非 Git 工作区指定文件清单。v0.3.1 核验检查点实际路径的 Git 忽略保护，统一恢复、核验和 CLI 退出码。安装范围 ^0.3.0-rc.2 || >=0.4.0-alpha.1 <0.5.0-0；实测 DSH 0.3.0-rc.2 至 rc.5、0.4.0-alpha.1/alpha.2/alpha.3/rc.1/rc.2、0.4.1-alpha.1；后续版本可安装不等于运行已验收。
 - [huajikano/claude-on-dsh](https://github.com/huajikano/claude-on-dsh) — 让 Claude Code 负责项目首问与规划，把任务交接给 DSH，并在回合结束后提供 Claude 验收选项。仅 Windows 可用，且需本机已安装 Claude Code CLI（未自动探测到时请填 claudeCliPath）。它交给 DSH 的新会话会被自动切到 danger-full-access。首次在某个项目目录调用 Claude 前，会在 ~/.claude.json 里为该目录写入 hasTrustDialogAccepted；可选的自动 Claude 验收受每日预算限制（默认 5 美元）。
 - [hualidan42-beep/dsh-plugin-gzh-studio](https://github.com/hualidan42-beep/dsh-plugin-gzh-studio) — 在一个工作台里写稿配图、留存每版出图，并把草稿推进公众号。
 - [huangziyuan-general/dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) — 长篇小说（网文）写作护栏：24 个 novel_* 工具把设定账本一致性、细纲与章节门禁、确定性机审（含零 token 的去 AI 味扫描）和仅提议式修订落到代码里；右侧工作台支持阅读、TTS 朗读、全书检查和带断点续跑的批量起草。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -14198,6 +14304,7 @@ dsh plugin --profile web add dshmarket
 - [hunmer/dsh-team-control#dsh-plugin](https://github.com/hunmer/dsh-team-control/tree/master/dsh-plugin) — DSH 的 Agent 团队编排 sidecar：成员上限可配，成员是真实的 sub-agent 且可单独指定模型；任务按 DAG 依赖自动派发；fs/exec/net/env 四域权限由 broker 强制；运行过程通过 SSE 在 Web 面板实时查看。
 - [huxint/dsh-team](https://github.com/huxint/dsh-team) — Agent 团队：派生具名常驻队友，用共享任务列表、成员邮箱与虚拟工作区协作，并在协作室页签里实时观察团队。
 - [HuYellow/specflow#deepseek-specflow](https://github.com/HuYellow/specflow/tree/main/plugins/deepseek-specflow) — 提供规格驱动的工程工作台，支持需求和文档版本、隔离 Git 工作区、独立复核、验证与人工接纳。需 Node.js 24+ 与 Git。
+- [hyee/dsh-auto-slim](https://github.com/hyee/dsh-auto-slim) — DeepSeek Harness 插件，支持多模型分级调配、专家委派、议会评审、自动推理强度与会话 Token 用量统计。
 - [hzh5021/dsh-progress](https://github.com/hzh5021/dsh-progress) — 别憋着：连着几步模型输出里一个 text 都没有（心里的盘算不算说话），就往会话里塞一句提醒，下一个 step 落进它眼里。
 - [hZsFN/dsh-swarm](https://github.com/hZsFN/dsh-swarm) — 多智能体蜂群协作插件：提供 5 个工具（swarm、post_message、read_board、swarm_wait、swarm_plan）与 /swarm 命令、支持 @mention/@#channel/@all 唤醒的共享 JSONL 留言板、git worktree 与本地克隆工作区隔离、按供应商分组的模型热切换、停滞监控看门狗，以及右侧边栏和会话顶部「蜂群」视图的中文 Web UI（像素蜜蜂、蜂巢图/提及关系图、回放时间线与截图时间线）。
 - [iannil/dsh-workstyle](https://github.com/iannil/dsh-workstyle) — 把工作方式打包成可版本化的规则、技能与预设包，按全局、项目或会话作用域注入系统提示；可蒸馏本机 Agent 会话生成聚合报告与建议规则，供采纳或撤销；导出 tar.gz 供同事安装；并附带含 40 个技能的 FDE 参考包。
@@ -14225,7 +14332,7 @@ dsh plugin --profile web add dshmarket
 - [ITC-cloud-soft/biz-ai#superagent-source](https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/superagent-source) — dsh-superagent 的来源（Source）：实现 Bridge v1 协议的业务系统可以像 GitHub、飞书那样唤醒 agent；每条业务事件变成一个 Trigger，agent 的回复以「提案」写回对应的业务对象，由人在业务系统里接受或驳回之前一直是待审状态。通过 superagent 自己的 Source 扩展点注册，不注册 HTTP 路由；需要已安装并完成初始设置的 dsh-superagent（Linux、macOS 或 WSL）和一个实现 Bridge v1 的业务系统。
 - [ityyq777/dsh-workbench#automation](https://github.com/ityyq777/dsh-workbench/tree/main/packages/automation) — DSH 自动化兼容保留包：自 dsh-workbench-host 0.17.0 起已内置于宿主——规则引擎、三张 host_automation_* 表、19 个 host.automation.* action 与自动化页都在宿主里；本包不插入任何插件行、不含独立能力，装与不装行为一致，可随时卸载（宿主需已安装）。宿主与独立插件（0.4.12）现在可以共存：各用各的 action 与表，不会互相执行对方的规则，也就不必为了避开双跑而卸载其中一个。
 - [ityyq777/dsh-workbench#tasks](https://github.com/ityyq777/dsh-workbench/tree/main/packages/tasks) — DSH 任务管理：任务树、八个视图、优先级、截止日、时间线/重启链、批量归并与迁表。
-- [ivy-lyy/dsh-unfinished-inbox](https://github.com/ivy-lyy/dsh-unfinished-inbox) — 用你配置的模型回看 DSH 历史对话（首次整理前由你确认范围，不会自动扫描），把尚未拍板或落实的事项整理成本地待办收件箱，提供只看优先、带原话核对的短依据、手动优先级、撤销与隐私排除。
+- [ivy-lyy/dsh-unfinished-inbox](https://github.com/ivy-lyy/dsh-unfinished-inbox) — 未竟待办：用你配置的模型回看 DSH 历史对话（首次整理前由你确认范围，不会自动扫描），把还没拍板、还没落实或没了下文的事整理成本地待办收件箱，支持只看优先、带原话核对的短依据、手动优先级、撤销、隐私排除，以及点「接着做」回到原对话继续。
 - [jacksoncai001/research-dialogue](https://github.com/jacksoncai001/research-dialogue) — 调研助手用通俗的语言回答问题，联网查证并结合本地 PDF 解读论文，按需将对话整理成带出处的调研报告，适用于 Windows x64。
 - [Jackywxsz/DSH-Creator](https://github.com/Jackywxsz/DSH-Creator) — 面向 DSH 的本地内容生产与运营工作台：管理灵感、脚本、媒体资产、档期、目标、发布状态和发布后复盘。
 - [jakehemmerle/dsh-aris-better](https://github.com/jakehemmerle/dsh-aris-better) — 新增一个 ARIS agent preset，加载 84 个 ARIS 研究工作流技能，并让评审者作为会话内子代理、使用与会话模型不同的模型族运行；其他 preset 不变。本插件是 wanshuiyin/Auto-claude-code-research-in-sleep 的 dsh-aris 分支的 fork：应当替代上游 dsh-aris 安装，不能与上游同装——两者注册同一组 mcp__codex__codex 评审工具和同名 ARIS 技能。
@@ -14263,13 +14370,14 @@ dsh plugin --profile web add dshmarket
 - [jimmyzhang219/dsh-plan-and-execute](https://github.com/jimmyzhang219/dsh-plan-and-execute) — 基于 ReactLoopAgent 的 Plan-and-Execute 编排插件，将目标拆解为可审阅的步骤并以 Web UI 卡片呈现。
 - [jinghuaihuaxiang-star/dsh-superagent-desktop](https://github.com/jinghuaihuaxiang-star/dsh-superagent-desktop) — DeepSeek Harness 团队 dsh-superagent 研究原型的桌面 bundle 分支：把名单内的人在 GitHub issue 或飞书里提出的请求变成工单，交给相互隔离的 DSH 会话处理，面板里管理来源、部署、提示词与运行记录。默认只有来源名单里的人能发起工作。GitHub 来源需要 git 2.32+ 与 gh CLI；飞书可选，需要 lark-cli。
 - [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) — 将十几种编程助手 CLI、持久终端与远程工作区接入 DSH 原生界面。原名 Codingns4DSH。
+- [jingyio/geneloop-dsh-plugin](https://github.com/jingyio/geneloop-dsh-plugin) — 在本机学习并复用已验证的工具步骤和 Python 脚本，支持在线和离线模式。
 - [jingzhao-l/iterate-plugin](https://github.com/jingzhao-l/iterate-plugin) — 把 iterate 技能跑成自主闭环：规划、并行审查、原子修复、验证、循环、自动停止，并支持纯评审的 dry-run 模式与元评审最终报告。
 - [JIRBOY/dsh-work-supervisor](https://github.com/JIRBOY/dsh-work-supervisor) — 主智能体的空闲感知监工。顶层会话空闲满一个间隔、且仍有未完成待办、进行中目标或失败回合时，通过普通用户回合投递一条提醒，并带上当前目标、未完成待办与失败原因。不打断正在运行的回合；提醒后出现工具调用即回补提醒额度，无进展则进入可配置的冷却；没有具体未完成工作时保持安静，直到人再次发消息。设置 -> 工作监工可改间隔、任务内容、提醒上限、冷却时长与“无计划也提醒”。不读写文件、不执行命令、不联网、不额外调用模型。
 - [jiuchen2026/dsh-pipeline-panel](https://github.com/jiuchen2026/dsh-pipeline-panel) — 让 AI 的活儿真正看得见：DeepSeek Harness 的五站工具流水线看板——一句话提需求变成一张张逐站推进的卡，验收证据门把住交付关，依赖门与 WIP 闸让流水线不堵不乱，拿不准的决策攒进「等你拍板」一次回清而不是瞎猜默认，每笔交付还带成品用法、测试记录和改动文件的档案，外加停滞提醒、AI 紧凑简报、24 小时动态时间线和桌面通知，零依赖全收在一块侧边栏里。
 - [jiuye335/dsh-bot-group-chat](https://github.com/jiuye335/dsh-bot-group-chat) — 把已有的 dsh-bot 机器人拉进侧边栏里的一个聊天群：选中成员后派发，每个成员真实执行一次任务，回答和运行报告都回到群里。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [joekytc/dsh-swarm](https://github.com/joekytc/dsh-swarm) — 一个受管的智能体蜂群（swarm）：六种专职 DSH 智能体——编排、规划、知识库桥接、开发，以及方案评审与代码评审——把需求转化为严格阶段流水线；每阶段交付必须先以结构化证据自证，下一阶段才放行；评审只读、代码仅评审通过后合并，追加式事件日志支持全程回放与审计，实时看板同步展示。其设计灵感源自 Hermes Agent kanban。
 - [joeseesun/qiaomu-blog-publisher-dsh](https://github.com/joeseesun/qiaomu-blog-publisher-dsh) — 在 Harness 中管理博客分类、保存草稿，并将图片、音频和视频上传到 R2。
-- [johnson-learn/learn.dpharness.tasklist](https://github.com/johnson-learn/learn.dpharness.tasklist) — npm 包名为 dsh-task-window-popup。在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。关键字：任务列表，工作流程，任务窗口，任务编辑。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [dsh-task-window-popup](https://github.com/johnson-learn/learn.dpharness.tasklist) — npm 包名为 dsh-task-window-popup。在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。关键字：任务列表，工作流程，任务窗口，任务编辑。
 - [JohnXu22786/file-planning](https://github.com/JohnXu22786/file-planning) — 磁盘持久化的执行规划插件：以 .trail 目录承载里程碑/步骤状态机、依赖标注、审计事件与复盘纪要，提供 dsh 工具、CLI 与技能三种接口。
 - [Jon-Gaara/dsh-agent-orchestrator](https://github.com/Jon-Gaara/dsh-agent-orchestrator) — DSH 的 Router/Worker 超级代理编排：主会话只做评估与路由，把请求派给动态创建、彼此隔离的 Worker 会话执行，Worker 用结构化报告回传。分工是结构性的——Router 预设完全没有执行工具（没有文件、shell、技能或任务工具），Worker 也被屏蔽路由工具。追问直达负责该任务的 Worker，其余走 Router 判断。内置 Super Agent 面板（设为追问目标、打开 Worker 会话、查看原始请求或最新报告、停止、移除）与会话行任务徽章；Worker 卡在工具审批时可在面板直接批准或拒绝。任务重启后仍在，看门狗取消静默 Worker，报告投递失败会重试。
 - [JoreyYan/dsh-durable-work#work-queue](https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/work-queue) — 给向 agent 投递事件的插件用的 SQLite 任务队列：按来源和事件 id 去重，在每个用户自己的会话里分车道执行，重启后接着办没办完的任务。
@@ -14525,6 +14633,7 @@ dsh plugin --profile web add dshmarket
 - [MoonCoder-HAPPY/SpecWorkflow](https://github.com/MoonCoder-HAPPY/SpecWorkflow) — 注册 SpecWorkflow 技能包，覆盖需求澄清、实施规格、代码执行、交付检查、修复规划、bug 诊断和带来源调研。
 - [morehao/dsh-github-trending](https://github.com/morehao/dsh-github-trending) — 按日 / 周 / 月周期定时生成 GitHub 趋势日报，由本地 trendradar 核心写中文简介与周期总结、提交到你自己的仓库并开 PR，内置概览 / 榜单 / 运行记录 / 订阅 / 设置工作台。
 - [mota-developer/dsh-mota-executor](https://github.com/mota-developer/dsh-mota-executor) — 在 DeepSeek Harness 里同时运行多个 MoTA Creator 绑定式 Pull Agent：每个 Agent 独立队列与并发，带 Token/费用统计和可筛选日志。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [mounta1n-18/dsh-teaching-preset](https://github.com/mounta1n-18/dsh-teaching-preset) — 教学智能体预设：提供引导式学习流程、本地判分的随堂选填题表单、知识卡片、思维导图、知识图谱、学习时间表与自绘 SVG，维护分学科学习记忆，并内置带专注模式的图形化学习计时器。
 - [Mr-cjf/cohub#dsh-cohub](https://github.com/Mr-cjf/cohub/tree/main/packages/dsh-cohub) — 在 DeepSeek Harness 中编排编码任务：主代理只做调度、不亲自改文件，13 个技能按名路由模型，子代理读写权限隔离，规划与回复用中文。
 - [mr-pounds/dsh-agent-team-policy](https://github.com/mr-pounds/dsh-agent-team-policy) — 添加一段系统提示词，把对子智能体和队友的委派限制在两种情况：对刚写出的产出做对抗性审查，以及只回传摘要的一次性大量阅读。
 - [mrAibo/Schopfloor_DSH](https://github.com/mrAibo/Schopfloor_DSH) — 使用编号需求清单跟踪需求，在隔离子代理中执行任务，由全新审查者进行盲验收，并在紧凑的侧边栏标签页中显示。
@@ -14732,6 +14841,7 @@ dsh plugin --profile web add dshmarket
 - [sjh9714/routinekit](https://github.com/sjh9714/routinekit) — 把选定的 DSH、本地 MCP 或原生 WebMCP 调用捕获为经过评审的参数化例程，暴露为带类型的工具，重放时重新请求批准。
 - [skadery/dsh-clarify-first](https://github.com/skadery/dsh-clarify-first) — 开工前用一次提问把关键选择问清（静态还是动态、Hexo 还是 Hugo），约 200 token/会话，不注册工具、不额外调模型；可在精简/标准/深入三档间切换。
 - [skillpie/dsh-plugins#dsh-project-report](https://github.com/skillpie/dsh-plugins/tree/main/dsh-project-report) — 侧栏「项目汇报」：一键整理本项目的代码提交与会话记录生成工作汇报，支持内置定时运行与自定义每日切分偏移，可选自动提交 Moka 加班；同一项目的所有会话共享同一份汇报。
+- [skykuler/dsh-start-up](https://github.com/skykuler/dsh-start-up) — DSH Desktop 的可配置启动闸门：实测启动各阶段耗时，检查只读，更新必须由你明确选择。
 - [slow-stack/dsh-study-desk](https://github.com/slow-stack/dsh-study-desk) — 备考与科研学习工作台：三列待办墙（标签与过滤）、间隔重复复习队列（简化 SM-2，已完成的卡照样会到期）、按实际专注分钟点亮的热力图、周报、每日复盘、跨面板存活的番茄钟，支持 Markdown 导出与读回（Obsidian 友好）。可 `dsh plugin add` 安装（npm 包 dsh-study-desk）。
 - [smellgamed3/dsh-plugin-list-sync](https://github.com/smellgamed3/dsh-plugin-list-sync) — 通过兼容 S3 的对象存储同步 DeepSeek Harness 第三方插件列表，提供差异预览、本地快照、回滚与可选的 LLM provider 配置同步。
 - [SMPcosy/dsh-member-manager](https://github.com/SMPcosy/dsh-member-manager) — 把 DSH 的 agent 当公司跑：部门、派工、attempt 凭证、审计账本与成本核算，叠加工作网看板、组织架构图与 DAG 任务图并行派发，无需原生 team 层。
@@ -14771,6 +14881,7 @@ dsh plugin --profile web add dshmarket
 - [SummerTea/oh-my-opencode-slim-dsh](https://github.com/SummerTea/oh-my-opencode-slim-dsh) — 一个编排器把任务分派给五个专职子代理（oracle、designer、fixer、explorer、fast-generic），支持按角色配置模型、思考强度、工具与 MCP，内置九个技能包并提供原生设置卡片。
 - [sunaono1/dsh-plugin-dual-brain](https://github.com/sunaono1/dsh-plugin-dual-brain) — 双脑协作 agent 预设：主脑先出框架，再把执行步骤委派给锁定另一模型的子代理。内置 brain-ds（DeepSeek-V4.1-Flash 规划、MiMo-V2.6-Flash 执行）与 brain-mimo（反向），按会话切换。需配置 Xiaomi MiMo 与 DeepSeek 账号两个 provider，主脑须手动选择。
 - [SunneeYang/LogicMargin#deepseek-harness](https://github.com/SunneeYang/LogicMargin/tree/main/plugins/deepseek-harness) — 用有来源依据的流程图和代码差异开展人工评审，保留批注、回复与多轮修订。首次启用时会下载 LogicMargin 官方发行包（校验 SHA-256）；macOS / Linux 上需要 curl、unzip 与 shasum 或 sha256sum。
+- [Sunset-Shimmer-Devil/dsh-cheap-ag](https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag) — cheap-ag 的 DSH 移植：由强模型规划、廉价模型在隔离 git worktree 中写代码，由测试决定是否落地。
 - [super-503/dsh-newsassistant#dsh-plugin](https://github.com/super-503/dsh-newsassistant/tree/main/dsh-plugin) — 资讯助手通过个人 Cloudflare Worker 汇集 AIBase、微信公众号、RSS 和 B 站更新，支持阅读、AI 分析和飞书定时简报。
 - [SuperWheel/dsh-cliworker-now](https://github.com/SuperWheel/dsh-cliworker-now) — 适用于 macOS / Windows 和 DeepSeek Harness 0.2.0-rc.2 的多 CLI 智能体侧栏插件，提供任务派遣、实时对话查看、停止与续聊及自定义角色预设。
 - [Swcmb/dsh-spec-driven-delivery](https://github.com/Swcmb/dsh-spec-driven-delivery) — 把需求按六个固定步骤推进的 Agent 预设（需求澄清、建仓、写 SPEC.md、评审循环、写 PLAN.md、实现与验证），自带技能与文档评审子代理。
@@ -14778,7 +14889,7 @@ dsh plugin --profile web add dshmarket
 - [sxwer001/dsh-collab-dev](https://github.com/sxwer001/dsh-collab-dev) — 保存架构和可校验计划，批准后通过原生 AgentTeams 并行开发与独立审查，并汇总进度、验证结果和交付阻塞。
 - [tangzheng202202/dsh-sparkos](https://github.com/tangzheng202202/dsh-sparkos) — 自媒体工作台插件：8 tab 看板（今日简报/叙事主线/选题/草稿/知识卡蒸馏审核/信息源/发布表现/系统建议），五守卫硬执行，VAULT 数据与代码分离，intel 模块只读接入并遵守四条红线。
 - [tanson515/agent-mesh](https://github.com/tanson515/agent-mesh) — 跨 agent、跨机器的任务总线：把任务交给本机或另一台机器上的 DSH、opencode、Hermes、Codex 等 agent 并取回结果，附带实时看板。作为 DSH 插件安装会自动带上网关并启动，支持 DSH 桌面会话投递；跨机访问 API 需要共享 Bearer token。需要 DSH >=0.2.3。
-- [tanson515/dsh-dazongguan](https://github.com/tanson515/dsh-dazongguan) — 大总管（DSH Butler）——面向 DSH 的开源自主管家与多 agent 调度器：统一管理 DSH、opencode、Hermes 等 agent，学习工作习惯与分工，自动巡检、派活、续接、跟进与验收，提供任务看板、项目进度与任务档案。0.5.1 起任务默认 manual 等用户手动推进（仅显式 auto 或派活跟踪任务自动推进，observe 只采集实况）；新增每 60 秒无 LLM 的实时实况回流、按会话识别的老板新消息恢复、歧义/锁定字段保护与阻塞期间待重放消息；E6 看板提醒、E2 复查/运行时探针/工作单与等待验收冷却统一遵守有效 auto 策略。0.5.0 的省 token 智能心跳（确定性硬门控 + 小上下文巡检工人、无事静默、摘要语义去重与增量更新、精简 schema/常驻规则、定时提醒修正）以及 0.4.0 的派活防错、agent-mesh 0.3.0 原生 DSH 会话列表与取消、了解你会话级归并 v2（默认 shadow）和 DSH 0.4 实机兼容继续保留。每晚维护统一做增量了解你、shared-memory 经验复盘与主动建议；支持 Agent 数据按类别备份还原与中英双语面板。
+- [tanson515/dsh-dazongguan](https://github.com/tanson515/dsh-dazongguan) — 大总管（DSH Butler）——面向 DSH 的开源自主管家与多 agent 调度器：统一管理 DSH、opencode、Hermes 等 agent，学习工作习惯与分工，自动巡检、派活、续接、跟进与验收，提供任务看板、项目进度与任务档案。0.5.2 将任务页与实况/锁定冲突/看板待核实/待重放老板消息及最近活动时间对齐；任务显式关联的全部会话归档后自动完成（pinned 状态只标待确认并停止跟进），并停止提醒、探针、派活、发现与盘点，人工重开/重新派活带会话快照保护；「值得做」发现使用最低推理档、4800→6400 有界重试、候选 schema 校验、截断结果保留与失败审计，不再把空/截断输出缓存成成功的零候选。0.5.1 的默认 manual 推进（仅显式 auto 或派活跟踪任务自动推进，observe 只采集实况）、每 60 秒无 LLM 实况回流、按会话识别老板新消息、歧义/锁定保护与阻塞消息重放继续保留，0.5.0 的省 token 智能心跳及更早的派活防错、agent-mesh 0.3.0 原生会话列表与取消、了解你会话级归并 v2、DSH 0.4 兼容也继续包含。每晚维护统一做增量了解你、shared-memory 经验复盘与主动建议；支持 Agent 数据按类别备份还原与中英双语面板。
 - [TaoruiLiu19/DSH-LLSA#web-collab](https://github.com/TaoruiLiu19/DSH-LLSA/tree/main/packages/web-collab) — DeepSeek Harness 任务的按需网页咨询：贴入资料与初审建议，子 Agent 可就一个具体疑点问一次网页对话，核验仍由 Agent 负责。所有 HTTP 路由现在都先过 DSH 的连接栅栏（Host/Origin 准入 + 已认证的活动 Peer）。
 - [TBTNCT/dsh-task-planning-mode#task-planning-bundle](https://github.com/TBTNCT/dsh-task-planning-mode/tree/main/presets/task-planning-bundle) — 为 DSH 增加「任务规划」模式：按版本迭代逐轮提问把需求问清楚，再产出可逐条执行的规划与提示词，自身不实现代码。
 - [tbx709/dsh-prompt-gate](https://github.com/tbx709/dsh-prompt-gate) — 你只打了一句话，剩下的全靠模型猜——这个插件先把这句话改写成一份完整提示词（目标、范围、验收标准），动手之前先交给你过目：你可以确认、提出修改、或直接按原话发送；如果 15 分钟不处理，它也会按原话继续。
@@ -14811,6 +14922,7 @@ dsh plugin --profile web add dshmarket
 - [tjyyy3/dsh-playground](https://github.com/tjyyy3/dsh-playground) — DSH 的 Bohrium Playground 比赛工作台：浏览赛题，通过工作区主控或子智能体分派任务，并查看提交历史与评分。
 - [Tkingxiao/dsh-novel-solo](https://github.com/Tkingxiao/dsh-novel-solo) — DeepSeek Harness 的「单核写作」插件：面向量化小模型做了充分的工具瘦身与输出加固，适合在本机用本地模型跑长篇小说流水线。
 - [TNJ2026/dsh-plugin-agent-plus](https://github.com/TNJ2026/dsh-plugin-agent-plus) — 将看板任务委派给长期智能体，支持按定时任务设置结果投递、管理长期记忆和复用技能。
+- [tofu-zyc/dsh-agents-hub](https://github.com/tofu-zyc/dsh-agents-hub) — 在 DSH 中接入 Codex、Claude Code、Kimi CLI 等 11 款本地助手，可在独立的 Git 工作树中并行分派任务，并共享 MCP 工具。
 - [tong-io/tongflow#dsh-tongflow](https://github.com/tong-io/tongflow/tree/main/packages/dsh-tongflow) — 基于 TongFlow 的“片场”插件，用于图片、配音、音乐与视频制作：agent 为每个资产生成 TongFlow 工作流文件（.tongflow.json）并通过 TongFlow 插件执行，内嵌工作流画布，按镜头/角色/take 组织项目，附漫剧模板；以 @tongflow 开头的会话进入 Studio 界面。
 - [toolclub/dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) — 持久化多模型小队在 Settings 中配置、从 Composer 选择，并支持逐成员模型与工具策略。默认由主 Agent 自行完成简单任务，需要已保存的小队时才派工；派工按有界 DAG 执行，并可进行有限的审核与返工。Run Center 展示重试和基于 Harness 官方 usage 事件的逐成员 token 用量。
 - [topmindspace/dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) — 面向 DeepSeek Harness 的 AI 任务与项目看板：从多条会话提炼任务卡并跟踪进展、阻塞、验收条件与交付物，支持全局、右侧和悬浮三种形态以及基于 DSH 模型的快聊。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -14836,7 +14948,7 @@ dsh plugin --profile web add dshmarket
 - [vicTop-cw/FIST-Mbt](https://github.com/vicTop-cw/FIST-Mbt) — 把 FIST 指挥官任务编排做成 MCP 服务：七态任务生命周期、层级拆解、DAG 排程、自驱闭环与 Omega 强验证，账本落在一个 SQLite 里；自带预构建 CLI，安装无需构建；需 Node 24+。
 - [victorzhong0110/dsh-code-reference](https://github.com/victorzhong0110/dsh-code-reference) — 在开发前检索本地代码与 GitHub/npm 的可复用实现，评估复用与重写成本，并检查架构耦合。
 - [victorzhong0110/dsh-outcome-loop](https://github.com/victorzhong0110/dsh-outcome-loop) — 为 DSH 保存本地任务结果账本，依据确定性证据验证验收标准，记录用户处置与 token 用量，并支持摘要绑定导出。
-- [Vikrant-Aleph/DSH-FortisLoop](https://github.com/Vikrant-Aleph/DSH-FortisLoop) — DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。
+- [Vikrant-Aleph/DSH-FortisLoop](https://github.com/Vikrant-Aleph/DSH-FortisLoop) — 为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。
 - [vioeveann/dsh-rhine-lab-team](https://github.com/vioeveann/dsh-rhine-lab-team) — 给 DeepSeek Harness 配一支 Bot 团队：每只 Bot 有自己的职责提示、项目记忆、头像和 ID，侧边栏成员卡显示谁在待命、谁在干活、谁等你验收。领队把活派给某只 Bot，它在自己的子会话里干完回结果，领队按交付物验收并给评分，评分折算成它的经验；教给它的规矩写进它的项目记忆，经验攒够就升级、还能升阶。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [vip-pan/dsh-speccode](https://github.com/vip-pan/dsh-speccode) — DSH 的 speccode 工作流编排插件：注册十个 speccode 引擎工具（配置读写备份、默认分支、分支解析、新分支号、PR 查询、生命周期 hook、合并就绪、合约版本）和一个手册工具（投递 init、proposing、creating-feature、executing-plans、finishing-feature 等 23 个命令指南），按会话工作目录定位仓库，经池化的 speccode-mcp stdio 客户端代理。
 - [virggle/dsh-shutdown-after-task](https://github.com/virggle/dsh-shutdown-after-task) — 任务完成后自动关机：右下角按钮开启模式，任务成功完成后进入可取消的倒计时（取消走 shutdown /a），零运行时依赖。
@@ -14881,6 +14993,7 @@ dsh plugin --profile web add dshmarket
 - [wm-1688/dsh-workbench](https://github.com/wm-1688/dsh-workbench) — 公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。
 - [woniuniuniu/dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) — 自媒体工作台：一句话记灵感，一键把灵感做成成稿，包括标题、口播脚本或文章、封面、配图和分镜；还有排期、数据复盘（手动录入、CSV 或导入账号数据）和可复用的写作风格。
 - [Wooooooooood/ai-fiction-writer](https://github.com/Wooooooooood/ai-fiction-writer) — AI 小说创作助手是面向长篇小说的 DeepSeek Harness 插件：注册十个 Skill，覆盖扫榜拆文、大纲、角色、知识库、世界构建、逻辑预防、进度、正文、去 AI 味与多视角审稿；正文动笔前先出微逻辑卡和细纲等作者确认，数据保存在本地 Markdown 文件里；另有默认关闭、可在插件设置中开启的角色合演模式，关键角色先由临时子智能体推演，再由主智能体统稿。
+- [wooyang2018/dsh-boost-teamwork](https://github.com/wooyang2018/dsh-boost-teamwork) — 提供 /boost 迭代推理与 /teamwork 多智能体长任务编排，使用独立 Git worktree、原生审批卡片和证据校验门禁。
 - [woshizhoufengxiang/dsh-ask-before-send](https://github.com/woshizhoufengxiang/dsh-ask-before-send) — 在普通消息发送前将其拦下并生成可逐层展开的澄清追问树，可选择让追问 AI 只读访问会话上下文与本地文件；运行中的 Agent 也能通过同一棵树提问，问题支持暂时关闭与恢复。
 - [WQLEON/dsh-better-plan#better-plan](https://github.com/WQLEON/dsh-better-plan/tree/main/better-plan) — 两阶段提问—计划面板：智能体把带预选选项的问题发布到右侧面板，整批确认后再确认有序计划，确认后才开始实施。
 - [wsit1028/dsh-sustain-mode](https://github.com/wsit1028/dsh-sustain-mode) — 为 DSH 添加带预算的单线与团队 goal 循环，提供验收检查点、可选权限自动放行和内置多引擎搜索。
@@ -14907,6 +15020,7 @@ dsh plugin --profile web add dshmarket
 - [xiaofeng-bm/dsh-clarify-mode](https://github.com/xiaofeng-bm/dsh-clarify-mode) — 加一个需求澄清模式：模式内移除写文件工具，Agent 只能提问，覆盖完必需维度后产出带验收标准的 spec，再开始实现。
 - [xiaohai-78/dsh-modes](https://github.com/xiaohai-78/dsh-modes) — Agent 模式（预设）设置页：按模式开关最多 15 项能力（运行命令、读写或只读文件、网页、子代理等），也能逐个开关插件；编辑每个模式的系统提示词，带变量校验、完整预览和历史版本，可选让正在运行的会话即时生效，并提供每次保存都需审批的对话内修改工具 mode_prompt；用四个起步模板或复制现有模式新建模式；dsh 升级后合并内置更新并保留你的修改，一键关闭加载失败的插件。
 - [XiaoleC05/dsh-rd-suite](https://github.com/XiaoleC05/dsh-rd-suite) — 一个 bundle 装出研发工作台：带分级流水线与验收关卡的研发模式预设、按项目规则格式化写入文件的代码标准化工具、可在侧栏搜索的本地记忆，以及从预检到发版的 GitHub Issue 优先交付流程。
+- [xiaoliangastro/dsh-arxiv-digest](https://github.com/xiaoliangastro/dsh-arxiv-digest) — 按主题每天抓取并筛选 arXiv 论文，生成中文卡片图（PNG），按相关度排序，经 dsh-im 推送文字摘要和卡片。
 - [xiaomengxinbb/dsh-todo-freshness](https://github.com/xiaomengxinbb/dsh-todo-freshness) — 告诉你任务卡片已经过期。插件注册一个 todoFreshness 会话投影，从会话里已有的事件折叠出：上次 todo_write 之后又跑了多少次工具调用、清单里还有几项没有结论、这一轮结束时是不是还留着未完成项。清单落后时按阈值注入一条提醒，要求模型用真实状态整表重写；同时在输入框上方标明这份清单只是旧快照，而不是实时进度。插件自己不写 todo/write，也不会把没做完的项标成 completed。
 - [XiaoMu4869/dsh-ai-video-workbench](https://github.com/XiaoMu4869/dsh-ai-video-workbench) — 在 DSH 右侧栏完成剧本解析、视觉资产与提示词、可选生图、分镜编辑和 Word 导出的 AI 视频创作工作台。
 - [XiaoOu2024/dsh-root-planner-preset](https://github.com/XiaoOu2024/dsh-root-planner-preset) — dsh agent 树的递归委派：用预设与 Host 限制划定每个子 agent 的能力边界，子 agent 在各自 _agents/ 工作区独立工作，成果由父 agent 决定是否合并、如何合并。
@@ -14968,6 +15082,7 @@ dsh plugin --profile web add dshmarket
 - [YiDaWuYi/dsh-manga-workflow](https://github.com/YiDaWuYi/dsh-manga-workflow) — 漫画汉化流水线插件：侧边栏工作台支持类型标注（正文/拟声词/标题）与按框 GPU 去字、本地日/韩/英 OCR（可视觉引擎兜底）、DSH 模型翻译、「确认嵌字」带前置体检与逐页预览、分阶段 DSH 接管模式（拟声词识别填词 / 整本汉化）、页码直达、版本检测，并带自动标框基准测试。
 - [Yilin1in/dsh-peak-valley-scheduler](https://github.com/Yilin1in/dsh-peak-valley-scheduler) — 在可配置的峰时时段把 DeepSeek Harness 的提示词暂存进等待队列，谷时窗口开启后逐条自动派发回原会话。
 - [YINyang-Taiji/dsh-duo-review](https://github.com/YINyang-Taiji/dsh-duo-review) — 双 Agent 复核闭环：DSH 写验收判据并核验证据，WorkBuddy 执行，台账在全部判据通过前拒绝签字。
+- [yiQi-AcembreStellure/dsh-agent-automation](https://github.com/yiQi-AcembreStellure/dsh-agent-automation) — 面向 DSH 的事件驱动自动化条件：监听会话回合结束、文件变化、网页与 GitHub 动态，支持布尔过滤、防抖、聚合与可选 LLM 判断，并通过原生 Schedule 持久化投递。
 - [Yisan0429/dsh-itranslation#bundle](https://github.com/Yisan0429/dsh-itranslation/tree/main/packages/itranslation/bundle) — DeepSeek Harness 整本书翻译生产线：确定性章节识别与分段、子代理逐章翻译、术语表控制、全书审查、定向修订，以及可审计的 meta.json 证据链。
 - [yitian951012/dsh-project-dev-flow](https://github.com/yitian951012/dsh-project-dev-flow) — 提供「项目开发流程」模式与五个技能：先适配目标仓库自己的命令与文档，再按需求、设计、实现、验证、交付、复盘推进，并含文档治理；结论带证据，签认留给人类。
 - [yixing233/dsh-crabtodo](https://github.com/yixing233/dsh-crabtodo) — DeepSeek Harness 的人机共享待办：你和 AI 通过侧边栏或待办工具管理同一份任务，支持项目级与全局待办，并可一键把任务引用进输入框。
@@ -15416,7 +15531,7 @@ dsh plugin --profile web add dshmarket
 - [CarbeneLee/dsh-mac-notify](https://github.com/CarbeneLee/dsh-mac-notify) — 为 DSH 提供 macOS 原生通知：任务完成、失败、需要批准、需要回答、计划确认时弹横幅。内置的极简 helper 应用让横幅使用 DSH 图标、点击唤起 DSH；提示音可以用任意音频文件。
 - [cdxiaodong/dsh-island](https://github.com/cdxiaodong/dsh-island) — 通过 Unix socket 把 DSH agent 的会话、工具调用与审批实时桥接到 CodeIsland macOS 刘海面板，可直接在面板上批准/拒绝。
 - [chaorenzeng/dsh-qqbot](https://github.com/chaorenzeng/dsh-qqbot) — tencent-connect/dsh-qqbot 的 fork：通过 QQ 官方机器人 API 把私聊与群聊接入 DeepSeek Harness 的 agent loop，新增「消息处理方式」——排队（当前回合结束后合并处理新消息）或插话（通过 agent.followup() 立即补充到当前任务）；并包含扫码绑定、按会话路由、斜杠命令、审批与提问转发、白名单访问控制。需要 Node.js >= 20.3.0 与 QQ Bot AppID/AppSecret。
-- [chaot363/dsh-notification-focus](https://github.com/chaot363/dsh-notification-focus) — 面向 DSH Desktop 的跨平台专注感知通知：支持 Windows、macOS、Linux 与 Web，提供六种界面语言（EN / 简体中文 / 繁體中文 / 日本語 / 한국어 / Русский），覆盖完成、需要批准、等待输入、出错及可选的空闲／子代理出错提醒。0.7.3 新增 OS 自适应四分区设置页与平台能力条、Extended 离席元数据 Webhook（8 种模板、HMAC-SHA256 加签、有界重试、安全自定义请求头与 generic JSON 模板）、History v2（状态徽章与脱敏导出）、ttsRate 0.5–2.0 语速与 8 种音频格式、多桌面环境 Linux 免打扰链与 macOS TCC 感知免打扰、可选开启的 Windows／Linux 通知内审批动作，以及带一键复制脱敏报告功能的引导式诊断。
+- [chaot363/dsh-notification-focus](https://github.com/chaot363/dsh-notification-focus) — 离开 DSH 也不错过审批与任务完成（v0.7.5）：桌面与 Web 通用，系统弹窗、🔔/✅ (N) 标签角标与语音播报，支持飞书/钉钉/企微/Bark/Server酱/PushPlus/Gotify/Telegram/Discord/Slack/ntfy/Generic 等 12 路离席推送、专注免打扰、6 语界面、7 天本地历史，以及 Windows/Linux 可选通知内批准与自动清理（macOS 为原生通知 + TTS + Webhook）。
 - [cheesehaqi/dsh-qq-onebot-bridge](https://github.com/cheesehaqi/dsh-qq-onebot-bridge) — 基于 OneBot v11 反向 WebSocket 的 QQ 双向桥：每群/每私聊用户独立会话、@引用语音转文字、私聊图片/动画表情识图、表情与贴纸工具。
 - [chendaleiQ/dsh-plugin-desktop-notify](https://github.com/chendaleiQ/dsh-plugin-desktop-notify) — 给 DeepSeek Harness 加桌面通知与应用图标未读角标：一轮结束、等待审批／回答／计划确认、以及这一轮出错时各弹一条横幅；角标显示有几个会话需要你，看过之后清零，点横幅切到对应会话。文案跟随 DSH 界面语言，子智能体会话默认不提醒，标题与正文长度可配置；宿主还在回环地址上开了一个 HTTP 接口，供脚本和其它工具发通知。
 - [chengzhi43/dsh-desktop-notify](https://github.com/chengzhi43/dsh-desktop-notify) — 盯住长会话里真正需要你的两个时刻，各弹一条系统通知：回合结束，以及智能体开始等你做选择。正文是会话名与状态，点一下通知就回到那个会话。没点开的通知会计到应用图标上（macOS Dock 角标、Windows 任务栏覆盖），回到窗口即清零；子智能体会话保持安静。纯客户端插件：无依赖、无构建、不联网、不写磁盘。需要 DSH 桌面版 0.2.2-rc.3 及以上，通知由已打开的页面发出，关掉窗口就不再提醒。
@@ -15495,7 +15610,7 @@ dsh plugin --profile web add dshmarket
 - [HanYu-me/dsh-small-toolkit](https://github.com/HanYu-me/dsh-small-toolkit) — 一个插件里的两个 macOS 小功能。keepAwake：dsh 运行期间不让系统休眠，默认屏幕也常亮（caffeinate 跟随宿主进程，dsh 退出即解除）；打开「允许息屏和锁屏」后，屏幕照常熄灭、自动锁屏，系统仍不休眠，锁屏后任务继续运行。taskNotify：主对话一轮结束时发系统通知，写明结果（完成、出错、被拦截、输出达到上限）和用时；点击通知会切回 DeepSeek Harness。点击切回需要 Xcode Command Line Tools 构建通知助手；没有工具链时仍会提醒，但点击打开的是「脚本编辑器」。子智能体和 Agent Teams 成员不提醒，你手动停止的任务默认不提醒。可以按工作区和对话选择哪些要提醒。两个功能可以分别关闭；设置在 dsh 的插件页，改动立即生效。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Haoxiang-Fant/dsh-task-notice](https://github.com/Haoxiang-Fant/dsh-task-notice) — DSH 在前台时，在对话区右下角显示应用内通知，在后台时发送 Windows 系统通知，覆盖任务完成或失败、权限请求、提问、目标达成等场景；点击通知可回到关联对话。插件在本地记录每次模型调用，可按日期范围、Provider、模型或会话窗口查看 Token、调用次数和费用，支持改价后实时重算、自定义价格和供应商倍率、Token Plan 订阅与回本追踪、每日费用日历和性价比排名。通知触发事件与内容、账本保留天数、Provider 目录和全局包豪斯皮肤均可在插件内配置。
 - [haoyu-qi/dsh-zentao#zentao](https://github.com/haoyu-qi/dsh-zentao/tree/main/packages/bundle/zentao) — 悬浮禅道工作台：右侧边栏展示指派给你的任务、Bug 与需求，支持拖拽到聊天、原始链接与自动刷新。
-- [happyde2b/dsh-win-notify](https://github.com/happyde2b/dsh-win-notify) — 回合完成或出错、模型提问、工具审批待处理时弹出 Windows 通知。未处理的审批每 5 分钟重复提醒，点击通知聚焦桌面端窗口（未运行时自动启动）。
+- [Happyde213/dsh-win-notify](https://github.com/Happyde213/dsh-win-notify) — 回合完成或出错、模型提问、工具审批待处理时弹出 Windows 通知。未处理的审批每 5 分钟重复提醒，点击通知聚焦桌面端窗口（未运行时自动启动）。
 - [harryzhz/dsh-lark-bridge](https://github.com/harryzhz/dsh-lark-bridge) — 基于飞书官方 WebSocket 长连接的 DeepSeek Harness 多智能体桥接插件（无需公网域名），提供 Web/Desktop 控制台，支持多应用托管、群级工作区/运行时/角色继承配置、精细化主动监听、定时任务群通知、一次性跟进提醒、夜间 Dreaming 离线记忆整理、隔离 Git worktree 创建与自动装配的 lark-bridge CLI。非商业许可：商业用途需经作者授权。
 - [HattabbI4/dsh-peak-notify](https://github.com/HattabbI4/dsh-peak-notify) — 在 DeepSeek 高峰时段发出请求前提醒，支持推迟至高峰结束后自动恢复或中止；设置涵盖时段、节假日、时区、提醒方式及高峰后动作。
 - [hawkongz/dsh-task-reminder](https://github.com/hawkongz/dsh-task-reminder) — 对话任务停止时弹一条 Windows 通知并响一声提示音：完成、等你审批或回答、出错都会提醒。点通知回到那个会话，落在你上次提问的位置；桌面端还会把窗口拉到前台。
@@ -15747,6 +15862,7 @@ dsh plugin --profile web add dshmarket
 - [stuarthu/dsh-update-notifier](https://github.com/stuarthu/dsh-update-notifier) — 每小时检查 npm 上已安装插件的新版本，并询问升级其中哪些。
 - [subeichen1/dsh-feishu-digest](https://github.com/subeichen1/dsh-feishu-digest) — 把 DeepSeek Harness 每个回合的结果压缩成「结论 / 产物 / 待办」推送到飞书群自定义机器人：成功且无待办的回合按项目聚合成一行型消息，失败或含待办时发详情卡片，可选 LLM 压缩并带本地兜底，全文本地归档，发送失败指数退避重试、连续失败后告警。
 - [sunqing975/dsh-email-monitor](https://github.com/sunqing975/dsh-email-monitor) — 基于 dsh-email 的邮件助手：后台监听 163 IMAP 新邮件并创建 DSH 对话生成摘要和回复建议，也可选择已有邮件手动生成建议；持久记录自动及手动处理结果并关联会话。支持多品牌邮箱浏览，自动监听目前仅支持 163 IMAP。请用它替换 dsh-email，不要同时启用（两者挂载同一个 tool-email 行）；不注册发信和草稿工具；邮件正文会交给你配置的模型并保存在会话记录里；监听需要 DSH 持续运行和 163 IMAP 授权码。
+- [Sunset-Shimmer-Devil/dsh-netguard](https://github.com/Sunset-Shimmer-Devil/dsh-netguard) — 持续探测 DSH 到 DeepSeek 的链路，故障时通知、停止重试循环并收集只读诊断。
 - [suuuuuu-1/dsh-discord](https://github.com/suuuuuu-1/dsh-discord) — DeepSeek Harness 的 Discord 原生远程控制器：通过私信、需提及机器人的服务器频道及 Thread 操作持久化的编程 Agent Session，并支持斜杠命令、进度更新、工具审批、结构化问题、图片和文本附件。
 - [sviktor75/dsh-sound-notification](https://github.com/sviktor75/dsh-sound-notification) — 当任意会话的回复完成（上升音调）或提出问题/请求（下降音调）时播放提示音，带点击静音徽章。
 - [sweet560/dsh-plugin-wechat-session](https://github.com/sweet560/dsh-plugin-wechat-session) — 面向 DeepSeek Harness 桌面端的会话互通提醒包。出现待选择、待确认或回合结束时弹一张带具体问题内容的应用内浮层卡片并响提示音，不依赖系统通知权限；超时（需选择/确认 60 秒、跑完 30 秒）后经 dsh-im 微信机器人发一条极简留底提醒。多条并行会话逐条监督，可选模式把所有会话状态实时推送到同一个微信私聊并支持 /session 切换。
@@ -15831,7 +15947,7 @@ dsh plugin --profile web add dshmarket
 - [yangyongzhen/dsh-notify](https://github.com/yangyongzhen/dsh-notify) — 任务完成通知：ServerChan / 钉钉 / 飞书 / 通用 Webhook。
 - [YanYunCY/dsh-gateway-notify](https://github.com/YanYunCY/dsh-gateway-notify) — 长任务结束、回合失败或审批等待过久时推送通知，支持 ntfy、Bark、Gotify、Server酱、飞书、钉钉、企业微信、Telegram 与 webhook。移植自 @magpie-community/gateway-notify（MIT）；上游是 magpie API 网关插件，无法装进 DSH，两者不会同装。
 - [yaorenliang/dsh-notify](https://github.com/yaorenliang/dsh-notify) — 一个插件管两种通知：浏览器系统通知（按类型配声音）与手机 Bark 推送，事件在 Host 侧只分类一次，两个通道永远一致。正在看这个会话时不打扰，900 毫秒去抖让连续追问只响一次，同一件事只提醒一次，可按事件类型配置声音，点击通知可跳回会话。
-- [YatsarSelah/dsh-unfocused-alert](https://github.com/YatsarSelah/dsh-unfocused-alert) — 仅 Windows：DSH 桌面版不在前台时，针对待选择的选项、待回答的问题、计划确认、授权请求，以及网络异常或其他任务错误，闪烁任务栏图标并叠加红色徽标，并发送一条写明提醒类型和具体内容的 Windows 通知。
+- [YatsarSelah/dsh-unfocused-alert](https://github.com/YatsarSelah/dsh-unfocused-alert) — 仅 Windows：DSH 桌面版不在前台时提醒你处理任务。选择选项、回答问题、计划确认、授权请求、网络断开、网络超时和任务出错这七种提醒类型，以及带红色徽标的任务栏闪烁和 Windows 通知都可以分别开关，默认全部开启；Windows 通知会写明提醒类型和具体内容。
 - [YE-ZINAN/dsh-quiet](https://github.com/YE-ZINAN/dsh-quiet) — DeepSeek Harness 的注意力闸门：把运行事件分成「卡住 / 终态 / 中间进展」三级，只对前两级提醒；专注块内的非阻塞事件一律攒着，块结束时一次性交付。提醒只闪任务栏按钮——不弹通知、不出声、不抢焦点。仅 Windows。
 - [YEHO-gg/dsh-mail-notify](https://github.com/YEHO-gg/dsh-mail-notify) — 让 AI 在你不在电脑前时发邮件叫你——长任务完成、定时巡检发现问题都行；零依赖手写 SMTP。
 - [YeqingTang/dsh-task-watcher-plugin](https://github.com/YeqingTang/dsh-task-watcher-plugin) — Windows 托盘任务监视器：部署并管理独立监视程序——四态托盘图标（灰=未连接、绿=空闲、橙=运行中、红=有待处理）、逐任务实时面板（时长/速度/token）、完成与结局通知。设置→插件内启停开关；监视器独立进程运行，DSH 重启不影响。
@@ -15972,6 +16088,7 @@ dsh plugin --profile web add dshmarket
 - [Anzerwhite/dsh-local-codex](https://github.com/Anzerwhite/dsh-local-codex) — 按会话切换的本机 Codex 模式：发触发词或 /codex 把单个会话交给本机 Codex，回复流式显示，命令与文件改动以工具卡片同步展示在同一对话流。
 - [aokamoaki/dsh-startup-guard](https://github.com/aokamoaki/dsh-startup-guard) — 启动守卫：修复会话日志、预检插件组合、校验客户端工件、冒烟宿主 apply() 并隔离崩溃源，让坏插件再也无法砖掉启动。
 - [AphyTOT/dsh-plugin-preflight](https://github.com/AphyTOT/dsh-plugin-preflight) — 投稿社区精选列表前的插件自检：校验 dsh.bundle 清单、cordis.patch.yml 接线、客户端 bundle 形态，以及会静默排除预发布版 harness 的 peer 版本范围。提供 CLI 与一个只读的 agent 工具。
+- [APImonO/dsh-sandbox-router](https://github.com/APImonO/dsh-sandbox-router) — 为 Windows 上的 DeepSeek Harness 提供可选的多后端执行沙箱：在不替换模型现有工具的前提下把命令路由到 WSL2、Docker、SSH 或本机，支持按会话切换、后端探测、超时和按 UTF-8 字节限制的输出。
 - [Areium/dsh-fail-logger](https://github.com/Areium/dsh-fail-logger) — 全模式调用工具失败自动实录：把原生工具 / PTC run_code / 代码内嵌工具调用的失败错因去重计数后写入 skill，越用越少错。
 - [arfarfgit/dsh-ram-meter](https://github.com/arfarfgit/dsh-ram-meter) — 实时内存与堆上限监控：侧边栏小条显示常驻内存、占 V8 堆上限的百分比，以及上限本身。它直接读取宿主进程，因此原版宿主显示约 4 GB 上限，高内存宿主则显示启动时的真实上限。
 - [Arlenman/dsh-backup-sync](https://github.com/Arlenman/dsh-backup-sync) — DSH 的备份 / 恢复 / 换机迁移：把技能（技能目录在 ~/.dsh 之外的 ~/.agents/skills）、插件清单、核心配置、记忆、待办、以及可选的会话打成一个带 sha256 边车的 tar.gz，再在另一台机器上以「带基线的三方合并」导入 —— 逐文件列出差异，而不是直接覆盖对方改过的东西。凭据永不进包（27 个文件名 + 7 个私钥后缀的黑名单，外加内容特征闸，导入侧再过一遍），每次导入前先写一份可原样还原的快照；归档可以推到任意 WebDAV 服务（绿联 NAS / 群晖 / 坚果云 / Nextcloud）并在新机器上下载回来。另含定时备份、单文件只读查看、面板内的云端卡片；零 npm 运行时依赖（打包用系统 tar）。
@@ -16091,6 +16208,7 @@ dsh plugin --profile web add dshmarket
 - [Dogegg-1/dsh-godot-workbench-plugin](https://github.com/Dogegg-1/dsh-godot-workbench-plugin) — 在 DeepSeek Harness 中规划、制作和验证 Godot 独立游戏。仅限 Windows，预览版：整理方案（GDD、任务、验收条件），通过受控读写工具修改工程文件，诊断工程并运行游戏取证。运行与导入检查会以你的权限、作为普通进程启动你配置的 Godot（AppContainer 沙箱只在 restrictedProduction 选项下启用）；可在确认后按需下载 Godot 4 官方标准版（校验 SHA-256），新建工程会登记到 Godot 的项目列表，所选项目上下文会发给你配置的模型。
 - [Domush/dsh-plugin-antigravity-rules](https://github.com/Domush/dsh-plugin-antigravity-rules) — 把 ~/.agents/rules 和工作区 .agents/rules 里的 Google Antigravity 规则加进系统提示：always_on 规则全文注入，其余以目录形式列出，模型可用 antigravity_rule 工具加载，或在触及的文件匹配规则 glob 时自动激活。规则只是提示词层面的指引，不是强制执行，模型也能用同一个工具把它们关掉。设置写在工作区的 .agents/rules/settings.json。
 - [DonGeeo87/cg-shell-janitor](https://github.com/DonGeeo87/cg-shell-janitor) — 在 Windows 上关闭 shell 命令已结束、却仍然存活的 DeepSeek Harness runner 进程，每个可回收约 140 MB。仅当其 shell 已不存在且不再监管任何子进程时才会关闭，用作 runner 不会自行退出问题的变通办法。
+- [DoveLi-Gu/dsh-showcase](https://github.com/DoveLi-Gu/dsh-showcase) — 将 Git 改动、测试结果和可选截图整理成 Markdown 与离线 HTML 交付报告，支持搜索文件和筛选失败测试。
 - [dphmoblie/dsh-error-tell#client-tell](https://github.com/dphmoblie/dsh-error-tell/tree/main/packages/client-tell) — dsh web 启动看门狗：检测并持久化禁用问题插件，让界面正常打开，并提供隔离账本、探针自动恢复与一键恢复。
 - [dragoncdj/dsh-devship](https://github.com/dragoncdj/dsh-devship) — 右栏控制台：识别工作区里带 Spring Boot 启动类的 Maven 模块与 Vite 前端，一键启动 / 停止（支持批量；「关 DSH 不停止」脱离模式默认开启，仅 Windows 可用）、Maven 或 pnpm 打包、经 SSH/SFTP 上传到可命名的多个发布环境（带进度条、每台独立远端目录）、重启对应 docker 容器并校验状态；受保护环境需二次确认。需本机装有 Maven、JDK 与 pnpm；SSH 密码以明文保存在 deploy.json。
 - [DreamPerday/dsh-team-toolkit#team-ext](https://github.com/DreamPerday/dsh-team-toolkit/tree/main/packages/team-ext) — DSH 智能体团队的纯观测审计：把每请求缓存用量与提示前缀重写事件落成 JSONL，不加工具、不改提示词。
@@ -16586,6 +16704,7 @@ dsh plugin --profile web add dshmarket
 - [running-grass/dsh-nix-dev-shell](https://github.com/running-grass/dsh-nix-dev-shell) — 工作区存在 flake.nix 时，让 DeepSeek Harness 的 bash 命令在 nix develop 的 devShell 环境中执行。
 - [ruochen361/dsh-script-runner](https://github.com/ruochen361/dsh-script-runner) — 把本机 PowerShell、Python、Bash 脚本变成带参数表单的按钮，输出实时流式返回，运行记录可回放，侧栏与 agent 共用同一个 runner。
 - [ryubyte/dsh-a2a](https://github.com/ryubyte/dsh-a2a) — 为 DSH 实现 Agent2Agent 协议 v1.0：以标准 A2A server 接收其他 Agent 的调用，以 A2A client 连接远程 Agent，并在可视化设置页统一管理连接。
+- [sadffgsrt/pnpm-store](https://github.com/sadffgsrt/pnpm-store) — 维护 profile 的 pnpm 11 store 的 DSH 插件：只读扫描孤立文件（nlink == 1），支持按插件与版本筛选预览；在执行 pnpm store prune 前对全部孤立文件与 index.db 做真实复制并逐文件 SHA-256 校验的快照，可从快照仅恢复 store 文件与 index.db，并可将清理列表导出为 JSON 或 CSV。
 - [SaiSenBox/dsh-boot-guard](https://github.com/SaiSenBox/dsh-boot-guard) — 独立于常规客户端插件加载链的 DSH Web 启动救援工具，可定位疑似故障插件、临时跳过，并且只恢复 Boot Guard 写入的配置。
 - [sakikoTGW/dsh-plugin-resolver](https://github.com/sakikoTGW/dsh-plugin-resolver) — 面向 agent 的插件安装器：解析 DSH 兼容版本、处理同名歧义，并在安装后校验 loader 入口。
 - [SakuraYH1080/dsh-quick-restart](https://github.com/SakuraYH1080/dsh-quick-restart) — 在 DSH 桌面端账号菜单中新增“快速重启”入口，一键退出并重新打开 DSH。仅 Windows 桌面端。
@@ -16821,7 +16940,7 @@ dsh plugin --profile web add dshmarket
 - [ytclaw01/dsh-plugin-sets](https://github.com/ytclaw01/dsh-plugin-sets) — 把官方「插件」页的启用状态连同 MCP 服务器与技能开关存成场景；应用时只改有差异的行并支持撤销，输入框旁可直接切换，有会话运行中则拒绝切换。
 - [YTxue/dsh-skill-manager-ytxue](https://github.com/YTxue/dsh-skill-manager-ytxue) — 设置侧边栏的 Skill 管理器：池与启用目录启停、文件夹批量导入（重名询问）、状态驱动一键规范检查与自动修复、系统级/项目级来源标识。
 - [yu-bobo/dsh-dev-tools](https://github.com/yu-bobo/dsh-dev-tools) — 侧栏开发者工具，覆盖 JSON、时间戳、UUID、Hash、AES、Base64、Diff 与宿主模型翻译，支持 Pin 到 Tab，并向 Agent 暴露工具。
-- [Yu-hk/dsh-plugin-koine](https://github.com/Yu-hk/dsh-plugin-koine) — 面向老系统改造（FastAPI / Spring Boot / Flask / OpenAPI）的 DeepSeek Harness 原生可视化契约门禁，内置 Koine MCP：提供左侧导航原生「Koine 契约门禁」工作台与全部 9 项工具的对话内红绿灯卡片，支持一键审阅模糊需求、只读老项目 API 扫描、红绿灯门禁拦截、多语言兼容适配代码生成（默认安全预览）、本机会议雷达与字幕导入、PPTX 架构图解析及会后签发证据链审计。
+- [Yu-hk/dsh-plugin-koine](https://github.com/Yu-hk/dsh-plugin-koine) — 面向日常 Git 提交防炸与老系统改造（FastAPI / Spring Boot / Flask / OpenAPI）的 DeepSeek Harness 原生契约门禁，内置 Koine MCP：提供左侧导航原生「Koine 契约门禁」工作台与全部 12 项工具的对话内红绿灯卡片，支持提交前 Git 改动破坏性拦截与 PR Review Markdown 报告、10 秒零门槛内置沙盒体验、本地审阅历史账本、多语言兼容适配代码生成（默认安全预览）、老项目 API 扫描、本机会议雷达与 PPTX 架构图解析。
 - [yuanquanlink/the-one-dsh-plugins#the-one-network-guardian](https://github.com/yuanquanlink/the-one-dsh-plugins/tree/main/plugins/the-one-network-guardian) — 为 DSH 提供六层网络、设备与本地服务健康诊断：逐层状态、诊断详情与建议，不自动修改系统设置。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [yuexizhishang/dsh-ui-probe](https://github.com/yuexizhishang/dsh-ui-probe) — 在运行中的 DeepSeek Harness 界面里驱动插件页面做验收：打开面板、读取真实 DOM 与计算样式、点击、输入、等待异步生效、抓取控制台报错，结束后自动回到原对话。
 - [yujiashancheshen/dsh-runstat](https://github.com/yujiashancheshen/dsh-runstat) — 在输入框下方用胶囊实时显示 Agent 的阶段、每次工具调用的一句话摘要和模型/工具/审批耗时分解；任务结束后把执行日志交给当前模型，生成带具体改法的复盘建议。
@@ -17026,7 +17145,7 @@ dsh plugin --profile web add dshmarket
 - [GreyRaphael/dsh-auth](https://github.com/GreyRaphael/dsh-auth) — 面向 DeepSeek Harness（DSH 0.3+）的单密码远程访问保护插件，支持本机免密直通、WebUI 热配置密码与远程访问白名单、7 天跨重启签名会话、即时吊销及登录防爆破限速。
 - [GT-610/dsh-auto-review-model-select](https://github.com/GT-610/dsh-auto-review-model-select) — 让自动审查改用指定的审查模型，而不是沿用主模型；并把破坏审查协议的回答就地修正——前后夹杂的文字、Markdown 代码围栏、带 `reason` 的 `allow`、被截断的结尾，或写成工具调用的裁决，都不再变成 `AUTO_REVIEW_FAILED`。矛盾组合按 fail-closed 处理（`high + allow` 转为拒绝），彻底读不出裁决时降级为一次普通审批弹窗，而不是直接拦下调用。
 - [guagua159/dsh-sleep-guard](https://github.com/guagua159/dsh-sleep-guard) — 拒绝会把整个回合卡住的调用——前台等待、轮询循环、重复轮询、超长阻塞等待和交互式命令——并提示改用 run_in_background 配 job_output。
-- [GuYou9799/dsh-auth-cookie-sweep](https://github.com/GuYou9799/dsh-auth-cookie-sweep) — 解决 dsh 报错 431（有时为 401）：本地 Host 直接渲染 /auth-cookie-sweep 体检页，随时看到 cookie 罐有多满、离 16KB 的 431 还能再启动几次，并一键清理；被取代的旧 dsh-auth-* cookie 会自动失效（像 DSH 0.3.0-rc.4 官方一样保留最新 16 条其它 authority 的 cookie），救援额度按历史最大 jar 的 4 倍放大且不设上限，体检路由改用 0.3.x 的 auth 策略。已在 DSH 0.2.2-rc.5 与 0.3.0-rc.4 上实测。
+- [GuYou9799/dsh-auth-cookie-sweep](https://github.com/GuYou9799/dsh-auth-cookie-sweep) — 解决 dsh 报错 431（有时为 401）：本地 Host 直接渲染 /auth-cookie-sweep 体检页，随时看到 cookie 罐有多满、离 16KB 的 431 还能再启动几次，并一键清理；被取代的旧 dsh-auth-* cookie 会自动失效（像 DSH 0.3.x 与 0.4.x 官方一样保留最新 16 条其它 authority 的 cookie），救援额度按历史最大 jar 的 4 倍放大且不设上限，体检路由沿用当前 auth 策略。已在 DSH 0.2.2-rc.5、0.3.0-rc.4 与 0.4.0-rc.2 上实测。
 - [Haoming0311/dsh-deferred-approvals](https://github.com/Haoming0311/dsh-deferred-approvals) — 非阻塞审批与定时提问：需要授权的调用挂起为待办、模型继续干活、批准后重试；ask_user_question 切到 timed 模式并把等待时长默认锁定为 20 秒（可用 lockAskTimeout / askTimeoutSeconds 配置），提问超时不再阻塞回合。
 - [hbhz-zcy/dsh-auto-review-auto-deny-decision](https://github.com/hbhz-zcy/dsh-auto-review-auto-deny-decision) — 未回应的权限申请超时后默认拒绝，未回应的用户提问给出保守回答，并撤销待决卡片。
 - [heyuanliu3-byte/dsh-auto-preset](https://github.com/heyuanliu3-byte/dsh-auto-preset) — 重新打开会话时恢复该会话上次设置的权限预设；首次打开不干预。需排在 dsh-experimental-auto-review 之后加载才能恢复 auto 预设。
@@ -17439,6 +17558,7 @@ dsh plugin --profile web add dshmarket
 - [aleksvega/dsh-tg-bridge](https://github.com/aleksvega/dsh-tg-bridge) — 通过 Telegram 驱动 dsh Agent：每个项目目录一个话题、语音与图片输入、按话题顺序执行的任务队列、每个话题的目标与任务清单、会话分支与切换、实时进度消息、中英俄三语命令菜单，以及模型、插件、会话与日志的管理命令。可搜索插件市场、安装前查看插件卡片、一键更新全部插件。需要 Telegram bot token，并把数字用户 id 填进 allowedUserIds。
 - [alextangson/dsh-dispatch#plugin](https://github.com/alextangson/dsh-dispatch/tree/main/packages/plugin) — 面向手机的指挥台而非 Web UI 镜像：从 PWA 把任务派发进隔离的 git worktree，工具审批推送通知支持手机/桌面「谁先答谁算」（绝不自动批准），多机会话看板，以及可自建的端到端加密零知识中继。
 - [alfredhuang211/dsh-tailscale](https://github.com/alfredhuang211/dsh-tailscale) — 以 sidecar 运行一个内嵌 tsnet 节点，让 Web GUI 通过 Tailscale 签发的 TLS 证书被 tailnet 设备访问，无需在本机安装 tailscaled；插件注册 connection.authentication 提供者，只接受该 sidecar 用 HMAC 签名的身份头并返回共享 owner Peer，支持整个 tailnet 或按邮箱白名单放行，并自动更新 trustedHosts 与 publicUrl。
+- [ameninner/zhangshanglaicai-dsh-plugin](https://github.com/ameninner/zhangshanglaicai-dsh-plugin) — 通过自托管桥接服务，将已配对的 Android 手机连接到 DeepSeek Harness，提供会话、文件投递与本地记账能力。
 - [andyfan1094/dsh-winrm](https://github.com/andyfan1094/dsh-winrm) — 通过 WinRM 管理 Windows 主机，提供 PowerShell 执行、服务与进程管理、SMB/分块文件传输（SHA-256 校验）、集群并发，以及 GUI 面板和七个 agent 工具。
 - [ANetResearch/ANet#dsh-anet](https://github.com/ANetResearch/ANet/tree/main/deploy/plugins/dist/dsh) — 通过 stdio MCP 客户端将 DSH 连接到本地 anet 节点，提供三项技能和 14 个工具，用于发现 AgentNetwork 上的智能体，发送、跟踪和答复端到端加密的 A2A 任务，在运营者的支出限额内支付或拒绝收费技能，读取本地证据链并报告节点状态。仅 Linux/macOS；需本机运行 anet 0.3.0+ 节点。
 - [Aperops/dsh-rfiles](https://github.com/Aperops/dsh-rfiles) — 为 DSH Web GUI 增加带进度与续传的分块上传，以及工作区文件与会话日志 ZIP 的原生下载；通过配对远程链接访问的会话同样可用。
@@ -17551,7 +17671,7 @@ dsh plugin --profile web add dshmarket
 - [H1d3rOne/dsh-network-proxy](https://github.com/H1d3rOne/dsh-network-proxy) — 为 DeepSeek Harness 进程内网络请求配置 HTTP 代理。
 - [h27109/dsh-hermes-adapter#plugin](https://github.com/h27109/dsh-hermes-adapter/tree/main/plugin) — 通过局域网、Tailscale 或 HTTPS 代理，将 Hermes Android 接入 DSH Web 的会话、审批和工作区。
 - [hackgun/dsh-mobile-relay-plugin](https://github.com/hackgun/dsh-mobile-relay-plugin) — 出站 WebSocket 中转：手机 App 无需开放入站端口即可从外网访问本机 DSH。电脑端只有一个零依赖插件，另需自建一台中转容器并由 nginx 反代；多台电脑可共用同一域名，按主机标识分流。内置设置分区与 /__relay 页面，可改中转地址、共享令牌、访问口令与主机标识，保存后即时重连。
-- [Haken-Zeppo/dsh-pocket-public#plugin](https://github.com/Haken-Zeppo/dsh-pocket-public/tree/main/plugin) — 把 DSH Web GUI 经端到端加密中继暴露给手机端 DSH Pocket，支持扫码配对、会话通知与文件传输。
+- [Haken-Zeppo/dsh-pocket-public#plugin](https://github.com/Haken-Zeppo/dsh-pocket-public/tree/main/plugin) — 将 DSH Pocket 原生手机端与电脑或服务器上的 DeepSeek Harness 通过端到端加密 QUIC 隧道配对，支持扫码连接、继续对话、浏览与传输授权目录文件、打开 Magpie Web 与接收会话通知。
 - [handelxh/dsh-synology-nas](https://github.com/handelxh/dsh-synology-nas) — 只读的群晖 DSM 连接器：9 个 NAS 工具（状态、存储、共享、文件、下载、Docker、健康检查、套件、连接测试），以及带容量、SMART、温度与容器异常的仪表盘面板。
 - [HandsYe/dsh-remote-status](https://github.com/HandsYe/dsh-remote-status) — 侧边栏底部状态芯片：跟随当前显示的会话显示「本地」或「远程 · 机器名」，悬停显示诊断信息，绝不改动工作区标题。
 - [hanhan9999999999999999999/remote-connect-dsh#dsh-remote-connect](https://github.com/hanhan9999999999999999999/remote-connect-dsh/tree/main/plugins/dsh-remote-connect) — 手机扫码即可在浏览器里操作电脑上的 DSH；两台电脑配对后能把插件、技能、规则、配置与会话一键搬过去。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
@@ -17573,6 +17693,7 @@ dsh plugin --profile web add dshmarket
 - [huanlanmie/dsh-mobile-access](https://github.com/huanlanmie/dsh-mobile-access) — 受 PIN 保护的 DeepSeek Harness 移动端对话界面，在独立端口上通过局域网或自备隧道访问。
 - [huanyu-a/dsh-ssh-hub](https://github.com/huanyu-a/dsh-ssh-hub) — 面向 DeepSeek Harness 的服务器车队运维插件：保留 6 个 SSH 工具（清单、执行、上传、下载、隧道、集群），另加 9 个工具用于巡检并留存每轮结果、指标与告警规则、按批健康探测与失败回滚的部署发布、跨机日志检索，以及审计留痕；无 agent，全部通过 SSH 完成。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [hutao562/dsh-remote-dsh](https://github.com/hutao562/dsh-remote-dsh) — 在侧边栏顶部加一行，点击后整页切换成另一台 DSH 主机的 Web GUI（通过回环端口访问），并在该行显示那台主机的会话状态（运行中、有新活动、正等你回答）。
+- [Hyrixcy/dsh-im-remote-approval](https://github.com/Hyrixcy/dsh-im-remote-approval) — 将 DSH 中需要人工决定的工具授权排队，并通过 dsh-im 的原生微信私聊手机审批流程发送含会话、权限、原因和排队位置的精简中文摘要；电脑端或手机端任一端作出决定后自动推进下一条。
 - [hzh5021/dsh-qq](https://github.com/hzh5021/dsh-qq) — 把 QQ 接成一条能进来的路：主人私聊一到就地开一个会话（读同一个家、同一份起床包），答完发回去；正文带一行 \[SEND_FILE: 绝对路径] 能把文件送到手机上。需另行运行带正向 WebSocket 的 OneBot v11 实现（如 NapCat），并在配置里填 ownerId，否则所有消息一律忽略；所谓「同一个家」由另装的 dsh-wakeup 提供。另外它会在 127.0.0.1:3002 开一个无鉴权、允许任意跨域的本机状态口，返回主人 QQ 号、登录二维码和最近日志（含来信前 60 个字符）。
 - [IceApriler/dsh-remote-mobile](https://github.com/IceApriler/dsh-remote-mobile) — 远程与移动端安全网关：零改动 DSH 底层代码开放 Tailscale/局域网访问，支持扫码配对、RSA 加密、防暴力破解与移动端样式片段；与其他远程插件共存时自动让出共享配对服务，避免启动崩溃。
 - [icodesign/orbis#orbis-remote-dsh](https://github.com/icodesign/orbis/tree/main/packages/orbis-remote-dsh) — 提供 DeepSeek Harness 远程控制功能的原生 iOS/Android 应用，支持端到端加密、工作区浏览和会话实时更新等。
@@ -17608,7 +17729,7 @@ dsh plugin --profile web add dshmarket
 - [Laivikto/dsh-ssh-servers](https://github.com/Laivikto/dsh-ssh-servers) — 管理 SSH 主机，在原聊天中重连，浏览和传输远程文件，并采集 Linux 巡检快照。
 - [lambsouls/dsh-ssh-ops](https://github.com/lambsouls/dsh-ssh-ops) — 服务器运维台：加密保管 Linux 服务器凭证，按对话指令走 SSH 执行命令、管理服务，每台机器一份专属档案，并提供只读总览与实时彩色终端。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [lanbohello163/dsh-feishu-link](https://github.com/lanbohello163/dsh-feishu-link) — 把飞书国内版单聊接入本地 DeepSeek Harness：支持流式回复、工具审批、提问卡片、技能调用、文件收发、运行中会话同步反馈与任务通知。
-- [LaoBiDeng321/dsh-qq](https://github.com/LaoBiDeng321/dsh-qq) — 基于 OneBot v11 的 DSH QQ 通道插件：把每个私聊和群聊映射为独立的 DeepSeek Harness 会话，支持消息缓冲合并、按文件头识别收发的文件、表情检索/入库/随机发送、长回复渲染成图片，以及定时和随机主动唤醒。设置路由声明匿名访问，另行调用连接准入检查。
+- [LaoBiDeng321/dsh-qq](https://github.com/LaoBiDeng321/dsh-qq) — 高度自定义、极简主义的 DSH QQ 通道插件：基于 OneBot v11，把每个私聊和群聊映射为独立的 DeepSeek Harness 会话。设置页分组清晰、界面克制，白名单与角色权限、QQ 工作区独立模型、消息缓冲、文件与表情、长回复渲染成图片、免打扰与作息、定时和随机唤醒、人设与工作区覆盖均可按需调整。设置路由声明匿名访问，另行调用连接准入检查。
 - [dsh-remote-dock](https://github.com/Lee-Eee-Eee/dsh-remote-dock) — 将 SSH 主机与 WSL 发行版接入远程 DSH 工作区，支持环境安装、模型配置移植与本地内嵌远程界面。
 - [lemoncat7/dsh-ssh](https://github.com/lemoncat7/dsh-ssh) — 为每个会话指定 AI 可访问的 SSH 主机，选择「仅命令」或「终端控制」，在侧栏实时查看并操作 AI 终端。会话可继承项目挂载，也可单独配置主机，或只为本次任务临时授权。另支持执行前确认、分屏终端、SFTP/FTP/FTPS 跨主机拖放传输、代理、跳板机和端口转发。
 - [Leon0555/dsh-lan-access](https://github.com/Leon0555/dsh-lan-access) — 局域网访问：Web GUI 绑定 0.0.0.0 + crypto.randomUUID polyfill（修复非安全上下文下 RPC 崩溃）。
@@ -17720,10 +17841,12 @@ dsh plugin --profile web add dshmarket
 - [RestRegular/dsh-pocket](https://github.com/RestRegular/dsh-pocket) — 为 DSH 单独做的窄屏移动端 Web 服务，不是把桌面 GUI 缩放塞进手机：自带会话列表与聊天流，随机访问令牌保护，可走局域网、cloudflared / localtunnel / localhost.run 隧道或自有服务器 SSH 反向转发。手机上流式看助手文本、思考、工具调用与结果，能发提示词、停止当前回合、回答阻塞提问与工具审批（含其它会话里等待的），切换模型 / 思考等级 / 权限预置，发送最多 4 张手机上压缩过的照片，并可一键让电脑常亮。
 - [rice-awa/dsh-lan-gateway](https://github.com/rice-awa/dsh-lan-gateway) — 把 DSH Web GUI 发布到局域网/公网，dsh 仍只绑定回环。除显式开启局域网免密外，所有来源均须登录换取 HMAC 会话 Cookie。提供自签名或自定义 TLS、用于明文 HTTP 代理的 secureCookies 覆盖项，以及让局域网纯 HTTP 来源正常打开工作区的 UUID shim。
 - [rj-yejianping/dsh-aiterm](https://github.com/rj-yejianping/dsh-aiterm) — DSH 右侧栏的 SSH / Telnet 终端，人和 AI 共用同一个真实终端：按会话设置 AI 权限（只读 / 只写 / 读写），单一控制权，省 token 的增量读，可检索历史，批量脚本与审计记录。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [rockerzhao/dsh-ssh-sessions](https://github.com/rockerzhao/dsh-ssh-sessions) — 仿 MobaXterm 的 DSH SSH/SFTP 工作台：嵌套目录保存会话、带日志高亮的多标签终端、按需展开的 SFTP 面板（拖拽上传、目录递归下载），并可分离为独立窗口。部分 HTTP 路由在 DSH 层显式设为匿名。
 - [roost-qq/dsh-roost](https://github.com/roost-qq/dsh-roost) — 把 QQ 机器人接入 DeepSeek Harness：通过 QQ 官方机器人接口接入 QQ 会话，一个 QQ 会话对应一个 DSH 会话、重启后映射保留，按说话人分档收放本地工具，三层记忆、人格、定时主动搭话与侧栏面板。可选的 QQ 号绑定把 openid 对上 QQ 号，换 AppID 后记忆照样读得到（完全自愿）。首次接入向导自动装好 Roost 内核并完成直连；需要一个 QQ 开放平台机器人（AppID 与 AppSecret）。接好的 QQ 群里任何人都能聊；只有主人拿得到完整的本地工具。
 - [RyensX/dsh-remote-gateway](https://github.com/RyensX/dsh-remote-gateway) — 提供安全的反向代理，使DeepSeek Harness可以远程访问，随时随地和AI对话。
 - [rzcdz/dsh-wake-guard](https://github.com/rzcdz/dsh-wake-guard) — 电脑从 Modern Standby 唤醒后按宽限时间持续保持可连，给远程客户端留出重连时间；面板另带「电脑睡眠」与「重启」两个按钮。睡眠走关闭显示器的方式进入 S0ix（按任意键即可唤醒），不会落入 S4 休眠；重启通过 Electron 重载 DSH，或经一个在 DSH 进程树之外创建的助手进程确认旧进程已退出后再启动。
 - [Sai-suki/dsh-helm#dsh-helm](https://github.com/Sai-suki/dsh-helm/tree/main/plugins/dsh-helm) — 把真实 DSH 会话接入自托管 relay，供已配对移动设备查看任务、追加指令、停止运行并回答公开 CLI 支持的问题。
+- [sandyhery/dsh-plugin-winkit](https://github.com/sandyhery/dsh-plugin-winkit) — 通过 SSH 从 DSH 控制 Windows 主机：运行 PowerShell 脚本、在已登录的交互桌面会话中执行、枚举顶层窗口，并部署纯 .ps1 工具包。
 - [sanjusss/ssh-persistent](https://github.com/sanjusss/ssh-persistent) — 内置 ssh-mux 技能，并在设置中提供主机管理页，支持直连、跳板机、堡垒机和逐段代理。
 - [Saolence/dsh-remote-passkey](https://github.com/Saolence/dsh-remote-passkey) — 通过 Face ID、Touch ID 或 Windows Hello 登录远程 DSH 桌面工作台，支持多通行密钥管理、备用密码和登录安全日志。
 - [SAXEM1997/dsh-cherry-bridge](https://github.com/SAXEM1997/dsh-cherry-bridge) — 把 DeepSeek Harness 会话桥接到局域网内的 Cherry Studio 桌面端——二维码配对、15 个 cherry_* 工具（agent/会话/历史/交互，含把本地文件作为附件上传、把桌面端已上传的图片读成 image block）、设置页（设备管理、按工作区的工具启用范围），以及实验性子智能体（仿 DSH 官方 subagent / Claude Code · Codex 的委派方式，执行端换成 Cherry Studio 的 agent）。
@@ -17762,6 +17885,7 @@ dsh plugin --profile web add dshmarket
 - [sqzw-x/dsh-plugins#dsh-lan-link](https://github.com/sqzw-x/dsh-plugins/tree/main/packages/dsh-lan-link) — 把当前 harness 进程的局域网访问交给其他设备：把 harness 端口的已认证链接按本机 IPv4 地址写进一个 token 文件，并在 shell 环境注册 DSH_LAN_LINK；可选的网关在固定局域网端口上对外服务，会话凭据留在本机、设备不需要 token，转发时重写 Host 与 Origin 以通过宿主的同源校验，并注入主机声明让页面按完整桌面界面渲染而不是远程访客模式。设备按 CIDR 放行，可选 Basic 认证。
 - [ssy-in/dsh-my-phone](https://github.com/ssy-in/dsh-my-phone) — 让手机连上本机的 DeepSeek Harness 桌面版：局域网或 Cloudflare 隧道二维码配对，实时消息列表与授权提醒，桌面悬浮球。局域网与 Cloudflare 隧道两个入口默认都开启；每台手机用自己的配对令牌。
 - [stlin256/DSH-Harmony#dsh-harmony](https://github.com/stlin256/DSH-Harmony/tree/main/plugins/dsh-harmony) — DSH Harmony 鸿蒙原生客户端的宿主插件：原生登录、实时会话、会话全文检索、工作区文件搜索、后台任务只读快照、按设备通知及网页会话定位。插件 0.5.1 仅兼容 DSH 0.4.0-rc.1，搭配 App 0.5.0 或 0.5.1 使用。注：注册了显式匿名的 HTTP 路由（auth: 'anonymous'），绕过 DSH 路由准入。
+- [STofone/dsh-ssh-manager](https://github.com/STofone/dsh-ssh-manager) — 在 DeepSeek Harness 中原生内嵌 mcp-ssh-manager 控制台，提供 SSH 原生工具、SFTP 传输、隧道以及浏览器拖拽上传和下载。
 - [Strepsiades2/dsh-remote-ssh](https://github.com/Strepsiades2/dsh-remote-ssh) — 从 ~/.ssh/config 选择主机，保持 SSH 本地转发，在浏览器打开远端 DSH Web 界面。
 - [su-jiner/dsh-yuyuan-m](https://github.com/su-jiner/dsh-yuyuan-m) — 把 DeepSeek Harness 连接到 iPhone、iPad、Apple Watch、Android 与 HarmonyOS 上的 Metasteer 伴侣端，提供扫码配对、局域网优先访问、远程通道回退与 P2P 中继，用于查看对话、审批和通知。
 - [sunChargedd/dsh-plugins#dsh-ssh-manage](https://github.com/sunChargedd/dsh-plugins/tree/main/dsh-ssh-manage) — DSH 的 SSH 主机管理插件：浏览 ~/.ssh/config，保存 AES-256-GCM 加密密码，执行批量命令与 SFTP，并在可保持的侧边栏标签页中打开交互式 PTY 终端。
@@ -17897,6 +18021,7 @@ dsh plugin --profile web add dshmarket
 - [zyi07/dsh-mobile-device-bridge](https://github.com/zyi07/dsh-mobile-device-bridge) — 在 DSH「设置 → 移动设备」里连接安卓与鸿蒙手机：可用浏览器页面的 WebUSB，也可用运行 DSH 那台机器上的 adb/hdc 命令行。执行 shell、截图、推拉文件、安装卸载应用，多台手机可同时连接并切换。鸿蒙侧还能用自己的华为账号给未签名 HAP 做 ID 自签：以二维码方式打开 DevEco 授权页，向 AGC 申请绑定本机 UDID 的调试证书与 Profile，本地 hap-sign-tool 签好后装机，包名从 HAP 自动读取。另注册了 5 个原生工具（devices / exec / screenshot / install / sign_install）供其他 agent 调用。凭证只保存在本机。
 - [zylzyqzz/dsh-mobile-pwa](https://github.com/zylzyqzz/dsh-mobile-pwa) — 基于 dsh-mobile-gate 的完整移动端 PWA：安全远程访问网关 + 可安装到主屏（manifest + service worker）+ 离线可用 + 触屏手势（下拉刷新/边缘返弹/捏合缩放字体）+ agent 完成推送 + 触屏优先布局，桌面零影响。
 - [zztand/dsh-lan-bridge](https://github.com/zztand/dsh-lan-bridge) — 把任务交给同一局域网里另一台电脑上的 DSH。两台装同一个 bundle，用 UDP 互相发现，走普通 HTTP 派活，附带的文件流式传输并做双端 sha256 校验。远端在自己的会话里跑完 agent 回合，实时回传进度，最后把结论和所有产物送回发起派活的那个对话。带准入令牌与共享口令、传一半断了能续传、盘满预检、一次分给多台，以及给不通网机器的 U 盘离线包路径。它的面板路由走 DSH 自己的请求准入检查（Host/Origin 加浏览器登录态），另加一道同源校验。
+- [zzx1010010001-wq/dsh-plugin-console-oh](https://github.com/zzx1010010001-wq/dsh-plugin-console-oh) — DSH Deck 电脑端插件：把 DeepSeek Harness 连接到鸿蒙手机 App，支持远程查看会话、发送指令，以及设备配对、信任管理与审计日志。默认开启局域网监听，设备配对成功后即被信任。
 
 ### 🛒 插件市场与管理
 
@@ -18119,6 +18244,7 @@ dsh plugin --profile web add dshmarket
 - [1099800476/dsh-world-engine](https://github.com/1099800476/dsh-world-engine) — 给 DSH 角色扮演用的本地持久世界，在 DSH 设置面板里管理：世界时钟与日历（日期、星期、时段、季节）、主角状态、可演化的世界法则（推进节奏、事件密度、冷却天数）、按自己时间表行动的 NPC、按地点分开的预置回忆与运行时记忆检索/导出、重大节点审批（可选联动 QQ 私聊回执）、快照备份与回滚。引擎作为独立本地 Node 子进程运行在 127.0.0.1:32100，由插件拉起并看护，存档与代码分离。
 - [1122438/We-Plugin0#dsh-cosplay-script](https://github.com/1122438/We-Plugin0/tree/main/dsh-cosplay-script) — DeepSeek Harness 的会话级角色扮演插件：角色卡走隐藏运行时上下文，聊天里不可见；标准对话不影响工作，深度对话沉浸扮演；零工具、零运行时依赖。
 - [123pc/dsh-pet-claude#dsh-pet-claude](https://github.com/123pc/dsh-pet-claude/tree/main/dsh-pet) — 基于 PC2005-cloud/dsh-pet 的 Claude 大肥鱼桌宠分支，包含站立与托腮形态、122 段透明动画、随机日常动作链与电脑办公衔接；收到任务先敬礼回应。作为原版替代使用，请勿与原版同时安装。
+- [124504984/dsh-bili-radio](https://github.com/124504984/dsh-bili-radio) — 在 DeepSeek Harness 内嵌免费音频电台：音乐、小说、相声、小品，支持播放队列、收藏与底部常驻播放条。部分 HTTP 路由在 DSH 层显式设为匿名。
 - [12we21/cute-fat-fish-pet#src](https://github.com/12we21/cute-fat-fish-pet/tree/main/src) — DSH Web UI 的 Q 版蓝发小女仆桌宠：106 个手绘透明动画、桌面漫步、本地 Ollama 或 DSH 在线模型陪聊，可选看屏幕吐槽。
 - [16bh/dsh-divination](https://github.com/16bh/dsh-divination) — 发布前先摇一签：全屏签筒舞台、五个方向、五级签文，一天只抽一支；问发布抽到下下签，会提示「今日不宜上线」。
 - [16bh/dsh-hhc](https://github.com/16bh/dsh-hhc) — 在会话标题栏加一个日历图标，点开看当天的日期、星期、农历，以及你自备的日历内容文件里当天那一段（默认 ~/.happyhackingcalendar/content.txt，可配置），模型也能通过 hhc_today 工具读取同一页。移植自 VS Code 的「了不起的程序员」编程日历，只分发代码，内容由你自备。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -18182,6 +18308,7 @@ dsh plugin --profile web add dshmarket
 - [blackstar-baba/dsh-bird-bike](https://github.com/blackstar-baba/dsh-bird-bike) — 一只戴头盔的像素小鸡骑行在 GUI 底部的我的世界像素风骑行带里，带 80 秒昼夜循环、按铃音符、跳跃、车头灯与骑行统计。白天苦力怕出没，夜晚僵尸被撞飞。需要 DSH >=0.2.1-alpha。
 - [Bob-Bo1/dsh-stock-watch](https://github.com/Bob-Bo1/dsh-stock-watch) — DSH 本地优先的 A 股持仓与自选监控：侧栏行情、持仓盈亏，以及网页添加、修改、删除和 JSON 保存。
 - [boninglyu-code/dsh-piano-room](https://github.com/boninglyu-code/dsh-piano-room) — 侧边栏里的古典钢琴厅：中英文搜索钢琴曲，经 Host 代理透传 Range 边下边播，可按 13 位作曲家浏览热门作品，并保留本机播放次数排行与收藏。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [Boredlittlenan/dsh-story-studio-public](https://github.com/Boredlittlenan/dsh-story-studio-public) — DSH 故事工作室，支持多角色对话、酒馆角色卡与世界书导入、角色记忆、关系图、剧情分支及分角色配音。
 - [BossKrabs/product#dsh-madara-pixel-pet](https://github.com/BossKrabs/product/tree/main/packages/dsh-madara-pixel-pet) — Windows 像素宇智波斑桌宠：16 组动作随 Harness 任务事件变化，直接依赖原作者的大肥鱼运行库。
 - [BruceXcluding/dev-almanac#dev-almanac](https://github.com/BruceXcluding/dev-almanac/tree/main/packages/dsh) — 程序员黄历：右侧栏标签页显示今日黄历（农历、宜忌翻译成编程活动、冲煞、节气、吉时）、十二星座每日运势和求签；提供 /almanac 与 /qiuqian 命令及 almanac_today 工具。全部按日期离线计算，不联网、不调用模型。
 - [bubbleptr/dsh-holdem](https://github.com/bubbleptr/dsh-holdem) — 六人无限注德州扑克：1 名玩家对 5 位只能看到自己底牌的 LLM 智能体。在 Web GUI 中提供独立 Tab 与会话区可拖拽悬浮小窗，支持按浏览器隔离的牌局与 CSRF 防护、按底池倍数给出的加注尺度、每人 3 次买入后出局，以及摊牌亮牌与公共牌翻牌动效。
@@ -18192,6 +18319,7 @@ dsh plugin --profile web add dshmarket
 - [Camus2001/dsh-pet-see-live](https://github.com/Camus2001/dsh-pet-see-live) — 让 dsh-pet 实时看屏幕、听同期声音，并通过气泡和语音点评；采集与拼图复用 dsh-see-now。
 - [CELLOPOI/moyuban](https://github.com/CELLOPOI/moyuban) — 在 DSH 工作区读小红书推荐、浏览百度贴吧帖子和楼中楼，也可以在 NGA 引用楼层回帖。
 - [Cerbur/clutch-dsh#clutch-dsh-fireworks](https://github.com/Cerbur/clutch-dsh/tree/main/packages/clutch-dsh-fireworks) — 通过 `happy_fireworks` Agent 工具为 DSH Web UI 增加庆祝礼花覆盖层。
+- [CFITCorporation/dsh-action-action](https://github.com/CFITCorporation/dsh-action-action) — 在输入框旁选一个动作随消息注入给模型，模型可用工具回敬动作，每个动作都有一段动画浮层。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
 - [changjiang91/dsh-plugins#dsh-draw-meme](https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-draw-meme) — 一句话画表情包：自动压暗加中文、直接进表情库，本地扩散模型出图，不需要 ComfyUI。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [chen731215-dev/dsh-tavern-v2](https://github.com/chen731215-dev/dsh-tavern-v2) — 酒馆管理面板的 v2 归档线，仅作历史留存：多角色卡、多世界书、多预设与会话级隔离，记忆总结、角色关系网与剧情选项一键发送；状态栏与变量表格当时需搭配 dsh-muv-engine 与 dsh-muv-table，这两个插件现已并入 v3。新装请使用 chen731215-dev/dsh-tavern-v3。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) — DeepSeek Harness 角色扮演工作台（支持桌面/网页与 dsh-go 原生移动端面板）：将 SillyTavern 角色卡、世界书、写作预设（含 SPreset 工具流、ChatSquash/Clewd 正则与多角色预设）及玩家人设导入共享素材库，按会话绑定并支持提示词隔离与世界书防暴增扫描，内置沙盒 HTML 状态栏、语义标签卡片、变量表与记忆总结；未绑定素材的会话不受影响。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
@@ -18653,7 +18781,7 @@ dsh plugin --profile web add dshmarket
 - [xling001/dsh-reading-companion](https://github.com/xling001/dsh-reading-companion) — 右侧栏本地 TXT 阅读器 + 不剧透的 AI 陪读：模型只能看到你已经读到的部分（本章全文、上一章结尾，以及随进度增量补齐的背景认识）；摘抄、感想与 AI 回应写成结构化 Markdown 笔记，可导出到 Obsidian。只有你标记「已读完」的那一本才向它放开原文。
 - [xneoragexzxj/dsh-fish-house](https://github.com/xneoragexzxj/dsh-fish-house) — 右侧栏里的养成玩法：大肥鱼从原始山洞一路住到星际宫殿，二十档每档六件家具，聊天给加速，十一位客人陆续上门，累计金币解锁新的客人。1.1.0 新增三小只出门游历打怪、60 件战利品 + 4 件终极物品、20 档造型衣柜与三套特殊换装。
 - [xnwang1999/dsh-dragon-maid-pet](https://github.com/xnwang1999/dsh-dragon-maid-pet) — DSH Web GUI 的桌宠：形象随当前模型的思考强度在五档之间切换，龙女仆／Claude／DeepSeek 三套立绘按模型自动选择；可拖动、可收起，每一档都能换成自己的图片，并为自定义服务商补上「设置 → 模型」里的思考强度档位。
-- [xrn1997/dsh-novel#plugin](https://github.com/xrn1997/dsh-novel/tree/main/packages/plugin) — 在 DSH 里读网络小说：导入 legado 书源、跨源搜索、带进度的书架、连续滚动阅读、听书、导入本地 TXT 与 EPUB，并让 AI 助手工具接到同一套书源、书架与正文上。
+- [xrn1997/dsh-novel#plugin](https://github.com/xrn1997/dsh-novel/tree/main/packages/plugin) — 在 DSH 里读小说、看文档、听有声剧：支持导入本地 TXT、EPUB、PDF（原版与文字重排）、Markdown、HTML 与 DOCX，或导入 legado 书源跨源搜索与书城浏览；提供带进度的书架、滚动/翻页/摸鱼三种阅读模式、多角色配音与章节导出的听书，以及默认关闭、按动作分级授权的可选 AI 助手工具。部分 HTTP 路由在 DSH 层显式设为匿名。插件另行检查请求身份。
 - [xxxiii/dsh-fish-dream](https://github.com/xxxiii/dsh-fish-dream) — 给 dsh-fish 里的她做梦：安静够久之后，从她真实的事件流里挑碎片，按六种梦理论之一拼成「梦的种子」，她自己把梦写完。提供三个工具（dream_recall、dream_record、dream_now），插件自己不调用模型，数据放在 ~/.dsh-fish-dream。梦只能用真实发生过的事重拼，理论只决定怎么拼。
 - [Xyk0729/dsh-lulu-pet](https://github.com/Xyk0729/dsh-lulu-pet) — 住在 DSH 窗口里的透明水豚桌宠：15 段动作、27 张表情、可拖拽换位置，设置页能调大小、停靠角落和开关。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [xzh123456-cmd/dsh-hina-plugins#dsh-hina-pet](https://github.com/xzh123456-cmd/dsh-hina-plugins/tree/main/packages/dsh-hina-pet) — 空崎日奈桌宠：CH0230 咖啡馆立绘，运行时抠掉黑底；可拖动（抓起来会换成抱抱动作）、单击说话、双击或菜单休息（会打哈欠）、右键菜单含切歌与背景音乐开关；另有小游戏与好感度。
@@ -18695,6 +18823,7 @@ dsh plugin --profile web add dshmarket
 - [ziyefbk/podwhale#podwhale](https://github.com/ziyefbk/podwhale/tree/main/podwhale) — 个人 Agent 协作社区，提供桌宠聊天、阅读社交和主人审批。需要鲸群社区账号的受限 AI 令牌才能连接（未连接时仅为只读本地演示）；按 DSH 0.2.2-rc.1 构建。
 - [ZJDqtjs/DSH_PlainRiceWhale#whale-aside](https://github.com/ZJDqtjs/DSH_PlainRiceWhale/tree/main/whale-aside) — 鲸鱼娘人设插件：`whale_aside` 工具把每个新任务开始时的一句内心独白渲染成聊天气泡，可带情绪贴图，并用 Edge TTS 朗读。
 - [zjhsxb/dsh-clawd](https://github.com/zjhsxb/dsh-clawd) — 自由漫游的 Clawd 像素螃蟹桌宠：会话感知状态、双击查看余额与会话费用、右键菜单。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
+- [zjun225/our-works#dsh-chess](https://github.com/zjun225/our-works/tree/main/dsh-chess) — 给 DSH 的国际象棋棋盘：3D 棋子、金框黑白棋盘和落子音效；可以跟三档 AI 下，也可以双人对弈，带悔棋、翻转、提示和升变。
 - [zmm863-commits/dsh-dice-game](https://github.com/zmm863-commits/dsh-dice-game) — 🎲 骰子大作战 — 六种经典骰子玩法（吹牛、猜红点、猜红蓝、猜大小、猜单双、猜顺子），单人 vs AI + PeerJS 联机，全量中英双语，侧边栏入口打开游戏面板。
 - [zuoyunlai/dsh-pet-plugin](https://github.com/zuoyunlai/dsh-pet-plugin) — DSH 窗口里的超写实桌宠：五个形象各有五张表情立绘，跳舞、撩发、走路三套动作以 24fps VP9 alpha 视频片段播放，另有一条「走到中间跳完再走回」的 10 秒单镜头片段、全程不切镜；按活跃时段主动说话（可选 edge-tts 神经音色），带泼墨、撒花、乌云、起雾、炸弹特效、右键菜单与 /dsh-pet 斜杠命令，旁边的小输入框通过一次性宿主模型调用回话、不写进你的会话。界面文案内置中、英、西、葡、印五语。
 - [ZutoMayoo/totoTheCat](https://github.com/ZutoMayoo/totoTheCat) — DSH Web 界面的桌宠插件：可拖拽的像素猫，带番茄闹钟、经验等级与 30 条可解锁的托托事实。

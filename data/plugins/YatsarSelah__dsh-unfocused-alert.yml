@@ -2,5 +2,5 @@ url: https://github.com/YatsarSelah/dsh-unfocused-alert
 name: YatsarSelah/dsh-unfocused-alert
 category: notify
 description:
-  en: "Windows-only reminders for the unfocused DSH desktop app that flash the taskbar icon with a red badge and send one notification naming the type and details of a pending choice, question, plan review, approval, network failure, or other task error."
-  zh: "仅 Windows：DSH 桌面版不在前台时，针对待选择的选项、待回答的问题、计划确认、授权请求，以及网络异常或其他任务错误，闪烁任务栏图标并叠加红色徽标，并发送一条写明提醒类型和具体内容的 Windows 通知。"
+  en: "Windows-only reminders when the DSH desktop app is not in the foreground. Seven reminder types (choices, questions, plan reviews, permissions, network disconnection, network timeouts, and task errors), taskbar flashing with a red badge, and Windows notifications each have their own switch and are all on by default; notifications state the type and concrete details."
+  zh: "仅 Windows：DSH 桌面版不在前台时提醒你处理任务。选择选项、回答问题、计划确认、授权请求、网络断开、网络超时和任务出错这七种提醒类型，以及带红色徽标的任务栏闪烁和 Windows 通知都可以分别开关，默认全部开启；Windows 通知会写明提醒类型和具体内容。"

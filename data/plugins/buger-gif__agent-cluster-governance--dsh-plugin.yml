@@ -1,0 +1,7 @@
+url: https://github.com/buger-gif/agent-cluster-governance/tree/main/dsh-plugin
+name: buger-gif/agent-cluster-governance#dsh-plugin
+category: workflow
+icon: https://raw.githubusercontent.com/buger-gif/agent-cluster-governance/main/dsh-plugin/assets/icon-512.png
+description:
+  en: 'Multi-agent governance for DeepSeek Harness: in a workspace, an agent registers as the project owner, turns spoken goals and boundaries into tracked tasks, hires teams, and runs independent verification. Evidence and human approvals are recorded in a hash-chained ledger, and the owner reports results back to the human.'
+  zh: '给 DeepSeek Harness 用的多 Agent 治理插件：在目标工作区里，agent 登记为项目负责人，把你口述的目标和边界变成可追踪任务，按需组队并做独立复核；证据和真人审批写入 hash 链账本，最后由负责人向你汇报结果。'

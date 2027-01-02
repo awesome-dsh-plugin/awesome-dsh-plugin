@@ -1,8 +1,8 @@
 url: https://github.com/johnson-learn/learn.dpharness.tasklist
-name: johnson-learn/learn.dpharness.tasklist
+name: dsh-task-window-popup
 category: workflow
 description:
-  en: 'Distributed on npm as dsh-task-window-popup. Adds a multi-task Task popup above the composer with per-session task and subtask tracking, inline editing, a triage inbox for new user messages, and optional auto-continuation of unfinished manual plans. Keywords: task list, workflow, task window, task editing. Note: registers HTTP routes without DSH route admission.'
-  zh: npm 包名为 dsh-task-window-popup。在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。关键字：任务列表，工作流程，任务窗口，任务编辑。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Distributed on npm as dsh-task-window-popup. Adds a multi-task Task popup above the composer with per-session task and subtask tracking, inline editing, a triage inbox for new user messages, and optional auto-continuation of unfinished manual plans. Keywords: task list, workflow, task window, task editing.'
+  zh: 'npm 包名为 dsh-task-window-popup。在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。关键字：任务列表，工作流程，任务窗口，任务编辑。'
 icon: https://raw.githubusercontent.com/johnson-learn/learn.dpharness.tasklist/main/docs/preview.png
-tarball: https://github.com/johnson-learn/learn.dpharness.tasklist/releases/download/v0.5.13/dsh-task-window-popup-0.5.13.tgz
+tarball: https://github.com/johnson-learn/learn.dpharness.tasklist/releases/download/v0.5.14/dsh-task-window-popup-0.5.14.tgz

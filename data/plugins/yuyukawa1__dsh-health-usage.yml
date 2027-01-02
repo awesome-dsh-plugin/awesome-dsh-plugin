@@ -1,0 +1,6 @@
+url: https://github.com/yuyukawa1/dsh-health-usage
+name: yuyukawa1/dsh-health-usage
+category: usage
+description:
+  en: Tracks daily focused DSH usage and per-session token totals with configurable limits and break reminders, plus optional single-turn timeout alerts or auto-stop and a 21-day history chart. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 统计 DSH 每日专注使用时长和各会话累计的 token 用量，提供可配置的上限与休息提醒、可选的单轮超时提醒或自动停止，以及最近 21 天使用历史图表。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

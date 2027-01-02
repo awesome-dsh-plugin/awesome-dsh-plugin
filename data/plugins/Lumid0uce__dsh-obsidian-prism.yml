@@ -4,5 +4,5 @@ category: theme
 description:
   en: Community GPL-3.0 Obsidian Prism port for DSH with Classic and Borealis dark/light themes, OKLCH/APCA adaptive wallpaper palettes, Steam Wallpaper Engine Zone (videos & live WGC scenes), Antigravity right-side Prism Dock v3, WebGL2 context vial HUD, unified keyboard model picker, minimalist thinking flow, inline task cards, home usage dashboard, clickable file chips, context-aware streaming AI prompt enhancer, and pixel mascots.
   zh: 基于 Obsidian Prism 的 GPL-3.0 社区移植主题与工作台套件，内置 Classic 与 Borealis 深浅主题、OKLCH/APCA 自适应壁纸配色、Steam Wallpaper 引擎专区（视频与实时动态场景）、Antigravity 右侧分栏 Prism Dock v3、WebGL2 上下文药水瓶仪表、全键盘统一模型选择器、极简思考轨迹、对话内嵌任务卡、首页用量仪表盘、可点击文件芯片、AI 极速上下文提示词优化与像素桌宠。
-tarball: https://github.com/Lumid0uce/dsh-obsidian-prism/releases/download/v1.2.19/dsh-obsidian-prism-1.2.19.tgz
+tarball: https://github.com/Lumid0uce/dsh-obsidian-prism/releases/download/v1.2.22/dsh-obsidian-prism-1.2.22.tgz
 icon: https://raw.githubusercontent.com/Lumid0uce/dsh-obsidian-prism/main/assets/icon-192.png

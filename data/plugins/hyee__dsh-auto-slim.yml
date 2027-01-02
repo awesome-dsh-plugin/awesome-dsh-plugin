@@ -1,0 +1,6 @@
+url: https://github.com/hyee/dsh-auto-slim
+name: hyee/dsh-auto-slim
+category: workflow
+description:
+  en: 'DeepSeek Harness plugin for multi-model tiered orchestration, specialist delegation, council review, adaptive reasoning effort, and session token accounting.'
+  zh: 'DeepSeek Harness 插件，支持多模型分级调配、专家委派、议会评审、自动推理强度与会话 Token 用量统计。'

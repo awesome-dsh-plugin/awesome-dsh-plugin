@@ -2,7 +2,7 @@ name: Mayse27/personal-ai-memory#personalai-dsh
 category: memory
 url: https://github.com/Mayse27/personal-ai-memory/tree/main/packages/personalai-dsh
 icon: https://raw.githubusercontent.com/Mayse27/personal-ai-memory/main/assets/icon-180.png
-tarball: https://github.com/Mayse27/personal-ai-memory/releases/download/v1.2.0/personalai-dsh.tgz
+tarball: https://github.com/Mayse27/personal-ai-memory/releases/download/v1.2.1/personalai-dsh.tgz
 description:
   en: 'Encrypted long-term memory for DSH: recall relevant records automatically, and keep what you explicitly ask it to remember. Fresh installs enable automatic recall, background extraction and in-chat reminders. Extraction may add one model request per reply and incur charges; proposals wait for your approval before they enter memory. Optional on-device semantic search is downloaded only when you switch it on. Note: registers HTTP routes without DSH route admission.'
   zh: 给 DSH 的本地加密长期记忆：自动想起相关记录，也记得你明确让记的事。新装默认开启自动召回、后台提炼和对话内提醒；提炼每轮可能多一次模型请求并产生费用，线索只进「待你确认」，同意才写入。离线语义模型按需下载，设置里可关。注：注册了未接入 DSH 路由准入的 HTTP 路由。

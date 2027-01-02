@@ -2,6 +2,6 @@ url: https://github.com/Wahwayhale/dsh-connect-doubao
 name: Wahwayhale/dsh-connect-doubao
 category: model
 description:
-  en: 'Connects the official Doubao CLI to DeepSeek Harness on Windows x64 for multi-model streaming chat, image input, Seedream generation and editing, permission-controlled tools, points tracking and cloud session management with optional synchronized deletion.'
-  zh: '在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、读图、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。'
+  en: 'Connects the official Doubao CLI to DeepSeek Harness on Windows x64 for multi-model streaming chat, staged attachment and workspace image reading, fault-tolerant tool emulation, Seedream generation and editing, permission-controlled tools, points tracking and cloud session management with optional synchronized deletion.'
+  zh: '在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、附件与工作区图片读取、容错工具模拟调用、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。'
 icon: https://raw.githubusercontent.com/Wahwayhale/dsh-connect-doubao/main/docs/assets/dsh-connect-doubao-icon.png

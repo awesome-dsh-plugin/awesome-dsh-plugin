@@ -1,0 +1,6 @@
+url: https://github.com/tofu-zyc/dsh-agents-hub
+name: tofu-zyc/dsh-agents-hub
+category: workflow
+description:
+  en: Run 11 local CLI agents including Codex, Claude Code and Kimi CLI in DSH, delegate parallel tasks in separate Git worktrees, and share MCP tools.
+  zh: 在 DSH 中接入 Codex、Claude Code、Kimi CLI 等 11 款本地助手，可在独立的 Git 工作树中并行分派任务，并共享 MCP 工具。

@@ -1,0 +1,6 @@
+url: https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-dotnet-access
+name: SupinePandora43/dsh-plugins#dsh-dotnet-access
+category: tools
+description:
+  en: Wraps the sandbox runner command to grant every sandboxed agent command read-write access to the .NET data directories (~/.templateengine, ~/.local/share/dotnet) under any confinement mode; chains into dsh-nuget-access / dsh-nvrun when installed so their grants survive. Linux only.
+  zh: 仅适用于 Linux。在所有隔离模式下为每条沙箱 Agent 命令授予 .NET 数据目录（~/.templateengine 和 ~/.local/share/dotnet）的读写权限，可与 dsh-nuget-access 和 dsh-nvrun 串联使用。

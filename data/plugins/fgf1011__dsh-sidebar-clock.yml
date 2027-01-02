@@ -1,0 +1,6 @@
+url: https://github.com/fgf1011/dsh-sidebar-clock
+name: fgf1011/dsh-sidebar-clock
+category: ui
+description:
+  en: Right-sidebar clock with countdown, pomodoro, and one-shot or recurring alarms that can send timed messages to an agent session. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 右侧栏小钟：倒计时、番茄钟、一次性或重复闹钟，到点可给代理会话发消息。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

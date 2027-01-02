@@ -1,0 +1,6 @@
+url: https://github.com/zzx1010010001-wq/dsh-plugin-console-oh
+name: zzx1010010001-wq/dsh-plugin-console-oh
+category: remote
+description:
+  en: 'Remote console for DeepSeek Harness: connects the desktop host to the DSH Deck HarmonyOS app for remote session browsing, prompt sending, device pairing, trust management and audit logging. LAN listening is enabled by default. Devices become trusted after pairing.'
+  zh: DSH Deck 电脑端插件：把 DeepSeek Harness 连接到鸿蒙手机 App，支持远程查看会话、发送指令，以及设备配对、信任管理与审计日志。默认开启局域网监听，设备配对成功后即被信任。

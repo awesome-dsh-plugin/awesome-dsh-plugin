@@ -1,0 +1,7 @@
+url: https://github.com/nyChers/dsh-connect-tokenplus
+name: TokenPlus
+category: model
+description:
+  en: Connects TokenPlus models to DeepSeek Harness with automatic model discovery, connection settings, model show/hide management, and official discount badges.
+  zh: 将 TokenPlus 模型接入 DeepSeek Harness，支持自动发现模型、连接配置、模型显示/隐藏管理，并展示官方折扣徽标。
+icon: https://raw.githubusercontent.com/nyChers/dsh-connect-tokenplus/main/assets/icon-180.png
