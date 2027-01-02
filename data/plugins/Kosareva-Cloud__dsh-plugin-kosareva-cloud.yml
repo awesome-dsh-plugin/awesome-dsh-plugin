@@ -1,0 +1,6 @@
+url: https://github.com/Kosareva-Cloud/dsh-plugin-kosareva-cloud
+name: Kosareva-Cloud/dsh-plugin-kosareva-cloud
+category: model
+description:
+  en: 'Adds Kosareva Cloud as a model provider: the text models you select appear in the model picker with streaming, reasoning levels, tool calls and image input where the model supports them. A settings page checks the API key, keeps it in the Harness credential store and shows a searchable model catalog with prices in rubles; the sidebar shows the account balance, and an approximate session cost appears under the message box. Requires a Kosareva Cloud API key with a prepaid balance; the interface is in Russian and English.'
+tarball: https://github.com/Kosareva-Cloud/dsh-plugin-kosareva-cloud/releases/latest/download/dsh-plugin-kosareva-cloud.tgz
