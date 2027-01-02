@@ -1,0 +1,6 @@
+url: https://github.com/luyu-go/dsh-effort-hints
+name: luyu-go/dsh-effort-hints
+category: model
+description:
+  en: 'Supplements missing reasoning-depth tiers (off, minimal, low, medium, high, xhigh, max, ultra) using the nearest native tier plus a transient depth hint.'
+  zh: '补齐模型缺失的思考深度挡位（off、minimal、low、medium、high、xhigh、max、ultra），缺失档位使用最近原生档位并附加临时深度提示词。'
