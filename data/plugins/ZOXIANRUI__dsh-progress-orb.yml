@@ -1,0 +1,8 @@
+url: https://github.com/ZOXIANRUI/dsh-progress-orb
+name: ZOXIANRUI/dsh-progress-orb
+category: ui
+description:
+  en: 'Desktop floating orb that shows live DSH session progress (todo completion ratios and current tool), alerts with a card and sound when a main session completes, and places its settings page inside DSH.'
+  zh: '桌面悬浮球：实时显示 DSH 主会话进度（todo 完成比例与当前工具），主会话完成时弹出卡片并响铃提醒，并在 DSH 设置内提供「悬浮球助手」设置页。'
+icon: https://raw.githubusercontent.com/ZOXIANRUI/dsh-progress-orb/main/orb/assets/pet/normal.png
+tarball: https://github.com/ZOXIANRUI/dsh-progress-orb/releases/latest/download/dsh-progress-orb.tgz
