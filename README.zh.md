@@ -278,7 +278,7 @@ dsh plugin --profile web add dshmarket
 - [1700563146/dsh-plugin-rightbar-divider](https://github.com/1700563146/dsh-plugin-rightbar-divider) — 修复整页缩放后右侧栏拖拽手柄偏移、分割线拖不动的问题，把命中区加宽到 12px 并显示悬停提示线。
 - [1700563146/dsh-plugin-ui-zoom](https://github.com/1700563146/dsh-plugin-ui-zoom) — DSH Web 界面整体缩放（70%–160%），可用 Ctrl+滚轮、DSH 快捷键中心或输入框旁的胶囊操作，带正文栏宽度补偿，缩小后是一行更多字而不是一条更窄的栏。
 - [1736castle/dsh-workspace-decor](https://github.com/1736castle/dsh-workspace-decor) — DSH 侧栏配色与工作区工具：30 个颜色预设、自定义取色器和单独的项目标题文字颜色给每个项目行及其会话区块着色，工作区选择器、输入框项目标签和会话标签同步同色，子工作区继承父工作区的背景色与文字色；输入框项目切换器把每一行铺成该项目自己的颜色，当前项目更深并打勾，每行右侧 ＋ 直接在该项目下新建会话，切换后侧栏自动跳到所选项目；项目对话框可新建、重命名或移除子工作区（在工作区目录下创建真实子文件夹），切换器可展开或折叠子工作区层级；置顶的「关注会话」面板按等待我回复、正在执行、已完成未读和当前会话分组，以状态卡片展示并提供分组配色（12 个预设色、自定义取色器、恢复默认），未读条目持续循环多色烟花直到点开；工具区可一键为当前项目或全部项目自动配色、按标题排序工作区，未设置的项目自动分配颜色。
-- [17612587/dsh-plugin-power-button](https://github.com/17612587/dsh-plugin-power-button) — 在 DSH 桌面端侧边栏账号行右侧加一个电源按钮，菜单只有两项：关机（彻底退出应用，托盘图标一起消失）或重新启动。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+- [17612587/dsh-plugin-power-button](https://github.com/17612587/dsh-plugin-power-button) — 在 DSH 桌面端侧边栏账号行右侧加一个电源按钮，菜单只有两项：关机（彻底退出应用，托盘图标一起消失）或重新启动。
 - [18059842153/dsh-multi-dir-workspace](https://github.com/18059842153/dsh-multi-dir-workspace) — 给工作区附加多个目录：全局标题栏上的 chip 用来添加、切换、移除目录，每个附加目录都会作为提示上下文交给模型并被授予沙箱写权限，另有 workspace_directories 工具完成同样的操作。
 - [180lisilence/dsh-floating-ball](https://github.com/180lisilence/dsh-floating-ball) — 一颗挂在 DSH 外壳最上层的可拖拽快捷悬浮球，一键新建会话、切换侧栏、切主题、回到对话。
 - [1834395550/dsh-session-tabs](https://github.com/1834395550/dsh-session-tabs) — 给 DSH Web GUI 的浏览器式顶部会话标签栏：窗口顶部一条整宽标签，一个标签对应一个会话，会话按工作区收在可折叠的方框里，只有真正打开过的会话才会成为标签。
