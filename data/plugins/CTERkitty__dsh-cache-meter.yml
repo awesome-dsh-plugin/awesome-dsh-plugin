@@ -1,0 +1,6 @@
+url: https://github.com/CTERkitty/dsh-cache-meter
+name: CTERkitty/dsh-cache-meter
+category: usage
+description:
+  en: Shows the llama.cpp prefix-cache hit rate as a third pill in the DSH composer statistics row, only in sessions whose model is routed to a loopback local endpoint.
+  zh: 把 llama.cpp 前缀缓存命中率显示为输入框统计行的第三个药丸，只在模型指向回环本地地址的会话中出现。
