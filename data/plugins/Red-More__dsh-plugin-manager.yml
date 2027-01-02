@@ -1,0 +1,6 @@
+url: https://github.com/Red-More/dsh-plugin-manager
+name: Red-More/dsh-plugin-manager
+category: ui
+description:
+  en: In-app panel to manage DeepSeek Harness skills, preset subagents, rules and MCP servers, with per-workspace enablement overrides.
+  zh: 在应用内管理 DeepSeek Harness 的技能、预置子智能体、规则与 MCP 服务器，并支持按工作区覆盖启用状态。
