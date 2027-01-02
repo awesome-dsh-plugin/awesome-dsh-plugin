@@ -1,0 +1,8 @@
+url: https://github.com/JINLUOSHIJIN/dsh-agent-manga-studio/tree/main/packages/dsh-manga-studio
+name: JINLUOSHIJIN/dsh-agent-manga-studio#dsh-manga-studio
+category: workflow
+description:
+  en: 'Project-level manga image-production workbench for DeepSeek Harness: import scripts, plan scenes and shots, manage characters/styles/templates, compile immutable prompt snapshots, run a durable image-generation queue, and export cards and project data. It does not bundle an image model or API keys. Includes the v1.3.1 DSH 0.4.1-alpha.1 Cordis activation fix and has been installed and boot-smoke-tested on DSH 0.3.0-rc.1 and 0.4.1-alpha.1.'
+  zh: 面向 DeepSeek Harness 的项目级漫画生图工作台：导入剧本、规划场景与分镜、管理角色/风格/模板、编译不可变提示词快照、运行持久化生图队列，并导出图卡与项目数据；不自带生图模型或 API 密钥。
+icon: https://raw.githubusercontent.com/JINLUOSHIJIN/dsh-agent-manga-studio/main/assets/icon-180.png
+tarball: https://github.com/JINLUOSHIJIN/dsh-agent-manga-studio/releases/download/v1.3.1/dsh-agent-manga-studio-1.3.1.tgz
