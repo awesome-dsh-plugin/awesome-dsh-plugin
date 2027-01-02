@@ -1,0 +1,7 @@
+url: https://github.com/CodeByJJ/dsh-plugin-kavel-studio
+name: CodeByJJ/dsh-plugin-kavel-studio
+category: tools
+description:
+  en: Connects DSH to Kavel's hosted Streamable HTTP MCP server for 4K AI video and image generation, and adds three skills for connector verification, video prompt planning, and image or GIF prep. Needs a Kavel API key.
+  zh: 将 DeepSeek Harness 连接到 Kavel 托管的 Streamable HTTP MCP 服务进行 4K AI 视频与图片生成，并附带 3 个技能用于连接校验、视频提示词规划与图片及 GIF 准备，需配置 Kavel API 密钥。
+icon: https://raw.githubusercontent.com/CodeByJJ/dsh-plugin-kavel-studio/main/icon.png
