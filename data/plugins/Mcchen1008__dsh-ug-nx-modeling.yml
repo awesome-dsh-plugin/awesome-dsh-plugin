@@ -1,0 +1,6 @@
+url: https://github.com/Mcchen1008/dsh-ug-nx-modeling
+name: Mcchen1008/dsh-ug-nx-modeling
+category: tools
+description:
+  en: A DeepSeek Harness plugin that automates the pipeline from engineering drawings to Siemens NX (UG) 3D solid models.
+  zh: 一个 DeepSeek Harness 插件，实现从工程图解析到 Siemens NX（UG）三维实体建模的全自动流水线。
