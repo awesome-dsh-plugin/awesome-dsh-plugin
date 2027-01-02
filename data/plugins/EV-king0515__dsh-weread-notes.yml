@@ -4,4 +4,4 @@ category: tools
 description:
   en: 'DeepSeek Harness plugin that exports your WeRead bookshelf, highlights, personal thoughts, chapter comments, and reviews to local Markdown, with incremental sync and DSH credential storage.'
   zh: 'DeepSeek Harness 插件：把微信读书的书架、划线、想法、章节点评和书评导出为本地 Markdown，支持增量同步，API Key 保存在 DSH 凭据中。'
-tarball: https://github.com/EV-king0515/dsh-weread-notes/releases/download/v0.1.0/dsh-weread-notes-0.1.0.tgz
+tarball: https://github.com/EV-king0515/dsh-weread-notes/releases/download/v0.1.1/dsh-weread-notes-0.1.1.tgz
