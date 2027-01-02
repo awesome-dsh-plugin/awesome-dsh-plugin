@@ -1,0 +1,7 @@
+url: https://github.com/hlupwancheng/anchor/tree/main/dsh-plugin
+name: hlupwancheng/anchor#dsh-plugin
+category: memory
+icon: https://raw.githubusercontent.com/hlupwancheng/anchor/main/dsh-plugin/icon.png
+description:
+  en: Connects DeepSeek Harness to an Anchor workspace, injects the latest confirmed decision brief into new sessions, and drafts decisions from chat for review.
+  zh: 将 DeepSeek Harness 接入 Anchor 工作区，在新会话自动注入最新已确认的决策简报，并可从对话起草待确认的决策。
