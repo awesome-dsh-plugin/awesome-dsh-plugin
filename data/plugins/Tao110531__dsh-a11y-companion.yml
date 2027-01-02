@@ -1,0 +1,6 @@
+url: https://github.com/Tao110531/dsh-a11y-companion
+name: Tao110531/dsh-a11y-companion
+category: ui
+description:
+  en: Accessibility companion for the DeepSeek Harness Web UI with live announcements, prompt focus management, and keyboard shortcuts.
+  zh: 为 DeepSeek Harness Web UI 提供关键事件播报、确认弹窗焦点管理和键盘快捷键。
