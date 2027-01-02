@@ -1,0 +1,8 @@
+url: https://github.com/strong-1024/dhi-ppt-style
+name: strong-1024/dhi-ppt-style
+category: skill
+description:
+  en: 'Dalian Heavy Industry government-report PPT style bundle for DeepSeek Harness: native python-pptx engine reproduces the corporate blue/red palette, DHiE logo, slide geometry and 23 slide archetypes, with 5 report playbooks and one-command outline check plus render. Delivers editable PPTX and an optional PNG contact sheet.'
+  zh: '大连重工（DHI）政务汇报 PPT 风格包：用 python-pptx 原生复刻重工蓝 #213B92 / 中国红 #D61518 / 微软雅黑 / DHiE 字标与原件几何，内置 23 种版式和 5 套汇报剧本；一条命令完成大纲体检、出稿、静态检查与增量渲染，正式汇报直接产出可编辑 PPTX。'
+icon: https://raw.githubusercontent.com/strong-1024/dhi-ppt-style/main/assets/icon-180.png
+tarball: https://github.com/strong-1024/dhi-ppt-style/releases/download/v1.2.0/dhi-ppt-style-1.2.0.tgz
