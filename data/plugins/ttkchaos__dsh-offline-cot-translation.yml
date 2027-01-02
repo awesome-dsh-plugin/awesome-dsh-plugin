@@ -1,0 +1,7 @@
+url: https://github.com/ttkchaos/dsh-offline-cot-translation
+name: ttkchaos/dsh-offline-cot-translation
+category: ui
+description:
+  en: 'Offline CoT translation for DSH: llama.cpp local inference across 102 target languages with bilingual output, line-level caching, and an argos-translate fallback when the local model is absent.'
+  zh: 'DSH 离线 CoT 翻译插件：llama.cpp 本地推理、102 种目标语言、双语对照、行级缓存，本地模型缺失时回退 argos-translate。'
+icon: https://raw.githubusercontent.com/ttkchaos/dsh-offline-cot-translation/main/icon-180.png
