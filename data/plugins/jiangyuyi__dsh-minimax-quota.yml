@@ -1,0 +1,7 @@
+url: https://github.com/jiangyuyi/dsh-minimax-quota
+name: jiangyuyi/dsh-minimax-quota
+category: usage
+description:
+  en: Shows remaining MiniMax 5-hour and weekly subscription quota in the DeepSeek Harness composer while a MiniMax-routed model is selected.
+  zh: 在 DeepSeek Harness 输入框下方显示 MiniMax 套餐的 5 小时与周剩余额度，仅在当前会话选用 MiniMax 提供方路由的模型时出现。
+tarball: https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.3/jiangyuyi-dsh-minimax-quota-1.0.3.tgz
