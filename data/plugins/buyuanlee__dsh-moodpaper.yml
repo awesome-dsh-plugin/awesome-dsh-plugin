@@ -1,0 +1,8 @@
+url: https://github.com/buyuanlee/dsh-moodpaper
+name: buyuanlee/dsh-moodpaper
+category: theme
+description:
+  en: Quiet Unsplash wallpapers for DeepSeek Harness, with a stable daily pick, a browsable collection, and light and dark colours derived from each photograph.
+  zh: 为 DeepSeek Harness 准备安静的 Unsplash 壁纸，每日一帧稳定推荐、可浏览收藏集，并根据每张照片生成浅色与深色配色。
+icon: https://raw.githubusercontent.com/buyuanlee/dsh-moodpaper/main/assets/icon-180.png
+tarball: https://github.com/buyuanlee/dsh-moodpaper/releases/download/v0.2.0/dsh-moodpaper-0.2.0.tgz
