@@ -1,0 +1,8 @@
+url: https://github.com/stevendinghaocheng-cpu/skyfall-npu
+name: stevendinghaocheng-cpu/skyfall-npu
+category: tools
+description:
+  en: 'Drives macOS apps from DeepSeek Harness with a native engine that reads accessibility trees and posts input, with no Skyfall.app required.'
+  zh: '用原生引擎读取无障碍树并投递输入，让 DeepSeek Harness 操控 Mac 应用，无需运行 Skyfall.app。'
+icon: https://raw.githubusercontent.com/stevendinghaocheng-cpu/skyfall-npu/main/assets/icon-180.png
+tarball: https://github.com/stevendinghaocheng-cpu/skyfall-npu/releases/download/v3.0.0/stevendinghaocheng-cpu-skyfall-npu-3.0.0.tgz
