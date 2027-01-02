@@ -1,0 +1,6 @@
+url: https://github.com/bai495325-oss/dsh-photopea
+name: bai495325-oss/dsh-photopea
+category: tools
+description:
+  en: Operate Photopea in a headless browser to open images, run editing scripts, inspect layers, and export results.
+  zh: 在无头浏览器中操作 Photopea：打开图片、运行修图脚本、查看图层并导出结果。
