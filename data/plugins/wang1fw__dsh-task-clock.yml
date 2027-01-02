@@ -1,0 +1,6 @@
+url: https://github.com/wang1fw/dsh-task-clock
+name: wang1fw/dsh-task-clock
+category: usage
+description:
+  en: 'Injects host-measured current time, elapsed task time, and optional soft remaining-time targets into the model''s runtime context, and adds a task_clock tool to read the clock or set and clear the target; time targets never stop or block the agent.'
+  zh: '在每次模型请求的上下文中注入宿主实测的当前时间、本任务已耗时和可选的软性剩余时间目标，并提供 task_clock 工具查询时间、设置或清除目标；时间目标只是参考，不会停止或拦截工作。'
