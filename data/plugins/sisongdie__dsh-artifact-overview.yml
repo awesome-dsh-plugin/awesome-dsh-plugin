@@ -1,0 +1,6 @@
+url: https://github.com/sisongdie/dsh-artifact-overview
+name: sisongdie/dsh-artifact-overview
+category: ui
+description:
+  en: Adds an Artifacts page to the sidebar and a per-turn artifact table to assistant replies.
+  zh: 在侧边栏增加产物总览页，并在每轮助手回复末尾附上该轮真实产出或修改过的文件表。
