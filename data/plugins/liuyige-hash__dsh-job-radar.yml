@@ -1,0 +1,6 @@
+url: https://github.com/liuyige-hash/dsh-job-radar
+name: liuyige-hash/dsh-job-radar
+category: workflow
+description:
+  en: Job search agent preset that finds jobs still open to applications, verifies the original notices, scores your fit, and produces a ranked report.
+  zh: 岗位雷达智能体预设：检索仍可报名的岗位，核实公告原文，按适配度打分并输出排名报告。
