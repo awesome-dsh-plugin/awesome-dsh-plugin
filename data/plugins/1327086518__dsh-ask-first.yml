@@ -1,0 +1,7 @@
+url: https://github.com/1327086518/dsh-ask-first
+name: 1327086518/dsh-ask-first
+category: workflow
+description:
+  en: 'Adds a per-conversation Ask first switch beside the composer: when enabled, the model asks only questions that change the goal, scope, or approach through the native question card, then continues without an approval step.'
+  zh: '在输入框旁加入「先问再做」开关：开启后，模型只把确实会改变目标、范围或做法的疑问通过 DSH 原生提问卡直接问你，得到回答后继续完成，不设置审批或确认步骤。'
+tarball: https://github.com/1327086518/dsh-ask-first/releases/download/v2.0.1/dsh-ask-first-2.0.1.tgz
