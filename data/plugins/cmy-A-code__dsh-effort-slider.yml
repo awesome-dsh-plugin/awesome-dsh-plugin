@@ -1,0 +1,6 @@
+url: https://github.com/cmy-A-code/dsh-effort-slider
+name: cmy-A-code/dsh-effort-slider
+category: ui
+description:
+  en: "Replaces the DSH reasoning-effort dropdown with a continuous Codex-style slider and WebGL particles in the web GUI."
+  zh: "把 DSH 官方推理档位下拉替换为连续滑块 + WebGL 流光粒子动效。"
