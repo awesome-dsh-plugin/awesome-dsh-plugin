@@ -1,0 +1,6 @@
+url: https://github.com/EV-king0515/dsh-plugin-release-coach
+name: EV-king0515/dsh-plugin-release-coach
+category: skill
+description:
+  en: 'A DeepSeek Harness plugin that turns the DSH plugin publishing SOP into an agent skill and adds read-only preflight and release-verification tools for package checks, npm, GitHub Releases, and the awesome-dsh-plugin catalog.'
+  zh: '把 DSH 插件发布 SOP 做成 Agent 技能，并提供只读的发版体检与发布验收工具，检查包清单、npm 版本与 tarball、GitHub Release 与社区目录状态。'
