@@ -1,0 +1,6 @@
+url: https://github.com/misakadengdeng/DSH-Emotion
+name: misakadengdeng/DSH-Emotion
+category: identity
+description:
+  en: 'DSH Emotion Engine: low-token emotion expression scoring, runtime telemetry, long-term archives and optional emotion injection for DeepSeek Harness.'
+  zh: 'DSH 情绪引擎：低 Token 情绪表达量化、运行时遥测、长期档案与可选情绪注入插件。'

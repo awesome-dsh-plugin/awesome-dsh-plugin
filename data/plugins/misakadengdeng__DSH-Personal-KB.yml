@@ -1,0 +1,6 @@
+url: https://github.com/misakadengdeng/DSH-Personal-KB
+name: misakadengdeng/DSH-Personal-KB
+category: memory
+description:
+  en: 'A local two-partition private knowledge base for DeepSeek Harness: kb_lookup, kb_list and kb_add tools, a settings page and automatic lookup injection.'
+  zh: 'DSH 私人知识库：本机双分区私人知识库，提供 kb_lookup / kb_list / kb_add 三个工具、设置页与自动查词注入。'
