@@ -1,0 +1,8 @@
+url: https://github.com/JINLUOSHIJIN/dsh-GameArtUnity
+name: JINLUOSHIJIN/dsh-GameArtUnity
+category: workflow
+description:
+  en: 'Game-art prompt production workbench for DeepSeek Harness: project visual DNA, 15 asset types, four production modes, 14 style recipes, negative packs, platform adapters, asset library, CSV/JSON import, prompt-pack export and an optional bridge to a configured DSH image-generation tool, with five gameart_* agent tools and mention-to-enable. It does not bundle an image model or keys. Compatible with DSH 0.3.0-rc.1 through 0.4.1-alpha.1.'
+  zh: '游戏美术提示词生产工作台：按项目维护题材、风格锁定、材质与光照基因，用四档模式把角色、场景、道具、图标、UI、特效等 15 类资产编译成结构化提示词；支持 14 条风格配方、负面包、平台适配、资产表、CSV/JSON 批量导入、提示词包导出与可选的 DSH 生图工具桥，注册 5 个 gameart_* 工具并支持提及即启用。不自带生图模型或密钥。兼容 DSH 0.3.0-rc.1 至 0.4.1-alpha.1。'
+icon: https://raw.githubusercontent.com/JINLUOSHIJIN/dsh-GameArtUnity/main/assets/icon-180.png
+tarball: https://github.com/JINLUOSHIJIN/dsh-GameArtUnity/releases/download/v1.3.0/dsh-gameartunity-1.3.0.tgz
