@@ -1,0 +1,7 @@
+url: https://github.com/sheecegardezi/dsh-desktop-control
+name: sheecegardezi/dsh-desktop-control
+category: tools
+icon: https://raw.githubusercontent.com/sheecegardezi/dsh-desktop-control/main/assets/icon-180.png
+description:
+  en: 'Linux X11 desktop control for DeepSeek Harness: 12 desktop_* tools (status, screenshot, ocr, find_text, click, mouse_move, drag, scroll, type, key, windows, diff) inject real input through XTEST with human-like motion (minimum-jerk curved pointer paths, jitter, overshoot-correction, typing cadence with punctuation pauses). Local GPU OCR via RapidOCR PP-OCRv6 on ONNX Runtime CUDA with CPU fallback returns every text element with absolute multi-monitor screen coordinates; screenshots ride the DSH attachment store; desktop_diff reports changed regions and added/removed text between captures. Bundled desktop-control skill teaches the observe-act-verify loop, focus discipline, and safety rules. Requires X11 (not Wayland), gcc + X11 dev headers, Python 3.12; setup.sh builds the C helper and provisions the venv.'
+  zh: '面向 DeepSeek Harness 的 Linux X11 桌面控制：12 个 desktop_* 工具（状态、截图、OCR、文本查找、点击、鼠标移动、拖拽、滚动、打字、按键、窗口、差异比对），通过 XTEST 注入真实输入，动作拟人（最小加加速度曲线轨迹、微抖动、过冲回正、带标点停顿的打字节奏）。本地 GPU OCR 采用 RapidOCR PP-OCRv6 + ONNX Runtime CUDA（无 GPU 自动回退 CPU），每个文本元素附带跨显示器绝对屏幕坐标；截图经 DSH 附件存储返回给模型；desktop_diff 输出变化区域与新增/消失文本。内置 desktop-control 技能，教授观察-操作-验证循环、焦点纪律与安全规则。需要 X11（不支持 Wayland）、gcc 与 X11 开发头文件、Python 3.12；setup.sh 一键编译 C 助手并配置虚拟环境。'
