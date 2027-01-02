@@ -2,6 +2,6 @@ url: https://github.com/julianbarthel6246-ux/dsh-gih-plugins
 name: julianbarthel6246-ux/dsh-gih-plugins
 category: tools
 description:
-  en: 'Tool discovery and composition for DeepSeek Harness: find tools on demand, read examples, run preflight checks, and combine local computations. Ships with optional local tools, skills, and a single-entry discovery mode.'
-  zh: '为 DeepSeek Harness 提供工具发现与组合：按需查找工具、查看示例、执行预检并组合本地计算，附带可选本地工具、技能与单入口发现模式。'
+  en: 'Runtime and coordination layer for DeepSeek Harness: native execution guards (observe/protect), AsyncLocalStorage subagent binding, conflict-safe peer plugin coexistence, bounded runtime hints, opt-in project memory, /gih-status diagnostics, and 3 work modes x 5 resource preferences.'
+  zh: 'DeepSeek Harness 协作与执行底座：原生执行控制（observe/protect 写冲突与过期验收拦截）、AsyncLocalStorage 子代理精确绑定、冲突安全插件共存、有界运行中提醒、可选项目记忆、/gih-status 诊断与三档工作模式 × 五档资源偏好。'
 icon: https://raw.githubusercontent.com/julianbarthel6246-ux/dsh-gih-plugins/main/assets/icon-180.png
