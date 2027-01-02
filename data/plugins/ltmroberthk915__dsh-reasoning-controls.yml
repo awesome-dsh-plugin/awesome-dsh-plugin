@@ -1,0 +1,8 @@
+url: https://github.com/ltmroberthk915/dsh-reasoning-controls
+name: ltmroberthk915/dsh-reasoning-controls
+category: model
+description:
+  en: 'Set reasoning levels and input types in DSH model cards, choose Standard or Pro for OpenAI GPT-6.2 Sol and Astra, and adjust session effort with a slider in the model menu.'
+  zh: '高级推理控制可在 DSH 原生模型卡中适配推理档位和输入类型，为 OpenAI GPT-6.2 Sol 和 Astra 分别设置 Standard 或 Pro，并在会话模型菜单用滑块切换档位。'
+icon: https://raw.githubusercontent.com/ltmroberthk915/dsh-reasoning-controls/main/docs/market-icon.png
+tarball: https://github.com/ltmroberthk915/dsh-reasoning-controls/releases/download/v0.4.8/dsh-reasoning-controls-0.4.8.tgz
