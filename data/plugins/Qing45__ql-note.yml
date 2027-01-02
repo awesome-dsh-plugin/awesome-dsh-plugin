@@ -1,0 +1,7 @@
+url: https://github.com/Qing45/ql-note
+name: Qing45/ql-note
+category: ui
+description:
+  en: 'A floating sticky note for DeepSeek Harness: a directory list of saved notes plus browser-like tabs — one whole-sheet textarea per tab, per-tab drafts, six colour schemes, and a 7-day sweep for ticked notes.'
+  zh: '浮在 DSH 窗口上的轻量便签：目录列表 + 浏览器式标签页，每个标签是一整张可书写的纸、各自保存草稿；六种配色，勾选的便签 7 天后自动清理。'
+icon: https://raw.githubusercontent.com/Qing45/ql-note/main/assets/icon-180.png
