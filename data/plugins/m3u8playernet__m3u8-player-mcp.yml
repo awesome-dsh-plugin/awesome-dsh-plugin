@@ -1,0 +1,7 @@
+url: https://github.com/m3u8playernet/m3u8-player-mcp
+name: m3u8playernet/m3u8-player-mcp
+category: tools
+description:
+  en: 'M3U8 Player (https://m3u8-player.net) remote MCP: parse HLS/M3U8 manifests, check stream URLs, and clean M3U playlists.'
+  zh: 'M3U8 Player（https://m3u8-player.net）远程 MCP：解析 HLS/M3U8 清单、检查流地址并清理 M3U 播放列表。'
+icon: https://raw.githubusercontent.com/m3u8playernet/m3u8-player-mcp/main/assets/icon.png
