@@ -1,0 +1,6 @@
+url: https://github.com/YS0400/dsh-word-naturalstyle
+name: YS0400/dsh-word-naturalstyle
+category: docs
+description:
+  en: "Constrains Word .docx generation and delivery: audits python-docx or inherited reference-template metadata, full-width spaces, missing East Asian fonts, heading density, numbering, tables and tracked-change bursts; repairs fresh-document author, timestamps and edit totals."
+  zh: "约束 Word .docx 生成与交付：审计 python-docx 或继承自参考模板的元数据、全角空格、东亚字体缺失、标题过密、手打编号、表格和修订时间异常；为确认的新稿修正作者、时间戳与总编辑时长。"
