@@ -1,0 +1,5 @@
+url: https://github.com/fedorov77-oss/DSH-plugins/tree/main/packages/miishka-dsh-image-standardizer
+name: fedorov77-oss/DSH-plugins#miishka-dsh-image-standardizer
+category: vision
+description:
+  en: 'Replaces a portrait background with one solid colour and writes a square JPEG.'
