@@ -1,0 +1,7 @@
+url: https://github.com/zechen666-creater/dsh-deepmemo
+name: zechen666-creater/dsh-deepmemo
+category: memory
+icon: https://raw.githubusercontent.com/zechen666-creater/dsh-deepmemo/main/assets/icon-180.png
+description:
+ en: 'Opt-in memory for DeepSeek Harness that learns preferences from new conversations and recalls relevant notes when needed, with shared memory across workspaces and optional local multilingual semantic search.'
+ zh: 'DeepSeek Harness 的可选主动记忆插件：从新对话中学习偏好，在相关对话按需召回，支持跨工作区共享，并可选用本地多语言语义检索。'
