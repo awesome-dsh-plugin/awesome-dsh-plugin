@@ -1,0 +1,6 @@
+url: https://github.com/Butler001/dsh-input-predict
+name: Butler001/dsh-input-predict
+category: ui
+description:
+  en: 'Predicts your next message after each assistant reply and fills it into the composer with Tab.'
+  zh: '每轮回答结束后预测你的下一句话，按 Tab 一键填入输入框。'
