@@ -1,0 +1,6 @@
+url: https://github.com/Moushiky/dsh-mingyun
+name: Moushiky/dsh-mingyun
+category: ui
+description:
+  en: 'Ming-Yun fortune panel plugin: cast I Ching hexagrams with three coins, chart Zi Wei Dou Shu twelve palaces with iztro on the host side, and compute Xiao Liu Ren courses, all in a sidebar panel with optional local-model interpretation.'
+  zh: '命·运命理面板插件：三枚铜钱法卜六十四卦、宿主端 iztro 排紫微斗数十二宫、小六壬起课，侧边栏可视化面板，可选接本地模型解读。'
