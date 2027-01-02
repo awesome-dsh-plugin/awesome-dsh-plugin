@@ -1,0 +1,6 @@
+url: https://github.com/TC-ai-max/dsh-model-quota
+name: TC-ai-max/dsh-model-quota
+category: usage
+description:
+  en: 'Sidebar widget showing connected-model balances and the DeepSeek peak/off-peak pricing window, with each answer cost and cache-hit rate.'
+  zh: '在侧边栏显示已连接模型的余额与 DeepSeek 峰谷计价时段，并标注每次回答的花费与缓存命中率。'
