@@ -1,0 +1,8 @@
+url: https://github.com/xiaoyuanGP/dsh-wechat-h5-preview
+name: xiaoyuanGP/dsh-wechat-h5-preview
+category: dev
+icon: https://raw.githubusercontent.com/xiaoyuanGP/dsh-wechat-h5-preview/main/assets/logo-96.png
+tarball: https://github.com/xiaoyuanGP/dsh-wechat-h5-preview/releases/download/v0.1.11/dsh-wechat-h5-preview-0.1.11.tgz
+description:
+  en: "Opens real-time WeChat H5 previews for the current workspace and works with the official WeChat Developer Tools for mini program build, preview, upload and QR-code workflows."
+  zh: "为当前工作区打开实时微信 H5 预览，并配合官方微信开发者工具完成小程序构建、预览、上传与二维码工作流。"
