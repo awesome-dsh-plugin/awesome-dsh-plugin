@@ -1,0 +1,6 @@
+name: kim891888/dsh-plugin-industrial-suite
+url: https://github.com/kim891888/dsh-plugin-industrial-suite
+category: ui
+description:
+  en: 'A local-first workbench for industrial enterprises covering sales orders, production planning and BOMs, purchasing, inventory, operation reporting, quality inspection, equipment maintenance and cost accounting in one panel.'
+  zh: '面向工业企业的本地优先全流程管理工作台，在同一面板内覆盖销售订单、生产计划与 BOM、采购、库存、报工、质量检验、设备维保与成本核算。'
