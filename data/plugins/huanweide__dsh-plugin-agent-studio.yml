@@ -1,0 +1,7 @@
+url: https://github.com/huanweide/dsh-plugin-agent-studio
+name: huanweide/dsh-plugin-agent-studio
+category: ui
+description:
+  en: Embeds a self-hosted visual canvas workbench (agent-studio) into the DSH right sidebar as a frameless panel tab with health probing, a configurable server URL and reload controls. The right sidebar stays collapsed by default and a hover zone on the left edge of the GUI reveals the launch button, keeping the sidebar clean.
+  zh: 将自托管的 agent工作室 可视化画布嵌入 DSH 右侧栏，作为无边面板标签页，带健康探测、可配置服务地址与重载按钮。右栏默认收起，鼠标悬停 GUI 左缘浮现入口按钮，保持侧栏整洁。
+icon: https://raw.githubusercontent.com/huanweide/dsh-plugin-agent-studio/master/assets/icon-180.png
