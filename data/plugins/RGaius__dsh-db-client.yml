@@ -1,0 +1,7 @@
+url: https://github.com/RGaius/dsh-db-client
+name: RGaius/dsh-db-client
+category: dev
+tarball: https://github.com/RGaius/dsh-db-client/releases/download/v0.1.0/dsh-db-client-0.1.0.tgz
+description:
+  en: "Database workbench for MySQL, PostgreSQL, SQL Server, Oracle, Dameng, DB2 and Redis with a schema browser, SQL console, transactions and an editable result grid."
+  zh: "面向 MySQL、PostgreSQL、SQL Server、Oracle、达梦、DB2 与 Redis 的数据库工作台，提供结构浏览、SQL 控制台、事务与可编辑结果网格。"
