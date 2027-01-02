@@ -1,0 +1,7 @@
+url: https://github.com/zedeo7/dsh-github-push
+name: zedeo7/dsh-github-push
+category: git
+description:
+  en: Preflights, commits and pushes local projects to GitHub with explicit confirmation, optional pull requests, tags and Releases, credential and workflow-scope checks, confirmed force-push leases, and both agent tools and a settings page.
+  zh: 对本地项目执行只读预检，并在显式确认后提交、推送到 GitHub；支持可选 Pull Request、标签与 Release、凭据与 workflow scope 检查、已确认的强制推送 lease，以及 Agent 工具和设置页。
+icon: https://raw.githubusercontent.com/zedeo7/dsh-github-push/main/docs/icon.png
