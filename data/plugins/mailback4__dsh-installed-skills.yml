@@ -1,0 +1,6 @@
+url: https://github.com/mailback4/dsh-installed-skills
+name: mailback4/dsh-installed-skills
+category: skill
+description:
+  en: Adds a Skill directory panel that lists locally installed DSH skills, links to their GitHub repositories, and supports search and refresh.
+  zh: 新增「技能目录」面板，列出本机已安装的 DSH 技能，关联对应的 GitHub 仓库，并支持搜索和刷新。
