@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-hermes-bridge
+name: camik86/dsh-astra-hermes-bridge
+category: tools
+description:
+  en: Connects a paired local Hermes client to selected DSH Desktop workspaces over a loopback TLS link, letting it read chats, Timeline and usage, send messages and attachments, and switch models. Requires the Windows Desktop profile and one-time pairing.
+  zh: 把本机配对的 Hermes 连接到获准的 DSH 桌面工作区，可读取聊天正文、Timeline 与用量，向原会话发送消息和附件，并切换模型。仅支持 Windows 桌面 profile，需一次性配对。
