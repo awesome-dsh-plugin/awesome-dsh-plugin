@@ -1,0 +1,6 @@
+url: https://github.com/getfigala/dsh-figala
+name: getfigala/dsh-figala
+category: tools
+description:
+  en: 'Deploys a local folder or a GitHub repository to Figala, an app platform in the EU, together with a Postgres database. Contains seven skills and the hosted MCP server; the first deploy works without an account, and a claim link keeps the app.'
+icon: https://raw.githubusercontent.com/getfigala/dsh-figala/main/assets/icon-360.png
