@@ -1,0 +1,6 @@
+url: https://github.com/abab641/dsh-help-me-to-ask-everyturn
+name: abab641/dsh-help-me-to-ask-everyturn
+category: agi
+description:
+  en: A fork of DoreiHime/dsh-help-me-to-ask that defaults to confirming only at the start of a new long-running task (multi-step, multi-file or cross-system), turns the answers into a task sheet and injects it into the chat. Ask frequency can be adjusted to long tasks only (default), vague requests, vague-or-complex tasks, or every work message. Pure greetings and short continue replies are skipped.
+  zh: DoreiHime/dsh-help-me-to-ask 的修改版：默认只在新的长任务（多步骤、跨文件或跨系统）开始时确认，把回答整理成任务说明并注入当前聊天；询问频率可在设置里调节为仅长任务（默认）、需求模糊、模糊或复杂、每条工作消息四档。纯寒暄和“继续”类短回复会跳过。
