@@ -1,0 +1,7 @@
+url: https://github.com/Dingchao-0616/nanjing-enterprise-assistant
+name: Dingchao-0616/nanjing-enterprise-assistant
+category: tools
+description:
+  en: 'Nanjing enterprise on-site diagnosis assistant: connects the internal MCP service to automate enterprise basic info, interview forms and AI+manufacturing capability scoring, with built-in three-table templates and PDF previews.'
+  zh: '南京入企助手：对接内网 MCP 服务，自动化完成企业基本信息表、现场诊断访谈表与 AI+制造能力打分，内置三表模板与 PDF 预览。'
+icon: https://raw.githubusercontent.com/Dingchao-0616/nanjing-enterprise-assistant/main/icon.svg
