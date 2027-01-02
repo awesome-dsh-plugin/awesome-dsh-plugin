@@ -1,0 +1,6 @@
+url: https://github.com/zuiyushang/dsh-conversation-search-plugin
+name: zuiyushang/dsh-conversation-search-plugin
+category: ui
+description:
+  en: Search chat and sidebar documents independently with selection-aware Ctrl+F, regular expressions and separate highlights, or find text in desktop web tabs and visible terminal rows.
+  zh: 对话和右侧文档可同时独立查找，支持选词搜索、正则匹配和分区高亮，也可查找桌面内嵌网页和终端当前屏幕的文字。
