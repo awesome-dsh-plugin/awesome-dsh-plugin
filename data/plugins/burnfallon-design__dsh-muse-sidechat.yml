@@ -1,0 +1,7 @@
+url: https://github.com/burnfallon-design/dsh-muse-sidechat
+name: burnfallon-design/dsh-muse-sidechat
+category: ui
+description:
+  en: 'Keep the main conversation and a side chat in view together on the same page, without switching back and forth between conversations in the workspace. Start a blank side chat or fork the current conversation, with search, pin, rename and archive.'
+  zh: '不用在工作区里反复切换会话：主对话和旁聊可在同一页面同时查看，边看主线边聊旁支。可新建空白旁聊或从当前对话分叉，并支持搜索、置顶、重命名和归档。'
+icon: https://raw.githubusercontent.com/burnfallon-design/dsh-muse-sidechat/main/assets/icon-180.png
