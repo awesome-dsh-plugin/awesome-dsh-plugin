@@ -1,0 +1,6 @@
+url: https://github.com/andrewxxyi/dsh-tms
+name: andrewxxyi/dsh-tms
+category: workflow
+description:
+  en: 'TMS Web workbench for DeepSeek Harness: page definitions, event engine, SQLite ORM, and visual designer.'
+  zh: 'DeepSeek Harness 的 TMS Web 工作台：TMS 页面定义、事件引擎、SQLite ORM 与可视化设计器。'
