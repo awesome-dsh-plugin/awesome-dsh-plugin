@@ -1,0 +1,6 @@
+url: https://github.com/lidaiyue/dsh-api
+name: lidaiyue/dsh-api
+category: dev
+description:
+  en: 'API testing panel for the DSH Web right column: Java/Spring endpoint detection, OpenAPI/Swagger JSON, Postman, and cURL import, workspace collection and environment files (with local overrides), request proxying, assertions, variable extraction, and a bundled dsh-api skill.'
+  zh: 右栏的 API 测试面板：Java/Spring 接口检测、OpenAPI/Swagger JSON、Postman 与 cURL 导入、工作区接口集合与环境文件（支持本地覆盖）、服务端请求代理、断言、变量提取与内置 dsh-api 技能。

@@ -1,0 +1,7 @@
+url: https://github.com/JoeXuan123/dsh-chat-comprehension
+name: JoeXuan123/dsh-chat-comprehension
+category: identity
+icon: https://raw.githubusercontent.com/JoeXuan123/dsh-chat-comprehension/main/assets/icon.png
+description:
+  en: 'Unified companion panel for DeepSeek Harness combining per-project and per-QQ-chat personas, isolated QQ memory, scheduled Bilibili duty and DM replies, meme management, video storyboarding, cloud and local CUDA TTS (with SILK encoding and MCP), dependency setup, and runtime patches for an installed @tencent-connect/dsh-qqbot gateway (0.5.3-0.5.6).'
+  zh: 'DeepSeek Harness 统一陪伴面板：整合按项目与 QQ 私聊/群聊隔离的人格和记忆、B站 定时值班与私信互通、表情包库、视频分镜、云端与本地 CUDA 语音合成（支持 SILK 编码与 MCP）、依赖一键安装，并为已安装的 @tencent-connect/dsh-qqbot 网关（0.5.3-0.5.6）提供联动补丁。'

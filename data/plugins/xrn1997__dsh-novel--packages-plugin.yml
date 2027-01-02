@@ -2,5 +2,5 @@ url: https://github.com/xrn1997/dsh-novel/tree/main/packages/plugin
 name: xrn1997/dsh-novel#plugin
 category: fun
 description:
-  en: 'Read web novels inside DSH: import legado book sources, search across them, keep a bookshelf with reading progress, read in one continuous scroll, listen with text-to-speech, import local TXT and EPUB books, and let agent tools reach the same sources, shelf and text.'
-  zh: '在 DSH 里读网络小说：导入 legado 书源、跨源搜索、带进度的书架、连续滚动阅读、听书、导入本地 TXT 与 EPUB，并让 AI 助手工具接到同一套书源、书架与正文上。'
+  en: 'Read novels and documents inside DSH: import local TXT, EPUB, PDF (original and reflow), Markdown, HTML and DOCX files, or legado book sources for cross-source search and browsing; supports a bookshelf with progress, scroll/paginated/stealth reading, multi-voice TTS audio drama with chapter audio export, and optional agent tools (off by default, with per-action permissions). Some HTTP routes explicitly use anonymous access at the DSH layer. The plugin applies its own identity checks.'
+  zh: 在 DSH 里读小说、看文档、听有声剧：支持导入本地 TXT、EPUB、PDF（原版与文字重排）、Markdown、HTML 与 DOCX，或导入 legado 书源跨源搜索与书城浏览；提供带进度的书架、滚动/翻页/摸鱼三种阅读模式、多角色配音与章节导出的听书，以及默认关闭、按动作分级授权的可选 AI 助手工具。部分 HTTP 路由在 DSH 层显式设为匿名。插件另行检查请求身份。

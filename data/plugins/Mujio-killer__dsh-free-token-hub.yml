@@ -1,0 +1,7 @@
+url: https://github.com/Mujio-killer/dsh-free-token-hub
+name: Mujio-killer/dsh-free-token-hub
+category: model
+description:
+  en: 'Free-token workbench for the dsh-model plugin: browse free LLM API quotas, track registration, connect keys, claim daily check-in credits and hide unwanted sources. Requires the dsh-model plugin.'
+  zh: '基于 dsh-model 的免费 token 工作台：浏览免费大模型 API 额度、查看注册状态、一键接入、每日签到，并隐藏不想接入的来源；依赖 dsh-model 插件。'
+icon: https://raw.githubusercontent.com/Mujio-killer/dsh-free-token-hub/main/assets/icon-180.png

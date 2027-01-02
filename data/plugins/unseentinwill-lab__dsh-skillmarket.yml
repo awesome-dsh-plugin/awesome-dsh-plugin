@@ -1,0 +1,7 @@
+url: https://github.com/unseentinwill-lab/dsh-skillmarket
+name: unseentinwill-lab/dsh-skillmarket
+category: market
+description:
+  en: 'A DSH skill marketplace that combines SkillPie and Skillhub for unified search, installation, publishing, and sign-in. Note: registers HTTP routes without DSH route admission.'
+  zh: 一个聚合 SkillPie 与 Skillhub 的 DSH 技能市场，支持合并搜索、一键安装、发布与统一登录。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/unseentinwill-lab/dsh-skillmarket/main/icon.jpg

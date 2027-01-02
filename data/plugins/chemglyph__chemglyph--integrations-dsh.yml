@@ -1,0 +1,7 @@
+url: https://github.com/chemglyph/chemglyph/tree/main/integrations/dsh
+name: chemglyph/chemglyph#dsh
+category: tools
+icon: https://raw.githubusercontent.com/chemglyph/chemglyph/main/src/chemglyph/pages/icon.png
+description:
+  en: 'Connects the ChemGlyph MCP server and adds a /chemglyph skill: six tools that draw molecules, chemical equations, reaction schemes and mechanisms with curved arrows, look up English and Chinese compound names, and check SMILES. Figures download as SVG, PNG or PDF, and as CDXML except for equations. Structures are sent to the hosted server at chemglyph.fly.dev, which does not store them; the README describes a local setup.'
+  zh: '连接 ChemGlyph 的 MCP 服务器，并附带 /chemglyph 技能：六个工具，可画分子结构式、化学方程式、反应式和带弯箭头的反应机理，查中英文化合物名称，检查 SMILES。图可下载为 SVG、PNG、PDF，除方程式外还可下载 CDXML。结构会发送到托管服务器 chemglyph.fly.dev，服务器不保存；README 写有本机运行的方法。'

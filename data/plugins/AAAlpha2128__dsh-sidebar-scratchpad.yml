@@ -1,0 +1,7 @@
+url: https://github.com/AAAlpha2128/dsh-sidebar-scratchpad
+name: AAAlpha2128/dsh-sidebar-scratchpad
+category: ui
+icon: https://raw.githubusercontent.com/AAAlpha2128/dsh-sidebar-scratchpad/main/assets/icon-180.png
+description:
+  en: Right-sidebar per-session scratchpad with notes, tickable to-dos and DSH-readable drafts. A header capsule shows live progress, a work slip logs each run, and a handoff note carries open work to your next session. Auto-pastes page errors.
+  zh: 右侧栏里的每会话草稿纸：随手记想法、提纲或待办并勾选完成，自动保存在本机，可一键复制或追加到输入框，还能让 DSH 按需读取草稿继续帮忙；任务运行时标题栏右侧有小胶囊（用时、步数、工具调用、输出字数），收工后草稿纸顶部留一张「收工小票」，记下读了改了哪些文件、跑了什么命令、报错几次，可一键记到便签或撤销；还能把未完成待办、最近收工和便签合成「交接单」，复制或带入下一个会话。页面报错也可自动贴进输入框。

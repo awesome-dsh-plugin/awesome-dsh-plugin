@@ -1,0 +1,7 @@
+url: https://github.com/crazy3water/dsh-business-graph
+name: crazy3water/dsh-business-graph
+category: agi
+description:
+  en: 'A tool for the agent: it explains the business interaction chain of a product in minutes, and binds that chain to the code chain behind it — every rule carrying the file and the line it was read from.'
+  zh: 给 AI 用的工具：让 AI 在几分钟内讲清一个产品的业务交互链路，并把这条链路和背后的代码链路绑在一起——每条规则都带着它被读到的那个文件和那一行。
+icon: https://raw.githubusercontent.com/crazy3water/dsh-business-graph/main/assets/icon-180.png

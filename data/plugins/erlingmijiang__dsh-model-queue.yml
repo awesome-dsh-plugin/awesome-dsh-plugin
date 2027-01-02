@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-model-queue
+name: erlingmijiang/dsh-model-queue
+category: model
+description:
+  en: 'Arrange providers and models in an ordered queue, pin the current model to the top of the model picker, and automatically switch to the next entry when a turn fails.'
+  zh: 'DeepSeek Harness 模型故障转移队列：把供应商/模型排成有序队列并置顶为可选模型，失败重试耗尽后自动切换，全部失败时暂停并提示重置。'

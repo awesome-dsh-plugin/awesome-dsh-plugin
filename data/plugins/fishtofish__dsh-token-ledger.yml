@@ -1,0 +1,6 @@
+url: https://github.com/fishtofish/dsh-token-ledger
+name: fishtofish/dsh-token-ledger
+category: usage
+description:
+  en: 'Token ledger for DeepSeek Harness. It aggregates DeepSeek token usage and estimates CNY spend across every workspace and conversation, shows a live summary in the session panel, and keeps a persistent history ledger so deleting a DSH chat does not erase its totals. All data stays local.'
+  zh: '为 DeepSeek Harness 增加 Token 账本：按工作区和对话汇总 DeepSeek Token 用量并估算人民币花费，在会话侧栏显示实时摘要，并用独立历史账本保留已删除对话的用量，支持在插件内查看和管理历史记录。所有数据只在本机处理。'

@@ -2,6 +2,6 @@ url: https://github.com/person-clouds/dsh-workflow-shortcuts
 name: person-clouds/dsh-workflow-shortcuts
 category: workflow
 description:
-  en: 'Adds /D and /G slash commands to DSH Web: discuss and write a plan first, then start a fresh implementation session from that plan.'
-  zh: '为 DSH Web 增加 /D 与 /G 快捷命令：先讨论并落成计划文档，再从该计划新建实施会话。'
+  en: 'DSH Web slash commands for planning, task sessions, verification and archiving, with /L short lessons, /Q oral review, /W work summaries, /B product validation and /S presentation practice.'
+  zh: 'DSH Web 快捷命令，支持计划、执行、核验与归档，提供 /L 短课、/Q 口述复习、/W 工作梳理、/B 产品验证及 /S 表达演练。'
 tarball: https://github.com/person-clouds/dsh-workflow-shortcuts/releases/latest/download/dsh-workflow-shortcuts.tgz

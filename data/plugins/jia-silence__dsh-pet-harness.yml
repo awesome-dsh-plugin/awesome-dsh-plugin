@@ -1,0 +1,6 @@
+url: https://github.com/jia-silence/dsh-pet-harness
+name: jia-silence/dsh-pet-harness
+category: fun
+description:
+  en: 'Connects a dsh-pet desktop pet to DSH through its HTTP API and extension points without forking it. Provides nine tools for chat, speech bubbles, status, inbox, journal, health reminders, screen viewing and a shared wish ledger, plus reverse wake-ups, optional QQ group knocks and a settings UI.'
+  zh: '通过 HTTP API 和扩展点把 dsh-pet 桌宠接进 DSH，无需 fork 本体。提供聊天、气泡发言、状态、消息、日记、健康提醒、看屏和共享愿望账本等 9 个工具，并支持反向唤醒、可选的 QQ 群敲门和设置页。'

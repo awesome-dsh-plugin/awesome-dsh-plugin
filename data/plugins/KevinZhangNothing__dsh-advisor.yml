@@ -1,0 +1,6 @@
+url: https://github.com/KevinZhangNothing/dsh-advisor
+name: KevinZhangNothing/dsh-advisor
+category: workflow
+description:
+  en: 'Independent advisor mode for DeepSeek Harness: per-session advisor model picker, on-demand, step-based, timed and consultant-led review, direct questions, and settings defaults.'
+  zh: '为 DeepSeek Harness 增加独立顾问模式：按会话选择顾问模型，支持按需、按步数、按时间与首席顾问主导审阅、直接提问及全局默认设置。'

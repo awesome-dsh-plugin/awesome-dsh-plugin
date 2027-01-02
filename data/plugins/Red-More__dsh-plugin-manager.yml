@@ -1,0 +1,6 @@
+url: https://github.com/Red-More/dsh-plugin-manager
+name: Red-More/dsh-plugin-manager
+category: ui
+description:
+  en: 'Plugin manager panel for DeepSeek Harness agents: manage skills, preset subagents, rules and MCP servers, with per-workspace enablement overrides. Some HTTP routes are explicitly anonymous and bypass DSH login checks.'
+  zh: 管理 DeepSeek Harness 智能体插件（技能、预置子智能体、规则与 MCP 服务器）的面板，支持按工作区覆盖启用状态。部分 HTTP 路由显式声明为匿名，绕过 DSH 登录准入。

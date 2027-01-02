@@ -1,0 +1,7 @@
+url: https://github.com/peng533-w/dsh-model-providers
+name: peng533-w/dsh-model-providers
+category: model
+description:
+  en: 'Manages model providers, API keys, OAuth logins, and channels in DSH settings with a local loopback gateway supporting OpenAI, Anthropic /v1/messages, and Google Gemini v1beta protocols, dedicated Qianwen web (www.qianwen.com Chat/Go! tab-isolated CDP & daily 60-pt check-in reminder), Doubao Work and Trae CDP bridges, auto Web-CDP template detection, smart/auto routing, model aliases with weighted failover, response repair, capability probing, cache keep-alive, fiat pricing and savings, inbound prompt-injection guard, encrypted cloud-folder sync, Prometheus /metrics, cordis.patch.yml sync, out-of-the-box 6-tool ecosystem export, dual-model orchestration, multi-engine vision/OCR and web search bridges, cache-aware token saving, categorized tabs with interactive ? glossary tooltips, usage stats, and daily check-in.'
+  zh: 在 DSH 设置里统一管理模型提供商、API Key、OAuth 登录与多渠道账号，内置支持 OpenAI、Anthropic /v1/messages 与 Google Gemini v1beta 协议的本机回环网关、千问网页（www.qianwen.com 对话/千问Go! 分标签隔离 CDP 与每日 60 积分签到提醒）、豆包工作与 Trae 专用 CDP 桥、Web-CDP 自动识别模板生成、smart/auto 智能路由、加权模型别名与故障回退、响应自动修复、能力实测探测、Prompt Cache 保活、法币定价与省钱账单、入站注入护栏、加密云目录同步、Prometheus /metrics、cordis.patch.yml 同步、6 大外部 AI 工具开箱即用一键导出、双模型编排、多引擎视觉/OCR 与联网搜索桥接、缓存感知 Token 节省、分类页签与 `?` 交互浮窗解释、用量统计与每日签到。
+tarball: https://github.com/peng533-w/dsh-model-providers/releases/download/v1.26.3/dsh-model-providers-1.26.3.tgz

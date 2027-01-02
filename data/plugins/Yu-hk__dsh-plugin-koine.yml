@@ -1,0 +1,8 @@
+url: https://github.com/Yu-hk/dsh-plugin-koine
+name: Yu-hk/dsh-plugin-koine
+category: dev
+icon: https://raw.githubusercontent.com/Yu-hk/dsh-plugin-koine/main/assets/icon-256.png
+tarball: https://github.com/Yu-hk/dsh-plugin-koine/releases/download/v0.3.2/dsh-plugin-koine-0.3.2.tgz
+description:
+  en: 'Dual-engine Koine Contract Gate for legacy APIs (FastAPI, Spring Boot, Flask, OpenAPI): integrates 6 local meeting platforms (Tencent Meeting, Feishu, DingTalk, WeCom, Zoom, Teams, Meet), transcript import, PPTX upstream/downstream parsing & verbatim sign-off evidence, plus pre-commit Git-diff breaking-API blocking, 10s sandbox demo, standalone npx CLI, GitHub Action & native DeepSeek Harness Web workbench.'
+  zh: '双引擎老系统防炸契约门禁（FastAPI / Spring Boot / Flask / OpenAPI）：无缝接入腾讯会议/飞书/钉钉/企微/Zoom/Teams/Meet 会议雷达、字幕与妙记导入、PPTX 架构图解析与会后发言原话证据链签发；同时提供提交前 Git 防炸红绿灯拦截、10 秒内置沙盒、独立 npx CLI、GitHub Action 模板与 DeepSeek Harness 原生 Web 工作台。'

@@ -1,0 +1,8 @@
+url: https://github.com/PN-BUG/AI-Master/tree/main/AIChat/AIMaster.Dsh
+name: PN-BUG/AI-Master#AIMaster.Dsh
+category: workflow
+description:
+  en: 'Adds five project-scoped Codex handoff tools to DeepSeek Harness: list recent Codex threads, query real models and reasoning efforts, create a visible Codex conversation, send a task, and read a turn result. Asks for the model and reasoning effort before sending by default. Windows only; requires a signed-in local Codex and the .NET 8 Desktop Runtime.'
+  zh: '为 DeepSeek Harness 添加五个项目范围的 Codex 交接工具：列出近期 Codex 对话、查询真实模型与推理强度、新建可见的 Codex 对话、发送任务、读取某轮结果。默认在发送前询问模型与推理强度。仅支持 Windows，需要本机 Codex 已登录并安装 .NET 8 Desktop Runtime。'
+icon: https://raw.githubusercontent.com/PN-BUG/AI-Master/main/AIChat/AIMaster.Dsh/assets/icon-180.png
+tarball: https://github.com/PN-BUG/AI-Master/releases/download/aimaster-codex-handoff-v1.4.0/aimaster-codex-handoff-1.4.0.tgz

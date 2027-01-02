@@ -1,0 +1,7 @@
+url: https://github.com/DAIpotato252/dsh-dev-kickoff
+name: DAIpotato252/dsh-dev-kickoff
+category: skill
+description:
+  en: 'Preflight planning skill and plugin that turns ideas into verifiable requirements, dependency-ordered plans, and cross-session handoff briefs after two explicit approval gates, with conflict checks and command-verified evidence logs.'
+  zh: '开发前置规划技能与插件，把想法整理成可验收需求、按依赖排序的计划和跨会话开工说明，经两次明确确认后交接，并提供并行冲突检查与真实命令验收证据记录。'
+tarball: https://github.com/DAIpotato252/dsh-dev-kickoff/releases/download/v0.2/dev-kickoff-0.2.0.tgz

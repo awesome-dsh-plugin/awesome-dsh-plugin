@@ -1,0 +1,8 @@
+url: https://github.com/gunmuai/noteeasy
+name: gunmuai/noteeasy
+category: skill
+icon: https://raw.githubusercontent.com/gunmuai/noteeasy/main/assets/icon.png
+tarball: https://github.com/gunmuai/noteeasy/releases/download/v1.3.1/noteeasy-1.3.1.tgz
+description:
+  en: Turn Bilibili, YouTube, and university MOOC videos into concise Word (.docx) and bookmarked PDF (.pdf) study notes via FFmpeg HTTP Range remote frame extraction without downloading the full video.
+  zh: 将 B站、YouTube 与高校慕课视频通过 FFmpeg HTTP Range 远程秒级抽帧（免下载整片）生成精编 Word (.docx) 与带书签 PDF (.pdf) 学习笔记。

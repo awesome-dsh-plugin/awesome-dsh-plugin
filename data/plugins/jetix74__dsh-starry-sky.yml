@@ -1,0 +1,7 @@
+url: https://github.com/jetix74/dsh-starry-sky
+name: jetix74/dsh-starry-sky
+category: ui
+description:
+  en: Adds a starry-sky background to the DSH dark theme with the Milky Way, constellations, two star motion modes, and sequential falling-star series.
+  zh: 为 DSH 深色主题添加星空背景，包含银河、星座、两种恒星运动模式，以及成组依次划过的流星。
+icon: https://raw.githubusercontent.com/jetix74/dsh-starry-sky/main/assets/icon-180.png

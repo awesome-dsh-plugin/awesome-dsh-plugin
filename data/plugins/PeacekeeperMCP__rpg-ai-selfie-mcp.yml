@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp
+name: PeacekeeperMCP/rpg-ai-selfie-mcp
+category: vision
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the RPG AI Selfie remote MCP server (Streamable HTTP + OAuth 2.1) with 9 tools to browse fantasy races, classes, and poses, manage selfie pools, generate face-locked RPG portraits, and inspect orders and gold balance.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 将 DeepSeek Harness 接入 RPG AI Selfie 远程 MCP 服务，提供 9 个工具用于浏览奇幻种族、职业与姿势、管理自拍池、生成锁脸 RPG 肖像及查看订单与金币余额。

@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-instructions
+name: sparkjokerben/dsh-instructions
+category: ui
+description:
+  en: Adds an Instructions tab to the conversation view for viewing and editing the instruction files loaded by the current session and reading its system prompt.
+  zh: 在对话页签栏增加「指令」页签，用于查看和编辑当前会话实际加载的指令文件，并只读查看当前会话生效的系统提示词。

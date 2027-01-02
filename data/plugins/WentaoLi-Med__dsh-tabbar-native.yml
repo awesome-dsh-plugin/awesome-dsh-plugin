@@ -1,0 +1,7 @@
+url: https://github.com/WentaoLi-Med/dsh-tabbar-native
+name: WentaoLi-Med/dsh-tabbar-native
+category: ui
+description:
+  en: 'Browser-style session tabs at the top of the DSH Web UI: click to switch, drag to reorder, close without archiving, live status dots, and a shortcut to reopen the most recently closed tab.'
+  zh: 'DSH Web UI 顶部的浏览器式会话标签栏：点击切换、拖拽排序、关闭而不归档会话，带实时状态点与恢复最近关闭标签的快捷键。'
+icon: https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/h3bing/bshubit/tree/master/dsh/bin-inspect
+name: h3bing/bshubit#dsh-bin-inspect
+category: tools
+description:
+  en: PE, ELF, Mach-O, COFF and archive inspector for DSH with 11 bin_* tools, a sidebar viewer, structured scanning, resources, PNG visuals, optional objdump disassembly and Windows Authenticode verification.
+  zh: 只读分析 PE、ELF、Mach-O、COFF 与归档的 DSH 插件，提供 11 个 bin_* 工具和侧边栏查看器，支持结构化扫描、资源解析、PNG 可视化、可选 objdump 反汇编与 Windows Authenticode 校验。
+tarball: https://github.com/h3bing/bshubit/releases/download/v0.1.0/bshubit-dsh-bin-inspect-0.1.0.tgz

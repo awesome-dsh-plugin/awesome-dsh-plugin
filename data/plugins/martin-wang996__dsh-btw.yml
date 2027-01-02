@@ -1,0 +1,6 @@
+url: https://github.com/martin-wang996/dsh-btw
+name: martin-wang996/dsh-btw
+category: session
+description:
+  en: 'Adds a /btw command for one-off side questions over the current conversation context. Answers stream into a temporary card above the composer without interrupting the running task, using tools, creating a forked session or adding the exchange to the main history. Selected text can be quoted from the host selection menu.'
+  zh: '新增 /btw 命令，基于当前对话上下文做一次性旁问。回答流式显示在输入框上方的临时卡片中，不打断运行中的任务、不调用工具、不新建会话，也不把问答写入主会话历史。可在宿主选区菜单里引用选中文字提问。'

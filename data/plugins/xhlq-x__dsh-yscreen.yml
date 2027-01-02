@@ -1,0 +1,6 @@
+url: https://github.com/xhlq-x/dsh-yscreen
+name: xhlq-x/dsh-yscreen
+category: tools
+description:
+  en: Android 12+ background virtual-display plugin that lets DSH operate apps off-screen via Shizuku, with tree-first accessibility output to save tokens.
+  zh: Android 12+ 后台虚拟屏插件，通过 Shizuku 让 DSH 在副屏操控 App，控件树优先输出以节省 token。

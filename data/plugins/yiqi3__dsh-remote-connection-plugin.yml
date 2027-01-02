@@ -1,0 +1,6 @@
+url: https://github.com/yiqi3/dsh-remote-connection-plugin
+name: yiqi3/dsh-remote-connection-plugin
+category: remote
+description:
+  en: 'Lists hosts from the SSH config, connects over SSH on request, checks or installs DSH on the remote, launches the remote web server, and renders it in a pane or takes over the whole desktop shell through the same tunnel. Note: registers HTTP routes without DSH route admission.'
+  zh: 读取 SSH 配置中的主机，按需通过 SSH 连接，检查或安装远端 DSH，启动远端 Web 服务，并在面板中渲染或通过同一隧道接管整个桌面窗口。注：注册了未接入 DSH 路由准入的 HTTP 路由。

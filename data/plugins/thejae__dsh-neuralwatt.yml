@@ -1,0 +1,6 @@
+url: https://github.com/thejae/dsh-neuralwatt
+name: thejae/dsh-neuralwatt
+category: model
+description:
+  en: 'Neuralwatt model provider for DeepSeek Harness with live model discovery, multi-account failover, and energy-aware usage and quota dashboards.'
+  zh: '为 DeepSeek Harness 接入 Neuralwatt 模型，支持实时模型发现、多账户故障转移，以及能耗感知的用量与额度面板。'

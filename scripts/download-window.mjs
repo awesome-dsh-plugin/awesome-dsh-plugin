@@ -52,23 +52,41 @@ export function existingNpmEntry(entry, window) {
  */
 export function combineDownloads(npmEntry, npmmirrorCount, previousEntry = undefined) {
   const npm = npmEntry.downloads
+  const sameWindow = previousEntry
+    && previousEntry.start === npmEntry.start && previousEntry.end === npmEntry.end
+  const integrityFields = {}
+  if (sameWindow) {
+    if (Number.isSafeInteger(previousEntry.rankDownloads) && previousEntry.rankDownloads >= 0) {
+      integrityFields.rankDownloads = previousEntry.rankDownloads
+    }
+    if (typeof previousEntry.integrityWindow === 'string' && previousEntry.integrityWindow !== '') {
+      integrityFields.integrityWindow = previousEntry.integrityWindow
+    }
+  }
+  if (typeof previousEntry?.anomaly === 'string' && previousEntry.anomaly !== '') {
+    integrityFields.anomaly = previousEntry.anomaly
+  }
+  if (typeof previousEntry?.integrityCheckedAt === 'string' && previousEntry.integrityCheckedAt !== '') {
+    integrityFields.integrityCheckedAt = previousEntry.integrityCheckedAt
+  }
   if (Number.isSafeInteger(npmmirrorCount) && npmmirrorCount >= 0) {
     return {
       downloads: npm + npmmirrorCount,
       npm,
       npmmirror: npmmirrorCount,
+      ...integrityFields,
       checkedAt: npmEntry.checkedAt,
       start: npmEntry.start,
       end: npmEntry.end,
     }
   }
-  if (previousEntry
-      && previousEntry.start === npmEntry.start && previousEntry.end === npmEntry.end
+  if (sameWindow
       && Number.isSafeInteger(previousEntry.npmmirror) && previousEntry.npmmirror >= 0) {
     return {
       downloads: npm + previousEntry.npmmirror,
       npm,
       npmmirror: previousEntry.npmmirror,
+      ...integrityFields,
       checkedAt: npmEntry.checkedAt,
       start: npmEntry.start,
       end: npmEntry.end,
@@ -77,6 +95,7 @@ export function combineDownloads(npmEntry, npmmirrorCount, previousEntry = undef
   return {
     downloads: npm,
     npm,
+    ...integrityFields,
     checkedAt: npmEntry.checkedAt,
     start: npmEntry.start,
     end: npmEntry.end,

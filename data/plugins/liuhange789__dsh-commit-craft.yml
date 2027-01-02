@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-commit-craft
+name: liuhange789/dsh-commit-craft
+category: git
+description:
+  en: 'Drafts 3 commit messages in your repo style from the real diff, builds Keep a Changelog entries from a tag range and writes a 5-section PR description.'
+  zh: '根据真实 diff 生成 3 条匹配仓库风格的提交信息，按 tag 区间生成 Keep a Changelog 条目，并写出五段式 PR 描述。'

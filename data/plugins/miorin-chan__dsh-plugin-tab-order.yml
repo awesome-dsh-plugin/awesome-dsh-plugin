@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-plugin-tab-order
+name: miorin-chan/dsh-plugin-tab-order
+category: market
+description:
+  en: Reorders tabs on the Plugins page by drag-and-drop or keyboard with live preview, and sets a dashed insertion point for where newly added tabs appear.
+  zh: 通过拖拽或键盘调整插件页顶部页签顺序并实时预览，同时用虚线指定新页签默认插入位置，自定义顺序保存在当前浏览器。

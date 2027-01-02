@@ -1,0 +1,6 @@
+url: https://github.com/Weaxs/stock-analysis-plugin/tree/main/dsh
+name: Weaxs/stock-analysis-plugin#dsh
+category: tools
+description:
+  en: 'Use dsh-stock-analysis to track stocks across six markets on one dashboard, compare earnings, screen stocks, and backtest strategies in chat. Note: registers HTTP routes without DSH route admission.'
+  zh: dsh-stock-analysis 把 A 股、港股、美股、日股、韩股和台股自选股放在同一张仪表盘上，还能在对话中对比财报、筛选股票、回测策略。注：注册了未接入 DSH 路由准入的 HTTP 路由。

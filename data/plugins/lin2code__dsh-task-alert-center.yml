@@ -1,0 +1,8 @@
+url: https://github.com/lin2code/dsh-task-alert-center
+name: lin2code/dsh-task-alert-center
+category: notify
+description:
+  en: 'Alerts you when a DSH task finishes or fails, with independent chime, in-app banner and native Windows desktop notification switches, an adjustable banner timeout, and settings shown directly on the plugin page. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 任务完成或失败时提醒你：提示音、应用内横幅和真实 Windows 系统通知可独立开关，横幅消失时间可调，设置直接显示在插件详情页。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/lin2code/dsh-task-alert-center/main/docs/icon-180.png
+tarball: https://github.com/lin2code/dsh-task-alert-center/releases/download/v2.0.2/dsh-task-alert-center-2.0.2.tgz

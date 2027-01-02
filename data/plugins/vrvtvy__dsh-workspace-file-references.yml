@@ -1,0 +1,6 @@
+url: https://github.com/vrvtvy/dsh-workspace-file-references
+name: vrvtvy/dsh-workspace-file-references
+category: ui
+description:
+  en: "Extends the @ file-reference menu to list files and folders from every directory of the session's workspace environment, not just the main working directory. Main-directory mentions stay relative; other directories appear as absolute paths with fuzzy search and Tab drill-down."
+  zh: '扩展 @ 文件引用菜单，同时列出会话工作区环境中所有目录的文件和文件夹，而不只是主工作目录。主目录保持相对路径补全，其他目录以绝对路径插入，支持跨目录模糊搜索与 Tab 下钻。'

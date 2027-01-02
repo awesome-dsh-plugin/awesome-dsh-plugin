@@ -1,0 +1,6 @@
+url: https://github.com/hddlt/dsh-phone
+name: hddlt/dsh-phone
+category: tools
+description:
+  en: 'Phone control for DSH: five adb-backed tools (status, screenshot to a PNG path, tap/long-press/swipe, ASCII text or system keys, and arbitrary shell) for a USB or wireless Android device.'
+  zh: '在 DSH 里通过 adb 控制 Android 手机：五个 phone_* 工具（设备状态、截图存 PNG 并返回路径、点击/长按/滑动、ASCII 文本或系统按键、任意 shell），支持 USB 或无线地址连接的设备。'

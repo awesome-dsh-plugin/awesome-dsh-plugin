@@ -1,0 +1,7 @@
+url: https://github.com/kincorn/dsh-tinychat
+name: kincorn/dsh-tinychat
+category: agi
+icon: https://raw.githubusercontent.com/kincorn/dsh-tinychat/main/assets/icon-180.png
+description:
+  en: 'Zero-overhead chat mode with flexible access to tools such as web search, files, and commands, plus preset multi-persona system prompts.'
+  zh: '零额外开销的聊天模式，可灵活开启联网、文件、命令等工具，预设多角色系统提示词。'

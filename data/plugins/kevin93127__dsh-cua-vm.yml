@@ -1,0 +1,7 @@
+url: https://github.com/kevin93127/dsh-cua-vm
+name: kevin93127/dsh-cua-vm
+category: tools
+icon: https://raw.githubusercontent.com/kevin93127/dsh-cua-vm/main/assets/icon-180.png
+description:
+  en: 'DSH Computer Use provider whose purpose is to keep autonomous screen capture, UI automation, mouse, keyboard and clipboard operations inside a dedicated Windows 10/11 Hyper-V VM by default — the agent works independently in the VM without disturbing the user’s host mouse, keyboard, focus, clipboard or windows — while allowing host-exclusive tasks only through a user-confirmed temporary host-CUA switch (VM-first auto mode) or an explicit manual switch; also offers VM-only mode, on-demand VM lifecycle, VM networking, shared folder, guest resolution/UAC/timezone, VMConnect display and one-click setup, and restores host CUA on uninstall. Limitations: Windows only; requires a prepared Windows 10 2004+ or Windows 11 Hyper-V guest, administrator rights and the built-in Computer Use switch; cannot auto-install a guest or serve as a hardened anti-escape sandbox; host CUA is never enabled silently.'
+  zh: '本插件的目的是把 DSH 的自主电脑操作（截图、UI 自动化、鼠标、键盘与剪贴板）默认限制在独立的 Windows 10 2004+ 或 Windows 11 Hyper-V 虚拟机内——CUA 在 VM 中独立操作，不打扰用户在宿主机上的鼠标、键盘、焦点、剪贴板与窗口，用户可继续正常工作——同时隔离自主操作对宿主桌面的风险；仅宿主独有任务可通过用户确认的临时宿主 CUA 切换（默认 auto 模式）或手动切换访问宿主；另提供仅 VM 模式、按需启停、VM 联网、共享文件夹、guest 分辨率/UAC/时区、VMConnect 可视化与一键配置，卸载后恢复宿主 CUA。限制：仅支持 Windows；需预先准备 Hyper-V guest、管理员权限并开启内置「自动电脑操作」；不会自动安装 guest，也不能当作防逃逸的强安全沙箱；宿主 CUA 绝不会被静默启用。'

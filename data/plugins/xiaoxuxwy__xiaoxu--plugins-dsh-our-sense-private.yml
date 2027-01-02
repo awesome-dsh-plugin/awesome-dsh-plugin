@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-our-sense-private
+name: xiaoxuxwy/xiaoxu#dsh-our-sense-private
+category: vision
+description:
+  en: 'Optional local extension for dsh-our-sense — a self-managed face gallery (add, list, rename, delete, match), visible facial appearance cues with rejection gates (not emotion recognition), and a manually opened live capture window. Disabled by default, isolated data storage, and bound to localhost only.'
+  zh: '观听·见微的可选本地扩展：自建人脸档案室（添加、列出、改名、删除、匹配）、带拒识门的可见外观线索（不判断真实情绪）与手动开启的实时观听窗。默认关闭、数据分舱、仅本机回环。'

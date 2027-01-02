@@ -1,0 +1,7 @@
+url: https://github.com/CookieJobs/dsh-on-my-desk
+name: CookieJobs/dsh-on-my-desk
+category: ui
+description:
+  en: 'Workspace desks for DeepSeek Harness: native workspaces become desks with notes, pictures, links, outcomes, tasks and shared memory; session cards, handoff cards, an assistant rail and clipboard image paste are included.'
+  zh: '给 DeepSeek Harness 的每个原生工作区一张会记得它的桌子：便签、图片、链接、成果卡、任务与共同记忆按工作区归位，并带会话卡、交接卡、右侧「本桌」助手栏和剪贴板贴图。'
+icon: https://raw.githubusercontent.com/CookieJobs/dsh-on-my-desk/main/assets/icon-180.png

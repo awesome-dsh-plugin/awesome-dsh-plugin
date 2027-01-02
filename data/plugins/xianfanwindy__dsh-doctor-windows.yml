@@ -1,0 +1,6 @@
+url: https://github.com/xianfanwindy/dsh-doctor-windows
+name: xianfanwindy/dsh-doctor-windows
+category: dev
+description:
+  en: Read-only Windows startup diagnostics for DeepSeek Harness, checking commands, Node.js, profiles and links with redacted reports.
+  zh: 面向 DeepSeek Harness 的 Windows 只读启动诊断：检查命令、Node.js、profile 与链接，输出脱敏报告。

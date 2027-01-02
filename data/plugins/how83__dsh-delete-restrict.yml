@@ -1,0 +1,6 @@
+url: https://github.com/how83/dsh-delete-restrict
+name: how83/dsh-delete-restrict
+category: security
+description:
+  en: 'Adds a delete-restricted permission preset. Every action except deleting a file or directory runs with full access and no prompt; a delete first has the model explain in a sentence or two what will be removed, then asks you to confirm.'
+  zh: '新增「删除限制」权限预设：除删除文件/目录外的操作一律等同完全权限、不再询问；删除前先让模型用一两句话说明会删掉什么，再请你确认。'

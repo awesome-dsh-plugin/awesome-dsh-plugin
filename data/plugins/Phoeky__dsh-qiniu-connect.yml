@@ -1,0 +1,6 @@
+url: https://github.com/Phoeky/dsh-qiniu-connect
+name: Phoeky/dsh-qiniu-connect
+category: model
+description:
+  en: Connects Qiniu's free Conatus model (fingerprint-tested as deepseek-1214, see README) to DeepSeek Harness, with WeChat QR sign-in and automatic API key creation, 7-level reasoning and image input, built-in HTTP 429 retries, a composer remaining-quota indicator, and 7-day usage stats.
+  zh: 将七牛云免费模型Conatus（指纹实测为deepseek-1214）接入 DeepSeek Harness，支持微信扫码登录，自动创建 Key接入，提供七档推理与图片输入、遇429插件内部重试、输入框预计剩余额度提示、7 天用量统计。

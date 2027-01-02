@@ -1,0 +1,8 @@
+url: https://github.com/llychao/dsh-gpt-memory/tree/main/plugin
+name: llychao/dsh-gpt-memory#plugin
+category: memory
+icon: https://raw.githubusercontent.com/llychao/dsh-gpt-memory/main/plugin/icon.png
+tarball: https://github.com/llychao/dsh-gpt-memory/releases/latest/download/dsh-gpt-memory.tgz
+description:
+  en: Long-term memory for DeepSeek Harness — agent tools save, search, update and delete memories, important entries are injected into later sessions, backups can be exported and imported, and management panels are available in the Web sidebar and dsh-go app.
+  zh: DeepSeek Harness 长期记忆插件：提供记忆保存、搜索、更新与删除工具，支持重要记忆自动注入、导出/导入备份，并在 Web 侧边栏和 dsh-go 原生界面提供管理面板。

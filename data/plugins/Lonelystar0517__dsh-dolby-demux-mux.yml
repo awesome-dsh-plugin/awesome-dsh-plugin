@@ -1,0 +1,8 @@
+url: https://github.com/Lonelystar0517/dsh-dolby-demux-mux
+name: Lonelystar0517/dsh-dolby-demux-mux
+category: tools
+description:
+  en: 'macOS Dolby toolkit for DSH that demuxes Renderer MP4s, remuxes video with ordered EC3/AAC audio tracks, and runs Apple Music ADM delivery preflight with LFE checks and repair previews.'
+  zh: 'DSH 的 macOS 杜比拆封工具：拆封与重新封装 Renderer 导出的 MP4，并对 ADM BWF 做苹果音乐交付预检、LFE 检查与修复预览。'
+icon: https://raw.githubusercontent.com/Lonelystar0517/dsh-dolby-demux-mux/main/assets/icon-180.png
+tarball: https://github.com/Lonelystar0517/dsh-dolby-demux-mux/releases/download/v1.2.5/dsh-dolby-demux-mux-1.2.5.tgz

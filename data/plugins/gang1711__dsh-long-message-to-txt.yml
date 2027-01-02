@@ -1,0 +1,6 @@
+url: https://github.com/gang1711/dsh-long-message-to-txt
+name: gang1711/dsh-long-message-to-txt
+category: ui
+description:
+  en: Automatically turns a 3,500+ character composer draft into a UTF-8 TXT attachment and leaves a short summary; upload failures keep the original text, and the message is still sent with Enter.
+  zh: 输入框草稿达到 3500 字后自动转为带 BOM 的 UTF-8 TXT 附件并换成简短摘要，仍由您按 Enter 发送；上传失败保留原文。

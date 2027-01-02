@@ -1,0 +1,7 @@
+url: https://github.com/data-ai-platform/dsh-semantic-layer
+name: data-ai-platform/dsh-semantic-layer
+category: tools
+icon: https://raw.githubusercontent.com/data-ai-platform/dsh-semantic-layer/main/docs/icon-512.png
+description:
+  en: Semantic layer for AI data analysis, Data Agents, and ChatBI in DeepSeek Harness. Reuse metric definitions, table relationships, and business rules across chats for natural language queries with read-only SQL (Text-to-SQL, Text2SQL, NL2SQL). Connect to MySQL, PostgreSQL, SQLite, ClickHouse, SQL Server, BigQuery, Snowflake, Databricks, Amazon Athena, MotherDuck, Trino, PrestoDB, and Starburst. Connection templates are available for MariaDB, StarRocks, Amazon Redshift, AlloyDB, Cloud SQL, and Amazon RDS. Try the offline Northwind demo without a database account.
+  zh: DeepSeek Harness 的 AI 数据分析语义层（Semantic Layer），为 Data Agent 和 ChatBI（对话式 BI）提供可复用的指标口径、表关系和业务规则，支持自然语言问数（Text-to-SQL、Text2SQL、NL2SQL）和只读 SQL 查询。可连接 MySQL、PostgreSQL、SQLite、ClickHouse、SQL Server、BigQuery、Snowflake、Databricks、Amazon Athena、MotherDuck、Trino、PrestoDB 和 Starburst；另提供 MariaDB、StarRocks、Amazon Redshift、AlloyDB、Cloud SQL 和 Amazon RDS 连接模板。内置 Northwind 离线示例，无需数据库账号即可试用。

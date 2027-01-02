@@ -1,0 +1,6 @@
+url: https://github.com/Kerwin75631591/dsh-auto-continue-quota
+name: Kerwin75631591/dsh-auto-continue-quota
+category: session
+description:
+  en: Adds an Auto-continue execution switch to the composer toolbar. It waits for the reset that lifts the exhausted OpenCode Go quota window (a weekly limit waits for the weekly reset, not an earlier five-hour one), then continues the task only when the previous turn ended because of a quota or rate-limit failure. Requires DSH 0.3.x and the dsh-opencode-go plugin with a configured account.
+  zh: 在输入框右侧工具栏加入「自动延续执行」开关：读取 OpenCode Go 的 5 小时、周、月额度窗口，等待实际受限窗口中最后结束的那次重置（周限额满了要等周限额重置，而不是更早的 5 小时窗口），仅当上一轮因额度或限流失败而中断时才继续原任务。需要 DSH 0.3.x 及已配置账号的 dsh-opencode-go 插件。

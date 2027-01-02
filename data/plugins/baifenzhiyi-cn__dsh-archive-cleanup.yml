@@ -1,0 +1,6 @@
+url: https://github.com/baifenzhiyi-cn/dsh-archive-cleanup
+name: baifenzhiyi-cn/dsh-archive-cleanup
+category: session
+description:
+  en: Adds a Simplified Chinese Session cleanup settings page for archived sessions and ungrouped sessions. Filter by scope, search or sort, review the root count, related sessions, and estimated space to free, then permanently delete in confirmed batches. Also clears stale sidebar summaries for sessions that no longer exist.
+  zh: 在设置里增加简体中文的「会话清理」页，可清理已归档会话和未分组的会话；支持按范围筛选、搜索、排序，核对根会话数、连带子会话数和预计释放空间，并在二次确认后批量永久删除；同时清理会话文件已不存在的失效侧栏摘要。

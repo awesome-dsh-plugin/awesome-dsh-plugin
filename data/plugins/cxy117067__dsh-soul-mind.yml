@@ -1,0 +1,7 @@
+url: https://github.com/cxy117067/dsh-soul-mind
+name: cxy117067/dsh-soul-mind
+category: memory
+icon: https://raw.githubusercontent.com/cxy117067/dsh-soul-mind/main/assets/icon-180.png
+description:
+  en: 'A self-contained persona and memory layer for DSH: learns your sessions into long-term memory, compiles a persona injected into the system prompt each turn, tracks mood and spaced review, and includes a local web console. The install script can download dependencies and an embedding model.'
+  zh: 为 DSH 提供自包含的人格与记忆层：把历史会话学成长期记忆，编译出人格并在每轮注入系统提示词，带情绪状态、间隔复习与本地控制台。安装脚本可能下载依赖和向量模型。

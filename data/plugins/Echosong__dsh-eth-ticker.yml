@@ -1,0 +1,6 @@
+url: https://github.com/Echosong/dsh-eth-ticker
+name: Echosong/dsh-eth-ticker
+category: ui
+description:
+  en: Adds a draggable floating card to the DSH window showing BTC and ETH quotes with long/short leverage positions and floating P&L, ten A-share indices with simulated point-based P&L, and ICBC accumulated-gold quotes with gram-based P&L. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在 DSH 窗口右下角增加一张可拖动的行情浮窗：显示 BTC、ETH 报价并可按做多/做空与杠杆计算浮动盈亏，同时提供 10 个 A 股指数的点位与模拟盈亏、工商银行积存金的报价与克数盈亏。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

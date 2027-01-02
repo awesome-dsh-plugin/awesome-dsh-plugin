@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-model-tools
+name: Sunset-Shimmer-Devil/dsh-local-models#dsh-local-model-tools
+category: tools
+description:
+  en: 'Hides global MCP and plugin tools when using local Ollama models and provides local_tools_search/use/clear to enable a small set of tools on demand.'
+  zh: '使用本机 Ollama 本地模型时隐藏全局 MCP/插件工具，提供 local_tools_search/use/clear 按需启用少量工具。'

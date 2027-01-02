@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-caddy-hardener
+name: MeliodasYa/dsh-caddy-hardener
+category: security
+description:
+  en: 'Zero-token Caddyfile reverse-proxy auditor flagging auto_https off, tls_insecure_skip_verify upstreams, file_server browse directory listings, missing security headers, and unstripped incoming proxy headers, with a hardened Caddyfile generator.'
+  zh: '零 Token Caddyfile 与反向代理安全审计器：揪出关闭 auto_https、上游配置 tls_insecure_skip_verify 跳过验签、file_server browse 暴露目录列表、缺失 HSTS/nosniff 安全响应头以及未清洗伪造转发头，并生成生产安全 Caddyfile。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-caddy-hardener/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-caddy-hardener/releases/download/v0.1.0/dsh-caddy-hardener-0.1.0.tgz

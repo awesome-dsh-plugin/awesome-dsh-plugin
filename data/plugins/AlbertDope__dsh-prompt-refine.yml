@@ -1,0 +1,6 @@
+url: https://github.com/AlbertDope/dsh-prompt-refine
+name: AlbertDope/dsh-prompt-refine
+category: session
+description:
+  en: Prompt enhancement for the DeepSeek Harness web GUI. Rewrites the composer draft around a required goal and acceptance criteria, restates its reading for confirmation, and previews the result side by side before filling it back.
+  zh: DeepSeek Harness 网页端的输入框提示词增强。按「必写目标与验收标准、其余按需」改写草稿，先复述理解待你确认，再并排预览结果并回填。

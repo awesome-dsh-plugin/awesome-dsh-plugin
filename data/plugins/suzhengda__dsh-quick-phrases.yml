@@ -1,0 +1,7 @@
+url: https://github.com/suzhengda/dsh-quick-phrases
+name: suzhengda/dsh-quick-phrases
+category: ui
+description:
+  en: Saves reusable prompts for the DeepSeek Harness composer, mines frequent phrases from recent sessions, reorders them by dragging, and includes a Windows floating overlay that pastes phrases into Codex.
+  zh: 在 DeepSeek Harness 输入框里保存并拖拽排序常用指令，从最近会话里提炼高频说法，并带一个可粘贴到 Codex 的 Windows 悬浮窗。
+tarball: https://github.com/suzhengda/dsh-quick-phrases/releases/download/v0.2.0/dsh-quick-phrases-0.2.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/SunkDiagram1865/dsh-plugin-codex-slider
+name: SunkDiagram1865/dsh-plugin-codex-slider
+category: ui
+description:
+  en: Takes over the composer's model selector with a Codex-style slider for picking the model and reasoning effort, with model search, drag and keyboard controls, a toggleable lightning animation, a hold-to-lock ∞ Persistent mode that keeps the highest available level when switching models, and light/dark theme support.
+  zh: 接管输入框的模型选择器，换成 Codex 风格的模型与推理强度滑条，支持模型搜索、拖动与键盘操作、可开关的闪电动画、长按 ∞ 启用并在切换模型后沿用新模型最高档的 Persistent 锁定模式，以及亮色/暗色主题。

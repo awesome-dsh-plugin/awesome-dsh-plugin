@@ -1,0 +1,7 @@
+url: https://github.com/lxc0205/dsh-todo
+name: lxc0205/dsh-todo
+category: ui
+description:
+  en: 'Left-sidebar weekly task planner for DSH with daily task editing, rollover of unfinished tasks to the current day, and per-day completion counts.'
+  zh: 'DSH 左侧栏周视图日程插件：支持每日任务增删改、切换日期时把未完成任务移到当天，并按日显示完成统计。'
+icon: https://raw.githubusercontent.com/lxc0205/dsh-todo/main/icon-180.png

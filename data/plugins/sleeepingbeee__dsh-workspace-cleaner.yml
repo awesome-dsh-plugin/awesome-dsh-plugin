@@ -2,5 +2,5 @@ url: https://github.com/sleeepingbeee/dsh-workspace-cleaner
 name: sleeepingbeee/dsh-workspace-cleaner
 category: session
 description:
-  en: 'Lists every DSH workspace and its conversations on a settings page with checkboxes, and deletes the checked conversations or whole workspaces together with their session logs, projection caches and workspace registrations.'
-  zh: '在设置页列出所有工作区及其对话，勾选后按勾选内容删除对话或整个工作区，并一并清理对应的会话日志、投影缓存与工作区注册。'
+  en: 'Shows DSH workspaces and conversations with their disk usage, permanently deletes selected workspaces or conversations (including sub-agents), and adds a sidebar right-click Delete conversation action plus search, filters, sorting and folding. Note: registers HTTP routes without DSH route admission.'
+  zh: 查看每个 DSH 工作区与对话的磁盘占用，删除选中的工作区或对话（含子代理），并支持在左侧对话列表右键直接删除对话；另有搜索、筛选、排序和折叠功能。注：注册了未接入 DSH 路由准入的 HTTP 路由。

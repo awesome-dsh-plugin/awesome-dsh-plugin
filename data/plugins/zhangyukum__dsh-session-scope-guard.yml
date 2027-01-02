@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-session-scope-guard
+name: zhangyukum/dsh-session-scope-guard
+category: workflow
+description:
+  en: 'Session scope guard for DSH: say goodbye to cross-conversation task leaks. Red-dot task priority only applies inside the current conversation; other conversations'' red tasks are never pulled in; read-only scope_check / scope_tasks / scope_next tools plus a session-isolation system prompt keep parallel conversations from fighting over each other''s tasks.'
+  zh: '会话隔离守卫：彻底告别跨对话串话——每个对话只认本对话的任务，标红优先只在当前会话生效，其他对话的标红任务不再被拉进来；scope_check / scope_tasks / scope_next 三个只读工具 + 隔离铁律提示，让多线并行不打架。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-session-scope-guard/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-session-scope-guard/releases/download/v1.0.0/dsh-session-scope-guard-1.0.0.tgz

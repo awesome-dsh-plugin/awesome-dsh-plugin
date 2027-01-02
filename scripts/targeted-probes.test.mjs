@@ -274,3 +274,37 @@ test('ordinary README pass still removes unlisted rows and skips fresh content',
   assert.equal('https://github.com/Removed/repo' in map, false)
   assert.throws(() => readFileSync(join(f.dir, 'requests.jsonl')), /ENOENT/)
 })
+
+test('npm compat backfill derives enginesDsh from peerDependencies once and skips already-populated rows', (t) => {
+  const f = fixture(t)
+  f.put('data/npm-map.json', {
+    [ROOT]: { npm: 'root-pkg', version: '1.0.0', publishedAt: 1700000000, enginesDsh: null, checkedAt: FRESH_DATE },
+    [SUB]: { npm: 'sub-pkg', version: '1.0.0', publishedAt: 1700000000, enginesDsh: '^0.2.0', checkedAt: FRESH_DATE },
+    [OTHER]: { npm: 'other-pkg', version: '1.0.0', publishedAt: 1700000000, enginesDsh: null, checkedAt: FRESH_DATE },
+  })
+  f.put('replies.json', {
+    'https://registry.npmjs.org/root-pkg': { status: 200, body: {
+      'dist-tags': { latest: '1.0.0' },
+      time: { '1.0.0': '2026-11-01T00:00:00.000Z' },
+      versions: { '1.0.0': { peerDependencies: { '@deepseek-ai/dsh-tools': '>=0.2.2-rc.1 <0.3.0-0' } } },
+    } },
+    'https://registry.npmjs.org/other-pkg': { status: 200, body: {
+      'dist-tags': { latest: '1.0.0' },
+      time: { '1.0.0': '2026-11-01T00:00:00.000Z' },
+      versions: { '1.0.0': { peerDependencies: { react: '^19.0.0' } } },
+    } },
+  })
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: '' })
+  const map = f.get('data/npm-map.json')
+  assert.equal(map[ROOT].enginesDsh, '>=0.2.2-rc.1 <0.3.0-0')
+  assert.equal(map[ROOT].enginesSource, 'peers')
+  assert.equal(map[SUB].enginesDsh, '^0.2.0')
+  assert.equal(map[OTHER].enginesDsh, null)
+  assert.equal(map[OTHER].enginesSource, null)
+  assert.equal(f.requests().length, 2, 'sub-pkg already had enginesDsh and must not be refetched')
+
+  // Second pass must make zero requests now that enginesSource is recorded.
+  rmSync(join(f.dir, 'requests.jsonl'))
+  f.run('probe-npm.mjs', { PROBE_TARGET_REPO: '' })
+  assert.throws(() => readFileSync(join(f.dir, 'requests.jsonl')), /ENOENT/)
+})

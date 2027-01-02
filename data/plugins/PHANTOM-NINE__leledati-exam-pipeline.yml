@@ -1,0 +1,8 @@
+url: https://github.com/PHANTOM-NINE/leledati-exam-pipeline
+name: PHANTOM-NINE/leledati-exam-pipeline
+category: skill
+description:
+  en: Registers a skill that downloads Lele exam papers without a VIP account, builds the local question bank and answer pages, and creates exam forms on JinshuForm.
+  zh: 注册乐乐答题真题全卷流水线技能：免 VIP 下载真题、建立本地题库、生成加密解析页，并在金数据自动建卷。
+icon: https://raw.githubusercontent.com/PHANTOM-NINE/leledati-exam-pipeline/main/assets/icon.png
+tarball: https://github.com/PHANTOM-NINE/leledati-exam-pipeline/releases/download/v1.0.0/dsh-leledati-exam-pipeline-1.0.0.tgz

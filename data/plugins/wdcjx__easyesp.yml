@@ -2,5 +2,5 @@ url: https://github.com/wdcjx/easyesp
 name: wdcjx/easyesp
 category: skill
 description:
-  en: ESP32 firmware development skill for DSH that generates ESP-IDF 5.3, Arduino and MicroPython projects for ESP32/S3/C3 with 50 domain references, 423 pitfall entries, a static validator and a project detector.
-  zh: 面向 DSH 的 ESP32 固件开发技能：支持 ESP32/S3/C3 的 ESP-IDF 5.3、Arduino 与 MicroPython 工程生成，包含 50 份领域文档、423 条实战坑清单、静态检查器与工程探测器。
+  en: ESP32 firmware development skill for DSH that generates ESP-IDF 5.3, Arduino and MicroPython projects for ESP32/S3/C3 (with an ESP-IDF 6.x migration map), plus 52 domain references, 465 pitfall entries, a static validator and a project detector.
+  zh: 面向 DSH 的 ESP32 固件开发技能：支持 ESP32/S3/C3 的 ESP-IDF 5.3、Arduino 与 MicroPython 工程生成（含 ESP-IDF 6.x 迁移对照），包含 52 份领域文档、465 条实战坑清单、静态检查器与工程探测器。

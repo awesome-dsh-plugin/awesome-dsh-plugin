@@ -2,6 +2,6 @@ url: https://github.com/3shisan3/dsh-plugin-model-deck
 name: 3shisan3/dsh-plugin-model-deck
 category: model
 description:
-  en: Manage OpenAI-compatible APIs and subscriptions for Codex, Claude, Grok, GitHub Copilot and Google AI Ultra in DSH.
-  zh: 在 DSH 中管理 OpenAI 兼容接口及 Codex、Claude、Grok、GitHub Copilot 和 Google AI Ultra 订阅，查看各账号额度。
-tarball: https://github.com/3shisan3/dsh-plugin-model-deck/releases/download/v0.3.0/dsh-plugin-model-deck-0.3.0.tgz
+  en: Manage subscription quotas and choose a session account or local Codex or Antigravity CLI chat in DSH (MIT-NC, noncommercial only).
+  zh: 管理订阅额度，在主聊天中按会话选择账号，或接入本机 Codex、Antigravity CLI 续聊（MIT-NC，仅限非商业用途）。
+tarball: https://github.com/3shisan3/dsh-plugin-model-deck/releases/download/v0.9.1/dsh-plugin-model-deck-0.9.1.tgz

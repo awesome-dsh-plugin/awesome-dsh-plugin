@@ -1,0 +1,6 @@
+url: https://github.com/dashuaige222/dsh-practice-guard
+name: dashuaige222/dsh-practice-guard
+category: workflow
+description:
+  en: 'Deterministic guardrails for DSH: denies reads and writes on protected paths, optionally formats edited files, runs a stop-check command before the agent finishes, and bundles a best-practices skill.'
+  zh: 给 DSH 的确定性防护插件：按规则拒绝读写受保护路径，可选在编辑后自动格式化，结束前运行检查命令并把报错退回给模型，另附一份最佳实践技能。

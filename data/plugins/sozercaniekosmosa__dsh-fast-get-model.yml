@@ -1,0 +1,7 @@
+url: https://github.com/sozercaniekosmosa/dsh-fast-get-model
+name: sozercaniekosmosa/dsh-fast-get-model
+category: ui
+icon: https://raw.githubusercontent.com/sozercaniekosmosa/dsh-fast-get-model/main/assets/icon-180.png
+description:
+  en: Hover the composer model selector to quickly switch to one of the three most recent models, and double-click the access-level selector to toggle Full access without confirmation. Requires DSH >=0.3.0-rc.1 <0.4.0 (tested on 0.3.0-rc.5).
+  zh: 悬停输入框模型选择器可快速切换到最近使用的三个模型之一，双击访问级别选择器可无确认地切换完全权限。需要 DSH >=0.3.0-rc.1 <0.4.0（已在 0.3.0-rc.5 上测试）。

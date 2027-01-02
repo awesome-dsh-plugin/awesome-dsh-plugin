@@ -2,5 +2,5 @@ url: https://github.com/sparkjokerben/dsh-codex
 name: sparkjokerben/dsh-codex
 category: dev
 description:
-  en: Adds two Codex-style coding presets to DeepSeek Harness, one that orchestrates tools through PTC JavaScript and one that uses native DSH tools directly.
-  zh: 为 DeepSeek Harness 增加两个 Codex 风格编程预设，分别通过 PTC JavaScript 编排工具和直接调用 DSH 原生工具。
+  en: Adds two Codex-style coding presets for DeepSeek Harness, one composing tool calls in JavaScript and one calling native tools directly.
+  zh: 为 DeepSeek Harness 增加两套 Codex 风格编程预设，分别通过 JavaScript 编排工具调用和直接调用原生工具。

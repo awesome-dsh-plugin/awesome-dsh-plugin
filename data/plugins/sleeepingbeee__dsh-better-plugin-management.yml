@@ -1,0 +1,6 @@
+url: https://github.com/sleeepingbeee/dsh-better-plugin-management
+name: sleeepingbeee/dsh-better-plugin-management
+category: ui
+description:
+  en: 'Enhances the DSH Plugins page with a batch update dialog that checks third-party npm plugins and independently updatable official plugins using a ten-minute cache tied to the running DSH version, shows versions and release notes, runs a connectivity precheck on remote plugin dependencies before updating, updates selected plugins one by one with a per-plugin timeout countdown and skip or stop controls, and warns while agents are running with an option to update automatically after they become idle. It also bundles independently toggleable Refresh Optimization and Sidebar Plugin Switches components; the sidebar switches toggle downloaded plugins, official experimental bundles and the built-in Computer Use entry, hide official plugins that are not downloaded, and mark failed plugins in red.'
+  zh: '增强 DSH 插件页：提供批量更新弹窗，检查第三方 npm 插件和可独立升级的官方插件，十分钟内的检查缓存与当前 DSH 版本绑定；展示可选版本与更新说明，更新前检查远程插件依赖的连通性，按顺序逐个更新所选插件，提供单插件超时倒计时以及跳过当前插件、停止全部更新的控制；智能体运行期间会先警告，并可选待智能体空闲后自动更新。插件还附带可独立启停的「刷新优化」和「侧栏插件开关」组件；侧栏开关可启停已下载插件、官方实验性扩展包和内置「自动电脑操作」，不显示未下载的官方插件，并将加载失败的插件标红。'

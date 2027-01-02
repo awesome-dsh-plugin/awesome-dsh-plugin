@@ -1,0 +1,8 @@
+url: https://github.com/LYW206817/dsh-live/tree/main/packages/dsh-desktop-progress
+name: LYW206817/dsh-live#dsh-desktop-progress
+category: ui
+description:
+  en: Shows waiting reasons, follow-up message status and receipts in adaptive mode on Windows DeepSeek Harness Desktop 0.4.0-rc.2, and briefly shows the plugin version and enabled state in the composer.
+  zh: 在 Windows 版 DeepSeek Harness 0.4.0-rc.2 桌面端的自适应模式中显示等待原因、插话状态和独立回执，并在输入区短暂显示插件版本与启用状态。
+icon: https://raw.githubusercontent.com/LYW206817/dsh-live/main/packages/dsh-desktop-progress/icon.png
+tarball: https://github.com/LYW206817/dsh-live/releases/latest/download/dsh-desktop-progress.tgz

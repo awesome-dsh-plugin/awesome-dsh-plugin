@@ -1,0 +1,7 @@
+url: https://github.com/XiaoleC05/dsh-workbench
+name: XiaoleC05/dsh-workbench
+category: market
+description:
+  en: 'DSH plugin workbench that opens, installs, enables, disables, and updates seven self-developed plugins from one sidebar entry, with version overviews and runtime diagnostics.'
+  zh: 'DSH 插件工作台：从统一侧栏入口打开、安装、启停和更新七个自研插件，并提供版本概览与运行诊断。'
+tarball: https://github.com/XiaoleC05/dsh-workbench/releases/download/workbench-v0.6.0/dsh-workbench-0.6.0.tgz

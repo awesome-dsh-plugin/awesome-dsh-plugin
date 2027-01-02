@@ -1,0 +1,6 @@
+url: https://github.com/Raynon/dsh-theme-softlight
+name: Raynon/dsh-theme-softlight
+category: theme
+description:
+  en: Adds a four-step tone selector to DSH settings that softens the dark theme's large body text color.
+  zh: 在 DSH 设置里加一行四档控件，把深色界面的大面积正文文字颜色调柔。

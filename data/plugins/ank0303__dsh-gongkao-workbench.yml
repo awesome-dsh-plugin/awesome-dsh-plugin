@@ -1,0 +1,7 @@
+url: https://github.com/ank0303/dsh-gongkao-workbench
+name: ank0303/dsh-gongkao-workbench
+category: workflow
+description:
+  en: 'DSH sidebar study workbench for civil-service exam preparation: indexes a user-configured local study directory for quick reference, drills, wrong-answer review, notes, review cards and an optional assistant.'
+  zh: '面向公考备考的 DSH 侧栏学习工作台：索引用户配置的本地资料目录，提供速查、刷题、错题复盘、笔记、复习卡与可选学习助手。'
+icon: https://raw.githubusercontent.com/ank0303/dsh-gongkao-workbench/main/assets/icon-180.png

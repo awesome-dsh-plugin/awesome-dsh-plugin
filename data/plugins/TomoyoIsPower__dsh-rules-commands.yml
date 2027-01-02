@@ -1,0 +1,6 @@
+url: https://github.com/TomoyoIsPower/dsh-rules-commands
+name: TomoyoIsPower/dsh-rules-commands
+category: tools
+description:
+  en: Manages AGENTS.md rules and custom slash commands globally or per DSH workspace from a sidebar panel, with workspace tabs discovered automatically from DSH and one-time import of hand-written rules and commands from other AI coding tools (Claude Code, Cursor, Windsurf, GitHub Copilot, Cline, Roo Code, Continue, Kiro, Gemini CLI, Codex CLI, OpenCode). DSH-native instruction files are not duplicated, conditional rules and commands with tool-specific execution syntax are imported disabled for review, source files are only read, and the plugin supports enable/disable toggles, automatic backups before AGENTS.md writes, positional argument templates ($1 to $9) and command-name conflict checks.
+  zh: 在侧栏面板中按全局或 DSH 工作区管理 AGENTS.md 规则与自定义斜杠命令，工作区标签自动取自本地 DSH 工作区列表并保持相同顺序；自动扫描其他 AI 编码工具（Claude Code、Cursor、Windsurf、GitHub Copilot、Cline、Roo Code、Continue、Kiro、Gemini CLI、Codex CLI、OpenCode）或用户手写的规则与命令文件并一次性导入对应作用域，只读取源文件而不执行或改写内容，DSH 原生已加载的规则不重复导入，条件规则与含工具专属执行语法的命令只导入为禁用待人工确认；支持启用/禁用、写入 AGENTS.md 前自动备份、位置参数模板（$1 到 $9）与命令名冲突检查。

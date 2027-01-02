@@ -2,5 +2,5 @@ url: https://github.com/SheepofSheep/dsh-doyourweb
 name: SheepofSheep/dsh-doyourweb
 category: browser
 description:
-  en: 'DoYourWeb 0.3.1 lets you select existing Chrome or Edge tabs from the DSH sidebar or with @, annotate elements and run browser actions with live progress and a stop button. Navigate search results with the keyboard. Progress updates pause when hidden and omit form text and URL parameters. On Windows, reference running apps and use MCP or CLI connectors. For desktop input, the plugin points to native DSH Computer Use when available, with separate permissions. The old driver installer and desktop overlay have been removed. Browser actions require Chrome or Edge 125+ and manual pairing of the bundled MV3 extension.'
-  zh: 'DoYourWeb 0.3.1 可从 DSH 侧栏或用 @ 选择已打开的 Chrome / Edge 标签页，批注元素、执行网页操作、查看进度或随时停止。搜索结果支持方向键和回车选页，进度提示隐藏表单正文和网址参数，页面隐藏时暂停轮询。Windows 上可引用运行中的应用，使用 MCP / CLI 连接器。桌面键鼠操作按会话能力引导至 DSH 原生自动电脑操作，需独立授权。已移除旧驱动安装入口和桌面覆盖层。浏览器操作需 Chrome / Edge 125+，手动加载并配对随包提供的 MV3 扩展。'
+  en: 'DoYourWeb 0.3.2 lets DSH control Chrome and Edge tabs, annotate page elements and show live click feedback. Optional session access covers existing and new web pages across connected windows or one selected window. It reuses matching URLs and checks for repeated clicks and form submissions. Requires Chrome or Edge 125+ and pairing with the bundled extension.'
+  zh: 'DoYourWeb 0.3.2 支持在 DSH 操控 Chrome 和 Edge 标签页、批注元素并查看实时点击反馈。开启会话授权后可直接访问已有和新开的普通网页，也可限定单个窗口。优先复用相同网址，检查重复点击和表单提交。需 Chrome 或 Edge 125 及以上版本，并配对随包提供的扩展。'

@@ -1,0 +1,7 @@
+url: https://github.com/HanX90/turn-model-badge
+name: HanX90/turn-model-badge
+category: ui
+description:
+  en: 'Shows the model that actually served each completed conversation turn as a small pill beneath the reply, so a session where you switch models stays readable. Reads per-turn attribution already recorded in the session log; sends nothing, modifies nothing.'
+  zh: '在每轮已完成的回复下方用小标签显示该轮实际使用的模型，切换过模型的会话也能一眼看清哪一轮是谁回答的。只读取会话日志里已有的每轮归属数据，不发送、不修改任何内容。'
+icon: https://raw.githubusercontent.com/HanX90/turn-model-badge/main/icon.png

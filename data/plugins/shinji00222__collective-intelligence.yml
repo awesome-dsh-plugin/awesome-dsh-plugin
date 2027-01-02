@@ -1,0 +1,7 @@
+url: https://github.com/shinji00222/collective-intelligence
+name: shinji00222/collective-intelligence
+category: memory
+tarball: https://github.com/shinji00222/collective-intelligence/releases/download/v0.2.0-preview.36/dsh-persona-twin-0.2.0-preview.36.tgz
+description:
+  en: 'Local-first digital twins and persistent Markdown memory for DeepSeek Harness: per-persona cross-session memory, BDES decision cores, verbatim RAG trace, holdout calibration, and blind-first multi-persona group debates.'
+  zh: '面向 DeepSeek Harness 的本地数字孪生与持久 Markdown 记忆工作台：每个人格独立跨会话记忆、BDES 决策内核、原文 RAG 追溯、留出法校准，以及先独立表态再讨论的多角色群聊。'

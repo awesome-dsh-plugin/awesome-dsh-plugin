@@ -1,0 +1,6 @@
+url: https://github.com/unknown3310v0/dsh-diagrams/tree/main/packages/mermaid
+name: unknown3310v0/dsh-diagrams#mermaid
+category: docs
+description:
+  en: 'Renders Mermaid code fences in DSH chat as zoomable, pannable diagrams, entirely in the browser with the rendering engine bundled. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 对话里把 Mermaid 代码块渲染成可缩放、可拖拽的图；纯浏览器运行，渲染引擎随插件内置。注：注册了未接入 DSH 路由准入的 HTTP 路由。

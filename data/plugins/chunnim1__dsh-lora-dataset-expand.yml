@@ -1,0 +1,6 @@
+url: https://github.com/chunnim1/dsh-lora-dataset-expand
+name: chunnim1/dsh-lora-dataset-expand
+category: skill
+description:
+  en: Augment an existing LoRA dialogue dataset with AI-written question variants and multi-turn expansions, then dedupe, split train/val and validate.
+  zh: 对已有 LoRA 对话数据集做 AI 改写式扩充（改写提问、扩展场景与多轮），并去重、划分 train/val、校验轮数与格式。

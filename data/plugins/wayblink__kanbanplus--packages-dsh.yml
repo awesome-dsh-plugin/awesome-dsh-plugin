@@ -1,0 +1,7 @@
+url: https://github.com/wayblink/kanbanplus/tree/main/packages/dsh
+name: wayblink/kanbanplus#dsh
+category: workflow
+icon: https://raw.githubusercontent.com/wayblink/kanbanplus/main/packages/dsh/icon.png
+description:
+  en: 'KanbanPlus (/kb) for DeepSeek Harness: shared event-sourced kanban board over the kb CLI with a 21-action board tool, /kb and /ukb slash commands, a KanbanPlus right-sidebar panel with workspace auto-scoping, a live composer chip, and one-click full Web UI launch (requires the `kanbanplus` CLI). Note: registers HTTP routes without DSH route admission.'
+  zh: KanbanPlus（/kb）DSH 插件：基于 kb CLI 的人机共享事件溯源看板，提供 21 动作看板工具、/kb 与 /ukb 斜杠命令、按工作区自动筛选的 KanbanPlus 右侧栏面板、输入框实时计数胶囊，以及一键启动完整 Web UI（需配合 `kanbanplus` CLI 使用）。注：注册了未接入 DSH 路由准入的 HTTP 路由。

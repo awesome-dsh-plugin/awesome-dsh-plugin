@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-decimal-ledger
+name: MeliodasYa/dsh-decimal-ledger
+category: dev
+description:
+  en: 'Zero-token double-entry accounting and financial ledger integrity auditor flagging direct balance overwrites without journal records, single-sided postings, unchecked negative/zero transfers, cross-currency additions, and UPDATE/DELETE mutations on ledger logs, with a BigInt journal generator.'
+  zh: '零 Token 复式记账与金融账本一致性审计器：揪出跳过流水直接改写余额字段、借贷不平的单边记账、未拦截负数/零金额的转账、不同币种直接加减以及对流水日志表执行 UPDATE/DELETE，并生成基于 BigInt 最小货币单位的严格复式记账引擎。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-decimal-ledger/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-decimal-ledger/releases/download/v0.1.0/dsh-decimal-ledger-0.1.0.tgz

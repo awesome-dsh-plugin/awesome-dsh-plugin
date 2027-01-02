@@ -1,0 +1,7 @@
+url: https://github.com/ArmageddonKnight/dsh-plugins/tree/main/packages/readonly-session
+name: ArmageddonKnight/dsh-plugins#readonly-session
+category: session
+description:
+  en: Opens any session in a read-only tab in the right sidebar without attaching to or resuming its agent, with a session picker, context-menu and /readonly entry points and blocked composer/action controls; pure client UI with no HTTP routes.
+  zh: 在右侧边栏的只读标签页中打开任意会话而不连接或唤醒其 Agent，提供会话选择器、右键菜单和 /readonly 入口并屏蔽输入框与操作控件；纯前端插件，不注册 HTTP 接口。
+icon: https://raw.githubusercontent.com/ArmageddonKnight/dsh-plugins/main/market/icons/readonly-session.png

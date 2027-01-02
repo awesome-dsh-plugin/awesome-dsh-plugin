@@ -1,0 +1,6 @@
+url: https://github.com/amphyxs/dsh-timed-auto-permissions-mode
+name: amphyxs/dsh-timed-auto-permissions-mode
+category: security
+description:
+  en: 'Timed Auto-mode for DeepSeek Harness: adds a 60-second countdown to the Auto review permission preset, so held permission requests and model questions are answered automatically with the recommended answer when you do not respond, and every decision is appended to an audit file in the workspace.'
+  zh: 为 DeepSeek Harness 的 Auto review 权限预设增加 60 秒倒计时，你未及时回答的权限请求与模型提问会在超时后自动放行或提交推荐答案，并把每次决定追加到工作区的审计文件。

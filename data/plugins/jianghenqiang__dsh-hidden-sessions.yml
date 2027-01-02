@@ -1,0 +1,6 @@
+url: https://github.com/jianghenqiang/dsh-hidden-sessions
+name: jianghenqiang/dsh-hidden-sessions
+category: session
+description:
+  en: 'Hides conversations from the DSH sidebar without archiving them, so hidden conversations keep running, their scheduled tasks stay active, and clicking one opens it directly.'
+  zh: '把会话从侧边栏隐藏而不归档：隐藏后的会话仍照常运行、自动化任务保持有效，点击即可直接打开对话。'

@@ -1,0 +1,6 @@
+url: https://github.com/easy66666666/dsh-easy-brand
+name: easy66666666/dsh-easy-brand
+category: ui
+description:
+  en: 'Customizes the DSH brand surface and interface: admin-only editable brand name, mark letter, favicon, tab title, PWA manifest and welcome dialog, plus per-patch toggles and custom cards for the automation-task empty state. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '定制 DSH 的品牌可见面与界面：管理员可编辑品牌名、字母标、favicon、页签标题、PWA manifest 与首启欢迎弹窗，并提供逐项补丁开关及自动化任务空态的自定义推荐卡片。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'

@@ -1,0 +1,6 @@
+url: https://github.com/adamcjm/dsh-enhancer
+name: adamcjm/dsh-enhancer
+category: ui
+description:
+  en: Adds workspace sidebar tools to open workspace folders, hide and restore workspaces, restore sessions from a trash with configurable retention, select sessions within a workspace, and show workspace status badges.
+  zh: 为工作区侧边栏添加打开工作区文件夹、隐藏与恢复工作区、带可配置保留期的会话回收站、工作区内会话多选以及工作区状态徽标。

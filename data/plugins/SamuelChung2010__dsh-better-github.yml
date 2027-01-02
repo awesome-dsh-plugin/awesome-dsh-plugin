@@ -1,0 +1,7 @@
+url: https://github.com/SamuelChung2010/dsh-better-github
+name: SamuelChung2010/dsh-better-github
+category: git
+icon: https://raw.githubusercontent.com/SamuelChung2010/dsh-better-github/main/assets/peek.png
+description:
+  en: Uses the local GitHub CLI login to import issues into chat drafts, manage issues and pull requests, review diffs and check CI in DSH.
+  zh: 复用本机 GitHub CLI 登录，在 DSH 中将 Issue 引入会话草稿、管理 Issue 和 PR、评审代码差异并查看 CI 状态。

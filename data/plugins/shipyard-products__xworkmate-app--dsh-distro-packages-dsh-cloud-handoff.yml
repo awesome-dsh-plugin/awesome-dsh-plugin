@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/xworkmate-app/tree/main/dsh-distro/packages/dsh-cloud-handoff
+tarball: https://github.com/shipyard-products/xworkmate-app/releases/download/dsh-cloud-handoff-v0.1.0/ai-workspace-lab-dsh-cloud-handoff-0.1.0.tgz
+name: shipyard-products/xworkmate-app#dsh-cloud-handoff
+category: remote
+description:
+  en: Syncs sessions between XWorkmate Desktop and Cloud-Web through cloud-relay handoff and incremental resume.
+  zh: 通过云端中继接力与增量恢复，在 XWorkmate 桌面端与 Cloud-Web 之间同步会话。

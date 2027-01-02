@@ -1,0 +1,7 @@
+url: https://github.com/luzhenxing/dsh-git-card
+name: luzhenxing/dsh-git-card
+category: git
+description:
+  en: Shows the session repository's Git branch, working-tree changes, upstream state, recent commits and stashes in DSH conversations and the session list.
+  zh: 在 DSH 对话界面和会话列表中显示当前会话仓库的 Git 分支、工作区改动、上游同步状态、最近提交和 Stash。
+icon: https://raw.githubusercontent.com/luzhenxing/dsh-git-card/master/assets/icon-180.png

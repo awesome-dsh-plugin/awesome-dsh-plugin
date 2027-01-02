@@ -1,0 +1,6 @@
+url: https://github.com/mxn404/deepseek-plugins/tree/main/packages/dsh-lifecycle-hooks
+name: mxn404/deepseek-plugins#dsh-lifecycle-hooks
+category: workflow
+description:
+  en: 'Declarative lifecycle hooks committed as layered .dsh/hooks.json files: builtin, command or module handlers gate tool calls, rewrite tool results, inject session and step context, and continue a stopping turn, with per-run audit records.'
+  zh: '以分层 .dsh/hooks.json 提交的声明式生命周期钩子：builtin、command 或 module handler 拦截工具调用、改写工具结果、注入会话与步骤上下文并让停下的 turn 继续，每次运行写审计记录。'

@@ -1,0 +1,6 @@
+url: https://github.com/schvinkk/dsh-mediaforge
+name: schvinkk/dsh-mediaforge
+category: workflow
+description:
+  en: 'Local-first creator workbench in DSH with six mediaforge_* tools, a sidebar workspace, trend radar, topic library, draft editor, seven-platform formatting, and a publishing checklist; basic workflows run without AI.'
+  zh: '面向创作者的本地优先 DSH 工作台：提供 6 个 mediaforge_* 工具与侧栏工作台，包含热点雷达、选题库、写作编辑器、七平台排版与发布检查清单；不接 AI 也能完成基础流程。'

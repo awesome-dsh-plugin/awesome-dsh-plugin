@@ -2,7 +2,6 @@ url: https://github.com/xiaolai181/dsh_laivox_tts
 name: xiaolai181/dsh_laivox_tts
 category: voice
 description:
-  en: 'Turns TXT and EPUB novels into narrated or multi-voice audiobooks with Edge TTS, reads chat replies aloud, and gives the agent tools to add, import and queue books.'
-  zh: '把 TXT / EPUB 小说做成单人朗读或多角色有声书（Edge TTS），朗读对话里的回答，并为 AI 提供建书、导入和排队制作的工具。'
+  en: 'Multi-voice audio drama studio for DSH: import TXT/EPUB/PDF/MD/DOCX with AI casting, cloud scripting & line-by-line refinement. Mix engines per book—built-in Edge TTS, LaiVox expressive voices, and 7+ third-party/local TTS (Xiaomi MiMo, Breeze Blue, DashScope, SiliconFlow, MiniMax, ElevenLabs, Fish Audio), plus stems export, chat read-aloud & AI queueing tools.'
+  zh: '多角色有声剧配音工作台：导入 TXT/EPUB/PDF/MD/DOCX，支持 AI 编剧、云端精编与编导台逐句精修；单书多引擎混配，内置 Edge 开箱即用，支持 LaiVox 拟人配音与小米 MiMo、Breeze Blue、百炼、硅基流动、MiniMax、ElevenLabs、Fish Audio 等 7+ 第三方及本地 TTS，含分轨导出、对话朗读与 AI 排队建书。'
 icon: https://raw.githubusercontent.com/xiaolai181/dsh_laivox_tts/main/assets/icon-180.png
-tarball: https://github.com/xiaolai181/dsh_laivox_tts/releases/latest/download/dsh-laivox-tts.tgz

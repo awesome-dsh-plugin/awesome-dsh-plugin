@@ -1,0 +1,6 @@
+url: https://github.com/yfwu2020/dsh-file-preview
+name: yfwu2020/dsh-file-preview
+category: ui
+description:
+  en: 'Preview files from the current conversation in a sidebar or full-screen viewer: images, Markdown, code, web pages, PDF and 3D models, with recent-file switching, image zoom and a file index.'
+  zh: 按会话顺序预览文件：支持侧栏与全屏查看图片、Markdown、代码、网页、PDF 和 3D 模型，并提供最近文件往返、图片缩放与文件总览。

@@ -1,6 +1,7 @@
 url: https://github.com/rongyishuaige7/dsh-stats
 name: rongyishuaige7/dsh-stats
 category: usage
+icon: https://raw.githubusercontent.com/rongyishuaige7/dsh-stats/main/assets/icon-180.png
 description:
-  en: 'Project-level usage hub for DSH: per-project token, time and cost, with half-hour swimlanes, 26-week activity heatmaps and provider balance alerts; unpriceable usage is flagged rather than estimated.'
-  zh: 'DSH 项目级全局用量中心：按项目统计 Token、工时与费用，支持半小时节奏泳道、26 周全局热力图与多 Provider 余额预警；无法确认计价的部分会标注而非估算。'
+  en: 'DSH Usage: tokens, development time and cost by project, day and month, with half-hour timelines, a 26-week heatmap, cache savings, peak-rate hours and account balances with low-balance alerts and days-left estimates; usage without a confirmed price is flagged, not estimated.'
+  zh: 'DSH Usage：按项目、日、月统计 Token、开发时间与费用，含半小时时间线、26 周热力图、缓存节省、高峰价时段，以及带余额提醒和可用天数估算的账户余额；无法确认价格的用量会标注而非估算。'

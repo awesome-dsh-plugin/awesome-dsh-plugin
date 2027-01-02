@@ -1,0 +1,6 @@
+url: https://github.com/yhx-first/dsh-session-batch-entry
+name: yhx-first/dsh-session-batch-entry
+category: session
+description:
+  en: Adds a left-sidebar Session Batch Manager button for DeepSeek Harness, opening a local built-in browser page to search, filter, archive, restore, delete, and export sessions.
+  zh: 为 DeepSeek Harness 左侧边栏添加「会话批量管理」按钮，在内置浏览器本地页面中搜索、筛选、批量归档、恢复、删除并导出会话。

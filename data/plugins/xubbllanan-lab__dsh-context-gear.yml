@@ -1,0 +1,7 @@
+url: https://github.com/xubbllanan-lab/dsh-context-gear
+name: xubbllanan-lab/dsh-context-gear
+category: session
+description:
+  en: 'Session-scoped manual context window switch (300K / 600K / 1M; Auto removed) with a 6-row compact dot-matrix belt. The knob slides to whichever tier the pointer points to (continuous tracking across tiers during a single press) and always lands on exact tier positions, never stopping halfway between tiers; release commits the pointed tier and fires contour impact sparks. Fast convex magnetic glide (55-105ms) with native OS link-hand cursor via CSS cursor:pointer (system IDC_HAND, no embedded cursor images). 320ms smooth tier transitions, hover-immediate popover, left-scrolling dotted bands. Compatible with dsh-claude-style.'
+  zh: '会话级手动上下文窗口切换（300K / 600K / 1M，已彻底移除 Auto），6 行紧凑圆点条带：鼠标指到哪档滑块就滑到哪档（同一次按住可在多档间连续来回跟随），每次落点精确停在档位上、绝不停在两档中间缝隙，松手提交指向档位并触发杠杆轮廓火星；滑行时长 55–105ms，悬停与拖动统一采用系统默认手光标（CSS cursor:pointer，直接调用系统 IDC_HAND 链接手光标，不内嵌任何光标图片），跟随系统光标方案与清晰度；含悬停立即弹出、320ms 切档过渡与左滚点阵带；兼容 dsh-claude-style。'
+tarball: https://github.com/xubbllanan-lab/dsh-context-gear/releases/download/v0.2.26/dsh-context-gear-0.2.26.tgz

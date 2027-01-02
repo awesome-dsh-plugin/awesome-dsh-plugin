@@ -1,0 +1,6 @@
+url: https://github.com/tiwolf/dsh-asset-precipitation
+name: tiwolf/dsh-asset-precipitation
+category: tools
+description:
+  en: Turns repeatedly used commands and scripts from agent runs into searchable, reusable tool assets with preflight recommendations, deduplication, security checks, and a local dashboard.
+  zh: 将 Agent 执行中反复使用的命令与脚本沉淀为可检索、可复用的工具资产，并提供前置推荐、查重、安全门禁与本地看板。

@@ -1,0 +1,7 @@
+url: https://github.com/xiaobaga281/dsh-seer
+name: xiaobaga281/dsh-seer
+category: ui
+tarball: https://github.com/xiaobaga281/dsh-seer/releases/download/v2.4.3/dsh-seer-2.4.3.tgz
+description:
+  en: 'Input prediction for DeepSeek Harness: after an assistant reply finishes, predicts your next message as wrapping ghost text in the empty composer, keeps the input caret visible, and inserts the suggestion into the draft with Tab. Supports learning writing style from recent messages, up to three candidates switched with ↑/↓, streaming preview, and a configurable prediction model that fails clearly instead of falling back. Uses the current session model by default; model calls may incur charges. The latest version is available on GitHub: `dsh plugin --profile web add github:xiaobaga281/dsh-seer`.'
+  zh: 'DeepSeek Harness 输入预测：助手回复结束后，在空输入框里以自动换行的浅色预测文字给出下一条消息并保留输入光标，按 Tab 填入草稿。支持从近期消息学习写作风格、最多三条候选（↑/↓ 切换）、流式预览，以及可自行配置、无效时明确报错而不回退的预测模型。默认跟随当前会话模型，调用模型可能产生费用。最新版可在 GitHub 获取：`dsh plugin --profile web add github:xiaobaga281/dsh-seer`。'

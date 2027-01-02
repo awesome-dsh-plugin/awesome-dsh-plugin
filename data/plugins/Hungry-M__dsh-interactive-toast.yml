@@ -1,0 +1,6 @@
+url: https://github.com/Hungry-M/dsh-interactive-toast
+name: Hungry-M/dsh-interactive-toast
+category: notify
+description:
+  en: Reply to completed turns, open questions in the original chat and handle one-time approvals from Windows notifications in DeepSeek Harness Desktop.
+  zh: 在 Windows 通知中直接回复已完成的会话、处理一次性授权，或点击提问提醒回到 DeepSeek Harness 桌面端的原会话作答。

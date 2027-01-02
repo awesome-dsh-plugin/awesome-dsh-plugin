@@ -1,0 +1,7 @@
+url: https://github.com/ziyu-agile/dsh-plugin-skydive-launcher
+name: ziyu-agile/dsh-plugin-skydive-launcher
+category: ui
+description:
+  en: 'Skydive-style Computer Use launcher & macOS native frosted-glass Dynamic Island for DeepSeek Harness: one-click sidebar trigger with permission check, app-icon inline approval drawer, and auto-compiled virtual cursor trajectory animations.'
+  zh: 'DeepSeek Harness Skydive 风格电脑操控快捷入口与 macOS 原生毛玻璃灵动岛：左边栏一键鉴权启动、全系统置顶悬浮、App 图标内联授权审批、自动编译虚拟鼠标轨迹动画。'
+icon: https://raw.githubusercontent.com/ziyu-agile/dsh-plugin-skydive-launcher/main/docs/assets/icon-180.png

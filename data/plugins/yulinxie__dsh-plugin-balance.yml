@@ -1,0 +1,6 @@
+url: https://github.com/yulinxie/dsh-plugin-balance
+name: yulinxie/dsh-plugin-balance
+category: usage
+description:
+  en: Shows the DeepSeek account balance, spend today and this month, token usage and the effective unit price of the current model in a slim bottom bar, with a hover breakdown.
+  zh: 在窗口底部的细状态栏显示 DeepSeek 账户余额、今日与本月消费、Token 用量及当前模型的有效单价，悬停可看分类明细。

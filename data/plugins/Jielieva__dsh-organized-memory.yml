@@ -1,0 +1,6 @@
+url: https://github.com/Jielieva/dsh-organized-memory
+name: Jielieva/dsh-organized-memory
+category: memory
+description:
+  en: Cross-session memory for DSH with categorized entries, four tiers and forgetting-curve reviews, a memory tool with automatic digests and keyword recall, and a Memory page. Registers HTTP routes without guaranteed DSH route admission on all supported versions.
+  zh: 为 DSH 提供跨会话长期记忆，支持分类条目、四档位与遗忘曲线复习、自动摘要与关键词召回的记忆工具，以及记忆页面。注册了 HTTP 路由，并非所有支持的版本都保证执行 DSH 路由准入。

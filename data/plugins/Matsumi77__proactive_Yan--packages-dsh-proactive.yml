@@ -1,0 +1,7 @@
+url: https://github.com/Matsumi77/proactive_Yan/tree/main/packages/dsh-proactive
+name: Matsumi77/proactive_Yan#dsh-proactive
+category: agi
+description:
+  en: 'DSH 0.4+ fork of john-walks-slow/dsh-proactive for host-level proactive wake-ups: consolidates the six upstream tools into one proactive tool (set, list, cancel, reclaim; 4,136 vs. 19,705 schema chars), adds spread batches (1–8 one-shot alarms sharing a batch_id), optional prompt with a standalone note field, failure echo (lastError/lastErrorAt), and auth-required web panel routes.'
+  zh: '面向 DSH 0.4+ 的 john-walks-slow/dsh-proactive 社区分支，提供宿主级主动唤醒与定时闹钟：将上游 6 个工具合并为单个 proactive 工具（set/list/cancel/reclaim，schema 从 19,705 字符减至 4,136 字符），新增散布钟 spread（1–8 个共用 batch_id 的一次性闹钟）、可选 prompt 与独立 note 备忘、失败回声（lastError/lastErrorAt），以及要求鉴权的 Web 管理面板接口。'
+tarball: https://github.com/Matsumi77/proactive_Yan/releases/download/v0.4.0/dsh-proactive-yan-0.4.0.tgz

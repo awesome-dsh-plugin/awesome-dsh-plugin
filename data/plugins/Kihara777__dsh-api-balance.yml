@@ -1,0 +1,7 @@
+url: https://github.com/Kihara777/dsh-api-balance
+name: 用量环 · dsh-api-balance
+category: usage
+description:
+  en: A usage ring and popover for DeepSeek Harness showing account balance, usage breakdown, cost charts and service status, with peak/off-peak and Chinese public-holiday billing markers (7 festival themes), local Breeze voice alerts, and model/cloned-voice settings.
+  zh: 在 WebUI 用量圆环与弹出面板中显示 DeepSeek 账户余额、用量明细、消耗图表与服务状态，支持峰谷 / 中国法定节假日低谷计费标记（7 套节日主题色）、本地 Breeze 语音提醒及模型/克隆音色设置。
+icon: https://raw.githubusercontent.com/Kihara777/dsh-api-balance/main/assets/icon-180.png

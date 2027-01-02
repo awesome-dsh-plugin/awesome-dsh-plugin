@@ -1,0 +1,7 @@
+url: https://github.com/survive202001-lab/dsh-home-steward
+name: survive202001-lab/dsh-home-steward
+category: tools
+description:
+  en: 'Local-first household steward with daily activity heatmap, home/work/mixed modes, budgets, fridge inventory, meal check-ins, recipes, price memory and reminders.'
+  zh: '本地优先的家庭小管家：每日活动热力图、居家/工作/混合三模式、预算、冰箱库存、餐前消耗打卡、菜谱、价格记忆与提醒。'
+icon: https://raw.githubusercontent.com/survive202001-lab/dsh-home-steward/main/assets/icon.png

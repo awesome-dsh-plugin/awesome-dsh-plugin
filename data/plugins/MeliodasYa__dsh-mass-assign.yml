@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-mass-assign
+name: MeliodasYa/dsh-mass-assign
+category: security
+description:
+  en: 'Zero-token mass-assignment and over-posting auditor flagging req.body/request.json passed whole into ORM writes, Django all-fields serializers, permit!, setattr loops, and privileged role/isAdmin fields read from input, with an allowlist picker generator for JS/TS and Python.'
+  zh: '零 Token 批量赋值（Mass Assignment / Over-Posting）越权审计器：揪出 req.body/request.json 整包直灌 ORM 写入、Django 全字段序列化器、permit!、setattr 循环以及从请求读取 role/isAdmin 等特权字段，并一键生成 JS/TS 与 Python 白名单字段拾取器。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-mass-assign/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-mass-assign/releases/download/v0.1.0/dsh-mass-assign-0.1.0.tgz

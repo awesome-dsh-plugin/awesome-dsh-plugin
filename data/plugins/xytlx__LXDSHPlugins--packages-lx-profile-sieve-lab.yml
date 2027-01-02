@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-profile-sieve-lab
+name: xytlx/LXDSHPlugins#lx-profile-sieve-lab
+category: dev
+description:
+  en: Reproduce plugin conflicts in temporary profiles. Isolate a failing group and retest the fix.
+  zh: 在临时配置复现升级冲突，缩小故障组合并复验修复。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-profile-sieve-lab-0.6.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-profile-sieve-lab/assets/market.png

@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-plugin-dock
+name: zhangyukum/dsh-plugin-dock
+category: workflow
+description:
+  en: 'Right-side panel organizer dock for DSH (npm: @zhangyukum/dsh-plugin-dock): adds a same-width "整理框" section inside the session panel right below Environment, merging frequently used plugin shortcuts, the opening-brief yellow chips and the per-conversation task list; compact wrapping shortcut row with always-visible Manage and Search buttons (edit trigger prompt / reorder / remove / search installed plugins / right-click menu); click a shortcut to send its editable trigger prompt to the current conversation.'
+  zh: '右侧面板整理框·常用插件快捷入口（npm：@zhangyukum/dsh-plugin-dock）：在右侧会话面板「环境」下方新增同宽对齐的「整理框」分区，把常用插件快捷方式、开篇必读黄色小框与本对话任务栏整合在一起；常用插件紧凑标签行+常驻「管理/搜索」按钮（改触发语/排序/移除/搜索已安装插件/右键菜单）；点击快捷方式向当前对话发送可编辑触发语。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-plugin-dock/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-plugin-dock/releases/download/v1.0.1/zhangyukum-dsh-plugin-dock-1.0.1.tgz

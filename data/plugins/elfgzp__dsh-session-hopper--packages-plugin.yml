@@ -1,0 +1,8 @@
+url: https://github.com/elfgzp/dsh-session-hopper/tree/main/packages/plugin
+name: elfgzp/dsh-session-hopper#plugin
+category: remote
+description:
+  en: DSH Cluster (formerly DSH Session Hopper) connects paired computers through a self-hosted HTTPS relay and groups their sessions in the DSH workspace. Optional native views let you continue conversations side by side using each computer’s models and Web plugins. The current 0.9.0 download retains the old name and listens on LAN (0.0.0.0) with PIN authentication enabled by default.
+  zh: DSH 集群（原 DSH 串门）通过自建 HTTPS 中继连接多台电脑，在 DSH 工作区按设备组织会话。开启原生视图后可并排续聊，使用目标机的模型和 Web 插件。当前收录的 0.9.0 仍显示原名称，默认监听局域网（0.0.0.0）并开启 PIN 认证。
+icon: https://raw.githubusercontent.com/elfgzp/dsh-session-hopper/main/assets/relay.png
+tarball: https://github.com/elfgzp/dsh-session-hopper/releases/download/v0.9.0/dsh-session-hopper-0.9.0.tgz

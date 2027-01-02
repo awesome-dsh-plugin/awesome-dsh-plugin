@@ -1,0 +1,7 @@
+url: https://github.com/Depthinker925/whale-voice-call
+name: Depthinker925/whale-voice-call
+category: voice
+description:
+  en: 'Phone-style realtime voice chat for DeepSeek Harness with local speech recognition (SenseVoice, Paraformer, Whisper), cloud or local TTS, Live2D avatar, screen reading and video calls, persona and memory, daily call cards, and optional mobile access through dsh-pocket.'
+  zh: '在 DeepSeek Harness 会话中拨打 Live2D 鲸鱼娘电话：支持本地语音识别（SenseVoice、Paraformer、Whisper）与云端或本地语音合成、屏幕读取与视频通话、自定义人设与记忆、每日通话卡片，以及通过 dsh-pocket 的手机访问。'
+icon: https://raw.githubusercontent.com/Depthinker925/whale-voice-call/master/artifacts/icon-128.png

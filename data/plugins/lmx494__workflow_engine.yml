@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/workflow_engine
+name: lmx494/workflow_engine
+category: workflow
+description:
+  en: "Lubricant layer for the DSH plugin ecosystem: owns the workflowBus slot registry, deterministic orchestration, run persistence and fail-closed gates, without implementing business capabilities itself. Four slash commands wire independently usable plugins into fixed-order pipelines: /sr = retriever (dsh-memory-domains) → executor (current DSH agent) → reviewer (dsh-ai-review) → gate; /srh adds history (dsh-ai-history); /wsr starts with the whitebox-workflow planner and human approval; /wsrh adds history. Missing required slots refuse to start, review errors, timeouts, empty deliverables or unknown verdicts never pass, and run state is persisted under .workflow-run/. It also keeps the underlying pack-driven engine as a library, CLI and MCP server."
+  zh: DSH 插件生态的润滑层：只提供 workflowBus 槽位总线、确定性编排、run 状态持久化与 fail-closed 门禁，本身不实现业务能力。四个斜杠命令把可独立使用的插件按固定顺序串起来：/sr = 检索（dsh-memory-domains）→ 当前 DSH agent 执行 → 异源审查（dsh-ai-review）→ 门禁；/srh 追加历史实录（dsh-ai-history）；/wsr 先走白盒规划（whitebox-workflow）与人工审批；/wsrh 再追加历史实录。必需槽位缺失会拒绝启动，审查异常、超时、空交付物或未知裁决一律不通过，运行状态持久化在 .workflow-run/。同时保留底层 pack 驱动引擎作为库、CLI 与 MCP 服务。

@@ -2,5 +2,5 @@ url: https://github.com/rentaoyan0628-collab/dsh-bili-danmaku-lite
 name: rentaoyan0628-collab/dsh-bili-danmaku-lite
 category: notify
 description:
-  en: "Bilibili live-room danmaku for DSH: read live chat, send messages only after explicit confirm, hang out in a room in the background, optionally let the model decide whether to reply, and optionally transcribe stream audio to text; no video understanding. Setup needs a Python 3 venv with the bundled requirements plus Bilibili cookies; transcription additionally needs ffmpeg and a Whisper engine."
-  zh: "DSH 的 B 站直播弹幕插件：看弹幕、确认后才发弹幕、挂机听、可选 AI 自动接话与可选语音转写；不抽帧、不做视觉理解。使用前需自建 Python 3 虚拟环境并装好仓库里的 requirements，发弹幕需 B 站凭证；语音转写另需 ffmpeg 与 Whisper 引擎。"
+  en: "Bilibili Live companion for DSH. Follow chat, send authorized replies, and optionally enable AI chat, speech transcription or video frame sampling (off by default). Includes opening drafts, post-stream reports and per-room memory cards. Requires Python 3 dependencies and Bilibili credentials for posting. Transcription needs FFmpeg and Whisper; visual analysis needs FFmpeg and a vision model."
+  zh: "B 站直播助手：看弹幕、授权发弹幕，可选 AI 陪聊、语音转写和直播画面抽帧（默认关闭）。开播生成开场草稿，下播整理战报，每个直播间都有独立记忆卡。需安装 Python 3 依赖；发弹幕需 B 站凭证，转写需 FFmpeg 和 Whisper，画面分析需 FFmpeg 和视觉模型。"

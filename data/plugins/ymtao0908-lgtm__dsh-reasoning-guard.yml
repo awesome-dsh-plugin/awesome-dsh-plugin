@@ -1,0 +1,6 @@
+url: https://github.com/ymtao0908-lgtm/dsh-reasoning-guard
+name: ymtao0908-lgtm/dsh-reasoning-guard
+category: dev
+description:
+  en: 'Guards the llm/stream waterfall against stuck turns: five gates (verbatim reasoning replay, first-chunk and mid-stream silence, content starvation, and a degenerate-output gate for mojibake walls and leaked thinking tags) abort or mute the request with a readable message instead of spinning forever; a conservative mode only mutes and writes an audit log.'
+  zh: '挂在 llm/stream 瀑布上掐断卡死的请求：五道闸（原样复读、首包没来、中途停了、内容饥饿，以及针对乱码墙与裸露思考结束标记的退化输出闸）命中后要么静音思考增量、要么中止这一次请求并给出可读提示，不让界面无限转圈；保守模式只静音并记审计日志。'

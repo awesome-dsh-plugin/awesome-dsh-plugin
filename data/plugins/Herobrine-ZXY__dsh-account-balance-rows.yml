@@ -1,0 +1,6 @@
+url: https://github.com/Herobrine-ZXY/dsh-account-balance-rows
+name: Herobrine-ZXY/dsh-account-balance-rows
+category: usage
+description:
+  en: Show balances per configured model provider in Settings → Account and add a model visibility manager for the model picker.
+  zh: 在「设置 → 账号与余额」按已配置的模型提供商逐行显示余额，并提供模型选择器的模型显示管理。

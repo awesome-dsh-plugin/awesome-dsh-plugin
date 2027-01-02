@@ -1,0 +1,7 @@
+url: https://github.com/zhoufuyan/agent-bro
+name: zhoufuyan/agent-bro
+category: session
+icon: https://raw.githubusercontent.com/zhoufuyan/agent-bro/master/assets/icon-180.png
+description:
+  en: Switches a DeepSeek Harness session to be answered by an external CLI agent (Claude Code, Pi or Antigravity) chosen from a chip under the composer, keeping the dsh session trajectory, composer and model selection.
+  zh: 在输入框下方的控件里把 DeepSeek Harness 会话切换给外部 CLI agent（Claude Code、Pi 或 Antigravity）作答，保留 dsh 的会话轨迹、输入框与模型选择。

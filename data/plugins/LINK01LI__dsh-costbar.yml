@@ -1,0 +1,8 @@
+url: https://github.com/LINK01LI/dsh-costbar
+name: LINK01LI/dsh-costbar
+category: usage
+description:
+  en: 'Shows the current session cost in the DeepSeek Harness status bar, with per-sample pricing for 13 vendors and 108 models, DeepSeek peak/off-peak pricing, separate CNY/USD totals, and a usage dashboard. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '在 DSH 状态栏实时显示本次会话花费，支持 13 家厂商 108 个模型按真实样本计价、DeepSeek 峰谷价、人民币与美元独立累计，以及用量统计大窗口。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/LINK01LI/dsh-costbar/main/assets/icon-180.png
+tarball: https://github.com/LINK01LI/dsh-costbar/releases/download/v0.4.2/dsh-costbar-0.4.2.tgz

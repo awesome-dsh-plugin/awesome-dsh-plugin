@@ -1,0 +1,6 @@
+url: https://github.com/Lornatang/dsh-plugin/tree/main/packages/workflow/dsh-composer-predictions
+name: Lornatang/dsh-plugin#dsh-composer-predictions
+category: ui
+description:
+  en: 'Suggests the next message after a reply using the DSH session''s model. Tab on desktop or Space on mobile inserts an editable draft. Note: registers HTTP routes without DSH route admission.'
+  zh: 回复结束后使用 DSH 会话所选模型生成下一条消息建议，桌面按 Tab 或移动端按空格可填入可编辑草稿。注：注册了未接入 DSH 路由准入的 HTTP 路由。

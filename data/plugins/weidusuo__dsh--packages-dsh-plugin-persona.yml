@@ -1,0 +1,6 @@
+url: https://github.com/weidusuo/dsh/tree/main/packages/dsh-plugin-persona
+name: weidusuo/dsh#dsh-plugin-persona
+category: identity
+description:
+  en: 'Adds a user-authored persona from a Markdown file to the DSH system prompt and lets you edit it on a settings page, with changes taking effect on the next message.'
+  zh: '从 Markdown 文件读取用户编写的人设并注入 DSH 系统提示词，可在设置页直接编辑，保存后下一条消息即生效。'

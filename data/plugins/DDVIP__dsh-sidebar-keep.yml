@@ -1,0 +1,7 @@
+url: https://github.com/DDVIP/dsh-sidebar-keep
+name: DDVIP/dsh-sidebar-keep
+category: ui
+description:
+  en: 'Unpins sidebar panels that are not in your keep list on every page load, so they move into More.'
+  zh: '每次页面加载时自动取消侧边栏里不在保留名单中的面板固定，把它们收进「更多」。'
+icon: https://raw.githubusercontent.com/DDVIP/dsh-sidebar-keep/main/assets/icon-180.png

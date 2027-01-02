@@ -1,0 +1,6 @@
+url: https://github.com/qcy-good/dsh-compact-turnend
+name: qcy-good/dsh-compact-turnend
+category: usage
+description:
+  en: Defers context compaction to the end of a DSH turn. On 0.3.x it runs the official tool-result prune and older-history summary in one transaction at turn end; on 0.4.x it calls the official compactNow after the agent becomes idle, leaving range selection, checkpoint replacement and recent-message quoting to the official implementation. Guards cover an in-progress compaction, an official attempt this turn, a plugin attempt, subagents and a cooldown; dryRun, debug logging and a compat switch are configurable. Verified on DSH 0.3.0-rc.5 and 0.4.0-rc.2, including manual /compact and skipping after an official in-turn compaction.
+  zh: 把上下文压缩推迟到 DSH 回合结束。0.3.x 在回合收尾用一次事务完成官方工具结果剪枝与旧历史摘要；0.4.x 在 agent 进入 idle 后调用官方 compactNow，把范围选择、检查点替换与近期对话引用交给官方实现。守卫覆盖进行中的压缩、本回合官方尝试、插件尝试、子代理与冷却；可配置 dryRun、debug 日志与 compat 开关。已在 DSH 0.3.0-rc.5 与 0.4.0-rc.2 实测，含手动 /compact 与官方回合内压缩后的跳过。

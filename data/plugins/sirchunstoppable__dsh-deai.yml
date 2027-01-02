@@ -1,0 +1,6 @@
+url: https://github.com/sirchunstoppable/dsh-deai
+name: sirchunstoppable/dsh-deai
+category: ui
+description:
+  en: "Detects and fixes the \"AI flavor\" in AI-generated frontend UI — fluff copy, purple/cyan gradients, oversized radii, glassmorphism, emoji abuse, and mock data."
+  zh: "检测并修复 AI 生成前端界面中的「AI 味」——废话文案、紫青渐变、过度圆角、玻璃拟态、emoji 滥用与 mock 数据。"

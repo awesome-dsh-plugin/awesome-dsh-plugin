@@ -1,0 +1,6 @@
+url: https://github.com/HXD3B-0055/dsh-keyword-search
+name: HXD3B-0055/dsh-keyword-search
+category: session
+description:
+  en: Adds a search page to the DeepSeek Harness sidebar and a keyword_search tool for past conversations. Type a full sentence and it tries the exact phrase, extracted keywords, fuzzy fragments and pinyin initials, with filters for speaker, date range and workspace. Read-only and local, with no model calls.
+  zh: 给 DeepSeek Harness 侧边栏加上历史对话搜索页，并提供 keyword_search 工具。直接输入整句话，自动按整句、关键词、模糊片段和拼音首字母匹配，可按你说过/AI 说过、时间范围和工作区筛选。只读本机记录，不调用模型。

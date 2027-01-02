@@ -1,0 +1,7 @@
+url: https://github.com/shyguochao/dsh-macos-adapt
+name: shyguochao/dsh-macos-adapt
+category: tools
+description:
+  en: Adapts macOS clipboard screenshots for DSH by sniffing image bytes, correcting misleading MIME types, and converting TIFF, BMP, and HEIC images to PNG before upload. Some HTTP routes explicitly use anonymous access at the DSH layer.
+  zh: 适配 macOS 剪贴板截图：上传前按真实字节纠正图片 MIME 类型，并将 TIFF、BMP、HEIC 等格式转换为 PNG 后交给 DSH。部分 HTTP 路由在 DSH 层显式设为匿名。
+tarball: https://github.com/shyguochao/dsh-macos-adapt/releases/download/v0.2.0/dsh-macos-adapt-0.2.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/sparkjokerben/dsh-async-ask
+name: sparkjokerben/dsh-async-ask
+category: workflow
+description:
+  en: Makes native user questions asynchronous so the assistant can keep working, with the answer returning later as a new user message.
+  zh: 让原生提问默认异步返回，助手可以继续处理工作，回答会稍后作为新的用户消息回到会话。

@@ -1,0 +1,6 @@
+url: https://github.com/L1pm/dsh-plugins/tree/main/dsh-long-memory
+name: L1pm/dsh-plugins#dsh-long-memory
+category: memory
+description:
+  en: Saves a cross-workspace long-term memory and injects confirmed entries into every session, with a read-only sidebar panel.
+  zh: 跨工作区保存长期记忆并将已确认条目注入每个会话，附带只读侧边栏面板。

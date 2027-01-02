@@ -1,0 +1,6 @@
+url: https://github.com/cookyyykc/dsh-ai-tudou
+name: cookyyykc/dsh-ai-tudou
+category: skill
+description:
+  en: 'DeepSeek Harness plugin that registers the user-only ai-tudou skill for rewriting rough notes or drafts into prompts for another AI without executing them, adds a / menu entry, and provides an opt-in default-invocation switch (off by default).'
+  zh: 'DeepSeek Harness 插件：注册仅用户可调用的 ai-tudou 技能，把口述、草稿或模糊需求改写成可直接交给另一个 AI 的提示词（只改写、不执行），增加 / 菜单入口，并提供默认关闭的默认调用开关。'

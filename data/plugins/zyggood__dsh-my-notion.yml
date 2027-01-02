@@ -1,0 +1,7 @@
+url: https://github.com/zyggood/dsh-my-notion
+name: zyggood/dsh-my-notion
+category: docs
+icon: https://raw.githubusercontent.com/zyggood/dsh-my-notion/main/assets/icon-180.png
+description:
+  en: Local-first Notion-style knowledge workspace and multi-view database plugin backed by SQLite with FTS5 search, nested pages, block editing, and lazy-loaded TipTap editor.
+  zh: 基于本地 SQLite 的 Notion 风格知识库与多视图数据库插件，支持嵌套页面、块编辑、[[页面链接]]、FTS5 全文检索与按需懒加载 TipTap 编辑器。

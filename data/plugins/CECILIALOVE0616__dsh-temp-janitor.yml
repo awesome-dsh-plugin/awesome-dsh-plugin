@@ -1,0 +1,6 @@
+url: https://github.com/CECILIALOVE0616/dsh-temp-janitor
+name: CECILIALOVE0616/dsh-temp-janitor
+category: tools
+description:
+  en: 'Lists and cleans up dsh-workspace-changes-* snapshot directories left in the system temp folder, with a DSH settings page, optional right-sidebar tab, startup cleanup of stale host leftovers, and guarded manual deletion on Windows. Note: registers HTTP routes without DSH route admission.'
+  zh: 列出并清理 DSH 在系统 Temp 下残留的 dsh-workspace-changes-* 快照目录，提供设置页面板与可选右侧栏页签、启动时清理旧宿主残留，并在 Windows 上带确认保护地手动删除。注：注册了未接入 DSH 路由准入的 HTTP 路由。

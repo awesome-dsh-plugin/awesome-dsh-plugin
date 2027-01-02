@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-workspace-label
+name: miorin-chan/dsh-session-workspace-label
+category: ui
+description:
+  en: Displays the workspace name and timestamp or pending status as a second line under each session title in the flat single-list sidebar view.
+  zh: 在侧栏「单列表」分组视图中，于每条会话标题下方显示所属工作区与时间或待处理状态，悬停查看完整工作区名。

@@ -1,0 +1,6 @@
+url: https://github.com/shuxidemosheng/dsh-cashbook
+name: shuxidemosheng/dsh-cashbook
+category: tools
+description:
+  en: Local SQLite bookkeeping plugin with multi-account and credit-card tracking, budgets, recurring rules, balance reconciliation, statement import for WeChat (CSV/XLSX), Alipay (CSV) and bank CSV files, approval-gated writes, and a read-only sidebar dashboard.
+  zh: 本地 SQLite 个人记账插件：多账户与信用卡欠款/账单日管理、月度预算、定期规则、余额校准与错账更正，支持导入微信（CSV/XLSX）、支付宝（CSV）与银行 CSV 账单（先预览再确认，可整批回滚），写操作走宿主原生审批，并提供侧边栏只读看板。

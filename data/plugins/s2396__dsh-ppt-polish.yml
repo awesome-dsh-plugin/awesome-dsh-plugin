@@ -1,0 +1,7 @@
+url: https://github.com/s2396/dsh-ppt-polish
+name: s2396/dsh-ppt-polish
+category: ui
+description:
+  en: 'Annotate regions on native PPTX slides inside DeepSeek Harness and edit every mark in a persistent right-hand page sidebar even after collapsing it; the dedicated conversation AI polishes text, shapes, images and layout locally, validated edits become rollback-capable versions, and explicit backup-protected writeback verifies the original in place. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 左侧栏打开原生 PPTX 精修工作台：在幻灯片上框选并写明修改要求，右侧「本页标注」栏始终列出当前页全部标注，可随时展开直接编辑意图、说明或素材；由稿件专属对话里的 AI 对文案、字号、间距、位置、形状与图片做局部精修，校验通过才发布可回滚版本，原文件仅在显式写回时先备份、原位覆盖并回读校验。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/s2396/dsh-ppt-polish/main/assets/icon-180.png

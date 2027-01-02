@@ -1,0 +1,7 @@
+url: https://github.com/fidstar/dsh-chemical-draw-skill
+name: fidstar/dsh-chemical-draw-skill
+category: tools
+description:
+  en: Draws RDKit-validated chemical structure diagrams from names, SMILES or InChI in DSH, with skeletal, structural, condensed, Fischer and 3D outputs.
+  zh: 在 DSH 中把化学名称、SMILES 或 InChI 解析为经 RDKit 校验的分子结构，输出键线式、结构式、结构简式、费歇尔投影式与 3D 模型。
+icon: https://raw.githubusercontent.com/fidstar/dsh-chemical-draw-skill/main/assets/icon-180.png

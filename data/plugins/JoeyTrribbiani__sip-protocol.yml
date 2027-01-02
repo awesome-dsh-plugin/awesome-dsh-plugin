@@ -2,5 +2,5 @@ url: https://github.com/JoeyTrribbiani/sip-protocol
 name: JoeyTrribbiani/sip-protocol
 category: security
 description:
-  en: 'End-to-end encryption for inter-agent messaging: triple-DH handshake with three cipher suites (X25519+ChaCha20-Poly1305, SM2/SM3/SM4-GCM Chinese national standards, or a hybrid post-quantum X25519+ML-KEM-768 per FIPS 203), session rekeying, streaming encrypted file artifacts (.sipft), and agent tools for handshake, encrypt and decrypt backed by the Python library sip_protocol (565 tests, two adversarial review rounds).'
-  zh: '智能体间消息的端到端加密：三重 DH 握手，三种密码套件可选（X25519+ChaCha20-Poly1305、国密 SM2/SM3/SM4-GCM、混合后量子 X25519+ML-KEM-768，FIPS 203），含会话密钥轮换、流式加密文件工件（.sipft）与握手/加密/解密 agent 工具，底层为 Python 库 sip_protocol（565 个测试、两轮对抗式审查）。'
+  en: 'Provides five Python-backed DSH tools to verify both sides of a handshake in one local call (four suites, including two hybrid post-quantum options), encrypt and decrypt text, and pack and unpack encrypted files, with per-agent tool isolation and approval-based recovery within each plugin instance.'
+  zh: '提供五个基于 Python 的 DSH 工具，支持在单次本地调用中模拟双方并验证握手（四种套件可选，其中两种为混合后量子套件）、加解密文本、封装和解包加密文件，并在每个插件实例内按智能体隔离工具访问，经审批后恢复。'

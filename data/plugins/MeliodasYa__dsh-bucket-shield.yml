@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-bucket-shield
+name: MeliodasYa/dsh-bucket-shield
+category: security
+description:
+  en: 'Zero-token S3/GCS/R2 object storage and presigned URL auditor for JS/TS and Python flagging overlong presigned TTLs (>3600s), public-read ACLs, unpinned object keys from user input, unconstrained PUT policies, and missing SSE encryption, with a prefix-pinned policy helper.'
+  zh: '零 Token S3 / GCS / R2 对象存储与预签名 URL 审计器（JS/TS、Python）：揪出有效期过长的预签名链接（>3600s）、public-read ACL 泄露、未锁租户前缀直接拿用户输入当 Key、PUT 预签名缺类型/体积条件与漏配服务端加密，并生成前缀锁定策略助手。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-bucket-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-bucket-shield/releases/download/v0.1.0/dsh-bucket-shield-0.1.0.tgz

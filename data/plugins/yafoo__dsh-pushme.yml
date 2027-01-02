@@ -1,0 +1,7 @@
+url: https://github.com/yafoo/dsh-pushme
+name: yafoo/dsh-pushme
+category: notify
+icon: https://raw.githubusercontent.com/yafoo/dsh-pushme/main/docs/icon.png
+description:
+  en: "Push DeepSeek Harness confirmations, task states, token usage and official account balance to PushMe, with configurable plain values, text summaries, charts and SVG cards."
+  zh: "把 DeepSeek Harness 的确认、任务状态、Token 用量和官方账户余额推送到 PushMe，支持配置纯数值、文字摘要、图表和 SVG 卡片。"

@@ -1,0 +1,7 @@
+url: https://github.com/Lewis973/better-design
+name: Lewis973/better-design
+category: ui
+description:
+  en: "Design Studio: one lightweight plugin for editable PPTX/HTML decks, web decks, social cards, page layout, de-AI editing, voice profile and works library. Merges dsh-ppt and dsh-guizang-design into two tools (design, design_library) with a light page."
+  zh: 设计工坊：把 dsh-ppt 与 dsh-guizang-design 融合成一个轻量插件——可编辑 PPTX/网页放映、网页 PPT、图文卡片、网页排版、去 AI 味、个人语气档案与作品库；工具合并为 design 与 design_library 两个，带轻量页面。
+tarball: https://github.com/Lewis973/better-design/releases/download/v0.4.2/better-design-0.4.2.tgz

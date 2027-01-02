@@ -1,0 +1,6 @@
+url: https://github.com/rgdsgz/dsh-memory
+name: rgdsgz/dsh-memory
+category: memory
+description:
+  en: 'Local, workspace-scoped long-term memory for DSH Desktop: Markdown storage, power-law forgetting with review rollback, ACT-R-style weight-driven human-like recall, pinned and archived tiers, automatic summaries via the current session model, memory supplement, export/import, and opt-in semantic search. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).'
+  zh: 按 DSH 工作区隔离的本地长期记忆插件：Markdown 存储，幂律遗忘曲线与复习回拨，ACT-R 式权重驱动的类人回忆优先级，固定与归档分层、基于当前会话模型的自动总结，支持记忆补充、导出导入与按需开启的语义检索。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

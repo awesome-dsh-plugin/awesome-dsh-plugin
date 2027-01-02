@@ -1,0 +1,6 @@
+url: https://github.com/Arcanjo-Gabriel/dsh-plugin-open-router-providers
+name: Arcanjo-Gabriel/dsh-plugin-open-router-providers
+category: model
+description:
+  en: Per-model OpenRouter upstream routing with only/order provider rules, ordered pre-content fallback, cooldowns, sticky provider memory, a right-sidebar telemetry panel and English, French and European Portuguese interface.
+  zh: 按模型配置 OpenRouter 上游路由：支持 only/order 供应商规则、内容输出前的顺序回退、冷却、粘性供应商记忆、右侧栏遥测面板，以及英语、法语和欧洲葡萄牙语界面。

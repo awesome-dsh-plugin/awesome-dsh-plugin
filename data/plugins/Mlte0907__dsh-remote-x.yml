@@ -2,5 +2,5 @@ url: https://github.com/Mlte0907/dsh-remote-x
 name: Mlte0907/dsh-remote-x
 category: remote
 description:
-  en: 'Remote control and mobile overlay for DeepSeek Harness: LAN and public (cloudflared) tunnels with QR-code access, a phone-first mobile UI under 768px, and a LAN reverse-proxy CLI.'
-  zh: 'DeepSeek Harness 的远程控制与移动端覆盖层：局域网与公网（cloudflared）隧道 + 二维码接入、768px 以下的手机端界面，附局域网反向代理 CLI。'
+  en: 'Remote access for the DeepSeek Harness desktop (Electron) app: reuses the official remote-connection plugin to add the remote settings UI the desktop build lacks — one-time QR code, reusable login link, LAN address, device-pairing approval, NIC/port selection and connection diagnostics — so a phone browser can reach the running desktop instance. Desktop only, since the Web build already ships this; it never touches credentials or modifies @deepseek-ai/* files. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 桌面端（Electron）补上官方未放出的远程连接设置界面：复用官方 remote-connection，提供一次性二维码、可复用登录链接、局域网地址、设备配对审批、网卡/端口选择与连接诊断，让手机浏览器连上正在运行的桌面实例。仅面向桌面端，Web 端已自带、无需安装；不接触凭据，也不修改任何 @deepseek-ai/* 文件。注：注册了未接入 DSH 路由准入的 HTTP 路由。

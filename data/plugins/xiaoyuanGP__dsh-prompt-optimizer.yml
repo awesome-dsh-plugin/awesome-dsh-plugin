@@ -1,0 +1,6 @@
+url: https://github.com/xiaoyuanGP/dsh-prompt-optimizer
+name: xiaoyuanGP/dsh-prompt-optimizer
+category: ui
+description:
+  en: Adds an Optimize button beside the DSH composer that rewrites the draft with the model selected for the current conversation, showing a preview instead of automatically overwriting a draft changed during optimization.
+  zh: 在 DSH 输入框旁添加优化按钮，使用当前会话已选模型重写提示词草稿；优化期间草稿发生变化时展示预览，不自动覆盖原草稿。

@@ -1,0 +1,8 @@
+url: https://github.com/retbca-cyber/dsh-auto-recovery
+name: retbca-cyber/dsh-auto-recovery
+category: workflow
+description:
+  en: Let a good conversation survive an error. Auto-resume DSH turns after failures or unexpected interruptions with capped backoff, verify-first safeguards and a visual control panel.
+  zh: 别让一句报错清空一场好对话。报错或意外中断后自动续跑，指数退避、次数上限；先核对已有结果再继续，避免重做与重复操作，并配有可视化设置面板。
+icon: https://raw.githubusercontent.com/retbca-cyber/dsh-auto-recovery/main/assets/icon-180.png
+tarball: https://github.com/retbca-cyber/dsh-auto-recovery/releases/download/v0.1.9/dsh-auto-recovery-0.1.9.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-template-shield
+name: MeliodasYa/dsh-template-shield
+category: security
+description:
+  en: 'Zero-token SSTI, XXE and raw HTML/DOM injection auditor for JS/TS, Python and Java flagging Template(userInput), autoescape=False, external-entity XML parsers, dangerouslySetInnerHTML, v-html and raw EJS tags, with a safe parser and HTML escaper generator.'
+  zh: '零 Token 服务端模板注入（SSTI）、XML 外部实体（XXE）与 DOM 原始 HTML 注入审计器：揪出 Template(用户输入)、autoescape=False、开启外部实体的 Python/Java XML 解析、dangerouslySetInnerHTML、v-html 与 EJS <%- %>，并生成安全转义与 XML 防护辅助代码。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-template-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-template-shield/releases/download/v0.1.0/dsh-template-shield-0.1.0.tgz

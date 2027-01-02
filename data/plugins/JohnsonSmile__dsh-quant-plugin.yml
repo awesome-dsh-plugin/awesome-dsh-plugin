@@ -1,0 +1,7 @@
+url: https://github.com/JohnsonSmile/dsh-quant-plugin
+name: JohnsonSmile/dsh-quant-plugin
+category: ui
+tarball: https://github.com/JohnsonSmile/dsh-quant-plugin/releases/download/v0.2.1-rc.1/dsh-quant-plugin-0.2.1-rc.1.tgz
+description:
+  en: Track mainland Chinese and Hong Kong stocks, browse daily news, and schedule digests for a local inbox or a paired WeChat account.
+  zh: 查看 A 股及港股自选行情和每日精选新闻，定时投递到本机收件箱或经授权的个人微信。

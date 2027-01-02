@@ -1,0 +1,6 @@
+url: https://github.com/sisishiliumiao/dsh-placeholder-roast
+name: sisishiliumiao/dsh-placeholder-roast
+category: ui
+description:
+  en: Replaces the empty DSH composer hint with an editable-persona one-line roast of the previous reply, written in the user's own voice rather than as a task summary.
+  zh: 把 DSH 输入框的灰色占位提示换成以用户口吻对上一轮回复的一句吐槽（可编辑人设），而不是任务总结。

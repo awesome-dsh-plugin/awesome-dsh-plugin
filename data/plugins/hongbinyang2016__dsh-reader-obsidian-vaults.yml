@@ -1,0 +1,6 @@
+url: https://github.com/hongbinyang2016/dsh-reader-obsidian-vaults
+name: hongbinyang2016/dsh-reader-obsidian-vaults
+category: ui
+description:
+  en: 'Switch Obsidian vaults and browse their folder trees inside the DSH document reader, packaged as one standalone plugin.'
+  zh: '在 DSH 文档阅读器内切换 Obsidian 库并浏览文件夹树，合并为可独立安装的单个插件。'

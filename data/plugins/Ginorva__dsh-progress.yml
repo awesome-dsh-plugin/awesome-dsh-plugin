@@ -1,0 +1,7 @@
+url: https://github.com/Ginorva/dsh-progress
+name: Ginorva/dsh-progress
+category: workflow
+icon: https://raw.githubusercontent.com/Ginorva/dsh-progress/main/assets/icon-180.png
+description:
+  en: 'Local-first cross-project progress and task tracker in the conversation view bar, organizing milestones, Bug Fixes, committed Dev Tasks, and uncounted Backlog Ideas with agent tools and idempotent sync-import.'
+  zh: '挂载于会话顶部页签栏的本地跨项目进度与任务追踪面板，按 Bug 修复、已立项开发任务与未拍板候选想法两级分层管理（候选想法不计入完成率），支持 Agent 自动记录与外部幂等写入。'

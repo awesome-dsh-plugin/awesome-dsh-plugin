@@ -1,0 +1,6 @@
+url: https://github.com/DongYue-an06/claude-cn-llm-proxy
+name: DongYue-an06/claude-cn-llm-proxy
+category: skill
+description:
+  en: 'One-prompt DSH skill/plugin: install/localize Windows Claude Desktop; DeepSeek/Kimi/Qwen via LiteLLM, 3P config, checks, rollback; no Anthropic account hassles.'
+  zh: '克劳德接入国模：一句口令给Windows上ClaudeDesktop进行安装/汉化并接入DeepSeek、Kimi、Qwen等第三方模型API的DSH Skill与插件包（LiteLLM网关、官方3P配置、分阶段验收与回退）让你能摆脱A畜账号的繁琐账号与环境配置直接使用完全体Claude智能体搭配第三方API进行使用。'

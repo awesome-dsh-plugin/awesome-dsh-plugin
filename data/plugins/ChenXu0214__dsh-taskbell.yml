@@ -1,0 +1,6 @@
+url: https://github.com/ChenXu0214/dsh-taskbell
+name: ChenXu0214/dsh-taskbell
+category: notify
+description:
+  en: Rings when a long task finishes or needs your attention, using configurable macOS sounds; includes a Just rang sidebar list and optional silent notifications.
+  zh: 长任务结束或需要你处理时用可配置的 macOS 提示音提醒，提供「刚刚提示」列表和可选的静音系统通知。

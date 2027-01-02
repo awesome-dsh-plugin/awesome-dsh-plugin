@@ -1,0 +1,6 @@
+url: https://github.com/z11y11w/dsh-subagent-tool-guard
+name: z11y11w/dsh-subagent-tool-guard
+category: security
+description:
+  en: Restricts every DSH subagent to the tools its own agent preset declares and removes tools inherited from the global layer.
+  zh: 让每个 DSH 子代理只能使用自己 preset 声明的工具，并移除从全局层继承的工具。

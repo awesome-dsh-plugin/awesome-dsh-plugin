@@ -1,0 +1,6 @@
+url: https://github.com/ljxme/dsh-model-rollcall
+name: ljxme/dsh-model-rollcall
+category: model
+description:
+  en: Adds a Model Rollcall panel to Settings → Models that sends a minimal real generation request to each selected model under a saved, routable provider and reports its availability status, latency, attempts, and token usage.
+  zh: 在设置 → 模型的「模型点名」面板中，对已保存且可路由的提供商下选中的模型发送最小真实生成请求，并报告每个模型的可用性状态、延迟、尝试次数与 token 用量。

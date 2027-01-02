@@ -1,0 +1,7 @@
+url: https://github.com/RuyNol/dsh-antigravity-subscription
+name: RuyNol/dsh-antigravity-subscription
+category: tools
+description:
+  en: Runs standalone text tasks and checks sign-in and quota through the official Antigravity CLI using DSH slash commands.
+  zh: 通过 DSH 斜杠命令调用官方 Antigravity CLI，运行独立文本任务并查询登录状态和配额。
+tarball: https://github.com/RuyNol/dsh-antigravity-subscription/releases/download/v0.1.0/dsh-antigravity-subscription-0.1.0.tgz

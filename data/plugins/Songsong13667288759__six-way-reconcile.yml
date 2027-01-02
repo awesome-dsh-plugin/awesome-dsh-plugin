@@ -1,0 +1,7 @@
+url: https://github.com/Songsong13667288759/six-way-reconcile
+name: Songsong13667288759/six-way-reconcile
+category: workflow
+icon: https://raw.githubusercontent.com/Songsong13667288759/six-way-reconcile/main/ai.workbuddy/assets/icon.png
+description:
+  en: 'AllWays Reconcile Board V8 (T0 Data Insight): 13 local reconciliation tools — six-way checks, T0 Clear/T0 Settle six-ledger insight, variance root-cause attribution with bounded forecast, and release-readiness evidence packs. Built on bank/financial-institution ledger foundation theory; offline, zero credentials, Python standard library only.'
+  zh: 'AllWays Reconcile Board V8（T0数据洞察）：13 个本地对账工具——六相符核对、T0清/T0结六本账洞察、差异根因归因与有界预测、发行就绪度合规证据包；底层逻辑为银行等金融机构账本基础理论，离线执行、零凭据、仅依赖 Python 标准库。'

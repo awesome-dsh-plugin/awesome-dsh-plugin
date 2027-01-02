@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/search-center
+name: Feahter/dsh-plugins#search-center
+category: tools
+description:
+  en: 'One install wires the whole official search stack for DeepSeek Harness: web_search and web_fetch default to the DeepSeek Search API and free local HTTP fetch, web_image_search adds text-to-image and image-to-image search, and web_search_status diagnoses providers and credentials without network calls.'
+  zh: '装上就把 DeepSeek Harness 的整套官方搜索能力接好：内置 web_search / web_fetch 默认走 DeepSeek Search API 与免费本地 HTTP 抓取；新增 web_image_search 做文搜图与以图搜图；web_search_status 只读诊断提供方、认证就绪度与图片搜索凭据，不联网、不耗额度。'

@@ -1,0 +1,6 @@
+url: https://github.com/alflow-team/dsh-workbench-alflow
+name: alflow-team/dsh-workbench-alflow
+category: workflow
+description:
+  en: Local-first DSH workbench with a ticket board, workflow-driven node states, per-ticket git worktrees and role subagents. Open-source edition without login or cross-device sync.
+  zh: AlFlow 工作台：本地优先的 DSH 工单看板，支持 workflow 节点流转、每票 git worktree、角色子代理与合并助手；开源版不含登录与跨设备同步。

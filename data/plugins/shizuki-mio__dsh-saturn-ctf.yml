@@ -1,0 +1,6 @@
+url: https://github.com/shizuki-mio/dsh-saturn-ctf
+name: shizuki-mio/dsh-saturn-ctf
+category: security
+description:
+  en: Dispatches CTF and pentest requests to the local Saturn runtime in a visible sidebar terminal and reports the result back to the session.
+  zh: 把 CTF 与渗透测试请求派发给本机 Saturn 运行时，在侧边栏终端显示进度并把结果回报到会话。

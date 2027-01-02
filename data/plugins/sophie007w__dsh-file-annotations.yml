@@ -1,0 +1,7 @@
+url: https://github.com/sophie007w/dsh-file-annotations
+name: sophie007w/dsh-file-annotations
+category: docs
+description:
+  en: DeepNote lets you annotate selected text, cells or page regions in document previews, ask about multiple selections in one message and jump back to the source from chat history.
+  zh: DeepNote · 文件批注支持在文档预览中选取文字、单元格或页面区域写批注，将多条引用一起发给 AI 提问，并从聊天记录跳回原文。
+icon: https://raw.githubusercontent.com/sophie007w/dsh-file-annotations/main/assets/icon.png

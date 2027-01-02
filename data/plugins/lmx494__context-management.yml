@@ -1,0 +1,6 @@
+url: https://github.com/lmx494/context-management
+name: lmx494/context-management
+category: session
+description:
+  en: 'Context management for DeepSeek Harness: occupancy alerts, tamper-evident handoff cards with review panel, and one-click jump to a new pre-filled session. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 上下文管理：上下文占用告警、可审计的交接卡生成与审核面板、一键跳转新会话并预填上下文。注：注册了未接入 DSH 路由准入的 HTTP 路由。

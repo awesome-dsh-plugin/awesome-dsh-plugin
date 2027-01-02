@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/gridrocket-mcp
+name: PeacekeeperMCP/gridrocket-mcp
+category: dev
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the GridRocket remote MCP server (Streamable HTTP + OAuth 2.1) with 13 tools to browse 45 cloud AI agent server plans (Hermes, Paperclip, PasClaw, OpenClaw, OpenCode), manage instances, run admin tests, and proxy HTTP requests to agents.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 将 DeepSeek Harness 接入 GridRocket 远程 MCP 服务，提供 13 个工具用于浏览 45 种云端 AI 智能体服务器套餐（Hermes、Paperclip、PasClaw、OpenClaw、OpenCode）、管理实例、执行管理员测试及代理调用已部署智能体。

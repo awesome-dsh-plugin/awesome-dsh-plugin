@@ -1,0 +1,6 @@
+url: https://github.com/wsit1028/dsh-sustain-mode
+name: wsit1028/dsh-sustain-mode
+category: workflow
+description:
+  en: 'Adds budgeted solo and team goal loops to DSH, with acceptance checkpoints, opt-in permission automation, and built-in multi-engine search.'
+  zh: '为 DSH 添加带预算的单线与团队 goal 循环，提供验收检查点、可选权限自动放行和内置多引擎搜索。'
