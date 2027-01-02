@@ -1,0 +1,7 @@
+url: https://github.com/beyongnd/dsh-winready
+name: beyongnd/dsh-winready
+category: dev
+description:
+  en: 'Read-only Windows host readiness doctor for DSH: checks reserved TCP port ranges, long path support, console code page and Python UTF-8 defaults, bash/PowerShell/git/Python resolution and leftover dsh-* temp entries, then reports evidence and suggested fixes; only two reversible user-scope fixes (PYTHONUTF8/PYTHONIOENCODING and git core.longpaths) can be applied, and only on request.'
+  zh: '面向 Windows 的只读 DSH 主机环境体检：检查保留 TCP 端口段、长路径支持、控制台代码页与 Python UTF-8 默认值、bash/PowerShell/git/Python 解析以及残留的 dsh-* 临时目录，给出证据与修复建议；仅两项可还原的用户级修复（PYTHONUTF8/PYTHONIOENCODING 与 git core.longpaths）会在明确要求时执行。'
+tarball: https://github.com/beyongnd/dsh-winready/releases/download/v0.1.0/dsh-winready-0.1.0.tgz
