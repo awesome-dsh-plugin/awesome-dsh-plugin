@@ -1,0 +1,7 @@
+url: https://github.com/zhangpengshuai0610/dsh-plugin-on-demand
+name: zhangpengshuai0610/dsh-plugin-on-demand
+category: market
+description:
+  en: Find a suitable DSH plugin for a capability gap, install it directly in DSH, and return the newly available tools or skills for immediate use.
+  zh: 为 DSH 的能力缺口寻找合适插件，直接通过 DSH 安装，并返回新增的工具或技能供立即使用。
+tarball: https://github.com/zhangpengshuai0610/dsh-plugin-on-demand/releases/download/v1.0.0/dsh-plugin-on-demand-1.0.0.tgz
