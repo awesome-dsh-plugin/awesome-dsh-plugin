@@ -1,0 +1,6 @@
+url: https://github.com/limbolb/dsh-content-library
+name: limbolb/dsh-content-library
+category: ui
+description:
+  en: Local-first content library reader in the sidebar; search, filter, cite, and export Markdown entries from a folder you choose.
+  zh: 侧栏本地内容库阅读器；支持搜索、筛选、引用并导出你选择的文件夹中的 Markdown 条目。
