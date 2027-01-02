@@ -1,0 +1,6 @@
+url: https://github.com/aiy365/dsh-antigravity-quota-board
+name: aiy365/dsh-antigravity-quota-board
+category: usage
+description:
+  en: Adds a quota board page and sidebar footer card for locally signed-in Antigravity CLI accounts, listing each account's plan tier and remaining Gemini and Claude 5-hour and weekly quota with reset times, while the footer card lists the tier and Gemini windows with countdowns.
+  zh: 为本机已登录的 Antigravity CLI 账号添加额度看板页和侧栏底部卡片：看板显示套餐档位、Gemini 与 Claude 的 5 小时及周额度剩余量和重置时间，底部卡片显示档位与 Gemini 两个窗口及倒计时。
