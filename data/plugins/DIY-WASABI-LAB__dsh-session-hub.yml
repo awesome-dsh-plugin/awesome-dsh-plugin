@@ -1,0 +1,6 @@
+url: https://github.com/DIY-WASABI-LAB/dsh-session-hub
+name: DIY-WASABI-LAB/dsh-session-hub
+category: session
+description:
+  en: Lets DeepSeek Harness sessions join multiple renameable workspaces and message each other across them.
+  zh: 让多个 DeepSeek Harness 会话加入可重命名的互通工作区并互相发消息。

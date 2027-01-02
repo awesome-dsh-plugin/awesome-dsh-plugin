@@ -1,0 +1,6 @@
+url: https://github.com/DIY-WASABI-LAB/dsh-phone-cast
+name: DIY-WASABI-LAB/dsh-phone-cast
+category: remote
+description:
+  en: Full Harness session bridge for DIY-GO Android and Windows sync client with HostTunnel info protocol, P2P and remote execution-host controls.
+  zh: DSH 完整 Harness/会话同步桥，供 DIY-GO Android 与 Windows 同步端连接，支持 HostTunnel info 协议、P2P 与执行主机胶囊。
