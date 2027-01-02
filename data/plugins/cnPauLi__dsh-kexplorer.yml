@@ -1,0 +1,6 @@
+url: https://github.com/cnPauLi/dsh-kexplorer
+name: cnPauLi/dsh-kexplorer
+category: ui
+description:
+  en: 'Adds a KExplorer file manager as a right-sidebar tab that mounts the current session workspace, with a directory tree, file list, previews, a code editor, upload and download, rename, copy, move, delete and chmod.'
+  zh: '在右侧栏新增 KExplorer 文件管理标签页，把当前会话工作区挂载为文件管理器，支持目录树、文件列表、预览、代码编辑、上传下载、重命名、复制、移动、删除与 chmod。'
