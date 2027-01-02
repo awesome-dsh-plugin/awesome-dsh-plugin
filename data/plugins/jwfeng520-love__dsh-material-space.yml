@@ -1,0 +1,8 @@
+url: https://github.com/jwfeng520-love/dsh-material-space
+name: jwfeng520-love/dsh-material-space
+category: ui
+description:
+  en: Browse files generated, written, or delivered by DSH sessions, with type filters, grid and list views, media covers, previews, downloads, and reveal-in-folder.
+  zh: 在侧边栏集中浏览 DSH 各会话生成、写入和交付的文件，支持按类型筛选、网格/列表视图、图片与视频封面、预览、下载和打开文件目录。
+icon: https://raw.githubusercontent.com/jwfeng520-love/dsh-material-space/main/assets/icon-180.png
+tarball: https://github.com/jwfeng520-love/dsh-material-space/releases/download/v0.1.0/dsh-material-space-0.1.0.tgz
