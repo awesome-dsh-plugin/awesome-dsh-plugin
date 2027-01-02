@@ -1,0 +1,6 @@
+url: https://github.com/nevercanner/dsh-plugin-copyanything
+name: nevercanner/dsh-plugin-copyanything
+category: browser
+description:
+  en: Copy text from any web page or screen - a Chromium extension lifts page-level copy/selection restrictions, and local Windows OCR reads images, canvases, PDFs and native apps.
+  zh: 在任意网页或屏幕内容里复制文字：Chromium 扩展解除页面选择/复制限制，图片、Canvas、PDF 和原生应用用本机 Windows OCR 识别。
