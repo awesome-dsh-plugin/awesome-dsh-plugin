@@ -1,0 +1,8 @@
+url: https://github.com/SyRiver/mark1
+name: SyRiver/mark1
+category: usage
+description:
+  en: 'A draggable DSH floating monitor with real CPU temperature, agent-client usage, local DSH usage, and a relay balance you configure with your own URL and API key.'
+  zh: '可拖动的 DSH 悬浮监测卡片：真实 CPU 温度、Agent 客户端占用、本机 DSH 用量，以及用户自行填写 URL 与 API Key 的中转站余额。'
+icon: https://raw.githubusercontent.com/SyRiver/mark1/main/assets/icon-180.png
+tarball: https://github.com/SyRiver/mark1/releases/latest/download/dsh-agent-pulse.tgz
