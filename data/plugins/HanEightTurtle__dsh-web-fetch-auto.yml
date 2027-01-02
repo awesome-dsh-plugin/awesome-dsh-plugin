@@ -1,0 +1,7 @@
+url: https://github.com/HanEightTurtle/dsh-web-fetch-auto
+name: HanEightTurtle/dsh-web-fetch-auto
+category: tools
+description:
+  en: 'Replaces the web_fetch backend with fast impersonated HTTP first and a headless Chromium through a local browser or CDP/Playwright endpoint when a page needs JavaScript or hits a bot challenge; the web_fetch tool itself is unchanged.'
+  zh: '替换 DSH 的 web_fetch 抓取后端：先用伪装指纹的快速 HTTP，页面需要 JavaScript 或遇到反爬挑战时改用本地浏览器或 CDP/Playwright 端点上的无头 Chromium；不新增或改动 web_fetch 工具本身。'
+icon: https://raw.githubusercontent.com/HanEightTurtle/dsh-web-fetch-auto/main/assets/icon-180.png
