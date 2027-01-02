@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxiaoyu27/dsh-checkpoint-wrapper
+name: xiaoxiaoyu27/dsh-checkpoint-wrapper
+category: workflow
+description:
+  en: 'Companion plugin for DeepSeek Harness that turns natural-language checkpoint summaries into validated context compression and proactive workflow guidance (requires billion-context).'
+  zh: '为 DeepSeek Harness 提供自然语言检查点压缩与主动工作流提示的配套插件，依赖 billion-context。'
