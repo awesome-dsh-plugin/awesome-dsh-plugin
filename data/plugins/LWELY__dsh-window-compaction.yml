@@ -1,0 +1,7 @@
+url: https://github.com/LWELY/dsh-window-compaction
+name: LWELY/dsh-window-compaction
+category: session
+description:
+  en: "Window-scoped asynchronous context compaction for DSH 0.4: summarizes older history in the background and commits a ready summary through the native compaction engine."
+  zh: "面向 DSH 0.4 的窗口级异步上下文压缩：后台提前为旧历史生成摘要，就绪后通过原生压缩引擎提交。"
+tarball: https://github.com/LWELY/dsh-window-compaction/releases/download/v0.1.4/dsh-window-compaction-0.1.4.tgz
