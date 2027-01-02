@@ -1,0 +1,7 @@
+url: https://github.com/zqh-luanyue/dsh-chat-find-plus
+name: zqh-luanyue/dsh-chat-find-plus
+category: ui
+icon: https://raw.githubusercontent.com/zqh-luanyue/dsh-chat-find-plus/main/assets/icon-180.png
+description:
+  en: Adds a Ctrl+F find bar inside the current conversation with live match counts, highlights, and next/previous navigation.
+  zh: 为当前对话添加 Ctrl+F 查找条，实时显示匹配数，高亮匹配并支持上下跳转。
