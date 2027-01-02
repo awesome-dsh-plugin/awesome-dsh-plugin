@@ -1,0 +1,6 @@
+url: https://github.com/hu-carrots/dsh-relay-station
+name: hu-carrots/dsh-relay-station
+category: model
+description:
+  en: 'Registers third-party relay APIs (OpenAI-compatible, OpenAI Responses, Anthropic Messages, and Google Gemini protocols) as a DSH model route, with a sidebar console for fetching models, saving configuration, and testing individual models.'
+  zh: '将第三方中转站 API（支持 OpenAI 兼容、OpenAI Responses、Anthropic Messages 与 Google Gemini 协议）注册为 DSH 模型路由，并提供侧边栏控制台用于获取模型、保存配置和逐个测试模型。'
