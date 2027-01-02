@@ -1,0 +1,6 @@
+url: https://github.com/gaolvsuan/dsh-sidebar-batch-delete
+name: gaolvsuan/dsh-sidebar-batch-delete
+category: session
+description:
+  en: 'Select and review sidebar sessions for permanent deletion through @michengai/dsh-archive-manager, with a fresh status check before each request and an option to stop the queue.'
+  zh: '可在侧栏多选会话，核对后通过 @michengai/dsh-archive-manager 永久删除。每次请求前重新检查会话状态，可停止后续删除。'
