@@ -1,0 +1,8 @@
+url: https://github.com/19230312290/dsh-singinglab
+name: 19230312290/dsh-singinglab
+category: voice
+description:
+  en: Switch RVC voices line by line, keep multiple versions of a song and select an audio track from a local MP4.
+  zh: 使用本地 RVC 模型逐句换唱，保留同一首歌的多个角色版本，还可试听并选择本地 MP4 的音轨。
+icon: https://raw.githubusercontent.com/19230312290/dsh-singinglab/main/docs/market/icon.png
+tarball: https://github.com/19230312290/dsh-singinglab/releases/download/v0.0.3-local.17/dsh-singinglab-0.0.3-local.17.tgz
