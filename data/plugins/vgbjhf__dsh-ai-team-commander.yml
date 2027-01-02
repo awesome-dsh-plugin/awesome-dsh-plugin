@@ -1,0 +1,7 @@
+url: https://github.com/vgbjhf/dsh-ai-team-commander
+name: vgbjhf/dsh-ai-team-commander
+category: workflow
+description:
+  en: 'Make complex tasks land with a DSH multi-agent team: before delegating, preflight the six-part brief and flag vague acceptance criteria and overlapping write scopes; at acceptance time, fingerprint local files with SHA-256 as evidence. Registers the ai-team-commander skill plus the read-only ai_team_brief and ai_team_evidence tools. Local read-only checks only: it never dispatches subagents, grants permissions, edits files, or uploads data.'
+  zh: '用 DSH 多智能体团队把复杂任务做对：派工前预检六项简报、提示模糊验收与写范围冲突，验收时用 SHA-256 指纹留下文件证据。注册 ai-team-commander 技能以及 ai_team_brief、ai_team_evidence 两个只读工具；只做本地只读检查，不派发子代理、不授予权限、不改文件、不上传。'
+tarball: https://github.com/vgbjhf/dsh-ai-team-commander/releases/download/v1.2.0/dsh-ai-team-commander-1.2.0.tgz
