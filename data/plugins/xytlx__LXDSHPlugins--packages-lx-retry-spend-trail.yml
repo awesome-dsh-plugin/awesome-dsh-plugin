@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-retry-spend-trail
+name: xytlx/LXDSHPlugins#lx-retry-spend-trail
+category: usage
+description:
+  en: Group repeated background failures and report measured token usage and coverage.
+  zh: 按会话归并后台重复失败，标出首次异常和已记录的用量覆盖率。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-retry-spend-trail-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-retry-spend-trail/assets/market.png

@@ -1,0 +1,7 @@
+url: https://github.com/Huasheng130828/dsh-huasheng-singer
+name: Huasheng130828/dsh-huasheng-singer
+category: voice
+description:
+  en: 'A singing plugin for DSH: give it 2-8 lines of Chinese lyrics and Huasheng sings them in her own TTS voice, with an auto-composed lullaby melody, WORLD pitch-only repitching, a local music box and chord backing, and exported MP3, WAV, LRC plus a pitch-accuracy report.'
+  zh: '给花生 2–8 句中文歌词，她用自己的 TTS 声音唱成一首小歌：自动谱成摇篮曲、WORLD 只搬音高保留音色、本地合成八音盒与和弦伴奏，导出 MP3/WAV/LRC 与音准报告。'
+icon: https://raw.githubusercontent.com/Huasheng130828/dsh-huasheng-singer/main/assets/icon-180.png

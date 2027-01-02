@@ -1,0 +1,8 @@
+url: https://github.com/2994650874-coder/dsh-preset-studio
+name: 2994650874-coder/dsh-preset-studio
+category: identity
+icon: https://raw.githubusercontent.com/2994650874-coder/dsh-preset-studio/main/docs/icon.png
+tarball: https://github.com/2994650874-coder/dsh-preset-studio/releases/latest/download/dsh-preset-studio.tgz
+description:
+  en: Customize agent roles and tool access, validate presets in isolated headless DSH, and pause registration on reload until changes to the standard preset or base tools are revalidated.
+  zh: 自定义角色说明和工具开关，在隔离的无头 DSH 中验证预设。重新加载时若标准预设或基础工具有变化，暂停注册，复验通过后自动恢复。

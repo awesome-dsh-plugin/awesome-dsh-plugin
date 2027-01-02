@@ -1,0 +1,6 @@
+url: https://github.com/MeowSaint/dsh-agent-import
+name: MeowSaint/dsh-agent-import
+category: session
+description:
+  en: 'Import Codex and Antigravity conversations together with their project folders into DeepSeek Harness as native sessions in independent workspaces.'
+  zh: '把 Codex 与 Antigravity 的历史对话连同项目目录导入 DeepSeek Harness，创建原生会话和独立的项目工作区。'

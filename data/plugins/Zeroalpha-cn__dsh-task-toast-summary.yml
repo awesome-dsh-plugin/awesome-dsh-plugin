@@ -1,0 +1,7 @@
+url: https://github.com/Zeroalpha-cn/dsh-task-toast-summary
+name: Zeroalpha-cn/dsh-task-toast-summary
+category: notify
+description:
+  en: 'Windows task notifications for DeepSeek Harness Desktop: completion summaries, pending question and approval reminders, and click-to-open sessions. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '为 DeepSeek Harness 桌面版提供任务完成摘要、待处理提问与授权提醒，点击通知可打开对应会话。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/Zeroalpha-cn/dsh-task-toast-summary/main/assets/icon.png

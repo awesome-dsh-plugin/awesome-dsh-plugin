@@ -1,0 +1,8 @@
+url: https://github.com/Yu-hk/dsh-plugin-koine
+name: Yu-hk/dsh-plugin-koine
+category: dev
+icon: https://raw.githubusercontent.com/Yu-hk/dsh-plugin-koine/main/assets/icon-256.png
+tarball: https://github.com/Yu-hk/dsh-plugin-koine/releases/download/v0.3.0/dsh-plugin-koine-0.3.0.tgz
+description:
+  en: 'Native DeepSeek Harness Web workbench & traffic-light tool cards for daily Git-diff breaking-API protection and legacy adaptation (FastAPI, Spring Boot, Flask, OpenAPI) backed by bundled Koine MCP: includes pre-commit Git-diff breaking-change gating with PR Review Markdown reports, a 10-second zero-setup built-in sandbox demo, persistent local audit history, gate-checked polyglot adapter codegen (dry-run default), read-only API discovery, local meeting radar & transcript import, and PPTX architecture parsing.'
+  zh: '面向日常 Git 提交防炸与老系统改造（FastAPI / Spring Boot / Flask / OpenAPI）的 DeepSeek Harness 原生契约门禁，内置 Koine MCP：提供左侧导航原生「Koine 契约门禁」工作台与全部 12 项工具的对话内红绿灯卡片，支持提交前 Git 改动破坏性拦截与 PR Review Markdown 报告、10 秒零门槛内置沙盒体验、本地审阅历史账本、多语言兼容适配代码生成（默认安全预览）、老项目 API 扫描、本机会议雷达与 PPTX 架构图解析。'

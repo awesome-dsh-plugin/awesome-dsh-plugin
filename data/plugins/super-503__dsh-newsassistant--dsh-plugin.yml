@@ -1,0 +1,7 @@
+url: https://github.com/super-503/dsh-newsassistant/tree/main/dsh-plugin
+name: super-503/dsh-newsassistant#dsh-plugin
+category: workflow
+description:
+  en: Collects updates from AIBase, WeChat Official Accounts, RSS and Bilibili in a personal Cloudflare Worker for reading, AI analysis and scheduled Feishu digests.
+  zh: 资讯助手通过个人 Cloudflare Worker 汇集 AIBase、微信公众号、RSS 和 B 站更新，支持阅读、AI 分析和飞书定时简报。
+tarball: https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz

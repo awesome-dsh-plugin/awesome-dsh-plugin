@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/banned-words-ad-compliance-postguard/tree/main/packages/harness
+name: gifts1912/banned-words-ad-compliance-postguard#harness
+category: tools
+description:
+  en: 'Banned Words & Ad Compliance · PostGuard: Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, sensitive words, superlatives and diversion, cite rules, rewrite flagged lines, re-check locally.'
+  zh: '违禁词检测与广告法极限词 · PostGuard：违禁词检测与广告法极限词：发小红书、抖音、视频号、公众号前逐句查小红书违禁词、抖音违禁词、美妆违禁词、违规词、敏感词和站外导流排查防限流，写明依据只改问题句并复查，提醒AI声明和商单标识；本机运行。'
+icon: https://raw.githubusercontent.com/gifts1912/banned-words-ad-compliance-postguard/main/assets/icon.png
+tarball: https://github.com/gifts1912/banned-words-ad-compliance-postguard/releases/download/v0.1.7/dsh-banned-words-ad-compliance-postguard-0.1.7.tgz

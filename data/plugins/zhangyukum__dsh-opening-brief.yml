@@ -1,0 +1,8 @@
+url: https://github.com/zhangyukum/dsh-opening-brief
+name: zhangyukum/dsh-opening-brief
+category: workflow
+description:
+  en: 'Opening Brief v1.2.0 for DSH: a shared global baseline + an isolated card for each conversation + always-on extra sources read live from their single source of truth every turn, with optional start/end markers and separate character budgets; missing sources are reported as not injected, never faked. 6 tools, one-click editor above the composer, saves take effect on the next model step. Local-only, no network, no credentials.'
+  zh: '开篇必读（dsh-opening-brief 1.2.0）——分对话专属卡与全局底座之外，新增全对话常驻注入源 extra-sources.json：每轮实时读取唯一真源，支持起止标记截取与独立字数预算，改了即生效、缺了明说“未注入”；6 个工具、输入框上方一键编辑，未配置时与 1.1.x 完全一致。纯本地、无网络、无账号、无密钥。'
+icon: https://raw.githubusercontent.com/zhangyukum/dsh-opening-brief/main/assets/icon-180.png
+tarball: https://github.com/zhangyukum/dsh-opening-brief/releases/download/v1.2.0/dsh-opening-brief-1.2.0.tgz

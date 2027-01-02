@@ -1,0 +1,8 @@
+url: https://github.com/YZL-hy/dsh-approval-popup
+name: YZL-hy/dsh-approval-popup
+category: notify
+description:
+  en: 'Windows-only system-level approval popup for DeepSeek Harness: pending tool-permission requests open an always-on-top window over other applications, play the Windows 11 notification sound, mirror the in-app approval request, and prompt the model to briefly explain the action in the conversation.'
+  zh: 'Windows 专用的系统级审批弹窗：DeepSeek Harness 请求工具权限时，在其它应用之上弹出始终置顶窗口、播放 Windows 11 通知音、呈现与应用内一致的审批请求，并提示模型在对话中简要说明将要执行的操作。'
+icon: https://raw.githubusercontent.com/YZL-hy/dsh-approval-popup/main/assets/icon-180.png
+tarball: https://github.com/YZL-hy/dsh-approval-popup/releases/download/v1.1.0/dsh-approval-popup-1.1.0.tgz

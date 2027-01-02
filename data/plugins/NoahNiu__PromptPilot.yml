@@ -1,0 +1,7 @@
+url: https://github.com/NoahNiu/PromptPilot
+name: NoahNiu/PromptPilot
+category: ui
+icon: https://raw.githubusercontent.com/NoahNiu/PromptPilot/main/assets/icon.png
+description:
+  en: Suggests your next message after a reply in DeepSeek Harness, with Tab to fill an editable draft and Esc to dismiss it.
+  zh: 根据对话进度预测下一句，按 Tab 填入可编辑的草稿，按 Esc 忽略，不会自动发送。

@@ -1,0 +1,6 @@
+url: https://github.com/yut-cyber/dsh-interaction-language
+name: yut-cyber/dsh-interaction-language
+category: identity
+description:
+  en: Keeps tool descriptions, error explanations and delivery reports in one chosen language (10 languages plus follow-user).
+  zh: 让工具说明、错误解读和交付汇报统一使用所选语言（10 种语言加跟随用户）。

@@ -1,0 +1,8 @@
+url: https://github.com/gongyunidear/dsh-ai-employees
+name: gongyunidear/dsh-ai-employees
+category: workflow
+icon: https://raw.githubusercontent.com/gongyunidear/dsh-ai-employees/main/assets/icon-180.png
+tarball: https://github.com/gongyunidear/dsh-ai-employees/releases/download/v0.2.0/dsh-ai-employees-0.2.0.tgz
+description:
+  en: 'Manufacturing AI digital-employee team: employee roster, SOPs, ERP system accounts, recorded skills and form-field rules, sandbox training, and autonomous document inspection that produces human-confirmed drafts. Also records and simulates desktop (C/S) client actions for software such as Yonyou U8 via Windows UI Automation or macOS Accessibility. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '面向制造业的 AI 数字员工团队：员工大厅、作业指导书（SOP）、ERP 等系统账号、技能录制与单据栏目填写规则、模板企业沙盘培训上岗、自主巡检业务单据并生成待人工确认的草稿。另支持用友 U8 等 C/S 桌面客户端的动作录制与模拟操作（Windows UI Automation / macOS Accessibility）。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'

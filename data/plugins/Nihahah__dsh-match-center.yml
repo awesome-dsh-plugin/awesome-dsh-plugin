@@ -1,0 +1,6 @@
+url: https://github.com/Nihahah/dsh-match-center
+name: Nihahah/dsh-match-center
+category: ui
+description:
+  en: 'A sidebar match center for football teams you follow: next-match countdown, a pre-match preview that opens 30 minutes before kickoff by default, live scores with key events, and full-time summaries. Football only; the data layer is ready for more sports. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).'
+  zh: 左侧栏足球赛事中心：关注球队后显示下一场倒计时、默认开球前 30 分钟出现的赛前预告、实时比分与关键事件以及完场总结；当前仅支持足球，数据层已为其他运动项目预留扩展。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

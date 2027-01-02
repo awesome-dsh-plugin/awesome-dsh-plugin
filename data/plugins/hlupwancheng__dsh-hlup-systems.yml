@@ -1,0 +1,7 @@
+url: https://github.com/hlupwancheng/dsh-hlup-systems
+name: hlupwancheng/dsh-hlup-systems
+category: ui
+description:
+  en: Adds a Hailiang Youpin Cloud Warehouse system entry to the DSH sidebar that opens the Shared Warehouse system and the Merchant Center (supplier portal) in new tabs.
+  zh: 在 DSH 左侧栏添加「海量优品云仓系统」入口，点击后在新标签页打开共享仓管理系统与商家中心（供应商端）。
+icon: https://raw.githubusercontent.com/hlupwancheng/dsh-hlup-systems/main/assets/icon-180.png

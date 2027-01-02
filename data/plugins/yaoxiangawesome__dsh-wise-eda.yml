@@ -1,0 +1,6 @@
+url: https://github.com/yaoxiangawesome/dsh-wise-eda
+name: yaoxiangawesome/dsh-wise-eda
+category: tools
+description:
+  en: Reads and edits schematics and PCBs in the open JLCPCB EDA Pro (EasyEDA Pro) desktop editor from DSH through the lceda-pro local bridge, and searches LCSC parts and datasheets.
+  zh: 通过 lceda-pro 本地桥接，在 DSH 里直接读取和编辑嘉立创EDA专业版当前打开的原理图与 PCB，并可查询立创商城器件与数据手册。

@@ -1,0 +1,6 @@
+url: https://github.com/PluieM/dsh-parallel-dispatch
+name: PluieM/dsh-parallel-dispatch
+category: workflow
+description:
+  en: Observes root-agent work calls and injects user-role reminders or optional pre-execute gates when work accumulates without dispatching subagents, and reminds the root agent to sync subagent results back to Timeline.
+  zh: 统计根代理连续未派发的工作调用，达到阈值时注入提醒或启用可选的派发前门禁，并提醒根代理把子代理结果写回 Timeline。

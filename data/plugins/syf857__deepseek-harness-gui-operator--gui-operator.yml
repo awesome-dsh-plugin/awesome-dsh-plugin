@@ -1,0 +1,7 @@
+url: https://github.com/syf857/deepseek-harness-gui-operator/tree/main/gui-operator
+name: syf857/deepseek-harness-gui-operator#gui-operator
+category: tools
+description:
+  en: 'Screenshot-based X11 control for DeepSeek Harness with OCR, safety approvals, budgets, and local ASR.'
+  zh: '为 DeepSeek Harness 提供基于截图的 X11 控制，含 OCR、安全审批、预算与本地 ASR。'
+icon: https://raw.githubusercontent.com/syf857/deepseek-harness-gui-operator/main/assets/icon.png

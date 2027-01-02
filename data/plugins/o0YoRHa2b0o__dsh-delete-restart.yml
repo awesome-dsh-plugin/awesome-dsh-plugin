@@ -1,0 +1,6 @@
+url: https://github.com/o0YoRHa2b0o/dsh-delete-restart
+name: o0YoRHa2b0o/dsh-delete-restart
+category: session
+description:
+  en: 'Adds a restart button in the desktop title bar and inline multi-select session deletion in the sidebar: a deleted session is archived and its log directory is moved into a plugin-owned trash folder, with a one-click undo toast, running sessions refused, and the newest 20 trash entries kept by default. Restart is desktop-only and the button hides under dsh web. Registers HTTP routes without guaranteed DSH route admission on all supported versions.'
+  zh: 在桌面端标题栏右上角加一个重启按钮，并在侧边栏提供内联多选删除：被删除的对话会先归档，再把日志目录移入插件自带的回收站，顶部提示可一键撤销；运行中的对话会被拒绝，回收站默认保留最新 20 条。重启仅桌面版可用，纯 dsh web 环境下按钮自动隐藏。注册了 HTTP 路由，并非所有支持的版本都保证执行 DSH 路由准入。

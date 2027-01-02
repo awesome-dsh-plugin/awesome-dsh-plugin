@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/next-prompt-prediction-tab-completion-promptwake/tree/main/packages/harness
+name: gifts1912/next-prompt-prediction-tab-completion-promptwake#harness
+category: ui
+description:
+  en: 'Next Prompt & Tab Completion · PromptWake: see follow-up suggestions as ghost text after a DeepSeek Harness reply. Match unfinished tasks locally or use model-based input prediction. Check the source and press Tab to edit. Nothing sends automatically.'
+  zh: 提示词预测与Tab补全 · PromptWake：DeepSeek Harness 回复后，AI输入助手在空输入框补全下一步建议。本地提示词补全识别未完成任务，智能补全用模型做下一句预测。核对灰字提示和原文，按Tab采纳追问建议，不自动发送。
+tarball: https://github.com/gifts1912/next-prompt-prediction-tab-completion-promptwake/releases/download/v0.5.5/dsh-next-prompt-prediction-tab-completion-promptwake-0.5.5.tgz
+icon: https://raw.githubusercontent.com/gifts1912/next-prompt-prediction-tab-completion-promptwake/main/assets/icon.png

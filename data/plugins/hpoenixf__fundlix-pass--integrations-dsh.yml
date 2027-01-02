@@ -1,0 +1,7 @@
+url: https://github.com/hpoenixf/fundlix-pass/tree/main/integrations/dsh
+name: hpoenixf/fundlix-pass#dsh
+category: memory
+description:
+  en: Share one locally encrypted note with a DSH Web session after reviewing it in the terminal.
+  zh: 在终端核对并批准一条本地加密记忆，供指定的 DSH Web 会话限时使用。
+tarball: https://github.com/hpoenixf/fundlix-pass/releases/download/dsh-v1.2.2/fundlix-dsh-pass-1.2.2.tgz

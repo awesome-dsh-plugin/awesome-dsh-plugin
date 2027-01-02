@@ -2,7 +2,7 @@ url: https://github.com/chaot363/dsh-notification-focus
 name: chaot363/dsh-notification-focus
 category: notify
 description:
-  en: 'Focus-aware DSH alerts: Windows/macOS/Linux + Web. 6 languages: completed/approval/input/error/idle. 4-tab settings, optional away metadata Webhook (8 templates), min-duration filter, config JSON backup, DSH 0.4 subagent error alerts, click-to-jump, opt-in in-toast approval, audio/TTS/DND/history.'
-  zh: '面向 DSH Desktop 的跨平台专注感知通知：Windows / macOS / Linux + Web，支持六语（EN / 简中 / 繁中 / 日本語 / 한국어 / Русский）。四分区设置页、可选离席元数据 Webhook（8 种模板）、最短时长过滤、配置 JSON 备份、DSH 0.4 子代理出错提醒、点击跳回会话、可选通知内审批、音效 / 语音播报 / 免打扰 / 本地历史。'
+  en: 'Never miss a DSH approval, question, or finished task (v0.7.5): Desktop & Web alerts, 🔔/✅ (N) tab badges, live TTS, focus-aware quiet hours, 12 away Webhook templates (Feishu/DingTalk/WeCom/Bark/ServerChan/PushPlus/Gotify/Telegram/Discord/Slack/ntfy/Generic), 6 UI languages, 7-day local history, and opt-in Windows/Linux in-toast approvals & auto-dismiss (macOS uses native notifications + TTS + Webhook).'
+  zh: '离开 DSH 也不错过审批与任务完成（v0.7.5）：桌面与 Web 通用，系统弹窗、🔔/✅ (N) 标签角标与语音播报，支持飞书/钉钉/企微/Bark/Server酱/PushPlus/Gotify/Telegram/Discord/Slack/ntfy/Generic 等 12 路离席推送、专注免打扰、6 语界面、7 天本地历史，以及 Windows/Linux 可选通知内批准与自动清理（macOS 为原生通知 + TTS + Webhook）。'
 icon: https://raw.githubusercontent.com/chaot363/dsh-notification-focus/main/assets/icon-transparent.png
 tarball: https://github.com/chaot363/dsh-notification-focus/releases/latest/download/dsh-notification-focus.tgz

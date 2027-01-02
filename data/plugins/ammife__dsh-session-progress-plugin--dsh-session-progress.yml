@@ -1,0 +1,6 @@
+url: https://github.com/ammife/dsh-session-progress-plugin/tree/main/dsh-session-progress
+name: ammife/dsh-session-progress-plugin#dsh-session-progress
+category: ui
+description:
+  en: Shows live session progress, ETA, telemetry, health signals, and subagent status above the DSH composer, with pause, stop, resume, error diagnostics, 11 built-in themes, and global font size and weight settings.
+  zh: 在 DSH 对话输入框上方实时显示会话进度、预计完成时间、遥测、健康信号与子智能体状态，支持暂停、终止、继续和错误诊断，并内置 11 套主题与全局字号、字重设置。

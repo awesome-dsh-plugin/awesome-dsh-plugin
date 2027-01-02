@@ -1,0 +1,6 @@
+url: https://github.com/taodbhip/taodb
+name: taodbhip/taodb
+category: memory
+description:
+  en: Local-first memory engine for DeepSeek Harness with 7 MCP memory tools and a Host hook that injects a token-budgeted constraint brief as untrusted project data at session start (requires the taodb binary).
+  zh: 本地优先的 DeepSeek Harness 记忆引擎：7 个 MCP 记忆工具，外加一个 Host 插件在会话启动时把带 token 预算的约束 brief 作为不可信项目数据注入（需要本机 taodb 二进制）。

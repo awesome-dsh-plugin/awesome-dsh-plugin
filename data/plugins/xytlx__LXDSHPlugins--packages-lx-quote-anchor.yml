@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-quote-anchor
+name: xytlx/LXDSHPlugins#lx-quote-anchor
+category: docs
+description:
+  en: Move a selected quote to its new line numbers only when its text remains unique.
+  zh: 在新稿中重新定位原文区间，遇重复段落停止自动认领，导出可复制引用。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-quote-anchor-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-quote-anchor/assets/market.png

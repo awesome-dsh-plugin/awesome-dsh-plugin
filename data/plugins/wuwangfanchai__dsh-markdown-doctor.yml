@@ -1,0 +1,7 @@
+url: https://github.com/wuwangfanchai/dsh-markdown-doctor
+name: wuwangfanchai/dsh-markdown-doctor
+category: docs
+description:
+  en: Checks local Markdown links, images, heading anchors and filename case, and reports each issue with its file and line number.
+  zh: 检查 Markdown 中的本地链接、图片、标题锚点和路径大小写，按文件和行号列出问题。
+tarball: https://github.com/wuwangfanchai/dsh-markdown-doctor/releases/download/v1.0.1/dsh-markdown-doctor-1.0.1.tgz

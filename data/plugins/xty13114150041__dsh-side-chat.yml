@@ -1,0 +1,7 @@
+url: https://github.com/xty13114150041/dsh-side-chat
+name: xty13114150041/dsh-side-chat
+category: session
+description:
+  en: "Opens native DSH conversations in the right sidebar with independent drafts, selectable inherited context, and a way to summarize findings back to the main chat."
+  zh: "在右侧栏打开原生 DSH 对话，支持独立草稿、按需继承上下文，并可将摘要带回主对话。"
+tarball: https://github.com/xty13114150041/dsh-side-chat/releases/download/v0.1.6/dsh-side-chat.tgz

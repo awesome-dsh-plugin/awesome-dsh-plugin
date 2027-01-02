@@ -1,0 +1,6 @@
+url: https://github.com/gl894761214/dsh-tokenriver-provider
+name: gl894761214/dsh-tokenriver-provider
+category: model
+description:
+  en: 'TokenRiver provider preset for DeepSeek Harness: adds the tokenriver provider with DeepSeek V4.1 Flash 1214 (1M context, 384K output), supplied from domestic major clouds (Tencent Cloud, Alibaba Cloud, Baidu Cloud, Volcano Engine), with an OpenAI-compatible endpoint and transparent pricing.'
+  zh: '词元之河 TokenRiver 的 DeepSeek Harness 模型供应商预设：自动写入 tokenriver 供应商，提供 DeepSeek V4.1 Flash 1214（1M 上下文、384K 输出），模型来源为国内大厂云（腾讯云、阿里云、百度云、火山引擎）与模型原厂直供，兼容 OpenAI 接口。'

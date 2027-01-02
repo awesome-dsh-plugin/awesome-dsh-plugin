@@ -2,5 +2,5 @@ url: https://github.com/xiaobaga281/dsh-archive-sessions
 name: xiaobaga281/dsh-archive-sessions
 category: session
 description:
-  en: 'Session manager for DeepSeek Harness: search archived sessions, inspect on-disk size, then multi-select to restore or permanently delete them, with tombstone protection and per-session cleanup retries. Note: registers HTTP routes without DSH route admission. The latest version is available on GitHub: `dsh plugin --profile web add github:xiaobaga281/dsh-archive-sessions`.'
-  zh: '会话管理：在设置页搜索已归档会话、查看磁盘占用，多选恢复或永久删除；带墓碑保护与残留清理重试。注：注册了未接入 DSH 路由准入的 HTTP 路由。最新版可在 GitHub 获取：`dsh plugin --profile web add github:xiaobaga281/dsh-archive-sessions`。'
+  en: 'Archived DSH sessions: search, check disk usage, restore or permanently delete in bulk, with tombstone protection. Note: registers HTTP routes without DSH route admission. The author''s npm account currently has an issue, so the latest version is available on GitHub: in DSH Desktop, open the Plugins page, click Add plugin, enter `https://github.com/xiaobaga281/dsh-archive-sessions`, and click Install.'
+  zh: '已归档 DSH 会话：搜索、查看磁盘占用、批量恢复或永久删除，带墓碑保护。注：注册了未接入 DSH 路由准入的 HTTP 路由。 因作者 npm 账户目前有问题，最新版可在 GitHub 获取：桌面端打开「插件」页 →「添加插件」，填入仓库地址 `https://github.com/xiaobaga281/dsh-archive-sessions`，点「安装」即可。'

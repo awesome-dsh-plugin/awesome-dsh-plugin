@@ -1,0 +1,6 @@
+url: https://github.com/heipiao233/dsh-cancel-reason
+name: heipiao233/dsh-cancel-reason
+category: tools
+description:
+  en: "Ask why a command was stopped, then add that reason to the stopped command's tool result or background-job completion notice."
+  zh: "命令被停止时询问原因，并把理由写进该命令的工具返回值或后台任务完成通知。"

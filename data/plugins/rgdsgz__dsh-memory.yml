@@ -1,0 +1,6 @@
+url: https://github.com/rgdsgz/dsh-memory
+name: rgdsgz/dsh-memory
+category: memory
+description:
+  en: "Workspace-scoped persistent memory for DSH Desktop with local Markdown storage, automatic summaries, archiving, export/import, and opt-in semantic search."
+  zh: "按 DSH 工作区隔离的本地持久记忆插件，使用本地 Markdown 存储，支持自动总结、容量归档、导出导入与按需开启的语义检索。"

@@ -1,0 +1,7 @@
+url: https://github.com/gugewang76-ops/dsh-geneid
+name: gugewang76-ops/dsh-geneid
+category: tools
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-geneid/main/assets/icon.png
+description:
+  en: 'GeneID checks human and mouse gene symbols, aliases and identifiers against offline HGNC and MGI snapshots, flags ambiguous matches, maps homology and exports gene cards and Excel reports.'
+  zh: '基因身份证用 HGNC 和 MGI 离线快照按物种批量核对人类和小鼠的基因符号、别名与编号，保留歧义候选，可查看同源关系图并导出身份卡和 Excel 报告。'

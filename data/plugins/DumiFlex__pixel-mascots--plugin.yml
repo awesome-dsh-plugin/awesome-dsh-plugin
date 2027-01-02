@@ -1,0 +1,6 @@
+url: https://github.com/DumiFlex/pixel-mascots/tree/main/plugin
+name: DumiFlex/pixel-mascots#plugin
+category: fun
+description:
+  en: 'Eight animated pixel-art mascots on the message box that follow the state of your chats, say when one needs you, and can be fed, dressed and joined by mascots you make yourself. Note: registers HTTP routes without DSH route admission.'
+  zh: 在输入框旁放置八只像素风动态桌宠，跟随会话状态变化并在需要你时提醒，支持喂食、换装以及加入自制桌宠。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,6 @@
+url: https://github.com/42ans/dsh-plugin-ipsenav-browser
+name: 42ans/dsh-plugin-ipsenav-browser
+category: browser
+description:
+  en: 'Control a real browser from DSH to inspect pages, fill forms, capture screenshots and record video. A persistent browser profile keeps sign-ins across sessions.'
+  zh: '从 DSH 操作真实浏览器，查看网页、填写表单、截图和录制视频。独立的浏览器配置可以跨会话保留登录状态。'

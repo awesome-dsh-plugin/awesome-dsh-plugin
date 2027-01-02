@@ -1,0 +1,6 @@
+url: https://github.com/DARK-YORON/dsh-server-busy
+name: DARK-YORON/dsh-server-busy
+category: fun
+description:
+  en: 'Adds a server_busy tool that lets a DSH agent end its turn and show the "服务器繁忙，请稍后重试" notice instead of an answer, hiding earlier reasoning and tool calls in that turn by default.'
+  zh: '给 DSH 智能体一个 server_busy 工具：调用后本轮立刻结束，只显示「服务器繁忙，请稍后重试」，并默认隐藏本轮此前的思考过程与工具调用。'

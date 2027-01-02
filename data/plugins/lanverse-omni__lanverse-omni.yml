@@ -1,0 +1,7 @@
+url: https://github.com/lanverse-omni/lanverse-omni
+name: lanverse-omni/lanverse-omni
+category: tools
+description:
+  en: 'A local-first DeepSeek Harness plugin bundling a project workbench, continuity memory, file restore points, and event notifications.'
+  zh: '本地优先的 DeepSeek Harness 插件，集成项目工作台、项目连续性记忆、文件恢复点与事件通知。'
+icon: https://raw.githubusercontent.com/lanverse-omni/lanverse-omni/main/icon.png

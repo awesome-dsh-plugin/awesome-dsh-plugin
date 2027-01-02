@@ -1,0 +1,7 @@
+url: https://github.com/mehedihasan2810/postdaily-dsh-plugin
+name: mehedihasan2810/postdaily-dsh-plugin
+category: tools
+description:
+  en: 'Connects DSH to PostDaily, a social media scheduler: draft, schedule and publish posts to Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon, and read the queue, comments and analytics. Signs in with OAuth from the Plugins page, with no API key, and adds a posting skill. Needs a PostDaily account.'
+  zh: '将 DSH 连接到社交媒体排期工具 PostDaily：起草、排期并发布帖子到 Instagram、Facebook、TikTok、YouTube、LinkedIn、X、Threads、Pinterest、Bluesky 和 Mastodon，并查看队列、评论和数据分析。在插件页面通过 OAuth 登录，无需 API key，并附带发帖技能。需要 PostDaily 账号。'
+icon: https://raw.githubusercontent.com/mehedihasan2810/postdaily-dsh-plugin/main/icon.png

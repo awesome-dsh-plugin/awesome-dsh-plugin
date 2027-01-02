@@ -1,0 +1,7 @@
+url: https://github.com/Zeroalpha-cn/dsh-requirement-clarifier
+name: Zeroalpha-cn/dsh-requirement-clarifier
+category: workflow
+description:
+  en: "Checks incoming requests before execution and prompts the model to clarify only when a high-confidence ambiguity could change the result."
+  zh: "在执行前检查用户需求，仅在存在会影响结果的高置信歧义时提示模型向用户澄清。"
+icon: https://raw.githubusercontent.com/Zeroalpha-cn/dsh-requirement-clarifier/main/assets/icon.png

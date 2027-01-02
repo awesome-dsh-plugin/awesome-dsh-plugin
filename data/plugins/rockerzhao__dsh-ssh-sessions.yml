@@ -1,0 +1,8 @@
+url: https://github.com/rockerzhao/dsh-ssh-sessions
+name: rockerzhao/dsh-ssh-sessions
+category: remote
+icon: https://raw.githubusercontent.com/rockerzhao/dsh-ssh-sessions/master/assets/icon-256.png
+description:
+  en: 'MobaXterm-style SSH/SFTP workbench for DeepSeek Harness: saved sessions in nested folders, multi-tab terminals with log highlighting, an on-demand SFTP panel for drag-and-drop uploads and recursive downloads, and a detachable standalone window. Some HTTP routes explicitly use anonymous access at the DSH layer.'
+  zh: 仿 MobaXterm 的 DSH SSH/SFTP 工作台：嵌套目录保存会话、带日志高亮的多标签终端、按需展开的 SFTP 面板（拖拽上传、目录递归下载），并可分离为独立窗口。部分 HTTP 路由在 DSH 层显式设为匿名。
+tarball: https://github.com/rockerzhao/dsh-ssh-sessions/releases/download/v0.2.0/dsh-ssh-sessions-0.2.0.tgz

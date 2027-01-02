@@ -1,0 +1,7 @@
+url: https://github.com/a1525331/weread-obsidian
+name: a1525331/weread-obsidian
+category: docs
+icon: https://raw.githubusercontent.com/a1525331/weread-obsidian/main/assets/icon.png
+description:
+  en: 'WXR•DSH (微读&DSH) — DSH sidebar panel with shelf and store search, a dedicated WeRead reader window, ask-DSH about the current book, and Obsidian Markdown export of reading stats, per-book details, highlights and reviews while preserving handwritten content.'
+  zh: WXR•DSH（微读&DSH）：DSH 左侧栏面板，提供书架与书城搜索、独立微信读书阅读窗口、向 DSH 提问当前书籍，并把阅读统计、单书明细、划线和想法导出为 Obsidian Markdown，保留更新标记外的手写内容。

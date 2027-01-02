@@ -1,0 +1,6 @@
+url: https://github.com/mpinaev/dsh-stall-guard
+name: mpinaev/dsh-stall-guard
+category: tools
+description:
+  en: 'Rejects agent tool calls whose timeout, sleep or total wait exceeds configurable limits and long blocking job_output or wait_agent calls; a session badge opens a panel to change and persist the limits, see rejection counters and switch the guard off in English, Chinese and Russian. Note: registers HTTP routes without DSH route admission.'
+  zh: 拒绝 timeout、sleep 或总等待超过可配置上限的智能体工具调用，以及长时间阻塞的 job_output / wait_agent 调用；会话徽标点击打开面板，可修改并保存上限、查看拒绝次数并关闭检查，支持英语、中文和俄语。注：注册了未接入 DSH 路由准入的 HTTP 路由。

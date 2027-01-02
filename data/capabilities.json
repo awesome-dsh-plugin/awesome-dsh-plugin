@@ -23435,19 +23435,6 @@
     "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
-  "https://github.com/lucky8197/dsh-code-smell": {
-    "version": "0.1.0",
-    "spec": "github:lucky8197/dsh-code-smell",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
   "https://github.com/lucky8197/dsh-devquest": {
     "version": "1.3.0",
     "spec": "npm:dsh-devquest@1.3.0",
@@ -23457,45 +23444,6 @@
     ],
     "redLines": [],
     "scannedAt": "2026-09-24T17:41:52.360Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/lucky8197/dsh-doc-guard": {
-    "version": "0.1.0",
-    "spec": "github:lucky8197/dsh-doc-guard",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/lucky8197/dsh-git-hygiene": {
-    "version": "0.1.0",
-    "spec": "github:lucky8197/dsh-git-hygiene",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/lucky8197/dsh-weekly-digest": {
-    "version": "0.1.0",
-    "spec": "github:lucky8197/dsh-weekly-digest",
-    "capabilities": [
-      "shell",
-      "fs-write",
-      "fs-read",
-      "env"
-    ],
-    "redLines": [],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
   "https://github.com/lucyTrump/dsh-runninghub-api": {
@@ -36075,21 +36023,6 @@
     ],
     "redLines": [],
     "scannedAt": "2026-09-24T17:41:52.360Z",
-    "tool": "dsh-trust-check@0.1.13"
-  },
-  "https://github.com/TetraSsky/dsh-offpeak": {
-    "version": "0.1.0",
-    "spec": "github:TetraSsky/dsh-offpeak",
-    "capabilities": [
-      "fs-write",
-      "fs-read",
-      "network",
-      "credentials"
-    ],
-    "redLines": [
-      "reads credentials/secrets AND has network access"
-    ],
-    "scannedAt": "2026-09-24T17:02:46.730Z",
     "tool": "dsh-trust-check@0.1.13"
   },
   "https://github.com/text2future/flowix/tree/main/dsh-flowix-memory": {

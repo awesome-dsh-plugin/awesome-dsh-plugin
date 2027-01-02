@@ -2,5 +2,5 @@ url: https://github.com/WujingQiandui/dsh-guanliu-skill
 name: WujingQiandui/dsh-guanliu-skill
 category: skill
 description:
-  en: DeepSeek Harness skill pack for observing public feeds, searches, profiles, and comments, judging matrix-account signals, and estimating the real-person share of a comment section.
-  zh: 面向 DeepSeek Harness 的方法技能包：在公开页面上观察推荐、搜索、主页与评论，识别矩阵号信号，并估计评论区的真人比例。
+  en: "Reclaim the right to choose what you see: a Guanliu method skill pack for DeepSeek Harness that puts recommendation, search, and profile feeds—three regimes of visibility—on one table. Read-only, pick-only, no traffic farming. Includes 14 method notes, matrix-account criteria and one anonymized Douyin case; matrix criteria were developed only on political-related Douyin events; Bilibili had only the ad-density experiment, not matrix judgment; other domains were not tested; they were calibrated on the same sample, not independently validated."
+  zh: "把选择看见什么的权利拿回来：一套面向 DeepSeek Harness 的观流方法技能包，把推荐流、搜索、主页三种可见性放在同一张桌子上比较；只读、只挑、不刷量。含 14 篇参考方法、矩阵判据与一次抖音脱敏案例；矩阵判据只在抖音政治相关事件中试过，B站只做过实验一的广告密度，未做矩阵判定；其他领域未测；同一批样本标定，不是独立验证。"

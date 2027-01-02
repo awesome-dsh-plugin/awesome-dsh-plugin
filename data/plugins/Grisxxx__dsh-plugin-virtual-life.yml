@@ -1,0 +1,6 @@
+url: https://github.com/Grisxxx/dsh-plugin-virtual-life
+name: Grisxxx/dsh-plugin-virtual-life
+category: fun
+description:
+  en: Runs a loop that generates random daily-life events and posts each one to a DSH session as a user message, with configurable workspace, session mode, sleep hours, manual trigger and DSH Go native controls.
+  zh: 以用户消息形式向 DSH 会话循环投递随机日常生活事件（63 个模板，按事件时长触发），可设置工作区、会话方式与睡眠时段，支持暂停、手动触发及 DSH Go 原生面板管理。

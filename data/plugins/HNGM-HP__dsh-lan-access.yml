@@ -1,0 +1,6 @@
+url: https://github.com/HNGM-HP/dsh-lan-access
+name: HNGM-HP/dsh-lan-access
+category: remote
+description:
+  en: 'Forwards the native DeepSeek Harness Web UI to a configurable LAN or port-forwarded address after a password-gated request and per-device owner approval. Note: registers HTTP routes without DSH route admission.'
+  zh: 新设备通过入口密码提交访问申请并经 owner 逐设备审批后，把原生 DeepSeek Harness Web UI 转发到可配置的局域网或端口映射地址。注：注册了未接入 DSH 路由准入的 HTTP 路由。

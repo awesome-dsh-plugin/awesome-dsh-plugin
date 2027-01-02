@@ -1,0 +1,6 @@
+url: https://github.com/yuanquanlink/the-one-dsh-plugins/tree/main/plugins/the-one-model-hub
+name: yuanquanlink/the-one-dsh-plugins#the-one-model-hub
+category: usage
+description:
+  en: 'Model catalog and real token usage for DSH, with CNY cost estimates when rates are configured and daily, monthly and per-project budgets. Note: registers HTTP routes without DSH route admission.'
+  zh: 展示 DSH 模型目录并统计真实 Token 用量，配置费率后估算人民币成本，支持日、月与项目预算。注：注册了未接入 DSH 路由准入的 HTTP 路由。

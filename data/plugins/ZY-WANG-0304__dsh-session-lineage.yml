@@ -1,0 +1,6 @@
+url: https://github.com/ZY-WANG-0304/dsh-session-lineage
+name: ZY-WANG-0304/dsh-session-lineage
+category: session
+description:
+  en: Groups forked sessions into collapsible trees in the native workspace sidebar, recovers historical fork relationships, and lets you detach or archive an entire subtree. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在原生工作区侧边栏将 Fork 会话组织成可折叠的分支树，自动恢复历史分支关系，支持将分支连同子会话独立出来或整树归档。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

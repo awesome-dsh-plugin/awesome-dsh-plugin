@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-model-badges
+name: Sunset-Shimmer-Devil/dsh-local-models#dsh-local-model-badges
+category: ui
+description:
+  en: 'Adds local-model badges for local Ollama Qwen and DeepSeek models in the DSH model selector.'
+  zh: '在 DSH 模型选择器中为本机 Ollama 的 Qwen / DeepSeek 小模型加上本地版徽标。'

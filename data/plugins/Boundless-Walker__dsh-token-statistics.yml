@@ -1,0 +1,6 @@
+url: https://github.com/Boundless-Walker/dsh-token-statistics
+name: Boundless-Walker/dsh-token-statistics
+category: usage
+description:
+  en: Display official DeepSeek Platform API token usage, cost, average cost, and daily trends inside DSH NEXT, with filters for time, model, API key, and token type.
+  zh: 在 DSH NEXT 中查看当前登录的 DeepSeek 开放平台账号的官方 API 用量，展示 Token 总量、花费、平均成本与每日趋势，并支持按时间、模型、API Key 和 Token 类型筛选。

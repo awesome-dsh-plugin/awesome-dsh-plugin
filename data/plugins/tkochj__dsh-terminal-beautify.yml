@@ -1,0 +1,7 @@
+url: https://github.com/tkochj/dsh-terminal-beautify
+name: tkochj/dsh-terminal-beautify
+category: theme
+icon: https://raw.githubusercontent.com/tkochj/dsh-terminal-beautify/main/docs/market-icon.png
+description:
+  en: Adds image and video wallpapers to DeepSeek Harness terminals, with a shared local gallery, adjustable brightness, and adaptive text contrast.
+  zh: 为 DeepSeek Harness 终端添加图片和视频壁纸，支持多窗格共享本地背景库、调节亮度和自适应文字对比度。

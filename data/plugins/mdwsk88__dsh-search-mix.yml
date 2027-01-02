@@ -1,0 +1,7 @@
+url: https://github.com/mdwsk88/dsh-search-mix
+name: mdwsk88/dsh-search-mix
+category: browser
+description:
+  en: Queries configured web search sources concurrently (two slots by default), falls through to the next source on failure or empty results, then interleaves and deduplicates pages; leaves the fetch provider unchanged.
+  zh: 并行查询可配置的联网搜索源（默认两个并发位），某个来源失败或无结果时由后续来源补位，再交错合并页面并去重；不改变网页抓取提供方。
+icon: https://raw.githubusercontent.com/mdwsk88/dsh-search-mix/main/assets/icon-180.png

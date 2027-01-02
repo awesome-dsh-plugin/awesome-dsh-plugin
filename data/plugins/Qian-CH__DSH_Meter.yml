@@ -1,0 +1,7 @@
+url: https://github.com/Qian-CH/DSH_Meter
+name: Qian-CH/DSH_Meter
+category: usage
+icon: https://raw.githubusercontent.com/Qian-CH/DSH_Meter/main/assets/icon-180.png
+description:
+  en: Tracks DeepSeek balance and today's token spend, Qoder Credits, and OpenCode Go subscription limits in the DSH sidebar.
+  zh: 在 DSH 侧栏显示 DeepSeek 余额与今日 Token 花费、Qoder Credits 和 OpenCode Go 订阅额度。

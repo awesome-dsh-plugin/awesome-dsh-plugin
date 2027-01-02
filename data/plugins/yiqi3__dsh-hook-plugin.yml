@@ -1,0 +1,6 @@
+url: https://github.com/yiqi3/dsh-hook-plugin
+name: yiqi3/dsh-hook-plugin
+category: security
+description:
+  en: 'Blocks tool calls before execution when their arguments match configurable rules (deny or ask), with 17 built-in default rules editable in settings. Note: registers HTTP routes without DSH route admission.'
+  zh: 在工具调用执行前按可配置规则拦截（直接拒绝或先询问），内置 17 条默认规则，可在设置页编辑与测试。注：注册了未接入 DSH 路由准入的 HTTP 路由。

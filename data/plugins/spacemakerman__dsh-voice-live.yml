@@ -1,0 +1,6 @@
+url: https://github.com/spacemakerman/dsh-voice-live
+name: spacemakerman/dsh-voice-live
+category: voice
+description:
+  en: Talk to your DSH agent in real time and delegate tasks by voice while the conversation continues.
+  zh: 与 DSH Agent 实时语音对话，对话过程中也能用语音委派任务。

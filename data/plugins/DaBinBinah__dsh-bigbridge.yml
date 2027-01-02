@@ -1,0 +1,7 @@
+url: https://github.com/DaBinBinah/dsh-bigbridge
+name: DaBinBinah/dsh-bigbridge
+category: model
+icon: https://raw.githubusercontent.com/DaBinBinah/dsh-bigbridge/main/assets/icon.png
+description:
+  en: 'Signs in to WorkBuddy accounts through the browser and adds their models to DeepSeek Harness, with optional per-conversation account rotation that moves on when an account runs out of quota, daily check-in spaced an hour apart per account, remaining credits with the nearest expiry date, per-model visibility switches, and token usage totals. China-edition accounts can sign in, but their chats from DSH are usually rejected by the server.'
+  zh: '在浏览器里登录 WorkBuddy 账号，把它的模型接入 DeepSeek Harness：可选的按对话轮流使用多个账号（某个账号额度用完时换下一个）、每个账号间隔一小时的每日签到、剩余积分与最近到期日、逐个模型的显示开关，以及 Token 用量合计。中国版账号可以登录，但从 DSH 发出的对话通常会被服务器拒绝。'

@@ -1,0 +1,8 @@
+url: https://github.com/molianovm/dsh-tinyasr-native
+name: molianovm/dsh-tinyasr-native
+category: voice
+description:
+  en: 'Local speech-to-text for DeepSeek Harness through the tinyasr recognizer: dictation in Russian, English, Ukrainian and 72 more languages runs entirely on the user machine, and audio never leaves it.'
+  zh: 通过 TinyASR 在本机为 DeepSeek Harness 提供语音转文字，支持俄语、英语、乌克兰语等 75 种语言，音频在本机处理。
+icon: https://raw.githubusercontent.com/molianovm/dsh-tinyasr-native/main/assets/icon.png
+tarball: https://github.com/molianovm/dsh-tinyasr-native/releases/latest/download/dsh-tinyasr-native.tgz

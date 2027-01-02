@@ -1,0 +1,6 @@
+url: https://github.com/wyhgoodjob/dsh-gloss
+name: wyhgoodjob/dsh-gloss
+category: ui
+description:
+  en: Select text in a DSH chat to get a model-generated explanation of its meaning in that passage in the right sidebar, save useful words to favorites, and generate automatic daily, weekly, and monthly review digests.
+  zh: 在 DSH 对话中划词，在右侧栏查看所选模型结合句子生成的释义，将有用的词收入收藏，并自动生成日、周、月的复习聚合报告。

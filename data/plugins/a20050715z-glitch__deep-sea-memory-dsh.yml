@@ -1,0 +1,6 @@
+url: https://github.com/a20050715z-glitch/deep-sea-memory-dsh
+name: a20050715z-glitch/deep-sea-memory-dsh
+category: memory
+description:
+  en: Bridge plugin that detects the local Deep Sea Memory desktop app and reports its status to DSH.
+  zh: 桥接插件，检测本机 Deep Sea Memory 桌面软件并向 DSH 报告其状态。

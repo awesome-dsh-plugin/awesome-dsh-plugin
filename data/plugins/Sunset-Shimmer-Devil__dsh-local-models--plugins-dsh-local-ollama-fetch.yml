@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-local-models/tree/main/plugins/dsh-local-ollama-fetch
+name: Sunset-Shimmer-Devil/dsh-local-models#dsh-local-ollama-fetch
+category: model
+description:
+  en: 'Raises the undici fetch headers timeout for local Ollama requests so long CPU-bound prompts are not cut off after five minutes.'
+  zh: '提高本机 Ollama 请求的 undici fetch 响应头超时，避免长 CPU 请求在五分钟后被截断。'

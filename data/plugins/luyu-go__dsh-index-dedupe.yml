@@ -1,0 +1,6 @@
+url: https://github.com/luyu-go/dsh-index-dedupe
+name: luyu-go/dsh-index-dedupe
+category: market
+description:
+  en: Aggregates multiple DSH plugin market indexes with deduplication and incremental updates, then serves them locally with faster plugin README and icon loading.
+  zh: 聚合并去重多个 DSH 插件市场索引源，支持增量更新，并通过本地服务加速插件 README 与图标加载。

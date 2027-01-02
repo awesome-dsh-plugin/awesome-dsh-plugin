@@ -1,0 +1,6 @@
+url: https://github.com/liujiesmart/dsh-kiro-proxy
+name: liujiesmart/dsh-kiro-proxy
+category: model
+description:
+  en: 'Kiro (AWS CodeWhisperer) provider route for DeepSeek Harness that reuses the existing Kiro IDE/CLI sign-in, plus an OpenAI/Anthropic-compatible reverse proxy. Note: registers HTTP routes without DSH route admission.'
+  zh: 复用 Kiro IDE/CLI 现有登录态，为 DeepSeek Harness 提供 Kiro（AWS CodeWhisperer）模型路由，并附带 OpenAI/Anthropic 兼容反向代理。注：注册了未接入 DSH 路由准入的 HTTP 路由。
