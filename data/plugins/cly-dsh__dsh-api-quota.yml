@@ -1,0 +1,6 @@
+url: https://github.com/cly-dsh/dsh-api-quota
+name: cly-dsh/dsh-api-quota
+category: usage
+description:
+  en: Shows DeepSeek API balance in the DSH composer dock and records locally observed balance changes and trends.
+  zh: 在 DSH 输入框下方显示 DeepSeek API 余额，并记录本机观测到的余额变化与走势。
