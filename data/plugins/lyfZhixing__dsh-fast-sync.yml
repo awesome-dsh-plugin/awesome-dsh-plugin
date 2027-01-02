@@ -1,0 +1,6 @@
+url: https://github.com/lyfZhixing/dsh-fast-sync
+name: lyfZhixing/dsh-fast-sync
+category: workflow
+description:
+  en: 'Keeps a managed section in the global ~/.dsh/AGENTS.md that tells DSH agents to report progress and maintain a todo list during multi-step tool work.'
+  zh: '在全局 ~/.dsh/AGENTS.md 中维护一段受管纪律，要求 DSH agent 在多步工具任务中阶段汇报并维护任务清单。'
