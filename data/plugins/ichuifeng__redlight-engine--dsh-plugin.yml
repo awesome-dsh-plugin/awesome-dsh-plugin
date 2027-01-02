@@ -1,0 +1,6 @@
+url: https://github.com/ichuifeng/redlight-engine/tree/main/dsh-plugin
+name: ichuifeng/redlight-engine#dsh-plugin
+category: skill
+description:
+  en: Detect misleading/dependency risk signals in AI replies as red/yellow lights. /redlight scans the last reply or pasted text against an 18+2 signal wordlist plus combination rules, outputting a red/amber/yellow report. Marks suspected clues only, never judges truth or intent.
+  zh: 检测一段对话中 AI 回复的误导/依赖风险信号，输出红黄灯报告。/redlight 命令对最近回复或粘贴文本跑 18+2 信号词库与组合规则，给出红/黄偏红/黄三档标注。只标疑似线索，不下真假结论。
