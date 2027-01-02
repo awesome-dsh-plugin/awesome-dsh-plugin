@@ -1,0 +1,6 @@
+url: https://github.com/zjh19921008/dsh-topbar-tasks
+name: zjh19921008/dsh-topbar-tasks
+category: ui
+description:
+  en: 'A task bar above the conversation header in the Web GUI listing sessions that need attention across all workspaces, each chip showing the workspace tag, session title and a sidebar-style status dot (pulsing blue running, amber waiting for approval/plan review/answer, green unread completion, red failed last reply); clicking a chip opens that session, running sessions sort first, and the bar hides when nothing needs attention.'
+  zh: '在 Web GUI 会话头部上方加一条任务栏，横列展示所有工作空间中值得关注的会话：每个胶囊带工作空间标签、会话标题和与侧边栏一致的状态点（蓝色呼吸=运行中，琥珀=等待审批/计划评审/回答，绿=未读完成，红=末条回复出错）；点击胶囊跳转对应会话，运行中排最前，无状态可展示时自动隐藏。'
