@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-launch-kit
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-launch-kit
+category: workflow
+description:
+  en: 'Foundry launch kit: compliance scan (license/notices/asset contract/placeholders), changelog writer, sha256 package manifest and release readiness checklist.'
+  zh: 发布套件：合规扫描（launch_compliance）、版本变更记录（launch_changelog）、带 sha256 的产物清单（launch_package）与发布就绪清单（launch_checklist）。本地扫描与清单，不构建、不打包、不上传。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-launch-kit-0.2.0.tgz

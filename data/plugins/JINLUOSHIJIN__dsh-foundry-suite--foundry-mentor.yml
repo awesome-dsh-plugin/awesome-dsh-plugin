@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-mentor
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-mentor
+category: tools
+description:
+  en: 'Foundry mentor: local skill-gap assessment, short learning paths, core-concept glossary and real pitfalls from this project history (static, offline).'
+  zh: 导师：本地技能差距评估（mentor_assess）、短学习路径（mentor_coach）、核心概念词典（mentor_explain）与项目真实踩坑库（mentor_pitfall）。静态内容，不是 AI 实时导师。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-mentor-0.2.0.tgz
