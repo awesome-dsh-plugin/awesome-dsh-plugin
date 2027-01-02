@@ -1,0 +1,6 @@
+url: https://github.com/it227/dsh-cursor-agent
+name: it227/dsh-cursor-agent
+category: model
+description:
+  en: Use a Cursor API key in DeepSeek Harness to list the models available to that key and run tasks with a local Cursor agent.
+  zh: 在 DeepSeek Harness 中使用 Cursor API Key，列出该密钥可用的模型，并由本机 Cursor Agent 执行任务。
