@@ -1,0 +1,6 @@
+url: https://github.com/desiha078-create/dsh-plugin-audit
+name: desiha078-create/dsh-plugin-audit
+category: security
+description:
+  en: Static security audit command for DSH plugins that scans runtime code and reports risky capabilities with a declared/observed capability profile.
+  zh: DSH 插件静态安全审计命令，扫描运行时代码并输出声明/观测能力画像与风险评分。
