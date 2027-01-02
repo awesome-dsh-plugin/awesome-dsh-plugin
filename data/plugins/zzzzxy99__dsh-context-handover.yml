@@ -1,0 +1,6 @@
+url: https://github.com/zzzzxy99/dsh-context-handover
+name: zzzzxy99/dsh-context-handover
+category: session
+description:
+  en: Reminds you at four context-usage levels, prompts for a plain-text handover card, and after your confirmation starts a new session in the same workspace and passes the card to it; reminder levels are adjustable per workspace, with clean-up of old records and an optional auto-open of the new session.
+  zh: 按上下文用量分四档提醒，提示起草明文交接卡，经用户确认后在同一工作区新建会话并把卡交给它接着做；提醒档位可按工作区调整，可清理旧记录，还可选交接成功后自动跳到新会话。
