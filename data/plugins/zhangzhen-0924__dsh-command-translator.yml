@@ -1,0 +1,7 @@
+url: https://github.com/zhangzhen-0924/dsh-command-translator
+name: zhangzhen-0924/dsh-command-translator
+category: ui
+description:
+  en: Adds Simplified Chinese summaries and risk labels to PowerShell and Bash calls, with optional explanations of their purpose.
+  zh: 在 PowerShell 和 Bash 工具卡片上显示中文摘要与风险提示，按需解释执行目的。
+tarball: https://github.com/zhangzhen-0924/dsh-command-translator/releases/latest/download/dsh-command-translator.tgz
