@@ -1,0 +1,8 @@
+# The file name in awesome-dsh-plugin is: data/plugins/Enlaray__dsh-comfyui-painter.yml
+url: https://github.com/Enlaray/dsh-comfyui-painter
+name: Enlaray/dsh-comfyui-painter
+category: ui
+icon: https://raw.githubusercontent.com/Enlaray/dsh-comfyui-painter/main/assets/icon-180.png
+description:
+  en: An anime image studio for DeepSeek Harness with 12 curated styles, a prompt recipe market, reference-image prompt analysis, and offline Chinese prompt enhancement, generating through local ComfyUI or a user-configured OpenAI-compatible Images API.
+  zh: 面向 DeepSeek Harness 的动漫生图工作台，内置 12 款画风与每款真实例图、提示词配方市场、参考图反推提示词、离线中文增强，并支持本地 ComfyUI 或用户自备的 OpenAI 兼容生图 API。
