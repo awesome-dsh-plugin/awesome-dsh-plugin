@@ -1,0 +1,8 @@
+url: https://github.com/hAn0725/dsh-pinned-question
+name: hAn0725/dsh-pinned-question
+category: ui
+description:
+  en: Pins the current user prompt at the top of the chat as the original bubble, with one-line collapse, expand, and a single jump-to-answer icon.
+  zh: 将当前提问以原用户气泡样式固定在对话顶部，长提问可折叠为一行并展开，点击右侧图标跳到回答开头。
+icon: https://raw.githubusercontent.com/hAn0725/dsh-pinned-question/main/assets/icon-180.png
+tarball: https://github.com/hAn0725/dsh-pinned-question/releases/download/v1.0.0/dsh-pinned-question-1.0.0.tgz
