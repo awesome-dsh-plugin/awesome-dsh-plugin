@@ -1,0 +1,6 @@
+url: https://github.com/ZenithRo/dsh-wordmaster-test
+name: ZenithRo/dsh-wordmaster-test
+category: tools
+description:
+  en: Automates Cidaoren (词达人) vocabulary tests in the Windows PC WeChat built-in browser, with LLM-based answering and page navigation.
+  zh: 在 Windows PC 微信内置浏览器中自动完成词达人词汇测试，由大模型逐题作答并自动操作页面。
