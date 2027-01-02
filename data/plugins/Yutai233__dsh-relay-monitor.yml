@@ -1,0 +1,6 @@
+url: https://github.com/Yutai233/dsh-relay-monitor
+name: Yutai233/dsh-relay-monitor
+category: model
+description:
+  en: Displays relay latency, request success rates and availability in the model selector, with group selection and hourly trends based on public metrics from New API and Sub2API relays.
+  zh: 在模型选择器中展示中转站的响应耗时、请求成功率及可用性，支持统计分组切换与逐小时趋势展示，数据来自基于 New API 和 Sub2API 的中转站公开接口。
