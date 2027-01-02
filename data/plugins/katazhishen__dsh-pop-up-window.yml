@@ -1,0 +1,7 @@
+url: https://github.com/katazhishen/dsh-pop-up-window
+name: katazhishen/dsh-pop-up-window
+category: notify
+description:
+  en: 'Fork of dsh-popup-cards with Linux/Ubuntu support: bottom-right DSH-styled cards for approvals, questions, plan reviews and finished runs; on Linux the card animates, breathes between dark and light, plays per-kind sounds and returns to the matching conversation tab on click.'
+  zh: 'dsh-popup-cards 的 Linux/Ubuntu 增强分支：审批、提问、计划确认和任务完成时弹出 DSH 风格置顶卡片；Linux 下带滑入与明暗呼吸动画、分类提示音，点击可回到对应会话标签页。'
+icon: https://raw.githubusercontent.com/katazhishen/dsh-pop-up-window/main/assets/icon-180.png
