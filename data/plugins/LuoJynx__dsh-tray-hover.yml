@@ -1,0 +1,6 @@
+url: https://github.com/LuoJynx/dsh-tray-hover
+name: LuoJynx/dsh-tray-hover
+category: ui
+description:
+  en: 'Renders the DeepSeek Harness tray menu on Windows as a compact flyout with a restart entry, hover highlight and pointer-anchored placement.'
+  zh: '将 Windows 上的 DeepSeek Harness 托盘菜单渲染为紧凑浮层，新增重启入口，支持悬停高亮，并在鼠标指针旁弹出。'
