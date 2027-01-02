@@ -1,0 +1,7 @@
+url: https://github.com/YEX852126/dsh-session-intercom
+name: YEX852126/dsh-session-intercom
+category: session
+description:
+  en: Send durable text messages between DSH sessions by session ID or exact title, delivered with the target's next tool result, with a key-protected HTTP API that can wait for the reply.
+  zh: 按会话 ID 或精确标题在 DSH 会话间传递持久化文本消息，消息随目标下一次工具结果送达；另提供带 API Key 的 HTTP 接口，可选同步等待目标模型回复。
+icon: https://raw.githubusercontent.com/YEX852126/dsh-session-intercom/main/assets/icon-180.png
