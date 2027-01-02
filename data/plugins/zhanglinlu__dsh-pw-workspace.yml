@@ -1,0 +1,7 @@
+url: https://github.com/zhanglinlu/dsh-pw-workspace
+name: zhanglinlu/dsh-pw-workspace
+category: git
+description:
+  en: 'Visual pw worktree groups: pick repositories and branches, create worktrees, and register the folder as a DSH workspace.'
+  zh: '可视化 pw worktree 分组：多选仓库与分支，创建 worktree，并登记为 DSH 工作区。'
+icon: https://raw.githubusercontent.com/zhanglinlu/dsh-pw-workspace/main/assets/icon.png
