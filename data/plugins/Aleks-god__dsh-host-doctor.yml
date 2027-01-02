@@ -1,0 +1,7 @@
+url: https://github.com/Aleks-god/dsh-host-doctor
+name: Aleks-god/dsh-host-doctor
+category: dev
+description:
+  en: "Read-only host and environment diagnostics for DeepSeek Harness 0.4: DSH and Node runtime, profile dependencies, plugin compatibility via DSH's own evaluator, live plugin row phases, Windows ACL, disk and sessions; ships /doctor, a dsh_doctor tool and a --json CLI."
+  zh: "只读的 DeepSeek Harness 0.4 主机与环境诊断：DSH 与 Node 运行时、profile 依赖、用 DSH 官方评估器检查插件兼容性、插件行实时状态、Windows ACL、磁盘与会话；提供 /doctor 命令、dsh_doctor 工具和 --json CLI。"
+icon: https://raw.githubusercontent.com/Aleks-god/dsh-host-doctor/main/assets/icon-180.png
