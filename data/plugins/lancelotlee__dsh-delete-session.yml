@@ -1,0 +1,8 @@
+url: https://github.com/lancelotlee/dsh-delete-session
+name: lancelotlee/dsh-delete-session
+category: session
+description:
+  en: Manage archived sessions grouped by workspace with search, time/size sorting, message preview, raw log export/import, unarchive, guarded single-session permanent deletion, and three companion agent tools.
+  zh: 按工作区分组管理已归档会话，支持搜索、按时间与占用排序、前缀消息预览、原始日志导出与导入、取消归档、带存活守卫的单条永久删除，以及三个配套 Agent 工具。
+icon: https://raw.githubusercontent.com/lancelotlee/dsh-delete-session/main/assets/icon-180.png
+tarball: https://github.com/lancelotlee/dsh-delete-session/releases/download/v1.0.0/delete-session-1.0.0.tgz
