@@ -3877,6 +3877,7 @@ dsh plugin --profile web add dshmarket
 - [zhufei1000/dsh-titlebar-tabs](https://github.com/zhufei1000/dsh-titlebar-tabs) — DSH 顶部标题栏里的会话标签条：五种状态各有图标，进行中按开始时间从晚到早排，支持中性短胶囊已读分割线与 `<` / `>` 已读组分页、优先标签宽度冻结、安静跟随主题的标题、选中标题走马灯、历史分组，以及标题文字颜色、字体大小、外框颜色和标签预算等设置。
 - [zhuifengqug/dsh-adaptive-reasoning](https://github.com/zhuifengqug/dsh-adaptive-reasoning) — 炭灰余烬风格的 DSH Web 像素推理强度滑块：以近黑木炭、暗红裂纹和橙红高温核心呈现 4px 像素化 WebGL 火焰，拖动时逐档点燃；支持 0–100 无极拖动、16ms 节流写入与松手吸附。
 - [zhujiuyi/dsh-leftpanel](https://github.com/zhujiuyi/dsh-leftpanel) — 列出所有可以出现在左侧菜单里的功能，并在设置中逐个隐藏或显示面板入口。
+- [zhuliyi10/scan-reader](https://github.com/zhuliyi10/scan-reader) — DSH 点读学习助手。上传图片或 PDF 页面，用已配置的模型识别文字，点击句子或原图文字即可朗读。支持分享页面到 GitHub Pages 与自定义 TTS 音色。
 - [zhuran305-web/dsh-cet-vocab](https://github.com/zhuran305-web/dsh-cet-vocab) — 四六级背单词悬浮窗：窗口可拖动、可最小化并记住位置；内嵌 ECDICT 提取的 5805 词；翻卡三键评分与形近词干扰的选择题；艾宾浩斯间隔复习、到期复习与加练；每日新词数可调；在线真人美/英发音，断网回落本地 TTS；另有「循环朗读」（只读单词/词+翻译/词→译→词，例句来自词典 API 与 Tatoeba 语料双渠道）。v0.2.4 新增「斩单词」（斩掉的词转入低频维护池，按 15/30/60 天抽查并可召回，不删除不毕业）、维护抽查角标，以及界面精修（设计令牌统一、减少重复边框、统一焦点与按压反馈、支持减少动态效果）。进度与窗口位置保存在浏览器配置里，更新不会覆盖。
 - [zhuran305-web/dsh-feedback-combined](https://github.com/zhuran305-web/dsh-feedback-combined) — 一键点赞/点踩反馈 UI，评分摘要自动注入模型上下文。
 - [zhuyuhan327/dsh-Seasonal-touches](https://github.com/zhuyuhan327/dsh-Seasonal-touches) — 按本地月份在输入框上方绘制四季 Canvas 天气，并在输入框本体呈现打字联动边框效果（春枝花苞绽放、夏窗雨珠震落、秋窗叶影流金、冬夜月色点亮暖炉），支持悬停隐藏按钮与常规设置开关。
