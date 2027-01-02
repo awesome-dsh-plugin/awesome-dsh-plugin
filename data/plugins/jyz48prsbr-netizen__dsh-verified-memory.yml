@@ -1,0 +1,6 @@
+url: https://github.com/jyz48prsbr-netizen/dsh-verified-memory
+name: jyz48prsbr-netizen/dsh-verified-memory
+category: memory
+description:
+  en: 'Cross-session verified memory with a pre-execution lesson gate: stores complete verified procedure chains and independent first-error correction records, injects task-relevant entries on demand, and blocks tool calls matching a recorded error trigger until the avoidance rule is checked or the owner confirms.'
+  zh: '跨会话已验证记忆与事前纠错门禁：独立保存完整且经验证的正确事实链条与首次错误闭环记录，按任务按需注入，命中已记录错误触发条件的工具调用先阻断核对，主人确认后方可放行。'
