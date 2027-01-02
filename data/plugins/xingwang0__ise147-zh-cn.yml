@@ -1,0 +1,6 @@
+url: https://github.com/xingwang0/ise147-zh-cn
+name: xingwang0/ise147-zh-cn
+category: skill
+description:
+  en: 'Simplified Chinese UI overlay for Xilinx ISE 14.7 on any RHEL 6, CentOS 6 or Oracle Linux 6 x86_64 image: localizes Project Navigator, iMPACT and ChipScope Analyzer plus the GNOME desktop, with one-click install and rollback, compatibility checks, and no changes to License files, drivers or the compile toolchain.'
+  zh: '面向任意 RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 镜像上 Xilinx ISE 14.7 的简体中文界面补丁：汉化 Project Navigator、iMPACT、ChipScope Analyzer 及 GNOME 桌面，提供一键安装与一键回滚、兼容性检查，不修改 License、下载线驱动或编译链。'
