@@ -1,0 +1,7 @@
+url: https://github.com/Inuyashaosuwali/localmodel-restart
+name: Inuyashaosuwali/localmodel-restart
+category: tools
+description:
+  en: 'Restart/stop local LLM services (llama.cpp server, Strata, vLLM, custom HTTP servers) for DeepSeek Harness with a take-effect-first protocol: the new service is confirmed healthy before the old one dies, with port handoff, health polling and rollback.'
+  zh: '以"先起新、后停旧"的生效优先协议重启/停止本地大模型服务（llama.cpp server、Strata、vLLM、自定义 HTTP 服务），带端口交接、健康轮询与回滚。'
+icon: https://raw.githubusercontent.com/Inuyashaosuwali/localmodel-restart/main/icon.png
