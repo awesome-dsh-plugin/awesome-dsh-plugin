@@ -1,0 +1,7 @@
+url: https://github.com/qq268063-web/dsh-interactive-svg
+name: qq268063-web/dsh-interactive-svg
+category: ui
+description:
+  en: Adds an interactive_svg tool that presents diagram questions as step-by-step SVG explainer cards in the conversation, with optional sliders and switches that update the figure.
+  zh: 新增 interactive_svg 工具，把带图的题目以分步 SVG 图解卡片呈现在对话中，并可用滑块和开关实时调整图形。
+icon: https://raw.githubusercontent.com/qq268063-web/dsh-interactive-svg/main/assets/icon-180.png
