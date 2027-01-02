@@ -1,0 +1,6 @@
+url: https://github.com/kcck-tools/dsh-message-delete
+name: kcck-tools/dsh-message-delete
+category: session
+description:
+  en: 'DeepSeek Harness plugin: right-click a sent user question to remove it and its turn from the model-visible context and hide the turn in chat, while keeping the original session log.'
+  zh: 'DeepSeek Harness 插件：右键已发送的用户消息，将该问题及其整轮从模型可见上下文中移除并在聊天中隐藏，同时保留原始会话日志。'
