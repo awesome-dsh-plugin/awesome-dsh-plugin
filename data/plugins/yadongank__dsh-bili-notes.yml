@@ -1,0 +1,8 @@
+url: https://github.com/yadongank/dsh-bili-notes
+name: yadongank/dsh-bili-notes
+category: browser
+description:
+  en: 'Records Bilibili course progress and subtitles through a bundled browser extension and turns them into timestamped study notes with the current DSH model.'
+  zh: '通过随附浏览器扩展记录 B 站课程进度与字幕，并用当前 DSH 模型整理成带时间戳的学习笔记。'
+icon: https://raw.githubusercontent.com/yadongank/dsh-bili-notes/main/extension/icons/icon128.png
+tarball: https://github.com/yadongank/dsh-bili-notes/releases/download/v1.0.0/dsh-bili-notes-1.0.0.tgz
