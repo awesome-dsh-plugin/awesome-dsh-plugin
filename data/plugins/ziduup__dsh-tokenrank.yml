@@ -1,0 +1,6 @@
+url: https://github.com/ziduup/dsh-tokenrank
+name: ziduup/dsh-tokenrank
+category: usage
+description:
+  en: 'Self-hosted LAN Token usage leaderboard for DeepSeek Harness: a Windows background service collects daily per-tool and per-model usage from five coding tools, with team rankings, personal trends, invitations, and a one-year history.'
+  zh: '面向 DeepSeek Harness 的自托管局域网 Token 用量排行：Windows 后台服务采集五种编码工具按天、按工具的模型用量，提供团队排名、个人趋势、邀请接入和最近一年历史。'
