@@ -1,0 +1,8 @@
+url: https://github.com/xiedingan315-svg/dsh-imagegen-community
+name: xiedingan315-svg/dsh-imagegen-community
+category: vision
+description:
+  en: 'A community fork of dickpy/dsh-imagegen with reusable design skills via @ mentions, multi-model image comparison, and a canvas agent for building workflows from local templates.'
+  zh: '基于 dickpy/dsh-imagegen 的独立社区版，通过 @ 引用可复用的设计要求，支持多模型生图对比、画布 Agent 与本机工作流模板。'
+icon: https://raw.githubusercontent.com/xiedingan315-svg/dsh-imagegen-community/main/docs/showcase/icon.png
+tarball: https://github.com/xiedingan315-svg/dsh-imagegen-community/releases/download/v1.26.1-community.0/dsh-imagegen-community-1.26.1-community.0.tgz
