@@ -47,7 +47,7 @@
  */
 import fs from 'node:fs'
 import LOCALES from '../site/locales.mjs'
-import { REPOS_PER_QUERY, buildQuery, rateLimitDelayMs, readEntries, repoOf } from './lib/probe-updates-graphql.mjs'
+import { REPOS_PER_QUERY, boundedBody, buildQuery, rateLimitDelayMs, readEntries, repoOf } from './lib/probe-updates-graphql.mjs'
 import { leastRecentlyChecked } from './lib/probe-order.mjs'
 import { HISTORY_CACHE_KEY } from './lib/release-history.mjs'
 import { collectReleaseHistory } from './probe-release-history.mjs'
@@ -166,8 +166,7 @@ async function probe(url) {
     let release = null
     try {
       const r = await gh(`/repos/${repoPath}/releases/latest`)
-      let body = typeof r.body === 'string' ? r.body : ''
-      if (body.length > MAX_BODY_BYTES) body = body.slice(0, MAX_BODY_BYTES) + '\n\n…'
+      const body = boundedBody(r.body, MAX_BODY_BYTES)
       if (r.tag_name || body) {
         release = {
           tag: r.tag_name ?? null,
