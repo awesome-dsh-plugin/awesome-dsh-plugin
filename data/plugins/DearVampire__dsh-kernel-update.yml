@@ -1,0 +1,6 @@
+url: https://github.com/DearVampire/dsh-kernel-update
+name: DearVampire/dsh-kernel-update
+category: dev
+description:
+  en: 'Check for a newer dsh kernel from the bottom-left sidebar and upgrade it in place on current.json pointer installations that have the companion updater runtime: only changed packages are downloaded, the switch is one atomic pointer write, and a failed health check rolls back automatically.'
+  zh: '在侧边栏左下角检查更新，并就地升级采用 current.json 版本指针、已部署配套升级运行时的 dsh 内核：只下载有变化的包，切换是一次原子指针写入，健康检查失败时自动回滚。'
