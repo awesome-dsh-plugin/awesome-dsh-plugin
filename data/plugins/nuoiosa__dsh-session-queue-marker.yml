@@ -1,0 +1,6 @@
+url: https://github.com/nuoiosa/dsh-session-queue-marker
+name: nuoiosa/dsh-session-queue-marker
+category: session
+description:
+  en: Marks sidebar session rows whose run is queued behind the model stream (hourglass) or waiting for its own background job (pause bars) instead of the native spinner; actively working sessions keep it.
+  zh: 为侧边栏中排队等待模型流的会话显示沙漏、等待后台任务的会话显示暂停条，替代原生转圈；活跃工作的会话保留原生转圈。
