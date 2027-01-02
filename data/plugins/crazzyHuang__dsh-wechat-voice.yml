@@ -1,0 +1,6 @@
+url: https://github.com/crazzyHuang/dsh-wechat-voice
+name: crazzyHuang/dsh-wechat-voice
+category: voice
+description:
+  en: 'Adds a WeChat-style hold-to-talk button to the composer: releasing sends a voice-message bubble with a playable WAV, duration, and expandable transcript, while the model receives the transcript plus the WAV file.'
+  zh: 给输入框加一个微信式按住说话按钮：松手直接发送语音气泡，可回放 WAV、查看时长并展开转写；模型收到的仍是转写文字和 WAV 文件。
