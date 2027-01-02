@@ -1,0 +1,7 @@
+url: https://github.com/starpickerr/dsh-fudan-elearning/tree/main/plugin
+name: starpickerr/dsh-fudan-elearning#plugin
+category: tools
+description:
+  en: "Connects DSH to Fudan eLearning to check courses, assignments, announcements and grades using a bundled login browser. The catalog download is for Apple silicon Macs; Windows x64 users should choose the Windows asset in Releases."
+  zh: "在 DSH 中查询复旦 eLearning 的课程、作业、公告和成绩，登录使用插件自带的后台浏览器。市场安装包适用于 Apple 芯片 Mac；Windows x64 请选用发布页的 Windows 安装包。"
+tarball: https://github.com/starpickerr/dsh-fudan-elearning/releases/download/plugin-v0.2.4/alcor-elearning-0.2.4-mac-arm64.tgz
