@@ -1,0 +1,8 @@
+url: https://github.com/haijiaoshou/dsh-claude-atelier
+name: haijiaoshou/dsh-claude-atelier
+category: theme
+description:
+  en: 'Unofficial Claude Desktop-style skin for DeepSeek Harness with light and dark themes, a 288px sidebar, a 656px home composer, a bilingual account-menu language switch, and local update controls.'
+  zh: 适用于 DeepSeek Harness 的非官方 Claude Desktop 风格外观皮肤，提供浅色与深色主题、288px 侧栏、656px 主页输入框、账号弹框内中英切换与本地更新控件。
+icon: https://raw.githubusercontent.com/haijiaoshou/dsh-claude-atelier/main/assets/icon-180.png
+tarball: https://github.com/haijiaoshou/dsh-claude-atelier/releases/download/v3.0.1/dsh-claude-atelier-3.0.1.tgz
