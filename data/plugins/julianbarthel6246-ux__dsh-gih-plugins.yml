@@ -2,6 +2,6 @@ url: https://github.com/julianbarthel6246-ux/dsh-gih-plugins
 name: julianbarthel6246-ux/dsh-gih-plugins
 category: tools
 description:
-  en: 'Three work modes (Autonomous / Assisted / Guided; Assisted recommended) and five resource preferences (including Time+Quality) for DeepSeek Harness: unified cap_discover views (local tools, 12 cross-domain method cards, host web readiness), prompt-injection-quarantined external source ledger, and verifiable managed parallel batches.'
-  zh: '为 DeepSeek Harness 提供三档工作模式（自主 / 辅助·推荐 / 引导）与五档资源偏好（含时间＋质量双选）：统一 cap_discover 四视图（本地工具、12 张跨领域方法卡片、宿主网页就绪探测）、外部来源脱敏与提示注入隔离账本，以及写集冲突防护与可核验受管并行批次。'
+  en: 'Three work modes (Autonomous / Assisted / Guided; Guided default and recommended) and five resource preferences (including Time+Quality) for DeepSeek Harness: unified cap_discover views (local tools, 12 cross-domain method cards, host web readiness), prompt-injection-quarantined external source ledger, and verifiable managed parallel batches.'
+  zh: '为 DeepSeek Harness 提供三档工作模式（自主 / 辅助 / 引导·默认推荐）与五档资源偏好（含时间＋质量双选）：统一 cap_discover 四视图（本地工具、12 张跨领域方法卡片、宿主网页就绪探测）、外部来源脱敏与提示注入隔离账本，以及写集冲突防护与可核验受管并行批次。'
 icon: https://raw.githubusercontent.com/julianbarthel6246-ux/dsh-gih-plugins/main/assets/icon-180.png
