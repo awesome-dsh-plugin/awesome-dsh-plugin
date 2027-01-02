@@ -1,0 +1,6 @@
+url: https://github.com/swordYWQ/dsh-tool-lazy-hub
+name: swordYWQ/dsh-tool-lazy-hub
+category: tools
+description:
+  en: 'Adds a composer toggle that hides selected DSH tool groups per workspace while keeping them searchable through tool_search and loadable through tool_activate.'
+  zh: '在输入栏提供工具开关，按工作区隐藏所选的 DSH 工具分组，被收起的工具仍可通过 tool_search 检索、经 tool_activate 按需加载。'
