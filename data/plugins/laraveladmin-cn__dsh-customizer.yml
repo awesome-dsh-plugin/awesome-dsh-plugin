@@ -1,0 +1,6 @@
+url: https://github.com/laraveladmin-cn/dsh-customizer
+name: laraveladmin-cn/dsh-customizer
+category: ui
+description:
+  en: Visual configuration center for DeepSeek Harness CRM deployments with server-managed bootstrap or manual branding, logos, account entry, and 19 UI languages, sharing one public integration-document URL with server agents.
+  zh: DeepSeek Harness 的 CRM 部署配置中心：服务端 bootstrap 或手动品牌、Logo、账号入口与 19 种界面语言，并把公开接入文档 URL 直接交给服务端智能体。
