@@ -1,0 +1,8 @@
+url: https://github.com/Ali520Z/dsh-office-workbench
+name: Ali520Z/dsh-office-workbench
+category: docs
+description:
+  en: Splits A3 landscape two-column worksheets into A4 portrait print pages with automatic gutter detection, vector-preserving layout, uniform scaling and safe margins.
+  zh: 把 A3 横向双栏试卷拆成 A4 竖向打印页，自动识别栏间空白，保留矢量文字与原版式，统一缩放并留出安全边距。
+tarball: https://github.com/Ali520Z/dsh-office-workbench/releases/download/v1.1.0/dsh-office-workbench-1.1.0.tgz
+icon: https://raw.githubusercontent.com/Ali520Z/dsh-office-workbench/main/assets/icon-180.png
