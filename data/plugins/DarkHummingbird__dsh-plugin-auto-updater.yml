@@ -1,0 +1,7 @@
+url: https://github.com/DarkHummingbird/dsh-plugin-auto-updater
+name: DarkHummingbird/dsh-plugin-auto-updater
+category: market
+icon: https://raw.githubusercontent.com/DarkHummingbird/dsh-plugin-auto-updater/main/assets/icon-180.png
+description:
+  en: 'Checks installed third-party npm plugins after startup or re-enable and every 24 hours, and installs newer stable DSH-compatible releases through the Host plugin manager only after they have been published for at least 24 hours. It updates installed but disabled plugins without changing their enabled state, skips Git, local and tarball installs, reports releases that need unapproved build scripts instead of auto-approving them, and exposes a tool to run a check or read the last result.'
+  zh: '在 DSH 启动或插件重新启用后检查一次已安装的第三方 npm 插件，之后每 24 小时检查一次，并只通过宿主插件管理器安装已发布满 24 小时、兼容当前 DSH 的稳定版。它会更新已安装但已停用的插件且不改变其启用状态，跳过 Git、本地和 tarball 安装，对需要未批准构建脚本的版本只做报告而不自动批准，并提供一个可手动检查或读取上次结果的工具。'
