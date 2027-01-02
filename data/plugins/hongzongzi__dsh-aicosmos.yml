@@ -1,0 +1,6 @@
+url: https://github.com/hongzongzi/dsh-aicosmos
+name: hongzongzi/dsh-aicosmos
+category: model
+description:
+  en: A third-party adapter that connects DeepSeek Harness to AICosmos (aicosmos.ai), the multi-agent teaching platform from Tsinghua University's CoAI lab, for tutoring and study.
+  zh: 第三方适配器，把 DeepSeek Harness 接入清华大学 CoAI 实验室的多智能体教学平台 AICosmos（aicosmos.ai），用于教学与学习。
