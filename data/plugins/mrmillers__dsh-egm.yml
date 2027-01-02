@@ -1,0 +1,5 @@
+name: mrmillers/dsh-egm
+url: https://github.com/mrmillers/dsh-egm
+category: workflow
+description:
+  en: 'Unofficial community bundle (@yanzhang65535/dsh-egm) of Google''s Apache-2.0 Elephant-Goldfish Model (EGM) for DeepSeek Harness: registers all 7 EGM workflows (/egm-brainstorm, /egm-draft, /egm-review, /egm-review-loop, /egm-resolve, /egm-bootstrap, /egm-drift-report), 10 canonical reviewer personas, and 5 document standards as slash-command skills with zero idle prompt tokens, delegating Goldfish reviewers to fresh read-only-instructed subagents in capped waves.'
