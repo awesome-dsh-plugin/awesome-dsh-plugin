@@ -1,0 +1,8 @@
+url: https://github.com/ozcoco/dsh-avatar-viewer
+name: ozcoco/dsh-avatar-viewer
+category: ui
+description:
+  en: 'Preview GLB, FBX and VRM 0.x/1.0 3D models and avatars in the DSH sidebar with Three.js; it reports mesh, triangle, bone and expression counts, offers an animation clip selector with pause, and resets the camera view.'
+  zh: '在 DSH 侧栏用 Three.js 预览 GLB、FBX 与 VRM 0.x / 1.0 的 3D 模型与虚拟形象；显示网格、三角面、骨骼与表情数量，提供动画片段下拉选择与暂停，并支持重置视角。'
+icon: https://raw.githubusercontent.com/ozcoco/dsh-avatar-viewer/main/docs/icon.png
+tarball: https://github.com/ozcoco/dsh-avatar-viewer/releases/download/v0.1.0/local-dsh-avatar-viewer-0.1.0.tgz
