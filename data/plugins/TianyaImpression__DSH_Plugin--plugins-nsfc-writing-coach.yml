@@ -1,0 +1,8 @@
+url: https://github.com/TianyaImpression/DSH_Plugin/tree/main/plugins/nsfc-writing-coach
+name: TianyaImpression/DSH_Plugin#nsfc-writing-coach
+category: skill
+description:
+  en: Writes and revises NSFC grant proposals and SCI papers with method cards, section templates, reviewer-comment translation, and wording checks. Offline; it does not invent literature or data.
+  zh: 用方法卡、分节模板、评审意见翻译与词面检查来写或改国自然基金申请书和 SCI 论文；离线，不编造文献或数据。
+icon: https://raw.githubusercontent.com/TianyaImpression/DSH_Plugin/main/plugins/nsfc-writing-coach/assets/icon-180.png
+tarball: https://github.com/TianyaImpression/DSH_Plugin/releases/download/v1.0.0/dsh-nsfc-writing-coach-1.0.0.tgz
