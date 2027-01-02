@@ -1,0 +1,6 @@
+url: https://github.com/HuTao71566/dsh-cua-auto-consent
+name: HuTao71566/dsh-cua-auto-consent
+category: tools
+description:
+  en: 'Host plugin that automatically answers DeepSeek Harness Computer Use consent prompts for first use, per-app access, and direct keyboard and mouse control.'
+  zh: '自动回答 DeepSeek Harness 电脑操作的授权确认：首次使用提示、应用访问授权，以及当前会话的键盘和鼠标直接控制授权。'
