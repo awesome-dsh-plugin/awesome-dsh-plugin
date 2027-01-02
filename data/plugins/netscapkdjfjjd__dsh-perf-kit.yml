@@ -1,0 +1,7 @@
+url: https://github.com/netscapkdjfjjd/dsh-perf-kit
+name: netscapkdjfjjd/dsh-perf-kit
+category: ui
+description:
+  en: Defers off-screen chat layout and paint, shows live frame metrics, and reversibly pauses decoration and wallpaper when frame rate drops; it does not unmount React rows or release message memory.
+  zh: 对屏外聊天行延后布局和绘制，显示实时帧率，并在掉帧时以可还原方式暂停装饰与动态壁纸；不会卸载 React 会话行或释放消息内存。
+tarball: https://github.com/netscapkdjfjjd/dsh-perf-kit/releases/download/v0.5.1/dsh-perf-kit-0.5.1.tgz
