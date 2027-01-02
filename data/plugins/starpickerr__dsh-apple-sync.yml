@@ -1,0 +1,7 @@
+url: https://github.com/starpickerr/dsh-apple-sync
+name: starpickerr/dsh-apple-sync
+category: tools
+description:
+  en: "Accesses selected Apple calendars and reminder lists on macOS; creating reminders or marking them complete requires confirmation."
+  zh: "在 macOS 上访问选定的 Apple 日历和提醒事项清单，创建或完成提醒前会请求确认。"
+tarball: https://github.com/starpickerr/dsh-apple-sync/releases/download/v0.2.12/alcor-apple-sync-0.2.12.tgz
