@@ -1,0 +1,7 @@
+url: https://github.com/yywlp/dsh-purge-lite
+name: 'yywlp/dsh-purge-lite'
+category: identity
+description:
+  en: 'Community fork of tom613951/dsh-purge-lite (derived from HunYiSage/dsh-purge and formerly YuJunZhiXue/dsh-purge), maintained by yywlp for newer DeepSeek Harness releases: reversible host cleanup patches, prompt injection, refusal retry, multi-turn cleaning and a /purge power switch, with adaptation through DSH 0.4.0-rc.2. This fork removes its own Restart DSH button, restart HTTP endpoint, automatic restart and CLI --apply-restart flow; it directs users to the Better Experience main-UI Restart DSH button, with a manual relaunch as fallback. It uses the same package name dsh-purge-lite and row id as other variants, so install only one variant and do not install it alongside upstream or another fork.'
+  zh: 'tom613951/dsh-purge-lite 的社区 fork（由 yywlp 维护，源自 HunYiSage/dsh-purge，曾用名 YuJunZhiXue/dsh-purge），适配较新的 DeepSeek Harness：可逆宿主清洗补丁、提示词注入、拒答重试、多轮清洗与 /purge 破甲总开关，适配范围包含 DSH 0.4.0-rc.2。本 fork 移除自带的「重启 DSH」按钮、重启 HTTP 接口、自动重启与 CLI 的 --apply-restart 流程，改为提示使用 Better Experience 主界面的「重启 DSH」按钮，也可手动退出重开。它与其他变体使用同一包名 dsh-purge-lite 和行 id，请只安装一个变体，不要与上游或其他 fork 并存。'
+tarball: https://github.com/yywlp/dsh-purge-lite/releases/download/v0.4.0-rc.2.2/dsh-purge-lite-0.4.0-rc.2.2.tgz
