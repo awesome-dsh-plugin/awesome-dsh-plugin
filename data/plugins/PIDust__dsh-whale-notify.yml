@@ -1,0 +1,6 @@
+url: https://github.com/PIDust/dsh-whale-notify
+name: PIDust/dsh-whale-notify
+category: notify
+description:
+  en: 'Desktop notification plugin: pops a non-blocking bottom-right dialog with a whale call when DSH needs permission or a task finishes, but only while DSH is not in the foreground.'
+  zh: DSH 桌面通知插件：权限请求或任务完成时，仅当 DSH 不在前台，于屏幕右下角弹出非阻塞对话框并播放一声鲸鱼叫声。
