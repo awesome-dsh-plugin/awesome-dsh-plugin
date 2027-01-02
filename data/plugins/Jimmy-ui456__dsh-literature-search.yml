@@ -1,0 +1,7 @@
+url: https://github.com/Jimmy-ui456/dsh-literature-search
+name: Jimmy-ui456/dsh-literature-search
+category: tools
+description:
+  en: Plan literature searches, export paper tables to Excel, and scan Word documents for bracketed DOI citations to match with Zotero.
+  zh: 制定文献检索计划，将论文表格导出到 Excel，扫描 Word 中的方括号 DOI 引文以匹配 Zotero 条目。
+tarball: https://github.com/Jimmy-ui456/dsh-literature-search/releases/download/dsh-v1.0.2/dsh-literature-search-1.0.2.tgz
