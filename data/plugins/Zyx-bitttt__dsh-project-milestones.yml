@@ -1,0 +1,7 @@
+url: https://github.com/Zyx-bitttt/dsh-project-milestones
+name: Zyx-bitttt/dsh-project-milestones
+category: workflow
+description:
+  en: 'Milestone boards for projects and per-conversation session tasks: the agent plans stages and steps, signs each one off in order, records effort estimates per stage and step (rolled up into a project total), shares durable cross-conversation context, waits for the user with wait_for_user, and can remind or lock tools when a session task goes stale. Settings page with five live switches.'
+  zh: '项目与会话任务的两级里程碑看板：agent 拆阶段与子步骤、按序签核并汇报，每个阶段/步骤带预计耗时并自动汇总为总耗时，跨会话共享项目上下文，支持 wait_for_user 等用户、久未更新提醒与可选的超时工具锁，插件页五个开关即时生效。'
+tarball: https://github.com/Zyx-bitttt/dsh-project-milestones/releases/download/v0.7.2/dsh-project-milestones.tgz
