@@ -1,0 +1,8 @@
+url: https://github.com/runtowin6/dsh-plugin-project-manager
+name: runtowin6/dsh-plugin-project-manager
+category: workflow
+description:
+  en: 'A sidebar project manager for multi-project to-dos: weekly Gantt view, weekly summary nodes, deadlines, high/medium/low priorities, one-level parent/child sub-tasks, a collapsible completed section, and six agent tools sharing the same JSON data file.'
+  zh: '左侧栏项目管理插件：多项目待办，周甘特图、周统计节点、截止日期、高/中/低优先级、一层大需求/子需求、可折叠的已完成分区，以及共享同一份 JSON 数据的六个 Agent 工具。'
+icon: https://raw.githubusercontent.com/runtowin6/dsh-plugin-project-manager/main/icon-180.png
+tarball: https://github.com/runtowin6/dsh-plugin-project-manager/releases/download/v0.2.0/dsh-plugin-project-manager-0.2.0.tgz
