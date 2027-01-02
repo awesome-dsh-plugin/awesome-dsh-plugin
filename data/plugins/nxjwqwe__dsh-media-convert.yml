@@ -2,6 +2,5 @@ url: https://github.com/nxjwqwe/dsh-media-convert
 name: nxjwqwe/dsh-media-convert
 category: tools
 description:
-  en: "Local batch media conversion for DeepSeek Harness 0.4: images, audio and video with dry-run planning, stream-copy when possible, and verified outputs."
-  zh: "为 DeepSeek Harness 0.4 而生的本地格式转换插件：图片、音频、视频批量互转，预检、智能换封装、产物验收，原文件不动。"
-# v0.7.4
+    en: "Local, free media conversion for DeepSeek Harness 0.4: images, audio and video in quick or full-flow mode, per-file settings, hardware encoding, job queue, verified outputs, files never leave your computer."
+  zh: "为 DeepSeek Harness 0.4 而生的本地免费格式转换插件：图片、音频、视频批量互转与编辑，快速转换与完整流程双模式，逐文件独立设置，硬件加速、任务队列，转完自动验收，文件不出电脑、原文件不动。"
