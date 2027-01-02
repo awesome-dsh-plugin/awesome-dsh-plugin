@@ -1,0 +1,7 @@
+url: https://github.com/iswanx-sudo/dsh-session-outline-hover
+name: iswanx-sudo/dsh-session-outline-hover
+category: ui
+icon: https://raw.githubusercontent.com/iswanx-sudo/dsh-session-outline-hover/main/assets/icon.png
+description:
+  en: Searchable per-turn outline inside the DSH sidebar session hover card.
+  zh: 在 DSH 侧栏会话悬停卡片中逐轮查看并搜索对话大纲。
