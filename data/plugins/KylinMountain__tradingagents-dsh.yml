@@ -1,0 +1,8 @@
+url: https://github.com/KylinMountain/tradingagents-dsh
+name: KylinMountain/tradingagents-dsh
+category: tools
+description:
+  en: 'TradingAgents-AShare adapted and rebuilt for DSH by its maintainers, an A-share research desk with multi-agent stock studies that cite their sources, a market page with index and breadth charts, board heatmaps, a chip-distribution estimate, a watchlist and a daily news briefing.'
+  zh: 'TradingAgents-AShare 维护者按 DSH 适配和改造的 A 股研究工作台：带出处的多智能体个股研究、带指数和涨跌家数图表的大盘页、板块热力图、筹码分布估算、自选股和今日资讯。'
+icon: https://raw.githubusercontent.com/KylinMountain/tradingagents-dsh/main/docs/images/icon-512.png
+tarball: https://github.com/KylinMountain/tradingagents-dsh/releases/download/v0.4.0/tradingagents-dsh-0.4.0.tgz

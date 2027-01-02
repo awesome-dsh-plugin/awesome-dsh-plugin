@@ -1,0 +1,6 @@
+url: https://github.com/dafantong01/dsh-whale-meeting
+name: dafantong01/dsh-whale-meeting
+category: workflow
+description:
+  en: 'Multi-session collaboration for DSH: a user-orchestrated stage DAG where main sessions work under hosts with agendas and stage minutes. Session-scoped meeting tools, private/public pools and a live run view give stage-level control; checkpoints, recovery and automatic settlement keep long-running work on track and easy to revisit. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: 'DSH 多会话协作：用你编排的阶段 DAG，让多个主会话在主持人带领下按议程协作、互审接力并留下阶段纪要。提供会议工具、私密/公开池与实时运行视图，逐阶段可控；支持暂停、检查点恢复与自动结算，让长任务跑得更稳、过程可回看复查。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'

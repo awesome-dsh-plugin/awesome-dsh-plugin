@@ -1,0 +1,6 @@
+url: https://github.com/onou-xxz/dsh-tspomp-novel
+name: onou-xxz/dsh-tspomp-novel
+category: workflow
+description:
+  en: "DeepSeek Harness right-sidebar novel workbench that goes from a story idea and volume/chapter counts to a multi-select story pool of five-candidate storyline batches, multi-thread volume planning with mandatory storyline intersections, and chapter-by-chapter AI drafting, storing novel data in browser localStorage."
+  zh: "DeepSeek Harness 右侧栏长篇小说工作台：从故事想法与卷数章数开始，用可多选的故事池反复生成每轮 5 条候选故事线，按多条故事线分卷并填写穿插交点，再逐章让 AI 写正文；小说数据保存在浏览器 localStorage。"

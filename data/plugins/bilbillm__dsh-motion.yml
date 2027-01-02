@@ -1,0 +1,6 @@
+url: https://github.com/bilbillm/dsh-motion
+name: bilbillm/dsh-motion
+category: ui
+description:
+  en: Adds theme-aware transitions to menus, dialogs, tabs and workspace groups and respects reduced motion.
+  zh: 为菜单、对话框、标签页和工作区分组添加过渡动效，兼容主题动画和减少动态效果设置。

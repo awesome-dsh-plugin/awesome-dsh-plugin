@@ -1,0 +1,7 @@
+url: https://github.com/forever-2416/dsh-session-recycle-bin
+name: forever-2416/dsh-session-recycle-bin
+category: session
+tarball: https://github.com/forever-2416/dsh-session-recycle-bin/releases/download/v1.0.3/dsh-session-recycle-bin-1.0.3.tgz
+description:
+  en: 'Adds a 30-day session recycle bin to DeepSeek Harness: a red Delete action at the bottom of the session three-dot menu moves a session into Settings, where it can be restored or permanently deleted after confirmation, and entries left for 30 days are removed automatically.'
+  zh: '给 DeepSeek Harness 增加会话回收站：在会话三点菜单底部提供红色「删除会话」，删除后可在设置里恢复或经确认彻底删除；超过 30 天未恢复的会话会自动清理。'

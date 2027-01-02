@@ -1,0 +1,7 @@
+url: https://github.com/deer-ai/dsh-subagent-codebuddy
+name: deer-ai/dsh-subagent-codebuddy
+category: model
+description:
+  en: Registers the locally signed-in CodeBuddy CLI as a one-shot subagent provider over ACP, running each delegated task in a fresh session inside the parent workspace with a configurable permission mode, model, and reasoning effort, and returning only the final answer.
+  zh: 把本机已登录的 CodeBuddy CLI 注册为基于 ACP 的一次性子智能体后端，每次外派都在父会话工作目录中新建会话，按配置应用权限模式、模型与推理强度，且只返回最终答案。
+icon: https://raw.githubusercontent.com/deer-ai/dsh-subagent-codebuddy/main/assets/icon-180.png

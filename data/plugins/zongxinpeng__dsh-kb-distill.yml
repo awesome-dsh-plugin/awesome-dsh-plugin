@@ -1,0 +1,7 @@
+url: https://github.com/zongxinpeng/dsh-kb-distill
+name: zongxinpeng/dsh-kb-distill
+category: docs
+description:
+  en: 'Turns selected or pasted AI answers into a single structured Markdown knowledge document and saves it into your local knowledge base, with automatic card splitting, vector sync, batch distillation of WorkBuddy, DSH and DeepSeek export sessions, and incremental checkpoints.'
+  zh: '把划选或粘贴的 AI 问答整理成单一 Markdown 知识文档并写入本地知识库，自动切分检索卡片、同步向量，支持批量整理 WorkBuddy、DSH 与 DeepSeek 导出会话并增量续整理。'
+icon: https://raw.githubusercontent.com/zongxinpeng/dsh-kb-distill/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/wellsoren/dsh-hi3d
+name: wellsoren/dsh-hi3d
+category: tools
+description:
+  en: Connects Hi3D 3D-generation MCP tools to DeepSeek Harness through OAuth 2.0 (PKCE, Dynamic Client Registration, automatic token refresh) with a /hi3d command and a sidebar dashboard for login state, points, synced tools, and MCP task tracking.
+  zh: 通过 OAuth 2.0（PKCE、动态客户端注册、令牌自动刷新）把 Hi3D 3D 生成 MCP 工具接入 DeepSeek Harness，补上内置 MCP 客户端缺失的 OAuth 流程（否则反复 401），并提供 /hi3d 命令与侧边栏面板管理登录状态、积分、工具与 MCP 任务。

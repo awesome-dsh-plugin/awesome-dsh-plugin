@@ -1,0 +1,6 @@
+url: https://github.com/xwvyu/dsh-proxy
+name: xwvyu/dsh-proxy
+category: tools
+description:
+  en: Runtime-switchable outbound proxy for DeepSeek Harness with global routing and per-provider overrides (direct, follow-system, HTTP(S)/SOCKS5), live liveness detection, and connectivity/exit-IP testing.
+  zh: 运行时开关式出站代理，支持全局路由与按模型供应商单独覆盖（直连、跟随系统、HTTP(S)/SOCKS5）、代理存活监测及连通性与真实出口 IP 检测，保存即生效。

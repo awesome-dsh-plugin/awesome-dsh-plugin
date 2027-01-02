@@ -1,0 +1,6 @@
+url: https://github.com/anwesc/dsh-west-worktree
+name: anwesc/dsh-west-worktree
+category: git
+description:
+  en: Create and manage isolated multi-repository west workspaces in DSH, with one git worktree and task branch per project.
+  zh: 在 DSH 中为 west 多仓库任务创建隔离的 git worktree 工作区（每个仓库一条工作树和任务分支），并提供状态管理和安全删除。

@@ -1,0 +1,7 @@
+url: https://github.com/DNAmovie-cmd/dsh-paper-skills
+name: DNAmovie-cmd/dsh-paper-skills
+category: skill
+description:
+  en: Adapts K-Dense citation-management and paper-lookup as two native DSH skills for citation checks, BibTeX formatting, and scholarly literature lookups.
+  zh: 把 K-Dense 的 citation-management 与 paper-lookup 适配为两项 DSH 原生技能，用于引用核验、BibTeX 整理和学术文献检索。
+tarball: https://github.com/DNAmovie-cmd/dsh-paper-skills/releases/download/v1.0.1/dsh-paper-skills-1.0.1.tgz

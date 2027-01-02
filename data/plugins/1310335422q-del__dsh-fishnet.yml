@@ -1,0 +1,6 @@
+url: https://github.com/1310335422q-del/dsh-fishnet
+name: 1310335422q-del/dsh-fishnet
+category: remote
+description:
+  en: 'A device control plane for agents on your LAN: DSH instances discover and pair with each other, exposing remote exec, files, long-running jobs, workspace sync, scoped permissions with full auditing, an MCP bridge (Claude Code, Cursor), and ephemeral join-by-code lobbies — peer-to-peer, no server required.'
+  zh: '局域网内的 agent 设备控制面：DSH 实例互相发现与配对，提供远程执行、文件与长任务、工作区双向同步、细粒度权限与全量审计、标准 MCP 桥（Claude Code、Cursor 可接入）与输码即入的临时大厅；点对点直连，无需服务器。'

@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/video-audio-music-media-player-preview-playpeek/tree/main/packages/harness
+name: gifts1912/video-audio-music-media-player-preview-playpeek#harness
+category: ui
+description:
+  en: 'Video Player & Audio Player · PlayPeek: open and play MP4, MKV, AVI, WMV, FLV, MP3, FLAC and WMA files. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only. Uses its own HTTP admission checks. The declared DSH version range does not require 0.2.3 or later.'
+  zh: 视频播放器与音乐播放器 · PlayPeek：本地视频、音频在右侧栏就能播放，全格式音视频播放器，MP4、MKV、AVI、WMV、MP3、FLAC都支持，自带ffmpeg，装完即用。视频预览支持外挂字幕、倍速、视频截图，音频播放器带封面。不上传。HTTP 路由另有准入检查，插件未要求 DSH 版本至少为 0.2.3。
+icon: https://raw.githubusercontent.com/gifts1912/video-audio-music-media-player-preview-playpeek/main/assets/icon.png
+tarball: https://github.com/gifts1912/video-audio-music-media-player-preview-playpeek/releases/download/v0.1.9/dsh-video-audio-music-media-player-preview-playpeek-0.1.9.tgz

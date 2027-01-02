@@ -1,0 +1,7 @@
+url: https://github.com/zmc497992-svg/dsh-sites
+name: zmc497992-svg/dsh-sites
+category: ui
+tarball: https://github.com/zmc497992-svg/dsh-sites/releases/download/v0.9.0/dsh-sites-0.9.0.tgz
+description:
+  en: A sidebar workspace that previews local HTML, Vite, ZIP, local service and external web pages, lets you annotate page elements, and turns them into chat drafts for AI source edits.
+  zh: 在侧栏预览本地 HTML、Vite、ZIP、本地服务与外部网页，点选页面元素添加批注并生成对话草稿，交给 AI 修改源码。

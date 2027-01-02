@@ -1,0 +1,6 @@
+url: https://github.com/fourzkw/dsh-realvoice/tree/main/plugin
+name: fourzkw/dsh-realvoice#plugin
+category: voice
+description:
+  en: RealVoice transcribes recordings, matches sounds to video frames, and lets you replay and edit timestamped transcripts, export subtitles, and create multi-speaker voiceovers.
+  zh: RealVoice 真声可转写录音、按时间戳回听和校对、导出字幕，也能根据声音定位视频画面，为多个角色配音。

@@ -1,0 +1,7 @@
+url: https://github.com/No1ssr/dsh-whaledock
+name: No1ssr/dsh-whaledock
+category: dev
+icon: https://raw.githubusercontent.com/No1ssr/dsh-whaledock/main/assets/icon-180.png
+description:
+  en: A settings page and Windows notification-area tray for DeepSeek Harness Web that use pm2 to show the dsh-web process state and restart or stop it, adopt a verified unmanaged dsh process holding the configured port, inspect pm2 logs, manage the tray and pm2 sign-in startup, and report a newer DSH release from npm without installing it.
+  zh: 鲸坞：为 DeepSeek Harness Web 增加设置页与 Windows 通知区托盘，以 pm2 显示 dsh-web 的进程状态并重启或停止它，接管占用配置端口的已核对非 pm2 托管 dsh，查看 pm2 日志，管理托盘与 pm2 的开机自启，并且只从 npm 检查较新的 DSH 版本而不安装。

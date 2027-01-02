@@ -1,0 +1,7 @@
+url: https://github.com/lumoio/dsh-turn-tally
+name: lumoio/dsh-turn-tally
+category: usage
+icon: https://raw.githubusercontent.com/lumoio/dsh-turn-tally/main/assets/icon-180.png
+description:
+  en: "Shows estimated per-turn and whole-conversation costs in DSH Web Chat and adds matching amounts to the built-in usage popovers, using provider-reported token usage, configurable per-model rates, and DeepSeek peak and off-peak pricing."
+  zh: "在 DSH Web Chat 中按供应商上报的 Token 用量和可配置的模型单价，显示每轮及整段对话的估算花费，并在内置用量弹层的合计与分项旁标注金额；支持 DeepSeek 峰谷价和法定节假日计价。"

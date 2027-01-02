@@ -1,0 +1,6 @@
+url: https://github.com/yuanquanlink/the-one-dsh-plugins/tree/main/plugins/the-one-memory-core
+name: yuanquanlink/the-one-dsh-plugins#the-one-memory-core
+category: memory
+description:
+  en: 'Layered long-term memory for DSH: four memory layers, a project knowledge base, a standard SKILL.md skill center, and candidate memories that stay uninjected until approved. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 提供分层长期记忆：四层记忆、项目知识库、标准 SKILL.md 技能中心，以及批准前不会注入的候选记忆。注：注册了未接入 DSH 路由准入的 HTTP 路由。

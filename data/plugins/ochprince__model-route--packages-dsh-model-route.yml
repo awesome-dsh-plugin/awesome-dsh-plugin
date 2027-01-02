@@ -1,0 +1,6 @@
+url: https://github.com/ochprince/model-route/tree/main/packages/dsh-model-route
+name: ochprince/model-route#dsh-model-route
+category: model
+description:
+  en: Per-turn model routing for DeepSeek Harness with a right-sidebar cost dashboard that compares actual spend against an all-Opus baseline.
+  zh: 为 DeepSeek Harness 提供按轮模型路由与右栏成本看板，对比实际花费与全 Opus 基准。

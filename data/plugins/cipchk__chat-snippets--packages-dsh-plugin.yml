@@ -1,0 +1,7 @@
+url: https://github.com/cipchk/chat-snippets/tree/main/packages/dsh-plugin
+name: cipchk/chat-snippets#dsh-plugin
+category: ui
+description:
+  en: Search YAML snippets from the DSH composer and insert them into the conversation.
+  zh: 在 DSH 输入框中搜索 YAML 片段，并插入当前对话。
+icon: https://raw.githubusercontent.com/cipchk/chat-snippets/main/assets/logo/icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/xiaomanla2026/dsh-xiaoman-qq
+name: xiaomanla2026/dsh-xiaoman-qq
+category: voice
+description:
+  en: "Personal QQ for DSH: built-in NapCat login, chat with her on QQ, request songs in groups or private chats (works with dsh-xiaoman-cover), stickers, local TTS voice notes with voice cloning, and proactive messages."
+  zh: 给 DSH 接入个人 QQ 号：自带 NapCat 登录，在 QQ 上和她聊天、群/私聊点歌（配合 dsh-xiaoman-cover）、表情包、本机语音条与声音克隆、主动消息。

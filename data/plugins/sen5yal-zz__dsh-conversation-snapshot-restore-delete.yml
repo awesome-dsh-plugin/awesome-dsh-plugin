@@ -1,0 +1,7 @@
+url: https://github.com/sen5yal-zz/dsh-conversation-snapshot-restore-delete
+name: sen5yal-zz/dsh-conversation-snapshot-restore-delete
+category: session
+description:
+  en: 'Snapshots every new conversation, rolls it back together with its files, deletes old conversations without residue, and backs up/restores the whole DSH. Community fork of qingweimahuadong/dsh-conversation-snapshot-restore-delete v1.3.4 with local optimizations. Note: registers HTTP routes without DSH route admission.'
+  zh: 每个新对话自动快照，可连对话带文件一起回滚；旧对话可连记录和附件删干净；整份 DSH 可备份还原。基于 qingweimahuadong/dsh-conversation-snapshot-restore-delete v1.3.4 的社区修改版，含本地优化。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/sen5yal-zz/dsh-conversation-snapshot-restore-delete/main/icon.png

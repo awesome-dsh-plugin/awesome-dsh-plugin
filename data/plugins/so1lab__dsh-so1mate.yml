@@ -1,0 +1,7 @@
+url: https://github.com/so1lab/dsh-so1mate
+name: so1lab/dsh-so1mate
+category: fun
+description:
+  en: So1Mate is a 3D desktop pet for Windows x64 that uses your DSH Desktop model for a separate character chat with expressions, gestures, optional web lookup and local speech.
+  zh: 守一桌伴（So1Mate）是 Windows x64 上的 3D 桌宠，使用 DSH 桌面版的默认模型独立对话，用动作和表情回应，还可联网查询和本地朗读。
+tarball: https://github.com/so1lab/dsh-so1mate/releases/download/v0.5.0/dsh-so1mate-0.5.0.tgz

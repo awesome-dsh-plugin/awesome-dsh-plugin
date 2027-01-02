@@ -1,0 +1,6 @@
+url: https://github.com/2016012036liuyun/dsh-context-safety-kit/tree/main/packages/dsh-icon-theme
+name: 2016012036liuyun/dsh-context-safety-kit#dsh-icon-theme
+category: ui
+description:
+  en: Adds an Icon theme page to DSH for replacing the Windows executable, taskbar, tray and shortcut icons with an uploaded .ico file, with backup and restore.
+  zh: 在 DSH 中加入“图标主题”页面，可将程序、任务栏、托盘及快捷方式图标替换为上传的 .ico 文件，并支持备份与恢复。

@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-voice
+name: camik86/dsh-astra-voice
+category: voice
+description:
+  en: Local streaming Mandarin and English dictation for the DSH composer on Windows x64, via Ctrl+Alt+M or a waveform button; the optional AI proofreading step is off by default.
+  zh: 在 DSH 输入框中本机流式听写中英文（Windows x64），支持 Ctrl+Alt+M 或声波按钮；可选 AI 校对默认关闭。

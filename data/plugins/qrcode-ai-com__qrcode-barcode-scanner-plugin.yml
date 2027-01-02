@@ -1,0 +1,6 @@
+url: https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin
+name: qrcode-ai-com/qrcode-barcode-scanner-plugin
+category: vision
+description:
+  en: 'Adds one skill that reads QR codes and barcodes in a picture of the project and returns their text: QR, Data Matrix, Aztec, PDF417, EAN, UPC and Code 128. The scan runs on your computer with Node.js 22 or later; the first scan in a project downloads the engine from npm, and the picture is not uploaded.'
+  zh: '新增一个技能：读取项目中图片里的二维码和条形码并返回其文本，支持 QR、Data Matrix、Aztec、PDF417、EAN、UPC 和 Code 128。扫描在本机用 Node.js 22 或更高版本运行；每个项目首次扫描会从 npm 下载引擎，图片不会上传。'

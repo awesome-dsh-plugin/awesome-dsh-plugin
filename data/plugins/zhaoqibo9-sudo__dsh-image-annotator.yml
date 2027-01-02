@@ -1,0 +1,7 @@
+url: https://github.com/zhaoqibo9-sudo/dsh-image-annotator
+name: zhaoqibo9-sudo/dsh-image-annotator
+category: ui
+description:
+  en: Annotate and edit chat images in place with pen, highlight, rectangle, ellipse, arrow and text tools, plus undo, redo, copy and PNG export.
+  zh: 在 DSH 聊天里直接标注和编辑图片，支持画笔、高亮、矩形、椭圆、箭头、文字，以及撤销、重做、复制和导出 PNG。
+tarball: https://github.com/zhaoqibo9-sudo/dsh-image-annotator/releases/download/v0.1.2/dsh-image-annotator-0.1.2.tgz

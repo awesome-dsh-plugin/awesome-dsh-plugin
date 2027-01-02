@@ -1,0 +1,7 @@
+url: https://github.com/rommanssur-dot/dsh-tariff-clock
+name: rommanssur-dot/dsh-tariff-clock
+category: ui
+description:
+  en: Shows DeepSeek API peak and off-peak hours in a compact clock chip in the DSH session header, with weekends and Chinese public holidays (2026–2027) treated as off-peak and a labelled local-time timeline and countdown on hover or keyboard focus.
+  zh: 在 DSH 会话标题栏显示紧凑的时钟标签，按本地时间展示 DeepSeek API 的高峰与非高峰时段，周末和 2026–2027 年中国法定节假日为非高峰，悬停或键盘聚焦可查看带标注的完整时间轴和倒计时。
+icon: https://raw.githubusercontent.com/rommanssur-dot/dsh-tariff-clock/main/assets/icon-512.png

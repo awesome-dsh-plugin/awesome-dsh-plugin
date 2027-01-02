@@ -1,0 +1,8 @@
+url: https://github.com/AmitUpadhyay878/linkedin-agent-skill-harness
+name: AmitUpadhyay878/linkedin-agent-skill-harness
+category: skill
+description:
+  en: Eleven LinkedIn agent skills for posts, comments, replies, DMs, profile scoring, weekly plans, carousels, inbox triage, post audits, and humanizing drafts.
+  zh: 十一个 LinkedIn 智能体技能，用于写帖子、评论、回复和私信，给资料打分，安排一周内容，制作轮播，整理收件箱，复盘帖子，并让草稿更像真人写的。
+icon: https://raw.githubusercontent.com/AmitUpadhyay878/linkedin-agent-skill-harness/main/assets/icon-180.png
+tarball: https://github.com/AmitUpadhyay878/linkedin-agent-skill-harness/releases/download/v1.0.1/linkedin-agent-skill-harness-1.0.1.tgz

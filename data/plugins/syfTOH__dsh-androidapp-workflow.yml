@@ -1,0 +1,6 @@
+url: https://github.com/syfTOH/dsh-androidapp-workflow
+name: syfTOH/dsh-androidapp-workflow
+category: skill
+description:
+  en: A DeepSeek Harness workflow skill for Tauri 2 Windows and Android apps, covering requirement planning, browser previews, build troubleshooting, local sync design, UX checks and verification.
+  zh: 面向 Windows 上 Tauri 2 Windows 与 Android 应用的 DeepSeek Harness 工作流 skill，覆盖需求梳理、浏览器预览、构建排错、本地同步设计、UX 检查与验证。

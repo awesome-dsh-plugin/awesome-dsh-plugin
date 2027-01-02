@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-skill-roster-triage
+name: xytlx/LXDSHPlugins#lx-skill-roster-triage
+category: skill
+description:
+  en: Find bad providers and Unicode breaks in a skill registry before sending a request.
+  zh: 在请求前检查技能清单提供者、重复标识与截断造成的 Unicode 断裂，附手动排障技能。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-skill-roster-triage-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-skill-roster-triage/assets/market.png

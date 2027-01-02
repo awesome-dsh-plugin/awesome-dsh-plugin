@@ -1,0 +1,7 @@
+url: https://github.com/TokenRhythm/jev-router
+name: TokenRhythm/jev-router
+category: model
+description:
+  en: JEV Auto selects a configured model per turn within one provider using the paid TokenRhythm JEV API.
+  zh: 选择 JEV Auto 后，通过基元律动计费 API 为每轮任务从同一供应商的候选中选模。
+icon: https://raw.githubusercontent.com/TokenRhythm/jev-router/main/community/logo.png

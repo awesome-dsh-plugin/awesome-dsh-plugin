@@ -1,0 +1,6 @@
+url: https://github.com/ziyans2022/dsh-univ-math-exam-grader
+name: ziyans2022/dsh-univ-math-exam-grader
+category: workflow
+description:
+  en: Grades university and middle-school math exam papers in DeepSeek Harness, with answer rendering, transcription checks, scoring records and grade summaries.
+  zh: 面向大学与中学数学的答卷自动阅卷插件：答卷渲染、转写门禁、判分记录与成绩汇总。

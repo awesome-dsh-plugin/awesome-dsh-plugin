@@ -1,0 +1,6 @@
+url: https://github.com/ccch713/model-butler
+name: ccch713/model-butler
+category: model
+description:
+  en: Two named model chains (standard daily low-cost / deep deep-thinking) with automatic failover on quota exhaustion, rate limits, timeouts and empty responses. Per-model discount windows (multiple off-peak periods, each with its own percentage discount) are tried first when hit. Vendor wizard auto-discovers the model list from /models; keys stay local. Settings page aimed at non-technical users. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 两条命名模型链（standard 日常低成本 / deep 深度思考），额度烧穿、限流、超时、空响应自动降级下一档。每个模型可设多个优惠时段（各自折扣百分比），命中时段的档自动优先尝试。厂商向导从 /models 自动获取模型列表；Key 只存本机。设置页面向普通用户，零手填模型 id。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

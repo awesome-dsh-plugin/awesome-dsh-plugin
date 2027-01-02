@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-calm
+name: camik86/dsh-astra-calm
+category: ui
+description:
+  en: Optional static styling for the DSH Web client that stops continuously playing decorative motion — theme glow drift, sidebar status pulse and tab fade — while keeping running-status indicators. On by default and reversible from plugin settings.
+  zh: 可选静态样式，停用 DSH Web 客户端中持续播放的装饰动画（主题光晕漂移、侧栏状态呼吸光、标签栏渐隐），保留运行状态提示；默认开启，可在插件设置中随时关闭恢复。

@@ -1,0 +1,7 @@
+url: https://github.com/kendylster-git/dsh-deepseek-themes
+name: kendylster-git/dsh-deepseek-themes
+category: theme
+description:
+  en: Unofficial community theme pack with four full-interface themes for DeepSeek Harness (DSH Classic, Website Cloud White, Web Blue & White and Platform Fog Blue) inspired by DeepSeek's official websites, with a settings chooser and native-restore action.
+  zh: 非官方社区主题包，为 DeepSeek Harness 提供四套灵感来自 DeepSeek 官方网页的全界面主题（DSH 经典、官网云白、网页版蓝白、开放平台雾蓝），带设置面板和恢复原生外观。
+icon: https://raw.githubusercontent.com/kendylster-git/dsh-deepseek-themes/main/assets/icon.png

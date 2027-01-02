@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-session-timer
+name: liuhange789/dsh-session-timer
+category: usage
+description:
+  en: 'Session stopwatch and token meter: elapsed time, turns, input/output tokens (real usage or CJK-aware estimate), average time per turn and a threshold warning; scans recent DSH session logs.'
+  zh: '会话秒表 + Token 计量：已用时间、轮次、输入/输出 Token（有真实 usage 用真实值，否则按中英文感知估算）、平均每轮耗时，超阈值自动提醒，并可扫描最近的 DSH 会话日志。'

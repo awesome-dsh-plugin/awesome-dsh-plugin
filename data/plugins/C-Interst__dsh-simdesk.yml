@@ -1,0 +1,7 @@
+url: https://github.com/C-Interst/dsh-simdesk
+name: C-Interst/dsh-simdesk
+category: tools
+description:
+  en: 'SIM-DESK — simulation progress dashboard & AI advisor plugin for DeepSeek Harness (DSH): stage gates, solver monitor, decision ledger, job queue, subagent-based analysis (task card, key variables, findings & recommendations), charts, mindmap and research roadmap. Fluent / COMSOL / OpenFOAM. Note: registers HTTP routes without DSH route admission.'
+  zh: SIM-DESK 仿真总台：给 DSH 的仿真进度看板 + AI 参谋——阶段门禁/预检、求解器监控、决策台、作业队列；子代理自动研判（任务卡、关键变量、发现与建议）、态势图、思维导图、研究路线图（Fluent / COMSOL / OpenFOAM）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/C-Interst/dsh-simdesk/main/docs/icon.png

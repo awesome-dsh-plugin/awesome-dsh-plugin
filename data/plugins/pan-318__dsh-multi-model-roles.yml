@@ -1,0 +1,6 @@
+url: https://github.com/pan-318/dsh-multi-model-roles
+name: pan-318/dsh-multi-model-roles
+category: model
+description:
+  en: Adds an optional Multi-model roles model to the DSH model picker with per-role thinking effort, tool-calling probes, DAG task delegation, automatic mission planning and synthesis, token usage summaries, session-scoped vision caching, image analysis, and image generation.
+  zh: 在 DSH 模型选择器中新增可选的「多模型分工」模型，支持角色思考强度、工具调用探测、按依赖批量委派任务、自动规划与汇总、Token 用量统计、会话级识图缓存、识图和生图。

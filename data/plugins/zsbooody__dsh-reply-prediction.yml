@@ -1,0 +1,6 @@
+url: https://github.com/zsbooody/dsh-reply-prediction
+name: zsbooody/dsh-reply-prediction
+category: ui
+description:
+  en: Inline gray reply prediction with Tab completion after new assistant replies.
+  zh: 在助手新回复结束后于输入框内生成灰色回复预测，按 Tab 填入可编辑草稿。

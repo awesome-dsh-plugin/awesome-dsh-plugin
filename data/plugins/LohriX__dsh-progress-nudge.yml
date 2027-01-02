@@ -1,0 +1,6 @@
+url: https://github.com/LohriX/dsh-progress-nudge
+name: LohriX/dsh-progress-nudge
+category: identity
+description:
+  en: 'Editable progress-reporting rule for DSH: adds a system-prompt section just after the persona prefix that asks the model to send a 1–2 sentence update before starting and before each tool call, and includes a settings page to view, edit, enable, disable and reset the prompt.'
+  zh: 'DSH 进度汇报提示：在系统提示词靠前位置加入一段可编辑的汇报规则，要求模型动手前和每次调用工具前先用 1–2 句话说明刚发现或完成了什么、接下来做什么，设置页可查看、修改、启停和恢复默认。'

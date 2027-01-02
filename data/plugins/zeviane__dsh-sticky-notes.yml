@@ -1,0 +1,6 @@
+name: zeviane/dsh-sticky-notes
+url: https://github.com/zeviane/dsh-sticky-notes
+category: tools
+description:
+  en: Adds a sticky-note wall to the DeepSeek Harness sidebar for quickly capturing ideas. Notes can be created, edited, colored, searched, and deleted, and are stored locally by the Host; a matching sticky_notes tool lets agents read and update the same wall.
+  zh: 在 DeepSeek Harness 左侧栏增加一面便签墙，随手记录灵感。便签可新建、编辑、换色、搜索和删除，数据由主机保存在本机；同时提供 sticky_notes 工具，让智能体可以读取和修改同一面便签墙。

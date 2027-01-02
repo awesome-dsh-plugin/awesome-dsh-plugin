@@ -1,0 +1,7 @@
+url: https://github.com/minghah2-max/dsh-window-topmost
+name: minghah2-max/dsh-window-topmost
+category: ui
+description:
+  en: Keep the Windows DeepSeek Harness main window on top with a title-bar pushpin or the window_topmost agent tool.
+  zh: 在 Windows 桌面版 DeepSeek Harness 标题栏添加图钉按钮，让主窗口保持在其他普通窗口之上，也可通过 window_topmost 工具控制。
+tarball: https://github.com/minghah2-max/dsh-window-topmost/releases/download/v0.1.0/dsh-window-topmost-0.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/CYK16688/qask-plugins/tree/main/dsh-plugin
+name: CYK16688/qask-plugins#dsh-plugin
+category: workflow
+description:
+  en: Qask lets you compare model responses side by side, assign parallel tasks in separate Git worktrees, and merge selected commits in DSH Desktop.
+  zh: 「请外援」让你在 DSH Desktop 中并排对比多个模型的回答，将任务分给不同模型在独立的 Git 工作树中并行开发，再选择要合入的提交。

@@ -1,0 +1,8 @@
+url: https://github.com/lrgtaiji/dsh-appearance-studio
+name: lrgtaiji/dsh-appearance-studio
+category: theme
+description:
+  en: Tune DSH dark-mode text and background colors, three gray presets, and font size and family for conversation text, code, and terminal.
+  zh: 在「设置 → 外观精调」中调整 DSH 深色模式的文字与背景颜色、三套灰阶预设，以及会话正文、代码和终端的字体与字号。
+icon: https://raw.githubusercontent.com/lrgtaiji/dsh-appearance-studio/main/assets/icon-180.png
+tarball: https://github.com/lrgtaiji/dsh-appearance-studio/releases/download/v1.0.0/appearance-studio-1.0.0.tgz

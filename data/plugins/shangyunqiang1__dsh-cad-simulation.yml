@@ -1,0 +1,6 @@
+url: https://github.com/shangyunqiang1/dsh-cad-simulation
+name: shangyunqiang1/dsh-cad-simulation
+category: tools
+description:
+  en: 'Adds CAD and simulation to DeepSeek Harness: a bundled GemCAD v0.6.20 runtime behind a stdio MCP proxy (20 tools in default discovery mode), an offline interactive 3D/2D CAD window, public model-library search and download, and 8 bundled engineering skills. Modeling and simulation kernels are installed separately in a local Python environment. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).'
+  zh: 为 DeepSeek Harness 增加 CAD 与仿真能力：内置 GemCAD v0.6.20 运行时及 stdio MCP 代理（默认 discovery 模式暴露 20 个工具），提供离线交互式 3D/2D CAD 窗口、公开模型库搜索与下载，以及 8 个内置工程技能；建模与仿真内核需另行安装到本地 Python 环境。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

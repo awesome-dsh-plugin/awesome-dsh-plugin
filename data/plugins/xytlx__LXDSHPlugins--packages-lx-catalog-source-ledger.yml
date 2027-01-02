@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-catalog-source-ledger
+name: xytlx/LXDSHPlugins#lx-catalog-source-ledger
+category: market
+description:
+  en: Compare two catalog snapshots by package path to distinguish missing entries and old links.
+  zh: 按插件子目录核对两份市场快照，区分缺项、旧链接与重复记录。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-catalog-source-ledger-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-catalog-source-ledger/assets/market.png

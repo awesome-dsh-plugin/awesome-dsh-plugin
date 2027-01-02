@@ -1,0 +1,6 @@
+url: https://github.com/holomon-s/dsh-rowu
+name: holomon-s/dsh-rowu
+category: remote
+description:
+  en: 'Remote access for DeepSeek Harness: connect from your phone to continue sessions, dispatch tasks, and view results. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的手机远程访问：在手机上接续会话、下发任务、查看执行结果。注：注册了未接入 DSH 路由准入的 HTTP 路由。

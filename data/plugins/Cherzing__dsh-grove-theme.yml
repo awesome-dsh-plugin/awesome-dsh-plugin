@@ -1,0 +1,6 @@
+url: https://github.com/Cherzing/dsh-grove-theme
+name: Cherzing/dsh-grove-theme
+category: theme
+description:
+  en: Adds five selectable color palettes (Pine, Tide, Ember, Wisteria, and Wheat) to DeepSeek Harness, recoloring the interface and syntax-highlighting tokens while preserving the native light, dark, and system appearance controls.
+  zh: 为 DeepSeek Harness 添加松风、海盐、暮霞、紫藤和麦浪五套可选配色，可重新着色界面与语法高亮 token，同时保留原生浅色、深色和跟随系统外观设置。

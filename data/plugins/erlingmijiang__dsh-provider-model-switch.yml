@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-provider-model-switch
+name: erlingmijiang/dsh-provider-model-switch
+category: model
+description:
+  en: 'Hide or restore all models of a provider in the DSH model pickers without deleting its configuration or API keys.'
+  zh: 'DeepSeek Harness 供应商级模型开关：在「设置 → 模型」里一键隐藏或恢复整个供应商的模型，不删除配置与 API Key。'

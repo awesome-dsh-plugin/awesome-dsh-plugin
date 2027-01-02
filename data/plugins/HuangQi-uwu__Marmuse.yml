@@ -1,0 +1,7 @@
+url: https://github.com/HuangQi-uwu/Marmuse
+name: HuangQi-uwu/Marmuse
+category: tools
+description:
+  en: Marmuse is an AI-powered course reader for structured self-study. It builds course outlines from your goals and generates lessons on demand. Features include bookshelf management, in-page Q&A on selected text, annotations, term lookup, exercises at multiple difficulty levels, learning memory, and supplemental lessons. Uses its own HTTP admission checks. The declared DSH version range does not require 0.2.3 or later.
+  zh: 面向系统自学的 AI 课程阅读器插件。按学习目标规划大纲并按需生成课件，提供书架管理、页内划词答疑、批注与术语查阅、分层练习、学习记忆及补充课程功能。HTTP 路由另有准入检查，插件未要求 DSH 版本至少为 0.2.3。
+icon: https://raw.githubusercontent.com/HuangQi-uwu/Marmuse/main/docs/images/icon.png

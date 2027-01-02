@@ -2,5 +2,5 @@ url: https://github.com/JiangFanGao/dsh-api-quota
 name: JiangFanGao/dsh-api-quota
 category: usage
 description:
-  en: Shows the remaining balance of connected model APIs in the DSH session header, with per-provider details and official usage and top-up links.
-  zh: 在 DSH 会话标题栏显示已接入模型 API 的剩余额度，点击可查看各服务商明细与官方用量、充值入口。
+  en: 'Shows the remaining balance of connected model APIs in the DSH session header, with per-provider details, official usage and top-up links, and a button to use MiniMax Code reset cards. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 会话标题栏显示已接入模型 API 的剩余额度，点击可查看各服务商明细与官方用量、充值入口，并可使用 MiniMax Code 重置卡。注：注册了未接入 DSH 路由准入的 HTTP 路由。

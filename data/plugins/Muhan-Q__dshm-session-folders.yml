@@ -1,0 +1,6 @@
+url: https://github.com/Muhan-Q/dshm-session-folders
+name: Muhan-Q/dshm-session-folders
+category: session
+description:
+  en: Gives each new top-level session a title-named folder and adds a panel switch that allows the existing automatic-save path to Downloads when enabled.
+  zh: 为每个新的顶层会话创建以标题命名的独立文件夹，并在插件面板提供一个开关，用来放行原有的自动保存到下载目录的路径。

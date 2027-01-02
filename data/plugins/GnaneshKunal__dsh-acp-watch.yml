@@ -1,0 +1,6 @@
+url: https://github.com/GnaneshKunal/dsh-acp-watch
+name: GnaneshKunal/dsh-acp-watch
+category: session
+description:
+  en: 'Read-only live panel that lists sessions from other DSH profiles in watched workspaces, marks each running, idle, finished, or unknown, and shows its transcript with automatic refresh.'
+  zh: '只读实时面板：列出其他 DSH 配置在受监控工作区创建的会话，标注运行中、空闲、已完成或未知状态，并显示带自动刷新的对话记录。'

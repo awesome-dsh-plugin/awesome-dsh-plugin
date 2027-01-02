@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-cert-expiry-doctor
+name: MeliodasYa/dsh-cert-expiry-doctor
+category: security
+description:
+  en: 'Zero-token X.509 and cert-manager lifecycle auditor flagging Let''s Encrypt staging URLs in prod, Certificates missing renewBefore, committed PEM private keys, weak 1024-bit RSA key sizes, and missing dnsNames SANs, with a hardened cert-manager manifest.'
+  zh: '零 Token X.509 / ACME 与 cert-manager 证书生命周期审计器：揪出生产误配 Let''s Encrypt 测试 Staging 地址、Certificate 漏设 renewBefore 提前续签、清单内嵌 PEM 私钥、弱 1024 位 RSA 及缺标准 dnsNames SAN。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-cert-expiry-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-cert-expiry-doctor/releases/download/v0.1.0/dsh-cert-expiry-doctor-0.1.0.tgz

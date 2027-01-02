@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-lit2md-ops
+name: ZZR-rui-997/dsh-lit2md-ops
+category: skill
+description:
+  en: "Read PDF, docx, pptx and xlsx by converting to Markdown first with a local zero-credit toolchain (MinerU + pandoc); write Word deliverables as Markdown rendered to editable OMML equations."
+  zh: "读 PDF/docx/pptx/xlsx 先用本机零积分工具链（MinerU + pandoc）转 Markdown 再读；写 Word 交付先写 md 再转，公式变可编辑 OMML。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-lit2md-ops/main/icon.png

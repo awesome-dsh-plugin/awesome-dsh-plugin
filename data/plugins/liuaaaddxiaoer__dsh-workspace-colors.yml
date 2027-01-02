@@ -1,0 +1,6 @@
+url: https://github.com/liuaaaddxiaoer/dsh-workspace-colors
+name: liuaaaddxiaoer/dsh-workspace-colors
+category: ui
+description:
+  en: "Colors DSH sidebar workspaces, marks the current session and running workspaces, and optionally sorts by recent activity."
+  zh: "为 DSH 侧栏工作区设置色标，标示当前会话和运行中的工作区，并支持按最近活动排序。"

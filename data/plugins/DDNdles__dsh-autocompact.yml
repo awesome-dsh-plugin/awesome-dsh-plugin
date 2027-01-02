@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-autocompact
+name: DDNdles/dsh-autocompact
+category: memory
+description:
+  en: Minimal context compaction with tool-output pruning, a model-callable compact_context tool, and task-switch compaction.
+  zh: 轻量上下文压缩插件，支持工具输出裁剪、模型可调用的 compact_context 工具与任务切换压缩。

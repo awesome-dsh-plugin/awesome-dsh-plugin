@@ -1,0 +1,7 @@
+url: https://github.com/DoveLi-Gu/dsh-showcase
+name: DoveLi-Gu/dsh-showcase
+category: dev
+description:
+  en: Turn Git changes, test results and optional screenshots into Markdown and offline HTML reports with searchable files and failed checks.
+  zh: 将 Git 改动、测试结果和可选截图整理成 Markdown 与离线 HTML 交付报告，支持搜索文件和筛选失败测试。
+icon: https://raw.githubusercontent.com/DoveLi-Gu/dsh-showcase/main/docs/assets/dsh-showcase-icon.png

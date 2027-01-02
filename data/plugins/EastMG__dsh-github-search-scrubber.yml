@@ -1,0 +1,6 @@
+url: https://github.com/EastMG/dsh-github-search-scrubber
+name: EastMG/dsh-github-search-scrubber
+category: tools
+description:
+  en: Filters unrelated high-confidence political or sensitive content from GitHub search and fetch results before they reach the Agent context.
+  zh: 在 GitHub 搜索和抓取结果进入 Agent 上下文前，过滤高置信度的无关政治或敏感内容。

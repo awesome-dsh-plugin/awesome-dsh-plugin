@@ -1,0 +1,6 @@
+url: https://github.com/malila2258/dsh-session-archive-room
+name: malila2258/dsh-session-archive-room
+category: session
+description:
+  en: A panel for managing archived DSH sessions, with an optional AI classifier that assigns them to categories and creates new ones when needed.
+  zh: DSH 归档室：独立的已归档会话管理面板，带一个自动把归档会话归入分区、必要时新建分区的 AI 分类员。

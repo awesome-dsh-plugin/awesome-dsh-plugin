@@ -1,0 +1,6 @@
+url: https://github.com/pinb9668/dsh-stock-predication
+name: pinb9668/dsh-stock-predication
+category: tools
+description:
+  en: 'Predicts one of four postures for 159941 (GF NASDAQ-100 ETF) at configurable premarket and intraday times using overnight QQQ, recent five-day anti-repetition, the QQQ/ETF catch-up gap and A-share index preference; the strategy core is a configurable Git repository, and the plugin adds a sidebar page, two daily schedules and a finance_159941 agent tool. Research only; not investment advice.'
+  zh: '在可配置的盘前与盘中时间，依据隔夜 QQQ、近 5 日四态反重复、QQQ 与 159941 补涨/补跌差以及 A 股指数偏好，为 159941（纳指ETF广发）预测四种态势之一；策略核心来自可配置的 Git 仓库，插件还提供侧边栏页面、两个每日计划任务和 finance_159941 智能体工具。仅供研究，不构成投资建议。'

@@ -1,0 +1,7 @@
+url: https://github.com/znlgis/dsh-qwen-token-plan-allin
+name: znlgis/dsh-qwen-token-plan-allin
+category: model
+description:
+  en: 'Unofficial Qwen Token Plan bundle for DSH: registers a qwen-token-plan-allin model provider (Qwen/DeepSeek on Responses, GLM on Chat Completions) with dynamic catalog refresh and per-model visibility; adds image, video, TTS, ASR and media-list tools, a decision-model tool, an opt-in Harness benefits MCP layer for 7 services on personal Standard/Pro plans, local per-benefit budgets and pause switches, an eight-tab quota and config panel with a composer badge, ten /qwen-* commands and a local Python realtime voice helper, plus optional read-only console quota lookup via Aliyun OAuth PKCE or AK/SK.'
+  zh: '非官方千问 Token Plan 一站式 DSH 插件：注册 qwen-token-plan-allin 模型提供方（千问/DeepSeek 走 Responses、GLM 走 Chat Completions），支持动态目录刷新与按模型显隐；提供图像、视频、TTS、ASR、媒体清单与决策模型工具，按需挂载 7 个 Harness 权益 MCP 服务（仅个人版 Standard/Pro），带本地按权益月度预算与暂停开关、八页签额度与配置面板及输入栏徽标、10 个 /qwen-* 命令和本机 Python 实时语音助手；可选阿里云 OAuth PKCE 或只读 AK/SK 查询控制台额度。'
+icon: https://raw.githubusercontent.com/znlgis/dsh-qwen-token-plan-allin/main/assets/icon-180.png

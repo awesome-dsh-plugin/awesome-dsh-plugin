@@ -1,0 +1,6 @@
+url: https://github.com/tutumumu777/dsh-session-labels
+name: tutumumu777/dsh-session-labels
+category: session
+description:
+  en: 'Colour-tag sessions: the right-click Labels submenu lets you pick tags and keeps the menu open for repeated selecting or cancelling. Filter sessions by label, tint titles or show tag symbols, customise tags and colours, set a default tag for new sessions (P0–P5 presets), and choose single-tag or multi-tag mode. Settings offers restore-to-defaults; Chinese and English UI.'
+  zh: '给会话贴彩色标签：会话右键「标签」二级菜单能给会话选标签、二级菜单支持连续勾选、取消等操作。支持按标签筛选会话、标题着色或显示标签符号、自定义标签与颜色、新会话支持配置默认标签（预置 P0–P5），会话支持设置单标签或者多标签；设置页提供恢复初始配置功能，目前支持中英文。'

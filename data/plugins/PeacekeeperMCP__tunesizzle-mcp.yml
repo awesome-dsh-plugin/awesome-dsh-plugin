@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/tunesizzle-mcp
+name: PeacekeeperMCP/tunesizzle-mcp
+category: voice
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/tunesizzle-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the TuneSizzle remote MCP server (Streamable HTTP + OAuth 2.1) with 9 tools to search public songs, read lyrics and libraries, toggle visibility, and generate AI songs, music videos, and release packages.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 将 DeepSeek Harness 接入 TuneSizzle 远程 MCP 服务，提供 9 个工具用于搜索公开歌曲、查看歌词与曲库、切换公开状态以及生成 AI 歌曲、音乐视频和发行包。

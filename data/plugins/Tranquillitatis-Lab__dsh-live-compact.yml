@@ -1,0 +1,6 @@
+url: https://github.com/Tranquillitatis-Lab/dsh-live-compact
+name: Tranquillitatis-Lab/dsh-live-compact
+category: session
+description:
+  en: 'In-place context compression for DSH sessions: backs up the originals first, archives oversized tool output and shortens older results locally, and keeps the cached prefix before the cut point; asks the model to fold a summary only when that is cheaper or the context window is tight.'
+  zh: '在 DSH 会话里就地压缩上下文：先备份原文，再在本地归档过长的工具输出、缩短旧结果，并保留切点之前的缓存前缀；只有阶段折叠更划算或上下文窗口紧张时，才让模型整理摘要。'

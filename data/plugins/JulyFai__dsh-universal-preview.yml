@@ -1,0 +1,7 @@
+url: https://github.com/JulyFai/dsh-universal-preview
+name: JulyFai/dsh-universal-preview
+category: ui
+icon: https://raw.githubusercontent.com/JulyFai/dsh-universal-preview/main/assets/icon-180.png
+description:
+  en: 'Adds sidebar previews for the formats the built-in viewer does not handle: streaming video and audio, archives, fonts, subtitles, 3D models, EPUB, TOML, Intel HEX, and AVIF/HEIC/TIFF images. Note: registers HTTP routes without DSH route admission.'
+  zh: 补上内置预览不支持的格式：视频与音频流式播放、压缩包、字体、字幕、3D 模型、EPUB、TOML、Intel HEX，以及 AVIF/HEIC/TIFF 图片。注：注册了未接入 DSH 路由准入的 HTTP 路由。

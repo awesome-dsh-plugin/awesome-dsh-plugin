@@ -1,0 +1,6 @@
+url: https://github.com/Lianhui-K/dsh-world-plus
+name: Lianhui-K/dsh-world-plus
+category: session
+description:
+  en: 'Manage multiple independent worlds in one DeepSeek Harness host, with workspace binding, home-session isolation and schedule migration. Note: registers HTTP routes without DSH route admission.'
+  zh: 在一个 DeepSeek Harness 宿主里管理多个独立世界：工作区绑定、家会话隔离与日程迁移。注：注册了未接入 DSH 路由准入的 HTTP 路由。

@@ -1,0 +1,8 @@
+url: https://github.com/unhuman1146/dsh-x
+name: unhuman1146/dsh-x
+category: ui
+description:
+  en: Adds a model picker and reasoning slider, Tab suggestions, Ultra team controls, persistent task tracking, token heatmaps and quota rings to DeepSeek Harness. Older DSH versions may not enforce route admission. The plugin also checks access through the host connection.
+  zh: 增强 DeepSeek Harness 的输入框与侧栏。集中切换模型和推理档位，按 Tab 采纳下一步建议，用 Ultra 分工、用持续模式跟进长任务，查看 Token 热力图和套餐余量。旧版 DSH 可能不强制执行路由准入，插件另行通过宿主连接检查访问权限。
+icon: https://raw.githubusercontent.com/unhuman1146/dsh-x/main/docs/icon-180.png
+tarball: https://github.com/unhuman1146/dsh-x/releases/download/v1.0.3/dsh-x-1.0.3.tgz

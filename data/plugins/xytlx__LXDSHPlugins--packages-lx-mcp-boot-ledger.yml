@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-mcp-boot-ledger
+name: xytlx/LXDSHPlugins#lx-mcp-boot-ledger
+category: tools
+description:
+  en: Measure overlapping service startup intervals and separate instructions, catalogs and tool definitions.
+  zh: 按服务拆分 MCP 启动重叠区间、说明、目录和工具定义字节。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-mcp-boot-ledger-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-mcp-boot-ledger/assets/market.png

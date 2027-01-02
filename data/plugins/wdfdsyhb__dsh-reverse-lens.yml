@@ -1,0 +1,7 @@
+url: https://github.com/wdfdsyhb/dsh-reverse-lens
+name: wdfdsyhb/dsh-reverse-lens
+category: tools
+description:
+  en: 'Reverse Lens exposes the reverse-api-engineer CLI as nine native DSH tools for capturing site traffic, reverse-engineering its APIs, generating callable client scripts, and re-running validation checks.'
+  zh: '逆光把 reverse-api-engineer CLI 封装成九个 DSH 原生工具，用来分析网页流量、逆向 API、生成可调用的客户端脚本并复跑校验。'
+tarball: https://github.com/wdfdsyhb/dsh-reverse-lens/releases/download/v0.4.0/dsh-reverse-lens-0.4.0.tgz

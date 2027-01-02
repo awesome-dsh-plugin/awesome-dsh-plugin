@@ -1,0 +1,6 @@
+url: https://github.com/sth4me/dsh-provider-capabilities
+name: sth4me/dsh-provider-capabilities
+category: model
+description:
+  en: "Enhances native custom-provider model discovery by reading the upstream model listing to append new models, mirror the listing, or fill only missing reasoning levels, input types, context window and display names, with strategy and refresh interval in native plugin settings."
+  zh: "增强 DSH 原生自定义供应商的模型发现：读取上游模型目录，按原生插件设置新增模型、完整镜像或只补缺失字段，并补齐思考等级、输入类型、上下文窗口与显示名。"

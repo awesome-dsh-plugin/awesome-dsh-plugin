@@ -1,0 +1,7 @@
+url: https://github.com/ZZR-rui-997/dsh-err-ledger
+name: ZZR-rui-997/dsh-err-ledger
+category: skill
+description:
+  en: "Closed-loop error ledger: record fixable mistakes, lessons and gaps as structured entries with severity triage, aggregate them in monthly reviews, and close them out instead of stepping on the same rake twice."
+  zh: "错误账本闭环：把犯的错、教训、待完善项记成结构化条目并按严重度分诊，月度巡检汇总销账，不让同一个坑翻车两次。"
+icon: https://raw.githubusercontent.com/ZZR-rui-997/dsh-err-ledger/main/icon.png

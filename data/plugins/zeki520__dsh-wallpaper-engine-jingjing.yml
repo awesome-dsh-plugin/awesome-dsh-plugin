@@ -1,0 +1,6 @@
+url: https://github.com/zeki520/dsh-wallpaper-engine-jingjing
+name: zeki520/dsh-wallpaper-engine-jingjing
+category: theme
+description:
+  en: 'Jingjing companion extension for DSH Wallpaper Engine with immersive interaction and shared study and feeding states, using locally prepared wallpaper assets. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 壁纸引擎增加鲸鲸沉浸互动及共享学习、喂饭状态，需要本机准备原壁纸素材。注：注册了未接入 DSH 路由准入的 HTTP 路由。

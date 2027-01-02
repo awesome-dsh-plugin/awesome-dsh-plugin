@@ -2,5 +2,5 @@ url: https://github.com/zsenpro/DSH-Transpose-Plugin
 name: zsenpro/DSH-Transpose-Plugin
 category: session
 description:
-  en: 'Moves a conversation into another workspace: long-press its sidebar row, drop it on the target workspace, and the session log with its full history is relocated and re-pointed. A plain drag still does the sidebar''s own reorder inside one workspace.'
-  zh: '把一段对话搬到另一个工作区：长按侧栏里的会话行，拖到目标工作区松手，会话日志与全部历史一起迁移并改指到新目录。直接拖动仍然是工作区内的原生排序。'
+  en: 'Drag a conversation from the sidebar onto any part of another workspace to move it there with its full history. Reordering within one workspace stays DSH''s native drag. Dropping into the current composer creates DSH''s native conversation reference in the draft without sending it.'
+  zh: '把侧栏里的会话直接拖到另一个工作区的任意位置，松手后会话连同完整历史移入该工作区；同一工作区内仍使用 DSH 原生拖拽排序。拖到当前对话输入区时，使用 DSH 原生的“引用此对话”，只写入草稿，不自动发送。'

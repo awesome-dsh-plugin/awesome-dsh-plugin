@@ -2,7 +2,7 @@ url: https://github.com/WyankinzZ/dsh-plugin-abap-diff
 name: WyankinzZ/dsh-plugin-abap-diff
 category: dev
 icon: https://raw.githubusercontent.com/WyankinzZ/dsh-plugin-abap-diff/main/assets/icon.png
-tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.3.3/dsh-plugin-abap-diff-0.3.3.tgz
+tarball: https://github.com/WyankinzZ/dsh-plugin-abap-diff/releases/download/v0.4.9/dsh-plugin-abap-diff-0.4.9.tgz
 description:
-  en: Read-only SAP ABAP change tracker and MCP behavior monitor supporting expert and hyperfocused SAP ADT modes, shadow Git history, active syntax/ATC/unit checks, SE80-style package/source/TR/ST22 explorer with outline quick-jump and multi-tab navigation, and multi-system read-only lock.
-  zh: 面向 abap-adt MCP（完整兼容 expert 与 hyperfocused 单入口模式）的只读 SAP ABAP 变更追踪与行为监控插件，支持影子 Git 版本历史、多行大纲快定位、主动语法/ATC/单测质检、SE80 风格对象/包/函数组/TR 明细/ST22 只读速查、多系统隔离与只读保护锁。
+  en: 'SAP Lens (formerly ABAP Diff): Lightweight zero-dependency SAP development and business workbench for DSH and Antigravity featuring ABAP shadow Git diff, object browser, TR dependency and collision check, external interface JSON/XML payload mapping and TestRun check, ABAP logic view (overview, module flow, missing-doc check, field trace, flow simulation, universal upgrade & field-mapping audit with custom rules, 3-tier yellow highlighting and Excel export, live SAP DDIC metadata cache, low-token DSH/Antigravity AI explain), BAPI verifier, fast Web SE16N query with ER canvas, document flow, error diagnostics, cross-system compare, SM37/Spool viewer, test-data creation, and SAP MCP monitoring & connection manager.'
+  zh: SAP Lens（原 ABAP Diff）：轻量零外部依赖的 SAP 开发与业务一体化工作台（支持 DSH 与 Antigravity 原生插件及 hooks.json 自动 MCP 监控），提供 ABAP 影子 Git Diff、对象浏览、「速查 → 传输检查」、「业务 → 接口报文」、「逻辑」（程序概览/模块流程、漏单排查、字段追踪、通用「改造评估」字段映射自动标黄与 Excel 导出、模拟运行、SAP 系统表 TTL 缓存与低 Token AI 解读）、「业务 → BAPI验证」、高性能 Web SE16N 数据查询、单据流、报错排查、跨库对比、SM37/Spool、测试造数、MCP 监控与连接管理。

@@ -2,6 +2,6 @@ url: https://github.com/Sinkear/pstack-for-dsh
 name: Sinkear/pstack-for-dsh
 category: workflow
 description:
-  en: "Ports the pstack agent workflow system to DSH as 56 installable skills, a pstack_subagent tool with optional model routing, and a prompt bar that also works on the new-session page."
-  zh: "把 pstack 的严谨智能体工作流移植到 DSH：随包提供 56 个可调用技能、可路由模型的 pstack_subagent 工具，以及新会话也能用的常用提示词栏。"
+  en: "Engineering skill plugin for DSH: 83 skills from pstack (56) and Matt Pocock's promoted engineering/productivity sets (27), a pstack_subagent tool with provider/model/reasoning_effort routing, and a Prompt chip with 28 built-in prompts plus saved personal prompts."
+  zh: "面向 DSH 的工程技能插件：收录 pstack（56 个）与 Matt Pocock 精选工程/效率技能（27 个）共 83 个技能，提供可按 provider/model/reasoning_effort 路由的 pstack_subagent 工具，以及内置 28 条提示词、可保存个人提示词的 Prompt 芯片。"
 icon: https://raw.githubusercontent.com/Sinkear/pstack-for-dsh/main/assets/icon-180.png

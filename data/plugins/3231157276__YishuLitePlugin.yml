@@ -1,0 +1,8 @@
+url: https://github.com/3231157276/YishuLitePlugin
+name: 3231157276/YishuLitePlugin
+category: memory
+icon: https://raw.githubusercontent.com/3231157276/YishuLitePlugin/main/icon.png
+tarball: https://github.com/3231157276/YishuLitePlugin/releases/download/v3.4.0/YishuLite-v3.4.0.tgz
+description:
+  en: "A local-first AI memory workbench for DeepSeek Harness: a bundled Python/FastAPI backend saves conversations into a local database, and the sidebar manages memories, session partitions, memory zones, the recycle bin, handoff drafts, and imports/exports."
+  zh: 本地优先的 DeepSeek Harness AI 记忆工作台：自带 Python/FastAPI 后端，把主会话实时保存到本地数据库，侧栏提供记忆、会话分区、记忆区、回收站、项目交接与导入导出管理。

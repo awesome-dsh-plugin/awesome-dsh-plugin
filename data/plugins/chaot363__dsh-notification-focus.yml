@@ -2,7 +2,7 @@ url: https://github.com/chaot363/dsh-notification-focus
 name: chaot363/dsh-notification-focus
 category: notify
 description:
-  en: 'Chinese-first Windows toast notifications for DSH Desktop: task finished, approval needed, waiting for your answer and errors, plus an optional idle reminder, a local history of alert summaries, per-session mute, and opt-in in-toast buttons (reject, bring DSH to the front, or approve once with a single-use 120-second token).'
-  zh: '面向中文用户的 DSH Desktop Windows 原生通知：任务完成、需要批准、等你回答、执行出错四类提醒，另加可选空闲提醒、本地提醒摘要历史、按会话免打扰，以及可选的通知内按钮（拒绝 / 切回 DSH / 批准一次，令牌 120 秒一次性）。'
+  en: 'Never miss a DSH approval, question, or finished task (v0.7.5): Desktop & Web alerts, 🔔/✅ (N) tab badges, live TTS, focus-aware quiet hours, 12 away Webhook templates (Feishu/DingTalk/WeCom/Bark/ServerChan/PushPlus/Gotify/Telegram/Discord/Slack/ntfy/Generic), 6 UI languages, 7-day local history, and opt-in Windows/Linux in-toast approvals & auto-dismiss (macOS uses native notifications + TTS + Webhook).'
+  zh: '离开 DSH 也不错过审批与任务完成（v0.7.5）：桌面与 Web 通用，系统弹窗、🔔/✅ (N) 标签角标与语音播报，支持飞书/钉钉/企微/Bark/Server酱/PushPlus/Gotify/Telegram/Discord/Slack/ntfy/Generic 等 12 路离席推送、专注免打扰、6 语界面、7 天本地历史，以及 Windows/Linux 可选通知内批准与自动清理（macOS 为原生通知 + TTS + Webhook）。'
 icon: https://raw.githubusercontent.com/chaot363/dsh-notification-focus/main/assets/icon-transparent.png
 tarball: https://github.com/chaot363/dsh-notification-focus/releases/latest/download/dsh-notification-focus.tgz

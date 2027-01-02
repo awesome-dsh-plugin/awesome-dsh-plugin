@@ -1,0 +1,6 @@
+url: https://github.com/mrdear/agent-toolkit/tree/main/plugins/deepseek/dsh-search-cli
+name: mrdear/agent-toolkit#dsh-search-cli
+category: browser
+description:
+  en: Use search-cli to search the web and extract page content as Markdown, with a choice of automatic fallback or a specific provider for each task.
+  zh: 用 search-cli 联网搜索并把网页正文提取为 Markdown，搜索和抓取均可自动切换引擎或指定单一引擎。

@@ -1,0 +1,6 @@
+url: https://github.com/xiaoxuxwy/xiaoxu/tree/main/plugins/dsh-xu-core
+name: xiaoxuxwy/xiaoxu#dsh-xu-core
+category: memory
+description:
+  en: "Local-first persistent memory, affect state, rule injection, self-check, optional wake scheduling, and external-channel guard core bundle for single-user desktop DSH (automation off by default)."
+  zh: "面向单机桌面 DSH 的本地优先长期记忆、情绪与调质状态、规则注入、系统体检、可选自唤醒与外部通道护甲核心包（自动行为默认关闭）。"

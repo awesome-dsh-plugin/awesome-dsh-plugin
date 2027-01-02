@@ -1,0 +1,8 @@
+url: https://github.com/bsbofmusic/dsh-keen
+name: bsbofmusic/dsh-keen
+category: memory
+icon: https://raw.githubusercontent.com/bsbofmusic/dsh-keen/main/icon.png
+tarball: https://github.com/bsbofmusic/dsh-keen/releases/download/v0.3.0/dsh-keen-0.3.0.tgz
+description:
+  en: The sharpest hybrid search blade for Markdown in DSH. Search your local notes and history by both exact words and meaning, read-only.
+  zh: 给 DSH 配一把最强 Markdown 混合搜索刀。同时按关键词和意思翻你的本地笔记与历史记录，只读不改原文件。

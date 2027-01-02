@@ -2,6 +2,6 @@ url: https://github.com/xqcherry/dsh-cua-linux
 name: xqcherry/dsh-cua-linux
 category: tools
 description:
-  en: 'An enhanced fork of dsh-cua-linux: Linux X11 computer use for DeepSeek Harness with 23 desktop and Chromium CDP tools, AT-SPI control targeting, input arbitration and verified action receipts.'
-  zh: 'dsh-cua-linux 的增强分支：面向 DeepSeek Harness 的 Linux X11 电脑操作插件，提供 23 个桌面与 Chromium CDP 工具，支持 AT-SPI 控件定位、输入仲裁与可验证的动作回执。'
+  en: 'Preview and run multi-step tasks in Linux desktop apps and Chromium, then verify the results.'
+  zh: '在 Linux 桌面应用和 Chromium 中预览并执行多步任务，核对操作结果。'
 icon: https://raw.githubusercontent.com/xqcherry/dsh-cua-linux/main/assets/icon-180.png

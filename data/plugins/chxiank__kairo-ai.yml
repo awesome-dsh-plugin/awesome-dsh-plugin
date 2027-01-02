@@ -1,0 +1,8 @@
+url: https://github.com/chxiank/kairo-ai
+name: chxiank/kairo-ai
+category: ui
+icon: https://raw.githubusercontent.com/chxiank/kairo-ai/main/icon.png
+tarball: https://github.com/chxiank/kairo-ai/releases/download/v0.7.0/kairo-ai-0.7.0.tgz
+description:
+  en: 'Kairo AI is a read-only pixel-art display panel for DeepSeek Harness: a team tree shows the main agent and every subagent, with short delegation bubbles, plain-language explanations of actions, a filterable work journal, and slow courier animations for assignments, reports and chats. It tracks per-agent and total token usage with peak/off-peak CNY cost estimates, follows the active conversation or pins a project, and includes seven pixel worlds (warm studio, cyberpunk alley, coral reef, space station, imperial court, Roman villa and gothic castle), with world-specific staff costumes and working actions; the newest three also rearrange team seating.'
+  zh: '开罗AI 是 DeepSeek Harness 的只读像素风显示面板：用团队树查看主 Agent 与每位子 Agent，通过简短委托气泡、动作的通俗解读、可筛选的工作手账，以及派工、汇报、聊天时的慢节奏信使动画，看懂办公室正在忙什么。它统计每位 Agent 与整个项目的 token 消耗，按峰谷时段估算人民币花费；支持跟随当前对话或固定项目，内置暖木画室、赛博雨巷、珊瑚海底、星环轨道、金銮朝堂、古罗马庄园和暗夜魔堡七个像素世界，员工会随世界换装并做出不同的工作动作，最新的三个世界还重新安排了团队座次。'

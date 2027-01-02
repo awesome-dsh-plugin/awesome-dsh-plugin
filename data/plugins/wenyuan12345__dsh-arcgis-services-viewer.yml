@@ -1,0 +1,6 @@
+url: https://github.com/wenyuan12345/dsh-arcgis-services-viewer
+name: wenyuan12345/dsh-arcgis-services-viewer
+category: ui
+description:
+  en: 'Adds an ArcGIS map workbench to the DSH right sidebar with multi-view maps, Portal and ArcGIS service loading, Agent-driven layer styling, read-only Web Map/Web Scene support and quick PNG/JPG/PDF export. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 右侧栏添加 ArcGIS 地图工作台，支持多视图、Portal 与 ArcGIS 服务加载、Agent 驱动图层样式、只读 Web Map/Web Scene 以及 PNG/JPG/PDF 快速出图。注：注册了未接入 DSH 路由准入的 HTTP 路由。

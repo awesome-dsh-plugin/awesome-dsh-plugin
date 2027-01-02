@@ -1,0 +1,6 @@
+url: https://github.com/PhysicalMouse/dsh-webfetch-proxy
+name: PhysicalMouse/dsh-webfetch-proxy
+category: browser
+description:
+  en: Routes DeepSeek Harness web_fetch page requests through a configurable HTTP(S) proxy, with a sidebar panel to set the proxy URL and bypass list.
+  zh: 让 DeepSeek Harness 的 web_fetch 通过可配置的 HTTP(S) 代理抓取网页，并在侧栏面板中设置代理地址和绕过列表。

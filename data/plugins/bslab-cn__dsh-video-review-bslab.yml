@@ -1,0 +1,6 @@
+url: https://github.com/bslab-cn/dsh-video-review-bslab
+name: bslab-cn/dsh-video-review-bslab
+category: vision
+description:
+  en: 'Frame-accurate video review, markup & voice-note workbench for DeepSeek Harness (DSH) (BSLab Suite): draw boxes/arrows/callouts on paused frames, record voice notes via speech-to-text, 9:16/3:4/16:9 safe zones, A/B version compare, loudness check & LUT matching, plus native AI tools for closed-loop video revision.'
+  zh: 'DSH 视频精审、逐帧圈选批注与语音打点工作台（BSLab）：边看片边画红框/箭头/序号、按住说话语音转写打点、9:16/3:4/16:9 安全区参考线、双版 A/B 对比、音频响度体检与色彩 LUT 匹配，一键导出带精确时间码与批注截图的返修单交回主对话让 AI 精准改片。'

@@ -1,0 +1,6 @@
+url: https://github.com/xu-66611/dsh-prompt-questionnaire
+name: xu-66611/dsh-prompt-questionnaire
+category: ui
+description:
+  en: 'Adds a per-session prompt-questionnaire switch that instructs the model to ask a single multiple-choice questionnaire about the requirements before starting a new build, writing or planning request.'
+  zh: '按会话开启的「提示词问卷」开关：收到新的制作、写作或策划请求时，指示模型在动手前先用一整套带选项的问卷问清需求。'

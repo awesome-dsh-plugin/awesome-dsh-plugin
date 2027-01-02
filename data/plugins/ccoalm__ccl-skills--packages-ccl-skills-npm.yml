@@ -1,0 +1,6 @@
+url: https://github.com/ccoalm/ccl-skills/tree/main/packages/ccl-skills-npm
+name: ccoalm/ccl-skills#ccl-skills-npm
+category: skill
+description:
+  en: 'Adds 33 engineering skills that the agent loads when a task needs them: planning, coding, debugging, testing, code review and releases. This version has the skills only, without hooks.'
+  zh: '提供 33 个工程技能，由 agent 按任务需要加载，覆盖方案、开发、排障、测试、代码评审和发布。dsh 版只含技能，不含钩子。'

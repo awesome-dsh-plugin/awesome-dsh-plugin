@@ -1,0 +1,6 @@
+url: https://github.com/Feather1118/dsh-quick-awake
+name: Feather1118/dsh-quick-awake
+category: ui
+description:
+  en: 'A floating quick-input window for DeepSeek Harness on Windows that opens with Win+Shift+Z and provides session switching, image input, side-tab docking, and optional reply notifications.'
+  zh: '用于 DeepSeek Harness 的 Windows 悬浮快捷输入小窗：按 Win+Shift+Z 唤出，支持切换会话、输入图片、侧边吸附和可选的回复通知。'

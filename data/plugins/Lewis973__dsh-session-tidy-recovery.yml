@@ -1,0 +1,7 @@
+url: https://github.com/Lewis973/dsh-session-tidy-recovery
+name: Lewis973/dsh-session-tidy-recovery
+category: session
+description:
+  en: Reversibly cleans up DeepSeek Harness session residue, orphan attachments and orphan sessions through a recoverable trash.
+  zh: 安全、可恢复地清理 DeepSeek Harness 的会话残留、孤儿附件和孤儿会话，并提供回收站。
+tarball: https://github.com/Lewis973/dsh-session-tidy-recovery/releases/download/v0.3.0/dsh-session-tidy-recovery-0.3.0.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/wangblem/dsh-session-output-display
+name: wangblem/dsh-session-output-display
+category: ui
+description:
+  en: Lists a session's tracked deliverable files in a small bottom-right tray with type filters, an unread badge, and native open and context-menu actions.
+  zh: 在右下角的小托盘中列出当前会话已记录的产出文件，可按类型筛选、显示未读提示，并通过 DSH 原生界面打开或操作它们。
+icon: https://raw.githubusercontent.com/wangblem/dsh-session-output-display/main/assets/icon-180.png

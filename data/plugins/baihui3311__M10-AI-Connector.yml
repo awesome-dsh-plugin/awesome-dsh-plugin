@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/M10-AI-Connector
+name: baihui3311/M10-AI-Connector
+category: tools
+description:
+  en: 'Unified third-party integration and data hub for DeepSeek Harness: WebAPI / MCP connectors with field-mapped writes into local SQLite, unified logs and exception tickets, per-connector and org-level call quotas, operation audit, target-table management, Webhook / SMTP alert channels, multi-org, bilingual UI and multi-timezone. Ships a web panel (same-origin + capability token), the /connector command family and 39 MCP tools. Note: registers HTTP routes without DSH route admission.'
+  zh: 第三方系统统一接入与数据汇聚中枢：WebAPI / MCP 连接器、字段映射写入本机 SQLite、统一日志与异常工单、连接器/组织级调用配额限流、操作审计、目标表管理、Webhook / SMTP 告警渠道、多组织/中英双语/多时区。提供 Web 面板（同源 + 令牌校验）、/connector 命令族与 39 个 MCP 工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

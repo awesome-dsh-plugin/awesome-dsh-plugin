@@ -1,0 +1,7 @@
+url: https://github.com/CFITCorporation/dsh-action-action
+name: CFITCorporation/dsh-action-action
+category: fun
+description:
+  en: Adds selectable actions to the chat input; the model receives them as injected context and can reply with its own actions through tools, with an animated overlay for each. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在输入框旁选一个动作随消息注入给模型，模型可用工具回敬动作，每个动作都有一段动画浮层。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
+icon: https://raw.githubusercontent.com/CFITCorporation/dsh-action-action/main/icon-180.png

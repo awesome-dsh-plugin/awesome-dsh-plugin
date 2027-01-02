@@ -1,0 +1,7 @@
+url: https://github.com/ljhong0226-cn/digitstaff-skill-market
+name: ljhong0226-cn/digitstaff-skill-market
+category: market
+description:
+  en: 'A skill market page inside DSH: browses the digitstaff.cn skill catalog from the sidebar and installs a skill by downloading, verifying and unpacking it into $DSH_HOME/skills, so /skill-name works without a restart. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 侧边栏开一页 digitstaff.cn 技能市场：搜索、筛选、分页浏览，一键下载校验后解压到 $DSH_HOME/skills，装完即可用 /技能名 调用，无需重启。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/ljhong0226-cn/digitstaff-skill-market/main/assets/icon-256.png

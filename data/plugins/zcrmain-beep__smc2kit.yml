@@ -1,0 +1,6 @@
+url: https://github.com/zcrmain-beep/smc2kit
+name: zcrmain-beep/smc2kit
+category: skill
+description:
+  en: Bundles the smc2kit skill for reading and writing Omron Sysmac Studio .smc2 projects from DeepSeek Harness.
+  zh: 将 smc2kit 技能打包进 DeepSeek Harness，用于读写欧姆龙 Sysmac Studio .smc2 工程文件。

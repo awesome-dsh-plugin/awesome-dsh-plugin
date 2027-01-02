@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-output-style
+name: DDNdles/dsh-output-style
+category: identity
+description:
+  en: Six output styles (Default, Concise, Explanatory, Learning, Proactive, and Suggest) injected into the system prompt with structured callout blocks.
+  zh: 内置六种输出风格（默认、精简、解释、学习、主动与规划建议），注入系统提示词并渲染结构化卡片。

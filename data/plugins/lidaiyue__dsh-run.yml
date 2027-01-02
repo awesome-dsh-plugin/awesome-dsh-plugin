@@ -1,0 +1,6 @@
+url: https://github.com/lidaiyue/dsh-run
+name: lidaiyue/dsh-run
+category: dev
+description:
+  en: 'Compact header app runner for DSH Web on macOS and Windows: detects Spring Boot (Maven/Gradle), Node.js, Python, Go, and Rust apps and starts, restarts, or stops them in macOS Terminal.app or Windows Terminal / PowerShell with per-workspace command persistence.'
+  zh: 适用于 macOS 与 Windows 的 DSH Web 顶栏极简运行器：自动检测 Spring Boot（Maven/Gradle）、Node.js、Python、Go 与 Rust 应用，在 macOS Terminal.app 或 Windows Terminal / PowerShell 中启动、重启与停止，并按工作区记住自定义命令。

@@ -1,0 +1,6 @@
+url: https://github.com/CNSeniorious000/dsh-py-codeact
+name: CNSeniorious000/dsh-py-codeact
+category: tools
+description:
+  en: Gives the agent a persistent IPython session where it can call DSH tools with await and reuse variables and results across cells.
+  zh: 让智能体在持久的 IPython 会话中用 await 调用 DSH 工具，跨单元格复用变量和执行结果。

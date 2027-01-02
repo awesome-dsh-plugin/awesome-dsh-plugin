@@ -1,0 +1,6 @@
+url: https://github.com/drsxdhy1/dsh-av-watch
+name: drsxdhy1/dsh-av-watch
+category: vision
+description:
+  en: Records the primary screen and system audio into local tapes on one clock, then lets an agent scan the outline and replay one small window of timestamped subtitles, loudness and captioned frames on demand (Windows only; needs Python 3.13 x64 with numpy, Pillow and sherpa_onnx plus a separately installed SenseVoice model).
+  zh: 用同一条时钟把电脑主屏画面与系统声音录成本机录像带，让 agent 先扫大纲、再按时间码只读一个小窗口的时间戳字幕、响度与带标注帧（仅 Windows，需要 Python 3.13 x64、numpy、Pillow、sherpa_onnx 以及另行准备的 SenseVoice 模型）。

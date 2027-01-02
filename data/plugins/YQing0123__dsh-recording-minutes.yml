@@ -1,0 +1,7 @@
+url: https://github.com/YQing0123/dsh-recording-minutes
+name: YQing0123/dsh-recording-minutes
+category: voice
+icon: https://raw.githubusercontent.com/YQing0123/dsh-recording-minutes/main/docs/icon.png
+description:
+  en: 'Local-first meeting minutes for DeepSeek Harness: record system audio and microphone, transcribe live with speaker labels, optional AI correction and voiceprint matching, take Markdown notes, edit transcripts inline, import existing audio, export Word or Markdown, and generate an offline illustrated AI summary. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: 'DeepSeek Harness 本地优先的会议纪要插件：支持系统音频与麦克风录制、实时转写与说话人区分、声纹匹配与命名、可选 AI 纠错、Markdown 会议笔记、逐字稿原位编辑、音频导入，以及 Word / Markdown 导出和可离线打开的单文件 AI 图文纪要。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

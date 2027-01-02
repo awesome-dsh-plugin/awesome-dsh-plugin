@@ -1,0 +1,6 @@
+url: https://github.com/arfarfgit/dsh-session-marks
+name: arfarfgit/dsh-session-marks
+category: ui
+description:
+  en: 'Per-session marks for DeepSeek Harness: an emoji or a small uploaded image on the sidebar session row, picked in the composer dock and stored on the Host so it survives a restart.'
+  zh: 'DeepSeek Harness 的按会话标记：在侧边栏会话行显示一个 emoji 或上传的小图片，在输入区停靠栏里选取，标记保存在宿主端，重启后仍然保留。'
