@@ -2,5 +2,5 @@ url: https://github.com/Cpt-Ryo/dsh-gemlatch
 name: Cpt-Ryo/dsh-gemlatch
 category: tools
 description:
-  en: 'Gemini web and DSH call each other: the browser-side Gemini can read and edit your local project files, and DSH can drive it headlessly in the background. Built only from the official Gemini web MCP, GemLatch and Tailscale, with no reverse proxy. One built-in setup skill, then it runs hands-off: broken links self-heal, and a settings page shows each link status and its parameters. (Technical note: registers web routes without DSH route admission.)'
-  zh: '网页版 Gemini 与 DSH 双向调用：网页里能直接读写你本地的项目文件，DSH 也能在后台无头指挥网页版。只用 Gemini 网页自带的 MCP、GemLatch 和 Tailscale 串起来，全程不做反向代理。一个内置初始化技能配好后基本无感：断链会自动修复，设置页能看每段链路的状态和参数。（技术说明：会注册网页路由，DSH 未开启路由准入时也可用。）'
+  en: 'Gemini web and DSH call each other: the browser-side Gemini can read and edit your local project files, and DSH can drive it headlessly in the background and wakes your session when Gemini answers. Built only from the official Gemini web MCP, GemLatch and Tailscale, with no reverse proxy. One built-in setup skill, then it runs hands-off: broken links self-heal, and a settings page shows each link status and its parameters. (Technical note: registers web routes without DSH route admission.)'
+  zh: '网页版 Gemini 与 DSH 双向调用：网页里能直接读写你本地的项目文件，DSH 能在后台无头指挥网页版，Gemini 回答返回时还会自动唤醒你的会话。只用 Gemini 网页自带的 MCP、GemLatch 和 Tailscale 串起来，全程不做反向代理。一个内置初始化技能配好后基本无感：断链会自动修复，设置页能看每段链路的状态和参数。（技术说明：会注册网页路由，DSH 未开启路由准入时也可用。）'
