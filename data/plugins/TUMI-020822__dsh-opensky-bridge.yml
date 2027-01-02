@@ -1,0 +1,7 @@
+url: https://github.com/TUMI-020822/dsh-opensky-bridge
+name: TUMI-020822/dsh-opensky-bridge
+category: tools
+tarball: https://github.com/TUMI-020822/dsh-opensky-bridge/releases/download/v1.2.0/dsh-opensky-bridge-1.2.0.tgz
+description:
+  en: Windows primary-display desktop control for DeepSeek Harness with batched OpenSky actions, UI Automation node targeting, three speed-and-context modes (turbo, balanced, eco), optional local Ollama visual fallback and a local safety brake.
+  zh: Windows 主显示器桌面控制插件：支持 OpenSky 批量动作、UI Automation 节点定位、turbo/balanced/eco 三档速度与上下文模式、可选的本机 Ollama 视觉回退和本地安全刹车。
