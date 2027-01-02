@@ -1,0 +1,7 @@
+url: https://github.com/luobotou9527/dsh-qianwen-cli-dashboard
+name: luobotou9527/dsh-qianwen-cli-dashboard
+category: usage
+icon: https://raw.githubusercontent.com/luobotou9527/dsh-qianwen-cli-dashboard/main/assets/icon-180.png
+description:
+  en: 'Shows the local qianwen CLI login, subscription and Credits in DSH Settings, and manages CLI installation and maintenance.'
+  zh: 在 DSH 设置中查看本机千问 CLI 的登录状态、订阅套餐与月度 Credits，并管理 CLI 安装与账号。
