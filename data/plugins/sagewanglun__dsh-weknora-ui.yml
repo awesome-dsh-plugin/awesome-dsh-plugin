@@ -1,0 +1,6 @@
+url: https://github.com/sagewanglun/dsh-weknora-ui
+name: sagewanglun/dsh-weknora-ui
+category: tools
+description:
+  en: "WeKnora workspace and retrieval plugin for DeepSeek Harness that embeds the official WeKnora UI behind a session-authenticated gateway with a sidebar entry, and adds model tools for scoped document and Wiki search and cited reading, plus knowledge-base creation and file upload gated by per-call approval. Supports project and session knowledge scopes, one-URL API derivation with a built-in connection test, managed API-key provisioning, and login-free read-only source pages."
+  zh: "WeKnora 工作台与按需检索插件：通过会话鉴权网关内嵌官方 WeKnora 前端并提供侧栏入口；提供项目/会话范围绑定的文档与 Wiki 检索和原文读取工具，以及逐次审批、可关闭的建库与上传工具；支持单一服务地址派生 API 与独立连接测试、托管 API Key 配置和免登录只读原文页面。"
