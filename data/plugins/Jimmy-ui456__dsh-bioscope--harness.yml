@@ -1,0 +1,7 @@
+url: https://github.com/Jimmy-ui456/dsh-bioscope/tree/main/harness
+name: 'Jimmy-ui456/dsh-bioscope#harness'
+category: tools
+description:
+  en: 'Search life science literature offline in chat, compare abstracts side by side, bookmark papers and read daily research digests in the BioScope panel.'
+  zh: '在会话中离线检索生命科学文献，在生研观察（BioScope）面板中并排对读摘要、收藏论文和查阅每日简报。'
+tarball: https://github.com/Jimmy-ui456/dsh-bioscope/releases/download/v0.4.0/dsh-bioscope-0.4.0.tgz
