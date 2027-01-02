@@ -1,0 +1,7 @@
+url: https://github.com/Cloudbreak-Dawn/dsh-prompt-reframe
+name: Cloudbreak-Dawn/dsh-prompt-reframe
+category: ui
+description:
+  en: Adds a Reframe button next to the DSH composer model selector that rewrites the draft with the current session model, previews the rewrite with change notes, and replaces the draft only after you confirm.
+  zh: 在 DSH 输入框模型选择器左侧添加 Reframe 按钮，用当前会话模型重写草稿，预览改写结果与改动要点，你确认后才替换输入框内容。
+tarball: https://github.com/Cloudbreak-Dawn/dsh-prompt-reframe/releases/download/v0.1.0/dsh-prompt-reframe-0.1.0.tgz
