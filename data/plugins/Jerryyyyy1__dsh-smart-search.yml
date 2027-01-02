@@ -1,0 +1,6 @@
+url: https://github.com/Jerryyyyy1/dsh-smart-search
+name: Jerryyyyy1/dsh-smart-search
+category: tools
+description:
+  en: Registers a smart_search tool that runs parallel free web engines, merges and scores results by relevance and source agreement, and escalates to DeepSeek server-side or paid Search API only when the quality gate fails.
+  zh: 注册 smart_search 工具：并行调用免费搜索引擎并按相关度与多源共识打分排序，仅在质量门限未达标时才升级至 DeepSeek 服务端搜索或付费 Search API。
