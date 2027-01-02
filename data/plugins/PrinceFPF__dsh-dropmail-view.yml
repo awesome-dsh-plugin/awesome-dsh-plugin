@@ -1,0 +1,7 @@
+url: https://github.com/PrinceFPF/dsh-dropmail-view
+name: PrinceFPF/dsh-dropmail-view
+category: tools
+description:
+  en: Adds a DropMail temp-inbox panel to the DSH sidebar for creating and switching temporary addresses, receiving mail in the background, restoring saved mailboxes and mail, and deleting messages without opening a session.
+  zh: 在 DSH 左侧导航栏添加 DropMail 临时邮箱面板，可创建并切换临时地址、后台自动收信、恢复已保存的邮箱和邮件，并删除邮件，无需打开会话即可使用。
+tarball: https://github.com/PrinceFPF/dsh-dropmail-view/releases/download/v1.0.0/dsh-dropmail-view-1.0.0.tgz
