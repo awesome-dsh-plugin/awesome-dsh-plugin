@@ -1,0 +1,6 @@
+url: https://github.com/zhaoliang1983/dsh-github-stars
+name: zhaoliang1983/dsh-github-stars
+category: tools
+description:
+  en: Sidebar library for bookmarking GitHub repositories with automatic metadata fetch, rule-based categorization and tags, offline saving, and Chinese/English natural-language search.
+  zh: 侧边栏里的 GitHub 项目收藏库：保存时自动抓取仓库信息与 README、按规则归类打标签，支持离线收藏和中英文自然语言检索。
