@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-skill-usage-statistics
+name: erlingmijiang/dsh-skill-usage-statistics
+category: usage
+description:
+  en: 'Counts Agent calls to user skills under DSH_HOME/skills, with per-skill filters, reset, and bar or donut charts.'
+  zh: '只统计 DSH_HOME/skills 用户技能目录中的技能调用次数，支持逐技能筛选、重置和柱状/圆环统计大屏。'
