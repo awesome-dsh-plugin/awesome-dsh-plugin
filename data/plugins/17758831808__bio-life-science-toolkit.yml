@@ -1,0 +1,6 @@
+url: https://github.com/17758831808/bio-life-science-toolkit
+name: 17758831808/bio-life-science-toolkit
+category: tools
+description:
+  en: 'Traceable life-science database tools for DSH: query PubMed, Open Targets, ClinicalTrials.gov, ChEMBL, RCSB PDB, UniProt and AlphaFold; resolve protein identifiers, build target evidence packs, export JSON/CSV/Markdown, and optionally render structures with a local ChimeraX install.'
+  zh: '面向 DSH 的可溯源生命科学数据库工具：查询 PubMed、Open Targets、ClinicalTrials.gov、ChEMBL、RCSB PDB、UniProt 与 AlphaFold，支持跨库蛋白标识解析、靶点证据包汇总、JSON/CSV/Markdown 导出，并可选调用本机 ChimeraX 渲染结构。'
