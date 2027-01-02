@@ -1,0 +1,7 @@
+url: https://github.com/st1958/dsh-prompt-pipeline
+name: st1958/dsh-prompt-pipeline
+category: workflow
+description:
+  en: 'Prompt pipeline for DeepSeek Harness: the prompt_pipeline tool runs a prompt directly, only optimizes it, or optimizes and then executes it, with optional optimizer and executor model refs; prompt_pipeline_models lists the configured providers and models.'
+  zh: 'DeepSeek Harness 提示词流水线：prompt_pipeline 工具支持直接执行、只优化提示词、先优化再执行三种模式，可分别指定优化与执行模型；prompt_pipeline_models 列出当前已配置的提供商和模型。'
+icon: https://raw.githubusercontent.com/st1958/dsh-prompt-pipeline/main/assets/icon.png
