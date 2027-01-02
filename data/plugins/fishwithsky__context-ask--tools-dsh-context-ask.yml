@@ -1,0 +1,6 @@
+url: https://github.com/fishwithsky/context-ask/tree/main/tools/dsh-context-ask
+name: fishwithsky/context-ask#dsh-context-ask
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to the Context Ask desktop companion (requires Context Ask): adds a sidebar console, study and memory tools, comfort actions, and a queue that delegates heavy work back to DSH.'
+  zh: '把 Context Ask 桌面管家接入 DeepSeek Harness：提供侧边栏控制台、学习与记忆工具、安抚动作，以及把重活派回 DSH 的队列桥接（需先安装 Context Ask 桌面端）。'
