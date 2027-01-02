@@ -1,0 +1,8 @@
+url: https://github.com/ALMONDFIY/rem-maid-pet
+name: ALMONDFIY/rem-maid-pet
+category: fun
+description:
+  en: 'Desktop pet for DeepSeek Harness: 100+ transparent animations in the web overlay or a transparent always-on-top desktop window, drag feedback, work-status bubbles, chat and self-talk with persistent memory, balance display, and notification sounds and images.'
+  zh: 'DeepSeek Harness 桌宠：一百余个透明动画，可在网页浮层或置顶桌面窗口显示，带拖拽反馈、工作状态气泡、带持久记忆的同桌聊天与碎碎念、余额显示，以及通知音效与图片。'
+icon: https://raw.githubusercontent.com/ALMONDFIY/rem-maid-pet/main/assets/logo.png
+tarball: https://github.com/ALMONDFIY/rem-maid-pet/releases/download/v0.4.14/rem-maid-pet-0.4.14.tgz
