@@ -1,0 +1,6 @@
+url: https://github.com/libertywing/dsh-bilingual-bridge
+name: libertywing/dsh-bilingual-bridge
+category: session
+description:
+  en: "Bridges local and cloud Codex and Claude Code sessions in DSH, translating Chinese input to English and replies back to Chinese, with pinned-session sidebar, file previews and degradation checks."
+  zh: "在 DSH 中连接本机与云端的 Codex 和 Claude Code 会话，将中文输入翻译成英文、回复翻译回中文，并提供置顶会话侧栏、文件预览和降智检测。"
