@@ -1,0 +1,6 @@
+url: https://github.com/cn-kelaien/billion-context-cn
+name: cn-kelaien/billion-context-cn
+category: session
+description:
+  en: 'Chinese-language build of billion-context: bundles the full upstream context-compression plugin with Simplified Chinese compression prompts, tool descriptions, and reminder templates enabled by default.'
+  zh: 'billion-context 简体中文版：完整内置上游上下文压缩插件，默认启用中文压缩提示词、工具说明与压缩提醒模板，帮助长对话保持中文思考。'
