@@ -1,0 +1,7 @@
+url: https://github.com/huangdada12/dsh-qoder-theme
+name: huangdada12/dsh-qoder-theme
+category: theme
+description:
+  en: Qoder-style conversation theme for DeepSeek Harness with restyled typography and message bubbles, folded process groups, a draggable sidebar and Tab-to-fill follow-up suggestions.
+  zh: 把 DeepSeek Harness 的对话区改成 Qoder 风格：重排字体与消息气泡，折叠过程组，可拖拽调宽侧栏，并支持按 Tab 填入下一步建议。
+icon: https://raw.githubusercontent.com/huangdada12/dsh-qoder-theme/main/assets/icon-180.png
