@@ -1,0 +1,7 @@
+url: https://github.com/sushirong/dsh-fonts
+name: sushirong/dsh-fonts
+category: ui
+tarball: https://github.com/sushirong/dsh-fonts/releases/download/v0.2.2/dsh-fonts-0.2.2.tgz
+description:
+  en: System font picker and typography settings page for DeepSeek Harness; scans local TTF/OTF/TTC/OTC fonts across Windows, macOS and Linux via a pure TypeScript SFNT parser, configures ordered fallback stacks and per-role font weights (body, code, terminal, headings), syncs with ctx.theme, and adds reading layout and preset import/export controls.
+  zh: DeepSeek Harness 系统字体选择与排版设置页，基于纯 TypeScript SFNT 解析器跨平台扫描本地 TTF/OTF/TTC/OTC 字体，支持正文、代码、终端与标题分角色回退栈与字重调节、同步 ctx.theme，并提供阅读版式调节与预设 JSON 导入导出。
