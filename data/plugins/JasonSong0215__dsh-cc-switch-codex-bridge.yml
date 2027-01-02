@@ -1,0 +1,7 @@
+url: https://github.com/JasonSong0215/dsh-cc-switch-codex-bridge
+name: JasonSong0215/dsh-cc-switch-codex-bridge
+category: model
+description:
+  en: Connects DeepSeek Harness to Codex providers configured in CC Switch and exposes a separate OpenAI-compatible route.
+  zh: 将 CC Switch 中配置的 Codex 供应商接入 DeepSeek Harness，同时提供独立的 OpenAI 兼容路由。
+tarball: https://github.com/JasonSong0215/dsh-cc-switch-codex-bridge/releases/download/v0.1.6/dsh-cc-switch-codex-bridge-0.1.6.tgz
