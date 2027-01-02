@@ -1,0 +1,8 @@
+url: https://github.com/SHENGLIUSHI/dsh-local-engine-launcher
+name: SHENGLIUSHI/dsh-local-engine-launcher
+category: tools
+description:
+  en: 'Start, stop and restart local model engines such as Ollama, vLLM, llama.cpp and Basalt from the DSH sidebar, with live status, logs, GPU and config in a side panel.'
+  zh: '在 DSH 侧栏启动、停止、重启 Ollama、vLLM、llama.cpp、Basalt 等本地模型引擎，并在右侧面板查看实时状态、日志、GPU 与配置。'
+icon: https://raw.githubusercontent.com/SHENGLIUSHI/dsh-local-engine-launcher/main/assets/icon-180.png
+tarball: https://github.com/SHENGLIUSHI/dsh-local-engine-launcher/releases/download/v1.0.0/dsh-local-engine-launcher-1.0.0.tgz
