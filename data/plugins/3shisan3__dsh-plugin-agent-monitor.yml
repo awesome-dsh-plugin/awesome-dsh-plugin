@@ -4,4 +4,4 @@ category: ui
 description:
   en: 'Show the execution backend, model source and progress for subagents in the native session panel.'
   zh: '在原生会话面板中查看子智能体使用的后端、模型来源与执行进度。'
-tarball: https://github.com/3shisan3/dsh-plugin-agent-monitor/releases/download/v0.1.0/dsh-plugin-agent-monitor-0.1.0.tgz
+tarball: https://github.com/3shisan3/dsh-plugin-agent-monitor/releases/download/v0.1.1/3shisan3-dsh-plugin-agent-monitor-0.1.1.tgz
