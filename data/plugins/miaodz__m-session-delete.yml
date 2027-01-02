@@ -1,0 +1,8 @@
+url: https://github.com/miaodz/m-session-delete
+name: miaodz/m-session-delete
+category: session
+icon: https://raw.githubusercontent.com/miaodz/m-session-delete/main/assets/icon-180.png
+tarball: https://github.com/miaodz/m-session-delete/releases/latest/download/m-session-delete.tgz
+description:
+  en: Adds a hover trash button and a Delete session item to the Workspaces sidebar; confirming permanently deletes the session with its subagent/side-conversation records and clears workspace, archive and pin references instead of archiving.
+  zh: 在左侧「工作区」会话行增加悬停垃圾桶按钮和「删除会话」菜单项；确认后永久删除该会话及其子代理/侧会话记录，并清理工作区、归档与置顶引用，不走归档。
