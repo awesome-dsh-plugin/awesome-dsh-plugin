@@ -1,0 +1,7 @@
+url: https://github.com/magicic/rate-limit-watch
+name: magicic/rate-limit-watch
+category: workflow
+icon: https://raw.githubusercontent.com/magicic/rate-limit-watch/main/assets/icon-180.png
+description:
+  en: Watches a DSH conversation for quota errors (RATE_LIMIT, QUOTA or ACCOUNT_QUOTA) and re-sends the continue text on a user-chosen interval until a turn completes; switchable per conversation from the session menu.
+  zh: 监控对话的配额错误（RATE_LIMIT、QUOTA、ACCOUNT_QUOTA），按用户设定的间隔发送「继续」重新开启对话，某一轮正常完成即停止；可在会话菜单里按对话开启或关闭。
