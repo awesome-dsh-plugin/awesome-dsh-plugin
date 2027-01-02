@@ -1,0 +1,4 @@
+url: https://github.com/kza20080815-cmd/dsh-user-message-edit
+name: kza20080815-cmd/dsh-user-message-edit
+category: session
+description: {en: 'Adds an edit-and-regenerate action to every user message: edit the text, regenerate it in a new conversation forked before that message, then drop the original one.', zh: '为每条用户消息加“编辑并重新生成”按钮：修改文本后，在该消息之前 fork 出新会话并重新生成，原会话随后被丢弃。'}

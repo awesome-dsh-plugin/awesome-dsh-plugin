@@ -1,0 +1,6 @@
+url: https://github.com/jia-silence/dsh-bots-chart
+name: jia-silence/dsh-bots-chart
+category: notify
+description:
+  en: 'Connects an official QQ bot to DSH and relays private and group chats to dsh-pet. Supports proactive sends to an owner or a claimed group with structured targets, real @ mentions and delivery receipts, plus an optional compatibility patch for dsh-im.'
+  zh: '把 QQ 官方机器人和桌宠接进 DSH：收发私聊与群聊消息，支持按结构化收件人向主人或已认领的小群主动发送、真 @ 提及和投递回执，并提供可选的 dsh-im 兼容补丁。'

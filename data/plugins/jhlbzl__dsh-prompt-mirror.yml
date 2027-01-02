@@ -1,0 +1,6 @@
+url: https://github.com/jhlbzl/dsh-prompt-mirror
+name: jhlbzl/dsh-prompt-mirror
+category: session
+description:
+  en: "On-demand prompt retrospective for DeepSeek Harness that pinpoints correction turns, contrasts the original prompt with a one-shot rewrite, and exports reusable snippet capsules."
+  zh: "按需复盘 DeepSeek Harness 会话里的提问返工点，对比原句与一步到位改写，并导出可复用的指令胶囊模板。"

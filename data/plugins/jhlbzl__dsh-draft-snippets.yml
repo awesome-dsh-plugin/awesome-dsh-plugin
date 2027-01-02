@@ -1,0 +1,6 @@
+url: https://github.com/jhlbzl/dsh-draft-snippets
+name: jhlbzl/dsh-draft-snippets
+category: ui
+description:
+  en: "Inline prompt snippet capsules in the DeepSeek Harness composer that open with Alt+K or // and fill placeholders with Tab and Shift+Tab."
+  zh: "在 DeepSeek Harness 输入框里用 Alt+K 或 // 唤起提示词骨架胶囊，并用 Tab / Shift+Tab 跳格填写槽位。"

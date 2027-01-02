@@ -1,0 +1,6 @@
+url: https://github.com/haogooder/dsh-superpowers
+name: haogooder/dsh-superpowers
+category: skill
+description:
+  en: Packages the 15 skills of obra/superpowers into every DeepSeek Harness session's skill catalog and reminds each session once, on its first step, to reach for a skill before acting.
+  zh: 把 obra/superpowers 的 15 个技能装进每个 DeepSeek Harness 会话的技能目录，并在每个会话的第一步附带一次先找技能再动手的提醒。

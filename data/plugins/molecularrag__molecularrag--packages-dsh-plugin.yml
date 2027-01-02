@@ -1,0 +1,7 @@
+url: https://github.com/molecularrag/molecularrag/tree/main/packages/dsh-plugin
+name: molecularrag/molecularrag#dsh-plugin
+category: docs
+description:
+  en: Search your MolecularRAG PDF and EPUB library, find figures and cite printed pages or sections.
+  zh: 在自己的 MolecularRAG 书库中搜索 PDF 和 EPUB，查找插图并引用印刷页码或章节。
+icon: https://raw.githubusercontent.com/molecularrag/molecularrag/main/packages/dsh-plugin/icon.png

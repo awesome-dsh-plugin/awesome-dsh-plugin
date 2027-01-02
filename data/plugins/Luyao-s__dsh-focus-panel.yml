@@ -1,0 +1,7 @@
+url: https://github.com/Luyao-s/dsh-focus-panel
+name: Luyao-s/dsh-focus-panel
+category: ui
+description:
+  en: A foldable, in-flow Focus panel that surfaces DSH sessions needing attention and optionally recent tasks.
+  zh: DSH 侧栏内的可折叠 Focus 任务面板，集中显示需要处理的会话，并可选显示近期任务。
+icon: https://raw.githubusercontent.com/Luyao-s/dsh-focus-panel/main/assets/icon-180.png

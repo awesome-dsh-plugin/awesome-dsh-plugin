@@ -1,0 +1,6 @@
+url: https://github.com/0x0air/dsh-message-search
+name: 0x0air/dsh-message-search
+category: ui
+description:
+  en: Search message text across DeepSeek Harness sessions and jump to the exact message.
+  zh: 在 DeepSeek Harness 的会话中搜索会话名和消息正文，点击结果即可跳转到原句。

@@ -2,6 +2,6 @@ url: https://github.com/liubang-68/dsh-resume-workbench
 name: liubang-68/dsh-resume-workbench
 category: workflow
 description:
-  en: Windows-only resume workbench inside DSH for confirmed career facts and job-specific one-page PDF resumes.
-  zh: 在 DSH 内维护已确认的职业事实，并按岗位生成可追溯的单页 PDF 简历；目前仅支持 Windows 桌面。
-tarball: https://github.com/liubang-68/dsh-resume-workbench/releases/download/v0.6.3/local-dsh-resume-workbench-0.6.3.tgz
+  en: Windows-only resume workbench inside DSH for confirmed career facts and job-specific one-page PDF resumes. Drafting uses the configured DSH model; verified PDF delivery uses local Microsoft Edge and a bundled offline PDF.js validator, so Python is not required. Existing folders are protected and checked drafts survive missing Edge until export is retried.
+  zh: 在 DSH 内维护已确认的职业事实，并按岗位生成可追溯的单页 PDF 简历；目前仅支持 Windows 桌面。AI 生成使用当前 DSH 模型，最终 PDF 由本机 Edge 导出、随插件分发的 PDF.js 离线核验，无需安装 Python。支持缺 Edge 时保留草稿后重试导出，并保护已有同名文件夹。
+tarball: https://github.com/liubang-68/dsh-resume-workbench/releases/download/v0.9.0/local-dsh-resume-workbench-0.9.0.tgz

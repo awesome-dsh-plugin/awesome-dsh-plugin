@@ -1,0 +1,6 @@
+url: https://github.com/RND332/dsh-agent-workspace
+name: RND332/dsh-agent-workspace
+category: session
+description:
+  en: Switches a DSH session to an exact working directory via change_directory or /cd, reloads workspace instructions up to the filesystem root, and follows the directory across Workspace groups, subagents and new sessions.
+  zh: 通过 change_directory 或 /cd 将 DSH 会话切换至指定工作目录，沿文件系统向上重载工作区指令，并跨工作区分组、子智能体与新会话持续跟随该目录。

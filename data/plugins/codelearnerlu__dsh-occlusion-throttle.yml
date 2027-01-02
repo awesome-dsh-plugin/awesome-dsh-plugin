@@ -1,0 +1,8 @@
+url: https://github.com/codelearnerlu/dsh-occlusion-throttle
+name: codelearnerlu/dsh-occlusion-throttle
+category: ui
+description:
+  en: Pauses DeepSeek Harness Windows desktop animations (requestAnimationFrame, CSS animations and Web Animations) while its window is fully occluded by another window and resumes when it becomes visible again.
+  zh: 当 DeepSeek Harness Windows 桌面端窗口被其他窗口完全遮挡时，暂停动画渲染（requestAnimationFrame、CSS 动画与 Web Animations），重新可见时立即恢复。
+icon: https://raw.githubusercontent.com/codelearnerlu/dsh-occlusion-throttle/main/icon.png
+tarball: https://github.com/codelearnerlu/dsh-occlusion-throttle/releases/download/v0.2.3/dsh-occlusion-throttle.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/SupinePandora43/dsh-plugins/tree/main/dsh-linux-desktop-session
+name: SupinePandora43/dsh-plugins#dsh-linux-desktop-session
+category: tools
+description:
+  en: Injects the user's desktop session environment (WAYLAND_DISPLAY, XDG_RUNTIME_DIR, the session D-Bus bus, XWayland DISPLAY and its auth cookie) into every sandboxed agent command and bind-mounts the XDG runtime dir, so Wayland and X11 GUI apps launched from agent commands find the running session; resolves sockets and cookies in the host process, with a settings page on its Plugins entry, and chains into dsh-nvrun / dsh-nuget-access / dsh-dotnet-access when installed. Linux only.
+  zh: 将桌面会话环境、D-Bus、XWayland 显示和授权信息注入每条沙箱 Agent 命令，并挂载 XDG 运行目录，使启动的 Wayland 和 X11 图形应用能访问当前桌面会话。

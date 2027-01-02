@@ -1,0 +1,6 @@
+url: https://github.com/rangwea/nicetool/tree/main/plugins/dsh-nicetool
+name: rangwea/nicetool#dsh-nicetool
+category: tools
+description:
+  en: 'Adds NiceTool discovery and capability cards to dsh Web, with agent tools to search published tools, read their inputs and limitations, and optionally run static-checked test previews. Requires a running NiceTool service and an API token.'
+  zh: '在 dsh Web 中增加 NiceTool 检索与能力档案卡片，提供搜索已发布工具、读取输入与限制、按需运行静态校验后临时预览的 agent 工具。需要已部署的 NiceTool 服务与 API Token。'

@@ -1,0 +1,6 @@
+url: https://github.com/chenmohan123/dsh-plugin-system-status
+name: chenmohan123/dsh-plugin-system-status
+category: ui
+description:
+  en: 'Live CPU, memory, GPU, VRAM and GPU temperature readout under the composer, with a sidebar System status page offering 1h/6h/24h/7d history charts and disk capacity; samples the DSH Host machine every 3 seconds and keeps seven days of local history (GPU data only on NVIDIA).'
+  zh: '输入框下方实时显示运行 DSH Host 的机器的 CPU、内存、GPU、显存与 GPU 温度，侧栏「系统状态」页提供 1 小时 / 6 小时 / 24 小时 / 7 天历史曲线和磁盘容量；每 3 秒采样，本地保留 7 天历史（GPU 数据仅支持 NVIDIA）。'

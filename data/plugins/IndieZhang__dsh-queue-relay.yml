@@ -1,0 +1,7 @@
+url: https://github.com/IndieZhang/dsh-queue-relay
+name: IndieZhang/dsh-queue-relay
+category: workflow
+description:
+  en: "For users with limited VRAM and RAM. When local models can only run 1-4 tasks concurrently, Queue Relay lets DSH work through conversations in order and achieve automated session-queue execution."
+  zh: "给小显存和小内存用户用。当本地模型只能并发1-4条时，使用会话队列能让DSH跨对话、按顺序执行内容，以此达成会话队列自动化执行的效果。"
+icon: https://raw.githubusercontent.com/IndieZhang/dsh-queue-relay/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/baosfeng/my-dsh-plugins/tree/main/plugins/dsh-my-status-bar
+name: baosfeng/my-dsh-plugins#dsh-my-status-bar
+category: usage
+description:
+  en: 'Status capsules in the composer dock: Git branch and changes, CPU, session duration and optional memory, clock, connection, disk, battery and network rate; each capsule opens its own detail panel and the settings section toggles, reorders and configures items (npm: `dsh-my-status-bar`).'
+  zh: '输入框下方 composer dock 的多枚独立状态胶囊：Git 分支与变更、CPU、会话时长，可选内存、时钟、连接状态、磁盘、电池与网络速率；每枚胶囊各自展开详情面板，设置分区可开关、排序与配置（npm: `dsh-my-status-bar`）。'

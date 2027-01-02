@@ -1,0 +1,7 @@
+url: https://github.com/xiryuudev/dsh-routerplus
+name: xiryuudev/dsh-routerplus
+category: model
+description:
+  en: RouterPlus model provider with per-model provider routing and a signed-in Pass console for usage, logs and billing.
+  zh: 接入 RouterPlus 模型服务，支持按模型配置服务商路由，登录 Pass 控制台后可查看用量、日志与账单。
+icon: https://raw.githubusercontent.com/xiryuudev/dsh-routerplus/main/assets/icon-180.png

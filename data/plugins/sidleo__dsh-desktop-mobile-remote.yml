@@ -1,0 +1,6 @@
+url: https://github.com/sidleo/dsh-desktop-mobile-remote
+name: sidleo/dsh-desktop-mobile-remote
+category: remote
+description:
+  en: 'Brings DSH''s official remote-connection panel to the DSH Desktop window with QR and pairing login, device management, a fixed loopback HTTPS entry for mobile access (bring your own domain, TLS certificate, and raw-TCP tunnel), and an optional LAN HTTP entry or certificate-free LAN-only mode.'
+  zh: '把 DSH 官方远程连接面板带到 DSH Desktop 窗口，提供扫码与配对登录、设备管理、固定回环 HTTPS 手机入口（需自备域名、TLS 证书和原始 TCP 隧道），以及可选的局域网 HTTP 入口或无需证书的仅局域网模式。'

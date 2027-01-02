@@ -1,0 +1,6 @@
+url: https://github.com/yuwang/dsh-share-image
+name: yuwang/dsh-share-image
+category: ui
+description:
+  en: "Adds a Share button to the DSH session header that loads the full conversation history and renders selected entries (user messages, question-and-answer cards, or each turn's final reply) or the whole conversation as PNG images, with optional thinking and tool-call content, light and dark themes, clipboard copy, and download."
+  zh: "在 DSH 会话标题栏添加「分享」按钮：加载完整会话历史后，可把选中的条目（用户消息、问答卡片或每轮最终回复）或整个会话生成 PNG 图片，支持可选的思考过程与工具调用、浅色/深色主题，以及复制到剪贴板和下载。"

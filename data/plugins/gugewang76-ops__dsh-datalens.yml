@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-datalens
+name: gugewang76-ops/dsh-datalens
+category: tools
+description:
+  en: Search public dataset metadata offline or online, verify accessions, compare studies in charts and export records with source links.
+  zh: DataLens 公共数据集搜索，支持离线或联网检索公开元数据、批量核验编号、用交互图表比较研究并导出带来源的结果。
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-datalens/main/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-datalens/releases/download/v0.1.0/dsh-datalens-0.1.0.tgz

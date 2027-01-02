@@ -1,0 +1,6 @@
+url: https://github.com/fenghexiao/dsh-dilabs
+name: fenghexiao/dsh-dilabs
+category: tools
+description:
+  en: 'A DeepSeek Harness plugin for the Dolphin / DiLabs platform 海豚大数据及人工智能实验室平台: discovers course progress, answers choice quizzes with your own model, runs and repairs Jupyter Notebook labs in a real kernel, and executes terminal labs in the lab VM or produces an explicitly labeled guide report.'
+  zh: '面向 DeepSeek Harness 的「海豚大数据及人工智能实验室平台」（Dolphin / DiLabs）插件：动态读取课程与实验进度，用自带模型作答选择题，在真实 Jupyter 内核中执行并修复 Notebook，或经 Dolphin 终端在实验 VM 中执行命令行实验；无法真实执行时只生成明确标注的指南报告。'

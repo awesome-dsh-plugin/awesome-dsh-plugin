@@ -1,0 +1,6 @@
+url: https://github.com/Dstrue/dsh-responses-api-injector
+name: Dstrue/dsh-responses-api-injector
+category: model
+description:
+  en: 'Injects arbitrary fields into Responses API request bodies through a loopback relay configured in Settings, so provider-side tools such as web_search can take effect without patching the harness.'
+  zh: '通过设置页配置的本地回环中转，把任意字段注入 Responses API 请求体，让 web_search 等服务端工具无需改动 Harness 即可生效。'

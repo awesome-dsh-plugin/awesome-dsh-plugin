@@ -1,0 +1,6 @@
+url: https://github.com/nihaomengi/dsh-agent-usage-panel
+name: nihaomengi/dsh-agent-usage-panel
+category: usage
+description:
+  en: Trace token usage, cache hits and estimated model costs from projects to conversations, subtasks and individual requests, with time filters, currency conversion, balance checks and daily price updates.
+  zh: 从项目、对话和子任务追到单次请求，核对各模型的 Token、缓存与预估费用，支持按分钟筛选、币种换算、余额查询和每日价格更新。

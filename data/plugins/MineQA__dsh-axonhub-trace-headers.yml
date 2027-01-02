@@ -1,0 +1,6 @@
+url: https://github.com/MineQA/dsh-axonhub-trace-headers
+name: MineQA/dsh-axonhub-trace-headers
+category: model
+description:
+  en: Writes AxonHub `AH-Thread-Id` and `AH-Trace-Id` headers for DSH pi-ai requests per provider, grouping each user turn's calls while keeping title, report and translation calls out of that trace; subagents can use independent, shared-thread or inherited root-turn attribution.
+  zh: 按供应商为 DSH 的 pi-ai 请求写入 AxonHub 的 `AH-Thread-Id` 与 `AH-Trace-Id` 请求头，把普通调用、自动审查与轮内压缩归入当前用户轮次的 Trace，标题、报告和翻译等辅助调用不并入；子代理可按供应商选择独立归属、共享根 Thread 或继承根用户轮次 Trace。

@@ -1,0 +1,7 @@
+url: https://github.com/EasyGuo114514/dsh-clawd
+name: EasyGuo114514/dsh-clawd
+category: ui
+description:
+  en: 'A pixel Clawd on the DSH composer that acts out agent activity, wears outfits with his minis, drags sideways after a deliberate hold, and leaves composer controls clickable.'
+  zh: '在 DSH 输入框上方显示会随 Agent 状态做动作的像素 Clawd：给他和迷你伙伴换装、长按后横向挪位，中文衣柜，并始终让输入区按钮保持可点。'
+tarball: https://github.com/EasyGuo114514/dsh-clawd/releases/download/v0.2.0/dsh-clawd-0.2.0.tgz

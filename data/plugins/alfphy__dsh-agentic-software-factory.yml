@@ -1,0 +1,6 @@
+url: https://github.com/alfphy/dsh-agentic-software-factory
+name: alfphy/dsh-agentic-software-factory
+category: workflow
+description:
+  en: Adds a native Software Factory workspace tab that runs brief-to-delivery agentic workflows in an isolated git worktree.
+  zh: 在 DSH 中添加原生「软件工厂」工作区页签，在隔离的 git worktree 内自动执行从需求简报到交付的智能体开发流水线。

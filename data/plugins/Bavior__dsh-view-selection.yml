@@ -1,0 +1,7 @@
+url: https://github.com/Bavior/dsh-view-selection
+name: Bavior/dsh-view-selection
+category: ui
+description:
+  en: 'Sidebar page for DeepSeek Harness that browses 134 design styles from VoltAgent/awesome-design-md, previews each style, and copies or downloads its DESIGN.md file.'
+  zh: 'DeepSeek Harness 侧边栏页面：浏览 VoltAgent/awesome-design-md 的全部 134 个设计风格，查看每个风格的预览图，并复制或下载对应的 DESIGN.md 文件。'
+icon: https://raw.githubusercontent.com/Bavior/dsh-view-selection/main/assets/icon-180.png

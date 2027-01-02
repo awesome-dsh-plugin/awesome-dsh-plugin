@@ -1,0 +1,7 @@
+url: https://github.com/Cognis-AI-Pte-Ltd/openlux-integrations/tree/main/packages/dsh-provider
+name: Cognis-AI-Pte-Ltd/openlux-integrations#dsh-provider
+category: model
+icon: https://raw.githubusercontent.com/Cognis-AI-Pte-Ltd/openlux-integrations/main/packages/dsh-provider/icon.png
+description:
+  en: Adds OpenLux as a model provider, one API key for Claude, GPT, Gemini, DeepSeek and more, with the model list read from the key's /v1/models.
+  zh: 把 OpenLux 加为模型供应商，一个 key 调 Claude、GPT、Gemini、DeepSeek 等，模型列表按 key 从 /v1/models 读取。

@@ -1,0 +1,7 @@
+url: https://github.com/wangyongpeng90/dsh-openidea/tree/master/dsh-plugin
+name: wangyongpeng90/dsh-openidea#dsh-plugin
+category: dev
+icon: https://raw.githubusercontent.com/wangyongpeng90/dsh-openidea/master/dsh-plugin/icon.png
+description:
+  en: 'Integrates the OpenIDEA IDE into DSH: opens OpenIDEA in the conversation sidebar, follows the active session workspace, bridges the IDE and the DSH agent over WebSocket, and adds a right-click action to insert file paths as references into chat.'
+  zh: '把 OpenIDEA IDE 集成进 DSH：在会话侧边栏打开 OpenIDEA 并跟随当前会话的工作区，通过 WebSocket 桥接 IDE 与 DSH Agent，并支持右键把文件路径作为引用插入对话。'

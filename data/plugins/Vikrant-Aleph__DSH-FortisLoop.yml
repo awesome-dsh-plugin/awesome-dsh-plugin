@@ -1,0 +1,7 @@
+url: https://github.com/Vikrant-Aleph/DSH-FortisLoop
+name: Vikrant-Aleph/DSH-FortisLoop
+category: workflow
+description:
+  en: FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop.
+  zh: 为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。
+tarball: https://github.com/Vikrant-Aleph/DSH-FortisLoop/releases/download/v0.1.4/dsh-fortisloop-0.1.4.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/mounta1n-18/dsh-teaching-preset
+name: mounta1n-18/dsh-teaching-preset
+category: workflow
+description:
+  en: A teaching agent preset with a guided study workflow, locally graded in-conversation quiz forms, knowledge cards, mind maps, knowledge graphs, timetables and SVG figures, per-subject learning notes and a graphical study timer with a focus mode.
+  zh: 教学智能体预设：提供引导式学习流程、本地判分的随堂选填题表单、知识卡片、思维导图、知识图谱、学习时间表与自绘 SVG，维护分学科学习记忆，并内置带专注模式的图形化学习计时器。

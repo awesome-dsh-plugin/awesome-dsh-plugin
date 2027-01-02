@@ -1,0 +1,7 @@
+url: https://github.com/Fahaoxi/dsh-win-autostart
+name: Fahaoxi/dsh-win-autostart
+category: tools
+tarball: https://github.com/Fahaoxi/dsh-win-autostart/releases/download/v1.0.1/fahaoxi-dsh-win-autostart-1.0.1.tgz
+description:
+  en: 'Adds a switch under Settings → General that creates or removes a per-user Windows logon entry for the DSH 0.4 desktop executable found from the running app. Manages only its own HKCU Run value and matching StartupApproved marker, needs no administrator rights.'
+  zh: '在 DSH 0.4 的「设置 → 通用」中增加开机自启动开关：从正在运行的桌面应用定位可执行文件，写入或删除当前用户的 Windows 登录启动项及其对应的启动批准标记。只管理自己的 HKCU 值，不需要管理员权限。'

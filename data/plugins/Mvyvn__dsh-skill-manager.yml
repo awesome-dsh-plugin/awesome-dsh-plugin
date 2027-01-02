@@ -1,0 +1,6 @@
+url: https://github.com/Mvyvn/dsh-skill-manager
+name: Mvyvn/dsh-skill-manager
+category: skill
+description:
+  en: Switch skill groups per session without renaming files, and translate skill names and descriptions on demand with the default model.
+  zh: 按会话独立切换技能分组，无需重命名文件，还可用默认模型按需翻译技能名称和描述。

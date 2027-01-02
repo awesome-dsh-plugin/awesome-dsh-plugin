@@ -1,0 +1,6 @@
+url: https://github.com/DrizzleGig/agent-model-advisor/tree/main/packages/agent-model-advisor-dsh
+name: DrizzleGig/agent-model-advisor#agent-model-advisor-dsh
+category: workflow
+description:
+  en: Compare models, reasoning effort and estimated usage for Codex or Claude Code locally in the DSH sidebar based on a task and budget.
+  zh: 在 DSH 侧栏输入任务和预算，本地比较 Codex 或 Claude Code 的模型、思考档位和预计用量，不发起模型请求。

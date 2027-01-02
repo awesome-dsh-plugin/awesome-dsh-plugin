@@ -1,0 +1,6 @@
+url: https://github.com/WLXB-GC7/dsh-SoulEval
+name: WLXB-GC7/dsh-SoulEval
+category: market
+description:
+  en: 'SoulEval for DeepSeek Harness: a read-only six-dimension view of the bundles enabled in the current profile, evidence-gated plugin diagnostics, a 110-plugin catalog with loadouts, shareable soul cards, and a five-file snapshot and rollback fuse. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的 SoulEval 灵魂测评插件：只读识别当前 profile 已启用的插件并按六维展示，提供证据门控诊断、110 款插件市场、5 套养鱼配方、脱敏灵魂名片，以及 5 个核心配置文件的快照与回滚保险丝。注：注册了未接入 DSH 路由准入的 HTTP 路由。

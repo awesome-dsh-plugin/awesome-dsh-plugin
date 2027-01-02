@@ -1,0 +1,6 @@
+url: https://github.com/baijinjinjin/dsh-gemini-relay
+name: baijinjinjin/dsh-gemini-relay
+category: model
+description:
+  en: 'Bridges DSH and Gemini Desktop via a local relay with MCP reply, UIA fallback, and command-driven web image return.'
+  zh: '在 DSH 与 Gemini Desktop 之间提供本地双向中继，支持 MCP 回传、UIA 兜底与命令驱动的网页端图像回传。'

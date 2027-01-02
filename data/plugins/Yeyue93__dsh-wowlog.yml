@@ -1,0 +1,6 @@
+url: https://github.com/Yeyue93/dsh-wowlog
+name: Yeyue93/dsh-wowlog
+category: tools
+description:
+  en: Analyzes World of Warcraft combat logs into Warcraft Logs-style reports with rankings, player and ability details, timelines, death recaps, log comparisons, and optional WCL reference scores.
+  zh: 把《魔兽世界》战斗日志解析成 Warcraft Logs 风格的分析报告，提供伤害/治疗/承伤排行、玩家与技能详情、时间线、阵亡回放和双日志对比，并可选估算 WCL 参考分。

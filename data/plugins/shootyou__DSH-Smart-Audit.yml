@@ -1,0 +1,8 @@
+url: https://github.com/shootyou/DSH-Smart-Audit
+name: shootyou/DSH-Smart-Audit
+category: security
+description:
+  en: Agentless SSH-based Linux server security inspection with AI-assisted triage and human-approved remediation for DeepSeek Harness.
+  zh: 面向 DeepSeek Harness 的无代理 Linux 服务器安全巡检插件，通过 SSH 采集并支持 AI 辅助研判与人工审批修复。
+icon: https://raw.githubusercontent.com/shootyou/DSH-Smart-Audit/main/assets/icon-180.png
+tarball: https://github.com/shootyou/DSH-Smart-Audit/releases/download/v0.4.6/dsh-smart-audit-0.4.6.tgz

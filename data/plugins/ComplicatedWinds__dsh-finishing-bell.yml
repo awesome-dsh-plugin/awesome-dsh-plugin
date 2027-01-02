@@ -1,0 +1,6 @@
+url: https://github.com/ComplicatedWinds/dsh-finishing-bell
+name: ComplicatedWinds/dsh-finishing-bell
+category: notify
+description:
+  en: Play distinct in-app sounds for task completion, approval requests and errors, with custom audio, delayed approval alerts and background-only mode.
+  zh: 为任务完成、等待审批和工作出错提供独立的应用内提示音，支持自定义铃声、审批延迟提醒及仅后台提醒。

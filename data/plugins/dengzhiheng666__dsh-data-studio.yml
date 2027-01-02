@@ -2,5 +2,5 @@ url: https://github.com/dengzhiheng666/dsh-data-studio
 name: dengzhiheng666/dsh-data-studio
 category: tools
 description:
-  en: 'A native analytics workspace in the DSH side pane with governed SQL, pivots, 20 chart types, drag-and-resize dashboards, a four-theme report editor with HTML/PDF/Word/Markdown/JSON export, a citation-backed knowledge base, and 15 agent tools.'
-  zh: '停靠在 DSH 侧栏的原生分析工作区，提供受控 SQL、透视表、20 种图表、可拖拽仪表板、四套主题的报告编辑与 HTML/PDF/Word/Markdown/JSON 导出、可引用知识库，以及 15 个 Agent 工具。'
+  en: 'A native Data Studio for DeepSeek Harness with a schema-aware SQL editor, 10 data-source types including Oracle, DuckDB, PostgreSQL, MySQL, SQL Server, Trino and SQLite, pivot tables, 20 chart types, dashboards, exportable reports and a citation-backed knowledge base beside your AI agent.'
+  zh: 'DeepSeek Harness 的原生数据工作室：带 schema 感知补全的 SQL 编辑器，支持 Oracle、DuckDB、PostgreSQL、MySQL、SQL Server、Trino、SQLite 等 10 种数据源，并提供透视表、20 种图表、仪表板、报告导出与带引用的知识库，与 DSH Agent 并肩协作。'

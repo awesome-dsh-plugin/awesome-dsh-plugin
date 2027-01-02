@@ -1,0 +1,8 @@
+url: https://github.com/sam920/dsh-project-workbench-plus
+name: sam920/dsh-project-workbench-plus
+category: workflow
+description:
+  en: "Project Workbench Plus scans DSH conversations into project dossiers with stage outputs, a project mind map, an embedded per-project chat, and a safe local document opener."
+  zh: "项目工作台增强版：自检 DSH 对话生成项目档案，支持环节产出、项目脑图、项目专属对话与本机文档直开。"
+icon: https://raw.githubusercontent.com/sam920/dsh-project-workbench-plus/main/assets/icon-180.png
+tarball: https://github.com/sam920/dsh-project-workbench-plus/releases/download/v0.3.17/dsh-project-workbench-plus-0.3.17.tgz

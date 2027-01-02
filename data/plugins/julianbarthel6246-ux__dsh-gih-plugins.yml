@@ -1,0 +1,7 @@
+url: https://github.com/julianbarthel6246-ux/dsh-gih-plugins
+name: julianbarthel6246-ux/dsh-gih-plugins
+category: tools
+description:
+  en: 'Tool discovery and composition for DeepSeek Harness: find tools on demand, read examples, run preflight checks, and combine local computations. Ships with optional local tools, skills, and a single-entry discovery mode.'
+  zh: '为 DeepSeek Harness 提供工具发现与组合：按需查找工具、查看示例、执行预检并组合本地计算，附带可选本地工具、技能与单入口发现模式。'
+icon: https://raw.githubusercontent.com/julianbarthel6246-ux/dsh-gih-plugins/main/assets/icon-180.png

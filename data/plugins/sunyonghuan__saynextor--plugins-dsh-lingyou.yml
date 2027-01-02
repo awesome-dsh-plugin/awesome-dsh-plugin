@@ -1,0 +1,8 @@
+url: https://github.com/sunyonghuan/saynextor/tree/main/plugins/dsh-lingyou
+name: sunyonghuan/saynextor#dsh-lingyou
+category: fun
+icon: https://raw.githubusercontent.com/sunyonghuan/saynextor/main/plugins/dsh-lingyou/icon.png
+tarball: https://github.com/sunyonghuan/saynextor/releases/download/dsh-lingyou-v1.0.2/dsh-lingyou-1.0.2.tgz
+description:
+  en: Bundles a native Windows desktop pet, two model packs, a standalone CLI that any agent able to run commands can drive, and five pet-animation skills for building a new pet model from a green-screen reference image. The DSH plugin launches or greets the pet at startup and exposes its commands as a model-callable tool. No browser or Electron shell, low memory use, and configured animation actions; the image-to-pet pipeline uses Ark video credentials plus Python, Pillow, NumPy, and ffmpeg.
+  zh: 内置原生 Windows 桌宠、两套模型、任何能执行命令的 Agent 都可控制的独立 CLI，以及 5 个可从绿幕参考图制作新宠物模型的 pet-animation 技能。DSH 插件负责启动检查、问候，并把命令注入上下文作为模型工具。无需浏览器或 Electron 套壳，默认软件渲染、内存占用低，动作扩展只需修改配置；图像制作流程需要 Ark 视频凭证与 Python、Pillow、NumPy、ffmpeg。

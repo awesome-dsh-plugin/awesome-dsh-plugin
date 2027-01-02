@@ -1,0 +1,6 @@
+url: https://github.com/shanyaobao/dsh-workspace-trio
+name: shanyaobao/dsh-workspace-trio
+category: workflow
+description:
+  en: Creates Deliverables, Backups, and Temp folders in each local workspace and adds system-prompt rules telling the agent what to put in each one. Supports DSH 0.4.0-rc.1 from v0.1.1.
+  zh: 为每个本地工作区创建「交付物」「备份」「临时」三个文件夹，并通过系统提示规则告诉模型每类文件的用途；只创建目录，不移动或删除已有文件。v0.1.1 起支持 DSH 0.4.0-rc.1。

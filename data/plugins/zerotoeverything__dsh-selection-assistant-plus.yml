@@ -1,0 +1,8 @@
+url: https://github.com/zerotoeverything/dsh-selection-assistant-plus
+name: zerotoeverything/dsh-selection-assistant-plus
+category: ui
+description:
+  en: macOS-only fork of evanliu3594/dsh-selection-assistant that adds a unified multi-turn dialog with automatic context summaries, rendered Markdown headings and tables, LaTeX, screenshot and pasted-image questions, and model-decided web search with cited links. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: evanliu3594/dsh-selection-assistant 的 macOS 衍生版，新增统一多轮对话窗与自动上下文摘要、Markdown 标题与表格渲染、LaTeX、截图和贴图提问，以及由模型自行判断并带参考链接的联网检索。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。
+icon: https://raw.githubusercontent.com/zerotoeverything/dsh-selection-assistant-plus/main/docs/icon-180.png
+tarball: https://github.com/zerotoeverything/dsh-selection-assistant-plus/releases/download/v0.3.3/dsh-selection-assistant-plus-0.3.3.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/chensy98/dsh-external-editor
+name: chensy98/dsh-external-editor
+category: ui
+description:
+  en: Opens the DSH composer draft in an external editor and writes the saved text back to the input.
+  zh: 使用外部编辑器打开 DSH 输入框草稿，并将保存后的文本写回输入框。

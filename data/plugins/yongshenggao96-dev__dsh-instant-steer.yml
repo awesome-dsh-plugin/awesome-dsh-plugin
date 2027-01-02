@@ -1,0 +1,6 @@
+url: https://github.com/yongshenggao96-dev/dsh-instant-steer
+name: yongshenggao96-dev/dsh-instant-steer
+category: session
+description:
+  en: Promotes direct user messages sent during a running DSH turn from the next-turn queue into same-turn steering, so the agent reads them at the next model step without cancelling the in-flight response.
+  zh: 把 DSH 运行期间用户发来的排队消息提升为本轮下一步插话，让模型在下一步就读取，无需等任务结束，也不会中止正在生成的内容。

@@ -1,0 +1,8 @@
+url: https://github.com/linst69/dsh-skydive
+name: linst69/dsh-skydive
+category: tools
+description:
+  en: On Windows x64, use /skydive with text or dictation to inspect and annotate a selected window. Screenshots are optional and each mouse or keyboard action requires confirmation.
+  zh: 在 Windows x64 上用 /skydive 打开浮窗，通过文字或听写让 AI 读取并标注指定窗口。截图可选，每次鼠标或键盘操作都需确认。
+icon: https://raw.githubusercontent.com/linst69/dsh-skydive/main/docs/icon.png
+tarball: https://github.com/linst69/dsh-skydive/releases/download/v1.0.0/dsh-skydive-1.0.0.tgz

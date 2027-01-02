@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-host-version-pairing
+name: xytlx/LXDSHPlugins#lx-host-version-pairing
+category: market
+description:
+  en: Find declared package versions shared by two DSH hosts and identify packages that need separate releases.
+  zh: 按两版宿主计算插件声明兼容交集，区分需分版安装和未知项。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-host-version-pairing-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-host-version-pairing/assets/market.png

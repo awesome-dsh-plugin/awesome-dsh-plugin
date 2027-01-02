@@ -1,0 +1,6 @@
+url: https://github.com/STofone/dsh-ssh-manager
+name: STofone/dsh-ssh-manager
+category: remote
+description:
+  en: Embed the mcp-ssh-manager control plane in DeepSeek Harness, with native SSH tools, SFTP transfers, tunnels, and browser drag-and-drop uploads and downloads.
+  zh: 在 DeepSeek Harness 中原生内嵌 mcp-ssh-manager 控制台，提供 SSH 原生工具、SFTP 传输、隧道以及浏览器拖拽上传和下载。

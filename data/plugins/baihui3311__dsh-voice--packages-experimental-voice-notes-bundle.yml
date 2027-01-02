@@ -1,0 +1,6 @@
+url: https://github.com/baihui3311/dsh-voice/tree/main/packages/experimental/voice-notes-bundle
+name: baihui3311/dsh-voice#voice-notes-bundle
+category: workflow
+description:
+  en: 'M10 AI Voice Notes: hold the composer mic button to dictate. Segmented transcription, optional streaming ASR (sherpa-onnx Zipformer), AI auto-classification, and retained audio on local SQLite. Installing the dsh-voice-notes-bundle npm package brings the host service, streaming engine and browser UI together; runs offline after model download.'
+  zh: 'M10 AI 语音速记：点输入框麦克风按钮按住说话即可转文字入库，分片转写、可选流式识别（sherpa-onnx Zipformer）、AI 自动分类、录音归档本地 SQLite。安装 dsh-voice-notes-bundle 一个包即自动拉齐服务端、流式引擎与浏览器界面，模型下载后可离线使用。'

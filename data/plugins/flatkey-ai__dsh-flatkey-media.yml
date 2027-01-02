@@ -1,0 +1,7 @@
+url: https://github.com/flatkey-ai/dsh-flatkey-media
+name: flatkey-ai/dsh-flatkey-media
+category: model
+description:
+  en: 'Makes images (Nano Banana 3, GPT Image, Seedream) and videos (Seedance, Kling, Wan) in a conversation through the hosted MCP server of Flatkey, an AI infrastructure platform: five tools, a browser sign-in instead of an API key, and a skill that tells the agent to name the price and ask before the first paid call.'
+  zh: 通过 Flatkey 托管 MCP 服务在对话中生成图片（Nano Banana 3、GPT Image、Seedream）与视频（Seedance、Kling、Wan）：提供 5 个工具、浏览器登录免 API Key，以及让 Agent 在首次付费调用前报出价格并征求同意的技能。
+icon: https://raw.githubusercontent.com/flatkey-ai/dsh-flatkey-media/main/icon.png

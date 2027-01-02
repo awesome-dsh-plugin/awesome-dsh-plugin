@@ -1,0 +1,7 @@
+url: https://github.com/skykuler/dsh-start-up
+name: skykuler/dsh-start-up
+category: workflow
+description:
+  en: 'A configurable start-up gate for DSH Desktop with measured stage timings and review-first maintenance checks.'
+  zh: 'DSH Desktop 的可配置启动闸门：实测启动各阶段耗时，检查只读，更新必须由你明确选择。'
+icon: https://raw.githubusercontent.com/skykuler/dsh-start-up/main/assets/dsh-start-up-icon-180.png

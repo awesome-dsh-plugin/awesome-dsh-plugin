@@ -1,0 +1,6 @@
+url: https://github.com/DongYue-an06/claude-cn-llm-proxy
+name: DongYue-an06/claude-cn-llm-proxy
+category: skill
+description:
+  en: Adds the claude-cn-llm-proxy skill for installing and localizing Claude Desktop on Windows and connecting it to DeepSeek, Kimi, and Qwen through a local LiteLLM gateway.
+  zh: 添加 claude-cn-llm-proxy 技能，用于在 Windows 上安装并汉化 Claude Desktop，并通过本地 LiteLLM 网关接入 DeepSeek、Kimi、Qwen。

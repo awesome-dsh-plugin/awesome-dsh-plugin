@@ -4,4 +4,4 @@ category: workflow
 description:
   en: "Coordinate multiple DSH sessions in one channel, assign tasks to members, track results, and switch between structured discussions and open chat."
   zh: "把多个 DSH 会话组成小组，在同一频道派发任务、跟进交付，也可以让成员轮流研讨或自由聊天。"
-tarball: https://github.com/Carvyo/dsh-group-mode/releases/download/v0.3.7-rc.22/dsh-group-mode-0.3.7-rc.22.tgz
+tarball: https://github.com/Carvyo/dsh-group-mode/releases/download/v0.3.7-rc.23/dsh-group-mode-0.3.7-rc.23.tgz

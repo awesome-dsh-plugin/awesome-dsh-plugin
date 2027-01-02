@@ -1,0 +1,8 @@
+url: https://github.com/zc1378273677-create/dsh-pdf2zh
+name: zc1378273677-create/dsh-pdf2zh
+category: docs
+description:
+  en: 'Queue PDF translations in the DSH sidebar on Windows x64 and Linux using your configured models, manage translation history locally and export translated or bilingual PDFs and CSV glossaries.'
+  zh: '在 Windows x64 和 Linux 的 DSH 侧栏调用已配置的模型批量翻译 PDF，在本地文库管理历次译文，导出单语或双语 PDF 和 CSV 术语表。'
+icon: https://raw.githubusercontent.com/zc1378273677-create/dsh-pdf2zh/main/assets/icon-512.png
+tarball: https://github.com/zc1378273677-create/dsh-pdf2zh/releases/download/v0.5.0/dsh-pdf2zh-0.5.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/luchiwanzi/dsh-approval-translation
+name: luchiwanzi/dsh-approval-translation
+category: ui
+description:
+  en: Translates approval reasons on demand inside DSH approval cards while keeping the original visible; uses the official reasoning translation service, settings, and cache and requires that official component to be enabled.
+  zh: 在 DSH 审批卡片中按需翻译审批理由并保留原文，复用官方思考过程机器翻译的服务、设置与缓存，使用前需启用该官方组件。

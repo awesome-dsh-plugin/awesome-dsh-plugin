@@ -1,0 +1,7 @@
+url: https://github.com/wangziyi6/dsh-skill-guide
+name: wangziyi6/dsh-skill-guide
+category: skill
+icon: https://raw.githubusercontent.com/wangziyi6/dsh-skill-guide/main/assets/icon-512.png
+description:
+  en: 'Unified skill workbench in one sidebar entry: manages every loaded skill grouped by source with enable/disable toggles and deletion to a unified trash, opens a four-part Chinese guide with source repo links for each skill, and installs skills from the ClawHub charts and GitHub repository subscriptions. The bundled skill explorer declares anonymous HTTP routes and separately allows loopback or host-approved requests.'
+  zh: 统一技能工作台：单侧栏入口三个页签，按来源分组管理本机全部技能（启停、删除进回收站并支持恢复与彻底删除），每项技能带四段中文讲解与源仓库链接，可从 ClawHub 榜单与 GitHub 仓库订阅发现并安装技能。内置技能浏览器的 HTTP 路由声明为匿名，另行放行本机回环或通过宿主准入检查的请求。

@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/xworkmate-app/tree/main/dsh-distro/packages/dsh-env-sync
+tarball: https://github.com/shipyard-products/xworkmate-app/releases/download/dsh-env-sync-v0.1.0/ai-workspace-lab-dsh-env-sync-0.1.0.tgz
+name: shipyard-products/xworkmate-app#dsh-env-sync
+category: tools
+description:
+  en: Scans environment inventory, pushes zero-secret snapshots, and compares local and Cloud-Web environments.
+  zh: 扫描环境清单、推送零密钥快照，并比对本地与 Cloud-Web 环境差异。

@@ -1,0 +1,7 @@
+url: https://github.com/alexacllfz-loong/dsh-thought-checkpoint
+name: alexacllfz-loong/dsh-thought-checkpoint
+category: tools
+description:
+  en: 'Pauses at a genuine unresolved fork, lays out the competing directions with their evidence and costs, and asks the user to choose a direction before the model forms a judgment.'
+  zh: '在模型形成判断前的真正分歧点停下来，呈现各方向的依据与代价，让用户先定方向再继续推理。'
+icon: https://raw.githubusercontent.com/alexacllfz-loong/dsh-thought-checkpoint/main/assets/icon-180.png

@@ -2,6 +2,6 @@ url: https://github.com/hprike1993-star/dsh-nikki-widget
 name: hprike1993-star/dsh-nikki-widget
 category: ui
 description:
-  en: 'Desktop companion widget for DeepSeek Harness based on dsh-whale-widget-plus by aploses: four Su Nuannuan illustrations for idle, running, done and approval states, a rose palette, a rounded cream bubble frame, a line pool for random bubbles and configurable chime sounds, along with multi-provider balance, daily usage and per-turn cost display.'
-  zh: '参考 dsh-whale-widget-plus（作者：aploses）开发的 DSH 美化挂件：四态苏暖暖立绘（闲坐 / 灵感 / 元气 / 举牌）、玫瑰配色与圆角气泡框、随机语句池与可调提示音，并保留多服务商余额、今日用量与每轮消耗显示。'
+  en: 'Desktop companion widget for DeepSeek Harness based on dsh-whale-widget-plus by aploses: four Su Nuannuan illustrations for idle, running, done and approval states, a rose palette, a rounded cream bubble frame, a line pool for random bubbles and configurable chime sounds, along with multi-provider balance, daily usage and per-turn cost display. Version 0.2.0 adds support for DeepSeek Harness 0.4.'
+  zh: '参考 dsh-whale-widget-plus（作者：aploses）开发的 DSH 美化挂件：四态苏暖暖立绘（闲坐 / 思考 / 灵感 / 举牌）、玫瑰配色与圆角气泡框、随机语句池与可调提示音，并保留多服务商余额、今日用量与每轮消耗显示。v0.2.0 起适配 DeepSeek Harness 0.4。'
 icon: https://raw.githubusercontent.com/hprike1993-star/dsh-nikki-widget/main/icon.png

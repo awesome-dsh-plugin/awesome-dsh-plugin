@@ -1,0 +1,6 @@
+url: https://github.com/yezhu05/dsh-paste-as-file
+name: yezhu05/dsh-paste-as-file
+category: ui
+description:
+  en: Turn long pasted text in the chat input into a .txt or .md attachment, DeepSeek Web style (default threshold 20000 characters). Click the attachment card to preview and edit the text; saving replaces the draft attachment. Threshold and format are adjustable in the settings card. Shift+paste keeps plain text.
+  zh: 把聊天输入框里的长文本粘贴自动转为 .txt 或 .md 附件，对齐 DeepSeek 网页版行为（默认阈值 20000 字）。点击附件卡片可预览并编辑正文，保存后替换待发送的附件。阈值与格式在设置卡片中调整，Shift+粘贴保持纯文本。

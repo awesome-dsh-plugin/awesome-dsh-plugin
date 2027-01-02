@@ -1,0 +1,7 @@
+url: https://github.com/PublicscienceGongling/AIPC-Harness
+name: PublicscienceGongling/AIPC-Harness
+category: tools
+description:
+  en: 'Adds six Windows control tools to DeepSeek Harness for screenshots, UI Automation element and window inspection, and mouse, keyboard and clipboard input, with a visible control frame, pause switch and assist/confirm safety modes.'
+  zh: '为 DeepSeek Harness 增加六个 Windows 桌面操控工具：截屏、UI 自动化元素与窗口读取、鼠标键盘与剪贴板输入，并提供可见控制边框、一键暂停与协同/确认安全模式。'
+tarball: https://github.com/PublicscienceGongling/AIPC-Harness/releases/download/v2.0.0-beta.6/dsh-screen-control-2.0.0-beta.6.tgz

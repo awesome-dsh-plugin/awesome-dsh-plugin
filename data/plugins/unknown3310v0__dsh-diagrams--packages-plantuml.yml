@@ -1,0 +1,6 @@
+url: https://github.com/unknown3310v0/dsh-diagrams/tree/main/packages/plantuml
+name: unknown3310v0/dsh-diagrams#plantuml
+category: docs
+description:
+  en: 'Renders PlantUML code fences in DSH chat as zoomable, downloadable diagrams, sending diagram source through the host to a configurable PlantUML server (plantuml.com by default). Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 对话里把 PlantUML 代码块渲染成可缩放、可下载的图，图源码经宿主转发到可配置的 PlantUML 服务（默认 plantuml.com）。注：注册了未接入 DSH 路由准入的 HTTP 路由。
