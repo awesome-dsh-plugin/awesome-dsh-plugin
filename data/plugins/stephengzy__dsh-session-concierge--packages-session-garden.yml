@@ -1,0 +1,7 @@
+url: https://github.com/stephengzy/dsh-session-concierge/tree/main/packages/session-garden
+name: stephengzy/dsh-session-concierge#session-garden
+category: session
+description:
+  en: 'Keep session titles short and current and group sessions into project or domain workspaces with stable emoji prefixes, while protecting manual renames and moves; uses the configured model for title and grouping decisions.'
+  zh: '让会话标题保持简短、实时，并按长期项目或领域把会话归入带稳定 emoji 前缀的主题工作区，同时保护手动改名和移动；使用当前配置的模型完成标题与归类判断。'
+tarball: https://github.com/stephengzy/dsh-session-concierge/releases/download/v1.0.0/dsh-session-garden-1.0.0.tgz
