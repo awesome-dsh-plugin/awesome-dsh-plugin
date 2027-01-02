@@ -1,0 +1,7 @@
+url: https://github.com/rusrisotto/dsh-host-monitor
+name: rusrisotto/dsh-host-monitor
+category: ui
+description:
+  en: 'Host resource monitor for DSH Web UI: dedicated page and compact bottom bar with live CPU, memory, NVIDIA GPU, disk, network, load, I/O and temperature, plus 10-minute history charts.'
+  zh: DSH Web UI 主机资源监控：独立页面与底部紧凑状态栏，实时显示 CPU、内存、NVIDIA GPU、磁盘、网络、负载、I/O 和温度，带 10 分钟历史图表。
+icon: https://raw.githubusercontent.com/rusrisotto/dsh-host-monitor/main/assets/icon-180.png
