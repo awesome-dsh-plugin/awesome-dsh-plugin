@@ -1,0 +1,7 @@
+url: https://github.com/zonergetic/dsh-window-pin
+name: zonergetic/dsh-window-pin
+category: ui
+icon: https://raw.githubusercontent.com/zonergetic/dsh-window-pin/main/docs/assets/icon.png
+description:
+  en: Adds a native pushpin button to the left of the minimize button in the Windows DeepSeek Harness title bar that toggles always-on-top; the button stays available in windowed, narrow, and maximized windows and adapts to light and dark themes.
+  zh: 在 Windows 版 DeepSeek Harness 标题栏最小化按钮左侧添加原生置顶图钉按钮，点击即可切换窗口始终置顶；在窗口化、窄窗口和最大化状态下均可使用，并适配浅色和深色主题。
