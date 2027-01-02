@@ -1,0 +1,7 @@
+url: https://github.com/Yanjiehh/dsh-plugins/tree/main/plugins/dsh-skill-center
+name: Yanjiehh/dsh-plugins#dsh-skill-center
+category: skill
+icon: https://raw.githubusercontent.com/Yanjiehh/dsh-plugins/main/plugins/dsh-skill-center/assets/icon-180.png
+description:
+  en: 'Adds a Skills page to the sidebar that lists installed and built-in skills, browses and installs skills from custom GitHub repositories and plugin-market index sources, and caches discovery results until manually refreshed.'
+  zh: '在侧栏增加「技能」页，列出已安装与内置技能，可从自定义 GitHub 仓库和插件市场索引源浏览并安装技能，发现结果带缓存，仅在手动刷新时更新。'
