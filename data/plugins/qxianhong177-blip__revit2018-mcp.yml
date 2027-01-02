@@ -1,0 +1,8 @@
+url: https://github.com/qxianhong177-blip/revit2018-mcp
+name: qxianhong177-blip/revit2018-mcp
+category: tools
+description:
+  en: 'Revit 2018 MCP bridge (52 BIM/CAD/rebar/audit tools) and setup/safety skill. Windows x64, Revit 2018, Python 3.8+ only; run install.bat once to compile/register the local C# Add-in. Exposes revit_exec for C# in Revit (disable via REVIT_BRIDGE_DISABLE_EXEC=1) and auto-dismisses non-destructive warnings.'
+  zh: 'Revit 2018 MCP 桥接插件（52 个建筑/结构/CAD/配筋/体检工具）与安装安全 Skill。仅限 Windows x64、Revit 2018 及 Python 3.8+，需运行一次 install.bat 本地编译注册 C# 插件；默认开启 revit_exec 可在 Revit 内执行 C#（可用 REVIT_BRIDGE_DISABLE_EXEC=1 关闭），并自动忽略非破坏性警告弹窗。'
+icon: https://raw.githubusercontent.com/qxianhong177-blip/revit2018-mcp/main/assets/icon.png
+tarball: https://github.com/qxianhong177-blip/revit2018-mcp/releases/download/v5.2.3/revit2018-mcp-5.2.3.tgz
