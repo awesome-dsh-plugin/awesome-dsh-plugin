@@ -1,0 +1,8 @@
+url: https://github.com/camik86/dsh-astra-brand
+tarball: https://github.com/camik86/dsh-astra-brand/releases/latest/download/dsh-astra-brand.tgz
+name: camik86/dsh-astra-brand
+category: theme
+icon: https://raw.githubusercontent.com/camik86/dsh-astra-brand/main/assets/icon-256.png
+description:
+  en: Adds an Astra star badge beside the DeepSeek wordmark in the expanded DSH sidebar while leaving the host whale, click behavior and New session shortcut unchanged; a decorative client skin with no network, credentials or session access, disabled to restore the default nameplate.
+  zh: 在展开的 DSH 侧栏里为 DeepSeek 字标加上星芒 ASTRA 徽章，宿主鲸鱼、点击行为与新会话入口保持不变；纯客户端装饰，不联网、不读取凭据或会话数据，停用后恢复默认名牌。
