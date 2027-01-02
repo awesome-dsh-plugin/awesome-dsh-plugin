@@ -1,0 +1,6 @@
+url: https://github.com/ByZhaJi/dsh-task-progress-hud
+name: ByZhaJi/dsh-task-progress-hud
+category: ui
+description:
+  en: Adds a report_progress tool so the model can report task percentage, stage and notes, and a floating HUD that shows the live progress, stage and todo list.
+  zh: 提供 report_progress 工具让模型上报任务百分比、阶段与说明，并在界面悬浮 HUD 中实时显示进度、阶段与待办列表。
