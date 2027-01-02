@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-loop-breaker
+name: dearbld/dsh-loop-breaker
+category: tools
+description:
+  en: 'Circuit breaker that interrupts an agent when it repeats the same tool call with the same arguments.'
+  zh: '当 agent 以相同参数重复调用同一工具时中断它的熔断器。'

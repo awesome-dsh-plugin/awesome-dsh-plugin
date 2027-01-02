@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-adspower-m2-host
+name: dearbld/dsh-adspower-m2-host
+category: browser
+description:
+  en: 'Host-side bootstrap provider that registers the material extension service for the AdsPower plugin.'
+  zh: '为 AdsPower 插件注册素材扩展服务的宿主侧提供方。'

@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-correction-ledger
+name: dearbld/dsh-correction-ledger
+category: session
+description:
+  en: 'Keeps the verbatim corrections a user made in a session and re-sends them after compaction, off by default.'
+  zh: '保存用户在本窗的纠正原话并在压缩后重发，缺省关闭。'

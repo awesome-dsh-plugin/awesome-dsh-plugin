@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-lens
+name: dearbld/dsh-lens
+category: dev
+description:
+  en: 'Real-time code feedback for DSH from LSP servers, linters and formatters.'
+  zh: '来自 LSP、linter 与格式化器的 DSH 实时代码反馈。'

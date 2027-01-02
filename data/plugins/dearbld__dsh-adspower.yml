@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-adspower
+name: dearbld/dsh-adspower
+category: browser
+description:
+  en: 'AdsPower Local API tool face for DSH, covering environment start and stop, page automation and status.'
+  zh: 'DSH 的 AdsPower Local API 工具面，覆盖环境启停、页面自动化与状态。'

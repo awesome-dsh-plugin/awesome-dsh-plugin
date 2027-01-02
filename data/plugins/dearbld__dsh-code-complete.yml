@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-code-complete
+name: dearbld/dsh-code-complete
+category: tools
+description:
+  en: 'Fill-in-the-middle code completion for DSH with multiple model providers and an agent-aware mode.'
+  zh: '面向 DSH 的中间填充代码补全，支持多模型通道与感知 agent 的模式。'

@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-inbox-notice
+name: dearbld/dsh-inbox-notice
+category: notify
+description:
+  en: 'Injects a one-line inbox notification into the system prompt from directory metadata alone, without reading file content.'
+  zh: '只读目录元数据向系统提示注入一行收件通知，不读文件内容。'

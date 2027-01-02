@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-cred-guard
+name: dearbld/dsh-cred-guard
+category: security
+description:
+  en: 'Detects credential leaks by comparing resolved credential values against file content, reporting only location and reference name.'
+  zh: '把解析出的凭证值与文件内容比对以检出泄露，只报位置与引用名。'

@@ -1,0 +1,6 @@
+url: https://github.com/dearbld/dsh-docs-index
+name: dearbld/dsh-docs-index
+category: docs
+description:
+  en: 'Semantic index and search over the Markdown documents in a DSH workspace.'
+  zh: '对 DSH 工作区 Markdown 文档做语义索引与检索。'
