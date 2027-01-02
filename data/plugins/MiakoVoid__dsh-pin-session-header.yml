@@ -1,0 +1,8 @@
+url: https://github.com/MiakoVoid/dsh-pin-session-header
+name: MiakoVoid/dsh-pin-session-header
+category: ui
+description:
+  en: 'Adds a Recent session section above Workspaces, virtual session groups under each workspace, and a conversation-header pin button.'
+  zh: '在工作区上方增加最近会话区，在工作区内增加虚拟会话分组，并在对话标题栏提供置顶按钮。'
+icon: https://raw.githubusercontent.com/MiakoVoid/dsh-pin-session-header/main/assets/icon-180.png
+tarball: https://github.com/MiakoVoid/dsh-pin-session-header/releases/download/v1.1.3/dsh-pin-session-header-1.1.3.tgz
