@@ -1,0 +1,7 @@
+﻿url: https://github.com/He-Baiquan/dsh-optics-bench
+name: He-Baiquan/dsh-optics-bench
+category: tools
+description:
+  en: 3D optical table and 2D x-y axis editor for a single-pixel projection setup, with source-driven LED-to-DMD reflection, transmit/diffuse scene ray tracing, first-order quantities, and multi-device active selection.
+  zh: 面向单像素投影光路的 3D 光学台面与 2D x–y 坐标轴编辑器，支持源驱动 LED→DMD 反射、场景透射/漫反射追迹、一阶量读数与多设备活动选择。
+
