@@ -1,0 +1,7 @@
+url: https://github.com/QTaiRan/dsh-stream-keeper
+name: QTaiRan/dsh-stream-keeper
+category: session
+description:
+  en: Keeps the text streamed before a reply ends mid-stream on a server error, connection loss, or stop, and shows it in the turn after a refresh or reopen, recovering existing history too.
+  zh: 当回复因服务器报错、连接中断或手动停止而在流式输出中结束时，把已经生成的文字保留并显示在本轮对话中，刷新或重新打开会话后仍可查看和复制，对已发生的历史会话也有效。
+icon: https://raw.githubusercontent.com/QTaiRan/dsh-stream-keeper/main/assets/icon.png
