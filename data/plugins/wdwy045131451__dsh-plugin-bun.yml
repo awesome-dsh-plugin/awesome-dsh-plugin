@@ -2,7 +2,7 @@ url: https://github.com/wdwy045131451/dsh-plugin-bun
 name: wdwy045131451/dsh-plugin-bun
 category: dev
 icon: https://raw.githubusercontent.com/wdwy045131451/dsh-plugin-bun/main/icon-180.png
-tarball: https://github.com/wdwy045131451/dsh-plugin-bun/releases/download/v0.6.4/dsh-plugin-bun-0.6.4.tgz
+tarball: https://github.com/wdwy045131451/dsh-plugin-bun/releases/download/v0.6.5/dsh-plugin-bun-0.6.5.tgz
 description:
   en: Use the Bun runtime on the dsh-go phone app and the DSH web or desktop client. Installing the plugin installs Bun automatically; the phone gets a status strip and a runtime panel, the web client a composer pill and a session-panel section, and both show only the current version; normally there is just a "Check for updates" button and the one-tap upgrade appears once a newer version is found.
   zh: 在 dsh-go 手机 App 与 DSH 网页 / 桌面端使用 Bun 运行时。装上插件就自动安装 Bun；手机端有状态条与运行时面板，网页端有输入框胶囊与会话面板分区，两端只显示当前版本；平时只有「检查更新」按钮，查到有新版才出现一键升级。
