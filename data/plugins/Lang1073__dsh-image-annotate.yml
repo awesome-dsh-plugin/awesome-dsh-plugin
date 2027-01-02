@@ -1,0 +1,7 @@
+url: https://github.com/Lang1073/dsh-image-annotate
+name: Lang1073/dsh-image-annotate
+category: ui
+icon: https://raw.githubusercontent.com/Lang1073/dsh-image-annotate/main/assets/icon.png
+description:
+  en: "Annotate draft or chat-history images in a pageable lightbox with pen, ellipse, rectangle, arrow, text labels and undo; annotated drafts replace the original draft in place, while annotated chat images are added to the composer draft."
+  zh: "在带翻页的大图预览里给草稿图片或聊天记录图片做标注，支持画笔、椭圆圈、矩形、箭头、文字和撤销；草稿图片完成后原位替换，聊天记录图片完成后加入输入框草稿。"
