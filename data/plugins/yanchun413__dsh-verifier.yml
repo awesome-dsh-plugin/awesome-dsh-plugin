@@ -1,0 +1,6 @@
+url: https://github.com/yanchun413/dsh-verifier
+name: yanchun413/dsh-verifier
+category: workflow
+description:
+  en: Local task-group and acceptance verification service for DeepSeek Harness with a DSH plugin, FastAPI server, and web console.
+  zh: 面向 DeepSeek Harness 的本地任务组与验收服务，提供 DSH 插件、FastAPI 服务与管理台。
