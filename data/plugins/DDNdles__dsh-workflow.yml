@@ -1,0 +1,6 @@
+url: https://github.com/DDNdles/dsh-workflow
+name: DDNdles/dsh-workflow
+category: workflow
+description:
+  en: Typed, durable multi-agent dynamic workflows backed by SQLite with dependency graphs, approval checkpoints, and resumable runs.
+  zh: 基于 SQLite 的强类型持久化多智能体动态工作流引擎，支持依赖图调度、审批检查点与断点续跑。
