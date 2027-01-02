@@ -1,0 +1,6 @@
+url: https://github.com/chAngE-98/dsh-skill-admin
+name: chAngE-98/dsh-skill-admin
+category: skill
+description:
+  en: 'Organize DeepSeek Harness skills from a Skills panel: per-workspace skill and Hook switches, source folders, local install and delete with old versions kept in the trash, and manual upstream checks and updates from GitHub, skills.sh, and ClawHub.'
+  zh: '在 Skills 面板中管理 DeepSeek Harness 的 skill：按工作区开关 skill 与 Hook、管理来源目录、本地安装与删除（旧版移入回收站），并手动检查/更新来自 GitHub、skills.sh、ClawHub 的上游。'
