@@ -1,0 +1,6 @@
+url: https://github.com/1264362700/dsh-snapshot
+name: 1264362700/dsh-snapshot
+category: memory
+description:
+  en: Persists agent thinking and code reads across DSH session truncation so the next session resumes from the breakpoint.
+  zh: 在 DSH 会话截断前保存思考片段与代码读取，让下一会话从断点续写，避免重复思考和重复检索。
