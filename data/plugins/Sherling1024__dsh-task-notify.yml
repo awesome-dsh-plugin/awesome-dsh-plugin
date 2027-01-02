@@ -1,0 +1,6 @@
+url: https://github.com/Sherling1024/dsh-task-notify
+name: Sherling1024/dsh-task-notify
+category: notify
+description:
+  en: Pushes a QQ message through dsh-im when a top-level DSH task completes, naming the task and linking its conversation over Tailscale. Installing the plugin also installs dsh-im and needs it logged in to QQ.
+  zh: 顶层 DSH 任务完成后通过 dsh-im 推送 QQ 消息，写明任务名称并附该任务对话的 Tailscale 访问链接。安装本插件会一并安装 dsh-im，使用前仍需登录 QQ。
