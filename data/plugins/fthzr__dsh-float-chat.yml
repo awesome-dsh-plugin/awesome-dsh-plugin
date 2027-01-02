@@ -1,0 +1,6 @@
+url: https://github.com/fthzr/dsh-float-chat
+name: fthzr/dsh-float-chat
+category: ui
+description:
+  en: 'Draggable floating chat window overlay for DSH using isolated draft sessions (web_search and web_fetch only), with tabs, history, per-tab models, image paste, @ file refs and / skills.'
+  zh: '在 DSH 主界面之上提供可拖拽的悬浮聊天窗，使用独立草稿会话（仅保留 web_search 与 web_fetch），支持多标签、历史记录、独立模型、图片粘贴、@ 文件引用与 / 技能调用。'
