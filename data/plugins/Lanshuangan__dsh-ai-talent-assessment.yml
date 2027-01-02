@@ -1,0 +1,8 @@
+url: https://github.com/Lanshuangan/dsh-ai-talent-assessment
+name: Lanshuangan/dsh-ai-talent-assessment
+category: skill
+icon: https://raw.githubusercontent.com/Lanshuangan/dsh-ai-talent-assessment/main/assets/icon-180.png
+tarball: https://github.com/Lanshuangan/dsh-ai-talent-assessment/releases/download/v1.0.1/dsh-ai-talent-assessment-1.0.1.tgz
+description:
+  en: "Registers the ai-talent-assessment skill: say “AI 能力自测” to analyze your own visible 2026 work sessions in this tool, rate L1–L4 practice and render one verifiable Chinese PNG report. Sampling runs locally; redacted excerpts go to the current session model."
+  zh: "注册 ai-talent-assessment 技能：说“AI 能力自测”即可分析当前工具中本人可见的 2026 年记录，按 L1–L4 统计 AI 使用能力并生成一张可校验的中文 PNG 报告。取样在本机运行，脱敏节选交由当前会话模型分析。"
