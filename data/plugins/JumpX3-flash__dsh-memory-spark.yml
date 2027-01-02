@@ -1,0 +1,6 @@
+url: https://github.com/JumpX3-flash/dsh-memory-spark
+name: JumpX3-flash/dsh-memory-spark
+category: memory
+description:
+  en: Local-first long-term memory for DeepSeek Harness with automatic recall, episode distillation, and an MCP server.
+  zh: DeepSeek Harness 的本地优先长期记忆插件，支持开场自动召回、归档知识蒸馏、可解释检索与 MCP 服务。
