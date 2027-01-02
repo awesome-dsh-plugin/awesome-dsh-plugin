@@ -1,0 +1,8 @@
+url: https://github.com/xiaobaga281/dsh-silky
+name: xiaobaga281/dsh-silky
+category: ui
+icon: https://raw.githubusercontent.com/xiaobaga281/dsh-silky/main/assets/icon-180.png
+tarball: https://github.com/xiaobaga281/dsh-silky/releases/download/v0.7.0/dsh-silky-0.7.0.tgz
+description:
+  en: 'Keeps long DSH sessions and long-running tasks smooth: off-screen rows (including long-run process messages) skip layout, old content folds into "Load earlier" automatically even while running via the official bufferOlder() method with a guarded step-boundary fallback, background looping decorations pause, and recent sessions prewarm. Session data and fold/expand animations stay untouched. Latest version on GitHub; desktop install: Settings → Plugins → Add plugin with the repo URL.'
+  zh: '让 DSH 长会话和长时间运行保持顺滑：离屏消息行（含长任务过程消息）跳过排版，运行中也自动把旧内容收进「加载更早」（优先官方 bufferOlder()，单轮过大时按完整步骤边界安全收旧），后台暂停装饰循环动画，启动预热最近会话；不改会话内容与折叠/展开动画。最新版在 GitHub，桌面端「设置 → 插件 → 添加插件」填仓库地址安装。'
