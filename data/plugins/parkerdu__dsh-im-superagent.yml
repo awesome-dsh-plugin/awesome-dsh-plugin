@@ -1,0 +1,6 @@
+url: https://github.com/parkerdu/dsh-im-superagent
+name: parkerdu/dsh-im-superagent
+category: workflow
+description:
+  en: 'DingTalk workbench plugin for DeepSeek Harness with AI reply drafting, human-in-the-loop review, per-contact auto-release rules, inbound image vision, and pure Markdown account memory.'
+  zh: '基于 DeepSeek Harness 的钉钉数字员工工作台插件：支持 AI 拟稿、默认人工审核、按联系人黑白名单一键放行、入站图片识图拟稿与纯 Markdown 账户级记忆。'
