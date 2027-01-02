@@ -1,0 +1,8 @@
+url: https://github.com/SakuraYH1080/dsh-quick-restart-macos
+name: SakuraYH1080/dsh-quick-restart-macos
+category: dev
+icon: https://raw.githubusercontent.com/SakuraYH1080/dsh-quick-restart-macos/main/assets/icon-180.png
+tarball: https://github.com/SakuraYH1080/dsh-quick-restart-macos/releases/latest/download/dsh-quick-restart-macos.tgz
+description:
+  en: Adds a power button beside the refresh control in the DSH Desktop session header that cancels running turns, lets the composer save its draft and restarts the macOS app in one click.
+  zh: 在 DSH 桌面端（macOS）会话标题栏的刷新键旁添加电源按钮：一键取消正在运行的回合，让输入框保存草稿，并重新启动应用。
