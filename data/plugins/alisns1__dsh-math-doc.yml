@@ -1,0 +1,6 @@
+url: https://github.com/alisns1/dsh-math-doc
+name: alisns1/dsh-math-doc
+category: docs
+description:
+  en: Generate native Word math papers and exam sheets with editable OMML formulas and searchable PDFs on Windows DSH.
+  zh: 在 Windows 版 DSH 中生成公式可编辑的数学论文与试卷原生 Word 文档，并导出可搜索 PDF。
