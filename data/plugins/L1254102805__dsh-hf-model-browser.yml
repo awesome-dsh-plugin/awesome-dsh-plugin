@@ -1,0 +1,7 @@
+url: https://github.com/L1254102805/dsh-hf-model-browser
+name: L1254102805/dsh-hf-model-browser
+category: ui
+description:
+  en: Browse public Hugging Face models in a DeepSeek Harness sidebar page, with one-sentence model-card summaries, search, sorting and favorites, and download selected files with resumable 8 MB chunked transfers. Supports the hf-mirror.com mirror when huggingface.co is unavailable.
+  zh: 在 DeepSeek Harness 侧边栏页面浏览 Hugging Face 公开模型，显示模型卡简介，支持搜索排序、收藏，并分块断点续传下载所选文件；可在官方源与 hf-mirror.com 镜像之间切换（镜像适合官方直连不可用的网络）。
+tarball: https://github.com/L1254102805/dsh-hf-model-browser/releases/download/v1.1.0/dsh-hf-model-browser-1.1.0.tgz
