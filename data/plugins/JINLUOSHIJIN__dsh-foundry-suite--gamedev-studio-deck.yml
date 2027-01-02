@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/gamedev-studio-deck
+name: JINLUOSHIJIN/dsh-foundry-suite#gamedev-studio-deck
+category: ui
+description:
+  en: 'Studio Deck: an engine-editor-style, read-only Web workbench for DSH game projects with blank-first project creation, three information-density levels, stage, task, quality-gate, review, style, asset and launch views, inspector and output panes and a local plugin gallery.'
+  zh: 游戏工作台 Studio Deck：参考游戏引擎的编辑器布局，同时匹配原版 DSH 亮/暗主题；空白初始化不预载示例；入门 / 进阶 / 专家三级信息密度；阶段轨道、任务、质量检查、多视角评审、风格与资产画廊、发布与里程碑、插件图鉴、完整度审计。只读（仅可新建空白项目）。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/gamedev-studio-deck-0.2.0.tgz
