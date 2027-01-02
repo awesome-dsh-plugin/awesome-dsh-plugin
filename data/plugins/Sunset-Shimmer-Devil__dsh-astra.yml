@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Shimmer-Devil/dsh-astra
+name: Sunset-Shimmer-Devil/dsh-astra
+category: model
+description:
+  en: 'Adds an Astra reasoning tier above High that maps to upstream max effort, runs parallel independent reasoning candidates, fuses them, and verifies the final answer.'
+  zh: '在 High 之上新增 Astra 推理档位，将上游 effort 映射到 max，并多路并行独立推理、交叉融合与独立校验。'
