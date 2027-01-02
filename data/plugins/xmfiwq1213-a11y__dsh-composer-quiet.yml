@@ -1,0 +1,7 @@
+url: https://github.com/xmfiwq1213-a11y/dsh-composer-quiet
+name: xmfiwq1213-a11y/dsh-composer-quiet
+category: ui
+description:
+  en: 'Hides known plugin-added buttons in the DSH message composer, including prompt enhancement, image provider, Image Studio, vision, design studio, EAC design world mode and the visible voice microphone, while retaining built-in controls and the voice hotkey.'
+  zh: '收起 DSH 消息输入框中由已知插件添加的按钮，包括提示词优化、生图渠道、Image Studio、识图、设计台、EAC 设计世界模式和可见的语音麦克风，同时保留输入框自带控件和语音热键。'
+icon: https://raw.githubusercontent.com/xmfiwq1213-a11y/dsh-composer-quiet/main/assets/icon.png
