@@ -1,0 +1,7 @@
+url: https://github.com/rg2304luyue/dsh-antdigital-maas
+name: rg2304luyue/dsh-antdigital-maas
+category: model
+icon: https://raw.githubusercontent.com/rg2304luyue/dsh-antdigital-maas/main/assets/icon-180.png
+description:
+  en: 'Connects AntDigital MaaS to DeepSeek Harness: enter one API key in the plugin settings page to use the platform''s OpenAI-compatible chat models (58-model catalog snapshot) through an antdigital route, and see per-model token usage with cost estimates from the official price table. The key is stored in the DSH credential store and only sent to maas-api.antdigital.com; usage is recorded locally from provider-reported token counts.'
+  zh: '把蚂蚁数科 MaaS 接入 DeepSeek Harness：在插件设置页填一次 API Key，即可通过 antdigital 路由使用平台的 OpenAI 兼容对话模型（58 个模型的目录快照），并按模型查看基于官方价目表估算的 token 用量与费用。Key 保存在 DSH 凭据库、只发给 maas-api.antdigital.com；用量来自服务商回报的 token 数，记录在本机。'
