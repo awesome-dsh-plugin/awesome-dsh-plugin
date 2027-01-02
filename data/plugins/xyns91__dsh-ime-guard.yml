@@ -1,0 +1,7 @@
+url: https://github.com/xyns91/dsh-ime-guard
+name: xyns91/dsh-ime-guard
+category: tools
+icon: https://raw.githubusercontent.com/xyns91/dsh-ime-guard/main/assets/icon-180.png
+description:
+  en: Windows IME guardian for DSH. Deploys and runs a background DshImeGuard process that detects when a non-user event flips the Chinese input method back to English and restores it mid-typing.
+  zh: Windows 输入法守护插件。自动部署并运行 DshImeGuard 后台进程，检测非用户事件把中文输入法切回英文的情况并自动恢复，不打断正在输入的文字。
