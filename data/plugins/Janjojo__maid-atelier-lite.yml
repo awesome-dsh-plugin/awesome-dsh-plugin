@@ -2,7 +2,7 @@ url: https://github.com/Janjojo/maid-atelier-lite
 name: Janjojo/maid-atelier-lite
 category: theme
 icon: https://raw.githubusercontent.com/Janjojo/maid-atelier-lite/main/icon.webp
-tarball: https://github.com/Janjojo/maid-atelier-lite/releases/download/v1.0.0/dsh-external-dsh-client-ui-skin-maid-atelier-lite-1.0.0.tgz
+tarball: https://github.com/Janjojo/maid-atelier-lite/releases/download/v1.0.1/dsh-external-dsh-client-ui-skin-maid-atelier-lite-1.0.1.tgz
 description:
   en: "DeepSeek Harness Web GUI skin with twin maid backdrops, navy-and-gold lace styling and a chibi sidebar. It defaults to a lightweight mode without blur, character filters or looping animations, and Ctrl+Alt+Shift+P switches to full effects."
   zh: "DeepSeek Harness 网页界面皮肤，保留双女仆背景、深海蓝与柔金蕾丝和 Q 版侧栏。默认性能模式关闭毛玻璃、角色滤镜与循环动效，按 Ctrl+Alt+Shift+P 可切换完整动效。"
