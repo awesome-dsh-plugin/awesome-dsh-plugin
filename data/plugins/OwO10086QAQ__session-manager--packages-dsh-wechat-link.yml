@@ -1,0 +1,6 @@
+url: https://github.com/OwO10086QAQ/session-manager/tree/main/packages/dsh-wechat-link
+name: OwO10086QAQ/session-manager#dsh-wechat-link
+category: identity
+description:
+  en: 'WeChat channel for the linked DSH session: QR scan, two-way chat, attachments, ordered backlog replay, and session switching; requires dsh-session-manager.'
+  zh: '把当前 DSH 会话接入微信：扫码绑定、双向聊天、附件收发、有序补发与会话切换；需先安装 dsh-session-manager。'
