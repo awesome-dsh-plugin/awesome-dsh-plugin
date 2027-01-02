@@ -1,0 +1,7 @@
+url: https://github.com/nanachisuki/game-ui-image-text-redraw
+name: nanachisuki/game-ui-image-text-redraw
+category: skill
+icon: https://raw.githubusercontent.com/nanachisuki/game-ui-image-text-redraw/main/docs/assets/icon.png
+description:
+  en: 'DSH skill for replacing text baked into game UI textures: triages the text source, selects a zone-specific removal method, measures color and stroke from pixels, redraws with supersampling, and checks the result.'
+  zh: '重绘游戏 UI 贴图中烘焙文字的 DSH 技能：先分诊文字来源，按底图选区选择去字方法，逐像素量取配色与描边后超采样重绘并校验结果。'
