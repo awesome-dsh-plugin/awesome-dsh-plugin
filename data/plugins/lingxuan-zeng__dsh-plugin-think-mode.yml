@@ -1,0 +1,6 @@
+url: https://github.com/lingxuan-zeng/dsh-plugin-think-mode
+name: lingxuan-zeng/dsh-plugin-think-mode
+category: session
+description:
+  en: 'Session-scoped thinking mode that helps clarify a request before acting: the /think (or /思考) command switches between the Diverge, Normal and Focus styles, limits the assistant to read-only research tools while active, and can save an optional Markdown summary to the workspace on exit.'
+  zh: '会话级思考模式，在动手前帮用户理清需求：/think（或 /思考）命令切换发散、普通、集中三档，思考期间只允许只读调研工具，退出时可选把思考总结以 Markdown 写入当前工作区。'
