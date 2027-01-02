@@ -1,0 +1,7 @@
+url: https://github.com/zt130035-lang/dsh-quartz-win11
+name: zt130035-lang/dsh-quartz-win11
+category: theme
+description:
+  en: A Windows 11 fork of Quartz that adds a bloom backdrop and translucent Liquid Glass surfaces to the DeepSeek Harness desktop window.
+  zh: Quartz 的 Windows 11 适配版：为 DeepSeek Harness 桌面端窗口添加彩晕背景与半透明液态玻璃界面。
+icon: https://raw.githubusercontent.com/zt130035-lang/dsh-quartz-win11/main/assets/icon-180.png
