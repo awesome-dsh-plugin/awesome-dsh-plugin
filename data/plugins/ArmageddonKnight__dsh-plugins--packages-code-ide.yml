@@ -1,0 +1,7 @@
+url: https://github.com/ArmageddonKnight/dsh-plugins/tree/main/packages/code-ide
+name: ArmageddonKnight/dsh-plugins#code-ide
+category: dev
+description:
+  en: Opens source files in an embedded code-server (VS Code) editor in the right sidebar with per-workspace windows and file/line routing. Requires code-server on the host (bound to loopback with --auth none, reachable only via DSH-authenticated routes; internal bridge calls use bearer tokens). Extra extensions are opt-in.
+  zh: 在右侧边栏内嵌 code-server（VS Code）编辑器打开源码文件，支持按工作区独立窗口和文件/行号跳转。宿主机需安装 code-server（仅监听回环地址并带 --auth none，外部只能经 DSH 登录鉴权路由访问；内部桥接调用使用令牌鉴权）。扩展插件按需配置，默认不安装。
+icon: https://raw.githubusercontent.com/ArmageddonKnight/dsh-plugins/main/market/icons/code-ide.png

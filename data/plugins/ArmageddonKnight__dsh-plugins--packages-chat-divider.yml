@@ -1,0 +1,7 @@
+url: https://github.com/ArmageddonKnight/dsh-plugins/tree/main/packages/chat-divider
+name: ArmageddonKnight/dsh-plugins#chat-divider
+category: ui
+description:
+  en: Draws a labeled divider (Final Answer / 最终结论) above the final answer of a completed turn that has intermediate steps, leaving single-reply and unfinished turns unmarked; pure client UI with no network or HTTP routes.
+  zh: 在包含中间步骤的已完成轮次中，于最终回答上方绘制带标签的分割线（Final Answer / 最终结论），单条回答和未完成轮次不显示；纯前端插件，不注册网络请求或 HTTP 接口。
+icon: https://raw.githubusercontent.com/ArmageddonKnight/dsh-plugins/main/market/icons/chat-divider.png
