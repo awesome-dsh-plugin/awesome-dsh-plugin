@@ -1,0 +1,7 @@
+url: https://github.com/Caelumvryne/dsh-plugin-composer-screenshot
+name: Caelumvryne/dsh-plugin-composer-screenshot
+category: ui
+description:
+  en: Composer screenshots with region and full-screen capture, lossless PNG drafts, custom shortcuts, and Windows global hotkeys.
+  zh: 聊天框截图，支持选取区域、全屏、无损 PNG、自定义快捷键和 Windows 全局热键。
+tarball: https://github.com/Caelumvryne/dsh-plugin-composer-screenshot/releases/download/v1.0.0/dsh-plugin-composer-screenshot-1.0.0.tgz
