@@ -1,0 +1,7 @@
+url: https://github.com/wangqiqi/code-sop-team-dsh
+name: wangqiqi/code-sop-team-dsh
+category: workflow
+icon: https://raw.githubusercontent.com/wangqiqi/code-sop-team-dsh/main/icon.png
+description:
+  en: A 13-role engineering SOP team: an orchestrator preset dispatches 12 member presets through named subagent tools with graded write permissions (7 readonly, 4 restricted), enforces four hard gates (plan approval, per-task verification, exit verification, patch-loop limit) via a zero-dependency Python CLI whose exit code is the only judge, and ships 9 slash skills plus 12 member handbooks; workflow semantics are grounded in the MAST failure taxonomy and spec-kit's clarify/analyze/converge gates.
+  zh: 13 人工程 SOP 专家团：主理人 preset 经 12 个命名派单工具调遣成员 preset（7 只读、4 受限写），以零依赖 Python CLI 执行四道硬闸（规划批准、逐任务验收、出口验证、补丁循环限制），退出码是唯一判据；随包 9 个 slash 技能与 12 份成员手册。流程语义依据 MAST 失败分类与 spec-kit 的 clarify/analyze/converge 质量门设计。
