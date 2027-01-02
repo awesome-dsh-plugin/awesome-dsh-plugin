@@ -3,7 +3,7 @@ import test from 'node:test'
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, sep } from 'node:path'
-import { readEntries, validateEntries } from './lib/entries.mjs'
+import { readEntries, validateEntries, dumpEntry } from './lib/entries.mjs'
 
 const ENTRY = [
   'url: https://github.com/owner/repo',
@@ -62,4 +62,18 @@ test('icon: a GitHub-hosted raster tile is accepted, foreign hosts and SVG are r
   assert.equal(foreign.some((p) => p.includes('"icon" must be hosted on GitHub')), true, foreign.join('\n'))
   const svg = validateEntries([{ ...base, icon: 'https://raw.githubusercontent.com/owner/repo/main/assets/icon.svg' }])
   assert.equal(svg.some((p) => p.includes('raster image')), true, svg.join('\n'))
+})
+
+
+test('install profile is optional and limited to fixed shell-safe names', () => {
+  const base = { url: 'https://github.com/owner/repo', name: 'owner/repo', category: 'ui', description: { en: 'One line.' } }
+  assert.deepEqual(validateEntries([base]), [])
+  for (const install_profile of ['web', 'desktop']) {
+    const entry = { ...base, install_profile }
+    assert.deepEqual(validateEntries([entry]), [])
+    assert.match(dumpEntry(entry), new RegExp(`install_profile: ${install_profile}`))
+  }
+  for (const install_profile of ['unknown', 'desktop; echo unsafe', '', null, ['desktop']]) {
+    assert.ok(validateEntries([{ ...base, install_profile }]).some(p => p.includes('"install_profile"')))
+  }
 })
