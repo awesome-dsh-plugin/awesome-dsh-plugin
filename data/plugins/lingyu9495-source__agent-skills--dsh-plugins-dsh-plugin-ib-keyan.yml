@@ -1,0 +1,7 @@
+url: https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-ib-keyan
+name: lingyu9495-source/agent-skills#dsh-plugin-ib-keyan
+category: professional
+tarball: https://github.com/lingyu9495-source/agent-skills/releases/download/docgen-plugins-v1.0.0/dsh-plugin-ib-keyan-1.0.0.tgz
+description:
+  zh: "投行级可研引擎：上卷按发改委 2023 大纲成稿（政府 11 章 / 企业 10 章）并做六表勾稽，下卷按投委会 IC 备忘录出决策摘要（DCF / 可比公司 / 可比交易、三情景、敏感性临界点、退出路径）。一键生成 Word 可研、Excel 测算套表与 IC 一页纸。适合立项报批、贷款可研、产业基金投委会。"
+  en: "IB-grade feasibility study engine: NDRC 2023 outline drafting (11/10 chapters) with six-table reconciliation, plus investment-committee memo (DCF, comps, precedents, scenarios, sensitivities, exit). Outputs Word report, Excel model, and IC one-pager."
