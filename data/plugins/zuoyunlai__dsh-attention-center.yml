@@ -2,6 +2,6 @@ url: https://github.com/zuoyunlai/dsh-attention-center
 name: zuoyunlai/dsh-attention-center
 category: ui
 description:
-  en: Aggregates scheduled reminders, session todos and unread sessions into a session-header bell and an optional sidebar panel for DeepSeek Harness.
-  zh: 把定时提醒、会话待办与未读会话聚合到会话头部铃铛和可选侧边栏入口的 DeepSeek Harness 插件。
+  en: 'Aggregates scheduled reminders, session todos and unread sessions into a session-header bell and an optional sidebar panel for DeepSeek Harness, with eight UI languages.'
+  zh: '把定时提醒、会话待办与未读会话聚合到会话头部铃铛和可选侧边栏入口的 DeepSeek Harness 插件，支持 8 种语言界面。'
 icon: https://raw.githubusercontent.com/zuoyunlai/dsh-attention-center/main/assets/icon.png
