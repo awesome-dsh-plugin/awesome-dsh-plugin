@@ -1,0 +1,6 @@
+url: https://github.com/Silhouette0617/dsh-trajectory-translation
+name: Silhouette0617/dsh-trajectory-translation
+category: ui
+description:
+  en: 'Translates settled Trajectory reasoning into Chinese and summarizes assistant and tool records, with independent DSH model and reasoning-effort choices and inline connection tests.'
+  zh: '在 DSH 的 Trajectory 检查器中把已完成的思考翻译成简体中文，并总结助手和工具记录，可独立选择模型与思考强度并进行链接测试。'
