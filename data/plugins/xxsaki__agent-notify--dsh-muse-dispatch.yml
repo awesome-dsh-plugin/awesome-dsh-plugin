@@ -1,0 +1,6 @@
+url: https://github.com/xxsaki/agent-notify/tree/main/dsh-muse-dispatch
+name: xxsaki/agent-notify#dsh-muse-dispatch
+category: notify
+description:
+  en: 'Agent Notify companion for Muse task dispatch: wakes a mapped idle DeepSeek Harness session when its project has an unclaimed instruction, so the session claims the instruction with wait_instruction, executes it, reports back with notify and stops; also edits the core mail settings and can register notify and wait_instruction as DSH native tools.'
+  zh: 'Agent Notify 的 Muse 派活配套插件：映射的 DSH 会话空闲且项目有未领取指令时将其唤醒，由会话用 wait_instruction 领取指令并执行，执行完用 notify 回报后停下；设置页可编辑核心邮件配置，还可将 notify 与 wait_instruction 注册为 DSH 原生工具。'
