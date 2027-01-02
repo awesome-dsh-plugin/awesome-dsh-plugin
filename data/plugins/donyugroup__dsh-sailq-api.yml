@@ -1,0 +1,8 @@
+url: https://github.com/donyugroup/dsh-sailq-api
+name: donyugroup/dsh-sailq-api
+category: model
+description:
+  en: Connects DeepSeek Harness to SailQ with a single sign-in across active regions or a manually entered API key. Lists available chat models, shows regional balances and prices, and lets users select or create keys.
+  zh: 登录一次即可接入 SailQ 已开通的各个节点，查看余额和模型价格，选择或创建 API Key，自动加载可用聊天模型。也支持手动填写密钥。
+icon: https://raw.githubusercontent.com/donyugroup/dsh-sailq-api/main/icon.png
+tarball: https://github.com/donyugroup/dsh-sailq-api/releases/download/v0.6.0/dsh-sailq-api-0.6.0.tgz
