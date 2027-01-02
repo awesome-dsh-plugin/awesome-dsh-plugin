@@ -1,0 +1,6 @@
+url: https://github.com/lvr0/dsh-aux-failover
+name: lvr0/dsh-aux-failover
+category: model
+description:
+  en: Automatically retries the next model when a DSH auxiliary model call (session titles, translations, timeline reports, and similar small jobs) fails before producing output, while leaving the main chat model untouched.
+  zh: DSH 辅助模型（起标题、翻译、时间线报告等）报错时，自动按顺序换下一个模型重试，主对话模型不动。
