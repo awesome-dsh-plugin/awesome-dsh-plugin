@@ -1,0 +1,8 @@
+url: https://github.com/lrgtaiji/dsh-goal-relentless
+name: lrgtaiji/dsh-goal-relentless
+category: workflow
+icon: https://raw.githubusercontent.com/lrgtaiji/dsh-goal-relentless/main/assets/icon-180.png
+tarball: https://github.com/lrgtaiji/dsh-goal-relentless/releases/download/v1.1.0/dsh-goal-relentless-1.1.0.tgz
+description:
+  en: 'DeepSeek Harness goal persistence plugin: rejects update_goal(action="blocked"), extends exhausted round budgets, resumes interrupted rounds, and scans existing goals on activation; locks completion behind goal_verify, which requires objective-derived criteria with concrete evidence and at least one successful tool call after the latest goal change, round, or user message. Supports native and PTC nested tool events; verification is an explicit self-check, not an independent evaluator.'
+  zh: 'DeepSeek Harness 目标持续执行插件：拒绝 update_goal(action="blocked")，轮次耗尽时自动扩容，恢复中断的续行，启用或重载时扫描已有目标；完成前必须通过 goal_verify，提供由目标拆出的验收标准、具体证据，以及最新 goal 变更、轮次或用户消息之后至少一次成功的工具调用。兼容 Native 与 PTC 嵌套工具事件；验证是显式自检，不是独立评估器。'
