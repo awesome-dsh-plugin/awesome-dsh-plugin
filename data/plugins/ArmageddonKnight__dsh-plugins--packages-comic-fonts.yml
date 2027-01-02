@@ -1,0 +1,7 @@
+url: https://github.com/ArmageddonKnight/dsh-plugins/tree/main/packages/comic-fonts
+name: ArmageddonKnight/dsh-plugins#comic-fonts
+category: theme
+description:
+  en: Serves the bundled Comic Mono (MIT) and Comic Neue (OFL 1.1) webfonts and injects their @font-face rules into the Web page.
+  zh: 提供内置的 Comic Mono（MIT）与 Comic Neue（OFL 1.1）网页字体，并向 Web 页面注入对应的 @font-face 规则。
+icon: https://raw.githubusercontent.com/ArmageddonKnight/dsh-plugins/main/market/icons/comic-fonts.png
