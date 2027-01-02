@@ -1,0 +1,6 @@
+url: https://github.com/liuhanyang0929-ui/dsh-remaining-balance
+name: liuhanyang0929-ui/dsh-remaining-balance
+category: usage
+description:
+  en: Shows the current account's remaining balance next to token usage below the chat composer and refreshes every 15 seconds.
+  zh: 在聊天输入框下方与 token 用量并列显示当前账户的剩余余额，并每 15 秒自动刷新。
