@@ -1,0 +1,6 @@
+url: https://github.com/fly206/dsh-device-access
+name: fly206/dsh-device-access
+category: security
+description:
+  en: Lets the agent request user-approved, session-scoped access to allow-listed host character devices from inside the DSH bwrap sandbox through host_devices, request_device_access, device_bash and revoke_device_access tools.
+  zh: 在用户审批和白名单约束下，让 Agent 从 DSH 的 bwrap 沙箱内临时访问宿主字符设备，提供 host_devices、request_device_access、device_bash 与 revoke_device_access 工具。

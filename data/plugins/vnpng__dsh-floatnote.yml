@@ -1,0 +1,6 @@
+url: https://github.com/vnpng/dsh-floatnote
+name: vnpng/dsh-floatnote
+category: ui
+description:
+  en: A session-layer draggable floating note, supporting Markdown notes and image snapshots, isolated per DSH session.
+  zh: 会话层的可拖动浮窗笔记，支持Markdown笔记与图片快照，按 DSH 会话隔离。

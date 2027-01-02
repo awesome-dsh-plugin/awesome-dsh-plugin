@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-tz-doctor
+name: MeliodasYa/dsh-tz-doctor
+category: dev
+description:
+  en: 'Zero-token Timezone, DST, and calendar trap scanner for JS/TS and Python detecting week-year YYYY format bugs, ISO date-only UTC shifts, 86400s DST drift, naive datetimes, getMonth()===12, and implicit host timezones.'
+  zh: '零 Token 时区与夏令时日历陷阱扫描器：支持 JS/TS 与 Python，捕获周年 YYYY 误用、纯日期 UTC 零点偏移、86400 秒夏令时漂移、裸 datetime 及 getMonth()===12 死代码。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-tz-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-tz-doctor/releases/download/v0.1.0/dsh-tz-doctor-0.1.0.tgz

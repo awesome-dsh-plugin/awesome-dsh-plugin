@@ -1,0 +1,6 @@
+url: https://github.com/fly206/dsh-wenxin-panel
+name: fly206/dsh-wenxin-panel
+category: ui
+description:
+  en: Adds a Wenxin sidebar entry that opens Baidu Wenxin Assistant in a main panel via a cross-origin iframe, with reload and open-in-new-tab controls.
+  zh: 在 DSH 侧边栏添加「文心助手」入口，在主面板中以跨源 iframe 打开百度文心助手，支持重新加载与在新标签页打开。

@@ -1,0 +1,6 @@
+url: https://github.com/python012/dsh-blips
+name: python012/dsh-blips
+category: notify
+description:
+  en: 'Token-stream sonification for DeepSeek Harness: distinct blips for text, reasoning, tool calls, results, completion and errors.'
+  zh: '为 DeepSeek Harness 提供 token 流声音提示：用不同音色区分正文、思考、工具调用、工具结果、任务完成与错误。'

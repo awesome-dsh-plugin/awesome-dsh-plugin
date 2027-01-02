@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-draft
+name: miorin-chan/dsh-session-draft
+category: ui
+description:
+  en: 'Displays a pencil icon in the sidebar beside idle conversations that have unsent draft text in the composer while yielding to live activity indicators.'
+  zh: '在左侧栏有未发送输入框草稿的空闲会话旁显示铅笔标记，并在会话有运行或待办状态时自动让位给原生指示器。'

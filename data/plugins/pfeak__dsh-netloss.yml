@@ -1,0 +1,6 @@
+url: https://github.com/pfeak/dsh-netloss
+name: pfeak/dsh-netloss
+category: ui
+description:
+  en: 'Resident packet-loss pill above the chat composer: the host pings up to four targets with the system ping, the page shows loss rate, average latency and a history sparkline, and clicking the pill opens settings for targets, sampling interval and the statistics window, saved under the DSH home directory.'
+  zh: 对话输入框上方的常驻丢包率胶囊：宿主用系统 ping 探测最多四个目标，页面实时显示丢包率、平均延迟与历史柱线，点胶囊可设置探测地址、采样间隔与统计窗口，配置保存在 DSH 主目录下。

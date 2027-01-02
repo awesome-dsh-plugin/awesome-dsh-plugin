@@ -1,0 +1,7 @@
+url: https://github.com/jackywang1301/dsh-upgrade-skill
+name: jackywang1301/dsh-upgrade-skill
+category: skill
+description:
+  en: 'Ships a Windows DeepSeek Harness upgrade skill for machines where the official installer fails: verify the update signature and SHA-512, extract the payload, pause watcher tasks, wait for DSH to exit, keep a rollback backup, replace program files, and preserve data and workspace.'
+  zh: 适用于官方安装器失败的 Windows DeepSeek Harness 升级技能：校验更新包签名与 SHA-512、安全解包、暂停守护任务、等待 DSH 退出、保留回滚备份、替换程序文件，并保留 data 与 workspace。
+icon: https://raw.githubusercontent.com/jackywang1301/dsh-upgrade-skill/main/assets/icon-180.png

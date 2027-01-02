@@ -1,0 +1,6 @@
+url: https://github.com/iTraceur/dsh-wechat-mp-search
+name: iTraceur/dsh-wechat-mp-search
+category: tools
+description:
+  en: Search WeChat official account articles via Sogou WeChat search and fetch article content, with an isomorphic MCP server entry.
+  zh: 通过搜狗微信搜索检索微信公众号文章并抓取正文，提供同构的 MCP server 入口。

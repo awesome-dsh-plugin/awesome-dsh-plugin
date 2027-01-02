@@ -1,0 +1,5 @@
+url: https://github.com/China-sanxiu/dsh-pet-fish
+name: China-sanxiu/dsh-pet-fish
+category: fun
+description: {en: 'Unofficial DSH Pet fork (based on dsh-pet 0.4.9) with a local line bank, mood and long-term memory, local speech (VITS/Piper), a zero-cost model guard, a local model manager, /learn local-material Q&A and on-demand screen look. Chat history, memory and attachments require a DSH login; only loopback state, config and broadcast stay anonymous, and chat and voice need a local token. Code MIT; artwork is noncommercial.', zh: '非官方 DSH Pet 分支（基于 dsh-pet 0.4.9）：本地台词库、情绪与长期记忆、本地语音（VITS/Piper）、零费用模型守卫、本地模型管家、/learn 本地资料问答与按需看屏幕。聊天记录、记忆与附件需要 DSH 登录；仅本机回环的状态、配置和广播保持匿名，聊天与语音需本机令牌。代码 MIT；素材为非商业授权。'}
+icon: https://raw.githubusercontent.com/China-sanxiu/dsh-pet-fish/main/assets/logo.png

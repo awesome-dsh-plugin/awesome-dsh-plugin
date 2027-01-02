@@ -1,0 +1,6 @@
+url: https://github.com/idoall/dsh-oath
+name: idoall/dsh-oath
+category: workflow
+description:
+  en: Supervises long-running agent work with frozen goals, scoped tasks, plugin-run probes, deterministic acceptance checks, and zero-history session relay.
+  zh: 通过冻结目标、限制任务写域、由插件运行探针与确定性验收，以及零历史会话接力，督导 AI 长期运行任务。

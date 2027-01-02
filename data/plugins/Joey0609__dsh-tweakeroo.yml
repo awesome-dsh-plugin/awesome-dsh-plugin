@@ -1,0 +1,7 @@
+url: https://github.com/Joey0609/dsh-tweakeroo
+name: Joey0609/dsh-tweakeroo
+category: ui
+description:
+  en: 'All-in-one DSH quality-of-life plugin with 30+ opt-in tweaks, all off by default. Covers workspace sorting and appearance, session search and archive cleanup, composer and attachment enhancements, prompt presets/polish/follow-ups, model groups and smooth streaming, LAN access, notifications, and sounds. Note: registers HTTP routes without DSH route admission.'
+  zh: 一站式 DSH 体验增强插件，30+ 项微调全部默认关闭、按需开启。涵盖工作区排序与外观、会话搜索与归档清理、输入框与附件增强、提示词预设/润色/追问、模型分组与丝滑输出、局域网访问及通知提示音。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Joey0609/dsh-tweakeroo/main/assets/icon-180.png

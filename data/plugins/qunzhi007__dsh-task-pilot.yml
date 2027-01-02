@@ -1,0 +1,7 @@
+url: https://github.com/qunzhi007/dsh-task-pilot
+name: qunzhi007/dsh-task-pilot
+category: workflow
+description:
+  en: 'Unattended DeepSeek Harness project automation: full fixed instructions live in the system prompt (never compacted), so long tasks never forget their original requirements; later rounds send only "继续" ("continue"), cutting repeated tokens and keeping long-task cache hit up to 99% on cache-supporting models. Also supports approval auto-answer, dangerous-script auto-review, direction auto-correction, progress auto-analysis, context-overflow session rotation, plan-from-solution, trash safety, and dual-project collaboration. Note: registers HTTP routes without DSH route admission.'
+  zh: 'DeepSeek Harness 无人值守自动化完成项目：完整固定指令注入系统提示词且不会被压缩，长任务全程常驻、模型不会忘记最初需求；后续每轮只发送"继续"，大幅减少重复 token 消耗，长任务在支持缓存的模型上缓存命中率可达 99%。同时支持自动审批代答、危险脚本自动审查、实施方向自动纠偏、实施情况自动分析、上下文过大自动换新会话、按方案自动建计划、项目回收站防误删、双项目协同。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
+icon: https://raw.githubusercontent.com/qunzhi007/dsh-task-pilot/main/assets/icon-180.png

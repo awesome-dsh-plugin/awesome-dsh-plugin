@@ -1,0 +1,7 @@
+url: https://github.com/329604421/dsh-goodluck
+name: 329604421/dsh-goodluck
+category: tools
+description:
+  en: 'A local-only lottery ledger in the DSH workbench covering SSQ and DLT tickets, a 54-week purchase heatmap, photo intake, draw sync and number suggestions routed to fresh sessions as bundled skills; data stays in a local JSON file.'
+  zh: 'DSH 工作台里的纯本地购彩台账：记录双色球与大乐透票面、54 周购彩热力日历，拍照识别、开奖同步与号码推荐都通过新建会话预填技能交给 Agent，数据只存本机。'
+icon: https://raw.githubusercontent.com/329604421/dsh-goodluck/main/assets/icon-180.png

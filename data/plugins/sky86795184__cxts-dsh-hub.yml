@@ -1,0 +1,8 @@
+url: https://github.com/sky86795184/cxts-dsh-hub
+name: sky86795184/cxts-dsh-hub
+category: model
+description:
+  en: 'CxTS Hub workspace for DeepSeek Harness: syncs CxTS models, signs in with account name and API key, tracks balances and usage, and generates images and videos.'
+  zh: '创想通算工作台：同步创想通算模型，使用账号名称与 API Key 登录，查看余额与用量，并生成图片和视频。'
+icon: https://raw.githubusercontent.com/sky86795184/cxts-dsh-hub/main/assets/icon.png
+tarball: https://github.com/sky86795184/cxts-dsh-hub/releases/download/v1.1.2/dsh-hub-1.1.2.tgz

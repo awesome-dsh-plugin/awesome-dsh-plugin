@@ -1,0 +1,7 @@
+url: https://github.com/awaYFawa/dsh-fastboot
+name: awaYFawa/dsh-fastboot
+category: tools
+description:
+  en: Cold-start and plugin-read optimizer with V8 binary disk cache, lazy loading, and lossless revert.
+  zh: DeepSeek Harness 冷启动与插件读取加速插件，支持 V8 磁盘缓存、按需懒加载与一键无损还原。
+icon: https://raw.githubusercontent.com/awaYFawa/dsh-fastboot/main/assets/icon-180.png

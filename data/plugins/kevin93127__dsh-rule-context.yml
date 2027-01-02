@@ -1,0 +1,6 @@
+url: https://github.com/kevin93127/dsh-rule-context
+name: kevin93127/dsh-rule-context
+category: workflow
+description:
+  en: 'Manage global and project-level L0/L1 rules for DeepSeek Harness from a settings page: load L1 packs on demand via rule_context_load; apply per-turn routing and skill-catalog checks, automatic scope rerouting, pre-write confirmations, and generic guard.obligations at before-tool/turn-end checkpoints (block, steer, warn); run one-click read-only rule analysis with severity, convergence, and L0-budget gates; and preview one-click obligation suggestions before applying.'
+  zh: '在规则管理设置页中管理 DeepSeek Harness 的用户级与项目级 L0/L1 规则：通过 rule_context_load 按需加载 L1，支持每轮路由与 skill 目录核验、范围变化自动重路由、写入前确认，以及 before-tool / turn-end 通用工具义务门禁 guard.obligations（block / steer / warn）；并提供带 finding 严重度、收敛门禁与 L0 预算校验的一键只读解析，以及先预览再应用的一键工具义务配置。'

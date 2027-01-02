@@ -1,0 +1,7 @@
+url: https://github.com/2994650874-coder/dsh-session-selection-export
+name: 2994650874-coder/dsh-session-selection-export
+category: session
+icon: https://raw.githubusercontent.com/2994650874-coder/dsh-session-selection-export/main/docs/icon.png
+description:
+  en: Select turns, messages, recorded reasoning, tool results and attachments from the session header menu and export them locally as Markdown or HTML.
+  zh: 从会话标题栏菜单按轮次或类别勾选消息、已记录的思考内容、工具结果和附件，在本地导出为 Markdown 或 HTML。

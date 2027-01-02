@@ -1,0 +1,7 @@
+url: https://github.com/hy-0003/dsh-resume-latex
+name: hy-0003/dsh-resume-latex
+category: ui
+description:
+  en: 'A local-first XeLaTeX resume workbench for DSH with eight industry and academic templates, form editing, in-panel DSH chat, live PDF preview and export, and source editing. Requires local XeLaTeX.'
+  zh: 'DSH 里的本地优先 LaTeX 简历工作台，内置 8 款行业与学术模板，支持表单编辑、面板内 DSH 对话改稿、实时 PDF 预览与导出以及源码编辑；需要本机安装 XeLaTeX。'
+icon: https://raw.githubusercontent.com/hy-0003/dsh-resume-latex/main/assets/icon-180.png

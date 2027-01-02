@@ -1,0 +1,6 @@
+url: https://github.com/cc11235/dsh_qa
+name: cc11235/dsh_qa
+category: dev
+description:
+  en: 'Tracks defects from DSH coding sessions and user reports in a local kanban board, with agent tools for recording and verification, plus archiving and duplicate merging. Note: registers HTTP routes without DSH route admission.'
+  zh: 在本地看板中追踪 DSH 编码会话与用户反馈中的缺陷，提供 Agent 工具用于登记与验证，并支持归档与重复合并。注：注册了未接入 DSH 路由准入的 HTTP 路由。

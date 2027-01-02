@@ -1,0 +1,6 @@
+url: https://github.com/HuanLinOTO/dsh-neartoken
+name: HuanLinOTO/dsh-neartoken
+category: model
+description:
+  en: Connect New API sites as DSH model providers with device-auth sign-in, a channel-grouped 3-level model selector, model allowlists, and image generation.
+  zh: 将 New API 站点接入 DSH 作为模型供应商，支持设备授权登录、按渠道分组的三级模型选择器、模型白名单及生图工具。

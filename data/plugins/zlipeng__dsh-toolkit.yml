@@ -1,0 +1,6 @@
+url: https://github.com/zlipeng/dsh-toolkit
+name: zlipeng/dsh-toolkit
+category: ui
+description:
+  en: 'DeepSeek Harness bundle: a cross-workspace pinned-sessions bar, a sidebar panel to hide the hover archive and More buttons and show full truncated goal text, and a per-conversation OpenCode Go session header.'
+  zh: 'DeepSeek Harness 插件套件：跨工作区置顶会话栏，可在侧栏开关隐藏悬停归档按钮、隐藏“更多”按钮与目标全文悬停提示，并为 OpenCode Go 推理请求补充每会话请求头。'

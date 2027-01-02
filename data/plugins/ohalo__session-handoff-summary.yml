@@ -1,0 +1,6 @@
+url: https://github.com/ohalo/session-handoff-summary
+name: ohalo/session-handoff-summary
+category: session
+description:
+  en: 'Auto-summarize sessions on idle or close, and inject the latest summaries into new sessions. Note: registers HTTP routes without DSH route admission.'
+  zh: 会话闲置或关闭后自动生成交接摘要，并把最近摘要注入新会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

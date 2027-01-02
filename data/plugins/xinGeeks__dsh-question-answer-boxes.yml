@@ -1,0 +1,7 @@
+url: https://github.com/xinGeeks/dsh-question-answer-boxes
+name: xinGeeks/dsh-question-answer-boxes
+category: ui
+description:
+  en: Adds an answer box after each numbered question in DSH replies, with local drafts and submission status.
+  zh: 在 DSH 回复的每道编号问题后插入回答框，支持本地草稿和提交状态。
+icon: https://raw.githubusercontent.com/xinGeeks/dsh-question-answer-boxes/main/assets/icon-180.png

@@ -1,0 +1,7 @@
+url: https://github.com/luckyzhou666/dsh-voiceover
+name: luckyzhou666/dsh-voiceover
+category: ui
+description:
+  en: Requires visible narration before tool calls and renders it as compact progress commentary within the execution flow.
+  zh: 要求模型在调用工具前输出可见旁白，并将旁白以紧凑的过程说明呈现在执行流中。
+icon: https://raw.githubusercontent.com/luckyzhou666/dsh-voiceover/master/docs/assets/icon.png

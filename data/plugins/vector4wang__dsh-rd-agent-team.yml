@@ -1,0 +1,7 @@
+url: https://github.com/vector4wang/dsh-rd-agent-team
+name: vector4wang/dsh-rd-agent-team
+category: workflow
+icon: https://raw.githubusercontent.com/vector4wang/dsh-rd-agent-team/main/assets/icon-180.png
+description:
+  en: 'Native-first R&D Agent Team orchestrator for DSH: configure arbitrary role nodes with per-node models and optional Agent Presets, sync live agentTeam and subagentCatalog projections, record structured artifacts, evidence, handoffs, peer-review gates, and Git writeScopes checks via rd_team_* tools, and monitor runs in a light/dark dual-mode Team Board with swimlane/DAG views and handoff replay. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: 'DSH 原生优先研发 Agent Team 编排插件：可自定义任意角色节点、独立模型与可选 Agent Preset，实时订阅 agentTeam 与 subagentCatalog 投影，通过 rd_team_* 结构化工具串行记录产物、证据、交接、互审门禁与 Git writeScopes 范围核验，并提供深浅色自适应双形态团队看板（泳道/DAG 切换、消息流光回放、直达成员子会话）。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'

@@ -1,0 +1,7 @@
+url: https://github.com/LZ-jun/dsh-rea-toggle
+name: LZ-jun/dsh-rea-toggle
+category: tools
+description:
+  en: 'Adds a sidebar switch that mounts or withdraws REA MCP tools and its runtime skill, with on-demand tool loading and editable paths, environment variables, and a connection status panel.'
+  zh: '在侧栏增加 REA 开关，一键挂载或撤回 REA MCP 工具与运行时技能；支持按需加载工具、配置路径和环境变量，并显示连接状态。'
+icon: https://raw.githubusercontent.com/LZ-jun/dsh-rea-toggle/main/assets/icon-180.png

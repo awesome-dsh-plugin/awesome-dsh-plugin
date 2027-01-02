@@ -1,0 +1,6 @@
+url: https://github.com/abalika/dsh-mode-switch
+name: abalika/dsh-mode-switch
+category: ui
+description:
+  en: Adds a switch beneath the Harness and DeepSeek logos to toggle between the local Harness UI and the official DeepSeek Chat website in the same desktop window, preserving Harness drafts and editor focus on Ctrl+Alt+D round trips, with optional persistent login storage on supported Windows builds.
+  zh: 在 Harness 与 DeepSeek 的标识下方提供切换入口，在同一桌面窗口内在本地 Harness 界面与 DeepSeek 官网聊天页之间切换，保留 Harness 草稿，并在使用 Ctrl+Alt+D 往返切换时恢复原输入焦点；受支持的 Windows 版本还可选择持久保存登录状态。

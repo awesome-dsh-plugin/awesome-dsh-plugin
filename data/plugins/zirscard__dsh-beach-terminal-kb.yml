@@ -2,7 +2,7 @@ url: https://github.com/zirscard/dsh-beach-terminal-kb
 name: zirscard/dsh-beach-terminal-kb
 category: ui
 description:
-  en: 'A knowledge-base viewer panel for DeepSeek Harness: browse a folder tree of notes, fuzzy-search, highlight and comment on passages, draw an Obsidian-style knowledge graph, trace LLM-wiki source-to-page associations, browse and install Obsidian community plugins, and open a defect-posture view that deep-scans the library and buckets every verified defect by whether your rectification probe ever looked at it — missed, unlogged, or already known — with file:line evidence, a suggested action and candidate fix locations. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 为 DeepSeek Harness 增加一个知识库查看面板：按目录树浏览笔记、模糊检索、对段落高亮并评论、画 Obsidian 口径的知识图谱、追溯 LLM Wiki 风格的「知识页←源材料」关联、浏览并安装 Obsidian 社区插件；另有「缺陷态势」视图，深扫全库并按「你的整改探针到底看没看过」给每条已核实的缺陷定象限（没深入 / 漏记 / 已知），附文件与行号证据、建议动作与候选修复位置。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'A knowledge-base viewer panel for DeepSeek Harness: browse a folder tree of notes, fuzzy-search, highlight and comment on passages, draw an Obsidian-style knowledge graph, trace LLM-wiki source-to-page associations, browse and install Obsidian community plugins, and open a defect-posture view that deep-scans the library and buckets every verified defect by whether your rectification probe ever looked at it — missed, unlogged, or already known — with file:line evidence, a suggested action and candidate fix locations.'
+  zh: 为 DeepSeek Harness 增加一个知识库查看面板：按目录树浏览笔记、模糊检索、对段落高亮并评论、画 Obsidian 口径的知识图谱、追溯 LLM Wiki 风格的「知识页←源材料」关联、浏览并安装 Obsidian 社区插件；另有「缺陷态势」视图，深扫全库并按「你的整改探针到底看没看过」给每条已核实的缺陷定象限（没深入 / 漏记 / 已知），附文件与行号证据、建议动作与候选修复位置。
 icon: https://raw.githubusercontent.com/zirscard/dsh-beach-terminal-kb/main/icon.png
-tarball: https://github.com/zirscard/dsh-beach-terminal-kb/releases/download/v0.4.1/dsh-beach-terminal-kb.tgz
+tarball: https://github.com/zirscard/dsh-beach-terminal-kb/releases/download/v0.4.2/dsh-beach-terminal-kb.tgz

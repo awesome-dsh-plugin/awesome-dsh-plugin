@@ -1,0 +1,7 @@
+url: https://github.com/seventqiyan/dsh-opencode-cache-router
+name: seventqiyan/dsh-opencode-cache-router
+category: model
+description:
+  en: 'OpenCode Go account pool with prompt-cache-aware routing: one routing id stays with a session so the upstream prefix cache keeps hitting, and the route rotates only after two consecutive cold turns, a rewritten prompt prefix, an idle gap, or a cold route that stays slow. Accounts are picked by live quota with per-account cooldowns, per-model quarantine and an optional fallback provider; a settings panel covers keys, quota, cost, official CSV usage and model visibility.'
+  zh: 'OpenCode Go 账号池与前缀缓存感知路由：一条会话保持同一个路由 id 以命中上游前缀缓存，只在连续两轮命中偏低、提示词前缀被改写、空闲超时或冷路由持续偏慢时换路由；按实时配额选号，带单账号冷却、单模型隔离与整池耗尽后的可选回退 provider；设置页可管理密钥、额度、成本估算、官方 CSV 用量与模型可见性。'
+tarball: https://github.com/seventqiyan/dsh-opencode-cache-router/releases/latest/download/dsh-opencode-cache-router.tgz

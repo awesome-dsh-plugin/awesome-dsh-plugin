@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-acp-agents
+name: miorin-chan/dsh-acp-agents
+category: workflow
+description:
+  en: 'Delegates tasks to external ACP coding agents and runs multi-turn interactive ACP sessions in DSH, with per-profile model, reasoning effort, and session resumption.'
+  zh: '向外部 ACP 智能体委派任务并在 DSH 主界面进行多轮交互会话，支持按 profile 选择模型、推理档位与上下文恢复。'

@@ -1,0 +1,6 @@
+url: https://github.com/Haoming0311/dsh-timebox
+name: Haoming0311/dsh-timebox
+category: workflow
+description:
+  en: 'Delivery budget for the composer: set 20 minutes and the model sees the exact remaining time before every step, ships a rough-but-usable version by halfway, and at the deadline gets a 2-minute grace window before further exploration / new-work tools are denied while execution and delivery tools stay available. Adds a per-session timebox tool (status / request_more / deliver / stop) and a countdown pill under the input.'
+  zh: '输入框下方的交付预算：每一步让模型看到精确剩余时间，过半先交粗糙但可用的版本；到点后给 2 分钟收尾宽限，之后只拦截探索 / 新开工类工具，执行与交付类工具始终放行；带按会话的 timebox 工具（status / request_more / deliver / stop）与输入框倒计时胶囊。'

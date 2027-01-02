@@ -1,0 +1,7 @@
+url: https://github.com/okamoto53515606/secure-ec-harness
+name: okamoto53515606/secure-ec-harness
+category: workflow
+icon: https://raw.githubusercontent.com/okamoto53515606/secure-ec-harness/main/assets/icon.png
+description:
+  en: 'Guest-checkout e-commerce template on AWS CDK and Stripe Checkout, operated by agent skills instead of an admin panel: setup, storefront, products and stock, orders and returns, shipping, marketing and incidents.'
+  zh: '基于 AWS CDK 与 Stripe Checkout 的游客结账电商模板，用智能体技能代替管理后台：初始设置、店铺页面、商品与库存、订单与退货、发货、营销与故障处理。'

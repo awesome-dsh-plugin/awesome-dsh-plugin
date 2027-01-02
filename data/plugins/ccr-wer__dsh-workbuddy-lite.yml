@@ -1,0 +1,6 @@
+url: https://github.com/ccr-wer/dsh-workbuddy-lite
+name: ccr-wer/dsh-workbuddy-lite
+category: model
+description:
+  en: 'Brings WorkBuddy (CN/Global), TRAE (CN/Global), Qoder (CN/Global) and paid subscriptions (Claude, ChatGPT/Codex, Antigravity) into DSH as model providers, with settings-page login and import, live quota probes, a per-turn quota pill, reasoning-effort selection in the model picker, and a token usage overview built from DSH session logs. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 WorkBuddy（国内/国际）、TRAE（国内/国际）、Qoder（国内/国际）与已付费订阅（Claude、ChatGPT / Codex、Antigravity）接入 DSH 作为模型供应商，设置页一键登录与导入、实时额度查询、回合结尾额度胶囊、模型推理强度选择，以及从 DSH 会话日志汇总的 token 用量总览。注：注册了未接入 DSH 路由准入的 HTTP 路由。

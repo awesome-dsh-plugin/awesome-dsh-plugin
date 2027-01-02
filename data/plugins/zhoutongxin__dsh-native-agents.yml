@@ -1,0 +1,6 @@
+url: https://github.com/zhoutongxin/dsh-native-agents
+name: zhoutongxin/dsh-native-agents
+category: agi
+description:
+  en: Switch between native Codex, Claude Code, Gemini and Grok CLI sessions in DeepSeek Harness. Older DSH versions may not enforce login for these HTTP routes (DSH route admission).
+  zh: 在 DeepSeek Harness 会话中切换 Codex、Claude Code、Gemini 和 Grok 的原生 CLI 会话。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。

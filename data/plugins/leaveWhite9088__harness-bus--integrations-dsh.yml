@@ -1,0 +1,7 @@
+url: https://github.com/leaveWhite9088/harness-bus/tree/main/integrations/dsh
+name: leaveWhite9088/harness-bus#dsh
+category: workflow
+icon: https://raw.githubusercontent.com/leaveWhite9088/harness-bus/main/assets/icon-512.png
+description:
+  en: 'Connects DeepSeek Harness to Harness Bus: registers the bundled harness-bus skill and exposes the bundled CLI path to shell tools, sharing the local daemon to dispatch 14 locally installed native AI coding CLIs (Claude Code, Codex, Antigravity, Kimi Code, and more) for parallel review, persistent topic threads, isolated Git worktree coding, and an optional local dashboard.'
+  zh: '将本地多工具协作总线 Harness Bus 接入 DeepSeek Harness：自动注册官方技能并向终端注入随包主程序路径，复用同一套本地守护进程，无需切换窗口即可调度本机已安装的 14 款原生 AI 编程 CLI（Claude Code、Codex、Antigravity、Kimi Code 等）执行并行评审、跨会话复用、Git 工作树隔离写码，并可按需拉起本地轻量仪表盘。'

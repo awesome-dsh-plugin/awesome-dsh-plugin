@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-resonance
+name: miorin-chan/dsh-resonance
+category: docs
+description:
+  en: 'Co-read PDF and LaTeX papers with a model on a workspace-shared spatial canvas of movable document readers and linked annotation cards.'
+  zh: '在工作区共享的空间画布上摆放可移动阅读器与关联批注卡片，与模型共同阅读 PDF 和 LaTeX 论文并围绕选中批注对话。'

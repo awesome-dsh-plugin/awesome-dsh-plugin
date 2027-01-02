@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-crlf-shield
+name: MeliodasYa/dsh-crlf-shield
+category: security
+description:
+  en: 'Zero-token CRLF, SMTP header, Host-header and log-forging auditor for JS/TS and Python flagging HTTP response header injection, SMTP header tampering, untrusted Host/X-Forwarded-Host URL building, unescaped log newline injection, and raw CRLF header concatenation, with guard helpers.'
+  zh: '零 Token CRLF 响应头、邮件头、Host 投毒与日志伪造审计器（JS/TS、Python）：揪出含回车换行的 HTTP 头拆分注入、SMTP 发信头字段未过滤、轻信 Host/X-Forwarded-Host 拼重置链接、日志换行伪造与原始 \r\n 拼接，并生成零依赖清洗函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-crlf-shield/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-crlf-shield/releases/download/v0.1.0/dsh-crlf-shield-0.1.0.tgz

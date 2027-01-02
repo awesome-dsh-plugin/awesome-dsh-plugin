@@ -2,5 +2,5 @@ url: https://github.com/appthin/dsh-mcp-manager-plus
 name: appthin/dsh-mcp-manager-plus
 category: ui
 description:
-  en: "MCP management page in DSH Settings: list, enable/disable, restart and delete MCP servers, edit them in form or JSON mode, expand a server to see the tools it registers, paste-import MCP configs from 14 tools (Claude Code, Cursor, Codex, VS Code and more) in one go, and bind a server to project directories so only sessions working inside them can see or call its tools."
-  zh: "DSH 设置中的 MCP 管理页：列出、启停、重启、删除 MCP 服务器，表单与 JSON 双模式编辑，展开可查看各服务器注册的工具，支持一次粘贴导入 Claude Code、Cursor、Codex、VS Code 等 14 种工具的 MCP 配置，并可把某个服务器绑定到指定项目目录——只有工作目录在其中的会话能看到并调用它的工具。"
+  en: 'MCP management page in DSH Settings: list, enable/disable, restart and delete MCP servers, edit them in form or JSON mode, expand a server to see the tools it registers, read each row''s real MCP connection state (connected / reconnecting / failed / missing credentials, with the failure reason on hover) instead of the plugin-mount phase, paste-import MCP configs from 14 tools (Claude Code, Cursor, Codex, VS Code and more) in one go, and bind a server to project directories so only sessions working inside them can see or call its tools. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 设置中的 MCP 管理页：列出、启停、重启、删除 MCP 服务器，表单与 JSON 双模式编辑，展开可查看各服务器注册的工具，每行显示真实的 MCP 连接状态（已连接 / 重连中 / 连接失败 / 缺少凭据，失败原因见悬停提示）而不是插件条目的挂载状态，支持一次粘贴导入 Claude Code、Cursor、Codex、VS Code 等 14 种工具的 MCP 配置，并可把某个服务器绑定到指定项目目录——只有工作目录在其中的会话能看到并调用它的工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

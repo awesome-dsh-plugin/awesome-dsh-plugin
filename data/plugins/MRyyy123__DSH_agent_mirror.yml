@@ -1,0 +1,6 @@
+url: https://github.com/MRyyy123/DSH_agent_mirror
+name: MRyyy123/DSH_agent_mirror
+category: workflow
+description:
+  en: 'A read-only DSH panel and tools that surface locally recorded thoughts, commands, outputs, and deliverables from ChatGPT (Codex) and Claude (Claude Desktop / Claude Code) sessions.'
+  zh: '只读的 DSH 面板与工具：在本机读取 ChatGPT（Codex）和 Claude（Claude Desktop / Claude Code）的会话记录，展示它们的思考、命令、输出与交付结果。'

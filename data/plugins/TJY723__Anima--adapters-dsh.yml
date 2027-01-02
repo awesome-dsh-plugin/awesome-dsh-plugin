@@ -1,0 +1,8 @@
+url: https://github.com/TJY723/Anima/tree/main/adapters/dsh
+name: TJY723/Anima#dsh
+category: memory
+description:
+  en: 'Per-workspace memory for DSH, read-only by default. Works alone with one editable note of up to 1,400 characters, or pairs with a running Anima service through a one-time code to bring a companion''s character and shared memories into the conversation. When paired, the text of your short messages is sent to that Anima service for lookup; saving new memories is a separate opt-in. Note: registers HTTP routes without DSH route admission.'
+  zh: 按工作区分开的 DSH 记忆，默认只读。可以单独使用，每个工作区存一段最多 1,400 字、随时可改的笔记；也可以用一次性连接码接上正在运行的 Anima 服务，把伙伴的性格和共同记忆带进对话。配对后，你发的短消息会送到该 Anima 服务用于查找；保存新记忆需要另外开启。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/TJY723/Anima/main/adapters/dsh/icon.png
+tarball: https://github.com/TJY723/Anima/releases/download/v1.3.0/dsh-anima-memory-1.3.0.tgz

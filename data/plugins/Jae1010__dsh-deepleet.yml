@@ -1,0 +1,7 @@
+url: https://github.com/Jae1010/dsh-deepleet
+name: Jae1010/dsh-deepleet
+category: tools
+icon: https://raw.githubusercontent.com/Jae1010/dsh-deepleet/main/docs/icon-180.png
+description:
+  en: 'DeepLeet (深度刷题) is a LeetCode (leetcode.cn / 力扣) practice workspace for DSH with a progress dashboard, daily problem, custom problem lists, favorites, contest schedule, an in-page editor with notes, and question-aware AI coaching. Note: registers HTTP routes without DSH route admission.'
+  zh: 深度刷题：DSH 里的力扣（LeetCode）算法题刷题工作台，提供刷题进度、每日一题、自定义题单、收藏与竞赛日程，内置带计时和笔记的做题页，并支持结合题面的多轮 AI 陪练。注：注册了未接入 DSH 路由准入的 HTTP 路由。

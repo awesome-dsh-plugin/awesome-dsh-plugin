@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-license-sbom
+name: MeliodasYa/dsh-license-sbom
+category: workflow
+description:
+  en: 'Zero-token SPDX 2.3 boolean license solver, copyleft contamination auditor across npm, Python venvs, and Cargo, and one-click exporter for SPDX JSON SBOM and THIRD_PARTY_NOTICES.md.'
+  zh: '零 Token 开源许可证与 SBOM 审计插件：内置 SPDX 2.3 布尔求解器，横跨 npm、Python 与 Cargo 排查传染性许可证并一键生成规范 SBOM 与第三方声明。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-license-sbom/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-license-sbom/releases/download/v0.1.0/dsh-license-sbom-0.1.0.tgz

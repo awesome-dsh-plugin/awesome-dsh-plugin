@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-float-guard
+name: MeliodasYa/dsh-float-guard
+category: dev
+description:
+  en: 'Zero-token IEEE-754 financial precision and 64-bit integer ID scanner for JS/TS, Python, SQL, and Prisma: flags float money arithmetic, .toFixed() rounding drift, >2^53 integer truncation, and FLOAT/REAL currency columns.'
+  zh: '零 Token IEEE-754 浮点与资金精度守护插件：支持 JS/TS、Python、SQL 与 Prisma，精准排查浮点算账误差、.toFixed() 舍入陷阱、>2^53 雪花 ID 截断及数据库 FLOAT 金额列并附反例证明。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-float-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-float-guard/releases/download/v0.1.0/dsh-float-guard-0.1.0.tgz

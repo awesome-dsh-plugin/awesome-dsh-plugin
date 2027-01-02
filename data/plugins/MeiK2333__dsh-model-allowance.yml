@@ -1,0 +1,6 @@
+url: https://github.com/MeiK2333/dsh-model-allowance
+name: MeiK2333/dsh-model-allowance
+category: usage
+description:
+  en: Shows the balance or remaining allowance of the provider behind the current conversation model in the composer, with model switching and active usage-promotion badges.
+  zh: 在输入框旁显示当前会话模型对应厂商的余额或剩余额度，支持切换模型，并标注生效中的用量活动。

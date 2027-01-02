@@ -1,0 +1,7 @@
+url: https://github.com/wuyuanjiang1/dsh-widget
+name: wuyuanjiang1/dsh-widget
+category: ui
+description:
+  en: 'Interactive diagrams inside DSH chat: function plots with sliders, mind maps with step-by-step walkthrough, circuit sketches, KaTeX formulas and 3D scenes.'
+  zh: '在 DSH 对话里直接画可交互的图：带滑块调节的函数曲线、能逐支讲解的思维导图、电路示意、KaTeX 公式和三维场景。'
+icon: https://raw.githubusercontent.com/wuyuanjiang1/dsh-widget/main/icon.png

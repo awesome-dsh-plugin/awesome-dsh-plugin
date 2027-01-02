@@ -1,0 +1,7 @@
+url: https://github.com/tempest-01/dsh-requirement-coach
+name: tempest-01/dsh-requirement-coach
+category: workflow
+description:
+  en: Confirmation-first requirement shaping. The model prepares a draft with suggested options and editable defaults; edit only what is inaccurate, then receive a self-contained prompt with an action plan and acceptance criteria. Not an Agent tool blocker or execution gate.
+  zh: 确认式需求整理：模型先给草案、建议选项与可编辑的默认处理，你只改不对的部分，最后带走一份自包含提示词、执行方案与验收标准。不是 Agent 执行守门或工具拦截器。
+icon: https://raw.githubusercontent.com/tempest-01/dsh-requirement-coach/main/assets/icon-180.png

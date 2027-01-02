@@ -1,0 +1,7 @@
+url: https://github.com/fanmao87/dsh-followup
+name: fanmao87/dsh-followup
+category: ui
+icon: https://raw.githubusercontent.com/fanmao87/dsh-followup/main/assets/icon-180.png
+description:
+  en: 'Select conversation text to ask a follow-up in a right sidebar panel or a floating window, with the current session as context and without opening a new session; supports nested follow-ups and per-thread model and reasoning-effort selection. Note: registers HTTP routes without DSH route admission.'
+  zh: 选中对话文本，在右侧栏或浮窗中追问，保留当前会话上下文且不新建会话；支持嵌套追问以及按线程选择模型与推理强度。注：注册了未接入 DSH 路由准入的 HTTP 路由。

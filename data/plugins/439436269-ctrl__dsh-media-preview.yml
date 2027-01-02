@@ -1,0 +1,6 @@
+url: https://github.com/439436269-ctrl/dsh-media-preview
+name: 439436269-ctrl/dsh-media-preview
+category: ui
+description:
+  en: 'Video and audio preview in the right-Sidebar document preview, streamed with HTTP Range; the legacy name for dsh-preview-media.'
+  zh: '右侧栏文档预览中的视频与音频播放（HTTP Range 流式读取）；dsh-preview-media 的旧包名。'

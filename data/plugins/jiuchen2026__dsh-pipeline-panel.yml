@@ -1,0 +1,7 @@
+url: https://github.com/jiuchen2026/dsh-pipeline-panel
+name: jiuchen2026/dsh-pipeline-panel
+category: workflow
+description:
+  en: 'Your AI assistant finally gets a kanban: a five-station tool pipeline for DeepSeek Harness where one sentence becomes cards that move station by station, an acceptance evidence gate guards every ship, dependency and WIP gates keep the line honest, uncertain decisions pile into one wait-for-you inbox instead of guessed defaults, and every delivery ships with a dossier of product usage, test logs and changed files, plus stalled-card alerts, a compact machine-readable brief, a 24h timeline and desktop toasts, all zero-dependency in one sidebar.'
+  zh: '让 AI 的活儿真正看得见：DeepSeek Harness 的五站工具流水线看板——一句话提需求变成一张张逐站推进的卡，验收证据门把住交付关，依赖门与 WIP 闸让流水线不堵不乱，拿不准的决策攒进「等你拍板」一次回清而不是瞎猜默认，每笔交付还带成品用法、测试记录和改动文件的档案，外加停滞提醒、AI 紧凑简报、24 小时动态时间线和桌面通知，零依赖全收在一块侧边栏里。'
+icon: https://raw.githubusercontent.com/jiuchen2026/dsh-pipeline-panel/main/icon-180.png

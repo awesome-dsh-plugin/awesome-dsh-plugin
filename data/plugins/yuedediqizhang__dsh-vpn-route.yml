@@ -1,0 +1,6 @@
+url: https://github.com/yuedediqizhang/dsh-vpn-route
+name: yuedediqizhang/dsh-vpn-route
+category: tools
+description:
+  en: 'Hosts a local mihomo-family core inside DeepSeek Harness and routes outbound requests by rule, keeping domestic sites direct and sending foreign sites through your subscription nodes with automatic direct fallback. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 内托管本机 mihomo 内核并按其规则自动分流出境请求：国内站点直连、国外站点走你的订阅节点，内核不可用时自动回退直连。注：注册了未接入 DSH 路由准入的 HTTP 路由。

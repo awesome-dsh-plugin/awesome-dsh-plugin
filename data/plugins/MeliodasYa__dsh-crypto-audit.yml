@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-crypto-audit
+name: MeliodasYa/dsh-crypto-audit
+category: security
+description:
+  en: 'Zero-token cryptographic and TLS misuse scanner for JS/TS and Python catching unverified jwt.decode calls, non-timing-safe MAC comparisons, weak PRNG tokens, ECB or zero IVs, and disabled TLS verification.'
+  zh: '零 Token 密码学与 TLS 误用扫描器：覆盖 JS/TS 与 Python，捕获未验签 jwt.decode、时序漏洞 MAC 比对、Math.random() 生成令牌、ECB/零 IV 及关闭 TLS 校验。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-crypto-audit/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-crypto-audit/releases/download/v0.1.0/dsh-crypto-audit-0.1.0.tgz

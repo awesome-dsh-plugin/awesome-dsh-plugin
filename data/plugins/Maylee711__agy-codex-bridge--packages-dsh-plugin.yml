@@ -1,0 +1,8 @@
+url: https://github.com/Maylee711/agy-codex-bridge/tree/main/packages/dsh-plugin
+name: Maylee711/agy-codex-bridge#dsh-plugin
+category: workflow
+icon: https://raw.githubusercontent.com/Maylee711/agy-codex-bridge/main/packages/dsh-plugin/assets/icon-180.png
+tarball: https://github.com/Maylee711/agy-codex-bridge/releases/download/v3.5.0/dsh-agy-codex-bridge-3.5.0.tgz
+description:
+  en: Native Windows MCP bridge connecting DeepSeek Harness, Codex and Antigravity for multi-agent collaboration through a shared daemon, with read-only review and controlled write workflows.
+  zh: Windows 原生 MCP 桥接插件，使用共享服务连接 DeepSeek Harness、Codex 与 Antigravity，支持多智能体协作、只读审核及受控写入工作流。

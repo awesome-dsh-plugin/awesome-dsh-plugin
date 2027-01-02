@@ -1,0 +1,6 @@
+url: https://github.com/Lendo527/dsh-usage-radar
+name: Lendo527/dsh-usage-radar
+category: usage
+description:
+  en: Adds a sidebar footer entry showing the DeepSeek account balance, today's token usage and estimated cost, with a floating panel for per-model totals, a 14-day usage chart and an optional composer balance shortcut, plus estimated tokens, cost and third-party credits for each completed turn.
+  zh: 在左侧栏底部显示 DeepSeek 账户余额、今日 Token 消耗与估算花费，点开面板可看按模型拆分的总消耗与今日消耗、近 14 天用量走势和可选的输入框底部余额入口；每个已完成轮次还会显示预估 Token、花费与第三方积分。

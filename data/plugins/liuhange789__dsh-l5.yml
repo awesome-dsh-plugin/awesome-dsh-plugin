@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-l5
+name: liuhange789/dsh-l5
+category: dev
+description:
+  en: 'Validates one plugin directory against the publish contract, offline, covering manifest fields, the dsh.bundle.patch declaration, main entry, files allow-list, engines range, locale metadata, both READMEs, repository, provenance and credential-shaped strings, with an ordered fix plan for the checks that fail.'
+  zh: '离线按发布契约校验一个插件目录，覆盖 manifest 字段、dsh.bundle.patch 声明、入口、files 白名单、engines 区间、locale 元数据、两个 README、repository、provenance 与疑似凭据字符串，失败项给出有顺序的修改方案。'

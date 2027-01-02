@@ -1,0 +1,7 @@
+url: https://github.com/printfCYQ/dsh-plugins/tree/main/dsh-agent-skill-hub
+name: printfCYQ/dsh-plugins#dsh-agent-skill-hub
+category: skill
+description:
+  en: Aggregates 20+ coding agents' global skill directories and the workspace's project skills into two read-only agent tools (list_skills / read_skill), a right-sidebar panel, and optional session skill-catalog registration; every directory gets its own scan/catalog switch.
+  zh: 将 20+ 个 Coding Agent 的全局技能目录与工作区项目技能聚合为两个只读 Agent 工具（list_skills / read_skill）、右侧栏面板与可选的会话技能目录注册；每个目录拥有独立的「扫描 / 目录」开关。
+icon: https://raw.githubusercontent.com/printfCYQ/dsh-plugins/main/dsh-agent-skill-hub/icon.png

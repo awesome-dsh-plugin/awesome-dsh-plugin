@@ -1,0 +1,6 @@
+url: https://github.com/MuchA533753/dsh-rich-fence
+name: MuchA533753/dsh-rich-fence
+category: ui
+description:
+  en: Rich text-fence layouts for DeepSeek Harness chat - fold, callout, indent and columns rendered from Markdown code fences, with in-body Markdown.
+  zh: 为 DeepSeek Harness 聊天提供富文本围栏排版——把 fold、callout、indent、columns 渲染成可折叠块、提示框、缩进块与分栏，围栏体按 Markdown 渲染。

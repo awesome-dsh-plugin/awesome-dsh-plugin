@@ -1,0 +1,8 @@
+url: https://github.com/Kathris612/dsh-work-reminder
+name: Kathris612/dsh-work-reminder
+category: notify
+description:
+  en: Shows an in-app reminder and plays a short chime when a DSH assistant turn ends, with a silent desktop notification in the background when notifications are allowed.
+  zh: 在 DSH 助手的一轮工作结束时显示应用内提醒并播放短促提示音；窗口在后台且系统允许通知时，还会发送静音桌面通知。
+icon: https://raw.githubusercontent.com/Kathris612/dsh-work-reminder/main/assets/icon-180.png
+tarball: https://github.com/Kathris612/dsh-work-reminder/releases/download/v1.0.0/dsh-work-reminder-1.0.0.tgz

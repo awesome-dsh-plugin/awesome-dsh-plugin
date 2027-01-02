@@ -1,0 +1,6 @@
+url: https://github.com/peypey84/dsh-hotkey-screenshot
+name: peypey84/dsh-hotkey-screenshot
+category: tools
+description:
+  en: Captures and annotates a Windows screen region with a global hotkey and copies the result to the clipboard.
+  zh: 在 Windows 上通过全局快捷键截图、标注，并将结果复制到剪贴板。

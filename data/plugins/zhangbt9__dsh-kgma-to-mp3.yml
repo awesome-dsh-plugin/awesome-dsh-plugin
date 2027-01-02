@@ -1,0 +1,7 @@
+url: https://github.com/zhangbt9/dsh-kgma-to-mp3
+name: zhangbt9/dsh-kgma-to-mp3
+category: tools
+description:
+  en: Drag KuGou KGMA/KGM/KGG files into a DSH conversation to decrypt and convert them locally to 320 kbps CBR MP3.
+  zh: 把酷狗 KGMA/KGM/KGG 文件拖入 DSH 对话窗口，在本机解密并转成 320 kbps CBR MP3。
+tarball: https://github.com/zhangbt9/dsh-kgma-to-mp3/releases/download/v1.1.0/dsh-kgma-to-mp3-1.1.0.tgz

@@ -1,0 +1,6 @@
+url: https://github.com/suzvka/DClilt
+name: suzvka/DClilt
+category: voice
+description:
+  en: Learns a MIDI score into a local song library and registers SVS tools so a chat agent can inspect, edit, and sing it, with a shared web panel.
+  zh: 把 MIDI 曲谱学进本地曲库，注册歌声合成工具让聊天 agent 查看、改词、变调并直接唱出来，附带共享 Web 曲库面板。

@@ -2,5 +2,5 @@ url: https://github.com/babycannotsay/dsh-json-tree-preview
 name: babycannotsay/dsh-json-tree-preview
 category: ui
 description:
-  en: 'Tree view for JSON files in the right-sidebar file preview: per-node expand and collapse, stepping through search matches, copying a path or a value, and virtual scrolling for large files.'
-  zh: '右侧栏文件预览里的 JSON 树视图：逐节点展开折叠、逐个跳转搜索命中、复制路径或值，超大文件用虚拟滚动保持流畅。'
+  en: 'Right-sidebar JSON and JSONL tree viewer with per-node expand and collapse, search and filtering, table view, JSONPath queries, key-info summaries, git-style JSON diff, JSON Schema validation, JSON/CSV/YAML export, path and value copy, and virtual scrolling for large files.'
+  zh: '右侧栏文件预览里的 JSON/JSONL 树视图：逐节点展开折叠、搜索过滤与匹配跳转、表格视图、JSONPath 查询、关键信息摘要、git 风格 JSON 对比、JSON Schema 校验、JSON/CSV/YAML 导出、复制路径或值，超大文件用虚拟滚动保持流畅。'

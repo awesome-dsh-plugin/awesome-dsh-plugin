@@ -1,0 +1,6 @@
+url: https://github.com/mono-kit/dsh-sidechat-enhancements
+name: mono-kit/dsh-sidechat-enhancements
+category: ui
+description:
+  en: 'Side chat enhancements add automatic titles after the first message, a closed-sidechat add-tab menu with inline rename and archive actions, an official Side chat plugin installation guide and version panel, and a Web macOS shortcut fix.'
+  zh: '侧聊增强：首条消息后自动命名，已关闭侧聊的加号菜单与行内重命名、归档，官方 Side chat 插件的安装引导与版本面板，以及 Web macOS 快捷键修复。'

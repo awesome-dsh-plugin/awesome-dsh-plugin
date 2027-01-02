@@ -1,0 +1,7 @@
+url: https://github.com/Kune2/dsh-naiwa-pet
+name: Kune2/dsh-naiwa-pet
+category: ui
+description:
+  en: Adds a warm yellow theme, a customizable animated desktop pet with conversation notices and voice pools, and home wallpapers to DeepSeek Harness.
+  zh: 为 DeepSeek Harness 添加暖黄色主题、自定义首页壁纸，以及可定制的动态奶娃桌宠（可自定义形象、语音，支持上传图像自动去除背景，保留形象主体）。奶娃会自主移动，可点击交互或拖拽。当对话完成或中断时，奶娃会提醒你。
+icon: https://raw.githubusercontent.com/Kune2/dsh-naiwa-pet/main/icon.png

@@ -1,0 +1,7 @@
+url: https://github.com/xiaoshenming/dsh-next-hint
+name: xiaoshenming/dsh-next-hint
+category: ui
+icon: https://raw.githubusercontent.com/xiaoshenming/dsh-next-hint/main/assets/icon-180.png
+description:
+  en: 'Shows up to three next-message suggestions as ghost text in the empty composer after a turn settles: text streams in, Tab inserts the shown candidate into the draft without sending, Esc dismisses it, and Alt+Up/Alt+Down cycles candidates.'
+  zh: '回合结束后在空的输入框里以灰字推荐下一句（最多三条候选）：文字流式浮出，Tab 把当前一条填入草稿、绝不自动发送，Esc 收起，Alt+↑/↓ 切换候选。'

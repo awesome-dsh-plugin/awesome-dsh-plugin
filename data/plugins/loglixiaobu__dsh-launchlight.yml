@@ -1,0 +1,8 @@
+url: https://github.com/loglixiaobu/dsh-launchlight
+name: loglixiaobu/dsh-launchlight
+category: tools
+description:
+  en: 'Evidence-grounded launch studio for DSH plugins and skills: audit discoverability, generate channel-ready launch copy, and export a self-contained press page. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DSH 插件与技能打造的发布工作台：诊断可发现性，生成各渠道发布文案，并导出可独立分享的宣传页。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/loglixiaobu/dsh-launchlight/main/assets/icon-512.png
+tarball: https://github.com/loglixiaobu/dsh-launchlight/releases/download/v1.0.0/dsh-launchlight-1.0.0.tgz

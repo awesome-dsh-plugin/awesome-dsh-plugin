@@ -1,0 +1,7 @@
+url: https://github.com/2308087369/dsh-egolite
+name: 2308087369/dsh-egolite
+category: browser
+description:
+  en: 'Embeds an interactive Ego Lite browser in the DSH right sidebar and adds an egolite agent tool, with optional per-workspace Ego task-space mapping and an agent-control indicator. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 右侧边栏嵌入可交互的 Ego Lite 浏览器并提供 egolite 智能体工具，支持按工作区映射独立的 Ego 任务空间，并显示智能体受控特效。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/2308087369/dsh-egolite/main/assets/icon-180.png

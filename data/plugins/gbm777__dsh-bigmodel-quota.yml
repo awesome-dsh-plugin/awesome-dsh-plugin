@@ -1,0 +1,7 @@
+url: https://github.com/gbm777/dsh-bigmodel-quota
+name: gbm777/dsh-bigmodel-quota
+category: usage
+icon: https://raw.githubusercontent.com/gbm777/dsh-bigmodel-quota/main/assets/icon-360.png
+description:
+  en: "BigModel / Zhipu GLM Coding Plan quota as a pill in the conversation composer dock. Reads ZAI_CODING_CN_API_KEY from the DSH credential store on the host and calls the official quota-limit endpoint; the key never reaches the browser. The pill shows the 5-hour pool's remaining percentage, and a click opens a popover with the plan tier, both the 5-hour and weekly pool bars, and the next reset time. Refreshes every 60 seconds with a manual refresh button, and a missing key shows a hint instead of failing."
+  zh: "在会话输入框下方显示智谱 GLM Coding Plan 套餐余量：胶囊显示 5 小时池剩余百分比，点击展开浮层查看套餐等级、5 小时与每周两个额度条以及下次重置时间。宿主侧从 DSH 凭据库读取 ZAI_CODING_CN_API_KEY 并调用官方额度接口，Key 不下发浏览器；每 60 秒刷新并支持手动刷新，未配置 Key 时显示提示而非报错。"

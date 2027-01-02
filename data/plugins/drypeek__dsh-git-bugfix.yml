@@ -2,5 +2,5 @@ url: https://github.com/drypeek/dsh-git-bugfix
 name: drypeek/dsh-git-bugfix
 category: git
 description:
-  en: Import defect spreadsheets or text and coordinate AI fixes in isolated local Git worktrees.
-  zh: 导入缺陷表格或文字，在隔离的本地 Git 工作区中协调 AI 修复与合并。
+  en: Local Git worktree bug-fix workbench for DSH and standalone Web — import Excel/CSV, text, or screenshots, run OpenCode/Codex/Antigravity/Claude CLIs in isolated worktrees, review diffs, and merge locally without remote push.
+  zh: 本地 Git worktree 缺陷修复工作台（支持 DSH 插件与独立 Web 模式），导入 Excel/CSV、文字或截图，在独立工作区调用 OpenCode / Codex / Antigravity / Claude 修 Bug，审阅 Diff 并本地合并，全程不执行远端推送。

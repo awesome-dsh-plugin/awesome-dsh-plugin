@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/voice-companion
+name: Feahter/dsh-plugins#voice-companion
+category: voice
+description:
+  en: 'One floating voice panel: continuous call mode with streaming replies and barge-in, composer dictation with local SenseVoice, a hold-to-talk hotkey that dispatches work to DSH and speaks the result, and a switchable avatar. Needs the Voice input bundle and a TTS provider.'
+  zh: '一个浮动语音面板：连续通话（流式回复、开口打断）、本机 SenseVoice 输入框听写、按住热键把活派给 DSH 并播报结果，以及可切换的形象。需要 Voice input 组合包和 TTS 提供方。'

@@ -1,0 +1,6 @@
+url: https://github.com/danniod/dsh-workspace-group
+name: danniod/dsh-workspace-group
+category: ui
+description:
+  en: 'Organizes DeepSeek Harness workspaces into workgroup-space directories: creates workspaces with synced directory and display names through a management panel or the built-in Add Workspace flow, imports existing workspace.json entries, and adds By Workgroup Space and By Workgroup Space Tree sidebar grouping.'
+  zh: '将 DeepSeek Harness 工作区收拢到工作组空间目录：通过管理面板或内置「添加工作区」流程创建工作区（目录名与显示名同步），支持从已有 workspace.json 导入，并在侧栏新增「按工作组空间」与「按工作组空间树」分组。'

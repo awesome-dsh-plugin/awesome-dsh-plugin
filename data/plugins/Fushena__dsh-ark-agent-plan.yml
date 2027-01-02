@@ -2,5 +2,5 @@ url: https://github.com/Fushena/dsh-ark-agent-plan
 name: Fushena/dsh-ark-agent-plan
 category: model
 description:
-  en: 'Unofficial Volcengine Ark Agent Plan provider: registers an `ark-agent-plan` route with a model catalog fetched from the gateway, per-model thinking-effort control, server-side harness tools, and a quota badge with a panel showing remaining plan capacity.'
-  zh: 非官方火山方舟 Agent Plan 模型接入插件：注册 `ark-agent-plan` 路由，从网关拉取模型目录，提供按模型的思考强度控制与服务端 harness 工具，并以徽标和面板展示套餐剩余额度。
+  en: 'Unofficial Volcengine Ark Agent Plan provider for DSH 0.2.x/0.3.x: registers an `ark-agent-plan` route with persistent dynamic catalog snapshots, official doc spec parsing (1M context, vision, live DeepSeek release version labels), per-model thinking-effort control, server-side harness and external MCP tools, Seedream/Seedance/TTS/ASR multimodal support, and a 5h/weekly/monthly AFP quota badge and panel with pure-Node sync. Note: registers HTTP routes without DSH route admission.'
+  zh: 非官方火山方舟 Agent Plan 模型接入插件（兼容 DSH 0.2.x/0.3.x）：注册 `ark-agent-plan` 路由，支持动态目录快照持久化与官方文档规格解析（自动识别 1M 上下文、视觉多模态与 DeepSeek 线上版本号）、按模型思考强度控制、服务端 harness 与外部 MCP 工具、Seedream/Seedance/TTS/ASR 多模态能力，以及支持纯 Node 同步的 5h/周/月 AFP 额度徽标与面板。注：注册了未接入 DSH 路由准入的 HTTP 路由。

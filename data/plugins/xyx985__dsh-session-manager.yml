@@ -1,0 +1,6 @@
+url: https://github.com/xyx985/dsh-session-manager
+name: xyx985/dsh-session-manager
+category: session
+description:
+  en: "Permanently delete a DSH session and its internal child sessions from the session-row menu after confirming the child count and the active work that will be stopped first, including a running turn, background jobs, scheduled reminders, or subagents. JSONL storage only."
+  zh: "在会话行菜单中永久删除 DSH 会话及其内部子会话，确认时显示子会话数量和会被先停止的活动（进行中的回合、后台任务、定时提醒或子智能体）。仅支持 DSH 的 JSONL 会话存储。"

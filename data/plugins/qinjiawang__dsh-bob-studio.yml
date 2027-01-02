@@ -1,0 +1,7 @@
+url: https://github.com/qinjiawang/dsh-bob-studio
+name: qinjiawang/dsh-bob-studio
+category: tools
+description:
+  en: Adds a Bob studio panel and Bob 3D modeling tools to chat, turning requests into checked, exportable models and rendered images.
+  zh: 增加 Bob 工作室面板，并把 Bob 3D 建模工具接入对话，把需求变成经过检查、可导出的模型和渲染图。
+icon: https://raw.githubusercontent.com/qinjiawang/dsh-bob-studio/main/assets/icon-180.png

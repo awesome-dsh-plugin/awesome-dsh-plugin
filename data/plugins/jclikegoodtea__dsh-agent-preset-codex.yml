@@ -2,5 +2,5 @@ url: https://github.com/jclikegoodtea/dsh-agent-preset-codex
 name: jclikegoodtea/dsh-agent-preset-codex
 category: workflow
 description:
-  en: Selectable agent preset that restates Codex's working conventions in the same sense for DSH, replaces only the system prompt's persona section (act before reporting, no self-imposed blockers, no re-asking for actions already granted), blanks the harness identity line, keeps tool descriptions, compaction and Plan Mode at their official defaults, and ships the standard tool set minus the schedule, workflow and subagent_fork groups.
-  zh: 'DSH 的可选 Agent 预设：把 Codex 的作业约定按相同语义改写进来，只替换系统提示的人设段（先动手后汇报、不自造阻塞、已授权动作不再追问），置空 harness 身份行，工具描述、压缩策略与 Plan Mode 保持官方默认，工具集为 standard 去掉 schedule、workflow、subagent_fork 三组。'
+  en: 'Adds two selectable DSH agent presets, Codex-lite and Codex-PTC-lite, that use a behavior prompt aligned with Codex working conventions in place of the deployment persona while leaving the harness identity, tool descriptions, compaction and Plan Mode at their defaults; both ship the standard tool set without the schedule, workflow, subagent_fork and plugin-market groups, and the PTC variant exposes run_code as the only tool the model calls directly.'
+  zh: '为 DSH 增加两个可选 Agent 预设 Codex-lite 与 Codex-PTC-lite：用与 Codex 作业约定对齐的行为提示词替换部署人设段，保留 harness 身份行、官方工具描述、压缩策略与 Plan Mode；工具集为 standard 去掉 schedule、workflow、subagent_fork 与 plugin-market 四组，PTC 版只直接向模型暴露 run_code，其余工具经它调用。'

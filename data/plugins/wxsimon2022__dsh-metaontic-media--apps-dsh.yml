@@ -1,0 +1,7 @@
+url: https://github.com/wxsimon2022/dsh-metaontic-media/tree/master/apps/dsh
+name: wxsimon2022/dsh-metaontic-media#dsh
+category: docs
+description:
+  en: 'Draft articles with MetaOntic, generate covers and illustrations, and export illustrated articles as Markdown or offline HTML. Note: registers HTTP routes without DSH route admission.'
+  zh: 用 MetaOntic 撰写文章、生成封面和配图，并将图文导出为 Markdown 或离线 HTML。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/wxsimon2022/dsh-metaontic-media/market-assets/apps/dsh/assets/icon.png

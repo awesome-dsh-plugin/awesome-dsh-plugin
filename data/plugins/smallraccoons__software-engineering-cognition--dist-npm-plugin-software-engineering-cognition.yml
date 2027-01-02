@@ -2,5 +2,5 @@ url: https://github.com/smallraccoons/software-engineering-cognition/tree/main/d
 name: smallraccoons/software-engineering-cognition#software-engineering-cognition
 category: dev
 description:
-  en: 'Software-engineering cognition DSH plugin: audits engineering-artifact closure and multi-agent collaboration via five MCP tools (gate, gap probe, scope, write-points, landing-link).'
-  zh: '软件工程认知 DSH 插件：以五个 MCP 工具审计工程产物闭环与多智能体协作纠偏（门禁、缺口探测、作用域、写入点、落位链接）。'
+  en: 'Software-engineering cognition DSH plugin: turns recurring engineering mistakes into rules the next run re-checks, and audits engineering-artifact closure and multi-agent collaboration; ships dialogue tools (gate, criteria, disposition, practice) and a read-only cognition workbench. Note: registers HTTP routes without DSH route admission.'
+  zh: 软件工程认知 DSH 插件：把反复出现的工程错误变成下一轮可自动复查的规则，审计工程产物闭环与多智能体协作纠偏；提供门禁、判据、欠账处置、实践登记等对话工具与只读认知工作台。注：注册了未接入 DSH 路由准入的 HTTP 路由。

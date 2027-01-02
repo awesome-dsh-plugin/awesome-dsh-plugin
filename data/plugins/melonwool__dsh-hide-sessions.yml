@@ -1,0 +1,6 @@
+url: https://github.com/melonwool/dsh-hide-sessions
+name: melonwool/dsh-hide-sessions
+category: ui
+description:
+  en: Hide sidebar sessions with editable title rules using prefix, contains, equals, suffix, or regex matching, without archiving or stopping them. Requires dsh-better-workspace enabled as the Web sidebar occupant.
+  zh: 按可编辑的标题规则隐藏侧栏会话，支持前缀、包含、完全等于、后缀与正则，不归档也不停止会话。需要安装并启用 dsh-better-workspace 作为 Web 侧栏 occupant。

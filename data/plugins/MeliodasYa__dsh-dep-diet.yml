@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-dep-diet
+name: MeliodasYa/dsh-dep-diet
+category: dev
+description:
+  en: 'Zero-token dependency hygiene analyzer that detects undeclared phantom imports, production code importing devDependencies, unused packages, and multi-version lockfile bloat with manifest fix previews.'
+  zh: '零 Token 依赖瘦身审计插件：精准抓出未声明幽灵依赖、生产代码误引 devDependencies、闲置依赖及锁文件多版本膨胀，支持 package.json 安全修复预览。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-dep-diet/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-dep-diet/releases/download/v0.1.0/dsh-dep-diet-0.1.0.tgz

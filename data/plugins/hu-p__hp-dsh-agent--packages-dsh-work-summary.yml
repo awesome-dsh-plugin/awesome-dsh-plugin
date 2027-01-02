@@ -1,0 +1,6 @@
+url: https://github.com/hu-p/hp-dsh-agent/tree/main/packages/dsh-work-summary
+name: hu-p/hp-dsh-agent#dsh-work-summary
+category: workflow
+description:
+  en: 'Work summary plugin for DeepSeek Harness: gathers the past 24 hours of DingTalk DWS AI meeting notes, private chats and group messages into a daily work summary with an Excel overview and Markdown summary and detail files, and provides a cumulative task board with manual add, edit, complete, ignore and supplement actions. Note: registers anonymous local HTTP routes (auth: ''anonymous'').'
+  zh: '工作纪要插件：通过钉钉 DWS 的 AI 听记、私聊和群聊记录整理过去 24 小时的工作纪要，生成 Excel 总览与 Markdown 总结、明细文件，并提供可手动新增、编辑、完成、忽略和补充的跨日累计事项看板。注：注册了匿名访问的本地 HTTP 路由（auth: ''anonymous''）。'

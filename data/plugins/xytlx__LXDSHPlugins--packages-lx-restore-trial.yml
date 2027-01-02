@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-restore-trial
+name: xytlx/LXDSHPlugins#lx-restore-trial
+category: dev
+description:
+  en: Compare two folders through a temporary restore and check every file by SHA-256.
+  zh: 把备份试还原到浏览器临时区，逐文件核对相对路径及 SHA-256。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-restore-trial-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-restore-trial/assets/market.png

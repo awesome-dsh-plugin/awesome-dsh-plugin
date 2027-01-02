@@ -1,0 +1,7 @@
+url: https://github.com/huandc/dsh-dev-env
+name: huandc/dsh-dev-env
+category: dev
+description:
+  en: 'Adds a read-only development-environment dashboard to Settings and the sidebar, covering system details, runtimes, toolchains, services, ports and health findings on macOS, Linux and Windows.'
+  zh: 在设置页与侧栏添加只读的开发环境面板，覆盖系统信息、运行时、工具链、服务、端口与健康诊断，支持 macOS、Linux 和 Windows。
+icon: https://raw.githubusercontent.com/huandc/dsh-dev-env/main/assets/icon.png

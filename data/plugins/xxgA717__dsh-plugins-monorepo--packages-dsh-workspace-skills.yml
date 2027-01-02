@@ -1,0 +1,6 @@
+url: https://github.com/xxgA717/dsh-plugins-monorepo/tree/main/packages/dsh-workspace-skills
+name: xxgA717/dsh-plugins-monorepo#dsh-workspace-skills
+category: skill
+description:
+  en: 'Manage workspace and user-level skills and MCP servers in one panel with notes, skill workspace assignment and moves, on-demand English-to-Chinese translation, MCP status and tool inspection, and native restart or confirmed uninstall where supported. Note: registers HTTP routes without DSH route admission.'
+  zh: 管理工作区和用户级技能及 MCP 服务，支持备注、技能的工作区分配与移动、按需英译中、MCP 状态和工具查看，并通过 DSH 原生能力重启或经确认后卸载支持的条目。注：注册了未接入 DSH 路由准入的 HTTP 路由。

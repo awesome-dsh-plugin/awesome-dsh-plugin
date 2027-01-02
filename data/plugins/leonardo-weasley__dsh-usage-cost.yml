@@ -1,0 +1,6 @@
+url: https://github.com/leonardo-weasley/dsh-usage-cost
+name: leonardo-weasley/dsh-usage-cost
+category: usage
+description:
+  en: 'A DeepSeek Harness plugin that estimates per-model session cost in the Token usage popover, with a sidebar spend dashboard and model price management.'
+  zh: 'DeepSeek Harness 插件：在 Token 用量弹窗中按模型估算会话费用，并在侧边栏提供消费看板与模型单价管理。'

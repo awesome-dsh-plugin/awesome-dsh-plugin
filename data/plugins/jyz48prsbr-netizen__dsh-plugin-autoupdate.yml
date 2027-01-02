@@ -2,5 +2,5 @@ url: https://github.com/jyz48prsbr-netizen/dsh-plugin-autoupdate
 name: jyz48prsbr-netizen/dsh-plugin-autoupdate
 category: dev
 description:
-  en: 'Scheduled in-place updates for installed profile plugins through the official pluginManager service, with a configurable interval and exclusion list; restart DSH to load new code.'
-  zh: '通过官方 pluginManager 服务定时原地更新已安装的 profile 插件，可配置间隔与排除列表，重启 DSH 后加载新代码。'
+  en: 'Two-step manual updates: a sidebar text button "Update" checks all plugins, then "Install all" installs the detected updates. No background installs. The settings page shows the 10 most recent plugin updates, newest first, with older entries rolling off. Restart DSH to load new code.'
+  zh: 两步式手动更新：侧栏文字按钮「更新」检查所有插件，再点「全部安装」安装检测到的更新；绝不后台自动更新。设置页显示最近 10 条插件更新时间，按时间倒序、超出滚动覆盖。重启 DSH 后加载新代码。

@@ -1,0 +1,7 @@
+url: https://github.com/lili-luo/dsh-plugin-bundle/tree/main/dsh-llm-antigravity-acp
+name: lili-luo/dsh-plugin-bundle#dsh-llm-antigravity-acp
+category: model
+description:
+  en: Use an installed Antigravity CLI as a Gemini and Claude provider with per-model context settings and account quota views.
+  zh: 将本机 Antigravity CLI 接为 Gemini 与 Claude 模型提供方，在 DSH 中设置各模型上下文并查看账号额度。
+icon: https://raw.githubusercontent.com/lili-luo/dsh-plugin-bundle/82a686354e65479808cde02a2c62281d5fa4de26/market/icons/dsh-llm-antigravity-acp.png

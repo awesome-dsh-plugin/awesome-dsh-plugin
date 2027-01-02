@@ -1,0 +1,7 @@
+url: https://github.com/roomfull/dsh-crypto-assistant
+name: roomfull/dsh-crypto-assistant
+category: tools
+icon: https://raw.githubusercontent.com/roomfull/dsh-crypto-assistant/main/assets/icon-180.png
+description:
+  en: 'Crypto market sidebar and 21 agent tools for DeepSeek Harness: public Binance spot and perpetual live streams, candlesticks with indicators and SMC overlays (BOS, CHoCH, FVG, OB, liquidity sweeps), four-factor scoring, local SQLite historical backtesting, zero-token declarative event hooks (hook_manage), Paper/Live isolated UM trade plans (trade_plan) with local RiskGuard stop-loss and exposure limits, configurable OAuth client metadata, AES-256-GCM credential vault, and click-to-confirm tool_execute cards.'
+  zh: 'DeepSeek Harness 加密市场侧栏与 21 个对话工具：免登录查看币安现货与永续实时行情、技术指标与 SMC 结构叠加（BOS、CHoCH、FVG、OB、流动性扫取）、四维多因子评分与本机 SQLite 历史回测；内置零 Token 声明式事件唤醒（hook_manage）、带本地 RiskGuard 止损与敞口硬护栏的 Paper/Live 隔离交易计划（trade_plan）、可替换 OAuth 客户端元数据、AES-256-GCM 本地凭据加密及本人点击确认的 tool_execute 拟单卡片。'

@@ -1,0 +1,6 @@
+url: https://github.com/ChenMuDX/dsh-subagent-model-policy
+name: ChenMuDX/dsh-subagent-model-policy
+category: model
+description:
+  en: 'Manages subagent model selection with a workspace-shared strategy library and candidate model pool: the session and project each select a policy (fixed model or agent choice), and execution insights record the policy captured at creation and the model that actually responded.'
+  zh: '管理子智能体的模型选择：同一工作区共享一套策略库与候选模型池，会话与项目各自选一条策略（固定模型或 Agent 自选），执行洞察记录创建时捕获的策略及实际响应的模型。'

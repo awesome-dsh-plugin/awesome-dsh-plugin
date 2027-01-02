@@ -1,0 +1,6 @@
+url: https://github.com/westanke/dsh-federation
+name: westanke/dsh-federation
+category: remote
+description:
+  en: 'Self-contained DSH plugin for federated task dispatch, messaging and file transfer between DSH servers.'
+  zh: '自包含的 DSH 插件，支持多台 DSH 服务端之间互相派活、通信与互传文件。'

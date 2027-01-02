@@ -1,0 +1,6 @@
+url: https://github.com/PHPjve/dsh_prompt_trace
+name: PHPjve/dsh_prompt_trace
+category: ui
+description:
+  en: "Predicts prompts as grey ghost text inside the DeepSeek Harness composer: suggests a complete prompt for empty input, continues a typed draft on demand, and fills the suggestion with Tab without sending. When enabled, it learns wording and tone per workspace, keeps a slow-moving long-term voice profile and a few short style examples, and can use a DSH catalog model or a custom API. Prediction is off by default."
+  zh: "在 DeepSeek Harness 输入框中以灰色幽灵文字预测提示词：空输入时建议完整提示词，输入草稿后可按需续写，按 Tab 填入但不自动发送。启用后会按工作区学习用词和语气，维护缓慢更新的长期表达画像和少量短风格示例，可使用 DSH 模型列表中的模型或自定义 API。预测默认关闭。"

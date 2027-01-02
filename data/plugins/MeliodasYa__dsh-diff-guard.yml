@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-diff-guard
+name: MeliodasYa/dsh-diff-guard
+category: git
+description:
+  en: 'Git diff review workbench: module-grouped staged, unstaged and untracked diffs, six static regression signal checks, file or hunk-level revert, and Markdown review prompt copy.'
+  zh: 'Git 差异审查工作台：按模块分组展示暂存、未暂存与新增文件 Diff，提供 6 类静态风险信号检测、文件或单块级回退及审查提示词复制。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-diff-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-diff-guard/releases/download/v0.1.0/dsh-diff-guard-0.1.0.tgz

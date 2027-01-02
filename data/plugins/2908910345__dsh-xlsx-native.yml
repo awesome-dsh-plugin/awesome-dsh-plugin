@@ -1,0 +1,6 @@
+url: https://github.com/2908910345/dsh-xlsx-native
+name: 2908910345/dsh-xlsx-native
+category: tools
+description:
+  en: 'Native Excel workbook tools for DeepSeek Harness: fourteen xlsx_* tools to profile, inspect, read, create, edit, analyze, recalculate and visually check .xlsx/.xlsm workbooks, with explicit write targets, downstream cache invalidation, Office-authoritative delivery checks, PDF export, legacy .xls/.ods conversion, batch edits, backups and an audit log.'
+  zh: '面向 DeepSeek Harness 的原生 Excel 工作簿工具：十四个 xlsx_* 工具可画像、检查、读取、创建、编辑、分析、重算和视觉校验 .xlsx/.xlsm 工作簿，支持写入目标显式定位、下游缓存失效、Office 权威交付检查、PDF 导出、旧版 .xls/.ods 转换、批量编辑、备份与审计日志。'

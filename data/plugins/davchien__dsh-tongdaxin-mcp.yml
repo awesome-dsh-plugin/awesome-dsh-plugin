@@ -1,0 +1,6 @@
+url: https://github.com/davchien/dsh-tongdaxin-mcp
+name: davchien/dsh-tongdaxin-mcp
+category: tools
+description:
+  en: 'Connects the Tongdaxin (通达信) hosted MCP server to DeepSeek Harness as a port of WorkBuddy''s tdx-connector: registers 20 mcp__tongdaxin__ tools for real-time quotes, K-lines, stock screening, technical indicators, F10 data, futures, options, news, announcements, research reports and macro data, and ships an OAuth relay that hands the browser authorization result straight back to DSH (macOS and Windows tested; Linux untested).'
+  zh: '把通达信托管 MCP 服务接入 DeepSeek Harness（移植自 WorkBuddy 的 tdx-connector）：注册 20 个 mcp__tongdaxin__ 工具，覆盖实时行情、K 线、条件选股、技术指标、F10 数据、期货、期权、资讯、公告、研报与宏观数据，并内置 OAuth 授权中继把浏览器里的授权结果直接送回 DSH（macOS 与 Windows 已实测，Linux 尚未实测）。'

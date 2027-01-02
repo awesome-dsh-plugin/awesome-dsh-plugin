@@ -1,0 +1,7 @@
+url: https://github.com/cjj66696/dsh-swarm-pet
+name: cjj66696/dsh-swarm-pet
+category: fun
+description:
+  en: Turns standalone swarm and zerg keywords into 1 or up to 10 real DSH subagents and shows each subagent as a Q-version fat-fish desktop pet on Windows.
+  zh: 消息里出现独立单词 swarm 或 zerg 时自动创建 1 个或最多 10 个真实子代理，并在 Windows 桌面上为每个子代理显示一只 Q 版大肥鱼桌宠。
+icon: https://raw.githubusercontent.com/cjj66696/dsh-swarm-pet/main/assets/icon.png

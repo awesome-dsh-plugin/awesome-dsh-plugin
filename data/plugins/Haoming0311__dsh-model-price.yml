@@ -1,0 +1,6 @@
+url: https://github.com/Haoming0311/dsh-model-price
+name: Haoming0311/dsh-model-price
+category: usage
+description:
+  en: 'Peak / off-peak price clock plus composer badge: a short system-prompt section tells the model whether the DeepSeek API is in peak (2x) or off-peak (half-price) hours and when it switches, and a composer badge shows the current window with a countdown in the tooltip (shown only on DeepSeek routes). No timer and no interruption.'
+  zh: '峰谷时间杆 + 输入框价格徽标：一条简短的 system prompt 告知模型当前 DeepSeek API 是高峰（2 倍价）还是谷价（半价）及下次切换时刻；输入框旁的小徽标显示当前时段与悬停倒计时，仅在 DeepSeek 路由下显示；不起定时器、不打断任务。'

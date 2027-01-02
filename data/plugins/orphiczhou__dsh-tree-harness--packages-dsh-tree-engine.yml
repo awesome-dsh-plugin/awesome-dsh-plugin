@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-tree-harness/tree/master/packages/dsh-tree-engine
+name: orphiczhou/dsh-tree-harness#dsh-tree-engine
+category: workflow
+description:
+  en: 'Tree-shaped task decomposition and execution engine for DSH: adds the tree_* tools to plan a task tree, dispatch each leaf to its own subagent session, harvest and verify results, plus a bamboo-joint relay that continues long-running leaves in fresh sessions and bundled commander/worker skills. Note: registers HTTP routes without DSH route admission.'
+  zh: DSH 任务树分解与执行引擎：提供 tree_* 系列工具，把目标拆成任务树、逐节点派给独立子会话执行并自动收割验收；上下文将满的节点自动接力换新会话继续干活，并自带 commander/worker 技能。注：注册了未接入 DSH 路由准入的 HTTP 路由。

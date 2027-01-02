@@ -1,0 +1,7 @@
+url: https://github.com/LinXueyuanStdio/dsh-invest/tree/main/apps/dsh-invest-app-industry-chain
+name: LinXueyuanStdio/dsh-invest#dsh-invest-app-industry-chain
+category: tools
+description:
+  en: Please install dsh-invest-workbench first. Trace products and listed companies across 3D supply chains, explore exploded views of humanoid robots and chip packages, and check quotes and filings.
+  zh: 请先安装 dsh-invest-workbench。沿三维产业链追溯上下游产品和相关上市公司，拆装人形机器人与芯片封装，查看行情和公告。
+icon: https://raw.githubusercontent.com/LinXueyuanStdio/dsh-invest/main/assets/brand/industry-chain-180.png

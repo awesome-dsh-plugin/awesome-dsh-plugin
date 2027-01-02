@@ -1,0 +1,7 @@
+url: https://github.com/lianglitong/dsh-minimax-voice-chat
+name: lianglitong/dsh-minimax-voice-chat
+category: voice
+description:
+  en: 'Continuous voice conversation for DeepSeek Harness with a configurable shortcut, optional standby wake words, spoken interjections while a reply is generating, and barge-in during read-aloud, reusing the configured speech recognition and read-aloud providers.'
+  zh: '为 DeepSeek Harness 提供连续语音对话：可配置快捷键与可选的待机唤醒词，等待回复时能插话、朗读时能开口打断，回复读完自动继续听，复用已配置的听写与朗读提供方。'
+icon: https://raw.githubusercontent.com/lianglitong/dsh-minimax-voice-chat/main/assets/icon-256.png

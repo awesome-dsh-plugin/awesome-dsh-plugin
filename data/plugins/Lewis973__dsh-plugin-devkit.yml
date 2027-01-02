@@ -1,0 +1,7 @@
+url: https://github.com/Lewis973/dsh-plugin-devkit
+name: Lewis973/dsh-plugin-devkit
+category: dev
+description:
+  en: 'DSH plugin-authoring teaching skill and host tools for frontend and backend work, plus a UI design guide for plugin settings and usage pages (with UI checks in plugin_check), cleanup, and automatic GitHub plus plugin-market publishing.'
+  zh: 'DSH 插件开发教学 skill 与 Host 工具：教前后端开发，内置设置页/插件使用页 UI 规范与 plugin_check 的 ui-* 检查，清理废文件，并自动提交 GitHub 与插件市场。'
+tarball: https://github.com/Lewis973/dsh-plugin-devkit/releases/download/v0.3.3/dsh-plugin-devkit-0.3.3.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-flaky-doctor
+name: MeliodasYa/dsh-flaky-doctor
+category: dev
+description:
+  en: 'Zero-token flaky-test and determinism auditor for JS/TS and Python test suites flagging fixed setTimeout/time.sleep waits, unseeded randomness, wall-clock Date.now/datetime.now assertions, hardcoded test ports, live external HTTP calls, and leaked .only/fit markers, with a deterministic test harness generator.'
+  zh: '零 Token 脆弱测试（Flaky Tests）与确定性审计器（JS/TS、Python）：揪出测试里的固定睡眠等待、未设种子的随机数、裸跑当前时间戳断言、写死测试端口导致碰撞、测试中直连公网 HTTP 以及忘删的 .only/fit，并生成可复现伪随机、条件轮询与随机端口辅助函数。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-flaky-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-flaky-doctor/releases/download/v0.1.0/dsh-flaky-doctor-0.1.0.tgz

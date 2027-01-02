@@ -1,0 +1,8 @@
+url: https://github.com/Prorejm/dsh-escrcpy
+name: Prorejm/dsh-escrcpy
+category: remote
+icon: https://raw.githubusercontent.com/Prorejm/dsh-escrcpy/main/assets/icon-180.png
+tarball: https://github.com/Prorejm/dsh-escrcpy/releases/download/v0.3.0/dsh-escrcpy-0.3.0.tgz
+description:
+  en: 'Controls an Android device from DSH through the madb MCP server bundled with Escrcpy, exposing its 32 device tools (device list, screen state, screenshots, taps, swipes, text input, keys, UI automation, shell, files and apps) plus 6 host tools, and manages model providers in Escrcpy Copilot, including importing DeepSeek models and switching the active one.'
+  zh: '在 DSH 中通过 Escrcpy 自带的 madb MCP 服务控制安卓手机，暴露其 32 个设备工具（设备列表、屏幕状态、截图、点击、滑动、文本输入、按键、UI 自动化、shell、文件与应用）和 6 个宿主工具，并管理 Escrcpy Copilot 的模型供应商，可导入 DeepSeek 模型并切换当前模型。'

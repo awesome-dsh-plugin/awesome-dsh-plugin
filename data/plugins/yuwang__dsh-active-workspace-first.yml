@@ -1,0 +1,6 @@
+url: https://github.com/yuwang/dsh-active-workspace-first
+name: yuwang/dsh-active-workspace-first
+category: ui
+description:
+  en: "Moves the workspace of a newly created conversation, a newly sent user message, or an automation-task delivery to the top of the workspace list. Opening or resuming an existing conversation leaves the order unchanged."
+  zh: "在任一工作区新建会话、发送用户消息，或收到自动化任务投递后，把该工作区移到工作区列表首位；打开或恢复已有对话不会改变顺序。"

@@ -1,0 +1,7 @@
+url: https://github.com/henry1996-yl/dsh-work-notes
+name: henry1996-yl/dsh-work-notes
+category: ui
+description:
+  en: 'Per-conversation to-do and notes plugin: a panel in the session header and a work_notes tool share one list scoped to the current conversation, with checkboxes, inline editing, drag sorting, copy-to-input, and automatic cleanup when a session is deleted.'
+  zh: '按会话隔离的待办/备注插件：会话顶部面板与 work_notes 工具共用同一份清单，支持勾选、编辑、拖拽排序、复制待办到输入框，删除会话时自动清理对应待办。'
+icon: https://raw.githubusercontent.com/henry1996-yl/dsh-work-notes/main/docs/icon.png

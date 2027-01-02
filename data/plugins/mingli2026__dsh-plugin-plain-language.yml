@@ -1,0 +1,6 @@
+url: https://github.com/mingli2026/dsh-plugin-plain-language
+name: mingli2026/dsh-plugin-plain-language
+category: identity
+description:
+  en: "A global plain-language plugin: answers lead with the conclusion, skip filler, ask when a request is vague, and work toward the result you actually want — like a sharp friend who gets you."
+  zh: 说人话插件：回答先给结论、不说套话；需求模糊时先发问理清，再按你要的结果办事，像懂你的朋友实时聊天。

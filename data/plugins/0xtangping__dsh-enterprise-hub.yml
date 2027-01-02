@@ -1,0 +1,7 @@
+url: https://github.com/0xtangping/dsh-enterprise-hub
+name: 0xtangping/dsh-enterprise-hub
+category: security
+icon: https://raw.githubusercontent.com/0xtangping/dsh-enterprise-hub/main/assets/icon-180.png
+description:
+  en: 'Multi-tenant enterprise workspace plugin for DeepSeek Harness Web: Feishu/Lark OAuth login, YAML-driven department RBAC, requirement-lifecycle Skill Packs with role prompts, read-only shared and isolated private workspaces, per-user Docker sandboxes, AES-256-GCM personal credential isolation, gated Streamable HTTP MCP, /.well-known/skills distribution, and POST /api/v1/chat. Some HTTP routes explicitly bypass DSH route admission (anonymous). The chat API separately requires a valid Bearer token.'
+  zh: 面向 DeepSeek Harness Web 的企业级多租户工作台插件：提供飞书/Lark OAuth 登录、YAML 驱动的部门 RBAC、覆盖需求全生命周期的技能包与分角色提示词、共享只读与个人独立双工作区、每用户 Docker 沙箱、AES-256-GCM 个人凭据隔离、白名单受控 MCP、/.well-known/skills 技能分发与 POST /api/v1/chat 对外接口。部分 HTTP 路由显式设为匿名，绕过 DSH 路由准入。聊天接口另行校验 Bearer 令牌。

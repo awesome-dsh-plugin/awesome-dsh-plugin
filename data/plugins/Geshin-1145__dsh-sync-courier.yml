@@ -1,0 +1,7 @@
+url: https://github.com/Geshin-1145/dsh-sync-courier
+name: Geshin-1145/dsh-sync-courier
+category: tools
+description:
+  en: Automatically installs and uninstalls third-party DeepSeek Harness plugins on other computers through a private GitHub repository, including reinstalls.
+  zh: 通过用户自己的私有 GitHub 仓库在多台电脑间同步 DeepSeek Harness 第三方插件，自动处理安装、卸载和重装。
+tarball: https://github.com/Geshin-1145/dsh-sync-courier/releases/download/v0.1.3/dsh-sync-courier-0.1.3.tgz

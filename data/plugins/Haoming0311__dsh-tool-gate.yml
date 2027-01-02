@@ -1,0 +1,6 @@
+url: https://github.com/Haoming0311/dsh-tool-gate
+name: Haoming0311/dsh-tool-gate
+category: usage
+description:
+  en: 'Reports how much context each tool group costs (estimated tokens) and how often it was called recently, then folds chosen groups out of the current session to save context. Adds one tool, tool_gate, with scan / suggest / off / on / status actions.'
+  zh: '查看每个工具组占了多少上下文（估算 token）与近期真实调用次数，并把选中的组从当前会话折掉以省上下文；只加一个工具 tool_gate，提供 scan / suggest / off / on / status。'

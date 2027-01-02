@@ -1,0 +1,8 @@
+url: https://github.com/Saolence/dsh-remote-passkey
+name: Saolence/dsh-remote-passkey
+category: remote
+description:
+  en: Enables remote access to DSH Desktop with passkey sign-in through Face ID, Touch ID or Windows Hello, with multiple passkeys, an optional backup password and a login activity log.
+  zh: 通过 Face ID、Touch ID 或 Windows Hello 登录远程 DSH 桌面工作台，支持多通行密钥管理、备用密码和登录安全日志。
+icon: https://raw.githubusercontent.com/Saolence/dsh-remote-passkey/main/assets/icon-512.png
+tarball: https://github.com/Saolence/dsh-remote-passkey/releases/download/v0.1.1/dsh-remote-passkey-0.1.1.tgz

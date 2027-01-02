@@ -1,0 +1,6 @@
+url: https://github.com/bugaosuninishuone/dsh-connect-codex
+name: bugaosuninishuone/dsh-connect-codex
+category: model
+description:
+  en: 'Brings your existing ChatGPT/Codex subscription into DeepSeek Harness with vault-decoupled credentials, quota-window-aware automatic failover, optional outbound proxy, and zero protocol translation. Note: registers HTTP routes without DSH route admission.'
+  zh: 把本机已登录的 ChatGPT/Codex 订阅接进 DeepSeek Harness：凭据 vault 与登录态解耦（Codex 退出仍可用）、额度窗口感知自动换号、可选出网代理、协议零翻译。注：注册了未接入 DSH 路由准入的 HTTP 路由。

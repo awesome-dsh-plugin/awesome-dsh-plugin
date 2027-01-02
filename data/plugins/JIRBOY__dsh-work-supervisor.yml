@@ -1,0 +1,7 @@
+url: https://github.com/JIRBOY/dsh-work-supervisor
+name: JIRBOY/dsh-work-supervisor
+category: workflow
+tarball: https://github.com/JIRBOY/dsh-work-supervisor/releases/download/v1.1.0/dsh-work-supervisor-1.1.0.tgz
+description:
+  en: 'Idle-aware supervisor for the lead agent. When a top-level session has been idle for one full interval and still has unfinished todos, an active goal, or a turn that ended in failure, it delivers one reminder through the normal user-turn path, quoting the live goal, the unfinished todos and the failed turn. Reminders never interrupt a running agent; any tool call afterwards refills the reminder budget, a budget spent without work starts a configurable cool-down, and reminders with no concrete work to point at stay silent until the human writes again. Settings -> Work supervisor edits the interval, task text, reminder budget, cool-down and whether sessions without a plan are reminded. No shell, filesystem, network, or extra model calls.'
+  zh: '主智能体的空闲感知监工。顶层会话空闲满一个间隔、且仍有未完成待办、进行中目标或失败回合时，通过普通用户回合投递一条提醒，并带上当前目标、未完成待办与失败原因。不打断正在运行的回合；提醒后出现工具调用即回补提醒额度，无进展则进入可配置的冷却；没有具体未完成工作时保持安静，直到人再次发消息。设置 -> 工作监工可改间隔、任务内容、提醒上限、冷却时长与“无计划也提醒”。不读写文件、不执行命令、不联网、不额外调用模型。'

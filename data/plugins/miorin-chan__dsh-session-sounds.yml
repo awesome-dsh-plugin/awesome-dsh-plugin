@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-session-sounds
+name: miorin-chan/dsh-session-sounds
+category: notify
+description:
+  en: 'Plays distinct macOS system sounds in the desktop app when a main conversation finishes a reply or waits for an answer or tool approval.'
+  zh: '在 macOS 桌面版中用不同系统提示音分别提醒主会话回复完成，以及等待回答问题或工具审批。'

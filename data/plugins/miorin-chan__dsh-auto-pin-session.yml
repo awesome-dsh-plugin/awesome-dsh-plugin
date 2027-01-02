@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-auto-pin-session
+name: miorin-chan/dsh-auto-pin-session
+category: session
+description:
+  en: 'Automatically pins a new main session in the sidebar when its first message is sent, skipping empty chats, forks, subagents, and manually unpinned sessions.'
+  zh: '在新主会话发出首条消息时自动将其置顶到侧栏，跳过空会话、分叉、子代理会话以及手动取消置顶后的会话。'

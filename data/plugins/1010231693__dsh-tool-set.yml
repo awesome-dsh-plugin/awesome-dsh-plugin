@@ -1,0 +1,7 @@
+url: https://github.com/1010231693/dsh-tool-set
+name: 1010231693/dsh-tool-set
+category: tools
+icon: https://raw.githubusercontent.com/1010231693/dsh-tool-set/master/assets/icon-180.png
+description:
+  en: 'A plugin that gives you full control over all DSH tools, with per-preset states for each tool: enabled, on-demand, or disabled.'
+  zh: '一个可以完全控制DSH所有工具的插件，支持按预设设置各工具的启用、按需调用、禁用状态。'

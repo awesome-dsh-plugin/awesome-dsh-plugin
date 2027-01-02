@@ -1,0 +1,7 @@
+url: https://github.com/Hce2006/dsh-3dppt
+name: Hce2006/dsh-3dppt
+category: ui
+description:
+  en: 'Three.js exploded-view decks for DeepSeek Harness: assembly, explode and focus are three views of one 3D scene, so each hardware module is presented where it sits; ships a skill, a 13-template gallery and five tools. Note: registers HTTP routes without DSH route admission.'
+  zh: 给 DeepSeek Harness 做三维拆解演示页：总装、拆解、聚焦是同一个 3D 场景的三种看法，每个硬件模块在自己的位置上单独讲；附带一套 skill、13 条模板和五个工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/Hce2006/dsh-3dppt/main/icon.png

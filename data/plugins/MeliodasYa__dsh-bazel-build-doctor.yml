@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-bazel-build-doctor
+name: MeliodasYa/dsh-bazel-build-doctor
+category: dev
+description:
+  en: 'Zero-token Bazel BUILD/WORKSPACE/MODULE.bazel hermeticity auditor flagging http_archive missing sha256/integrity, genrule network/HOME escapes, local=True/no-sandbox overrides, branch-tracking git_repository, and //visibility:public sprawl, with a pinned Bzlmod template.'
+  zh: '零 Token Bazel 构建封闭性与供应链审计器：揪出 http_archive 漏写 sha256/integrity 校验、genrule 偷调 curl/wget 破坏离线可复现、local=True/no-sandbox 关闭沙箱、git_repository 追可变分支及过度开放 //visibility:public。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-bazel-build-doctor/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-bazel-build-doctor/releases/download/v0.1.0/dsh-bazel-build-doctor-0.1.0.tgz

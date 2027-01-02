@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-quick-copy
+name: liuhange789/dsh-quick-copy
+category: tools
+description:
+  en: 'Exports the current conversation to Markdown, plain text or a real .docx (ZIP + OOXML, no dependencies), keeping code blocks, tables and lists, with optional message selection, title and timestamp.'
+  zh: '把当前对话一键导出为 Markdown、纯文本或真正的 .docx（ZIP+OOXML，零依赖），完整保留代码块、表格与列表，可只导出选中的消息，并带标题与时间戳。'

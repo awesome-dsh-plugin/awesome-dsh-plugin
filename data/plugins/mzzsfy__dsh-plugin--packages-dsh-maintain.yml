@@ -2,6 +2,6 @@ url: https://github.com/mzzsfy/dsh-plugin/tree/main/packages/dsh-maintain
 name: mzzsfy/dsh-plugin#dsh-maintain
 category: dev
 description:
-  en: 'Version and maintenance suite for DSH itself: detects new host releases from npm dist-tags, upgrades with one click, restarts safely, and the web page auto-recovers once the host is back.'
-  zh: 'DSH 版本与运维一体化：自动发现新版本、一键升级、安全重启，重启后页面自动恢复。'
+  en: 'Version and maintenance suite for DSH itself: detects new host releases from npm dist-tags, shows GitHub release notes, runs pre-upgrade checks, upgrades with one click through a managed A/B slot switch, restarts safely, and the web page auto-recovers once the host is back; active agent work is gated before upgrading.'
+  zh: 'DSH 版本与运维一体化:按 npm dist-tags 追踪新版本、查看 GitHub Releases 更新内容、升级前检查、一键经 A/B 槽位切换受管升级、安全重启,重启后页面自动恢复,升级前按活跃工作门控。'
 icon: https://raw.githubusercontent.com/mzzsfy/dsh-plugin/main/assets/icons/png/dsh-maintain.png

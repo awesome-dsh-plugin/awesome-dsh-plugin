@@ -1,0 +1,6 @@
+url: https://github.com/zws20070309/dsh-jianbao
+name: zws20070309/dsh-jianbao
+category: docs
+description:
+  en: 'A briefing workbench for DeepSeek Harness: fill in the meeting details, let the model draft the brief in a fixed official layout, and compile it to PDF with XeLaTeX, falling back to a .tex file when LaTeX is unavailable.'
+  zh: '简报工作台：在 DSH 里填基本信息，模型按固定版式规范写简报，再用 XeLaTeX 编译成 PDF；没有 LaTeX 时退化为只出 .tex。'

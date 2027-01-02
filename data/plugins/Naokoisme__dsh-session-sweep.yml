@@ -1,0 +1,7 @@
+url: https://github.com/Naokoisme/dsh-session-sweep
+name: Naokoisme/dsh-session-sweep
+category: session
+tarball: https://github.com/Naokoisme/dsh-session-sweep/releases/download/v0.3.0/dsh-session-sweep-0.3.0.tgz
+description:
+  en: 'Analyze disk usage and preview session cleanup by selection, workspace or age. Background jobs only process sessions in the preview and give you 10 seconds to undo a move to the Recycle Bin before it starts. Note: registers HTTP routes without DSH route admission.'
+  zh: '分析会话占用的磁盘空间，按所选会话、工作区或天数预览清理范围。后台任务只处理预览名单中的会话，移入回收站前有 10 秒可撤销。注：注册了未接入 DSH 路由准入的 HTTP 路由。'

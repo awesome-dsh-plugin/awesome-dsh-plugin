@@ -1,0 +1,6 @@
+url: https://github.com/mz-draft/poteto-agentic-playbook
+name: mz-draft/poteto-agentic-playbook
+category: skill
+description:
+  en: Packages the Poteto Agentic Playbook as a bundled DSH skill with a six-stage workflow for outcome-first requirements, single-question clarification, lean agent design, and evidence-based engineering.
+  zh: 把 Poteto Agentic Playbook 打包为 DSH 内置技能：六阶段工作流，覆盖结果导向的需求澄清、单问反向采访、精简 Agent 设计与基于证据的高信任工程。

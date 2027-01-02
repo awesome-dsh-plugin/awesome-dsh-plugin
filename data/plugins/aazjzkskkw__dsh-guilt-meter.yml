@@ -1,0 +1,6 @@
+url: https://github.com/aazjzkskkw/dsh-guilt-meter
+name: aazjzkskkw/dsh-guilt-meter
+category: ui
+description:
+  en: 'Adds a Whale Girl guilt-index badge with meme cards under every completed answer in the DSH Web chat: local text rules scan for hedge words (maybe, perhaps, it depends), evasive phrasing and unsourced claims (studies show, experts say), then show a 0-100 score with a five-level label, the matched phrases and a reminder to verify. Clicking the badge opens a whale-girl meme card and translation; /guilt [turn] gives a text report. No extra model calls or network requests; the score is a text-level hint, not a fact check.'
+  zh: '鲸鱼娘心虚指数：在 DSH Web 聊天的每条已完成回答下方挂一枚带鲸鱼娘的小徽标，本地规则扫描模糊词（可能/也许/取决于）、太极话术与无来源断言（据说/研究表明/数据显示），给出 0–100 心虚分、五档称号、命中词清单和核实提醒。点开徽标是鲸鱼娘梗图卡片与翻译；/guilt [回合] 可看文字战报。不调用额外模型、不联网；只做文字层面的提醒，不判断回答真假。'

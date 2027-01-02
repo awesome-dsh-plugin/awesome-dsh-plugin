@@ -1,0 +1,6 @@
+url: https://github.com/JAKE1266/dsh-free-lm-router
+name: JAKE1266/dsh-free-lm-router
+category: model
+description:
+  en: 'Aggregates free OpenAI-compatible LLM endpoints into one DSH provider with multi-key rotation and priority-based failover. Note: registers HTTP routes without DSH route admission.'
+  zh: 聚合免费 OpenAI 兼容大模型端点，提供多 Key 轮询与优先级故障自动切换的 DSH 统一模型通道。注：注册了未接入 DSH 路由准入的 HTTP 路由。

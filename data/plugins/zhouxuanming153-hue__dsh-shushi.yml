@@ -1,0 +1,7 @@
+url: https://github.com/zhouxuanming153-hue/dsh-shushi
+name: zhouxuanming153-hue/dsh-shushi
+category: workflow
+description:
+  en: "AI-collaborative writing workbench: chapter drafting with autosave, selection-based polish and rewrite suggestions that only change text after you approve them, a resident AI companion with a guide for next steps, character and world cards, a draggable relationship graph, foreshadowing and consistency checks."
+  zh: "AI 协作写作工作台：章节正文与自动保存、选段润色/改写建议（经你采用才写入）、常驻 AI 助手「引墨」与下一步引导卡、人物与世界观设定卡、可拖拽的关系图谱、伏笔与一致性体检。"
+icon: https://raw.githubusercontent.com/zhouxuanming153-hue/dsh-shushi/main/assets/icon-180.png

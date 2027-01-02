@@ -1,0 +1,7 @@
+url: https://github.com/gtt116/enikk
+name: gtt116/enikk
+category: tools
+icon: https://raw.githubusercontent.com/gtt116/enikk/main/enikk/static/enikk-logo.png
+description:
+  en: "Connects Enikk's local Windows desktop automation service through MCP, adding mcp__enikk__* tools to list windows, observe a window with a JPEG and OCR/YOLO detections, and send mouse and keyboard input. Observation activates the target window; Enikk must be installed and running on Windows."
+  zh: "通过 MCP 连接 Enikk 的本地 Windows 桌面自动化服务，提供 mcp__enikk__* 工具：列出窗口、截取并识别窗口画面（JPEG、OCR 与 YOLO 检测），并发送鼠标和键盘输入。observe 会激活目标窗口；需要先在 Windows 上安装并运行 Enikk。"

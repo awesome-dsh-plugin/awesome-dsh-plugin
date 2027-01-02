@@ -1,0 +1,6 @@
+url: https://github.com/hanwu-git/dsh-plugins/tree/main/packages/session-docs
+name: hanwu-git/dsh-plugins#session-docs
+category: session
+description:
+  en: "Lists the files delivered with present in the current session at the end of each turn, sorted by modification time."
+  zh: "在每轮回复末尾显示本次会话通过 present 交付的文件清单，按修改时间倒序排列。"

@@ -1,0 +1,6 @@
+url: https://github.com/hentai-joshu/dsh-group-chat
+name: hentai-joshu/dsh-group-chat
+category: workflow
+description:
+  en: 'Creates group chats from 2 to 6 existing conversations with turn-based or speaker-chosen replies, @mentions, live interjection and pause or resume controls.'
+  zh: '把 2 到 6 个现有对话拉进同一个群聊，支持轮流发言或由发言者决定下一位、@提及、围观插话以及开始暂停继续控制。'

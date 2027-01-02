@@ -1,0 +1,6 @@
+url: https://github.com/TsubasaKotori/dsh-qingzhou
+name: TsubasaKotori/dsh-qingzhou
+category: ui
+description:
+  en: DeepSeek Harness plugin for session storage diagnostics, reversible cold archiving of old sessions, and pure-CSS chat rendering tweaks.
+  zh: 面向 DeepSeek Harness 的会话护航插件：存储诊断、可逆冷归档旧会话、纯 CSS 聊天渲染性能优化。

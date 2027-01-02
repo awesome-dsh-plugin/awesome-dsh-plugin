@@ -1,0 +1,7 @@
+url: https://github.com/3231157276/intent-calibration
+name: 3231157276/intent-calibration
+category: session
+icon: https://raw.githubusercontent.com/3231157276/intent-calibration/main/assets/icon-180.png
+description:
+  en: "Adds a pre-turn intent calibration step to DeepSeek Harness: an interpreter restates the request, flags possible misreadings, and, when it is ambiguous, asks option-based confirmation questions before the main model starts. Compact mode, chat mode, and question-count limits are configurable."
+  zh: 对话前先做意图校准：解释器复述你的需求并标出可能偏差点，有歧义时用带选项的问题请你确认，再让主模型开始；可配置精简模式、聊天模式与题数上限（最多题数默认无上限）。

@@ -1,0 +1,8 @@
+url: https://github.com/DamonYanglong/mistcedar/tree/main/plugins/dsh
+name: DamonYanglong/mistcedar#dsh
+category: memory
+icon: https://raw.githubusercontent.com/DamonYanglong/mistcedar/main/plugins/dsh/icon.png
+description:
+  en: MistCedar remembers preferences across chats and lets you browse a local Markdown library shared with MCP clients.
+  zh: 雾杉在对话中整理和召回偏好，可与 MCP 客户端共用本地 Markdown 记忆库，并在设置中查看原文。
+tarball: https://github.com/DamonYanglong/mistcedar/releases/download/dsh-v1.0.2/dsh-mistcedar-1.0.2.tgz

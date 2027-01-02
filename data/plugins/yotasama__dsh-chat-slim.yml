@@ -1,0 +1,7 @@
+url: https://github.com/yotasama/dsh-chat-slim
+name: yotasama/dsh-chat-slim
+category: session
+icon: https://raw.githubusercontent.com/yotasama/dsh-chat-slim/main/assets/icon-180.png
+description:
+  en: Compacts the tool-call history shown in the DSH web chat without changing session logs or model context.
+  zh: 压缩 DSH Web 聊天中显示的工具调用历史，不改变 Session 日志或模型上下文。

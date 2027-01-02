@@ -1,0 +1,6 @@
+url: https://github.com/ddGuo/dsh-workbuddy-switcher
+name: ddGuo/dsh-workbuddy-switcher
+category: model
+description:
+  en: 'Brings WorkBuddy desktop app models (China and international editions) into DeepSeek Harness and manages an archived account pool: switch between accounts from the plugin page or a floating button, rotate automatically when quota runs out, and collect daily check-in points with running totals. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 WorkBuddy 桌面端（国内版与国际版）的模型接入 DeepSeek Harness，并管理本地存档账号池：可在插件页或悬浮按钮切换账号、额度用尽时自动轮换，以及每日签到并显示累计积分。注：注册了未接入 DSH 路由准入的 HTTP 路由。

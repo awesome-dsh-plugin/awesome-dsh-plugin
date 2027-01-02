@@ -1,0 +1,6 @@
+url: https://github.com/wwweeerrr123/scidata-pipeline/tree/main/dsh-plugin
+name: wwweeerrr123/scidata-pipeline#dsh-plugin
+category: tools
+description:
+  en: 'Read-only SciData-Pipeline DSH plugin: video-only embedded panel + floating audit window. Only current-chat data; newest-first list, confirm-delete derived, read-only raw inputs.'
+  zh: 'SciData-Pipeline 的 DSH 只读审计插件：内嵌纯视频数据面板+悬浮审计窗，仅识别当前对话真实数据，单列表倒序展示，派生结果确认删除、原始输入只读保护。'

@@ -1,0 +1,6 @@
+url: https://github.com/inner-purity/dsh-profile-porter
+name: inner-purity/dsh-profile-porter
+category: tools
+description:
+  en: 'Guided, item-by-item migration of a DSH profile between Windows machines: carries installed market and local-path plugins, location-grouped skills, optionally passphrase-encrypted credentials, and per-entry settings via a folder or Git repository, then restores with checksum checks and version gates, backups, rollback, and step-by-step logs.'
+  zh: '引导式逐项迁移 Windows 机器之间的 DSH profile：可携带已安装的市场插件与本地路径插件、按位置分组的 Skills、可选口令加密的凭证与逐项设置，支持文件夹或 Git 仓库传输；还原时执行校验和与版本门槛检查，并提供备份、回滚与分步日志。'

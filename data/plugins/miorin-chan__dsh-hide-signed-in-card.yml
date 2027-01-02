@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-hide-signed-in-card
+name: miorin-chan/dsh-hide-signed-in-card
+category: ui
+description:
+  en: 'Hides the bottom sidebar account card while signed in and automatically restores the sign-in card whenever signed out.'
+  zh: '在已登录状态下隐藏左侧栏底部的账号卡片，并在退出登录时自动恢复显示登录入口。'

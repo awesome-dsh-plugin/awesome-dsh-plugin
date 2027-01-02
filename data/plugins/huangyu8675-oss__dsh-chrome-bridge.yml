@@ -1,0 +1,7 @@
+url: https://github.com/huangyu8675-oss/dsh-chrome-bridge
+name: huangyu8675-oss/dsh-chrome-bridge
+category: browser
+description:
+  en: 'DSH browser provider that drives a real Google Chrome over CDP instead of spawning Electron: agent browser_* tools and the human operate the same visible window, with a native MV3 toolbar take-control button and a local HTTP control bridge; no fake browser chrome is injected into pages.'
+  zh: 'DSH 浏览器 provider，通过 CDP 驱动真实 Google Chrome 而不启动 Electron：agent 的 browser_* 工具与人类操作同一个可见窗口，配原生 MV3 工具栏接管按钮和本地 HTTP 控制桥；不往网页注入假浏览器外壳。'
+icon: https://raw.githubusercontent.com/huangyu8675-oss/dsh-chrome-bridge/main/icon.png

@@ -1,0 +1,7 @@
+url: https://github.com/atri3629635455-maker/dsh-shorekeeper-boot
+name: atri3629635455-maker/dsh-shorekeeper-boot
+category: theme
+description:
+  en: 'Shorekeeper (Wuthering Waves) opening boot animation for the DeepSeek Harness Web GUI: plays an 8-second 1080p full-screen intro video once per session with click/Esc skip and smooth fade-out; bundled offline with zero external runtime dependencies. Note: registers HTTP routes without DSH route admission.'
+  zh: 守岸人（鸣潮）主题 DeepSeek Harness 开屏动画插件：每次启动全屏播放 8 秒 1080p 守岸人开屏短片，支持点击或按 Esc 跳过、柔和淡出进入主界面，视频内置离线即用、零外部运行时依赖。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/atri3629635455-maker/dsh-shorekeeper-boot/main/icon.png

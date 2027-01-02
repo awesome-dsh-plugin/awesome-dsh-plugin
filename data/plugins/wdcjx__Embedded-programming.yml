@@ -1,0 +1,6 @@
+url: https://github.com/wdcjx/Embedded-programming
+name: wdcjx/Embedded-programming
+category: skill
+description:
+  en: 'STM32 firmware skill for coding agents: SPL/HAL x bare-metal/FreeRTOS code generation with pin table, wiring table, static discipline validator, 61 reference docs and 114 field-tested pitfalls.'
+  zh: '面向编码代理的 STM32 固件技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、静态纪律检查器，61 篇领域文档与 114 条实测坑。'

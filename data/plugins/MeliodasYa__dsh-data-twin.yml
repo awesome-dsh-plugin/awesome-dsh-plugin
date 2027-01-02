@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-data-twin
+name: MeliodasYa/dsh-data-twin
+category: tools
+description:
+  en: 'Zero-token format-preserving synthetic dataset twin and PII curtain: synthesizes statistically faithful, HMAC foreign-key join-consistent CSV/TSV/JSONL/JSON twins and redirects raw sensitive file reads.'
+  zh: '零 Token 保格式合成数据孪生与隐私幕布：本地生成保留统计分布且跨表外键 100% 可 JOIN 的 CSV/TSV/JSONL/JSON 孪生集，并自动拦截敏感原表直读。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-data-twin/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-data-twin/releases/download/v0.1.0/dsh-data-twin-0.1.0.tgz

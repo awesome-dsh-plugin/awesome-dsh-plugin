@@ -1,0 +1,7 @@
+url: https://github.com/jiajie-dev/dsh-connect-qoder
+name: jiajie-dev/dsh-connect-qoder
+category: model
+description:
+  en: 'Connect Qoder (Lingma CN / Global) models to DeepSeek Harness with a multi-account pool, daily check-in and credit readouts. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 Qoder（通义灵码国内版 / 国际版）模型接入 DeepSeek Harness，提供多账号池、每日签到与积分读数。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/jiajie-dev/dsh-connect-qoder/main/icons/dsh-connect-qoder-128.png

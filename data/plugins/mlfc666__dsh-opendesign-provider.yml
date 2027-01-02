@@ -1,0 +1,6 @@
+url: https://github.com/mlfc666/dsh-opendesign-provider
+name: mlfc666/dsh-opendesign-provider
+category: model
+description:
+  en: "OpenDesign subscription model provider for DeepSeek Harness: 5-hour and 7-day quota windows with dollar figures, wallet balance, multi-account switching, built-in compaction fallback, and optional official device authorization."
+  zh: OpenDesign 订阅模型接入插件：提供 5 小时 / 7 天额度窗口与美元折算、钱包余额、多账号切换、内置压缩回退与可选官方设备授权。

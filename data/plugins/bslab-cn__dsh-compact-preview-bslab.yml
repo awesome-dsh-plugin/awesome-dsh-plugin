@@ -1,0 +1,6 @@
+url: https://github.com/bslab-cn/dsh-compact-preview-bslab
+name: bslab-cn/dsh-compact-preview-bslab
+category: ui
+description:
+  en: "Context compaction, preview & sidebar power-pack for DSH & DSH Go (BSLab Suite, formerly dsh-finder-reveal): 65% auto context compression (/compact), live-reload HTML error canvas, 3D STL/3MF preview, direct Word/Excel/PPT (docx/xlsx/pptx) open, sidebar project pin & AI finished/approval auto-pin, live progress monitor (ETA), Finder reveal & ZIP export, zero-scroll Markdown cards, and auto thread titling."
+  zh: "DSH 与 DSH Go 手机端上下文压缩、全能预览与侧栏效率全家桶（BSLab 系列，原 dsh-finder-reveal）：65% 智能上下文压缩、热重载 HTML 纠错画布、零依赖 3D（STL/3MF）预览、Word/Excel/PPT 等 16 类办公文档直开、侧栏项目置顶与 AI 完工/待批自动置顶、实时施工进度与倒计时、右键访达与 ZIP 打包、宽表卡片及自动起标题。"

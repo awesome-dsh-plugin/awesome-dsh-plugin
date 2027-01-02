@@ -1,0 +1,6 @@
+url: https://github.com/jyz48prsbr-netizen/dsh-experience-memory
+name: jyz48prsbr-netizen/dsh-experience-memory
+category: memory
+description:
+  en: 'Cross-session long-term experience memory: initializes from local session history and GitHub records, injects only the few most relevant verified memories per turn on demand, and supports dedupe, decay and owner-confirmed overrides.'
+  zh: '跨会话长期经验记忆：从本机历史会话与 GitHub 记录初始化，每轮按需只注入少量最相关的已核验记忆，支持去重、淡忘归档与经主人确认的覆盖提案。'

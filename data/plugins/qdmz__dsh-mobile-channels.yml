@@ -1,0 +1,6 @@
+url: https://github.com/qdmz/dsh-mobile-channels
+name: qdmz/dsh-mobile-channels
+category: notify
+description:
+  en: 'Message channels for DeepSeek Harness: WeChat, Feishu, DingTalk, Telegram and QQ bots bridged to agent sessions, with QR pairing and approval forwarding, plus the encrypted relay used by the Android/HarmonyOS companion apps. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 消息通道插件：微信、飞书、钉钉、Telegram、QQ 机器人接入 agent 会话，扫码配对、审批转发，含安卓/鸿蒙伴侣 App 的加密中转。注：注册了未接入 DSH 路由准入的 HTTP 路由。

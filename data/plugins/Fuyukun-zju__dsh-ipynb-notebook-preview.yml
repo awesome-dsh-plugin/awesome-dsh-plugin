@@ -1,0 +1,6 @@
+url: https://github.com/Fuyukun-zju/dsh-ipynb-notebook-preview
+name: Fuyukun-zju/dsh-ipynb-notebook-preview
+category: docs
+description:
+  en: Read-only Jupyter Notebook (.ipynb) preview in the right-sidebar document preview, rendering Markdown with KaTeX math, code cells, execution counts, and text, image, and error outputs without executing code or making network requests.
+  zh: 在右侧文档预览中只读渲染 Jupyter Notebook（.ipynb）：Markdown 与 KaTeX 数学公式、代码单元格、执行序号及文本/图片/报错输出；不执行代码、不联网。

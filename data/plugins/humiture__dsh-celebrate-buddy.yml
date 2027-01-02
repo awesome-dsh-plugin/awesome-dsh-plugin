@@ -1,0 +1,7 @@
+url: https://github.com/humiture/dsh-celebrate-buddy
+name: humiture/dsh-celebrate-buddy
+category: fun
+description:
+  en: "An original desktop pet for the DSH web interface whose face follows the agent's state: it watches while a run is in progress, raises a hand when the agent is waiting for you, sweats on errors and dozes after two minutes idle, and throws confetti and emoji across the window when a turn ends. It can be dragged anywhere, remembers its position, and Ctrl+Shift+B hides it."
+  zh: "住在 DSH 网页界面上的原创桌宠，表情跟着 agent 状态变：运行中盯着看，等你确认时举手，出错时流汗，空闲两分钟后打瞌睡；一轮结束时在窗口里撒彩带和 emoji。可拖到任意位置并记住坐标，Ctrl+Shift+B 隐藏。"
+icon: https://raw.githubusercontent.com/humiture/dsh-celebrate-buddy/main/assets/icon-180.png

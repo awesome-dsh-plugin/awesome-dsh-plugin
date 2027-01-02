@@ -1,0 +1,7 @@
+url: https://github.com/5alex52/dsh-quartz
+name: 5alex52/dsh-quartz
+category: theme
+description:
+  en: 'Liquid Glass material for the DeepSeek Harness desktop window: translucent panes over native window vibrancy, lit pane edges, a frozen-grain finish, and Settings controls for density, grain, and the sheen and pane edges.'
+  zh: '为 DeepSeek Harness 桌面窗口提供 Liquid Glass 材质：半透明面板覆盖在系统原生窗口模糊之上，带有受光边缘与冻结颗粒质感，并可在设置中调节密度、颗粒、光泽和面板边缘。'
+icon: https://raw.githubusercontent.com/5alex52/dsh-quartz/main/assets/icon-180.png

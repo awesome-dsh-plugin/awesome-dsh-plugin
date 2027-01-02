@@ -1,0 +1,7 @@
+url: https://github.com/YXpy86/us-travel-team-dsh-agent
+name: YXpy86/us-travel-team-dsh-agent
+category: workflow
+description:
+  en: An agent preset for DeepSeek Harness that adds a lead travel planner and eight specialist subagents for US trips, covering itinerary design, attractions, transport and lodging, food, budgets, visas, risk, and language help, with live web research through DSH tools and emergency guidance for travelers.
+  zh: 面向 DeepSeek Harness 的美国旅行规划 Agent 预设：由 1 位总指挥和 8 位专项子 Agent 协同完成线路、景点、交通住宿、餐饮、签证、风险、预算与语言沟通，并结合 DSH 联网工具提供实时信息与旅途应急指引。
+tarball: https://github.com/YXpy86/us-travel-team-dsh-agent/releases/download/v1.0.0/us-travel-team-dsh-agent-1.0.0.tgz

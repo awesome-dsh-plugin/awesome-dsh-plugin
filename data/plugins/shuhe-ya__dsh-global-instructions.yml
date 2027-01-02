@@ -1,0 +1,8 @@
+url: https://github.com/shuhe-ya/dsh-global-instructions
+name: shuhe-ya/dsh-global-instructions
+category: ui
+description:
+  en: Manage a reusable AGENTS.md library for selected DSH workspaces with reviewed sync, original-file backups and per-workspace restoration; edit native global rules separately.
+  zh: 在设置中管理多份 AGENTS.md，按工作区分发并逐项对比确认，保留原文件备份以便取消关联时恢复；原生全局规则单独管理。
+icon: https://raw.githubusercontent.com/shuhe-ya/dsh-global-instructions/main/docs/icon-180.png
+tarball: https://github.com/shuhe-ya/dsh-global-instructions/releases/download/v0.3.4/local-dsh-global-instructions-0.3.4.tgz

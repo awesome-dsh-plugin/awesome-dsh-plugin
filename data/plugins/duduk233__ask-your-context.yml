@@ -1,0 +1,6 @@
+url: https://github.com/duduk233/ask-your-context
+name: duduk233/ask-your-context
+category: memory
+description:
+  en: Recovers details lost to auto-compaction without disabling it by adding a read-only ask_context tool that queries full, uncompressed session history via a long-context model with message citations.
+  zh: 解决长对话自动压缩后丢失早期细节与约定的问题，无需关闭压缩即可通过只读 ask_context 工具调用长上下文模型检索完整历史对话，并返回带消息引用的精准回答。

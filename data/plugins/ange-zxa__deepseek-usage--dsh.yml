@@ -1,0 +1,8 @@
+url: https://github.com/ange-zxa/deepseek-usage/tree/main/dsh
+name: ange-zxa/deepseek-usage#dsh
+category: usage
+description:
+  en: Shows the DeepSeek API balance in the sidebar with a whale mascot that reacts to the balance. Click to view purchased and granted credits.
+  zh: 在侧栏显示 DeepSeek API 余额，鲸鱼娘的表情随余额变化。点击可查看充值余额和赠送余额。
+icon: https://raw.githubusercontent.com/ange-zxa/deepseek-usage/main/media/logo-256.png
+tarball: https://github.com/ange-zxa/deepseek-usage/releases/download/dsh-v0.1.0/dsh-deepseek-usage-0.1.0.tgz

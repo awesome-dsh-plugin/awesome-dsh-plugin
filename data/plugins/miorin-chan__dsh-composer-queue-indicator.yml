@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-composer-queue-indicator
+name: miorin-chan/dsh-composer-queue-indicator
+category: ui
+description:
+  en: 'Changes the composer Send button icon whenever pressing Enter or holding Mod+Enter would queue the message instead of sending immediately.'
+  zh: '当智能体忙碌、按 Enter 或按住 Mod+Enter 会将消息加入发送队列时，在发送按钮上同步显示排队图标。'

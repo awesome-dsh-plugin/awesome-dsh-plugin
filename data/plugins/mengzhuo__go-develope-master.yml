@@ -1,0 +1,7 @@
+url: https://github.com/mengzhuo/go-develope-master
+name: mengzhuo/go-develope-master
+category: skill
+description:
+  en: 'Go development guidance for DeepSeek Harness: an always-on system-prompt policy plus Go performance and modern-idiom skills, a modern_go_guidelines tool, and a Node CLI.'
+  zh: 'DeepSeek Harness 的 Go 开发指引：默认生效的系统提示策略，加上 Go 性能与现代惯用法技能、modern_go_guidelines 工具与 Node CLI。'
+icon: https://raw.githubusercontent.com/mengzhuo/go-develope-master/main/assets/icon-180.png

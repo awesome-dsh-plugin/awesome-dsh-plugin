@@ -1,0 +1,6 @@
+url: https://github.com/Mrmydon/dsh-guess
+name: Mrmydon/dsh-guess
+category: ui
+description:
+  en: "Next-message prediction for DeepSeek Harness, inspired by Codex conversation prediction. A model reads your writing profile and recent context to predict your next message, shows it as ghost text in the composer, and Tab accepts it."
+  zh: "DeepSeek Harness 的下一条消息预测插件，灵感来自 Codex 的会话预测功能。模型分析用户画像与上下文，预测你下一句要说什么，以灰字显示在输入框，按 Tab 填入。"

@@ -1,0 +1,6 @@
+url: https://github.com/tony92921/dsh-webchat-bridge-plus
+name: tony92921/dsh-webchat-bridge-plus
+category: session
+description:
+  en: 'Sign in to the DeepSeek web chat inside DSH, open past conversations and keep chatting, switch seamlessly between web chat and your workspace, and browse and manage the conversation list in the sidebar. Discuss requirements, analyze problems and plan in the web chat first, then import the current conversation into your workspace to continue the project. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 DSH 内登录 DeepSeek 网页、打开历史对话并继续聊天，无缝切换网页版聊天与工作区，并在侧栏显示对话列表和列表管理。你可以先在 DeepSeek 网页端讨论需求、分析问题、整理方案，然后把当前聊天导入工作区，继续处理项目。注：注册了未接入 DSH 路由准入的 HTTP 路由。

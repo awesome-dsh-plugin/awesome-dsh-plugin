@@ -1,0 +1,7 @@
+url: https://github.com/Fantasymax/dsh-worth-knowing
+name: Fantasymax/dsh-worth-knowing
+category: notify
+icon: https://raw.githubusercontent.com/Fantasymax/dsh-worth-knowing/main/icon.png
+description:
+  en: Worth Knowing (dsh-worth-knowing; formerly you should know / you-should-know) is a DeepSeek Harness bystander plugin that listens alongside your coding conversation and shows a dismissible reminder note above the composer when something worth knowing may be overlooked; it supports carrying the note back into the composer without auto-sending and lets you adjust check interval, model and diagnostics in a settings form.
+  zh: 值得知道（Worth Knowing，插件名 dsh-worth-knowing，原名 you should know / you-should-know）是一款 DeepSeek Harness（DSH）旁听与提醒插件：在编码对话旁安静旁听，发现可能被忽略但值得知道的信息时，在输入框上方显示可关闭的提醒卡片；支持把提醒带回输入框继续追问（不会自动发送），并可在设置表单中调整检查间隔、模型和诊断日志。

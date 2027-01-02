@@ -1,0 +1,7 @@
+url: https://github.com/aizhuyu/deep-dive
+name: aizhuyu/deep-dive
+category: voice
+description:
+  en: 'Voice-first Computer Use for DeepSeek Harness: a sidebar panel and a voice bar above the composer turn spoken commands into Session messages for an agent that uses Computer Use.'
+  zh: 'DeepSeek Harness 的语音电脑操作插件：侧边栏面板与输入框上方的语音条把语音指令转成会话消息，交给使用 Computer Use 的智能体看屏幕并操作应用。'
+icon: https://raw.githubusercontent.com/aizhuyu/deep-dive/main/docs/icon-180.png

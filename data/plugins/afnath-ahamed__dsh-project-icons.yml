@@ -1,0 +1,7 @@
+url: https://github.com/afnath-ahamed/dsh-project-icons
+name: afnath-ahamed/dsh-project-icons
+category: ui
+description:
+  en: Gives each workspace its own sidebar icon, colour, emoji or image, keeping the native sidebar and its behaviour; ships a large searchable icon set and stores settings locally.
+  zh: 给每个工作区换上自己的图标、颜色、emoji 或图片，保留原生侧边栏及其行为；内置大量可搜索图标，设置只保存在本地。
+icon: https://raw.githubusercontent.com/afnath-ahamed/dsh-project-icons/main/docs/logo.png

@@ -1,0 +1,6 @@
+url: https://github.com/wlyzqm/DSH-WebSocket2HTTP
+name: wlyzqm/DSH-WebSocket2HTTP
+category: remote
+description:
+  en: "Replaces the built-in DSH Web UI's Gateway WebSocket transport with authenticated HTTP long polling for bidirectional streams and reconnects."
+  zh: "将 DSH 网页界面内置 Gateway 的 WebSocket 传输改为需要认证的 HTTP 长轮询，支持双向流和断线重连，不代理第三方插件自行建立的 WebSocket。"

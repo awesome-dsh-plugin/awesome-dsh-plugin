@@ -1,0 +1,7 @@
+url: https://github.com/caticat/dsh-session-finder
+name: caticat/dsh-session-finder
+category: ui
+tarball: https://github.com/caticat/dsh-session-finder/releases/download/v1.0.2/local-dsh-session-finder-1.0.2.tgz
+description:
+  en: '[Deprecated] Merged into caticat/dsh-session-manager (https://github.com/caticat/dsh-session-manager). Final DSH 0.4-compatible release; please migrate to dsh-session-manager.'
+  zh: '【已废弃】功能已整合至 caticat/dsh-session-manager（https://github.com/caticat/dsh-session-manager），本版本为 DSH 0.4 兼容收官版，后续不再更新，请迁移至 dsh-session-manager。'

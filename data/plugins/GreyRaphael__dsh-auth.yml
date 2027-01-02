@@ -1,0 +1,7 @@
+url: https://github.com/GreyRaphael/dsh-auth
+name: GreyRaphael/dsh-auth
+category: security
+tarball: https://github.com/GreyRaphael/dsh-auth/releases/latest/download/dsh-auth.tgz
+description:
+  en: 'Single-password remote access gate for DeepSeek Harness (DSH 0.3+) with localhost bypass, WebUI password and allowed-host management, 7-day cross-restart signed sessions, instant revocation, and brute-force rate limiting.'
+  zh: '面向 DeepSeek Harness（DSH 0.3+）的单密码远程访问保护插件，支持本机免密直通、WebUI 热配置密码与远程访问白名单、7 天跨重启签名会话、即时吊销及登录防爆破限速。'

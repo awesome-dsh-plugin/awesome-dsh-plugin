@@ -1,6 +1,7 @@
 url: https://github.com/xiaobaga281/dsh-native-uia
 name: xiaobaga281/dsh-native-uia
 category: tools
+icon: https://raw.githubusercontent.com/xiaobaga281/dsh-native-uia/main/assets/icon-180.png
 description:
-  en: Windows UI Automation computer-use for DeepSeek Harness. It reads native control trees, acts in the background, verifies batches, and replays successful runs as recipes.
-  zh: 给 DeepSeek Harness 的 Windows 原生 UI Automation 电脑操控。读取控件树、后台投递动作、逐步校验，并把成功批次存为可回放配方。
+  en: 'Built on the official CUA kernel for Windows: parallel pointers and text entry, window and screen capture, OCR, condition waits, popups, and local app notes and recipes. The author''s npm account currently has an issue, so the latest version is available on GitHub: in DSH Desktop, open the Plugins page, click Add plugin, enter `https://github.com/xiaobaga281/dsh-native-uia`, and click Install.'
+  zh: '以官方 CUA 为内核的 Windows 操控增强：多路虚拟鼠标、并行填字、截图、OCR 标注、等待定位、独立弹窗，以及本地应用笔记与配方。 因作者 npm 账户目前有问题，最新版可在 GitHub 获取：桌面端打开「插件」页 →「添加插件」，填入仓库地址 `https://github.com/xiaobaga281/dsh-native-uia`，点「安装」即可。'

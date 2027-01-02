@@ -1,0 +1,7 @@
+url: https://github.com/dafantong01/dsh-bili-lite
+name: dafantong01/dsh-bili-lite
+category: tools
+description:
+  en: 'Read-only Bilibili viewer for selected DSH sessions: video info, subtitles, top comments, cover, keyframes, local audio transcription; per-session archived briefs, sidebar history/favorites and forwarding. Note: registers HTTP routes without DSH route admission.'
+  zh: 给选中的 DSH 主会话只读看 B 站：读简介、字幕、热评、封面与关键帧，支持本机音频转写；按会话归档简报，侧栏可看历史/收藏并转发给已绑定会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/dafantong01/dsh-bili-lite/main/assets/icon.png

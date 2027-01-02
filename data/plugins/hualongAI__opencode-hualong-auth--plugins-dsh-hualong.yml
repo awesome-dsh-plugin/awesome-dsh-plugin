@@ -1,0 +1,8 @@
+url: https://github.com/hualongAI/opencode-hualong-auth/tree/main/plugins/dsh-hualong
+name: 'hualongAI/opencode-hualong-auth#dsh-hualong'
+category: model
+description:
+  en: HuaLong AI’s official model provider for DeepSeek Harness. Enter your HuaLong API key to discover available text models automatically. No endpoint setup is required. Supports streaming chat and tool calling.
+  zh: 华龙算力（HuaLong AI）官方模型供应商插件。只需填写华龙 API Key，即可自动获取可用文本模型，无需手动配置接口地址，支持流式对话和工具调用。
+icon: https://raw.githubusercontent.com/hualongAI/opencode-hualong-auth/dsh-hualong-v0.1.1/plugins/dsh-hualong/assets/hualong-dark.png
+tarball: https://github.com/hualongAI/opencode-hualong-auth/releases/download/dsh-hualong-v0.1.1/dsh-hualong-0.1.1.tgz

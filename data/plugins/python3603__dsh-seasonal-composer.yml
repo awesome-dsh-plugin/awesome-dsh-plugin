@@ -1,0 +1,7 @@
+url: https://github.com/python3603/dsh-seasonal-composer
+name: python3603/dsh-seasonal-composer
+category: ui
+icon: 'https://raw.githubusercontent.com/python3603/dsh-seasonal-composer/main/assets/icon-256.png'
+description:
+  en: 'Meteorological seasonal and festival particle effects for the chat composer: automatic MAM/JJA/SON/DJF season switching (north/south hemisphere), 10 Gregorian and ICU Chinese lunar festivals, 5 intensity tiers, typing/send bursts, and a popover preview panel.'
+  zh: '输入框四季与节日彩蛋插件：按气象学四季（MAM/JJA/SON/DJF，支持南北半球）自动变换，内置 ICU 农历引擎支持 10 个公历/农历节日特效、5 档动态范围调节、打字与发送互动迸发及快捷预览面板。'

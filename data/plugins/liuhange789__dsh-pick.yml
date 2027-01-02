@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-pick
+name: liuhange789/dsh-pick
+category: market
+description:
+  en: 'Recommends at most three plugins from local signals, including what is installed, what never mounted, which tool results failed, session length and the kinds of files a session touched, and shows the evidence behind each pick plus why the other candidates were dropped.'
+  zh: '根据本地信号最多推荐三个插件，包括已装了什么、哪些从未挂载、哪些工具调用失败、会话长度与会话碰过的文件类型，并给出每个推荐的依据，以及其他候选被放弃的原因。'

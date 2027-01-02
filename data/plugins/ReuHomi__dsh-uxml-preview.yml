@@ -1,0 +1,6 @@
+url: https://github.com/ReuHomi/dsh-uxml-preview
+name: ReuHomi/dsh-uxml-preview
+category: dev
+description:
+  en: Previews Unity UI Toolkit UXML/USS files in the sidebar without the Unity Editor, laid out with Yoga and refreshed on save; select an element to add a change request to the chat draft.
+  zh: 在侧边栏预览 Unity UI Toolkit 的 UXML/USS 文件，无需打开 Unity 编辑器：用 Yoga 布局，保存即刷新，选中元素可把修改请求加入聊天草稿。

@@ -1,0 +1,6 @@
+url: https://github.com/xiachengs/dsh-qqbot-hot
+name: xiachengs/dsh-qqbot-hot
+category: tools
+description:
+  en: 'Use the mcp server of okdata to add the single chat/group chat hot search function to the official QQ robot plug-in @tencent-connect/dsh-qqbot. It supports dithering, b station, microblog, Toutiao, Google and Baidu platforms. You need to fill in the api key of okdata before you can use it.'
+  zh: '利用okdata的mcp服务器给官方QQ机器人插件@tencent-connect/dsh-qqbot加入单聊/群聊热搜功能，支持抖音、b站、微博、头条、谷歌、百度平台，需要自行填入okdata的api-key才能使用。'

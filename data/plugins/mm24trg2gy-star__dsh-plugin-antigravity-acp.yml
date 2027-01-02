@@ -1,0 +1,7 @@
+url: https://github.com/mm24trg2gy-star/dsh-plugin-antigravity-acp
+name: mm24trg2gy-star/dsh-plugin-antigravity-acp
+category: model
+tarball: https://github.com/mm24trg2gy-star/dsh-plugin-antigravity-acp/releases/download/v0.11.0/dsh-plugin-antigravity-acp-0.11.0.tgz
+description:
+  en: 'Community fork of the Antigravity CLI (ACP) integration for DeepSeek Harness that adds a session-scoped Antigravity collaboration advisor at the composer-right: select an advisor model and thinking effort, view Gemini and Claude/GPT weekly and five-hour quotas, and request plans, reviews or on-demand advice without changing the main model; verified on DSH 0.4.0-rc.1 with the separately installed and signed-in official CLI.'
+  zh: 'Antigravity CLI（ACP）的 DeepSeek Harness 集成插件的社区分支：在输入框右下角新增会话级反重力协作顾问，可选择仅用于顾问的模型与思考档位、查看 Gemini 与 Claude/GPT 每周和五小时额度，并按需获得方案、审查或建议，绝不切换当前主模型；已在 DSH 0.4.0-rc.1 实测，需另行安装并登录官方 CLI。'

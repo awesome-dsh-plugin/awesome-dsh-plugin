@@ -1,0 +1,7 @@
+url: https://github.com/blockke/s7-200-smart-plc-skill
+name: blockke/s7-200-smart-plc-skill
+category: skill
+description:
+  en: "A Siemens S7-200 SMART PLC programming skill (STEP 7-Micro/WIN SMART) covering LAD/STL/FBD design, I/O and V memory addressing, timers/counters, analog scaling, PID, HSC, PTO/PWM, and Modbus/USS/PPI/freeport/Ethernet communication, with an STL static checker and a timer calculator."
+  zh: "西门子 S7-200 SMART PLC（STEP 7-Micro/WIN SMART）编程技能，覆盖 LAD/STL/FBD 程序设计、I/O 与 V 区地址规划、定时器/计数器、模拟量标定、PID、HSC、PTO/PWM 及 Modbus/USS/PPI/自由口/以太网通信，附 STL 静态检查器与定时器选型计算器。"
+icon: https://raw.githubusercontent.com/blockke/s7-200-smart-plc-skill/main/s7200smartskill.png

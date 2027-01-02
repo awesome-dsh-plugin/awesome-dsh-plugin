@@ -1,0 +1,6 @@
+url: https://github.com/Gauss-long/dsh-chat-cleaner
+name: Gauss-long/dsh-chat-cleaner
+category: session
+description:
+  en: Permanently delete conversations from the sidebar menu with selective cleanup of attachments, AI media cache, generated files, and bound workspaces.
+  zh: 在侧边栏菜单中彻底删除会话，支持按需勾选清理用户附件、AI/子代理媒体缓存、生成文件及工作区目录，并支持预览与移入回收站。  

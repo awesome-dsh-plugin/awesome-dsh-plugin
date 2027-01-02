@@ -1,0 +1,6 @@
+url: https://github.com/YuChenLiao/dsh-comfyui-workbench
+name: YuChenLiao/dsh-comfyui-workbench
+category: vision
+description:
+  en: 'ComfyUI workbench for DeepSeek Harness with six panel tabs, workflow I/O inference, live WebSocket latent previews, local and cloud driver switching (Comfy Cloud / RunningHub), asset gallery with mask and annotation editor, and built-in Danbooru, pose, costume, character, and appearance atlas libraries. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的 ComfyUI 工作台：提供 6 页签管理面板、工作流 IO 自动反推、WebSocket 实时潜空间预览、本地与托管云（Comfy Cloud / RunningHub）热切换、带蒙版/标注编辑的资产相册，以及内置 Danbooru、姿势、衣装、角色与外观图鉴素材库。注：注册了未接入 DSH 路由准入的 HTTP 路由。

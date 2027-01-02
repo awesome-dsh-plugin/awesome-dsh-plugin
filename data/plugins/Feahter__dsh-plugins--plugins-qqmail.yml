@@ -1,0 +1,6 @@
+url: https://github.com/Feahter/dsh-plugins/tree/main/plugins/qqmail
+name: Feahter/dsh-plugins#qqmail
+category: tools
+description:
+  en: 'Turns unseen QQ Mail into a daily brief: six qqmail_* tools triage mail into actionable, newsletter-noise and verification-code buckets, read bounded messages, write a Markdown digest, and archive or mark read only with explicit confirmation. Never sends mail.'
+  zh: '把未读 QQ 邮箱整理成每日摘要：六个 qqmail_* 工具将邮件分为要处理、订阅噪音与验证码三类，限量读取正文，写 Markdown 日报，并且只在显式确认后才归档或标已读；永不发信。'

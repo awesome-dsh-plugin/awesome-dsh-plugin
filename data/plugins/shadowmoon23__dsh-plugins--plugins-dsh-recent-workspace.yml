@@ -1,0 +1,6 @@
+url: https://github.com/shadowmoon23/dsh-plugins/tree/main/plugins/dsh-recent-workspace
+name: shadowmoon23/dsh-plugins#dsh-recent-workspace
+category: workflow
+description:
+  en: 'Makes the sidebar’s "recently updated" ordering apply to workspace groups themselves: when a real user message arrives in a workspace, that workspace moves to the top of the tree immediately, without a restart. Host-only, driven by the built-in session event bus, so the built-in per-workspace ordering stays untouched and agent-generated messages never reorder anything.'
+  zh: '让侧栏「排序方式 = 最近更新」真正作用到工作区分组本身：工作区里一有真人发的消息，该工作区立刻被挪到列表顶部，无需重启。纯宿主侧插件，监听内置会话事件总线——不重写内置的组内排序，agent 自己产生的消息也不会引起重排。'

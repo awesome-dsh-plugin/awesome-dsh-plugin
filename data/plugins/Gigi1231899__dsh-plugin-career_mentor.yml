@@ -1,0 +1,6 @@
+url: https://github.com/Gigi1231899/dsh-plugin-career_mentor
+name: Gigi1231899/dsh-plugin-career_mentor
+category: workflow
+description:
+  en: 'Three-mode career mentor for students (Explore, Hotspot, Plan) that registers 14 career_* tools and a career mode preset: explore candidate roles, pick a direction in a native popup to generate a hotspot brief of libraries, packages and skills from public APIs, then diagnose skill gaps and build a deadline-bound learning roadmap with weekly reviews.'
+  zh: '面向高校学生的三模式职业导师（探索、热点、规划），注册 14 个 career_* 工具与职业模式预设：探索候选岗位，通过原生弹窗选定方向后基于公开 API 生成热门库包、需求类别及 Skill/Plugin 推荐的热点简报，再诊断技能差距并制定绑定截止日期的学习路线图与每周复盘。'

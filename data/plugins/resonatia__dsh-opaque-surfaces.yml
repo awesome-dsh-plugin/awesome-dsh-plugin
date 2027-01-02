@@ -1,0 +1,6 @@
+url: https://github.com/resonatia/dsh-opaque-surfaces
+name: resonatia/dsh-opaque-surfaces
+category: ui
+description:
+  en: Keeps the DeepSeek Harness settings dialogs and the right sidebar's fullscreen tab surfaces solid, so translucent themes and wallpaper plugins cannot bleed underlying text through them.
+  zh: 把 DSH 的设置弹窗与右侧详情栏全屏时的标签页承载面钉回实底，透明主题或壁纸插件不会再让下层文字透上来叠字。

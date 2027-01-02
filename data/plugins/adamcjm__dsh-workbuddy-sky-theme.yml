@@ -1,0 +1,7 @@
+url: https://github.com/adamcjm/dsh-workbuddy-sky-theme
+name: adamcjm/dsh-workbuddy-sky-theme
+category: theme
+description:
+  en: WorkBuddy-style theme for DeepSeek Harness with a sky-blue light palette and a deep-slate dark palette, overriding 158 color tokens and matching WorkBuddy's sidebar selection and flat new-session row.
+  zh: 为 DeepSeek Harness 提供 WorkBuddy 风格主题，含天空蓝浅色与深蓝灰深色两套配色，覆盖 158 个颜色 token，并还原 WorkBuddy 的侧边栏选中行与平涂新会话按钮。
+icon: https://raw.githubusercontent.com/adamcjm/dsh-workbuddy-sky-theme/main/assets/icon-180.png

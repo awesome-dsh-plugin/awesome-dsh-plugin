@@ -1,0 +1,6 @@
+url: https://github.com/ITC-cloud-soft/biz-ai/tree/main/plugins/completions
+name: ITC-cloud-soft/biz-ai#completions
+category: model
+description:
+  en: 'Answers the one-shot model calls a Bridge v1 business system leaves at GET /bridge/v1/llm-completions (system, prompt, max tokens, optional fallback model): each call is one request to the DSH default model at temperature 0 and the text goes back to the result endpoint, a named fallback model answers once when the default fails (unreachable, 5xx, empty answer, timeout) but refused and too-long answers are not retried, no conversation is created, prompts and answers are never logged (counts and error codes only), and only apps whose bridge-apps entry declares the completion paths are asked; needs a Bridge v1 business system that offers that optional feature.'
+  zh: 应答 Bridge v1 业务系统放在 GET /bridge/v1/llm-completions 的一次性模型调用（system、prompt、最大 token、可选的备用模型）：每个调用用 DSH 的默认模型、温度 0 请求一次，结果文字送回结果接口；默认模型失败（连不上、5xx、空回答、超时）且调用指定了备用模型时由备用模型再答一次，被拒绝和过长不重试；不创建会话，提示词和回答不写日志（只记次数和错误码）；只询问在 bridge-apps 里声明了这些路径的应用；需要提供该可选功能的 Bridge v1 业务系统。

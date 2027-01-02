@@ -1,0 +1,6 @@
+url: https://github.com/DerekZhangbj/dsh-compaction-selective
+name: DerekZhangbj/dsh-compaction-selective
+category: session
+description:
+  en: 'Choose which finished turns to compact and fold that span into one summary from the composer panel, the + menu, or the compact_turns tool, with a confirmation card before anything changes.'
+  zh: '由你指定把哪几轮已结束的对话压缩成一条摘要：可从输入框面板、+ 菜单或 compact_turns 工具发起，执行前弹出确认卡。'

@@ -1,0 +1,7 @@
+url: https://github.com/thefreedoomdoor/evolution-computer-use-win
+name: thefreedoomdoor/evolution-computer-use-win
+category: tools
+description:
+  en: 'Windows computer-use plugin with a bundled Chromium runtime, background PostMessage/UIA control, child-session isolation, L3 foreground authorization, semantic deltas, and replayable JSON procedures. Note: registers HTTP routes without DSH route admission.'
+  zh: 面向 Windows 的电脑操作插件，内置固定版本 Chromium、后台 PostMessage/UIA 控制、子会话隔离、L3 前台授权、语义增量与可回放 JSON 操作库。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/thefreedoomdoor/evolution-computer-use-win/main/plugin/icon.png

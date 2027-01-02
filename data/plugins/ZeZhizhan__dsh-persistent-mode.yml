@@ -1,0 +1,7 @@
+url: https://github.com/ZeZhizhan/dsh-persistent-mode
+name: ZeZhizhan/dsh-persistent-mode
+category: workflow
+description:
+  en: 'Adds a per-chat toggle that lets the model request another step in the same turn when work remains. Note: registers HTTP routes without DSH route admission.'
+  zh: 在模型选择器旁添加会话级开关，让模型在任务未完成时请求在同一轮中继续执行。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+icon: https://raw.githubusercontent.com/ZeZhizhan/dsh-persistent-mode/main/docs/images/icon-256.png

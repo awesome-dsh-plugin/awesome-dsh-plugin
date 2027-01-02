@@ -1,0 +1,7 @@
+url: https://github.com/ihero3/dsh-image-video
+name: ihero3/dsh-image-video
+category: vision
+icon: https://raw.githubusercontent.com/ihero3/dsh-image-video/main/assets/icon-180.png
+description:
+  en: 'A DeepSeek Harness plugin for image and video creation: registers generate_image, generate_video, generate_speech and clone_voice tools for text-to-image, image-to-image, text-to-video, image-to-video, TTS and voice cloning across Threevideo, wanx, MiniMax and Seedance, plus a workbench with projects, storyboards, a node workflow canvas, a timeline editor, subtitles and export. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的图片与视频创作插件：注册 generate_image、generate_video、generate_speech、clone_voice 四个工具，支持文生图、图生图、文生视频、图生视频、语音合成与语音克隆，可切换 Threevideo、万象 wanx、MiniMax、Seedance 服务商；内置工作台，含项目、分镜、节点工作流画布、时间轴精剪、字幕与导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。

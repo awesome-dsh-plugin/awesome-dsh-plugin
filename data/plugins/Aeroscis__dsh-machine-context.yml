@@ -1,0 +1,7 @@
+url: https://github.com/Aeroscis/dsh-machine-context
+name: Aeroscis/dsh-machine-context
+category: tools
+icon: https://raw.githubusercontent.com/Aeroscis/dsh-machine-context/main/assets/icon-180.png
+description:
+  en: 'Machine context for DeepSeek Harness: register machines and their services in a sidebar panel, inject only a compact machine/service name index at session start, and fetch fields on demand via the machine_context tool. Supports local and remote SSH initialize/update, full export/import, encrypted LAN sharing between DSH instances, and three credential modes (DSH credential reference, private-key path, SSH alias) that store no secrets. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 的机器上下文：在侧栏面板登记机器与服务，会话首步只注入机器名与服务名索引，按需通过 machine_context 工具逐字段读取；支持本机与远程 SSH 初始化/更新、全量导出/导入、DSH 实例间局域网加密共享，以及凭据引用/私钥路径/SSH 别名三种不保存明文秘密的登录凭据方式。注：注册了未接入 DSH 路由准入的 HTTP 路由。

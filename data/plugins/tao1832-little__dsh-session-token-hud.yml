@@ -1,0 +1,6 @@
+url: https://github.com/tao1832-little/dsh-session-token-hud
+name: tao1832-little/dsh-session-token-hud
+category: ui
+description:
+  en: 'Draggable floating HUD for DeepSeek Harness Web showing the current session cumulative input and output tokens, context window pressure and measured tokens per second, all read from session logs and tokenMeter.'
+  zh: '可拖动的悬浮卡片，实时显示当前会话的输入/输出 token 累计、上下文窗口占用和实测每秒 token 数，数据均来自会话日志与 tokenMeter 服务。'

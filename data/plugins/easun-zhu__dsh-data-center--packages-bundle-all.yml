@@ -1,0 +1,7 @@
+url: https://github.com/easun-zhu/dsh-data-center/tree/main/packages/bundle-all
+name: easun-zhu/dsh-data-center#bundle-all
+category: tools
+icon: https://raw.githubusercontent.com/easun-zhu/dsh-data-center/main/packages/bundle-all/docs/market-icon.png
+description:
+  en: 'One install for the whole workbench: the core bundle plus every first-party driver pack (MySQL, OceanBase, PostgreSQL, SQLite, Oracle, JDBC). Install dsh-data-center with single @dsh-data-center/driver-* packs when you need only some of them; choose one of the two, not both.'
+  zh: '一次装齐整个工作台：核心包加全部第一方驱动包（MySQL、OceanBase、PostgreSQL、SQLite、Oracle、JDBC）。只需要其中几个时，改装 dsh-data-center 与对应的 @dsh-data-center/driver-* 包；两种装法二选一。'

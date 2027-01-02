@@ -1,0 +1,6 @@
+url: https://github.com/Twelve212/dsh-restart-plus
+name: Twelve212/dsh-restart-plus
+category: tools
+description:
+  en: 'Title-bar power menu and an agent-facing dsh_restart tool: native approval, restart only after the current reply finishes, optional resume message that wakes the session again.'
+  zh: 标题栏电源菜单 + 模型可调用的 dsh_restart 工具：原生审批、本轮回复输出完成后才优雅重启，可选带一条重启后触发回复的续接消息。

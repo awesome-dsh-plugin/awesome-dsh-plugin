@@ -1,0 +1,6 @@
+url: https://github.com/stoneyhoo/dsh-smart-voice
+name: stoneyhoo/dsh-smart-voice
+category: voice
+description:
+  en: Wake-word-free voice assistant with speaker verification, live task narration and voice commands.
+  zh: 免唤醒语音助手：声纹过滤、任务实时播报、语音下令执行。

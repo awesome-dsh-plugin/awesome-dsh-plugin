@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-mesh-inject
+name: tanson515/dsh-mesh-inject
+category: session
+description:
+  en: "Merged into tanson515/agent-mesh — install @tanson515/agent-mesh for the cross-agent, cross-machine task bus with a built-in DSH plugin and auto-started gateway. This standalone plugin remains only for existing installs; do not enable it alongside agent-mesh."
+  zh: "已合并到 tanson515/agent-mesh：请安装 @tanson515/agent-mesh（跨 agent、跨机器的任务总线，内置 DSH 插件并自动启动网关）。本独立插件仅保留给已有安装；不要与 agent-mesh 同时启用。"

@@ -2,5 +2,5 @@ url: https://github.com/baijinjinjin/dsh-gemini-image
 name: baijinjinjin/dsh-gemini-image
 category: vision
 description:
-  en: 'Saves inline images from Gemini and Vertex AI responses as workspace files and appends them to the reply so they display in chat.'
-  zh: '把 Gemini、Vertex AI 响应里的 inline 图片落成工作区文件，并追加到回复里，让它们在聊天中直接显示。'
+  en: 'Displays generated and returned images inline in chat with a right-sidebar image composer: saves inline images across Gemini, Vertex AI, OpenAI, and Anthropic, indexes workspace Markdown image refs from dynamic providers, and supports image picking and multi-turn edits.'
+  zh: '让模型生成与回传的图片在聊天中直接显示，并提供右侧栏生图小会话：自动落盘多协议（Gemini/Vertex/OpenAI/Anthropic）内联图，也识别动态 provider 返回的工作区图片引用，支持选图与多轮改图。'

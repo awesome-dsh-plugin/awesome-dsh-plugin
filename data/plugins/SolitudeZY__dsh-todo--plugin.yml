@@ -1,0 +1,6 @@
+url: https://github.com/SolitudeZY/dsh-todo/tree/main/plugin
+name: SolitudeZY/dsh-todo#plugin
+category: ui
+description:
+  en: 'Floating four-quadrant to-do card for the DeepSeek Harness window: color and indentation encode urgency and importance, the card can be dragged, resized and collapsed to a pill, and the todo tool lets the agent manage the same local list.'
+  zh: 'DeepSeek Harness 窗口里的四象限待办浮窗：用颜色和缩进表达紧急与重要，可拖动、缩放、收起成药丸；todo 工具让 Agent 批量管理同一份本地待办。'

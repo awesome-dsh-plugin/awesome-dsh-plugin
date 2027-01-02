@@ -1,0 +1,6 @@
+url: https://github.com/124504984/dsh-bili-radio
+name: 124504984/dsh-bili-radio
+category: fun
+description:
+  en: 'Embeds a free audio radio in DeepSeek Harness: music, novels, crosstalk, and comedy skits, with a playback queue, favorites, and a persistent bottom bar. Some HTTP routes explicitly use anonymous access at the DSH layer.'
+  zh: 在 DeepSeek Harness 内嵌免费音频电台：音乐、小说、相声、小品，支持播放队列、收藏与底部常驻播放条。部分 HTTP 路由在 DSH 层显式设为匿名。

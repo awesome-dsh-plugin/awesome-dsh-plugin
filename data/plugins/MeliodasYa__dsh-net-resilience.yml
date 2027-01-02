@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-net-resilience
+name: MeliodasYa/dsh-net-resilience
+category: workflow
+description:
+  en: 'Zero-token outbound HTTP resilience auditor for JS/TS and Python catching missing timeouts, unchecked response.json() calls, jitterless retry loops, and POST retries missing Idempotency-Key.'
+  zh: '零 Token 出站网络韧性审计与封装生成器：排查服务端 fetch/requests 缺失超时、未检查 res.ok 即解析 JSON、无抖动惊群重试及 POST 重试缺失幂等键。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-net-resilience/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-net-resilience/releases/download/v0.1.0/dsh-net-resilience-0.1.0.tgz

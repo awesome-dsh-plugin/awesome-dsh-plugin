@@ -1,0 +1,8 @@
+url: https://github.com/xiaciyiding24/dsh-viral-radar
+name: xiaciyiding24/dsh-viral-radar
+category: skill
+description:
+  en: Scans public web sources for viral content across 13 Chinese platforms, scores candidate topics and outputs ready-to-use monitoring reports.
+  zh: 扫描公开网页源监控 13 个中文平台的爆款内容，打分筛选选题并产出可直接开工的监控报告。
+icon: https://raw.githubusercontent.com/xiaciyiding24/dsh-viral-radar/main/assets/icon-180.png
+tarball: https://github.com/xiaciyiding24/dsh-viral-radar/releases/download/v0.1.0/dsh-viral-radar-0.1.0.tgz

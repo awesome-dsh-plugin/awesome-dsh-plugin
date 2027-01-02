@@ -1,0 +1,7 @@
+url: https://github.com/PeacekeeperMCP/ion7-mcp
+name: PeacekeeperMCP/ion7-mcp
+category: dev
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/ion7-mcp/main/assets/icon.png
+description:
+  en: Connects DeepSeek Harness to the ion7 remote MCP server (Streamable HTTP + OAuth 2.1) with 14 tools to inspect runtimes and projects, create or duplicate apps, steer builds, approve plans, ask codebase questions, preview, and deploy Object Pascal and PHP web apps.
+  zh: 通过 Streamable HTTP 与 OAuth 2.1 将 DeepSeek Harness 接入 ion7 远程 MCP 服务，提供 14 个工具用于查看运行时与项目、创建或复制应用、控制构建、审批计划、提问代码库、预览及部署 Object Pascal 与 PHP Web 应用。

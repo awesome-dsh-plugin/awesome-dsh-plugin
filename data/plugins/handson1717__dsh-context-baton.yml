@@ -1,0 +1,7 @@
+url: https://github.com/handson1717/dsh-context-baton
+name: handson1717/dsh-context-baton
+category: memory
+tarball: https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz
+description:
+  zh: 为 DeepSeek Harness 提供长期记忆与会话自动交接：监控本地模型真实剩余上下文，快满时自动把关键内容写成可读的 Markdown 笔记，自动封存旧会话、开启新对话并读取记忆接着聊；支持 Basalt 与 LM Studio 实载窗口探测、手动一键交接，默认不注入提示词。插件仅允许本机回环访问 HTTP 接口，并要求宿主校验登录。DSH 0.2.3 之前的版本可能不执行登录检查。
+  en: 'Long-term memory and session handoff for DeepSeek Harness built for local models with limited context windows: monitors remaining context tokens, writes key context as readable Markdown notes before context runs out, and can seal the old session, open a new one, and recall those notes automatically. Probes real loaded windows on Basalt and LM Studio, supports one-click handoff, and injects zero prompts by default. The plugin restricts HTTP requests to loopback and requests login via DSH route admission. DSH versions before 0.2.3 may not enforce login.'

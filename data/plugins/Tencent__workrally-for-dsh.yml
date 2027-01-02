@@ -1,0 +1,7 @@
+url: https://github.com/Tencent/workrally-for-dsh
+name: Tencent/workrally-for-dsh
+category: vision
+description:
+  en: WorkRally AIGC workbench integrating WorkRally MCP for image, video, and canvas tools, 10 on-demand creative skills, task tracking, asset gallery, and inspiration templates.
+  zh: WorkRally 创作工作台，集成 WorkRally MCP 生图、生视频与画布工具，提供 10 个按需创作技能、任务追踪、成果浏览与灵感模板。
+icon: https://raw.githubusercontent.com/Tencent/workrally-for-dsh/main/assets/icon-256.png

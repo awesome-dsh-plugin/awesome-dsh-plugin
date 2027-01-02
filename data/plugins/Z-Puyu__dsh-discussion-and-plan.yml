@@ -1,0 +1,6 @@
+url: https://github.com/Z-Puyu/dsh-discussion-and-plan
+name: Z-Puyu/dsh-discussion-and-plan
+category: workflow
+description:
+  en: Workspace-scoped Markdown discussion drafts with text and document-level annotations in the right sidebar, plus a bundled discuss-and-plan skill.
+  zh: 按工作区共享的 Markdown 讨论草稿，支持在右侧边栏阅读、添加文字批注与文档级批注，并内置“讨论与计划”技能。

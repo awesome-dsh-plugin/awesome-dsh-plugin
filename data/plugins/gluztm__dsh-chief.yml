@@ -2,6 +2,6 @@ url: https://github.com/gluztm/dsh-chief
 name: gluztm/dsh-chief
 category: workflow
 description:
-  en: "DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences."
-  zh: 'DSH 参谋长 v3.0.0 把协作重心从单次对话移到任务线。换个新对话，接着用原来的目标、任务板和工程档案。支持只读风险复核、精简与专家模式，全局偏好和项目记忆分开保存。'
+  en: DSH Chief v4.1.0 adds an in-page context/speed/KV-cache & honest billing cockpit (official DeepSeek peak/off-peak price sync + custom relay rates), standalone Result Library modal (remove without deleting files), advisor pre-delivery & one-click review, fine-grained dsh.dataDirs allowlist, and DSH 0.4.0-rc.2 compatibility. Uses its own HTTP admission checks. The declared DSH version range does not require 0.2.3 or later.
+  zh: DSH 参谋长 v4.1.0 新增首页上下文/速率/缓存与计费遥测驾驶舱（支持官方分时价目自动同步与中转自定义单价、绝不编造假价格）、右上角独立作品库弹窗（移出不删文件）、顾问完工把关与一键复核、细粒度 dsh.dataDirs 安全白名单，以及 DSH 0.4.0-rc.2 兼容与长流程真机打磨。HTTP 路由另有准入检查，插件未要求 DSH 版本至少为 0.2.3。
 icon: https://raw.githubusercontent.com/gluztm/dsh-chief/main/assets/icon-256.png

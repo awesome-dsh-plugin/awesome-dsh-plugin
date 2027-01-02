@@ -2,6 +2,6 @@ url: https://github.com/Wahwayhale/dsh-connect-doubao
 name: Wahwayhale/dsh-connect-doubao
 category: model
 description:
-  en: 'Connects Doubao to DeepSeek Harness on Windows x64 for chat, paid workspace tasks and Seedream image generation. Shows model prices, token usage and quota, with optional daily check-in. Version 0.8.6 targets DSH 0.3, queues model requests eight seconds apart by default and stops automatic retries on failure. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.'
-  zh: 在 Windows x64 上将豆包接入 DeepSeek Harness，支持对话、付费工作任务和 Seedream 生图，可查看模型计费倍率、Token 用量和剩余额度，也可选用每日签到。0.8.6 适配 DSH 0.3，模型请求按顺序发送，默认至少间隔 8 秒，失败后不自动重试。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
+  en: 'Connects the official Doubao CLI to DeepSeek Harness on Windows x64 for multi-model streaming chat, staged attachment and workspace image reading, fault-tolerant tool emulation, Seedream generation and editing, permission-controlled tools, points tracking and cloud session management with optional synchronized deletion.'
+  zh: '在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、附件与工作区图片读取、容错工具模拟调用、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。'
 icon: https://raw.githubusercontent.com/Wahwayhale/dsh-connect-doubao/main/docs/assets/dsh-connect-doubao-icon.png

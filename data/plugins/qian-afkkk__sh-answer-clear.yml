@@ -1,0 +1,7 @@
+url: https://github.com/qian-afkkk/sh-answer-clear
+name: qian-afkkk/sh-answer-clear
+category: agi
+tarball: https://github.com/qian-afkkk/sh-answer-clear/releases/download/v0.1.0/sh-answer-clear-0.1.0.tgz
+description:
+  en: 'Direct-answer efficiency guard for DSH: auto Q&A/Dev routing, anti-decay answer slot contract, anti-blind-scan guard, and layered soft timeouts.'
+  zh: '专治问答绕一大圈不直接回答：框架层自动区分问答与开发、锁死直白结论槽位、防长工具链规则衰减、拦截全盘盲扫并做分层软超时。'

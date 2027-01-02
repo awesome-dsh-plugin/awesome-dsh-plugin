@@ -1,0 +1,7 @@
+url: https://github.com/gmx369x/dsh-tidelight
+name: gmx369x/dsh-tidelight
+category: theme
+description:
+  en: 'An English version of the LumaTide 0.3.6 theme with a changed home screen: editable quick-start cards, activity days that open their chats, and glass charts that crack and break to show a second chart. It also adds a whale opening animation that can be skipped or turned off, a 14-day activity strip in the sidebar, and pixel pets that jump by themselves. Use it instead of LumaTide, not alongside it.'
+  zh: LumaTide 0.3.6 主题英文衍生版，重构了主屏交互：支持可编辑快速启动卡、点击活跃日期直达对应对话、可击碎切换第二图表的玻璃图表，并新增可跳过或关闭的鲸鱼开场动画、侧栏 14 天活跃条与自主跳跃的像素宠物。请替代而非与 LumaTide 同装。
+icon: https://raw.githubusercontent.com/gmx369x/dsh-tidelight/main/assets/market-icon.png

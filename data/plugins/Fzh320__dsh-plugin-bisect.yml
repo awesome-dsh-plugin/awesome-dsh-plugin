@@ -1,0 +1,6 @@
+url: https://github.com/Fzh320/dsh-plugin-bisect
+name: Fzh320/dsh-plugin-bisect
+category: dev
+description:
+  en: 'Crash watchdog and faulty-plugin locator for DeepSeek Harness: after explicit opt-in, it records startup crash diagnostics, tests plugins in an isolated environment to locate the culprit, and opens a recovery window to disable the faulty plugin and restart.'
+  zh: 'DeepSeek Harness 崩溃守护与故障插件定位插件：显式同意后记录启动崩溃诊断，在隔离环境中测试插件以定位故障插件，并通过恢复窗口禁用问题插件后重启。'

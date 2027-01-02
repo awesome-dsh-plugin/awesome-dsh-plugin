@@ -1,0 +1,8 @@
+url: https://github.com/gmhdsj/dsh-goalprior
+name: gmhdsj/dsh-goalprior
+category: tools
+icon: https://raw.githubusercontent.com/gmhdsj/dsh-goalprior/main/assets/icon-180.png
+tarball: https://github.com/gmhdsj/dsh-goalprior/releases/download/v1.0.0/dsh-goalprior-1.0.0.tgz
+description:
+  en: Keyless read-only football match probabilities, expected goals (lambda), Clean Sheet %, and 31-year IPF team power ratings across 4 tools (goalprior_list_schedule, goalprior_get_match, goalprior_search_entity, goalprior_power_rankings) from 625,028 historical scores with pre-match SHA-256 seals.
+  zh: 基于 31 年 625,028 场历史完场比分的 4 个免 Key 只读足球工具（赛程客观概率、单场预期进球 λ 与零封率拆解、13,762 支三语球队与 853 项赛事检索、全球 IPF 攻防战力榜），附带赛前 SHA-256 校准封条与跨联赛浏览器沙盒链接。

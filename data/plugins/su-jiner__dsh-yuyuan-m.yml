@@ -1,0 +1,8 @@
+url: https://github.com/su-jiner/dsh-yuyuan-m
+name: su-jiner/dsh-yuyuan-m
+category: remote
+description:
+  en: Connects DeepSeek Harness to the Metasteer companion apps on iPhone, iPad, Apple Watch, Android and HarmonyOS with QR pairing, LAN-first access, remote channel fallback and P2P relay for conversations, approvals and notifications.
+  zh: 把 DeepSeek Harness 连接到 iPhone、iPad、Apple Watch、Android 与 HarmonyOS 上的 Metasteer 伴侣端，提供扫码配对、局域网优先访问、远程通道回退与 P2P 中继，用于查看对话、审批和通知。
+icon: https://raw.githubusercontent.com/su-jiner/dsh-yuyuan-m/main/assets/brand/yuyuan-plugin-icon.png
+tarball: https://github.com/su-jiner/dsh-yuyuan-m/releases/download/v0.0.1/dsh-yuyuan-m-0.0.1.tgz

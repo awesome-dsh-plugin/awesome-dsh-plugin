@@ -1,0 +1,6 @@
+url: https://github.com/liuhange789/dsh-docs-live
+name: liuhange789/dsh-docs-live
+category: docs
+description:
+  en: 'Looks up library documentation from allowlisted hosts (npm, PyPI, crates.io, MDN, nodejs.org, python.org, go.dev, rust-lang.org, api.github.com) with BM25 ranking, a 24-hour cache, a 5-second timeout and a 2MB response cap.'
+  zh: '只从白名单域名（npm、PyPI、crates.io、MDN、nodejs.org、python.org、go.dev、rust-lang.org、api.github.com）检索库文档，BM25 排序返回前 3 段，24 小时缓存，5 秒超时、2MB 响应上限。'

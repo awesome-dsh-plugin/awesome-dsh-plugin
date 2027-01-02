@@ -1,0 +1,7 @@
+url: https://github.com/wb1837975922-sys/dsh-handoff-card
+name: wb1837975922-sys/dsh-handoff-card
+category: memory
+description:
+  en: 'Adds two workspace-local tools that let an agent read and write versioned task handoff cards with verbatim user constraints, explicit evidence status, and conflict checks.'
+  zh: '提供两个工作区本地工具，让 agent 读写带修订号的任务接续卡：逐字保留用户硬约束，区分证据状态，并拒绝基于旧版本的覆盖。'
+tarball: https://github.com/wb1837975922-sys/dsh-handoff-card/releases/download/v0.1.0/dsh-handoff-card-0.1.0.tgz

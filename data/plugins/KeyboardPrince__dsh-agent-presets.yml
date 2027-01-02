@@ -1,0 +1,6 @@
+url: https://github.com/KeyboardPrince/dsh-agent-presets
+name: KeyboardPrince/dsh-agent-presets
+category: workflow
+description:
+  en: 'Preset subagents for DeepSeek Harness: manage reusable child-agent templates (system prompt, model, tool allowlist) and dispatch them from the main session with one tool call.'
+  zh: 'DeepSeek Harness 预定义子智能体插件：管理可复用的子智能体模板（系统提示词、模型、工具白名单），支持图形化面板、一键派发与编排模式。'

@@ -1,0 +1,7 @@
+url: https://github.com/xkk6663/kharon-ide/tree/main/packages/dsh-kharon-cockpit
+name: xkk6663/kharon-ide#dsh-kharon-cockpit
+category: dev
+description:
+  en: 'The agent-era Zephyr workspace (DSH plugin): let the agent take over any chip for embedded closed-loop development — onboard yours in one sentence (part number → board → environment), then chain discovery, build, flash, debug verification and serial into one loop. Staged progress, live logs, devicetree / Kconfig / RAM-FLASH usage and Modbus tables stay visible throughout, and 13 MCP tools share the same run and evidence with the panel. Requires DSH ≥ 0.2.3 and a local kharon workspace; Zephyr and the toolchain come from the built-in one-click setup (about 2.5 GB, Windows 11 baseline), and flashing / serial / debugging need your own board and probe.'
+  zh: Zephyr 的 agent 时代工作区（DSH 插件）：让 agent 接管任意芯片做嵌入式闭环开发——一句话接入你的芯片，自动解析型号、选板、补齐环境，然后把发现、编译、烧录、调试校验、串口监视串成一条闭环；阶梯进度、实时日志、设备树 / Kconfig / RAM-FLASH 用量、Modbus 点表全程可见，13 个 MCP 工具与面板共享同一份 run 与证据。需 DSH ≥ 0.2.3 与本机 kharon 工作区；Zephyr 与工具链由内置「一键准备」下载（约 2.5 GB，基线 Windows 11），烧录 / 串口 / 调试需自备开发板与调试探针。
+icon: https://raw.githubusercontent.com/xkk6663/kharon-ide/main/packages/dsh-kharon-cockpit/assets/market-icon.png

@@ -1,0 +1,6 @@
+url: https://github.com/OZONGO/dsh-useragents
+name: OZONGO/dsh-useragents
+category: workflow
+description:
+  en: 'Define user subagents as Markdown files, edit them in a structured Settings page, and discover or delegate to them with list_useragents and subagent_user.'
+  zh: '用 Markdown 文件定义用户子智能体，在结构化设置页面中编辑，并通过 list_useragents 与 subagent_user 工具发现和委派它们。'

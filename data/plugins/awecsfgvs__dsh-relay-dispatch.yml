@@ -1,0 +1,6 @@
+url: https://github.com/awecsfgvs/dsh-relay-dispatch
+name: awecsfgvs/dsh-relay-dispatch
+category: model
+description:
+  en: 'Adds a composer-side dispatch bar that orders leader and worker model routes across configured API relays, opens a conversation on the first station that answers, and copies the two route lists as JSON.'
+  zh: '输入框下方的调度条：给指挥、执行两组模型线路排序，新会话按顺序挑第一个应答的线路打开，并能把两组线路复制成 JSON。'

@@ -1,0 +1,7 @@
+url: https://github.com/Feiry-zZ/dsh-ui-accent
+name: Feiry-zZ/dsh-ui-accent
+category: theme
+description:
+  en: 'Colorize the DeepSeek Harness conversation area by meaning across 21 accent categories, with live preview in a settings panel and explicit apply, following 8 DSH languages.'
+  zh: '按语义为 DeepSeek Harness 会话区着色，21 类配色可在设置面板中实时预览并逐项应用，界面跟随 DSH 的 8 种语言。'
+icon: https://raw.githubusercontent.com/Feiry-zZ/dsh-ui-accent/main/assets/icon-180.png

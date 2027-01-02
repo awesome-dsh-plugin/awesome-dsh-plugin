@@ -1,0 +1,6 @@
+url: https://github.com/KhalilJar/DSH-TermsTree
+name: KhalilJar/DSH-TermsTree
+category: tools
+description:
+  en: 'Collect unfamiliar terms from assistant replies or manual input into a workspace-scoped knowledge tree, organize them by parent and child, and record your own understanding, learning status and source sessions. Note: registers HTTP routes without DSH route admission.'
+  zh: 把回复里不懂的新名词或手动输入收进按工作区保存的术语知识树，按父子关系整理，并写下自己的理解、学习状态与来源会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。

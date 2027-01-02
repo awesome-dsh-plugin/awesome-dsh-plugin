@@ -1,0 +1,6 @@
+url: https://github.com/wwdok/DSH_clipboard
+name: wwdok/DSH_clipboard
+category: ui
+description:
+  en: 'A local clipboard library in the DSH sidebar for text and Windows clipboard screenshots: unlimited items per day, in-place draft editing, favorites, daily clearing, and a draggable paper-styled desktop orb on Windows.'
+  zh: 'DSH 侧栏里的本地剪贴板：保存当日不限条数的文字和 Windows 剪贴板截图，支持就地草稿编辑、收藏、每日清空，以及 Windows 上可拖动的牛皮纸质感桌面悬浮球。'

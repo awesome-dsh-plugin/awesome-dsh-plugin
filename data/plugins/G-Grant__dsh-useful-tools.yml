@@ -1,0 +1,7 @@
+url: https://github.com/G-Grant/dsh-useful-tools
+name: G-Grant/dsh-useful-tools
+category: theme
+description:
+  en: Adds three theme skins, model badges, paste-to-attachment for long text and images, one-click sidebar expand/collapse, and automatic worktree grouping for DeepSeek Harness.
+  zh: 为 DeepSeek Harness 提供三套主题皮肤、模型徽标、长文本与图片粘贴转附件、侧栏一键展开/折叠，以及 Worktree 自动归组。
+tarball: https://github.com/G-Grant/dsh-useful-tools/releases/download/v0.5.0/dsh-useful-tools.tgz

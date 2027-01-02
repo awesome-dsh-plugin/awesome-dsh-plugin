@@ -1,0 +1,6 @@
+url: https://github.com/feiyuwsg/dsh-shiguang-tools-lite
+name: feiyuwsg/dsh-shiguang-tools-lite
+category: tools
+description:
+  en: Adds a main_tools_switch tool that switches a main session between a lite tool set and the full tool set, following the xiaoguang preset.
+  zh: 加一个 main_tools_switch 工具，让主格会话在精简工具集和完整工具集之间切换，配合 xiaoguang 预设使用。

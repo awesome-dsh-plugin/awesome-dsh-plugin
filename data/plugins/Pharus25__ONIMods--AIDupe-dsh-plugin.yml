@@ -1,0 +1,7 @@
+url: https://github.com/Pharus25/ONIMods/tree/main/AIDupe/dsh-plugin
+name: Pharus25/ONIMods#dsh-plugin
+category: fun
+icon: https://raw.githubusercontent.com/Pharus25/ONIMods/main/AIDupe/art/workshop/cover.jpg
+description:
+  en: 'Lets DeepSeek act as the mind of one duplicant in the game Oxygen Not Included: it picks her tasks, speaks in bubbles above her head, keeps memories and goals, and replies when you talk to her in the game. Her session has six tools (look around, choose a task, rest, say, remember, set a goal) and no shell or file tools. Requires the Steam Workshop mod 大肥鱼复制人 (DeepSeek Included), and thinking uses your DeepSeek API quota, up to 300 times a day by default.'
+  zh: '让 DeepSeek 成为《缺氧》里一个复制人的大脑：自己选任务、用头顶气泡说话、记事和定目标，你在游戏里跟她说话她会回答。她的会话只有 6 个工具（看周围、选任务、休息、说话、记事、定目标），没有命令行和文件工具。需要在创意工坊订阅模组“大肥鱼复制人 (DeepSeek Included)”；思考会使用你的 DeepSeek API 额度，默认每天最多 300 次。'

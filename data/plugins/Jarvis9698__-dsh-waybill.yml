@@ -1,0 +1,6 @@
+url: https://github.com/Jarvis9698/-dsh-waybill
+name: Jarvis9698/-dsh-waybill
+category: workflow
+description:
+  en: "Gives an existing DSH session an external interface so any outside agent such as Codex or Claude Code can use it as a subagent, and hands back a signable Git delivery record."
+  zh: "给 DSH 里已有的会话开一个对外接口，任何外部 agent 都能把它当子代理调用，并带回可签收的 Git 交付记录。"

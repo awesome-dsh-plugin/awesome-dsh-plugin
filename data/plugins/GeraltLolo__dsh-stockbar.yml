@@ -1,0 +1,7 @@
+url: https://github.com/GeraltLolo/dsh-stockbar
+name: GeraltLolo/dsh-stockbar
+category: ui
+icon: https://raw.githubusercontent.com/GeraltLolo/dsh-stockbar/main/assets/icon-180.png
+description:
+  en: A compact status-bar widget showing a selected stock's daily change, total account daily change, or total holding P/L, with percentage/amount, label, and color controls.
+  zh: 一个紧凑的状态栏小组件，可显示所选股票当日涨跌、总账户当日涨跌或总持仓盈亏，并支持比例/金额、标签和涨跌颜色设置。

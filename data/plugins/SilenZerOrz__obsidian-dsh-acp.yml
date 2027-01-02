@@ -2,5 +2,5 @@ url: https://github.com/SilenZerOrz/obsidian-dsh-acp
 name: SilenZerOrz/obsidian-dsh-acp
 category: session
 description:
-  en: 'ACP adapter that drives DeepSeek Harness from Obsidian Agent Client (and other ACP clients): list, resume, fork and delete sessions, switch the model per session, preview a one-line summary, import external ACP sessions, and pull Obsidian Agent Client conversations into dsh native session storage. Requires DSH >= 0.1.5-rc.3.'
-  zh: '在 Obsidian Agent Client（及其他 ACP 客户端）里驱动 DeepSeek Harness 的 ACP 适配器：会话 list / resume / fork / delete、按会话切换模型、一句话摘要预览、导入外部 ACP 会话，并可把 Obsidian 侧会话拉进 dsh 原生会话库。需 DSH >= 0.1.5-rc.3。'
+  en: 'ACP adapter that drives DeepSeek Harness from Obsidian Agent Client (and other ACP clients): list, export, archive, move, search, fork, resume and delete sessions, switch the model per session, import existing ACP sessions, and run a one-command doctor that checks and repairs the environment. Requires DSH >= 0.1.6-alpha.1. Note: registers HTTP routes without DSH route admission.'
+  zh: 在 Obsidian Agent Client（及其他 ACP 客户端）里驱动 DeepSeek Harness 的 ACP 适配器：会话列举、导出、归档、移动、搜索、分叉、恢复与删除，按会话切换模型，可导入既有 ACP 会话，并提供 doctor 一键自检与环境修复。需 DSH >= 0.1.6-alpha.1。注：注册了未接入 DSH 路由准入的 HTTP 路由。

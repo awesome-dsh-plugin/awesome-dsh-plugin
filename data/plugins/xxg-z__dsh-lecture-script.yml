@@ -1,0 +1,7 @@
+url: https://github.com/xxg-z/dsh-lecture-script
+name: xxg-z/dsh-lecture-script
+category: docs
+icon: https://raw.githubusercontent.com/xxg-z/dsh-lecture-script/main/assets/icon-180.png
+description:
+  en: 'Adds an Upload PPT button to the DSH composer that reads every slide of a .pptx, .pptm, .ppsx, or .ppt deck through lecture_ppt_extract, asks the current model to write a complete, slide-by-slide classroom lecture script, and exports it as a Word (.docx) document.'
+  zh: '在 DSH 输入框上方增加“上传 PPT，生成逐页 Word 授课文稿”按钮，通过 lecture_ppt_extract 读取每页课件的文字、表格、图表、SmartArt、公式和演讲者备注，让当前模型写出完整逐页讲稿，并导出为工作区中的 Word（.docx）文档。'

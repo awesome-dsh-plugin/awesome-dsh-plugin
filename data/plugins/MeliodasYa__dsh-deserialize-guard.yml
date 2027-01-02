@@ -1,0 +1,8 @@
+url: https://github.com/MeliodasYa/dsh-deserialize-guard
+name: MeliodasYa/dsh-deserialize-guard
+category: security
+description:
+  en: 'Zero-token unsafe deserialization and code-eval auditor for Python, JS/TS, PHP, Java and Ruby flagging pickle/joblib loads, torch.load without weights_only, allow_pickle=True, unsafe yaml.load, eval/exec/new Function, unserialize(), ObjectInputStream and Marshal.load, with a one-click safe rewriter.'
+  zh: '零 Token 不安全反序列化与动态代码执行审计器（Python/JS/TS/PHP/Java/Ruby）：揪出 pickle/joblib 反序列化、未设 weights_only 的 torch.load、allow_pickle=True、不安全 yaml.load、eval/exec/new Function、unserialize()、ObjectInputStream 与 Marshal.load，并一键改写为安全等价写法。'
+icon: https://raw.githubusercontent.com/MeliodasYa/dsh-deserialize-guard/main/assets/icon-180.png
+tarball: https://github.com/MeliodasYa/dsh-deserialize-guard/releases/download/v0.1.0/dsh-deserialize-guard-0.1.0.tgz

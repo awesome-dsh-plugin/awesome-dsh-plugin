@@ -1,0 +1,6 @@
+url: https://github.com/xyx-cmd-maker/dsh-web-tune
+name: xyx-cmd-maker/dsh-web-tune
+category: browser
+description:
+  en: 'Configuration-only DSH bundle that pins dsh-free-search to provider auto with fetchProviderTakeover off, and restores the web row to the shipped providers (searchProvider deepseek-official, fetchProvider http) so dsh-tinyfish does not take over search and fetch.'
+  zh: '纯配置的 DSH 补丁层：把 dsh-free-search 的引擎池固定为 auto（失败自动回退、关闭其 fetch 接管 fetchProviderTakeover: false），并把 web 一行的两个 provider 还原为出厂值（searchProvider deepseek-official、fetchProvider http），避免安装 dsh-tinyfish 后搜索与抓取都被它接管。'

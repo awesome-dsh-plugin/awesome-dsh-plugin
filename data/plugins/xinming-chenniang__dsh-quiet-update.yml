@@ -2,6 +2,6 @@ url: https://github.com/xinming-chenniang/dsh-quiet-update
 name: xinming-chenniang/dsh-quiet-update
 category: market
 description:
-  en: 'Silently updates installed third-party DSH plugins shortly after startup through the host plugin manager, exact-pinned versions included. Does nothing at all when nothing needs updating; when a notification plugin is present it shows one heads-up before installing and one restart reminder afterwards.'
-  zh: 'DSH 启动后在后台静默更新已装第三方插件，支持精确锁版的依赖；没有可装更新时完全不出声；装了通知插件时，只在开始安装前提醒一次、装完提醒重启。'
+  en: 'Silently updates installed third-party DSH plugins shortly after startup through the host plugin manager, exact-pinned versions included. Shows a persistent in-DSH notice while installing (do not start a new conversation), then keeps a next-start reminder until dismissed; completely silent when there is nothing to install. Windows toasts are optional and off by default.'
+  zh: 'DSH 启动后在后台静默更新已装第三方插件，支持精确锁版的依赖；没有可装更新时完全不出声。更新期间在 DSH 内持续显示提醒框（先别开新会话），完成后提示下次启动生效直到点「知道了」；Windows 通知可选、默认关。'
 icon: https://raw.githubusercontent.com/xinming-chenniang/dsh-quiet-update/main/assets/icon-180.png

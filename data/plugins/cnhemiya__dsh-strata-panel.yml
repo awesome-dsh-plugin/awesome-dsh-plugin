@@ -1,0 +1,6 @@
+url: https://github.com/cnhemiya/dsh-strata-panel
+name: cnhemiya/dsh-strata-panel
+category: ui
+description:
+  en: 'Strata Monitor panel below the composer: a resident status strip plus an upward-opening detail panel with live model, request, decode-speed, GPU, and totals information from your Strata inference server. Note: registers HTTP routes without DSH route admission.'
+  zh: Strata Monitor 监控面板——状态条常驻、点击向上展开详情面板，实时查看 Strata 推理服务器的模型、请求、解码速度、GPU 与累计统计。注：注册了未接入 DSH 路由准入的 HTTP 路由。

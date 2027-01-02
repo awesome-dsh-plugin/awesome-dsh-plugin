@@ -1,0 +1,8 @@
+url: https://github.com/lyb-java/jdbc-mcp-guard
+name: lyb-java/jdbc-mcp-guard
+category: tools
+description:
+  en: 'JDBC MCP server and DSH plugin bundle for any JDBC database: read-only SQL (side-effecting functions and row-locking clauses are rejected), tiered guarded writes with dry-run rollback, and an audit log; official JDBC driver downloads are verified against pinned SHA-256 values. An optional passwordRef integration reads database passwords from a local dsh-credential-bridge 0.5.0+ entry (0.6.0+ recommended: add the entry to the bridge allowlist) so they stay out of connection JSON and model output. Exposes db_query, db_execute, db_connections, db_dialects, db_schema, db_indexes, db_explain and db_search_columns. Requires Node.js 20+ and Java 17+; the core server also works with other MCP clients.'
+  zh: '面向任意 JDBC 数据库的 MCP 服务器与 DSH 插件：只读 SQL（拒绝副作用函数与加锁子句）、四级受控写入（默认预演回滚）与审计；官方 JDBC 驱动下载默认按内置 SHA-256 校验。可选 passwordRef 从本机 dsh-credential-bridge 0.5.0+ 条目读取数据库密码（推荐 0.6.0+，需把条目加入凭证桥白名单），不写入连接 JSON，也不会进入模型输出。提供 db_query、db_execute、db_connections、db_dialects、db_schema、db_indexes、db_explain 与 db_search_columns 八个工具。需要 Node.js 20+ 与 Java 17+（JRE 即可）；核心同时可用于其他 MCP 客户端。'
+icon: https://raw.githubusercontent.com/lyb-java/jdbc-mcp-guard/main/assets/icon-180.png
+tarball: https://github.com/lyb-java/jdbc-mcp-guard/releases/download/v0.11.0/jdbc-mcp-guard-0.11.0.tgz

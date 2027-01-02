@@ -1,0 +1,6 @@
+url: https://github.com/liudongqiang857-creator/dsh-rd-bench
+name: liudongqiang857-creator/dsh-rd-bench
+category: workflow
+description:
+  en: A local multi-AI R&D bench that coordinates design, implementation, Python tests, independent review, limited rework, and delivery reports.
+  zh: 本机多 AI 研发台，协调需求设计、实现、Python 测试、独立复审、有限返工与交付报告。

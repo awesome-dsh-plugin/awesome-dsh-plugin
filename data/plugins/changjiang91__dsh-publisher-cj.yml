@@ -1,0 +1,6 @@
+url: https://github.com/changjiang91/dsh-publisher-cj
+name: changjiang91/dsh-publisher-cj
+category: workflow
+description:
+  en: Semi-automatic video publishing — opens the Bilibili or Douyin upload page, uploads the file and fills in title, tags, topic and cover, then stops just before the publish button for you to click.
+  zh: 半自动投稿：打开 B站或抖音投稿页，上传文件并填好标题、标签、话题和封面，停在发布按钮前由你点。

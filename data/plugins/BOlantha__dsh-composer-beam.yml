@@ -1,0 +1,8 @@
+url: https://github.com/BOlantha/dsh-composer-beam
+name: BOlantha/dsh-composer-beam
+category: ui
+description:
+  en: "Turn the DeepSeek Harness composer into a living liquid-glass centerpiece (beam off by default; enable in settings): 5 fluid motion engines (Classic wave, Comet, Twin, Rainbow fall, seamless Aurora) with 3 flow speeds, 0ms send ignition, deep-thinking escalation, gentle typing pulse, and window-blur hibernation. Includes a draggable Canvas starfield reasoning rail, unified liquid-glass surfaces, local drag-and-drop image color extraction, 8 curated gallery themes, theme-code sharing, and a live online playground. Supports DSH 0.2.x–0.4.0+; pure Web UI with zero network requests or telemetry."
+  zh: "把 DeepSeek Harness 输入框变成会呼吸的液态玻璃艺术品（流光默认关闭，可在设置中开启）：内置经典行波、彗星、双星、瀑布彩虹、极光流体 5 种动效引擎与 3 档流速节奏，支持 0ms 发送点燃、深思渐进、打字微律动与失焦省电休眠；附带 Canvas 星轨推理面板、全界面液态玻璃统一、拖图本地取色、灵感盲盒、8 套精选主题画廊与主题码/在线试色台分享。兼容 DSH 0.2.x–0.4.0+，纯前端零联网无遥测。"
+icon: https://raw.githubusercontent.com/BOlantha/dsh-composer-beam/main/assets/icon-180.png
+tarball: https://github.com/BOlantha/dsh-composer-beam/releases/latest/download/dsh-composer-beam.tgz

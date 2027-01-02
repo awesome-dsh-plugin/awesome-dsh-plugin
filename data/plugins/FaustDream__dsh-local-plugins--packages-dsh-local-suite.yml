@@ -1,0 +1,6 @@
+url: https://github.com/FaustDream/dsh-local-plugins/tree/main/packages/dsh-local-suite
+name: FaustDream/dsh-local-plugins#dsh-local-suite
+category: ui
+description:
+  en: 'One bundle for cross-workspace session move, sidebar and more-menu tidy, folder and file preview/edit, skill management, conversation tab renaming, and a rainbow composer border.'
+  zh: '一个 bundle 提供跨工作区移动会话、侧边栏与更多菜单整理、文件夹与文件预览编辑、技能管理、对话标签改名，以及彩虹输入框边框。'

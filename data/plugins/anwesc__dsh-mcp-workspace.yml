@@ -1,0 +1,6 @@
+url: https://github.com/anwesc/dsh-mcp-workspace
+name: anwesc/dsh-mcp-workspace
+category: tools
+description:
+  en: 'Workspace-scoped MCP manager for DeepSeek Harness: read configs from Claude Code, Cursor, VS Code, Codex, and Copilot, approve servers by default with per-server disable, and migrate global dsh-mcp-client rows.'
+  zh: '按工作区管理 DeepSeek Harness 的 MCP 服务器：兼容读取 Claude Code、Cursor、VS Code、Codex、Copilot 配置，默认批准并支持逐个停用，还能把全局 dsh-mcp-client 条目迁移到对应工作区。'

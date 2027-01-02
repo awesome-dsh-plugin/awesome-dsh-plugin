@@ -1,0 +1,6 @@
+url: https://github.com/onblog/dsh-cobalt-motion
+name: onblog/dsh-cobalt-motion
+category: ui
+description:
+  en: 'Cobalt-blue visual effects for the DeepSeek Harness Web UI: ambient aurora, light rings, tool-call ripples, send ignition, completion afterglow, confetti and a colorful left sidebar. Perpetual motion pauses at idle and settles after ten seconds of a running task.'
+  zh: '为 DeepSeek Harness Web UI 添加钴蓝极光、光环、工具调用涟漪、发送点火、完成余辉、撒花与彩色左侧栏；空闲时暂停持续动效，运行 10 秒后收束为静态画面。'

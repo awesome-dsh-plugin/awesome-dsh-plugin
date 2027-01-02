@@ -1,0 +1,8 @@
+url: https://github.com/Je-y/dsh-fishbowl/tree/main/plugin
+name: Je-y/dsh-fishbowl#plugin
+category: theme
+icon: https://raw.githubusercontent.com/Je-y/dsh-fishbowl/main/plugin/docs/assets/icon.png
+tarball: https://github.com/Je-y/dsh-fishbowl/releases/download/v0.65.0/dsh-fishbowl-0.65.0.tgz
+description:
+  en: 'Puts a little whale-girl in your DSH wallpaper: she watches you type, plays on her phone or naps while you are away, and greets you with short animated scenes when you return, with splash screens, a phone-screen theater, glass todo receipts, ideas, a fish encyclopedia, time-of-day lighting and on-demand asset packs.'
+  zh: '把一只小胖鱼放进 DSH 壁纸：你打字时她凑过来，你走开时她玩手机、打瞌睡，回来时会演一段动画迎你；还有开屏、手机小剧场、玻璃待办小票、灵感、鱼图鉴、时间光线和按需素材包。'

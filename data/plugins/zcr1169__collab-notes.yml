@@ -1,0 +1,6 @@
+url: https://github.com/zcr1169/collab-notes
+name: zcr1169/collab-notes
+category: workflow
+description:
+  en: 'Maintains a single workspace agent.md with per-subproject sections, handoff summaries, record gates and a tidiness check, and injects the workspace collaboration rules into each session.'
+  zh: '按子项目分节维护工作区唯一的 agent.md，提供交接摘要、记录卡口与整洁检查，并向每个会话注入工作区协作规则。'

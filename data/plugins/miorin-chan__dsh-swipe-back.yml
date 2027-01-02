@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-swipe-back
+name: miorin-chan/dsh-swipe-back
+category: remote
+description:
+  en: 'Adds a left-edge swipe-right gesture on the phone Web UI that triggers the active panel''s back navigation first or opens the session list drawer.'
+  zh: '为手机端窄屏 Web 界面添加左缘右滑手势，优先执行当前面板的返回操作，无可返回层级时打开会话列表抽屉。'

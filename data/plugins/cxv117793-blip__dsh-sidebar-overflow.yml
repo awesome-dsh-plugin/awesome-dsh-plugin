@@ -2,7 +2,7 @@ url: https://github.com/cxv117793-blip/dsh-sidebar-overflow
 name: cxv117793-blip/dsh-sidebar-overflow
 category: ui
 description:
-  en: "Puts a More row at the end of the sidebar main panel list and lets you decide, entry by entry, which panels stay visible and which move into it: a menu lists every entry with a one-click switch in either direction, a search box filters long lists, and a single Restore all clears both kinds of key. Also hides the footer action buttons, keeps the plugins entry un-collapsible, and writes each choice to the profile config so it survives a restart."
-  zh: "在侧边栏主导航列表末尾放一行「更多」，每个入口单独决定留在外面还是收进去：菜单列出全部入口，一行一个开关，两个方向的切换都只要点一下；入口多了能用搜索框筛，一个「全部恢复」把两类键一起清空。底部工具区的按钮也能收，插件入口锁死不可收；选择写进 profile 配置，DSH 重启后照样生效。"
+  en: "Manages which left-sidebar panels stay visible and which move into More, with changes saved to the profile config and restored after restart. On DSH 0.4.0-rc.1 it adds a searchable Sidebar overflow page under Settings for switching panels and footer actions, restoring plugin-collected or all entries, and cleaning stale keys. It works alongside the built-in pin controls and More menu: native pin or unpin changes are synced back to config, native unpinned rows are not duplicated, footer actions are remembered by stable entry id, failed native writes retry automatically, and the menu supports 8 languages."
+  zh: "管理左侧栏中哪些面板保持显示、哪些收进「更多」，选择写入 profile 配置并在 DSH 重启后自动恢复。在 DSH 0.4.0-rc.1 上，设置页新增可搜索的「侧边栏收纳」面板，可切换面板与底部工具区按钮、仅恢复插件收起项或全部恢复，并清理失效配置键。它与内置固定控件和「更多」菜单协同：原生固定或取消固定都会同步回配置，不重复渲染原生未固定行，底部按钮按稳定条目 id 记忆，原生写入失败会自动重试，菜单支持 8 种语言。"
 tarball: https://github.com/cxv117793-blip/dsh-sidebar-overflow/releases/latest/download/dsh-sidebar-overflow.tgz
 icon: https://raw.githubusercontent.com/cxv117793-blip/dsh-sidebar-overflow/main/assets/icon-180.png

@@ -1,0 +1,6 @@
+url: https://github.com/stallenlu/dsh-muchong
+name: stallenlu/dsh-muchong
+category: tools
+description:
+  en: 'Connects your own muchong.com account to DSH for daily check-in and literature-help requests: posts a single compliant request with Crossref/OpenAlex metadata, detects replies, downloads forum attachments or Baidu Netdisk files, and closes the request by rating the helper. Unofficial; credentials are encrypted locally, with built-in compliance guards.'
+  zh: '把本人的小木虫账号接入 DSH，完成每日积分签到与文献求助闭环：用 Crossref/OpenAlex 补全文献信息并发布单条合规求助，发现应助后下载论坛附件或百度网盘文件，再通过评分结帖。非官方项目，凭据本机加密保存，内建合规护栏。'

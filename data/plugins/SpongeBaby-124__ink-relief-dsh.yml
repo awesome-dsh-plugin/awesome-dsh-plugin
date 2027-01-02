@@ -1,0 +1,8 @@
+url: https://github.com/SpongeBaby-124/ink-relief-dsh
+name: SpongeBaby-124/ink-relief-dsh
+category: theme
+icon: https://raw.githubusercontent.com/SpongeBaby-124/ink-relief-dsh/main/assets/icon.png
+tarball: https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest/download/ink-relief-dsh.tgz
+description:
+  en: 'Chinese ink-wash (Shuimo) liquid-glass theme with zero-color-shift Xuan-paper sidebars, 24-frame cranes, dual-layer Song stationery composer, and live seal tuner. Note: registers HTTP routes without DSH route admission.'
+  zh: 极致黑白 3D 中国水墨液态玻璃主题，支持宣纸零色差双侧边栏、24 帧手绘飞鹤、双层宋式梅影花笺与朱砂印实时调参。注：注册了未接入 DSH 路由准入的 HTTP 路由。

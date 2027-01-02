@@ -1,0 +1,7 @@
+url: https://github.com/qixiaev123/dsh-usage-charts
+name: qixiaev123/dsh-usage-charts
+category: usage
+description:
+  en: 'Cross-session token usage statistics for DeepSeek Harness: 7/30/90/365-day and all-time windows, per-model, per-conversation, per-workspace and per-tool breakdowns, stacked-bar and line charts, a 52-week calendar heatmap, drill-down ranking, Y-axis zoom and peak/off-peak cost estimates. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 跨会话 token 用量统计面板：近 7/30/90/365 天与全部窗口，按模型、对话、工作区、工具分类，含堆叠柱状图与折线图、52 周热力图、排行榜下钻、纵轴缩放与高峰/空闲费用估算。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/qixiaev123/dsh-usage-charts/releases/download/v1.0.0/dsh-usage-charts-1.0.0.tgz

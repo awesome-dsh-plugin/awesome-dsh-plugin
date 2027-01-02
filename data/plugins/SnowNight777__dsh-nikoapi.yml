@@ -1,0 +1,6 @@
+url: https://github.com/SnowNight777/dsh-nikoapi
+name: SnowNight777/dsh-nikoapi
+category: model
+description:
+  en: 'Connect NikoAPI relay keys and grouped models to DeepSeek Harness in Settings, register price calculators with dsh-cost-meter, and add image and video generation tools. Note: registers HTTP routes without DSH route admission.'
+  zh: 在设置中接入 NikoAPI 中转站的 Key 与分组模型，检测到 dsh-cost-meter 时自动注册价格计算器，并提供生图与视频生成工具。注：注册了未接入 DSH 路由准入的 HTTP 路由。

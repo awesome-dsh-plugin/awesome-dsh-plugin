@@ -1,0 +1,6 @@
+url: https://github.com/wanghaochen233/dsh-vmware-control
+name: wanghaochen233/dsh-vmware-control
+category: remote
+description:
+  en: Control local VMware Workstation virtual machines with power and snapshot management, file transfer, screenshots, and shell commands through VMware Tools.
+  zh: 控制本机 VMware Workstation 虚拟机：电源与快照管理、文件传输、截屏，并通过 VMware Tools 在客户机内执行命令。

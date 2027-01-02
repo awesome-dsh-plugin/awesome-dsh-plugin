@@ -1,0 +1,6 @@
+url: https://github.com/World-false/dsh-essence
+name: World-false/dsh-essence
+category: memory
+description:
+  en: Per-turn conversation compression memory, on-demand verbatim history lookup, and interactive compaction for DSH.
+  zh: 为 DSH 提供每轮对话压缩记忆、按需回查历史原文以及主动交互式压缩。

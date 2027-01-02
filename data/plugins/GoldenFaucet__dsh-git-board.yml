@@ -1,0 +1,7 @@
+url: https://github.com/GoldenFaucet/dsh-git-board
+name: GoldenFaucet/dsh-git-board
+category: git
+icon: https://raw.githubusercontent.com/GoldenFaucet/dsh-git-board/main/assets/icon-180.png
+description:
+  en: 'Visual Git workspace plugin for DeepSeek Harness (evolved from dsh-ide-git): multi-repo overview, inline three-way conflict editor with AI merge suggestions, undo-to-point conversation file rollback, and bilingual AI commit messages. Note: registers HTTP routes without DSH route admission.'
+  zh: DeepSeek Harness 可视化 Git 面板插件（基于 dsh-ide-git 演进）：多仓库总览、内嵌三方冲突编辑器与双模式 AI 辅助合并、对话级精准文件回退与中英双语 AI 提交信息。注：注册了未接入 DSH 路由准入的 HTTP 路由。

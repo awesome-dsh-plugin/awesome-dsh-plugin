@@ -1,0 +1,6 @@
+url: https://github.com/feifandiv/dsh-queue-status
+name: feifandiv/dsh-queue-status
+category: dev
+description:
+  en: A status pill under the message composer that reads a local model-gateway queue proxy and shows whether it is idle, generating, queuing or unreachable, with a click-through panel of slots, queue depth and retry counts.
+  zh: 输入框下方的队列状态胶囊：每秒读取本地模型网关队列代理，显示空闲、生成中、排队中或代理未运行，点开可看占槽、排队深度与重试次数。

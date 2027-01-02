@@ -1,0 +1,6 @@
+url: https://github.com/Sudaec/dsh-deepseek-wallet-footer
+name: Sudaec/dsh-deepseek-wallet-footer
+category: ui
+description:
+  en: Shows the built-in DeepSeek balance above the sign-in row with automatic and manual refresh, an optional bonus balance line, configurable intervals, and eight UI languages.
+  zh: 在登录栏上方显示 DeepSeek 内置余额，支持自动与手动刷新、可选赠送余额行、自定义刷新间隔及 8 种界面语言。

@@ -1,0 +1,6 @@
+url: https://github.com/AskSqlAI/dsh-SQL-debug
+name: AskSqlAI/dsh-SQL-debug
+category: tools
+description:
+  en: 'Step-wise SQL debugging for DeepSeek Harness: inspect CTEs and set-operation branches, preview the exact SQL, and run one CTE, branch, query or selected fragment read-only against SQLite, MySQL or PostgreSQL.'
+  zh: '面向 DeepSeek Harness 的分步 SQL 调试插件：拆分 CTE 与集合运算分支、预览实际执行的 SQL，并以只读方式运行单个 CTE、分支、整条查询或选中片段。'

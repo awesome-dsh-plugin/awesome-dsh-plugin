@@ -1,0 +1,6 @@
+url: https://github.com/callqh/dsh-subscription-oauth
+name: callqh/dsh-subscription-oauth
+category: model
+description:
+  en: Adds a Subscriptions page to DSH settings for signing in to OpenAI Codex (ChatGPT Plus/Pro) and Claude (Pro/Max), driving the OAuth flows llm-pi-ai already registers, with separate sign-in status and sign-out per provider and no credential store of its own.
+  zh: 在 DSH 设置中添加「订阅登录」页面，用 ChatGPT Plus/Pro 或 Claude Pro/Max 订阅登录 OpenAI Codex 与 Claude；调用 llm-pi-ai 已注册的 OAuth 流程，两者的登录状态与退出相互独立，不另建凭证库。

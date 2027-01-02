@@ -1,0 +1,6 @@
+name: fangmingqing/dsh-stm32-course
+url: https://github.com/fangmingqing/dsh-stm32-course
+category: skill
+description:
+  en: Ten-level STM32F103C8T6 embedded course coach with diagnostics, knowledge gates, lab grading, and a progress record.
+  zh: '十级 STM32F103C8T6 嵌入式课程教练：含学情诊断、知识点闯关、实验评分与学习进度记录。'

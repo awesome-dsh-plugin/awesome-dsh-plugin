@@ -1,0 +1,6 @@
+url: https://github.com/meya-ashuripehya/dsh-work-components
+name: meya-ashuripehya/dsh-work-components
+category: tools
+description:
+  en: Manage MCP work-software integrations through a shared settings panel, with opt-in Telegram and QQ channels and seat-based agent routing.
+  zh: 在统一设置面板管理工作软件的 MCP 集成，支持按需启用 Telegram、QQ 通道和基于席位的智能体路由。

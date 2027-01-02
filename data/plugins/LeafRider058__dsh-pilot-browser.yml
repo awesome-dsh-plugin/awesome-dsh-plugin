@@ -1,0 +1,7 @@
+url: https://github.com/LeafRider058/dsh-pilot-browser
+name: LeafRider058/dsh-pilot-browser
+category: browser
+icon: https://raw.githubusercontent.com/LeafRider058/dsh-pilot-browser/main/assets/icon.png
+description:
+  en: 'Antigravity-style AI sidebar browser for DSH: adaptive JPEG/WebP CDP screencast with cached first frame, 60fps virtual cursor and live HUD, page zoom, shortcuts, drag-drop upload, error/download popovers, incremental diff snapshots, SPA smart settle, Bezier curve drawing, failed API response-body diagnostics, optional ad-block and prewarm, named multi-profile, per-tab idle sleep, and 17 AI tools.'
+  zh: 'Antigravity 风格 DSH AI 侧边浏览器：动静分层 JPEG/WebP 自适应串流与首帧缓存、60fps 独立虚拟鼠标与实时 HUD、页面缩放、常用快捷键、拖拽上传、报错角标与下载气泡、增量 Diff 快照、SPA 智能稳态等待、平滑曲线绘制、失败接口响应体诊断、可选广告拦截与预热、多 Profile 切换、单标签休眠及 17 个 AI 工具。'

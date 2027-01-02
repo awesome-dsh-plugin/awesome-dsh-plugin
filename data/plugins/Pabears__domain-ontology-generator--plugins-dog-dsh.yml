@@ -1,0 +1,7 @@
+url: https://github.com/Pabears/domain-ontology-generator/tree/main/plugins/dog-dsh
+name: Pabears/domain-ontology-generator#dog-dsh
+category: tools
+description:
+  en: Maintain a domain ontology, check proposed rule changes against evidence and publish reviewed snapshots with 26 local DOG tools.
+  zh: 用 26 个本地 DOG 工具维护领域本体，依据证据核对业务规则变更，发布经过审查的快照。
+tarball: https://github.com/Pabears/domain-ontology-generator/releases/download/v0.7.7/dog-dsh-0.7.7.tgz

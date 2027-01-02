@@ -45,6 +45,10 @@ import {
   existingNpmEntry,
   combineDownloads,
 } from './download-window.mjs'
+import {
+  dailyRangeResult,
+  detectVersionAnomaly,
+} from './lib/download-integrity.mjs'
 
 const NPM_MAP_FILE = 'data/npm-map.json'
 const DOWNLOADS_FILE = 'data/downloads.json'
@@ -52,6 +56,11 @@ const CONCURRENCY = 8
 const NPMMIRROR_CONCURRENCY = Math.max(1, Number(process.env.NPMMIRROR_CONCURRENCY ?? 12))
 const SKIP_NPMMIRROR = process.env.SKIP_NPMMIRROR === '1'
 const MIRROR_CIRCUIT_LIMIT = 30
+const SKIP_RANK_AUDIT = process.env.SKIP_RANK_AUDIT === '1'
+const RANK_AUDIT_TOP = Math.max(0, Number(process.env.RANK_AUDIT_TOP ?? 100))
+const RANK_AUDIT_MIN_NPM = Math.max(0, Number(process.env.RANK_AUDIT_MIN_NPM ?? 5000))
+const RANK_AUDIT_PAUSE_MS = Math.max(0, Number(process.env.RANK_AUDIT_PAUSE_MS ?? 1200))
+const RANK_AUDIT_CIRCUIT_LIMIT = 15
 const BATCH_SIZE = 128
 const RECHECK_DAYS = Number(process.env.PROBE_RECHECK_DAYS ?? 1)
 const PROBE_ALL = process.env.PROBE_ALL === '1'
@@ -272,6 +281,73 @@ if (!SKIP_NPMMIRROR) {
   if (pendingMirror.length > 0) {
     await Promise.all(Array.from({ length: Math.min(NPMMIRROR_CONCURRENCY, pendingMirror.length) }, mirrorWorker))
     console.log(`npmmirror finished: ${mirrorOk} refreshed, ${mirrorFailed} failed`)
+  }
+}
+
+// Ranking integrity pass: audit the Top N npm-downloaded packages serially
+// against npmjs.org daily ranges (5x median spike capping) and per-version
+// 7-day distributions (version fanout & obsolete-version dominance).
+// Any 429/timeout preserves prior cached integrity fields and never fails the build.
+let auditOk = 0
+let auditAnomalies = 0
+let auditFailed = 0
+if (!SKIP_RANK_AUDIT && RANK_AUDIT_TOP > 0) {
+  const candidates = published
+    .map(([url, entry]) => {
+      const row = map[url]
+      const npmCount = Number.isSafeInteger(row?.npm) ? row.npm : (row?.npmmirror === undefined && Number.isSafeInteger(row?.downloads) ? row.downloads : 0)
+      return { url, name: entry.npm, npmCount, row }
+    })
+    .filter((c) => c.row && c.npmCount >= RANK_AUDIT_MIN_NPM)
+    .sort((a, b) => b.npmCount - a.npmCount)
+    .slice(0, RANK_AUDIT_TOP)
+    .filter((c) => PROBE_ALL || c.row.integrityWindow !== period)
+
+  console.log(`ranking integrity audit: ${candidates.length} top package(s) to check (minNpm=${RANK_AUDIT_MIN_NPM})`)
+  let consecutiveAuditFailures = 0
+  for (let i = 0; i < candidates.length; i++) {
+    const { url, name } = candidates[i]
+    const row = map[url]
+    try {
+      const rangeBody = await fetchJson(`https://api.npmjs.org/downloads/range/${period}/${encodeURIComponent(name)}`, { attempts: 3 })
+      const capped = dailyRangeResult(rangeBody, name, window)
+      if (RANK_AUDIT_PAUSE_MS > 0) await sleep(Math.min(RANK_AUDIT_PAUSE_MS, 600))
+
+      const verBody = await fetchJson(`https://api.npmjs.org/versions/${encodeURIComponent(name)}/last-week`, { attempts: 3 })
+      let verdict = detectVersionAnomaly(verBody?.downloads)
+      if (verdict.needsRegistryCheck) {
+        if (RANK_AUDIT_PAUSE_MS > 0) await sleep(Math.min(RANK_AUDIT_PAUSE_MS, 600))
+        const regBody = await fetchJson(`https://registry.npmjs.org/${encodeURIComponent(name)}`, { attempts: 3 })
+        verdict = detectVersionAnomaly(verBody?.downloads, {
+          versionTimes: regBody?.time,
+          latestVersion: regBody?.['dist-tags']?.latest,
+        })
+      }
+
+      row.rankDownloads = capped.cappedTotal
+      if (verdict.anomaly) {
+        row.anomaly = verdict.anomaly
+        auditAnomalies++
+        console.log(`  anomaly [${verdict.anomaly}] ${name}: ${JSON.stringify(verdict.detail)}`)
+      } else {
+        delete row.anomaly
+      }
+      row.integrityWindow = period
+      row.integrityCheckedAt = today
+      auditOk++
+      consecutiveAuditFailures = 0
+    } catch {
+      auditFailed++
+      consecutiveAuditFailures++
+      if (consecutiveAuditFailures >= RANK_AUDIT_CIRCUIT_LIMIT) {
+        console.warn(`ranking integrity circuit breaker tripped after ${consecutiveAuditFailures} consecutive failures — keeping cached integrity fields`)
+        break
+      }
+    }
+    if ((i + 1) % 25 === 0 || i + 1 === candidates.length) {
+      console.log(`ranking integrity ${i + 1}/${candidates.length} (ok=${auditOk}, anomalies=${auditAnomalies}, failed=${auditFailed})`)
+    }
+    if (i + 1 < candidates.length && RANK_AUDIT_PAUSE_MS > 0) await sleep(RANK_AUDIT_PAUSE_MS)
   }
 }
 

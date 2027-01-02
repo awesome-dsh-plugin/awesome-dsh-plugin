@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-lan-trust
+name: orphiczhou/dsh-mroute#plugin-lan-trust
+category: security
+description:
+  en: 'Trusted-LAN auto-login gateway for DSH Web: exchanges the process launch token for the session cookie server-side and redirects allowlisted LAN clients without putting the token in the browser URL.'
+  zh: '受信局域网自动登录网关：服务端把启动 token 换成会话 Cookie，白名单客户端免登录，令牌不出现在浏览器 URL。'

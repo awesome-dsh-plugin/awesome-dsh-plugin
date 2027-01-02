@@ -1,0 +1,6 @@
+url: https://github.com/wlyzqm/dsh-tool-interrupt
+name: wlyzqm/dsh-tool-interrupt
+category: tools
+description:
+  en: "Stops a single running tool call from the DSH Web Background jobs panel and returns an optional reason without stopping the turn or parallel calls."
+  zh: "在 DSH 网页版的后台任务面板中中断单次工具调用，可将理由写入工具结果，不停止当前回合或并行调用。"

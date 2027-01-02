@@ -1,6 +1,7 @@
 url: https://github.com/weedlu/dsh-browser-element-picker
 name: weedlu/dsh-browser-element-picker
 category: browser
+icon: https://raw.githubusercontent.com/weedlu/dsh-browser-element-picker/main/tangdou-avatar.png
 description:
   en: Adds a crosshair to the Desktop built-in Browser toolbar. Picking an element inserts one compact element chip into the composer; the sent message carries the element's page, CSS selector, attributes, and HTML. Copying a selection pastes chips back in a composer and the element's HTML snippet everywhere else.
   zh: 在 Desktop 内置浏览器工具栏加一个十字准星。点选元素后往输入框插入一个元素胶囊，发送的消息里携带该元素的页面、CSS 选择器、属性和 HTML；复制后在输入框里仍粘回胶囊，粘到别处则是元素的 HTML 片段。

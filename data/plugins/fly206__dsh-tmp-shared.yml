@@ -1,0 +1,6 @@
+url: https://github.com/fly206/dsh-tmp-shared
+name: fly206/dsh-tmp-shared
+category: tools
+description:
+  en: Switches the bash sandbox /tmp mode between session-shared, shared host /tmp and per-call isolation from Settings by wrapping the existing sandbox.confine, with no sandbox replacement or restart.
+  zh: 在设置中切换 bash 沙箱的 /tmp 模式（会话级共享、共享宿主 /tmp 或单命令隔离），通过包装现有 sandbox.confine 实现，无需替换沙箱服务或重启 DSH。

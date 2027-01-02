@@ -1,0 +1,7 @@
+url: https://github.com/Longqi789/dsh-Better-Agents-Collaboration
+name: Longqi789/dsh-Better-Agents-Collaboration
+category: workflow
+tarball: https://github.com/Longqi789/dsh-Better-Agents-Collaboration/releases/download/v1.0.2/dsh-Better-Agents-Collaboration-1.0.2.tgz
+description:
+  en: "DeepSeek Harness Desktop plugin that reviews each new task with a configurable model, routes it across L0/L1/L2 collaboration tiers, switches between orchestrator and worker models, and provides a read-only review card, a right-sidebar multi-agent board, shared progress, task resumption, and model token usage."
+  zh: "DeepSeek Harness Desktop 多Agent协作插件：每个新任务先由可配置的评审模型评审，按 L0/L1/L2 分层协作并切换编排或工作模型，提供只读评审结果卡、右侧多Agent分工面板、共享进度、断点续接以及模型与 Token 用量显示。"

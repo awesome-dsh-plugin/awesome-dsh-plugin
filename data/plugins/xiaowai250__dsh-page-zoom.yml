@@ -1,0 +1,6 @@
+url: https://github.com/xiaowai250/dsh-page-zoom
+name: xiaowai250/dsh-page-zoom
+category: ui
+description:
+  en: 'Zooms the whole DeepSeek Harness interface from 70% to 200% in 10% steps using Ctrl+Alt+=, Ctrl+Alt+- and Ctrl+Alt+0, and adds a subtle live percentage badge at the right edge of the Windows sidebar More row.'
+  zh: '像浏览器一样整页缩放 DeepSeek Harness 整个界面，范围 70%–200%、每次 10%，快捷键 Ctrl+Alt+=、Ctrl+Alt+-、Ctrl+Alt+0；并在 Windows 侧栏底部「更多」行右端显示一个极简的实时百分比徽标。'

@@ -1,0 +1,6 @@
+url: https://github.com/hu-p/hp-dsh-agent/tree/main/packages/dsh-copy-library
+name: hu-p/hp-dsh-agent#dsh-copy-library
+category: ui
+description:
+  en: 'Copy library plugin: manage reusable plain-text snippets, insert them into the current chat draft from an input button panel or a slash command without auto-sending, and organize them with categories, search, pinning, JSON export and import. Note: registers HTTP routes without DSH route admission.'
+  zh: 文案库插件：管理常用文案，在会话输入框通过「文案」按钮面板或 / 候选快捷插入当前草稿（不会自动发送），支持分类、搜索、置顶以及 JSON 导出导入。注：注册了未接入 DSH 路由准入的 HTTP 路由。

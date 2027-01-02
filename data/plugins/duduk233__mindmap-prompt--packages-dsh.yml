@@ -1,0 +1,6 @@
+url: https://github.com/duduk233/mindmap-prompt/tree/main/packages/dsh
+name: duduk233/mindmap-prompt#dsh
+category: ui
+description:
+  en: 'Helps turn vague ideas into specific prompts by expanding brief keywords with interactive mindmaps and matrices, then inserting the structured prompt into the chat input. Note: registers HTTP routes without DSH route admission.'
+  zh: 解决模糊想法难以写成清晰提示词的问题，通过思维导图和矩阵表将简短关键词展开为结构化、具体的提示词，并一键填入对话输入框。注：注册了未接入 DSH 路由准入的 HTTP 路由。

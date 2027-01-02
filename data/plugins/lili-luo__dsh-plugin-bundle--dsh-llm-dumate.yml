@@ -1,0 +1,7 @@
+url: https://github.com/lili-luo/dsh-plugin-bundle/tree/main/dsh-llm-dumate
+name: lili-luo/dsh-plugin-bundle#dsh-llm-dumate
+category: model
+description:
+  en: Connect Baidu DuMate to the DSH model picker and manage browser sign-in, model visibility and points in a settings panel.
+  zh: 将百度搭子接入模型选择器，在设置页管理浏览器登录、模型可见性与积分。
+icon: https://raw.githubusercontent.com/lili-luo/dsh-plugin-bundle/82a686354e65479808cde02a2c62281d5fa4de26/market/icons/dsh-llm-dumate.png

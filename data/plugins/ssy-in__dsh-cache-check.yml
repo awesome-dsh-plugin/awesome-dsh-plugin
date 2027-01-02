@@ -1,0 +1,6 @@
+url: https://github.com/ssy-in/dsh-cache-check
+name: ssy-in/dsh-cache-check
+category: usage
+description:
+  en: Compares cache hit rates and latency across OpenAI-compatible endpoints and models using five-round coding conversations, with an optional pelican SVG test.
+  zh: 用五轮开发对话对比不同 OpenAI 兼容线路和模型的缓存命中率与延迟，可选鹈鹕 SVG 生成测试。

@@ -1,0 +1,6 @@
+url: https://github.com/ThinkArtWork/Print3D/tree/main/packages/print3d-mcp
+name: ThinkArtWork/Print3D#print3d-mcp
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to a self-hosted Print3D MCP server for parametric CAD, image and mesh generation, Blender modeling, slicing, and 3D printer control.'
+  zh: '把 DeepSeek Harness 接到自托管的 Print3D MCP 服务器：参数化 CAD、图片与网格生成、Blender 建模、切片以及 3D 打印机控制。'

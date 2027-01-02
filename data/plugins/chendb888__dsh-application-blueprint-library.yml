@@ -1,0 +1,7 @@
+url: https://github.com/chendb888/dsh-application-blueprint-library
+name: chendb888/dsh-application-blueprint-library
+category: ui
+description:
+  en: 'Browse 77 reproducible game blueprints by genre and rating. Open the source and verification documents, or import a selected blueprint into an empty DSH project to give the model per-task rules and acceptance criteria without overwriting an existing board.'
+  zh: '按类型和评分浏览 77 套可复验的游戏图纸，查看源码与验收文档，或导入空白 DSH 项目，让模型按任务读取规则与验收标准，不覆盖现有看板。'
+tarball: https://github.com/chendb888/dsh-application-blueprint-library/releases/download/v0.3.8/dsh-application-blueprint-library-0.3.8.tgz

@@ -1,0 +1,8 @@
+url: https://github.com/Zawyx/dsh-style-switch
+name: Zawyx/dsh-style-switch
+category: ui
+description:
+  en: Switch your DSH between seven speaking styles — Fish bagu, Gemini, Claude and more — saved per session, with one-click return to native.
+  zh: 让你的 DSH 在鱼八股、Gemini、Claude 等七档口吻间一键换声，按会话保存，随时切回原生。
+icon: https://raw.githubusercontent.com/Zawyx/dsh-style-switch/main/assets/icon-180.png
+tarball: https://github.com/Zawyx/dsh-style-switch/releases/download/v0.2.0/dsh-style-switch-0.2.0.tgz

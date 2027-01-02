@@ -1,0 +1,7 @@
+url: https://github.com/mesocosm-ai/mcl-dsh-cloud-plugin
+name: mesocosm-ai/mcl-dsh-cloud-plugin
+category: tools
+description:
+  en: "Mesocosm Cloud Space in the DSH right sidebar: sign in, open a hosted Space, and let Agent edit its MCL pages and MCS services with six cloud_space_* tools (list, inspect, compile, write, invoke, create); writing /cloud-space-<id> in a message injects that Space's SPACE.md as context."
+  zh: '把 Mesocosm 云端 Space 放进 DSH 右侧栏：登录后打开托管的 Space，用六个 cloud_space_* 工具（list / inspect / compile / write / invoke / create）让 Agent 直接改 MCL 页面和 MCS 服务并编译验证；消息里写 /cloud-space-<id> 会注入该 Space 的 SPACE.md 作为上下文。'
+icon: https://raw.githubusercontent.com/mesocosm-ai/mcl-dsh-cloud-plugin/main/assets/icon-180.png

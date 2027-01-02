@@ -1,0 +1,7 @@
+url: https://github.com/Geekhyt/dsh-card-studio
+name: Geekhyt/dsh-card-studio
+category: docs
+description:
+  en: 'Standalone local editorial card typesetting studio: inline WYSIWYG editing across 48 themes, 2–3 stop custom gradients, local photo backdrops, 7 templates, 8 SIL OFL 1.1 font pairings with local TTF/OTF/WOFF2 import, vertical-rl layout, auto-pagination with multi-page gallery, customizable footnotes with ISO/IEC 18004 vector QR codes, and 1x–3x PNG/JPG/WebP/ZIP export without touching chat threads or registering agent tools.'
+  zh: '独立本地卡片排版工作室：支持原地所见即所得编辑、48 款内置主题、2–3 色自定义渐变与本地照片背景、7 套版式模板、8 组 SIL OFL 1.1 开源字体搭配及本地 TTF/OTF/WOFF2 字体导入、传统竖排、自动分页与多页画廊、可定制脚注与 ISO/IEC 18004 矢量二维码，以及 1x–3x PNG/JPG/WebP/ZIP 导出，不改动对话流也不注册 Agent 工具。'
+icon: https://raw.githubusercontent.com/Geekhyt/dsh-card-studio/main/assets/icon-180.png

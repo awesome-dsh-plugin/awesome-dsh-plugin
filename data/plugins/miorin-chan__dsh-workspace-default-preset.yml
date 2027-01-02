@@ -1,0 +1,6 @@
+url: https://github.com/miorin-chan/dsh-workspace-default-preset
+name: miorin-chan/dsh-workspace-default-preset
+category: session
+description:
+  en: 'Remembers a default Agent preset per workspace from the sidebar workspace context menu and applies it to new sessions in that workspace.'
+  zh: '通过侧栏工作区右键菜单为每个工作区单独记住默认 Agent 预设，并在新建该工作区会话时自动套用。'

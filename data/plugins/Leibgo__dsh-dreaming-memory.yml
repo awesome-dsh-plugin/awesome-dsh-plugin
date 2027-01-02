@@ -1,0 +1,6 @@
+url: https://github.com/Leibgo/dsh-dreaming-memory
+name: Leibgo/dsh-dreaming-memory
+category: memory
+description:
+  en: "Long-term memory for DSH: remembers your preferences, project context, and important decisions from past conversations, saves them locally, and automatically brings the relevant ones into new conversations — no need to repeat yourself. First-time setup: configure a model provider in the panel and install the Python environment once (see the docs)."
+  zh: "让 DSH 记住你的偏好和项目背景：从历史对话中整理长期记忆并存到本地，新对话自动带上相关内容，不必每次重复交代。首次使用需在面板配置模型接口，并按说明完成一次 Python 环境安装。"

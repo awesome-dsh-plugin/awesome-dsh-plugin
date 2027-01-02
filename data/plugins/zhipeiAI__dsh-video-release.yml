@@ -1,0 +1,6 @@
+url: https://github.com/zhipeiAI/dsh-video-release
+name: zhipeiAI/dsh-video-release
+category: ui
+description:
+  en: 'One-click video publisher for Douyin, WeChat Channels, and Xiaohongshu. Note: registers HTTP routes without DSH route admission.'
+  zh: 一键自动发布抖音、视频号、小红书。注：注册了未接入 DSH 路由准入的 HTTP 路由。

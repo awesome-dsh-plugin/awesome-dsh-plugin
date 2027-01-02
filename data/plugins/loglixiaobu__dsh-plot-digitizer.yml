@@ -1,0 +1,8 @@
+url: https://github.com/loglixiaobu/dsh-plot-digitizer
+name: loglixiaobu/dsh-plot-digitizer
+category: tools
+description:
+  en: 'Experimental: digitize one colored series from a single-panel 2-D paper plot: click three axis calibration points, preview and correct points, and export CSV with provenance. Synthetic benchmark only; real-paper ground-truth validation is pending.'
+  zh: '实验性 v0.1：从单面板二维论文图中提取一条彩色曲线或标记点——点选三个坐标轴标定点，预览并修正数据点，导出带来源信息的 CSV。目前仅有合成基准，尚未完成真实论文图的独立真值验证；请务必核对叠加预览并手动修正数据点。'
+icon: https://raw.githubusercontent.com/loglixiaobu/dsh-plot-digitizer/main/assets/icon-180.png
+tarball: https://github.com/loglixiaobu/dsh-plot-digitizer/releases/download/v0.1.0/dsh-plot-digitizer-0.1.0.tgz
