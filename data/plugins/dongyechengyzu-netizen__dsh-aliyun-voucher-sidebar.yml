@@ -1,0 +1,7 @@
+url: https://github.com/dongyechengyzu-netizen/dsh-aliyun-voucher-sidebar
+name: dongyechengyzu-netizen/dsh-aliyun-voucher-sidebar
+category: usage
+description:
+  en: 'Shows Alibaba Cloud voucher balance, used amount, utilization and expiry in the DSH sidebar, with a detail overlay and credentials managed on the Host.'
+  zh: '在 DSH 侧边栏显示阿里云代金券余额、已用额度、使用率与到期时间，提供详情浮层，并由 Host 侧管理只读凭据。'
+icon: https://raw.githubusercontent.com/dongyechengyzu-netizen/dsh-aliyun-voucher-sidebar/main/assets/icon-180.png
