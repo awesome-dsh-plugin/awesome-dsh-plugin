@@ -1,0 +1,6 @@
+url: https://github.com/schvinkk/dsh-xiaokai-token-bank
+name: schvinkk/dsh-xiaokai-token-bank
+category: model
+description:
+  en: 'Shares DSH configured models through OpenAI- and Anthropic-compatible APIs on localhost or LAN, with API keys, usage statistics, and an optional self-hosted multi-user relay portal.'
+  zh: '把 DSH 已配置的模型共享为 OpenAI / Anthropic 兼容 API，支持 API Key、用量统计，以及可选的自托管多用户中转站门户。'

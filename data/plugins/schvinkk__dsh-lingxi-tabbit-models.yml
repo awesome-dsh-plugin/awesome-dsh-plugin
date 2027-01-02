@@ -1,0 +1,6 @@
+url: https://github.com/schvinkk/dsh-lingxi-tabbit-models
+name: schvinkk/dsh-lingxi-tabbit-models
+category: model
+description:
+  en: 'Adds WPS Lingxi (CN/global) and Tabbit browser accounts as model providers in DSH, with one-click login, local credential storage, live model listing, and an OpenAI-compatible endpoint.'
+  zh: '把 WPS 灵犀（国内版 / 海外版）与 Tabbit 浏览器账号接入 DSH 模型选择器，支持一键登录、本机凭据保存、实时模型列表与 OpenAI 兼容接口。'
