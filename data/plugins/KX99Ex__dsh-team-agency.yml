@@ -1,0 +1,6 @@
+url: https://github.com/KX99Ex/dsh-team-agency
+name: KX99Ex/dsh-team-agency
+category: identity
+description:
+  en: 'Multi-session team collaboration for DeepSeek Harness 0.4+: team rosters, topology, tasks with watchdog, AGC handoff, role duty, context handover alerts, rate-limited in-team send, and user-authorized cross-session phone. One-time migration from legacy team-link data.'
+  zh: '面向 DeepSeek Harness 0.4+ 的多会话团队协作插件：团队名册、拓扑、任务与看门狗、AGC 交接、角色职责注入、上下文换班预警、带限速的队内 send 与用户授权的跨队 phone；支持旧 team-link 数据一次性迁移。'
