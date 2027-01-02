@@ -1,0 +1,6 @@
+url: https://github.com/orz-ing/dsh-session-manager
+name: orz-ing/dsh-session-manager
+category: session
+description:
+  en: 'Local-only DSH session manager with archive, search, batch actions, strict single/group import, migration/export, and permanent deletion.'
+  zh: '纯本地 DSH 会话管理插件：支持归档、搜索、批量操作、严格导入、迁移导出与彻底删除。'
