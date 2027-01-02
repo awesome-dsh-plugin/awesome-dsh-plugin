@@ -1,0 +1,7 @@
+url: https://github.com/TryWorld2026/dsh-astra-mode
+name: TryWorld2026/dsh-astra-mode
+category: agi
+description:
+  en: 'Adds an acceptance gate, frozen verification baseline and workspace rollback to DSH''s native goal loop: when a verify command is configured, completion is allowed only if it exits 0, and wall-clock, stalled-round and repeated-failure limits pause the goal for a human to resume.'
+  zh: '为 DSH 原生 goal 循环加上验收闸门、冻结验收基线与工作区回滚：配置验收命令后，模型声明完成前该命令必须退出码为 0 才放行；墙钟、无进展轮次与连续验收失败上限会自动暂停目标，等待人工继续。'
+icon: https://raw.githubusercontent.com/TryWorld2026/dsh-astra-mode/main/docs/assets/icon.png
