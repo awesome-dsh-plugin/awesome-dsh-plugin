@@ -1,0 +1,7 @@
+url: https://github.com/EpocheRan/DSHOneMoreStep
+name: EpocheRan/DSHOneMoreStep
+category: workflow
+description:
+  en: Session-scoped multi-model message queue with per-step model switching, silent background LLM judge routing, loop limits, breakpoints and audit logs.
+  zh: 会话级多模型消息队列：按步骤切换模型并自动推进，支持后台静默 LLM 裁判分支路由、循环熔断、断点与判断日志。
+icon: https://raw.githubusercontent.com/EpocheRan/DSHOneMoreStep/main/docs/assets/icon-180.png
