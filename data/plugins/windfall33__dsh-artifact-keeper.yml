@@ -1,0 +1,6 @@
+url: https://github.com/windfall33/dsh-artifact-keeper
+name: windfall33/dsh-artifact-keeper
+category: tools
+description:
+  en: Categorizes workspace scratch files, old projects, saved conversations and DSH caches, keeps conversation archive state in sync with the DSH sidebar, and moves selected items into recoverable recycle bins.
+  zh: 分类盘点工作区临时文件、旧项目、旧会话与 DSH 缓存，会话归档状态与 DSH 侧栏同步，并把所选内容移入可恢复的回收站。
