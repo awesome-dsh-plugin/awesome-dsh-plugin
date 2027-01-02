@@ -1,0 +1,7 @@
+url: https://github.com/lijiatu44-spec/dsh-tia-portal-hmi
+name: lijiatu44-spec/dsh-tia-portal-hmi
+category: skill
+description:
+  en: 'Adds the hmi-design skill for TIA Portal V21 / WinCC Unified HMI design on pharmaceutical water systems: ISA-101 light flows, tank → pipe → valve layering, layout-editor coordinates, and review rules. It only provides guidance and reference documents.'
+  zh: '加入 TIA Portal V21 / WinCC Unified 的 HMI 设计技能 hmi-design，面向制药水系统：ISA-101 浅色流程图、储罐→管路→阀门分层、布局编辑器坐标与审查规则。仅提供设计指引和参考文档。'
+icon: https://raw.githubusercontent.com/lijiatu44-spec/dsh-tia-portal-hmi/main/assets/icon-180.png
