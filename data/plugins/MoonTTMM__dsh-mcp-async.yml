@@ -1,0 +1,7 @@
+url: https://github.com/MoonTTMM/dsh-mcp-async
+name: MoonTTMM/dsh-mcp-async
+category: tools
+description:
+  en: Bridges one sessionful Streamable-HTTP MCP server into DSH and runs selected long-running tools as background jobs whose results are delivered in-session.
+  zh: 把一套带会话的 Streamable-HTTP MCP 服务器桥接进 DSH，把选定的长耗时工具放进后台任务执行，结果在会话内送达。
+icon: https://raw.githubusercontent.com/MoonTTMM/dsh-mcp-async/main/assets/icon.png
