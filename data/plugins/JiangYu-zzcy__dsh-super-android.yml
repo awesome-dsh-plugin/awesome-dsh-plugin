@@ -1,0 +1,7 @@
+url: https://github.com/JiangYu-zzcy/dsh-super-android
+name: JiangYu-zzcy/dsh-super-android
+category: tools
+tarball: https://github.com/JiangYu-zzcy/dsh-super-android/releases/download/v0.2.0/dsh-super-android-0.2.0.tgz
+description:
+  en: 'Android device workbench for the DSH sidebar: scrcpy mirroring, element reference chips, compact UI snapshots and batched steps for AI agents, pause/takeover, and per-app performance recording.'
+  zh: 'DSH 侧栏的 Android 设备工作台：scrcpy 投屏、组件引用芯片、供 AI 使用的紧凑界面快照与批量操作、暂停/接管，以及按 App 的性能记录。'
