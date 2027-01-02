@@ -5588,6 +5588,7 @@ A listing isn't permanent either: entries whose repos go away, stop being mainta
 - [zyfgg-666/dsh-skin-wanzhou](https://github.com/zyfgg-666/dsh-skin-wanzhou) - Zenless Zone Zero Sunbringer skin with static and dynamic wallpapers, street-style components, DIY hazard tape, and an interactive pendant showing round cost and balance.
 - [zys2026/dsh-theme-tide](https://github.com/zys2026/dsh-theme-tide) - Coastal light and dark palette for the DeepSeek Harness web GUI, built as a token-only ThemeRuntime overlay covering all 107 official alias tokens.
 
+[DeepSeek to PDF](https://chromewebstore.google.com/detail/ecmcbpjdknbbcfbohfcjjilgkgclgdbc) - Export DeepSeek chats to PDF, Markdown, or JSON. One-click archiver with full formatting and math support.
 ### Models & Providers
 
 - [01NGVI-QINGYI/dsh-mistral-pro](https://github.com/01NGVI-QINGYI/dsh-mistral-pro) - Mistral subscription for DeepSeek Harness: model route, multi-account failover, and a composer usage panel.
