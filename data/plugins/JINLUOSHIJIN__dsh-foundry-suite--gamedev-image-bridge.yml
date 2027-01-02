@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/gamedev-image-bridge
+name: JINLUOSHIJIN/dsh-foundry-suite#gamedev-image-bridge
+category: tools
+description:
+  en: Registers a real image_generate tool (Pollinations, model flux) with DSH attachment image blocks so GameArtUnity's gameart_generate can produce images. Not one of the 17 Foundry plugins; an infrastructure bridge.
+  zh: 注册真实 image_generate 工具（Pollinations flux，经 DSH attachments 返回图像块），让 GameArtUnity 的 gameart_generate 可以出图；带自动重试，失败直接报错、不伪造图片。第三方免费服务有限流、无 SLA。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/gamedev-image-bridge-0.2.0.tgz
