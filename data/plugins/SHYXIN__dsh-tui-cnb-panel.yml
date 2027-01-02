@@ -1,0 +1,6 @@
+﻿url: https://github.com/SHYXIN/dsh-tui-cnb-panel
+name: SHYXIN/dsh-tui-cnb-panel
+category: tools
+description:
+  en: CNB (cnb.cool) MR/Issue/Build/Repo four-section inbox side panel for dsh-TUI. MR bucketed by relation (assigned/reviewed/created), repo section with per-repo PR/Issue counts, build pipeline status, live substring filter, per-section scrolling and folding, URL-anchored selection, change markers. Powered by the cnb CLI (OpenAPI) - CNB_TOKEN imported from user-level env, no tokens pass through the plugin process.
+  zh: CNB (cnb.cool) 的 MR / Issue / Build / 仓库速览四段收件侧栏。MR 按关系分桶、仓库段带 PR/Issue 计数、Build 流水线状态；变化标记与 URL 锚定选择、分段滚动折叠、R 手刷无轮询。数据全走 cnb CLI（OpenAPI），CNB_TOKEN 从用户级环境变量导入，token 不经过插件进程。

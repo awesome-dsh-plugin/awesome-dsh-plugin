@@ -1,0 +1,6 @@
+﻿url: https://github.com/SHYXIN/dsh-tui-gh-panel
+name: SHYXIN/dsh-tui-gh-panel
+category: tools
+description:
+  en: Read-only GitHub inbox side panel for dsh-TUI. Four sections: PR inbox (assigned/authored/mentioned/review-requested), Issues, Discussions, and repo list. PR rows show CI check names and review badges inline. Live substring filter, per-section scrolling, folding, URL-anchored selection, change markers, no polling (R to refresh). Powered entirely by the gh CLI - no tokens pass through the plugin process.
+  zh: 只读 GitHub 收件侧栏面板。PR / Issue / Discussions / 仓库速览四段收件箱（分配 a、发起 @、提及 m、等审 r 标签），PR 行行尾外显 CI 失败名与评审徽标；实时子串过滤、分段滚动折叠、URL 锚定选择、变化标记 •(+n)，R 手刷无轮询。数据全走 gh CLI，token 不经过插件进程。

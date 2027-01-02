@@ -1,0 +1,6 @@
+﻿url: https://github.com/SHYXIN/dsh-tui-gitee-panel
+name: SHYXIN/dsh-tui-gitee-panel
+category: tools
+description:
+  en: Gitee Issue/PR side panel for dsh-TUI. Powered by Gitee API v5 with GITEE_TOKEN imported from user-level environment - no tokens in config or on disk. v0 scaffold with onboarding checklist; v1 data layer ready (fetchUserInfo, fetchRepos, fetchRepoIssues, fetchRepoPulls all implemented and live-verified).
+  zh: Gitee 的 Issue / PR / 仓库速览三段收件侧栏。数据通路走 Gitee API v5（native fetch），GITEE_TOKEN 从 Windows 用户级环境变量导入（reg query 回退），token 不进 config 不落盘。v0 含接入引导态（token 存在性/API 有效性/工作区 remote 三项状态 + checklist），v1 取数已实现待令牌验证。
