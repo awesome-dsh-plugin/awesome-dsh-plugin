@@ -1,0 +1,6 @@
+url: https://github.com/liulei199409/dsh-stay-awake
+name: liulei199409/dsh-stay-awake
+category: tools
+description:
+  en: 'Keeps the computer from sleeping or turning off the display while any DSH agent, subagent, or background job is running, or while a DSH window is in the foreground.'
+  zh: 'DSH 有 agent、子代理或后台任务在运行，或窗口处于前台时，阻止电脑睡眠与息屏；全部结束后恢复系统默认电源行为。'
