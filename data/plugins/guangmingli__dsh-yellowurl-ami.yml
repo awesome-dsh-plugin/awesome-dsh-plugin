@@ -1,0 +1,6 @@
+url: https://github.com/guangmingli/dsh-yellowurl-ami
+name: guangmingli/dsh-yellowurl-ami
+category: tools
+description:
+  en: 'Ami AI Lead Finder (艾米AI找客户) connector: OAuth sign-in to search Chinese companies, look up business registration and public contact details, verify company lists, and export CSV lead lists with phone numbers.'
+  zh: '艾米AI找客户连接器：OAuth 一键授权，在对话中查中国企业工商信息与公开联系方式、按地区或行业找客户、批量核验名单并导出带电话的 CSV 名单。'
