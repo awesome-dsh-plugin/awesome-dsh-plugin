@@ -1,0 +1,7 @@
+url: https://github.com/yang-yizhe/dsh-remote-cockpit
+name: yang-yizhe/dsh-remote-cockpit
+category: remote
+description:
+  en: 'SSH server access, GPU and CPU telemetry, durable jobs, prompt plans, remote files and JupyterLab inside DeepSeek Harness.'
+  zh: '在 DeepSeek Harness 内管理 SSH 服务器、GPU/CPU 遥测、持久任务、Prompt 规划、远程文件与 JupyterLab。'
+icon: https://raw.githubusercontent.com/yang-yizhe/dsh-remote-cockpit/main/assets/icon-180.png
