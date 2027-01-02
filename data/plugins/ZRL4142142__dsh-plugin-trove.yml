@@ -1,0 +1,6 @@
+url: https://github.com/ZRL4142142/dsh-plugin-trove
+name: ZRL4142142/dsh-plugin-trove
+category: market
+description:
+  en: 'Curated index of DeepSeek Harness (DSH) Cordis plugins. Add the repository as a custom plugin index source to browse and install 24 plugins across 8 categories in DSH Discover.'
+  zh: '精选 DeepSeek Harness（DSH）Cordis 插件索引。把仓库添加为自定义插件索引源，即可在 DSH「发现」页浏览和安装 24 个插件（8 个分类）。'
