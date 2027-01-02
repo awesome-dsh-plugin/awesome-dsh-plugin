@@ -1,0 +1,6 @@
+url: https://github.com/LJK0890/dsh-image
+name: LJK0890/dsh-image
+category: tools
+description:
+  en: Adds the generate_image tool for text-to-image, image-to-image editing, mask inpainting and direct chat image generation through configured model routes.
+  zh: 提供 generate_image 工具，通过已配置的模型路由完成文生图、图生图编辑、蒙版局部重绘，并可直接在对话中生图。
