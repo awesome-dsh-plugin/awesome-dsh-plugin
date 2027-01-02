@@ -1,0 +1,7 @@
+url: https://github.com/ahgfduh/dsh-suite-ojingjing
+name: ahgfduh/dsh-suite-ojingjing
+category: theme
+description:
+  en: 'All-in-one appearance suite for DeepSeek Harness: a 4K star-sea wallpaper, a translucent blue-and-white glassmorphism interface, and a 5-second sapphire-whale cold-boot splash with sound that plays while plugins load in the background. A single sidebar toggle turns the suite off; the splash supports Esc to skip, mute, and 1x to 2x playback speed, and switches to a matching starfield loop if startup takes longer. Includes 1080p and 4K builds. Cold-boot playback is Windows desktop only and requires running the bundled PowerShell script, which writes a startup entry into the local DSH frontend files; installing the plugin alone gives the wallpaper, glassmorphism theme, and sidebar toggle.'
+  zh: 'DeepSeek Harness 外观合体插件：4K 星海壁纸、蓝白半透明毛玻璃界面，以及同系列的 5 秒「鲸落星海」冷启动开机动画与音效（后台同步加载插件）。左侧栏底部有一个「哦鲸鲸」总开关，关掉即恢复原生界面；开屏支持 Esc 跳过、静音与 1×～2× 倍速，后台加载较久时切入同画面的星海循环等待。提供 1080p / 4K 版本。冷启动开屏仅支持 Windows 桌面版，需要运行随附的 PowerShell 脚本向本地 DSH 前端文件写入启动入口；只挂载插件时生效的是壁纸、毛玻璃主题与侧栏开关。'
+icon: https://raw.githubusercontent.com/ahgfduh/dsh-suite-ojingjing/main/assets/icon.png
