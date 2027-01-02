@@ -1,0 +1,6 @@
+url: https://github.com/Stontar/dsh-knowledge-base
+name: Stontar/dsh-knowledge-base
+category: tools
+description:
+  en: 'Create multiple knowledge bases from TXT, Markdown, Word, PDF, EPUB, and HTML documents, mount up to ten per session as front knowledge, and export or import all bases as one archive.'
+  zh: '建立多个知识库并导入 TXT、Markdown、Word、PDF、EPUB、HTML 文档，可在每个会话同时挂载最多 10 个知识库作为前置知识，并支持把所有知识库导出为一个文件或整体导入。'
