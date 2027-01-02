@@ -1,0 +1,7 @@
+url: https://github.com/yangyangxia2-lab/dsh-wallpaper-engine
+name: yangyangxia2-lab/dsh-wallpaper-engine
+category: theme
+description:
+  en: 'Browses locally installed Wallpaper Engine video, scene and web wallpapers, plays video wallpapers behind DeepSeek Harness, and offers seekable previews and timelines, appearance controls and a hideable sidebar entry.'
+  zh: '浏览本机 Wallpaper Engine 的视频、场景与网页壁纸，将视频壁纸设为 DeepSeek Harness 的动态背景，并提供可拖动的预览与播放进度、外观调节以及可隐藏的侧栏入口。'
+icon: https://raw.githubusercontent.com/yangyangxia2-lab/dsh-wallpaper-engine/main/assets/icon-180.png
