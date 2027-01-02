@@ -1,0 +1,6 @@
+url: https://github.com/bswy-shuchi/dsh-github-search
+name: bswy-shuchi/dsh-github-search
+category: tools
+description:
+  en: "Sidebar 'github search' small button: After entering a keyword, it automatically opens a new session, names it, and sends the GitHub search command."
+  zh: 侧栏「github search」小按键：输入关键词后自动新开一个会话，命名并发送 GitHub 搜索指令
