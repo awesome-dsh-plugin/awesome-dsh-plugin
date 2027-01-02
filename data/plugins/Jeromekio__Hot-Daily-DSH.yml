@@ -1,0 +1,7 @@
+url: https://github.com/Jeromekio/Hot-Daily-DSH
+name: Jeromekio/Hot-Daily-DSH
+category: ui
+description:
+  en: Adds a configurable Hot Daily trending-topics panel to DSH with three entry locations, source filters, on-demand summaries, and refresh.
+  zh: 在 DSH 中增加可配置入口的 Hot Daily 热点面板，支持三种入口位置、来源筛选、按需简介和刷新。
+tarball: https://github.com/Jeromekio/Hot-Daily-DSH/releases/download/v1.1.0/hot-daily-1.1.0.tgz
