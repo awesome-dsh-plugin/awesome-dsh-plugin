@@ -1,0 +1,8 @@
+url: https://github.com/WangShuai-Alan/dsh-bili-tech-radar
+name: WangShuai-Alan/dsh-bili-tech-radar
+category: fun
+description:
+  en: 'A compact, draggable DSH mini window that pushes three Bilibili technology-project videos at a time on a configurable schedule, with next-batch, refresh, pause, four-corner resizing, and a title-bar entry for reopening.'
+  zh: '一个可拖动的 DSH 紧凑小窗，按可配置的间隔每次推送 3 条 B 站科技项目视频；支持换一批、刷新、暂停、拖动四角调整大小，并可从会话标题栏的雷达图标重新打开。'
+icon: https://raw.githubusercontent.com/WangShuai-Alan/dsh-bili-tech-radar/main/assets/icon-180.png
+tarball: https://github.com/WangShuai-Alan/dsh-bili-tech-radar/releases/download/v1.1.0/dsh-bili-tech-radar.tgz
