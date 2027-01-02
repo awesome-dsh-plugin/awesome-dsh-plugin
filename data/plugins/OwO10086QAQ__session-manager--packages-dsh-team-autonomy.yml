@@ -1,0 +1,6 @@
+url: https://github.com/OwO10086QAQ/session-manager/tree/main/packages/dsh-team-autonomy
+name: OwO10086QAQ/session-manager#dsh-team-autonomy
+category: workflow
+description:
+  en: 'Adds a team_mode tool that lets a root agent inspect and switch DSH Team mode for its session tree.'
+  zh: '为根主 Agent 增加 team_mode 工具，可查看并切换自己会话树的 DSH Team 模式。'
