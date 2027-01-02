@@ -1,0 +1,7 @@
+url: https://github.com/wulanzheng-maker/dsh-daily-tasks
+name: wulanzheng-maker/dsh-daily-tasks
+category: workflow
+description:
+  en: 'A local daily task planner for DSH that breaks weekly and monthly goals into daily tasks.'
+  zh: 'DSH 本地日常任务清单，把周目标和月目标拆成每天能完成的小任务。'
+icon: https://raw.githubusercontent.com/wulanzheng-maker/dsh-daily-tasks/master/assets/icon.png
