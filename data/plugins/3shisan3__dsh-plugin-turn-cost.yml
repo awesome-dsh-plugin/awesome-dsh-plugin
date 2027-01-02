@@ -4,4 +4,4 @@ category: usage
 description:
   en: 'Estimate per-turn model costs from cached input, uncached input and output tokens with configurable peak pricing.'
   zh: '按模型与峰谷时段估算每轮费用，展开查看缓存命中、未命中及输出明细。'
-tarball: https://github.com/3shisan3/dsh-plugin-turn-cost/releases/download/v0.3.0/dsh-plugin-turn-cost-0.3.0.tgz
+tarball: https://github.com/3shisan3/dsh-plugin-turn-cost/releases/download/v0.3.3/dsh-plugin-turn-cost-0.3.3.tgz
