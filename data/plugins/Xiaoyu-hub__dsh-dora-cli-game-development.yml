@@ -1,0 +1,7 @@
+name: Xiaoyu-hub/dsh-dora-cli-game-development
+url: https://github.com/Xiaoyu-hub/dsh-dora-cli-game-development
+category: skill
+icon: https://raw.githubusercontent.com/IppClub/Dora-SSR/main/Projects/macOS/Dora/Assets.xcassets/AppIcon.appiconset/icon_512%401x.png
+description:
+  en: Build, preview and debug 2D and 3D games in Dora SSR, from playable prototypes to new levels in existing projects.
+  zh: 用中文描述玩法，在 Dora SSR 中开发、预览和调试 2D、3D 游戏，快速验证创意或持续迭代已有项目。
