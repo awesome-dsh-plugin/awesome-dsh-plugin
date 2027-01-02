@@ -1,0 +1,6 @@
+url: https://github.com/gintamamadao/dsh-session-later/tree/main/packages/dsh-session-later
+name: gintamamadao/dsh-session-later#dsh-session-later
+category: session
+description:
+  en: 'Mark DSH sessions as Later from the sidebar row or session menu and find them again in a dedicated sidebar panel: a manual list independent of native pinning, with count badge, search, activity/status labels and one-click removal. Add tags to each marked session, tag several sessions at once, manage tags globally, and filter by tag, untagged sessions, or search text. Removed marks stay in Recently removed for 30 days and can be restored, permanently deleted or emptied. Generate a short summary from the first six user/assistant messages with the current default model (only when you click), then edit or clear it. Preview, merge or replace JSON backups. An optional panel switch turns off native pinning and unpins existing pinned sessions.'
+  zh: '在侧栏会话行或会话菜单里把会话标记为「稍后」，再从专属侧栏面板集中找回：默认独立于原生置顶的手动清单，带数量角标、搜索、最近活动与状态标识，以及一键移出。可给每个标记的会话添加标签、批量打标签、全局重命名或删除标签，并按标签、「未加标签」或关键词筛选。移出后保留 30 天，可在「最近移出」中恢复、永久删除或清空；可点击按钮由当前默认模型根据前 6 条用户/助手消息生成简介，并手动编辑或清除；支持导出/导入 JSON 备份（导入前预览，可合并或替换）。面板还提供可选的「关闭置顶功能」开关，开启后隐藏行内置顶按钮并取消已有置顶。'
