@@ -1,0 +1,7 @@
+url: https://github.com/zyd232/dsh-voice-input-provider-adapter
+name: zyd232/dsh-voice-input-provider-adapter
+category: voice
+description:
+  en: Injects custom speech recognition providers (OpenAI-compatible, DeepSeek, custom JSON) into the official voice input plugin's recognition service list, coexisting with DeepSeek cloud and local SenseVoice.
+  zh: 为官方语音输入插件注入自定义语音识别服务（OpenAI 兼容 / DeepSeek / 自定义 JSON），与 DeepSeek 云端识别和本地 SenseVoice 共存。
+icon: https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-provider-adapter.jpg
