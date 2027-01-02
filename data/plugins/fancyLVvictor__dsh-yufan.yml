@@ -1,0 +1,6 @@
+url: https://github.com/fancyLVvictor/dsh-yufan
+name: fancyLVvictor/dsh-yufan
+category: usage
+description:
+  en: Read-only token metering for DSH turns and sessions, with peak/off-peak cost estimates and per-step details.
+  zh: 在 DSH 侧栏只读查看本轮与会话的 token、峰谷时段估算金额和逐项明细。
