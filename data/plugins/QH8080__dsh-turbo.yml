@@ -1,0 +1,6 @@
+url: https://github.com/QH8080/dsh-turbo
+name: QH8080/dsh-turbo
+category: usage
+description:
+  en: DSH cost-saving plugin: truncates oversized tool output with a full spill file, shows locked-price savings and time estimates, and offers configurable effort-switching presets.
+  zh: DSH 省钱提速插件：截断过长的工具输出并保存全文，显示按锁定价格估算的节省金额与加速时间，并提供可配置的档位切换与自然衰减预设。
