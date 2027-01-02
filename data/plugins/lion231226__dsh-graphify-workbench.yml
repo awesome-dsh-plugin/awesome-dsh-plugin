@@ -1,0 +1,8 @@
+url: https://github.com/lion231226/dsh-graphify-workbench
+name: lion231226/dsh-graphify-workbench
+category: tools
+icon: https://raw.githubusercontent.com/lion231226/dsh-graphify-workbench/main/assets/icon-180.png
+tarball: https://github.com/lion231226/dsh-graphify-workbench/releases/download/v0.3.0/dsh-graphify-workbench-0.3.0.tgz
+description:
+  en: 'Agent-first Graphify knowledge-graph workbench for DSH: 22 tools, /graphify, a read-first guard and a sidebar page with in-app interactive graph and export status. Automatic per-workspace indexing (default auto) builds each new workspace, incrementally updates on edits, and refreshes stale graphs on mount without calling an LLM; whole-workspace auto scope skips backups, worktrees and bulk assets, and builds run as re-attachable background jobs.'
+  zh: 'Agent-first 的 Graphify 知识图谱工作台：22 个工具、/graphify、先查图守卫与侧栏页面（站内交互图、导出状态）。默认按工作区自动索引：新工作区自动建图、编辑后自动增量更新、挂载时自动刷新过期图，且自动任务不调用 LLM；整工作区自动划定范围、跳过备份/工作树/批量素材，建图以后台任务运行、切页可重连。'
