@@ -1,0 +1,8 @@
+url: https://github.com/1122438/We-Plugin4/tree/main/dsh-session-voice
+name: 1122438/We-Plugin4#dsh-session-voice
+category: voice
+description:
+  en: "Voice conversation plugin for DeepSeek Harness: inline composer microphone, global hotkeys (Ctrl+P voice-to-send, Ctrl+Shift+P screenshot-plus-voice send, Esc to cancel), local voice-clone TTS (default GPT-SoVITS V5 Turbo with bundled Peilika and Zhuangfangyi voice presets; IndexTTS-2.5, VoxCPM2 or OpenAI-compatible cloud APIs), offline CPU SenseVoice recognition for Chinese, English, Cantonese, Japanese and Korean (plus optional Qwen3-ASR / Cohere ASR language packs and pinyin hotword lexicons), and automatic local model release after 10 idle minutes."
+  zh: "DeepSeek Harness 的语音对话插件：输入框内嵌麦克风、全局热键语音直发（Ctrl+P）与截图语音直发（Ctrl+Shift+P，Esc 取消）、本地音色克隆朗读（默认 GPT-SoVITS V5 Turbo，自带佩丽卡与庄方宜音色预设；可选 IndexTTS-2.5、VoxCPM2 或 OpenAI 兼容云端 API）、SenseVoice 中英粤日韩五语种纯 CPU 离线识别（另可选 Qwen3-ASR / Cohere 识别包与拼音热词词包），以及本地模型闲置 10 分钟自动释放。"
+tarball: https://github.com/1122438/We-Plugin4/releases/download/v1.1.0/dsh-session-voice-1.1.0.tgz
+icon: https://raw.githubusercontent.com/1122438/We-Plugin4/main/dsh-session-voice/icon.png
