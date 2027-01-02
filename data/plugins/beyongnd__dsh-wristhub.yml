@@ -1,0 +1,7 @@
+url: https://github.com/beyongnd/dsh-wristhub
+name: beyongnd/dsh-wristhub
+category: remote
+description:
+  en: 'Zero-install smartwatch remote for DSH: a small web terminal at /watch and a plain-text action bridge (/a/*) let an Apple Watch Shortcut, Wear OS or HarmonyOS watch read sessions, send or steer prompts, stop a turn, approve tool escalations and answer agent questions; also ingests Health Connect-style records and exposes a health_summary agent tool, with optional ntfy, Bark or webhook push for pending approvals and questions.'
+  zh: '无需安装手表 App 的 DSH 遥控终端：/watch 小屏网页与 /a/* 纯文本动作桥让 Apple Watch 快捷指令、Wear OS 与 HarmonyOS 手表查看会话、发送或插话指令、停止回合、审批工具提权并回答代理提问；同时接收 Health Connect 风格健康记录并提供 health_summary 工具，新审批与提问可选 ntfy、Bark 或 webhook 推送。'
+tarball: https://github.com/beyongnd/dsh-wristhub/releases/download/v0.2.0/dsh-wristhub-0.2.0.tgz
