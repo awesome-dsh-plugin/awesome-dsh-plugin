@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-feedback-loop
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-feedback-loop
+category: tools
+description:
+  en: 'Foundry feedback loop: ingest local player feedback, keyword-cluster it, rank by transparent score, and show daily trends — no external community API.'
+  zh: 反馈闭环：导入本地玩家反馈（feedback_ingest），按关键词聚类（feedback_cluster），用透明公式排序（feedback_prioritize），按日查看趋势（feedback_trend）。纯本地启发式，不调用外部 API 或 LLM。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-feedback-loop-0.2.0.tgz

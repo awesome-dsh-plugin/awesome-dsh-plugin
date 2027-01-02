@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-crash-triage
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-crash-triage
+category: tools
+description:
+  en: 'Foundry crash triage: ingest crash logs, cluster by normalized stack fingerprint, heuristic root-cause hint and minimal-repro template; writes crash gate evidence.'
+  zh: 崩溃分诊台：导入崩溃记录并按归一化栈指纹聚类（triage_ingest / triage_cluster），给出启发式根因线索与最小复现模板（triage_rootcause / triage_repro），写 crash 门证据。确定性规则，不做 AI 根因分析。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-crash-triage-0.2.0.tgz
