@@ -1,0 +1,6 @@
+url: https://github.com/iaendi/dsh-browser-bridge
+name: iaendi/dsh-browser-bridge
+category: browser
+description:
+  en: 'Adds a Chrome side panel and 16 browser_* tools for reading, operating, screenshotting and debugging web pages over a loopback bridge, plus six bundled browser skills.'
+  zh: '为 DeepSeek Harness 增加 Chrome 侧边栏和 16 个 browser_* 工具，通过回环桥读取、操作、截图和调试网页，并内置六个浏览器技能。'
