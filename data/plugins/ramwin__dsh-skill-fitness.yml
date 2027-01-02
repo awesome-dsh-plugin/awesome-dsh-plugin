@@ -1,0 +1,6 @@
+url: https://github.com/ramwin/dsh-skill-fitness
+name: ramwin/dsh-skill-fitness
+category: skill
+description:
+  en: 'Registers a fitness-coach skill for strength training: 48-hour muscle window checks with recovery-signal overrides, Chinese/English/direction exercise names, double-progression plans and form cue cards, fact-only CSV training analysis, cross-document consistency checks, and a red/yellow/green muscle map.'
+  zh: '注册 fitness-coach 力量训练私教技能：按 48 h 肌群恢复窗与恢复信号排课、动作中文加英文加方向三件套、双进阶计划与动作要点卡、纯事实 CSV 训练分析、跨文档口径一致性检查、红黄绿肌肉群示意图。'
