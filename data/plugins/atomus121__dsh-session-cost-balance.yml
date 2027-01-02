@@ -1,0 +1,8 @@
+url: https://github.com/atomus121/dsh-session-cost-balance
+name: atomus121/dsh-session-cost-balance
+category: usage
+icon: https://raw.githubusercontent.com/atomus121/dsh-session-cost-balance/main/assets/icon-180.png
+tarball: https://github.com/atomus121/dsh-session-cost-balance/releases/download/v1.0.1/dsh-session-cost-balance-1.0.1.tgz
+description:
+  en: Shows the estimated DeepSeek API cost of the current session and its spawned subagents, plus the account-wide DeepSeek balance, below the composer. Priced with DeepSeek's published rates, with click-to-refresh and streaming billing status.
+  zh: 在输入框下方显示当前会话及其派生子代理的 DeepSeek API 估算花费，以及账号级 DeepSeek 账户余额。按官方公开价格估算，支持点击立即刷新和流式计费状态。
