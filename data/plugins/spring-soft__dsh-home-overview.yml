@@ -1,0 +1,7 @@
+url: https://github.com/spring-soft/dsh-home-overview
+name: spring-soft/dsh-home-overview
+category: usage
+icon: https://raw.githubusercontent.com/spring-soft/dsh-home-overview/main/assets/icon-180.png
+description:
+  en: Shows a conversation and token usage overview on the blank new-session screen, reusing the Token Stats plugin's data.
+  zh: 在新会话空白页显示会话与 Token 用量概览，数据复用 Token 统计插件。
