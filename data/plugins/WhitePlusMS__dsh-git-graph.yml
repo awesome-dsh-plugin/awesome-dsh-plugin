@@ -2,6 +2,6 @@ url: https://github.com/WhitePlusMS/dsh-git-graph
 name: WhitePlusMS/dsh-git-graph
 category: git
 description:
-  en: 'Read-only Git Graph for the DSH Web sidebar, with direct submodule switching, commit history, file diffs, commit comparison, and full historical source.'
-  zh: 'DSH Web 原生右侧栏的只读 Git Graph，支持直接子模块切换、提交历史、文件 Diff、两提交比较和完整历史原文。'
+  en: 'Git Graph in the DSH Web sidebar. Review diffs, commit changes, manage branches and remotes, and switch between repositories and submodules across workspace directories. The model tool is read-only.'
+  zh: '在 DSH Web 侧栏查看提交图和文件差异，提交修改，管理分支和远端，在多个工作区目录的仓库和子模块之间切换。提供给模型的工具只读。'
 tarball: https://github.com/WhitePlusMS/dsh-git-graph/releases/latest/download/dsh-git-graph.tgz
