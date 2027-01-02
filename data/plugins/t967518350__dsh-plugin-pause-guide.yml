@@ -1,0 +1,6 @@
+url: https://github.com/t967518350/dsh-plugin-pause-guide
+name: t967518350/dsh-plugin-pause-guide
+category: session
+description:
+  en: 'Pauses a running DSH task, lets you add guidance in a composer panel, and resumes the same session from preserved progress; pausing aborts the current in-flight attempt while keeping history, files, and queued follow-ups.'
+  zh: '在 DeepSeek Harness 任务运行时显式暂停当前尝试，在输入区面板补充引导后，沿用同一会话的历史、文件与待处理队列继续执行；暂停会中止正在进行的模型或工具尝试，已发生的工具副作用不会回滚。'
