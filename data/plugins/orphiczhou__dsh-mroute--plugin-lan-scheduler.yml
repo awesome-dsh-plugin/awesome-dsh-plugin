@@ -1,0 +1,6 @@
+url: https://github.com/orphiczhou/dsh-mroute/tree/main/plugin-lan-scheduler
+name: orphiczhou/dsh-mroute#plugin-lan-scheduler
+category: remote
+description:
+  en: 'Thin LAN task scheduler for DSH instances connected by dsh-interconnect: a coordinator queues tasks and assigns them to idle sessions on peer nodes.'
+  zh: '局域网任务调度：协调节点把任务排队，派给 dsh-interconnect 互联节点上的空闲会话执行。'
