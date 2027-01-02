@@ -1,0 +1,7 @@
+url: https://github.com/MengBad/dsh-connect-doubao
+name: MengBad/dsh-connect-doubao
+category: model
+tarball: https://github.com/MengBad/dsh-connect-doubao/releases/download/v2.0.0/dsh-connect-doubao-2.0.0.tgz
+description:
+  en: Connects web-authenticated Doubao models to DeepSeek Harness with multi-account pooling, vision upload, OpenAI Responses compatibility, and local quota/diagnostics routes.
+  zh: 将网页登录的豆包模型接入 DeepSeek Harness，支持多账号池自动换号、多模态图片上传、OpenAI Responses 兼容与本地额度/诊断路由。
