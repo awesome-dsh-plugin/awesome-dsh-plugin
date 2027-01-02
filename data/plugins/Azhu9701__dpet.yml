@@ -2,7 +2,7 @@ url: https://github.com/Azhu9701/dpet
 name: Azhu9701/dpet
 category: fun
 icon: https://raw.githubusercontent.com/Azhu9701/dpet/main/assets/icon.png
-tarball: https://github.com/Azhu9701/dpet/releases/download/v1.0.0/dsh-dpet-brawl-1.0.0-fish.tgz
+tarball: https://github.com/Azhu9701/dpet/releases/download/v1.0.1/dsh-dpet-brawl-1.0.1.tgz
 description:
-  en: DPet lets players design weapons, test eight-step tactics, challenge friends in 3D duels and play a twelve-chapter story. A separate browser host supports two to four players on a trusted local network.
-  zh: D 宠大乱斗支持设计武器、测试八格战术、与好友进行 3D 对战和游玩《十二次交班》剧情，另附供 2 至 4 人在可信局域网合作闯关的浏览器房间。
+  en: DPet lets AI invent weapons, design skills and improvise moves against friends in 3D duels. Play a twelve-chapter campaign and help write the story. MuJoCo training for virtual robots is limited to the separate local experimental build.
+  zh: D 宠大乱斗是一款具身智能娱乐仿真模拟器。你出个难题，AI 自己造武器、设计技能，和好友对战时还能临场出招。公开好友版含十二关剧情，欢迎共写故事。MuJoCo 虚拟机器人训练仅在本机实验版提供。
