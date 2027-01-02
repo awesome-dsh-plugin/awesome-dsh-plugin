@@ -1,0 +1,6 @@
+url: https://github.com/zqian5275-eng/dsh-guard-kit/tree/main/packages/dsh-im-safe-mode
+name: zqian5275-eng/dsh-guard-kit#dsh-im-safe-mode
+category: security
+description:
+  en: 'Least-privilege IM mode for DSH WeChat and Feishu sessions: safe tools run automatically while system and high-risk tools stay blocked.'
+  zh: '为微信/飞书会话启用最小权限工具白名单：安全工具自动放行，系统与高风险工具保持禁用。'

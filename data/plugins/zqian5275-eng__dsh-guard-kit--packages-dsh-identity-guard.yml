@@ -1,0 +1,6 @@
+url: https://github.com/zqian5275-eng/dsh-guard-kit/tree/main/packages/dsh-identity-guard
+name: zqian5275-eng/dsh-guard-kit#dsh-identity-guard
+category: security
+description:
+  en: 'Identity-bound tool authorization for DSH: owner full access, guests read-only by default, and an explicit approval flow for elevated tools.'
+  zh: '按真实身份而非模型身份授权：主人全权限、访客默认只读，越权工具走审批流程。'
