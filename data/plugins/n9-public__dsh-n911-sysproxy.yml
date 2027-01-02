@@ -1,0 +1,6 @@
+url: https://github.com/n9-public/dsh-n911-sysproxy
+name: n9-public/dsh-n911-sysproxy
+category: dev
+description:
+  en: 'Follows the Windows system HTTP proxy for DeepSeek Harness, applying the system proxy to outbound HTTP/HTTPS requests and restoring the previous route when disabled.'
+  zh: '在 Windows 上让 DeepSeek Harness 跟随系统 HTTP 代理，将系统代理应用到出站 HTTP/HTTPS 请求，并在关闭插件时恢复原有路由。'

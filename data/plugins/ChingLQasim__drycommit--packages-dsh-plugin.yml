@@ -1,0 +1,7 @@
+url: https://github.com/ChingLQasim/drycommit/tree/main/packages/dsh-plugin
+name: ChingLQasim/drycommit#dsh-plugin
+category: security
+description:
+  en: Intercepts mutating bash, write, and edit tool calls into isolated shadow workspaces or dry-run probes, returns diff and blast-radius receipts, and commits staged plans via HMAC-bound tokens with pre-state SHA-256 verification and human review.
+  zh: 将变更类 bash、write 与 edit 工具调用拦截到隔离影子工作区或 dry-run 探针中预演，返回 Diff 与爆炸半径回执，并通过 HMAC 绑定票据、前置 SHA-256 指纹校验与人工会签提交暂存计划。
+tarball: https://github.com/ChingLQasim/drycommit/releases/download/v0.1.1/drycommit-dsh-plugin-0.1.1.tgz

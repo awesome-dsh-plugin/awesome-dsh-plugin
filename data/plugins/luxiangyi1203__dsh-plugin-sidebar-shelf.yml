@@ -1,0 +1,8 @@
+url: https://github.com/luxiangyi1203/dsh-plugin-sidebar-shelf
+name: luxiangyi1203/dsh-plugin-sidebar-shelf
+category: ui
+description:
+  en: 'Turns the sidebar plugin list into a compact icon grid or tab list, with drag-to-group, custom icons, aliases and import/export.'
+  zh: '把侧边栏插件入口收成图标网格或 Tab 列表，支持拖拽分组、自定义图标与别名、导入导出配置。'
+icon: https://raw.githubusercontent.com/luxiangyi1203/dsh-plugin-sidebar-shelf/main/icon.png
+tarball: https://github.com/luxiangyi1203/dsh-plugin-sidebar-shelf/releases/download/v1.0.0/dsh-plugin-sidebar-shelf-1.0.0.tgz

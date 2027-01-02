@@ -1,0 +1,6 @@
+url: https://github.com/hongbowang123/dsh-ollama-autostart
+name: hongbowang123/dsh-ollama-autostart
+category: model
+description:
+  en: 'Keeps a local Ollama server available while DeepSeek Harness is running, so local models keep working after quitting the Ollama desktop app.'
+  zh: '让 DeepSeek Harness 自动保持本机 Ollama 服务在线，退出 Ollama 桌面版后仍能继续使用本地模型。'

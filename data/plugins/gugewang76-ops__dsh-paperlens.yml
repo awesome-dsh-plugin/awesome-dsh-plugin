@@ -2,7 +2,7 @@ url: https://github.com/gugewang76-ops/dsh-paperlens
 name: gugewang76-ops/dsh-paperlens
 category: tools
 description:
-  en: Reviews a manuscript in the browser for repeated values, partial image reuse after rotation or resizing, incorrect figure references and claims that contradict group means.
-  zh: 论文核查助手在浏览器中核对稿件内的重复数值与图号，筛查旋转或缩放后的局部图片重复，并根据组均值复核正文中的比较方向。
+  en: Checks reference formats and publication records, compares claims with source passages, and flags repeated data, partial image reuse and figure mismatches.
+  zh: 论文核查助手可核对参考文献格式和出版记录，对照原文证据复核引用观点，检查数据重复、图片局部重复及图文不符。
 icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-paperlens/main/assets/icon.png
-tarball: https://github.com/gugewang76-ops/dsh-paperlens/releases/download/v0.1.7/dsh-manuscript-checker-0.1.7.tgz
+tarball: https://github.com/gugewang76-ops/dsh-paperlens/releases/download/v0.1.11/dsh-manuscript-checker-0.1.11.tgz

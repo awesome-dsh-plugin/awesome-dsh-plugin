@@ -1,0 +1,7 @@
+url: https://github.com/yonezukenish-alt/dsh-auto-update
+name: yonezukenish-alt/dsh-auto-update
+category: market
+icon: https://raw.githubusercontent.com/yonezukenish-alt/dsh-auto-update/main/assets/icon-180.png
+description:
+  en: "Automatically updates DSH Desktop and npm plugins on Windows with compatibility gating and in-app restart notices."
+  zh: "自动更新 Windows 桌面版 DSH 核心与 npm 插件，带核心版本兼容闸门并在重启前给出应用内提醒。"

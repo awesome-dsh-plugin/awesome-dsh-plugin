@@ -1,0 +1,7 @@
+url: https://github.com/wangyongpeng90/dsh-cuckoo
+name: wangyongpeng90/dsh-cuckoo
+category: model
+icon: https://raw.githubusercontent.com/wangyongpeng90/dsh-cuckoo/main/icon.png
+description:
+  en: 'Brings capy free models into DSH as providers with per-account routing, registers Cuko API gateways and Magpie provider plugins as routes, and ships a management page for accounts, models and gateways. Note: registers HTTP routes without DSH route admission.'
+  zh: 把 capy 免费模型接入 DSH 作为 provider 并按账号路由，把 Cuko API 网关和 Magpie provider 插件也注册为路由，并提供管理页管理账号、模型与网关。注：注册了未接入 DSH 路由准入的 HTTP 路由。

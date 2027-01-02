@@ -1,0 +1,6 @@
+url: https://github.com/z995569/dsh-muse-mailbox
+name: z995569/dsh-muse-mailbox
+category: remote
+description:
+  en: 'Local file mailbox bridge that lets Muse dispatch tasks to DSH, forward approvals, and sync status without tunneling. Note: registers HTTP routes without DSH route admission.'
+  zh: 本地文件信箱桥接，让 Muse 向 DSH 派任务、转发审批并同步状态，无需内网穿透。注：注册了未接入 DSH 路由准入的 HTTP 路由。

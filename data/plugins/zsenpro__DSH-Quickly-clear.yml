@@ -2,6 +2,6 @@ url: https://github.com/zsenpro/DSH-Quickly-clear
 name: zsenpro/DSH-Quickly-clear
 category: session
 description:
-  en: Adds a delete row to the menu of an archived conversation only, and after a confirmation removes the session log directory, its projection cache, the archive and pin marks and the workspace booking together.
-  zh: 只给已归档对话的菜单加一项删除，确认后把会话日志目录、投影缓存、归档与置顶标记、工作区记账一起清掉。
+  en: Adds a batch-delete entry to the native workspace view menu for selecting archived conversations in place and a delete row to archived conversation menus; checks content shared with other conversations, removes logs, caches, workspace records and attachment copies used only by the selected conversations, and keeps shared attachments and workspace files.
+  zh: 在工作区原生视图菜单增加批量删除入口，可直接在侧栏勾选已归档对话，并在已归档对话的菜单提供单条删除；删除前检查与其他对话共享的内容，清理日志、缓存、工作区登记和仅被所选对话引用的附件副本，保留共享附件与工作区磁盘文件。
 tarball: https://github.com/zsenpro/DSH-Quickly-clear/releases/latest/download/DSH-Quickly-clear.tgz

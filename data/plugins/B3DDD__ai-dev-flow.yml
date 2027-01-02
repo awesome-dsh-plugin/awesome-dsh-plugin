@@ -1,0 +1,7 @@
+url: https://github.com/B3DDD/ai-dev-flow
+name: B3DDD/ai-dev-flow
+category: skill
+description:
+  en: Human-in-the-loop AI development pipeline skill with P-1 strategy, P0 definition, P1 SDD and P2 verification gates.
+  zh: 四层人机回路 AI 开发流程 skill：P-1 战略、P0 定义、P1 SDD、P2 验证，判断层留人、执行层交 Agent。
+icon: https://raw.githubusercontent.com/B3DDD/ai-dev-flow/master/assets/icon.png

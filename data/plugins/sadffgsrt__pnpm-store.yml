@@ -1,0 +1,9 @@
+url: https://github.com/sadffgsrt/pnpm-store
+name: sadffgsrt/pnpm-store
+category: dev
+description:
+  en: 'DSH plugin for maintaining a profile''s pnpm 11 store: scans it read-only for orphan files (nlink == 1), previews them with plugin and version filters, takes a real-copy snapshot with SHA-256 verification of every orphan file and index.db before running pnpm store prune, restores only the store files and index.db from a snapshot, and exports the cleanup list to JSON or CSV.'
+  zh: 维护 profile 的 pnpm 11 store 的 DSH 插件：只读扫描孤立文件（nlink == 1），支持按插件与版本筛选预览；在执行 pnpm store prune 前对全部孤立文件与 index.db 做真实复制并逐文件 SHA-256 校验的快照，可从快照仅恢复 store 文件与 index.db，并可将清理列表导出为 JSON 或 CSV。
+icon: https://raw.githubusercontent.com/sadffgsrt/pnpm-store/main/assets/icon-180.png
+tarball: https://github.com/sadffgsrt/pnpm-store/releases/download/v0.1.3/sadffgsrt-dsh-pnpm-store-cleaner-0.1.3.tgz
+

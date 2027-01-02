@@ -2,6 +2,7 @@ url: https://github.com/dzhuo801-spec/starlight-gemini-pet
 name: dzhuo801-spec/starlight-gemini-pet
 category: ui
 icon: https://raw.githubusercontent.com/dzhuo801-spec/starlight-gemini-pet/main/assets/logo.png
+tarball: https://github.com/dzhuo801-spec/starlight-gemini-pet/releases/download/v6.0.0/dsh-starlight-gemini-pet-6.0.0.tgz
 description:
-  en: 'Interactive anime chibi Gemini-chan companion for DeepSeek Harness and Antigravity with HD original and pixel-voxel styles, 60fps patrol, 8 outfits, shop, jobs, multi-env API chat, live model fetcher, and token cost telemetry. Note: registers HTTP routes without DSH route admission.'
-  zh: 星芒异瞳狐耳 Gemini 娘双平台伴生桌宠（DSH 与 Antigravity 存档互通），支持高清原版/体素双画风、60fps 自主巡游、8 套换装、商店打工、多环境变量 API 聊天与全模型拉取及 Token 费用观测台。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+  en: 'Interactive anime chibi Gemini-chan companion for DeepSeek Harness and Antigravity (shared save) with HD original/pixel-voxel styles (15 poses, 12 outfits), CoreAudio/SMTC music beat sync (8 dance routines), persistent local jukebox and ambient audio, 60fps patrol, Lv.30 progression, mini-games, gacha, 18 achievements, multi-env API chat, and token telemetry. Note: registers HTTP routes without DSH route admission.'
+  zh: 星芒异瞳狐耳 Gemini 娘双平台伴生桌宠（DSH 与 Antigravity 存档互通），支持高清原版/体素双画风（15 动作、12 换装）、CoreAudio/SMTC 电脑音乐实时踩点与 8 套舞步、关窗不断播本地点唱机与氛围音、60fps 巡游、Lv.30 养成/音游/扭蛋/18 项成就、多环境变量 API 聊天与费用观测台。注：注册了未接入 DSH 路由准入的 HTTP 路由。

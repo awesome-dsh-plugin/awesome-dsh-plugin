@@ -1,0 +1,7 @@
+url: https://github.com/ruomeng260/dsh-progressive-skills
+name: ruomeng260/dsh-progressive-skills
+category: tools
+icon: https://raw.githubusercontent.com/ruomeng260/dsh-progressive-skills/main/assets/icon-180.png
+description:
+  en: On-demand tool-group gating (tool_search) and section/resource progressive reading for large skills in DeepSeek Harness.
+  zh: 面向 DeepSeek Harness 的按需工具门控（tool_search）与大技能按章节/资源渐进读取插件。

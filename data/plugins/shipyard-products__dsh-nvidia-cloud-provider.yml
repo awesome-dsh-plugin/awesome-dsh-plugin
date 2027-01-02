@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/dsh-nvidia-cloud-provider
+name: shipyard-products/dsh-nvidia-cloud-provider
+category: model
+description:
+  en: 'NVIDIA NIM cloud provider for DeepSeek Harness with model discovery, tool calling and reasoning stream. Note: registers HTTP routes without DSH route admission.'
+  zh: 为 DeepSeek Harness 提供 NVIDIA NIM 云端模型接入，支持动态模型发现、工具调用与思考流。注：注册了未接入 DSH 路由准入的 HTTP 路由。
+tarball: https://github.com/shipyard-products/dsh-nvidia-cloud-provider/releases/download/v0.1.40/ai-workspace-lab-dsh-nvidia-cloud-provider-0.1.40.tgz

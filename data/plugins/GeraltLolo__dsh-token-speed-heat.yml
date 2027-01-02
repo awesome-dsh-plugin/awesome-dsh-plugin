@@ -1,0 +1,6 @@
+url: https://github.com/GeraltLolo/dsh-token-speed-heat
+name: GeraltLolo/dsh-token-speed-heat
+category: ui
+description:
+  en: Adds a tok/s readout under the DSH composer that shifts from blue to red with output speed, plus optional opt-in AISPEEDRANK speed and token-usage leaderboards.
+  zh: 在 DSH 输入框下方显示随输出速度由蓝变红的 tok/s 读数，并提供可选参与的 AISPEEDRANK 速度榜和用量榜。

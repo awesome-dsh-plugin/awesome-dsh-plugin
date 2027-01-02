@@ -1,6 +1,7 @@
 url: https://github.com/SHJ-SHJ0128/dsh-codex-acp
 name: SHJ-SHJ0128/dsh-codex-acp
 category: model
+icon: https://raw.githubusercontent.com/SHJ-SHJ0128/dsh-codex-acp/main/assets/icon-180.png
 description:
-  en: Connect local Codex CLI to DeepSeek Harness via ACP as an LLM model provider.
-  zh: 通过 ACP 将本地 Codex CLI 接入 DeepSeek Harness 作为模型提供方。
+  en: 'Connect a locally signed-in OpenAI Codex CLI to DeepSeek Harness as the codex-acp LLM provider (bundles @agentclientprotocol/codex-acp with automatic fallback, reusing CLI login without entering API keys in DSH): run codex login first (if global codex or codex-acp are missing, the plugin falls back to the bundled copies), then enable this bundle to select dynamically discovered Codex models and reasoning efforts in the model picker; native command and file permission prompts route through DSH approval (fail-closed on rejection or timeout), a local MCP bridge enables AgentTeams multi-agent coordination, and full input, output, cache-hit, and reasoning token usage is reported for billing plugins.'
+  zh: '将本机已登录的 OpenAI Codex CLI 作为 codex-acp 模型提供方接入 DeepSeek Harness（内置 @agentclientprotocol/codex-acp 依赖，无需额外安装 ACP 转接器，复用现有 CLI 登录态免填 API Key）：使用前只需确保已完成 codex login（如本机无全局 codex 或 codex-acp，插件会自动回退使用自带版本），启用后即可在对话模型选择器中直接选用账号下动态发现的 Codex 模型与推理档位；原生命令与文件权限请求接入 DSH 审批弹窗（拒绝或超时默认拦截），内置本地 MCP 桥支持作为 AgentTeams 成员协同调度，并完整上报输入、输出、缓存命中与推理 Token 用量供账单插件统计。'

@@ -1,0 +1,8 @@
+url: https://github.com/gugewang76-ops/dsh-platelens
+name: gugewang76-ops/dsh-platelens
+category: tools
+description:
+  en: 'PlateLens analyzes Excel files from plate readers locally and exports calibration curves, IC50 plots and reports for 12 assays, including BCA, ELISA, CCK-8 (CCK8), Bradford, MTT and LDH.'
+  zh: '酶标仪数据分析助手 PlateLens 在本地读取 Excel 微孔板数据，核对布板与试剂盒说明，拟合 BCA 蛋白定量和 ELISA 标准曲线，绘制 CCK-8 细胞存活率、抑制率和 IC50 曲线，导出图表和报告。'
+icon: https://raw.githubusercontent.com/gugewang76-ops/dsh-platelens/main/assets/icon.png
+tarball: https://github.com/gugewang76-ops/dsh-platelens/releases/download/v0.1.0/dsh-platelens-0.1.0.tgz

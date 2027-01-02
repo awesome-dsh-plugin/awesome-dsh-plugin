@@ -1,0 +1,7 @@
+url: https://github.com/mortvyyded/dsh-code-mentor
+name: mortvyyded/dsh-code-mentor
+category: dev
+description:
+  en: 'Adds an AI code review workspace to DeepSeek Harness: inspect snippets and files, preview fixes, audit projects with evidence checks, and track learning progress.'
+  zh: '在 DeepSeek Harness 中加入 AI 代码审查工作区：检查代码片段与文件、预览修复、审计项目并核对证据，以及跟踪学习进度。'
+icon: https://raw.githubusercontent.com/mortvyyded/dsh-code-mentor/main/icon-180.png

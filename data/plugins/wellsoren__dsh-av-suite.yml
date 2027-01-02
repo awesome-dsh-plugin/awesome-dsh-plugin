@@ -1,0 +1,6 @@
+url: https://github.com/wellsoren/dsh-av-suite
+name: wellsoren/dsh-av-suite
+category: voice
+description:
+  en: Suite bundle with one Transcripts sidebar workbench for audio/video transcription — speech-recognition profile settings with write-only credential storage, a local ffmpeg orchestrator with persisted progress and ASR repetition-loop resplit, exposed via av_transcribe, av_status, media_asr_transcribe, and media_model_list agent tools.
+  zh: DeepSeek Harness 音视频转写套件——单个 Transcripts 侧边栏完成转写与 AI 校对/排版，内置语音识别模型配置（写入口令存储、连接测试、音频探测），本地 ffmpeg 编排支持进度持久化与 ASR 重复循环自动重切，并提供 av_transcribe、av_status、media_asr_transcribe、media_model_list 智能体工具。

@@ -1,0 +1,7 @@
+url: https://github.com/Descartes007/dsh-modelhub-provider
+name: Descartes007/dsh-modelhub-provider
+category: model
+description:
+  en: ModelHub gateway provider for DeepSeek Harness with model discovery, pricing, usage, model editing and optional image generation.
+  zh: 将 ModelHub 网关接入 DeepSeek Harness 的模型提供商插件，支持模型发现、价格与用量、模型编辑以及可选图像生成。
+tarball: https://github.com/Descartes007/dsh-modelhub-provider/releases/download/v0.1.0/modelhub-dsh-modelhub-provider-0.1.0.tgz

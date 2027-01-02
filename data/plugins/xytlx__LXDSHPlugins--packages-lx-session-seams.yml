@@ -4,5 +4,5 @@ category: session
 description:
   en: Check a copy of an uncompressed DSH session log for broken lines, sequence gaps and a partial tail.
   zh: 检查未压缩的 DSH 会话 JSONL 副本，标出坏行、序号跳跃和末尾记录异常。
-tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-session-seams-0.3.0.tgz
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-session-seams-0.4.1.tgz
 icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-session-seams/assets/market.png

@@ -1,0 +1,7 @@
+url: https://github.com/LuarAssassin/dsh-cad-drawing
+name: LuarAssassin/dsh-cad-drawing
+category: docs
+icon: https://raw.githubusercontent.com/LuarAssassin/dsh-cad-drawing/main/assets/icon-180.png
+description:
+  en: 'Local DWG/DXF CAD drawings viewer and engineering toolkit: right-sidebar WebGL2 binary vector tile preview (with PNG refinement fallback) for .dwg, .dxf, .ncad and .dwg..octet-stream files, sheet and layer controls, text search, snapping distance/polyline/area measurement with XLSX/CSV export, cloud/arrow/text markups exported to vector PDF, per-session live viewer/markup/measurement context sync, 13 progressive cad_* agent tools and the cad-drawing skill. Downloads a SHA-256-verified prebuilt miaotu-cli binary for macOS, Windows or Linux on first use (or uses MIAOTU_CLI_BIN), and serves /api/miaotu/vector through ctx.connection.fetch.register with opaque handle tokens.'
+  zh: '本地 DWG/DXF 工程图纸看图与算量审图插件：右侧栏以 WebGL2 二进制矢量瓦片（或 PNG 细化回退）预览 .dwg、.dxf、.ncad 与 .dwg..octet-stream 文件，支持图框与图层显/灰/隐控制、跨图框文字检索、带几何捕捉的距离/连续线/面积测量导出 XLSX/CSV、云线/箭头/文字批注导出矢量 PDF、按会话实时双向同步当前图纸视野与红线/测量坐标，以及 13 个按需渐进加载的 cad_* 工具与 cad-drawing 技能。首次使用时下载经 SHA-256 校验的 macOS、Windows 或 Linux 预编译 miaotu-cli（或使用 MIAOTU_CLI_BIN），并通过 ctx.connection.fetch.register 与不透明句柄令牌提供 /api/miaotu/vector 路由。'

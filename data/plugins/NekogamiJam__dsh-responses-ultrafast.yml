@@ -1,0 +1,6 @@
+url: https://github.com/NekogamiJam/dsh-responses-ultrafast
+name: NekogamiJam/dsh-responses-ultrafast
+category: model
+description:
+  en: 'Switches GPT HTTP Responses sessions between Standard, Fast, and UltraFast in the reasoning-effort popup.'
+  zh: '在推理档位弹层中为 GPT HTTP Responses 会话切换标准、Fast 和 UltraFast。'

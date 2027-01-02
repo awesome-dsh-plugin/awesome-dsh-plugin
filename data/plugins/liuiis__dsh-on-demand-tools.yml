@@ -1,6 +1,7 @@
 url: https://github.com/liuiis/dsh-on-demand-tools
 name: liuiis/dsh-on-demand-tools
 category: tools
+icon: https://raw.githubusercontent.com/liuiis/dsh-on-demand-tools/main/assets/icon-180.png
 description:
   en: Keeps the declared tool table stable for prompt-cache stability while dormant tools stay callable on demand.
-  zh: 尽量保持声明给模型的工具表稳定以提升前缀缓存稳定性，休眠工具仍可按需调用。
+  zh: 低频工具可设为休眠，不再向模型声明 schema，仍可用 list_tools、describe_tool、run_tool 按需调用（执行走原生管线）。会话中途新工具默认休眠，休眠目录会话内冻结以减少提示前缀变化；支持分页续读、批量调用、侧边栏面板勾选并写回 cordis.patch.yml。默认不隐藏已有工具。

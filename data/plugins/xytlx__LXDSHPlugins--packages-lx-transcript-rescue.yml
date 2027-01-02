@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-transcript-rescue
+name: xytlx/LXDSHPlugins#lx-transcript-rescue
+category: session
+description:
+  en: Recover visible user and assistant text from a damaged JSONL copy. Keep line markers and gaps.
+  zh: 从损坏的 JSONL 副本分段抢救用户与助手正文，保留原始行号和损坏位置。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-transcript-rescue-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-transcript-rescue/assets/market.png

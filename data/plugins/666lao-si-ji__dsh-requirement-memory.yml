@@ -1,0 +1,6 @@
+url: https://github.com/666lao-si-ji/dsh-requirement-memory
+name: 666lao-si-ji/dsh-requirement-memory
+category: memory
+description:
+  en: Preserves the user's verbatim requirements across DSH compaction and adds a better-sidebar tab plus session-isolated local search over saved messages.
+  zh: 逐字保存用户明确要求，在 DSH 压缩上下文后自动回灌给主代理；提供 better-sidebar 原生页和按会话隔离的本地原文检索。

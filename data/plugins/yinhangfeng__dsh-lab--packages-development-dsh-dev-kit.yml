@@ -1,0 +1,7 @@
+url: https://github.com/yinhangfeng/dsh-lab/tree/main/packages/development/dsh-dev-kit
+name: yinhangfeng/dsh-lab#dsh-dev-kit
+category: session
+description:
+  en: 'A DSH plugin for remote development across several repositories: it supports task directories, session grouping and handoff, an outline and quick commands, each of which can be turned on or off; swipe gestures for the phone side panels; and a node network that links your DSH instances, for example so your server''s DSH can call computer use on your local computer''s DSH. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: '面向跨仓库远程开发的 DSH 插件：支持任务目录、会话分类、会话转交、大纲、快捷命令等功能，可逐个启用或关闭；手机端侧栏支持滑动手势；还能把多个 DSH 连成节点网络，比如让服务器 DSH 调用本地电脑 DSH 的 computer use。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
+icon: https://raw.githubusercontent.com/yinhangfeng/dsh-lab/assets/dev-kit/icon-180.png

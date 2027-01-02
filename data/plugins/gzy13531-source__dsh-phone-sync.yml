@@ -1,0 +1,8 @@
+url: https://github.com/gzy13531-source/dsh-phone-sync
+name: gzy13531-source/dsh-phone-sync
+category: remote
+icon: https://raw.githubusercontent.com/gzy13531-source/dsh-phone-sync/main/assets/icon-180.png
+tarball: https://github.com/gzy13531-source/dsh-phone-sync/releases/download/v0.1.1/dsh-phone-sync-0.1.1.tgz
+description:
+  en: Share selected DeepSeek Harness sessions with a phone H5 page for viewing recent conversations and images, replying, and answering permission approvals and model questions.
+  zh: 将选定的 DeepSeek Harness 会话同步到手机 H5 前台，查看最近对话与图片、回复消息，并处理权限审批和模型提问。

@@ -1,0 +1,6 @@
+url: https://github.com/mysterycode-liwen/dsh-scnet
+name: mysterycode-liwen/dsh-scnet
+category: model
+description:
+  en: Sign in to SCNet with an account and password to register the OpenAI-compatible SCNet-Max provider with automatic daily token claims.
+  zh: 使用账号密码登录 SCNet，注册 OpenAI 兼容的 SCNet-Max 模型提供方，并自动领取每日 Token 福利。

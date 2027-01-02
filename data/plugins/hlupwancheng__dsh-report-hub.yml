@@ -1,0 +1,8 @@
+url: https://github.com/hlupwancheng/dsh-report-hub
+name: hlupwancheng/dsh-report-hub
+category: workflow
+icon: https://raw.githubusercontent.com/hlupwancheng/dsh-report-hub/main/assets/icon-180.png
+tarball: https://github.com/hlupwancheng/dsh-report-hub/releases/download/v1.2.0/dsh-report-hub-1.2.0.tgz
+description:
+  en: 'Adds a sidebar workbench for scheduled daily and weekly reports, saved locally, with employee consent or pre-authorized auto-send to DingTalk, WeCom, and Feishu group bots. Note: registers anonymous HTTP routes (auth: ''anonymous'') bypassing DSH route admission.'
+  zh: '在 DSH 左侧栏提供日报周报工作台，按设定时间生成并保存到本地；默认由员工点同意后发送，也可预先授权自动发送到钉钉、企业微信或飞书群机器人。注：注册了显式匿名（auth: ''anonymous''）HTTP 路由，绕过 DSH 路由准入。'

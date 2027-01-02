@@ -1,0 +1,6 @@
+url: https://github.com/sheldon-bacchus/swarm-system
+name: Sheldon-Bacchus/swarm-system
+category: workflow
+description:
+  en: 'Routes DeepSeek Harness subagent tasks through a five-tier model pool, with specialist roles, team cards, and failover limited to authorized models. The protected rescue tier requires explicit approval and is not entered by automatic failover.'
+  zh: '为 DeepSeek Harness 子代理提供五档模型池、专职角色与队形卡片，故障切换仅使用已授权模型。受保护的救火档需要明确批准，自动故障切换不会进入该档。'

@@ -4,5 +4,5 @@ category: ui
 description:
   en: "PI TOWER is a DSH panel that brings seven CLI coding agents (Claude Code, Codex, Hermes, Pi, OpenClaw, OpenCode and MiniMax Code) into one workspace, with unified chat and terminal, previews for deliverables, an optional model hub for six seats that requires a separate apihub gateway, and optional built-in Feishu integration for Claude Code, Codex, Pi, OpenCode and MiniMax Code (approval cards are supported for Claude only). Note: registers an explicitly anonymous HTTP route (auth: 'anonymous') for local Claude Code CLI tool-approval callbacks, bypassing DSH route admission."
   zh: "派塔台（PI TOWER）把 Claude Code、Codex、Hermes、Pi、OpenClaw、OpenCode 与 MiniMax Code 七个 CLI 编程助手接入同一个工作区，提供统一对话与终端、交付产物预览、可选的六席模型枢纽（需独立 apihub 网关），以及可选的内置飞书接入（Claude Code、Codex、Pi、OpenCode、MiniMax Code 五席可各自接入，仅 Claude 支持审批卡片）。注：为本地 Claude Code CLI 工具审批回调注册了一条显式匿名的 HTTP 路由（auth: 'anonymous'），绕过 DSH 路由准入。"
-icon: https://raw.githubusercontent.com/chinaantonyfeng/dsh-pi-tower/main/assets/icon-180.png
-tarball: https://github.com/chinaantonyfeng/dsh-pi-tower/releases/download/v1.87.2/dsh-pi-tower-1.87.2.tgz
+icon: https://raw.githubusercontent.com/chinaantonyfeng/dsh-pi-tower/main/brand/pi-tower-logo-180.png
+tarball: https://github.com/chinaantonyfeng/dsh-pi-tower/releases/download/v1.89.0/dsh-pi-tower-1.89.0.tgz

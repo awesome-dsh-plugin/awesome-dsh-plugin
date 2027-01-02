@@ -1,0 +1,6 @@
+url: https://github.com/internetdata/dsh-plugin
+name: internetdata/dsh-plugin
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to InternetData''s hosted MCP server, with browser sign-in or an API key: fourteen read-only tools and five skills for looking up an IP address, a domain or an AS from a conversation. Needs an InternetData account: a free one answers an address''s country, network and Tor flag, and a paid plan adds the city, the company and VPN and proxy flags.'
+  zh: 将 DeepSeek Harness 连接至 InternetData 托管 MCP 服务（支持浏览器登录或 API Key），提供 14 个只读工具与 5 项技能，用于在对话中查询 IP、域名或自治系统（AS）；需 InternetData 账号，免费版返回国家、网络与 Tor 标记，付费版另含城市、公司及 VPN/代理标记。

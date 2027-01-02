@@ -1,0 +1,8 @@
+url: https://github.com/jack0752168/wenshucha-legal-skills/tree/main/plugins/wenshucha-dsh
+name: jack0752168/wenshucha-legal-skills#wenshucha-dsh
+category: skill
+description:
+  en: 'Adds five Wenshucha skills for Chinese case research, citation checks, grouped searches, docket reconciliation and contract evidence review.'
+  zh: '提供文书查五项技能，支持类案研究、裁判引文核验、分组检索、案件台账核对及合同证据梳理。'
+icon: https://raw.githubusercontent.com/jack0752168/wenshucha-legal-skills/main/plugins/wenshucha-dsh/icon.png
+tarball: https://github.com/jack0752168/wenshucha-legal-skills/releases/download/dsh-v1.0.0/wenshucha-dsh-1.0.0.tgz

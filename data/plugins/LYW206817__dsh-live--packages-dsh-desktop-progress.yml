@@ -1,0 +1,7 @@
+url: https://github.com/LYW206817/dsh-live/tree/main/packages/dsh-desktop-progress
+name: LYW206817/dsh-live#dsh-desktop-progress
+category: ui
+description:
+  en: Shows follow-up message status and waiting hints in adaptive mode on DeepSeek Harness Desktop for Windows 0.4.0-rc.2.
+  zh: 在 Windows 版 DeepSeek Harness 0.4.0-rc.2 桌面端的自适应模式中显示插话状态和等待提示。
+tarball: https://github.com/LYW206817/dsh-live/releases/download/v0.9.2/dsh-desktop-progress-0.9.2.tgz

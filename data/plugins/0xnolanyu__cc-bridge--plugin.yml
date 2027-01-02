@@ -2,5 +2,5 @@ url: https://github.com/0xnolanyu/cc-bridge/tree/main/plugin
 name: 0xnolanyu/cc-bridge#plugin
 category: session
 description:
-  en: "Two-way messaging between DSH sessions and Claude Code sessions over Claude Code's native SendMessage protocol (named pipes, zero setup on the Claude Code side): adds cc_who / cc_send / cc_recv / cc_status tools to the DSH session, and the bundled CLI can also bridge Antigravity conversations."
-  zh: "让 DSH 会话与 Claude Code 会话互发消息：直接走 Claude Code 自带的 SendMessage 跨会话协议（命名管道，CC 侧零配置），为 DSH 会话加上 cc_who / cc_send / cc_recv / cc_status 四个工具；附带的 CLI 还可把 Antigravity 会话接进来。"
+  en: "A messaging bridge between DSH, Claude Code and Antigravity sessions on one machine, over each agent's own messaging channels (Claude Code's native SendMessage protocol, Antigravity agentapi): adds cc_who / cc_send / cc_recv / cc_status tools to the DSH session, so it can message any live peer and read the replies; Claude Code needs no setup, and Antigravity conversations join through the bundled agy bridge."
+  zh: "DSH、Claude Code、Antigravity 三方会话在本机互发消息的通信桥，走各自原生的消息通道（Claude Code 的 SendMessage 跨会话协议、Antigravity 的 agentapi）：为 DSH 会话加上 cc_who / cc_send / cc_recv / cc_status 四个工具，可向任意在线会话发消息并读取回信；Claude Code 侧零配置，Antigravity 会话经自带的 agy 桥接入。"

@@ -1,0 +1,7 @@
+url: https://github.com/2432450223/dsh-muse-media-pro
+name: 2432450223/dsh-muse-media-pro
+category: tools
+description:
+  en: 'Local-edition Muse media plugin with multi-account management, weekly quota reads, concurrent image and video generation with automatic retries, browser-side video-to-GIF conversion, and local history, CLI and relay API. A cloud edition will be released later after testing and security checks fully pass.'
+  zh: 'Muse 媒体本地版插件：多账号管理、读取周额度、并发生成图片和视频并自动重试，内置浏览器端视频转 GIF（可调分辨率、帧率与时长），提供本地记录、CLI 和中转 API。云端版本将在测试效果和安全检查全面通过后发布。'
+icon: https://raw.githubusercontent.com/2432450223/dsh-muse-media-pro/main/assets/icon-180.png

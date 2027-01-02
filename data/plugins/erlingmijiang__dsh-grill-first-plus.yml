@@ -1,0 +1,6 @@
+url: https://github.com/erlingmijiang/dsh-grill-first-plus
+name: erlingmijiang/dsh-grill-first-plus
+category: workflow
+description:
+  en: 'Clarifies vague requirements before work starts: judges whether a request is clear, asks focused questions when needed, blocks mutating tools in strict mode until the user confirms a four-part summary, and keeps confirmed preferences in two-layer memory.'
+  zh: '开工前先理清需求：判断任务是否说清楚，必要时分轮追问；strict 模式下在用户确认四段需求清单前拦截变更类工具，并把确认过的偏好写入两层记忆。'

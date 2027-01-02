@@ -2,7 +2,7 @@ url: https://github.com/4Nz/dsh-conch
 name: 4Nz/dsh-conch
 category: notify
 description:
-  en: "One conch from the big fish 🐚 summons Claude Code, Codex, Antigravity, Hermes, Doubao, and more: quiet when nothing's new, bubbles up when it matters, less window-switching and copy-pasting — heavy work runs on your desk while you chat from your phone."
-  zh: 大肥鱼一声海螺 🐚 摇来 Claude Code、Codex、Antigravity、Hermes、豆包等各路 Agent：没事装安静，有事吐个泡，少切窗口少搬砖，活在电脑跑，你在手机聊。
+  en: "🐚 Sound the conch! Call agents by nickname, pass the baton and get updates and replies in one chat. No more playing messenger. P.S. Supports Claude Code, Codex, Antigravity, Hermes, Grok, Doubao and WorkBuddy (dual-mode: remote channel auto-discovery or Open Platform API, with bidirectional handoff skills)."
+  zh: 🐚海螺一响，Agent 到场。喊个昵称就能摇人，发句话就能接力。一个干不完就多叫几个，进度随时订阅，结果原路送回。从此告别人肉传话筒。Ps：已支持 Claude Code、Codex、Antigravity、Hermes、Grok、豆包与 WorkBuddy（支持复用远程通道自动发现与开放平台 API 双模式及双向通知技能）
 icon: https://raw.githubusercontent.com/4Nz/dsh-conch/main/assets/icon.png
 tarball: https://github.com/4Nz/dsh-conch/releases/latest/download/4nz-dsh-conch.tgz

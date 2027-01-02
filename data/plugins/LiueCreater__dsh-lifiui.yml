@@ -1,0 +1,7 @@
+url: https://github.com/LiueCreater/dsh-lifiui
+name: LiueCreater/dsh-lifiui
+category: ui
+icon: https://raw.githubusercontent.com/LiueCreater/dsh-lifiui/main/icon.png
+description:
+  en: 'Plugin UI workshop for DeepSeek Harness plugin developers: a Settings page with five themes and per-control styling for 80 controls in three customization levels (plugin default, simple, full) plus a saved-scheme library with import and export, an Agent Skill, two host tools, a seven-file scaffold generator, and a runtime skin that restyles other plugins declaring its data attribute and control classes.'
+  zh: '面向 DeepSeek Harness 插件开发者的界面工坊：设置页提供 5 套主题与 80 个控件的逐项样式定制（插件默认 / 简单自定义 / 完全自定义三档，另有可导入导出的方案库），并附 Agent Skill、两个宿主工具、7 文件脚手架生成器，以及让声明了数据属性与控件类名的其它插件自动套用方案的运行时皮肤。'

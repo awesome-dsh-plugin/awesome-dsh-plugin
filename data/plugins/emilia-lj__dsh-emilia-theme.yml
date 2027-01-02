@@ -1,0 +1,6 @@
+url: https://github.com/emilia-lj/dsh-emilia-theme
+name: emilia-lj/dsh-emilia-theme
+category: theme
+description:
+  en: "An Emilia-themed appearance for the DeepSeek Harness web interface: a magic-factor boot screen, ten built-in backgrounds (the 2018 birthday illustration, eight switchable character portraits and the aurora), six colour families with up to 24 named custom palettes, per-mood colours, aurora and snow effects on the page, live per-session token usage on the dock, and an uploadable local avatar library, implemented only through the public slot and theme APIs without modifying any installed module."
+  zh: "为 DeepSeek Harness 网页界面换上爱蜜莉雅外观的主题插件：魔法因子启动画面、10 张内置背景（2018 生日贺图、8 张可切换人物立绘与极光）、六套内置配色与最多 24 套自定义色板、随任务变化的心情配色、页面上的极光与雪花效果、dock 常驻的本对话 token 用量，以及可上传的本地头像库；只使用官方公开插槽与主题 API，不改任何已安装模块。"

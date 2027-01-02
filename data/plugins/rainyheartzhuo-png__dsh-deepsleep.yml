@@ -1,0 +1,7 @@
+url: https://github.com/rainyheartzhuo-png/dsh-deepsleep
+name: rainyheartzhuo-png/dsh-deepsleep
+category: memory
+tarball: https://github.com/rainyheartzhuo-png/dsh-deepsleep/releases/download/v0.2.1/dsh-deepsleep-0.2.1.tgz
+description:
+  en: Cross-session long-term memory for DeepSeek Harness with isolated personas, dream-cycle consolidation, a wake-up brief, and a forgetting curve.
+  zh: 为 DeepSeek Harness 提供跨会话长期记忆：人格互相隔离，做梦整理记忆并生成醒来简报，记忆按遗忘曲线淡出。

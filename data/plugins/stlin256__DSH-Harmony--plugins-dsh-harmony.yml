@@ -2,6 +2,6 @@ url: https://github.com/stlin256/DSH-Harmony/tree/main/plugins/dsh-harmony
 name: stlin256/DSH-Harmony#dsh-harmony
 category: remote
 description:
-  en: 'The plugin half of the DSH Harmony native HarmonyOS client: native login through the host token exchange (optional Pocket ID passkey), session list and live updates, task overview, per-device notification levels and web session handoff. Published as a prebuilt tarball; no separate relay or gateway daemon is required.'
-  zh: 'DSH Harmony 鸿蒙原生客户端的插件端：通过宿主令牌交换完成原生登录（可选 Pocket ID Passkey），提供会话列表与实时更新、任务概览、按设备设置的通知等级和网页会话定位；以预构建 tarball 发布，无需独立 relay 或常驻网关进程。'
-tarball: https://github.com/stlin256/DSH-Harmony/releases/download/plugin-v0.4.0/dsh-harmony-plugin-0.4.0.tgz
+  en: 'Host plugin for the native DSH Harmony client: native login, live sessions, full-text session search, workspace file search, read-only background task snapshots, per-device notifications and web session handoff. Plugin 0.5.1 requires DSH 0.4.0-rc.1 and pairs with App 0.5.0 or 0.5.1. Note: registers an explicitly anonymous HTTP route (auth: ''anonymous''), bypassing DSH route admission.'
+  zh: 'DSH Harmony 鸿蒙原生客户端的宿主插件：原生登录、实时会话、会话全文检索、工作区文件搜索、后台任务只读快照、按设备通知及网页会话定位。插件 0.5.1 仅兼容 DSH 0.4.0-rc.1，搭配 App 0.5.0 或 0.5.1 使用。注：注册了显式匿名的 HTTP 路由（auth: ''anonymous''），绕过 DSH 路由准入。'
+tarball: https://github.com/stlin256/DSH-Harmony/releases/download/plugin-v0.5.1/dsh-harmony-plugin-0.5.1.tgz

@@ -1,0 +1,7 @@
+url: https://github.com/shipyard-products/xworkmate-app/tree/main/dsh-distro/packages/dsh-xconnect-one
+tarball: https://github.com/shipyard-products/xworkmate-app/releases/download/dsh-xconnect-one-v0.1.0/ai-workspace-lab-dsh-xconnect-one-0.1.0.tgz
+name: shipyard-products/xworkmate-app#dsh-xconnect-one
+category: remote
+description:
+  en: Adds the built-in XConnect-One zero-trust overlay remote connection plugin to the XWorkmate DSH distro.
+  zh: 为 XWorkmate DSH 发行版提供内置 XConnect-One 零信任覆盖网络远程连接插件。

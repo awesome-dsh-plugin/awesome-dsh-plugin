@@ -1,0 +1,7 @@
+url: https://github.com/githuBlijingai/dsh-SSH-CLI
+name: githuBlijingai/dsh-SSH-CLI
+category: remote
+description:
+  en: Run Claude Code, Codex, Gemini and any CLI in parallel — an Orca-style orchestrator with multi-target SSH, tmux persistence, and a cluster scheduler.
+  zh: 并行运行 Claude Code、Codex、Gemini 等任意 CLI —— Orca 式编排器，支持多目标 SSH、tmux 断线保活与集群调度。
+tarball: https://github.com/githuBlijingai/dsh-SSH-CLI/releases/download/v1.3.1/dsh-ssh-cli-1.3.1.tgz

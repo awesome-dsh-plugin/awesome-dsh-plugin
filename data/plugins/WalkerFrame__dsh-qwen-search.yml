@@ -1,0 +1,6 @@
+url: https://github.com/WalkerFrame/dsh-qwen-search
+name: WalkerFrame/dsh-qwen-search
+category: browser
+description:
+  en: "WorkBuddy-first web search router for DSH (fast structured sources with snippets when a WorkBuddy account is available), falling back by model route to Qwen Token Plan or DeepSeek official search, with Qwen web_extractor page fetch, built-in WorkBuddy browser login and multi-account management, plus a mobile-friendly settings UI. Works on DSH Go (Android) and desktop DSH."
+  zh: "WorkBuddy 优先的联网搜索路由：有 WorkBuddy 登录态时直接走 WorkBuddy（快、带摘要），否则按模型路由回退到千问 Token Plan / DeepSeek 官方搜索；支持 web_extractor 网页抓取、插件内 WorkBuddy 浏览器登录和多账号管理，设置界面适配手机窄屏。可用于 DSH Go（安卓）与桌面 DSH。"

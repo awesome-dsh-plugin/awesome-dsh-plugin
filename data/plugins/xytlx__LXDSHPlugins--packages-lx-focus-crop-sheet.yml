@@ -1,0 +1,8 @@
+url: https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-focus-crop-sheet
+name: xytlx/LXDSHPlugins#lx-focus-crop-sheet
+category: vision
+description:
+  en: Select regions, mask sensitive areas and group image exports by measured payload.
+  zh: 圈选长截图重点区域，添加实色遮挡，按实际编码体积分批导出。
+tarball: https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-focus-crop-sheet-0.5.0.tgz
+icon: https://raw.githubusercontent.com/xytlx/LXDSHPlugins/main/packages/lx-focus-crop-sheet/assets/market.png

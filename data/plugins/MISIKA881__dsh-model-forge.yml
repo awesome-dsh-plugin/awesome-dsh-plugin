@@ -1,0 +1,7 @@
+url: https://github.com/MISIKA881/dsh-model-forge
+name: MISIKA881/dsh-model-forge
+category: tools
+tarball: https://github.com/MISIKA881/dsh-model-forge/releases/download/v1.56.0/dsh-model-forge-1.56.0.tgz
+description:
+  en: 'Turn images, video or a sentence into editable 3D models in DeepSeek Harness — review sheets, STL/GLB/FBX export, offline viewer, watermark and provenance; for figurines, 3D printing, game props and prototypes.'
+  zh: '图/视频一键转 3D：在 DSH 里生成可编辑模型、评审拼版与离线查看器，可导 STL/GLB/FBX，支持手办、3D 打印、游戏道具与产品原型；带数字水印与存证。'

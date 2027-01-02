@@ -2,5 +2,5 @@ url: https://github.com/Haoxiang-Fant/dsh-task-notice
 name: Haoxiang-Fant/dsh-task-notice
 category: notify
 description:
-  en: Sends Windows system notifications for task completion, failures, permission requests, questions, and goal completion, and provides local token-usage tracking with live cost calculations, custom pricing, Token Plan tracking, and spending analysis.
-  zh: 在任务完成、失败、权限请求、提问等待与目标达成时发送 Windows 系统通知，并提供本地 Token 用量记录、实时费用计算、自定义价格、Token Plan 追踪与消耗分析。
+  en: Shows an in-app notification in the lower-right corner of the conversation area while DSH is in the foreground, and sends a Windows system notification in the background, for task completion or failure, permission requests, questions, and goal completion; clicking a notification returns to the related conversation when there is one. Keeps a local ledger of model calls with Token, call-count, and cost totals by date range, provider, model, or session window, live recalculation after price changes, custom prices and provider multipliers, Token Plan subscriptions and break-even tracking, a daily cost calendar, and cost-efficiency rankings. Notification triggers and content, ledger retention, the provider directory, and the global Bauhaus skin are configurable in the plugin.
+  zh: DSH 在前台时，在对话区右下角显示应用内通知，在后台时发送 Windows 系统通知，覆盖任务完成或失败、权限请求、提问、目标达成等场景；点击通知可回到关联对话。插件在本地记录每次模型调用，可按日期范围、Provider、模型或会话窗口查看 Token、调用次数和费用，支持改价后实时重算、自定义价格和供应商倍率、Token Plan 订阅与回本追踪、每日费用日历和性价比排名。通知触发事件与内容、账本保留天数、Provider 目录和全局包豪斯皮肤均可在插件内配置。

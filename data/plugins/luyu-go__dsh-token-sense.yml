@@ -1,0 +1,6 @@
+url: https://github.com/luyu-go/dsh-token-sense
+name: luyu-go/dsh-token-sense
+category: usage
+description:
+  en: Gives the main Agent a short per-task time target with gentle/normal/aggressive modes (aggressive may be ignored if too short), live Web controls, next-task presets, lower-frequency reminders, and optional model estimates with tool context.
+  zh: 为主 Agent 的每个任务设置时间目标，支持温和/普通/激进三档（激进模式时间过短时可能被忽视）、实时 Web 控件、下一任务预设、低频提醒，并可选让模型结合工具上下文估算剩余时间。

@@ -1,0 +1,6 @@
+url: https://github.com/camik86/dsh-astra-skill-manager
+name: camik86/dsh-astra-skill-manager
+category: skill
+description:
+  en: Visually browse DSH skills across the built-in, plugin and user layers, edit local SKILL.md files, set each skill to enabled, manual-only or disabled, copy its /name command, and create new skills.
+  zh: 可视化查看 DSH 内置、插件与用户层的 Skill，编辑本地 SKILL.md，把 Skill 设为启用、仅手动或禁用，复制 /名称 命令，并新建 Skill。

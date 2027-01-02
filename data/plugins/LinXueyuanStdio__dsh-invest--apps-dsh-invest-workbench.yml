@@ -2,6 +2,6 @@ url: https://github.com/LinXueyuanStdio/dsh-invest/tree/main/apps/dsh-invest-wor
 name: LinXueyuanStdio/dsh-invest#dsh-invest
 category: tools
 description:
-  en: 'One line, DeepSeek Harness scales returns. A one-install investment workbench: charts, watchlist, portfolio, strategy execution, and 72 component plugins (60 market-data and execution providers).'
-  zh: '一句话，让 DeepSeek Harness 创造财富。一次装好的投资组合包：图表、自选、资产、策略执行，以及 72 个组件插件（含 60 个数据源与执行提供方）。'
+  en: 'One line, DeepSeek Harness scales returns. An open-source AI investment workbench covering China A-shares, stocks in Hong Kong, the US, Japan and South Korea, plus funds, futures, cryptocurrencies and prediction markets. It brings together global market data, AI-powered stock screening, candlestick charts, automated market monitoring, quantitative backtesting, paper trading and strategy execution. Your data stays local. You pick the model and extend the workbench with plugins.'
+  zh: '一句话，让 DeepSeek Harness 创造财富。开源 AI 投资工作台，覆盖 A 股、港股、美股、日股、韩股、基金、期货、加密货币和预测市场。集全球行情、智能选股、K 线图表、自动盯盘、量化回测、模拟盘与策略交易于一体。数据本地存储，模型自由选择，插件自由扩展。'
 icon: https://raw.githubusercontent.com/LinXueyuanStdio/dsh-invest/main/assets/brand/icon-180.png

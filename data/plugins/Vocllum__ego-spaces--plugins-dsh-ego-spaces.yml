@@ -1,0 +1,7 @@
+url: https://github.com/Vocllum/ego-spaces/tree/main/plugins/dsh-ego-spaces
+name: Vocllum/ego-spaces#dsh-ego-spaces
+category: browser
+tarball: https://github.com/Vocllum/ego-spaces/releases/download/v0.1.0/dsh-ego-spaces-0.1.0.tgz
+description:
+  en: 'Stream live Ego Lite browser spaces in the DeepSeek Harness right sidebar: watch agent tasks, take over a tab, and hand control back.'
+  zh: '在 DeepSeek Harness 右侧边栏实时串流 Ego Lite 空间：观看 Agent 浏览网页、一键接管当前标签页并交还继续执行。'

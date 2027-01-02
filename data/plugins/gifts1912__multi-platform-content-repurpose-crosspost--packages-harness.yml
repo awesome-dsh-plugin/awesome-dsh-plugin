@@ -1,0 +1,8 @@
+url: https://github.com/gifts1912/multi-platform-content-repurpose-crosspost/tree/main/packages/harness
+name: gifts1912/multi-platform-content-repurpose-crosspost#harness
+category: tools
+description:
+  en: 'Content Repurpose & Cross-Post · CrossPost: Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, WeChat Channels, Zhihu, Toutiao and Douyin video script versions; check numbers, names, quotes, title limits and hashtags locally with no auto-posting.'
+  zh: '一稿多发与公众号转小红书 · CrossPost：一稿多发与公众号转小红书：支持长文转小红书、多平台改写与一鱼多吃，把母稿做文案改写为小红书文案、公众号、知乎、头条、视频号和抖音口播稿，核对数字品名引语，硬校验标题字数与话题数，附违禁词初查；存本机不代发。'
+icon: https://raw.githubusercontent.com/gifts1912/multi-platform-content-repurpose-crosspost/main/assets/icon.png
+tarball: https://github.com/gifts1912/multi-platform-content-repurpose-crosspost/releases/download/v0.1.6/dsh-multi-platform-content-repurpose-crosspost-0.1.6.tgz
