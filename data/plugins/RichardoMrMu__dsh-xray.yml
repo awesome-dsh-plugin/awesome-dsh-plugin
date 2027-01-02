@@ -1,0 +1,8 @@
+url: https://github.com/RichardoMrMu/dsh-xray
+name: RichardoMrMu/dsh-xray
+category: security
+icon: https://raw.githubusercontent.com/RichardoMrMu/dsh-xray/main/assets/icon-180.png
+tarball: https://github.com/RichardoMrMu/dsh-xray/releases/download/v0.1.0/dsh-xray-0.1.0.tgz
+description:
+  en: 'Flight recorder, prompt-cache bloat detector, outbound secret guard and installed-plugin HTTP route auditor for DeepSeek Harness: records turn, step, tool and subagent flamegraph spans from Cordis hooks without extra model calls, flags duplicate context blocks, oversized tool outputs, prompt-cache drops and silent tool loops, inspects, redacts or blocks nine credential and PII shapes at agent/pre-step, scans installed plugins for unauthenticated webServer.register routes and native-build blockers, and ships owner-authenticated /api/dsh-xray routes, a Web UI composer pill and sidebar tab, a /xray command, and an offline HTML report CLI.'
+  zh: '面向 DeepSeek Harness 的飞行记录仪、提示词缓存膨胀检测器、出站密钥守卫与已装插件 HTTP 路由审计器：经 Cordis 生命周期钩子无额外模型调用地记录回合、步骤、工具与子智能体火焰图瀑布流，标记跨轮次重复上下文块、超大工具输出、缓存命中率断崖与静默工具循环，在 agent/pre-step 审计、脱敏或拦截九类凭据与隐私形态，静态扫描已装插件的未鉴权 webServer.register 路由与原生编译依赖，并提供宿主 Owner 鉴权的 /api/dsh-xray 路由、Web UI 输入栏胶囊与右侧边栏页签、/xray 命令及离线 HTML 报告 CLI。'
