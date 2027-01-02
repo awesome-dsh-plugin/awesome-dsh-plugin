@@ -1,0 +1,7 @@
+url: https://github.com/rainyheartzhuo-png/dsh-cot-translate
+name: rainyheartzhuo-png/dsh-cot-translate
+category: ui
+description:
+  en: 'Translates the expanded reasoning (chain-of-thought) text in place, with a toggle back to the original, leaving saved reasoning, the model context and the answer untouched. Supports no-LLM-token Bing/Google endpoints, optional Baidu translation and model-backed token-cost tiers, with a glossary and protection for code, URLs, paths and product names.'
+  zh: '把展开的思考（思维链）正文就地翻译，可切换回原文，不改动已保存的思考、模型上下文与回答正文。支持不消耗模型词元的 Bing/Google 接口、可选百度翻译以及按词元分档的模型翻译，并带术语表与代码、URL、路径和产品名保护。'
+tarball: https://github.com/rainyheartzhuo-png/dsh-cot-translate/releases/download/v1.3.1/dsh-cot-translate-1.3.1.tgz
