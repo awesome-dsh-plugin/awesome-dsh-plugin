@@ -1,0 +1,6 @@
+url: https://github.com/Yuan-Zhii/xing4.1-preview-quota-badge
+name: Yuan-Zhii/xing4.1-preview-quota-badge
+category: usage
+description.en: Displays the Xing4.1-Preview resource pack quota (in million Tokens) from Tianyi AI Open Platform on the left of the model selector in the chat input box, polls and refreshes every 60 seconds, and shows the resource pack expiry date on hover.
+description.zh: 在聊天输入框模型选择器左侧显示天翼AI开放平台 Xing4.1-Preview 资源包余额（百万 Tokens），每 60 秒轮询刷新，悬停显示资源包到期时间。
+icon: https://raw.githubusercontent.com/Yuan-Zhii/xing4.1-preview-quota-badge/main/assets/icon-180.png
