@@ -1,0 +1,7 @@
+url: https://github.com/NineSkiesNight/dsh-fish-shop
+name: NineSkiesNight/dsh-fish-shop
+category: fun
+icon: https://raw.githubusercontent.com/NineSkiesNight/dsh-fish-shop/main/assets/icon-180.png
+description:
+  en: Converts local DeepSeek Harness token usage into virtual fish coins, spent in a sidebar shop on virtual food and items, each with a one-line reaction.
+  zh: 把本机 DeepSeek Harness 的 token 消耗折算成虚拟鱼币，在侧边栏商店里换虚拟食物和小物。
