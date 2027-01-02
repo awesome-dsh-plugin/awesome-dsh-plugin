@@ -1,0 +1,6 @@
+url: https://github.com/anodsvsing/dsh-grouped-workspaces
+name: anodsvsing/dsh-grouped-workspaces
+category: ui
+description:
+  en: 'Adds custom groups and pinned workspaces to the DSH sidebar, with Ctrl+Up/Down switching and archived sessions sorted last.'
+  zh: '为 DSH 侧边栏工作区增加自定义分组、关注工作区与 Ctrl+↑/↓ 快速切换，并在「全部会话」筛选时把已归档会话排在后面。'
