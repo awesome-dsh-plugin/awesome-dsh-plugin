@@ -1,0 +1,7 @@
+url: https://github.com/19755om/dsh-plugin-shiguang-workbench
+name: 19755om/dsh-plugin-shiguang-workbench
+category: workflow
+icon: https://raw.githubusercontent.com/19755om/dsh-plugin-shiguang-workbench/main/assets/icon.png
+description:
+  en: "A quiet, local-first personal workbench for DSH with daily planning, a self-media writing pipeline, goals, AI conversation history, backups, and a built-in assistant."
+  zh: "拾光是一个本机优先的个人 AI 工作台，把今日待办、日程、自媒体灵感与稿件、目标和 AI 对话放在同一个独立界面里；内置助手通过 DSH 默认模型读写工作台，数据默认留在本机。"
