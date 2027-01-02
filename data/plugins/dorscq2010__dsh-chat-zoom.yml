@@ -1,0 +1,7 @@
+url: https://github.com/dorscq2010/dsh-chat-zoom
+name: dorscq2010/dsh-chat-zoom
+category: ui
+description:
+  en: 'Zoom only the DSH conversation transcript with keyboard shortcuts, Ctrl/Cmd + mouse wheel or trackpad pinch, without changing font sizes in Settings.'
+  zh: '通过快捷键、Ctrl/Cmd + 鼠标滚轮或触控板捏合缩放 DSH 对话正文，不修改设置里的字号。'
+icon: https://raw.githubusercontent.com/dorscq2010/dsh-chat-zoom/main/assets/icon-180.png
