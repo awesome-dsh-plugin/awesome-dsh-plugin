@@ -1,0 +1,7 @@
+url: https://github.com/lightningleo/dsh-starship-titlebar
+name: lightningleo/dsh-starship-titlebar
+category: ui
+description:
+  en: 'A FIT-specific fleet of five animated starship agents in the session titlebar shows live states, delegation and return comet trails, and an expandable holographic fleet map.'
+  zh: '面向 FIT 五成员编队的会话标题栏星舰：以动态星体显示实时状态，用曲速彗星呈现委派与回传，并可展开全息舰队星图。'
+icon: https://raw.githubusercontent.com/lightningleo/dsh-starship-titlebar/main/assets/icon-512.png
