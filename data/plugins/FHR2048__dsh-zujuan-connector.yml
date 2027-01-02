@@ -1,0 +1,7 @@
+url: https://github.com/FHR2048/dsh-zujuan-connector
+name: FHR2048/dsh-zujuan-connector
+category: tools
+description:
+  en: Connect DeepSeek Harness to the Xueke Wang (Zujuan) question bank for question search, stem and analysis retrieval, blueprint paper assembly, the official question basket with DOCX download, and Gaokao exam research.
+  zh: 把学科网（组卷网）真实题库接入 DeepSeek Harness，支持题目检索与解析获取、双向细目表组卷、原版试题篮与官方 DOCX 下载，以及高考真题研究。
+icon: https://raw.githubusercontent.com/FHR2048/dsh-zujuan-connector/main/assets/icon.png
