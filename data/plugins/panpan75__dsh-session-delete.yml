@@ -1,0 +1,6 @@
+url: https://github.com/panpan75/dsh-session-delete
+name: panpan75/dsh-session-delete
+category: session
+description:
+  en: Adds a Delete session action to the DSH Web session menu that permanently removes the session, its subagent descendants, and stored history.
+  zh: 在 DSH Web 会话菜单中增加“删除会话”，永久删除该会话、其子代理会话及存储的历史记录。
