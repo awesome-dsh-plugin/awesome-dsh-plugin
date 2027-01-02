@@ -1,0 +1,6 @@
+url: https://github.com/PINKSTAR-SAMA/dsh-always-on-top-c
+name: PINKSTAR-SAMA/dsh-always-on-top-c
+category: ui
+description:
+  en: 'Adds a Windows title-bar pin with eight-way snapping; unpinning a snapped window restores the default startup size at the center of the work area.'
+  zh: '在 Windows 标题栏添加图钉和八向贴靠选择器；从贴靠位置取消置顶后，窗口恢复启动默认大小并回到工作区中心。'
