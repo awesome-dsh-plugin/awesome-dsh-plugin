@@ -4,4 +4,4 @@ category: session
 description:
   en: 'Start or fork independent peer main sessions (not subagents) and list related sessions in the same working directory; spawned and forked sessions get different sidebar marks and can report results back.'
   zh: '新建或分叉独立的主会话（不是子代理），列出同一工作目录中的相关会话；发起的会话还能回传结果，并在侧栏用不同标记区分发起与分支。'
-tarball: https://github.com/stephengzy/dsh-session-concierge/releases/download/v1.0.0/dsh-peer-sessions-1.0.0.tgz
+tarball: https://github.com/stephengzy/dsh-session-concierge/releases/download/v1.0.1/dsh-peer-sessions-1.0.1.tgz
