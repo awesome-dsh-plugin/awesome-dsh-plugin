@@ -1,0 +1,8 @@
+url: https://github.com/shenmiabaguai0721/dsh-3-features-screenshot
+name: shenmiabaguai0721/dsh-3-features-screenshot
+category: vision
+description:
+  en: 'Windows-focused fork of reiaaaaa/dsh-3-features-screenshot: on Windows, freezes the full screen before you select a region; the crop is previewed before it enters the composer. Offers Read text, Translate, and Describe prompts; Ctrl+Shift+S by default.'
+  zh: 'reiaaaaa/dsh-3-features-screenshot 的 Windows 全屏冻结分支：先抓取并冻结整屏再框选，预览后才把裁剪图插入输入框；提供「识别文字 / 翻译 / 描述内容」提示词按钮，默认快捷键 Ctrl+Shift+S。'
+icon: https://raw.githubusercontent.com/shenmiabaguai0721/dsh-3-features-screenshot/main/assets/icon-180.png
+tarball: https://github.com/shenmiabaguai0721/dsh-3-features-screenshot/releases/download/v1.2.6-fullscreen.1/dsh-3-features-screenshot-1.2.6-fullscreen.1.tgz
