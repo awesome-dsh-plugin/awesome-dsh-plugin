@@ -1,0 +1,6 @@
+url: https://github.com/xLingHolic/dsh-unified-tools
+name: xLingHolic/dsh-unified-tools
+category: tools
+description:
+  en: 'Unified tool hub for DeepSeek Harness: install each tool once under one configurable root, reuse it across conversations, and keep an accurate registry with per-tool isolation, a C-drive-only zone, and clean installs.'
+  zh: '统一工具仓：所有工具装在一个可配置的固定根目录下，装一次所有对话共用，登记表始终与磁盘一致，每个工具独占目录；只能装在 C 盘的工具同样纳管，安装不残留。'
