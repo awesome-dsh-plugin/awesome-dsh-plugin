@@ -1,0 +1,7 @@
+url: https://github.com/Prospect0430/dsh-quiz-draft
+name: Prospect0430/dsh-quiz-draft
+category: skill
+icon: https://raw.githubusercontent.com/Prospect0430/dsh-quiz-draft/main/assets/icon.png
+description:
+  en: Interactive in-chat quizzes for DeepSeek Harness that turn study material into single-choice, multiple-choice, true/false and per-blank fill-in questions, let users answer in a native card and fill the input draft without auto-sending, show color-coded grading with per-type accuracy, and export TXT or Markdown with the user's answers and correct answers.
+  zh: 把学习材料变成 DeepSeek Harness 对话里的原生互动试卷，支持单选、多选、判断和逐空填空，在卡片中作答并可一键填入输入框草稿而不自动发送，助手批改后按对错着色并显示分题型正确率，还能导出包含用户作答与正确答案的 TXT 或 Markdown。
