@@ -2,6 +2,7 @@ url: https://github.com/1122438/We-Plugin0/tree/main/dsh-cosplay-script
 name: 1122438/We-Plugin0#dsh-cosplay-script
 category: fun
 description:
-  en: "Session-scoped roleplay for DeepSeek Harness: the character card lives in a hidden runtime context, invisible in chat. Standard dialogue stays work-safe; deep dialogue is immersive. Zero tools, zero runtime dependencies."
-  zh: "DeepSeek Harness 的会话级角色扮演插件：角色卡走隐藏运行时上下文，聊天里不可见；标准对话不影响工作，深度对话沉浸扮演；零工具、零运行时依赖。"
+  en: "Session-scoped roleplay for DeepSeek Harness: the character card lives in a hidden runtime context, invisible in chat, with a draggable role picker and per-preset default role lock; an optional opt-in long-term memory notebook adds memory_list, memory_read and memory_write tools when enabled (off by default). Zero runtime dependencies."
+  zh: "DeepSeek Harness 的会话级角色扮演插件：角色卡走隐藏运行时上下文，聊天里不可见，支持可拖拽排序的角色选择器与按预设锁定默认角色；另提供可选的长期记忆纸条匣（默认关闭），开启后通过 memory_list、memory_read、memory_write 三个工具读写纸条。零运行时依赖。"
 icon: https://raw.githubusercontent.com/1122438/We-Plugin0/main/dsh-cosplay-script/icon.png
+tarball: https://github.com/1122438/We-Plugin0/releases/download/v2.2.0/dsh-cosplay-script-2.2.0.tgz
