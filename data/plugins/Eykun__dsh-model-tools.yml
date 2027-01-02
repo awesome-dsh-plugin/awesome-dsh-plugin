@@ -1,0 +1,6 @@
+url: https://github.com/Eykun/dsh-model-tools
+name: Eykun/dsh-model-tools
+category: model
+description:
+  en: Sidebar panel with four one-click actions for DSH model providers — probe models for usability, delete only confirmed dead ones, back up the config through a save dialog, and restore any snapshot through a file dialog.
+  zh: DSH 侧栏面板，四个一键动作管理模型渠道：逐个探测模型可用性、只删确认失效的配置、弹出保存框备份、弹出文件框恢复快照。
