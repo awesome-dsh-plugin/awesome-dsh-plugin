@@ -1,0 +1,8 @@
+url: https://github.com/hexin1997/dsh-remote-pro
+name: hexin1997/dsh-remote-pro
+category: remote
+description:
+  en: Connects an Android companion app to DeepSeek Harness on Windows through a self-hosted HTTPS endpoint to continue sessions, review approvals, track tasks and transfer files.
+  zh: 通过自建 HTTPS 入口连接安卓配套应用与 Windows 上的 DeepSeek Harness，在手机上接续会话、处理审批、查看任务树和收发文件。
+icon: https://raw.githubusercontent.com/hexin1997/dsh-remote-pro/main/android-app/assets/icon-1024.png
+tarball: https://github.com/hexin1997/dsh-remote-pro/releases/download/v4.7.21/dsh-remote-pro.tgz
