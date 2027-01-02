@@ -1,0 +1,6 @@
+url: https://github.com/cntunglam/dsh-better-advisor
+name: cntunglam/dsh-better-advisor
+category: workflow
+description:
+  en: 'Executor/Advisor second-opinion workflow: the agent consults a separate Advisor model on demand, an automatic loop gate catches repeated tool actions, hard mode reviews each turn before it closes, and an outcome ledger tracks whether advice was followed.'
+  zh: '第二意见工作流：agent 可按需咨询独立的顾问模型，自动循环门控捕获重复的工具操作，硬模式下每个回合关闭前都会接受审查，结果台账记录建议是否被采纳。'
