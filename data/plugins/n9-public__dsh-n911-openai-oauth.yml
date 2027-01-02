@@ -1,0 +1,6 @@
+url: https://github.com/n9-public/dsh-n911-openai-oauth
+name: n9-public/dsh-n911-openai-oauth
+category: model
+description:
+  en: 'Adds an official Sign in with ChatGPT subscription model source to DeepSeek Harness, keeping session compaction coverage working for every agent preset.'
+  zh: '把 OpenAI 官方 Sign in with ChatGPT 订阅接入 DeepSeek Harness，并让每个代理预设都保持会话压缩覆盖可用。'
