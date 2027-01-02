@@ -1,0 +1,7 @@
+url: https://github.com/Ruiming-cn/ruiming-dsh-plugins/tree/main/packages/dsh-better-at
+name: Ruiming-cn/ruiming-dsh-plugins#dsh-better-at
+category: ui
+description:
+  en: 'Custom `@` search scope for the DSH Web composer: caches workspace file and session indexes, filters archived, stale and unrelated-subagent sessions, switches file paths between flat and tree display, and keeps the rules in Settings while preserving native mention insertion.'
+  zh: DSH Web 输入框的 `@` 搜索范围：缓存工作区文件与会话索引，过滤已归档、长期未动和无关子智能体会话，文件路径可平铺或树形展示，规则都在设置页中，并保留原生 mention 插入。
+tarball: https://github.com/Ruiming-cn/ruiming-dsh-plugins/releases/download/dsh-better-at-v0.3.1/dsh-better-at-0.3.1.tgz
