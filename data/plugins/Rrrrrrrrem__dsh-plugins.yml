@@ -1,0 +1,6 @@
+url: https://github.com/Rrrrrrrrem/dsh-plugins
+name: Rrrrrrrrem/dsh-plugins
+category: docs
+description:
+  en: Uses a DSH child agent to turn a passage of text into a structured, formatted Word document.
+  zh: 把一段文字交给 DSH 子 Agent 整理成结构清晰、排版规范的 Word 文档。
