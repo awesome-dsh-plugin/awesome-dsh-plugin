@@ -1,0 +1,6 @@
+url: https://github.com/jingluoxingchen/qr-on-select
+name: jingluoxingchen/qr-on-select
+category: ui
+description:
+  en: 'Shows a QR code beside the pointer when a complete http(s) link is selected in DeepSeek Harness; the code is generated locally in the browser.'
+  zh: '在 DeepSeek Harness 中完整选中一条 http(s) 链接后，在指针旁显示二维码；二维码由浏览器在本机生成。'
