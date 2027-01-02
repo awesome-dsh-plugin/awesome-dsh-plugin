@@ -1,0 +1,7 @@
+url: https://github.com/YingEZ/dsh-plugin-glass-cards
+name: YingEZ/dsh-plugin-glass-cards
+category: theme
+description:
+  en: Gives the plugin cards in Plugins and Discover a frosted-glass surface and makes the solid backgrounds behind inline code in plugin pages transparent.
+  zh: 给插件页和发现页里的插件卡片换上毛玻璃表面，并把插件页面里行内代码的实心底色改为透明。
+icon: https://raw.githubusercontent.com/YingEZ/dsh-plugin-glass-cards/main/assets/icon.png
