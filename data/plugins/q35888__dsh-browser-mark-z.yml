@@ -1,0 +1,7 @@
+url: https://github.com/q35888/dsh-browser-mark-z
+name: q35888/dsh-browser-mark-z
+category: browser
+description:
+  en: Visual annotation overlay for the right-sidebar browser with element picking, 8-handle resizable region boxes, modal and backdrop immunity, screenshot quality and scope settings, local cache management, and inline chat receipt cards.
+  zh: 右侧边栏浏览器可视化批注插件，支持元素选块与 8 手柄可调大小框选批注，宿主浮层免疫原生弹窗与虚化遮罩，提供画质、发送范围与上下文详细度设置、本地截图缓存清理及对话内回执卡片。
+icon: https://raw.githubusercontent.com/q35888/dsh-browser-mark-z/main/assets/icon-180.png
