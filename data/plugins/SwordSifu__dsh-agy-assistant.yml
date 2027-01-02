@@ -1,0 +1,6 @@
+url: https://github.com/SwordSifu/dsh-agy-assistant
+name: SwordSifu/dsh-agy-assistant
+category: tools
+description:
+  en: 'Checks quota and sends authorized, sanitized snippets to Google for code review or planning via a hash-pinned Antigravity CLI 1.5.32 build. Delegation uses plan quota and defaults to manual mode. Requires a local full-access session in DSH Desktop 0.3.0-rc.4 on Windows x64.'
+  zh: '查询套餐额度，通过指定摘要的 Antigravity CLI 1.5.32 将获准外发的脱敏片段发送给 Google，获取代码审查意见或设计方案。委派消耗套餐额度，默认手动。仅支持 Windows x64 版 DSH Desktop 0.3.0-rc.4 的本地完全访问会话。'
