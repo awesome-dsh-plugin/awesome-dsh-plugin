@@ -1,0 +1,7 @@
+url: https://github.com/smellingtiger/dsh-session-handoff
+name: smellingtiger/dsh-session-handoff
+category: session
+description:
+  en: 'Adds a Handoff button under the last user message and a /handoff command that asks the assistant to write a project handoff document (goal, progress, decisions, changed files, verified results, failed attempts, open problems, next steps) as its next reply, so a fresh session can continue without re-exploring. A second request is refused while the document is being written.'
+  zh: '在最后一条用户消息下新增「交接」按钮并提供 /handoff 命令，让 AI 把当前项目整理成交接文档（目标、进度、决策、已改文件、已验证结果、失败尝试、未解决问题、下一步）作为下一条回复，便于新会话直接接手；生成期间重复提交会被拒绝。'
+icon: https://raw.githubusercontent.com/smellingtiger/dsh-session-handoff/main/assets/icon-180.png
