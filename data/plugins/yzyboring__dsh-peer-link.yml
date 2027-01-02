@@ -1,0 +1,6 @@
+url: https://github.com/yzyboring/dsh-peer-link
+name: yzyboring/dsh-peer-link
+category: remote
+description:
+  en: Shared-token authenticated bidirectional messaging between two DSH nodes, using direct LAN links or pull polling through a single public endpoint, with three agent tools and a dedicated inbox session.
+  zh: 两台 DSH 之间的共享令牌双向消息插件，支持局域网直连或经单一公网入口的拉取轮询，提供三个 Agent 工具与专用收件箱会话。
