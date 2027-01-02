@@ -1,0 +1,6 @@
+url: https://github.com/AR-real-design/dsh-advanced-automation
+name: AR-real-design/dsh-advanced-automation
+category: workflow
+description:
+  en: 'Adds plugin-owned advanced automation tasks with DSH-update and time triggers, optional script guards, and direct delivery into DSH sessions, managed from a sidebar page or the advanced_automation agent tool.'
+  zh: '新增独立于原生自动化任务的高级任务：支持 DSH 更新事件与时间触发、可选脚本守卫，并可直接投递到 DSH 会话；可通过侧边栏页面或 advanced_automation Agent 工具管理。'
