@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-dev-memory
+name: JINLUOSHIJIN/dsh-dev-memory
+category: memory
+description:
+  en: Workspace-aware, self-learning development memory for DeepSeek Harness with layered injection, Dreaming consolidation, provenance, correction controls, and offline auto-learning. Supports DSH 0.3.0-rc.1 through stable 0.3.x, 0.4.0-rc.1 through 0.4.1-alpha.1 and later stable 0.4.x releases.
+  zh: 面向 DeepSeek Harness 的工作区自学习研发记忆：分层注入、Dreaming 深度整理、来源溯源、更正与遗忘控制，以及离线自动学习。 支持 DSH 0.3.0-rc.1 至 0.3.x 正式版、0.4.0-rc.1 至 0.4.1-alpha.1 及后续 0.4.x 正式版。
+tarball: https://github.com/JINLUOSHIJIN/dsh-dev-memory/releases/download/v1.3.0/dsh-dev-memory-1.3.0.tgz
