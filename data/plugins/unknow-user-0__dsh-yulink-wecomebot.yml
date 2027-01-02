@@ -1,0 +1,6 @@
+url: https://github.com/unknow-user-0/dsh-yulink-wecomebot
+name: unknow-user-0/dsh-yulink-wecomebot
+category: remote
+description:
+  en: 'Connects a WeCom (WeChat Work) AI bot to DeepSeek Harness over a long-lived connection, with per-chat sessions, persona, and memory.'
+  zh: '通过长连接把企业微信智能机器人接入 DeepSeek Harness，支持独立会话、人格与记忆。'
