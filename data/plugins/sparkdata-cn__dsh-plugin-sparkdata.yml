@@ -1,0 +1,7 @@
+url: https://github.com/sparkdata-cn/dsh-plugin-sparkdata
+name: sparkdata-cn/dsh-plugin-sparkdata
+category: tools
+icon: https://raw.githubusercontent.com/sparkdata-cn/dsh-plugin-sparkdata/main/assets/icon-180.png
+description:
+  en: 'Read-only China A-share, index, ETF, and mutual fund market and financial data plugin exposing 9 tools via SparkData hosted MCP (4 keyless public tools plus 5 authenticated tools across 8 modules and 197 operations).'
+  zh: '通过 SparkData 托管式只读 HTTP MCP 注册 9 个中国 A 股、指数、ETF 与公募基金行情及财务数据工具（含 4 个免 Key 公开工具与 5 个鉴权只读工具，覆盖 8 大模块 197 个已上线操作）。'
