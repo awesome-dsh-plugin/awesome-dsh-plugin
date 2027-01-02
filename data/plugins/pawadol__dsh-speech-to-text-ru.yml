@@ -1,0 +1,6 @@
+url: https://github.com/pawadol/dsh-speech-to-text-ru
+name: pawadol/dsh-speech-to-text-ru
+category: voice
+description:
+  en: Provides offline CPU speech-to-text for DeepSeek Harness voice input, using GigaAM-v4 e2e CTC INT8 for Russian and English with Whisper fallback.
+  zh: Для голосового ввода DeepSeek Harness обеспечивает локальное распознавание русской и английской речи через GigaAM-v4 e2e CTC INT8 с запасным вариантом Whisper.
