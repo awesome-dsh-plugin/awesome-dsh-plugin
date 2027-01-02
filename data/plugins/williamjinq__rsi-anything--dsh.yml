@@ -1,0 +1,8 @@
+url: https://github.com/williamjinq/rsi-anything/tree/main/dsh
+name: williamjinq/rsi-anything#dsh
+category: workflow
+description:
+  en: 'A sidebar tab for agents that work on one measurable goal over weeks: each change is logged as a bet with a prediction and a check date, a weekly review can change the agent''s own working rules on trial, and approvals wait in an inbox with a count beside the tab. Runs use DSH, Claude Code, Codex or OpenCode, with full access by default; daily scheduling is macOS only.'
+  zh: '侧边栏里的长期目标面板：让 Agent 围绕一个可衡量的目标连续工作数周，每次改动都记录预测和核对日期，每周复盘时可试行修改自己的工作规则，待审批事项进入收件箱并在标签旁显示数量。可用 DSH、Claude Code、Codex 或 OpenCode 运行，默认完全权限；每日定时仅支持 macOS。'
+icon: https://raw.githubusercontent.com/williamjinq/rsi-anything/main/assets/app-icon.png
+tarball: https://github.com/williamjinq/rsi-anything/releases/download/dsh-v0.1.0/dsh-rsi-anything-0.1.0.tgz
