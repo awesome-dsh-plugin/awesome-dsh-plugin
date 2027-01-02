@@ -1,0 +1,8 @@
+url: https://github.com/NeuroAIHub/BrainPilot/tree/main/integrations/deepseek-harness
+name: NeuroAIHub/BrainPilot#deepseek-harness
+category: ui
+description:
+  en: BrainPilot Lab lets researchers explore public brain maps, preview local EEG and MRI data, and review paired measurements in DeepSeek Harness.
+  zh: BrainPilot Lab 让研究者在 DeepSeek Harness 中查看公开脑图、预览本机脑电和 MRI，并核对配对数据。
+icon: https://raw.githubusercontent.com/NeuroAIHub/BrainPilot/main/assets/brand/icon_light.png
+tarball: https://github.com/NeuroAIHub/BrainPilot/releases/download/dsh-lab-v0.2.0/brainpilot-dsh-lab-0.2.0.tgz
