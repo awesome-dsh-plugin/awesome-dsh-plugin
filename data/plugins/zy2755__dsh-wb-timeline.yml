@@ -1,0 +1,6 @@
+url: https://github.com/zy2755/dsh-wb-timeline
+name: zy2755/dsh-wb-timeline
+category: ui
+description:
+  en: 'Adds a WorkBuddy-style question rail on the right edge of the chat: your questions appear as ticks that expand into a list on hover, clicking a row jumps to and highlights that message, and a switch hides the built-in turn navigator.'
+  zh: '在聊天右侧加一条 WorkBuddy 风格的提问刻度栏：悬停时展开为你发过的提问列表，点击某一行平滑滚动到对应消息并高亮，还可一键隐藏自带的轮次导航。'
