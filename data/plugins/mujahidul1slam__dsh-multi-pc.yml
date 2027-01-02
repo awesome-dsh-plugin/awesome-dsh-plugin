@@ -1,0 +1,7 @@
+url: https://github.com/mujahidul1slam/dsh-multi-pc
+name: mujahidul1slam/dsh-multi-pc
+category: remote
+tarball: https://github.com/mujahidul1slam/dsh-multi-pc/releases/download/v1.0.0/dsh-multi-pc-1.0.0.tgz
+description:
+  en: Multi-PC sync and live remote workspace over an Ed25519/X25519/AES-256-GCM P2P link (LAN discovery, Tailscale, or Cloudflare Quick Tunnel) with 5-category DSH state sync (sessions, plugins, skills, settings, credentials), remote file editor, remote Git and terminal, 3-way folder mirroring, a Multi-PC sidebar panel, and 12 peer remote-workspace agent tools.
+  zh: 跨设备多机同步与实时远程工作区插件，基于 Ed25519/X25519/AES-256-GCM 端到端加密 P2P 链路（支持局域网发现、Tailscale 或 Cloudflare 临时隧道），提供会话、插件、技能、设置与凭据五类状态同步、远程文件编辑与终端、Git 查看、三向目录镜像、侧边栏面板及 12 个远程协作智能体工具。
