@@ -1,0 +1,7 @@
+url: https://github.com/XWOLF2022/dsh-reasoning-glow
+name: XWOLF2022/dsh-reasoning-glow
+category: ui
+description:
+  en: 'Adds a draggable, animated reasoning-effort slider to the DeepSeek Harness model menu, with a flowing gradient fill, twinkling sparkles, keyboard controls and a colour-coded composer label for the supported levels.'
+  zh: '在 DeepSeek Harness 的模型菜单中加入可拖动的推理等级动画滑块，提供流动渐变填充、闪烁星点、键盘调节，并同步点亮输入框的档位文字；档位范围跟随当前模型支持的能力。'
+icon: https://raw.githubusercontent.com/XWOLF2022/dsh-reasoning-glow/main/assets/icon-180.png
