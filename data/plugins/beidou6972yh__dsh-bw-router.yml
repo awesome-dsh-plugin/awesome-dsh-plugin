@@ -3,5 +3,5 @@ name: beidou6972yh/dsh-bw-router
 category: model
 tarball: https://github.com/beidou6972yh/dsh-bw-router/releases/download/v1.0.3.18/dsh-bw-router-0.2.8.tgz
 description:
-  en: 'WB-GearPilot v0.2.8 — plan a task into stages, assign the right model per stage, and switch models inside one session without losing context; per-stage model choices are honoured when the plan is regenerated (request-level pinning, never written to disk) and costs are either stated or explicitly unavailable, never guessed.'
-  zh: 'WB-GearPilot（WB驭档·模型智能换挡系统）——把任务拆成分段、按段挑模型，并在同一会话内切换模型而不丢上下文；成本要么给出依据、要么明示不可用，绝不编数。'
+  en: 'WB Router — see the plan before your agent spends. Splits a task into stages, picks a model per stage, switches models inside one session without losing context, and shows the plan before anything is sent. Costs are stated when prices are known and marked unavailable otherwise, never guessed.'
+  zh: 'WB Router——先看计划，你点头才执行。把任务拆成分段、按段挑模型，并在同一会话内切换模型而不丢上下文；价格已知时展示，未知时明示不可用，不猜数。'
