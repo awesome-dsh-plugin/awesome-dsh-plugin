@@ -1,0 +1,6 @@
+url: https://github.com/Anliways/dsh-force-square
+name: Anliways/dsh-force-square
+category: theme
+description:
+  en: Forces every corner in the DeepSeek Harness UI to a right angle with one global CSS rule, stacking with any theme.
+  zh: 一行全局 CSS 把 DeepSeek Harness 界面每一个圆角压成直角，与任何主题叠加使用。
