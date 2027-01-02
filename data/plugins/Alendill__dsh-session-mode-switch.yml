@@ -1,0 +1,6 @@
+url: https://github.com/Alendill/dsh-session-mode-switch
+name: Alendill/dsh-session-mode-switch
+category: session
+description:
+  en: Adds a composer mode dropdown styled after the native permission picker to hot-switch the Agent preset of the current conversation, with /session-mode and the session_switch tool for switching modes and permission presets.
+  zh: 在输入框工具行加入仿原生权限选择器的模式下拉，用于热切换当前对话的 Agent 预设；同时提供 /session-mode 与 session_switch 工具，仍可调整模式及权限预设。
