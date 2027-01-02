@@ -1,0 +1,6 @@
+url: https://github.com/holderlink/dsh-text-doctor
+name: holderlink/dsh-text-doctor
+category: tools
+description:
+  en: "Check text files for BOM, GBK/UTF-8 mismatches, mojibake, U+FFFD replacement characters, and mixed CRLF/LF line endings."
+  zh: "查文本文件的编码：BOM、GBK、乱码、U+FFFD 替换字符、CRLF/LF 混用。"
