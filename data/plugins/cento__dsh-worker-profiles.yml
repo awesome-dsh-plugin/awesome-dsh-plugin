@@ -1,0 +1,7 @@
+url: https://github.com/cento/dsh-worker-profiles
+name: cento/dsh-worker-profiles
+category: workflow
+description:
+  en: 'Global library of specialized worker teams for DSH: define profiles with orchestrator guidance and up to 16 named roles, each binding its own model, reasoning effort, fresh or fork context, optional agent preset, JSON outputSchema, and read-only or custom tool policy. Exposes role_run for parallel role-based delegation and worker_profile for inspection, while guarding generic delegation tools against unconfigured models. Includes a Settings editor with searchable model menus, JSON Schema presets, draft role testing with schema validation, LLM profile generation from project descriptions, built-in templates (Developer, Code Review, Research, Writing), workspace defaults, in-session overrides, recent role_run history, and en/it/zh localization. Pure Node ESM with zero runtime dependencies and atomic JSON storage.'
+  zh: 'DSH 全局专业 Worker 团队配置库：可定义带编排器指导及最多 16 个命名角色的配置，每个角色独立绑定模型、推理强度、新建或分叉上下文、可选 Agent 预设、JSON outputSchema 及只读或自定义工具策略。通过 role_run 支持按角色并行委派、worker_profile 支持只读查询，并拦截未配置模型的通用委派调用。内置设置页面提供可搜索模型菜单、JSON Schema 预设、带 Schema 校验的草稿角色测试、根据项目描述由 LLM 自动生成配置、内置模板（Developer、Code Review、Research、Writing）、工作区默认与会话内切换、近期 role_run 执行记录，以及 en/it/zh 多语言支持。纯 Node ESM 零运行时依赖，使用原子化 JSON 存储。'
+icon: https://raw.githubusercontent.com/cento/dsh-worker-profiles/main/docs/icon.png
