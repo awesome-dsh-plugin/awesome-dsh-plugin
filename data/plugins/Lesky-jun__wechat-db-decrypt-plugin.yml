@@ -1,0 +1,7 @@
+url: https://github.com/Lesky-jun/wechat-db-decrypt-plugin
+name: Lesky-jun/wechat-db-decrypt-plugin
+category: tools
+description:
+  en: Decrypt your own local Linux WeChat 4.x database and query or export chat records.
+  zh: 解密本机 Linux 原生微信 4.x 中自己账号的数据库，并按聊天、时间或发送者查询和导出聊天记录。
+tarball: https://github.com/Lesky-jun/wechat-db-decrypt-plugin/releases/download/v0.1.0/dsh-plugin-wechat-db-decrypt-0.1.0.tgz
