@@ -1,0 +1,6 @@
+url: https://github.com/439436269-ctrl/dsh-open-folder-vscode
+name: 439436269-ctrl/dsh-open-folder-vscode
+category: ui
+description:
+  en: 'Adds an "Open folder in VS Code" action when you right-click a folder path link in DSH chat. The folder must exist inside the current Session workspace.'
+  zh: '在 DSH 对话中右键文件夹路径链接时，增加“用 VS Code 打开文件夹”动作，通过 DSH 内置应用启动通道打开当前 Session 工作区内已存在的目录。'
