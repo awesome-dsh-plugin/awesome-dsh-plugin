@@ -2,7 +2,7 @@ url: https://github.com/uinsun/dsh-wentian-notepad
 name: uinsun/dsh-wentian-notepad
 category: ui
 icon: https://raw.githubusercontent.com/uinsun/dsh-wentian-notepad/main/icon-180.png
-tarball: https://github.com/uinsun/dsh-wentian-notepad/releases/download/v2.5.0/dsh-wentian-notepad-2.5.0.tgz
+tarball: https://github.com/uinsun/dsh-wentian-notepad/releases/download/v2.6.0/dsh-wentian-notepad-2.6.0.tgz
 description:
-  en: Adds a sidebar project notepad to DeepSeek Harness that records prompts, offers a copy-ready next-prompt suggestion, and synthesizes the whole project into a six-part brief for tracing decisions and handing work to an AI agent, written only to the newest prompt row of a seven-column A4 Excel workbook.
-  zh: 在 DeepSeek Harness 左侧栏提供项目记事本，自动记录提示词，生成可直接复制发送的下一次提问建议；对整个项目的全部提示词做输入分诊与六部分智能归纳（项目目标、最终有效要求、思路与决策演进、交付物与验收、风险约束待办、给AI智能体的交接提示），只在七列 A4 竖版 Excel 的最新一条提示词行写入。
+  en: Adds a sidebar project notepad to DeepSeek Harness, installed and managed through the current DSH profile while workspaces hold only notepad data, state and Excel. It records prompts, offers a copy-ready next-prompt suggestion, and synthesizes the whole project into a six-part brief for tracing decisions and handing work to an AI agent, written only to the newest prompt row of a seven-column A4 Excel workbook.
+  zh: 在 DeepSeek Harness 左侧栏提供项目记事本，由当前 DSH profile 插件系统安装和管理，工作区只保存记事本数据、状态与 Excel；自动记录提示词，生成可直接复制发送的下一次提问建议，并对整个项目的全部提示词做输入分诊与六部分智能归纳（项目目标、最终有效要求、思路与决策演进、交付物与验收、风险约束待办、给AI智能体的交接提示），只在七列 A4 竖版 Excel 的最新一条提示词行写入。
