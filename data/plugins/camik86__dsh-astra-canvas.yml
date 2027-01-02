@@ -1,0 +1,8 @@
+url: https://github.com/camik86/dsh-astra-canvas
+tarball: https://github.com/camik86/dsh-astra-canvas/releases/latest/download/dsh-astra-canvas.tgz
+name: camik86/dsh-astra-canvas
+category: ui
+icon: https://raw.githubusercontent.com/camik86/dsh-astra-canvas/main/assets/icon-256.png
+description:
+  en: Renders flowcharts, relationship diagrams, charts, sortable tables and sandboxed interactive HTML widgets inline in DSH replies, with a ChatGPT Intelligent UI and WorkBuddy-style visual experience; frameless and transparent by default and theme-aware.
+  zh: 在 DSH 回复中内联渲染流程图、关系图、图表、可排序表格和隔离 HTML 交互小组件，提供类似 ChatGPT Intelligent UI 与 WorkBuddy 的可视化体验；默认无框透明并跟随 DSH 主题。
