@@ -1,0 +1,7 @@
+url: https://github.com/rumoz/dsh-tinyasr-voice
+name: rumoz/dsh-tinyasr-voice
+category: voice
+description:
+  en: 'Local speech-to-text for the DeepSeek Harness composer with TinyASR: 38 on-demand language packs covering 75 languages and script variants, with an interface in 8 languages.'
+  zh: '通过 TinyASR 为 DeepSeek Harness 输入框提供本地语音转文字：38 个按需下载的语言包，覆盖 75 种语言和文字变体，界面支持 8 种语言。'
+tarball: https://github.com/rumoz/dsh-tinyasr-voice/releases/download/v1.5.0/dsh-tinyasr-voice-1.5.0.tgz
