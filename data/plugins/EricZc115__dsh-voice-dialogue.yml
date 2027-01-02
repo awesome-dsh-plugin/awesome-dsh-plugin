@@ -1,0 +1,7 @@
+url: https://github.com/EricZc115/dsh-voice-dialogue
+name: EricZc115/dsh-voice-dialogue
+category: voice
+description:
+  en: 'Hands-free voice dialogue mode for DeepSeek Harness: automatically listens, sends the transcript, and reads assistant replies aloud.'
+  zh: '面向 DeepSeek Harness 的免提交互语音对话模式：自动监听、发送语音转写文字，并朗读助手回复。'
+tarball: https://github.com/EricZc115/dsh-voice-dialogue/releases/download/v1.3.0/dsh-voice-dialogue-1.3.0.tgz
