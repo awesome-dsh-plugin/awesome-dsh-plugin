@@ -1,0 +1,7 @@
+url: https://github.com/hali886/dsh-newapi-bridge
+name: hali886/dsh-newapi-bridge
+category: model
+description:
+  en: Exposes the signed-in DeepSeek Harness free models through a local OpenAI-compatible New API bridge with automatic channel and market-price sync.
+  zh: 通过本机 OpenAI 兼容接口把 DeepSeek Harness 免费版模型接入 New API，支持渠道与市场价格自动同步。
+icon: https://raw.githubusercontent.com/hali886/dsh-newapi-bridge/main/icon.png
