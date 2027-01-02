@@ -1,0 +1,8 @@
+url: https://github.com/donkj/dsh-plugin-solidworks
+name: donkj/dsh-plugin-solidworks
+category: tools
+description:
+  en: Drive local SOLIDWORKS 2025 from DeepSeek Harness to model parts, create native drawings, and export PNG and PDF files, with a SolidWorks sidebar studio.
+  zh: 让 DeepSeek Harness 直接驱动本机 SOLIDWORKS 2025 建模、生成原生工程图并导出 PNG/PDF，并在左侧栏提供 SolidWorks 制图工作台。
+icon: https://raw.githubusercontent.com/donkj/dsh-plugin-solidworks/main/docs/icon.png
+tarball: https://github.com/donkj/dsh-plugin-solidworks/releases/download/v1.0.0/dsh-plugin-solidworks-1.0.0.tgz
