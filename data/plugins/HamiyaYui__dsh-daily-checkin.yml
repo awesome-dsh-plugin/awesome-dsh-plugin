@@ -1,0 +1,7 @@
+url: https://github.com/HamiyaYui/dsh-daily-checkin
+name: HamiyaYui/dsh-daily-checkin
+category: usage
+description:
+  en: 'DSH 0.3 compatibility fork of the daily check-in plugin for Kuro Games (Wuthering Waves, Punishing Gray Raven), Skland (Arknights, Endfield) and NTE, with scheduled runs and optional QQ notifications.'
+  zh: '每日签到插件的 DSH 0.3 兼容分支，支持库街区（鸣潮/战双）、森空岛（明日方舟/终末地）和塔吉多的每日签到，可定时运行并可选推送到 QQ。'
+tarball: https://github.com/HamiyaYui/dsh-daily-checkin/releases/download/v0.2.1-dsh03.1/dsh-daily-checkin-0.2.1-dsh03.1.tgz
