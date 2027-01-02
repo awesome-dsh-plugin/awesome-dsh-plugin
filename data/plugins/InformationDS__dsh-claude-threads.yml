@@ -1,0 +1,6 @@
+url: https://github.com/InformationDS/dsh-claude-threads
+name: InformationDS/dsh-claude-threads
+category: workflow
+description:
+  en: 'Adds a project workspace to DeepSeek Harness where a coordinator delegates work to persistent subagent discussion threads, with shared memory, per-session model selection, optional worktrees, and file artifact verification.'
+  zh: '为 DeepSeek Harness 增加项目工作区：总控把工作分给持久讨论串及其后代子代理，支持共享记忆、按会话选择模型、可选独立工作树与产物文件核验。'
