@@ -1,0 +1,7 @@
+url: https://github.com/xinranmn-wq/dsh-usage-calendar
+name: xinranmn-wq/dsh-usage-calendar
+category: usage
+tarball: https://github.com/xinranmn-wq/dsh-usage-calendar/releases/latest/download/dsh-usage-calendar.tgz
+description:
+  en: A lightweight DSH sidebar usage calendar with a 7–90 day heatmap, peak/off-peak countdown, estimated daily cost, wallet balance, and selectable token totals.
+  zh: 轻量的 DSH 侧栏用量日历：7–90 天热力图、峰谷倒计时、今日估算费用、余额和可切换的 Token 总量显示。
