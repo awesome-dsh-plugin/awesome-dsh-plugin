@@ -1,0 +1,7 @@
+url: https://github.com/yanxiu0614/insite-browser
+name: yanxiu0614/insite-browser
+category: browser
+description:
+  en: "Browses self-hosted and intranet web apps from outside through one authenticated page, mirroring each target under a path prefix with per-target cookie jars, desktop/mobile device views and an SSRF-hardened address policy."
+  zh: "在一个带认证的网页里从外部浏览内网与自托管应用，把目标站点镜像到路径前缀下，按目标隔离 Cookie 会话，支持手机/桌面双视图与 SSRF 地址加固。"
+icon: https://raw.githubusercontent.com/yanxiu0614/insite-browser/main/assets/icon-180.png
