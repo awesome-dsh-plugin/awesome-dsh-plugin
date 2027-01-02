@@ -1,0 +1,6 @@
+url: https://github.com/Mr54233/dsh-shadow-reader
+name: Mr54233/dsh-shadow-reader
+category: tools
+description:
+  en: Shows local TXT and EPUB books as a single line in the DeepSeek Harness message composer tool row, with chapter navigation, search, configurable keyboard and mouse shortcuts, a boss key, and per-book progress.
+  zh: 在 DeepSeek Harness 消息输入框工具行以单行显示本地 TXT 和 EPUB 书籍，支持章节导航与搜索、可配置的键盘和鼠标快捷键、老板键和按书保存的阅读进度。
