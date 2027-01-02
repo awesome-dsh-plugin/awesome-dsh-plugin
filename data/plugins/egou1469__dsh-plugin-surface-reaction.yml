@@ -1,0 +1,6 @@
+url: https://github.com/egou1469/dsh-plugin-surface-reaction
+name: egou1469/dsh-plugin-surface-reaction
+category: tools
+description:
+  en: 'Materials computation workbench for DeepSeek Harness that helps enumerate adsorbate structures, prepare VASP and CI-NEB job packages, screen convergence, and organize free-energy and catalytic data locally.'
+  zh: '材料计算工作台：在 DSH 中构建吸附结构、生成 VASP 与 CI-NEB 作业包、筛查收敛结果，并在本地整理自由能和催化计算数据。'
