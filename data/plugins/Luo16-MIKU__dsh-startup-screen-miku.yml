@@ -1,0 +1,6 @@
+url: https://github.com/Luo16-MIKU/dsh-startup-screen-miku
+name: Luo16-MIKU/dsh-startup-screen-miku
+category: ui
+description:
+  en: 'Miku-themed six-act startup animation for DeepSeek Harness: teal-and-crimson light and dark themes, 18 bundled Japanese/English/Chinese RVC voice lines, 0.5x-3.0x synced playback speed, a pure SVG/CSS holographic vinyl finale, adjustable vinyl visuals, and a local preview workbench with pause and live parameter tuning.'
+  zh: '初音未来主题的六幕可交互 DeepSeek Harness 启动动画：青绿×绯红双主题，随包 18 条日/英/中 RVC 语音母带，0.5×–3.0× 同步变速，纯 SVG/CSS 绘制的全息黑胶终幕与可调黑胶特效，以及支持暂停和实时调参的本地预览工作台。'
