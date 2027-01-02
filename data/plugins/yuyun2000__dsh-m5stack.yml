@@ -1,0 +1,8 @@
+url: https://github.com/yuyun2000/dsh-m5stack
+name: yuyun2000/dsh-m5stack
+category: tools
+description:
+  en: M5Stack documentation, UIFlow2 development and public firmware discovery for DeepSeek Harness, with five skills and the official M5Stack documentation MCP.
+  zh: 为 DeepSeek Harness 提供 M5Stack 文档检索、UIFlow2 开发与公开固件查询，包含五个技能和 M5Stack 官方文档 MCP。
+icon: https://raw.githubusercontent.com/yuyun2000/dsh-m5stack/main/icon.png
+tarball: https://github.com/yuyun2000/dsh-m5stack/releases/download/v1.1.0/dsh-m5stack-1.1.0.tgz
