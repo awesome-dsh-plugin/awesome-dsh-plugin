@@ -1,0 +1,7 @@
+url: https://github.com/bocai1024/dsh-todo-scheduler
+name: bocai1024/dsh-todo-scheduler
+category: workflow
+description:
+  en: 'Adds a built-in todo panel with session selection and automatic schedule sync to DeepSeek Harness.'
+  zh: '在 DeepSeek Harness 内提供待办面板，支持选择会话并自动同步为日程任务。'
+icon: https://raw.githubusercontent.com/bocai1024/dsh-todo-scheduler/main/assets/icon-180.png
