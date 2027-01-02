@@ -2,5 +2,5 @@ url: https://github.com/y-Adrian/better-green
 name: y-Adrian/better-green
 category: theme
 description:
-  en: Better Green (Bean Green) theme bundle with five named styles — Bean Green, Celadon, Slate, Tea and Mist — each in light and dark (ten registered themes), WCAG AA contrast, accent and syntax presets, JSON export and import, and a bilingual settings page.
-  zh: 豆沙绿（Better Green）主题包：豆沙绿、青瓷、黛青、茶白、雾灰五套风格 × 浅深色共 10 款注册主题，通过 WCAG AA 文字对比度校验，支持强调色与语法配色预设、JSON 导入导出和中英文设置页。
+  en: Better Green (Bean Green) theme bundle with five named styles — Bean Green, Celadon, Slate, Tea and Mist — each in light and dark (ten registered themes), WCAG AA contrast, accent and syntax presets, JSON export and import, a bilingual settings page, and a bilingual project site with macOS Terminal and iTerm2 palette downloads.
+  zh: 豆沙绿（Better Green）主题包：豆沙绿、青瓷、黛青、茶白、雾灰五套风格 × 浅深色共 10 款注册主题，通过 WCAG AA 文字对比度校验，支持强调色与语法配色预设、JSON 导入导出、中英文设置页，以及可下载 macOS Terminal / iTerm2 配色的中英文项目主页。
