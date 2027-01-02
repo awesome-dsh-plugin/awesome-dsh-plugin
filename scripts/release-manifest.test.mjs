@@ -29,3 +29,65 @@ test('new install URLs cannot inherit the old version or host range; counts reta
   assert.equal(updated.githubReleaseDownloads, 7000)
   assert.deepEqual(releaseMetadataFor(entry, undefined), {})
 })
+
+const floating = { ...entry, tarball: entry.url + '/releases/latest/download/plugin.tgz', preferTarball: true }
+const latest = (tag = 'v1.3.0', id = 10) => ({ tag_name: tag, draft: false, prerelease: false,
+  assets: [{ name: 'plugin.tgz', state: 'uploaded', id }] })
+const packageFacts = version => ({ name: 'plugin', version, dsh: { bundle: { patch: './cordis.patch.yml' } } })
+const json = (value, status = 200) => new Response(JSON.stringify(value), { status })
+
+test('latest Release resolves only a stable same-repo exact uploaded asset', async () => {
+  const { resolveLatestRelease } = await import('./lib/release-manifest.mjs')
+  assert.deepEqual(resolveLatestRelease(floating, latest()), {
+    tag: 'v1.3.0', assetId: 10, tarball: entry.url + '/releases/download/v1.3.0/plugin.tgz',
+    url: 'https://raw.githubusercontent.com/owner/plugin/v1.3.0/package.json',
+  })
+  for (const release of [null, { ...latest(), draft: true }, { ...latest(), prerelease: true },
+    { ...latest(), assets: [] }, { ...latest(), assets: [{ ...latest().assets[0], name: 'other.tgz' }] },
+    { ...latest(), assets: [{ ...latest().assets[0], state: 'new' }] }, latest('../bad')])
+    assert.equal(resolveLatestRelease(floating, release), null)
+  assert.equal(resolveLatestRelease({ ...floating, tarball: floating.tarball.replace('/owner/', '/other/') }, latest()), null)
+})
+
+test('floating manifest follows new tags despite an unchanged install URL; credentials stay on API host', async () => {
+  const { probeLatestManifest } = await import('./lib/release-manifest.mjs')
+  let tag = 'v1.3.0', id = 10, checkedAt = '2027-01-02T00:00:00Z'
+  const calls = []
+  const request = async (url, options) => {
+    calls.push([url, options])
+    return url.startsWith('https://api.github.com/') ? json(latest(tag, id)) : json(packageFacts(tag.slice(1)))
+  }
+  const first = await probeLatestManifest(floating, undefined, { request, token: 'secret', now: () => checkedAt })
+  assert.equal(first.manifest.version, '1.3.0')
+  assert.equal(releaseMetadataFor(floating, first).releaseManifest.version, '1.3.0')
+  assert.match(calls[0][0], /repos\/owner\/plugin\/releases\/latest$/)
+  assert.equal(calls[0][1].headers.authorization, 'Bearer secret')
+  assert.equal(calls[1][1].headers, undefined)
+  assert.equal(calls[1][1].redirect, 'error')
+  tag = 'v1.4.0'; id = 11; checkedAt = '2027-01-03T00:00:00Z'
+  const second = await probeLatestManifest(floating, first.manifest, { request, now: () => checkedAt })
+  assert.equal(second.manifest.version, '1.4.0')
+  assert.equal(second.manifest.tarball, first.manifest.tarball)
+  assert.notEqual(second.manifest.resolvedTarball, first.manifest.resolvedTarball)
+  assert.equal(releaseMetadataFor(floating, second).releaseManifest.version, '1.4.0')
+  assert.equal(releaseMetadataFor({ ...floating, tarball: floating.tarball.replace('plugin.tgz', 'other.tgz') }, second).releaseManifest, undefined)
+  assert.equal(releaseMetadataFor(floating, { manifest: { ...second.manifest, resolvedTarball: second.manifest.resolvedTarball.replace('/owner/', '/else/') } }).releaseManifest, undefined)
+  assert.equal(releaseMetadataFor(floating, { manifest: { ...facts, tarball: floating.tarball } }).releaseManifest, undefined)
+})
+
+test('latest failures retain only verified observations, never inherit a version after release changes', async () => {
+  const { probeLatestManifest } = await import('./lib/release-manifest.mjs')
+  const first = await probeLatestManifest(floating, null, {
+    request: async url => json(url.includes('api.github.com') ? latest() : packageFacts('1.3.0')),
+    now: () => '2027-01-02T00:00:00Z',
+  })
+  const prev = first.manifest
+  const run = request => probeLatestManifest(floating, prev, { request })
+  assert.deepEqual((await run(async () => json({}, 503))).manifest, prev)
+  assert.equal((await run(async () => json({}, 404))).manifest, null)
+  assert.equal((await run(async () => json({ ...latest(), assets: [] }))).manifest, null)
+  assert.deepEqual((await run(async url => url.includes('api.github.com') ? json(latest()) : json({}, 503))).manifest, prev)
+  assert.equal((await run(async url => url.includes('api.github.com') ? json(latest('v1.4.0', 11)) : json({}, 503))).manifest, null)
+  assert.equal((await run(async url => url.includes('api.github.com') ? json(latest('v1.4.0', 11)) : json(packageFacts('1.3.0')))).manifest, null)
+  assert.equal((await run(async url => url.includes('api.github.com') ? json(latest('v1.3.0', 12)) : json({}, 503))).manifest, null)
+})
