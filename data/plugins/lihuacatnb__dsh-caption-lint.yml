@@ -1,0 +1,6 @@
+url: https://github.com/lihuacatnb/dsh-caption-lint
+name: lihuacatnb/dsh-caption-lint
+category: tools
+description:
+  en: Adds a read-only caption_lint tool for dsh-motion projects that checks captions.display.json against narration.json for overlaps, flickering or lingering cards, over-dense text, orphaned connective fragments, and dropped or altered narration text.
+  zh: 增加只读的 caption_lint 工具，用于检查 dsh-motion 项目的字幕：对照 captions.display.json 与 narration.json，找出时间重叠、闪烁、停留过久、字数过密、孤悬连词片段，以及旁白漏字或改字。
