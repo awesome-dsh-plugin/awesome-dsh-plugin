@@ -165,6 +165,29 @@ export function tarballProblem(value) {
 // what it does.
 const ENTRY_KEYS = new Set(['url', 'name', 'category', 'description', 'icon', 'tarball', 'file'])
 
+/** Canonicalize a listing URL for duplicate checks.
+ *
+ * Scheme and host are case-insensitive (handled by `URL`), and GitHub
+ * owner/repo segments are case-insensitive. Subsequent path segments (such as
+ * branch names and monorepo subpaths), query strings, and fragments stay
+ * case-sensitive so distinct subpackages are not treated as duplicates.
+ */
+export function canonicalEntryUrl(rawUrl) {
+  let u
+  try {
+    u = new URL(rawUrl)
+  } catch {
+    return rawUrl.replace(/\/+$/, '')
+  }
+  const segments = u.pathname.replace(/\/+$/, '').split('/').filter(Boolean)
+  if (segments.length >= 2) {
+    segments[0] = segments[0].toLowerCase()
+    segments[1] = segments[1].toLowerCase()
+  }
+  const normalizedPath = segments.length ? `/${segments.join('/')}` : ''
+  return `${u.protocol}//${u.host}${normalizedPath}${u.search}${u.hash}`
+}
+
 /** Validate shape. Returns an array of human-readable problems (empty = ok). */
 export function validateEntries(entries) {
   const problems = []
@@ -184,8 +207,9 @@ export function validateEntries(entries) {
       problems.push(`${at}: "url" must be a https://github.com/owner/repo link`)
       continue
     }
-    if (seen.has(e.url)) problems.push(`${at}: duplicate url, already declared in ${seen.get(e.url)}`)
-    seen.set(e.url, at)
+    const normUrl = canonicalEntryUrl(e.url)
+    if (seen.has(normUrl)) problems.push(`${at}: duplicate url, already declared in ${seen.get(normUrl)}`)
+    seen.set(normUrl, at)
 
     const want = slugFor(e.url)
     if (e.file && path.basename(e.file, '.yml') !== want) {
@@ -269,6 +293,7 @@ export function dumpEntry(e) {
     LOCALE_CODES.filter((loc) => typeof e.description?.[loc] === 'string' && e.description[loc].trim()).map((loc) => [loc, e.description[loc]]),
   )
   const doc = { url: e.url, name: e.name, category: e.category, description }
+  if (e.icon) doc.icon = e.icon
   if (e.tarball) doc.tarball = e.tarball
   return yamlDump(doc, { lineWidth: -1, noRefs: true, quotingType: '"', forceQuotes: false })
 }
