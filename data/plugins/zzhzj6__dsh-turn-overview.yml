@@ -1,0 +1,6 @@
+url: https://github.com/zzhzj6/dsh-turn-overview
+name: zzzhzj6/dsh-turn-overview
+category: ui
+description:
+  en: Shows all conversation turn questions in a hover list beside the right-side turn rail, jumps to a selected turn, and animates the list when it closes.
+  zh: 将对话轮次刻度移到对话右侧，悬停时在刻度左侧的列表显示全部轮次问题，支持点击跳转，并在关闭时播放收回动画。
