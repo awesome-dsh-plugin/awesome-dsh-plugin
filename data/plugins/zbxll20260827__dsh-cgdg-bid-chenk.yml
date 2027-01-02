@@ -1,0 +1,7 @@
+url: https://github.com/zbxll20260827/dsh-cgdg-bid-chenk
+name: zbxll20260827/dsh-cgdg-bid-chenk
+category: skill
+description:
+  en: Adds a host skill for pre-submission compliance review of central SOE bid and proposal documents, covering prequalification, post-qualification, and responsiveness checks with P0/P1/P2 risk findings.
+  zh: 注册央企投标与应答文件提交前的合规自检技能，覆盖资格预审、资格后审与标内符合性审查，并输出 P0/P1/P2 风险清单。
+tarball: https://github.com/zbxll20260827/dsh-cgdg-bid-chenk/releases/download/v1.0.0/dsh-cgdg-bid-chenk-1.0.0.tgz
