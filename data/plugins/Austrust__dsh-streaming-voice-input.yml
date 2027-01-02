@@ -1,0 +1,8 @@
+url: https://github.com/Austrust/dsh-streaming-voice-input
+name: Austrust/dsh-streaming-voice-input
+category: voice
+description:
+  en: Hold a shortcut to dictate in Mandarin and English in DSH Web with live previews and a self-hosted GPU worker over SSH.
+  zh: 在 DSH Web 中按住快捷键进行中英听写，通过 SSH 连接自托管 GPU 主机，实时预览并在松键后将定稿插入草稿。
+icon: https://raw.githubusercontent.com/Austrust/dsh-streaming-voice-input/main/icon.png
+tarball: https://github.com/Austrust/dsh-streaming-voice-input/releases/download/v1.2.0/dsh-streaming-voice-input-1.2.0.tgz
