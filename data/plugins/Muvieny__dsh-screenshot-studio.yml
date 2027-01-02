@@ -1,0 +1,7 @@
+url: https://github.com/Muvieny/dsh-screenshot-studio
+name: Muvieny/dsh-screenshot-studio
+category: ui
+icon: https://raw.githubusercontent.com/Muvieny/dsh-screenshot-studio/main/assets/icon-180.png
+description:
+  en: "Windows screenshot action in the DSH composer + menu: hides the DSH window, lets you drag a screen region, and inserts the capture as an image attachment in the current draft without saving a local image file."
+  zh: "DSH 输入框＋菜单里的 Windows 截图插件：截图时自动让开 DSH 窗口，拖动框选屏幕区域后把截图直接放进当前草稿的图片附件，不保存本地截图文件。"
