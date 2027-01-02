@@ -2,7 +2,7 @@ url: https://github.com/chenlaoer288/dsh-intent-tree
 name: chenlaoer288/dsh-intent-tree
 category: session
 icon: https://raw.githubusercontent.com/chenlaoer288/dsh-intent-tree/main/docs/icon.png
-tarball: https://github.com/chenlaoer288/dsh-intent-tree/releases/download/v0.5.0/dsh-intent-tree-0.5.0.tgz
+tarball: https://github.com/chenlaoer288/dsh-intent-tree/releases/download/v0.6.0/dsh-intent-tree-0.6.0.tgz
 description:
-  en: Turn long sessions into a horizontal/vertical mainline & side-branch summary tree with DSH 0.4.0 official task-tree sync, segmented progress bar, trajectory jump, pinned intent anchors, compaction fidelity audit, handshake handoff pack, verbatim peek, and JSON snapshot import/export.
-  zh: 将百轮长会话提炼为横向/竖向主支线原意进程树，适配 DSH 0.4.0 并融合官方任务树与分段进度条，支持轨迹定位、原意锚点防遗忘守护、压缩保真度审计、回读握手交接包、无损原文透视、JSON 快照导入导出与跨屏独立浮窗。
+  en: Turn long sessions into a mainline & side-branch summary tree for DSH 0.2–0.4 (0.4.1-alpha.1 / 0.4.0-rc.2): 4-tab Settings Center with 5 languages + system auto-locale, interactive 13-term Glossary, granular layout/visibility & automation controls, official task-tree sync, pinned anchors, compaction fidelity audit & handshake handoff.
+  zh: 将百轮长会话提炼为横向/竖向主支线原意进程树，适配 DSH 0.4.1-alpha.1 / 0.4.0-rc.2：内置四标签设置中心（5国语言与跟随系统自动切换、13词条专有名词解释、全界面布局显示与自动化策略开关）、官方任务树融合、原意锚点防遗忘、压缩保真审计、回读握手交接包与跨屏浮窗。
