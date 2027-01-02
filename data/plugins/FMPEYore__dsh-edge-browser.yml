@@ -1,0 +1,8 @@
+url: https://github.com/FMPEYore/dsh-edge-browser
+name: FMPEYore/dsh-edge-browser
+category: browser
+description:
+  en: 'Microsoft Edge-only browser automation for DSH agents: 19 edge_* tools, semantic snapshots, trusted input, screenshots, and an interactive live sidebar watch panel.'
+  zh: '面向 DeepSeek Harness 的 Microsoft Edge 专用 Agent 浏览器：19 个 edge_* 工具、语义快照、真实输入、截图，以及可点击接管的右侧栏实时观察窗。'
+icon: https://raw.githubusercontent.com/FMPEYore/dsh-edge-browser/main/assets/icon-256.png
+tarball: https://github.com/FMPEYore/dsh-edge-browser/releases/download/v0.1.0/dsh-edge-browser-0.1.0.tgz
