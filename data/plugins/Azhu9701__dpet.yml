@@ -2,7 +2,7 @@ url: https://github.com/Azhu9701/dpet
 name: Azhu9701/dpet
 category: fun
 icon: https://raw.githubusercontent.com/Azhu9701/dpet/main/assets/icon.png
-tarball: https://github.com/Azhu9701/dpet/releases/download/v1.0.1/dsh-dpet-brawl-1.0.1.tgz
+tarball: https://github.com/Azhu9701/dpet/releases/download/v1.1.0/dsh-dpet-brawl-1.1.0.tgz
 description:
-  en: DPet lets AI invent weapons, design skills and improvise moves against friends in 3D duels. Play a twelve-chapter campaign and help write the story. MuJoCo training for virtual robots is limited to the separate local experimental build.
-  zh: D 宠大乱斗是一款具身智能娱乐仿真模拟器。你出个难题，AI 自己造武器、设计技能，和好友对战时还能临场出招。公开好友版含十二关剧情，欢迎共写故事。MuJoCo 虚拟机器人训练仅在本机实验版提供。
+  en: Let AI invent weapons, design skills and improvise moves against friends. Train three virtual bipeds to walk, stop and balance in the built-in MuJoCo simulator via DSH chat or the training panel, then compare replays.
+  zh: D 宠大乱斗，AI 自己造武器、设计技能、临场出招。在 DSH 对话里让 AI 训练自己的双足虚拟机器人，或直接打开内置 MuJoCo 仿真训练场，练走路、定点停步和抗推平衡，对比训练前后的回放。
