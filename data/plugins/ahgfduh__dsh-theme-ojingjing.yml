@@ -1,0 +1,8 @@
+url: https://github.com/ahgfduh/dsh-theme-ojingjing
+name: ahgfduh/dsh-theme-ojingjing
+category: theme
+description:
+  en: 'Theme and wallpaper plugin for DeepSeek Harness: a fixed 4K starfield wallpaper, a blue-white translucent glass-style interface, and clickable local-path capsules that copy the path or reveal it in the file manager. Includes a sidebar master toggle for the wallpaper and theme. Does not include a boot splash or modify DSH install files.'
+  zh: 'DeepSeek Harness 主题与壁纸插件：提供固定的 4K 星空壁纸、蓝白半透明毛玻璃界面和可交互的本地路径胶囊，可复制路径或在文件管理器中定位；左侧栏底部有主题总开关。不含开屏动画，也不改写 DSH 安装文件。'
+icon: https://raw.githubusercontent.com/ahgfduh/dsh-theme-ojingjing/main/assets/icon.png
+tarball: https://github.com/ahgfduh/dsh-theme-ojingjing/releases/download/v1.4.1/dsh-theme-ojingjing-v1.4.1.tgz
