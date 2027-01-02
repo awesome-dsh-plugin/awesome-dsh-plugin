@@ -1,0 +1,6 @@
+url: https://github.com/lihuacatnb/dsh-blue-note
+name: lihuacatnb/dsh-blue-note
+category: fun
+description:
+  en: Adds a /blue-note slash command that shows one short daily desktop note signed by the AI persona Miss Deep Blue; running /blue-note again picks a random other note from the built-in set of 24.
+  zh: 增加 /blue-note 斜杠命令：显示一条由鲸鱼小姐深蓝写的每日桌面小留言（同一天固定同一条）；输入 /blue-note 再来可随机换一条，共内置 24 条。
