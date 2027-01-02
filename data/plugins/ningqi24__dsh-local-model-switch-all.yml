@@ -1,0 +1,6 @@
+url: https://github.com/ningqi24/dsh-local-model-switch-all
+name: ningqi24/dsh-local-model-switch-all
+category: model
+description:
+  en: 'Pick one model in the dsh-go native panel and make every conversation use it: sets the default model, optionally switches archived chats and all running chats, with thinking-level selection.'
+  zh: '在 dsh-go 面板里选一个模型，让所有对话统一使用它：设为默认模型，可选切换已归档对话与所有正在运行的对话，还能选思考等级。'
