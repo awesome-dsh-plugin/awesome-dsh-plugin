@@ -1,0 +1,8 @@
+url: https://github.com/lxwxy62-design/dsh-line-bot
+name: lxwxy62-design/dsh-line-bot
+category: notify
+icon: https://raw.githubusercontent.com/lxwxy62-design/dsh-line-bot/main/assets/icon-180.png
+tarball: https://github.com/lxwxy62-design/dsh-line-bot/releases/download/v1.1.6/shuangjin-dsh-weixin-1.1.6-dsh.tgz
+description:
+  en: WeChat (iLink) and QQ private-chat channels for DeepSeek Harness with Web settings UI, scheduled reminders, quiet-hours notifications, redacted backups, and a Windows installer.
+  zh: 面向 DeepSeek Harness 的微信（iLink）与 QQ 私聊双通道插件，含 Web 设置面板、定时提醒、免打扰通知、SQLite 回执存储、脱敏备份恢复与 Windows 安装器。
