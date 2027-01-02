@@ -1,0 +1,6 @@
+url: https://github.com/chaunye/dsh-delegate-bridge
+name: chaunye/dsh-delegate-bridge
+category: workflow
+description:
+  en: Adds a dsh_delegate tool that hands a self-contained task to an isolated DSH headless worker and returns its final answer.
+  zh: 新增 dsh_delegate 工具，把自包含的任务交给独立的 DSH headless 工作进程并取回最终答复。
