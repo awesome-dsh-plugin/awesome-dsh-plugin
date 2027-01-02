@@ -1,0 +1,7 @@
+url: https://github.com/porodox-dev/porodox-preza
+name: porodox-dev/porodox-preza
+category: skill
+description:
+  en: Creates polished, editable PPTX and HTML presentation decks with 14 slide types, 10 themes, per-slide generated imagery, validation, and QA.
+  zh: 创建精美、可编辑的 PPTX 和 HTML 演示文稿，支持 14 种幻灯片类型、10 套主题、逐页生成配图、校验与质量检查。
+icon: https://raw.githubusercontent.com/porodox-dev/porodox-preza/main/assets/icon-180.png
