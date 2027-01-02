@@ -1,0 +1,6 @@
+url: https://github.com/qiao25700/dsh-meow-suite/tree/main/packages/meow-starmap
+name: qiao25700/dsh-meow-suite#meow-starmap
+category: ui
+description:
+  en: Draws a session's memory set as a zoomable two-dimensional star map.
+  zh: 把一场会话的记忆集画成可缩放的二维星图。

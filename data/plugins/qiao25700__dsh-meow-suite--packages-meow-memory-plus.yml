@@ -1,0 +1,6 @@
+url: https://github.com/qiao25700/dsh-meow-suite/tree/main/packages/meow-memory-plus
+name: qiao25700/dsh-meow-suite#meow-memory-plus
+category: memory
+description:
+  en: Seven-layer memory for DSH sessions, with keyword retrieval, project anchors, and as-of queries.
+  zh: 为 DSH 会话提供的七层记忆，带关键词检索、项目锚定与按时间点回溯查询。
