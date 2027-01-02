@@ -1,0 +1,8 @@
+url: https://github.com/ahgfduh/dsh-splash-whalefall
+name: ahgfduh/dsh-splash-whalefall
+category: ui
+description:
+  en: 'Cold-boot splash for DeepSeek Harness: plays a roughly 5-second sapphire-whale intro with sound as the desktop window opens while the rest of the app loads; Esc skips it, and at 3.6 seconds it switches to a starfield loop until the workspace is ready. Includes mute and playback-speed controls, a sidebar toggle, and 1080p/4K builds. On Windows desktop the plugin patches the local DSH startup files on first load so the splash plays from the first frame, and restores them when disabled or uninstalled.'
+  zh: 'DeepSeek Harness 冷启动开机动画：桌面窗口打开即播放约 5 秒的鲸鱼开场与音效，DSH 其余部分在后台加载；按 Esc 可跳过，3.6 秒后若未就绪则切换到星海循环等待，直到工作区可用。支持静音、播放倍速与侧栏开关，提供 1080p / 4K 版本。Windows 桌面版会在插件首次加载时自动修改本地 DSH 启动文件，让开屏从第一帧播放；停用或卸载时自动还原。'
+icon: https://raw.githubusercontent.com/ahgfduh/dsh-splash-whalefall/main/assets/icon.png
+tarball: https://github.com/ahgfduh/dsh-splash-whalefall/releases/download/v3.0.0/dsh-splash-whalefall-v3.0.0-1080p.tgz
