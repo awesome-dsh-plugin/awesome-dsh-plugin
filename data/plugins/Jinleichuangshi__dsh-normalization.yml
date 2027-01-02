@@ -1,0 +1,7 @@
+url: https://github.com/Jinleichuangshi/dsh-normalization
+name: Jinleichuangshi/dsh-normalization
+category: workflow
+description:
+  en: 'Clarifies requests before execution with native multiple-choice cards, a specification for approval, and Goal/todo synchronization; also adds a separate draft rewrite button.'
+  zh: '执行前用原生选择题卡澄清需求，生成可确认的规范稿并同步 Goal 与待办；另提供一个独立的草稿改写按钮。'
+icon: https://raw.githubusercontent.com/Jinleichuangshi/dsh-normalization/main/docs/icon-512.png
