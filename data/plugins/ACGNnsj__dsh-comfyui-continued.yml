@@ -1,0 +1,6 @@
+url: https://github.com/ACGNnsj/dsh-comfyui-continued
+name: ACGNnsj/dsh-comfyui-continued
+category: vision
+description:
+  en: 'Drive a local or remote ComfyUI server from DeepSeek Harness: comfyui_workflow, comfyui_skill, comfyui_object_info and comfyui_run tools, a workflow/asset/queue panel with graph-workflow extraction (whole, per component, or main flow), a load area, per-workflow skill packs, a companion skill, and a same-origin media proxy. Community continuation of dsh-comfyui, maintained for dsh 0.3.x and ComfyUI 0.49.'
+  zh: '让 DeepSeek Harness 的 Agent 驱动本地或远程 ComfyUI：comfyui_workflow、comfyui_skill、comfyui_object_info 与 comfyui_run 工具，工作流/资产/队列面板（图工作流提取：整体、按分量或主流程）、加载区、按工作流挂载的技能包、配套 skill 与同源媒体代理。dsh-comfyui 的社区延续版，面向 dsh 0.3.x 与 ComfyUI 0.49。'
