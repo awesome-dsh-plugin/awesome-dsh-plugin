@@ -2,5 +2,5 @@ url: https://github.com/qizhe0711-commits/dsh-model-order
 name: qizhe0711-commits/dsh-model-order
 category: ui
 description:
-  en: Adds a custom order for provider groups and models in DSH settings: drag rows or use the arrow buttons and keyboard to rearrange them, and the model picker follows the saved order.
+  en: 'Adds a custom order for provider groups and models in DSH settings: drag rows or use the arrow buttons and keyboard to rearrange them, and the model picker follows the saved order.'
   zh: 在 DSH 设置中自定义服务商分组与模型的顺序：可拖动，或用箭头按钮与键盘调整，模型选择器按保存后的顺序展示。
