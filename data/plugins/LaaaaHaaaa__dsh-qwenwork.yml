@@ -1,0 +1,6 @@
+url: https://github.com/LaaaaHaaaa/dsh-qwenwork
+name: LaaaaHaaaa/dsh-qwenwork
+category: model
+description:
+  en: 'QwenWork (千问办公) model provider for dsh: signs in with the desktop device flow, a PAT or an identity switch and calls the official OpenAI-compatible gateway, so tool calls, image input and usage pass through; adds the plan tiers as qwenwork provider models, keeps several accounts with automatic selection and background token refresh, lets each model declare text or image input, adds a task center that reads the official task list per account and starts or claims tasks in the browser or the desktop client, and normalises desktop-client request headers with an optional local trace log.'
+  zh: '把千问办公（QwenWork）接成 dsh 的模型提供方：支持桌面设备码、PAT 与身份切换登录，直连官方 OpenAI 兼容网关，工具调用、图片输入和 usage 都能透传；在 qwenwork 下提供套餐里的各档模型，支持多账号保存、自动选号与后台令牌续期，可逐模型声明文字或图片输入，新增按账号读取官方任务列表并可在浏览器或桌面客户端发起、领取奖励的任务中心，并统一补齐桌面客户端请求头、可选本地留痕。'
