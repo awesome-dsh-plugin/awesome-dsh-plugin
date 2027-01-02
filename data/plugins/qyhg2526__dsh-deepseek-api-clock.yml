@@ -2,6 +2,6 @@ url: https://github.com/qyhg2526/dsh-deepseek-api-clock
 name: qyhg2526/dsh-deepseek-api-clock
 category: ui
 description:
-  en: Adds an offline DeepSeek API off-peak/peak countdown beside the composer statistics, with a bundled 2026–2027 Chinese public-holiday calendar and a click-open schedule panel.
-  zh: 在输入框下方的会话统计旁显示 DeepSeek API 闲时/峰时倒计时，内置 2026–2027 年中国法定节假日日历，点击可查看时段规则、下次切换时间与日历覆盖情况。
+  en: Adds a DeepSeek API off-peak/peak countdown beside the composer statistics; it fetches the current and next year's Chinese holiday schedule online from holiday-cn, falls back to a bundled 2026–2027 calendar offline, and opens a panel with the next switch time, pricing rules, and data-update status.
+  zh: 在输入框下方的会话统计旁显示 DeepSeek API 闲时/峰时倒计时；运行时联网获取当年与下一年中国法定节假日安排（holiday-cn，内置 2026–2027 年日历离线兜底），点击可查看时段规则、下次切换时间与数据更新状态。
 icon: https://raw.githubusercontent.com/qyhg2526/dsh-deepseek-api-clock/main/assets/icon-180.png
