@@ -1,0 +1,6 @@
+url: https://github.com/xia-shangzhou/dsh-pet-remielle
+name: xia-shangzhou/dsh-pet-remielle
+category: fun
+description:
+  en: A floating 小蕾米 (Remielle) desktop pet in the DSH Web GUI that follows session activity to switch between idle, thinking, working and waiting animations, waves on hover or click, and can be dragged anywhere while playing left/right running animations based on drag direction.
+  zh: 在 DSH Web GUI 浮层里养一只小蕾米桌宠：跟随会话活动在待机、思考、干活、等待等动作间切换，悬停或点击时挥手，按住可拖到任意位置，并按拖动方向播放向左/向右的跑动动画。
