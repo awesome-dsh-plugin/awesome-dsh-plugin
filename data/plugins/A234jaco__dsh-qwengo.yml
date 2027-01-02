@@ -1,0 +1,6 @@
+url: https://github.com/A234jaco/dsh-qwengo
+name: A234jaco/dsh-qwengo
+category: model
+description:
+  en: Adds Qwen Go models as a DSH LLM provider in the model selector, with SMS/QR sign-in and encrypted local cookie storage.
+  zh: 将千问 Go 模型接入 DSH 模型选择器，支持短信/扫码登录并将 Cookie 加密保存在本机。
