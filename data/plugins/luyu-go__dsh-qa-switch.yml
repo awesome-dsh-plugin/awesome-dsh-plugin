@@ -1,0 +1,6 @@
+url: https://github.com/luyu-go/dsh-qa-switch
+name: luyu-go/dsh-qa-switch
+category: tools
+description:
+  en: Adds a bilingual read-only Q&A mode switch beside the composer that blocks mutating tools and queues interjections for the next turn.
+  zh: 在输入框旁添加中英双语只读问答模式开关，开启后禁用更改类工具并将插话排队到下一轮。
