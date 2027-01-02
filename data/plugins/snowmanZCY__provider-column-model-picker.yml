@@ -1,0 +1,7 @@
+url: https://github.com/snowmanZCY/provider-column-model-picker
+name: snowmanZCY/provider-column-model-picker
+category: ui
+description:
+  en: 'Replaces the composer model menu with a two-column panel: a narrow provider switcher on the left and a wider model list on the right, keeping model search and reasoning-effort selection in the same panel.'
+  zh: '把聊天输入栏的模型菜单改成两栏面板：左侧为供应商切换栏，右侧为更宽的模型列表，并在同一面板内保留模型搜索与推理等级选择。'
+icon: https://raw.githubusercontent.com/snowmanZCY/provider-column-model-picker/main/docs/icon-180.png
