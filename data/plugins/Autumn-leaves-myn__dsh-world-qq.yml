@@ -1,0 +1,6 @@
+url: https://github.com/Autumn-leaves-myn/dsh-world-qq
+name: Autumn-leaves-myn/dsh-world-qq
+category: identity
+description:
+  en: 'OneBot v11 QQ channel for dsh-world: routes whitelisted private and group chats into world sessions with image, voice transcription, file and sticker handling, a persistent send queue, and a configuration panel.'
+  zh: '为 dsh-world 提供 OneBot v11 QQ 通道：将白名单私聊和群聊接入世界会话，支持图片、语音转写、文件与表情处理、持久化发送队列和配置面板。'
