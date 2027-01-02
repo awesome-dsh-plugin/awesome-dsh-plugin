@@ -1,0 +1,6 @@
+url: https://github.com/omgfliper/dsh-plugin-api-balance
+name: omgfliper/dsh-plugin-api-balance
+category: ui
+description:
+  en: Adds an interactive wallet to the DSH composer footer that shows the signed-in DeepSeek account's available, topped-up, and granted balance beside the speed and context controls.
+  zh: 在 DSH 输入框底部、生成速度与上下文用量旁添加可交互的钱包，显示当前登录的 DeepSeek 账号的可用、充值和赠金余额。
