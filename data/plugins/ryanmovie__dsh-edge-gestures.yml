@@ -1,0 +1,6 @@
+url: https://github.com/ryanmovie/dsh-edge-gestures
+name: ryanmovie/dsh-edge-gestures
+category: ui
+description:
+  en: Mobile edge-swipe sidebar gestures for DeepSeek Harness, with a session-switch keyboard guard and three independent settings switches.
+  zh: DeepSeek Harness 手机端的侧栏边界滑动手势，含切换会话输入法守卫和三个独立设置开关。
