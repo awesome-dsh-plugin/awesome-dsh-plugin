@@ -1,0 +1,6 @@
+url: https://github.com/PHANTOM-NINE/dsh-gloss
+name: PHANTOM-NINE/dsh-gloss
+category: ui
+description:
+  en: "Select an English term in a DeepSeek Harness conversation for instant context-aware 2-4 character Chinese technical glosses, with zero model latency on the visible path, offline fallback, and zero config changes."
+  zh: "在 DeepSeek Harness 会话中选中英文词即查：整句语境消歧、2–4 字极简技术义、零延迟秒出，离线兜底且不改用户配置。"
