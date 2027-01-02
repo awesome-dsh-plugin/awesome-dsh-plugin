@@ -8960,7 +8960,7 @@ dsh plugin --profile web add dshmarket
 - [YaoQC-Ai/dsh-temporal-memory](https://github.com/YaoQC-Ai/dsh-temporal-memory) — 为 DSH 提供区分「何时发生」与「何时记下」的本地记忆：记录带事件起止、记录时间、精度与依据，修正以覆盖而非删除保留历史，日常日志承接「昨天／上周」这类模糊引用，只在消息涉及时点、已知概念或当前状态时才按预算注入召回。
 - [yb-zhai/agent-memory](https://github.com/yb-zhai/agent-memory) — 零依赖的 DSH 本地记忆系统：JSONL 召回引擎配可视化星云面板，可选叠加 Hindsight 做语义增强。
 - [yffo/dsh-engramory-recall](https://github.com/yffo/dsh-engramory-recall) — 给 Engramory 记忆库加本地 BM25 自动召回、写入闸门、静态体检与记忆面板。不联网、不起进程，默认不调模型；召回质量由仓库里的可复算基准量化。
-- [yhPrime/dsh-Engram](https://github.com/yhPrime/dsh-Engram) — 经验与技能引擎：左侧栏「经验库」控制台，注册 exp_record / exp_recall / exp_feedback / exp_consolidate / exp_type 五个工具，数据存本地 JSON 文件。可选的 Git 备份（配置远端前不启用）会把经验库推送到你指定的远端；GitHub 登录用设备码，或使用存在本机设置里的 token。
+- [yhPrime/dsh-Engram](https://github.com/yhPrime/dsh-Engram) — 忆痕 Engram v5：DeepSeek Harness 的本地记忆、经验、规则与技能插件。自持内核、可替换领域包与薄适配器，共享可追溯 GAM 图谱；持续语义联想召回（上下文丢失感知去重，压缩前不重复注入、丢失后按需重注）、按包数量自适应的工作台与 3D 星图；技能只检查不运行，规则按需召回＋待复核批准。
 - [yhPrime/dsh-exp-lib-provider](https://github.com/yhPrime/dsh-exp-lib-provider) — 需先安装 dsh-mnemon。经验库记忆空间 Provider（dsh-mnemon），同时注册 exp_recall / exp_record / exp_feedback / exp_type 工具。
 - [yihefeikong-rgb/dsh-cc-haha-dream](https://github.com/yihefeikong-rgb/dsh-cc-haha-dream) — DeepSeek Harness 自动做梦插件：后台定期回顾近期会话与记忆，整合去重、更新过时、删除矛盾、修剪索引，支持 hybrid/volume 自动触发、/dream 手动执行与设置面板配置。
 - [yihefeikong-rgb/dsh-cc-haha-memory](https://github.com/yihefeikong-rgb/dsh-cc-haha-memory) — DeepSeek Harness 持久记忆插件：记忆读写/检索工具、回合自动记录、项目作用域召回注入、管理界面，可非破坏导入 Claude Code 记忆。
