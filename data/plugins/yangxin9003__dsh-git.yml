@@ -1,0 +1,8 @@
+url: https://github.com/yangxin9003/dsh-git
+name: yangxin9003/dsh-git
+category: git
+description:
+  en: Git workspace tab for DeepSeek Harness with branch and sync status, changed files, staging, commits, split/inline/raw diffs with character-level highlights, a full-file toggle, previous/next change navigation, and Markdown, image and text previews.
+  zh: 在 DeepSeek Harness 右侧栏管理 Git 工作区：分支与同步状态、文件暂存与提交、带字符级高亮的并排/内联/原始 diff、完整文件开关与差异导航，以及 Markdown、图片和文本预览。
+icon: https://raw.githubusercontent.com/yangxin9003/dsh-git/main/assets/icon-180.png
+tarball: https://github.com/yangxin9003/dsh-git/releases/download/v1.0.0/dsh-git-1.0.0.tgz
