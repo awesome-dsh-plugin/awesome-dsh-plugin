@@ -1,0 +1,7 @@
+url: https://github.com/qzc1314/mcu-probe/tree/main/plugin
+name: qzc1314/mcu-probe#plugin
+category: dev
+icon: https://raw.githubusercontent.com/qzc1314/mcu-probe/main/docs/icon-180.png
+description:
+  en: 'Reads and drives a live STM32 board over ST-LINK from the command line: where the CPU is, why it crashed and on which source line, heap and pin state, and flashing. Windows only, with Keil and ST-LINK Utility installed.'
+  zh: '鍏嶅紑 Keil 鐣岄潰锛岀敤鍛戒护琛岀洿鎺ラ棶 STM32 鏉垮瓙鍦ㄥ共浠€涔堬細CPU 鍋滃湪鍝€佷负浠€涔堝穿骞跺畾浣嶅埌婧愮爜琛屻€佸爢鍜屽紩鑴氱姸鎬侊紝杩樿兘鐩存帴鐑у綍銆備粎 Windows锛岄渶瑁?Keil 鍜?ST-LINK Utility銆?
