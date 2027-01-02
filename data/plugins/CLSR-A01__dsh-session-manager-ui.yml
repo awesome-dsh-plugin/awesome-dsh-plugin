@@ -1,0 +1,6 @@
+url: https://github.com/CLSR-A01/dsh-session-manager-ui
+name: CLSR-A01/dsh-session-manager-ui
+category: session
+description:
+  en: Adds a sidebar session manager window for finding and restoring archived sessions, deleting sessions through local Trash, permanent cleanup, and batch actions.
+  zh: 在侧栏提供会话管理窗口，可查找和恢复已归档会话、把会话删除到本机回收站、永久清理，并支持批量操作。
