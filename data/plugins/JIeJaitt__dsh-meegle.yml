@@ -1,0 +1,6 @@
+url: https://github.com/JIeJaitt/dsh-meegle
+name: JIeJaitt/dsh-meegle
+category: workflow
+description:
+  en: Feishu Project (Meegle) requirements list for DeepSeek Harness with search, filters, and one-click session start from a requirement.
+  zh: 飞书项目（Meegle）需求单列表，支持搜索、筛选、排序，并可一键开始 DSH 会话处理需求。
