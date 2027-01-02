@@ -1,0 +1,7 @@
+url: https://github.com/L-aaaaaaa/dsh-jardias-memory
+name: L-aaaaaaa/dsh-jardias-memory
+category: memory
+description:
+  en: 'Human-controlled context memory and compaction for DeepSeek Harness: topic grouping, direction-aware summaries, multi-group archive proposals, verbatim recent-round retention, recall, and automatic compaction fallback.'
+  zh: '面向 DeepSeek Harness 的可控上下文记忆与压缩插件：话题分组、方向感知摘要、多组归档方案、保留最近原文分段、原文召回与自动压缩回退。'
+tarball: https://github.com/L-aaaaaaa/dsh-jardias-memory/releases/download/v0.2.0-beta.1/dsh-jardias-memory-0.2.0-beta.1.tgz
