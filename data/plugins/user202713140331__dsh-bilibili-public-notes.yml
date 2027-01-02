@@ -1,0 +1,7 @@
+url: https://github.com/user202713140331/dsh-bilibili-public-notes
+name: user202713140331/dsh-bilibili-public-notes
+category: docs
+description:
+  en: 'Bilibili study-course notes for DeepSeek Harness: watches Bilibili videos in the foreground browser or the Bilibili desktop client (including related-video and collection playback switches), classifies study courses in layers from title, description, uploader/category/tags, then video content, assigns a subject automatically, and generates a single-video Word knowledge note with native LaTeX equation typesetting and detailed worked examples from the full narration transcript, danmaku and comments. Notes pass an independent fact-check and revision pass before delivery to a new DSH session, and can sync to FlowUs after OAuth authorization. Windows only; local transcription requires a Python environment with faster-whisper and a model, session delivery depends on the dsh-memory-evolve plugin, and FlowUs sync requires separate OAuth (skipped automatically when not authorized).'
+  zh: 'B 站学习课程笔记：观察前台浏览器或哔哩哔哩桌面客户端（含相关推荐与合集连播切换）中的 B 站视频，按标题、简介、UP 主与分区标签、视频内容分层判断是否为学习课程，自动按学科归类，基于完整讲解转写、弹幕与评论生成带 LaTeX 原生公式排版和详细例题步骤的单视频 Word 知识笔记，经独立事实核查与修订后投递到新的 DSH 会话；OAuth 授权后可同步到 FlowUs。仅限 Windows；本地转写需要配置 faster-whisper 的 Python 环境与模型，会话投递依赖 dsh-memory-evolve 插件，FlowUs 同步需要单独 OAuth 授权（未授权自动跳过）。'
+tarball: https://github.com/user202713140331/dsh-bilibili-public-notes/releases/download/v0.4.0/dsh-bilibili-public-notes-0.4.0.tgz
