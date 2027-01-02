@@ -1,0 +1,6 @@
+url: https://github.com/davinwang/cross-review-plugin
+name: davinwang/cross-review-plugin
+category: workflow
+description:
+  en: 'Adds a Cross-Review mode in which independent read-only reviewer subagents on configured auxiliary models review the final answer of the main agent and exchange findings with it until issues are resolved or the round limit is reached.'
+  zh: '新增 Cross-Review 模式：由使用已配置辅助模型的独立只读评审子代理审查主 Agent 的最终回答，并与主 Agent 多轮交换意见，直到问题解决或达到轮数上限。'
