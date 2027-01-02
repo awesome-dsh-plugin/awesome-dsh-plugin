@@ -1,0 +1,6 @@
+url: https://github.com/wascf7057-alt/dsh-plugin-better-bilibili
+name: wascf7057-alt/dsh-plugin-better-bilibili
+category: tools
+description:
+  en: 'Better Bilibili: adds a DSH sidebar action that installs or updates a local, unofficial patch for the Windows Bilibili desktop client, and adds a player context-menu action that copies the current video link and hands it to DownKyi (current selected video only). Requires a separately installed and logged-in DownKyi. Official DownKyi project and former download page: https://github.com/yaobiao131/downkyicore (the upstream project announced in July 2026 that it had stopped maintenance and closed downloads). The client patch is not endorsed by Bilibili and may be overwritten by Bilibili updates.'
+  zh: '更好的B站：在 DSH 侧栏一键为 Windows 版哔哩哔哩桌面客户端安装或更新本地补丁，并在播放器右键菜单中复制当前视频链接交给哔哩下载姬（只解析当前选中的视频）。使用前需已单独安装并登录下载姬。下载姬官方项目与原发布页：https://github.com/yaobiao131/downkyicore （上游于 2026 年 7 月宣布停止维护并关闭下载）。此非官方客户端补丁与 B站官方无关，B站更新后可能被覆盖。'
