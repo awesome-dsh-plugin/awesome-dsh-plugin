@@ -1,0 +1,8 @@
+url: https://github.com/lxin97/dsh-pet-stock
+name: lxin97/dsh-pet-stock
+icon: https://raw.githubusercontent.com/lxin97/dsh-pet-stock/main/icon.png
+category: fun
+description:
+  en: 'A Windows desktop whale-girl pet for DSH: double-click pops up the latest Shanghai Composite Index level; single-click brings a minimized or background DSH window back to the front and keeps it maximized/full-screen.'
+  zh: '适用于 DSH 的 Windows 桌面鲸鱼娘桌宠：双击弹出上证指数最新点位；DSH 最小化或关闭到后台时，单击把窗口弹回前台，并保持原来的最大化/全屏。'
+tarball: https://github.com/lxin97/dsh-pet-stock/releases/download/v1.1.4/dsh-pet-stock-1.1.4.tgz
