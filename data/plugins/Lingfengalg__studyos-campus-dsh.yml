@@ -1,0 +1,7 @@
+url: https://github.com/Lingfengalg/studyos-campus-dsh
+name: Lingfengalg/studyos-campus-dsh
+category: workflow
+description:
+  en: Search selected textbooks and past exams locally, then optionally connect to StudyOS Campus to review flashcards and track study progress.
+  zh: 在本机检索自行导入的教材与历年卷，可选连接 StudyOS Campus 复习闪卡、记录学习进度。
+tarball: https://github.com/Lingfengalg/studyos-campus-dsh/releases/download/v1.0.1/studyos-campus-dsh-1.0.1.tgz
