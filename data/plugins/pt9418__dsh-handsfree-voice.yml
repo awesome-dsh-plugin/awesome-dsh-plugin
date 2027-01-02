@@ -1,0 +1,8 @@
+url: https://github.com/pt9418/dsh-handsfree-voice
+name: pt9418/dsh-handsfree-voice
+category: voice
+description:
+  en: Hands-free voice conversation with automatic send after a pause, spoken replies, and speech barge-in.
+  zh: 免按键语音对话：说话停顿后自动发送，回复自动朗读，开口可打断。
+icon: https://raw.githubusercontent.com/pt9418/dsh-handsfree-voice/main/assets/icon-180.png
+tarball: https://github.com/pt9418/dsh-handsfree-voice/releases/download/v0.1.0/dsh-handsfree-voice-0.1.0.tgz
