@@ -1,0 +1,7 @@
+url: https://github.com/Brath1024/dsh-global-file-search
+name: Brath1024/dsh-global-file-search
+category: ui
+description:
+  en: Adds a Ctrl+F (Cmd+F on macOS) overlay that searches local fixed-drive file and folder names and reveals the selected hit in Explorer on Windows. It scans read-only, never reads file contents, keeps the index in memory, and makes no network requests.
+  zh: 按 Ctrl+F（macOS 为 Cmd+F）打开浮层面板，按文件名或文件夹名搜索本地固定磁盘，回车在 Windows 资源管理器中定位；只读扫描，不读取文件内容，索引只保存在内存中，不联网。
+icon: https://raw.githubusercontent.com/Brath1024/dsh-global-file-search/master/assets/icon-180.png
