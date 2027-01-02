@@ -1,0 +1,7 @@
+url: https://github.com/fotianmoyin/dsh-gpp
+name: fotianmoyin/dsh-gpp
+category: ui
+description:
+  en: 'GPP (Genuine People Personalities) adds an OS-style home screen to DSH. GPP apps are shown as icons; each app is an executable Markdown task-list document with a runnable baseline. Clicking an icon or asking the agent launches the app. The package includes a survey app and an AI drawing canvas.'
+  zh: 'GPP（Genuine People Personalities）为 DSH 添加操作系统风格主屏。GPP 应用以图标展示；每个应用都是一份带可运行基线的可执行 Markdown 任务清单文档，点击图标或在对话中让 Agent 启动应用。内置调查问卷和 AI 画板。'
+tarball: https://github.com/fotianmoyin/dsh-gpp/releases/latest/download/gpp.tgz
