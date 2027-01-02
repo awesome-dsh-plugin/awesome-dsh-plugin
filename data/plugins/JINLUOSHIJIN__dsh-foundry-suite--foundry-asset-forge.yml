@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-asset-forge
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-asset-forge
+category: tools
+description:
+  en: 'Foundry asset forge for DSH game projects: plan deterministic SVG palette variants, generate them, audit names/sizes/duplicates, and build a SHA-256 asset registry.'
+  zh: 本地资产变体工坊：按 SVG 调色板计划生成变体（forge_plan → forge_variant），审计命名 / 体积 / 重复（forge_audit），并建立资产登记表（forge_ingest）。只做 SVG 换色与文件契约审计，不做位图烘焙或图集打包。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-asset-forge-0.2.0.tgz

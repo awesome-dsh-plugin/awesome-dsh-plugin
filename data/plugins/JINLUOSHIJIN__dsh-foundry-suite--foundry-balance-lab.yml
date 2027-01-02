@@ -1,0 +1,7 @@
+url: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/tree/main/foundry-balance-lab
+name: JINLUOSHIJIN/dsh-foundry-suite#foundry-balance-lab
+category: tools
+description:
+  en: 'Foundry balance lab: deterministic seeded Monte Carlo duels to check a target win-rate band (default 55-75%) and write balance-gate evidence. Tool: balance_simulate.'
+  zh: 数值平衡实验室：balance_simulate 用可复现种子跑蒙特卡洛对决，检查目标胜率区间（默认 55%–75%）并写 balance 门证据。透明玩具模型，报告结果时须注明假设。
+tarball: https://github.com/JINLUOSHIJIN/dsh-foundry-suite/releases/download/v0.2.0/foundry-balance-lab-0.2.0.tgz
