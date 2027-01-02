@@ -1,0 +1,8 @@
+url: https://github.com/yaozhibo200/dsh-mpython-blocks
+name: yaozhibo200/dsh-mpython-blocks
+category: tools
+description:
+  en: mPython graphical-block authoring studio for DeepSeek Harness (DSH 0.4.0-rc.2). Reads, edits and validates real .mxml projects step by step, shows before/after process snapshots, and opens finished projects in mPython.
+  zh: 面向 DeepSeek Harness（DSH 0.4.0-rc.2）的 mPython 图形化积木工程创作台。逐步读写和校验真实 .mxml 工程，展示每一步的前后快照，并用 mPython 打开成品。
+icon: https://raw.githubusercontent.com/yaozhibo200/dsh-mpython-blocks/main/assets/icon-180.png
+tarball: https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.6.0/dsh-mpython-blocks-3.6.0.tgz
