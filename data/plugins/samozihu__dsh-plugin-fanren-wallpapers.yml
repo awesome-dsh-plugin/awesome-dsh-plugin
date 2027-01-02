@@ -1,0 +1,7 @@
+url: https://github.com/samozihu/dsh-plugin-fanren-wallpapers
+name: samozihu/dsh-plugin-fanren-wallpapers
+category: theme
+description:
+  en: "A Fanren Xiu Xian Zhuan adaptive theme and wallpaper studio for the DSH web UI, bundling 99 wallpapers (4 curated stills/clip plus 95 character gallery stills in five sets) with real-time wallpaper color extraction, six one-click theme presets, translucent sidebar/composer/chat surfaces, seven desktop placement modes (including automatic blurred ambient wings for portraits), 3x3 focal alignment, multi-mood particles, a full-screen gallery with live DSH UI preview and hidden-item recovery, a floating quick-switch dock, shortcuts, uploads, local folder import, and wallpaper-engine discovery."
+  zh: "《凡人修仙传》自适应主题与壁纸插件，内置 99 张壁纸（4 张精选动/静态 + 95 张五集凡人图库 WebP），支持实时壁纸取色联动 DSH 主题令牌、6 套一键风格预设、浅/深色自适应半透明侧栏与对话底衬、7 种桌面排布模式（竖图自动启用模糊氛围衬底）、九宫格焦点定位、多风格粒子与微视差、全屏画廊（含模拟界面预览与隐藏恢复）、悬浮快切与快捷键，并支持上传、本机目录导入及壁纸引擎发现。"
+icon: https://raw.githubusercontent.com/samozihu/dsh-plugin-fanren-wallpapers/main/docs/icon.png
