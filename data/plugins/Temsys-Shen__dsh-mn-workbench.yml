@@ -1,0 +1,7 @@
+url: https://github.com/Temsys-Shen/dsh-mn-workbench
+name: Temsys-Shen/dsh-mn-workbench
+category: docs
+description:
+  en: Opens the MarginNote web viewer in the right sidebar, reads study sets from the local MarginNote Bridge, and sends text selections, mind-map cards and captured areas to the conversation.
+  zh: 在右侧栏打开 MarginNote 网页查看器，从本机 MarginNote Bridge 读取学习集，并把原文选区、脑图卡片与框选截图送进对话。
+icon: https://raw.githubusercontent.com/Temsys-Shen/dsh-mn-workbench/main/public/logo.png
