@@ -1,0 +1,6 @@
+url: https://github.com/zhaorcljj/dsh-agent-hub
+name: zhaorcljj/dsh-agent-hub
+category: workflow
+description:
+  en: 'Project-scoped multi-agent group chat: add DSH and ACP members to a room, run tasks serially or in parallel, and hand off conclusions to a session.'
+  zh: '工作区级多 Agent 群聊：在房间中添加 DSH 与 ACP 成员，支持串行或并行执行，并把讨论结论移交到会话。'
