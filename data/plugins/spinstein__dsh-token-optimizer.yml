@@ -1,0 +1,7 @@
+url: https://github.com/spinstein/dsh-token-optimizer
+name: spinstein/dsh-token-optimizer
+category: utility
+description:
+  en: 'DSH token report command plus a session-level tool-output budget. Spills oversized results to pointers and auto-activates on install with no manual toggle, so long sessions stay readable and within budget.'
+  zh: 'DSH 代币汇报命令与会话级工具输出预算。超大结果自动溢出到指针，安装后即自动生效、无需手动开关，让长会话保持可读并控制在预算内。'
+icon: https://raw.githubusercontent.com/spinstein/dsh-token-optimizer/main/assets/icon.svg
