@@ -1,0 +1,6 @@
+url: https://github.com/yuny08/dsh-plugin-source-guard
+name: yuny08/dsh-plugin-source-guard
+category: security
+description:
+  en: 'Human-in-the-loop security gate for DeepSeek Harness: when a managed root is active, writes inside it and shell, network and plugin actions are denied until a human approves each exact call; adds trust checks, self-protection, permanent or paused roots, a sidebar decision panel, in-conversation pause reminders, and a hash-chained audit log.'
+  zh: '面向 DeepSeek Harness 的人工审批安全闸门：托管根生效时，根内写入以及 shell、网络与插件操作需经人工逐次批准，否则会被拒绝；支持来源信任校验、自保护、长期或暂停的托管根、侧边栏决策面板、会话输入区暂停提醒和哈希链审计。'
