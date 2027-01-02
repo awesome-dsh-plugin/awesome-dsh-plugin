@@ -1,0 +1,7 @@
+url: https://github.com/XWIDE/dsh-x-wide-session-turn-eta
+name: XWIDE/dsh-x-wide-session-turn-eta
+category: ui
+description:
+  en: 'Live progress bar under the composer with a percentage and an estimated time left for the current DeepSeek Harness turn; this maintained fork of 778672151/dsh-session-turn-eta loads on DSH 0.3.0-rc.4.'
+  zh: '在输入框下方显示当前这一轮 DeepSeek Harness 任务的实时进度条、百分比与预计剩余时间；本维护分支 fork 自 778672151/dsh-session-turn-eta，兼容 DSH 0.3.0-rc.4 加载。'
+tarball: https://github.com/XWIDE/dsh-x-wide-session-turn-eta/releases/download/v0.6.0-xwide.1/dsh-x-wide-session-turn-eta-0.6.0-xwide.1.tgz
