@@ -1,0 +1,7 @@
+url: https://github.com/xiansuo/dsh-session-autoworkspace
+name: xiansuo/dsh-session-autoworkspace
+category: session
+description:
+  en: Creates a separate workspace folder for each new session and names it from the session title's keywords and timestamp.
+  zh: 为每个新会话自动创建独立的工作区文件夹，并按会话标题关键词和时间命名。
+tarball: https://github.com/xiansuo/dsh-session-autoworkspace/releases/download/v1.0.0/dsh-session-autoworkspace-1.0.0.tgz
