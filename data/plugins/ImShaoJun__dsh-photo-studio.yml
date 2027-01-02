@@ -1,0 +1,8 @@
+url: https://github.com/ImShaoJun/dsh-photo-studio
+name: ImShaoJun/dsh-photo-studio
+category: vision
+description:
+  en: Search local photos by text or image, curate sets with optional AI assistance, edit RAW and JPEG files, and export ordered JPEGs.
+  zh: 在本地按文字或图片找照片，手动或借助 AI 挑选组图，调整 RAW 和 JPEG 照片并按顺序导出 JPEG。
+icon: https://raw.githubusercontent.com/ImShaoJun/dsh-photo-studio/main/.github/assets/icon-192.png
+tarball: https://github.com/ImShaoJun/dsh-photo-studio/releases/latest/download/dsh-plugin-photograph.tgz
