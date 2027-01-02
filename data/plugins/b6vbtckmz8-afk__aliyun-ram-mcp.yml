@@ -1,0 +1,6 @@
+url: https://github.com/b6vbtckmz8-afk/aliyun-ram-mcp
+name: b6vbtckmz8-afk/aliyun-ram-mcp
+category: tools
+description:
+  en: Alibaba Cloud RAM connector v1.1.0 with 27 MCP tools for ECS/SWAS and DNS operations, plus an in-app settings tab for manual AccessKey/region/read-only/debug configuration, connection test, debug logging and hot reload without restarting.
+  zh: 阿里云 RAM 连接器 v1.1.0，提供 27 个 MCP 工具查询和操作 ECS/SWAS、云解析 DNS 等资源；新增「设置 → 阿里云连接器」选项卡，可手动修改 AccessKey、地域、只读模式与调试日志，支持连接测试、调试日志查看和保存后免重启生效。
