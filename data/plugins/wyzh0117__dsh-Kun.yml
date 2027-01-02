@@ -1,0 +1,8 @@
+url: https://github.com/wyzh0117/dsh-Kun
+name: wyzh0117/dsh-Kun
+category: workflow
+description:
+  en: 'Coordinate agents across DSH sessions in one persistent window, delegate tasks, run reusable workflows, and review approvals and deliverables in a unified inbox.'
+  zh: '在同一个常驻窗口协调不同 DSH 会话中的 Agent、分派任务、运行可复用工作流，并集中处理审批和查看交付成果。'
+icon: https://raw.githubusercontent.com/wyzh0117/dsh-Kun/main/media/brand/Kun-icon.png
+tarball: https://github.com/wyzh0117/dsh-Kun/releases/download/v1.0.0/dsh-kun-1.0.0.tgz
