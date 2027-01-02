@@ -1,0 +1,5 @@
+url: https://github.com/d3vmeh/dsh-output-room
+name: d3vmeh/dsh-output-room
+category: model
+description:
+  en: Raises the output limit dsh sends to local models when it falls far below what the context window allows, using the server's real token counts.
