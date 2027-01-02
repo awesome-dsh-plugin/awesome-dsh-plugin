@@ -1,0 +1,6 @@
+url: https://github.com/mngerasimenko/dsh-subagent-model-info
+name: mngerasimenko/dsh-subagent-model-info
+category: ui
+description:
+  en: 'Shows each subagent''s Provider and Model in the native Subagents hover card of the session panel — live from the child session''s own model requests after the first attempt, and from the child''s own saved log for old sessions and before the first reply (newest own model/selection or legacy creation descriptor, fork-inherited routes ignored). Uses the public session-panel details slot instead of DOM decorators; requires DSH 0.4.0-alpha.1 or newer (engines.dsh ^0.4.0-alpha.1; verified on 0.4.0-rc.1).'
+  zh: '在会话面板原生的子智能体悬停卡片中显示每个子智能体的提供方与模型：首次请求尝试后从子会话自身的模型请求实时获取，旧会话和尚未首次回复的子智能体则从其自身保存的日志读取最新自有 model/selection 或旧的创建描述符（忽略 fork 继承的路由）。使用公开的会话面板 details 插槽而非 DOM 装饰器；需要 DSH 0.4.0-alpha.1 或更新版本（engines.dsh ^0.4.0-alpha.1；已在 0.4.0-rc.1 上验证）。'
