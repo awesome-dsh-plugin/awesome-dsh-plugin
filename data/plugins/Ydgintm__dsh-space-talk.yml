@@ -1,0 +1,7 @@
+url: https://github.com/Ydgintm/dsh-space-talk
+name: Ydgintm/dsh-space-talk
+category: voice
+description:
+  en: Hold Space in the DSH composer to dictate (a tap stays a space); choose local, auto, browser, or cloud recognition, local models or a custom model, and configure hotkeys, indicator position, hot words, and polish.
+  zh: 在 DSH 输入框里按住空格说话、松开转写（短按仍是空格）；可选本地、自动、浏览器或云端识别、本地模型或自定义模型，并可配置热键、录音提示、热词与润色。
+icon: https://raw.githubusercontent.com/Ydgintm/dsh-space-talk/main/assets/icon.png
