@@ -1,0 +1,6 @@
+url: https://github.com/koayweihong/dsh-minimax-manju
+name: koayweihong/dsh-minimax-manju
+category: workflow
+description:
+  en: 'BYOK AI short-drama pipeline for DeepSeek Harness: script, storyboard, character-reference keyframes, MiniMax video clips, TTS, subtitles and ffmpeg rendering, with resumable stages, retakes, snapshots and local QC. Requires Node 22+, ffmpeg/ffprobe on PATH, and a user-supplied MiniMax API key.'
+  zh: '面向 DeepSeek Harness 的 BYOK AI 漫剧生产链：剧本、分镜、角色参考图关键帧、MiniMax 视频片段、TTS、字幕与 ffmpeg 合成，支持断点续跑、单镜重拍、快照与本地 QC。需 Node 22+、PATH 上的 ffmpeg/ffprobe，以及用户自备的 MiniMax API Key。'
