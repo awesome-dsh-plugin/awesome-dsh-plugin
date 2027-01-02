@@ -1,0 +1,7 @@
+url: https://github.com/hatess/dsh-evolve
+name: hatess/dsh-evolve
+category: memory
+tarball: https://github.com/hatess/dsh-evolve/releases/download/v2.0.0/dsh-evolve-2.0.0.tgz
+description:
+  en: Records how the agent performs, proposes concrete improvements to its prompt, tools, skills and memory, and measures whether each change actually helped before it becomes a habit.
+  zh: 记录智能体的表现，对它的提示词、工具、技能与记忆提出具体改进，并在改动变成习惯之前先度量它到底有没有用。
