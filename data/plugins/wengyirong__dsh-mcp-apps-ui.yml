@@ -1,0 +1,7 @@
+# Fork of oriliz/dsh-mcp-apps-host 0.2.0 with DSH 0.4 chat-snapshot compatibility fixes.
+url: https://github.com/wengyirong/dsh-mcp-apps-ui
+name: wengyirong/dsh-mcp-apps-ui
+category: ui
+description:
+  en: 'MCP Apps host for DeepSeek Harness: renders MCP _meta.ui interactive HTML cards in a sandboxed iframe, with DSH 0.4 chat-snapshot compatibility and reference-form resource loading.'
+  zh: 'DeepSeek Harness 的 MCP Apps 宿主：在沙箱 iframe 中渲染 MCP _meta.ui 交互式 HTML 卡片，兼容 DSH 0.4 会话快照并支持引用式资源回读。'
