@@ -2,6 +2,6 @@ url: https://github.com/tdppx/dsh-fishsense-browse
 name: tdppx/dsh-fishsense-browse
 category: vision
 description:
-  en: 'FishSense analyzes audio, video and public video links on Windows. It uses local CPU models by default and cleans up temporary media. DSH attachments, a local HTTP API and JavaScript work independently. Optional dsh-fish-soul integration supports QQ and Douyin. Cloud analysis requires your own account and consent.'
-  zh: 'FishSense 在 Windows 本机分析音视频、DSH 附件和公开视频链接，自动清理临时媒体。支持本机 HTTP 和 JavaScript 接口，可选联动小鱼 dsh-fish-soul 处理 QQ 和抖音分享。云端分析默认关闭，需自行配置账号。感谢 Britneycode 和小鱼项目贡献者。'
+  en: 'FishSense analyzes audio, video and supported public links locally on Windows via DSH, the CLI, JavaScript or an optional local HTTP API. It cleans up temporary media. The optional dsh-fish-soul adapter handles QQ and Douyin, saves reports locally and may include summaries in chats. Cloud media uploads are off by default and require your own account and consent.'
+  zh: 'FishSense 在 Windows 本机分析音视频、DSH 附件和支持的公开视频链接，提供命令行、JavaScript 和可选的本机 HTTP 接口。处理后清理临时副本。可选的小鱼适配器 dsh-fish-soul 支持 QQ 和抖音分享，报告保存在本机，摘要可能进入对话。云端音视频上传默认关闭，需自行配置账号并授权。感谢 Britneycode 和小鱼项目贡献者。'
 tarball: https://github.com/tdppx/dsh-fishsense-browse/releases/download/v1.14.1/dsh-fishsense-browse-1.14.1.tgz
