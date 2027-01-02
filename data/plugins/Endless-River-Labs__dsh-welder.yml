@@ -1,0 +1,7 @@
+url: https://github.com/Endless-River-Labs/dsh-welder
+name: Endless-River-Labs/dsh-welder
+category: tools
+description:
+  en: 'Connects DeepSeek Harness to the hosted Welder MCP server to publish or schedule posts (video, photos, carousels or text, depending on the network) on TikTok, Instagram, YouTube, Facebook Pages, Threads, Bluesky and X, cancel scheduled posts, and read post analytics and comments. Adds five skills; signs in through the browser with OAuth, so no API key is needed. Needs a Welder account: the first three posts are free, then a paid plan; posting to X is a paid add-on.'
+  zh: '将 DeepSeek Harness 连接到 Welder 托管的 MCP 服务器，向 TikTok、Instagram、YouTube、Facebook 主页、Threads、Bluesky 和 X 立即或定时发布内容（视频、图片、轮播或文字，视平台而定），取消定时帖子，并查看帖子数据与评论。附带五个技能；通过浏览器以 OAuth 登录，无需 API 密钥。需要 Welder 账号：前三条帖子免费，之后需付费套餐；发布到 X 为付费附加项。'
+icon: https://raw.githubusercontent.com/Endless-River-Labs/welder-social-manager/main/assets/logo.png
