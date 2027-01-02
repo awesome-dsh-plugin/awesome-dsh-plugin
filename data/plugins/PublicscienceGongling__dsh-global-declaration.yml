@@ -1,0 +1,13 @@
+url: https://github.com/PublicscienceGongling/dsh-global-declaration
+name: PublicscienceGongling/dsh-global-declaration
+category: session
+description:
+  en: >-
+    Deliver declarations and environment facts to DSH sessions as next-run
+    runtime context or as one-shot inbox injection, with per-session delivery
+    receipts, single-session send, and counter-declaration retractions.
+  zh: >-
+    把全局声明与环境变化以「下次执行带入」的运行时上下文或一次性插入投递到
+    DSH 会话，支持逐会话投递回执、单独发送与撤回声明。
+icon: https://raw.githubusercontent.com/PublicscienceGongling/dsh-global-declaration/main/assets/icon-180.png
+tarball: https://github.com/PublicscienceGongling/dsh-global-declaration/releases/latest/download/dsh-global-declaration.tgz
