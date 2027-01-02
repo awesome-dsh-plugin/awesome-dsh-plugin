@@ -3,5 +3,5 @@ name: skillpie/dsh-plugins#dsh-tokenbank-provider
 category: model
 icon: https://raw.githubusercontent.com/skillpie/dsh-plugins/main/dsh-tokenbank-provider/assets/icon-180.png
 description:
-  en: 'Free models · TOKEN sharing · word-token trading · grow new TOKEN.'
-  zh: '免费模型 · TOKEN共享 · 词元交易 · 涨出新TOKEN。'
+  en: 'Free models · TOKEN sharing · word-token trading · grow new TOKEN. Note: registers HTTP routes without DSH route admission.'
+  zh: '免费模型 · TOKEN共享 · 词元交易 · 涨出新TOKEN。注：注册了未接入 DSH 路由准入的 HTTP 路由。'
