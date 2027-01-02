@@ -1,0 +1,6 @@
+url: https://github.com/zdy1556142930/dsh-tezhan-xianfeng-en
+name: zdy1556142930/dsh-tezhan-xianfeng-en
+category: workflow
+description:
+  en: English edition of Tezhan Vanguard, a DeepSeek Harness plugin in which one expert plans, executes, self-reviews and delivers a task through a controlled DAG, with approval gates, a capability catalog, a mission dashboard and an auditable archive.
+  zh: 《特战先锋》英文版插件：由一名专家通过受控 DAG 完成任务规划、执行、自审与交付，提供审批门、能力目录、任务看板和可审计归档。
