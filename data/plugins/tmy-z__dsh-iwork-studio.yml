@@ -1,0 +1,7 @@
+url: https://github.com/tmy-z/dsh-iwork-studio
+name: tmy-z/dsh-iwork-studio
+category: tools
+description:
+  en: 'Safely read, edit, and design Apple Numbers, Keynote, and Pages files on macOS with 65 local iWork Studio MCP tools and an iwork-studio skill.'
+  zh: '在 macOS 上用 65 个本地 MCP 工具和 iwork-studio 技能，安全读写、编辑、设计 Numbers、Keynote、Pages 文件。'
+icon: https://raw.githubusercontent.com/tmy-z/dsh-iwork-studio/main/assets/icon-360.png
