@@ -1,0 +1,6 @@
+url: https://github.com/hatess/dsh-plugin-ai-assistant
+name: hatess/dsh-plugin-ai-assistant
+category: ui
+description:
+  en: 'Adds a composer button that rewrites the current draft in place into one complete, ready-to-send prompt, with undo, stop, and an optional session-context toggle.'
+  zh: '在输入框旁加一个按钮，把草稿原地改写成一份完整、可直接使用的提示词；改写中可停止，完成后可撤销，并可选择参考本会话上下文。'
