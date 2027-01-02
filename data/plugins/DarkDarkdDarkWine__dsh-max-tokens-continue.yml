@@ -1,0 +1,8 @@
+url: https://github.com/DarkDarkdDarkWine/dsh-max-tokens-continue
+name: DarkDarkdDarkWine/dsh-max-tokens-continue
+category: session
+tarball: https://github.com/DarkDarkdDarkWine/dsh-max-tokens-continue/releases/latest/download/dsh-max-tokens-continue.tgz
+icon: https://raw.githubusercontent.com/DarkDarkdDarkWine/dsh-max-tokens-continue/main/icon.png
+description:
+  en: 'When max-tokens output limits truncate a session, automatically sends a resume prompt tailored to pure-reasoning exhaustion, dropped tool calls or mid-text cuts, gated by per-session rate limits and scoped to self-selected providers or models. Includes a native settings page and local HTTP status/config endpoints with same-origin and host auth checks.'
+  zh: '当 max-tokens 输出上限截断会话时自动发送续跑提示，分别针对纯推理耗尽、工具调用参数被丢弃及正文截断场景生成提示，支持按单轮限流和自定义模型/供应商范围控制。提供宿主内原生设置面板以及带同源与主机鉴权检查的本地 HTTP 状态与配置接口。'
