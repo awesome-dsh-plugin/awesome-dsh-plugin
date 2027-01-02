@@ -1,0 +1,6 @@
+url: https://github.com/zhuliyi10/scan-reader
+name: zhuliyi10/scan-reader
+category: ui
+description:
+  en: Point-reading study assistant for DSH. Upload an image or PDF page, OCR it with your configured model, then click sentences or image regions to read them aloud. Includes page sharing and custom TTS voices.
+  zh: DSH 点读学习助手。上传图片或 PDF 页面，用已配置的模型识别文字，点击句子或原图文字即可朗读。支持分享页面到 GitHub Pages 与自定义 TTS 音色。
