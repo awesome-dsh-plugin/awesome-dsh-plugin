@@ -1,0 +1,7 @@
+url: https://github.com/h3bing/bshubit/tree/master/dsh/doc2canvas
+name: h3bing/bshubit#dsh-doc2canvas
+category: docs
+description:
+  en: Render 58 document formats through bshubit unified IR onto an infinite canvas bitmap and export PNG, JPEG, GIF, BMP, TIFF or PNM images plus multi-page PDF, with configurable canvas size, font, margin, typography, colors and a sidebar viewer.
+  zh: 把 58 种文档格式经 bshubit 统一 IR 渲染到无限画布位图，导出 PNG、JPEG、GIF、BMP、TIFF、PNM 图片与多页 PDF，支持画布尺寸、字体、边距、排版和配色配置，并带侧边栏预览。
+tarball: https://github.com/h3bing/bshubit/releases/download/v0.2.2/bshubit-dsh-doc2canvas-0.2.2.tgz
