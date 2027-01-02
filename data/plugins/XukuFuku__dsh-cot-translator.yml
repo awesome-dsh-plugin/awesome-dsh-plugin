@@ -1,0 +1,6 @@
+url: https://github.com/XukuFuku/dsh-cot-translator
+name: XukuFuku/dsh-cot-translator
+category: ui
+description:
+  en: Translates expanded reasoning in chunks without changing Markdown code, or summarizes it in Chinese. Translation supports Bing, MyMemory, an OpenAI-compatible server such as local Ollama, or the current conversation model; summaries use the OpenAI-compatible server or the current conversation model, and long-press actions use the current conversation model.
+  zh: 将展开的思维链分块翻译（不改动 Markdown 代码）或生成中文摘要。翻译支持 Bing、MyMemory、OpenAI 兼容服务（如本地 Ollama）或当前对话大模型；摘要使用 OpenAI 兼容服务或当前对话大模型，长按操作使用当前对话大模型。
